@@ -13,3 +13,6 @@ wheels/
 /*.gif
 /*.webp
 /*.mp4
+
+# macOS Finder files
+.DS_Store

@@ -5,9 +5,11 @@ from __future__ import annotations
 import json
 import math
 import re
+import threading
+import time
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from . import __version__
 from .cache import Cache, make_key
@@ -36,6 +38,8 @@ class Area:
     south: float
     east: float
     north: float
+    found: str = ""  # what OpenStreetMap matched for a place name, so a wrong match can be spotted
+
 
     @property
     def bbox(self) -> tuple[float, float, float, float]:
@@ -111,12 +115,28 @@ def fit_side(width_m: float, height_m: float) -> tuple[float, str | None]:
     return max(side, MIN_SIDE_M), None
 
 
+_turn = threading.Lock()
+_last_asked = 0.0
+
+
+def _wait_turn() -> None:
+    """OpenStreetMap's geocoder allows each app one question per second. The MCP server can get
+    several calls at once, so every lookup in this process waits its turn here."""
+    global _last_asked
+    with _turn:
+        wait = _last_asked + 1.0 - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_asked = time.monotonic()
+
+
 def geocode(query: str, cache: Cache) -> dict:
     """Look a place name up in OpenStreetMap (Nominatim). Answers are cached, so each name is asked once."""
-    key = make_key("nominatim-v1", query.strip().lower())
+    key = make_key("nominatim-v2", query.strip().lower())
     hit = cache.get_json("geocode", key)
     if hit is not None:
         return hit
+    _wait_turn()
     params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 1, "accept-language": "en"})
     request = urllib.request.Request(f"{NOMINATIM_URL}?{params}", headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -128,6 +148,7 @@ def geocode(query: str, cache: Cache) -> dict:
     hit = {
         "label": top.get("name") or top["display_name"].split(",")[0],
         "display_name": top["display_name"],
+        "kind": (top.get("type") or "").replace("_", " "),  # e.g. "aerodrome", "industrial"
         "south": south,
         "north": north,
         "west": west,
@@ -152,11 +173,13 @@ def resolve_area(
         raise ValueError("give a place name, --center LAT,LON or --bbox W,S,E,N")
 
     hit = geocode(place, cache)
-    notes = [f"Found {hit['display_name']}"]
+    kind = hit.get("kind", "")
+    found = hit["display_name"] + (f" ({kind})" if kind and kind != "yes" else "")
+    notes = [f"Found {found}"]
     outline = Area(hit["label"], hit["west"], hit["south"], hit["east"], hit["north"])
     if side is None:
         side, note = fit_side(*outline.size_m())
         if note:
             notes.append(note)
     lat, lon = outline.center
-    return square_around(lat, lon, side, hit["label"]), notes
+    return replace(square_around(lat, lon, side, hit["label"]), found=found), notes

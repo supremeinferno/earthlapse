@@ -1,0 +1,151 @@
+"""The MCP server, offline: the place lookup, the catalogue and the downloads are faked."""
+
+import base64
+import io
+import threading
+from pathlib import Path
+
+import anyio
+import numpy as np
+import pytest
+from mcp import Client
+from PIL import Image
+
+import earthlapse.mcp_server as mcp_server
+import earthlapse.pipeline as pipeline
+from earthlapse.composite import Composite
+from earthlapse.place import Area, PlaceNotFound
+from earthlapse.timelapse import YearFrame
+
+AREA = Area("Test Place", 13.70, 52.36, 13.76, 52.40, found="Test Place, Brandenburg, Germany (industrial)")
+
+
+@pytest.fixture
+def downloads(monkeypatch, tmp_path):
+    """A fake world with one place, July to September as its clearest months, and instant pictures.
+    Yields an Event: clear it and downloads hang until it's set again."""
+    monkeypatch.setenv("EARTHLAPSE_OUT", str(tmp_path / "out"))
+    monkeypatch.setenv("EARTHLAPSE_CACHE", str(tmp_path / "cache"))
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "10")
+    monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (AREA, [f"Found {AREA.found}"]))
+    monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: (7, 9))
+    flowing = threading.Event()
+    flowing.set()
+
+    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None):
+        if progress is not None:
+            progress.begin("downloading pictures", len(years))
+        assert flowing.wait(10), "the test never let the downloads finish"
+        rng = np.random.default_rng(1)
+        frames = []
+        for year in years:
+            picture = rng.integers(20, 200, (3, 60, 60), dtype=np.uint8)
+            frames.append(YearFrame(year, Composite(picture, 3, 1.0, 0.0, 0.0), [f"{year}-07-0{d}" for d in (1, 2, 3)]))
+            if progress is not None:
+                progress.step()
+        return frames
+
+    monkeypatch.setattr(pipeline, "build_years", fake_build_years)
+    mcp_server._jobs.clear()
+    yield flowing
+    flowing.set()  # never leave the shared builder stuck for the next test
+    for job in list(mcp_server._jobs.values()):
+        job.future.result(timeout=10)
+    mcp_server._jobs.clear()
+
+
+def call(arguments: dict, on_progress=None):
+    async def go():
+        async with Client(mcp_server.server) as client:
+            return await client.call_tool("timelapse", arguments, progress_callback=on_progress)
+
+    return anyio.run(go)
+
+
+def test_one_tool_whose_schema_explains_every_argument():
+    async def go():
+        async with Client(mcp_server.server) as client:
+            return (await client.list_tools()).tools
+
+    tools = anyio.run(go)
+    assert [tool.name for tool in tools] == ["timelapse"]
+    tool = tools[0]
+    arguments = tool.input_schema["properties"]
+    assert set(arguments) == {"place", "center", "bbox", "size", "from_year", "to_year", "months", "format", "width", "out"}
+    assert all(spec.get("description") for spec in arguments.values())
+    assert arguments["format"]["enum"] == ["webp", "gif", "mp4"]
+    assert tool.annotations.open_world_hint is True
+    assert tool.annotations.read_only_hint is False  # it saves a file
+    assert "call again" in tool.description
+
+
+def test_a_finished_timelapse_brings_back_a_picture_the_path_the_match_and_the_credit(downloads, tmp_path, capsys):
+    result = call({"place": "Test Place", "from_year": 2024, "to_year": 2026})
+
+    assert not result.is_error
+    image, text = result.content
+    assert image.type == "image" and image.mime_type == "image/jpeg"
+    sheet = Image.open(io.BytesIO(base64.b64decode(image.data)))
+    assert sheet.format == "JPEG" and sheet.width <= 1200
+    data = result.structured_content
+    assert data["status"] == "done" and data["frames"] == 3
+    path = Path(data["path"])
+    assert path == (tmp_path / "out" / "test-place_2024-2026.webp").resolve() and path.exists()
+    assert str(path) in text.text
+    assert data["place"]["matched"] == AREA.found and AREA.found in text.text
+    assert data["credit"] == "Contains modified Copernicus Sentinel data 2024–2026" and data["credit"] in text.text
+    assert [year["dates"] for year in data["years"]][0] == ["2024-07-01", "2024-07-02", "2024-07-03"]
+    assert capsys.readouterr().out == ""  # stdout carries the MCP conversation: nothing else may write there
+
+
+def test_a_slow_first_run_says_running_and_the_next_call_picks_up_the_same_work(downloads, monkeypatch):
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "0.3")
+    downloads.clear()
+    arguments = {"place": "Test Place", "from_year": 2025, "to_year": 2026}
+    reported = []
+
+    async def on_progress(progress, total, message):
+        reported.append(progress)
+
+    first = call(arguments, on_progress)
+    assert not first.is_error  # not finished yet is not a failure
+    assert first.structured_content["status"] == "running"
+    assert "exactly the same arguments" in first.content[0].text
+    assert reported and all(0 <= p <= 100 for p in reported)
+    assert len(mcp_server._jobs) == 1
+
+    downloads.set()
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "10")
+    second = call(arguments)
+    assert second.structured_content["status"] == "done"
+    assert mcp_server._jobs == {}  # collected, so the next call starts fresh
+
+
+def test_an_unknown_place_is_an_error_that_says_what_to_try(downloads, monkeypatch):
+    def nowhere(*args, **kwargs):
+        raise PlaceNotFound("nope")
+
+    monkeypatch.setattr(pipeline, "resolve_area", nowhere)
+    result = call({"place": "Atlantis"})
+    assert result.is_error
+    message = result.content[0].text
+    assert "Atlantis" in message and "center" in message
+
+
+def test_mistakes_are_explained_with_the_tool_argument_names(downloads):
+    result = call({"place": "Test Place", "from_year": 2024, "to_year": 2020})
+    assert result.is_error
+    message = result.content[0].text
+    assert "from_year" in message and "--" not in message
+
+
+def test_the_out_extension_picks_the_format_and_names_go_in_the_output_folder(downloads, tmp_path):
+    result = call({"place": "Test Place", "from_year": 2025, "to_year": 2026, "out": "berlin.gif"})
+    path = Path(result.structured_content["path"])
+    assert path == (tmp_path / "out" / "berlin.gif").resolve() and path.exists()
+    assert result.structured_content["format"] == "gif"
+
+
+def test_an_out_extension_that_isnt_an_animation_is_refused(downloads):
+    result = call({"place": "Test Place", "out": "berlin.png"})
+    assert result.is_error and ".webp" in result.content[0].text

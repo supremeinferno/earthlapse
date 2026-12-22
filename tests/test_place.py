@@ -57,7 +57,7 @@ def test_resolve_area_from_a_cached_place_makes_a_padded_square(tmp_path):
     cache = Cache(root=tmp_path)
     cache.put_json(
         "geocode",
-        make_key("nominatim-v1", "test airport"),
+        make_key("nominatim-v2", "test airport"),
         {"label": "Test Airport", "display_name": "Test Airport, Somewhere", "south": 18.98, "north": 19.0, "west": 73.04, "east": 73.09},
     )
     area, notes = resolve_area("Test Airport", None, None, "auto", cache)
@@ -71,3 +71,22 @@ def test_resolve_area_from_a_cached_place_makes_a_padded_square(tmp_path):
 def test_resolve_area_needs_something_to_go_on(tmp_path):
     with pytest.raises(ValueError):
         resolve_area(None, None, None, "auto", Cache(root=tmp_path))
+
+
+def _cached_place(tmp_path, kind):
+    cache = Cache(root=tmp_path)
+    cache.put_json(
+        "geocode",
+        make_key("nominatim-v2", "somewhere"),
+        {"label": "Somewhere", "display_name": "Somewhere, Earth", "kind": kind, "south": 1.0, "north": 1.02, "west": 2.0, "east": 2.02},
+    )
+    return resolve_area("Somewhere", None, None, "auto", cache)[0]
+
+
+def test_the_match_says_what_kind_of_place_openstreetmap_found(tmp_path):
+    assert _cached_place(tmp_path, "aerodrome").found == "Somewhere, Earth (aerodrome)"
+    assert _cached_place(tmp_path / "b", "yes").found == "Somewhere, Earth"  # "yes" says nothing
+
+
+def test_points_and_boxes_have_no_match_to_report(tmp_path):
+    assert resolve_area(None, "18.99,73.07", None, "auto", Cache(root=tmp_path))[0].found == ""

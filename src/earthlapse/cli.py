@@ -3,23 +3,15 @@
 from __future__ import annotations
 
 import argparse
-import re
 import sys
-import time
 import urllib.error
 from collections.abc import Callable
-from datetime import date
 from pathlib import Path
 
 from . import __version__
 from .cache import Cache
-from .grid import make_grid
-from .place import PlaceNotFound, resolve_area
-from .render import annotate, apply_stretch, remove_haze, resize, save_animation, white_point
-from .stac import clearest_months, month_label, parse_months, period
-from .timelapse import build_years
-
-FORMATS = (".gif", ".webp", ".mp4")
+from .pipeline import FORMATS, NothingToShow, make_plan, make_timelapse
+from .place import PlaceNotFound
 
 
 def _logger(quiet: bool) -> Callable[[str], None]:
@@ -28,10 +20,6 @@ def _logger(quiet: bool) -> Callable[[str], None]:
             print(message, file=sys.stderr, flush=True)
 
     return log
-
-
-def slugify(text: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60] or "area"
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -65,97 +53,49 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("--max-passes", type=int, default=6, help="most satellite passes to blend per year (default 6)")
     t.add_argument("--no-cache", action="store_true", help="don't read or write the download cache")
     t.add_argument("--quiet", action="store_true", help="print only the output path")
+
+    commands.add_parser(
+        "mcp",
+        help="run as an MCP server, so AI agents (Claude Code, Codex, Cursor...) can make timelapses",
+        description=(
+            "Talk MCP over stdin/stdout. Point your agent at the command `earthlapse mcp`. "
+            "Animations are saved in ~/earthlapse, or in $EARTHLAPSE_OUT if set."
+        ),
+    )
     return parser
 
 
 def run_timelapse(args: argparse.Namespace) -> int:
     log = _logger(args.quiet)
-    started = time.time()
     if args.out is not None and args.out.suffix.lower() not in FORMATS:
         raise ValueError(f"--out must end in {', '.join(FORMATS)}")
-    if args.last is not None and args.first > args.last:
-        raise ValueError("--from must not be after --to")
-    if args.first < 2015:
-        raise ValueError("Sentinel-2 started in mid-2015, so --from must be 2015 or later")
     if args.width < 64:
         raise ValueError("--width must be at least 64 pixels")
 
     cache = Cache(enabled=not args.no_cache)
-    area, notes = resolve_area(args.place, args.center, args.bbox, args.size, cache)
-    for note in notes:
-        log(note)
-    grid = make_grid(area)
-    log(
-        f"Area: {grid.width * grid.resolution / 1000:.1f} × {grid.height * grid.resolution / 1000:.1f} km, "
-        f"{grid.resolution:g} m pixels ({grid.width} × {grid.height})"
-    )
-
-    months = parse_months(args.months)
-    if months is None:
-        reference = date.today().year - 1
-        months = clearest_months(*area.center, reference, cache)
-        log(f"Months: {month_label(months)}, the clearest in {reference} (change with --months)")
-    else:
-        log(f"Months: {month_label(months)}")
-
-    today = date.today()
-
-    def unfinished(year: int) -> bool:
-        return period(year, months)[1] >= today
-
-    # By default stop at the last year whose months are over, so a run in January 2027 with
-    # Jul-Sep months ends at 2026 instead of showing an empty or half-made 2027.
-    last = args.last if args.last is not None else (today.year - 1 if unfinished(today.year) else today.year)
-    if args.first > last:
-        raise ValueError(f"--from {args.first} is after the last finished year, {last}; add --to to choose")
-    years = list(range(args.first, last + 1))
-    log(f"Building {years[0]}–{years[-1]}:")
-    frames = build_years(area, grid, years, months, cache, log, max_passes=args.max_passes)
-    for frame in frames:
-        in_progress = unfinished(frame.year)
-        if frame.composite is None:
-            reason = f"{month_label(months)} {frame.year} isn't over yet" if in_progress else frame.note
-            log(f"  {frame.year}  skipped: {reason}")
-            continue
-        c = frame.composite
-        cloudy = f", {c.filled:.0%} seen only through cloud" if c.filled >= 0.005 else ""
-        partial = " (these months aren't over yet)" if in_progress else ""
-        log(f"  {frame.year}  {c.passes} passes, {c.clear:.0%} seen clearly{cloudy}{partial}")
-
-    usable = [f for f in frames if f.composite is not None]
-    if not usable:
-        log("No usable pictures for any year. Try other --months, or a later --from.")
+    plan = make_plan(args.place, args.center, args.bbox, args.size, args.first, args.last, args.months, cache, log)
+    try:
+        result = make_timelapse(
+            plan, cache, log, out=args.out, width=args.width, max_passes=args.max_passes, frames_dir=args.frames_dir
+        )
+    except NothingToShow as error:
+        log(str(error))
         return 1
 
-    valids = [f.composite.image.max(axis=0) > 0 for f in usable]
-    clean = [remove_haze(f.composite.image) for f in usable]
-    white = white_point(clean, valids)
-    season = month_label(months)
-    out = args.out or Path(f"{slugify(area.label)}_{usable[0].year}-{usable[-1].year}.gif")
-    rendered = []
-    for frame, picture, valid in zip(usable, clean, valids):
-        rgb = apply_stretch(picture, white, valid)
-        if args.frames_dir:
-            args.frames_dir.mkdir(parents=True, exist_ok=True)
-            full = annotate(rgb, area.label, frame.year, season, grid.resolution)
-            full.save(args.frames_dir / f"{slugify(area.label)}_{frame.year}.png")
-        small = resize(rgb, args.width)
-        metres_per_px = grid.resolution * rgb.shape[1] / small.shape[1]
-        rendered.append(annotate(small, area.label, frame.year, season, metres_per_px))
-
-    if out.parent != Path(""):
-        out.parent.mkdir(parents=True, exist_ok=True)
-    written_width = save_animation(rendered, out)
-    log(f"Wrote {out} ({out.stat().st_size / 1e6:.1f} MB, {len(rendered)} frames) in {time.time() - started:.0f}s")
-    if written_width < rendered[0].width:
-        log(f"  The GIF was shrunk to {written_width} px to stay under 3 MB. For full size, use --out with .webp or .mp4")
-    log(f'When you share it, credit: "Contains modified Copernicus Sentinel data {usable[0].year}–{usable[-1].year}"')
-    print(out)
+    log(f"Wrote {result.path} ({result.size_bytes / 1e6:.1f} MB, {len(result.shown)} frames) in {result.seconds:.0f}s")
+    if result.width < result.frame_width:
+        log(f"  The GIF was shrunk to {result.width} px to stay under 3 MB. For full size, use --out with .webp or .mp4")
+    log(f'When you share it, credit: "{result.credit}"')
+    print(result.path)
     return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    if args.command == "mcp":
+        from .mcp_server import serve  # imported only here, so the timelapse command starts fast
+
+        return serve()
     try:
         if args.command == "timelapse":
             return run_timelapse(args)

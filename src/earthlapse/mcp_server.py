@@ -1,0 +1,373 @@
+"""earthlapse for AI agents: an MCP server with one tool, `timelapse`.
+
+Start it with `earthlapse mcp`; it talks MCP over stdin/stdout.
+
+A place that hasn't been fetched before takes a minute or more to download, and some agents stop
+waiting for a tool after about a minute. So the work runs in the background: each call waits up
+to EARTHLAPSE_MCP_WAIT seconds (40 by default), and if the timelapse isn't ready by then it
+answers "running" and asks the agent to call again with the same arguments. The next call picks
+up the same job, so nothing is lost or downloaded twice.
+"""
+
+import base64
+import io
+import logging
+import os
+import sys
+import time
+import urllib.error
+from concurrent.futures import Future, ThreadPoolExecutor
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Annotated, Literal
+
+import anyio
+from mcp.server.mcpserver import Context, MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
+from mcp.types import CallToolResult, ImageContent, TextContent, ToolAnnotations
+from pydantic import Field
+
+from . import __version__
+from .cache import Cache
+from .pipeline import FORMATS, NothingToShow, Plan, Result, make_plan, make_timelapse
+from .place import PlaceNotFound
+from .render import contact_sheet
+from .stac import month_label
+from .timelapse import Progress
+
+DEFAULT_WAIT_S = 40.0  # under the ~60 s some agents give a tool call, with room left for the reply
+
+INSTRUCTIONS = """\
+earthlapse shows how any place on Earth has changed since 2017, from free Sentinel-2 satellite \
+images: one cloud-free picture per year, from the same months each year. Pixels are 10 m, so \
+roads, buildings, airports, lakes, rivers, coastlines, fields and forests show; cars and single \
+trees don't.
+
+Use the timelapse tool when someone asks how a place changed over the years, or wants to see \
+something being built, drying up, flooding, eroding or being cleared.
+
+- A place that hasn't been fetched before takes one to three minutes. If the result's status is \
+"running" or "queued", call timelapse again with exactly the same arguments: it picks up where \
+it left off.
+- The result includes a picture of every year side by side. Look at it before describing what \
+changed and when.
+- Check which place OpenStreetMap matched. If it's the wrong one, call again with a fuller name \
+or with center="lat,lon".
+- Anything shared must carry the credit line from the result ("Contains modified Copernicus \
+Sentinel data ...").
+"""
+
+server = MCPServer(name="earthlapse", title="earthlapse", version=__version__, instructions=INSTRUCTIONS)
+# The SDK turns logging on; rasterio then chatters ("boto3 not available...") into the agent's MCP log.
+logging.getLogger("rasterio").setLevel(logging.WARNING)
+
+# One build at a time. Each already downloads in parallel; two at once would only compete.
+_builder = ThreadPoolExecutor(max_workers=1, thread_name_prefix="earthlapse-build")
+
+
+@dataclass
+class Job:
+    future: Future
+    progress: Progress
+    plan: Plan
+
+
+_jobs: dict[tuple, Job] = {}
+
+# Rough share of a first run each stage takes (timed on a ten-year run), so progress moves evenly.
+_STAGES = {
+    "searching the catalogue": (0, 5),
+    "checking cloud maps": (5, 20),
+    "downloading pictures": (20, 95),
+    "making the animation": (95, 100),
+}
+
+# The pipeline's messages name command-line flags; agents know these as tool arguments.
+_ARGUMENT_NAMES = {"--from": "from_year", "--to": "to_year", "--months": "months", "--size": "size", "--center": "center", "--bbox": "bbox"}
+
+
+def _percent(progress: Progress) -> float:
+    stage, done, total = progress.snapshot()
+    low, high = _STAGES.get(stage, (0, 0))
+    return low + (high - low) * (done / total if total else 0)
+
+
+def _stage_text(progress: Progress) -> str:
+    stage, done, total = progress.snapshot()
+    return f"{stage}, {done} of {total}" if total > 1 else stage
+
+
+def _wait_budget() -> float:
+    try:
+        return max(0.0, float(os.environ.get("EARTHLAPSE_MCP_WAIT", DEFAULT_WAIT_S)))
+    except ValueError:
+        return DEFAULT_WAIT_S
+
+
+def output_folder() -> Path:
+    """Where animations go. Never the agent's working folder, where they could get committed by mistake."""
+    return Path(os.environ.get("EARTHLAPSE_OUT") or "~/earthlapse").expanduser().resolve()
+
+
+def _log(message: str) -> None:
+    """Build messages go to stderr: stdout carries the MCP conversation and must stay clean."""
+    print(message, file=sys.stderr, flush=True)
+
+
+def _quiet(message: str) -> None:
+    """The plan is worked out again on every follow-up call; its messages would only repeat."""
+
+
+def _for_agents(text: str) -> str:
+    for flag, name in _ARGUMENT_NAMES.items():
+        text = text.replace(flag, name)
+    return text
+
+
+def _target(out: str | None, fmt: str) -> Path | None:
+    """The file to write, if the agent named one. Its extension, if it has one, decides the format."""
+    if not out:
+        return None
+    path = Path(out).expanduser()
+    if not path.is_absolute():
+        path = output_folder() / path
+    if not path.suffix:
+        return path.with_suffix(f".{fmt}")
+    if path.suffix.lower() not in FORMATS:
+        raise ValueError(f"out must end in {', '.join(FORMATS)}, or have no extension")
+    return path
+
+
+def _tool_error(error: Exception, place: str | None) -> ToolError:
+    if isinstance(error, PlaceNotFound):
+        return ToolError(
+            f"OpenStreetMap has no place called {place!r}. Try a fuller name (add the city or country), "
+            'or give center as "lat,lon" instead.'
+        )
+    if isinstance(error, NothingToShow):
+        return ToolError("No year had a usable picture of this place. Try other months, or a later from_year.")
+    if isinstance(error, ValueError):
+        return ToolError(_for_agents(str(error)))
+    if isinstance(error, (urllib.error.URLError, TimeoutError, ConnectionError)):
+        reason = getattr(error, "reason", error)
+        return ToolError(
+            f"Couldn't reach the satellite image catalogue or OpenStreetMap ({reason}). "
+            "Check the internet connection, then call again."
+        )
+    return ToolError(f"earthlapse failed: {type(error).__name__}: {error}")
+
+
+def _not_yet(job: Job) -> CallToolResult:
+    label = job.plan.area.label
+    if not job.future.running():
+        text = (
+            f"Queued: another timelapse is still downloading, and {label} is next. "
+            "Call timelapse again with exactly the same arguments to keep waiting."
+        )
+        data: dict = {"status": "queued"}
+    else:
+        stage, done, total = job.progress.snapshot()
+        percent = _percent(job.progress)
+        text = (
+            f"Still working on {label}: {_stage_text(job.progress)} (about {percent:.0f}% done). "
+            "A first run for a place downloads about 15 MB per year; after that it takes seconds.\n"
+            "Call timelapse again with exactly the same arguments to keep waiting. "
+            "The work carries on in the background, and nothing is downloaded twice."
+        )
+        data = {"status": "running", "stage": stage, "done": done, "total": total, "percent": round(percent)}
+    return CallToolResult(content=[TextContent(type="text", text=text)], structured_content=data)
+
+
+def _finished(result: Result) -> CallToolResult:
+    plan, area, grid = result.plan, result.plan.area, result.plan.grid
+    path = result.path.expanduser().resolve()
+    season = month_label(plan.months)
+    lat, lon = area.center
+    width_km, height_km = grid.width * grid.resolution / 1000, grid.height * grid.resolution / 1000
+    notes = [_for_agents(n) for n in plan.notes if not n.startswith("Found ")]
+
+    sheet = contact_sheet(result.pictures, result.shown, f"{area.label}, {season} each year", result.credit)
+    buffer = io.BytesIO()
+    sheet.save(buffer, "JPEG", quality=85)
+
+    lines = [
+        f"Timelapse saved: {path}",
+        f"({path.suffix[1:].upper()}, {len(result.shown)} frames, {result.width} px wide, {result.size_bytes / 1e6:.1f} MB)",
+    ]
+    if result.width < result.frame_width:
+        lines.append(f"The GIF was shrunk from {result.frame_width} px to stay under 3 MB; webp or mp4 keep full size.")
+    if area.found:
+        lines.append(f"Place matched in OpenStreetMap: {area.found}")
+    lines.append(f"Area: {width_km:.1f} × {height_km:.1f} km around {lat:.4f}, {lon:.4f}, with {grid.resolution:g} m pixels.")
+    why = ", the clearest months here" if plan.months_auto else ""
+    lines.append(f"Each frame blends cloud-free views from {season} of that year{why}.")
+    lines += notes
+    lines += ["", "Years:"]
+    years = []
+    for frame in result.frames:
+        c = frame.composite
+        if c is None:
+            lines.append(f"  {frame.year}: skipped, {frame.note}")
+        else:
+            cloudy = f", {c.filled:.0%} only seen through cloud" if c.filled >= 0.005 else ""
+            lines.append(f"  {frame.year}: {c.passes} passes ({', '.join(frame.dates)}), {c.clear:.0%} seen clearly{cloudy}")
+        years.append(
+            {
+                "year": frame.year,
+                "shown": c is not None,
+                "passes": int(c.passes) if c else 0,
+                "clear": round(float(c.clear), 3) if c else 0.0,
+                "dates": list(frame.dates),
+                "note": frame.note or None,
+            }
+        )
+    lines += [
+        "",
+        f"The image shows every year in order, {result.shown[0]} at top left.",
+        f'When sharing, credit: "{result.credit}"',
+    ]
+    data = {
+        "status": "done",
+        "path": str(path),
+        "format": path.suffix[1:].lower(),
+        "frames": len(result.shown),
+        "width": int(result.width),
+        "size_bytes": int(result.size_bytes),
+        "place": {
+            "label": area.label,
+            "matched": area.found or None,
+            "center": [round(lat, 5), round(lon, 5)],
+            "bbox": [round(v, 5) for v in area.bbox],
+            "size_km": [round(width_km, 2), round(height_km, 2)],
+        },
+        "pixel_m": float(grid.resolution),
+        "months": season,
+        "months_auto": plan.months_auto,
+        "years": years,
+        "notes": notes,
+        "credit": result.credit,
+    }
+    image = ImageContent(type="image", data=base64.b64encode(buffer.getvalue()).decode("ascii"), mime_type="image/jpeg")
+    return CallToolResult(content=[image, TextContent(type="text", text="\n".join(lines))], structured_content=data)
+
+
+@server.tool(
+    title="Satellite timelapse of a place",
+    annotations=ToolAnnotations(
+        title="Satellite timelapse of a place",
+        read_only_hint=False,  # it saves a file
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=True,  # it looks places and images up on the internet
+    ),
+)
+async def timelapse(
+    ctx: Context,
+    place: Annotated[
+        str | None,
+        Field(
+            description='A place name, looked up in OpenStreetMap: "Navi Mumbai International Airport", "Lake Mead", '
+            '"Gigafactory Texas". Be specific (add the city or country) so the right place is matched.'
+        ),
+    ] = None,
+    center: Annotated[
+        str | None,
+        Field(
+            description='Instead of a name: the middle of the area as "lat,lon" in degrees, e.g. "18.99,73.07". '
+            "With center or bbox, place only sets the title."
+        ),
+    ] = None,
+    bbox: Annotated[
+        str | None, Field(description='Instead of a name: an exact area as "west,south,east,north" in degrees.')
+    ] = None,
+    size: Annotated[
+        str,
+        Field(
+            description='Side of the square area, e.g. "8km" or "500m". "auto" fits a named place '
+            "(4 to 25 km); a center alone gets 6 km."
+        ),
+    ] = "auto",
+    from_year: Annotated[
+        int, Field(ge=2015, description="First year to show. Images start in 2015; 2017 is the first full year everywhere.")
+    ] = 2017,
+    to_year: Annotated[
+        int | None, Field(description="Last year to show. By default, the latest year whose months are over.")
+    ] = None,
+    months: Annotated[
+        str,
+        Field(
+            description='Months of each year to use, e.g. "1-3" or "jan-mar". "auto" picks the 3 clearest months '
+            "for this place (outside the monsoon, or the snow-free summer)."
+        ),
+    ] = "auto",
+    format: Annotated[
+        Literal["webp", "gif", "mp4"],
+        Field(
+            description='"webp": small and full size, plays in browsers and on GitHub. "gif": plays everywhere, '
+            'but shrinks to stay under 3 MB. "mp4": for video posts.'
+        ),
+    ] = "webp",
+    width: Annotated[int, Field(ge=64, le=2048, description="Width of the animation in pixels.")] = 720,
+    out: Annotated[
+        str | None,
+        Field(
+            description="File to save to. A bare name or relative path goes inside the output folder "
+            "(~/earthlapse, or $EARTHLAPSE_OUT). By default: <place>_<first>-<last>.<format> there."
+        ),
+    ] = None,
+) -> CallToolResult:
+    """Make a cloud-free satellite timelapse of a place: one picture per year since 2017, from the
+    same months each year, saved as an animation.
+
+    Give a place name, or center, or bbox. Returns a picture of every year side by side, the saved
+    file's path, the place OpenStreetMap matched, and how clear each year was. A new place takes one
+    to three minutes: if the status is "running", call again with exactly the same arguments.
+    """
+    started = time.monotonic()
+    budget = _wait_budget()
+    cache = Cache()
+    try:
+        target = _target(out, format)
+        plan = await anyio.to_thread.run_sync(
+            lambda: make_plan(place, center, bbox, size, from_year, to_year, months, cache, _quiet)
+        )
+    except Exception as error:
+        raise _tool_error(error, place) from error
+
+    ext = target.suffix.lower() if target else f".{format}"
+    key = (plan.grid.signature(), tuple(plan.years), plan.months, ext, width, str(target))
+    job = _jobs.get(key)
+    if job is None:
+        for old in [k for k, j in _jobs.items() if j.future.done()]:
+            del _jobs[old]  # results nobody came back for; the disk cache makes a rerun quick anyway
+        progress = Progress()
+        future = _builder.submit(
+            make_timelapse, plan, cache, _log, out=target, folder=output_folder(), ext=ext, width=width, progress=progress
+        )
+        job = _jobs[key] = Job(future, progress, plan)
+
+    reported = -1.0
+    while not job.future.done():
+        if job.future.running():
+            percent = _percent(job.progress)
+            if percent > reported:  # progress must only go up
+                await ctx.report_progress(percent, 100, _stage_text(job.progress))
+                reported = percent
+        left = budget - (time.monotonic() - started)
+        if left <= 0:
+            break
+        await anyio.sleep(min(0.25, left))
+
+    if not job.future.done():
+        return _not_yet(job)
+    _jobs.pop(key, None)  # another call may have tidied it away already; we still hold the job
+    try:
+        result = job.future.result()
+    except Exception as error:
+        raise _tool_error(error, place) from error
+    return _finished(result)
+
+
+def serve() -> int:
+    server.run("stdio")
+    return 0

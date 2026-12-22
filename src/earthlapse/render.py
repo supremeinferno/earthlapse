@@ -3,6 +3,7 @@ and the credit line the Copernicus licence asks for."""
 
 from __future__ import annotations
 
+import math
 from pathlib import Path
 
 import numpy as np
@@ -117,6 +118,34 @@ def resize(rgb: np.ndarray, width: int) -> np.ndarray:
         return rgb
     height = max(1, round(h * width / w))
     return np.asarray(Image.fromarray(rgb).resize((width, height), Image.Resampling.LANCZOS))
+
+
+
+def contact_sheet(
+    pictures: list[np.ndarray], years: list[int], title: str, credit_line: str, max_width: int = 1200
+) -> Image.Image:
+    """Every year side by side in one still picture. An AI agent can't watch an animation, but it can
+    look at this and say what changed and when. About 1200 px wide, the size vision models read best."""
+    count = len(pictures)
+    cols = count if count <= 3 else math.ceil(math.sqrt(count)) if count <= 9 else 4 if count <= 12 else 5
+    rows = math.ceil(count / cols)
+    gap, header, footer = 4, 30, 22
+    height, width = pictures[0].shape[:2]
+    tile_w = max(64, (max_width - gap * (cols - 1)) // cols)
+    tile_h = max(1, round(height * tile_w / width))
+    size = (cols * tile_w + gap * (cols - 1), header + rows * tile_h + gap * (rows - 1) + footer)
+    sheet = Image.new("RGB", size, (20, 20, 20))
+    draw = ImageDraw.Draw(sheet)
+    draw.text((8, 7), title.replace("–", "-"), font=_font(17), fill=(255, 255, 255))
+    year_font = _font(max(16, min(44, tile_w // 9)))
+    for i, (rgb, year) in enumerate(zip(pictures, years)):
+        x, y = (i % cols) * (tile_w + gap), header + (i // cols) * (tile_h + gap)
+        sheet.paste(Image.fromarray(rgb).resize((tile_w, tile_h), Image.Resampling.LANCZOS), (x, y))
+        right, bottom = draw.textbbox((x + 6, y + 4), str(year), font=year_font)[2:]
+        draw.rectangle((x, y, right + 6, bottom + 5), fill=(0, 0, 0))
+        draw.text((x + 6, y + 4), str(year), font=year_font, fill=(255, 255, 255))
+    draw.text((8, size[1] - footer + 4), credit_line.replace("–", "-"), font=_font(13), fill=(190, 190, 190))
+    return sheet
 
 
 # --- writers --------------------------------------------------------------------------------------

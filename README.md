@@ -8,7 +8,7 @@
 earthlapse timelapse "Navi Mumbai International Airport"
 ```
 
-Free Sentinel-2 images. No account, no API key.
+Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
 
 ## In plain words
 
@@ -55,6 +55,35 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 
 The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
 
+## Use it from an AI agent
+
+`earthlapse mcp` runs earthlapse as an [MCP](https://modelcontextprotocol.io) server, so an AI agent can make timelapses for you. Ask "how was Navi Mumbai's new airport built?" and the agent gets back every year side by side in one picture, which it can look at and describe, along with the saved animation, the place OpenStreetMap matched, and how clear each year was.
+
+After installing (above), add it to your agent. Claude Code:
+
+```sh
+claude mcp add earthlapse -- earthlapse mcp
+```
+
+Codex, in `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.earthlapse]
+command = "earthlapse"
+args = ["mcp"]
+```
+
+Cursor, Claude Desktop and other apps, in their MCP settings:
+
+```json
+{ "mcpServers": { "earthlapse": { "command": "earthlapse", "args": ["mcp"] } } }
+```
+
+If an app can't find the command, use the full path that `which earthlapse` prints.
+
+- Animations are saved in `~/earthlapse`, or in the folder named by `$EARTHLAPSE_OUT`, never in your project.
+- A place that hasn't been fetched before takes a minute or more, and some agents stop waiting for a tool after about a minute. So earthlapse answers within 40 seconds with "still working", and the agent calls again. The download carries on in between and nothing is fetched twice. If your agent waits longer (Claude Code's `MCP_TOOL_TIMEOUT`, Codex's `tool_timeout_sec`), set `EARTHLAPSE_MCP_WAIT` to a higher number of seconds to get the result in one call.
+
 ## How it works
 
 1. **Where.** The place name goes to OpenStreetMap's Nominatim. Its outline becomes a square on a 10 m grid in the local UTM zone. Every frame is drawn on this same grid, so frames line up exactly.
@@ -81,7 +110,7 @@ Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Eart
 
 - `earthlapse compare`: two years side by side, with how much area changed.
 - Water and vegetation numbers (NDWI, NDVI), e.g. "the lake lost 23% of its area".
-- An MCP server and an agent skill, so Claude Code, Codex and other agents can answer "what changed here?" with pictures as evidence.
+- An agent skill (SKILL.md), so agents know when to reach for earthlapse and how to read what it returns.
 - Landsat, for timelapses back to the 1980s.
 
 ## License

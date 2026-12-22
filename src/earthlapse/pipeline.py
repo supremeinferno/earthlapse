@@ -1,0 +1,195 @@
+"""From a request to a finished timelapse: the steps the command line and the MCP server share.
+
+Nothing in here prints. Messages go to the `log` function the caller passes in, because the MCP
+server talks to the agent over stdout and a stray print would break that conversation.
+"""
+
+from __future__ import annotations
+
+import re
+import time
+from collections.abc import Callable
+from dataclasses import dataclass
+from datetime import date
+from pathlib import Path
+
+import numpy as np
+
+from .cache import Cache
+from .grid import Grid, make_grid
+from .place import Area, resolve_area
+from .render import annotate, apply_stretch, remove_haze, resize, save_animation, white_point
+from .stac import clearest_months, month_label, parse_months, period
+from .timelapse import Progress, YearFrame, build_years
+
+FORMATS = (".gif", ".webp", ".mp4")
+FIRST_YEAR = 2015  # Sentinel-2's first satellite went up in mid-2015
+
+Log = Callable[[str], None]
+
+
+class NothingToShow(Exception):
+    """Not one year had a usable picture."""
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60] or "area"
+
+
+def credit(first: int, last: int) -> str:
+    """The credit line the Copernicus licence asks for on anything shared."""
+    years = str(first) if first == last else f"{first}–{last}"
+    return f"Contains modified Copernicus Sentinel data {years}"
+
+
+@dataclass
+class Plan:
+    """Where and when: everything decided before any picture is downloaded."""
+
+    area: Area
+    grid: Grid
+    months: tuple[int, int]
+    months_auto: bool  # chosen by us as the clearest months, not asked for
+    years: list[int]
+    notes: list[str]  # worth passing on, e.g. which place OpenStreetMap matched
+    today: date
+
+    def unfinished(self, year: int) -> bool:
+        """Are this year's months still going on, so its picture may be missing or partial?"""
+        return period(year, self.months)[1] >= self.today
+
+
+def make_plan(
+    place: str | None,
+    center: str | None,
+    bbox: str | None,
+    size: str,
+    first: int,
+    last: int | None,
+    months: str,
+    cache: Cache,
+    log: Log,
+) -> Plan:
+    if last is not None and first > last:
+        raise ValueError("--from must not be after --to")
+    if first < FIRST_YEAR:
+        raise ValueError(f"Sentinel-2 started in mid-{FIRST_YEAR}, so --from must be {FIRST_YEAR} or later")
+    chosen = parse_months(months)  # a typo here should fail before anything is looked up
+    auto = chosen is None
+
+    area, notes = resolve_area(place, center, bbox, size, cache)
+    for note in notes:
+        log(note)
+    grid = make_grid(area)
+    log(
+        f"Area: {grid.width * grid.resolution / 1000:.1f} × {grid.height * grid.resolution / 1000:.1f} km, "
+        f"{grid.resolution:g} m pixels ({grid.width} × {grid.height})"
+    )
+
+    today = date.today()
+    if auto:
+        reference = today.year - 1
+        chosen = clearest_months(*area.center, reference, cache)
+        log(f"Months: {month_label(chosen)}, the clearest in {reference} (change with --months)")
+    else:
+        log(f"Months: {month_label(chosen)}")
+
+    plan = Plan(area, grid, chosen, auto, [], notes, today)
+    # By default stop at the last year whose months are over, so a run in January 2027 with
+    # Jul-Sep months ends at 2026 instead of showing an empty or half-made 2027.
+    if last is None:
+        last = today.year - 1 if plan.unfinished(today.year) else today.year
+    if first > last:
+        raise ValueError(f"--from {first} is after the last finished year, {last}; add --to to choose")
+    plan.years = list(range(first, last + 1))
+    return plan
+
+
+@dataclass
+class Result:
+    path: Path
+    plan: Plan
+    frames: list[YearFrame]  # every year asked for, skipped ones included (with a note)
+    shown: list[int]  # the years in the animation
+    pictures: list[np.ndarray]  # their finished colour pictures at full size, (h, w, 3) uint8
+    frame_width: int  # width the frames were drawn at
+    width: int  # width written: smaller when a GIF had to shrink to stay under 3 MB
+    size_bytes: int
+    seconds: float
+
+    @property
+    def credit(self) -> str:
+        return credit(self.shown[0], self.shown[-1])
+
+
+def make_timelapse(
+    plan: Plan,
+    cache: Cache,
+    log: Log,
+    out: Path | None = None,
+    folder: Path = Path(),
+    ext: str = ".gif",
+    width: int = 720,
+    max_passes: int = 6,
+    frames_dir: Path | None = None,
+    progress: Progress | None = None,
+) -> Result:
+    """Download, blend and draw every year of the plan, then save the animation.
+
+    `out` is the file to write; without it the file goes in `folder`, named after the place and years.
+    """
+    started = time.time()
+    years, months = plan.years, plan.months
+    log(f"Building {years[0]}–{years[-1]}:")
+    frames = build_years(plan.area, plan.grid, years, months, cache, log, max_passes=max_passes, progress=progress)
+    for frame in frames:
+        in_progress = plan.unfinished(frame.year)
+        if frame.composite is None:
+            if in_progress:
+                frame.note = f"{month_label(months)} {frame.year} isn't over yet"
+            log(f"  {frame.year}  skipped: {frame.note}")
+            continue
+        c = frame.composite
+        cloudy = f", {c.filled:.0%} seen only through cloud" if c.filled >= 0.005 else ""
+        partial = " (these months aren't over yet)" if in_progress else ""
+        log(f"  {frame.year}  {c.passes} passes, {c.clear:.0%} seen clearly{cloudy}{partial}")
+
+    usable = [f for f in frames if f.composite is not None]
+    if not usable:
+        raise NothingToShow("No usable pictures for any year. Try other --months, or a later --from.")
+    if progress is not None:
+        progress.begin("making the animation", 1)
+
+    valids = [f.composite.image.max(axis=0) > 0 for f in usable]
+    clean = [remove_haze(f.composite.image) for f in usable]
+    white = white_point(clean, valids)
+    season = month_label(months)
+    label, resolution = plan.area.label, plan.grid.resolution
+    pictures, rendered = [], []
+    for frame, picture, valid in zip(usable, clean, valids):
+        rgb = apply_stretch(picture, white, valid)
+        pictures.append(rgb)
+        if frames_dir:
+            frames_dir.mkdir(parents=True, exist_ok=True)
+            annotate(rgb, label, frame.year, season, resolution).save(frames_dir / f"{slugify(label)}_{frame.year}.png")
+        small = resize(rgb, width)
+        rendered.append(annotate(small, label, frame.year, season, resolution * rgb.shape[1] / small.shape[1]))
+
+    if out is None:
+        out = folder / f"{slugify(label)}_{usable[0].year}-{usable[-1].year}{ext}"
+    if out.parent != Path():
+        out.parent.mkdir(parents=True, exist_ok=True)
+    written = save_animation(rendered, out)
+    if progress is not None:
+        progress.step()
+    return Result(
+        path=out,
+        plan=plan,
+        frames=frames,
+        shown=[f.year for f in usable],
+        pictures=pictures,
+        frame_width=rendered[0].width,
+        width=written,
+        size_bytes=out.stat().st_size,
+        seconds=time.time() - started,
+    )

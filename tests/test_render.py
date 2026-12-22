@@ -4,6 +4,7 @@ from PIL import Image
 from earthlapse.render import (
     ATTRIBUTION,
     annotate,
+    contact_sheet,
     apply_stretch,
     frame_durations,
     nice_scale,
@@ -95,3 +96,12 @@ def test_mp4_and_webp_are_written(tmp_path):
 
 def test_the_last_frame_is_held_longer():
     assert frame_durations(3) == [800, 800, 2200]
+
+
+def test_contact_sheet_puts_every_year_in_a_grid_about_1200_px_wide():
+    pictures = [np.full((90, 100, 3), 25 * i, np.uint8) for i in range(10)]
+    sheet = contact_sheet(pictures, list(range(2017, 2027)), "Test Place, Jan–Apr each year", "Contains modified Copernicus Sentinel data 2017–2026")
+    tile = (1200 - 3 * 4) // 4  # ten years: four columns, three rows
+    assert sheet.width == 4 * tile + 3 * 4 <= 1200
+    assert sheet.height == 30 + 3 * round(90 * tile / 100) + 2 * 4 + 22
+    assert contact_sheet(pictures[:3], [2024, 2025, 2026], "t", "c").width == 3 * ((1200 - 8) // 3) + 8  # one row
