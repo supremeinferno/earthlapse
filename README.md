@@ -12,9 +12,9 @@ Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#u
 
 ## In plain words
 
-- **What you get.** Name a place. earthlapse finds every pass of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
-- **Clouds.** Each pass comes with a map of which pixels are cloud or cloud shadow. earthlapse drops those pixels and takes the median of the clear views from several passes, so a wisp the map missed drops out as well.
-- **Same colours every year.** Haze changes from year to year, so it is removed frame by frame by treating each frame's darkest pixels (water, shadows) as black. The brightness scale is shared across all frames, so colour changes on screen come from the ground, not from the settings. The exception: if the darkest surface itself changes, like a lake drying out completely, part of that change can be muted.
+- **What you get.** Name a place. earthlapse finds the passes of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
+- **Clouds.** Each pass comes with a map of which pixels are cloud or cloud shadow. earthlapse drops those pixels and takes the median of the clear views from several passes, so a wisp the map missed in one pass drops out as well.
+- **Same colours every year.** Haze changes from year to year, so it is removed frame by frame by treating each frame's darkest pixels (water, shadows) as black. When a year's darkest pixels sit above the usual level (the median over the years), only as much of that extra is removed as looks like haze, which lifts blue at least as much as green, and green at least as much as red. The rest is the colour of the ground, such as red soil before a reservoir filled, and stays. The brightness scale is shared across all frames, so colour changes on screen come from the ground, not from the settings. The exception: if the darkest surface turns lighter but stays grey, like a lake drying to grey mud, part of that change can be muted.
 - **Water, measured.** Add `--water` and it also reports the open water in the area each year, in km². That is the one thing it measures; see [Water](#water).
 - **What it is not.** A high-resolution camera. Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't.
 
@@ -47,9 +47,10 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 
 | Option | What it does |
 |---|---|
+| `--center`, `--bbox` | The area as a point, `LAT,LON` (with `--size`), or as an exact box in degrees, `W,S,E,N`. A name given as well isn't looked up: it only becomes the title. |
 | `--from`, `--to` | Years to show. Default: 2017 to the last year whose months are over. |
-| `--months` | Months of each year to use, like `1-3` or `jan-mar`. Default: the three clearest months, found from a year of passes. Far from the equator it avoids winter snow and long shadows. |
-| `--size` | Side of the square area, like `8km`. Default: fits the place's outline, between 4 and 25 km. |
+| `--months` | Months of each year to use, like `1-3` or `jan-mar`. Default: the three clearest months in a row, judged from last year's passes over the middle of the area. Far from the equator it avoids winter snow and long shadows. |
+| `--size` | Side of the square area, like `8km`. Default: fits the place's outline, between 4 and 25 km, or 6 km around `--center`. |
 | `--out` | `.gif` (default, kept under 3 MB), `.webp` (full size, small) or `.mp4` (crossfades, for social media). |
 | `--frames-dir` | Also save every year as a full-size PNG. |
 | `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
@@ -85,8 +86,8 @@ Open water inside the 25.7 × 25.6 km box (the box, not the whole place), on 40 
 Lake Mead fell to a record low in July 2022, then [broke that record in August 2026](https://www.pbs.org/newshour/nation/lake-mead-hits-historic-low-water-level-as-colorado-river-struggles). Those are the two years with the least water here.
 
 - **How.** A pixel counts as water in a pass when it reflects more green light than near-infrared (the normalized difference water index is above 0). Each pixel then counts by the share of its clear views that showed water, using the same passes as the picture. The test compares the two bands at exactly zero: newer files add the same 1000 to every value in both bands, and a comparison at zero is the only one that offset doesn't move.
-- **The box, not the place.** Lake Mead is about 67 km across, and a named place's box stops at 25 km, so these figures cover the middle of the lake. `--size 70km` takes in the whole lake, on 80 m pixels, which is fine for water. If part of the box was never seen clearly, the report says so next to the year, and that year's figure may be low.
-- **Rough.** Each year is three to six snapshots. Tides, floods, dry spells and the dates of the passes all move the figure: on a tidal creek near Mumbai, it moved by about a fifth from one year to the next. So the change from the first year to the last is given to one figure, with no percentage. Trust big, lasting changes.
+- **The box, not the place.** Lake Mead is about 67 km across, and a named place's box stops at 25 km, so these figures cover the middle of the lake. `--size 70km` takes in the whole lake, on 80 m pixels, which is fine for water. If more than 5% of the box was never seen clearly, the report says so next to the year, and that year's figure may be low.
+- **Rough.** Each year is a few snapshots, usually three to six. Tides, floods, dry spells and the dates of the passes all move the figure: on a tidal creek near Mumbai, it moved by about a fifth from one year to the next. So the change from the first year to the last is given to one figure, with no percentage. Trust big, lasting changes.
 
 ## Use it from an AI agent
 
@@ -114,7 +115,7 @@ Cursor, Claude Desktop and other apps, in their MCP settings:
 
 If an app can't find the command, use the full path that `which earthlapse` prints.
 
-- Animations are saved in `~/earthlapse`, or in the folder named by `$EARTHLAPSE_OUT`, never in your project.
+- Animations are saved in `~/earthlapse`, or in the folder named by `$EARTHLAPSE_OUT`, not in your project, unless the agent names a full path.
 - A place that hasn't been fetched before takes a minute or more, and some agents stop waiting for a tool after about a minute. So earthlapse answers within 40 seconds with "still working", and the agent calls again. The download carries on in between and nothing is fetched twice. If your agent waits longer (Claude Code's `MCP_TOOL_TIMEOUT`, Codex's `tool_timeout_sec`), set `EARTHLAPSE_MCP_WAIT` to a higher number of seconds to get the result in one call.
 
 ### The agent skill
@@ -131,12 +132,12 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 
 ## How it works
 
-1. **Where.** The place name goes to OpenStreetMap's Nominatim. Its outline becomes a square on a 10 m grid in the local UTM zone. Every frame is drawn on this same grid, so frames line up exactly.
-2. **Which passes.** For each year, the [Earth Search](https://element84.com/earth-search/) catalogue of Sentinel-2 Level-2A data on AWS is asked for every pass over the area. Passes are ranked by how much of the area they cover times how clear they are. The best 16 go on to the next step, plus more for any part of the area that fewer than 8 of them reach, so on a big area a strip that only a neighbouring tile covers isn't skipped.
-3. **Cloud maps first.** The small 20 m scene classification map of each candidate pass is read. It labels every pixel ground, water, cloud, shadow and so on. Cloud areas are grown by about 20 m, because cloud edges are soft.
+1. **Where.** The place name goes to OpenStreetMap's Nominatim, and its outline becomes a square. `--center` or `--bbox` gives the area directly, with no lookup. The area is laid on a 10 m grid in the local UTM zone. Every frame is drawn on this same grid, so frames line up exactly.
+2. **Which passes.** For each year, the [Earth Search](https://element84.com/earth-search/) catalogue of Sentinel-2 Level-2A data on AWS is asked for every pass over the area, leaving out those more than 80% cloudy over their whole tile. Passes are ranked by how much of the area they cover times how clear they are. The best 16 go on to the next step, plus more for any part of the area that fewer than 8 of them reach, so on a big area a strip that only a neighbouring tile covers isn't skipped.
+3. **Cloud maps first.** The small 20 m scene classification map of each candidate pass is read. It labels every pixel ground, water, cloud, shadow and so on. Cloud areas are grown by about 20 m (one pixel on coarser grids), because cloud edges are soft. One satellite pass is filed once for each tile it covers, so where the area crosses a tile edge, those tiles are laid together into one pass first: counted twice, a wisp of cloud the map missed could win the median.
 4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times, or until 6 passes. Past that limit, a pass is still added for any part that no chosen pass covers at all, one view each. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
 5. **Median.** For each pixel, the median of its clear views. Pixels that were never seen clearly fall back to the median of all their views, and the run reports how many there were.
-6. **Frames.** Haze is removed per frame, one brightness scale is set for all frames, then labels, a scale bar and the data credit are added.
+6. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames. The place, year and months go in a bar above the picture, and a scale bar and the data credit in a bar below it, so no label covers the ground.
 7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
 
 The code is small and commented. Start with [`composite.py`](src/earthlapse/composite.py).
@@ -144,8 +145,9 @@ The code is small and commented. Start with [`composite.py`](src/earthlapse/comp
 ## Limits
 
 - **Resolution.** 10 m pixels: see above.
-- **Years.** Sentinel-2 started in mid-2015, and its processed colour data mostly starts in 2017. Earlier years are skipped with a note.
-- **Persistent cloud.** In places that are cloudy all year, some pixels are only ever seen through cloud. The run says how many.
+- **Years.** Sentinel-2 started in mid-2015, so the first year you can ask for is 2015. Its processed colour data mostly starts in 2017: a year with no passes, or no clear view, is skipped with a note.
+- **Persistent cloud.** In places that are cloudy all year, some pixels are only ever seen through cloud. The run says what share of the area, once it is 0.5% or more.
+- **Thin cloud.** The cloud maps miss some thin cloud and haze. The median drops it when few of a year's views have it; when most do, it shows as a milky patch on that year's frame.
 - **Large areas.** Past about 12 km, pixels become 20 m or coarser so runs stay quick.
 - **Water figures.** Open water only, inside the box, from a few snapshots a year (see [Water](#water)). Water under floating plants, and very muddy water, can be missed. Nothing else is measured: built-up area, forest and crops are there to see, not to count.
 

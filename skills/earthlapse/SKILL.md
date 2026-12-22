@@ -17,9 +17,9 @@ earthlapse makes one cloud-free picture per year of a square area, from the same
 
 ## Choose the area, years and months
 
-- **Area.** A specific name works best: "Navi Mumbai International Airport", "Lake Mead", "Gigafactory Texas". Add the city or country when the name is common. For a feature without a good name, or one part of a big place, give a center as "lat,lon" with a size such as "6km". A named place gets a box between 4 and 25 km across. Boxes over 12 km use 20 m pixels, over 24 km 40 m, so stay small when detail matters.
+- **Area.** A specific name works best: "Navi Mumbai International Airport", "Lake Mead", "Gigafactory Texas". Add the city or country when the name is common. For a feature without a good name, or one part of a big place, give a center as "lat,lon" with a size such as "6km" (6 km is the default for a center). Give a name with it too: with a center or a bbox the name isn't looked up, it only becomes the title. A named place gets a box between 4 and 25 km across. Boxes over 12 km use 20 m pixels, over 24 km 40 m, so stay small when detail matters.
 - **Years.** The default runs from 2017 to the latest year whose months are over. 2015 and 2016 have gaps: only one of the two satellites was up, and the archive for those years is patchy. A shorter range downloads faster, so trim it when the user cares about a recent change.
-- **Months.** "auto" picks the three clearest months for the place, which usually means the dry season, or the snow-free summer far from the equator. That suits construction, cities, mines, coastlines and lakes. When the question is about something seasonal, choose the months on purpose:
+- **Months.** "auto" picks the three clearest months in a row, judged from last year's passes over the place, which usually means the dry season, or the snow-free summer far from the equator. That suits construction, cities, mines, coastlines and lakes. When the question is about something seasonal, choose the months on purpose:
   - floods or monsoon rivers: the wet months (expect more cloud);
   - snow or ice cover: winter;
   - crops or green cover: the growing season.
@@ -55,10 +55,11 @@ earthlapse timelapse "Navi Mumbai International Airport" \
 
 - Name the years when things change. For example: "A quarry on the east side grows between 2019 and 2022, and a new road crosses the fields by 2024."
 - Each frame blends a few passes from the same months of one year. Differences between frames can come from tides, water levels, crop cycles or recent rain, not only lasting change. Say so when it matters.
+- A milky or bluish patch over part of one year is usually thin cloud the cloud maps missed. Check the years either side before calling it a change.
 - Pixels are 10 m. Airports, roads, bridges, large buildings, quarries, fields, rivers, lakes and coastlines show. Houses, cars, people and single trees don't, so don't describe details smaller than a few pixels.
 - The only figures to give are earthlapse's water figures. When you quote them:
   - say they are for the box, not the whole lake or river, unless the box clearly holds all of it;
-  - keep earthlapse's rounding and call them rough. Each year is three to six snapshots, so tides, floods, dry spells and the dates of the passes move them;
+  - keep earthlapse's rounding and call them rough. Each year is a few snapshots, usually three to six, so tides, floods, dry spells and the dates of the passes move them;
   - give a change as a direction and a rough size, such as "about 7 km² more open water than in 2022", and check it against the pictures. If the two disagree, say so. Don't turn it into a percentage: the box isn't the lake, and the figures are too rough for one;
   - on tidal coasts and creeks, treat small differences between years as tide, not change.
 - Don't give any other area, length or percentage, such as built-up area, forest cleared or "the coast moved 200 m". earthlapse doesn't measure those, and figures read off a picture are guesses. Describe that change in words, and if the user needs the number, say it needs a measurement earthlapse doesn't make.
