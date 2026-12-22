@@ -22,6 +22,11 @@ def _logger(quiet: bool) -> Callable[[str], None]:
     return log
 
 
+def _path(text: str) -> Path:
+    """A path from the command line, with ~ expanded even when it arrives quoted (agents often quote)."""
+    return Path(text).expanduser()
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="earthlapse", description="Watch any place on Earth change, from free Sentinel-2 satellite images."
@@ -47,9 +52,12 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("--from", dest="first", type=int, default=2017, metavar="YEAR", help="first year (default 2017)")
     t.add_argument("--to", dest="last", type=int, metavar="YEAR", help="last year (default: the last year whose months are over)")
     t.add_argument("--months", default="auto", help="months of each year to use, e.g. 1-3 or jan-mar (default: the 3 clearest)")
-    t.add_argument("--out", type=Path, help="output file: .gif (default), .webp or .mp4")
+    t.add_argument("--out", type=_path, help="output file: .gif (default), .webp or .mp4")
     t.add_argument("--width", type=int, default=720, help="output width in pixels (default 720)")
-    t.add_argument("--frames-dir", type=Path, help="also save every year as a full-size PNG in this folder")
+    t.add_argument("--frames-dir", type=_path, help="also save every year as a full-size PNG in this folder")
+    t.add_argument(
+        "--sheet", type=_path, metavar="FILE", help="also save every year side by side in one .jpg or .png (for AI agents)"
+    )
     t.add_argument("--max-passes", type=int, default=6, help="most satellite passes to blend per year (default 6)")
     t.add_argument("--no-cache", action="store_true", help="don't read or write the download cache")
     t.add_argument("--quiet", action="store_true", help="print only the output path")
@@ -71,6 +79,8 @@ def run_timelapse(args: argparse.Namespace) -> int:
         raise ValueError(f"--out must end in {', '.join(FORMATS)}")
     if args.width < 64:
         raise ValueError("--width must be at least 64 pixels")
+    if args.sheet is not None and args.sheet.suffix.lower() not in (".jpg", ".jpeg", ".png"):
+        raise ValueError("--sheet must end in .jpg or .png")
 
     cache = Cache(enabled=not args.no_cache)
     plan = make_plan(args.place, args.center, args.bbox, args.size, args.first, args.last, args.months, cache, log)
@@ -85,6 +95,11 @@ def run_timelapse(args: argparse.Namespace) -> int:
     log(f"Wrote {result.path} ({result.size_bytes / 1e6:.1f} MB, {len(result.shown)} frames) in {result.seconds:.0f}s")
     if result.width < result.frame_width:
         log(f"  The GIF was shrunk to {result.width} px to stay under 3 MB. For full size, use --out with .webp or .mp4")
+    if args.sheet:
+        if args.sheet.parent != Path():
+            args.sheet.parent.mkdir(parents=True, exist_ok=True)
+        result.sheet().save(args.sheet, quality=85)
+        log(f"Wrote {args.sheet}: every year side by side")
     log(f'When you share it, credit: "{result.credit}"')
     print(result.path)
     return 0

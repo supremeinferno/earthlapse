@@ -1,6 +1,7 @@
 """The command line, offline: the place lookup, the catalogue and the downloads are faked."""
 
 from datetime import date
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -13,7 +14,7 @@ from earthlapse.place import Area
 from earthlapse.timelapse import YearFrame
 
 
-def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15)):
+def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15), out=None):
     """Run the CLI with a fake place, fake clearest months, fake pictures and a fixed 'today'."""
     seen = {}
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
@@ -32,9 +33,9 @@ def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15)):
             return today
 
     monkeypatch.setattr(pipeline, "date", FixedDate)
-    out = tmp_path / "t.gif"
-    code = cli.main(argv + ["--out", str(out), "--no-cache", "--quiet"])
-    return code, seen, out
+    out = out or str(tmp_path / "t.gif")
+    code = cli.main(argv + ["--out", out, "--no-cache", "--quiet"])
+    return code, seen, Path(out).expanduser()
 
 
 def test_default_end_year_skips_months_that_arent_over(monkeypatch, tmp_path):
@@ -61,8 +62,24 @@ def test_writes_one_frame_per_year(monkeypatch, tmp_path):
         ["timelapse", "x", "--out", "t.png"],  # unknown format
         ["timelapse", "x", "--from", "2014"],  # before Sentinel-2
         ["timelapse", "x", "--from", "2024", "--to", "2020"],  # backwards
+        ["timelapse", "x", "--sheet", "years.txt"],  # a sheet is a picture
     ],
 )
 def test_bad_arguments_are_refused_before_any_download(monkeypatch, tmp_path, argv):
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: pytest.fail("should stop before looking anything up"))
     assert cli.main(argv) == 2
+
+
+def test_sheet_puts_every_year_in_one_picture_for_agents(monkeypatch, tmp_path):
+    sheet = tmp_path / "sheets" / "years.jpg"
+    code, _, _ = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2024", "--to", "2026", "--sheet", str(sheet)])
+    assert code == 0
+    with Image.open(sheet) as picture:
+        assert picture.format == "JPEG" and picture.width <= 1200
+
+
+def test_a_quoted_tilde_still_means_the_home_folder(monkeypatch, tmp_path):
+    monkeypatch.setenv("HOME", str(tmp_path))  # agents often quote paths, so the shell never expands ~
+    code, _, out = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2025", "--to", "2026"], out="~/earthlapse/t.webp")
+    assert code == 0 and out == tmp_path / "earthlapse" / "t.webp" and out.exists()
+    assert not (Path.cwd() / "~").exists()

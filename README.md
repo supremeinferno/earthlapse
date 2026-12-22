@@ -51,6 +51,7 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--size` | Side of the square area, like `8km`. Default: fits the place's outline, between 4 and 25 km. |
 | `--out` | `.gif` (default, kept under 3 MB), `.webp` (full size, small) or `.mp4` (crossfades, for social media). |
 | `--frames-dir` | Also save every year as a full-size PNG. |
+| `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
 | `--max-passes` | Most passes blended per year (default 6). |
 
 The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
@@ -84,6 +85,18 @@ If an app can't find the command, use the full path that `which earthlapse` prin
 - Animations are saved in `~/earthlapse`, or in the folder named by `$EARTHLAPSE_OUT`, never in your project.
 - A place that hasn't been fetched before takes a minute or more, and some agents stop waiting for a tool after about a minute. So earthlapse answers within 40 seconds with "still working", and the agent calls again. The download carries on in between and nothing is fetched twice. If your agent waits longer (Claude Code's `MCP_TOOL_TIMEOUT`, Codex's `tool_timeout_sec`), set `EARTHLAPSE_MCP_WAIT` to a higher number of seconds to get the result in one call.
 
+### The agent skill
+
+[`skills/earthlapse`](skills/earthlapse/SKILL.md) is an agent skill: it tells an agent when to reach for earthlapse and how to read what comes back. It tells the agent to check that the right place was matched, to look at every year before describing anything, not to make up numbers, and to pass on the credit line. It also covers using the command line when the MCP server isn't connected.
+
+For Claude Code, copy it into your skills folder:
+
+```sh
+mkdir -p ~/.claude/skills/earthlapse && cp skills/earthlapse/SKILL.md ~/.claude/skills/earthlapse/
+```
+
+Codex and other agents that read `SKILL.md` files keep skills in their own folder; for Codex, see [its skills docs](https://developers.openai.com/codex/skills).
+
 ## How it works
 
 1. **Where.** The place name goes to OpenStreetMap's Nominatim. Its outline becomes a square on a 10 m grid in the local UTM zone. Every frame is drawn on this same grid, so frames line up exactly.
@@ -110,7 +123,6 @@ Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Eart
 
 - `earthlapse compare`: two years side by side, with how much area changed.
 - Water and vegetation numbers (NDWI, NDVI), e.g. "the lake lost 23% of its area".
-- An agent skill (SKILL.md), so agents know when to reach for earthlapse and how to read what it returns.
 - Landsat, for timelapses back to the 1980s.
 
 ## License

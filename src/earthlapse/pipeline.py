@@ -14,11 +14,12 @@ from datetime import date
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
 from .cache import Cache
 from .grid import Grid, make_grid
 from .place import Area, resolve_area
-from .render import annotate, apply_stretch, remove_haze, resize, save_animation, white_point
+from .render import annotate, apply_stretch, contact_sheet, remove_haze, resize, save_animation, white_point
 from .stac import clearest_months, month_label, parse_months, period
 from .timelapse import Progress, YearFrame, build_years
 
@@ -120,6 +121,11 @@ class Result:
     @property
     def credit(self) -> str:
         return credit(self.shown[0], self.shown[-1])
+
+    def sheet(self) -> Image.Image:
+        """Every year side by side in one still picture, for an AI agent: it can't watch the animation."""
+        title = f"{self.plan.area.label}, {month_label(self.plan.months)} each year"
+        return contact_sheet(self.pictures, self.shown, title, self.credit)
 
 
 def make_timelapse(
