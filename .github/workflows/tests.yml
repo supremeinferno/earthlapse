@@ -34,5 +34,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       # --locked: fail if uv.lock no longer matches pyproject.toml. The tests that need the
-      # internet are skipped here; run them locally with EARTHLAPSE_NETWORK_TESTS=1.
+      # internet are skipped here: online.yml runs them once a week, and locally
+      # EARTHLAPSE_NETWORK_TESTS=1 does.
       - run: uv run --locked pytest -q

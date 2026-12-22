@@ -1,0 +1,26 @@
+name: online tests
+
+# Once a week, the tests that use the real satellite catalogue, the imagery on AWS and
+# OpenStreetMap's place search, so a change on one of those services shows up here
+# before a user runs into it.
+on:
+  schedule:
+    - cron: "30 3 * * 1"  # Mondays at 03:30 UTC, 09:00 in India
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  online:
+    name: Real catalogue, imagery and place search
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.15"
+      - run: uv run --locked pytest -q -m network
+        env:
+          EARTHLAPSE_NETWORK_TESTS: "1"
