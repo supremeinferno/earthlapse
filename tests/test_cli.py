@@ -103,3 +103,30 @@ def test_water_is_measured_only_when_asked_and_reported_on_stderr(monkeypatch, t
     assert "the box, not the whole place" in captured.err
     assert "  2024  12 km²" in captured.err and "  2026  10 km²" in captured.err
     assert "  2024 to 2026: down about 2 km²\n" in captured.err  # one rough figure, no percentage
+
+
+def test_a_shrunk_gif_claims_the_3_mb_limit_only_if_it_met_it(monkeypatch, tmp_path, capsys):
+    def shrunk_to_400(size_bytes):
+        def save(frames, path):
+            path.write_bytes(b"\0" * size_bytes)
+            return 400
+
+        monkeypatch.setattr(pipeline, "save_animation", save)
+
+    argv = ["timelapse", "Test Place", "--from", "2024", "--to", "2026"]
+    shrunk_to_400(2_500_000)
+    run(monkeypatch, tmp_path, argv, quiet=False)
+    assert "shrunk to 400 px to stay under 3 MB" in capsys.readouterr().err
+
+    shrunk_to_400(3_500_000)
+    run(monkeypatch, tmp_path, argv, quiet=False)
+    err = capsys.readouterr().err
+    assert "shrunk to 400 px." in err and "3 MB. For" not in err
+
+
+def test_the_help_says_what_a_name_with_a_center_does_and_what_size_defaults_to(capsys):
+    with pytest.raises(SystemExit):
+        cli.main(["timelapse", "--help"])
+    words = " ".join(capsys.readouterr().out.split())
+    assert words.count("only becomes the title") == 3
+    assert "fit the place, or 6 km around --center" in words

@@ -3,6 +3,7 @@
 import base64
 import io
 import threading
+from datetime import date
 from pathlib import Path
 
 import anyio
@@ -80,7 +81,8 @@ def test_one_tool_whose_schema_explains_every_argument():
     assert arguments["format"]["enum"] == ["webp", "gif", "mp4"]
     assert tool.annotations.open_world_hint is True
     assert tool.annotations.read_only_hint is False  # it saves a file
-    assert "call again" in tool.description
+    assert "call again" in tool.description and '"running" or "queued"' in tool.description
+    assert "median" in arguments["months"]["description"] and "title" in arguments["place"]["description"]
 
 
 def test_a_finished_timelapse_brings_back_a_picture_the_path_the_match_and_the_credit(downloads, tmp_path, capsys):
@@ -166,3 +168,55 @@ def test_water_numbers_come_back_only_when_asked(downloads):
     assert data["water"]["pixel_m"] == 20.0 and "NDWI" in data["water"]["method"]
     assert "the box, not the whole place" in text and "  2024  2.5 km²" in text
     assert "2024 to 2025: down about 0.5 km²" in text
+
+
+def test_a_year_whose_months_arent_over_says_so(downloads, monkeypatch):
+    class FixedDate(date):
+        @classmethod
+        def today(cls):
+            return date(2026, 8, 15)  # Jul-Sep 2026 is still going on
+
+    monkeypatch.setattr(pipeline, "date", FixedDate)
+    result = call({"place": "Test Place", "from_year": 2025, "to_year": 2026})
+    data, text = result.structured_content, result.content[1].text
+    assert [year["unfinished"] for year in data["years"]] == [False, True]
+    lines = {line.split(":")[0].strip(): line for line in text.splitlines() if line.startswith("  20")}
+    assert "aren't over yet" in lines["2026"] and "aren't over yet" not in lines["2025"]
+
+
+def test_a_new_name_for_the_same_box_is_a_new_job_with_its_own_title(downloads, monkeypatch):
+    # Only place differs: the title is drawn on every frame, so the old job's must not come back.
+    monkeypatch.setattr(pipeline, "resolve_area", lambda place, *a, **k: (Area(place or "Custom area", *AREA.bbox), []))
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "0.3")
+    downloads.clear()
+    box = {"center": "52.38,13.73", "from_year": 2025, "to_year": 2026}
+    first = call({"place": "Old name", **box})
+    second = call({"place": "New name", **box})
+    assert first.structured_content["status"] == "running" and "Old name" in first.content[0].text
+    assert second.structured_content["status"] == "queued" and "New name" in second.content[0].text
+    assert len(mcp_server._jobs) == 2
+
+    downloads.set()
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "10")
+    done = call({"place": "New name", **box})
+    assert done.structured_content["place"]["label"] == "New name"
+
+
+def shrunk_gif(monkeypatch, size_bytes):
+    """Make the GIF writer shrink the frames to 400 px and leave a file of this size."""
+
+    def save(frames, path):
+        path.write_bytes(b"\0" * size_bytes)
+        return 400
+
+    monkeypatch.setattr(pipeline, "save_animation", save)
+
+
+def test_a_shrunk_gif_claims_the_3_mb_limit_only_if_it_met_it(downloads, monkeypatch):
+    shrunk_gif(monkeypatch, 2_500_000)
+    text = call({"place": "Test Place", "from_year": 2025, "to_year": 2026, "format": "gif"}).content[1].text
+    assert "to 400 px to stay under 3 MB" in text
+
+    shrunk_gif(monkeypatch, 3_500_000)
+    text = call({"place": "Test Place", "from_year": 2025, "to_year": 2026, "format": "gif", "out": "big.gif"}).content[1].text
+    assert "to 400 px;" in text and "3 MB" not in text

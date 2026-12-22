@@ -11,7 +11,8 @@ from pathlib import Path
 from . import __version__
 from .cache import Cache
 from .pipeline import FORMATS, NothingToShow, make_plan, make_timelapse, water_report
-from .place import PlaceNotFound
+from .place import POINT_SIDE_M, PlaceNotFound
+from .render import GIF_MAX_BYTES
 
 
 def _logger(quiet: bool) -> Callable[[str], None]:
@@ -45,10 +46,26 @@ def build_parser() -> argparse.ArgumentParser:
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
-    t.add_argument("place", nargs="?", help='a place name, looked up in OpenStreetMap, e.g. "Lake Mead"')
-    t.add_argument("--center", metavar="LAT,LON", help="the middle of the area, instead of a place name")
-    t.add_argument("--bbox", metavar="W,S,E,N", help="an exact area in degrees: west,south,east,north")
-    t.add_argument("--size", default="auto", help="side of the square area, e.g. 8km or 500m (default: fit the place)")
+    t.add_argument(
+        "place",
+        nargs="?",
+        help='a place name, looked up in OpenStreetMap, e.g. "Lake Mead" (with --center or --bbox it is not looked up: it only becomes the title)',
+    )
+    t.add_argument(
+        "--center",
+        metavar="LAT,LON",
+        help="the middle of the area, instead of a place name (a name given too is not looked up: it only becomes the title)",
+    )
+    t.add_argument(
+        "--bbox",
+        metavar="W,S,E,N",
+        help="an exact area in degrees: west,south,east,north (a name given too is not looked up: it only becomes the title)",
+    )
+    t.add_argument(
+        "--size",
+        default="auto",
+        help=f"side of the square area, e.g. 8km or 500m (default: fit the place, or {POINT_SIDE_M / 1000:g} km around --center)",
+    )
     t.add_argument("--from", dest="first", type=int, default=2017, metavar="YEAR", help="first year (default 2017)")
     t.add_argument("--to", dest="last", type=int, metavar="YEAR", help="last year (default: the last year whose months are over)")
     t.add_argument("--months", default="auto", help="months of each year to use, e.g. 1-3 or jan-mar (default: the 3 clearest)")
@@ -118,7 +135,9 @@ def run_timelapse(args: argparse.Namespace) -> int:
 
     log(f"Wrote {result.path} ({result.size_bytes / 1e6:.1f} MB, {len(result.shown)} frames) in {result.seconds:.0f}s")
     if result.width < result.frame_width:
-        log(f"  The GIF was shrunk to {result.width} px to stay under 3 MB. For full size, use --out with .webp or .mp4")
+        # Below GIF_MIN_WIDTH the GIF writer gives up, so the file can be over 3 MB: claim the limit only if met.
+        goal = " to stay under 3 MB" if result.size_bytes <= GIF_MAX_BYTES else ""
+        log(f"  The GIF was shrunk to {result.width} px{goal}. For full size, use --out with .webp or .mp4")
     if args.sheet:
         if args.sheet.parent != Path():
             args.sheet.parent.mkdir(parents=True, exist_ok=True)

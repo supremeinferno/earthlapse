@@ -41,6 +41,7 @@ from .pipeline import (
     water_report,
 )
 from .place import PlaceNotFound
+from .render import GIF_MAX_BYTES
 from .stac import month_label
 from .timelapse import Progress
 
@@ -207,7 +208,9 @@ def _finished(result: Result, water: bool = False) -> CallToolResult:
         f"({path.suffix[1:].upper()}, {len(result.shown)} frames, {result.width} px wide, {result.size_bytes / 1e6:.1f} MB)",
     ]
     if result.width < result.frame_width:
-        lines.append(f"The GIF was shrunk from {result.frame_width} px to stay under 3 MB; webp or mp4 keep full size.")
+        # Below GIF_MIN_WIDTH the GIF writer gives up, so the file can be over 3 MB: claim the limit only if met.
+        goal = " to stay under 3 MB" if result.size_bytes <= GIF_MAX_BYTES else ""
+        lines.append(f"The GIF was shrunk from {result.frame_width} px to {result.width} px{goal}; webp or mp4 keep full size.")
     if area.found:
         lines.append(f"Place matched in OpenStreetMap: {area.found}")
     lines.append(f"Area: {width_km:.1f} × {height_km:.1f} km around {lat:.4f}, {lon:.4f}, with {grid.resolution:g} m pixels.")
@@ -218,17 +221,20 @@ def _finished(result: Result, water: bool = False) -> CallToolResult:
     years = []
     for frame in result.frames:
         c = frame.composite
+        unfinished = plan.unfinished(frame.year)
         if c is None:
             lines.append(f"  {frame.year}: skipped, {frame.note}")
         else:
-            cloudy = f", {c.filled:.0%} only seen through cloud" if c.filled >= 0.005 else ""
-            lines.append(f"  {frame.year}: {c.passes} passes ({', '.join(frame.dates)}), {c.clear:.0%} seen clearly{cloudy}")
+            cloudy = f", {c.filled:.0%} seen only through cloud" if c.filled >= 0.005 else ""
+            partial = " (these months aren't over yet)" if unfinished else ""
+            lines.append(f"  {frame.year}: {c.passes} passes ({', '.join(frame.dates)}), {c.clear:.0%} seen clearly{cloudy}{partial}")
         year = {
             "year": frame.year,
             "shown": c is not None,
             "passes": int(c.passes) if c else 0,
             "clear": round(float(c.clear), 3) if c else 0.0,
             "dates": list(frame.dates),
+            "unfinished": unfinished,  # the year's months are still going on, so its picture may be partial
             "note": frame.note or None,
         }
         if water:
@@ -291,7 +297,8 @@ async def timelapse(
         str | None,
         Field(
             description='A place name, looked up in OpenStreetMap: "Navi Mumbai International Airport", "Lake Mead", '
-            '"Gigafactory Texas". Be specific (add the city or country) so the right place is matched.'
+            '"Gigafactory Texas". Be specific (add the city or country) so the right place is matched. '
+            "Given together with center or bbox it isn't looked up: it only becomes the title."
         ),
     ] = None,
     center: Annotated[
@@ -320,8 +327,10 @@ async def timelapse(
     months: Annotated[
         str,
         Field(
-            description='Months of each year to use, e.g. "1-3" or "jan-mar". "auto" picks the 3 clearest months '
-            "for this place (outside the monsoon, or the snow-free summer)."
+            description='Months of each year to use, e.g. "1-3" or "jan-mar". "auto" picks the clearest 3 months in a '
+            "row of last year (never across New Year), by the median cloud cover of each month's passes over the "
+            "centre of the area, and uses them for every year. Beyond 35°N only runs inside April to October are "
+            "considered; beyond 35°S only January to March or October to December."
         ),
     ] = "auto",
     format: Annotated[
@@ -353,7 +362,7 @@ async def timelapse(
     Give a place name, or center, or bbox. Returns a picture of every year side by side, the saved
     file's path, the place OpenStreetMap matched, and how clear each year was; with water=true, also
     the open water in the box each year. A new place takes one to three minutes: if the status is
-    "running", call again with exactly the same arguments.
+    "running" or "queued", call again with exactly the same arguments.
     """
     started = time.monotonic()
     budget = _wait_budget()
@@ -367,7 +376,8 @@ async def timelapse(
         raise _tool_error(error, place) from error
 
     ext = target.suffix.lower() if target else f".{format}"
-    key = (plan.grid.signature(), tuple(plan.years), plan.months, ext, width, str(target), water)
+    # The label is the title on every frame, so a call that only renames the place is a new job.
+    key = (plan.grid.signature(), plan.area.label, tuple(plan.years), plan.months, ext, width, str(target), water)
     job = _jobs.get(key)
     if job is None:
         for old in [k for k, j in _jobs.items() if j.future.done()]:

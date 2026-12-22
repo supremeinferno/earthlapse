@@ -3,6 +3,7 @@ from datetime import date
 import pytest
 
 from earthlapse import stac
+from earthlapse.cache import Cache
 from earthlapse.stac import (
     KEEP_ASSETS,
     SCENE_FIELDS,
@@ -11,6 +12,7 @@ from earthlapse.stac import (
     _tile_from_id,
     allowed_months,
     best_window,
+    clearest_months,
     coverage,
     dedupe,
     footprint,
@@ -172,6 +174,20 @@ def test_a_catalogue_that_never_stops_offering_pages_is_cut_off(monkeypatch):
     catalogue(monkeypatch, *[page([str(i)], following={"next": str(i)}) for i in range(5)])
     monkeypatch.setattr(stac, "MAX_PAGES", 3)
     assert [f["id"] for f in _search_all({})] == ["0", "1", "2"]
+
+
+def test_the_clearest_months_come_from_every_page_of_the_year(monkeypatch, tmp_path):
+    # A place passed over daily has more passes a year than one page holds: here the first page only
+    # reaches back to July, and the clear spring is on the second. Read alone, the first page would
+    # choose Jul-Sep, since months it never saw count as fully cloudy.
+    def passes(months, cloud):
+        return [{"properties": {"datetime": f"2025-{m:02d}-15T10:00:00Z", "eo:cloud_cover": cloud}} for m in months]
+
+    first = {"features": passes(range(7, 13), 50.0), "links": [{"rel": "next", "method": "POST", "body": {"next": "p2"}, "merge": True}]}
+    asked = catalogue(monkeypatch, first, {"features": passes(range(1, 7), 5.0), "links": []})
+    assert clearest_months(10.0, 20.0, 2025, Cache(root=tmp_path)) == (1, 3)
+    assert [body.get("next") for body in asked] == [None, "p2"]
+    assert asked[0]["limit"] == stac.PAGE_SIZE and asked[1]["limit"] == stac.PAGE_SIZE
 
 
 def test_months_parsing_and_labels():

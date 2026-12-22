@@ -17,10 +17,12 @@ classifiers = [
     "Topic :: Scientific/Engineering :: GIS",
 ]
 dependencies = [
+    "anyio>=4.9",
     "imageio-ffmpeg>=0.5",
     "mcp>=2.4,<3",
     "numpy>=1.26",
     "pillow>=10.1",
+    "pydantic>=2.12",
     "rasterio>=1.4",
 ]
 

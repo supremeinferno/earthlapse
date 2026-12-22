@@ -270,7 +270,11 @@ def find_scenes(
     cache: Cache,
     max_cloud: float = 80.0,
 ) -> list[Scene]:
-    """Every pass over the box between two dates, from both collections, most promising first."""
+    """The passes over the box between two dates that have under `max_cloud`% cloud over their whole
+    tile, from both collections, most promising first.
+
+    A pass cloudier than that is left out even if its cloud missed the box, so this is not every pass.
+    """
     key = make_key("scenes-v5", bbox, start, end, max_cloud, COLLECTIONS)
     recent = end >= date.today() - timedelta(days=30)  # new passes may still arrive: re-ask after 6 h
     cached = cache.get_json("scenes", key, max_age_s=6 * 3600 if recent else None)
@@ -354,8 +358,14 @@ def best_window(monthly_cloud: dict[int, float], span: int = 3, allowed: set[int
 
 
 def clearest_months(lat: float, lon: float, year: int, cache: Cache, span: int = 3) -> tuple[int, int]:
-    """Pick the clearest `span` months, from one year of passes over the centre of the area."""
-    key = make_key("months-v1", round(lat, 3), round(lon, 3), year, span)
+    """Pick the clearest `span` months in a row, from one year of passes over the centre of the area.
+
+    Each month is judged by the median of the cloud cover (over the whole tile, as the catalogue
+    reports it) of that year's passes over the centre point; a month with no passes counts as fully
+    cloudy. The run with the least cloud wins, and never crosses New Year. Far from the equator only
+    the snow-free season is considered, see `allowed_months`.
+    """
+    key = make_key("months-v2", round(lat, 3), round(lon, 3), year, span)
     cached = cache.get_json("months", key)
     if cached:
         return int(cached[0]), int(cached[1])
@@ -363,11 +373,12 @@ def clearest_months(lat: float, lon: float, year: int, cache: Cache, span: int =
         "collections": [COLLECTIONS[0]],
         "intersects": {"type": "Point", "coordinates": [lon, lat]},
         "datetime": f"{year}-01-01T00:00:00Z/{year}-12-31T23:59:59Z",
-        "limit": 500,
+        "limit": PAGE_SIZE,
         "fields": {"include": ["properties.datetime", "properties.eo:cloud_cover"], "exclude": ["assets", "links", "geometry", "bbox"]},
     }
     by_month: dict[int, list[float]] = {}
-    for feature in _post(body).get("features", []):
+    # Every page: a place far north is passed over daily, and a year there can run past one page.
+    for feature in _search_all(body):
         props = feature.get("properties") or {}
         by_month.setdefault(int(props["datetime"][5:7]), []).append(float(props.get("eo:cloud_cover", 100.0)))
     monthly = {month: statistics.median(values) for month, values in by_month.items()}
