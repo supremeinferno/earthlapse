@@ -22,13 +22,24 @@ Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#u
 
 ## More examples
 
-Tesla's Gigafactory near Berlin, built in pine forest from 2020:
+| | |
+|---|---|
+| ![Hunga Tonga-Hunga Ha'apai, 2017 to 2026: a volcanic island that mostly vanished in 2022](https://github.com/supremeinferno/earthlapse/raw/main/docs/hunga-tonga.webp) | ![Grand Ethiopian Renaissance Dam, 2019 to 2026: a reservoir fills a river valley](https://github.com/supremeinferno/earthlapse/raw/main/docs/gerd.webp) |
+| **An island that vanished.** Hunga Tonga-Hunga Ha'apai, until the eruption of January 2022 left two fragments. | **A river becomes a lake.** The Blue Nile fills the reservoir behind the Grand Ethiopian Renaissance Dam, Africa's largest hydroelectric dam. |
+| ![La Palma, 2020 to 2026: lava from the 2021 eruption](https://github.com/supremeinferno/earthlapse/raw/main/docs/la-palma.webp) | ![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](https://github.com/supremeinferno/earthlapse/raw/main/docs/giga-berlin.webp) |
+| **A new lava field.** The 2021 eruption's lava across the west side of La Palma, in the Canary Islands. | **A factory in a forest.** Tesla's Gigafactory near Berlin, built in pine forest from 2020. |
 
-![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](https://github.com/supremeinferno/earthlapse/raw/main/docs/giga-berlin.webp)
+<details>
+<summary>The commands for these</summary>
 
 ```sh
-earthlapse timelapse "Gigafactory Berlin-Brandenburg" --from 2018 --out giga-berlin.webp
+earthlapse timelapse "Hunga Tonga-Hunga Ha'apai" --center -20.545,-175.393 --size 6km --months 7-9
+earthlapse timelapse "Grand Ethiopian Renaissance Dam" --center 11.190,35.150 --size 30km --months 1-3 --from 2019
+earthlapse timelapse "La Palma, Canary Islands" --center 28.610,-17.900 --size 9km --from 2020 --months 6-8
+earthlapse timelapse "Gigafactory Berlin-Brandenburg" --from 2018
 ```
+
+</details>
 
 ## Install
 
