@@ -7,6 +7,7 @@ from earthlapse.render import (
     contact_sheet,
     apply_stretch,
     frame_durations,
+    label_bars,
     nice_scale,
     remove_haze,
     save_gif,
@@ -14,6 +15,8 @@ from earthlapse.render import (
     save_webp,
     scale_label,
     white_point,
+    year_strip,
+    _font,
 )
 
 
@@ -30,14 +33,31 @@ def test_haze_is_removed_but_real_brightness_changes_survive():
     clear_year = scene(water=10, land=100)
     hazy_year = scene(water=10, land=100, haze=(20, 25, 40))  # same ground, smoggy air
     greener_year = scene(water=10, land=60)  # the ground really changed
-    a, b, c = (remove_haze(p) for p in (clear_year, hazy_year, greener_year))
+    a, b, c = remove_haze([clear_year, hazy_year, greener_year])
     assert np.array_equal(a, b)  # haze alone no longer changes the picture
     assert a[:, :, 5:].mean() > c[:, :, 5:].mean()  # a real change still does
     assert a[:, :, :5].max() == 0  # the darkest things (water) end up black
 
 
+def test_a_clear_year_among_hazy_ones_keeps_its_own_lower_offset():
+    # Mumbai: smog in most years, clear air in 2018. Lifting 2018 to the others' offset made it flash darker.
+    hazy = [scene(water=10, land=100, haze=(22, 27, 15)) for _ in range(3)]
+    clear = scene(water=10, land=100)
+    out = remove_haze([*hazy, clear])
+    assert all(np.array_equal(out[0], frame) for frame in out)
+
+
+def test_a_year_without_dark_water_keeps_the_colour_of_its_ground():
+    # Before a dam filled, the darkest pixels were red soil: taking their colour for haze turned the frame purple.
+    lake = scene(water=0, land=100, haze=(20, 32, 28))
+    soil = scene(water=60, land=100, haze=(35, 19, 0))  # no water: the darkest pixels are reddish
+    _, _, dry = remove_haze([lake, lake, soil])
+    red, green, blue = dry[:, 0, 7]  # its land
+    assert red > green > blue  # still reddish, not grey or purple
+
+
 def test_one_white_point_for_all_frames_keeps_real_differences():
-    bright, dull = remove_haze(scene(10, 160)), remove_haze(scene(10, 100))
+    bright, dull = remove_haze([scene(10, 160), scene(10, 100)])
     valid = np.ones((10, 10), bool)
     white = white_point([bright, dull], [valid, valid])
     assert apply_stretch(bright, white, valid).mean() > apply_stretch(dull, white, valid).mean()
@@ -61,9 +81,12 @@ def test_scale_bar_lengths():
     assert scale_label(500) == "500 m"
 
 
-def test_annotate_keeps_the_frame_size_and_credits_copernicus():
-    frame = annotate(np.full((300, 400, 3), 80, np.uint8), "Somewhere", 2021, "Jan–Mar", 10.0)
-    assert frame.size == (400, 300)
+def test_annotate_writes_in_bars_around_the_picture_and_credits_copernicus():
+    picture = np.full((300, 400, 3), 80, np.uint8)
+    frame = annotate(picture, "Somewhere", 2021, "Jan–Mar", 10.0)
+    top, bottom = label_bars(400)
+    assert frame.size == (400, top + 300 + bottom)
+    assert np.array_equal(np.asarray(frame)[top : top + 300], picture)  # no label covers the picture
     assert ATTRIBUTION.format(year=2021) == "Contains modified Copernicus Sentinel data 2021"
 
 
@@ -85,6 +108,12 @@ def test_gif_shrinks_until_it_fits(tmp_path):
     assert path.stat().st_size <= 120_000
 
 
+def test_gif_keeps_shrinking_past_half_size_when_it_must(tmp_path):
+    path = tmp_path / "t.gif"
+    width = save_gif(_noise_frames(count=3, size=(600, 400)), path, max_bytes=120_000)
+    assert path.stat().st_size <= 120_000 and width < 300
+
+
 def test_mp4_and_webp_are_written(tmp_path):
     frames = _noise_frames(count=3, size=(65, 49))  # odd sizes on purpose: H.264 needs even ones
     save_mp4(frames, tmp_path / "t.mp4", fps=10, hold_s=0.2, fade_s=0.1, last_hold_s=0.2)
@@ -103,5 +132,6 @@ def test_contact_sheet_puts_every_year_in_a_grid_about_1200_px_wide():
     sheet = contact_sheet(pictures, list(range(2017, 2027)), "Test Place, Jan–Apr each year", "Contains modified Copernicus Sentinel data 2017–2026")
     tile = (1200 - 3 * 4) // 4  # ten years: four columns, three rows
     assert sheet.width == 4 * tile + 3 * 4 <= 1200
-    assert sheet.height == 30 + 3 * round(90 * tile / 100) + 2 * 4 + 22
+    strip = year_strip(_font(max(16, min(44, tile // 9))))  # each year in a strip above its picture
+    assert sheet.height == 30 + 3 * (strip + round(90 * tile / 100)) + 2 * 4 + 22
     assert contact_sheet(pictures[:3], [2024, 2025, 2026], "t", "c").width == 3 * ((1200 - 8) // 3) + 8  # one row

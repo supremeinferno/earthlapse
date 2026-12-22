@@ -13,23 +13,53 @@ from PIL import Image, ImageDraw, ImageFont
 ATTRIBUTION = "Contains modified Copernicus Sentinel data {year}"
 
 GIF_MAX_BYTES = 3_000_000  # small enough for a README or a chat message
+GIF_MIN_WIDTH = 120  # narrower than this a GIF is no use, so it stops shrinking even if still too big
+BAR = (20, 20, 20)  # the bars above and below a frame that hold its labels
 
 
-def remove_haze(image: np.ndarray, low: float = 0.5) -> np.ndarray:
-    """Subtract each colour's darkest level in this frame ("dark-object subtraction").
-
-    Haze adds an even glow to every pixel, strongest in blue, and it changes from year to year:
-    Mumbai's winter smog lifted the darkest pixels by about 20 levels in most years but not in 2018,
-    which made 2018 flash darker in the timelapse. Water and shadows should be nearly black, so the
-    level the darkest pixels sit at is haze, and only that offset is removed frame by frame. The
-    brightness scale stays shared (see `white_point`), so a lake drying up still shows.
-    """
+def dark_level(image: np.ndarray, low: float = 0.5) -> np.ndarray:
+    """Each colour's darkest level in one frame: where its darkest `low` % of real pixels sit."""
     valid = image.max(axis=0) > 0
-    out = image.astype(np.float32)
-    if valid.any():
-        dark = np.percentile(out[:, valid], low, axis=1)
-        out = np.clip(out - dark[:, None, None], 0.0, None)
-    out[:, ~valid] = 0.0
+    if not valid.any():
+        return np.zeros(image.shape[0], np.float32)
+    return np.percentile(image[:, valid].astype(np.float32), low, axis=1)
+
+
+def haze_offsets(levels: list[np.ndarray]) -> list[np.ndarray]:
+    """How much to subtract from each frame, from every frame's `dark_level` (colours in red,
+    green, blue order).
+
+    Haze adds an even glow to every pixel, and it changes from year to year: Mumbai's winter smog
+    lifted the darkest pixels by about 20 levels in most years but not in 2018, which made 2018
+    flash darker in the timelapse. Water and shadows should be nearly black, so the level the
+    darkest pixels sit at is mostly haze, and each frame's own is subtracted.
+
+    Unless the darkest pixels aren't dark. Before a dam filled there was no water, the darkest
+    pixels were red soil, and subtracting their colour turned the frame purple; where a year's
+    darkest pixels were a plantation's deep green, subtracting that turned the frame magenta.
+    Haze scatters blue light most and red least, so it lifts blue at least as much as green, and
+    green at least as much as red. Above the typical frame's level (the median over frames), only
+    an excess shaped like that is taken as haze; the rest is the colour of the ground, and stays.
+    No frame loses more than its own darkest level, so a clear year like Mumbai's 2018 keeps its own.
+    """
+    typical = np.median(np.stack(levels), axis=0)
+    offsets = []
+    for level in levels:
+        excess = np.maximum(level - typical, 0.0)
+        haze = np.minimum.accumulate(excess[::-1])[::-1]  # no more in red than green, or green than blue
+        offsets.append(np.minimum(level, typical + haze))
+    return offsets
+
+
+def remove_haze(images: list[np.ndarray], low: float = 0.5) -> list[np.ndarray]:
+    """Every frame with its haze subtracted (see `haze_offsets`). "No data" stays 0."""
+    offsets = haze_offsets([dark_level(image, low) for image in images])
+    out = []
+    for image, offset in zip(images, offsets):
+        valid = image.max(axis=0) > 0
+        clean = np.clip(image.astype(np.float32) - offset[:, None, None], 0.0, None)
+        clean[:, ~valid] = 0.0
+        out.append(clean)
     return out
 
 
@@ -38,8 +68,8 @@ def white_point(images: list[np.ndarray], valids: list[np.ndarray], high: float 
 
     Scaling each frame on its own would make a dry year and a green year look alike, and colours
     would jump between frames. With one scale, colour changes come from the ground, not from our
-    settings. (The exception is in `remove_haze`: if the darkest surface itself changes, say a lake
-    dries out completely, its offset step can mute part of that change.)
+    settings. (The exception is in `remove_haze`: if the darkest surface turns lighter but stays
+    grey, say a lake dries to grey mud, the offset step takes that for haze and mutes part of it.)
     """
     samples = []
     for image, valid in zip(images, valids):
@@ -79,34 +109,42 @@ def scale_label(length_m: float) -> str:
     return f"{length_m / 1000:g} km" if length_m >= 1000 else f"{length_m:g} m"
 
 
+def label_bars(width: int) -> tuple[int, int]:
+    """Heights of the bars above and below a frame `width` px wide."""
+    s = width / 720
+    return round(14 * s) + round(24 * s) + round(50 * s) + round(8 * s), round(26 * s)
+
+
 def annotate(rgb: np.ndarray, title: str, year: int, period: str, metres_per_px: float) -> Image.Image:
-    """Write the place, the year, a scale bar and the data credit onto a frame."""
-    image = Image.fromarray(rgb)
-    width, height = image.size
+    """The frame: a bar above with the place, the year and the months, the picture, and a bar
+    below with a scale bar and the data credit. Nothing is written on the picture itself, so no
+    part of it is hidden: written on it, the labels hid its top-left corner."""
+    picture = Image.fromarray(rgb)
+    width, height = picture.size
     s = width / 720  # everything is sized for a 720 px wide frame, then scaled
-    draw = ImageDraw.Draw(image, "RGBA")
+    top, bottom = label_bars(width)
+    image = Image.new("RGB", (width, top + height + bottom), BAR)
+    image.paste(picture, (0, top))
+    draw = ImageDraw.Draw(image)
     pad = round(14 * s)
-    stroke = max(1, round(2 * s))
-    shadow = (0, 0, 0, 170)
 
     title_font, year_font, period_font, small = _font(round(20 * s)), _font(round(50 * s)), _font(round(20 * s)), _font(round(13 * s))
-    draw.text((pad, pad), title[:48], font=title_font, fill="white", stroke_width=stroke, stroke_fill=shadow)
+    draw.text((pad, pad), title[:48], font=title_font, fill="white")
     year_y = pad + round(24 * s)
-    draw.text((pad, year_y), str(year), font=year_font, fill="white", stroke_width=stroke, stroke_fill=shadow)
+    draw.text((pad, year_y), str(year), font=year_font, fill="white")
     year_width = draw.textlength(str(year), font=year_font)
     period = period.replace("–", "-")  # Pillow's built-in font has no en dash
-    draw.text((pad + year_width + round(10 * s), year_y + round(26 * s)), period, font=period_font, fill="white", stroke_width=stroke, stroke_fill=shadow)
+    draw.text((pad + year_width + round(10 * s), year_y + round(26 * s)), period, font=period_font, fill="white")
 
-    band = round(26 * s)
-    draw.rectangle([0, height - band, width, height], fill=(0, 0, 0, 120))
+    below = top + height
     credit = ATTRIBUTION.format(year=year)
     credit_width = draw.textlength(credit, font=small)
-    text_y = height - band + (band - round(13 * s)) // 2 - 1
+    text_y = below + (bottom - round(13 * s)) // 2 - 1
     draw.text((width - pad - credit_width, text_y), credit, font=small, fill=(235, 235, 235))
 
     length_m = nice_scale(width * metres_per_px)
     bar = round(length_m / metres_per_px)
-    bar_y = height - band // 2
+    bar_y = below + bottom // 2
     draw.rectangle([pad, bar_y - max(1, round(2 * s)), pad + bar, bar_y + max(1, round(2 * s))], fill="white")
     draw.text((pad + bar + round(8 * s), text_y), scale_label(length_m), font=small, fill=(235, 235, 235))
     return image
@@ -125,7 +163,8 @@ def contact_sheet(
     pictures: list[np.ndarray], years: list[int], title: str, credit_line: str, max_width: int = 1200
 ) -> Image.Image:
     """Every year side by side in one still picture. An AI agent can't watch an animation, but it can
-    look at this and say what changed and when. About 1200 px wide, the size vision models read best."""
+    look at this and say what changed and when. About 1200 px wide, the size vision models read best.
+    Each year is written in a strip above its picture, not on it, so nothing is hidden."""
     count = len(pictures)
     cols = count if count <= 3 else math.ceil(math.sqrt(count)) if count <= 9 else 4 if count <= 12 else 5
     rows = math.ceil(count / cols)
@@ -133,19 +172,23 @@ def contact_sheet(
     height, width = pictures[0].shape[:2]
     tile_w = max(64, (max_width - gap * (cols - 1)) // cols)
     tile_h = max(1, round(height * tile_w / width))
-    size = (cols * tile_w + gap * (cols - 1), header + rows * tile_h + gap * (rows - 1) + footer)
-    sheet = Image.new("RGB", size, (20, 20, 20))
+    year_font = _font(max(16, min(44, tile_w // 9)))
+    strip = year_strip(year_font)
+    size = (cols * tile_w + gap * (cols - 1), header + rows * (strip + tile_h) + gap * (rows - 1) + footer)
+    sheet = Image.new("RGB", size, BAR)
     draw = ImageDraw.Draw(sheet)
     draw.text((8, 7), title.replace("–", "-"), font=_font(17), fill=(255, 255, 255))
-    year_font = _font(max(16, min(44, tile_w // 9)))
     for i, (rgb, year) in enumerate(zip(pictures, years)):
-        x, y = (i % cols) * (tile_w + gap), header + (i // cols) * (tile_h + gap)
-        sheet.paste(Image.fromarray(rgb).resize((tile_w, tile_h), Image.Resampling.LANCZOS), (x, y))
-        right, bottom = draw.textbbox((x + 6, y + 4), str(year), font=year_font)[2:]
-        draw.rectangle((x, y, right + 6, bottom + 5), fill=(0, 0, 0))
-        draw.text((x + 6, y + 4), str(year), font=year_font, fill=(255, 255, 255))
+        x, y = (i % cols) * (tile_w + gap), header + (i // cols) * (strip + tile_h + gap)
+        draw.text((x + 4, y + 2), str(year), font=year_font, fill=(255, 255, 255))
+        sheet.paste(Image.fromarray(rgb).resize((tile_w, tile_h), Image.Resampling.LANCZOS), (x, y + strip))
     draw.text((8, size[1] - footer + 4), credit_line.replace("–", "-"), font=_font(13), fill=(190, 190, 190))
     return sheet
+
+
+def year_strip(font: ImageFont.FreeTypeFont | ImageFont.ImageFont) -> int:
+    """Height of the strip a contact sheet writes each year in."""
+    return ImageDraw.Draw(Image.new("RGB", (1, 1))).textbbox((0, 0), "2026", font=font)[3] + 8
 
 
 # --- writers --------------------------------------------------------------------------------------
@@ -164,20 +207,33 @@ def _shared_palette(frames: list[Image.Image], colors: int) -> Image.Image:
     return sheet.quantize(colors=colors, method=Image.Quantize.MEDIANCUT)
 
 
+def _gif_tries():
+    """Scale and number of colours to try, in order: fewer colours first, then smaller frames."""
+    yield from [(1.0, 256), (1.0, 128), (0.89, 128), (0.83, 128), (0.72, 128), (0.6, 96), (0.5, 64)]
+    scale = 0.5
+    while True:  # very wide frames need more: keep going
+        scale *= 0.85
+        yield scale, 64
+
+
 def save_gif(frames: list[Image.Image], path: Path, max_bytes: int = GIF_MAX_BYTES) -> int:
     """GIF under max_bytes: fewer colours first, then smaller frames, until it fits.
     Satellite pictures are full of fine texture that GIF compresses badly: ten 720 px frames come
-    to about 5 MB, so long timelapses end up near 600 px. Returns the width it settled on."""
+    to about 5 MB, so long timelapses end up near 600 px. Only below GIF_MIN_WIDTH does it give up
+    and keep its last try. Returns the width it settled on."""
     durations = frame_durations(len(frames))
-    attempts = [(1.0, 256), (1.0, 128), (0.89, 128), (0.83, 128), (0.72, 128), (0.6, 96), (0.5, 64)]
-    for scale, colors in attempts:
+    written = 0
+    for scale, colors in _gif_tries():
+        if written and round(frames[0].width * scale) < GIF_MIN_WIDTH:
+            break
         sized = frames if scale == 1.0 else [f.resize((round(f.width * scale), round(f.height * scale)), Image.Resampling.LANCZOS) for f in frames]
         palette = _shared_palette(sized, colors)
         indexed = [f.quantize(palette=palette, dither=Image.Dither.NONE) for f in sized]
         indexed[0].save(path, save_all=True, append_images=indexed[1:], duration=durations, loop=0, optimize=False)
+        written = sized[0].width
         if path.stat().st_size <= max_bytes:
             break
-    return sized[0].width
+    return written
 
 
 def save_webp(frames: list[Image.Image], path: Path) -> None:

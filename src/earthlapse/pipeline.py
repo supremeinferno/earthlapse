@@ -238,7 +238,7 @@ def make_timelapse(
         progress.begin("making the animation", 1)
 
     valids = [f.composite.image.max(axis=0) > 0 for f in usable]
-    clean = [remove_haze(f.composite.image) for f in usable]
+    clean = remove_haze([f.composite.image for f in usable])
     white = white_point(clean, valids)
     season = month_label(months)
     label, resolution = plan.area.label, plan.grid.resolution
