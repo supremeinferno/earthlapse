@@ -22,7 +22,19 @@ SEARCH_URL = "https://earth-search.aws.element84.com/v1/search"
 # fills the gaps collection 1 still has (around Mumbai: all of 2017 and parts of 2022).
 COLLECTIONS = ("sentinel-2-c1-l2a", "sentinel-2-l2a")
 
-# Ask only for what we use: a full answer is about 18 KB per scene, this is about 1 KB.
+# The four files we read from each pass.
+KEEP_ASSETS = ("visual", "scl", "green", "nir")
+
+# Everything else a pass lists. Earth Search's "include" doesn't trim the assets, but "exclude"
+# does: so each of these is excluded by name, and so are the details of the four we keep. An answer
+# then takes about 2 KB per pass instead of 14 to 18 KB.
+_BANDS = ("aot", "blue", "coastal", "green", "nir", "nir08", "nir09", "red", "rededge1", "rededge2", "rededge3")
+_BANDS += ("scl", "swir16", "swir22", "visual", "wvp")
+_OTHER_ASSETS = ("cloud", "snow", "preview", "thumbnail", "granule_metadata", "product_metadata", "tileinfo_metadata")
+_ASSET_DETAILS = ("eo:bands", "raster:bands", "proj:shape", "proj:transform", "proj:epsg", "proj:code", "proj:bbox")
+_ASSET_DETAILS += ("proj:centroid", "proj:geometry", "file:checksum", "file:size", "file:header_size", "gsd", "roles")
+_ASSET_DETAILS += ("title", "type", "description")
+
 SCENE_FIELDS = {
     "include": [
         "id",
@@ -31,13 +43,20 @@ SCENE_FIELDS = {
         "properties.datetime",
         "properties.eo:cloud_cover",
         "properties.grid:code",
-        "assets.visual.href",
-        "assets.scl.href",
-        "assets.green.href",
-        "assets.nir.href",
+        *(f"assets.{name}.href" for name in KEEP_ASSETS),
     ],
-    "exclude": ["links", "bbox"],
+    "exclude": [
+        "links",
+        "bbox",
+        *(f"assets.{name}" for name in (*_BANDS, *_OTHER_ASSETS) if name not in KEEP_ASSETS),
+        *(f"assets.{name}-jp2" for name in _BANDS),  # the older collection's JPEG 2000 copies
+        *(f"assets.{name}.{detail}" for name in KEEP_ASSETS for detail in _ASSET_DETAILS),
+    ],
 }
+
+# Every pass over the box comes back, page by page: a year over a few tiles is a few hundred.
+PAGE_SIZE = 500
+MAX_PAGES = 20  # a backstop; the answers come clearest first, so it would keep the clearest
 
 # Where each pass reaches inside the box is recorded on a grid of this many points per side.
 FOOTPRINT_SAMPLES = 24
@@ -100,19 +119,6 @@ def _version(scene_id: str) -> int:
     return int(parts[3]) if len(parts) >= 5 and parts[3].isdigit() else 0
 
 
-def _inside(lon: float, lat: float, ring: list) -> bool:
-    """Is the point inside this polygon ring? (Count how many edges a ray to the east crosses.)"""
-    inside = False
-    j = len(ring) - 1
-    for i in range(len(ring)):
-        xi, yi = ring[i][0], ring[i][1]
-        xj, yj = ring[j][0], ring[j][1]
-        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi) + xi:
-            inside = not inside
-        j = i
-    return inside
-
-
 def _polygons(geometry: dict | None) -> list | None:
     """A footprint's polygons, each a list of rings (outline first, then holes); None if unknown."""
     if not geometry:
@@ -125,7 +131,7 @@ def _polygons(geometry: dict | None) -> list | None:
 
 
 def _inside_ring(lon: np.ndarray, lat: np.ndarray, ring: list) -> np.ndarray:
-    """`_inside` for many points at once."""
+    """Which points lie inside a polygon ring: count how many of its edges a ray to the east crosses."""
     inside = np.zeros(lon.shape, bool)
     xj, yj = ring[-1][0], ring[-1][1]
     with np.errstate(divide="ignore", invalid="ignore"):  # flat edges divide by zero, but never cross
@@ -136,22 +142,29 @@ def _inside_ring(lon: np.ndarray, lat: np.ndarray, ring: list) -> np.ndarray:
     return inside
 
 
-def footprint(geometry: dict | None, bbox: tuple[float, float, float, float], samples: int = FOOTPRINT_SAMPLES) -> str:
-    """Which points of a grid over the box lie inside a footprint: "1" or "0" for each, row by row
-    from the south-west corner. "" if the footprint is unknown."""
-    polygons = _polygons(geometry)
-    if polygons is None:
-        return ""
+def _inside_points(polygons: list, bbox: tuple[float, float, float, float], samples: int) -> np.ndarray:
+    """Which points of a samples x samples grid over the box lie inside the polygons, holes left
+    out: rows from the south, columns from the west."""
     west, south, east, north = bbox
-    steps = (np.arange(samples) + 0.5) / samples
-    lat, lon = np.meshgrid(south + steps * (north - south), west + steps * (east - west), indexing="ij")
+    lat = south + (np.arange(samples) + 0.5) * (north - south) / samples
+    lon = west + (np.arange(samples) + 0.5) * (east - west) / samples
+    lat, lon = np.meshgrid(lat, lon, indexing="ij")
     inside = np.zeros(lat.shape, bool)
     for polygon in polygons:
         part = _inside_ring(lon, lat, polygon[0])
         for hole in polygon[1:]:
             part &= ~_inside_ring(lon, lat, hole)
         inside |= part
-    return "".join(np.where(inside.ravel(), "1", "0"))
+    return inside
+
+
+def footprint(geometry: dict | None, bbox: tuple[float, float, float, float], samples: int = FOOTPRINT_SAMPLES) -> str:
+    """Which points of a grid over the box lie inside a footprint: "1" or "0" for each, row by row
+    from the south-west corner. "" if the footprint is unknown."""
+    polygons = _polygons(geometry)
+    if polygons is None:
+        return ""
+    return "".join(np.where(_inside_points(polygons, bbox, samples).ravel(), "1", "0"))
 
 
 def coverage(geometry: dict | None, bbox: tuple[float, float, float, float], samples: int = 12) -> float:
@@ -159,15 +172,7 @@ def coverage(geometry: dict | None, bbox: tuple[float, float, float, float], sam
     polygons = _polygons(geometry)
     if polygons is None:
         return 1.0
-    west, south, east, north = bbox
-    hits = 0
-    for i in range(samples):
-        lat = south + (i + 0.5) * (north - south) / samples
-        for j in range(samples):
-            lon = west + (j + 0.5) * (east - west) / samples
-            if any(_inside(lon, lat, p[0]) and not any(_inside(lon, lat, hole) for hole in p[1:]) for p in polygons):
-                hits += 1
-    return hits / samples**2
+    return int(_inside_points(polygons, bbox, samples).sum()) / samples**2
 
 
 def scene_from_feature(
@@ -241,16 +246,32 @@ def pick_candidates(scenes: list[Scene], count: int, per_part: int) -> list[Scen
     return picked
 
 
+def _search_all(body: dict) -> list[dict]:
+    """Every pass a search matches, following the catalogue's "next" links page by page."""
+    features: list[dict] = []
+    for _ in range(MAX_PAGES):
+        page = _post(body)
+        batch = page.get("features") or []
+        features += batch
+        matched = page.get("numberMatched")
+        following = next((link for link in page.get("links") or [] if link.get("rel") == "next"), None)
+        if not batch or following is None or not isinstance(following.get("body"), dict):
+            break
+        if isinstance(matched, int) and len(features) >= matched:
+            break  # Earth Search still offers a "next" page after the last one: an empty one
+        body = {**body, **following["body"]} if following.get("merge") else following["body"]
+    return features
+
+
 def find_scenes(
     bbox: tuple[float, float, float, float],
     start: date,
     end: date,
     cache: Cache,
     max_cloud: float = 80.0,
-    limit: int = 50,
 ) -> list[Scene]:
-    """Passes over the box between two dates, from both collections, most promising first."""
-    key = make_key("scenes-v4", bbox, start, end, max_cloud, limit, COLLECTIONS)
+    """Every pass over the box between two dates, from both collections, most promising first."""
+    key = make_key("scenes-v5", bbox, start, end, max_cloud, COLLECTIONS)
     recent = end >= date.today() - timedelta(days=30)  # new passes may still arrive: re-ask after 6 h
     cached = cache.get_json("scenes", key, max_age_s=6 * 3600 if recent else None)
     if cached is not None:
@@ -263,10 +284,10 @@ def find_scenes(
             "datetime": f"{start.isoformat()}T00:00:00Z/{end.isoformat()}T23:59:59Z",
             "query": {"eo:cloud_cover": {"lt": max_cloud}},
             "sortby": [{"field": "properties.eo:cloud_cover", "direction": "asc"}],
-            "limit": limit,
+            "limit": PAGE_SIZE,
             "fields": SCENE_FIELDS,
         }
-        for feature in _post(body).get("features", []):
+        for feature in _search_all(body):
             scene = scene_from_feature(feature, collection, bbox)
             if scene and scene.coverage > 0:
                 found.append(scene)

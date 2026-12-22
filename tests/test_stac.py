@@ -2,8 +2,12 @@ from datetime import date
 
 import pytest
 
+from earthlapse import stac
 from earthlapse.stac import (
+    KEEP_ASSETS,
+    SCENE_FIELDS,
     Scene,
+    _search_all,
     _tile_from_id,
     allowed_months,
     best_window,
@@ -113,6 +117,61 @@ def test_dedupe_prefers_collection_1_then_the_newest_reprocessing():
     other = scene_from_feature(feature("S2B_43QCA_20240102_0_L2A", "sentinel-2-l2a", cloud=0.0))
     assert [s.id for s in dedupe([old0, old1, c1, other])] == ["S2B_43QCA_20240102_0_L2A", "S2A_T43QCB_20240317T054431_L2A"]
     assert dedupe([old0, old1])[0].id == "S2A_43QCB_20240317_1_L2A"
+
+
+def test_the_trimmed_answer_keeps_every_field_we_read():
+    # The catalogue drops a field named in "exclude", and everything inside one.
+    for field in SCENE_FIELDS["include"]:
+        assert not [cut for cut in SCENE_FIELDS["exclude"] if field == cut or field.startswith(cut + ".")]
+    assert {f"assets.{name}.href" for name in KEEP_ASSETS} <= set(SCENE_FIELDS["include"])
+
+
+def catalogue(monkeypatch, *answers):
+    """Stand in for Earth Search: give these answers in turn, and keep what each request asked."""
+    asked = []
+
+    def post(body, retries=3):
+        asked.append(body)
+        return answers[len(asked) - 1]
+
+    monkeypatch.setattr(stac, "_post", post)
+    return asked
+
+
+def page(ids, following=None, merge=False, matched=None):
+    answer = {"features": [{"id": i} for i in ids], "links": []}
+    if following is not None:
+        answer["links"].append({"rel": "next", "method": "POST", "body": following, "merge": merge})
+    if matched is not None:
+        answer["numberMatched"] = matched
+    return answer
+
+
+def test_the_search_follows_the_next_links_until_a_page_comes_back_empty(monkeypatch):
+    second = {"collections": ["c"], "limit": 2, "next": "p2"}
+    asked = catalogue(
+        monkeypatch,
+        page(["a", "b"], following=second),
+        page(["c"], following={"next": "p3"}, merge=True),  # only the changes: keep the rest
+        page([], following={"next": "p4"}),
+    )
+    assert [f["id"] for f in _search_all({"collections": ["c"], "limit": 2})] == ["a", "b", "c"]
+    assert asked[1:] == [second, {**second, "next": "p3"}]
+
+
+def test_the_search_stops_once_it_has_every_match_or_cannot_follow_the_link(monkeypatch):
+    asked = catalogue(monkeypatch, page(["a", "b"], following={"next": "p2"}, matched=2))
+    assert len(_search_all({})) == 2 and len(asked) == 1
+    by_address = page(["a"])
+    by_address["links"] = [{"rel": "next", "method": "GET", "href": "https://x/search?token=p2"}]
+    asked = catalogue(monkeypatch, by_address)
+    assert len(_search_all({})) == 1 and len(asked) == 1
+
+
+def test_a_catalogue_that_never_stops_offering_pages_is_cut_off(monkeypatch):
+    catalogue(monkeypatch, *[page([str(i)], following={"next": str(i)}) for i in range(5)])
+    monkeypatch.setattr(stac, "MAX_PAGES", 3)
+    assert [f["id"] for f in _search_all({})] == ["0", "1", "2"]
 
 
 def test_months_parsing_and_labels():
