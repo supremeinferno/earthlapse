@@ -2,7 +2,7 @@
 
 **Watch any place on Earth change since 2017: one cloud-free satellite picture per year, from one command.**
 
-![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](docs/navi-mumbai-airport.webp)
+![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)
 
 ```sh
 earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
@@ -22,7 +22,7 @@ Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#u
 
 Tesla's Gigafactory near Berlin, built in pine forest from 2020:
 
-![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](docs/giga-berlin.webp)
+![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](https://github.com/supremeinferno/earthlapse/raw/main/docs/giga-berlin.webp)
 
 ```sh
 earthlapse timelapse "Gigafactory Berlin-Brandenburg" --from 2018 --out giga-berlin.webp
@@ -30,12 +30,14 @@ earthlapse timelapse "Gigafactory Berlin-Brandenburg" --from 2018 --out giga-ber
 
 ## Install
 
-You need Python 3.11 or newer. From a clone of this repository:
+You need Python 3.11 or newer.
 
 ```sh
-uv tool install .        # or: pipx install .
+uv tool install earthlapse        # or: pipx install earthlapse
 earthlapse timelapse "Lake Mead" --out lake-mead.mp4
 ```
+
+To try it without installing anything: `uvx earthlapse timelapse "Lake Mead"`.
 
 ## Usage
 
@@ -120,12 +122,13 @@ If an app can't find the command, use the full path that `which earthlapse` prin
 
 ### The agent skill
 
-[`skills/earthlapse`](skills/earthlapse/SKILL.md) is an agent skill: it tells an agent when to reach for earthlapse and how to read what comes back. It tells the agent to check that the right place was matched, to look at every year before describing anything, to quote no figures but earthlapse's own water ones (as rough, and for the box), and to pass on the credit line. It also covers using the command line when the MCP server isn't connected.
+[`skills/earthlapse`](https://github.com/supremeinferno/earthlapse/blob/main/skills/earthlapse/SKILL.md) is an agent skill: it tells an agent when to reach for earthlapse and how to read what comes back. It tells the agent to check that the right place was matched, to look at every year before describing anything, to quote no figures but earthlapse's own water ones (as rough, and for the box), and to pass on the credit line. It also covers using the command line when the MCP server isn't connected.
 
-For Claude Code, copy it into your skills folder:
+For Claude Code, download it into your skills folder:
 
 ```sh
-mkdir -p ~/.claude/skills/earthlapse && cp skills/earthlapse/SKILL.md ~/.claude/skills/earthlapse/
+mkdir -p ~/.claude/skills/earthlapse
+curl -fsSL https://raw.githubusercontent.com/supremeinferno/earthlapse/main/skills/earthlapse/SKILL.md -o ~/.claude/skills/earthlapse/SKILL.md
 ```
 
 Codex and other agents that read `SKILL.md` files keep skills in their own folder; for Codex, see [its skills docs](https://developers.openai.com/codex/skills).
@@ -140,7 +143,7 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 6. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames. The place, year and months go in a bar above the picture, and a scale bar and the data credit in a bar below it, so no label covers the ground.
 7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
 
-The code is small and commented. Start with [`composite.py`](src/earthlapse/composite.py).
+The code is small and commented. Start with [`composite.py`](https://github.com/supremeinferno/earthlapse/blob/main/src/earthlapse/composite.py).
 
 ## Limits
 
