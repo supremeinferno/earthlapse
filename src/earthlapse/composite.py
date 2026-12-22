@@ -10,11 +10,16 @@ ground, water, cloud, cloud shadow and so on. For each period we:
 The median does the heavy lifting: a wisp of cloud the map missed is bright in one pass only, so it
 is an outlier and drops out. Reading every pass onto one shared grid also stitches neighbouring
 tiles together for free, which is why an area on a tile edge still gets a full picture.
+
+A pass is what one satellite saw on one day. Where two tiles overlap, that moment is in both, so
+their maps and pictures are laid together into one view first (`overlay`): counted twice, a wisp
+the map missed would be in two views of three and win the median.
 """
 
 from __future__ import annotations
 
 import warnings
+from collections.abc import Callable
 from dataclasses import dataclass
 
 import numpy as np
@@ -146,6 +151,25 @@ def coarsen(mask: np.ndarray, factor: int) -> np.ndarray:
         return mask
     height, width = mask.shape[0] // factor, mask.shape[1] // factor
     return mask[: height * factor, : width * factor].reshape(height, factor, width, factor).all(axis=(1, 3))
+
+
+def overlay(layers: list[np.ndarray], has_data: Callable[[np.ndarray], np.ndarray]) -> tuple[np.ndarray, list[int]]:
+    """Lay one moment's tiles together: each pixel comes from the first layer, in the order given,
+    that has data there. Returns the result and the layers it took pixels from.
+
+    A pixel's bands all come from one layer. That matters for water: the test compares a tile's green
+    with its own near-infrared, and two tiles of one moment can carry different offsets.
+    """
+    out = layers[0].copy()
+    have = has_data(layers[0])
+    used = [0] if have.any() else []
+    for index, layer in enumerate(layers[1:], start=1):
+        take = has_data(layer) & ~have
+        if take.any():
+            out[..., take] = layer[..., take]
+            have |= take
+            used.append(index)
+    return out, used
 
 
 def choose_passes(

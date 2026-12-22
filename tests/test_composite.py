@@ -6,6 +6,7 @@ from earthlapse.composite import (
     coarsen,
     ground_mask,
     median_composite,
+    overlay,
     water_area,
     water_view,
 )
@@ -136,3 +137,21 @@ def test_coarsen_keeps_a_big_pixel_clear_only_if_all_its_small_ones_are():
     mask[0, 1] = False
     assert coarsen(mask, 2).tolist() == [[False, True], [True, True]]  # the odd fifth row is dropped
     assert coarsen(mask, 1) is mask
+
+
+def test_overlay_takes_each_pixel_from_the_first_layer_with_data():
+    top = np.array([[5, 0, 0]], np.uint8)
+    middle = np.array([[7, 8, 0]], np.uint8)
+    bottom = np.array([[9, 9, 9]], np.uint8)
+    laid, used = overlay([top, middle, bottom], lambda layer: layer > 0)
+    assert laid.tolist() == [[5, 8, 9]] and used == [0, 1, 2]
+    _, used = overlay([bottom, top], lambda layer: layer > 0)
+    assert used == [0]  # the second adds nothing, so its picture never needs reading
+
+
+def test_overlay_takes_all_of_a_pixels_bands_from_one_layer():
+    # Two tiles of one moment can carry different offsets: never pair one's green with the other's near-infrared.
+    half = np.array([[[1100]], [[0]]], np.uint16)  # green, but no near-infrared
+    whole = np.array([[[900]], [[950]]], np.uint16)
+    laid, used = overlay([half, whole], lambda layer: (layer[0] > 0) & (layer[1] > 0))
+    assert laid[:, 0, 0].tolist() == [900, 950] and used == [1]
