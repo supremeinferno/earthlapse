@@ -86,6 +86,7 @@ def test_sheet_puts_every_year_in_one_picture_for_agents(monkeypatch, tmp_path):
 
 def test_a_quoted_tilde_still_means_the_home_folder(monkeypatch, tmp_path):
     monkeypatch.setenv("HOME", str(tmp_path))  # agents often quote paths, so the shell never expands ~
+    monkeypatch.setenv("USERPROFILE", str(tmp_path))  # where Windows looks for ~
     code, _, out = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2025", "--to", "2026"], out="~/earthlapse/t.webp")
     assert code == 0 and out == tmp_path / "earthlapse" / "t.webp" and out.exists()
     assert not (Path.cwd() / "~").exists()

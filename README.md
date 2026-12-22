@@ -1,5 +1,7 @@
 # earthlapse
 
+[![tests](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml/badge.svg)](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml)
+
 **Watch any place on Earth change since 2017: one cloud-free satellite picture per year, from one command.**
 
 ![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)
