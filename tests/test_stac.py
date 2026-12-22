@@ -1,0 +1,98 @@
+from datetime import date
+
+import pytest
+
+from earthlapse.stac import (
+    _tile_from_id,
+    allowed_months,
+    best_window,
+    coverage,
+    dedupe,
+    month_label,
+    parse_months,
+    period,
+    scene_from_feature,
+)
+
+BOX = (73.0, 19.0, 73.1, 19.1)
+
+
+def square(west, south, east, north):
+    return [[west, south], [east, south], [east, north], [west, north], [west, south]]
+
+
+def test_coverage_of_a_footprint():
+    assert coverage({"type": "Polygon", "coordinates": [square(72, 18, 74, 20)]}, BOX) == 1.0
+    assert coverage({"type": "Polygon", "coordinates": [square(73.05, 18, 74, 20)]}, BOX) == pytest.approx(0.5)
+    assert coverage({"type": "Polygon", "coordinates": [square(80, 18, 81, 20)]}, BOX) == 0.0
+    multi = {"type": "MultiPolygon", "coordinates": [[square(72, 18, 73.05, 20)], [square(73.05, 19.05, 74, 20)]]}
+    assert coverage(multi, BOX) == pytest.approx(0.75)
+    assert coverage(None, BOX) == 1.0
+
+
+def test_a_tile_that_only_grazes_the_area_ranks_below_the_one_that_covers_it():
+    # The real bug: in a dry season every pass says 0% cloud, so cloud alone can't rank them.
+    grazing = feature("S2B_T43QCA_20230117T055039_L2A", "sentinel-2-c1-l2a", cloud=0.0, when="2023-01-17T05:00:00Z")
+    covering = feature("S2A_T43QBB_20230206T055151_L2A", "sentinel-2-c1-l2a", cloud=0.0, when="2023-02-06T05:00:00Z")
+    grazing["geometry"] = {"type": "Polygon", "coordinates": [square(73.095, 18, 74, 20)]}
+    covering["geometry"] = {"type": "Polygon", "coordinates": [square(72, 18, 74, 20)]}
+    scenes = [scene_from_feature(f, bbox=BOX) for f in (grazing, covering)]
+    assert [s.tile for s in dedupe(scenes)] == ["43QBB", "43QCA"]
+
+
+def feature(scene_id, collection, cloud=1.0, when="2024-01-02T05:00:00Z", grid=None, visual="https://x/TCI.tif", scl="https://x/SCL.tif"):
+    props = {"datetime": when, "eo:cloud_cover": cloud}
+    if grid:
+        props["grid:code"] = grid
+    return {"id": scene_id, "collection": collection, "properties": props, "assets": {"visual": {"href": visual}, "scl": {"href": scl}}}
+
+
+def test_tile_from_both_id_styles():
+    assert _tile_from_id("S2B_T43QBA_20240428T054131_L2A") == "43QBA"
+    assert _tile_from_id("S2A_43QCB_20240317_0_L2A") == "43QCB"
+
+
+def test_scene_from_feature_skips_requester_pays_copies():
+    paid = feature("S2A_43QCB_20170413_0_L2A", "sentinel-2-l1c", visual="s3://sentinel-s2-l2a/tiles/43/Q/CB/TCI.jp2")
+    assert scene_from_feature(paid) is None
+    scene = scene_from_feature(feature("S2B_T43QBA_20240428T054131_L2A", "sentinel-2-c1-l2a", grid="MGRS-43QBA"))
+    assert scene.tile == "43QBA" and scene.date == "2024-01-02"
+
+
+def test_dedupe_prefers_collection_1_then_the_newest_reprocessing():
+    when = "2024-03-17T05:00:00Z"
+    old0 = scene_from_feature(feature("S2A_43QCB_20240317_0_L2A", "sentinel-2-l2a", cloud=0.1, when=when))
+    old1 = scene_from_feature(feature("S2A_43QCB_20240317_1_L2A", "sentinel-2-l2a", cloud=0.1, when=when))
+    c1 = scene_from_feature(feature("S2A_T43QCB_20240317T054431_L2A", "sentinel-2-c1-l2a", cloud=0.3, when=when, grid="MGRS-43QCB"))
+    other = scene_from_feature(feature("S2B_43QCA_20240102_0_L2A", "sentinel-2-l2a", cloud=0.0))
+    assert [s.id for s in dedupe([old0, old1, c1, other])] == ["S2B_43QCA_20240102_0_L2A", "S2A_T43QCB_20240317T054431_L2A"]
+    assert dedupe([old0, old1])[0].id == "S2A_43QCB_20240317_1_L2A"
+
+
+def test_months_parsing_and_labels():
+    assert parse_months("auto") is None
+    assert parse_months("1-3") == (1, 3)
+    assert parse_months("Jan-Apr") == (1, 4)
+    assert parse_months("mar") == (3, 3)
+    for bad in ("11-2", "13", "1-2-3", "spring"):
+        with pytest.raises(ValueError):
+            parse_months(bad)
+    assert month_label((1, 3)) == "Jan–Mar"
+    assert month_label((6, 6)) == "Jun"
+
+
+def test_period_ends_on_the_last_day_of_the_month():
+    assert period(2024, (1, 2)) == (date(2024, 1, 1), date(2024, 2, 29))
+    assert period(2023, (11, 12)) == (date(2023, 11, 1), date(2023, 12, 31))
+
+
+def test_best_window_avoids_the_monsoon():
+    monsoon = {1: 2, 2: 1, 3: 3, 4: 8, 5: 20, 6: 90, 7: 95, 8: 92, 9: 70, 10: 30, 11: 10, 12: 5}
+    assert best_window(monsoon) == (1, 3)
+
+
+def test_best_window_skips_snowy_winters_far_north():
+    sunny_winter = {1: 5, 2: 5, 3: 6, 4: 40, 5: 30, 6: 20, 7: 25, 8: 30, 9: 45, 10: 60, 11: 10, 12: 5}
+    assert best_window(sunny_winter, allowed=allowed_months(55)) == (5, 7)
+    assert allowed_months(-40) == {1, 2, 3, 10, 11, 12}
+    assert allowed_months(10) == set(range(1, 13))

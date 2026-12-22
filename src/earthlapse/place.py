@@ -1,0 +1,162 @@
+"""Turn what you typed (a place name, a point, or a box) into an area on the map."""
+
+from __future__ import annotations
+
+import json
+import math
+import re
+import urllib.parse
+import urllib.request
+from dataclasses import dataclass
+
+from . import __version__
+from .cache import Cache, make_key
+
+NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
+# OpenStreetMap's geocoder asks every app to name itself in the User-Agent.
+USER_AGENT = f"earthlapse/{__version__} (open-source satellite timelapse tool)"
+
+METRES_PER_DEGREE = 111_320.0
+POINT_SIDE_M = 6_000.0  # a place with no outline (a single point) gets a box this wide
+MIN_SIDE_M = 4_000.0  # 400 pixels at 10 m: smaller looks blurry, and changes need surroundings for context
+MAX_SIDE_M = 25_000.0  # bigger boxes get slow and lose detail; --size can still ask for more
+PADDING = 0.15  # breathing room on each side of a place's outline
+
+
+class PlaceNotFound(Exception):
+    pass
+
+
+@dataclass(frozen=True)
+class Area:
+    """A box on the map in longitude/latitude degrees, plus a short name to print on frames."""
+
+    label: str
+    west: float
+    south: float
+    east: float
+    north: float
+
+    @property
+    def bbox(self) -> tuple[float, float, float, float]:
+        return (self.west, self.south, self.east, self.north)
+
+    @property
+    def center(self) -> tuple[float, float]:
+        """(latitude, longitude) of the middle of the box."""
+        return ((self.south + self.north) / 2, (self.west + self.east) / 2)
+
+    def size_m(self) -> tuple[float, float]:
+        """Rough (width, height) in metres."""
+        lat = self.center[0]
+        width = (self.east - self.west) * METRES_PER_DEGREE * math.cos(math.radians(lat))
+        return width, (self.north - self.south) * METRES_PER_DEGREE
+
+
+def parse_size(text: str) -> float:
+    """'8km' -> 8000, '500m' -> 500, '8' -> 8000 (a plain number means kilometres)."""
+    match = re.fullmatch(r"\s*(\d+(?:\.\d+)?|\.\d+)\s*(km|m)?\s*", text.lower())
+    if not match:
+        raise ValueError(f"can't read size {text!r}: try 8km or 500m")
+    value = float(match.group(1))
+    metres = value if match.group(2) == "m" else value * 1000
+    if metres <= 0:
+        raise ValueError("size must be more than 0")
+    return metres
+
+
+def _numbers(text: str, count: int, what: str) -> list[float]:
+    try:
+        values = [float(v) for v in text.replace(" ", "").split(",")]
+    except ValueError:
+        values = []
+    if len(values) != count:
+        raise ValueError(f"{what} needs {count} numbers separated by commas, got {text!r}")
+    return values
+
+
+def parse_center(text: str) -> tuple[float, float]:
+    lat, lon = _numbers(text, 2, "--center LAT,LON")
+    if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        raise ValueError(f"--center {text!r} is off the map: latitude first, then longitude")
+    return lat, lon
+
+
+def parse_bbox(text: str) -> tuple[float, float, float, float]:
+    west, south, east, north = _numbers(text, 4, "--bbox W,S,E,N")
+    if not (-180 <= west < east <= 180 and -90 <= south < north <= 90):
+        raise ValueError(f"--bbox {text!r} is not west,south,east,north in degrees")
+    return west, south, east, north
+
+
+def square_around(lat: float, lon: float, side_m: float, label: str) -> Area:
+    """A square box side_m metres wide, centred on (lat, lon)."""
+    half_lat = side_m / 2 / METRES_PER_DEGREE
+    half_lon = side_m / 2 / (METRES_PER_DEGREE * max(math.cos(math.radians(lat)), 0.01))
+    return Area(label, lon - half_lon, lat - half_lat, lon + half_lon, lat + half_lat)
+
+
+def fit_side(width_m: float, height_m: float) -> tuple[float, str | None]:
+    """How wide a square to draw around a place outline of this size, plus a note if we had to shrink it."""
+    longest = max(width_m, height_m)
+    if longest < 500:  # basically a point
+        return POINT_SIDE_M, None
+    side = longest * (1 + 2 * PADDING)
+    if side > MAX_SIDE_M:
+        note = (
+            f"the place is about {longest / 1000:.0f} km across, so this shows the "
+            f"{MAX_SIDE_M / 1000:.0f} km around its centre (use --size to change)"
+        )
+        return MAX_SIDE_M, note
+    return max(side, MIN_SIDE_M), None
+
+
+def geocode(query: str, cache: Cache) -> dict:
+    """Look a place name up in OpenStreetMap (Nominatim). Answers are cached, so each name is asked once."""
+    key = make_key("nominatim-v1", query.strip().lower())
+    hit = cache.get_json("geocode", key)
+    if hit is not None:
+        return hit
+    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 1, "accept-language": "en"})
+    request = urllib.request.Request(f"{NOMINATIM_URL}?{params}", headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        results = json.load(response)
+    if not results:
+        raise PlaceNotFound(f"OpenStreetMap doesn't know {query!r}. Try a fuller name, or --center LAT,LON")
+    top = results[0]
+    south, north, west, east = (float(v) for v in top["boundingbox"])
+    hit = {
+        "label": top.get("name") or top["display_name"].split(",")[0],
+        "display_name": top["display_name"],
+        "south": south,
+        "north": north,
+        "west": west,
+        "east": east,
+    }
+    cache.put_json("geocode", key, hit)
+    return hit
+
+
+def resolve_area(
+    place: str | None, center: str | None, bbox: str | None, size: str, cache: Cache
+) -> tuple[Area, list[str]]:
+    """Work out the area from the command line. Returns it with any notes worth printing."""
+    side = None if size == "auto" else parse_size(size)
+    if bbox:
+        west, south, east, north = parse_bbox(bbox)
+        return Area(place or "Custom area", west, south, east, north), []
+    if center:
+        lat, lon = parse_center(center)
+        return square_around(lat, lon, side or POINT_SIDE_M, place or f"{lat:.4f}, {lon:.4f}"), []
+    if not place:
+        raise ValueError("give a place name, --center LAT,LON or --bbox W,S,E,N")
+
+    hit = geocode(place, cache)
+    notes = [f"Found {hit['display_name']}"]
+    outline = Area(hit["label"], hit["west"], hit["south"], hit["east"], hit["north"])
+    if side is None:
+        side, note = fit_side(*outline.size_m())
+        if note:
+            notes.append(note)
+    lat, lon = outline.center
+    return square_around(lat, lon, side, hit["label"]), notes

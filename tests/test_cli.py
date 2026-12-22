@@ -1,0 +1,67 @@
+"""The command line, offline: the place lookup, the catalogue and the downloads are faked."""
+
+from datetime import date
+
+import numpy as np
+import pytest
+from PIL import Image
+
+import earthlapse.cli as cli
+from earthlapse.composite import Composite
+from earthlapse.place import Area
+from earthlapse.timelapse import YearFrame
+
+
+def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15)):
+    """Run the CLI with a fake place, fake clearest months, fake pictures and a fixed 'today'."""
+    seen = {}
+    monkeypatch.setattr(cli, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
+    monkeypatch.setattr(cli, "clearest_months", lambda *a, **k: months)
+
+    def fake_build_years(area, grid, years, months_, cache, log, max_passes):
+        seen["years"] = years
+        rng = np.random.default_rng(1)
+        return [YearFrame(y, Composite(rng.integers(20, 200, (3, 60, 60), dtype=np.uint8), 3, 1.0, 0.0, 0.0)) for y in years]
+
+    monkeypatch.setattr(cli, "build_years", fake_build_years)
+
+    class FixedDate(date):
+        @classmethod
+        def today(cls):
+            return today
+
+    monkeypatch.setattr(cli, "date", FixedDate)
+    out = tmp_path / "t.gif"
+    code = cli.main(argv + ["--out", str(out), "--no-cache", "--quiet"])
+    return code, seen, out
+
+
+def test_default_end_year_skips_months_that_arent_over(monkeypatch, tmp_path):
+    # On 15 Jan 2027, Jul-Sep 2027 hasn't happened: stop at 2026 instead of an empty 2027.
+    code, seen, _ = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2024"])
+    assert code == 0 and seen["years"] == [2024, 2025, 2026]
+
+
+def test_default_end_year_includes_this_year_once_its_months_are_over(monkeypatch, tmp_path):
+    code, seen, _ = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2025"], months=(1, 3), today=date(2027, 4, 2))
+    assert code == 0 and seen["years"] == [2025, 2026, 2027]
+
+
+def test_writes_one_frame_per_year(monkeypatch, tmp_path):
+    code, _, out = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2024", "--to", "2026"])
+    assert code == 0
+    with Image.open(out) as gif:
+        assert gif.n_frames == 3
+
+
+@pytest.mark.parametrize(
+    "argv",
+    [
+        ["timelapse", "x", "--out", "t.png"],  # unknown format
+        ["timelapse", "x", "--from", "2014"],  # before Sentinel-2
+        ["timelapse", "x", "--from", "2024", "--to", "2020"],  # backwards
+    ],
+)
+def test_bad_arguments_are_refused_before_any_download(monkeypatch, tmp_path, argv):
+    monkeypatch.setattr(cli, "resolve_area", lambda *a, **k: pytest.fail("should stop before looking anything up"))
+    assert cli.main(argv) == 2

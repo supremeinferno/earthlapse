@@ -1,0 +1,97 @@
+import numpy as np
+from PIL import Image
+
+from earthlapse.render import (
+    ATTRIBUTION,
+    annotate,
+    apply_stretch,
+    frame_durations,
+    nice_scale,
+    remove_haze,
+    save_gif,
+    save_mp4,
+    save_webp,
+    scale_label,
+    white_point,
+)
+
+
+def scene(water, land, haze=(0, 0, 0)):
+    """Half water, half land, plus an even haze glow per colour."""
+    picture = np.zeros((3, 10, 10), np.uint8)
+    for band in range(3):
+        picture[band, :, :5] = water + haze[band]
+        picture[band, :, 5:] = land + haze[band]
+    return picture
+
+
+def test_haze_is_removed_but_real_brightness_changes_survive():
+    clear_year = scene(water=10, land=100)
+    hazy_year = scene(water=10, land=100, haze=(20, 25, 40))  # same ground, smoggy air
+    greener_year = scene(water=10, land=60)  # the ground really changed
+    a, b, c = (remove_haze(p) for p in (clear_year, hazy_year, greener_year))
+    assert np.array_equal(a, b)  # haze alone no longer changes the picture
+    assert a[:, :, 5:].mean() > c[:, :, 5:].mean()  # a real change still does
+    assert a[:, :, :5].max() == 0  # the darkest things (water) end up black
+
+
+def test_one_white_point_for_all_frames_keeps_real_differences():
+    bright, dull = remove_haze(scene(10, 160)), remove_haze(scene(10, 100))
+    valid = np.ones((10, 10), bool)
+    white = white_point([bright, dull], [valid, valid])
+    assert apply_stretch(bright, white, valid).mean() > apply_stretch(dull, white, valid).mean()
+    assert apply_stretch(bright, white, valid).shape == (10, 10, 3)
+
+
+def test_no_data_stays_black():
+    picture = np.full((3, 4, 4), 100.0, np.float32)
+    valid = np.ones((4, 4), bool)
+    valid[0, 0] = False
+    out = apply_stretch(picture, np.array([200.0, 200, 200]), valid)
+    assert out[0, 0].tolist() == [0, 0, 0]
+    assert out[1, 1].max() > 0
+
+
+def test_scale_bar_lengths():
+    assert nice_scale(7200) == 1000
+    assert nice_scale(25000) == 5000
+    assert scale_label(1000) == "1 km"
+    assert scale_label(2000) == "2 km"
+    assert scale_label(500) == "500 m"
+
+
+def test_annotate_keeps_the_frame_size_and_credits_copernicus():
+    frame = annotate(np.full((300, 400, 3), 80, np.uint8), "Somewhere", 2021, "Jan–Mar", 10.0)
+    assert frame.size == (400, 300)
+    assert ATTRIBUTION.format(year=2021) == "Contains modified Copernicus Sentinel data 2021"
+
+
+def _noise_frames(count=4, size=(64, 48)):
+    rng = np.random.default_rng(0)
+    return [Image.fromarray(rng.integers(0, 255, (size[1], size[0], 3), dtype=np.uint8)) for _ in range(count)]
+
+
+def test_gif_keeps_every_frame(tmp_path):
+    path = tmp_path / "t.gif"
+    save_gif(_noise_frames(), path)
+    with Image.open(path) as gif:
+        assert gif.n_frames == 4
+
+
+def test_gif_shrinks_until_it_fits(tmp_path):
+    path = tmp_path / "t.gif"
+    save_gif(_noise_frames(count=3, size=(300, 200)), path, max_bytes=120_000)  # noise barely compresses
+    assert path.stat().st_size <= 120_000
+
+
+def test_mp4_and_webp_are_written(tmp_path):
+    frames = _noise_frames(count=3, size=(65, 49))  # odd sizes on purpose: H.264 needs even ones
+    save_mp4(frames, tmp_path / "t.mp4", fps=10, hold_s=0.2, fade_s=0.1, last_hold_s=0.2)
+    assert (tmp_path / "t.mp4").stat().st_size > 0
+    save_webp(frames, tmp_path / "t.webp")
+    with Image.open(tmp_path / "t.webp") as webp:
+        assert webp.n_frames == 3
+
+
+def test_the_last_frame_is_held_longer():
+    assert frame_durations(3) == [800, 800, 2200]
