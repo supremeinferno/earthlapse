@@ -1,0 +1,63 @@
+name: Bug report
+description: Something went wrong, or a picture came out wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Two things worth checking first:
+
+        - **Wrong place?** The line starting "Found" says what OpenStreetMap matched. Try a fuller name, or give the area with `--center` or `--bbox`.
+        - **"Turned the request away"?** OpenStreetMap's free place search has a small allowance that everyone using earthlapse shares. `--center` and `--bbox` need no search.
+  - type: textarea
+    id: command
+    attributes:
+      label: The command you ran, or what you asked your agent
+      placeholder: earthlapse timelapse "Lake Mead" --months 6-8
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What earthlapse printed
+      description: Everything after the command, including any error. Paths can show your username; edit them out if you like.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+      description: If a picture looks wrong, say which year and where, and drag the picture in here. The `--sheet` picture shows every year at once.
+  - type: input
+    id: version
+    attributes:
+      label: earthlapse version
+      description: What `earthlapse --version` prints.
+      placeholder: earthlapse 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How you ran it
+      options:
+        - Command line
+        - MCP server, from Claude Code
+        - MCP server, from Codex
+        - MCP server, from Cursor
+        - MCP server, from another app
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
