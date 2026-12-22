@@ -29,7 +29,17 @@ from pydantic import Field
 
 from . import __version__
 from .cache import Cache
-from .pipeline import FORMATS, NothingToShow, Plan, Result, make_plan, make_timelapse
+from .pipeline import (
+    FORMATS,
+    WATER_METHOD,
+    NothingToShow,
+    Plan,
+    Result,
+    make_plan,
+    make_timelapse,
+    rough_km2,
+    water_report,
+)
 from .place import PlaceNotFound
 from .stac import month_label
 from .timelapse import Progress
@@ -40,7 +50,7 @@ INSTRUCTIONS = """\
 earthlapse shows how any place on Earth has changed since 2017, from free Sentinel-2 satellite \
 images: one cloud-free picture per year, from the same months each year. Pixels are 10 m, so \
 roads, buildings, airports, lakes, rivers, coastlines, fields and forests show; cars and single \
-trees don't.
+trees don't. On request it also measures the open water in the area each year.
 
 Use the timelapse tool when someone asks how a place changed over the years, or wants to see \
 something being built, drying up, flooding, eroding or being cleared.
@@ -52,6 +62,10 @@ it left off.
 changed and when.
 - Check which place OpenStreetMap matched. If it's the wrong one, call again with a fuller name \
 or with center="lat,lon".
+- For lakes, reservoirs, rivers, floods, wetlands or coastlines, set water=true to get the open \
+water inside the box each year, in km². It is the box, not the whole place, and each year is a \
+few passes, so tides and the passes' dates move it: give the figures as rough and describe big, \
+lasting changes. Water is the only thing earthlapse measures; don't put numbers on anything else.
 - Anything shared must carry the credit line from the result ("Contains modified Copernicus \
 Sentinel data ...").
 """
@@ -177,7 +191,7 @@ def _not_yet(job: Job) -> CallToolResult:
     return CallToolResult(content=[TextContent(type="text", text=text)], structured_content=data)
 
 
-def _finished(result: Result) -> CallToolResult:
+def _finished(result: Result, water: bool = False) -> CallToolResult:
     plan, area, grid = result.plan, result.plan.area, result.plan.grid
     path = result.path.expanduser().resolve()
     season = month_label(plan.months)
@@ -209,16 +223,21 @@ def _finished(result: Result) -> CallToolResult:
         else:
             cloudy = f", {c.filled:.0%} only seen through cloud" if c.filled >= 0.005 else ""
             lines.append(f"  {frame.year}: {c.passes} passes ({', '.join(frame.dates)}), {c.clear:.0%} seen clearly{cloudy}")
-        years.append(
-            {
-                "year": frame.year,
-                "shown": c is not None,
-                "passes": int(c.passes) if c else 0,
-                "clear": round(float(c.clear), 3) if c else 0.0,
-                "dates": list(frame.dates),
-                "note": frame.note or None,
-            }
-        )
+        year = {
+            "year": frame.year,
+            "shown": c is not None,
+            "passes": int(c.passes) if c else 0,
+            "clear": round(float(c.clear), 3) if c else 0.0,
+            "dates": list(frame.dates),
+            "note": frame.note or None,
+        }
+        if water:
+            w = frame.water
+            year["water_km2"] = float(rough_km2(w.km2)) if w else None
+            year["water_unseen_km2"] = float(rough_km2(w.unseen_km2)) if w else None
+        years.append(year)
+    if water:
+        lines += ["", *water_report(result)]
     lines += [
         "",
         f"The image shows every year in order, {result.shown[0]} at top left.",
@@ -245,6 +264,13 @@ def _finished(result: Result) -> CallToolResult:
         "notes": notes,
         "credit": result.credit,
     }
+    if water:
+        measured = [f.water for f in result.frames if f.water is not None]
+        data["water"] = {
+            "box_km": [round(width_km, 2), round(height_km, 2)],
+            "pixel_m": float(measured[0].pixel_m) if measured else None,
+            "method": WATER_METHOD,
+        }
     image = ImageContent(type="image", data=base64.b64encode(buffer.getvalue()).decode("ascii"), mime_type="image/jpeg")
     return CallToolResult(content=[image, TextContent(type="text", text="\n".join(lines))], structured_content=data)
 
@@ -306,6 +332,13 @@ async def timelapse(
         ),
     ] = "webp",
     width: Annotated[int, Field(ge=64, le=2048, description="Width of the animation in pixels.")] = 720,
+    water: Annotated[
+        bool,
+        Field(
+            description="Also measure the open water inside the box each year, in km²: for lakes, reservoirs, "
+            "rivers, floods, wetlands and coastlines. Adds a smaller second download per pass."
+        ),
+    ] = False,
     out: Annotated[
         str | None,
         Field(
@@ -318,8 +351,9 @@ async def timelapse(
     same months each year, saved as an animation.
 
     Give a place name, or center, or bbox. Returns a picture of every year side by side, the saved
-    file's path, the place OpenStreetMap matched, and how clear each year was. A new place takes one
-    to three minutes: if the status is "running", call again with exactly the same arguments.
+    file's path, the place OpenStreetMap matched, and how clear each year was; with water=true, also
+    the open water in the box each year. A new place takes one to three minutes: if the status is
+    "running", call again with exactly the same arguments.
     """
     started = time.monotonic()
     budget = _wait_budget()
@@ -333,14 +367,23 @@ async def timelapse(
         raise _tool_error(error, place) from error
 
     ext = target.suffix.lower() if target else f".{format}"
-    key = (plan.grid.signature(), tuple(plan.years), plan.months, ext, width, str(target))
+    key = (plan.grid.signature(), tuple(plan.years), plan.months, ext, width, str(target), water)
     job = _jobs.get(key)
     if job is None:
         for old in [k for k, j in _jobs.items() if j.future.done()]:
             del _jobs[old]  # results nobody came back for; the disk cache makes a rerun quick anyway
         progress = Progress()
         future = _builder.submit(
-            make_timelapse, plan, cache, _log, out=target, folder=output_folder(), ext=ext, width=width, progress=progress
+            make_timelapse,
+            plan,
+            cache,
+            _log,
+            out=target,
+            folder=output_folder(),
+            ext=ext,
+            width=width,
+            progress=progress,
+            water=water,
         )
         job = _jobs[key] = Job(future, progress, plan)
 
@@ -363,7 +406,7 @@ async def timelapse(
         result = job.future.result()
     except Exception as error:
         raise _tool_error(error, place) from error
-    return _finished(result)
+    return _finished(result, water)
 
 
 def serve() -> int:

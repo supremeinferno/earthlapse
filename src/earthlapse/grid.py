@@ -37,6 +37,13 @@ class Grid:
         """Everything that decides which pixels a read returns, for cache keys."""
         return f"{self.epsg}:{self.left}:{self.top}:{self.resolution}:{self.width}x{self.height}"
 
+    def coarser(self, factor: int) -> Grid:
+        """The same corner on pixels `factor` times bigger. A partial big pixel at the right or
+        bottom edge is dropped, so every big pixel covers exactly `factor` x `factor` small ones."""
+        if factor == 1:
+            return self
+        return Grid(self.epsg, self.left, self.top, self.resolution * factor, self.width // factor, self.height // factor)
+
 
 def utm_epsg(lat: float, lon: float) -> int:
     """EPSG code of the UTM zone at a point: metres on the ground, little distortion nearby."""

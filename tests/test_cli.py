@@ -9,21 +9,27 @@ from PIL import Image
 
 import earthlapse.cli as cli
 import earthlapse.pipeline as pipeline
-from earthlapse.composite import Composite
+from earthlapse.composite import Composite, Water
 from earthlapse.place import Area
 from earthlapse.timelapse import YearFrame
 
 
-def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15), out=None):
+def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15), out=None, quiet=True):
     """Run the CLI with a fake place, fake clearest months, fake pictures and a fixed 'today'."""
     seen = {}
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
     monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: months)
 
-    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None):
-        seen["years"] = years
+    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None, water=False):
+        seen["years"], seen["water"] = years, water
         rng = np.random.default_rng(1)
-        return [YearFrame(y, Composite(rng.integers(20, 200, (3, 60, 60), dtype=np.uint8), 3, 1.0, 0.0, 0.0)) for y in years]
+        frames = []
+        for i, year in enumerate(years):
+            frame = YearFrame(year, Composite(rng.integers(20, 200, (3, 60, 60), dtype=np.uint8), 3, 1.0, 0.0, 0.0))
+            if water:
+                frame.water = Water(km2=12.3 - i, unseen_km2=0.0, box_km2=20.0, pixel_m=20.0)
+            frames.append(frame)
+        return frames
 
     monkeypatch.setattr(pipeline, "build_years", fake_build_years)
 
@@ -34,7 +40,7 @@ def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15), out
 
     monkeypatch.setattr(pipeline, "date", FixedDate)
     out = out or str(tmp_path / "t.gif")
-    code = cli.main(argv + ["--out", out, "--no-cache", "--quiet"])
+    code = cli.main(argv + ["--out", out, "--no-cache"] + (["--quiet"] if quiet else []))
     return code, seen, Path(out).expanduser()
 
 
@@ -83,3 +89,17 @@ def test_a_quoted_tilde_still_means_the_home_folder(monkeypatch, tmp_path):
     code, _, out = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2025", "--to", "2026"], out="~/earthlapse/t.webp")
     assert code == 0 and out == tmp_path / "earthlapse" / "t.webp" and out.exists()
     assert not (Path.cwd() / "~").exists()
+
+
+def test_water_is_measured_only_when_asked_and_reported_on_stderr(monkeypatch, tmp_path, capsys):
+    code, seen, out = run(monkeypatch, tmp_path, ["timelapse", "Test Place", "--from", "2024", "--to", "2026"], quiet=False)
+    assert code == 0 and seen["water"] is False and "Open water" not in capsys.readouterr().err
+
+    argv = ["timelapse", "Test Place", "--from", "2024", "--to", "2026", "--water"]
+    code, seen, out = run(monkeypatch, tmp_path, argv, quiet=False)
+    captured = capsys.readouterr()
+    assert code == 0 and seen["water"] is True
+    assert captured.out.strip() == str(out)  # stdout stays just the path, for scripts
+    assert "the box, not the whole place" in captured.err
+    assert "  2024  12 km²" in captured.err and "  2026  10 km²" in captured.err
+    assert "  2024 to 2026: down about 2 km²\n" in captured.err  # one rough figure, no percentage

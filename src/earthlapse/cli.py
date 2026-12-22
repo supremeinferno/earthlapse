@@ -10,7 +10,7 @@ from pathlib import Path
 
 from . import __version__
 from .cache import Cache
-from .pipeline import FORMATS, NothingToShow, make_plan, make_timelapse
+from .pipeline import FORMATS, NothingToShow, make_plan, make_timelapse, water_report
 from .place import PlaceNotFound
 
 
@@ -58,6 +58,11 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument(
         "--sheet", type=_path, metavar="FILE", help="also save every year side by side in one .jpg or .png (for AI agents)"
     )
+    t.add_argument(
+        "--water",
+        action="store_true",
+        help="also measure the open water in the area each year, in km² (downloads two more bands per pass)",
+    )
     t.add_argument("--max-passes", type=int, default=6, help="most satellite passes to blend per year (default 6)")
     t.add_argument("--no-cache", action="store_true", help="don't read or write the download cache")
     t.add_argument("--quiet", action="store_true", help="print only the output path")
@@ -86,11 +91,22 @@ def run_timelapse(args: argparse.Namespace) -> int:
     plan = make_plan(args.place, args.center, args.bbox, args.size, args.first, args.last, args.months, cache, log)
     try:
         result = make_timelapse(
-            plan, cache, log, out=args.out, width=args.width, max_passes=args.max_passes, frames_dir=args.frames_dir
+            plan,
+            cache,
+            log,
+            out=args.out,
+            width=args.width,
+            max_passes=args.max_passes,
+            frames_dir=args.frames_dir,
+            water=args.water,
         )
     except NothingToShow as error:
         log(str(error))
         return 1
+
+    if args.water:
+        for line in water_report(result):
+            log(line)
 
     log(f"Wrote {result.path} ({result.size_bytes / 1e6:.1f} MB, {len(result.shown)} frames) in {result.seconds:.0f}s")
     if result.width < result.frame_width:

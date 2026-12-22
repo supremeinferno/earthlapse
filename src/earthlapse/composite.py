@@ -90,6 +90,64 @@ def ground_mask(scl: np.ndarray, grow: int = 1) -> np.ndarray:
     return ~bad
 
 
+SNOW = 11  # the scene classification's "snow or ice" class
+WATER_RES_M = 20.0  # water is measured on pixels no finer than the cloud map's: finer only adds download
+
+
+@dataclass
+class Water:
+    """Open water inside the box in one period."""
+
+    km2: float  # each pixel counted by the share of its clear views that showed water
+    unseen_km2: float  # never seen clearly (cloud every time, or outside every pass): could be anything
+    box_km2: float
+    pixel_m: float
+
+
+def water_view(bands: np.ndarray, mask: np.ndarray, snow: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Where one pass sees clearly, and where it shows open water, from its green and near-infrared bands.
+
+    Water gives back more green light than near-infrared; plants, soil, rock and roofs the opposite
+    (the normalized difference water index is above zero, McFeeters 1996). We compare the two raw
+    values and nothing else, on purpose: newer files add 1000 to every value in both bands, which
+    leaves their difference, and so this test, the same in every year. A cut-off anywhere but zero
+    would shift between years. Snow and ice pass the test too, so `snow` is never water.
+    """
+    green, nir = bands[0], bands[1]
+    clear = mask & (green > 0) & (nir > 0)  # 0 is "no data" in these files
+    return clear, clear & (green > nir) & ~snow
+
+
+def water_area(views: list[tuple[np.ndarray, np.ndarray]], pixel_m: float) -> Water:
+    """km² of open water from several passes' `water_view`s.
+
+    A pixel counts by the share of its clear views that showed water: water in 2 views of 3 is
+    two-thirds. So the tide, or one bad view, moves a pixel part of the way instead of all of it.
+    """
+    seen_count = np.zeros(views[0][0].shape, np.float32)
+    wet_count = np.zeros(views[0][0].shape, np.float32)
+    for clear, wet in views:
+        seen_count += clear
+        wet_count += wet
+    seen = seen_count > 0
+    km2 = pixel_m * pixel_m / 1e6
+    return Water(
+        km2=float((wet_count[seen] / seen_count[seen]).sum() * km2),
+        unseen_km2=float((~seen).sum() * km2),
+        box_km2=float(seen.size * km2),
+        pixel_m=pixel_m,
+    )
+
+
+def coarsen(mask: np.ndarray, factor: int) -> np.ndarray:
+    """`mask` on pixels `factor` times bigger: True only where every small pixel under it is True.
+    A partial big pixel at the right or bottom edge is dropped, as `Grid.coarser` drops it."""
+    if factor == 1:
+        return mask
+    height, width = mask.shape[0] // factor, mask.shape[1] // factor
+    return mask[: height * factor, : width * factor].reshape(height, factor, width, factor).all(axis=(1, 3))
+
+
 def choose_passes(masks: list[np.ndarray], want: int = 3, target: float = 0.99, max_passes: int = 6) -> list[int]:
     """Pick passes, best first, until `target` of the pixels have been seen clearly `want` times.
 

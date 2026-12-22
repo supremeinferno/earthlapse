@@ -26,6 +26,13 @@ from .timelapse import Progress, YearFrame, build_years
 FORMATS = (".gif", ".webp", ".mp4")
 FIRST_YEAR = 2015  # Sentinel-2's first satellite went up in mid-2015
 
+WATER_METHOD = (
+    "Water here means pixels that reflect more green light than near-infrared (NDWI above 0), "
+    "shared out over each year's clear passes. Each pass is one moment, so tides, floods, dry spells "
+    "and the passes' dates move the figure; on a tidal creek they moved it by about a fifth from one "
+    "year to the next. Trust big, lasting changes."
+)
+
 Log = Callable[[str], None]
 
 
@@ -127,6 +134,66 @@ class Result:
         title = f"{self.plan.area.label}, {month_label(self.plan.months)} each year"
         return contact_sheet(self.pictures, self.shown, title, self.credit)
 
+    def box_km(self) -> tuple[float, float]:
+        grid = self.plan.grid
+        return grid.width * grid.resolution / 1000, grid.height * grid.resolution / 1000
+
+
+def rough_km2(value: float) -> str:
+    """An area rounded to what one snapshot a pass can carry: whole km² from 10 up, then 0.1, then 0.01."""
+    if value >= 9.95:
+        return f"{value:.0f}"
+    if value >= 0.995:
+        return f"{value:.1f}"
+    return f"{value:.2f}"
+
+
+def one_figure(value: float) -> str:
+    """A change between years, to one significant figure: 8.8 -> "9", 0.81 -> "0.8". Its size is only
+    good to about a factor of two, and a figure like "8.8 km² (7%)" would claim far more."""
+    return f"{float(f'{value:.1g}'):g}"
+
+
+def water_report(result: Result) -> list[str]:
+    """The water measured each year, for people and agents alike: rounded, and about the box only."""
+    width_km, height_km = result.box_km()
+    measured = [f for f in result.frames if f.water is not None]
+    if not measured:
+        return ["Water: couldn't be measured, because no year's green and near-infrared bands could be read."]
+    lines = [
+        (
+            f"Open water inside the {width_km:.1f} × {height_km:.1f} km box (the box, not the whole place), "
+            f"on {measured[0].water.pixel_m:g} m pixels:"
+        )
+    ]
+    for frame in result.frames:
+        water = frame.water
+        if frame.composite is None:
+            continue  # a skipped year, already explained with the others
+        if water is None:
+            lines.append(f"  {frame.year}  not measured: its green and near-infrared bands couldn't be read")
+            continue
+        notes = []
+        unseen = water.unseen_km2 / water.box_km2 if water.box_km2 else 0.0
+        if unseen > 0.05:
+            notes.append(f"{unseen:.0%} of the box never seen clearly, so this may be low")
+        if result.plan.unfinished(frame.year):
+            notes.append("these months aren't over yet")
+        lines.append(f"  {frame.year}  {rough_km2(water.km2)} km²" + (f"  ({'; '.join(notes)})" if notes else ""))
+    if len(measured) >= 2:
+        first, last = measured[0], measured[-1]
+        change = last.water.km2 - first.water.km2
+        if abs(change) < 0.01:
+            lines.append(f"  {first.year} to {last.year}: about the same")
+        else:
+            lines.append(f"  {first.year} to {last.year}: {'up' if change > 0 else 'down'} about {one_figure(abs(change))} km²")
+    if len(measured) >= 3:
+        low = min(measured, key=lambda f: f.water.km2)
+        high = max(measured, key=lambda f: f.water.km2)
+        lines.append(f"  Least in {low.year} ({rough_km2(low.water.km2)} km²), most in {high.year} ({rough_km2(high.water.km2)} km²)")
+    lines.append(WATER_METHOD)
+    return lines
+
 
 def make_timelapse(
     plan: Plan,
@@ -139,15 +206,19 @@ def make_timelapse(
     max_passes: int = 6,
     frames_dir: Path | None = None,
     progress: Progress | None = None,
+    water: bool = False,
 ) -> Result:
     """Download, blend and draw every year of the plan, then save the animation.
 
     `out` is the file to write; without it the file goes in `folder`, named after the place and years.
+    With `water`, each year's frame also measures the open water in the box (see `water_report`).
     """
     started = time.time()
     years, months = plan.years, plan.months
     log(f"Building {years[0]}–{years[-1]}:")
-    frames = build_years(plan.area, plan.grid, years, months, cache, log, max_passes=max_passes, progress=progress)
+    frames = build_years(
+        plan.area, plan.grid, years, months, cache, log, max_passes=max_passes, progress=progress, water=water
+    )
     for frame in frames:
         in_progress = plan.unfinished(frame.year)
         if frame.composite is None:

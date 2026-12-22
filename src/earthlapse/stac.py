@@ -31,6 +31,8 @@ SCENE_FIELDS = {
         "properties.grid:code",
         "assets.visual.href",
         "assets.scl.href",
+        "assets.green.href",
+        "assets.nir.href",
     ],
     "exclude": ["links", "bbox"],
 }
@@ -50,6 +52,8 @@ class Scene:
     visual: str  # true-colour picture (8-bit RGB, 10 m pixels), a cloud-optimised GeoTIFF
     scl: str  # scene classification map (20 m): ground, water, cloud, shadow... for every pixel
     coverage: float = 1.0  # share of our area inside this pass's footprint
+    green: str = ""  # green band (B03, 10 m), for measuring water; "" if the catalogue has no https copy
+    nir: str = ""  # near-infrared band (B08, 10 m), likewise
 
     @property
     def promise(self) -> float:
@@ -132,6 +136,7 @@ def scene_from_feature(
     scl = (assets.get("scl") or {}).get("href", "")
     if not (visual.startswith("https://") and scl.startswith("https://")):
         return None  # e.g. requester-pays s3:// copies, which need a paid AWS account
+    green, nir = ((assets.get(name) or {}).get("href", "") for name in ("green", "nir"))
     props = feature.get("properties") or {}
     tile = (props.get("grid:code") or "").removeprefix("MGRS-") or _tile_from_id(feature["id"])
     return Scene(
@@ -143,6 +148,8 @@ def scene_from_feature(
         visual=visual,
         scl=scl,
         coverage=coverage(feature.get("geometry"), bbox) if bbox else 1.0,
+        green=green if green.startswith("https://") else "",
+        nir=nir if nir.startswith("https://") else "",
     )
 
 
@@ -171,7 +178,7 @@ def find_scenes(
     limit: int = 50,
 ) -> list[Scene]:
     """Passes over the box between two dates, from both collections, most promising first."""
-    key = make_key("scenes-v2", bbox, start, end, max_cloud, limit, COLLECTIONS)
+    key = make_key("scenes-v3", bbox, start, end, max_cloud, limit, COLLECTIONS)
     recent = end >= date.today() - timedelta(days=30)  # new passes may still arrive: re-ask after 6 h
     cached = cache.get_json("scenes", key, max_age_s=6 * 3600 if recent else None)
     if cached is not None:

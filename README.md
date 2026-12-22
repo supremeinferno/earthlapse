@@ -15,6 +15,7 @@ Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#u
 - **What you get.** Name a place. earthlapse finds every pass of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
 - **Clouds.** Each pass comes with a map of which pixels are cloud or cloud shadow. earthlapse drops those pixels and takes the median of the clear views from several passes, so a wisp the map missed drops out as well.
 - **Same colours every year.** Haze changes from year to year, so it is removed frame by frame by treating each frame's darkest pixels (water, shadows) as black. The brightness scale is shared across all frames, so colour changes on screen come from the ground, not from the settings. The exception: if the darkest surface itself changes, like a lake drying out completely, part of that change can be muted.
+- **Water, measured.** Add `--water` and it also reports the open water in the area each year, in km². That is the one thing it measures; see [Water](#water).
 - **What it is not.** A high-resolution camera. Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't.
 
 ## More examples
@@ -52,13 +53,44 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--out` | `.gif` (default, kept under 3 MB), `.webp` (full size, small) or `.mp4` (crossfades, for social media). |
 | `--frames-dir` | Also save every year as a full-size PNG. |
 | `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
+| `--water` | Also measure the open water in the area each year, in km². Downloads two more bands per pass, about a third more for an 8 km area. See [Water](#water). |
 | `--max-passes` | Most passes blended per year (default 6). |
 
 The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
 
+## Water
+
+```sh
+earthlapse timelapse "Lake Mead" --months 6-8 --water --out lake-mead.webp
+```
+
+After the frames, earthlapse prints the open water it found inside the box each year:
+
+```
+Open water inside the 25.7 × 25.6 km box (the box, not the whole place), on 40 m pixels:
+  2017  134 km²
+  2018  135 km²
+  2019  138 km²
+  2020  139 km²
+  2021  131 km²
+  2022  121 km²
+  2023  128 km²
+  2024  128 km²
+  2025  125 km²
+  2026  119 km²
+  2017 to 2026: down about 10 km²
+  Least in 2026 (119 km²), most in 2020 (139 km²)
+```
+
+Lake Mead fell to a record low in July 2022, then broke that record in August 2026. Those are the two years with the least water here.
+
+- **How.** A pixel counts as water in a pass when it reflects more green light than near-infrared (the normalized difference water index is above 0). Each pixel then counts by the share of its clear views that showed water, using the same passes as the picture. The test compares the two bands at exactly zero: newer files add the same 1000 to every value in both bands, and a comparison at zero is the only one that offset doesn't move.
+- **The box, not the place.** Lake Mead is about 67 km across, and a named place's box stops at 25 km, so these figures cover the middle of the lake. A bigger `--size` takes in more of it, on coarser pixels, which is fine for water. If part of the box was never seen clearly, the report says so next to the year, and that year's figure may be low.
+- **Rough.** Each year is three to six snapshots. Tides, floods, dry spells and the dates of the passes all move the figure: on a tidal creek near Mumbai, it moved by about a fifth from one year to the next. So the change from the first year to the last is given to one figure, with no percentage. Trust big, lasting changes.
+
 ## Use it from an AI agent
 
-`earthlapse mcp` runs earthlapse as an [MCP](https://modelcontextprotocol.io) server, so an AI agent can make timelapses for you. Ask "how was Navi Mumbai's new airport built?" and the agent gets back every year side by side in one picture, which it can look at and describe, along with the saved animation, the place OpenStreetMap matched, and how clear each year was.
+`earthlapse mcp` runs earthlapse as an [MCP](https://modelcontextprotocol.io) server, so an AI agent can make timelapses for you. Ask "how was Navi Mumbai's new airport built?" and the agent gets back every year side by side in one picture, which it can look at and describe, along with the saved animation, the place OpenStreetMap matched, and how clear each year was. For questions about lakes, rivers or coasts it can ask for the water figures too (`water: true`).
 
 After installing (above), add it to your agent. Claude Code:
 
@@ -87,7 +119,7 @@ If an app can't find the command, use the full path that `which earthlapse` prin
 
 ### The agent skill
 
-[`skills/earthlapse`](skills/earthlapse/SKILL.md) is an agent skill: it tells an agent when to reach for earthlapse and how to read what comes back. It tells the agent to check that the right place was matched, to look at every year before describing anything, not to make up numbers, and to pass on the credit line. It also covers using the command line when the MCP server isn't connected.
+[`skills/earthlapse`](skills/earthlapse/SKILL.md) is an agent skill: it tells an agent when to reach for earthlapse and how to read what comes back. It tells the agent to check that the right place was matched, to look at every year before describing anything, to quote no figures but earthlapse's own water ones (as rough, and for the box), and to pass on the credit line. It also covers using the command line when the MCP server isn't connected.
 
 For Claude Code, copy it into your skills folder:
 
@@ -105,6 +137,7 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
 5. **Median.** For each pixel, the median of its clear views. Pixels that were never seen clearly fall back to the median of all their views, and the run reports how many there were.
 6. **Frames.** Haze is removed per frame, one brightness scale is set for all frames, then labels, a scale bar and the data credit are added.
+7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
 
 The code is small and commented. Start with [`composite.py`](src/earthlapse/composite.py).
 
@@ -114,6 +147,7 @@ The code is small and commented. Start with [`composite.py`](src/earthlapse/comp
 - **Years.** Sentinel-2 started in mid-2015, and its processed colour data mostly starts in 2017. Earlier years are skipped with a note.
 - **Persistent cloud.** In places that are cloudy all year, some pixels are only ever seen through cloud. The run says how many.
 - **Large areas.** Past about 12 km, pixels become 20 m or coarser so runs stay quick.
+- **Water figures.** Open water only, inside the box, from a few snapshots a year (see [Water](#water)). Water under floating plants, and very muddy water, can be missed. Nothing else is measured: built-up area, forest and crops are there to see, not to count.
 
 ## Data and credit
 
@@ -122,7 +156,7 @@ Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Eart
 ## Coming next
 
 - `earthlapse compare`: two years side by side, with how much area changed.
-- Water and vegetation numbers (NDWI, NDVI), e.g. "the lake lost 23% of its area".
+- Vegetation figures (NDVI), once they pass the same checks as the water ones.
 - Landsat, for timelapses back to the 1980s.
 
 ## License

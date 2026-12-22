@@ -1,6 +1,14 @@
 import numpy as np
+import pytest
 
-from earthlapse.composite import choose_passes, ground_mask, median_composite
+from earthlapse.composite import (
+    choose_passes,
+    coarsen,
+    ground_mask,
+    median_composite,
+    water_area,
+    water_view,
+)
 
 
 def test_ground_mask_drops_a_cloud_and_grows_it():
@@ -67,3 +75,36 @@ def test_no_data_stays_black_and_counts_as_empty():
     composite = median_composite([picture], [np.ones((2, 2), bool)])
     assert composite.image[:, 1, 1].tolist() == [0, 0, 0]
     assert composite.empty == 0.25
+
+
+def test_water_is_greener_than_near_infrared_whatever_offset_the_files_add():
+    green = np.array([[900, 300], [800, 0]], np.uint16)
+    nir = np.array([[200, 1500], [700, 50]], np.uint16)
+    snow = np.array([[False, False], [True, False]])
+    clear, wet = water_view(np.stack([green, nir]), np.ones((2, 2), bool), snow)
+    assert clear.tolist() == [[True, True], [True, False]]  # 0 is no data
+    assert wet.tolist() == [[True, False], [False, False]]  # snow is greener too, but never water
+    # Newer files add 1000 to both bands: the answer must not move.
+    _, shifted = water_view(np.stack([green + 1000, nir + 1000]), np.ones((2, 2), bool) & (green > 0), snow)
+    assert shifted.tolist() == wet.tolist()
+
+
+def test_water_area_shares_each_pixel_between_its_clear_views():
+    clear_all = np.ones((2, 2), bool)
+    views = [
+        (clear_all, np.array([[True, True], [False, False]])),
+        (clear_all, np.array([[True, False], [False, False]])),
+        (np.array([[True, True], [True, False]]), np.array([[True, False], [False, False]])),
+    ]
+    water = water_area(views, pixel_m=1000)  # 1 km pixels, so km² read as pixel counts
+    assert water.km2 == pytest.approx(1 + 1 / 3)  # top-left water every time; top-right once in three
+    assert water.unseen_km2 == 0 and water.box_km2 == 4
+    cloudy = water_area([(np.array([[True, False], [False, False]]), np.zeros((2, 2), bool))], pixel_m=20)
+    assert cloudy.unseen_km2 == pytest.approx(3 * 0.0004) and cloudy.km2 == 0
+
+
+def test_coarsen_keeps_a_big_pixel_clear_only_if_all_its_small_ones_are():
+    mask = np.ones((5, 4), bool)
+    mask[0, 1] = False
+    assert coarsen(mask, 2).tolist() == [[False, True], [True, True]]  # the odd fifth row is dropped
+    assert coarsen(mask, 1) is mask

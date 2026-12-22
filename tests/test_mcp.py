@@ -13,7 +13,7 @@ from PIL import Image
 
 import earthlapse.mcp_server as mcp_server
 import earthlapse.pipeline as pipeline
-from earthlapse.composite import Composite
+from earthlapse.composite import Composite, Water
 from earthlapse.place import Area, PlaceNotFound
 from earthlapse.timelapse import YearFrame
 
@@ -32,7 +32,7 @@ def downloads(monkeypatch, tmp_path):
     flowing = threading.Event()
     flowing.set()
 
-    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None):
+    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False):
         if progress is not None:
             progress.begin("downloading pictures", len(years))
         assert flowing.wait(10), "the test never let the downloads finish"
@@ -40,7 +40,10 @@ def downloads(monkeypatch, tmp_path):
         frames = []
         for year in years:
             picture = rng.integers(20, 200, (3, 60, 60), dtype=np.uint8)
-            frames.append(YearFrame(year, Composite(picture, 3, 1.0, 0.0, 0.0), [f"{year}-07-0{d}" for d in (1, 2, 3)]))
+            frame = YearFrame(year, Composite(picture, 3, 1.0, 0.0, 0.0), [f"{year}-07-0{d}" for d in (1, 2, 3)])
+            if water:
+                frame.water = Water(km2=2.5 - 0.5 * (year - years[0]), unseen_km2=0.0, box_km2=36.0, pixel_m=20.0)
+            frames.append(frame)
             if progress is not None:
                 progress.step()
         return frames
@@ -71,7 +74,8 @@ def test_one_tool_whose_schema_explains_every_argument():
     assert [tool.name for tool in tools] == ["timelapse"]
     tool = tools[0]
     arguments = tool.input_schema["properties"]
-    assert set(arguments) == {"place", "center", "bbox", "size", "from_year", "to_year", "months", "format", "width", "out"}
+    assert set(arguments) == {"place", "center", "bbox", "size", "from_year", "to_year", "months", "format", "width", "out", "water"}
+    assert arguments["water"]["default"] is False
     assert all(spec.get("description") for spec in arguments.values())
     assert arguments["format"]["enum"] == ["webp", "gif", "mp4"]
     assert tool.annotations.open_world_hint is True
@@ -149,3 +153,16 @@ def test_the_out_extension_picks_the_format_and_names_go_in_the_output_folder(do
 def test_an_out_extension_that_isnt_an_animation_is_refused(downloads):
     result = call({"place": "Test Place", "out": "berlin.png"})
     assert result.is_error and ".webp" in result.content[0].text
+
+
+def test_water_numbers_come_back_only_when_asked(downloads):
+    plain = call({"place": "Test Place", "from_year": 2024, "to_year": 2025})
+    assert "water" not in plain.structured_content and "water_km2" not in plain.structured_content["years"][0]
+    assert "Open water" not in plain.content[1].text
+
+    result = call({"place": "Test Place", "from_year": 2024, "to_year": 2025, "water": True})
+    data, text = result.structured_content, result.content[1].text
+    assert [year["water_km2"] for year in data["years"]] == [2.5, 2.0]
+    assert data["water"]["pixel_m"] == 20.0 and "NDWI" in data["water"]["method"]
+    assert "the box, not the whole place" in text and "  2024  2.5 km²" in text
+    assert "2024 to 2025: down about 0.5 km²" in text
