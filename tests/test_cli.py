@@ -10,7 +10,7 @@ from PIL import Image
 import earthlapse.cli as cli
 import earthlapse.pipeline as pipeline
 from earthlapse.composite import Composite, Water
-from earthlapse.place import Area
+from earthlapse.place import Area, PlaceSearchFailed
 from earthlapse.timelapse import YearFrame
 
 
@@ -131,3 +131,23 @@ def test_the_help_says_what_a_name_with_a_center_does_and_what_size_defaults_to(
     words = " ".join(capsys.readouterr().out.split())
     assert words.count("only becomes the title") == 3
     assert "fit the place, or 6 km around --center" in words
+
+
+def test_a_refused_place_search_points_to_center_and_bbox(monkeypatch, capsys):
+    def refused(*args, **kwargs):
+        raise PlaceSearchFailed("OpenStreetMap's place search turned the request away (HTTP 403 Forbidden).")
+
+    monkeypatch.setattr(pipeline, "resolve_area", refused)
+    assert cli.main(["timelapse", "Lake Mead", "--no-cache", "--quiet"]) == 3
+    err = capsys.readouterr().err
+    assert "--center LAT,LON" in err and "--bbox W,S,E,N" in err and "EARTHLAPSE_NOMINATIM_URL" in err
+
+
+def test_a_timeout_is_a_network_problem_not_a_traceback(monkeypatch, capsys):
+    def slow(*args, **kwargs):
+        raise TimeoutError("timed out")
+
+    monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
+    monkeypatch.setattr(pipeline, "clearest_months", slow)
+    assert cli.main(["timelapse", "Test Place", "--no-cache", "--quiet"]) == 3
+    assert "network problem: timed out" in capsys.readouterr().err

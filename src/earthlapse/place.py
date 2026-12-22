@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import re
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass, replace
@@ -15,6 +17,11 @@ from . import __version__
 from .cache import Cache, make_key
 
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
+# Its rules (operations.osmfoundation.org/policies/nominatim) give everyone using earthlapse one
+# search a second between them, and ask that an app can move to another server without a new
+# release. This setting lets each user move; it can't move every copy at once.
+SERVER_SETTING = "EARTHLAPSE_NOMINATIM_URL"
+SEARCH_TIMEOUT_S = 30
 # OpenStreetMap's geocoder asks every app to name itself in the User-Agent.
 USER_AGENT = f"earthlapse/{__version__} (open-source satellite timelapse tool)"
 
@@ -27,6 +34,19 @@ PADDING = 0.15  # breathing room on each side of a place's outline
 
 class PlaceNotFound(Exception):
     pass
+
+
+class PlaceSearchFailed(Exception):
+    """The place search gave no answer. An area given as a center or a box needs no search."""
+
+    def __init__(self, message: str, other_server: bool = False):
+        super().__init__(message)
+        self.other_server = other_server  # the server came from the setting, not OpenStreetMap's own
+
+    def server_advice(self) -> str:
+        if self.other_server:
+            return f"check the address in {SERVER_SETTING}"
+        return f"name another Nominatim server in {SERVER_SETTING}"
 
 
 @dataclass(frozen=True)
@@ -130,6 +150,51 @@ def _wait_turn() -> None:
         _last_asked = time.monotonic()
 
 
+def search_url() -> str:
+    """OpenStreetMap's own server, unless the setting names another Nominatim server's search address
+    (which may carry parameters of its own, such as a key)."""
+    return os.environ.get(SERVER_SETTING, "").strip() or NOMINATIM_URL
+
+
+def _search(query: str) -> list:
+    """Ask the place search about one name. Anything but a list of matches is a PlaceSearchFailed,
+    except a missing or dropped connection, which stays a plain network problem. Messages never show a
+    server address from the setting, since it can hold a key."""
+    base = search_url()
+    other = base != NOMINATIM_URL
+    server = f"The place search in {SERVER_SETTING}" if other else "OpenStreetMap's place search"
+    if not base.startswith(("https://", "http://")):
+        raise PlaceSearchFailed(f"{SERVER_SETTING} has to be a web address starting with https://.", other)
+    base = base.rstrip("?&")
+    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 1, "accept-language": "en"})
+    url = f"{base}{'&' if '?' in base else '?'}{params}"
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    slow = f"{server} didn't answer within {SEARCH_TIMEOUT_S} seconds."
+    try:
+        with urllib.request.urlopen(request, timeout=SEARCH_TIMEOUT_S) as response:
+            results = json.load(response)
+    except urllib.error.HTTPError as error:
+        status = f"HTTP {error.code} {error.reason or ''}".strip()
+        if error.code in (403, 429) and not other:
+            raise PlaceSearchFailed(
+                f"{server} turned the request away ({status}). It's a free server, and everyone using "
+                "earthlapse shares one small allowance on it."
+            ) from error
+        verb = "turned the request away" if error.code in (401, 403, 429) else "isn't working right now"
+        raise PlaceSearchFailed(f"{server} {verb} ({status}).", other) from error
+    except urllib.error.URLError as error:
+        if isinstance(error.reason, TimeoutError):
+            raise PlaceSearchFailed(slow, other) from error
+        raise  # no connection at all
+    except TimeoutError as error:
+        raise PlaceSearchFailed(slow, other) from error
+    except ValueError as error:  # a web page or a message, not JSON
+        raise PlaceSearchFailed(f"{server} sent back something that isn't a search answer.", other) from error
+    if not isinstance(results, list):
+        raise PlaceSearchFailed(f"{server} sent back something that isn't a search answer.", other)
+    return results
+
+
 def geocode(query: str, cache: Cache) -> dict:
     """Look a place name up in OpenStreetMap (Nominatim). Answers are cached, so each name is asked once."""
     key = make_key("nominatim-v2", query.strip().lower())
@@ -137,10 +202,7 @@ def geocode(query: str, cache: Cache) -> dict:
     if hit is not None:
         return hit
     _wait_turn()
-    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 1, "accept-language": "en"})
-    request = urllib.request.Request(f"{NOMINATIM_URL}?{params}", headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=30) as response:
-        results = json.load(response)
+    results = _search(query)
     if not results:
         raise PlaceNotFound(f"OpenStreetMap doesn't know {query!r}. Try a fuller name, or --center LAT,LON")
     top = results[0]

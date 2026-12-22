@@ -158,7 +158,9 @@ The code is small and commented. Start with [`composite.py`](https://github.com/
 
 ## Data and credit
 
-Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Earth Search on the AWS Open Data registry. Every frame carries the credit line that the [Copernicus data licence](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) asks for: *Contains modified Copernicus Sentinel data [year]*. Keep it on anything you share. Place search: © OpenStreetMap contributors.
+Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Earth Search on the AWS Open Data registry. Every frame carries the credit line that the [Copernicus data licence](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) asks for: *Contains modified Copernicus Sentinel data [year]*. Keep it on anything you share.
+
+Place names are looked up with Nominatim, OpenStreetMap's free search server (© OpenStreetMap contributors). Its [usage policy](https://operations.osmfoundation.org/policies/nominatim/) allows at most one search a second for everyone using earthlapse together, so earthlapse remembers each answer and asks about a name only once on each computer. If the server turns earthlapse away, give the area with `--center` or `--bbox`, which needs no search, or set `EARTHLAPSE_NOMINATIM_URL` to the search address of another Nominatim server.
 
 ## Coming next
 

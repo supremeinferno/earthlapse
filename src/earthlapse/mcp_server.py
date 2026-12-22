@@ -40,7 +40,7 @@ from .pipeline import (
     rough_km2,
     water_report,
 )
-from .place import PlaceNotFound
+from .place import PlaceNotFound, PlaceSearchFailed
 from .render import GIF_MAX_BYTES
 from .stac import month_label
 from .timelapse import Progress
@@ -157,6 +157,12 @@ def _tool_error(error: Exception, place: str | None) -> ToolError:
         return ToolError(
             f"OpenStreetMap has no place called {place!r}. Try a fuller name (add the city or country), "
             'or give center as "lat,lon" instead.'
+        )
+    if isinstance(error, PlaceSearchFailed):
+        return ToolError(
+            f'{error} If you know where {place!r} is, call again with center as "lat,lon" (and a size) or '
+            'bbox as "west,south,east,north": that needs no search. Don\'t call again with the same place '
+            f"name straight away. The user can also {error.server_advice()}."
         )
     if isinstance(error, NothingToShow):
         return ToolError("No year had a usable picture of this place. Try other months, or a later from_year.")

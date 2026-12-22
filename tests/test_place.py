@@ -1,11 +1,19 @@
+import io
+import json
+import re
+import urllib.error
+
 import pytest
 
+from earthlapse import place
 from earthlapse.cache import Cache, make_key
 from earthlapse.place import (
     MAX_SIDE_M,
     MIN_SIDE_M,
     POINT_SIDE_M,
+    PlaceSearchFailed,
     fit_side,
+    geocode,
     parse_bbox,
     parse_center,
     parse_size,
@@ -90,3 +98,98 @@ def test_the_match_says_what_kind_of_place_openstreetmap_found(tmp_path):
 
 def test_points_and_boxes_have_no_match_to_report(tmp_path):
     assert resolve_area(None, "18.99,73.07", None, "auto", Cache(root=tmp_path))[0].found == ""
+
+
+MATCH = {
+    "name": "Lake Mead",
+    "display_name": "Lake Mead, Clark County, Nevada, United States",
+    "type": "reservoir",
+    "boundingbox": ["35.9", "36.5", "-114.8", "-114.0"],
+}
+
+
+@pytest.fixture
+def search(monkeypatch):
+    """A stand-in for the place search server. It keeps every request and answers with `reply`,
+    raising it if it is an error. Nothing reaches the real server."""
+    asked = []
+    state = {"reply": [MATCH]}
+
+    def urlopen(request, timeout):
+        asked.append(request)
+        reply = state["reply"]
+        if isinstance(reply, BaseException):
+            raise reply
+        return io.BytesIO(reply if isinstance(reply, bytes) else json.dumps(reply).encode())
+
+    monkeypatch.setattr(place.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(place, "_wait_turn", lambda: None)
+    monkeypatch.delenv(place.SERVER_SETTING, raising=False)
+    return asked, state
+
+
+def refusal(code, reason):
+    return urllib.error.HTTPError(place.NOMINATIM_URL, code, reason, {}, None)
+
+
+def test_names_go_to_openstreetmap_unless_the_setting_names_another_server(search, monkeypatch, tmp_path):
+    asked, _ = search
+    assert geocode("Lake Mead", Cache(root=tmp_path / "a"))["label"] == "Lake Mead"
+    assert asked[-1].full_url.startswith("https://nominatim.openstreetmap.org/search?q=Lake+Mead&")
+    assert asked[-1].get_header("User-agent").startswith("earthlapse/")
+    monkeypatch.setenv(place.SERVER_SETTING, "https://geo.example.org/v1/search?key=abc")  # with a key of its own
+    geocode("Lake Mead", Cache(root=tmp_path / "b"))
+    assert asked[-1].full_url.startswith("https://geo.example.org/v1/search?key=abc&q=Lake+Mead&")
+
+
+def test_a_refusal_says_why_and_isnt_remembered(search, tmp_path):
+    asked, state = search
+    cache = Cache(root=tmp_path)
+    state["reply"] = refusal(403, "Forbidden")
+    with pytest.raises(PlaceSearchFailed) as failed:
+        geocode("Lake Mead", cache)
+    assert str(failed.value).startswith("OpenStreetMap's place search turned the request away (HTTP 403 Forbidden).")
+    assert "allowance" in str(failed.value)
+    assert failed.value.server_advice() == "name another Nominatim server in EARTHLAPSE_NOMINATIM_URL"
+    state["reply"] = [MATCH]
+    assert geocode("Lake Mead", cache)["label"] == "Lake Mead"  # asked again: a refusal isn't cached
+    assert len(asked) == 2
+
+
+@pytest.mark.parametrize(
+    "reply,said",
+    [
+        (refusal(429, "Too Many Requests"), "turned the request away (HTTP 429 Too Many Requests)"),
+        (refusal(503, "Service Unavailable"), "isn't working right now (HTTP 503 Service Unavailable)"),
+        (TimeoutError("timed out"), "didn't answer within 30 seconds"),
+        (urllib.error.URLError(TimeoutError("timed out")), "didn't answer within 30 seconds"),
+        (b"<html>Busy, try later</html>", "isn't a search answer"),
+        ({"error": "Unable to geocode"}, "isn't a search answer"),
+    ],
+)
+def test_a_slow_or_struggling_server_is_a_failed_search_not_a_crash(search, tmp_path, reply, said):
+    search[1]["reply"] = reply
+    with pytest.raises(PlaceSearchFailed, match=re.escape(said)):
+        geocode("Lake Mead", Cache(root=tmp_path))
+
+
+def test_no_connection_at_all_stays_a_plain_network_problem(search, tmp_path):
+    search[1]["reply"] = urllib.error.URLError(OSError("nodename nor servname provided"))
+    with pytest.raises(urllib.error.URLError):
+        geocode("Lake Mead", Cache(root=tmp_path))
+
+
+def test_a_server_from_the_setting_is_never_shown_since_it_can_hold_a_key(search, monkeypatch, tmp_path):
+    asked, state = search
+    monkeypatch.setenv(place.SERVER_SETTING, "geo.example.org/search?key=secret")
+    with pytest.raises(PlaceSearchFailed) as failed:
+        geocode("Lake Mead", Cache(root=tmp_path / "a"))
+    assert "https://" in str(failed.value) and "secret" not in str(failed.value) and not asked
+    monkeypatch.setenv(place.SERVER_SETTING, "https://geo.example.org/search?key=secret")
+    state["reply"] = refusal(403, "Forbidden")
+    with pytest.raises(PlaceSearchFailed) as failed:
+        geocode("Lake Mead", Cache(root=tmp_path / "b"))
+    message = str(failed.value)
+    assert message.startswith("The place search in EARTHLAPSE_NOMINATIM_URL turned the request away")
+    assert "secret" not in message and "allowance" not in message  # OpenStreetMap's allowance isn't the issue
+    assert failed.value.server_advice() == "check the address in EARTHLAPSE_NOMINATIM_URL"

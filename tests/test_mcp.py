@@ -15,7 +15,7 @@ from PIL import Image
 import earthlapse.mcp_server as mcp_server
 import earthlapse.pipeline as pipeline
 from earthlapse.composite import Composite, Water
-from earthlapse.place import Area, PlaceNotFound
+from earthlapse.place import Area, PlaceNotFound, PlaceSearchFailed
 from earthlapse.timelapse import YearFrame
 
 AREA = Area("Test Place", 13.70, 52.36, 13.76, 52.40, found="Test Place, Brandenburg, Germany (industrial)")
@@ -136,6 +136,18 @@ def test_an_unknown_place_is_an_error_that_says_what_to_try(downloads, monkeypat
     assert result.is_error
     message = result.content[0].text
     assert "Atlantis" in message and "center" in message
+
+
+def test_a_refused_place_search_asks_for_a_center_or_box_instead(downloads, monkeypatch):
+    def refused(*args, **kwargs):
+        raise PlaceSearchFailed("OpenStreetMap's place search turned the request away (HTTP 429 Too Many Requests).")
+
+    monkeypatch.setattr(pipeline, "resolve_area", refused)
+    result = call({"place": "Lake Mead"})
+    assert result.is_error
+    message = result.content[0].text
+    assert "'Lake Mead'" in message and 'center as "lat,lon"' in message and "bbox" in message
+    assert "same place name" in message and "--" not in message  # the tool's argument names, not the CLI's
 
 
 def test_mistakes_are_explained_with_the_tool_argument_names(downloads):

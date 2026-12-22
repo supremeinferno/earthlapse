@@ -11,7 +11,7 @@ from pathlib import Path
 from . import __version__
 from .cache import Cache
 from .pipeline import FORMATS, NothingToShow, make_plan, make_timelapse, water_report
-from .place import POINT_SIDE_M, PlaceNotFound
+from .place import POINT_SIDE_M, PlaceNotFound, PlaceSearchFailed
 from .render import GIF_MAX_BYTES
 
 
@@ -160,8 +160,15 @@ def main(argv: list[str] | None = None) -> int:
     except (ValueError, PlaceNotFound) as error:
         print(f"earthlapse: {error}", file=sys.stderr)
         return 2
-    except urllib.error.URLError as error:
-        print(f"earthlapse: network problem: {error.reason}", file=sys.stderr)
+    except PlaceSearchFailed as error:
+        print(
+            f"earthlapse: {error} Give the area with --center LAT,LON or --bbox W,S,E,N instead, "
+            f"which needs no search, or {error.server_advice()}.",
+            file=sys.stderr,
+        )
+        return 3
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+        print(f"earthlapse: network problem: {getattr(error, 'reason', error)}", file=sys.stderr)
         return 3
     except KeyboardInterrupt:
         return 130
