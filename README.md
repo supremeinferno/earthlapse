@@ -5,7 +5,7 @@
 ![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](docs/navi-mumbai-airport.webp)
 
 ```sh
-earthlapse timelapse "Navi Mumbai International Airport"
+earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 ```
 
 Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
