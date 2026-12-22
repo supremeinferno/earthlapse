@@ -30,10 +30,12 @@ from .composite import (
 )
 from .grid import Grid
 from .place import Area
-from .stac import Scene, find_scenes, period
+from .stac import Scene, find_scenes, period, pick_candidates
 
-# How many passes per year we check the cloud map of: the clearest by the tile-wide cloud %.
+# How many passes per year we check the cloud map of: the most promising (coverage x clear sky)...
 CANDIDATES_PER_YEAR = 16
+# ...plus, for any part of the area fewer of them reach, passes that do reach it, up to this many.
+CANDIDATES_PER_PART = 8
 
 
 class Progress:
@@ -121,6 +123,11 @@ def build_years(
         factor = 1  # a box narrower than one water pixel: measure it on its own pixels
     water_grid = grid.coarser(factor)
 
+    def search(year: int) -> list[Scene]:
+        """The passes worth checking this year: see `pick_candidates`."""
+        scenes = find_scenes(area.bbox, *period(year, months), cache)
+        return pick_candidates(scenes, CANDIDATES_PER_YEAR, CANDIDATES_PER_PART)
+
     def measure(job: tuple[int, Scene, np.ndarray, np.ndarray]) -> tuple[np.ndarray, np.ndarray] | None:
         """One chosen pass's water view, on the water grid. Done here, in the worker, so only two
         small masks per pass are kept instead of its bands."""
@@ -135,8 +142,7 @@ def build_years(
         started = time.time()
         if progress is not None:
             progress.begin("searching the catalogue", len(years))
-        search = _counted(lambda y: find_scenes(area.bbox, *period(y, months), cache)[:CANDIDATES_PER_YEAR], progress)
-        found = dict(zip(years, pool.map(search, years)))
+        found = dict(zip(years, pool.map(_counted(search, progress), years)))
         log(f"  found {sum(map(len, found.values()))} candidate passes ({time.time() - started:.0f}s)")
 
         # 2. Read every candidate's cloud map (small) to see how much of our area it shows clearly.
@@ -156,7 +162,8 @@ def build_years(
         chosen: dict[int, list[tuple[Scene, np.ndarray, np.ndarray]]] = {}
         for year in years:
             options = candidates[year]
-            picks = choose_passes([mask for _, _, mask in options], max_passes=max_passes)
+            covered = [scl > 0 for _, scl, _ in options]  # 0 is "no data": outside the pass's footprint
+            picks = choose_passes([mask for _, _, mask in options], max_passes=max_passes, covered=covered)
             chosen[year] = [options[i] for i in picks]
         started = time.time()
         picture_jobs = [(year, scene, mask) for year in years for scene, _, mask in chosen[year]]

@@ -3,14 +3,17 @@ from datetime import date
 import pytest
 
 from earthlapse.stac import (
+    Scene,
     _tile_from_id,
     allowed_months,
     best_window,
     coverage,
     dedupe,
+    footprint,
     month_label,
     parse_months,
     period,
+    pick_candidates,
     scene_from_feature,
 )
 
@@ -38,6 +41,40 @@ def test_a_tile_that_only_grazes_the_area_ranks_below_the_one_that_covers_it():
     covering["geometry"] = {"type": "Polygon", "coordinates": [square(72, 18, 74, 20)]}
     scenes = [scene_from_feature(f, bbox=BOX) for f in (grazing, covering)]
     assert [s.tile for s in dedupe(scenes)] == ["43QBB", "43QCA"]
+
+
+def test_footprint_marks_the_points_a_pass_reaches_row_by_row_from_the_south_west():
+    west_half = {"type": "Polygon", "coordinates": [square(72, 18, 73.05, 20)]}
+    assert footprint(west_half, BOX, samples=4) == "1100" * 4
+    holed = {"type": "Polygon", "coordinates": [square(72, 18, 74, 20), square(73.05, 19.05, 74, 20)]}
+    assert footprint(holed, BOX, samples=2) == "1110"  # the hole takes the north-east point
+    assert footprint(None, BOX) == ""
+    # On the same points it agrees with coverage, which ranks the passes.
+    multi = {"type": "MultiPolygon", "coordinates": [[square(72, 18, 73.05, 20)], [square(73.05, 19.05, 74, 20)]]}
+    for shape in (west_half, holed, multi):
+        points = footprint(shape, BOX, samples=12)
+        assert points.count("1") / len(points) == coverage(shape, BOX)
+
+
+def scene(name, reach):
+    visual, scl = "https://x/TCI.tif", "https://x/SCL.tif"
+    return Scene(name, "sentinel-2-c1-l2a", "2024-01-02", name[:5], 0.0, visual, scl, footprint=reach)
+
+
+def test_a_part_of_the_box_the_best_passes_miss_gets_passes_that_reach_it():
+    # Four points: the three most promising passes never reach the last one, a strip on a third tile.
+    best = [scene(f"main{i}", "1110") for i in range(3)]
+    strip = [scene(f"strp{i}", "0001") for i in range(3)]
+    again = scene("again", "1000")
+    picked = pick_candidates([*best, *strip, again], count=3, per_part=2)
+    assert [s.id for s in picked] == ["main0", "main1", "main2", "strp0", "strp1"]
+
+
+def test_a_box_the_best_passes_already_cover_gets_exactly_those():
+    scenes = [scene(f"main{i}", "1111") for i in range(3)] + [scene("graze", "0001")]
+    assert pick_candidates(scenes, count=3, per_part=2) == scenes[:3]
+    unknown = [scene(f"main{i}", "") for i in range(5)]
+    assert pick_candidates(unknown, count=3, per_part=8) == unknown[:3]
 
 
 def feature(scene_id, collection, cloud=1.0, when="2024-01-02T05:00:00Z", grid=None, visual="https://x/TCI.tif", scl="https://x/SCL.tif"):

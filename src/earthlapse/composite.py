@@ -148,28 +148,54 @@ def coarsen(mask: np.ndarray, factor: int) -> np.ndarray:
     return mask[: height * factor, : width * factor].reshape(height, factor, width, factor).all(axis=(1, 3))
 
 
-def choose_passes(masks: list[np.ndarray], want: int = 3, target: float = 0.99, max_passes: int = 6) -> list[int]:
+def choose_passes(
+    masks: list[np.ndarray],
+    want: int = 3,
+    target: float = 0.99,
+    max_passes: int = 6,
+    covered: list[np.ndarray] | None = None,
+    uncovered: float = 0.005,
+) -> list[int]:
     """Pick passes, best first, until `target` of the pixels have been seen clearly `want` times.
 
     "Best" means the pass that clearly sees the most pixels we still need. Picking by that instead
     of by overall clearness matters on tile edges: ten clear passes of the same half of the area
     don't help the other half at all.
+
+    `max_passes` bounds the downloads. But on a big area the cap can come before the passes chosen
+    have reached every part of it: a strip that only a third tile covers would come out black. So
+    with `covered` (where each pass has data at all, cloudy or not), past the cap we keep adding a
+    pass for parts that no chosen pass covers, preferring one that sees them clearly, while it adds
+    more than `uncovered` of the area, and never past three times the cap. Parts that are covered
+    but cloudy get no extra pass: they are filled from their cloudy views, as before.
     """
     if not masks:
         return []
     small = [m[::4, ::4] for m in masks]  # every 4th pixel is plenty to decide, and 16x faster
+    reach = [c[::4, ::4] for c in covered] if covered is not None else None
     seen = np.zeros(small[0].shape, np.uint8)
+    reached = np.zeros(small[0].shape, bool)
     remaining = list(range(len(masks)))
     chosen: list[int] = []
-    while remaining and len(chosen) < max_passes:
-        need = seen < want
-        gains = [int((small[i] & need).sum()) for i in remaining]
-        best = int(np.argmax(gains))
-        if gains[best] == 0:
-            break
+    while remaining and len(chosen) < (max_passes if reach is None else 3 * max_passes):
+        if len(chosen) < max_passes:
+            need = seen < want
+            gains = [int((small[i] & need).sum()) for i in remaining]
+            best = int(np.argmax(gains))
+            if gains[best] == 0:
+                break
+        else:
+            missing = ~reached  # no chosen pass has any data here
+            adds = [int((reach[i] & missing).sum()) for i in remaining]
+            gains = [add + int((small[i] & missing).sum()) for add, i in zip(adds, remaining)]  # clear counts double
+            best = int(np.argmax(gains))
+            if adds[best] <= uncovered * missing.size:
+                break
         index = remaining.pop(best)
         chosen.append(index)
         seen += small[index]
+        if reach is not None:
+            reached |= reach[index]
         if (seen >= want).mean() >= target:
             break
     return chosen

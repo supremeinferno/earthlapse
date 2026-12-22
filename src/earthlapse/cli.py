@@ -63,7 +63,15 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="also measure the open water in the area each year, in km² (downloads two more bands per pass)",
     )
-    t.add_argument("--max-passes", type=int, default=6, help="most satellite passes to blend per year (default 6)")
+    t.add_argument(
+        "--max-passes",
+        type=int,
+        default=6,
+        help=(
+            "most satellite passes to blend per year (default 6); "
+            "a big area can get a few more, for parts that no chosen pass covers"
+        ),
+    )
     t.add_argument("--no-cache", action="store_true", help="don't read or write the download cache")
     t.add_argument("--quiet", action="store_true", help="print only the output path")
 

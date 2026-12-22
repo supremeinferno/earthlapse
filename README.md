@@ -54,7 +54,7 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--frames-dir` | Also save every year as a full-size PNG. |
 | `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
 | `--water` | Also measure the open water in the area each year, in km². Downloads two more bands per pass, about a third more for an 8 km area. See [Water](#water). |
-| `--max-passes` | Most passes blended per year (default 6). |
+| `--max-passes` | Most passes blended per year (default 6). A big area can get a few more, for parts that no chosen pass covers at all, such as a strip only a neighbouring tile reaches. |
 
 The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
 
@@ -82,10 +82,10 @@ Open water inside the 25.7 × 25.6 km box (the box, not the whole place), on 40 
   Least in 2026 (119 km²), most in 2020 (139 km²)
 ```
 
-Lake Mead fell to a record low in July 2022, then broke that record in August 2026. Those are the two years with the least water here.
+Lake Mead fell to a record low in July 2022, then [broke that record in August 2026](https://www.pbs.org/newshour/nation/lake-mead-hits-historic-low-water-level-as-colorado-river-struggles). Those are the two years with the least water here.
 
 - **How.** A pixel counts as water in a pass when it reflects more green light than near-infrared (the normalized difference water index is above 0). Each pixel then counts by the share of its clear views that showed water, using the same passes as the picture. The test compares the two bands at exactly zero: newer files add the same 1000 to every value in both bands, and a comparison at zero is the only one that offset doesn't move.
-- **The box, not the place.** Lake Mead is about 67 km across, and a named place's box stops at 25 km, so these figures cover the middle of the lake. A bigger `--size` takes in more of it, on coarser pixels, which is fine for water. If part of the box was never seen clearly, the report says so next to the year, and that year's figure may be low.
+- **The box, not the place.** Lake Mead is about 67 km across, and a named place's box stops at 25 km, so these figures cover the middle of the lake. `--size 70km` takes in the whole lake, on 80 m pixels, which is fine for water. If part of the box was never seen clearly, the report says so next to the year, and that year's figure may be low.
 - **Rough.** Each year is three to six snapshots. Tides, floods, dry spells and the dates of the passes all move the figure: on a tidal creek near Mumbai, it moved by about a fifth from one year to the next. So the change from the first year to the last is given to one figure, with no percentage. Trust big, lasting changes.
 
 ## Use it from an AI agent
@@ -132,9 +132,9 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 ## How it works
 
 1. **Where.** The place name goes to OpenStreetMap's Nominatim. Its outline becomes a square on a 10 m grid in the local UTM zone. Every frame is drawn on this same grid, so frames line up exactly.
-2. **Which passes.** One query per year to the [Earth Search](https://element84.com/earth-search/) catalogue of Sentinel-2 Level-2A data on AWS. Passes are ranked by how much of the area they cover times how clear they are.
+2. **Which passes.** One query per year to the [Earth Search](https://element84.com/earth-search/) catalogue of Sentinel-2 Level-2A data on AWS. Passes are ranked by how much of the area they cover times how clear they are. The best 16 go on to the next step, plus more for any part of the area that fewer than 8 of them reach, so on a big area a strip that only a neighbouring tile covers isn't skipped.
 3. **Cloud maps first.** The small 20 m scene classification map of each candidate pass is read. It labels every pixel ground, water, cloud, shadow and so on. Cloud areas are grown by about 20 m, because cloud edges are soft.
-4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
+4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times, or until 6 passes. Past that limit, a pass is still added for any part that no chosen pass covers at all, one view each. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
 5. **Median.** For each pixel, the median of its clear views. Pixels that were never seen clearly fall back to the median of all their views, and the run reports how many there were.
 6. **Frames.** Haze is removed per frame, one brightness scale is set for all frames, then labels, a scale bar and the data credit are added.
 7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).

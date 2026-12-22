@@ -11,6 +11,8 @@ import urllib.request
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
 
+import numpy as np
+
 from .cache import Cache, make_key
 from .place import USER_AGENT
 
@@ -37,6 +39,9 @@ SCENE_FIELDS = {
     "exclude": ["links", "bbox"],
 }
 
+# Where each pass reaches inside the box is recorded on a grid of this many points per side.
+FOOTPRINT_SAMPLES = 24
+
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -54,6 +59,7 @@ class Scene:
     coverage: float = 1.0  # share of our area inside this pass's footprint
     green: str = ""  # green band (B03, 10 m), for measuring water; "" if the catalogue has no https copy
     nir: str = ""  # near-infrared band (B08, 10 m), likewise
+    footprint: str = ""  # which points of the box the pass reaches, see `footprint`; "" if unknown
 
     @property
     def promise(self) -> float:
@@ -107,15 +113,51 @@ def _inside(lon: float, lat: float, ring: list) -> bool:
     return inside
 
 
+def _polygons(geometry: dict | None) -> list | None:
+    """A footprint's polygons, each a list of rings (outline first, then holes); None if unknown."""
+    if not geometry:
+        return None
+    if geometry.get("type") == "Polygon":
+        return [geometry["coordinates"]]
+    if geometry.get("type") == "MultiPolygon":
+        return geometry["coordinates"]
+    return None
+
+
+def _inside_ring(lon: np.ndarray, lat: np.ndarray, ring: list) -> np.ndarray:
+    """`_inside` for many points at once."""
+    inside = np.zeros(lon.shape, bool)
+    xj, yj = ring[-1][0], ring[-1][1]
+    with np.errstate(divide="ignore", invalid="ignore"):  # flat edges divide by zero, but never cross
+        for point in ring:
+            xi, yi = point[0], point[1]
+            inside ^= ((yi > lat) != (yj > lat)) & (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi)
+            xj, yj = xi, yi
+    return inside
+
+
+def footprint(geometry: dict | None, bbox: tuple[float, float, float, float], samples: int = FOOTPRINT_SAMPLES) -> str:
+    """Which points of a grid over the box lie inside a footprint: "1" or "0" for each, row by row
+    from the south-west corner. "" if the footprint is unknown."""
+    polygons = _polygons(geometry)
+    if polygons is None:
+        return ""
+    west, south, east, north = bbox
+    steps = (np.arange(samples) + 0.5) / samples
+    lat, lon = np.meshgrid(south + steps * (north - south), west + steps * (east - west), indexing="ij")
+    inside = np.zeros(lat.shape, bool)
+    for polygon in polygons:
+        part = _inside_ring(lon, lat, polygon[0])
+        for hole in polygon[1:]:
+            part &= ~_inside_ring(lon, lat, hole)
+        inside |= part
+    return "".join(np.where(inside.ravel(), "1", "0"))
+
+
 def coverage(geometry: dict | None, bbox: tuple[float, float, float, float], samples: int = 12) -> float:
     """Share of the box inside a footprint polygon, from a grid of sample points. 1.0 if unknown."""
-    if not geometry:
-        return 1.0
-    if geometry.get("type") == "Polygon":
-        polygons = [geometry["coordinates"]]
-    elif geometry.get("type") == "MultiPolygon":
-        polygons = geometry["coordinates"]
-    else:
+    polygons = _polygons(geometry)
+    if polygons is None:
         return 1.0
     west, south, east, north = bbox
     hits = 0
@@ -150,6 +192,7 @@ def scene_from_feature(
         coverage=coverage(feature.get("geometry"), bbox) if bbox else 1.0,
         green=green if green.startswith("https://") else "",
         nir=nir if nir.startswith("https://") else "",
+        footprint=footprint(feature.get("geometry"), bbox) if bbox else "",
     )
 
 
@@ -169,6 +212,35 @@ def dedupe(scenes: list[Scene]) -> list[Scene]:
     return sorted(best.values(), key=lambda s: (-s.promise, s.cloud, s.date, s.id))
 
 
+def pick_candidates(scenes: list[Scene], count: int, per_part: int) -> list[Scene]:
+    """The `count` most promising passes, plus more for any part of the box those leave short.
+
+    The most promising passes are the ones that cover most of the box. On a big box they can all
+    come from the one or two tiles that hold most of it, and a strip that only a third tile reaches
+    is never looked at: it comes out black. So wherever fewer than `per_part` of the first `count`
+    reach, the most promising passes that do reach it are added, until it has `per_part` or there
+    are no more. A box the first `count` already cover well gets exactly those.
+    """
+    picked = list(scenes[:count])
+    known = [len(s.footprint) for s in scenes if s.footprint]
+    if len(scenes) <= count or not known:
+        return picked
+    points = max(known)
+
+    def reach(scene: Scene) -> np.ndarray:
+        if len(scene.footprint) != points:
+            return np.ones(points, bool)  # unknown: assume it reaches everywhere
+        return np.frombuffer(scene.footprint.encode(), np.uint8) == ord("1")
+
+    seen = sum(reach(scene).astype(int) for scene in picked)
+    for scene in scenes[count:]:
+        where = reach(scene)
+        if (where & (seen < per_part)).any():
+            picked.append(scene)
+            seen = seen + where
+    return picked
+
+
 def find_scenes(
     bbox: tuple[float, float, float, float],
     start: date,
@@ -178,7 +250,7 @@ def find_scenes(
     limit: int = 50,
 ) -> list[Scene]:
     """Passes over the box between two dates, from both collections, most promising first."""
-    key = make_key("scenes-v3", bbox, start, end, max_cloud, limit, COLLECTIONS)
+    key = make_key("scenes-v4", bbox, start, end, max_cloud, limit, COLLECTIONS)
     recent = end >= date.today() - timedelta(days=30)  # new passes may still arrive: re-ask after 6 h
     cached = cache.get_json("scenes", key, max_age_s=6 * 3600 if recent else None)
     if cached is not None:

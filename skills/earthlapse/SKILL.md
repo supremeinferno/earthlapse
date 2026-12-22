@@ -25,7 +25,7 @@ earthlapse makes one cloud-free picture per year of a square area, from the same
   - crops or green cover: the growing season.
 
   Every year uses the same months either way, which is what makes the years comparable.
-- **Water.** When the question is about a lake, reservoir, river, flood, wetland or coastline, ask for the water figures: `water=true` in the tool, `--water` on the command line. They cover the box only, so make the box cover the water you mean. A named place's box stops at 25 km, and the result says when it cut a bigger place down. Give a larger size to take in more of a big lake: the pixels get coarser, which is fine for water. If a year's figure says part of the box was never seen clearly, that figure may be low; pass that on.
+- **Water.** When the question is about a lake, reservoir, river, flood, wetland or coastline, ask for the water figures: `water=true` in the tool, `--water` on the command line. They cover the box only, so make the box cover the water you mean. A named place's box stops at 25 km, and the result says when it cut a bigger place down. Give a larger size to take in a whole lake: the pixels get coarser, which is fine for water. If a year's figure says part of the box was never seen clearly, that figure may be low; pass that on.
 
 ## Run it through the MCP tool
 

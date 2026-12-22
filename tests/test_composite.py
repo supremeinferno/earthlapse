@@ -39,6 +39,34 @@ def test_choose_passes_stops_once_everything_is_covered():
     assert len(choose_passes([full] * 10, want=3)) == 3
 
 
+def test_past_the_cap_only_parts_no_pass_covers_get_another_pass():
+    # A big box over four tiles: the cap of 2 is spent on the first quarter, but the other three
+    # still get one pass each. No quarter gets a second, since the cap is already spent.
+    quarters = []
+    for top, left in [(0, 0), (0, 20), (20, 0), (20, 20)]:
+        mask = np.zeros((40, 40), bool)
+        mask[top : top + 20, left : left + 20] = True
+        quarters += [mask, mask]
+    assert choose_passes(quarters, want=3, max_passes=2, covered=quarters) == [0, 1, 2, 4, 6]
+    assert choose_passes(quarters, want=3, max_passes=2) == [0, 1]  # without coverage: the cap holds
+
+
+def test_past_the_cap_cloud_gets_no_extra_pass():
+    # Both passes cover everything; the first is cloudy on the right. That's cloud, not a gap, so
+    # the cap holds and the right is filled from its cloudy view, even though pass 1 is clear there.
+    left = np.zeros((40, 40), bool)
+    left[:, :20] = True
+    everywhere = np.ones((40, 40), bool)
+    assert choose_passes([left, ~left], want=1, max_passes=1, covered=[everywhere, everywhere]) == [0]
+
+
+def test_past_the_cap_a_sliver_too_small_to_matter_is_left():
+    most = np.ones((80, 80), bool)
+    most[0, 0] = False  # one of the 400 pixels the choice looks at: 0.25% of the area
+    sliver = ~most
+    assert choose_passes([most, sliver], want=1, max_passes=1, covered=[most, sliver]) == [0]
+
+
 def test_choose_passes_ignores_passes_that_add_nothing():
     empty = np.zeros((20, 20), bool)
     assert choose_passes([empty, empty]) == []
