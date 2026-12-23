@@ -1,8 +1,10 @@
 import numpy as np
+import pytest
 from PIL import Image
 
 from earthlapse.render import (
     ATTRIBUTION,
+    BAR,
     annotate,
     contact_sheet,
     apply_stretch,
@@ -90,6 +92,26 @@ def test_annotate_writes_in_bars_around_the_picture_and_credits_copernicus():
     assert ATTRIBUTION.format(year=2021) == "Contains modified Copernicus Sentinel data 2021"
 
 
+@pytest.mark.parametrize("width", [64, 400, 720, 1080])
+def test_the_name_goes_small_at_the_right_of_the_top_bar_and_nowhere_else(width):
+    picture = np.full((width * 3 // 4, width, 3), 80, np.uint8)
+    on = np.asarray(annotate(picture, "Somewhere", 2021, "Jan–Mar", 10.0))
+    off = np.asarray(annotate(picture, "Somewhere", 2021, "Jan–Mar", 10.0, watermark=False))
+    top, _ = label_bars(width)
+    changed = np.argwhere((on != off).any(axis=2))
+    assert len(changed) > 0
+    assert changed[:, 0].max() < top  # in the bar above: the picture, the scale bar and the credit are untouched
+    assert changed[:, 1].min() > width // 2  # at its right, clear of the place, the year and the months
+    assert (off[:top, width // 2 :] == BAR).all()  # without it, that part of the bar is empty
+
+
+def test_the_name_is_left_out_rather_than_crowd_the_months():
+    picture = np.full((300, 400, 3), 80, np.uint8)
+    months = "Jan–Mar, " * 8  # runs to the edge of the frame
+    on = annotate(picture, "Somewhere", 2021, months, 10.0)
+    assert np.array_equal(np.asarray(on), np.asarray(annotate(picture, "Somewhere", 2021, months, 10.0, watermark=False)))
+
+
 def _noise_frames(count=4, size=(64, 48)):
     rng = np.random.default_rng(0)
     return [Image.fromarray(rng.integers(0, 255, (size[1], size[0], 3), dtype=np.uint8)) for _ in range(count)]
@@ -135,3 +157,13 @@ def test_contact_sheet_puts_every_year_in_a_grid_about_1200_px_wide():
     strip = year_strip(_font(max(16, min(44, tile // 9))))  # each year in a strip above its picture
     assert sheet.height == 30 + 3 * (strip + round(90 * tile / 100)) + 2 * 4 + 22
     assert contact_sheet(pictures[:3], [2024, 2025, 2026], "t", "c").width == 3 * ((1200 - 8) // 3) + 8  # one row
+
+
+def test_the_sheet_puts_the_name_at_the_right_of_the_credit_line_unless_left_out():
+    pictures = [np.full((90, 100, 3), 25 * i, np.uint8) for i in range(4)]
+    args = (pictures, [2023, 2024, 2025, 2026], "Test Place, Jan–Apr each year", "Contains modified Copernicus Sentinel data 2023–2026")
+    on, off = np.asarray(contact_sheet(*args)), np.asarray(contact_sheet(*args, watermark=False))
+    changed = np.argwhere((on != off).any(axis=2))
+    assert len(changed) > 0
+    assert changed[:, 0].min() >= on.shape[0] - 22  # in the footer only
+    assert changed[:, 1].min() > on.shape[1] // 2  # at its right: the credit, at its left, is untouched

@@ -84,6 +84,32 @@ def test_sheet_puts_every_year_in_one_picture_for_agents(monkeypatch, tmp_path):
         assert picture.format == "JPEG" and picture.width <= 1200
 
 
+def watermark_spies(monkeypatch):
+    """Record whether each frame and sheet drawn carries the name: [("frame", True), ("sheet", True), ...]."""
+    seen = []
+
+    def spy(kind, real):
+        def drawn(*args, **kwargs):
+            seen.append((kind, kwargs["watermark"]))
+            return real(*args, **kwargs)
+
+        return drawn
+
+    monkeypatch.setattr(pipeline, "annotate", spy("frame", pipeline.annotate))
+    monkeypatch.setattr(pipeline, "contact_sheet", spy("sheet", pipeline.contact_sheet))
+    return seen
+
+
+def test_no_watermark_reaches_every_picture_and_the_name_is_on_otherwise(monkeypatch, tmp_path):
+    seen = watermark_spies(monkeypatch)
+    argv = ["timelapse", "Test Place", "--from", "2025", "--to", "2026", "--sheet", str(tmp_path / "s.jpg"), "--frames-dir", str(tmp_path / "f")]
+    assert run(monkeypatch, tmp_path, argv)[0] == 0
+    assert seen == [("frame", True)] * 4 + [("sheet", True)]  # two years, each a full-size PNG and a frame
+    seen.clear()
+    assert run(monkeypatch, tmp_path, argv + ["--no-watermark"])[0] == 0
+    assert seen == [("frame", False)] * 4 + [("sheet", False)]
+
+
 def test_a_quoted_tilde_still_means_the_home_folder(monkeypatch, tmp_path):
     monkeypatch.setenv("HOME", str(tmp_path))  # agents often quote paths, so the shell never expands ~
     monkeypatch.setenv("USERPROFILE", str(tmp_path))  # where Windows looks for ~

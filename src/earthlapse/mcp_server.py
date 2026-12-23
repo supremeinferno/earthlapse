@@ -354,6 +354,13 @@ async def timelapse(
             "rivers, floods, wetlands and coastlines. Adds a smaller second download per pass."
         ),
     ] = False,
+    watermark: Annotated[
+        bool,
+        Field(
+            description='Write "earthlapse" small at the right of the bar above each picture. Set false only if '
+            "the user asks for it to be left out. The data credit stays either way."
+        ),
+    ] = True,
     out: Annotated[
         str | None,
         Field(
@@ -383,7 +390,7 @@ async def timelapse(
 
     ext = target.suffix.lower() if target else f".{format}"
     # The label is the title on every frame, so a call that only renames the place is a new job.
-    key = (plan.grid.signature(), plan.area.label, tuple(plan.years), plan.months, ext, width, str(target), water)
+    key = (plan.grid.signature(), plan.area.label, tuple(plan.years), plan.months, ext, width, str(target), water, watermark)
     job = _jobs.get(key)
     if job is None:
         for old in [k for k, j in _jobs.items() if j.future.done()]:
@@ -400,6 +407,7 @@ async def timelapse(
             width=width,
             progress=progress,
             water=water,
+            watermark=watermark,
         )
         job = _jobs[key] = Job(future, progress, plan)
 

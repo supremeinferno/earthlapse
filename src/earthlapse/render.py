@@ -12,6 +12,11 @@ from PIL import Image, ImageDraw, ImageFont
 # The Copernicus Sentinel data licence asks for this line on anything made from the data.
 ATTRIBUTION = "Contains modified Copernicus Sentinel data {year}"
 
+# Written small at the right of the bar above each frame, and in a contact sheet's footer, so a copy
+# passed around without its post still says where it came from. --no-watermark leaves it out.
+WATERMARK = "earthlapse"
+WATERMARK_FILL = (150, 150, 150)  # dimmer than the labels and the credit
+
 GIF_MAX_BYTES = 3_000_000  # small enough for a README or a chat message
 GIF_MIN_WIDTH = 120  # narrower than this a GIF is no use, so it stops shrinking even if still too big
 BAR = (20, 20, 20)  # the bars above and below a frame that hold its labels
@@ -93,6 +98,29 @@ def _font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
         return ImageFont.load_default()
 
 
+def _ascent(font: ImageFont.FreeTypeFont | ImageFont.ImageFont) -> int:
+    """Height from the top of a line of text to its baseline."""
+    try:
+        return font.getmetrics()[0]
+    except AttributeError:  # the bitmap font has no metrics: lines then share their tops
+        return 0
+
+
+def _watermark(
+    draw: ImageDraw.ImageDraw,
+    font: ImageFont.FreeTypeFont | ImageFont.ImageFont,
+    right: float,
+    top: float,
+    clear_of: float,
+    gap: float,
+) -> None:
+    """Write WATERMARK ending at `right`, unless that would bring it within `gap` of `clear_of`,
+    where the text before it ends: the labels matter more."""
+    x = right - draw.textlength(WATERMARK, font=font)
+    if x >= clear_of + gap:
+        draw.text((x, top), WATERMARK, font=font, fill=WATERMARK_FILL)
+
+
 def nice_scale(width_m: float) -> float:
     """A round length (100 m, 200 m, 500 m, 1 km...) about a fifth of the frame wide."""
     goal = width_m / 5
@@ -115,10 +143,13 @@ def label_bars(width: int) -> tuple[int, int]:
     return round(14 * s) + round(24 * s) + round(50 * s) + round(8 * s), round(26 * s)
 
 
-def annotate(rgb: np.ndarray, title: str, year: int, period: str, metres_per_px: float) -> Image.Image:
-    """The frame: a bar above with the place, the year and the months, the picture, and a bar
-    below with a scale bar and the data credit. Nothing is written on the picture itself, so no
-    part of it is hidden: written on it, the labels hid its top-left corner."""
+def annotate(
+    rgb: np.ndarray, title: str, year: int, period: str, metres_per_px: float, watermark: bool = True
+) -> Image.Image:
+    """The frame: a bar above with the place, the year and the months (and, with `watermark`, the
+    tool's name small at its right), the picture, and a bar below with a scale bar and the data
+    credit. Nothing is written on the picture itself, so no part of it is hidden: written on it,
+    the labels hid its top-left corner."""
     picture = Image.fromarray(rgb)
     width, height = picture.size
     s = width / 720  # everything is sized for a 720 px wide frame, then scaled
@@ -134,7 +165,13 @@ def annotate(rgb: np.ndarray, title: str, year: int, period: str, metres_per_px:
     draw.text((pad, year_y), str(year), font=year_font, fill="white")
     year_width = draw.textlength(str(year), font=year_font)
     period = period.replace("–", "-")  # Pillow's built-in font has no en dash
-    draw.text((pad + year_width + round(10 * s), year_y + round(26 * s)), period, font=period_font, fill="white")
+    period_x, period_y = pad + year_width + round(10 * s), year_y + round(26 * s)
+    draw.text((period_x, period_y), period, font=period_font, fill="white")
+    if watermark:  # on the months' line, which has room to spare at its right
+        mark_font = _font(round(16 * s))
+        mark_y = period_y + _ascent(period_font) - _ascent(mark_font)  # on the months' baseline
+        period_end = period_x + draw.textlength(period, font=period_font)
+        _watermark(draw, mark_font, right=width - pad, top=mark_y, clear_of=period_end, gap=round(20 * s))
 
     below = top + height
     credit = ATTRIBUTION.format(year=year)
@@ -160,11 +197,17 @@ def resize(rgb: np.ndarray, width: int) -> np.ndarray:
 
 
 def contact_sheet(
-    pictures: list[np.ndarray], years: list[int], title: str, credit_line: str, max_width: int = 1200
+    pictures: list[np.ndarray],
+    years: list[int],
+    title: str,
+    credit_line: str,
+    max_width: int = 1200,
+    watermark: bool = True,
 ) -> Image.Image:
     """Every year side by side in one still picture. An AI agent can't watch an animation, but it can
     look at this and say what changed and when. About 1200 px wide, the size vision models read best.
-    Each year is written in a strip above its picture, not on it, so nothing is hidden."""
+    Each year is written in a strip above its picture, not on it, so nothing is hidden. With
+    `watermark`, the tool's name goes small at the right of the credit's line."""
     count = len(pictures)
     cols = count if count <= 3 else math.ceil(math.sqrt(count)) if count <= 9 else 4 if count <= 12 else 5
     rows = math.ceil(count / cols)
@@ -182,7 +225,10 @@ def contact_sheet(
         x, y = (i % cols) * (tile_w + gap), header + (i // cols) * (strip + tile_h + gap)
         draw.text((x + 4, y + 2), str(year), font=year_font, fill=(255, 255, 255))
         sheet.paste(Image.fromarray(rgb).resize((tile_w, tile_h), Image.Resampling.LANCZOS), (x, y + strip))
-    draw.text((8, size[1] - footer + 4), credit_line.replace("–", "-"), font=_font(13), fill=(190, 190, 190))
+    small, credit, foot_y = _font(13), credit_line.replace("–", "-"), size[1] - footer + 4
+    draw.text((8, foot_y), credit, font=small, fill=(190, 190, 190))
+    if watermark:
+        _watermark(draw, small, right=size[0] - 8, top=foot_y, clear_of=8 + draw.textlength(credit, font=small), gap=20)
     return sheet
 
 

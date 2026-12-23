@@ -69,6 +69,7 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--out` | `.gif` (default, kept under 3 MB), `.webp` (full size, small) or `.mp4` (crossfades, for social media). |
 | `--frames-dir` | Also save every year as a full-size PNG. |
 | `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
+| `--no-watermark` | Leave out the small "earthlapse" at the right of the bar above each picture. The data credit stays. |
 | `--water` | Also measure the open water in the area each year, in km². Downloads two more bands per pass, about a third more for an 8 km area. See [Water](#water). |
 | `--max-passes` | Most passes blended per year (default 6). A big area can get a few more, for parts that no chosen pass covers at all, such as a strip only a neighbouring tile reaches. |
 
@@ -153,7 +154,7 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 3. **Cloud maps first.** The small 20 m scene classification map of each candidate pass is read. It labels every pixel ground, water, cloud, shadow and so on. Cloud areas are grown by about 20 m (one pixel on coarser grids), because cloud edges are soft. One satellite pass is filed once for each tile it covers, so where the area crosses a tile edge, those tiles are laid together into one pass first: counted twice, a wisp of cloud the map missed could win the median.
 4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times, or until 6 passes. Past that limit, a pass is still added for any part that no chosen pass covers at all, one view each. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
 5. **Median.** For each pixel, the median of its clear views. Pixels that were never seen clearly fall back to the median of all their views, and the run reports how many there were.
-6. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames. The place, year and months go in a bar above the picture, and a scale bar and the data credit in a bar below it, so no label covers the ground.
+6. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames. The place, year and months go in a bar above the picture, with a small "earthlapse" at its right, and a scale bar and the data credit in a bar below it, so no label covers the ground.
 7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
 
 The code is small and commented. Start with [`composite.py`](https://github.com/supremeinferno/earthlapse/blob/main/src/earthlapse/composite.py).

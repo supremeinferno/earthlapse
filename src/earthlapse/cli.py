@@ -76,6 +76,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--sheet", type=_path, metavar="FILE", help="also save every year side by side in one .jpg or .png (for AI agents)"
     )
     t.add_argument(
+        "--no-watermark",
+        dest="watermark",
+        action="store_false",
+        help='leave out the small "earthlapse" at the right of the bar above each picture (the data credit stays)',
+    )
+    t.add_argument(
         "--water",
         action="store_true",
         help="also measure the open water in the area each year, in km² (downloads two more bands per pass)",
@@ -124,6 +130,7 @@ def run_timelapse(args: argparse.Namespace) -> int:
             max_passes=args.max_passes,
             frames_dir=args.frames_dir,
             water=args.water,
+            watermark=args.watermark,
         )
     except NothingToShow as error:
         log(str(error))

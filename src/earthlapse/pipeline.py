@@ -124,6 +124,7 @@ class Result:
     width: int  # width written: smaller when a GIF had to shrink to stay under 3 MB
     size_bytes: int
     seconds: float
+    watermark: bool = True  # whether the pictures, this sheet included, carry the tool's name
 
     @property
     def credit(self) -> str:
@@ -132,7 +133,7 @@ class Result:
     def sheet(self) -> Image.Image:
         """Every year side by side in one still picture, for an AI agent: it can't watch the animation."""
         title = f"{self.plan.area.label}, {month_label(self.plan.months)} each year"
-        return contact_sheet(self.pictures, self.shown, title, self.credit)
+        return contact_sheet(self.pictures, self.shown, title, self.credit, watermark=self.watermark)
 
     def box_km(self) -> tuple[float, float]:
         grid = self.plan.grid
@@ -207,11 +208,13 @@ def make_timelapse(
     frames_dir: Path | None = None,
     progress: Progress | None = None,
     water: bool = False,
+    watermark: bool = True,
 ) -> Result:
     """Download, blend and draw every year of the plan, then save the animation.
 
     `out` is the file to write; without it the file goes in `folder`, named after the place and years.
     With `water`, each year's frame also measures the open water in the box (see `water_report`).
+    Without `watermark`, the pictures leave out the tool's name (see `render.annotate`).
     """
     started = time.time()
     years, months = plan.years, plan.months
@@ -248,9 +251,11 @@ def make_timelapse(
         pictures.append(rgb)
         if frames_dir:
             frames_dir.mkdir(parents=True, exist_ok=True)
-            annotate(rgb, label, frame.year, season, resolution).save(frames_dir / f"{slugify(label)}_{frame.year}.png")
+            full = annotate(rgb, label, frame.year, season, resolution, watermark=watermark)
+            full.save(frames_dir / f"{slugify(label)}_{frame.year}.png")
         small = resize(rgb, width)
-        rendered.append(annotate(small, label, frame.year, season, resolution * rgb.shape[1] / small.shape[1]))
+        metres_per_px = resolution * rgb.shape[1] / small.shape[1]
+        rendered.append(annotate(small, label, frame.year, season, metres_per_px, watermark=watermark))
 
     if out is None:
         out = folder / f"{slugify(label)}_{usable[0].year}-{usable[-1].year}{ext}"
@@ -269,4 +274,5 @@ def make_timelapse(
         width=written,
         size_bytes=out.stat().st_size,
         seconds=time.time() - started,
+        watermark=watermark,
     )

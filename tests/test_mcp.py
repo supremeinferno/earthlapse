@@ -75,8 +75,10 @@ def test_one_tool_whose_schema_explains_every_argument():
     assert [tool.name for tool in tools] == ["timelapse"]
     tool = tools[0]
     arguments = tool.input_schema["properties"]
-    assert set(arguments) == {"place", "center", "bbox", "size", "from_year", "to_year", "months", "format", "width", "out", "water"}
-    assert arguments["water"]["default"] is False
+    assert set(arguments) == {
+        "place", "center", "bbox", "size", "from_year", "to_year", "months", "format", "width", "out", "water", "watermark"
+    }
+    assert arguments["water"]["default"] is False and arguments["watermark"]["default"] is True
     assert all(spec.get("description") for spec in arguments.values())
     assert arguments["format"]["enum"] == ["webp", "gif", "mp4"]
     assert tool.annotations.open_world_hint is True
@@ -212,6 +214,34 @@ def test_a_new_name_for_the_same_box_is_a_new_job_with_its_own_title(downloads, 
     monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "10")
     done = call({"place": "New name", **box})
     assert done.structured_content["place"]["label"] == "New name"
+
+
+def test_leaving_the_name_out_is_its_own_job_and_reaches_every_picture(downloads, monkeypatch):
+    seen = []
+
+    def spy(kind, real):
+        def drawn(*args, **kwargs):
+            seen.append((kind, kwargs["watermark"]))
+            return real(*args, **kwargs)
+
+        return drawn
+
+    monkeypatch.setattr(pipeline, "annotate", spy("frame", pipeline.annotate))
+    monkeypatch.setattr(pipeline, "contact_sheet", spy("sheet", pipeline.contact_sheet))
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "0.3")
+    downloads.clear()
+    plain = {"place": "Test Place", "from_year": 2025, "to_year": 2026, "watermark": False}
+    named = {"place": "Test Place", "from_year": 2025, "to_year": 2026}
+    assert call(plain).structured_content["status"] == "running"
+    assert call(named).structured_content["status"] == "queued"  # not the first job, whose pictures lack the name
+    assert len(mcp_server._jobs) == 2
+
+    downloads.set()
+    monkeypatch.setenv("EARTHLAPSE_MCP_WAIT", "10")
+    assert call(plain).structured_content["status"] == "done"
+    assert call(named).structured_content["status"] == "done"
+    # The jobs run one after the other, so their frames may be drawn before either sheet.
+    assert sorted(seen) == sorted([("frame", False)] * 2 + [("sheet", False)] + [("frame", True)] * 2 + [("sheet", True)])
 
 
 def shrunk_gif(monkeypatch, size_bytes):
