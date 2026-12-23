@@ -296,6 +296,9 @@ def _finished(result: Result, water: bool = False) -> CallToolResult:
         idempotent_hint=True,
         open_world_hint=True,  # it looks places and images up on the internet
     ),
+    # Claude Code shows a server's tools by name only until they're needed, and Claude then often
+    # makes its first call without arguments. There is one tool here, so ask for it in full.
+    meta={"anthropic/alwaysLoad": True},
 )
 async def timelapse(
     ctx: Context,

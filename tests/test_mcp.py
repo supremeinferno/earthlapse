@@ -85,6 +85,7 @@ def test_one_tool_whose_schema_explains_every_argument():
     assert tool.annotations.read_only_hint is False  # it saves a file
     assert "call again" in tool.description and '"running" or "queued"' in tool.description
     assert "median" in arguments["months"]["description"] and "title" in arguments["place"]["description"]
+    assert tool.meta["anthropic/alwaysLoad"] is True  # or Claude Code's first call comes without arguments
 
 
 def test_a_finished_timelapse_brings_back_a_picture_the_path_the_match_and_the_credit(downloads, tmp_path, capsys):
