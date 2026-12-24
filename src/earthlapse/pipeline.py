@@ -21,7 +21,7 @@ from .grid import Grid, make_grid
 from .place import Area, resolve_area
 from .render import annotate, apply_stretch, contact_sheet, remove_haze, resize, save_animation, white_point
 from .stac import clearest_months, month_label, parse_months, period
-from .timelapse import Progress, YearFrame, build_years
+from .timelapse import Progress, YearFrame, build_years, too_bright
 
 FORMATS = (".gif", ".webp", ".mp4")
 FIRST_YEAR = 2015  # Sentinel-2's first satellite went up in mid-2015
@@ -31,6 +31,11 @@ WATER_METHOD = (
     "shared out over each year's clear passes. Each pass is one moment, so tides, floods, dry spells "
     "and the passes' dates move the figure; on a tidal creek they moved it by about a fifth from one "
     "year to the next. Trust big, lasting changes."
+)
+
+WASHED_OUT = (
+    "The ground here is very bright, and its full range of colours couldn't be downloaded, so sand may look "
+    "yellow and washed out. The same command again tries once more, and keeps what it already has."
 )
 
 Log = Callable[[str], None]
@@ -125,6 +130,7 @@ class Result:
     size_bytes: int
     seconds: float
     watermark: bool = True  # whether the pictures, this sheet included, carry the tool's name
+    washed_out: bool = False  # a desert whose bands couldn't be read: see WASHED_OUT
 
     @property
     def credit(self) -> str:
@@ -237,12 +243,17 @@ def make_timelapse(
     usable = [f for f in frames if f.composite is not None]
     if not usable:
         raise NothingToShow("No usable pictures for any year. Try other --months, or a later --from.")
+    full_range = usable[0].composite.full_range  # all years or none
+    washed_out = not full_range and too_bright([f.composite.image for f in usable])
+    if washed_out:
+        log(f"  {WASHED_OUT}")
     if progress is not None:
         progress.begin("making the animation", 1)
 
     valids = [f.composite.image.max(axis=0) > 0 for f in usable]
-    clean = remove_haze([f.composite.image for f in usable])
-    white = white_point(clean, valids)
+    desert = full_range or washed_out
+    clean = remove_haze([f.composite.image for f in usable], desert=desert)
+    white = white_point(clean, valids, desert=desert)
     season = month_label(months)
     label, resolution = plan.area.label, plan.grid.resolution
     pictures, rendered = [], []
@@ -275,4 +286,5 @@ def make_timelapse(
         size_bytes=out.stat().st_size,
         seconds=time.time() - started,
         watermark=watermark,
+        washed_out=washed_out,
     )

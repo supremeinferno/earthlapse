@@ -5,8 +5,10 @@ from earthlapse.composite import (
     choose_passes,
     coarsen,
     ground_mask,
+    lost_colour,
     median_composite,
     overlay,
+    picture_from_bands,
     water_area,
     water_view,
 )
@@ -155,3 +157,35 @@ def test_overlay_takes_all_of_a_pixels_bands_from_one_layer():
     whole = np.array([[[900]], [[950]]], np.uint16)
     laid, used = overlay([half, whole], lambda layer: (layer[0] > 0) & (layer[1] > 0))
     assert laid[:, 0, 0].tolist() == [900, 950] and used == [1]
+
+
+def flat(red, green, blue, dtype):
+    return np.stack([np.full((20, 20), value, dtype) for value in (red, green, blue)])
+
+
+def test_sand_loses_its_colour_in_the_ready_made_picture_but_snow_and_towns_dont():
+    assert lost_colour(flat(255, 255, 180, np.uint8)) == 1.0  # tan sand, now yellow
+    assert lost_colour(flat(255, 255, 255, np.uint8)) == 0.0  # snow and cloud are white anyway
+    assert lost_colour(flat(120, 110, 90, np.uint8)) == 0.0
+    assert lost_colour(np.zeros((3, 20, 20), np.uint8)) == 0.0  # no data at all
+
+
+@pytest.mark.parametrize("added", [0, 1000])
+def test_bands_give_the_same_picture_without_the_cut_whether_or_not_1000_was_added(added):
+    light = np.linspace(100, 6000, 400).reshape(20, 20)
+    bands = np.stack([light, light * 0.8, light * 0.5]).astype(np.uint16)
+    ready_made = np.clip(1 + bands * (254 / 2500), 0, 255).astype(np.uint8)
+    ready_made[:, 0, 0] = 0  # one pixel outside the tile
+    bands = bands + np.uint16(added)
+    bands[2, 5, 5] = 0  # and one the picture shows, but not every band
+    picture = picture_from_bands(bands, ready_made)
+    uncut = (ready_made < 250) & (ready_made > 0)
+    assert np.abs(picture[uncut] - ready_made[uncut]).max() <= 1
+    assert picture.max() > 600
+    assert picture[:, 0, 0].tolist() == [0, 0, 0]
+    assert picture[:, 5, 5].tolist() == ready_made[:, 5, 5].tolist()
+
+
+def test_bands_with_nothing_to_compare_them_with_are_not_used():
+    white = flat(255, 255, 255, np.uint8)
+    assert np.array_equal(picture_from_bands(flat(5000, 5000, 5000, np.uint16), white), white)

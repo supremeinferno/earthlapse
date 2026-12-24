@@ -23,8 +23,10 @@ from .composite import (
     choose_passes,
     coarsen,
     ground_mask,
+    lost_colour,
     median_composite,
     overlay,
+    picture_from_bands,
     read_on_grid,
     water_area,
     water_view,
@@ -37,6 +39,8 @@ from .stac import Scene, find_scenes, period, pick_candidates
 CANDIDATES_PER_YEAR = 16
 # ...plus, for any part of the area fewer of them reach, passes that do reach it, up to this many.
 CANDIDATES_PER_PART = 8
+# Past this share of a typical year's picture with its colour cut off, use the bands: see `too_bright`.
+MAX_LOST_COLOUR = 0.1
 
 
 class Progress:
@@ -116,8 +120,8 @@ def combine_tiles(maps: list[tuple[Scene, np.ndarray]], grow: int) -> list[Pass]
 
 
 def _read(scene: Scene, asset: str, grid: Grid, cache: Cache) -> np.ndarray | None:
-    """One pass's cloud map ("scl"), picture ("visual") or green and near-infrared bands ("water")
-    on our grid, from the cache if we have it."""
+    """One pass's cloud map ("scl"), picture ("visual"), green and near-infrared bands ("water") or
+    red, green and blue bands ("colour") on our grid, from the cache if we have it."""
     key = make_key(asset, "v1", scene.id, grid.signature())
     array = cache.get_array(asset, key)
     if array is not None:
@@ -127,15 +131,48 @@ def _read(scene: Scene, asset: str, grid: Grid, cache: Cache) -> np.ndarray | No
             array = read_on_grid(scene.scl, grid, SCL_RES_M, Resampling.nearest, 1)
         elif asset == "visual":
             array = read_on_grid(scene.visual, grid, VISUAL_RES_M, Resampling.bilinear, [1, 2, 3])
-        elif scene.green and scene.nir:
+        elif asset == "water" and scene.green and scene.nir:
             bands = [read_on_grid(href, grid, VISUAL_RES_M, Resampling.average, 1) for href in (scene.green, scene.nir)]
             array = np.stack(bands)
+        elif asset == "colour" and scene.red and scene.green and scene.blue:
+            hrefs = (scene.red, scene.green, scene.blue)
+            array = np.stack([read_on_grid(href, grid, VISUAL_RES_M, Resampling.bilinear, 1) for href in hrefs])
         else:
             return None
     except RasterioError:
         return None  # a missing, broken or unreachable file: skip this pass, the others carry the year
     cache.put_array(asset, key, array)
     return array
+
+
+def too_bright(pictures: list[np.ndarray]) -> bool:
+    """Is this a place, such as a desert, whose ready-made yearly pictures lose the ground's colour?
+
+    Judged by the median year. Around Lake Mead that loses 24%, in deserts 47% and more; most other
+    places lose under 1%. A building site on open land can lose 13% in its last year and 2% in the
+    median one: it stays with the ready-made pictures, as the wider range would darken all the rest.
+    """
+    return bool(pictures) and float(np.median([lost_colour(picture) for picture in pictures])) > MAX_LOST_COLOUR
+
+
+def _blend(
+    chosen: dict[int, list[Pass]],
+    jobs: list[tuple[int, int, Scene]],
+    picture: Callable[[int], np.ndarray | None],
+) -> dict[int, tuple[list[Pass], Composite]]:
+    """Each year's median picture, and the passes in it. `jobs` say which year, pass and tile each
+    picture belongs to; `picture` gives the picture of one job, or None if it couldn't be read."""
+    blended = {}
+    for year in chosen:
+        tiles: dict[int, list[np.ndarray]] = {}
+        for i, (job_year, index, _) in enumerate(jobs):
+            if job_year == year and (layer := picture(i)) is not None:
+                tiles.setdefault(index, []).append(layer)
+        if tiles:
+            passes = [chosen[year][index] for index in tiles]
+            layers = [overlay(layers, lambda layer: layer.max(axis=0) > 0)[0] for layers in tiles.values()]
+            blended[year] = (passes, median_composite(layers, [p.mask for p in passes]))
+    return blended
 
 
 def build_years(
@@ -215,27 +252,49 @@ def build_years(
         extra = " and measured water in them" if water else ""
         log(f"  read {len(picture_jobs)} pictures{extra} ({time.time() - started:.0f}s)")
 
-    # 4. One median picture per year, each pass's tiles laid together first.
-    tile_pictures: dict[tuple[int, int], list[np.ndarray]] = {}
-    for (year, index, _), picture in zip(picture_jobs, pictures):
-        if picture is not None:
-            tile_pictures.setdefault((year, index), []).append(picture)
-    by_year: dict[int, list[tuple[Pass, np.ndarray]]] = {year: [] for year in years}
-    for (year, index), layers in tile_pictures.items():
-        picture, _ = overlay(layers, lambda layer: layer.max(axis=0) > 0)
-        by_year[year].append((chosen[year][index], picture))
+        # 4. One median picture per year, each pass's tiles laid together first.
+        blended = _blend(chosen, picture_jobs, pictures.__getitem__)
+
+        # 5. Ground too bright for the ready-made pictures, such as desert sand: make them again from
+        #    the red, green and blue bands.
+        if too_bright([composite.image for _, composite in blended.values()]):
+            started = time.time()
+            if progress is not None:
+                progress.begin("downloading the full range of colours", len(picture_jobs))
+
+            def read_colour(job: tuple[int, int, Scene]) -> np.ndarray | None:
+                return _read(job[2], "colour", grid, cache)
+
+            bands = list(pool.map(_counted(read_colour, progress), picture_jobs))
+            # These are the biggest downloads, and a slow connection drops some: ask for those once more.
+            missing = [i for i, array in enumerate(bands) if array is None and pictures[i] is not None]
+            for i, array in zip(missing, pool.map(read_colour, [picture_jobs[i] for i in missing])):
+                bands[i] = array
+
+            def full_range(i: int) -> np.ndarray | None:
+                return None if bands[i] is None or pictures[i] is None else picture_from_bands(bands[i], pictures[i])
+
+            brighter = _blend(chosen, picture_jobs, full_range)
+            # All years or none, so colours don't jump between frames, and no year may come out cloudier
+            # because one of its passes is missing.
+            if all(
+                year in brighter and brighter[year][1].clear >= composite.clear - 0.005
+                for year, (_, composite) in blended.items()
+            ):
+                blended = brighter
+            log(f"  bright ground: read the full range of colours too ({time.time() - started:.0f}s)")
+
     wet_by_year: dict[int, list[tuple[np.ndarray, np.ndarray]]] = {year: [] for year in years}
     for (year, *_), view in zip(water_jobs, water_views):
         if view is not None:
             wet_by_year[year].append(view)
     for year in years:
         frame = frames[year]
-        views = by_year[year]
-        if not views:
+        if year not in blended:
             frame.note = "no Sentinel-2 passes found" if not found[year] else "no clear view in any pass"
             continue
-        frame.composite = median_composite([picture for _, picture in views], [p.mask for p, _ in views])
-        frame.dates = sorted(p.date for p, _ in views)
+        passes, frame.composite = blended[year]
+        frame.dates = sorted(p.date for p in passes)
         if frame.composite.empty > 0.5:
             frame.note = "mostly outside the satellite's coverage"
             frame.composite = None

@@ -31,6 +31,7 @@ from . import __version__
 from .cache import Cache
 from .pipeline import (
     FORMATS,
+    WASHED_OUT,
     WATER_METHOD,
     NothingToShow,
     Plan,
@@ -56,7 +57,7 @@ trees don't. On request it also measures the open water in the area each year.
 Use the timelapse tool when someone asks how a place changed over the years, or wants to see \
 something being built, drying up, flooding, eroding or being cleared.
 
-- A place that hasn't been fetched before takes one to three minutes. If the result's status is \
+- A place that hasn't been fetched before takes one to three minutes, a desert longer. If the result's status is \
 "running" or "queued", call timelapse again with exactly the same arguments: it picks up where \
 it left off.
 - The result includes a picture of every year side by side. Look at it before describing what \
@@ -92,8 +93,9 @@ _jobs: dict[tuple, Job] = {}
 _STAGES = {
     "searching the catalogue": (0, 5),
     "checking cloud maps": (5, 20),
-    "downloading pictures": (20, 95),
-    "making the animation": (95, 100),
+    "downloading pictures": (20, 80),
+    "downloading the full range of colours": (80, 98),  # deserts only: see `too_bright`
+    "making the animation": (98, 100),
 }
 
 # The pipeline's messages name command-line flags; agents know these as tool arguments.
@@ -190,7 +192,7 @@ def _not_yet(job: Job) -> CallToolResult:
         percent = _percent(job.progress)
         text = (
             f"Still working on {label}: {_stage_text(job.progress)} (about {percent:.0f}% done). "
-            "A first run for a place downloads about 15 MB per year; after that it takes seconds.\n"
+            "A first run for a place downloads about 15 MB per year, or 50 MB in a desert; after that it takes seconds.\n"
             "Call timelapse again with exactly the same arguments to keep waiting. "
             "The work carries on in the background, and nothing is downloaded twice."
         )
@@ -205,6 +207,8 @@ def _finished(result: Result, water: bool = False) -> CallToolResult:
     lat, lon = area.center
     width_km, height_km = grid.width * grid.resolution / 1000, grid.height * grid.resolution / 1000
     notes = [_for_agents(n) for n in plan.notes if not n.startswith("Found ")]
+    if result.washed_out:
+        notes.append(WASHED_OUT.replace("The same command again", "Calling again with the same arguments"))
 
     buffer = io.BytesIO()
     result.sheet().save(buffer, "JPEG", quality=85)

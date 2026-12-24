@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.supremeinferno/earthlapse",
+  "title": "earthlapse",
+  "description": "See how any place on Earth changed since 2017: yearly cloud-free satellite pictures, no API key.",
+  "version": "0.1.2",
+  "repository": {
+    "url": "https://github.com/supremeinferno/earthlapse",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "earthlapse",
+      "version": "0.1.2",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "EARTHLAPSE_OUT",
+          "description": "Folder to save animations in. Default: ~/earthlapse",
+          "format": "filepath"
+        },
+        {
+          "name": "EARTHLAPSE_MCP_WAIT",
+          "description": "Seconds to wait for a result before answering \"still working\". Default: 40",
+          "format": "number"
+        }
+      ]
+    }
+  ]
+}

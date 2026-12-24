@@ -263,3 +263,14 @@ def test_a_shrunk_gif_claims_the_3_mb_limit_only_if_it_met_it(downloads, monkeyp
     shrunk_gif(monkeypatch, 3_500_000)
     text = call({"place": "Test Place", "from_year": 2025, "to_year": 2026, "format": "gif", "out": "big.gif"}).content[1].text
     assert "to 400 px;" in text and "3 MB" not in text
+
+
+def test_the_agent_hears_when_a_deserts_colours_couldnt_be_read(downloads, monkeypatch):
+    def yellow_sand(area, grid, years, *rest, **options):
+        picture = np.stack([np.full((60, 60), value, np.uint8) for value in (255, 255, 180)])
+        return [YearFrame(year, Composite(picture, 3, 1.0, 0.0, 0.0), [f"{year}-07-01"]) for year in years]
+
+    assert call({"place": "Test Place"}).structured_content["notes"] == []
+    monkeypatch.setattr(pipeline, "build_years", yellow_sand)
+    [note] = call({"place": "Test Place", "from_year": 2020}).structured_content["notes"]
+    assert "washed out" in note and "Calling again with the same arguments" in note

@@ -19,6 +19,7 @@ WATERMARK_FILL = (150, 150, 150)  # dimmer than the labels and the credit
 
 GIF_MAX_BYTES = 3_000_000  # small enough for a README or a chat message
 GIF_MIN_WIDTH = 120  # narrower than this a GIF is no use, so it stops shrinking even if still too big
+HAZE_MAX = 50  # in a desert, the most of the years' shared dark level taken for haze: see `haze_offsets`
 BAR = (20, 20, 20)  # the bars above and below a frame that hold its labels
 
 
@@ -30,7 +31,7 @@ def dark_level(image: np.ndarray, low: float = 0.5) -> np.ndarray:
     return np.percentile(image[:, valid].astype(np.float32), low, axis=1)
 
 
-def haze_offsets(levels: list[np.ndarray]) -> list[np.ndarray]:
+def haze_offsets(levels: list[np.ndarray], desert: bool = False) -> list[np.ndarray]:
     """How much to subtract from each frame, from every frame's `dark_level` (colours in red,
     green, blue order).
 
@@ -46,19 +47,25 @@ def haze_offsets(levels: list[np.ndarray]) -> list[np.ndarray]:
     green at least as much as red. Above the typical frame's level (the median over frames), only
     an excess shaped like that is taken as haze; the rest is the colour of the ground, and stays.
     No frame loses more than its own darkest level, so a clear year like Mumbai's 2018 keeps its own.
+
+    In a `desert` most years have nothing dark: the typical level is sand too, 145 in red and 87 in
+    blue around Egypt's new capital, and subtracting it turned the sand green. So there no more than
+    50 of it is subtracted, and no more than the darkest year has: a year with a flooded salt flat
+    would otherwise lose less than the dry ones, and its sand would change colour.
     """
     typical = np.median(np.stack(levels), axis=0)
+    base = np.minimum(np.min(np.stack(levels), axis=0), HAZE_MAX) if desert else typical
     offsets = []
     for level in levels:
         excess = np.maximum(level - typical, 0.0)
         haze = np.minimum.accumulate(excess[::-1])[::-1]  # no more in red than green, or green than blue
-        offsets.append(np.minimum(level, typical + haze))
+        offsets.append(np.minimum(level, base + haze))
     return offsets
 
 
-def remove_haze(images: list[np.ndarray], low: float = 0.5) -> list[np.ndarray]:
+def remove_haze(images: list[np.ndarray], low: float = 0.5, desert: bool = False) -> list[np.ndarray]:
     """Every frame with its haze subtracted (see `haze_offsets`). "No data" stays 0."""
-    offsets = haze_offsets([dark_level(image, low) for image in images])
+    offsets = haze_offsets([dark_level(image, low) for image in images], desert)
     out = []
     for image, offset in zip(images, offsets):
         valid = image.max(axis=0) > 0
@@ -68,19 +75,26 @@ def remove_haze(images: list[np.ndarray], low: float = 0.5) -> list[np.ndarray]:
     return out
 
 
-def white_point(images: list[np.ndarray], valids: list[np.ndarray], high: float = 99.5) -> np.ndarray:
+def white_point(
+    images: list[np.ndarray], valids: list[np.ndarray], high: float = 99.5, desert: bool = False
+) -> np.ndarray:
     """One brightness scale for the whole stack, from all the years together.
 
     Scaling each frame on its own would make a dry year and a green year look alike, and colours
     would jump between frames. With one scale, colour changes come from the ground, not from our
     settings. (The exception is in `remove_haze`: if the darkest surface turns lighter but stays
     grey, say a lake dries to grey mud, the offset step takes that for haze and mutes part of it.)
+
+    Each colour gets its own scale, as something white is among the brightest pixels of most places.
+    In a `desert` the brightest pixels are sand, and that would turn sand grey: there, one scale
+    serves all three.
     """
     samples = []
     for image, valid in zip(images, valids):
         pixels = image[:, valid]  # (3, n) real pixels only
         samples.append(pixels[:, :: max(1, pixels.shape[1] // 200_000)])
-    return np.percentile(np.concatenate(samples, axis=1), high, axis=1)
+    white = np.percentile(np.concatenate(samples, axis=1), high, axis=1)
+    return np.full_like(white, white.max()) if desert else white
 
 
 def apply_stretch(image: np.ndarray, white: np.ndarray, valid: np.ndarray, gamma: float = 1.25) -> np.ndarray:

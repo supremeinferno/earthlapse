@@ -58,6 +58,24 @@ def test_a_year_without_dark_water_keeps_the_colour_of_its_ground():
     assert red > green > blue  # still reddish, not grey or purple
 
 
+def test_a_desert_keeps_the_colour_of_its_sand():
+    # Egypt's new capital: with no water or shadow in any year, the sand itself was taken for haze and turned green.
+    years = [scene(water=0, land=100, haze=(150, 110, 70)) for _ in range(3)]
+    clean = remove_haze(years, desert=True)
+    valid = np.ones((10, 10), bool)
+    white = white_point(clean, [valid] * 3, desert=True)
+    red, green, blue = apply_stretch(clean[0], white, valid)[0, 7].astype(int)
+    assert red > green + 10 and green > blue + 10
+
+
+def test_a_year_with_water_leaves_a_deserts_sand_the_same_colour():
+    # Khavda's salt flats: flooded in 2026, dry in most other years.
+    dry = scene(water=150, land=200)
+    flooded = scene(water=20, land=200)
+    a, b, c = remove_haze([dry, dry, flooded], desert=True)
+    assert a[:, 0, 7].tolist() == b[:, 0, 7].tolist() == c[:, 0, 7].tolist()
+
+
 def test_one_white_point_for_all_frames_keeps_real_differences():
     bright, dull = remove_haze([scene(10, 160), scene(10, 100)])
     valid = np.ones((10, 10), bool)

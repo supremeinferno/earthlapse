@@ -17,6 +17,7 @@ Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#u
 - **What you get.** Name a place. earthlapse finds the passes of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
 - **Clouds.** Each pass comes with a map of which pixels are cloud or cloud shadow. earthlapse drops those pixels and takes the median of the clear views from several passes, so a wisp the map missed in one pass drops out as well.
 - **Same colours every year.** Haze changes from year to year, so it is removed frame by frame by treating each frame's darkest pixels (water, shadows) as black. When a year's darkest pixels sit above the usual level (the median over the years), only as much of that extra is removed as looks like haze, which lifts blue at least as much as green, and green at least as much as red. The rest is the colour of the ground, such as red soil before a reservoir filled, and stays. The brightness scale is shared across all frames, so colour changes on screen come from the ground, not from the settings. The exception: if the darkest surface turns lighter but stays grey, like a lake drying to grey mud, part of that change can be muted.
+- **Deserts too.** The ready-made satellite picture stops at 25% of light reflected. Desert sand reflects more than that in red and green, so in that picture it turns a flat yellow. Where more than a tenth of a typical year's picture is cut off like this, earthlapse makes every year from the satellite's red, green and blue bands instead, and sand looks like sand.
 - **Water, measured.** Add `--water` and it also reports the open water in the area each year, in km². That is the one thing it measures; see [Water](#water).
 - **What it is not.** A high-resolution camera. Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't.
 
@@ -73,7 +74,7 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--water` | Also measure the open water in the area each year, in km². Downloads two more bands per pass, about a third more for an 8 km area. See [Water](#water). |
 | `--max-passes` | Most passes blended per year (default 6). A big area can get a few more, for parts that no chosen pass covers at all, such as a strip only a neighbouring tile reaches. |
 
-The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
+The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. A desert needs about three times as much, because its colour bands are read as well. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
 
 ## Water
 
@@ -106,6 +107,8 @@ Lake Mead fell to a record low in July 2022, then [broke that record in August 2
 - **Rough.** Each year is a few snapshots, usually three to six. Tides, floods, dry spells and the dates of the passes all move the figure: on a tidal creek near Mumbai, it moved by about a fifth from one year to the next. So the change from the first year to the last is given to one figure, with no percentage. Trust big, lasting changes.
 
 ## Use it from an AI agent
+
+<!-- mcp-name: io.github.supremeinferno/earthlapse -->
 
 `earthlapse mcp` runs earthlapse as an [MCP](https://modelcontextprotocol.io) server, so an AI agent can make timelapses for you. Ask "how was Navi Mumbai's new airport built?" and the agent gets back every year side by side in one picture, which it can look at and describe, along with the saved animation, the place OpenStreetMap matched, and how clear each year was. For questions about lakes, rivers or coasts it can ask for the water figures too (`water: true`).
 
@@ -154,8 +157,9 @@ Codex and other agents that read `SKILL.md` files keep skills in their own folde
 3. **Cloud maps first.** The small 20 m scene classification map of each candidate pass is read. It labels every pixel ground, water, cloud, shadow and so on. Cloud areas are grown by about 20 m (one pixel on coarser grids), because cloud edges are soft. One satellite pass is filed once for each tile it covers, so where the area crosses a tile edge, those tiles are laid together into one pass first: counted twice, a wisp of cloud the map missed could win the median.
 4. **Fewest passes that do the job.** Passes are picked until 99% of pixels have been seen clearly three times, or until 6 passes. Past that limit, a pass is still added for any part that no chosen pass covers at all, one view each. Only those pictures, the big downloads, are fetched. Only the parts of each file that cover the area are read, using HTTP range requests on cloud-optimised GeoTIFFs.
 5. **Median.** For each pixel, the median of its clear views. Pixels that were never seen clearly fall back to the median of all their views, and the run reports how many there were.
-6. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames. The place, year and months go in a bar above the picture, with a small "earthlapse" at its right, and a scale bar and the data credit in a bar below it, so no label covers the ground.
-7. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
+6. **Bright ground.** If more than 10% of the median year's picture has red, green or blue cut off at the top, but not all three (snow and cloud are white anyway), the same passes' red, green and blue bands are read, and all years are blended again from those. Most files have 1000 added to every value and some don't; comparing the bands with the ready-made picture shows which.
+7. **Frames.** Haze is removed per frame (see [In plain words](#in-plain-words)) and one brightness scale is set for all frames (one for each colour, or in a desert one for all three, so that sand doesn't turn grey). The place, year and months go in a bar above the picture, with a small "earthlapse" at its right, and a scale bar and the data credit in a bar below it, so no label covers the ground.
+8. **Water, if asked.** The same passes' green and near-infrared bands are read on 20 m pixels, or the frame's own pixel size if that is coarser, and measured as described under [Water](#water).
 
 The code is small and commented. Start with [`composite.py`](https://github.com/supremeinferno/earthlapse/blob/main/src/earthlapse/composite.py).
 

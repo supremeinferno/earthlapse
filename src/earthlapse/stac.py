@@ -22,11 +22,11 @@ SEARCH_URL = "https://earth-search.aws.element84.com/v1/search"
 # fills the gaps collection 1 still has (around Mumbai: all of 2017 and parts of 2022).
 COLLECTIONS = ("sentinel-2-c1-l2a", "sentinel-2-l2a")
 
-# The four files we read from each pass.
-KEEP_ASSETS = ("visual", "scl", "green", "nir")
+# The files we read from each pass: the first two always, the bands only when they're needed.
+KEEP_ASSETS = ("visual", "scl", "red", "green", "blue", "nir")
 
 # Everything else a pass lists. Earth Search's "include" doesn't trim the assets, but "exclude"
-# does: so each of these is excluded by name, and so are the details of the four we keep. An answer
+# does: so each of these is excluded by name, and so are the details of the six we keep. An answer
 # then takes about 2 KB per pass instead of 14 to 18 KB.
 _BANDS = ("aot", "blue", "coastal", "green", "nir", "nir08", "nir09", "red", "rededge1", "rededge2", "rededge3")
 _BANDS += ("scl", "swir16", "swir22", "visual", "wvp")
@@ -78,6 +78,8 @@ class Scene:
     coverage: float = 1.0  # share of our area inside this pass's footprint
     green: str = ""  # green band (B03, 10 m), for measuring water; "" if the catalogue has no https copy
     nir: str = ""  # near-infrared band (B08, 10 m), likewise
+    red: str = ""  # red band (B04, 10 m), with green and blue for ground too bright for `visual`
+    blue: str = ""  # blue band (B02, 10 m), likewise
     footprint: str = ""  # which points of the box the pass reaches, see `footprint`; "" if unknown
 
     @property
@@ -183,7 +185,7 @@ def scene_from_feature(
     scl = (assets.get("scl") or {}).get("href", "")
     if not (visual.startswith("https://") and scl.startswith("https://")):
         return None  # e.g. requester-pays s3:// copies, which need a paid AWS account
-    green, nir = ((assets.get(name) or {}).get("href", "") for name in ("green", "nir"))
+    bands = {name: (assets.get(name) or {}).get("href", "") for name in ("red", "green", "blue", "nir")}
     props = feature.get("properties") or {}
     tile = (props.get("grid:code") or "").removeprefix("MGRS-") or _tile_from_id(feature["id"])
     return Scene(
@@ -195,8 +197,7 @@ def scene_from_feature(
         visual=visual,
         scl=scl,
         coverage=coverage(feature.get("geometry"), bbox) if bbox else 1.0,
-        green=green if green.startswith("https://") else "",
-        nir=nir if nir.startswith("https://") else "",
+        **{name: href if href.startswith("https://") else "" for name, href in bands.items()},
         footprint=footprint(feature.get("geometry"), bbox) if bbox else "",
     )
 
@@ -275,7 +276,7 @@ def find_scenes(
 
     A pass cloudier than that is left out even if its cloud missed the box, so this is not every pass.
     """
-    key = make_key("scenes-v5", bbox, start, end, max_cloud, COLLECTIONS)
+    key = make_key("scenes-v6", bbox, start, end, max_cloud, COLLECTIONS)
     recent = end >= date.today() - timedelta(days=30)  # new passes may still arrive: re-ask after 6 h
     cached = cache.get_json("scenes", key, max_age_s=6 * 3600 if recent else None)
     if cached is not None:

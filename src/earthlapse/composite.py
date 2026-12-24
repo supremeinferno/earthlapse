@@ -225,13 +225,57 @@ def choose_passes(
     return chosen
 
 
+# The ready-made picture turns 0 to 25% of light reflected into 1 to 255, and anything brighter is 255.
+# In the bands, 25% is 2500; most files have 1000 added to every value, and the catalogue's note on
+# which ones do is wrong for some, so `picture_from_bands` finds out by comparing the two.
+LEVELS_PER_STEP = 254 / 2500
+BAND_OFFSETS = (0, 1000)
+CLIPPED = 250  # as good as cut off: some files' brightest pixels say 253 or 254
+
+
+def lost_colour(picture: np.ndarray) -> float:
+    """Share of the picture whose colour is lost because its brightest parts were cut off.
+
+    Desert sand reflects more than 25% of red and green light but less of blue, so in the ready-made
+    picture red and green stop at 255 and tan sand comes out yellow. Snow and cloud are cut off in all
+    three colours, and stay white as they should, so they don't count.
+    """
+    valid = picture.max(axis=0) > 0
+    clipped = picture >= CLIPPED
+    lost = clipped.any(axis=0) & ~clipped.all(axis=0)
+    return float(lost[valid].mean()) if valid.any() else 0.0
+
+
+def picture_from_bands(bands: np.ndarray, picture: np.ndarray) -> np.ndarray:
+    """The same picture as the ready-made one, on the same scale, but with nothing cut off at 255.
+
+    `bands` are one tile's red, green and blue (16-bit), `picture` its ready-made picture. Comparing
+    them where the picture isn't cut off shows whether these bands have the extra 1000. A band can
+    also be 0 ("no data") on very dark water that the picture does show: there the picture stays.
+    """
+    usable = (bands > 0).all(axis=0)
+    sample = usable & (picture > 5) & (picture < CLIPPED)
+    if np.count_nonzero(sample) < 100:
+        return picture.astype(np.float32)  # nothing to compare with, so keep what we know is right
+    levels = [1 + (bands.astype(np.float32) - offset) * LEVELS_PER_STEP for offset in BAND_OFFSETS]
+    best = min(levels, key=lambda level: float(np.median(np.abs(level[sample] - picture[sample]))))
+    seen = picture.max(axis=0) > 0
+    return np.where(seen, np.where(usable, np.maximum(best, 1.0), picture), 0.0).astype(np.float32)
+
+
 @dataclass
 class Composite:
-    image: np.ndarray  # (3, height, width) uint8 RGB; 0, 0, 0 where nothing was seen at all
+    image: np.ndarray  # (3, height, width) RGB; 0, 0, 0 where nothing was seen at all. uint8, or
+    # float32 on the same scale but past 255, when it was made from the bands (see `lost_colour`)
     passes: int
     clear: float  # share of pixels seen clearly at least once
     filled: float  # share with only cloudy views, filled from those
     empty: float  # share with no view at all
+
+    @property
+    def full_range(self) -> bool:
+        """Made from the bands because the ground is too bright for the ready-made pictures."""
+        return self.image.dtype != np.uint8
 
 
 def median_composite(pictures: list[np.ndarray], masks: list[np.ndarray]) -> Composite:
@@ -241,7 +285,7 @@ def median_composite(pictures: list[np.ndarray], masks: list[np.ndarray]) -> Com
     clear = np.stack(masks) & valid
     seen_clear = clear.any(axis=0)
     seen_any = valid.any(axis=0)
-    out = np.zeros(pictures[0].shape, np.uint8)
+    out = np.zeros(pictures[0].shape, pictures[0].dtype)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", RuntimeWarning)  # all-NaN pixels are handled below
         for band in range(out.shape[0]):  # one band at a time keeps memory low
@@ -249,7 +293,8 @@ def median_composite(pictures: list[np.ndarray], masks: list[np.ndarray]) -> Com
             clear_median = np.nanmedian(np.where(clear, stack, np.nan), axis=0)
             any_median = np.nanmedian(np.where(valid, stack, np.nan), axis=0)
             value = np.where(seen_clear, clear_median, any_median)
-            out[band] = np.clip(np.rint(np.nan_to_num(value, nan=0.0)), 0, 255).astype(np.uint8)
+            value = np.nan_to_num(value, nan=0.0)
+            out[band] = np.clip(np.rint(value), 0, 255) if out.dtype == np.uint8 else value
     # A real pixel must never be exactly black, since black means "no data" further on.
     black = (out.max(axis=0) == 0) & seen_any
     out[:, black] = 1

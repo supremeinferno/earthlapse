@@ -102,12 +102,14 @@ def test_scene_from_feature_skips_requester_pays_copies():
     assert scene.tile == "43QBA" and scene.date == "2024-01-02"
 
 
-def test_scene_from_feature_keeps_the_water_bands_only_as_free_https_links():
+def test_scene_from_feature_keeps_the_bands_only_as_free_https_links():
     raw = feature("S2B_T43QBA_20240428T054131_L2A", "sentinel-2-c1-l2a")
     raw["assets"]["green"] = {"href": "https://x/B03.tif"}
+    raw["assets"]["red"] = {"href": "https://x/B04.tif"}
     raw["assets"]["nir"] = {"href": "s3://paid/B08.tif"}
     scene = scene_from_feature(raw)
-    assert scene.green == "https://x/B03.tif" and scene.nir == ""
+    assert scene.green == "https://x/B03.tif" and scene.red == "https://x/B04.tif"
+    assert scene.nir == "" and scene.blue == ""
     assert scene_from_feature(feature("S2A_43QCB_20240317_0_L2A", "sentinel-2-l2a")).green == ""
 
 
