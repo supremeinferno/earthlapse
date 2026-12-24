@@ -10,9 +10,11 @@
 earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 ```
 
+Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
+
 **[See eight places on the website](https://supremeinferno.github.io/earthlapse/)**: pick one on the globe, then move the slider through the years or compare before and after.
 
-Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
+[![The website: a globe with places marked on it, beside a list of the same places](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
 
 ## In plain words
 
@@ -82,13 +84,16 @@ earthlapse timelapse --bbox 73.02,18.95,73.12,19.03 --months 1-4  # an exact box
 | `--months` | Months of each year to use, like `1-3` or `jan-mar`. Default: the three clearest months in a row, judged from last year's passes over the middle of the area. Far from the equator it avoids winter snow and long shadows. |
 | `--size` | Side of the square area, like `8km`. Default: fits the place's outline, between 4 and 25 km, or 6 km around `--center`. |
 | `--out` | `.gif` (default, kept under 3 MB), `.webp` (full size, small) or `.mp4` (crossfades, for social media). |
+| `--width` | Width of the animation in pixels. Default: 720. |
 | `--frames-dir` | Also save every year as a full-size PNG. |
 | `--sheet` | Also save every year side by side in one picture (`.jpg` or `.png`). |
 | `--no-watermark` | Leave out the small "earthlapse" at the right of the bar above each picture. The data credit stays. |
 | `--water` | Also measure the open water in the area each year, in km². Downloads two more bands per pass, about a third more for an 8 km area. See [Water](#water). |
 | `--max-passes` | Most passes blended per year (default 6). A big area can get a few more, for parts that no chosen pass covers at all, such as a strip only a neighbouring tile reaches. |
+| `--quiet` | Print only the path of the finished file, for use in scripts. |
+| `--no-cache` | Download everything again and keep no copy. |
 
-The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. A desert needs about three times as much, because its colour bands are read as well. Everything is cached in `~/.cache/earthlapse`, so trying another format or width takes seconds.
+The first run downloads about 15 MB per year shown, only the parts of each file under your area, so a ten-year timelapse takes two or three minutes on a home connection. A desert needs about three times as much, because its colour bands are read as well. Everything is cached in `~/.cache/earthlapse`, or in the folder named by `$EARTHLAPSE_CACHE`, so trying another format or width takes seconds. You can delete that folder at any time.
 
 ## Water
 
@@ -146,7 +151,7 @@ Cursor, Claude Desktop and other apps, in their MCP settings:
 { "mcpServers": { "earthlapse": { "command": "earthlapse", "args": ["mcp"] } } }
 ```
 
-If an app can't find the command, use the full path that `which earthlapse` prints.
+If an app can't find the command, use the full path that `which earthlapse` prints. earthlapse is also in the [official MCP registry](https://registry.modelcontextprotocol.io/), as `io.github.supremeinferno/earthlapse`.
 
 - Animations are saved in `~/earthlapse`, or in the folder named by `$EARTHLAPSE_OUT`, not in your project, unless the agent names a full path.
 - A place that hasn't been fetched before takes a minute or more, and some agents stop waiting for a tool after about a minute. So earthlapse answers within 40 seconds with "still working", and the agent calls again. The download carries on in between and nothing is fetched twice. If your agent waits longer (Claude Code's `MCP_TOOL_TIMEOUT`, Codex's `tool_timeout_sec`), set `EARTHLAPSE_MCP_WAIT` to a higher number of seconds to get the result in one call.
