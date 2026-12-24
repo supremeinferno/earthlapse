@@ -1,0 +1,58 @@
+/* The globe on the website's first page. Its colours and --side come from page.css. */
+.globe { margin: 0 -16px; }
+.sky {
+  position: relative; height: min(100vw, 62vh); overflow: hidden; cursor: grab; touch-action: pan-y;
+  user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+}
+.sky.pointing { cursor: pointer; }
+.sky.dragging { cursor: grabbing; }
+.sky canvas { position: relative; display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.7s; }
+.ball { /* where the globe will be */
+  position: absolute; left: 50%; border-radius: 50%; transform: translate(-50%, -50%); opacity: 0.85; transition: opacity 0.7s;
+  background: radial-gradient(circle at 34% 28%, #7fa3cb, #2f5583 50%, #14263f 90%);
+}
+.globe.ready canvas { opacity: 1; }
+.globe.ready .ball { opacity: 0; }
+
+.pins { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.5s 0.5s; }
+.globe.ready .pins { opacity: 1; }
+.pin { position: absolute; left: 0; top: 0; visibility: hidden; }
+.pin.front { visibility: visible; }
+.pin i {
+  position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border: 2px solid #ffffff; border-radius: 50%;
+  background: #ff7a00; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.45), 0 1px 6px rgb(0 0 0 / 0.5); transition: transform 0.18s;
+}
+.pin span {
+  position: absolute; left: 13px; top: 0; padding: 0 8px; font-size: 12px; font-weight: 600; line-height: 24px; transform: translateY(-50%);
+  white-space: nowrap; color: #ffffff; background: rgb(0 0 0 / 0.72); border-radius: 6px; opacity: 0; transition: opacity 0.2s;
+}
+.pin.left span { left: auto; right: 13px; }
+.pin.named span { opacity: 1; pointer-events: auto; cursor: pointer; }
+.pin.on { z-index: 1; }
+.pin.on i { transform: scale(1.4); }
+.pin.on span { background: #000000; }
+.flying .pin:not(.on) i, .flying .pin span, .flying .turn { opacity: 0; transition: opacity 0.2s; }
+
+.turn { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 4px 16px 0; font-size: 14px; color: var(--soft); }
+.turn p { flex: 1 1 220px; margin: 0; }
+.turn .from { flex: 1 0 100%; font-size: 13px; }
+.spin { flex: none; width: 44px; height: 44px; padding: 0; color: var(--ink); background: none; border: 1px solid var(--edge); border-radius: 50%; }
+.spin:hover { background: var(--line); }
+.spin svg { display: block; width: 20px; height: 20px; margin: auto; fill: currentColor; }
+.spin .i-pause, .spin.on .i-play { display: none; }
+.spin.on .i-pause { display: inline; }
+
+@media (min-width: 900px) {
+  .globe { position: fixed; inset: 0 0 0 var(--side); margin: 0; }
+  .sky { height: 100%; }
+  .pin span { padding: 0 9px; font-size: 13px; line-height: 28px; }
+  .turn .from { flex: none; }
+  .turn { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 32px 24px; }
+  .globe.leaving { opacity: 0; transition: opacity 0.45s; pointer-events: none; }
+}
+
+/* the timelapse growing out of the place the globe flew to */
+.arriving .stage { animation: arrive 0.7s cubic-bezier(0.3, 0, 0.1, 1); }
+.arriving .under, .arriving .controls { animation: follow 0.4s 0.45s both; }
+@keyframes arrive { from { transform: scale(0.02); opacity: 0.3; } 25% { opacity: 1; } }
+@keyframes follow { from { opacity: 0; } }

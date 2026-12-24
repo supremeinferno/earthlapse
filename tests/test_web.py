@@ -255,3 +255,21 @@ def test_every_picture_the_website_lists_is_there():
             assert abs(picture.width / picture.height - place["shape"][0] / place["shape"][1]) < 0.01
         build_parser().parse_args(shlex.split(place["command"])[2:])
     assert listed == {path.relative_to(SITE).as_posix() for path in (SITE / "places").rglob("*.webp")}
+
+
+def test_the_website_has_everything_its_globe_loads():
+    data = json.loads((SITE / "places.json").read_text("utf-8"))
+    script = SITE / data["globe"]
+    code = script.read_text("utf-8")
+    loaded = set(re.findall(r'"(?:\./)?([\w.-]+\.(?:webp|css|js))"', code))
+    assert {"globe.css", "three.min.js", "clouds.webp"} <= loaded
+    assert not [name for name in loaded if not (script.parent / name).exists()]
+
+    # The name beside each dot, and the sharper ground around it, which site/globe.py makes.
+    assert all(place["short"] for place in data["places"])
+    assert {place["id"] for place in data["places"]} == {path.stem for path in (script.parent / "near").glob("*.webp")}
+    around = re.compile(r"AROUND = (\d+)")
+    assert around.search(code)[1] == around.search((SITE / "globe.py").read_text("utf-8"))[1]
+
+    workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
+    assert re.search(r"cp -R .*\bsite/globe\b.* website/", workflow)

@@ -12,6 +12,8 @@ let shown = null;    // the one on screen
 let images = [];     // its pictures, in order of year
 let at = 0;          // which of them is showing
 let timer = 0;       // set while playing
+let globeFile = "";  // only the website has a globe to pick a place from: its site/globe/globe.js
+let globe = null;    // that globe, once it was needed
 
 function text(id, value) { $(id).textContent = value; }
 
@@ -94,9 +96,11 @@ function show(place, focus) {
   }
   text("command", place.command || "");
 
-  $("viewer").hidden = false;
+  if (globe) globe.hide();
+  $("viewer").hidden = $("own").hidden = false;
+  $("to-globe").hidden = !globeFile;
   $("empty").hidden = true;
-  for (const card of document.querySelectorAll(".card")) card.setAttribute("aria-current", String(card.dataset.id === place.id));
+  markCard(place);
   setMode("years");
   go(0);
   if (focus) {
@@ -275,6 +279,59 @@ for (const button of document.querySelectorAll(".copy")) {
 
 // ---- the list of places ----
 
+function markCard(place) {
+  for (const card of document.querySelectorAll(".card")) card.setAttribute("aria-current", String(place !== null && card.dataset.id === place.id));
+}
+
+// Somebody chose this place, in the list or on the globe.
+async function choose(place) {
+  const leaving = globeFile && !shown; // the globe is up: the Back button should lead to it again
+  history[leaving && !location.hash ? "pushState" : "replaceState"](null, "", `#${place.id}`);
+  if (leaving && globe) {
+    markCard(place);
+    const pictures = place.years.map((y) => { const img = new Image(); img.src = y.picture; return img; });
+    const arrived = await globe.fly(place, pictures[0].decode().catch(() => { /* show() says so */ }));
+    if (!arrived) return; // another place was chosen on the way, or Back was pressed
+  }
+  show(place, true);
+}
+
+// The website before a place is chosen: the globe. Where there can't be one, the first place.
+async function home() {
+  const from = shown;
+  pause();
+  shown = null;
+  markCard(null);
+  $("viewer").hidden = $("own").hidden = true;
+  text("lead", "One satellite picture for every year. Pick a place on the globe, or below.");
+  try {
+    if (!globe) {
+      const { makeGlobe } = await import(globeFile);
+      if (!globe) globe = makeGlobe(places, choose, $("viewer"));
+    }
+    if (!shown) globe.show(from); // unless a place was opened before it had loaded
+    await globe.ready;
+  } catch {
+    if (globe) globe.hide();
+    globe = null;
+    globeFile = "";
+    $("to-globe").hidden = true;
+    text("lead", PICK);
+    if (!shown) show(from || places[0], false);
+  }
+}
+
+function has3d() { // and a graphics chip to draw it: without one the globe would crawl
+  try { return Boolean(document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true })); } catch { return false; }
+}
+
+$("to-globe").addEventListener("click", () => {
+  history.pushState(null, "", location.pathname + location.search);
+  home();
+  $("hello-title").focus({ preventScroll: true });
+  for (const scrolled of [document.scrollingElement, document.querySelector("main")]) scrolled.scrollTop = 0;
+});
+
 function drawCards() {
   $("places").hidden = places.length === 0;
   $("cards").replaceChildren(...places.map((place) => {
@@ -295,7 +352,7 @@ function drawCards() {
     span.className = "span";
     span.textContent = `${years.length > 1 ? `${years[0]} to ${years[years.length - 1]}` : years[0]}, ${place.months}`;
     card.append(img, what, span);
-    card.addEventListener("click", () => { history.replaceState(null, "", `#${place.id}`); show(place, true); });
+    card.addEventListener("click", () => choose(place));
     const item = document.createElement("li");
     item.append(card);
     return item;
@@ -420,6 +477,8 @@ function fillForm() {
 
 // ---- start ----
 
+const PICK = "One satellite picture for every year. Pick a place below.";
+
 async function start() {
   let data;
   try {
@@ -432,12 +491,15 @@ async function start() {
   $("ask").hidden = $("osm").hidden = !data.app;
   $("hello").hidden = $("install").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
+  text("lead", PICK);
   if (data.app) fillForm();
   $("empty").hidden = !data.app;
   drawCards();
   const wanted = decodeURIComponent(location.hash.slice(1));
-  const place = places.find((p) => p.id === wanted) || (data.app ? null : places[0]);
+  if (data.globe && has3d()) globeFile = data.globe;
+  const place = places.find((p) => p.id === wanted) || (data.app || globeFile ? null : places[0]);
   if (place) return show(place, false);
+  if (globeFile) return home();
   if (data.app && wanted) { // reloaded while it was being made
     const response = await fetch(`timelapses/${encodeURIComponent(wanted)}`);
     if (response.ok) return follow(await response.json());
@@ -449,5 +511,6 @@ async function start() {
 addEventListener("hashchange", () => {
   const place = places.find((p) => p.id === decodeURIComponent(location.hash.slice(1)));
   if (place && place !== shown) show(place, false);
+  else if (!place && globeFile) home();
 });
 start();

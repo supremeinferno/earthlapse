@@ -71,12 +71,15 @@
   </section>
 
   <section class="hello" id="hello" hidden>
-    <h1>Watch any place on Earth change</h1>
-    <p class="lead">One satellite picture for every year. Pick a place below.</p>
+    <h1 id="hello-title" tabindex="-1">Watch any place on Earth change</h1>
+    <p class="lead" id="lead"></p>
   </section>
 
   <article class="viewer" id="viewer" hidden aria-labelledby="title">
     <div class="head">
+      <button type="button" class="link" id="to-globe" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to the globe
+      </button>
       <h2 id="title" tabindex="-1"></h2>
       <p class="about" id="about"></p>
     </div>
@@ -130,8 +133,10 @@
     <h2>Any other place</h2>
     <p>earthlapse runs on your own computer. With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this opens the same page with a search box:</p>
     <div class="code"><code>uvx earthlapse@latest web</code><button type="button" class="copy">Copy</button></div>
-    <p>Or make the one shown here from the command line:</p>
-    <div class="code"><code id="command"></code><button type="button" class="copy">Copy</button></div>
+    <div id="own">
+      <p>Or make the one shown here from the command line:</p>
+      <div class="code"><code id="command"></code><button type="button" class="copy">Copy</button></div>
+    </div>
     <p>No account and no API key. It also works from the command line and from AI agents such as Claude Code: see <a href="https://github.com/supremeinferno/earthlapse#readme">the guide on GitHub</a>.</p>
   </section>
 
