@@ -35,7 +35,7 @@
 .pin.busy i::after { /* its pictures are being made */
   content: ""; position: absolute; inset: -2px; border: 2px solid #ff7a00; border-radius: 50%; animation: ring 1.6s ease-out infinite;
 }
-.pin.busy span { max-width: calc(50vw - 24px); overflow: hidden; text-overflow: ellipsis; }
+.pin.busy span { max-width: calc(var(--half) - 24px); overflow: hidden; text-overflow: ellipsis; }
 @keyframes ring { to { transform: scale(4.5); opacity: 0; } }
 
 .turn { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 4px 16px 0; font-size: 14px; color: var(--soft); }

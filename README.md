@@ -12,7 +12,7 @@ earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 
 Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
 
-**[Try it on the website](https://supremeinferno.github.io/earthlapse/)**, with nothing to install: type a place, or pick one on the globe, then move the slider through the years or compare before and after.
+**[Try it on the website](https://supremeinferno.github.io/earthlapse/)**, with nothing to install: type a place, or pick one on the globe, move the slider through the years or compare before and after, and share the link.
 
 [![The website: a search box and a list of places, beside a globe with the places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
 

@@ -182,6 +182,7 @@ export function makeGlobe(places, choose, before) {
     size.width = sky.clientWidth;
     size.height = sky.clientHeight;
     if (!size.width || !size.height) return;
+    sky.style.setProperty("--half", `${size.width / 2}px`);
     const below = wide.matches ? 96 : 0; // on a wide screen the button and the text stand in the same box
     size.across = Math.min(0.84 * size.width, 0.9 * (size.height - below));
     size.high = 1 / Math.sin(Math.atan((size.across / size.height) * Math.tan((LENS / 2) * RAD))) - 1;
@@ -381,7 +382,7 @@ export function makeGlobe(places, choose, before) {
     const pin = pinFor(place);
     if (!three || box.hidden) return;
     pin.mark.classList.add("busy");
-    pin.width = pin.name.offsetWidth; // a long name is cut short to stay on a phone's screen
+    pin.width = pin.name.offsetWidth; // a long name is cut short there, to stay on the screen
     flight = { ...way(pin, ABOVE), waits: true };
     if (still.matches) Object.assign(flight, { high: view.high, ms: 1 }); // there at once
     wake();
@@ -402,6 +403,7 @@ export function makeGlobe(places, choose, before) {
     stop();
     aim = null;
     point(null);
+    if (from) pinFor(from); // a place from a link may have been opened before the globe knew it
     box.hidden = false;
     measure();
     if (from && three && !still.matches) { // up from the place that was open

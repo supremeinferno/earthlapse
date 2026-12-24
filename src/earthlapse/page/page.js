@@ -13,10 +13,11 @@ let shown = null;    // the one on screen
 let images = [];     // its pictures, in order of year
 let at = 0;          // which of them is showing
 let timer = 0;       // set while playing
+let website = false; // or the page of `earthlapse web`
 let globeFile = "";  // only the website has a globe to pick a place from: its site/globe/globe.js
 let globe = null;    // that globe, once it was needed
 let searchFile = ""; // and it makes new timelapses with its site/search/worker.js
-let search = null;   // the one it is making: { worker, found }
+let search = null;   // the one it is making: { worker, found, linked }
 
 function text(id, value) { $(id).textContent = value; }
 
@@ -90,7 +91,7 @@ function show(place, focus) {
   $("mode-pair").disabled = last === 0;
 
   $("download").hidden = $("saved").hidden = !place.file;
-  $("share").hidden = Boolean(place.file || place.searched); // only the website's own places have an address others can open
+  $("share").hidden = Boolean(place.file || (place.searched && !place.link)); // where there is an address that others can open
   if (place.file) {
     $("download").href = place.file.url;
     $("download").download = place.file.name;
@@ -250,7 +251,7 @@ document.addEventListener("keydown", (event) => { // anywhere but in a field or 
   event.preventDefault();
 });
 $("share").addEventListener("click", async () => {
-  const url = `${location.origin}${location.pathname}#${shown.id}`;
+  const url = `${location.origin}${location.pathname}#${addressOf(shown)}`;
   if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone's own share menu
     try { await navigator.share({ title: `${shown.title}, year by year from space`, url }); } catch { /* closed without sharing */ }
     return;
@@ -289,9 +290,10 @@ function markCard(place) {
 // Somebody chose this place, in the list or on the globe.
 async function choose(place) {
   endSearch();
+  problem("");
   document.title = TITLE;
   const leaving = globeFile && !shown; // the globe is up: the Back button should lead to it again
-  history[leaving && !location.hash ? "pushState" : "replaceState"](null, "", `#${place.id}`);
+  history[leaving && !location.hash ? "pushState" : "replaceState"](null, "", `#${addressOf(place)}`);
   if (leaving && globe) {
     markCard(place);
     const pictures = place.years.map((y) => { const img = new Image(); img.src = y.picture; return img; });
@@ -324,8 +326,13 @@ async function home() {
     globeFile = "";
     $("to-globe").hidden = true;
     invite(false);
-    if (!shown) show(from || places[0], false);
+    if (!shown) withoutGlobe(from);
   }
+}
+
+function withoutGlobe(from) {
+  if (search && search.linked) $("empty").hidden = false; // no other place while a link's own is on its way
+  else show(from || places[0], false);
 }
 
 function has3d() { // and a graphics chip to draw it: without one the globe would crawl
@@ -370,6 +377,105 @@ function drawCards() {
   }));
 }
 
+// ---- the address of a place somebody searched for ----
+
+// It holds all it takes to make the timelapse again, in the browser of whoever opens it. The name comes last: where an
+// app cuts a long link short, it still leads to the right place.
+const POINT = /^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/;
+const FIRST_YEAR = 2017;
+
+function addressOf(place) { return place.link || place.id; }
+
+function linkTo({ place, size, months, from, to, title }) {
+  const link = new URLSearchParams({ at: place.replace(" ", ""), size: parseFloat(size), months });
+  if (from !== FIRST_YEAR) link.set("from", from);
+  if (to) link.set("to", to);
+  if (title !== place) link.set("place", title);
+  return link.toString().replaceAll("%2C", ",");
+}
+
+// What a link asks for, in the form's own terms, or null. Anybody can write one, and apps rewrite them: a part that makes
+// no sense counts as left out.
+function readLink(address) {
+  const link = new URLSearchParams(address), point = POINT.exec(link.get("at"));
+  if (!point || Math.abs(point[1]) > 90 || Math.abs(point[2]) > 180) return null;
+  const place = point.slice(1).map((degrees) => Number(Number(degrees).toFixed(5))).join(", ");
+  const size = Math.round(10 * parseFloat(link.get("size"))) / 10;
+  const months = (/^\d+-\d+$/.exec(link.get("months")) || [""])[0].split("-").map(Number);
+  const year = (name, first, otherwise) => {
+    const wanted = Number(link.get(name));
+    return Number.isInteger(wanted) && wanted >= first && wanted <= new Date().getFullYear() ? wanted : otherwise;
+  };
+  const from = year("from", 2015, FIRST_YEAR);
+  return {
+    place,
+    title: cleanName(link.get("place")) || place,
+    size: `${size >= 1 && size <= 50 ? size : 6}km`,
+    months: months[0] >= 1 && months[0] <= months[1] && months[1] <= 12 ? months.join("-") : "auto",
+    from,
+    to: year("to", from, null),
+    linked: true,
+  };
+}
+
+function cleanName(name) { // without what can't be seen, turns the text after it around, or is left of a letter cut in half
+  const letters = (name || "").replace(/%[0-9a-f]?$/i, "").replace(/[\p{Cc}\ufffd\u202a-\u202e\u2066-\u2069]/gu, " ").replace(/\s+/g, " ").trim();
+  return /[\p{L}\p{N}]/u.test(letters) ? [...letters].slice(0, 80).join("").trim() : "";
+}
+
+// The place that the address bar names, if it is in the list.
+function atAddress() {
+  const address = location.hash.slice(1), order = readLink(address);
+  return places.find((place) => addressOf(place) === (order ? linkTo(order) : address));
+}
+
+// Finished timelapses stay in this browser for a week: a reload shows them again, and costs nothing.
+const KEPT = "timelapses-1", KEPT_MOST = 10, KEPT_MS = 7 * 24 * 3600 * 1000;
+const keptAs = (link) => new URL(`made?${link}`, document.baseURI).href;
+
+async function keep(place) {
+  try {
+    const kept = await caches.open(KEPT);
+    await kept.put(keptAs(place.link), new Response(JSON.stringify({ place, until: Date.now() + KEPT_MS })));
+    for (const old of (await kept.keys()).slice(0, -KEPT_MOST)) await kept.delete(old);
+  } catch { /* a private window may refuse, or there is no room: then it is made again */ }
+}
+
+async function recall(link) {
+  try {
+    const { place, until } = await (await (await caches.open(KEPT)).match(keptAs(link))).json();
+    return until > Date.now() ? place : null;
+  } catch {
+    return null;
+  }
+}
+
+async function openLink(order) {
+  const { hash } = location, kept = await recall(linkTo(order));
+  if (location.hash !== hash) return; // it is another one's turn by now
+  endSearch();
+  problem("");
+  if (kept) {
+    list(kept);
+    return show(kept, false);
+  }
+  if (globeFile) home(); // it loads while the timelapse is being made
+  working({ stage: "starting", percent: 0 });
+  make(order);
+  if (!globeFile && !shown) withoutGlobe();
+}
+
+// Says so if the address is a link that can't be opened here.
+function explainLink() {
+  if (!website || !/[#&](at|place)=/.test(location.hash)) return;
+  problem(searchFile
+    ? "This link isn't complete. Type the place's name instead."
+    : "This browser is too old to make the timelapse that this link leads to. Open the link in a newer one.");
+  $("place").value = cleanName(new URLSearchParams(location.hash.slice(1)).get("place"));
+  $("form").hidden = !searchFile;
+  $("ask").hidden = false;
+}
+
 // ---- making a new one ----
 
 const TITLE = document.title;
@@ -393,8 +499,8 @@ function working(job) {
   const stage = job.stage.charAt(0).toUpperCase() + job.stage.slice(1);
   text("stage", `${stage} (${job.percent}%)`);
   $("bar").value = job.percent;
-  $("matched").hidden = !job.matched; // early enough to stop when it's the wrong place of that name
-  text("matched", job.matched ? `Found: ${job.matched}` : "");
+  $("matched").hidden = !job.matched && !job.name; // early enough to stop when it's the wrong place of that name
+  text("matched", job.matched ? `Found: ${job.matched}` : job.name || "");
 }
 
 async function answer(response) {
@@ -434,8 +540,10 @@ function make(order) {
   let worker;
   const failed = () => { giveUp(); problem("This browser can't make timelapses. Try a newer one."); };
   try { worker = new Worker(searchFile); } catch { return failed(); }
-  const mine = search = { worker, found: null };
-  let job = {};
+  const mine = search = { worker, found: null, linked: order.linked };
+  let job = order.linked ? { name: order.title } : {};
+  const named = !order.linked && !POINT.test(order.place.trim());
+  text("wait", `${named ? "Another place of that name? Stop, and add the city or country." : "Your browser is making it now."} It takes about half a minute and 3 to 30 MB of data.`);
   worker.onerror = failed;
   worker.onmessage = ({ data }) => {
     if (data.problem) {
@@ -452,7 +560,12 @@ function make(order) {
       job = { ...job, ...data };
       working(job);
     } else if (data.made) {
-      add({ ...data.made, ground: mine.found.ground });
+      const { used, lost, ...place } = data.made;
+      if (used && !order.private) { // for ten minutes after an update the worker may still be the one from before, without it
+        place.link = linkTo(readLink(linkTo({ ...order, ...used, title: place.title })));
+        if (!lost) keep(place);
+      }
+      add({ ...place, ground: mine.found.ground });
     }
   };
   if (globeFile && shown) toGlobe();
@@ -470,14 +583,24 @@ function endSearch() {
 
 function giveUp() {
   endSearch();
-  if (globe && !shown) globe.rise();
+  if (shown) return;
+  if (globe) globe.rise();
+  else if (!globeFile) withoutGlobe();
 }
 
-$("stop").addEventListener("click", () => { giveUp(); $("place").focus(); });
+$("stop").addEventListener("click", () => {
+  if (search.linked) history.replaceState(null, "", location.pathname + location.search); // a reload shouldn't start it again
+  giveUp();
+  $("place").focus();
+});
 
-function add(place) {
+function list(place) {
   places = [place, ...places.filter((p) => p.id !== place.id)];
   drawCards();
+}
+
+function add(place) {
+  list(place);
   if (searchFile) choose(place);
   else show(place, true);
   document.title = `Ready: ${place.title}`;
@@ -493,7 +616,7 @@ $("form").addEventListener("submit", async (event) => {
   order.to = order.to ? Number(order.to) : null;
   if (order.place === here) order.title = "My location";
   working({ stage: "starting", percent: 0 });
-  if (searchFile) return make(order);
+  if (searchFile) return make({ ...order, private: order.place === here }); // nobody's own location goes into a link
   let job;
   try {
     const response = await fetch("timelapses", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(order) });
@@ -535,7 +658,7 @@ function fillForm() {
     $("from").append(option(year, year));
     $("to").append(option(year, year));
   }
-  $("from").value = 2017;
+  $("from").value = FIRST_YEAR;
   for (let m = 1; m <= 10; m++) $("months").append(option(`${m}-${m + 2}`, `${MONTHS[m - 1]} to ${MONTHS[m + 1]}`));
 }
 
@@ -554,45 +677,56 @@ async function start() {
     $("hello").hidden = false;
     return text("hello", "The list of places couldn't be loaded. Reload the page to try again.");
   }
-  places = data.app ? [...data.places].reverse() : data.places;
+  website = !data.app;
+  places = website ? data.places : [...data.places].reverse();
   if (data.search && window.Worker && window.OffscreenCanvas) searchFile = data.search;
   $("ask").hidden = $("osm").hidden = !data.app && !searchFile;
   $("hello").hidden = $("install").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
   invite(false);
   if (data.app || searchFile) fillForm();
-  if (searchFile) { // the title above the form is the website's own, and there is no file to save
+  if (website) { // the title above the form is the website's own, and there is no file to save
     $("ask").classList.add("short");
     $("ask-title").hidden = $("ask-lead").hidden = $("place-help").hidden = $("file-kind").hidden = true;
+  }
+  if (searchFile) {
     $("stop").hidden = $("cutter").hidden = false;
     $("place").placeholder = "Your city, a lake, an airport";
     text("go", "Search");
-    text("wait", "Another place of that name? Stop, and add the city or country. It takes about half a minute and 3 to 30 MB of data.");
     text("install-title", "On your own computer");
     text("install-why", "The earthlapse program makes the same from the satellite's full files, and saves a video to share.");
   }
   $("empty").hidden = !data.app;
   drawCards();
-  const wanted = decodeURIComponent(location.hash.slice(1));
   if (data.globe && has3d()) globeFile = data.globe;
-  const place = places.find((p) => p.id === wanted) || (data.app || globeFile ? null : places[0]);
+  const wanted = location.hash.slice(1), place = atAddress(), order = searchFile && readLink(wanted);
   if (place) return show(place, false);
-  if (globeFile) return home();
-  if (data.app && wanted) { // reloaded while it was being made
+  if (order) return openLink(order);
+  if (website) {
+    explainLink();
+    return globeFile ? home() : show(places[0], false);
+  }
+  if (wanted) { // reloaded while it was being made
     const response = await fetch(`timelapses/${encodeURIComponent(wanted)}`);
     if (response.ok) return follow(await response.json());
     history.replaceState(null, "", location.pathname);
   }
-  if (data.app) $("place").focus();
+  $("place").focus();
 }
 
 addEventListener("hashchange", () => {
-  const place = places.find((p) => p.id === decodeURIComponent(location.hash.slice(1)));
-  if (place && place !== shown) {
+  problem("");
+  if (search && search.linked) giveUp(); // the link that started it is gone from the address bar
+  const place = atAddress(), order = searchFile && readLink(location.hash.slice(1));
+  if (place) {
+    if (place === shown) return;
     endSearch();
     show(place, false);
-  } else if (!place && globeFile) {
-    home();
+  } else if (order) {
+    openLink(order);
+  } else {
+    if (globeFile) home();
+    explainLink();
   }
 });
 start();

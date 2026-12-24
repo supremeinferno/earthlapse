@@ -32,7 +32,7 @@ const AROUND = 8;       // degrees to each side of a place that the globe shows 
 
 class Problem extends Error {} // something the visitor should read, in whole sentences
 
-const NOT_ANSWERING = "Couldn't reach the satellite pictures. Check the internet connection, then try again.";
+const unreachable = (order) => new Problem(`Couldn't reach the satellite pictures. Check the internet connection, then ${order.linked ? "reload the page" : "try again"}.`);
 
 onmessage = async ({ data: order }) => {
   try {
@@ -90,7 +90,7 @@ async function findPlace(order) {
   if (point) {
     const center = [Number(point[1]), Number(point[2])];
     if (Math.abs(center[0]) > 90 || Math.abs(center[1]) > 180) throw new Problem("That point is off the map. Latitude comes first, then longitude, for example 18.99, 73.07.");
-    return { title: order.title || typed, matched: null, center, side: asked || 6000, notes: [] };
+    return { title: order.title || center.join(", "), matched: null, center, side: asked || 6000, notes: [] };
   }
 
   const top = (await lookUp(typed))[0];
@@ -443,22 +443,24 @@ async function make(order) {
   const tell = (stage, percent) => { far = Math.max(far, Math.min(99, Math.round(percent))); postMessage({ stage, percent: far }); };
   tell("finding the place", 1);
   const place = await findPlace(order);
-  const box = squareAround(place.center, place.side);
+  // Rounded before anything is made, so that the link to it and the command for the terminal show exactly the same.
+  const center = place.center = place.center.map((degrees) => Number(degrees.toFixed(5)));
+  const side = place.side = Math.round(place.side / 100) * 100;
+  const box = squareAround(center, side);
   if (box[0] < -180 || box[2] > 180) throw new Problem("That place is right on the date line, where the satellite's map ends. Try a point a little to the east or west of it.");
-  const slug = place.title.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
-  const known = { id: `search-${slug || place.center.join("-")}`, searched: true, title: place.title, matched: place.matched };
-  postMessage({ found: { ...known, center: place.center } });
-  sendGround(place.center).catch(() => { /* then the globe is just less sharp there */ });
+  const known = { id: `search-${order.private ? "my-location" : center.join(",")}`, searched: true, title: place.title, matched: place.matched, center };
+  postMessage({ found: known });
+  sendGround(center).catch(() => { /* then the globe is just less sharp there */ });
 
   tell("looking for the clearest months", 3);
-  const reach = () => { throw new Problem(NOT_ANSWERING); };
-  const months = order.months === "auto" ? await clearestMonths(place.center).catch(reach) : order.months.split("-").map(Number);
+  const reach = () => { throw unreachable(order); };
+  const months = order.months === "auto" ? await clearestMonths(center).catch(reach) : order.months.split("-").map(Number);
   const now = new Date().getFullYear();
   const last = order.to || (unfinished(now, months) ? now - 1 : now);
   if (order.from > last) throw new Problem(`The first year, ${order.from}, is after the last finished one, ${last}. Choose an earlier first year.`);
   const wanted = Array.from({ length: last - order.from + 1 }, (_, i) => order.from + i);
 
-  const half = Math.round(Math.min(WIDEST, place.side / FINEST) / 2);
+  const half = Math.round(Math.min(WIDEST, side / FINEST) / 2);
   const done = new Map(wanted.map((year) => [year, 0])); // how far each year is, from 0 to 1
   const report = () => {
     const ready = [...done.values()].filter((part) => part === 1).length;
@@ -471,7 +473,8 @@ async function make(order) {
   const there = wanted.filter((year) => found.get(year).length);
   if (!there.length) throw new Problem("The satellite has no pictures of this place. It covers land and coasts, but not the open sea or the poles.");
   const three = [...new Set([there[0], there[there.length >> 1], there.at(-1)])].filter(Boolean);
-  const brightness = tooBright({ box, lost: 0 }, three.map((year) => found.get(year)[0].tiles[0]));
+  const sample = { box, lost: 0 };
+  const brightness = tooBright(sample, three.map((year) => found.get(year)[0].tiles[0]));
 
   const results = await Promise.all(wanted.map(async (year) => {
     const passes = found.get(year), looked = [];
@@ -506,9 +509,9 @@ async function make(order) {
     return { year, lost: area.lost, ...blended, maps: looked.length };
   }));
 
-  const shown = results.filter((result) => result.levels), lost = results.some((result) => result.lost);
-  if (!shown.length) throw new Problem(lost ? NOT_ANSWERING : "No year had a usable picture of this place. Try other months, or a later first year.");
-  if (lost) place.notes.push("Some of the pictures didn't arrive, so a year may be missing, or cloudier than it should be. Search again to get the rest.");
+  const shown = results.filter((result) => result.levels), lost = [sample, ...results].some((part) => part.lost);
+  if (!shown.length) throw lost ? unreachable(order) : new Problem("No year had a usable picture of this place. Try other months, or a later first year.");
+  if (lost) place.notes.push(`Some of the pictures didn't arrive, so a year may be missing, or look worse than it should. ${order.private ? "Search again" : "Reload the page"} to get the rest.`);
   tell("matching the colours", 97);
   const tables = correct(shown, await brightness, 2 * half);
   const years = [];
@@ -518,19 +521,22 @@ async function make(order) {
       cloudy: Number(result.cloudy.toFixed(3)), unfinished: unfinished(result.year, months),
     });
   }
-  const names = months.map((month) => MONTHS[month - 1]), kilometres = place.side / 1000;
-  const [first, latest] = [years[0].year, years.at(-1).year], center = place.center.map((degrees) => Number(degrees.toFixed(5)));
+  const names = months.map((month) => MONTHS[month - 1]), kilometres = side / 1000;
+  const [first, latest] = [years[0].year, years.at(-1).year];
+  // The name may be from a link that anybody could have written, and this is for pasting into a terminal: plain characters only.
+  const plain = place.title.replace(/[\u2010-\u2015]/g, "-").replace(/[\u2018\u2019]/g, "'").replace(/[^\p{L}\p{M}\p{N} .,'()-]/gu, "").replace(/^[\s-]+/, "").trim();
   return {
     ...known,
-    center,
+    used: { place: center.join(", "), size: `${kilometres}km`, months: months.join("-") }, // all that a link to it needs, with the years
+    lost,
     size_km: [kilometres, kilometres],
-    pixel_m: place.side / (2 * half),
+    pixel_m: side / (2 * half),
     shape: [2 * half, 2 * half],
     months: names[0] === names[1] ? names[0] : names.join("–"),
     years,
     skipped: results.filter((result) => result.why).map(({ year, why }) => ({ year, why: unfinished(year, months) ? `${names.join("–")} ${year} isn't over yet` : why })),
     notes: place.notes,
     credit: `Contains modified Copernicus Sentinel data ${first === latest ? first : `${first}–${latest}`}`,
-    command: `uvx earthlapse@latest timelapse "${place.title.replace(/["\\$\`!\r\n]/g, "")}" --center=${center.join(",")} --size ${Number(kilometres.toFixed(1))}km --months ${months.join("-")} --from ${first}`,
+    command: `uvx earthlapse@latest timelapse "${plain || center.join(", ")}" --center=${center.join(",")} --size ${kilometres}km --months ${months.join("-")} --from ${first}`,
   };
 }
