@@ -1,5 +1,6 @@
 // The page of `earthlapse web`, and of the website. Both read places.json and picture files from
-// beside this page; only `earthlapse web` can also make new timelapses.
+// beside this page. A new timelapse is made by the program behind `earthlapse web`, or on the website
+// by a worker in the browser itself.
 "use strict";
 
 const $ = (id) => document.getElementById(id);
@@ -14,6 +15,8 @@ let at = 0;          // which of them is showing
 let timer = 0;       // set while playing
 let globeFile = "";  // only the website has a globe to pick a place from: its site/globe/globe.js
 let globe = null;    // that globe, once it was needed
+let searchFile = ""; // and it makes new timelapses with its site/search/worker.js
+let search = null;   // the one it is making: { worker, found }
 
 function text(id, value) { $(id).textContent = value; }
 
@@ -87,7 +90,7 @@ function show(place, focus) {
   $("mode-pair").disabled = last === 0;
 
   $("download").hidden = $("saved").hidden = !place.file;
-  $("share").hidden = Boolean(place.file); // only the website's places have an address others can open
+  $("share").hidden = Boolean(place.file || place.searched); // only the website's own places have an address others can open
   if (place.file) {
     $("download").href = place.file.url;
     $("download").download = place.file.name;
@@ -285,6 +288,8 @@ function markCard(place) {
 
 // Somebody chose this place, in the list or on the globe.
 async function choose(place) {
+  endSearch();
+  document.title = TITLE;
   const leaving = globeFile && !shown; // the globe is up: the Back button should lead to it again
   history[leaving && !location.hash ? "pushState" : "replaceState"](null, "", `#${place.id}`);
   if (leaving && globe) {
@@ -301,9 +306,10 @@ async function home() {
   const from = shown;
   pause();
   shown = null;
+  if (!search) document.title = TITLE;
   markCard(null);
   $("viewer").hidden = $("own").hidden = true;
-  text("lead", "One satellite picture for every year. Pick a place on the globe, or below.");
+  invite(true);
   try {
     if (!globe) {
       const { makeGlobe } = await import(globeFile);
@@ -311,12 +317,13 @@ async function home() {
     }
     if (!shown) globe.show(from); // unless a place was opened before it had loaded
     await globe.ready;
+    if (search && search.found) globe.look(search.found); // found before the globe was there
   } catch {
     if (globe) globe.hide();
     globe = null;
     globeFile = "";
     $("to-globe").hidden = true;
-    text("lead", PICK);
+    invite(false);
     if (!shown) show(from || places[0], false);
   }
 }
@@ -325,9 +332,13 @@ function has3d() { // and a graphics chip to draw it: without one the globe woul
   try { return Boolean(document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true })); } catch { return false; }
 }
 
-$("to-globe").addEventListener("click", () => {
+function toGlobe() {
   history.pushState(null, "", location.pathname + location.search);
-  home();
+  return home();
+}
+
+$("to-globe").addEventListener("click", () => {
+  toGlobe();
   $("hello-title").focus({ preventScroll: true });
   for (const scrolled of [document.scrollingElement, document.querySelector("main")]) scrolled.scrollTop = 0;
 });
@@ -359,7 +370,7 @@ function drawCards() {
   }));
 }
 
-// ---- making a new one (only in `earthlapse web`) ----
+// ---- making a new one ----
 
 const TITLE = document.title;
 const STOPPED = "earthlapse isn't answering. Start it again in the terminal with: earthlapse web";
@@ -372,11 +383,12 @@ function problem(message) {
 
 function working(job) {
   $("working").hidden = !job;
+  $("form").hidden = Boolean(job && searchFile); // there, the progress takes its place, and the globe stays in sight
   $("go").disabled = $("here").disabled = Boolean(job);
   $("examples").hidden = Boolean(job);
   text("empty-text", job ? "Your timelapse is on its way." : "Your timelapse will show up here. Try one of these:");
   document.title = job ? `${job.percent}% · earthlapse` : TITLE;
-  text("go", job ? "Working…" : "Make timelapse");
+  text("go", searchFile ? "Search" : job ? "Working…" : "Make timelapse");
   if (!job) return;
   const stage = job.stage.charAt(0).toUpperCase() + job.stage.slice(1);
   text("stage", `${stage} (${job.percent}%)`);
@@ -414,10 +426,61 @@ async function follow(job) {
   }
   if (job.status === "failed") return problem(job.error);
   working(null);
-  document.title = `Ready: ${job.place.title}`;
-  places = [job.place, ...places.filter((p) => p.id !== job.place.id)];
+  add(job.place);
+}
+
+// The website's way: a worker makes it here in the browser, while the globe goes to the place and waits.
+function make(order) {
+  let worker;
+  const failed = () => { giveUp(); problem("This browser can't make timelapses. Try a newer one."); };
+  try { worker = new Worker(searchFile); } catch { return failed(); }
+  const mine = search = { worker, found: null };
+  let job = {};
+  worker.onerror = failed;
+  worker.onmessage = ({ data }) => {
+    if (data.problem) {
+      giveUp();
+      problem(data.problem);
+    } else if (data.found) {
+      mine.found = data.found;
+      if (data.found.matched) job.matched = [data.found.title, about(data.found)].filter(Boolean).join(", ");
+      if (globe) globe.look(mine.found);
+    } else if (data.ground) {
+      mine.found.ground = data.ground;
+      if (globe) globe.sharpen(mine.found);
+    } else if (data.stage) {
+      job = { ...job, ...data };
+      working(job);
+    } else if (data.made) {
+      add({ ...data.made, ground: mine.found.ground });
+    }
+  };
+  if (globeFile && shown) toGlobe();
+  $("working").focus({ preventScroll: true }); // the field it was typed in is gone
+  worker.postMessage(order);
+}
+
+// A search is over: its timelapse is there, something else is on screen, or nothing came of it.
+function endSearch() {
+  if (!search) return;
+  search.worker.terminate();
+  search = null;
+  working(null);
+}
+
+function giveUp() {
+  endSearch();
+  if (globe && !shown) globe.rise();
+}
+
+$("stop").addEventListener("click", () => { giveUp(); $("place").focus(); });
+
+function add(place) {
+  places = [place, ...places.filter((p) => p.id !== place.id)];
   drawCards();
-  show(job.place, true);
+  if (searchFile) choose(place);
+  else show(place, true);
+  document.title = `Ready: ${place.title}`;
 }
 
 $("form").addEventListener("submit", async (event) => {
@@ -430,6 +493,7 @@ $("form").addEventListener("submit", async (event) => {
   order.to = order.to ? Number(order.to) : null;
   if (order.place === here) order.title = "My location";
   working({ stage: "starting", percent: 0 });
+  if (searchFile) return make(order);
   let job;
   try {
     const response = await fetch("timelapses", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(order) });
@@ -477,7 +541,10 @@ function fillForm() {
 
 // ---- start ----
 
-const PICK = "One satellite picture for every year. Pick a place below.";
+// The line under the website's title: what there is to pick a place with.
+function invite(onGlobe) {
+  text("lead", `One satellite picture for every year. ${searchFile ? "Type a place, or pick one" : "Pick a place"} ${onGlobe ? "on the globe" : "below"}.`);
+}
 
 async function start() {
   let data;
@@ -488,11 +555,22 @@ async function start() {
     return text("hello", "The list of places couldn't be loaded. Reload the page to try again.");
   }
   places = data.app ? [...data.places].reverse() : data.places;
-  $("ask").hidden = $("osm").hidden = !data.app;
+  if (data.search && window.Worker && window.OffscreenCanvas) searchFile = data.search;
+  $("ask").hidden = $("osm").hidden = !data.app && !searchFile;
   $("hello").hidden = $("install").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
-  text("lead", PICK);
-  if (data.app) fillForm();
+  invite(false);
+  if (data.app || searchFile) fillForm();
+  if (searchFile) { // the title above the form is the website's own, and there is no file to save
+    $("ask").classList.add("short");
+    $("ask-title").hidden = $("ask-lead").hidden = $("place-help").hidden = $("file-kind").hidden = true;
+    $("stop").hidden = $("cutter").hidden = false;
+    $("place").placeholder = "Your city, a lake, an airport";
+    text("go", "Search");
+    text("wait", "Another place of that name? Stop, and add the city or country. It takes about half a minute and 3 to 30 MB of data.");
+    text("install-title", "On your own computer");
+    text("install-why", "The earthlapse program makes the same from the satellite's full files, and saves a video to share.");
+  }
   $("empty").hidden = !data.app;
   drawCards();
   const wanted = decodeURIComponent(location.hash.slice(1));
@@ -510,7 +588,11 @@ async function start() {
 
 addEventListener("hashchange", () => {
   const place = places.find((p) => p.id === decodeURIComponent(location.hash.slice(1)));
-  if (place && place !== shown) show(place, false);
-  else if (!place && globeFile) home();
+  if (place && place !== shown) {
+    endSearch();
+    show(place, false);
+  } else if (!place && globeFile) {
+    home();
+  }
 });
 start();

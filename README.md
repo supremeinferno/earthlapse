@@ -12,9 +12,9 @@ earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 
 Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
 
-**[See eight places on the website](https://supremeinferno.github.io/earthlapse/)**: pick one on the globe, then move the slider through the years or compare before and after.
+**[Try it on the website](https://supremeinferno.github.io/earthlapse/)**, with nothing to install: type a place, or pick one on the globe, then move the slider through the years or compare before and after.
 
-[![The website: a globe with places marked on it, beside a list of the same places](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
+[![The website: a search box and a list of places, beside a globe with the places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
 
 ## In plain words
 
@@ -196,6 +196,8 @@ The code is small and commented. Start with [`composite.py`](https://github.com/
 Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Earth Search on the AWS Open Data registry. Every frame carries the credit line that the [Copernicus data licence](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) asks for: *Contains modified Copernicus Sentinel data [year]*. Keep it on anything you share.
 
 Place names are looked up with Nominatim, OpenStreetMap's free search server (© OpenStreetMap contributors). Its [usage policy](https://operations.osmfoundation.org/policies/nominatim/) allows at most one search a second for everyone using earthlapse together, so earthlapse remembers each answer and asks about a name only once on each computer. If the server turns earthlapse away, give the area with `--center` or `--bbox`, which needs no search, or set `EARTHLAPSE_NOMINATIM_URL` to the search address of another Nominatim server.
+
+On the website, the pictures of a place you search for are cut out of the same Copernicus data by [Microsoft's Planetary Computer](https://planetarycomputer.microsoft.com/), and your browser makes the timelapse from them.
 
 The globe on the website is NASA's Blue Marble (NASA Earth Observatory) under the clouds of 22 September 2026, drawn with [three.js](https://threejs.org) (MIT). We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).
 

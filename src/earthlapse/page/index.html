@@ -29,9 +29,14 @@
 </header>
 
 <main>
+  <section class="hello" id="hello" hidden>
+    <h1 id="hello-title" tabindex="-1">Watch any place on Earth change</h1>
+    <p class="lead" id="lead"></p>
+  </section>
+
   <section class="ask" id="ask" hidden>
-    <h1>How has a place changed?</h1>
-    <p class="lead">Type a place and see one satellite picture for every year.</p>
+    <h1 id="ask-title">How has a place changed?</h1>
+    <p class="lead" id="ask-lead">Type a place and see one satellite picture for every year.</p>
     <form id="form">
       <label for="place">Place</label>
       <div class="row">
@@ -54,7 +59,7 @@
               <option value="auto">Fit the place</option><option value="4km">4 km</option><option value="6km">6 km</option><option value="8km">8 km</option>
               <option value="12km">12 km</option><option value="25km">25 km</option><option value="50km">50 km</option>
             </select></div>
-          <div><label for="format">File to save</label>
+          <div id="file-kind"><label for="format">File to save</label>
             <select id="format" name="format">
               <option value="mp4">MP4 video</option><option value="gif">GIF (under 3 MB)</option><option value="webp">WebP</option>
             </select></div>
@@ -62,17 +67,15 @@
       </details>
     </form>
     <p class="problem" id="problem" role="alert" hidden></p>
-    <div class="working" id="working" hidden>
+    <div class="working" id="working" tabindex="-1" hidden>
       <p id="stage" role="status"></p>
       <progress id="bar" max="100" value="0" aria-label="How far the timelapse is"></progress>
       <p id="matched" hidden></p>
-      <p class="help">Usually one to three minutes. You can do something else meanwhile: this tab's title shows how far it is.</p>
+      <div class="wait">
+        <p class="help" id="wait">Usually one to three minutes. You can do something else meanwhile: this tab's title shows how far it is.</p>
+        <button type="button" class="plain" id="stop" hidden>Stop</button>
+      </div>
     </div>
-  </section>
-
-  <section class="hello" id="hello" hidden>
-    <h1 id="hello-title" tabindex="-1">Watch any place on Earth change</h1>
-    <p class="lead" id="lead"></p>
   </section>
 
   <article class="viewer" id="viewer" hidden aria-labelledby="title">
@@ -130,8 +133,8 @@
   </section>
 
   <section class="install" id="install" hidden>
-    <h2>Any other place</h2>
-    <p>earthlapse runs on your own computer. With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this opens a page like this one, with a search box:</p>
+    <h2 id="install-title">Any other place</h2>
+    <p><span id="install-why">earthlapse runs on your own computer.</span> With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this opens a page like this one, with a search box:</p>
     <div class="code"><code>uvx earthlapse@latest web</code><button type="button" class="copy">Copy</button></div>
     <div id="own">
       <p>Or make the one shown here from the command line:</p>
@@ -149,7 +152,7 @@
     </div>
   </div>
   <footer>
-    <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></p>
+    <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span><span id="cutter" hidden> The place you search for, or your location if you use it, goes to <a href="https://planetarycomputer.microsoft.com/">Microsoft's Planetary Computer</a> for the satellite pictures and to <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA's GIBS</a> for the ground on the globe.</span></p>
   </footer>
   <noscript><p>This page needs JavaScript.</p></noscript>
 </main>

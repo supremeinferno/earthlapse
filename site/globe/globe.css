@@ -31,7 +31,12 @@
 .pin.on { z-index: 1; }
 .pin.on i { transform: scale(1.4); }
 .pin.on span { background: #000000; }
-.flying .pin:not(.on) i, .flying .pin span, .flying .turn { opacity: 0; transition: opacity 0.2s; }
+.flying .pin:not(.on) i, .flying .pin:not(.busy) span, .flying .turn { opacity: 0; transition: opacity 0.2s; }
+.pin.busy i::after { /* its pictures are being made */
+  content: ""; position: absolute; inset: -2px; border: 2px solid #ff7a00; border-radius: 50%; animation: ring 1.6s ease-out infinite;
+}
+.pin.busy span { max-width: calc(50vw - 24px); overflow: hidden; text-overflow: ellipsis; }
+@keyframes ring { to { transform: scale(4.5); opacity: 0; } }
 
 .turn { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 4px 16px 0; font-size: 14px; color: var(--soft); }
 .turn p { flex: 1 1 220px; margin: 0; }
@@ -56,3 +61,5 @@
 .arriving .under, .arriving .controls { animation: follow 0.4s 0.45s both; }
 @keyframes arrive { from { transform: scale(0.02); opacity: 0.3; } 25% { opacity: 1; } }
 @keyframes follow { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) { .pin.busy i::after { animation: none; transform: scale(1.8); } }

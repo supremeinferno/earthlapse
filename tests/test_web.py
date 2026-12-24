@@ -17,7 +17,7 @@ from PIL import Image
 import earthlapse.pipeline as pipeline
 import earthlapse.web as web
 from earthlapse.cli import build_parser
-from earthlapse.composite import Composite
+from earthlapse.composite import NOT_GROUND, Composite
 from earthlapse.place import Area, PlaceNotFound, PlaceSearchFailed
 from earthlapse.timelapse import YearFrame
 
@@ -273,3 +273,15 @@ def test_the_website_has_everything_its_globe_loads():
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/globe\b.* website/", workflow)
+
+
+def test_the_websites_search_is_there_and_agrees_with_the_program():
+    data = json.loads((SITE / "places.json").read_text("utf-8"))
+    code = (SITE / data["search"]).read_text("utf-8")
+    unclear = re.search(r"UNCLEAR = new Set\(\[([\d, ]+)\]\)", code)[1]
+    assert {int(kind) for kind in unclear.split(",")} == set(NOT_GROUND)
+    around = re.compile(r"AROUND = (\d+)")
+    assert around.search(code)[1] == around.search((SITE / data["globe"]).read_text("utf-8"))[1]
+
+    workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
+    assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)

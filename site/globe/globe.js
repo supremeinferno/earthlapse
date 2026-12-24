@@ -13,6 +13,7 @@ const FRONT = { lat: 20, lon: 52 }; // where it starts: six of the eight places 
 const TURN = 3;                     // degrees a second while nobody touches it
 const LENS = 30;                    // degrees between the top and the bottom of what the camera sees
 const CLOSE = 0.42;                 // how high above the ground a flight ends; the Earth's radius is 1
+const ABOVE = 0.75;                 // and how high it waits above a place whose pictures are still being made
 const AROUND = 8;                   // degrees to each side that the sharper pictures in near/ cover, as in ../globe.py
 const LATE = 15000;                 // a globe that isn't there after this long won't be waited for
 
@@ -120,6 +121,8 @@ async function bitmap(name) {
 
 // Puts the globe in front of `before`. `choose` is called with the place somebody clicks. What comes back:
 // ready (fails if there can't be a globe), show(from), hide(), and fly(place, loaded), which says whether it got there.
+// For a place somebody searched for: look(place) waits above it, sharpen(place) once its `ground` has come, and rise()
+// goes up again if nothing came of it.
 export function makeGlobe(places, choose, before) {
   const box = element("section", "globe");
   box.hidden = true;
@@ -139,13 +142,21 @@ export function makeGlobe(places, choose, before) {
     </div>`;
   const [sky, ball, canvas, layer, spin] = [".sky", ".ball", "canvas", ".pins", ".spin"].map((s) => box.querySelector(s));
 
-  const pins = places.map((place) => {
-    const [mark, name] = [element("div", "pin"), element("span", "")];
-    name.textContent = place.short || place.title;
-    mark.append(element("i", ""), name);
-    layer.append(mark);
-    return { place, mark, name, spot: direction(...place.center), side: "right", x: 0, y: 0, facing: 0, front: false, width: 0 };
-  });
+  const pins = [];
+  function pinFor(place) {
+    let pin = pins.find((p) => p.place.id === place.id);
+    if (!pin) {
+      const [mark, name] = [element("div", "pin"), element("span", "")];
+      mark.append(element("i", ""), name);
+      layer.append(mark);
+      pin = { mark, name, side: "right", x: 0, y: 0, facing: 0, front: false };
+      pins.push(pin);
+    }
+    if (place.years) pin.made = place;
+    pin.name.textContent = place.short || place.title;
+    return Object.assign(pin, { place, spot: direction(...place.center), width: pin.name.offsetWidth });
+  }
+  places.forEach(pinFor);
 
   const view = { ...FRONT, high: 3 }; // what is under the middle of the picture, and how high the camera is above it
   const size = { width: 0, height: 0, across: 0, high: 3, name: 28 }; // across: the globe's diameter; high: from where it is that big
@@ -236,6 +247,7 @@ export function makeGlobe(places, choose, before) {
     let moving = true;
     if (flight) {
       advance(now);
+      moving = !flight || !flight.waits || now < flight.start + flight.ms;
     } else {
       if (drag && dragged) {
         wait = now + 2500;
@@ -273,13 +285,16 @@ export function makeGlobe(places, choose, before) {
   // ---- flying to a place and back ----
 
   // The ground around a place in a sharper picture, for seeing it from close up. Without it, it's just less sharp.
+  // The picture for a place that was searched for comes with it, a moment later.
   function sharpen(place) {
-    if (!three || three.piece === place) return;
+    const piece = place.searched ? place.ground : place;
+    if (!three || three.piece === piece) return;
     const { uniforms, texture } = three;
-    three.piece = place;
+    three.piece = piece;
     uniforms.sharp.value = 0;
-    bitmap(`near/${place.id}.webp`).then((image) => {
-      if (three.piece !== place) return; // it is another one's turn by now
+    if (!piece) return;
+    (place.searched ? Promise.resolve(piece) : bitmap(`near/${place.id}.webp`)).then((image) => {
+      if (three.piece !== piece) return; // it is another one's turn by now
       if (uniforms.piece.value) uniforms.piece.value.dispose();
       uniforms.piece.value = texture(image, true);
       const [lat, lon] = place.center, side = AROUND / Math.cos(lat * RAD);
@@ -295,10 +310,10 @@ export function makeGlobe(places, choose, before) {
     view.lat = flight.from.lat + flight.lat * there;
     view.lon = flight.from.lon + flight.lon * there;
     // Down: ever faster, and on past the end while the picture of the place grows over it. Up: slowing down.
-    const dive = flight.up ? 1 - (1 - Math.min(t, 1)) ** 3 : (Math.max(0, (flight.landed ? t : Math.min(t, 1)) - 0.12) / 0.88) ** 2;
+    const dive = flight.waits ? there : flight.up ? 1 - (1 - Math.min(t, 1)) ** 3 : (Math.max(0, (flight.landed ? t : Math.min(t, 1)) - 0.12) / 0.88) ** 2;
     view.high = Math.max(0.05, flight.from.high * (flight.high / flight.from.high) ** dive);
     hole = flight.up ? 3.4 * (1 - there) : Math.max(flight.from.hole, 3.4 * there);
-    if (t < 1) return;
+    if (t < 1 || flight.waits) return;
     if (flight.up) flight = null;
     else if (!flight.landed && (flight.loaded || now > flight.start + flight.ms + 3000)) {
       flight.landed = now;
@@ -307,10 +322,20 @@ export function makeGlobe(places, choose, before) {
     }
   }
 
+  // Ends whatever is going on. If that was waiting for pictures, the dot goes, or leads again to what it had before.
   function stop() {
     if (flight && flight.done && !flight.landed) flight.done(false);
     flight = null;
     box.classList.remove("flying");
+    for (const pin of pins.filter((p) => !p.place.years)) {
+      pin.mark.classList.remove("busy");
+      if (pin.made) {
+        pinFor(pin.made);
+      } else {
+        pin.mark.remove();
+        pins.splice(pins.indexOf(pin), 1);
+      }
+    }
   }
 
   function point(pin) {
@@ -327,22 +352,48 @@ export function makeGlobe(places, choose, before) {
     wake();
   }
 
-  function fly(place, loaded) {
-    stop();
-    const pin = pins.find((p) => p.place.id === place.id);
-    if (!three || still.matches || seen < 0.4 || box.hidden) return Promise.resolve(true); // nobody would see it
+  // The way from here to a place: further round the Earth takes a little longer.
+  function way(pin, high) {
     aim = null;
     push = 0;
     point(pin);
     box.classList.add("flying");
-    const [lat, lon] = place.center;
+    const [lat, lon] = pin.place.center;
     const turn = Math.acos(clamp(dot(pin.spot, direction(view.lat, view.lon)), -1, 1)) / Math.PI;
+    return { from: { ...view, hole }, lat: lat - view.lat, lon: shortest(view.lon, lon), high, start: performance.now(), ms: 1100 + 700 * turn };
+  }
+
+  function fly(place, loaded) {
+    const pin = pinFor(place); // first, so that stop() keeps the dot that waited for these pictures
+    stop();
+    pin.mark.classList.remove("busy");
+    if (!three || still.matches || seen < 0.4 || box.hidden) return Promise.resolve(true); // nobody would see it
     return new Promise((done) => {
-      const mine = { from: { ...view, hole }, lat: lat - view.lat, lon: shortest(view.lon, lon), high: CLOSE, start: performance.now(), ms: 1100 + 700 * turn, done };
+      const mine = { ...way(pin, CLOSE), done };
       flight = mine;
       loaded.finally(() => { mine.loaded = true; });
       wake();
     });
+  }
+
+  function look(place) {
+    stop();
+    const pin = pinFor(place);
+    if (!three || box.hidden) return;
+    pin.mark.classList.add("busy");
+    pin.width = pin.name.offsetWidth; // a long name is cut short to stay on a phone's screen
+    flight = { ...way(pin, ABOVE), waits: true };
+    if (still.matches) Object.assign(flight, { high: view.high, ms: 1 }); // there at once
+    wake();
+  }
+
+  function rise() {
+    stop();
+    aim = null;
+    point(null);
+    if (!three || box.hidden) return;
+    flight = { up: true, from: { ...view }, lat: FRONT.lat - view.lat, lon: 0, high: size.high, start: performance.now(), ms: still.matches ? 1 : 1300 };
+    wake();
   }
 
   function show(from) {
@@ -436,7 +487,7 @@ export function makeGlobe(places, choose, before) {
   }
   sky.addEventListener("pointerleave", () => { if (!drag && !flight) point(null); });
   sky.addEventListener("click", (event) => {
-    if (dragged || !three) return;
+    if (dragged || !three || (flight && !flight.up)) return; // on the way to a place no other dot is to be seen
     const pin = near(event);
     if (pin) choose(pin.place);
   });
@@ -528,5 +579,5 @@ export function makeGlobe(places, choose, before) {
     load(),
     new Promise((_, failed) => { setTimeout(() => failed(new Error("the globe took too long")), LATE); }),
   ]);
-  return { ready, show, hide, fly };
+  return { ready, show, hide, fly, look, sharpen, rise };
 }

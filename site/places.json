@@ -1,6 +1,7 @@
 {
  "app": false,
  "globe": "./globe/globe.js",
+ "search": "./search/worker.js",
  "places": [
   {
    "id": "navi-mumbai-airport",

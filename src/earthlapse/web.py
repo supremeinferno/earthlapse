@@ -4,9 +4,9 @@ The page asks for a place, shows how the download is going, and then every year 
 timelapse, with the saved file to download. It answers this computer only: it listens on 127.0.0.1,
 and turns away requests that another website sent through the visitor's browser.
 
-The same page, with a globe in place of the form, is the project's website. There it reads `places.json`
+The same page, with a globe to pick places from, is the project's website. There it reads `places.json`
 and picture files made earlier (see site/build.py) in place of this server's answers, so `place_data`
-writes both.
+writes both. What a visitor searches for there is made in their browser, by site/search/worker.js.
 """
 
 from __future__ import annotations
