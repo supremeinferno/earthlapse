@@ -22,6 +22,27 @@ function option(value, label) {
   return o;
 }
 
+// ---- white or black ----
+
+function theme() { return document.documentElement.dataset.theme || "light"; }
+
+function drawTheme() {
+  $("theme").classList.toggle("dark", theme() === "dark");
+  $("theme").setAttribute("aria-label", theme() === "dark" ? "Switch to white" : "Switch to black");
+}
+
+try { // a browser can refuse to remember
+  const kept = localStorage.getItem("theme");
+  if (kept === "light" || kept === "dark") document.documentElement.dataset.theme = kept;
+} catch { /* then it starts white */ }
+drawTheme();
+$("theme").addEventListener("click", () => {
+  const next = theme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch { /* only until the page closes */ }
+  drawTheme();
+});
+
 // ---- looking at a timelapse ----
 
 function show(place, focus) {
@@ -66,10 +87,10 @@ function show(place, focus) {
     text("download", `Download ${place.file.name.split(".").pop().toUpperCase()} (${place.file.megabytes} MB)`);
     text("folder", place.file.folder);
   }
-  $("make").hidden = !place.command;
   text("command", place.command || "");
 
   $("viewer").hidden = false;
+  $("empty").hidden = true;
   for (const card of document.querySelectorAll(".card")) card.setAttribute("aria-current", String(card.dataset.id === place.id));
   setMode("years");
   go(0);
@@ -347,6 +368,7 @@ async function start() {
   $("hello").hidden = $("install").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
   if (data.app) fillForm();
+  $("empty").hidden = !data.app;
   drawCards();
   const wanted = decodeURIComponent(location.hash.slice(1));
   const place = places.find((p) => p.id === wanted) || (data.app ? null : places[0]);
