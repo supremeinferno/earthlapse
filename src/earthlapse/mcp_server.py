@@ -38,7 +38,10 @@ from .pipeline import (
     Result,
     make_plan,
     make_timelapse,
+    output_folder,
+    percent_done,
     rough_km2,
+    stage_text,
     water_report,
 )
 from .place import PlaceNotFound, PlaceSearchFailed
@@ -89,28 +92,8 @@ class Job:
 
 _jobs: dict[tuple, Job] = {}
 
-# Rough share of a first run each stage takes (timed on a ten-year run), so progress moves evenly.
-_STAGES = {
-    "searching the catalogue": (0, 5),
-    "checking cloud maps": (5, 20),
-    "downloading pictures": (20, 80),
-    "downloading the full range of colours": (80, 98),  # deserts only: see `too_bright`
-    "making the animation": (98, 100),
-}
-
 # The pipeline's messages name command-line flags; agents know these as tool arguments.
 _ARGUMENT_NAMES = {"--from": "from_year", "--to": "to_year", "--months": "months", "--size": "size", "--center": "center", "--bbox": "bbox"}
-
-
-def _percent(progress: Progress) -> float:
-    stage, done, total = progress.snapshot()
-    low, high = _STAGES.get(stage, (0, 0))
-    return low + (high - low) * (done / total if total else 0)
-
-
-def _stage_text(progress: Progress) -> str:
-    stage, done, total = progress.snapshot()
-    return f"{stage}, {done} of {total}" if total > 1 else stage
 
 
 def _wait_budget() -> float:
@@ -118,11 +101,6 @@ def _wait_budget() -> float:
         return max(0.0, float(os.environ.get("EARTHLAPSE_MCP_WAIT", DEFAULT_WAIT_S)))
     except ValueError:
         return DEFAULT_WAIT_S
-
-
-def output_folder() -> Path:
-    """Where animations go. Never the agent's working folder, where they could get committed by mistake."""
-    return Path(os.environ.get("EARTHLAPSE_OUT") or "~/earthlapse").expanduser().resolve()
 
 
 def _log(message: str) -> None:
@@ -189,9 +167,9 @@ def _not_yet(job: Job) -> CallToolResult:
         data: dict = {"status": "queued"}
     else:
         stage, done, total = job.progress.snapshot()
-        percent = _percent(job.progress)
+        percent = percent_done(job.progress)
         text = (
-            f"Still working on {label}: {_stage_text(job.progress)} (about {percent:.0f}% done). "
+            f"Still working on {label}: {stage_text(job.progress)} (about {percent:.0f}% done). "
             "A first run for a place downloads about 15 MB per year, or 50 MB in a desert; after that it takes seconds.\n"
             "Call timelapse again with exactly the same arguments to keep waiting. "
             "The work carries on in the background, and nothing is downloaded twice."
@@ -421,9 +399,9 @@ async def timelapse(
     reported = -1.0
     while not job.future.done():
         if job.future.running():
-            percent = _percent(job.progress)
+            percent = percent_done(job.progress)
             if percent > reported:  # progress must only go up
-                await ctx.report_progress(percent, 100, _stage_text(job.progress))
+                await ctx.report_progress(percent, 100, stage_text(job.progress))
                 reported = percent
         left = budget - (time.monotonic() - started)
         if left <= 0:

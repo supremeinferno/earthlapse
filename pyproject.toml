@@ -1,6 +1,6 @@
 [project]
 name = "earthlapse"
-version = "0.1.2"
+version = "0.1.3"
 description = "Watch any place on Earth change since 2017: cloud-free yearly timelapses from free Sentinel-2 satellite images, no API key."
 readme = "README.md"
 license = "MIT"
@@ -40,7 +40,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/supremeinferno/earthlapse"
+Homepage = "https://supremeinferno.github.io/earthlapse/"
 Repository = "https://github.com/supremeinferno/earthlapse"
 Issues = "https://github.com/supremeinferno/earthlapse/issues"
 

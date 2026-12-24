@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<title>earthlapse: watch any place on Earth change</title>
+<meta name="description" content="One cloud-free satellite picture a year, from free Sentinel-2 images. Free and open source, no account, no API key.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="earthlapse: watch any place on Earth change">
+<meta property="og:description" content="One cloud-free satellite picture a year, from free Sentinel-2 images. Free and open source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://supremeinferno.github.io/earthlapse/">
+<meta property="og:image" content="https://supremeinferno.github.io/earthlapse/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161a'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23ffb454' stroke-width='3'/%3E%3Cpath d='M16 11v5l3.5 2.5' fill='none' stroke='%23ffb454' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="page.css">
+<script src="page.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="name" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 9.5V16l4.5 3"/></svg>earthlapse</a>
+  <a href="https://github.com/supremeinferno/earthlapse">GitHub</a>
+</header>
+
+<main>
+  <section class="ask" id="ask" hidden>
+    <h1>How has a place changed?</h1>
+    <p class="lead">Type a place. You get one cloud-free satellite picture for every year.</p>
+    <form id="form">
+      <label for="place">Place</label>
+      <div class="row">
+        <input id="place" name="place" type="text" required maxlength="200" autocomplete="off" spellcheck="false"
+               placeholder="Navi Mumbai International Airport" aria-describedby="place-help">
+        <button class="main" id="go" type="submit">Make timelapse</button>
+      </div>
+      <p class="help" id="place-help">A name with its city or country, or a point as latitude, longitude. Looked up in OpenStreetMap when you press the button.</p>
+      <p class="tries">Try
+        <button type="button" class="try">Navi Mumbai International Airport</button>
+        <button type="button" class="try">Lake Mead</button>
+        <button type="button" class="try">Gigafactory Texas</button>
+      </p>
+      <details>
+        <summary>Years, months, size and file</summary>
+        <div class="fields">
+          <div><label for="from">First year</label><select id="from" name="from"></select></div>
+          <div><label for="to">Last year</label><select id="to" name="to"><option value="">Latest finished</option></select></div>
+          <div><label for="months">Months of each year</label><select id="months" name="months"><option value="auto">Clearest three</option></select></div>
+          <div><label for="size">Width of the area</label>
+            <select id="size" name="size">
+              <option value="auto">Fit the place</option><option value="4km">4 km</option><option value="6km">6 km</option><option value="8km">8 km</option>
+              <option value="12km">12 km</option><option value="25km">25 km</option><option value="50km">50 km</option>
+            </select></div>
+          <div><label for="format">File to save</label>
+            <select id="format" name="format">
+              <option value="mp4">MP4 video</option><option value="gif">GIF (under 3 MB)</option><option value="webp">WebP</option>
+            </select></div>
+        </div>
+      </details>
+    </form>
+    <p class="problem" id="problem" role="alert" hidden></p>
+    <div class="working" id="working" hidden>
+      <p id="stage" role="status"></p>
+      <progress id="bar" max="100" value="0" aria-label="How far the timelapse is"></progress>
+      <p class="help">A new place takes one to three minutes, and a desert longer. The same place again takes seconds.</p>
+    </div>
+  </section>
+
+  <section class="hello" id="hello" hidden>
+    <h1>Watch any place on Earth change</h1>
+    <p class="lead">One cloud-free satellite picture a year, from the European Sentinel-2 satellites. earthlapse is the free, open-source tool that makes them.</p>
+  </section>
+
+  <article class="viewer" id="viewer" hidden aria-labelledby="title">
+    <div class="head">
+      <h2 id="title" tabindex="-1"></h2>
+      <p class="about" id="about"></p>
+    </div>
+    <div class="bar">
+      <p class="year"><strong id="year"></strong> <span id="season"></span></p>
+      <div class="modes" role="group" aria-label="How to look at it">
+        <button type="button" id="mode-years" aria-pressed="true">Every year</button>
+        <button type="button" id="mode-pair" aria-pressed="false">Before and after</button>
+      </div>
+    </div>
+    <div class="frame">
+    <div class="stage" id="stage-box">
+      <div class="pictures" id="pictures"></div>
+      <div class="pair" id="pair" hidden>
+        <img id="after" alt=""><img id="before" alt="">
+        <div class="cut" id="cut" role="slider" tabindex="0" aria-label="How much of the earlier picture shows" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
+      </div>
+      <p class="loading" id="loading">Loading the pictures…</p>
+    </div>
+    <div class="under"><span id="scale-line"></span><span id="scale-text"></span><span id="credit"></span></div>
+    <div class="controls" id="years-controls">
+      <button type="button" class="play" id="play" aria-label="Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <div class="line"><input type="range" id="when" min="0" step="1" aria-label="Year"><div class="ticks" id="ticks" aria-hidden="true"></div></div>
+    </div>
+    <div class="controls pick" id="pair-controls" hidden>
+      <div><label for="year-a">Before</label><select id="year-a"></select></div>
+      <div><label for="year-b">After</label><select id="year-b"></select></div>
+    </div>
+    </div>
+    <div class="rest">
+    <p class="help" id="detail"></p>
+    <div class="take" id="take" hidden>
+      <a class="main" id="download" download>Download</a>
+      <p class="help">Also saved in <span id="folder"></span></p>
+    </div>
+    <div class="make" id="make" hidden>
+      <p>Make this one yourself</p>
+      <div class="code"><code id="command"></code><button type="button" class="copy">Copy</button></div>
+    </div>
+    </div>
+  </article>
+
+  <section class="places" id="places" hidden>
+    <h2 id="places-title"></h2>
+    <ul id="cards"></ul>
+  </section>
+
+  <section class="install" id="install" hidden>
+    <h2>Any other place</h2>
+    <p>earthlapse runs on your own computer. With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this opens the same page with a search box:</p>
+    <div class="code"><code>uvx earthlapse@latest web</code><button type="button" class="copy">Copy</button></div>
+    <p>No account and no API key. It also works from the command line and from AI agents such as Claude Code: see <a href="https://github.com/supremeinferno/earthlapse#readme">the guide on GitHub</a>.</p>
+  </section>
+
+  <noscript><p>This page needs JavaScript.</p></noscript>
+</main>
+
+<footer>
+  <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></p>
+</footer>
+</body>
+</html>

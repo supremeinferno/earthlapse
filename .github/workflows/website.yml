@@ -1,0 +1,40 @@
+name: website
+
+# https://supremeinferno.github.io/earthlapse/ is the page of `earthlapse web` next to the
+# pictures in site/, which site/build.py makes.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "src/earthlapse/page/**", ".github/workflows/website.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:  # one at a time, and never stop one halfway
+  group: website
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish the website
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - name: Put the page and its pictures together
+        run: |
+          mkdir website
+          cp src/earthlapse/page/* website/
+          cp -R site/places site/places.json site/preview.jpg website/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: website
+      - id: publish
+        uses: actions/deploy-pages@v5

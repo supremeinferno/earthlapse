@@ -6,6 +6,7 @@ server talks to the agent over stdout and a stray print would break that convers
 
 from __future__ import annotations
 
+import os
 import re
 import time
 from collections.abc import Callable
@@ -38,7 +39,33 @@ WASHED_OUT = (
     "yellow and washed out. The same command again tries once more, and keeps what it already has."
 )
 
+# Rough share of a first run each stage takes (timed on a ten-year run), so progress moves evenly.
+STAGES = {
+    "searching the catalogue": (0, 5),
+    "checking cloud maps": (5, 20),
+    "downloading pictures": (20, 80),
+    "downloading the full range of colours": (80, 98),  # deserts only: see `too_bright`
+    "making the animation": (98, 100),
+}
+
 Log = Callable[[str], None]
+
+
+def percent_done(progress: Progress) -> float:
+    stage, done, total = progress.snapshot()
+    low, high = STAGES.get(stage, (0, 0))
+    return low + (high - low) * (done / total if total else 0)
+
+
+def stage_text(progress: Progress) -> str:
+    stage, done, total = progress.snapshot()
+    return f"{stage}, {done} of {total}" if total > 1 else stage
+
+
+def output_folder() -> Path:
+    """Where the MCP server and the web page save animations. Never the folder they were started in,
+    where a file could get committed by mistake."""
+    return Path(os.environ.get("EARTHLAPSE_OUT") or "~/earthlapse").expanduser().resolve()
 
 
 class NothingToShow(Exception):

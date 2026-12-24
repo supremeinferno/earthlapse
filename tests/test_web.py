@@ -1,0 +1,248 @@
+"""The page of `earthlapse web`, offline: the place lookup, the catalogue and the downloads are faked."""
+
+import http.client
+import io
+import json
+import re
+import shlex
+import threading
+import time
+import urllib.error
+from pathlib import Path
+
+import numpy as np
+import pytest
+from PIL import Image
+
+import earthlapse.pipeline as pipeline
+import earthlapse.web as web
+from earthlapse.cli import build_parser
+from earthlapse.composite import Composite
+from earthlapse.place import Area, PlaceNotFound, PlaceSearchFailed
+from earthlapse.timelapse import YearFrame
+
+AREA = Area("Test Place", 13.70, 52.36, 13.76, 52.40, found="Test Place, Brandenburg, Germany (industrial)")
+SITE = Path(__file__).parent.parent / "site"
+
+
+class Page:
+    """A running server, and what a browser on this computer would send it."""
+
+    def __init__(self, server: web.Server):
+        self.server = server
+
+    def ask(self, method: str, path: str, body=None, **headers):
+        connection = http.client.HTTPConnection("127.0.0.1", self.server.server_port, timeout=10)
+        if body is not None and not isinstance(body, bytes):
+            body = json.dumps(body).encode()
+            headers.setdefault("Content-Type", "application/json")
+        connection.request(method, path, body, {k.replace("_", "-"): v for k, v in headers.items()})
+        response = connection.getresponse()
+        content = response.read()
+        connection.close()
+        return response, content
+
+    def json(self, method: str, path: str, body=None, **headers):
+        response, content = self.ask(method, path, body, **headers)
+        return response.status, json.loads(content)
+
+    def make(self, **form):
+        """Send the form and wait for the timelapse, or for what went wrong."""
+        status, job = self.json("POST", "/timelapses", {"place": "Test Place", "from": 2024, "to": 2026, **form})
+        assert status == 202, job
+        until = time.monotonic() + 10
+        while job["status"] in ("queued", "running") and time.monotonic() < until:
+            time.sleep(0.02)
+            status, job = self.json("GET", f"/timelapses/{job['id']}")
+            assert status == 200
+        return job
+
+
+@pytest.fixture
+def flowing():
+    """Clear it and downloads hang until it's set again."""
+    event = threading.Event()
+    event.set()
+    yield event
+    event.set()
+
+
+@pytest.fixture
+def page(monkeypatch, tmp_path, flowing):
+    monkeypatch.setenv("EARTHLAPSE_OUT", str(tmp_path / "out"))
+    monkeypatch.setenv("EARTHLAPSE_CACHE", str(tmp_path / "cache"))
+    monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (AREA, [f"Found {AREA.found}"]))
+    monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: (7, 9))
+
+    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False):
+        progress.begin("downloading pictures", 2)
+        progress.step()
+        assert flowing.wait(10), "the test never let the downloads finish"
+        rng = np.random.default_rng(1)
+        frames = [YearFrame(year, Composite(rng.integers(20, 200, (3, 60, 80), dtype=np.uint8), 3, 1.0, 0.0, 0.0)) for year in years]
+        if 2025 in years:
+            frames[years.index(2025)] = YearFrame(2025, None, note="no clear view in any pass")
+        return frames
+
+    monkeypatch.setattr(pipeline, "build_years", fake_build_years)
+    server = web.Server(0, log=lambda line: None)
+    thread = threading.Thread(target=server.serve_forever, kwargs={"poll_interval": 0.02})
+    thread.start()
+    yield Page(server)
+    flowing.set()
+    server.shutdown()
+    thread.join()
+    server.server_close()
+    server._builder.shutdown()
+
+
+def test_the_page_and_everything_it_loads_is_in_the_package(page):
+    response, html = page.ask("GET", "/")
+    assert response.status == 200 and response.getheader("Content-Type").startswith("text/html")
+    for name in re.findall(r'(?:src|href)="([^":#]+\.(?:js|css))"', html.decode()):
+        response, content = page.ask("GET", f"/{name}")
+        assert response.status == 200 and content, name
+    assert not re.findall(r'<(?:script|img|link)[^>]+(?:src|href)="https?:', html.decode())  # nothing from other servers
+
+
+def test_a_finished_timelapse_brings_every_year_and_the_file(page, tmp_path):
+    job = page.make()
+    assert job["status"] == "done" and job["matched"] == AREA.found
+    place = job["place"]
+    assert [y["year"] for y in place["years"]] == [2024, 2026]
+    assert place["skipped"] == [{"year": 2025, "why": "no clear view in any pass"}]
+    assert place["credit"] == "Contains modified Copernicus Sentinel data 2024–2026" and place["months"] == "Jul–Sep"
+    for year in place["years"]:
+        response, content = page.ask("GET", f"/{year['picture']}")
+        picture = Image.open(io.BytesIO(content))
+        assert response.status == 200 and picture.format == "WEBP" and list(picture.size) == place["shape"] == [80, 60]
+    response, content = page.ask("GET", f"/{place['file']['url']}")
+    saved = tmp_path / "out" / place["file"]["name"]
+    assert saved.suffix == ".mp4" and content == saved.read_bytes()
+    assert response.getheader("Content-Disposition") == f"attachment; filename={saved.name}"
+    assert page.json("GET", "/places.json")[1]["places"] == [place]  # still there after a reload
+
+
+def test_progress_shows_while_it_downloads_and_the_next_one_waits(page, flowing):
+    flowing.clear()
+    _, first = page.json("POST", "/timelapses", {"place": "Test Place", "from": 2024})
+    _, second = page.json("POST", "/timelapses", {"place": "Test Place", "from": 2023})
+    until = time.monotonic() + 10
+    while first.get("percent") != 50 and time.monotonic() < until:
+        _, first = page.json("GET", f"/timelapses/{first['id']}")
+    assert first["status"] == "running" and first["stage"] == "downloading pictures, 1 of 2" and first["matched"] == AREA.found
+    assert page.json("GET", f"/timelapses/{second['id']}")[1]["status"] == "queued"
+    assert page.json("GET", "/places.json")[1]["places"] == []
+    assert page.server.busy()
+
+
+@pytest.mark.parametrize(
+    "error, says",
+    [
+        (PlaceNotFound("x"), "no place called “Test Place”"),
+        (PlaceSearchFailed("The place search didn't answer."), "latitude, longitude"),
+        (urllib.error.URLError("no route"), "internet connection"),
+        (ValueError("--from 2030 is after the last finished year, 2026; add --to to choose"), "The first year 2030 is after"),
+        (RuntimeError("odd"), "Something went wrong"),
+    ],
+)
+def test_what_went_wrong_is_said_in_the_pages_words(page, monkeypatch, error, says):
+    def fail(*args, **kwargs):
+        raise error
+
+    monkeypatch.setattr(pipeline, "resolve_area", fail)
+    job = page.make()
+    assert job["status"] == "failed" and says in job["error"] and "--" not in job["error"]
+
+
+def test_a_point_typed_as_the_place_needs_no_search():
+    order = web.Order.read({"place": " 18.99, 73.07 "})
+    assert order.center == "18.99,73.07" and (order.first, order.last, order.ext) == (2017, None, ".mp4")
+    assert web.Order.read({"place": "Area 51, Nevada"}).center is None
+
+
+@pytest.mark.parametrize(
+    "form", [[], {}, {"place": "  "}, {"place": 5}, {"place": "x" * 201}, {"place": "x", "from": "2017"}, {"place": "x", "format": "exe"}]
+)
+def test_a_form_that_makes_no_sense_is_refused(page, form):
+    status, answer = page.json("POST", "/timelapses", form)
+    assert status == 400 and answer["error"].endswith(".")
+    assert not page.server.jobs
+
+
+def test_only_this_computers_own_page_is_answered(page):
+    form = {"place": "Test Place"}
+    port = page.server.server_port
+    assert page.server.server_address[0] == "127.0.0.1"
+    assert page.ask("GET", "/", Host=f"localhost:{port}")[0].status == 200
+    assert page.ask("GET", "/", Host=f"evil.example:{port}")[0].status == 403  # its name pointed at 127.0.0.1
+    assert page.ask("POST", "/timelapses", form, Origin="https://evil.example")[0].status == 403
+    assert page.ask("POST", "/timelapses", form, Origin="null")[0].status == 403
+    assert page.ask("POST", "/timelapses", b'{"place": "x"}', Content_Type="text/plain")[0].status == 415
+    assert page.ask("POST", "/timelapses", b"x" * (web.MAX_REQUEST + 1), Content_Type="application/json")[0].status == 413
+    assert not page.server.jobs
+    assert page.ask("POST", "/timelapses", form, Origin=f"http://127.0.0.1:{port}")[0].status == 202
+
+
+def test_addresses_never_reach_other_files(page):
+    job = page.make()
+    for path in ("/../pyproject.toml", "/page/../web.py", "/web.py", "/files/nope", f"/files/{job['id']}/../x",
+                 f"/pictures/{job['id']}/2025.webp", f"/pictures/{job['id']}/../../x", "/timelapses/nope", "/pictures"):
+        assert page.ask("GET", path)[0].status == 404, path
+
+
+def test_old_pictures_are_dropped_but_never_the_files(page, monkeypatch, tmp_path):
+    monkeypatch.setattr(web, "KEPT", 2)
+    jobs = [page.make(**{"from": first}) for first in (2021, 2022, 2023)]
+    assert page.ask("GET", f"/timelapses/{jobs[0]['id']}")[0].status == 404
+    assert page.ask("GET", f"/timelapses/{jobs[2]['id']}")[0].status == 200
+    assert len(list((tmp_path / "out").glob("*.mp4"))) == 3
+
+
+def test_the_same_place_again_never_changes_an_earlier_download(page, monkeypatch):
+    # Every one of these is offered by the page's own form, and the pictures differ each time.
+    forms = [{"months": "1-3"}, {"months": "4-6"}, {"months": "1-3", "format": "gif"}]
+    jobs = [page.make(**form) for form in forms]
+    larger = Area("Test Place", 13.70, 52.36, 13.7601, 52.40)  # another box that rounds to the same size
+    monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (larger, []))
+    jobs.append(page.make(months="1-3"))
+    jobs.append(page.make(months="1-3"))  # exactly the same again: no need for a second copy
+    names = [job["place"]["file"]["name"] for job in jobs]
+    assert names[0] == "test-place_2024-2026_jan-mar_4.2km.mp4"
+    assert len(set(names[:4])) == 4 and names[4] == names[3]
+    for job in jobs:
+        path = page.server.jobs[job["id"]].path
+        assert path.name == job["place"]["file"]["name"]
+        assert page.ask("GET", f"/{job['place']['file']['url']}")[1] == path.read_bytes()
+
+
+def test_a_taken_port_falls_back_to_a_free_one_unless_it_was_asked_for(page, monkeypatch, capsys):
+    taken = page.server.server_port
+    assert web.serve(port=taken, browser=False) == 2
+    assert f"can't use port {taken}" in capsys.readouterr().err
+    assert web.serve(port=99999, browser=False) == 2
+    assert "can't use port 99999" in capsys.readouterr().err
+    monkeypatch.setattr(web, "PORT", taken)
+    monkeypatch.setattr(web.Server, "serve_forever", lambda self: None)
+    assert web.serve(browser=False) == 0
+    said = capsys.readouterr().err
+    assert "http://127.0.0.1:" in said and f":{taken}/" not in said
+
+
+def test_the_command_line_opens_it():
+    args = build_parser().parse_args(["web", "--port", "9000", "--no-browser"])
+    assert (args.command, args.port, args.browser) == ("web", 9000, False)
+
+
+def test_every_picture_the_website_lists_is_there():
+    data = json.loads((SITE / "places.json").read_text("utf-8"))
+    assert data["app"] is False and len(data["places"]) >= 8
+    assert (SITE / "preview.jpg").exists()  # the picture a shared link shows
+    listed = set()
+    for place in data["places"]:
+        assert place["story"] and place["credit"].startswith("Contains modified Copernicus Sentinel data")
+        listed |= {place["thumb"], *(year["picture"] for year in place["years"])}
+        with Image.open(SITE / place["years"][0]["picture"]) as picture:
+            assert abs(picture.width / picture.height - place["shape"][0] / place["shape"][1]) < 0.01
+        build_parser().parse_args(shlex.split(place["command"])[2:])
+    assert listed == {path.relative_to(SITE).as_posix() for path in (SITE / "places").rglob("*.webp")}

@@ -10,7 +10,9 @@
 earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 ```
 
-Free Sentinel-2 images. No account, no API key. Also works [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
+**[See eight places on the website](https://supremeinferno.github.io/earthlapse/)**, with a slider for the years and a before-and-after view.
+
+Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
 
 ## In plain words
 
@@ -52,6 +54,18 @@ earthlapse timelapse "Lake Mead" --out lake-mead.mp4
 ```
 
 To try it without installing anything: `uvx earthlapse timelapse "Lake Mead"`.
+
+## In your browser
+
+```sh
+earthlapse web        # or, without installing: uvx earthlapse@latest web
+```
+
+This opens a page where you type a place, watch the download, step through the years, drag a line between any two of them, and download the MP4, GIF or WebP.
+
+![The page of earthlapse web: a search box, and Navi Mumbai's airport in 2026 above a slider for the years](https://github.com/supremeinferno/earthlapse/raw/main/docs/web.webp)
+
+The page runs on your computer and answers only your computer. Your timelapses stay there too, in `~/earthlapse`. Only the place name goes to OpenStreetMap, and the area to the satellite catalogue. If you know the point, type it as `18.99, 73.07` and nothing is looked up by name. `--port` picks the port, and `--no-browser` only prints the address. Ctrl+C in the terminal stops it.
 
 ## Usage
 

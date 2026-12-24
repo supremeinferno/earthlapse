@@ -98,6 +98,17 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("--no-cache", action="store_true", help="don't read or write the download cache")
     t.add_argument("--quiet", action="store_true", help="print only the output path")
 
+    w = commands.add_parser(
+        "web",
+        help="open a page in your browser: type a place, watch it download, see every year",
+        description=(
+            "Open earthlapse as a page in your browser. It runs on this computer and answers only this computer. "
+            "Timelapses are saved in ~/earthlapse, or in $EARTHLAPSE_OUT if set."
+        ),
+    )
+    w.add_argument("--port", type=int, help="port to use (default 8765, or any free one if that is taken)")
+    w.add_argument("--no-browser", dest="browser", action="store_false", help="only print the address, don't open it")
+
     commands.add_parser(
         "mcp",
         help="run as an MCP server, so AI agents (Claude Code, Codex, Cursor...) can make timelapses",
@@ -161,6 +172,10 @@ def main(argv: list[str] | None = None) -> int:
         from .mcp_server import serve  # imported only here, so the timelapse command starts fast
 
         return serve()
+    if args.command == "web":
+        from .web import serve as serve_web
+
+        return serve_web(args.port, args.browser)
     try:
         if args.command == "timelapse":
             return run_timelapse(args)

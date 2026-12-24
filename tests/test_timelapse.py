@@ -4,7 +4,7 @@ import pytest
 import earthlapse.timelapse as timelapse
 from earthlapse.cache import Cache
 from earthlapse.grid import make_grid
-from earthlapse.mcp_server import _STAGES
+from earthlapse.pipeline import STAGES
 from earthlapse.place import Area
 from earthlapse.stac import Scene
 from earthlapse.timelapse import Progress, build_years, combine_tiles
@@ -88,7 +88,7 @@ def build(monkeypatch, tmp_path, ground, failures=None):
     progress = Stages()
     years = sorted(ground)
     frames = build_years(BOX, grid, years, (3, 5), Cache(root=tmp_path), lambda line: None, progress=progress)
-    assert set(progress.seen) <= set(_STAGES)  # or the agent would be told 0%
+    assert set(progress.seen) <= set(STAGES)  # or the agent would be told 0%
     return frames, read
 
 
