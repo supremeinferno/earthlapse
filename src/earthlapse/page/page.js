@@ -48,10 +48,14 @@ $("theme").addEventListener("click", () => {
 function show(place, focus) {
   pause();
   shown = place;
+  at = 0; // the place before may have had more years than this one
   const [width, height] = place.shape;
   text("title", place.title);
   text("about", place.story || about(place));
   text("credit", place.credit);
+  text("detail", detail(place));
+  text("left-out", leftOut(place));
+  $("left-out").hidden = !leftOut(place);
   $("stage-box").style.aspectRatio = `${width} / ${height}`;
   $("viewer").style.setProperty("--ratio", width / height); // the page keeps the whole picture on screen
   drawScale(place);
@@ -80,11 +84,12 @@ function show(place, focus) {
   }
   $("mode-pair").disabled = last === 0;
 
-  $("take").hidden = !place.file;
+  $("download").hidden = $("saved").hidden = !place.file;
+  $("share").hidden = Boolean(place.file); // only the website's places have an address others can open
   if (place.file) {
     $("download").href = place.file.url;
     $("download").download = place.file.name;
-    text("download", `Download ${place.file.name.split(".").pop().toUpperCase()} (${place.file.megabytes} MB)`);
+    $("download").title = `${place.file.name}, ${place.file.megabytes} MB`;
     text("folder", place.file.folder);
   }
   text("command", place.command || "");
@@ -109,22 +114,27 @@ function show(place, focus) {
   });
 }
 
+// OpenStreetMap's full match, shortened to what tells one place from another: "Dubai, United Arab Emirates".
 function about(place) {
+  if (!place.matched) return `Around ${place.center.map((degrees) => degrees.toFixed(3)).join(", ")}`;
+  const parts = place.matched.replace(/ \([^()]*\)$/, "").split(", ").filter((part) => part !== place.title && !/^[\d\s-]+$/.test(part));
+  return parts.slice(-2).join(", ");
+}
+
+function detail(place) {
   const [w, h] = place.size_km.map((km) => (km < 10 ? km.toFixed(1) : Math.round(km)));
-  const where = place.matched ? `${place.matched}. ` : "";
-  return `${where}${w} × ${h} km around ${place.center.join(", ")}.`;
+  const passes = place.years.map((y) => `${y.passes} in ${y.year}${y.cloudy >= 0.005 ? ` (${Math.round(100 * y.cloudy)}% of it seen only through cloud)` : ""}`);
+  return [
+    `${w} × ${h} km around ${place.center.join(", ")}, taken in ${place.months} of each year.`,
+    place.matched ? `OpenStreetMap calls it: ${place.matched}.` : "",
+    `Each picture is made from several satellite passes, so that clouds drop out. It took ${passes.join(", ")}.`,
+  ].join(" ");
 }
 
-function detail(y) {
-  const parts = [`${y.year}: blended from ${y.passes} clear satellite ${y.passes === 1 ? "pass" : "passes"} in ${shown.months}.`];
-  if (y.cloudy >= 0.005) parts.push(`${Math.round(100 * y.cloudy)}% of it was only ever seen through cloud.`);
-  if (y.unfinished) parts.push("These months aren't over yet.");
-  return parts.join(" ");
-}
-
-function whole(place) {
-  const left = place.skipped.map((s) => `${s.year} (${s.why})`);
-  return [...(left.length ? [`Left out: ${left.join(", ")}.`] : []), ...place.notes].join(" ");
+function leftOut(place) {
+  const years = place.skipped.map((s) => `${s.year} is missing: ${s.why}.`);
+  const early = place.years.filter((y) => y.unfinished).map((y) => `${y.year}'s months aren't over yet.`);
+  return [...years, ...early, ...place.notes].join(" ");
 }
 
 function go(index) {
@@ -137,10 +147,10 @@ function go(index) {
   [...$("ticks").children].forEach((tick, i) => tick.classList.toggle("on", i === at));
   text("year", y.year);
   text("season", shown.months);
-  text("detail", `${detail(y)} ${whole(shown)}`.trim());
 }
 
 function play() {
+  clearTimeout(timer); // pressed while the pictures were still loading, it may already be playing
   const last = shown.years.length - 1;
   $("play").classList.add("on");
   $("play").setAttribute("aria-label", "Pause");
@@ -175,7 +185,7 @@ function setMode(mode) {
   $("mode-pair").setAttribute("aria-pressed", String(pair));
   $("pictures").hidden = $("years-controls").hidden = pair;
   $("pair").hidden = $("pair-controls").hidden = !pair;
-  $("viewer").classList.toggle("two", pair);
+  $("later").hidden = !pair;
   if (pair) drawPair(); else if (shown) go(at);
 }
 
@@ -185,9 +195,9 @@ function drawPair() {
     $(id).src = y.picture;
     $(id).alt = `${shown.title} from above, ${shown.months} ${y.year}`;
   }
-  text("year", `${a.year} | ${b.year}`);
-  text("season", shown.months);
-  text("detail", `Drag the line: ${a.year} is on its left, ${b.year} on its right. ${whole(shown)}`.trim());
+  text("year", a.year);
+  text("season", "");
+  text("year-later", b.year);
   cutAt(50);
 }
 
@@ -222,6 +232,31 @@ $("mode-pair").addEventListener("click", () => setMode("pair"));
 $("year-a").addEventListener("change", drawPair);
 $("year-b").addEventListener("change", drawPair);
 $("play").addEventListener("click", () => (timer ? pause() : play()));
+$("pictures").addEventListener("click", () => $("play").click());
+document.addEventListener("keydown", (event) => { // anywhere but in a field or on a button, which use these keys themselves
+  if ($("viewer").hidden || $("pictures").hidden || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target.closest("input, select, button, a, summary")) return;
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+  if (event.key === " ") $("play").click();
+  else if (step && shown.years[at + step]) { pause(); go(at + step); }
+  else return;
+  event.preventDefault();
+});
+$("share").addEventListener("click", async () => {
+  const url = `${location.origin}${location.pathname}#${shown.id}`;
+  if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone's own share menu
+    try { await navigator.share({ title: `${shown.title}, year by year from space`, url }); } catch { /* closed without sharing */ }
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    text("share", "Copied");
+  } catch { // not allowed here: put it where it can be copied by hand
+    history.replaceState(null, "", url);
+    text("share", "Copy it from the address bar");
+  }
+  setTimeout(() => text("share", "Share"), 2000);
+});
 $("when").addEventListener("input", () => { pause(); go(Number($("when").value)); });
 
 for (const button of document.querySelectorAll(".copy")) {
@@ -269,6 +304,7 @@ function drawCards() {
 
 // ---- making a new one (only in `earthlapse web`) ----
 
+const TITLE = document.title;
 const STOPPED = "earthlapse isn't answering. Start it again in the terminal with: earthlapse web";
 
 function problem(message) {
@@ -279,12 +315,17 @@ function problem(message) {
 
 function working(job) {
   $("working").hidden = !job;
-  $("go").disabled = Boolean(job);
+  $("go").disabled = $("here").disabled = Boolean(job);
+  $("examples").hidden = Boolean(job);
+  text("empty-text", job ? "Your timelapse is on its way." : "Your timelapse will show up here. Try one of these:");
+  document.title = job ? `${job.percent}% · earthlapse` : TITLE;
   text("go", job ? "Working…" : "Make timelapse");
   if (!job) return;
   const stage = job.stage.charAt(0).toUpperCase() + job.stage.slice(1);
-  text("stage", job.matched ? `${job.matched}: ${job.stage}` : stage);
+  text("stage", `${stage} (${job.percent}%)`);
   $("bar").value = job.percent;
+  $("matched").hidden = !job.matched; // early enough to stop when it's the wrong place of that name
+  text("matched", job.matched ? `Found: ${job.matched}` : "");
 }
 
 async function answer(response) {
@@ -294,9 +335,11 @@ async function answer(response) {
 }
 
 async function follow(job) {
-  let missed = 0;
+  let missed = 0, first = true;
   while (job.status === "queued" || job.status === "running") {
-    working(job);
+    // A moment after the button is pressed nothing has begun yet: that isn't waiting in line.
+    working(first && job.status === "queued" ? { stage: "starting", percent: 0 } : job);
+    first = false;
     await new Promise((wake) => setTimeout(wake, 700));
     let response;
     try {
@@ -314,6 +357,7 @@ async function follow(job) {
   }
   if (job.status === "failed") return problem(job.error);
   working(null);
+  document.title = `Ready: ${job.place.title}`;
   places = [job.place, ...places.filter((p) => p.id !== job.place.id)];
   drawCards();
   show(job.place, true);
@@ -327,6 +371,7 @@ $("form").addEventListener("submit", async (event) => {
   const order = Object.fromEntries(form);
   order.from = Number(order.from);
   order.to = order.to ? Number(order.to) : null;
+  if (order.place === here) order.title = "My location";
   working({ stage: "starting", percent: 0 });
   let job;
   try {
@@ -339,9 +384,29 @@ $("form").addEventListener("submit", async (event) => {
   follow(job);
 });
 
-for (const button of document.querySelectorAll(".try")) {
-  button.addEventListener("click", () => { $("place").value = button.textContent; $("place").focus(); });
+for (const button of document.querySelectorAll("#examples button")) {
+  button.addEventListener("click", () => { $("place").value = button.dataset.place; $("form").requestSubmit(); });
 }
+
+let here = null; // what "Use my location" typed
+$("here").addEventListener("click", () => {
+  problem("");
+  const wanted = () => { // not any more if another timelapse was started meanwhile
+    text("here-text", "Use my location");
+    $("here").disabled = $("go").disabled;
+    return !$("go").disabled;
+  };
+  const failed = () => { if (wanted()) problem("Your browser didn't give your location. Type the place's name instead."); };
+  if (!navigator.geolocation) return failed();
+  $("here").disabled = true;
+  text("here-text", "Finding your location…");
+  navigator.geolocation.getCurrentPosition(({ coords }) => {
+    if (!wanted()) return;
+    here = `${coords.latitude.toFixed(3)}, ${coords.longitude.toFixed(3)}`; // to about 100 m, plenty for 6 km
+    $("place").value = here;
+    $("form").requestSubmit();
+  }, failed, { timeout: 15000, maximumAge: 600000 });
+});
 
 function fillForm() {
   const now = new Date().getFullYear();

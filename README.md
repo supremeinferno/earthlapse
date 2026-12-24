@@ -65,7 +65,7 @@ This opens a page where you type a place, watch the download, step through the y
 
 ![The page of earthlapse web: a search box, and Navi Mumbai's airport in 2026 above a slider for the years](https://github.com/supremeinferno/earthlapse/raw/main/docs/web.webp)
 
-The page runs on your computer and answers only your computer. Your timelapses stay there too, in `~/earthlapse`. Only the place name goes to OpenStreetMap, and the area to the satellite catalogue. If you know the point, type it as `18.99, 73.07` and nothing is looked up by name. `--port` picks the port, and `--no-browser` only prints the address. Ctrl+C in the terminal stops it.
+The page runs on your computer and answers only your computer. Your timelapses stay there too, in `~/earthlapse`. Only the place name goes to OpenStreetMap, and the area to the satellite catalogue. If you know the point, type it as `18.99, 73.07` and nothing is looked up by name. **Use my location** does the same with the spot you are at, rounded to about 100 m, once your browser has asked you. `--port` picks the port, and `--no-browser` only prints the address. Ctrl+C in the terminal stops it.
 
 ## Usage
 

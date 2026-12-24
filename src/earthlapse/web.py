@@ -159,6 +159,7 @@ class Order:
     """What the form asked for, checked."""
 
     place: str
+    title: str | None  # printed on the pictures of a point; a name brings its own
     center: str | None
     size: str
     first: int
@@ -171,7 +172,7 @@ class Order:
         if not isinstance(form, dict):
             raise ValueError("the request isn't a form")
         texts = {}
-        for name, default in (("place", ""), ("size", "auto"), ("months", "auto"), ("format", "mp4")):
+        for name, default in (("place", ""), ("title", ""), ("size", "auto"), ("months", "auto"), ("format", "mp4")):
             value = form.get(name) or default
             if not isinstance(value, str) or len(value) > 200:
                 raise ValueError(f"can't read {name}")
@@ -188,7 +189,7 @@ class Order:
         if ext not in FORMATS:
             raise ValueError("the file can be an MP4, a GIF or a WebP")
         point = texts["place"].replace(" ", "") if POINT.fullmatch(texts["place"]) else None
-        return cls(texts["place"], point, texts["size"], years["from"] or 2017, years["to"], texts["months"], ext)
+        return cls(texts["place"], texts["title"] or None, point, texts["size"], years["from"] or 2017, years["to"], texts["months"], ext)
 
 
 @dataclass
@@ -205,7 +206,7 @@ class Job:
     def build(self, log: Callable[[str], None], claim: Callable[[Path, tuple], Path]) -> None:
         order, cache = self.order, Cache()
         self.progress.begin("finding the place", 1)
-        named = None if order.center else order.place
+        named = order.title if order.center else order.place
         self.plan = make_plan(named, order.center, None, order.size, order.first, order.last, order.months, cache, log)
         result = make_timelapse(
             self.plan,
@@ -230,7 +231,7 @@ class Job:
 
     def state(self) -> dict:
         found = self.plan.area if self.plan else None
-        about = {"id": self.id, "asked": self.order.place, "matched": (found.found or found.label) if found else None}
+        about = {"id": self.id, "asked": self.order.place, "matched": (found.found or None) if found else None}
         if self.future is None or not self.future.done():
             if self.future is None or not self.future.running():
                 return {**about, "status": "queued", "percent": 0, "stage": "waiting for the one before it"}

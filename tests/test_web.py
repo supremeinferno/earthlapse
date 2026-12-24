@@ -161,6 +161,15 @@ def test_a_point_typed_as_the_place_needs_no_search():
     assert web.Order.read({"place": "Area 51, Nevada"}).center is None
 
 
+def test_use_my_location_doesnt_print_where_that_is(page, monkeypatch):
+    seen = []
+    monkeypatch.setattr(pipeline, "resolve_area", lambda *asked: (seen.append(asked[:3]), (AREA, []))[1])
+    page.make(place="18.990, 73.070", title="My location")
+    page.make(place="18.990, 73.070")
+    page.make(place="Test Place", title="ignored: a name brings its own")
+    assert seen == [("My location", "18.990,73.070", None), (None, "18.990,73.070", None), ("Test Place", None, None)]
+
+
 @pytest.mark.parametrize(
     "form", [[], {}, {"place": "  "}, {"place": 5}, {"place": "x" * 201}, {"place": "x", "from": "2017"}, {"place": "x", "format": "exe"}]
 )

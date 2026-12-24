@@ -31,7 +31,7 @@
 <main>
   <section class="ask" id="ask" hidden>
     <h1>How has a place changed?</h1>
-    <p class="lead">Type a place. You get one cloud-free satellite picture for every year.</p>
+    <p class="lead">Type a place and see one satellite picture for every year.</p>
     <form id="form">
       <label for="place">Place</label>
       <div class="row">
@@ -39,19 +39,17 @@
                placeholder="Navi Mumbai International Airport" aria-describedby="place-help">
         <button class="main" id="go" type="submit">Make timelapse</button>
       </div>
-      <p class="help" id="place-help">A name with its city or country, or a point as latitude, longitude. Looked up in OpenStreetMap when you press the button.</p>
-      <p class="tries">Try
-        <button type="button" class="try">Navi Mumbai International Airport</button>
-        <button type="button" class="try">Lake Mead</button>
-        <button type="button" class="try">Gigafactory Texas</button>
-      </p>
+      <p class="help" id="place-help">If the name is a common one, add the city or country.</p>
+      <button type="button" class="link" id="here">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22"/></svg><span id="here-text">Use my location</span>
+      </button>
       <details>
-        <summary>Years, months, size and file</summary>
+        <summary>More options</summary>
         <div class="fields">
           <div><label for="from">First year</label><select id="from" name="from"></select></div>
           <div><label for="to">Last year</label><select id="to" name="to"><option value="">Latest finished</option></select></div>
-          <div><label for="months">Months of each year</label><select id="months" name="months"><option value="auto">Clearest three</option></select></div>
-          <div><label for="size">Width of the area</label>
+          <div><label for="months">Months to use</label><select id="months" name="months"><option value="auto">Clearest three</option></select></div>
+          <div><label for="size">Area across</label>
             <select id="size" name="size">
               <option value="auto">Fit the place</option><option value="4km">4 km</option><option value="6km">6 km</option><option value="8km">8 km</option>
               <option value="12km">12 km</option><option value="25km">25 km</option><option value="50km">50 km</option>
@@ -67,13 +65,14 @@
     <div class="working" id="working" hidden>
       <p id="stage" role="status"></p>
       <progress id="bar" max="100" value="0" aria-label="How far the timelapse is"></progress>
-      <p class="help">A new place takes one to three minutes, and a desert longer. The same place again takes seconds.</p>
+      <p id="matched" hidden></p>
+      <p class="help">Usually one to three minutes. You can do something else meanwhile: this tab's title shows how far it is.</p>
     </div>
   </section>
 
   <section class="hello" id="hello" hidden>
     <h1>Watch any place on Earth change</h1>
-    <p class="lead">One cloud-free satellite picture a year, from the European Sentinel-2 satellites. earthlapse is the free, open-source tool that makes them.</p>
+    <p class="lead">One satellite picture for every year. Pick a place below.</p>
   </section>
 
   <article class="viewer" id="viewer" hidden aria-labelledby="title">
@@ -82,11 +81,12 @@
       <p class="about" id="about"></p>
     </div>
     <div class="bar">
-      <p class="year"><strong id="year"></strong> <span id="season"></span></p>
       <div class="modes" role="group" aria-label="How to look at it">
         <button type="button" id="mode-years" aria-pressed="true">Every year</button>
         <button type="button" id="mode-pair" aria-pressed="false">Before and after</button>
       </div>
+      <button type="button" class="plain" id="share" hidden>Share</button>
+      <a class="plain" id="download" download hidden>Download</a>
     </div>
     <div class="frame">
     <div class="stage" id="stage-box">
@@ -95,6 +95,8 @@
         <img id="after" alt=""><img id="before" alt="">
         <div class="cut" id="cut" role="slider" tabindex="0" aria-label="How much of the earlier picture shows" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
       </div>
+      <p class="year"><strong id="year"></strong><span id="season"></span></p>
+      <p class="year later" id="later" hidden><strong id="year-later"></strong></p>
       <p class="loading" id="loading">Loading the pictures…</p>
     </div>
     <div class="under"><span id="scale-line"></span><span id="scale-text"></span><span id="credit"></span></div>
@@ -110,11 +112,12 @@
     </div>
     </div>
     <div class="rest">
-    <p class="help" id="detail"></p>
-    <div class="take" id="take" hidden>
-      <a class="main" id="download" download>Download</a>
-      <p class="help">Also saved in <span id="folder"></span></p>
-    </div>
+    <p class="help" id="left-out" hidden></p>
+    <details>
+      <summary>About these pictures</summary>
+      <p class="help" id="detail"></p>
+      <p class="help" id="saved" hidden>The file is also saved in <span id="folder"></span></p>
+    </details>
     </div>
   </article>
 
@@ -132,7 +135,14 @@
     <p>No account and no API key. It also works from the command line and from AI agents such as Claude Code: see <a href="https://github.com/supremeinferno/earthlapse#readme">the guide on GitHub</a>.</p>
   </section>
 
-  <p class="empty" id="empty" hidden>Your timelapse will show up here.</p>
+  <div class="empty" id="empty" hidden>
+    <p id="empty-text">Your timelapse will show up here. Try one of these:</p>
+    <div class="examples" id="examples">
+      <button type="button" data-place="Navi Mumbai International Airport"><strong>Navi Mumbai's new airport</strong><span>Hills and mangroves become a runway</span></button>
+      <button type="button" data-place="Lake Mead"><strong>Lake Mead</strong><span>A huge reservoir in the American desert</span></button>
+      <button type="button" data-place="Gigafactory Texas"><strong>Gigafactory Texas</strong><span>Tesla's factory goes up in open fields</span></button>
+    </div>
+  </div>
   <footer>
     <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></p>
   </footer>
