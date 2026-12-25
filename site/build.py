@@ -89,7 +89,7 @@ def main(wanted: list[str]) -> None:
             if not wanted or place[0] in wanted:
                 made[place[0]] = build(place, cache, Path(scratch))
     places = [{**made[place[0]], "short": place[2]} for place in PLACES if place[0] in made]
-    website = {"app": False, "globe": "./globe/globe.js", "search": "./search/worker.js", "places": places}
+    website = {"app": False, "globe": "./globe/globe.js", "search": "./search/worker.js", "video": "./video/video.js", "places": places}
     index.write_text(json.dumps(website, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 

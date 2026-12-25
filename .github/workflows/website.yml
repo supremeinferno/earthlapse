@@ -1,7 +1,7 @@
 name: website
 
-# https://supremeinferno.github.io/earthlapse/ is the page of `earthlapse web` next to the
-# pictures in site/, which site/build.py and site/globe.py make, and the search in site/search.
+# https://supremeinferno.github.io/earthlapse/ is the page of `earthlapse web` next to what is
+# in site/: the pictures that build.py and globe.py make there, the search and the video maker.
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir website
           cp src/earthlapse/page/* website/
-          cp -R site/globe site/search site/places site/places.json site/preview.jpg website/
+          cp -R site/globe site/search site/video site/places site/places.json site/preview.jpg website/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: website

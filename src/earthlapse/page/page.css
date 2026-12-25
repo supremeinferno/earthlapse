@@ -88,13 +88,15 @@ progress::-moz-progress-bar { background: var(--accent); }
 /* a timelapse */
 .viewer { --ratio: 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
 .about { margin: 6px 0 0; color: var(--soft); overflow-wrap: anywhere; text-wrap: pretty; }
-.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.bar, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .plain {
   display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 16px; font-size: 15px; font-weight: 600;
   color: var(--ink); text-decoration: none; background: var(--card); border: 1px solid var(--edge); border-radius: 8px;
 }
 .plain:hover { background: var(--line); }
 #share { min-width: 88px; }
+.actions .help { flex: 1 0 100%; margin: 0; overflow-wrap: anywhere; }
+.actions:not(:has(> :not([hidden]))) { display: none; } /* no gap where there is nothing, as in the app */
 .year {
   position: absolute; top: 12px; left: 12px; margin: 0; padding: 6px 12px 7px; display: flex; align-items: baseline; gap: 8px;
   color: #ffffff; background: rgb(0 0 0 / 0.72); border-radius: 8px; pointer-events: none;
@@ -185,6 +187,7 @@ footer p { margin: 0; }
   main { overflow-y: auto; }
   .viewer { display: block; }
   .bar { margin: 16px 0 8px; }
+  .actions { margin-bottom: 8px; }
   .year strong { font-size: 52px; }
   .frame, .empty { position: fixed; inset: 0 0 0 var(--side); display: flex; flex-direction: column; align-items: center; justify-content: center; }
   .frame { width: auto; max-width: none; padding: 20px 32px; }
@@ -194,7 +197,7 @@ footer p { margin: 0; }
   .examples button { font-size: 17px; }
 }
 @media (max-width: 560px) {
-  .modes { flex: 1 1 auto; }
+  .modes, .actions .plain { flex: 1 1 auto; }
   .modes button { flex: 1; padding: 0 8px; }
   .ticks.many span:nth-last-child(even) { display: none; }
   #credit { flex-basis: 100%; margin: 4px 0 0; }

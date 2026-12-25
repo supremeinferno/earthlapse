@@ -1,6 +1,7 @@
 """The page of `earthlapse web`, offline: the place lookup, the catalogue and the downloads are faked."""
 
 import http.client
+import inspect
 import io
 import json
 import re
@@ -19,6 +20,7 @@ import earthlapse.web as web
 from earthlapse.cli import build_parser
 from earthlapse.composite import NOT_GROUND, Composite
 from earthlapse.place import Area, PlaceNotFound, PlaceSearchFailed
+from earthlapse.render import save_mp4
 from earthlapse.timelapse import YearFrame
 
 AREA = Area("Test Place", 13.70, 52.36, 13.76, 52.40, found="Test Place, Brandenburg, Germany (industrial)")
@@ -285,3 +287,14 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)
+
+
+def test_the_websites_videos_keep_the_programs_timing():
+    data = json.loads((SITE / "places.json").read_text("utf-8"))
+    code = (SITE / data["video"]).read_text("utf-8")
+    timing = {name.lower(): float(value) for name, value in re.findall(r"\b(FPS|HOLD_S|FADE_S|LAST_HOLD_S) = ([\d.]+)", code)}
+    program = {name: parameter.default for name, parameter in inspect.signature(save_mp4).parameters.items()}
+    assert len(timing) == 4 and timing == {name: program[name] for name in timing}
+
+    workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
+    assert re.search(r"cp -R .*\bsite/video\b.* website/", workflow)

@@ -18,6 +18,8 @@ let globeFile = "";  // only the website has a globe to pick a place from: its s
 let globe = null;    // that globe, once it was needed
 let searchFile = ""; // and it makes new timelapses with its site/search/worker.js
 let search = null;   // the one it is making: { worker, found, linked }
+let videoFile = "";  // and it saves videos with its site/video/video.js, where the browser can make them
+let video = null;    // the one of the place on screen, being made or finished: { stop, file }
 
 function text(id, value) { $(id).textContent = value; }
 
@@ -53,6 +55,7 @@ $("theme").addEventListener("click", () => {
 
 function show(place, focus) {
   pause();
+  dropVideo();
   shown = place;
   at = 0; // the place before may have had more years than this one
   const [width, height] = place.shape;
@@ -98,6 +101,7 @@ function show(place, focus) {
     $("download").title = `${place.file.name}, ${place.file.megabytes} MB`;
     text("folder", place.file.folder);
   }
+  offerVideo();
   text("command", place.command || "");
 
   if (globe) globe.hide();
@@ -176,12 +180,17 @@ function pause() {
   $("play").setAttribute("aria-label", "Play");
 }
 
-function drawScale(place) {
+function scaleOf(place) { // a round length, about a fifth of the picture's width
   const across = place.size_km[0];
   let best = 0.1;
   for (const km of [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100]) if (km <= across / 5) best = km;
-  $("scale-line").style.width = `${(100 * best) / across}%`;
-  text("scale-text", best < 1 ? `${best * 1000} m` : `${best} km`);
+  return { part: best / across, label: best < 1 ? `${best * 1000} m` : `${best} km` };
+}
+
+function drawScale(place) {
+  const { part, label } = scaleOf(place);
+  $("scale-line").style.width = `${100 * part}%`;
+  text("scale-text", label);
 }
 
 // ---- before and after ----
@@ -267,6 +276,106 @@ $("share").addEventListener("click", async () => {
 });
 $("when").addEventListener("input", () => { pause(); go(Number($("when").value)); });
 
+// ---- a video to keep ----
+
+// The program behind `earthlapse web` has saved a file already: there, the Download link has it. On the website the browser
+// makes the video, if it can. That's why the buttons for it are made here.
+const saveVideo = extra("button", "save-video", "plain", "Save video");
+const shareVideo = extra("button", "share-video", "plain", "Share video");
+const videoNote = extra("p", "video-note", "help", "");
+videoNote.setAttribute("role", "status");
+$("share").after(saveVideo, shareVideo, videoNote);
+
+function extra(kind, id, look, words) {
+  const element = document.createElement(kind);
+  element.id = id;
+  element.className = look;
+  element.textContent = words;
+  element.hidden = true;
+  return element;
+}
+
+// Not every browser can pack H.264, the kind of video that all phones and chat apps play.
+async function canFilm() {
+  try { return (await VideoEncoder.isConfigSupported({ codec: "avc1.42e01f", width: 720, height: 848 })).supported; } catch { return false; }
+}
+
+function offerVideo() {
+  saveVideo.hidden = !videoFile || !shown || Boolean(shown.file) || shown.years.length < 2;
+}
+
+function dropVideo() { // another place, or none, is on screen now
+  if (video) video.stop.abort();
+  video = null;
+  saveVideo.textContent = "Save video";
+  shareVideo.hidden = saveVideo.hidden = true;
+  noteVideo("");
+}
+
+function noteVideo(message) {
+  videoNote.hidden = !message;
+  videoNote.textContent = message;
+}
+
+function filmOf(place) { // the pictures on screen, and what site/video/video.js writes around them
+  return {
+    pictures: images, title: place.title, years: place.years.map((y) => y.year), months: place.months, credit: place.credit, scale: scaleOf(place),
+    address: document.querySelector('meta[property="og:url"]').content.replace(/^https:\/\/|\/$/g, ""), font: getComputedStyle(document.body).fontFamily,
+  };
+}
+
+saveVideo.addEventListener("click", async () => {
+  if (video) return video.file && download(video.file); // or else it is being made
+  const place = shown, film = filmOf(place), mine = video = { stop: new AbortController(), file: null };
+  const tell = (part) => { if (video === mine) saveVideo.textContent = `Making it… ${Math.floor(100 * part)}%`; };
+  noteVideo("");
+  tell(0);
+  try {
+    const { makeVideo } = await import(videoFile);
+    await Promise.all(film.pictures.map((img) => img.decode()));
+    const made = await makeVideo(film, tell, mine.stop.signal);
+    if (video !== mine) return;
+    mine.file = new File([made], videoName(place), { type: "video/mp4" });
+  } catch {
+    if (video !== mine) return;
+    dropVideo();
+    offerVideo();
+    return noteVideo("The video couldn't be made. Reload the page to try again, or open it in another browser.");
+  }
+  saveVideo.textContent = "Save video";
+  // A phone has a menu that hands files to chat apps. It opens only for a press, and the one that began this is long ago: so
+  // that is a button of its own. Somebody's own location is theirs to keep, and nothing here suggests to share it.
+  const own = place.searched && !place.link;
+  const menu = !own && matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [mine.file] });
+  if (!menu) return download(mine.file);
+  shareVideo.hidden = false;
+  noteVideo(`The video is ready, ${megabytes(mine.file)}.`);
+});
+
+shareVideo.addEventListener("click", async () => {
+  try { await navigator.share({ files: [video.file] }); } catch { /* closed without sharing */ }
+});
+
+function download(file) {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(file);
+  link.download = file.name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 60000); // once it has been read
+  noteVideo(`Your browser is saving ${file.name}, ${megabytes(file)}.`);
+}
+
+function megabytes(file) { return `${(file.size / 1e6).toFixed(1)} MB`; }
+
+// Named as the program does it: navi-mumbai-international-airport_2017-2026_jan-apr_8.1km.mp4
+function videoName(place) {
+  const name = place.title.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+  const years = [place.years[0], place.years.at(-1)].map((y) => y.year).join("-");
+  return `${[...name].slice(0, 60).join("")}_${years}_${place.months.toLowerCase().replace("–", "-")}_${Number(place.size_km[0].toFixed(1))}km.mp4`;
+}
+
 for (const button of document.querySelectorAll(".copy")) {
   button.addEventListener("click", async () => {
     const code = button.parentElement.querySelector("code");
@@ -307,6 +416,7 @@ async function choose(place) {
 async function home() {
   const from = shown;
   pause();
+  dropVideo();
   shown = null;
   if (!search) document.title = TITLE;
   markCard(null);
@@ -694,8 +804,12 @@ async function start() {
     $("place").placeholder = "Your city, a lake, an airport";
     text("go", "Search");
     text("install-title", "On your own computer");
-    text("install-why", "The earthlapse program makes the same from the satellite's full files, and saves a video to share.");
+    text("install-why", "The earthlapse program makes the same from the satellite's full files, and saves GIFs too.");
   }
+  if (data.video) canFilm().then((can) => {
+    videoFile = can ? data.video : "";
+    offerVideo();
+  });
   $("empty").hidden = !data.app;
   drawCards();
   if (data.globe && has3d()) globeFile = data.globe;
