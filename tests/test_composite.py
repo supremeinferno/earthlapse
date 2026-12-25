@@ -1,7 +1,16 @@
+import http.server
+import itertools
+import re
+import threading
+
 import numpy as np
 import pytest
+import rasterio
+from rasterio.enums import Resampling
+from rasterio.transform import from_origin
 
 from earthlapse.composite import (
+    GDAL_OPTIONS,
     choose_passes,
     coarsen,
     ground_mask,
@@ -9,9 +18,57 @@ from earthlapse.composite import (
     median_composite,
     overlay,
     picture_from_bands,
+    read_on_grid,
     water_area,
     water_view,
 )
+from earthlapse.grid import make_grid
+from earthlapse.place import square_around
+
+
+def test_a_connection_that_goes_silent_is_asked_again(tmp_path, monkeypatch):
+    picture = tmp_path / "picture.tif"
+    noise = np.random.default_rng(1).integers(1, 255, (512, 512), np.uint8)
+    place = {"crs": "EPSG:32643", "transform": from_origin(632_000, 3_360_000, 10, 10)}
+    with rasterio.open(picture, "w", driver="GTiff", width=512, height=512, count=1, dtype="uint8", tiled=True, **place) as file:
+        file.write(noise, 1)
+    data, questions, over = picture.read_bytes(), itertools.count(1), threading.Event()
+
+    class Server(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            if next(questions) == 2:
+                over.wait(60)  # and never answers this one
+                return
+            first, last = map(int, re.match(r"bytes=(\d+)-(\d+)", self.headers["Range"]).groups())
+            piece = data[first : last + 1]
+            self.send_response(206)
+            self.send_header("Content-Range", f"bytes {first}-{first + len(piece) - 1}/{len(data)}")
+            self.send_header("Content-Length", str(len(piece)))
+            self.end_headers()
+            self.wfile.write(piece)
+
+        def do_HEAD(self):
+            self.send_response(200)
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Accept-Ranges", "bytes")
+            self.end_headers()
+
+        def log_message(self, *args):
+            pass
+
+    patience = int(GDAL_OPTIONS["GDAL_HTTP_LOW_SPEED_TIME"])
+    monkeypatch.setitem(GDAL_OPTIONS, "GDAL_HTTP_LOW_SPEED_TIME", str(patience // 20))
+    grid = make_grid(square_around(30.33, 76.40, 4_000, "Patiala"))
+    read = []
+    with http.server.ThreadingHTTPServer(("127.0.0.1", 0), Server) as server:
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        address = f"http://127.0.0.1:{server.server_port}/picture.tif"
+        work = threading.Thread(target=lambda: read.append(read_on_grid(address, grid, 10, Resampling.nearest, 1)), daemon=True)
+        work.start()
+        work.join(30)  # not without end, should the options stop working
+        over.set()
+        server.shutdown()
+    assert read and read[0].any() and next(questions) > 3
 
 
 def test_ground_mask_drops_a_cloud_and_grows_it():

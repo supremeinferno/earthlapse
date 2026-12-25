@@ -211,6 +211,20 @@ def build_years(
         return water_view(bands, coarsen(chosen_pass.mask, factor), ~coarsen(chosen_pass.scl != SNOW, factor))
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
+
+        def read_all(asset: str, jobs: list[tuple]) -> list[np.ndarray | None]:
+            """One asset for every job, whose last part is the scene. A slow connection drops some:
+            those are asked for once more."""
+
+            def read(job: tuple) -> np.ndarray | None:
+                return _read(job[-1], asset, grid, cache)
+
+            arrays = list(pool.map(_counted(read, progress), jobs))
+            missing = [i for i, array in enumerate(arrays) if array is None]
+            for i, array in zip(missing, pool.map(read, [jobs[i] for i in missing])):
+                arrays[i] = array
+            return arrays
+
         # 1. Which passes exist? One catalogue question per year (it's quick, and cached).
         started = time.time()
         if progress is not None:
@@ -223,7 +237,7 @@ def build_years(
         jobs = [(year, scene) for year in years for scene in found[year]]
         if progress is not None:
             progress.begin("checking cloud maps", len(jobs))
-        maps = list(pool.map(_counted(lambda job: _read(job[1], "scl", grid, cache), progress), jobs))
+        maps = read_all("scl", jobs)
         log(f"  checked their cloud maps ({time.time() - started:.0f}s)")
         tile_maps: dict[int, list[tuple[Scene, np.ndarray]]] = {year: [] for year in years}
         for (year, scene), scl in zip(jobs, maps):
@@ -246,9 +260,8 @@ def build_years(
         water_jobs = [(year, chosen_pass) for year in years for chosen_pass in chosen[year]] if water else []
         if progress is not None:
             progress.begin("downloading pictures", len(picture_jobs) + len(water_jobs))
-        reading = pool.map(_counted(lambda job: _read(job[2], "visual", grid, cache), progress), picture_jobs)
-        measuring = pool.map(_counted(measure, progress), water_jobs)  # both start now, side by side
-        pictures, water_views = list(reading), list(measuring)
+        measuring = pool.map(_counted(measure, progress), water_jobs)  # starts now, side by side with the pictures
+        pictures, water_views = read_all("visual", picture_jobs), list(measuring)
         extra = " and measured water in them" if water else ""
         log(f"  read {len(picture_jobs)} pictures{extra} ({time.time() - started:.0f}s)")
 
@@ -261,15 +274,7 @@ def build_years(
             started = time.time()
             if progress is not None:
                 progress.begin("downloading the full range of colours", len(picture_jobs))
-
-            def read_colour(job: tuple[int, int, Scene]) -> np.ndarray | None:
-                return _read(job[2], "colour", grid, cache)
-
-            bands = list(pool.map(_counted(read_colour, progress), picture_jobs))
-            # These are the biggest downloads, and a slow connection drops some: ask for those once more.
-            missing = [i for i, array in enumerate(bands) if array is None and pictures[i] is not None]
-            for i, array in zip(missing, pool.map(read_colour, [picture_jobs[i] for i in missing])):
-                bands[i] = array
+            bands = read_all("colour", picture_jobs)
 
             def full_range(i: int) -> np.ndarray | None:
                 return None if bands[i] is None or pictures[i] is None else picture_from_bands(bands[i], pictures[i])
@@ -291,7 +296,12 @@ def build_years(
     for year in years:
         frame = frames[year]
         if year not in blended:
-            frame.note = "no Sentinel-2 passes found" if not found[year] else "no clear view in any pass"
+            if not found[year]:
+                frame.note = "no Sentinel-2 passes found"
+            elif chosen[year] or not tile_maps[year]:
+                frame.note = "its pictures couldn't be downloaded, so try again"
+            else:
+                frame.note = "no clear view in any pass"
             continue
         passes, frame.composite = blended[year]
         frame.dates = sorted(p.date for p in passes)

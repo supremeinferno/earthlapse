@@ -50,6 +50,10 @@ GDAL_OPTIONS = {
     "GDAL_HTTP_MERGE_CONSECUTIVE_RANGES": "YES",
     "GDAL_HTTP_MAX_RETRY": "4",
     "GDAL_HTTP_RETRY_DELAY": "1",
+    # Seconds. Without these a connection that has gone silent is waited for without end; now it is
+    # given up, and the file is asked for again.
+    "GDAL_HTTP_CONNECTTIMEOUT": "20",
+    "GDAL_HTTP_LOW_SPEED_TIME": "20",
     "VSI_CACHE": "TRUE",
 }
 

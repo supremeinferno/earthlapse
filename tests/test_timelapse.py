@@ -58,7 +58,7 @@ class Stages(Progress):
 
 def build(monkeypatch, tmp_path, ground, failures=None):
     """Two years over one box: `ground` gives each year's red, green and blue values. The left tenth is dark road.
-    `failures` says how many times reading a year's bands fails before it works."""
+    `failures` says how many times reading something of a year fails before it works: {("visual", 2021): 1}."""
     failures = dict(failures or {})
     grid = make_grid(BOX)
     read = []
@@ -70,16 +70,16 @@ def build(monkeypatch, tmp_path, ground, failures=None):
     def fake_read(scene, asset, grid, cache):
         read.append(asset)
         shape = (grid.height, grid.width)
+        failure = asset, int(scene.date[:4])
+        if failures.get(failure, 0) > 0:
+            failures[failure] -= 1
+            return None
         if asset == "scl":
             return np.full(shape, 5, np.uint8)
         values = np.empty((3, *shape), np.uint16)
         values[:] = np.array(ground[int(scene.date[:4])])[:, None, None]
         values[:, :, : grid.width // 10] = 900
         if asset == "colour":
-            year = int(scene.date[:4])
-            if failures.get(year, 0) > 0:
-                failures[year] -= 1
-                return None
             return values + 1000  # like most files, with 1000 added
         return np.clip(1 + values * (254 / 2500), 0, 255).astype(np.uint8)
 
@@ -113,13 +113,21 @@ def test_one_bright_year_isnt_a_desert(monkeypatch, tmp_path):
     assert not any(frame.composite.full_range for frame in frames)
 
 
-def test_bands_a_slow_connection_dropped_are_asked_for_once_more(monkeypatch, tmp_path):
-    frames, _ = build(monkeypatch, tmp_path, {2020: SAND, 2021: SAND}, failures={2021: 1})
+@pytest.mark.parametrize("asset", ["scl", "visual", "colour"])
+def test_what_a_slow_connection_dropped_is_asked_for_once_more(monkeypatch, tmp_path, asset):
+    frames, _ = build(monkeypatch, tmp_path, {2020: SAND, 2021: SAND}, failures={(asset, 2021): 1})
     assert all(frame.composite.full_range for frame in frames)
+
+
+@pytest.mark.parametrize("asset", ["scl", "visual"])
+def test_a_year_that_couldnt_be_downloaded_doesnt_blame_the_clouds(monkeypatch, tmp_path, asset):
+    frames, _ = build(monkeypatch, tmp_path, {2020: TOWN, 2021: TOWN}, failures={(asset, 2021): 99})
+    assert frames[0].composite and not frames[1].composite
+    assert frames[1].note == "its pictures couldn't be downloaded, so try again"
 
 
 def test_if_one_years_bands_cant_be_read_no_year_uses_them(monkeypatch, tmp_path):
     # Khavda on a slow connection: three of eight years came out grey between brown ones.
-    frames, _ = build(monkeypatch, tmp_path, {2020: SAND, 2021: SAND}, failures={2021: 99})
+    frames, _ = build(monkeypatch, tmp_path, {2020: SAND, 2021: SAND}, failures={("colour", 2021): 99})
     assert [frame.composite.image[:, 5, -5].tolist() for frame in frames] == [[255, 255, 183]] * 2
     assert not any(frame.composite.full_range for frame in frames)
