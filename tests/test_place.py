@@ -65,7 +65,7 @@ def test_resolve_area_from_a_cached_place_makes_a_padded_square(tmp_path):
     cache = Cache(root=tmp_path)
     cache.put_json(
         "geocode",
-        make_key("nominatim-v2", "test airport"),
+        make_key("nominatim-v3", "test airport"),
         {"label": "Test Airport", "display_name": "Test Airport, Somewhere", "south": 18.98, "north": 19.0, "west": 73.04, "east": 73.09},
     )
     area, notes = resolve_area("Test Airport", None, None, "auto", cache)
@@ -85,7 +85,7 @@ def _cached_place(tmp_path, kind):
     cache = Cache(root=tmp_path)
     cache.put_json(
         "geocode",
-        make_key("nominatim-v2", "somewhere"),
+        make_key("nominatim-v3", "somewhere"),
         {"label": "Somewhere", "display_name": "Somewhere, Earth", "kind": kind, "south": 1.0, "north": 1.02, "west": 2.0, "east": 2.02},
     )
     return resolve_area("Somewhere", None, None, "auto", cache)[0]
@@ -104,6 +104,8 @@ MATCH = {
     "name": "Lake Mead",
     "display_name": "Lake Mead, Clark County, Nevada, United States",
     "type": "reservoir",
+    "lat": "36.21",
+    "lon": "-114.41",
     "boundingbox": ["35.9", "36.5", "-114.8", "-114.0"],
 }
 
@@ -126,6 +128,59 @@ def search(monkeypatch):
     monkeypatch.setattr(place, "_wait_turn", lambda: None)
     monkeypatch.delenv(place.SERVER_SETTING, raising=False)
     return asked, state
+
+
+def match(name, addresstype, lat, lon, km, display_name):
+    """One answer of the place search, a square of this many kilometres around the point."""
+    square = place.square_around(lat, lon, km * 1000, name)
+    box = [str(v) for v in (square.south, square.north, square.west, square.east)]
+    return {
+        "name": name, "addresstype": addresstype, "type": "administrative",
+        "lat": str(lat), "lon": str(lon), "boundingbox": box, "display_name": display_name,
+    }
+
+
+DISTRICT = match("Patiala", "state_district", 30.209, 76.340, 93, "Patiala, Punjab, India")
+CITY = match("Patiala", "city", 30.330, 76.401, 10, "Patiala, Patiala Tahsil, Patiala, Punjab, India")
+
+
+def test_a_district_gives_way_to_the_city_of_its_name(search, tmp_path):
+    asked, state = search
+    state["reply"] = [DISTRICT, CITY]
+    area, notes = resolve_area("Patiala", None, None, "auto", Cache(root=tmp_path))
+    assert notes == ["Found Patiala, Patiala Tahsil, Patiala, Punjab, India (administrative)"]
+    assert area.center == pytest.approx((30.330, 76.401)) and area.size_m()[1] == pytest.approx(13_000)
+    assert len(asked) == 1  # one question, as before
+
+
+@pytest.mark.parametrize(
+    "replies",
+    [
+        [DISTRICT],
+        [match("Kent", "ceremonial", 51.2, 0.72, 66, "Kent, England"), match("Kent", "city", 47.38, -122.23, 11, "Kent, Washington")],
+        [match("Utrecht", "municipality", 52.08, 5.10, 13, "Utrecht"), match("Utrecht", "city", 52.09, 5.12, 12, "Utrecht")],
+        [match("Delhi", "state", 28.63, 77.22, 53, "Delhi"), match("Delhi", "city", 28.63, 77.22, 53, "Delhi, Old Delhi")],
+        [match("Goa", "state", 15.30, 74.09, 116, "Goa"), match("Panaji", "city", 15.50, 73.83, 9, "Panaji, Goa")],
+        [match("Goa", "state", 15.30, 74.09, 116, "Goa"), match("Goa", "village", 15.31, 74.10, 2, "Goa, Goa")],
+    ],
+    ids=["no city", "a city elsewhere", "small enough", "a city as big", "another name", "a village"],
+)
+def test_otherwise_the_first_match_stands(search, tmp_path, replies):
+    _, state = search
+    state["reply"] = replies
+    assert geocode("somewhere", Cache(root=tmp_path))["display_name"] == replies[0]["display_name"]
+
+
+@pytest.mark.parametrize("size,side", [("auto", 25_000), ("40km", 40_000)])
+def test_a_city_too_big_to_show_is_shown_around_its_centre(search, tmp_path, size, side):
+    _, state = search
+    old_town = {"lat": "39.906", "lon": "116.391"}
+    state["reply"] = [match("Beijing", "city", 40.25, 116.46, 200, "Beijing, China") | old_town]
+    area, _ = resolve_area("Beijing", None, None, size, Cache(root=tmp_path / "a"))  # the middle is up in the mountains
+    assert area.center == pytest.approx((39.906, 116.391)) and area.size_m()[1] == pytest.approx(side)
+    state["reply"] = [MATCH]  # a lake stays in the middle of its outline
+    area, _ = resolve_area("Lake Mead", None, None, size, Cache(root=tmp_path / "b"))
+    assert area.center == pytest.approx((36.2, -114.4))
 
 
 def refusal(code, reason):

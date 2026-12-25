@@ -23,7 +23,7 @@ import earthlapse.pipeline as pipeline
 import earthlapse.web as web
 from earthlapse.cli import build_parser
 from earthlapse.composite import NOT_GROUND, Composite
-from earthlapse.place import Area, PlaceNotFound, PlaceSearchFailed
+from earthlapse.place import MATCHES, Area, PlaceNotFound, PlaceSearchFailed
 from earthlapse.render import save_mp4
 from earthlapse.timelapse import YearFrame
 
@@ -288,6 +288,7 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
     assert {int(kind) for kind in unclear.split(",")} == set(NOT_GROUND)
     around = re.compile(r"AROUND = (\d+)")
     assert around.search(code)[1] == around.search((SITE / data["globe"]).read_text("utf-8"))[1]
+    assert int(re.search(r'format: "jsonv2", limit: (\d+)', code)[1]) == MATCHES
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)

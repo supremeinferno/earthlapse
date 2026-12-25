@@ -83,6 +83,21 @@ function squareAround([lat, lon], side) {
   return [lon - across, lat - up, lon + across, lat + up].map((degrees) => Number(degrees.toFixed(6)));
 }
 
+// How wide a match of the place search is on the ground, in metres.
+function width({ boundingbox }) {
+  const [south, north, west, east] = boundingbox.map(Number);
+  return Math.max((east - west) * DEGREE * Math.cos(((south + north) / 2) * RAD), (north - south) * DEGREE);
+}
+
+// The first match, unless it is an area too big to show whole and a city or town of the same name lies in it:
+// “Patiala” is a district 93 km across before it is a city.
+function best([first, ...others]) {
+  if (!first || 1.3 * width(first) <= 25000) return first;
+  const [south, north, west, east] = first.boundingbox.map(Number);
+  const inside = ({ lat, lon }) => Number(lat) >= south && Number(lat) <= north && Number(lon) >= west && Number(lon) <= east;
+  return others.find((other) => ["city", "town"].includes(other.addresstype) && other.name === first.name && inside(other) && width(other) < width(first)) || first;
+}
+
 async function findPlace(order) {
   const typed = order.place.trim();
   const asked = order.size === "auto" ? 0 : 1000 * parseFloat(order.size);
@@ -93,12 +108,12 @@ async function findPlace(order) {
     return { title: order.title || center.join(", "), matched: null, center, side: asked || 6000, notes: [] };
   }
 
-  const top = (await lookUp(typed))[0];
+  const top = best(await lookUp(typed));
   if (!top) throw new Problem(`OpenStreetMap has no place called “${typed}”. Add the city or country, or type the point as latitude, longitude, for example 18.99, 73.07.`);
   const [south, north, west, east] = top.boundingbox.map(Number);
   const kind = (top.type || "").replaceAll("_", " ");
   const middle = [(south + north) / 2, (west + east) / 2];
-  const across = Math.max((east - west) * DEGREE * Math.cos(middle[0] * RAD), (north - south) * DEGREE);
+  const across = width(top);
   const place = { title: top.name || top.display_name.split(",")[0], matched: top.display_name + (kind && kind !== "yes" ? ` (${kind})` : ""), center: middle, notes: [] };
   if (asked) place.side = asked;
   else if (across < 500) place.side = 6000; // as good as a point
@@ -113,7 +128,7 @@ async function findPlace(order) {
 // OpenStreetMap's search is free, and all visitors of this site share one question a second on it. So: only when the
 // button is pressed, never while typing, and no question twice (operations.osmfoundation.org/policies/nominatim).
 async function lookUp(name) {
-  const url = `${PLACE_SEARCH}?${new URLSearchParams({ q: name, format: "jsonv2", limit: 1, "accept-language": "en" })}`;
+  const url = `${PLACE_SEARCH}?${new URLSearchParams({ q: name, format: "jsonv2", limit: 5, "accept-language": "en" })}`;
   let kept = null;
   try {
     kept = await caches.open("places");

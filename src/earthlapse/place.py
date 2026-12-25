@@ -22,6 +22,8 @@ NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 # release. This setting lets each user move; it can't move every copy at once.
 SERVER_SETTING = "EARTHLAPSE_NOMINATIM_URL"
 SEARCH_TIMEOUT_S = 30
+MATCHES = 5  # more than one, since the first isn't always the place that was meant: see _best
+CITIES = ("city", "town")  # as its answers call them
 # OpenStreetMap's geocoder asks every app to name itself in the User-Agent.
 USER_AGENT = f"earthlapse/{__version__} (open-source satellite timelapse tool)"
 
@@ -166,7 +168,7 @@ def _search(query: str) -> list:
     if not base.startswith(("https://", "http://")):
         raise PlaceSearchFailed(f"{SERVER_SETTING} has to be a web address starting with https://.", other)
     base = base.rstrip("?&")
-    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 1, "accept-language": "en"})
+    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": MATCHES, "accept-language": "en"})
     url = f"{base}{'&' if '?' in base else '?'}{params}"
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     slow = f"{server} didn't answer within {SEARCH_TIMEOUT_S} seconds."
@@ -195,9 +197,34 @@ def _search(query: str) -> list:
     return results
 
 
+def _outline(match: dict) -> Area:
+    south, north, west, east = (float(v) for v in match["boundingbox"])
+    return Area(match.get("name") or match["display_name"].split(",")[0], west, south, east, north)
+
+
+def _best(matches: list[dict]) -> dict:
+    """The first match, unless it is an area too big to show whole and a city or town of the same
+    name lies in it: "Patiala" is a district 93 km across before it is a city."""
+    first = matches[0]
+    area = _outline(first)
+    across = max(area.size_m())
+    if across * (1 + 2 * PADDING) <= MAX_SIDE_M:
+        return first
+    for match in matches[1:]:
+        if (
+            match.get("addresstype") in CITIES
+            and match.get("name") == first.get("name")
+            and area.south <= float(match["lat"]) <= area.north
+            and area.west <= float(match["lon"]) <= area.east
+            and max(_outline(match).size_m()) < across
+        ):
+            return match
+    return first
+
+
 def geocode(query: str, cache: Cache) -> dict:
     """Look a place name up in OpenStreetMap (Nominatim). Answers are cached, so each name is asked once."""
-    key = make_key("nominatim-v2", query.strip().lower())
+    key = make_key("nominatim-v3", query.strip().lower())
     hit = cache.get_json("geocode", key)
     if hit is not None:
         return hit
@@ -205,17 +232,19 @@ def geocode(query: str, cache: Cache) -> dict:
     results = _search(query)
     if not results:
         raise PlaceNotFound(f"OpenStreetMap doesn't know {query!r}. Try a fuller name, or --center LAT,LON")
-    top = results[0]
-    south, north, west, east = (float(v) for v in top["boundingbox"])
+    match = _best(results)
+    outline = _outline(match)
     hit = {
-        "label": top.get("name") or top["display_name"].split(",")[0],
-        "display_name": top["display_name"],
-        "kind": (top.get("type") or "").replace("_", " "),  # e.g. "aerodrome", "industrial"
-        "south": south,
-        "north": north,
-        "west": west,
-        "east": east,
+        "label": outline.label,
+        "display_name": match["display_name"],
+        "kind": (match.get("type") or "").replace("_", " "),  # e.g. "aerodrome", "industrial"
+        "south": outline.south,
+        "north": outline.north,
+        "west": outline.west,
+        "east": outline.east,
     }
+    if match.get("addresstype") in CITIES:
+        hit["heart"] = [float(match["lat"]), float(match["lon"])]
     cache.put_json("geocode", key, hit)
     return hit
 
@@ -239,9 +268,12 @@ def resolve_area(
     found = hit["display_name"] + (f" ({kind})" if kind and kind != "yes" else "")
     notes = [f"Found {found}"]
     outline = Area(hit["label"], hit["west"], hit["south"], hit["east"], hit["north"])
+    lat, lon = outline.center
+    fitting, note = fit_side(*outline.size_m())
+    if note and "heart" in hit:  # a city too big to show whole: the middle of its outline is often open country
+        lat, lon = hit["heart"]
     if side is None:
-        side, note = fit_side(*outline.size_m())
+        side = fitting
         if note:
             notes.append(note)
-    lat, lon = outline.center
     return replace(square_around(lat, lon, side, hit["label"]), found=found), notes
