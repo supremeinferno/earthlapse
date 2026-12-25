@@ -1,0 +1,47 @@
+name: earthlapse
+description: Put a satellite timelapse of your city on your GitHub profile. No account and no API key.
+author: Pranav Garg
+branding:
+  icon: globe
+  color: blue
+
+inputs:
+  place:
+    description: The name printed on the pictures, for example Patiala
+    required: true
+  center:
+    description: The middle of the area as latitude,longitude. Left out, OpenStreetMap is asked where the place is.
+  size:
+    description: The side of the square area, for example 12km. Left out, it fits the place.
+  months:
+    description: Which months of each year to use, for example 2-4. Left out, the three clearest.
+  from:
+    description: The first year, 2017 if left out
+  file:
+    description: Where to save the timelapse in your repository, a .webp or .gif
+    default: earthlapse.webp
+  width:
+    description: Its width in pixels
+    default: "480"
+  commit:
+    description: Set it to false to commit the timelapse and README.md in a step of your own
+    default: "true"
+
+runs:
+  using: composite
+  steps:
+    - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+      with:
+        enable-cache: false  # it would fill the cache of the repository that uses this
+    - run: uv run --locked --no-dev --project "$GITHUB_ACTION_PATH" python "$GITHUB_ACTION_PATH/action/run.py"
+      shell: bash
+      env:
+        PYTHONUNBUFFERED: "1"
+        INPUT_PLACE: ${{ inputs.place }}
+        INPUT_CENTER: ${{ inputs.center }}
+        INPUT_SIZE: ${{ inputs.size }}
+        INPUT_MONTHS: ${{ inputs.months }}
+        INPUT_FROM: ${{ inputs.from }}
+        INPUT_FILE: ${{ inputs.file }}
+        INPUT_WIDTH: ${{ inputs.width }}
+        INPUT_COMMIT: ${{ inputs.commit }}

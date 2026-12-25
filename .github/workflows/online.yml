@@ -24,3 +24,19 @@ jobs:
       - run: uv run --locked pytest -q -m network
         env:
           EARTHLAPSE_NETWORK_TESTS: "1"
+
+  action:
+    name: The GitHub action, as another repository uses it
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: earthlapse  # not the folder it works in, as anywhere else
+      - uses: ./earthlapse
+        with:
+          place: Patiala
+          commit: "false"
+      - run: |
+          python3 -c "webp = open('earthlapse.webp', 'rb').read(); assert webp[:4] == b'RIFF' and webp.count(b'ANMF') >= 9"  # a frame for each year
+          grep "Patiala from space" README.md
