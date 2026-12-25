@@ -72,6 +72,40 @@ This opens a page where you type a place, watch the download, step through the y
 
 The page runs on your computer and answers only your computer. Your timelapses stay there too, in `~/earthlapse`. Only the place name goes to OpenStreetMap, and the area to the satellite catalogue. If you know the point, type it as `18.99, 73.07` and nothing is looked up by name. **Use my location** does the same with the spot you are at, rounded to about 100 m, once your browser has asked you. `--port` picks the port, and `--no-browser` only prints the address. Ctrl+C in the terminal stops it.
 
+## On your GitHub profile
+
+A GitHub Action makes the timelapse of your city and puts it at the end of your profile's README. The [website](https://supremeinferno.github.io/earthlapse/) can fill in the file it needs: search for your city there, open **Put it on your GitHub profile** under the timelapse and type your username. GitHub opens with the file ready, and you press **Commit changes**.
+
+To do it by hand, add this file as `.github/workflows/earthlapse.yml` to the repository named after your username, with your own place in its last line:
+
+```yaml
+name: earthlapse
+on:
+  push:
+    paths: [.github/workflows/earthlapse.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  timelapse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: supremeinferno/earthlapse@v0
+        with:
+          place: Patiala
+```
+
+Committing it starts the first run, which takes about a minute. Then move the picture's line wherever you like in the README: later runs leave it there. To add the newest year once it is over, press **Run workflow** on the Actions tab.
+
+| Input | What it does |
+|---|---|
+| `place` | The place, looked up in OpenStreetMap. With a `center` it is only the title. |
+| `center`, `size`, `months`, `from` | The same as [on the command line](#usage), for example `center: 30.33,76.40` and `size: 12km`. |
+| `file` | Where to save the timelapse in the repository, a `.webp` or `.gif`. Default: `earthlapse.webp`. |
+| `width` | Its width in pixels. Default: 480. |
+| `commit` | `false` leaves the timelapse and the README uncommitted, for a step of your own. |
+
 ## Usage
 
 ```sh

@@ -1,6 +1,7 @@
 """The GitHub action, offline: action/run.py works in a real git repository, only the timelapse is faked."""
 
 import importlib.util
+import json
 import os
 import re
 import subprocess
@@ -9,6 +10,8 @@ from pathlib import Path
 import pytest
 
 from earthlapse.cli import build_parser
+from earthlapse.place import parse_center, parse_size
+from earthlapse.stac import parse_months
 
 ROOT = Path(__file__).parent.parent
 WEBSITE = "https://supremeinferno.github.io/earthlapse/"
@@ -160,3 +163,25 @@ def test_every_input_of_the_action_reaches_the_script():
     read = set(re.findall(r'"([A-Z]+)"', script))
     assert set(handed) <= read
     assert '"$GITHUB_ACTION_PATH/action/run.py"' in code  # a bare path would be looked for in the visitor's repository
+
+
+def test_the_workflow_files_we_show_fit_the_action():
+    page = (ROOT / "src" / "earthlapse" / "page" / "page.js").read_text("utf-8")
+    written = re.search(r"return `(# Puts .+?)`;", page, re.S)[1]
+    shown = re.search(r"```yaml\n(.+?)```", (ROOT / "README.md").read_text("utf-8"), re.S)[1]
+    parts = [re.sub(r"^#.*\n", "", file, flags=re.M).split("        with:\n") for file in (written, shown)]
+    assert parts[0][0] == parts[1][0] and "- uses: supremeinferno/earthlapse@v0\n" in parts[0][0]
+    for _, given in parts:
+        names = re.findall(r"^          (\w+): .+$", given, re.M)
+        assert names[0] == "place" and set(names) <= set(defaults()) and len(names) == len(given.splitlines())
+
+
+def test_the_website_can_write_the_file_for_each_of_its_places():
+    page = (ROOT / "src" / "earthlapse" / "page" / "page.js").read_text("utf-8")
+    parts = re.compile(re.search(r"const parts = /(timelapse .+)/\.exec", page)[1])
+    for place in json.loads((ROOT / "site" / "places.json").read_text("utf-8"))["places"]:
+        name, center, size, months, first = parts.search(place["command"]).groups()
+        assert not re.search(r"[^\w .,'()-]", name)  # nothing that means something to YAML or to GitHub
+        asked = build_parser().parse_args(["timelapse", f"--center={center}", f"--size={size}", f"--months={months}", f"--from={first}", name])
+        assert parse_center(asked.center) and parse_size(asked.size) and parse_months(asked.months)
+        assert int(first) == place["years"][0]["year"]

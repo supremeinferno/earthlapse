@@ -121,6 +121,19 @@
     </div>
     <div class="rest">
     <p class="help" id="left-out" hidden></p>
+    <details id="profile" hidden>
+      <summary>Put it on your GitHub profile</summary>
+      <form id="profile-form">
+        <label for="github-name">Your GitHub username</label>
+        <div class="row">
+          <input id="github-name" type="text" required maxlength="100" autocomplete="off" autocapitalize="none" spellcheck="false"
+                 pattern="\s*(@|(https?://)?(www\.)?github\.com/)?[A-Za-z0-9][\w\-]{0,38}(/.*)?\s*" title="Letters, digits and hyphens" aria-describedby="profile-help">
+          <button class="plain">Open GitHub</button>
+        </div>
+      </form>
+      <p class="help" id="profile-help">GitHub opens with a small file filled in. Press Commit changes there: GitHub then makes this timelapse and adds it to your profile's README, in about a minute.</p>
+      <p class="help" id="profile-new" role="status" hidden>If GitHub said 404, you have no profile README yet. <a id="profile-create" target="_blank" rel="noopener">Create one</a>, with Add README switched on, then press Open GitHub again.</p>
+    </details>
     <details>
       <summary>About these pictures</summary>
       <p class="help" id="detail"></p>

@@ -107,6 +107,7 @@ function show(place, focus) {
     text("folder", place.file.folder);
   }
   offerVideo();
+  offerProfile();
   text("command", place.command || "");
 
   if (globe) globe.hide();
@@ -380,6 +381,54 @@ function videoName(place) {
   const years = [place.years[0], place.years.at(-1)].map((y) => y.year).join("-");
   return `${[...name].slice(0, 60).join("")}_${years}_${place.months.toLowerCase().replace("–", "-")}_${Number(place.size_km[0].toFixed(1))}km.mp4`;
 }
+
+// ---- on somebody's GitHub profile ----
+
+// The file that makes a timelapse in the repository of a GitHub profile, with the action in action.yml. All it needs is in
+// the command for the terminal, whose name has nothing in it that means something to YAML or to GitHub.
+function workflowFor({ command }) {
+  const parts = /timelapse "(.+)" --center=(\S+) --size (\S+) --months (\S+) --from (\d+)$/.exec(command || "");
+  if (!parts) return "";
+  const [, place, center, size, months, from] = parts;
+  return `# Puts a satellite timelapse of ${place} into README.md, with https://github.com/supremeinferno/earthlapse
+# To add the newest year later: Actions, earthlapse, Run workflow.
+name: earthlapse
+on:
+  push:
+    paths: [.github/workflows/earthlapse.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  timelapse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: supremeinferno/earthlapse@v0
+        with:
+          place: "${place}"
+          center: "${center}"
+          size: "${size}"
+          months: "${months}"
+          from: "${from}"
+`;
+}
+
+function offerProfile() {
+  if (!$("profile")) return; // for ten minutes after an update the page may still be the one from before
+  $("profile").hidden = !website || isOwn(shown) || !workflowFor(shown);
+  $("profile-new").hidden = true;
+}
+
+if ($("profile")) $("profile-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = $("github-name").value.trim().replace(/^@|^(https?:\/\/)?(www\.)?github\.com\//i, "").split("/")[0];
+  // GitHub's own editor with a new file in it. HEAD stands for the main branch, whatever its name.
+  const file = `filename=.github/workflows/earthlapse.yml&value=${encodeURIComponent(workflowFor(shown))}`;
+  open(`https://github.com/${name}/${name}/new/HEAD?${file}`, "_blank", "noopener");
+  $("profile-create").href = `https://github.com/new?name=${name}&visibility=public`;
+  $("profile-new").hidden = false;
+});
 
 for (const button of document.querySelectorAll(".copy")) {
   button.addEventListener("click", async () => {
