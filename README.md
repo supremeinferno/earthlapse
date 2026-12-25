@@ -4,7 +4,7 @@
 
 **Watch any place on Earth change since 2017: one cloud-free satellite picture per year, from one command.**
 
-![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)
+[![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)](https://supremeinferno.github.io/earthlapse/navi-mumbai-airport/)
 
 ```sh
 earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
@@ -27,11 +27,13 @@ Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in
 
 ## More examples
 
+Click a picture to go through its years on the website.
+
 | | |
 |---|---|
-| ![Hunga Tonga-Hunga Ha'apai, 2017 to 2026: a volcanic island that mostly vanished in 2022](https://github.com/supremeinferno/earthlapse/raw/main/docs/hunga-tonga.webp) | ![Grand Ethiopian Renaissance Dam, 2019 to 2026: a reservoir fills a river valley](https://github.com/supremeinferno/earthlapse/raw/main/docs/gerd.webp) |
+| [![Hunga Tonga-Hunga Ha'apai, 2017 to 2026: a volcanic island that mostly vanished in 2022](https://github.com/supremeinferno/earthlapse/raw/main/docs/hunga-tonga.webp)](https://supremeinferno.github.io/earthlapse/hunga-tonga/) | [![Grand Ethiopian Renaissance Dam, 2019 to 2026: a reservoir fills a river valley](https://github.com/supremeinferno/earthlapse/raw/main/docs/gerd.webp)](https://supremeinferno.github.io/earthlapse/gerd/) |
 | **An island that vanished.** Hunga Tonga-Hunga Ha'apai, until the eruption of January 2022 left two fragments. | **A river becomes a lake.** The Blue Nile fills the reservoir behind the Grand Ethiopian Renaissance Dam, Africa's largest hydroelectric dam. |
-| ![La Palma, 2020 to 2026: lava from the 2021 eruption](https://github.com/supremeinferno/earthlapse/raw/main/docs/la-palma.webp) | ![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](https://github.com/supremeinferno/earthlapse/raw/main/docs/giga-berlin.webp) |
+| [![La Palma, 2020 to 2026: lava from the 2021 eruption](https://github.com/supremeinferno/earthlapse/raw/main/docs/la-palma.webp)](https://supremeinferno.github.io/earthlapse/la-palma/) | [![Tesla Gigafactory Berlin-Brandenburg, 2018 to 2026](https://github.com/supremeinferno/earthlapse/raw/main/docs/giga-berlin.webp)](https://supremeinferno.github.io/earthlapse/giga-berlin/) |
 | **A new lava field.** The 2021 eruption's lava across the west side of La Palma, in the Canary Islands. | **A factory in a forest.** Tesla's Gigafactory near Berlin, built in pine forest from 2020. |
 
 <details>

@@ -1,11 +1,15 @@
 """The page of `earthlapse web`, offline: the place lookup, the catalogue and the downloads are faked."""
 
 import http.client
+import html
 import inspect
 import io
 import json
 import re
 import shlex
+import shutil
+import subprocess
+import sys
 import threading
 import time
 import urllib.error
@@ -298,3 +302,39 @@ def test_the_websites_videos_keep_the_programs_timing():
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/video\b.* website/", workflow)
+
+
+def test_every_place_of_the_website_gets_a_page_of_its_own(tmp_path):
+    website = tmp_path / "website"
+    shutil.copytree(web.PAGE, website)
+    shutil.copy(SITE / "places.json", website)
+    subprocess.run([sys.executable, SITE / "pages.py", website], check=True)
+
+    first = (website / "index.html").read_text("utf-8")
+    assert first == (web.PAGE / "index.html").read_text("utf-8")
+    home = re.search(r'"og:url" content="([^"]+)"', first)[1]
+    assert f'WEBSITE = "{home.removeprefix("https://").rstrip("/")}"' in (web.PAGE / "page.js").read_text("utf-8")
+
+    places = json.loads((website / "places.json").read_text("utf-8"))["places"]
+    for place in places:
+        folder = website / place["id"]
+        code = (folder / "index.html").read_text("utf-8")
+        assert html.unescape(re.search(r"<title>(.+)</title>", code)[1]) == f"{place['page']} · earthlapse"
+        assert html.unescape(re.search(r'"og:title" content="(.+)"', code)[1]) == place["page"]
+        assert html.unescape(re.search(r'"og:description" content="(.+)"', code)[1]).startswith(place["story"])
+        assert re.search(r'"og:url" content="(.+)"', code)[1] == f"{home}{place['id']}/"
+        assert "canonical" not in code  # phones share that address, and it would stay when another place is opened
+
+        # The picture that chat apps show with the link: some leave a big one out.
+        picture = SITE / re.search(r'"og:image" content="(.+)"', code)[1].removeprefix(home)
+        assert picture.parent.name == place["id"] and picture.stat().st_size < 300_000
+        with Image.open(picture) as image:
+            assert (image.format, image.size) == ("JPEG", (1200, 630))
+
+        loaded = re.findall(r'(?:src|href)="((?!https:|data:)[^"?]+)', code)
+        assert sorted(loaded) == ["../", "../page.css", "../page.js"]
+        assert not (SITE / place["id"]).exists()  # its folder's name is free
+    assert len({place["page"] for place in places}) == len(places)
+
+    workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
+    assert re.search(r"cp -R .* website/\n +python3 site/pages\.py website\n", workflow)

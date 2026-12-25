@@ -1,7 +1,11 @@
 // The page of `earthlapse web`, and of the website. Both read places.json and picture files from
-// beside this page. A new timelapse is made by the program behind `earthlapse web`, or on the website
+// beside this script. A new timelapse is made by the program behind `earthlapse web`, or on the website
 // by a worker in the browser itself.
 "use strict";
+
+const HOME = new URL(".", document.currentScript.src).href; // where the files are: the address bar may show a folder in it
+const TITLE = "earthlapse: watch any place on Earth change";
+const WEBSITE = "supremeinferno.github.io/earthlapse"; // written on the videos it makes
 
 const $ = (id) => document.getElementById(id);
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -10,6 +14,7 @@ const still = matchMedia("(prefers-reduced-motion: reduce)");
 
 let places = [];     // finished timelapses, as web.py's place_data describes them
 let shown = null;    // the one on screen
+let fresh = null;    // the one just made, until something else is looked at: the tab says that it's ready
 let images = [];     // its pictures, in order of year
 let at = 0;          // which of them is showing
 let timer = 0;       // set while playing
@@ -94,7 +99,7 @@ function show(place, focus) {
   $("mode-pair").disabled = last === 0;
 
   $("download").hidden = $("saved").hidden = !place.file;
-  $("share").hidden = Boolean(place.file || (place.searched && !place.link)); // where there is an address that others can open
+  $("share").hidden = Boolean(place.file || isOwn(place)); // where there is an address that others can open
   if (place.file) {
     $("download").href = place.file.url;
     $("download").download = place.file.name;
@@ -111,6 +116,7 @@ function show(place, focus) {
   markCard(place);
   setMode("years");
   go(0);
+  if (!search) nameTab();
   if (focus) {
     $("title").focus({ preventScroll: true });
     $("viewer").scrollIntoView({ behavior: still.matches ? "auto" : "smooth", block: "start" });
@@ -260,7 +266,7 @@ document.addEventListener("keydown", (event) => { // anywhere but in a field or 
   event.preventDefault();
 });
 $("share").addEventListener("click", async () => {
-  const url = `${location.origin}${location.pathname}#${addressOf(shown)}`;
+  const url = addressOf(shown);
   if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone's own share menu
     try { await navigator.share({ title: `${shown.title}, year by year from space`, url }); } catch { /* closed without sharing */ }
     return;
@@ -269,7 +275,7 @@ $("share").addEventListener("click", async () => {
     await navigator.clipboard.writeText(url);
     text("share", "Copied");
   } catch { // not allowed here: put it where it can be copied by hand
-    history.replaceState(null, "", url);
+    setAddress(url);
     text("share", "Copy it from the address bar");
   }
   setTimeout(() => text("share", "Share"), 2000);
@@ -320,7 +326,7 @@ function noteVideo(message) {
 function filmOf(place) { // the pictures on screen, and what site/video/video.js writes around them
   return {
     pictures: images, title: place.title, years: place.years.map((y) => y.year), months: place.months, credit: place.credit, scale: scaleOf(place),
-    address: document.querySelector('meta[property="og:url"]').content.replace(/^https:\/\/|\/$/g, ""), font: getComputedStyle(document.body).fontFamily,
+    address: WEBSITE, font: getComputedStyle(document.body).fontFamily,
   };
 }
 
@@ -345,8 +351,7 @@ saveVideo.addEventListener("click", async () => {
   saveVideo.textContent = "Save video";
   // A phone has a menu that hands files to chat apps. It opens only for a press, and the one that began this is long ago: so
   // that is a button of its own. Somebody's own location is theirs to keep, and nothing here suggests to share it.
-  const own = place.searched && !place.link;
-  const menu = !own && matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [mine.file] });
+  const menu = !isOwn(place) && matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [mine.file] });
   if (!menu) return download(mine.file);
   shareVideo.hidden = false;
   noteVideo(`The video is ready, ${megabytes(mine.file)}.`);
@@ -398,11 +403,12 @@ function markCard(place) {
 
 // Somebody chose this place, in the list or on the globe.
 async function choose(place) {
+  if (place !== fresh) fresh = null;
   endSearch();
   problem("");
-  document.title = TITLE;
+  nameTab();
   const leaving = globeFile && !shown; // the globe is up: the Back button should lead to it again
-  history[leaving && !location.hash ? "pushState" : "replaceState"](null, "", `#${addressOf(place)}`);
+  setAddress(addressOf(place), leaving && !asked() ? "pushState" : "replaceState");
   if (leaving && globe) {
     markCard(place);
     const pictures = place.years.map((y) => { const img = new Image(); img.src = y.picture; return img; });
@@ -417,8 +423,8 @@ async function home() {
   const from = shown;
   pause();
   dropVideo();
-  shown = null;
-  if (!search) document.title = TITLE;
+  shown = fresh = null;
+  if (!search) nameTab();
   markCard(null);
   $("viewer").hidden = $("own").hidden = true;
   invite(true);
@@ -450,7 +456,7 @@ function has3d() { // and a graphics chip to draw it: without one the globe woul
 }
 
 function toGlobe() {
-  history.pushState(null, "", location.pathname + location.search);
+  setAddress(HOME, "pushState");
   return home();
 }
 
@@ -464,8 +470,9 @@ function drawCards() {
   $("places").hidden = places.length === 0;
   $("cards").replaceChildren(...places.map((place) => {
     const years = place.years.map((y) => y.year);
-    const card = document.createElement("button");
-    card.type = "button";
+    const card = document.createElement(isOwn(place) ? "button" : "a");
+    if (isOwn(place)) card.type = "button";
+    else card.href = addressOf(place); // so that it opens in a new tab as well, and search engines find it
     card.className = "card";
     card.dataset.id = place.id;
     card.setAttribute("aria-current", String(shown !== null && shown.id === place.id));
@@ -480,21 +487,62 @@ function drawCards() {
     span.className = "span";
     span.textContent = `${years.length > 1 ? `${years[0]} to ${years[years.length - 1]}` : years[0]}, ${place.months}`;
     card.append(img, what, span);
-    card.addEventListener("click", () => choose(place));
+    card.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return; // the browser's own ways to open a link
+      event.preventDefault();
+      choose(place);
+    });
     const item = document.createElement("li");
     item.append(card);
     return item;
   }));
 }
 
-// ---- the address of a place somebody searched for ----
+// ---- the address bar ----
+
+// The globe is at HOME. Each of the website's own places has a page there, which site/pages.py makes: HOME/the-line/. A
+// place somebody searched for has a link, HOME/#at=…, and a timelapse of the program its id, HOME/#….
+function addressOf(place) { return new URL(place.page ? `${place.id}/` : `#${place.link || place.id}`, HOME).href; }
+
+function isOwn(place) { return Boolean(place.searched && !place.link); } // somebody's own location: no address leads to it
+
+let address = location.href; // of what is on screen, or on its way
+
+function setAddress(url, how = "replaceState") {
+  history[how](null, "", url);
+  address = location.href;
+}
+
+// What the address bar asks for: a place's id, a link, or nothing.
+function asked() {
+  const page = /^([^/]+)\//.exec(location.pathname.slice(new URL(HOME).pathname.length));
+  return location.hash.slice(1) || (page ? page[1] : "");
+}
+
+// The place that it names, if it is in the list.
+function atAddress() {
+  const wanted = asked(), order = readLink(wanted);
+  return places.find((place) => (place.link || place.id) === (order ? linkTo(order) : wanted));
+}
+
+function openPlace(place) {
+  if (place.page) setAddress(addressOf(place)); // it may have been an old link, HOME/#the-line, or one that an app added to
+  if (place !== shown) show(place, false);
+}
+
+// The tab's title: how far the work is, what has just been made, or the place whose page is open.
+function nameTab(job) {
+  if (job) document.title = `${job.percent}% · earthlapse`;
+  else if (fresh) document.title = `Ready: ${fresh.title}`;
+  else document.title = shown && shown.page ? `${shown.page} · earthlapse` : TITLE;
+}
+
+// ---- the link of a place somebody searched for ----
 
 // It holds all it takes to make the timelapse again, in the browser of whoever opens it. The name comes last: where an
 // app cuts a long link short, it still leads to the right place.
 const POINT = /^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/;
 const FIRST_YEAR = 2017;
-
-function addressOf(place) { return place.link || place.id; }
 
 function linkTo({ place, size, months, from, to, title }) {
   const link = new URLSearchParams({ at: place.replace(" ", ""), size: parseFloat(size), months });
@@ -533,15 +581,9 @@ function cleanName(name) { // without what can't be seen, turns the text after i
   return /[\p{L}\p{N}]/u.test(letters) ? [...letters].slice(0, 80).join("").trim() : "";
 }
 
-// The place that the address bar names, if it is in the list.
-function atAddress() {
-  const address = location.hash.slice(1), order = readLink(address);
-  return places.find((place) => addressOf(place) === (order ? linkTo(order) : address));
-}
-
 // Finished timelapses stay in this browser for a week: a reload shows them again, and costs nothing.
 const KEPT = "timelapses-1", KEPT_MOST = 10, KEPT_MS = 7 * 24 * 3600 * 1000;
-const keptAs = (link) => new URL(`made?${link}`, document.baseURI).href;
+const keptAs = (link) => new URL(`made?${link}`, HOME).href;
 
 async function keep(place) {
   try {
@@ -561,8 +603,10 @@ async function recall(link) {
 }
 
 async function openLink(order) {
-  const { hash } = location, kept = await recall(linkTo(order));
-  if (location.hash !== hash) return; // it is another one's turn by now
+  const link = linkTo(order);
+  setAddress(addressOf({ link })); // as Share writes it, whatever an app has made of it
+  const { href } = location, kept = await recall(link);
+  if (location.href !== href) return; // it is another one's turn by now
   endSearch();
   problem("");
   if (kept) {
@@ -588,7 +632,6 @@ function explainLink() {
 
 // ---- making a new one ----
 
-const TITLE = document.title;
 const STOPPED = "earthlapse isn't answering. Start it again in the terminal with: earthlapse web";
 
 function problem(message) {
@@ -603,7 +646,7 @@ function working(job) {
   $("go").disabled = $("here").disabled = Boolean(job);
   $("examples").hidden = Boolean(job);
   text("empty-text", job ? "Your timelapse is on its way." : "Your timelapse will show up here. Try one of these:");
-  document.title = job ? `${job.percent}% · earthlapse` : TITLE;
+  nameTab(job);
   text("go", searchFile ? "Search" : job ? "Working…" : "Make timelapse");
   if (!job) return;
   const stage = job.stage.charAt(0).toUpperCase() + job.stage.slice(1);
@@ -699,7 +742,7 @@ function giveUp() {
 }
 
 $("stop").addEventListener("click", () => {
-  if (search.linked) history.replaceState(null, "", location.pathname + location.search); // a reload shouldn't start it again
+  if (search.linked) setAddress(HOME); // a reload shouldn't start it again
   giveUp();
   $("place").focus();
 });
@@ -710,10 +753,10 @@ function list(place) {
 }
 
 function add(place) {
+  fresh = place;
   list(place);
   if (searchFile) choose(place);
   else show(place, true);
-  document.title = `Ready: ${place.title}`;
 }
 
 $("form").addEventListener("submit", async (event) => {
@@ -734,7 +777,7 @@ $("form").addEventListener("submit", async (event) => {
   } catch (error) {
     return problem(error instanceof TypeError ? STOPPED : error.message);
   }
-  history.replaceState(null, "", `#${job.id}`); // reloading the page picks the work up again
+  setAddress(`${HOME}#${job.id}`); // reloading the page picks the work up again
   follow(job);
 });
 
@@ -782,14 +825,18 @@ function invite(onGlobe) {
 async function start() {
   let data;
   try {
-    data = await (await fetch("places.json")).json();
+    data = await (await fetch(new URL("places.json", HOME))).json();
   } catch {
     $("hello").hidden = false;
     return text("hello", "The list of places couldn't be loaded. Reload the page to try again.");
   }
+  for (const place of data.places) {
+    for (const y of place.years) y.picture = new URL(y.picture, HOME).href;
+    if (place.thumb) place.thumb = new URL(place.thumb, HOME).href;
+  }
   website = !data.app;
   places = website ? data.places : [...data.places].reverse();
-  if (data.search && window.Worker && window.OffscreenCanvas) searchFile = data.search;
+  if (data.search && window.Worker && window.OffscreenCanvas) searchFile = new URL(data.search, HOME).href;
   $("ask").hidden = $("osm").hidden = !data.app && !searchFile;
   $("hello").hidden = $("install").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
@@ -813,8 +860,8 @@ async function start() {
   $("empty").hidden = !data.app;
   drawCards();
   if (data.globe && has3d()) globeFile = data.globe;
-  const wanted = location.hash.slice(1), place = atAddress(), order = searchFile && readLink(wanted);
-  if (place) return show(place, false);
+  const wanted = asked(), place = atAddress(), order = searchFile && readLink(wanted);
+  if (place) return openPlace(place);
   if (order) return openLink(order);
   if (website) {
     explainLink();
@@ -823,19 +870,21 @@ async function start() {
   if (wanted) { // reloaded while it was being made
     const response = await fetch(`timelapses/${encodeURIComponent(wanted)}`);
     if (response.ok) return follow(await response.json());
-    history.replaceState(null, "", location.pathname);
+    setAddress(HOME);
   }
   $("place").focus();
 }
 
-addEventListener("hashchange", () => {
+addEventListener("popstate", () => { // Back, Forward, or an address that was typed or pasted
+  if (location.href === address) return;
+  address = location.href;
+  fresh = null;
   problem("");
   if (search && search.linked) giveUp(); // the link that started it is gone from the address bar
-  const place = atAddress(), order = searchFile && readLink(location.hash.slice(1));
+  const place = atAddress(), order = searchFile && readLink(asked());
   if (place) {
-    if (place === shown) return;
-    endSearch();
-    show(place, false);
+    if (place !== shown) endSearch();
+    openPlace(place);
   } else if (order) {
     openLink(order);
   } else {
@@ -843,4 +892,5 @@ addEventListener("hashchange", () => {
     explainLink();
   }
 });
+document.querySelector(".name").href = HOME; // whatever folder the address bar shows
 start();

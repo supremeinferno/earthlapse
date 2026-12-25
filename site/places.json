@@ -100,7 +100,8 @@
    "thumb": "places/navi-mumbai-airport/thumb.webp",
    "story": "Mangroves and hills become a runway and a terminal. Flights began on 25 December 2025.",
    "command": "uvx earthlapse timelapse \"Navi Mumbai International Airport\" --center=18.99,73.07 --size 8km --months 1-4 --from 2017",
-   "short": "Navi Mumbai's airport"
+   "short": "Navi Mumbai's airport",
+   "page": "Navi Mumbai International Airport from space, 2017 to 2026"
   },
   {
    "id": "the-line",
@@ -177,7 +178,8 @@
    "thumb": "places/the-line/thumb.webp",
    "story": "The planned 170 km city was announced in January 2021. Digging starts in 2022, and later water stands in the trench.",
    "command": "uvx earthlapse timelapse \"The Line, Saudi Arabia\" --center=28.100,35.205 --size 11.6km --months 3-5 --from 2020",
-   "short": "The Line"
+   "short": "The Line",
+   "page": "The Line in Saudi Arabia from space, 2020 to 2026"
   },
   {
    "id": "hunga-tonga",
@@ -275,7 +277,8 @@
    "thumb": "places/hunga-tonga/thumb.webp",
    "story": "A volcanic island in the Pacific, until the eruption of January 2022 left two fragments.",
    "command": "uvx earthlapse timelapse \"Hunga Tonga-Hunga Ha'apai\" --center=-20.545,-175.393 --size 6km --months 7-9 --from 2017",
-   "short": "Hunga Tonga"
+   "short": "Hunga Tonga",
+   "page": "The island of Hunga Tonga from space, 2017 to 2026"
   },
   {
    "id": "stargate-abilene",
@@ -345,7 +348,8 @@
    "thumb": "places/stargate-abilene/thumb.webp",
    "story": "Open land in Texas becomes OpenAI's Stargate data centre.",
    "command": "uvx earthlapse timelapse \"Stargate data centre, Abilene\" --center=32.4987,-99.7862 --size 6km --months 8-10 --from 2021",
-   "short": "Stargate, Texas"
+   "short": "Stargate, Texas",
+   "page": "OpenAI's Stargate data centre in Texas from space, 2021 to 2026"
   },
   {
    "id": "gerd",
@@ -429,7 +433,8 @@
    "thumb": "places/gerd/thumb.webp",
    "story": "The Blue Nile fills the reservoir behind Africa's largest hydroelectric dam.",
    "command": "uvx earthlapse timelapse \"Grand Ethiopian Renaissance Dam\" --center=11.190,35.150 --size 30km --months 1-3 --from 2019",
-   "short": "Nile dam, Ethiopia"
+   "short": "Nile dam, Ethiopia",
+   "page": "The Grand Ethiopian Renaissance Dam from space, 2019 to 2026"
   },
   {
    "id": "egypt-new-capital",
@@ -527,7 +532,8 @@
    "thumb": "places/egypt-new-capital/thumb.webp",
    "story": "A new city goes up in the desert east of Cairo.",
    "command": "uvx earthlapse timelapse \"New capital, Egypt\" --center=30.010,31.740 --size 24km --months 3-5 --from 2017",
-   "short": "Egypt's new capital"
+   "short": "Egypt's new capital",
+   "page": "Egypt's new capital from space, 2017 to 2026"
   },
   {
    "id": "la-palma",
@@ -604,7 +610,8 @@
    "thumb": "places/la-palma/thumb.webp",
    "story": "Lava from the 2021 eruption covers part of the island's west side.",
    "command": "uvx earthlapse timelapse \"La Palma, Canary Islands\" --center=28.610,-17.900 --size 9km --months 6-8 --from 2020",
-   "short": "La Palma"
+   "short": "La Palma",
+   "page": "La Palma's lava from space, 2020 to 2026"
   },
   {
    "id": "giga-berlin",
@@ -695,7 +702,8 @@
    "thumb": "places/giga-berlin/thumb.webp",
    "story": "Tesla's factory near Berlin, built in pine forest from 2020.",
    "command": "uvx earthlapse timelapse \"Gigafactory Berlin-Brandenburg\" --center=52.396,13.795 --size 6km --months 7-9 --from 2018",
-   "short": "Giga Berlin"
+   "short": "Giga Berlin",
+   "page": "Tesla's Gigafactory Berlin from space, 2018 to 2026"
   }
  ]
 }

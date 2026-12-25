@@ -2,6 +2,7 @@ name: website
 
 # https://supremeinferno.github.io/earthlapse/ is the page of `earthlapse web` next to what is
 # in site/: the pictures that build.py and globe.py make there, the search and the video maker.
+# pages.py then gives each place a page of its own.
 on:
   push:
     branches: [main]
@@ -33,6 +34,7 @@ jobs:
           mkdir website
           cp src/earthlapse/page/* website/
           cp -R site/globe site/search site/video site/places site/places.json site/preview.jpg website/
+          python3 site/pages.py website
       - uses: actions/upload-pages-artifact@v5
         with:
           path: website
