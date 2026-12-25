@@ -1,6 +1,7 @@
 import http.server
 import itertools
 import re
+import socketserver
 import threading
 
 import numpy as np
@@ -32,11 +33,13 @@ def test_a_connection_that_goes_silent_is_asked_again(tmp_path, monkeypatch):
     place = {"crs": "EPSG:32643", "transform": from_origin(632_000, 3_360_000, 10, 10)}
     with rasterio.open(picture, "w", driver="GTiff", width=512, height=512, count=1, dtype="uint8", tiled=True, **place) as file:
         file.write(noise, 1)
-    data, questions, over = picture.read_bytes(), itertools.count(1), threading.Event()
+    data, questions = picture.read_bytes(), itertools.count(1)
+    silent, over = threading.Event(), threading.Event()
 
     class Server(http.server.BaseHTTPRequestHandler):
         def do_GET(self):
             if next(questions) == 2:
+                silent.set()
                 over.wait(60)  # and never answers this one
                 return
             first, last = map(int, re.match(r"bytes=(\d+)-(\d+)", self.headers["Range"]).groups())
@@ -60,15 +63,18 @@ def test_a_connection_that_goes_silent_is_asked_again(tmp_path, monkeypatch):
     monkeypatch.setitem(GDAL_OPTIONS, "GDAL_HTTP_LOW_SPEED_TIME", str(patience // 20))
     grid = make_grid(square_around(30.33, 76.40, 4_000, "Patiala"))
     read = []
-    with http.server.ThreadingHTTPServer(("127.0.0.1", 0), Server) as server:
+    # On GitHub's Macs, looking up a name or an address can take half a minute. So this is not an HTTPServer,
+    # which looks up its own, the address is one that needs no lookup, and the clock starts at the silence.
+    with socketserver.ThreadingTCPServer(("127.0.0.1", 0), Server) as server:
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        address = f"http://127.0.0.1:{server.server_port}/picture.tif"
+        address = f"http://localhost:{server.server_address[1]}/picture.tif"
         work = threading.Thread(target=lambda: read.append(read_on_grid(address, grid, 10, Resampling.nearest, 1)), daemon=True)
         work.start()
+        asked = silent.wait(100)
         work.join(30)  # not without end, should the options stop working
         over.set()
         server.shutdown()
-    assert read and read[0].any() and next(questions) > 3
+    assert asked and read and read[0].any() and next(questions) > 3
 
 
 def test_ground_mask_drops_a_cloud_and_grows_it():
