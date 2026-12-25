@@ -302,6 +302,10 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
     around = re.compile(r"AROUND = (\d+)")
     assert around.search(code)[1] == around.search((SITE / data["globe"]).read_text("utf-8"))[1]
     assert int(re.search(r'format: "jsonv2", limit: (\d+)', code)[1]) == MATCHES
+    # Whoever hears of a search is named at the foot of the page.
+    foot = (web.PAGE / "index.html").read_text("utf-8").partition("<footer>")[2]
+    hosts = re.findall(r'^const \w+ = "https://([^/"]+)', code, re.M)
+    assert len(hosts) == 5 and not [host for host in hosts if ".".join(host.split(".")[-2:]) not in foot]
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)

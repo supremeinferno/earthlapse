@@ -66,6 +66,7 @@ function show(place, focus) {
   const [width, height] = place.shape;
   text("title", place.title);
   text("about", place.story || about(place));
+  offerArticle(place);
   text("credit", place.credit);
   text("detail", detail(place));
   text("left-out", leftOut(place));
@@ -139,6 +140,15 @@ function about(place) {
   if (!place.matched) return `Around ${place.center.map((degrees) => degrees.toFixed(3)).join(", ")}`;
   const parts = place.matched.replace(/ \([^()]*\)$/, "").split(", ").filter((part) => part !== place.title && !/^[\d\s-]+$/.test(part));
   return parts.slice(-2).join(", ");
+}
+
+// To the Wikipedia article about a place somebody searched for. Its title shows it when that is another place of the name.
+function offerArticle({ wikipedia }) {
+  if (!$("article")) return; // for ten minutes after an update the page may still be the one from before
+  $("article").hidden = !wikipedia;
+  if (!wikipedia) return;
+  $("article").href = `https://en.wikipedia.org/wiki/${encodeURIComponent(wikipedia.replaceAll(" ", "_"))}`;
+  text("article", `${wikipedia} on Wikipedia`);
 }
 
 function detail(place) {
@@ -625,14 +635,15 @@ function nameTab(job) {
 // ---- the link of a place somebody searched for ----
 
 // It holds all it takes to make the timelapse again, in the browser of whoever opens it. The name comes last: where an
-// app cuts a long link short, it still leads to the right place.
+// app cuts a long link short, it still leads to the right place. Before it, the place's number in Wikidata, for its article.
 const POINT = /^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/;
 const FIRST_YEAR = 2017;
 
-function linkTo({ place, size, months, from, to, title }) {
+function linkTo({ place, size, months, from, to, title, wiki }) {
   const link = new URLSearchParams({ at: place.replace(" ", ""), size: parseFloat(size), months });
   if (from !== FIRST_YEAR) link.set("from", from);
   if (to) link.set("to", to);
+  if (wiki) link.set("wiki", wiki);
   if (title !== place) link.set("place", title);
   return link.toString().replaceAll("%2C", ",");
 }
@@ -657,6 +668,7 @@ function readLink(address) {
     months: months[0] >= 1 && months[0] <= months[1] && months[1] <= 12 ? months.join("-") : "auto",
     from,
     to: year("to", from, null),
+    wiki: (/^Q[1-9]\d{0,11}$/.exec(link.get("wiki")) || [null])[0],
     linked: true,
   };
 }

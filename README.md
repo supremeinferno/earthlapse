@@ -234,7 +234,7 @@ Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Eart
 
 Place names are looked up with Nominatim, OpenStreetMap's free search server (© OpenStreetMap contributors). Its [usage policy](https://operations.osmfoundation.org/policies/nominatim/) allows at most one search a second for everyone using earthlapse together, so earthlapse remembers each answer and asks about a name only once on each computer. If the server turns earthlapse away, give the area with `--center` or `--bbox`, which needs no search, or set `EARTHLAPSE_NOMINATIM_URL` to the search address of another Nominatim server.
 
-On the website, the pictures of a place you search for are cut out of the same Copernicus data by [Microsoft's Planetary Computer](https://planetarycomputer.microsoft.com/), and your browser makes the timelapse and the video from them.
+On the website, the pictures of a place you search for are cut out of the same Copernicus data by [Microsoft's Planetary Computer](https://planetarycomputer.microsoft.com/), and your browser makes the timelapse and the video from them. The link to the place's Wikipedia article comes from [Wikidata](https://www.wikidata.org/).
 
 The globe on the website is NASA's Blue Marble (NASA Earth Observatory) under the clouds of 22 September 2026, drawn with [three.js](https://threejs.org) (MIT). We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).
 

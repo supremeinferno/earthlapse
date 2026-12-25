@@ -13,6 +13,7 @@ const CATALOGUE = "https://planetarycomputer.microsoft.com/api/stac/v1/search";
 const CUTTER = "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox";
 const COLLECTION = "sentinel-2-l2a";
 const PLACE_SEARCH = "https://nominatim.openstreetmap.org/search";
+const ARTICLES = "https://www.wikidata.org/w/api.php";
 const EARTH = "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -105,7 +106,7 @@ async function findPlace(order) {
   if (point) {
     const center = [Number(point[1]), Number(point[2])];
     if (Math.abs(center[0]) > 90 || Math.abs(center[1]) > 180) throw new Problem("That point is off the map. Latitude comes first, then longitude, for example 18.99, 73.07.");
-    return { title: order.title || center.join(", "), matched: null, center, side: asked || 6000, notes: [] };
+    return { title: order.title || center.join(", "), matched: null, center, side: asked || 6000, notes: [], wiki: order.wiki || null };
   }
 
   const top = best(await lookUp(typed));
@@ -115,6 +116,7 @@ async function findPlace(order) {
   const middle = [(south + north) / 2, (west + east) / 2];
   const across = width(top);
   const place = { title: top.name || top.display_name.split(",")[0], matched: top.display_name + (kind && kind !== "yes" ? ` (${kind})` : ""), center: middle, notes: [] };
+  place.wiki = /^Q[1-9]\d{0,11}$/.test(top.extratags?.wikidata) ? top.extratags.wikidata : null;
   if (asked) place.side = asked;
   else if (across < 500) place.side = 6000; // as good as a point
   else place.side = Math.min(25000, Math.max(4000, 1.3 * across));
@@ -128,7 +130,7 @@ async function findPlace(order) {
 // OpenStreetMap's search is free, and all visitors of this site share one question a second on it. So: only when the
 // button is pressed, never while typing, and no question twice (operations.osmfoundation.org/policies/nominatim).
 async function lookUp(name) {
-  const url = `${PLACE_SEARCH}?${new URLSearchParams({ q: name, format: "jsonv2", limit: 5, "accept-language": "en" })}`;
+  const url = `${PLACE_SEARCH}?${new URLSearchParams({ q: name, format: "jsonv2", limit: 5, "accept-language": "en", extratags: 1 })}`;
   let kept = null;
   try {
     kept = await caches.open("places");
@@ -147,6 +149,20 @@ async function lookUp(name) {
   }
   if (kept) await kept.put(url, response.clone()).catch(() => { /* full: then not */ });
   return response.json();
+}
+
+// The title of the English Wikipedia article about a place, or null. OpenStreetMap gives the place's number in Wikidata,
+// which knows its articles in all languages. Nothing waits for this for long: without an answer there is just no link.
+async function article(wiki) {
+  if (!wiki) return null;
+  const question = { action: "wbgetentities", ids: wiki, props: "sitelinks", sitefilter: "enwiki", format: "json", origin: "*" };
+  try {
+    const response = await fetch(`${ARTICLES}?${new URLSearchParams(question)}`, { signal: AbortSignal.timeout(10000) });
+    const [item] = Object.values((await response.json()).entities);
+    return item.sitelinks.enwiki.title;
+  } catch {
+    return null;
+  }
 }
 
 // The ground around the place for the globe, sharper than the globe's own picture.
@@ -466,6 +482,7 @@ async function make(order) {
   const known = { id: `search-${order.private ? "my-location" : center.join(",")}`, searched: true, title: place.title, matched: place.matched, center };
   postMessage({ found: known });
   sendGround(center).catch(() => { /* then the globe is just less sharp there */ });
+  const wikipedia = article(place.wiki);
 
   tell("looking for the clearest months", 3);
   const reach = () => { throw unreachable(order); };
@@ -542,7 +559,8 @@ async function make(order) {
   const plain = place.title.replace(/[\u2010-\u2015]/g, "-").replace(/[\u2018\u2019]/g, "'").replace(/[^\p{L}\p{M}\p{N} .,'()-]/gu, "").replace(/^[\s-]+/, "").trim();
   return {
     ...known,
-    used: { place: center.join(", "), size: `${kilometres}km`, months: months.join("-") }, // all that a link to it needs, with the years
+    wikipedia: await wikipedia,
+    used: { place: center.join(", "), size: `${kilometres}km`, months: months.join("-"), wiki: place.wiki }, // all that a link to it needs, with the years
     lost,
     size_km: [kilometres, kilometres],
     pixel_m: side / (2 * half),
