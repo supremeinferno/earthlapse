@@ -1,6 +1,7 @@
 # earthlapse
 
 [![tests](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml/badge.svg)](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml)
+[![earthlapse on Glama: MCP server score](https://glama.ai/mcp/servers/supremeinferno/earthlapse/badges/score.svg)](https://glama.ai/mcp/servers/supremeinferno/earthlapse)
 
 **Watch any place on Earth change since 2017: one cloud-free satellite picture per year, from one command.**
 
