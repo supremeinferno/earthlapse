@@ -1,9 +1,14 @@
-"""Make the pictures the website shows: `uv run python site/build.py`, or with ids to redo only those.
+"""Make the pictures the website shows: `uv run python site/build.py`, or with ids to redo only those. After a change to
+history.json or to the words below, `uv run python site/build.py words` writes them without making a picture again.
 
 The website is the page of `earthlapse web` (src/earthlapse/page) next to the files written here:
 places.json, and in places/<id>/ one small picture per year and the one that chat apps show with a link to
 the place. The globe to pick a place from is in globe/. .github/workflows/website.yml puts them together, and
 site/pages.py gives each place its page. To add a place, add it to PLACES, then run this and site/globe.py again.
+
+history.json, which is written by hand, tells what is behind each year's picture, and where that was read. A line belongs
+to the first picture that shows it: what happened after a year's months goes to the next year. Without a source it says
+only what can be seen.
 """
 
 import json
@@ -115,6 +120,7 @@ def preview(name: str, title: str, first: int) -> None:
 
 def main(wanted: list[str]) -> None:
     index = HERE / "places.json"
+    history = json.loads((HERE / "history.json").read_text("utf-8"))
     made = {place["id"]: place for place in json.loads(index.read_text("utf-8"))["places"]} if index.exists() else {}
     cache = Cache()
     with tempfile.TemporaryDirectory() as scratch:
@@ -122,8 +128,11 @@ def main(wanted: list[str]) -> None:
             if not wanted or place[0] in wanted:
                 made[place[0]] = build(place, cache, Path(scratch))
     places = [
-        {**made[name], "short": short, "page": f"{called} from space, {first} to {LAST}"}
-        for name, _, short, _, _, _, first, _, called in PLACES
+        {
+            **made[name], "story": story, "short": short, "page": f"{called} from space, {first} to {LAST}",
+            "history": history.get(name, []),
+        }
+        for name, _, short, _, _, _, first, story, called in PLACES
         if name in made
     ]
     website = {"app": False, "globe": "./globe/globe.js", "search": "./search/worker.js", "video": "./video/video.js", "places": places}
@@ -131,4 +140,4 @@ def main(wanted: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main(sys.argv[1:])  # "words" is no place, so nothing is made

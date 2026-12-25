@@ -263,6 +263,19 @@ def test_every_picture_the_website_lists_is_there():
     assert listed == {path.relative_to(SITE).as_posix() for path in (SITE / "places").rglob("*.webp")}
 
 
+def test_the_website_tells_what_happened_in_every_year():
+    """Written by hand in site/history.json; site/build.py copies it into places.json, which the page reads."""
+    history = json.loads((SITE / "history.json").read_text("utf-8"))
+    places = json.loads((SITE / "places.json").read_text("utf-8"))["places"]
+    assert {place["id"]: place["history"] for place in places} == history, "run: uv run python site/build.py words"
+    for place in places:
+        assert [line["year"] for line in place["history"]] == [y["year"] for y in place["years"]], place["id"]
+        for line in place["history"]:
+            assert line["text"].endswith(".") and len(line["text"]) <= 140, line
+            assert not re.search(r"\d (km|m|°C|million|billion|hectares)\b", line["text"]), f"these could be split over two lines: {line}"
+            assert ("source" in line) == ("url" in line) and line.get("url", "https://").startswith("https://"), line
+
+
 def test_the_website_has_everything_its_globe_loads():
     data = json.loads((SITE / "places.json").read_text("utf-8"))
     script = SITE / data["globe"]

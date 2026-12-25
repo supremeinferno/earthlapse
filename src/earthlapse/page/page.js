@@ -108,6 +108,7 @@ function show(place, focus) {
   }
   offerVideo();
   offerProfile();
+  tellHistory(place);
   text("command", place.command || "");
 
   if (globe) globe.hide();
@@ -164,8 +165,43 @@ function go(index) {
   $("when").value = at;
   $("when").setAttribute("aria-valuetext", y.year);
   [...$("ticks").children].forEach((tick, i) => tick.classList.toggle("on", i === at));
+  markHistory(y.year);
   text("year", y.year);
   text("season", shown.months);
+}
+
+// ---- what happened, year by year ----
+
+// What is behind the pictures of a place that the website has ready, with links to where it was read. Each line belongs to
+// the first picture that shows it: what happened after a year's months is in the next one.
+function tellHistory(place) {
+  if (!$("history")) return; // for ten minutes after an update the page may still be the one from before
+  const lines = place.history || [];
+  $("history").hidden = !lines.length;
+  $("history-years").replaceChildren(...lines.map(({ year, text: told, source, url }) => {
+    const line = document.createElement("li"), button = document.createElement("button"), words = document.createElement("p");
+    line.dataset.year = year;
+    button.type = "button";
+    button.textContent = year;
+    button.title = `Show ${year}`;
+    button.addEventListener("click", () => {
+      setMode("years");
+      go(place.years.findIndex((y) => y.year === year));
+      $("stage-box").scrollIntoView({ behavior: still.matches ? "auto" : "smooth", block: "nearest" }); // on a phone it is further up
+    });
+    words.append(told);
+    if (url) {
+      const link = document.createElement("a");
+      Object.assign(link, { href: url, target: "_blank", rel: "noopener", textContent: source });
+      words.append(" ", link);
+    }
+    line.append(button, words);
+    return line;
+  }));
+}
+
+function markHistory(year) {
+  for (const line of document.querySelectorAll("#history-years li")) line.classList.toggle("on", line.dataset.year === String(year));
 }
 
 function play() {

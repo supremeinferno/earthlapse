@@ -28,7 +28,7 @@ Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in
 
 ## More examples
 
-Click a picture to go through its years on the website.
+Click a picture to go through its years on the website, and to read what happened in each one, with a link to the source.
 
 | | |
 |---|---|
