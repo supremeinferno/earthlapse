@@ -302,10 +302,11 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
     around = re.compile(r"AROUND = (\d+)")
     assert around.search(code)[1] == around.search((SITE / data["globe"]).read_text("utf-8"))[1]
     assert int(re.search(r'format: "jsonv2", limit: (\d+)', code)[1]) == MATCHES
-    # Whoever hears of a search is named at the foot of the page.
+    # Whoever hears of a search is named at the foot of the page, and about/ says what each of them gets.
     foot = (web.PAGE / "index.html").read_text("utf-8").partition("<footer>")[2]
+    more = (SITE / "pages" / "about.html").read_text("utf-8").partition('id="searches"')[2].partition("</dl>")[0]
     hosts = re.findall(r'^const \w+ = "https://([^/"]+)', code, re.M)
-    assert len(hosts) == 5 and not [host for host in hosts if ".".join(host.split(".")[-2:]) not in foot]
+    assert len(hosts) == 5 and not [host for host in hosts for text in (foot, more) if ".".join(host.split(".")[-2:]) not in text]
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)
@@ -322,14 +323,49 @@ def test_the_websites_videos_keep_the_programs_timing():
     assert re.search(r"cp -R .*\bsite/video\b.* website/", workflow)
 
 
-def test_every_place_of_the_website_gets_a_page_of_its_own(tmp_path):
-    website = tmp_path / "website"
-    shutil.copytree(web.PAGE, website)
-    shutil.copy(SITE / "places.json", website)
-    subprocess.run([sys.executable, SITE / "pages.py", website], check=True)
+@pytest.fixture(scope="module")
+def website(tmp_path_factory):
+    """The website as .github/workflows/website.yml puts it together, without the pictures."""
+    folder = tmp_path_factory.mktemp("built").resolve() / "website"
+    shutil.copytree(web.PAGE, folder)
+    shutil.copy(SITE / "places.json", folder)
+    subprocess.run([sys.executable, SITE / "pages.py", folder], check=True)
+    return folder
 
+
+def test_the_website_starts_with_the_page_of_earthlapse_web(website):
+    pattern, first = ((folder / "index.html").read_text("utf-8") for folder in (web.PAGE, website))
+    main = re.compile(r"<main>.+</main>", re.S)
+    assert main.search(first)[0] == main.search(pattern)[0].replace('id="hello" hidden', 'id="hello"')
+    assert '<body data-view="home">' in first and "data-view" not in pattern and "popover" not in pattern
+
+
+def test_every_page_of_the_website_has_all_it_needs(website):
+    pages = {path.parent.name: path for path in website.rglob("index.html")}
+    assert pages.keys() >= {"places", "profile", "install", "about", website.name}
+    titles = set()
+    for name, path in pages.items():
+        code = path.read_text("utf-8")
+        titles.add(re.search(r"<title>(.+)</title>", code)[1])
+        assert code.index("theme.js") < code.index("page.css") < code.index("site.css"), name
+        for address in re.findall(r'(?:src|href)="((?!https:|data:)[^"]+)"', code):
+            file, _, part = address.partition("#")
+            leads = (path.parent / file.partition("?")[0]).resolve() if file else path
+            if leads.is_dir():
+                leads /= "index.html"
+            if not leads.exists():
+                leads = SITE / leads.relative_to(website)  # a picture
+            assert leads.exists() and (not part or f'id="{part}"' in leads.read_text("utf-8")), f"{name}: {address}"
+        # A page asks nobody but this website itself, except for the main branch of a profile.
+        asks = re.search(r"connect-src ([^;]+);", code)[1]
+        assert asks == ("'self' https://api.github.com" if name == "profile" else "'self'"), name
+        here = [name] if name in ("places", "profile", "install", "about") else []
+        assert re.findall(r'href="\.\./(\w+)/" aria-current="page"', code) == here
+    assert len(titles) == len(pages)
+
+
+def test_every_place_of_the_website_gets_a_page_of_its_own(website):
     first = (website / "index.html").read_text("utf-8")
-    assert first == (web.PAGE / "index.html").read_text("utf-8")
     home = re.search(r'"og:url" content="([^"]+)"', first)[1]
     assert f'WEBSITE = "{home.removeprefix("https://").rstrip("/")}"' in (web.PAGE / "page.js").read_text("utf-8")
 
@@ -349,8 +385,8 @@ def test_every_place_of_the_website_gets_a_page_of_its_own(tmp_path):
         with Image.open(picture) as image:
             assert (image.format, image.size) == ("JPEG", (1200, 630))
 
-        loaded = re.findall(r'(?:src|href)="((?!https:|data:)[^"?]+)', code)
-        assert sorted(loaded) == ["../", "../page.css", "../page.js"]
+        listed = (website / "places" / "index.html").read_text("utf-8")
+        assert f'href="../{place["id"]}/"' in listed and f'src="../places/{place["id"]}/preview.jpg"' in listed
         assert not (SITE / place["id"]).exists()  # its folder's name is free
     assert len({place["page"] for place in places}) == len(places)
 

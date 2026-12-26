@@ -1,0 +1,50 @@
+<title>Run earthlapse on your own computer</title>
+<meta name="description" content="The free earthlapse program makes satellite timelapses in your browser, from the command line, or for an AI agent such as Claude Code. No account and no API key.">
+<main class="page">
+  <h1>On your own computer</h1>
+  <p class="lead">The earthlapse program makes the same timelapses from the satellite's full files, and saves them as MP4, GIF or WebP. It's free, with no account and no API key.</p>
+  <nav class="jump" aria-label="On this page"><a href="#page">In your browser</a><a href="#commands">Command line</a><a href="#agents">AI agents</a><a href="#github">GitHub</a></nav>
+  <section class="way" id="page">
+    <div>
+      <h2>In your browser</h2>
+      <p>With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, one line opens a page where you type a place and watch it being made. The page runs on your computer, and your timelapses stay there.</p>
+      <div class="code"><code>uvx earthlapse@latest web</code><button type="button" class="copy">Copy</button></div>
+    </div>
+    <img src="../app.webp" width="1280" height="880" loading="lazy" alt="The page: a search box, and Navi Mumbai's airport in 2026 above a slider for the years">
+  </section>
+  <section class="way" id="commands">
+    <div>
+      <h2>From the command line</h2>
+      <p>You need Python 3.11 or newer.</p>
+      <div class="code"><code>uv tool install earthlapse</code><button type="button" class="copy">Copy</button></div>
+      <p>Then name a place:</p>
+      <div class="code"><code>earthlapse timelapse "Lake Mead" --out lake-mead.mp4</code><button type="button" class="copy">Copy</button></div>
+      <p>It can also measure the open water of each year in km². <a href="https://github.com/supremeinferno/earthlapse#usage">All options</a></p>
+    </div>
+  </section>
+  <section class="way" id="agents">
+    <div>
+      <h2>For an AI agent</h2>
+      <p>Ask "how was Navi Mumbai's new airport built?", and the agent makes the timelapse and looks at every year before it answers. earthlapse speaks MCP, the protocol that lets agents use tools. Install it as above, then add it.</p>
+      <h3>Claude Code</h3>
+      <div class="code"><code>claude mcp add earthlapse -- earthlapse mcp</code><button type="button" class="copy">Copy</button></div>
+      <h3>Codex, in ~/.codex/config.toml</h3>
+      <div class="code"><code>[mcp_servers.earthlapse]
+command = "earthlapse"
+args = ["mcp"]</code><button type="button" class="copy">Copy</button></div>
+      <h3>Cursor, Claude Desktop and others, in their MCP settings</h3>
+      <div class="code"><code>{
+  "mcpServers": {
+    "earthlapse": { "command": "earthlapse", "args": ["mcp"] }
+  }
+}</code><button type="button" class="copy">Copy</button></div>
+    </div>
+  </section>
+  <section class="way" id="github">
+    <div>
+      <h2>On GitHub</h2>
+      <p>A GitHub Action puts the timelapse of your city on your profile. This website fills in the file for you.</p>
+      <p><a class="main" href="./profile/">Put it on your profile</a></p>
+    </div>
+  </section>
+</main>

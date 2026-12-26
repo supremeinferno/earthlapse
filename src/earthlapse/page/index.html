@@ -66,6 +66,8 @@
         </div>
       </details>
     </form>
+    <p class="recent" id="recent" hidden>Yours:</p>
+    <p class="all" id="all" hidden><a href="./places/">See places that changed</a></p>
     <p class="problem" id="problem" role="alert" hidden></p>
     <div class="working" id="working" tabindex="-1" hidden>
       <p id="stage" role="status"></p>
@@ -81,7 +83,7 @@
   <article class="viewer" id="viewer" hidden aria-labelledby="title">
     <div class="head">
       <button type="button" class="link" id="to-globe" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to the globe
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span id="to-globe-text">Back to the globe</span>
       </button>
       <h2 id="title" tabindex="-1"></h2>
       <p class="about" id="about"></p>
@@ -119,6 +121,7 @@
     </div>
     <div class="actions">
       <button type="button" class="plain" id="share" hidden>Share</button>
+      <a class="plain" id="to-profile" hidden>Put it on your GitHub profile</a>
     </div>
     <section class="history" id="history" hidden aria-labelledby="history-title">
       <h3 id="history-title">Year by year</h3>
@@ -126,41 +129,23 @@
     </section>
     <div class="rest">
     <p class="help" id="left-out" hidden></p>
-    <details id="profile" hidden>
-      <summary>Put it on your GitHub profile</summary>
-      <form id="profile-form">
-        <label for="github-name">Your GitHub username</label>
-        <div class="row">
-          <input id="github-name" type="text" required maxlength="100" autocomplete="off" autocapitalize="none" spellcheck="false"
-                 pattern="\s*(@|(https?://)?(www\.)?github\.com/)?[A-Za-z0-9][\w\-]{0,38}(/.*)?\s*" title="Letters, digits and hyphens" aria-describedby="profile-help">
-          <button class="plain">Open GitHub</button>
-        </div>
-      </form>
-      <p class="help" id="profile-help">GitHub opens with a small file filled in. Press Commit changes there: GitHub then makes this timelapse and adds it to your profile's README, in about a minute.</p>
-      <p class="help" id="profile-new" role="status" hidden>If GitHub said 404, you have no profile README yet. <a id="profile-create" target="_blank" rel="noopener">Create one</a>, with Add README switched on, then press Open GitHub again.</p>
-    </details>
     <details>
       <summary>About these pictures</summary>
       <p class="help" id="detail"></p>
       <p class="help" id="saved" hidden>The file is also saved in <span id="folder"></span></p>
     </details>
+    <details id="own" hidden>
+      <summary>Make it on your own computer</summary>
+      <p class="help">With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this makes the same from the satellite's full files:</p>
+      <div class="code"><code id="command"></code><button type="button" class="copy">Copy</button></div>
+    </details>
     </div>
+    <a class="next" id="next" hidden><img id="next-picture" alt=""><span><small>Next place</small><span id="next-name"></span></span></a>
   </article>
 
   <section class="places" id="places" hidden>
     <h2 id="places-title"></h2>
     <ul id="cards"></ul>
-  </section>
-
-  <section class="install" id="install" hidden>
-    <h2 id="install-title">Any other place</h2>
-    <p><span id="install-why">earthlapse runs on your own computer.</span> With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed, this opens a page like this one, with a search box:</p>
-    <div class="code"><code>uvx earthlapse@latest web</code><button type="button" class="copy">Copy</button></div>
-    <div id="own">
-      <p>Or make the one shown here from the command line:</p>
-      <div class="code"><code id="command"></code><button type="button" class="copy">Copy</button></div>
-    </div>
-    <p>No account and no API key. It also works from the command line and from AI agents such as Claude Code: see <a href="https://github.com/supremeinferno/earthlapse#readme">the guide on GitHub</a>.</p>
   </section>
 
   <div class="empty" id="empty" hidden>
@@ -172,7 +157,7 @@
     </div>
   </div>
   <footer>
-    <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span><span id="cutter" hidden> The place you search for, or your location if you use it, goes to <a href="https://planetarycomputer.microsoft.com/">Microsoft's Planetary Computer</a> for the satellite pictures and to <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA's GIBS</a> for the ground on the globe. A place found by its name is also looked up in <a href="https://www.wikidata.org/">Wikidata</a>, for its Wikipedia article.</span></p>
+    <p>Pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span><span id="cutter" hidden> A search goes to <a href="https://planetarycomputer.microsoft.com/">Microsoft's Planetary Computer</a>, <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA's GIBS</a> and <a href="https://www.wikidata.org/">Wikidata</a>. <a href="./about/#searches">What each of them gets</a></span></p>
   </footer>
   <noscript><p>This page needs JavaScript.</p></noscript>
 </main>

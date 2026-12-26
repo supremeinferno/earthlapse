@@ -166,7 +166,6 @@ export function makeGlobe(places, choose, before) {
   let seen = 1;          // how much of it is on the screen: on a phone it can be scrolled away
   let last = 0;          // when the last frame was drawn
   let active = null;     // the pin under the pointer, or of the card under it
-  let aim = null;        // the pin to turn to, because its card is pointed at
   let drag = null;       // the finger or mouse that turns it
   let dragged = false;   // it has moved, so letting go isn't a click
   let touch = false;
@@ -252,9 +251,6 @@ export function makeGlobe(places, choose, before) {
     } else {
       if (drag && dragged) {
         wait = now + 2500;
-      } else if (aim) {
-        view.lat = towards(view.lat, clamp(aim.place.center[0], -40, 40), 5);
-        view.lon = towards(view.lon, view.lon + shortest(view.lon, aim.place.center[1]), 5);
         wait = now + 800;
       } else if (Math.abs(push) > 1) {
         view.lon += push * passed;
@@ -355,7 +351,6 @@ export function makeGlobe(places, choose, before) {
 
   // The way from here to a place: further round the Earth takes a little longer.
   function way(pin, high) {
-    aim = null;
     push = 0;
     point(pin);
     box.classList.add("flying");
@@ -390,7 +385,6 @@ export function makeGlobe(places, choose, before) {
 
   function rise() {
     stop();
-    aim = null;
     point(null);
     if (!three || box.hidden) return;
     flight = { up: true, from: { ...view }, lat: FRONT.lat - view.lat, lon: 0, high: size.high, start: performance.now(), ms: still.matches ? 1 : 1300 };
@@ -401,7 +395,6 @@ export function makeGlobe(places, choose, before) {
     clearTimeout(leaving);
     box.classList.remove("leaving");
     stop();
-    aim = null;
     point(null);
     if (from) pinFor(from); // a place from a link may have been opened before the globe knew it
     box.hidden = false;
@@ -493,23 +486,6 @@ export function makeGlobe(places, choose, before) {
     const pin = near(event);
     if (pin) choose(pin.place);
   });
-
-  // Pointing at a card in the list, or reaching it with Tab, turns the globe to its place.
-  const cards = document.getElementById("cards");
-  let soon = 0;
-  const turnTo = (card) => {
-    clearTimeout(soon);
-    soon = setTimeout(() => {
-      if (flight || box.hidden) return;
-      aim = card ? pins.find((pin) => pin.place.id === card.dataset.id) : null;
-      point(aim);
-      wake();
-    }, card ? 120 : 300);
-  };
-  cards.addEventListener("pointerover", (event) => { if (event.pointerType === "mouse") turnTo(event.target.closest(".card")); });
-  cards.addEventListener("pointerleave", (event) => { if (event.pointerType === "mouse") turnTo(null); });
-  cards.addEventListener("focusin", (event) => { if (event.target.matches(":focus-visible")) turnTo(event.target.closest(".card")); });
-  cards.addEventListener("focusout", () => turnTo(null));
 
   function drawSpin() {
     spin.classList.toggle("on", turning);

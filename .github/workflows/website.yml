@@ -2,11 +2,11 @@ name: website
 
 # https://supremeinferno.github.io/earthlapse/ is the page of `earthlapse web` next to what is
 # in site/: the pictures that build.py and globe.py make there, the search and the video maker.
-# pages.py then gives each place a page of its own.
+# pages.py then makes the website's other pages: one for each place, and those in site/pages/.
 on:
   push:
     branches: [main]
-    paths: ["site/**", "src/earthlapse/page/**", ".github/workflows/website.yml"]
+    paths: ["site/**", "src/earthlapse/page/**", "docs/web.webp", ".github/workflows/website.yml"]
   workflow_dispatch:
 
 permissions:

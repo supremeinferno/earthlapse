@@ -15,7 +15,7 @@ Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in
 
 **[Try it on the website](https://supremeinferno.github.io/earthlapse/)**, with nothing to install: type a place, or pick one on the globe, move the slider through the years or compare before and after, and share the link or save a video.
 
-[![The website: a search box and a list of places, beside a globe with the places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
+[![The website: a search box, beside a globe with places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
 
 ## In plain words
 
@@ -74,7 +74,7 @@ The page runs on your computer and answers only your computer. Your timelapses s
 
 ## On your GitHub profile
 
-A GitHub Action makes the timelapse of your city and puts it at the end of your profile's README. The [website](https://supremeinferno.github.io/earthlapse/) can fill in the file it needs: search for your city there, open **Put it on your GitHub profile** under the timelapse and type your username. GitHub opens with the file ready, and you press **Commit changes**.
+A GitHub Action makes the timelapse of your city and puts it at the end of your profile's README. The [website](https://supremeinferno.github.io/earthlapse/) can fill in the file it needs: search for your city there, press **Put it on your GitHub profile** under the timelapse and type your username. GitHub opens with the file ready, and you press **Commit changes**.
 
 To do it by hand, add this file as `.github/workflows/earthlapse.yml` to the repository named after your username, with your own place in its last line:
 

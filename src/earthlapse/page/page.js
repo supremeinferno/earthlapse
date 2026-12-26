@@ -35,6 +35,9 @@ function option(value, label) {
   return o;
 }
 
+// The address bar changes without the page being loaded again, and then a link such as ./places/ would lead somewhere else.
+for (const link of document.links) link.href = String(link.href);
+
 // ---- white or black ----
 
 function theme() { return document.documentElement.dataset.theme || "light"; }
@@ -109,12 +112,14 @@ function show(place, focus) {
   }
   offerVideo();
   offerProfile();
+  offerNext(place);
   tellHistory(place);
   text("command", place.command || "");
 
   if (globe) globe.hide();
-  $("viewer").hidden = $("own").hidden = false;
-  $("to-globe").hidden = !globeFile;
+  $("viewer").hidden = false;
+  $("own").hidden = !website || !place.command;
+  setView();
   $("empty").hidden = true;
   markCard(place);
   setMode("years");
@@ -428,53 +433,24 @@ function videoName(place) {
   return `${[...name].slice(0, 60).join("")}_${years}_${place.months.toLowerCase().replace("–", "-")}_${Number(place.size_km[0].toFixed(1))}km.mp4`;
 }
 
-// ---- on somebody's GitHub profile ----
+// ---- more to do with it, on the website ----
 
-// The file that makes a timelapse in the repository of a GitHub profile, with the action in action.yml. All it needs is in
-// the command for the terminal, whose name has nothing in it that means something to YAML or to GitHub.
-function workflowFor({ command }) {
-  const parts = /timelapse "(.+)" --center=(\S+) --size (\S+) --months (\S+) --from (\d+)$/.exec(command || "");
-  if (!parts) return "";
-  const [, place, center, size, months, from] = parts;
-  return `# Puts a satellite timelapse of ${place} into README.md, with https://github.com/supremeinferno/earthlapse
-# To add the newest year later: Actions, earthlapse, Run workflow.
-name: earthlapse
-on:
-  push:
-    paths: [.github/workflows/earthlapse.yml]
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  timelapse:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: supremeinferno/earthlapse@v0
-        with:
-          place: "${place}"
-          center: "${center}"
-          size: "${size}"
-          months: "${months}"
-          from: "${from}"
-`;
-}
-
+// Another page there, profile/, puts the timelapse on somebody's GitHub profile.
 function offerProfile() {
-  if (!$("profile")) return; // for ten minutes after an update the page may still be the one from before
-  $("profile").hidden = !website || isOwn(shown) || !workflowFor(shown);
-  $("profile-new").hidden = true;
+  if (!$("to-profile")) return; // for ten minutes after an update the page may still be the one from before
+  $("to-profile").hidden = !website || isOwn(shown);
+  $("to-profile").href = new URL(`profile/#${shown.page ? shown.id : shown.link}`, HOME).href;
 }
 
-if ($("profile")) $("profile-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  const name = $("github-name").value.trim().replace(/^@|^(https?:\/\/)?(www\.)?github\.com\//i, "").split("/")[0];
-  // GitHub's own editor with a new file in it. HEAD stands for the main branch, whatever its name.
-  const file = `filename=.github/workflows/earthlapse.yml&value=${encodeURIComponent(workflowFor(shown))}`;
-  open(`https://github.com/${name}/${name}/new/HEAD?${file}`, "_blank", "noopener");
-  $("profile-create").href = `https://github.com/new?name=${name}&visibility=public`;
-  $("profile-new").hidden = false;
-});
+function offerNext(place) {
+  if (!$("next")) return;
+  const pages = places.filter((one) => one.page), next = pages[(pages.indexOf(place) + 1) % pages.length];
+  $("next").hidden = !place.page;
+  if (!place.page) return;
+  $("next").href = addressOf(next);
+  $("next-picture").src = next.thumb;
+  text("next-name", next.title);
+}
 
 for (const button of document.querySelectorAll(".copy")) {
   button.addEventListener("click", async () => {
@@ -521,7 +497,9 @@ async function home() {
   shown = fresh = null;
   if (!search) nameTab();
   markCard(null);
-  $("viewer").hidden = $("own").hidden = true;
+  $("viewer").hidden = true;
+  setView();
+  listRecent();
   invite(true);
   try {
     if (!globe) {
@@ -535,7 +513,7 @@ async function home() {
     if (globe) globe.hide();
     globe = null;
     globeFile = "";
-    $("to-globe").hidden = true;
+    setView();
     invite(false);
     if (!shown) withoutGlobe(from);
   }
@@ -551,6 +529,7 @@ function has3d() { // and a graphics chip to draw it: without one the globe woul
 }
 
 function toGlobe() {
+  if (!globeFile) return location.assign(HOME);
   setAddress(HOME, "pushState");
   return home();
 }
@@ -591,6 +570,17 @@ function drawCards() {
     item.append(card);
     return item;
   }));
+}
+
+// The website shows one thing at a time: the globe with the search, or a place. Its site.css does the rest.
+function setView() {
+  const alone = Boolean(website && shown && asked()); // where there is no globe, the first page shows a place as well
+  $("to-globe").hidden = !globeFile && !alone;
+  if ($("to-globe-text")) text("to-globe-text", globeFile ? "Back to the globe" : "Search another place");
+  if (!document.body.dataset.view) return;
+  document.body.dataset.view = alone ? "place" : "home";
+  $("title").setAttribute("aria-level", alone ? "1" : "2"); // the page's main heading, once the one above the search is gone
+  document.body.classList.toggle("flat", !globeFile);
 }
 
 // ---- the address bar ----
@@ -697,6 +687,20 @@ async function recall(link) {
   } catch {
     return null;
   }
+}
+
+// The latest of them, by name, for who comes back from another of the website's pages.
+async function listRecent() {
+  if (!$("recent")) return;
+  let links = [];
+  try { links = (await (await caches.open(KEPT)).keys()).map(({ url }) => new URL(url).search.slice(1)).reverse().slice(0, 4); } catch { /* then there are none */ }
+  $("recent").hidden = !links.length;
+  $("recent").replaceChildren("Yours:", ...links.map((link) => {
+    const made = document.createElement("a");
+    made.href = addressOf({ link });
+    made.textContent = (readLink(link) || {}).title;
+    return made;
+  }));
 }
 
 async function openLink(order) {
@@ -935,7 +939,8 @@ async function start() {
   places = website ? data.places : [...data.places].reverse();
   if (data.search && window.Worker && window.OffscreenCanvas) searchFile = new URL(data.search, HOME).href;
   $("ask").hidden = $("osm").hidden = !data.app && !searchFile;
-  $("hello").hidden = $("install").hidden = data.app;
+  $("hello").hidden = data.app;
+  if ($("all")) $("all").hidden = data.app;
   text("places-title", data.app ? "Made since you started earthlapse" : "Places");
   invite(false);
   if (data.app || searchFile) fillForm();
@@ -947,8 +952,6 @@ async function start() {
     $("stop").hidden = $("cutter").hidden = false;
     $("place").placeholder = "Your city, a lake, an airport";
     text("go", "Search");
-    text("install-title", "On your own computer");
-    text("install-why", "The earthlapse program makes the same from the satellite's full files, and saves GIFs too.");
   }
   if (data.video) canFilm().then((can) => {
     videoFile = can ? data.video : "";
@@ -986,8 +989,8 @@ addEventListener("popstate", () => { // Back, Forward, or an address that was ty
     openLink(order);
   } else {
     if (globeFile) home();
+    else setView();
     explainLink();
   }
 });
-document.querySelector(".name").href = HOME; // whatever folder the address bar shows
 start();

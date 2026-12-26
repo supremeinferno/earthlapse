@@ -1,0 +1,40 @@
+<title>How earthlapse works</title>
+<meta name="description" content="Where the satellite pictures come from, how the clouds are taken out, what 10 metre pixels can and can't show, and who hears of a search.">
+<main class="page">
+  <h1>How it works</h1>
+  <p class="lead">Europe's Sentinel-2 satellites photograph almost all land every few days, and the pictures are free. earthlapse finds the clear ones and makes one picture for each year.</p>
+  <ol class="how">
+    <li><h2>Find the place</h2><p>The name goes to OpenStreetMap, and the outline of what it finds becomes a square.</p></li>
+    <li><h2>Pick the months</h2><p>The three clearest months in a row, the same ones in every year, so that the seasons don't look like change.</p></li>
+    <li><h2>Leave out the clouds</h2><p>Several passes of the satellite are laid over each other. Every pixel takes the middle one of its clear views.</p></li>
+    <li><h2>One look for all years</h2><p>Haze goes, and one brightness is set for all of them. What still differs is what changed on the ground.</p></li>
+  </ol>
+  <section class="way">
+    <div>
+      <h2>What the pictures can show</h2>
+      <p>One pixel is 10 metres wide, about as much as a house. Runways, lakes, quarries and new parts of a city are easy to see. Cars and people never are.</p>
+      <p>Most timelapses start in 2017. Sentinel-2 began in 2015, but few of its pictures from before are ready to use. In places that are cloudy all year, some pixels are only ever seen through cloud. The page says so where it happens.</p>
+    </div>
+  </section>
+  <section class="way" id="searches">
+    <div>
+      <h2>Where a search goes</h2>
+      <p>Your browser makes the timelapse itself. This website has no accounts and no cookies, and it doesn't learn what you search for. To get the pictures, your browser asks these:</p>
+      <dl>
+        <dt><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></dt><dd>gets the name, and says where it is. With a point such as 18.99, 73.07 or your own location it isn't asked.</dd>
+        <dt><a href="https://planetarycomputer.microsoft.com/">Microsoft's Planetary Computer</a></dt><dd>gets the area, and cuts it out of the satellite pictures.</dd>
+        <dt><a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA's GIBS</a></dt><dd>gets the area, for the ground on the globe.</dd>
+        <dt><a href="https://www.wikidata.org/">Wikidata</a></dt><dd>gets the number of a place found by its name, and says which Wikipedia article is about it.</dd>
+        <dt><a href="https://docs.github.com/en/rest">GitHub</a></dt><dd>gets your username if you type it on <a href="./profile/">the profile page</a>, and says which branch your README is on.</dd>
+      </dl>
+      <p>Your own location never goes into a link. A finished timelapse stays in your browser for a week, so that a reload costs nothing.</p>
+    </div>
+  </section>
+  <section class="way">
+    <div>
+      <h2>Whose pictures they are</h2>
+      <p>The satellite pictures contain modified Copernicus Sentinel data. Keep that line on anything you share. Place names are © OpenStreetMap contributors. The globe is NASA's Blue Marble (NASA Earth Observatory) under the clouds of 22 September 2026, drawn with <a href="https://threejs.org">three.js</a>. We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).</p>
+      <p>earthlapse itself is open source under the MIT licence. <a href="https://github.com/supremeinferno/earthlapse">Read the code, or give it a star</a></p>
+    </div>
+  </section>
+</main>
