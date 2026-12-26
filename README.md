@@ -3,28 +3,49 @@
 [![tests](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml/badge.svg)](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml)
 [![earthlapse on Glama: MCP server score](https://glama.ai/mcp/servers/supremeinferno/earthlapse/badges/score.svg)](https://glama.ai/mcp/servers/supremeinferno/earthlapse)
 
-**Watch any place on Earth change since 2017: one cloud-free satellite picture per year, from one command.**
+**Type the name of a place and watch it change, one cloud-free satellite picture for every year since 2017.**
+
+**[Try it in your browser](https://supremeinferno.github.io/earthlapse/)** · [Install](#install) · [Examples](#more-examples) · [For AI agents](#use-it-from-an-ai-agent) · [On your GitHub profile](#on-your-github-profile) · [How it works](#how-it-works)
 
 [![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)](https://supremeinferno.github.io/earthlapse/navi-mumbai-airport/)
 
+Hills and mangroves become Navi Mumbai's airport. With [uv](https://docs.astral.sh/uv/getting-started/installation/) installed, one command makes this:
+
 ```sh
-earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
+uvx earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 ```
 
-Free Sentinel-2 images. No account, no API key. Also works [in your browser](#in-your-browser), and [from an AI agent](#use-it-from-an-ai-agent) (MCP): ask Claude Code, Codex or Cursor what changed somewhere, and it looks for itself.
+It is free and open source, with no account and no API key. The pictures come from Europe's Sentinel-2 satellites.
 
-**[Try it on the website](https://supremeinferno.github.io/earthlapse/)**, with nothing to install: type a place, or pick one on the globe, move the slider through the years or compare before and after, and share the link or save a video.
+| Where | What you do |
+|---|---|
+| **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. Move the slider, compare before and after, share the link or save a video. Nothing to install. |
+| **On the command line** | `uvx earthlapse timelapse "Lake Mead"` writes a GIF, WebP or MP4. |
+| **In an AI agent** | Ask Claude Code, Codex or Cursor what changed somewhere. Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
+| **On your GitHub profile** | [An action](#on-your-github-profile) puts the timelapse of your city on it. |
 
 [![The website: a search box, beside a globe with places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
+
+## Up close
+
+[![From the satellite's picture of La Palma down to photos from a plane: a village in 2021, and lava in its place in 2024](https://github.com/supremeinferno/earthlapse/raw/main/docs/up-close.webp)](https://supremeinferno.github.io/earthlapse/la-palma/#close)
+
+A village on La Palma in 2021, and the lava that covers it in 2024. Four places on the website have a second set of pictures from closer: press **Up close** at [La Palma](https://supremeinferno.github.io/earthlapse/la-palma/), [Stargate](https://supremeinferno.github.io/earthlapse/stargate-abilene/), [the Nile dam](https://supremeinferno.github.io/earthlapse/gerd/) or [Egypt's new capital](https://supremeinferno.github.io/earthlapse/egypt-new-capital/). The first two are photos from a plane, which Spain and the United States give away. Everywhere else, and in everything you make yourself, a pixel is 10 m at best.
 
 ## In plain words
 
 - **What you get.** Name a place. earthlapse finds the passes of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
+- **What shows.** Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't. It is not a high-resolution camera.
+- **Water, measured.** Add `--water` and it also reports the open water in the area each year, in km². That is the one thing it measures; see [Water](#water).
+
+<details>
+<summary>How it treats clouds, colours and deserts</summary>
+
 - **Clouds.** Each pass comes with a map of which pixels are cloud or cloud shadow. earthlapse drops those pixels and takes the median of the clear views from several passes, so a wisp the map missed in one pass drops out as well.
 - **Same colours every year.** Haze changes from year to year, so it is removed frame by frame by treating each frame's darkest pixels (water, shadows) as black. When a year's darkest pixels sit above the usual level (the median over the years), only as much of that extra is removed as looks like haze, which lifts blue at least as much as green, and green at least as much as red. The rest is the colour of the ground, such as red soil before a reservoir filled, and stays. The brightness scale is shared across all frames, so colour changes on screen come from the ground, not from the settings. The exception: if the darkest surface turns lighter but stays grey, like a lake drying to grey mud, part of that change can be muted.
 - **Deserts too.** The ready-made satellite picture stops at 25% of light reflected. Desert sand reflects more than that in red and green, so in that picture it turns a flat yellow. Where more than a tenth of a typical year's picture is cut off like this, earthlapse makes every year from the satellite's red, green and blue bands instead, and sand looks like sand.
-- **Water, measured.** Add `--water` and it also reports the open water in the area each year, in km². That is the one thing it measures; see [Water](#water).
-- **What it is not.** A high-resolution camera. Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't.
+
+</details>
 
 ## More examples
 
@@ -66,7 +87,7 @@ To try it without installing anything: `uvx earthlapse timelapse "Lake Mead"`.
 earthlapse web        # or, without installing: uvx earthlapse@latest web
 ```
 
-This opens a page where you type a place, watch the download, step through the years, drag a line between any two of them, and download the MP4, GIF or WebP.
+This opens a page on your own computer where you type a place, watch the download, step through the years, drag a line between any two of them, and download the MP4, GIF or WebP.
 
 ![The page of earthlapse web: a search box, and Navi Mumbai's airport in 2026 above a slider for the years](https://github.com/supremeinferno/earthlapse/raw/main/docs/web.webp)
 
@@ -74,7 +95,7 @@ The page runs on your computer and answers only your computer. Your timelapses s
 
 ## On your GitHub profile
 
-A GitHub Action makes the timelapse of your city and puts it at the end of your profile's README. The [website](https://supremeinferno.github.io/earthlapse/) can fill in the file it needs: search for your city there, press **Put it on your GitHub profile** under the timelapse and type your username. GitHub opens with the file ready, and you press **Commit changes**.
+A GitHub Action makes the timelapse of your city and puts it at the end of your profile's README. The [website](https://supremeinferno.github.io/earthlapse/) can fill in the file it needs: search for your city there, press **GitHub profile** beside the timelapse and type your username. GitHub opens with the file ready, and you press **Commit changes**.
 
 To do it by hand, add this file as `.github/workflows/earthlapse.yml` to the repository named after your username, with your own place in its last line:
 
@@ -233,6 +254,8 @@ The code is small and commented. Start with [`composite.py`](https://github.com/
 Images are Copernicus Sentinel-2 data from ESA, served free by Element 84's Earth Search on the AWS Open Data registry. Every frame carries the credit line that the [Copernicus data licence](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) asks for: *Contains modified Copernicus Sentinel data [year]*. Keep it on anything you share.
 
 Place names are looked up with Nominatim, OpenStreetMap's free search server (© OpenStreetMap contributors). Its [usage policy](https://operations.osmfoundation.org/policies/nominatim/) allows at most one search a second for everyone using earthlapse together, so earthlapse remembers each answer and asks about a name only once on each computer. If the server turns earthlapse away, give the area with `--center` or `--bbox`, which needs no search, or set `EARTHLAPSE_NOMINATIM_URL` to the search address of another Nominatim server. The website suggests cities from a list of its own, made from [GeoNames](https://www.geonames.org) (CC BY 4.0) and Wikidata, so finding a city there takes no search.
+
+The photos from a plane that the website shows [up close](#up-close) are Spain's [PNOA](https://pnoa.ign.es/) (CC BY 4.0 scne.es) and the United States' [NAIP](https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery) (USDA, public domain), cut out and made smaller.
 
 On the website, the pictures of a place you search for are cut out of the same Copernicus data by [Microsoft's Planetary Computer](https://planetarycomputer.microsoft.com/), and your browser makes the timelapse and the video from them. The link to the place's Wikipedia article comes from [Wikidata](https://www.wikidata.org/).
 
