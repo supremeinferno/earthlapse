@@ -302,11 +302,12 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
     around = re.compile(r"AROUND = (\d+)")
     assert around.search(code)[1] == around.search((SITE / data["globe"]).read_text("utf-8"))[1]
     assert int(re.search(r'format: "jsonv2", limit: (\d+)', code)[1]) == MATCHES
-    # Whoever hears of a search is named at the foot of the page, and about/ says what each of them gets.
+    # Whoever hears of a search is named at the foot of the page, and about/ says what each of them gets and links to it.
     foot = (web.PAGE / "index.html").read_text("utf-8").partition("<footer>")[2]
     more = (SITE / "pages" / "about.html").read_text("utf-8").partition('id="searches"')[2].partition("</dl>")[0]
     hosts = re.findall(r'^const \w+ = "https://([^/"]+)', code, re.M)
-    assert len(hosts) == 5 and not [host for host in hosts for text in (foot, more) if ".".join(host.split(".")[-2:]) not in text]
+    assert len(hosts) == 5 and not [host for host in hosts if ".".join(host.split(".")[-2:]) not in more]
+    assert not [host for host in hosts if host.split(".")[-2] not in foot.lower()] and 'href="./about/#searches"' in foot
 
     workflow = (SITE.parent / ".github" / "workflows" / "website.yml").read_text("utf-8")
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)
@@ -335,8 +336,10 @@ def website(tmp_path_factory):
 
 def test_the_website_starts_with_the_page_of_earthlapse_web(website):
     pattern, first = ((folder / "index.html").read_text("utf-8") for folder in (web.PAGE, website))
-    main = re.compile(r"<main>.+</main>", re.S)
-    assert main.search(first)[0] == main.search(pattern)[0].replace('id="hello" hidden', 'id="hello"')
+    main, others = re.compile(r"<main>.+</main>", re.S), re.compile(r'(?<=id="all" hidden>).+?(?=</p>)')
+    assert others.sub("", main.search(first)[0]) == others.sub("", main.search(pattern)[0]).replace('id="hello" hidden', 'id="hello"')
+    data = json.loads((SITE / "places.json").read_text("utf-8"))["places"]
+    assert f"</span>{len(data)} places that changed" in first and f'src="./{data[0]["thumb"]}"' in first
     assert '<body data-view="home">' in first and "data-view" not in pattern and "popover" not in pattern
 
 
@@ -362,6 +365,29 @@ def test_every_page_of_the_website_has_all_it_needs(website):
         here = [name] if name in ("places", "profile", "install", "about") else []
         assert re.findall(r'href="\.\./(\w+)/" aria-current="page"', code) == here
     assert len(titles) == len(pages)
+
+
+def test_an_address_that_leads_nowhere_gets_a_page_too(website):
+    code = (website / "404.html").read_text("utf-8")
+    home = re.search(r'"og:url" content="https://[^/]+(/[^"]*)"', (website / "index.html").read_text("utf-8"))[1]
+    # GitHub shows it in place of any address, however many folders deep: from there only links from the top lead home.
+    inside = re.findall(r'(?:src|href)="((?!https:|data:)[^"]+)"', code)
+    assert len(inside) > 10 and all(address.startswith(home) for address in inside)
+    for address in inside:
+        leads = website / address.removeprefix(home).partition("?")[0]
+        assert (leads / "index.html" if leads.is_dir() else leads).is_file(), address
+
+
+def test_white_and_black_are_kept_in_one_file(website):
+    """Two copies of it once disagreed after Back, and in a second tab."""
+    code = (web.PAGE / "theme.js").read_text("utf-8")
+    assert all(f'"{event}"' in code for event in ("pageshow", "storage", "click"))
+    assert not [path.name for path in (web.PAGE / "page.js", SITE / "pages" / "site.js") if "localStorage.getItem(\"theme" in path.read_text("utf-8")]
+    for path in [web.PAGE / "index.html", *website.rglob("*.html")]:
+        page = path.read_text("utf-8")
+        script = re.search(r'<script src="[^"]*theme\.js[^"]*"([^>]*)>', page)
+        assert script and not script[1], path  # with defer, a black page would first be drawn white
+        assert page.index('name="color-scheme"') < script.start() < page.index('rel="stylesheet"'), path
 
 
 def test_every_place_of_the_website_gets_a_page_of_its_own(website):

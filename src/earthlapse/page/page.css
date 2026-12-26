@@ -24,7 +24,7 @@ body {
 .theme { width: 44px; height: 44px; margin-right: -10px; padding: 0; color: var(--ink); background: none; border: 0; border-radius: 50%; }
 .theme:hover { background: var(--line); }
 .theme svg { display: block; width: 22px; height: 22px; margin: auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.theme.dark .moon, .theme:not(.dark) .sun { display: none; }
+:root:not([data-theme="dark"]) .sun, [data-theme="dark"] .moon { display: none; }
 .top a { color: inherit; text-decoration: none; padding: 10px 0; }
 .top a:hover { text-decoration: underline; }
 .top .name { display: inline-flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; letter-spacing: -0.015em; }
@@ -216,4 +216,6 @@ footer p { margin: 0; }
   .ticks.many span:nth-last-child(even) { display: none; }
   #credit { flex-basis: 100%; margin: 4px 0 0; }
 }
+/* while theme.js turns the page, everything gets its new colour at once */
+.turning *, .turning ::before, .turning ::after { transition: none !important; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

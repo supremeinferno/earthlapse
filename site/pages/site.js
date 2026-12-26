@@ -12,23 +12,6 @@ function make(tag, attributes, ...inside) {
   return made;
 }
 
-// ---- white or black, as in page.js ----
-
-function theme() { return document.documentElement.dataset.theme || "light"; }
-
-function drawTheme() {
-  $("theme").classList.toggle("dark", theme() === "dark");
-  $("theme").setAttribute("aria-label", theme() === "dark" ? "Switch to white" : "Switch to black");
-}
-
-drawTheme();
-$("theme").addEventListener("click", () => {
-  const next = theme() === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  try { localStorage.setItem("theme", next); } catch { /* only until the page closes */ }
-  drawTheme();
-});
-
 for (const button of document.querySelectorAll(".copy")) {
   button.addEventListener("click", async () => {
     const code = button.parentElement.querySelector("code");

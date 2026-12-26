@@ -6,7 +6,8 @@ page of `earthlapse web`, is the pattern for all of them, and site/pages/ has wh
 - index.html itself, the globe with the search, gets the website's bar and look.
 - Each place gets a page one folder down, which opens at that place. The lines that search engines read, and that chat apps
   show with a link, are the place's: its name, its story and the picture of its first and last year.
-- places/, profile/, install/ and about/ are site/pages/*.html between the same head and bar.
+- places/, profile/, install/ and about/ are site/pages/*.html between the same head and bar. So is 404.html, which GitHub
+  shows for any address that leads nowhere.
 """
 
 import hashlib
@@ -41,8 +42,9 @@ def dress(html: str, view: str, script: str, version: dict, up: str, here: str =
     bar = (HERE / "bar.html").read_text("utf-8").strip()
     if here:
         bar = swap(bar, rf'href="\./{here}/"', f'href="./{here}/" aria-current="page"')
-    looks = [f'<script src="{file["theme.js"]}"></script>', *(f'<link rel="stylesheet" href="{file[name]}">' for name in ("page.css", "site.css"))]
+    looks = [f'<link rel="stylesheet" href="{file[name]}">' for name in ("page.css", "site.css")]
     html = swap(html, r'<link rel="stylesheet" href="page\.css">', "\n".join(looks))
+    html = swap(html, r'src="theme\.js"', f'src="{file["theme.js"]}"')
     html = swap(html, r'src="page\.js"', f'src="{file[script]}"')
     html = swap(html, r"<nav>.*?</nav>", bar)
     html = swap(html, r"<body>", f'<body data-view="{view}">')
@@ -82,6 +84,12 @@ def place_page(html: str, place: dict, home: str) -> str:
     return swap(html, r'<p class="about" id="about"></p>', f'<p class="about" id="about">{story}</p>')
 
 
+def invite(html: str, places: list[dict], up: str) -> str:
+    """The first page's link to places/, with a look at three of them."""
+    few = "".join(f'<img src="{up}{place["thumb"]}" width="40" height="40" loading="lazy" alt="">' for place in places[:3])
+    return swap(html, r'<a href="\./places/">See places that changed</a>', f'<a href="./places/"><span class="stack">{few}</span>{len(places)} places that changed</a>')
+
+
 def gallery(places: list[dict]) -> str:
     cards = []
     for place in places:
@@ -101,16 +109,17 @@ def main(website: Path) -> None:
     index = (website / "index.html").read_text("utf-8")
     home = re.search(r'<meta property="og:url" content="([^"]*)">', index)[1]
     places = json.loads((website / "places.json").read_text("utf-8"))["places"]
-    for name in ("site.css", "site.js", "theme.js", "sample.webp"):
+    for name in ("site.css", "site.js", "sample.webp"):
         shutil.copy(HERE / name, website)
-    shutil.copy(HERE.parents[1] / "docs" / "web.webp", website / "app.webp")
+    for picture, name in (("web.webp", "app.webp"), ("web-dark.webp", "app-dark.webp")):
+        shutil.copy(HERE.parents[1] / "docs" / picture, website / name)
     version = {name: hashlib.sha256((website / name).read_bytes()).hexdigest()[:8] for name in ("page.css", "page.js", "site.css", "site.js", "theme.js")}
 
-    first = dress(index, "home", "page.js", version, "./")
+    first = dress(invite(index, places, "./"), "home", "page.js", version, "./")
     (website / "index.html").write_text(swap(first, r'id="hello" hidden', 'id="hello"'), "utf-8")
 
     foot = (HERE / "foot.html").read_text("utf-8").strip()
-    one_down = dress(index, "place", "page.js", version, "../")
+    one_down = dress(invite(index, places, "../"), "place", "page.js", version, "../")
     for place in places:
         folder = website / place["id"]
         folder.mkdir()  # an error if a folder of the website has that name already
@@ -122,6 +131,10 @@ def main(website: Path) -> None:
         title, about, content = re.fullmatch(r"<title>(.+?)</title>\n<meta name=\"description\" content=\"(.+?)\">\n(.+)", path.read_text("utf-8"), re.S).groups()
         content = content.replace("<!-- the places -->", gallery(places)).replace("</main>", f"  {foot}\n</main>").strip()
         html = swap(index, r"<main>.*?</main>", content)
+        if path.stem == "404":  # it stands in for addresses in any folder, so its links start at the top
+            top = "/" + home.split("/", 3)[3]
+            (website / "404.html").write_text(tell(dress(html, "page", "site.js", version, top), title, about, home), "utf-8")
+            continue
         html = tell(dress(html, "page", "site.js", version, "../", path.stem), title, about, f"{home}{path.stem}/")
         if path.stem == "profile":
             html = swap(html, r"connect-src 'self'", f"connect-src 'self' {GITHUB}")

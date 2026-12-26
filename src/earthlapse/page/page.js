@@ -38,27 +38,6 @@ function option(value, label) {
 // The address bar changes without the page being loaded again, and then a link such as ./places/ would lead somewhere else.
 for (const link of document.links) link.href = String(link.href);
 
-// ---- white or black ----
-
-function theme() { return document.documentElement.dataset.theme || "light"; }
-
-function drawTheme() {
-  $("theme").classList.toggle("dark", theme() === "dark");
-  $("theme").setAttribute("aria-label", theme() === "dark" ? "Switch to white" : "Switch to black");
-}
-
-try { // a browser can refuse to remember
-  const kept = localStorage.getItem("theme");
-  if (kept === "light" || kept === "dark") document.documentElement.dataset.theme = kept;
-} catch { /* then it starts white */ }
-drawTheme();
-$("theme").addEventListener("click", () => {
-  const next = theme() === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  try { localStorage.setItem("theme", next); } catch { /* only until the page closes */ }
-  drawTheme();
-});
-
 // ---- looking at a timelapse ----
 
 function show(place, focus) {
@@ -950,7 +929,7 @@ async function start() {
   }
   if (searchFile) {
     $("stop").hidden = $("cutter").hidden = false;
-    $("place").placeholder = "Your city, a lake, an airport";
+    $("place").placeholder = "City, lake or airport";
     text("go", "Search");
   }
   if (data.video) canFilm().then((can) => {

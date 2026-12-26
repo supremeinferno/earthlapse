@@ -61,6 +61,7 @@ PAGE_FILES = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/page.css": ("page.css", "text/css; charset=utf-8"),
     "/page.js": ("page.js", "text/javascript; charset=utf-8"),
+    "/theme.js": ("theme.js", "text/javascript; charset=utf-8"),
 }
 FILE_TYPES = {".mp4": "video/mp4", ".gif": "image/gif", ".webp": "image/webp"}
 FILE_WIDTHS = {".mp4": 1080}  # what social media shows videos at; the others keep the command line's 720
