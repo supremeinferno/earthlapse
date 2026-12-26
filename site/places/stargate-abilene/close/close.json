@@ -1,0 +1,38 @@
+{
+ "kind": "photos",
+ "story": "Photos from a plane, about eight times sharper than the satellite's. Brush and fields until 2022, the first buildings in 2024.",
+ "box": [
+  0.49406,
+  0.24013,
+  0.24752,
+  0.24876
+ ],
+ "size_km": [
+  1.5,
+  1.5
+ ],
+ "pixel_m": 1.25,
+ "shape": [
+  1200,
+  1200
+ ],
+ "months": "",
+ "years": [
+  {
+   "year": 2020,
+   "picture": "places/stargate-abilene/close/2020.webp",
+   "taken": "2020-10-07"
+  },
+  {
+   "year": 2022,
+   "picture": "places/stargate-abilene/close/2022.webp",
+   "taken": "2022-07-26"
+  },
+  {
+   "year": 2024,
+   "picture": "places/stargate-abilene/close/2024.webp",
+   "taken": "2024-09-30"
+  }
+ ],
+ "credit": "Photos: USDA NAIP 2020, 2022, 2024"
+}

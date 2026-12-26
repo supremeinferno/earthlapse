@@ -107,6 +107,7 @@ def gallery(places: list[dict]) -> str:
             f'  <img src="../places/{place["id"]}/preview.jpg" width="1200" height="630" loading="lazy" alt="From above, in {first} and in {last}">\n'
             f"  <h2>{title}</h2>\n"
             f"  <p>{plain(place['story'])}</p>\n"
+            + ('  <span class="tag">Also up close</span>\n' if place.get("close") else "") +
             "</a></li>"
         )
     return "\n".join(cards)

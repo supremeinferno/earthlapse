@@ -1,0 +1,38 @@
+{
+ "kind": "photos",
+ "story": "Photos from a plane, about eight times sharper than the satellite's. The village of 2021 lies under lava in 2024.",
+ "box": [
+  0.30887,
+  0.35593,
+  0.17316,
+  0.1741
+ ],
+ "size_km": [
+  1.6,
+  1.6
+ ],
+ "pixel_m": 1.33,
+ "shape": [
+  1200,
+  1200
+ ],
+ "months": "",
+ "years": [
+  {
+   "year": 2018,
+   "picture": "places/la-palma/close/2018.webp",
+   "taken": "2018"
+  },
+  {
+   "year": 2021,
+   "picture": "places/la-palma/close/2021.webp",
+   "taken": "2021"
+  },
+  {
+   "year": 2024,
+   "picture": "places/la-palma/close/2024.webp",
+   "taken": "2024"
+  }
+ ],
+ "credit": "Photos: PNOA 2018, 2021, 2024, CC BY 4.0 scne.es"
+}

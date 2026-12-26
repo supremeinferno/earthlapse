@@ -6,6 +6,8 @@ places.json, and in places/<id>/ one small picture per year and the one that cha
 the place. The globe to pick a place from is in globe/. .github/workflows/website.yml puts them together, and
 site/pages.py gives each place its page. To add a place, add it to PLACES, then run this and site/globe.py again.
 
+close.py makes the pictures from up close that some of the places have, and `words` brings them into places.json.
+
 history.json, which is written by hand, tells what is behind each year's picture, and where that was read. A line belongs
 to the first picture that shows it: what happened after a year's months goes to the next year. Without a source it says
 only what can be seen.
@@ -96,6 +98,12 @@ def build(place: tuple, cache: Cache, scratch: Path) -> dict:
     }
 
 
+def close(name: str) -> dict:
+    """The pictures from up close, where close.py has made some."""
+    made = HERE / "places" / name / "close" / "close.json"
+    return {"close": json.loads(made.read_text("utf-8"))} if made.exists() else {}
+
+
 def preview(name: str, title: str, first: int) -> None:
     """The first and the last year side by side, in the shape that chat apps and social networks show with a link."""
     folder, font = HERE / "places" / name, ImageFont.load_default
@@ -133,6 +141,7 @@ def main(wanted: list[str]) -> None:
         {
             **made[name], "story": story, "short": short, "page": f"{called} from space, {first} to {LAST}",
             "history": history.get(name, []),
+            **close(name),
         }
         for name, _, short, _, _, _, first, story, called in PLACES
         if name in made

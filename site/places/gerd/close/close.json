@@ -1,0 +1,79 @@
+{
+ "kind": "satellite",
+ "story": "The dam itself, from the same satellite but four times sharper.",
+ "box": [
+  0.19353,
+  0.30951,
+  0.1998,
+  0.1998
+ ],
+ "size_km": [
+  6.05,
+  6.01
+ ],
+ "pixel_m": 10.0,
+ "shape": [
+  605,
+  601
+ ],
+ "months": "Jan–Mar",
+ "years": [
+  {
+   "year": 2019,
+   "picture": "places/gerd/close/2019.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2020,
+   "picture": "places/gerd/close/2020.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2021,
+   "picture": "places/gerd/close/2021.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2022,
+   "picture": "places/gerd/close/2022.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2023,
+   "picture": "places/gerd/close/2023.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2024,
+   "picture": "places/gerd/close/2024.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2025,
+   "picture": "places/gerd/close/2025.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2026,
+   "picture": "places/gerd/close/2026.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  }
+ ],
+ "credit": "Contains modified Copernicus Sentinel data 2019–2026"
+}

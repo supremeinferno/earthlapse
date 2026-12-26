@@ -261,7 +261,29 @@ def test_every_picture_the_website_lists_is_there():
         with Image.open(SITE / place["years"][0]["picture"]) as picture:
             assert abs(picture.width / picture.height - place["shape"][0] / place["shape"][1]) < 0.01
         build_parser().parse_args(shlex.split(place["command"])[2:])
+        listed |= {year["picture"] for year in place.get("close", {}).get("years", [])}
     assert listed == {path.relative_to(SITE).as_posix() for path in (SITE / "places").rglob("*.webp")}
+
+
+def test_pictures_from_up_close_lie_on_the_others_and_name_their_own_source():
+    """Made by site/close.py; site/build.py copies what it writes into places.json, which the page reads."""
+    places = {place["id"]: place for place in json.loads((SITE / "places.json").read_text("utf-8"))["places"]}
+    made = {path.parent.parent.name: json.loads(path.read_text("utf-8")) for path in SITE.glob("places/*/close/close.json")}
+    assert {name: place["close"] for name, place in places.items() if "close" in place} == made, "run: uv run python site/build.py words"
+    assert {name for name, close in made.items() if close["kind"] == "photos"} == {"la-palma", "stargate-abilene"}
+    for name, close in made.items():
+        wide, (left, top, width, height) = places[name], close["box"]
+        assert 0 < left < left + width < 1 and 0 < top < top + height < 1, name
+        for part, side, whole in zip((width, height), close["size_km"], wide["size_km"]):
+            assert abs(part - side / whole) < 0.002, f"{name}: the frame on the picture isn't as big as what it shows"
+        assert close["pixel_m"] * 4 <= wide["pixel_m"], f"{name} isn't any closer"
+        with Image.open(SITE / close["years"][-1]["picture"]) as picture:
+            assert list(picture.size) == close["shape"]
+        for year in close["years"]:  # each from the year it says
+            assert str(year["year"]) in year["picture"] and year.get("taken", str(year["year"])).startswith(str(year["year"]))
+        photos = close["kind"] == "photos"
+        assert photos != close["credit"].startswith("Contains modified Copernicus Sentinel data"), name
+        assert not photos or re.search(r"USDA NAIP|PNOA .+ CC BY 4\.0 scne\.es", close["credit"]), name
 
 
 def test_the_website_tells_what_happened_in_every_year():
@@ -397,6 +419,9 @@ def test_every_page_of_the_website_has_all_it_needs(website):
                 leads /= "index.html"
             if not leads.exists():
                 leads = SITE / leads.relative_to(website)  # a picture
+            if part == "close":  # page.js goes there, where site/close.py has made pictures
+                assert (SITE / "places" / leads.parent.name / "close" / "close.json").exists(), f"{name}: {address}"
+                continue
             assert leads.exists() and (not part or f'id="{part}"' in leads.read_text("utf-8")), f"{name}: {address}"
         # A page asks nobody but this website itself, except for the main branch of a profile.
         asks = re.search(r"connect-src ([^;]+);", code)[1]

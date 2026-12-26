@@ -104,7 +104,7 @@ function draw(pen, film, { width, height, top, tall, px }, i) {
   pen.font = `600 ${px(20)}px ${film.font}`;
   write(shorten(pen, film.title, width - 2 * pad), pad, pad + px(16), 20, "#ffffff", 600);
   const line = top - px(14), after = pad + write(film.years[i], pad, line, 50, "#ffffff", 700) + px(10);
-  write(film.months, after, line, 20, "#ffffff");
+  write(film.when ? film.when[i] : film.months, after, line, 20, "#ffffff"); // photos from a plane have a day each
   pen.textAlign = "right";
   write(film.address, width - pad, line, 16, FAINT);
 

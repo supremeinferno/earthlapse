@@ -9,11 +9,13 @@ const WEBSITE = "supremeinferno.github.io/earthlapse"; // written on the videos 
 
 const $ = (id) => document.getElementById(id);
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const FRAME_MS = 900, LAST_MS = 2400;
+const FRAME_MS = 900, PHOTO_MS = 1800, LAST_MS = 2400; // a photo from up close has more to look at
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 
 let places = [];     // finished timelapses, as web.py's place_data describes them
 let shown = null;    // the one on screen
+let seen = null;     // its pictures on the stage: its own, or those of `shown.close`
+let diving = null;   // the way from one to the other, while it is on screen
 let fresh = null;    // the one just made, until something else is looked at: the tab says that it's ready
 let images = [];     // its pictures, in order of year
 let at = 0;          // which of them is showing
@@ -28,6 +30,8 @@ let video = null;    // the one of the place on screen, being made or finished: 
 
 function text(id, value) { $(id).textContent = value; }
 
+function say(button, words) { (button.querySelector("span") || button).textContent = words; } // beside its icon
+
 function option(value, label) {
   const o = document.createElement("option");
   o.value = value;
@@ -40,46 +44,19 @@ for (const link of document.links) link.href = String(link.href);
 
 // ---- looking at a timelapse ----
 
-function show(place, focus) {
+function show(place, focus, close) {
   pause();
+  endDive();
   dropVideo();
   shown = place;
-  at = 0; // the place before may have had more years than this one
   const [width, height] = place.shape;
   text("title", place.title);
-  text("about", place.story || about(place));
   offerArticle(place);
-  text("credit", place.credit);
   text("detail", detail(place));
   text("left-out", leftOut(place));
   $("left-out").hidden = !leftOut(place);
   $("stage-box").style.aspectRatio = `${width} / ${height}`;
   $("viewer").style.setProperty("--ratio", width / height); // the page keeps the whole picture on screen
-  drawScale(place);
-
-  $("pictures").replaceChildren();
-  images = place.years.map((y) => {
-    const img = new Image();
-    img.alt = `${place.title} from above, ${place.months} ${y.year}`;
-    img.src = y.picture;
-    $("pictures").append(img);
-    return img;
-  });
-  const last = place.years.length - 1;
-  $("when").max = last;
-  $("when").disabled = $("play").disabled = last === 0;
-  $("ticks").classList.toggle("many", last > 6);
-  $("ticks").replaceChildren(...place.years.map((y, i) => {
-    const tick = document.createElement("span");
-    tick.textContent = y.year;
-    tick.style.left = last ? `${(100 * i) / last}%` : "0";
-    return tick;
-  }));
-  for (const [id, chosen] of [["year-a", 0], ["year-b", last]]) {
-    $(id).replaceChildren(...place.years.map((y, i) => option(i, y.year)));
-    $(id).value = chosen;
-  }
-  $("mode-pair").disabled = last === 0;
 
   $("download").hidden = $("saved").hidden = !place.file;
   $("share").hidden = Boolean(place.file || isOwn(place)); // where there is an address that others can open
@@ -89,7 +66,6 @@ function show(place, focus) {
     $("download").title = `${place.file.name}, ${place.file.megabytes} MB`;
     text("folder", place.file.folder);
   }
-  offerVideo();
   offerProfile();
   offerNext(place);
   tellHistory(place);
@@ -102,20 +78,129 @@ function show(place, focus) {
   $("empty").hidden = true;
   markCard(place);
   setMode("years");
-  go(0);
+  offerClose(place);
+  look(close && place.close ? place.close : place, 0);
   if (!search) nameTab();
   if (focus) {
     $("title").focus({ preventScroll: true });
     $("viewer").scrollIntoView({ behavior: still.matches ? "auto" : "smooth", block: "start" });
   }
+}
+
+// Puts a set of pictures on the stage: the place's own, or those from up close.
+function look(set, index) {
+  pause();
+  dropVideo();
+  seen = set;
+  const close = set !== shown, last = set.years.length - 1;
+  text("about", (close && set.story) || shown.story || about(shown));
+  text("credit", set.credit);
+  drawScale(set);
+  $("pictures").replaceChildren();
+  images = set.years.map((y) => {
+    const img = new Image();
+    img.alt = altOf(y);
+    img.src = y.picture;
+    $("pictures").append(img);
+    return img;
+  });
+  $("when").max = last;
+  $("when").disabled = $("play").disabled = last === 0;
+  $("ticks").classList.toggle("many", last > 6);
+  $("ticks").replaceChildren(...set.years.map((y, i) => {
+    const tick = document.createElement("span");
+    tick.textContent = y.year;
+    tick.style.left = last ? `${(100 * i) / last}%` : "0";
+    return tick;
+  }));
+  for (const [id, chosen] of [["year-a", 0], ["year-b", last]]) {
+    $(id).replaceChildren(...set.years.map((y, i) => option(i, y.year)));
+    $(id).value = chosen;
+  }
+  $("mode-pair").disabled = last === 0;
+  if ($("closer")) {
+    $("closer").classList.toggle("on", close);
+    text("closer-text", close ? "Zoom out" : "Up close");
+  }
+  offerVideo();
+  go(index);
+  setMode($("pair").hidden ? "years" : "pair");
 
   $("loading").hidden = false;
   text("loading", "Loading the pictures…");
-  Promise.allSettled(images.map((img) => img.decode())).then((loaded) => {
-    if (shown !== place) return; // another place was opened meanwhile
+  return Promise.allSettled(images.map((img) => img.decode())).then((loaded) => {
+    if (seen !== set) return; // something else was opened meanwhile
     if (loaded.some((l) => l.status === "rejected")) return text("loading", "Some pictures couldn't be loaded. Reload the page to try again.");
     $("loading").hidden = true;
     if (!still.matches && last > 0 && !$("pictures").hidden) play();
+  });
+}
+
+function altOf(y) { return `${shown.title} from ${seen === shown ? "above" : "up close"}, ${[whenOf(seen, y), y.year].filter(Boolean).join(" ")}`; }
+
+// Beside the year: the months that a picture is made from, or the day of a photo, where that is known.
+function whenOf(set, y) {
+  if (!y.taken) return set.months;
+  const [, month, day] = y.taken.split("-").map(Number);
+  return day ? `${day} ${MONTHS[month - 1]}` : "";
+}
+
+// ---- up close ----
+
+// Some of the website's own places have a second set of pictures, of a part of the first: photos from a plane, or the
+// satellite's finest. The frame on the picture is where they lie, and going there is a dive through it. site/close.py makes them.
+function offerClose({ close }) {
+  if (!$("closer")) return; // for ten minutes after an update the page may still be the one from before
+  $("closer").hidden = !close;
+  if (!close) return;
+  const [left, top, width, height] = close.box.map((part) => `${100 * part}%`);
+  Object.assign($("spot").style, { left, top, width, height });
+}
+
+// The picture for a year that the other set has: that year's or the next, since what was built or buried by then is on it.
+function matching(set, year) {
+  const index = set.years.findIndex((y) => y.year >= year);
+  return index < 0 ? set.years.length - 1 : index;
+}
+
+async function dive() {
+  if ($("pictures").hidden) at = Number($("year-b").value); // from before and after it goes on with the later one
+  const place = shown, inward = seen === place, to = inward ? place.close : place, index = matching(to, seen.years[at].year);
+  const wide = inward ? place.years[at] : place.years[index], close = inward ? place.close.years[index] : seen.years[at];
+  endDive();
+  setAddress(addressOf(place) + (inward ? "#close" : ""));
+  $("closer").focus({ preventScroll: true }); // the frame, if that was pressed, is about to go
+  if (still.matches || !document.body.animate) return look(to, index);
+
+  pause();
+  const mine = diving = document.createElement("div");
+  mine.className = "dive";
+  const [far, near] = [wide, close].map((y) => { const img = new Image(); img.alt = ""; img.src = y.picture; return img; });
+  const [left, top, width, height] = place.close.box;
+  Object.assign(near.style, { left: `${100 * left}%`, top: `${100 * top}%`, width: `${100 * width}%`, height: `${100 * height}%` });
+  mine.append(far, near);
+  await Promise.allSettled([far.decode(), near.decode()]);
+  if (diving !== mine) return; // another place was opened meanwhile
+  $("stage-box").insertBefore(mine, document.querySelector(".year"));
+  const how = { duration: 1300, easing: "cubic-bezier(0.6, 0, 0.2, 1)", direction: inward ? "normal" : "reverse", fill: "both" };
+  near.animate({ opacity: [0, 0, 1, 1], offset: [0, 0.25, 0.75, 1] }, { ...how, easing: "linear" });
+  const way = mine.animate({ transform: ["none", `translate(${(-100 * left) / width}%, ${(-100 * top) / height}%) scale(${1 / width}, ${1 / height})`] }, how);
+  await way.finished.catch(() => { /* taken away */ });
+  if (diving !== mine) return;
+  await look(to, index); // under it, until the pictures are there
+  if (diving === mine) endDive();
+}
+
+function endDive() {
+  if (diving) diving.remove();
+  diving = null;
+}
+
+for (const id of ["closer", "spot"]) {
+  if (!$(id)) continue;
+  $(id).addEventListener("click", dive);
+  $(id).addEventListener("pointerenter", () => { // so that it is there by the time it is pressed
+    if (seen === shown && shown.close) new Image().src = shown.close.years[matching(shown.close, shown.years[at].year)].picture;
   });
 }
 
@@ -144,7 +229,8 @@ function detail(place) {
     place.matched ? `OpenStreetMap calls it: ${place.matched}.` : "",
     place.region ? `The place is from GeoNames' list of cities: ${place.title}, ${place.region}.` : "",
     `Each picture is made from several satellite passes, so that clouds drop out. It took ${passes.join(", ")}.`,
-  ].join(" ");
+    place.close ? `Up close: ${place.close.story} ${place.close.credit}.` : "",
+  ].filter(Boolean).join(" ");
 }
 
 function leftOut(place) {
@@ -155,7 +241,7 @@ function leftOut(place) {
 
 function go(index) {
   at = index;
-  const y = shown.years[at];
+  const y = seen.years[at];
   // Every picture up to this one stays opaque, so the next fades in over it and never over black.
   images.forEach((img, i) => { img.classList.toggle("on", i <= at); img.setAttribute("aria-hidden", String(i !== at)); });
   $("when").value = at;
@@ -163,7 +249,7 @@ function go(index) {
   [...$("ticks").children].forEach((tick, i) => tick.classList.toggle("on", i === at));
   markHistory(y.year);
   text("year", y.year);
-  text("season", shown.months);
+  text("season", whenOf(seen, y));
 }
 
 // ---- what happened, year by year ----
@@ -182,7 +268,13 @@ function tellHistory(place) {
     button.title = `Show ${year}`;
     button.addEventListener("click", () => {
       setMode("years");
-      go(place.years.findIndex((y) => y.year === year));
+      endDive();
+      const index = seen.years.findIndex((y) => y.year === year);
+      if (index >= 0) go(index);
+      else { // there is no photo from up close of that year
+        setAddress(addressOf(place));
+        look(place, place.years.findIndex((y) => y.year === year)).then(pause);
+      }
       $("stage-box").scrollIntoView({ behavior: still.matches ? "auto" : "smooth", block: "nearest" }); // on a phone it is further up
     });
     words.append(told);
@@ -202,14 +294,14 @@ function markHistory(year) {
 
 function play() {
   clearTimeout(timer); // pressed while the pictures were still loading, it may already be playing
-  const last = shown.years.length - 1;
+  const last = seen.years.length - 1, pace = seen.years[0].taken ? PHOTO_MS : FRAME_MS;
   $("play").classList.add("on");
   $("play").setAttribute("aria-label", "Pause");
   const next = () => {
     go(at === last ? 0 : at + 1);
-    timer = setTimeout(next, at === last ? LAST_MS : FRAME_MS);
+    timer = setTimeout(next, at === last ? LAST_MS : pace);
   };
-  timer = setTimeout(next, FRAME_MS);
+  timer = setTimeout(next, pace);
 }
 
 function pause() {
@@ -242,14 +334,15 @@ function setMode(mode) {
   $("pictures").hidden = $("years-controls").hidden = pair;
   $("pair").hidden = $("pair-controls").hidden = !pair;
   $("later").hidden = !pair;
-  if (pair) drawPair(); else if (shown) go(at);
+  if ($("spot")) $("spot").hidden = pair || !shown || !shown.close || seen !== shown;
+  if (pair) drawPair(); else if (seen) go(at);
 }
 
 function drawPair() {
-  const [a, b] = ["year-a", "year-b"].map((id) => shown.years[$(id).value]);
+  const [a, b] = ["year-a", "year-b"].map((id) => seen.years[$(id).value]);
   for (const [id, y] of [["before", a], ["after", b]]) {
     $(id).src = y.picture;
-    $(id).alt = `${shown.title} from above, ${shown.months} ${y.year}`;
+    $(id).alt = altOf(y);
   }
   text("year", a.year);
   text("season", "");
@@ -294,24 +387,24 @@ document.addEventListener("keydown", (event) => { // anywhere but in a field or 
   if (event.target.closest("input, select, button, a, summary")) return;
   const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
   if (event.key === " ") $("play").click();
-  else if (step && shown.years[at + step]) { pause(); go(at + step); }
+  else if (step && seen.years[at + step]) { pause(); go(at + step); }
   else return;
   event.preventDefault();
 });
 $("share").addEventListener("click", async () => {
-  const url = addressOf(shown);
+  const url = addressOf(shown) + (seen === shown ? "" : "#close");
   if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone's own share menu
     try { await navigator.share({ title: `${shown.title}, year by year from space`, url }); } catch { /* closed without sharing */ }
     return;
   }
   try {
     await navigator.clipboard.writeText(url);
-    text("share", "Copied");
+    say($("share"), "Copied");
   } catch { // not allowed here: put it where it can be copied by hand
     setAddress(url);
-    text("share", "Copy it from the address bar");
+    say($("share"), "Copy it from the address bar");
   }
-  setTimeout(() => text("share", "Share"), 2000);
+  setTimeout(() => say($("share"), "Share"), 2000);
 });
 $("when").addEventListener("input", () => { pause(); go(Number($("when").value)); });
 
@@ -319,18 +412,25 @@ $("when").addEventListener("input", () => { pause(); go(Number($("when").value))
 
 // The program behind `earthlapse web` has saved a file already: there, the Download link has it. On the website the browser
 // makes the video, if it can. That's why the buttons for it are made here.
-const saveVideo = extra("button", "save-video", "plain", "Save video");
-const shareVideo = extra("button", "share-video", "plain", "Share video");
+const saveVideo = extra("button", "save-video", "plain", "Save video", "M12 3.5v10M7.5 9.5l4.5 4.5 4.5-4.5M5 15v4a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-4");
+const shareVideo = extra("button", "share-video", "plain", "Share video", "M4 6.5h11v11H4zM15 11l5-3v8l-5-3");
 const videoNote = extra("p", "video-note", "help", "");
 videoNote.setAttribute("role", "status");
 $("share").after(saveVideo, shareVideo, videoNote);
 
-function extra(kind, id, look, words) {
+function extra(kind, id, look, words, icon) {
   const element = document.createElement(kind);
   element.id = id;
   element.className = look;
-  element.textContent = words;
   element.hidden = true;
+  if (!icon) return element;
+  const [svg, path] = ["svg", "path"].map((name) => document.createElementNS("http://www.w3.org/2000/svg", name));
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  path.setAttribute("d", icon);
+  svg.append(path);
+  element.append(svg, document.createElement("span"));
+  say(element, words);
   return element;
 }
 
@@ -340,13 +440,13 @@ async function canFilm() {
 }
 
 function offerVideo() {
-  saveVideo.hidden = !videoFile || !shown || Boolean(shown.file) || shown.years.length < 2;
+  saveVideo.hidden = !videoFile || !shown || Boolean(shown.file) || seen.years.length < 2;
 }
 
 function dropVideo() { // another place, or none, is on screen now
   if (video) video.stop.abort();
   video = null;
-  saveVideo.textContent = "Save video";
+  say(saveVideo, "Save video");
   shareVideo.hidden = saveVideo.hidden = true;
   noteVideo("");
 }
@@ -358,15 +458,15 @@ function noteVideo(message) {
 
 function filmOf(place) { // the pictures on screen, and what site/video/video.js writes around them
   return {
-    pictures: images, title: place.title, years: place.years.map((y) => y.year), months: place.months, credit: place.credit, scale: scaleOf(place),
+    pictures: images, title: place.title, years: seen.years.map((y) => y.year), months: seen.months, when: seen.years.map((y) => whenOf(seen, y)), credit: seen.credit, scale: scaleOf(seen),
     address: WEBSITE, font: getComputedStyle(document.body).fontFamily,
   };
 }
 
 saveVideo.addEventListener("click", async () => {
   if (video) return video.file && download(video.file); // or else it is being made
-  const place = shown, film = filmOf(place), mine = video = { stop: new AbortController(), file: null };
-  const tell = (part) => { if (video === mine) saveVideo.textContent = `Making it… ${Math.floor(100 * part)}%`; };
+  const place = shown, name = videoName(place, seen), film = filmOf(place), mine = video = { stop: new AbortController(), file: null };
+  const tell = (part) => { if (video === mine) say(saveVideo, `Making… ${Math.floor(100 * part)}%`); };
   noteVideo("");
   tell(0);
   try {
@@ -374,14 +474,14 @@ saveVideo.addEventListener("click", async () => {
     await Promise.all(film.pictures.map((img) => img.decode()));
     const made = await makeVideo(film, tell, mine.stop.signal);
     if (video !== mine) return;
-    mine.file = new File([made], videoName(place), { type: "video/mp4" });
+    mine.file = new File([made], name, { type: "video/mp4" });
   } catch {
     if (video !== mine) return;
     dropVideo();
     offerVideo();
     return noteVideo("The video couldn't be made. Reload the page to try again, or open it in another browser.");
   }
-  saveVideo.textContent = "Save video";
+  say(saveVideo, "Save video");
   // A phone has a menu that hands files to chat apps. It opens only for a press, and the one that began this is long ago: so
   // that is a button of its own. Somebody's own location is theirs to keep, and nothing here suggests to share it.
   const menu = !isOwn(place) && matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [mine.file] });
@@ -408,10 +508,10 @@ function download(file) {
 function megabytes(file) { return `${(file.size / 1e6).toFixed(1)} MB`; }
 
 // Named as the program does it: navi-mumbai-international-airport_2017-2026_jan-apr_8.1km.mp4
-function videoName(place) {
+function videoName(place, set) {
   const name = place.title.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
-  const years = [place.years[0], place.years.at(-1)].map((y) => y.year).join("-");
-  return `${[...name].slice(0, 60).join("")}_${years}_${place.months.toLowerCase().replace("–", "-")}_${Number(place.size_km[0].toFixed(1))}km.mp4`;
+  const years = [set.years[0], set.years.at(-1)].map((y) => y.year).join("-"), when = set === place ? place.months.toLowerCase().replace("–", "-") : "up-close";
+  return `${[...name].slice(0, 60).join("")}_${years}_${when}_${Number(set.size_km[0].toFixed(1))}km.mp4`;
 }
 
 // ---- more to do with it, on the website ----
@@ -474,8 +574,9 @@ async function choose(place) {
 async function home() {
   const from = shown;
   pause();
+  endDive();
   dropVideo();
-  shown = fresh = null;
+  shown = seen = fresh = null;
   if (!search) nameTab();
   markCard(null);
   $("viewer").hidden = true;
@@ -582,8 +683,10 @@ function setAddress(url, how = "replaceState") {
 // What the address bar asks for: a place's id, a link, or nothing.
 function asked() {
   const page = /^([^/]+)\//.exec(location.pathname.slice(new URL(HOME).pathname.length));
-  return location.hash.slice(1) || (page ? page[1] : "");
+  return (page && closeAsked() ? "" : location.hash.slice(1)) || (page ? page[1] : "");
 }
+
+function closeAsked() { return location.hash === "#close"; } // on a place's own page: HOME/la-palma/#close
 
 // The place that it names, if it is in the list.
 function atAddress() {
@@ -592,8 +695,10 @@ function atAddress() {
 }
 
 function openPlace(place) {
-  if (place.page) setAddress(addressOf(place)); // it may have been an old link, HOME/#the-line, or one that an app added to
-  if (place !== shown) show(place, false);
+  const close = Boolean(place.close && $("closer") && closeAsked());
+  if (place.page) setAddress(addressOf(place) + (close ? "#close" : "")); // it may have been an old link, HOME/#the-line, or one that an app added to
+  if (place !== shown) show(place, false, close);
+  else if (close !== (seen !== place)) dive();
 }
 
 // The tab's title: how far the work is, what has just been made, or the place whose page is open.
@@ -970,7 +1075,7 @@ async function start() {
     return text("hello", "The list of places couldn't be loaded. Reload the page to try again.");
   }
   for (const place of data.places) {
-    for (const y of place.years) y.picture = new URL(y.picture, HOME).href;
+    for (const y of [...place.years, ...(place.close ? place.close.years : [])]) y.picture = new URL(y.picture, HOME).href;
     if (place.thumb) place.thumb = new URL(place.thumb, HOME).href;
   }
   website = !data.app;

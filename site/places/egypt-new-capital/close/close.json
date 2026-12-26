@@ -1,0 +1,93 @@
+{
+ "kind": "satellite",
+ "story": "The middle of the new city, from the same satellite but four times sharper.",
+ "box": [
+  0.41036,
+  0.32355,
+  0.29153,
+  0.29132
+ ],
+ "size_km": [
+  7.09,
+  7.05
+ ],
+ "pixel_m": 10.0,
+ "shape": [
+  709,
+  705
+ ],
+ "months": "Mar–May",
+ "years": [
+  {
+   "year": 2017,
+   "picture": "places/egypt-new-capital/close/2017.webp",
+   "passes": 4,
+   "cloudy": 0.001,
+   "unfinished": false
+  },
+  {
+   "year": 2018,
+   "picture": "places/egypt-new-capital/close/2018.webp",
+   "passes": 5,
+   "cloudy": 0.004,
+   "unfinished": false
+  },
+  {
+   "year": 2019,
+   "picture": "places/egypt-new-capital/close/2019.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2020,
+   "picture": "places/egypt-new-capital/close/2020.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2021,
+   "picture": "places/egypt-new-capital/close/2021.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2022,
+   "picture": "places/egypt-new-capital/close/2022.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2023,
+   "picture": "places/egypt-new-capital/close/2023.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2024,
+   "picture": "places/egypt-new-capital/close/2024.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2025,
+   "picture": "places/egypt-new-capital/close/2025.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  },
+  {
+   "year": 2026,
+   "picture": "places/egypt-new-capital/close/2026.webp",
+   "passes": 3,
+   "cloudy": 0.0,
+   "unfinished": false
+  }
+ ],
+ "credit": "Contains modified Copernicus Sentinel data 2017–2026"
+}
