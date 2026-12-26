@@ -1,0 +1,570 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	Li-ch’eng
+Lima	Lima Province, Peru	-12.043	-77.028	7737	Q2868
+Singapore	Asia	1.29	103.85	5639	Q334	Little Red Dot
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	Lin-sen-hsien|Lin-sen
+Faisalabad	Punjab, Pakistan	31.416	73.09	3800	Q173985	Lyallpur
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	Lin-i-shih|Lin-i|Liuyihsien|Lin-i-hsien
+Lianyungang	Jiangsu, China	34.598	119.216	2001	Q57756
+Puning	Guangdong, China	23.311	116.169	1999	Q1346536	Liu-sha-chen|Liu-sha-hsü|Liusha
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	বড়োদরা
+Lu'an	Anhui, China	31.736	116.517	1644	Q360702	Liuanchow|Liu-an|Liu-an-hsien
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	Ling-ch’uan|Lin-kwei|Lin-kuei|Lin-kuei-hsien
+Liuzhou	Guangxi, China	24.324	109.407	1437	Q38968	Linzhou|Liuchow|Liuchowfu|Liu-chou-shih|Liu-chou|Liu-chiang
+Guankou	Hunan, China	28.159	113.627	1380	Q10893880	Liu-yang-hsien|Liuyang|Liuyang Shi
+Lianjiang	Guangdong, China	21.647	110.282	1363	Q1374728	Lien-chiang-hsien|Limkong-hsien|Lien-chiang|Limkong
+Liupanshui	Guizhou, China	26.594	104.833	1321	Q485918
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	Liang-yang
+Shiraz	Fars, Iran	29.61	52.531	1250	Q6397066	شیراز
+Liaocheng	Shandong, China	36.451	116.002	1230	Q373564	Liao-ch’eng-hsien|Liao-ch’eng-shih
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	औरंगाबाद|ఔరంగాబాద్|ಔರಂಗಾಬಾದ್|औरंगाबाद शहर|ਔਰੰਗਾਬਾਦ
+Lilongwe	Central Region, Malawi	-13.967	33.787	1116	Q3876
+Fuzhou	Jiangxi, China	27.96	116.333	1090	Q363391	Lin-ch’uan-hsien|Linchwanhsien|Lin-ch’uan|Linchwan
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019	जोधपुर|जोधपुरम्|जोधपूर|જોધપુર|ਜੋਧਪੁਰ|జోద్ పుర్
+Yongzhou	Hunan, China	26.424	111.613	1021	Q266014	Lingling
+Wuwei	Gansu, China	37.927	102.632	1010	Q249007	Liang-chow|Liang-chou|Liangzhou
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Dniepr|Dnyipro
+Jerusalem	Israel	31.769	35.216	972	Q1218	لقدس
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	Lin-fen-hsien
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	ਜੋਹੋਰ ਬਾਹਰੂ
+Libreville	Estuaire, Gabon	0.392	9.454	846	Q3825
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026	ബറേലി
+Liaoyang	Liaoning, China	41.272	123.173	688	Q75203	Liao-yang-shih|Liao-yang-hsien
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	ᱜᱳᱨᱟᱠᱷᱯᱩᱨ
+Lingyuan	Liaoning, China	41.24	119.401	646	Q1333417	Ling-yüan-hsien|Ling-yüan-chen
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	전주시|전주
+Likasi	Haut-Katanga, Democratic Republic of the Congo	-10.983	26.738	636	Q18780
+Shuangyashan	Heilongjiang, China	46.677	131.133	600	Q349973	双鸭山市|双鸭山
+Shekhupura	Punjab, Pakistan	31.713	73.986	591	Q972756	شیخوپورہ
+Asyut	Egypt	27.181	31.184	529	Q29962	Lycopolis|Licopolis|Līkūpūlīs
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059	琼海|琼海市
+Lyon	Auvergne-Rhône-Alpes, France	45.749	4.848	521	Q456	Lió|Lion|Liyon
+Esenler	Istanbul, Turkey	41.044	28.876	520	Q378714	Litros
+Lisbon	Portugal	38.725	-9.15	518	Q597	Lisboa
+Lipetsk	Lipetsk Oblast, Russia	52.588	39.552	510	Q3490	Lipezk
+Leipzig	Saxony, Germany	51.34	12.371	505	Q2079	Lipsk
+Liverpool	England, United Kingdom	53.411	-2.978	497	Q24826
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207	Lyautey
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Liao-yüan-shih|Liaoyuan
+Lishui	Zhejiang, China	28.46	119.91	451	Q58294	Li-shui-hsien
+Liaozhong	Liaoning, China	41.506	122.724	395	Q142130	Liao-chung|Liao-chung-hsien|Lyaochzhun|Liao-chung-chen
+Dniprovskyi	Kyiv City, Ukraine	50.454	30.601	358	Q606937	Dnyiprovszkij kerület
+Lublin	Poland	51.251	22.57	336	Q37333	Lyublin
+Lincang	Yunnan, China	23.88	100.095	324	Q496837	Lin-ts’ang
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	شیواموججا
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144	진주시
+Lincoln	Nebraska, United States	40.8	-96.667	295	Q28260
+Lichinga	Niassa Province, Mozambique	-13.313	35.241	281	Q667650
+Linxia Chengguanzhen	Gansu, China	35.6	103.206	274	Q653608	Lin-hsia-shih|Linsia|Lin’sya|Lin-hsia|Lin-hsia-hsien|Lin-hsin|Linxia|Linxia Shi
+Yamagata	Japan	38.233	140.367	249	Q205526	ヤマガタ|ヤマガタシ
+Águas Lindas de Goiás	Goiás, Brazil	-15.762	-48.282	245	Q249830
+Lille	Hauts-de-France, France	50.634	3.055	239	Q648	Lilla|Lila
+Centurion	Gauteng, South Africa	-25.859	28.186	237	Q1054450	Lyttelton
+Campo Limpo	São Paulo, Brazil	-23.636	-46.766	236	Q5028448
+Yakutsk	Sakha, Russia	62.031	129.723	236	Q6610	Дьокуускай
+Sivakasi	Tamil Nadu, India	9.45	77.798	235	Q2061870	شیوکاشی
+Teluk Intan	Perak, Malaysia	4.022	101.021	233	Q1317145	தெலுக் இந்தான்
+Ciudad Lineal	Madrid, Spain	40.445	-3.651	228	Q1763694
+Kamyanske	Dnipropetrovsk, Ukraine	48.517	34.606	227	Q156719	Dniprodzerzhynsk|Dnieprodzierżyńsk|Dnyiprodzerzsinszk
+Chí Linh	Hai Phong, Vietnam	21.067	106.317	220	Q10807114
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462	தெகிவளை-கல்கிசை|தெஹிவளை-கல்கிசை
+Linz	Upper Austria, Austria	48.306	14.286	214	Q41329
+Bukit Mertajam	Penang, Malaysia	5.363	100.467	212	Q2158697	బుకిట్ మేర్టాజం
+Lipa City	Calabarzon, Philippines	13.941	121.163	212	Q1725	Lipa
+Lijiang	Yunnan, China	26.869	100.221	211	Q205914	Likiang-hsien|Li-chiang
+Burhanpur	Madhya Pradesh, India	21.309	76.23	211	Q593193	বুরহানপুর|બુરહાનપુર|बुरहानपुर|ಬುರನ್ಪುರ್|ਬੁਰਹਾਨਪੁਰ
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Littlerock
+Nyingchi	Tibet, China	29.649	94.355	200	Q1012465	Linzhi
+Bulandshahr	Uttar Pradesh, India	28.404	77.858	199	Q861248	बुलन्दशहर|बुलंदशहर|বুলান্দশহর|ಬುಲಂದ್ ಶಹರ್|બુલંદશહર|బులంద్షహర్|ਬੁਲੰਦਸ਼ਹਿਰ|বুলন্দশহর
+Liège	Wallonia, Belgium	50.634	5.567	195	Q3992	Lige
+Yamaguchi	Japan	34.183	131.467	194	Q207876	ヤマグチ|ヤマグチシ
+Hepu	Guangxi, China	21.659	109.2	193	Q1268277	Linchow|Lien-chou|Limchowfu|Limchow|Lien-chou-chen|Lianzhou Zhen
+Jhelum	Punjab, Pakistan	32.934	73.731	190	Q121551	جہلم
+Linhares	Espírito Santo, Brazil	-19.391	-40.072	184	Q1755402
+Shivpuri	Madhya Pradesh, India	25.424	77.662	180	Q2036966	شیوپوری
+Livingstone	Southern Province, Zambia	-17.842	25.854	178	Q1866604	Livingstore
+Fengcheng	Chongqing, China	29.826	107.06	176	Q10896203	凤城|凤城街道
+Lyublino	Moscow, Russia	55.677	37.76	172	Q2551405
+Linköping	Östergötland, Sweden	58.411	15.622	167	Q25413	Linkoeping
+Bushehr	Iran	28.969	50.837	165	Q158928	Liyān
+Thenali	Andhra Pradesh, India	16.243	80.64	165	Q1929712	ತೆನಾಲಿ|தெனாலி|తెనాలి
+Budaun	Uttar Pradesh, India	28.038	79.127	162	Q798839	বুদাউন|ಬುಡೌನ್|బుడాన్
+Limuru	Kiambu County, Kenya	-1.114	36.642	159	Q1825607
+Livorno	Tuscany, Italy	43.544	10.326	157	Q6761	Livourne|Livorn|Liorna|Livornu
+Bac Lieu	Ca Mau, Vietnam	9.294	105.728	156	Q36142
+Lyubertsy	Moscow Oblast, Russia	55.677	37.893	155	Q141358
+Limassol	Cyprus	34.684	33.038	154	Q185632	Limasol
+Girga	Sohag, Egypt	26.337	31.893	151	Q749187	جرجا
+Jaranwala	Punjab, Pakistan	31.333	73.419	150	Q1251242	جڑانوالہ
+El Limón	Aragua, Venezuela	10.306	-67.632	148	Q1324317
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	شیلانگ
+Limoges	New Aquitaine, France	45.834	1.248	141	Q45656	Limages|Limòtges|Limog·es
+Shanhaiguan	Hebei, China	40.001	119.754	140	Q1152171	Lin-yü
+Jeongeup	Jeollabuk-do, South Korea	35.6	126.917	140	Q42141	정읍시
+Cidade Lider	São Paulo, Brazil	-23.562	-46.491	137	Q18466046
+Limbe	South-West, Cameroon	4.024	9.206	131	Q819314
+Newcastle under Lyme	England, United Kingdom	53	-2.233	128	Q868642
+Jorhat	Assam, India	26.758	94.203	127	Q1937201	જોરહટ|जोरहट|जोरहाट|జోర్హాట్
+Leeuwarden	Friesland, The Netherlands	53.203	5.81	124	Q25390	Lieuwarden
+Lafayette	Louisiana, United States	30.224	-92.02	121	Q128891	Little Manchac
+Lianhe	Heilongjiang, China	47.133	129.274	121	Q2043360	联合|联合街道
+Nova Lima	Minas Gerais, Brazil	-19.986	-43.847	121	Q1642662
+Lira	Northern Region, Uganda	2.25	32.9	119	Q1015699
+Jhunjhunu	Rajasthan, India	28.126	75.398	118	Q1006350	جہونجہونو
+Lisala	Mongala, Democratic Republic of the Congo	2.151	21.517	117	Q371532	Lizala
+Longjing	Jilin, China	42.771	129.423	117	Q713327	Liu-tao-kou
+Tadepalligudem	Andhra Pradesh, India	16.815	81.527	113	Q2235626	तदेपल्लिगुदेम्
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822	Lin-chia-ts’un
+Herzliya	Tel Aviv, Israel	32.166	34.825	111	Q152491	הרצליה|הרצלייה
+Qingnian	Shandong, China	36.841	115.711	110	Q1207099	Lin-ch’ing-hsien|Lintsingchow|Lin-ch’ing|Lintsing|Lin-ch’ing-shih|Linqing
+La Cité-Limoilou	Quebec, Canada	46.829	-71.226	108	Q3114194	Limoilou
+Legnica	Lower Silesia, Poland	51.21	16.162	106	Q106274	Lignica
+Bundi	Rajasthan, India	25.439	75.637	105	Q862612	বুন্দি|बुंदी|બુંદી|ಬುಂಡಿ|ବୁନ୍ଦି|బుండి
+Lincoln	England, United Kingdom	53.227	-0.538	104	Q180057
+Lida	Grodnenskaya, Belarus	53.883	25.3	103	Q241475	Lyda|Lieda
+Jehanabad	Bihar, India	25.214	84.987	103	Q1948999	جہان آباد، بھارت
+Liberec	Liberec Region, Czechia	50.767	15.056	103	Q146351
+Lyon 03	Auvergne-Rhône-Alpes, France	45.761	4.852	103	Q3348	Lyon 3eme|Lyon 3|Lyon 3e
+Limerick	Munster, Ireland	52.665	-8.623	102	Q133315
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550	ఔరంగాబాద్|ઔરંગાબાદ|ಔರಂಗಾಬಾದ್|ਔਰੰਗਾਬਾਦ|औरंगाबाद
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	Ligor
+Colonia Lindavista	México, Mexico	19.492	-99.125	100	Q3433717	Lindavista
+Jaramana	Rif-dimashq, Syria	33.486	36.346	100	Q195531	جرمانا
+Limpio	Central Department, Paraguay	-25.166	-57.486	96	Q47058
+Lindi	Tanzania	-9.997	39.716	95	Q829886
+Livonia	Michigan, United States	42.368	-83.353	95	Q853552
+Lod	Central, Israel	31.953	34.892	94	Q207540	Lidd|לד
+Baraut	Uttar Pradesh, India	29.102	77.263	94	Q708505	बड़ौत
+Lysychansk	Luhansk, Ukraine	48.912	38.421	93	Q33280	Lisichansk|Liszicsanszk
+Doddaballapura	Karnataka, India	13.295	77.538	93	Q1264006	தொட்டபல்லாபூர்
+Lianzhou	Guangdong, China	24.782	112.371	93	Q1023910	Linhsien|Lien|Lien-chou|Lien-yang|Linchow|Lianxian|Lien-hsien|Lien-chou-chen|Lien-chou-ko-tsu-tzu-chih-hsien
+Lynn	Massachusetts, United States	42.467	-70.949	92	Q49188	Lyn
+Lillestrøm	Akershus, Norway	59.956	11.049	90	Q934871
+Waukegan	Illinois, United States	42.364	-87.845	88	Q578289	Little Fort
+Livermore	California, United States	37.682	-121.768	88	Q138901
+Lyon 08	Auvergne-Rhône-Alpes, France	45.736	4.869	86	Q3363	Lyon 8eme|Lyon 8e|Lyon 8
+Lianozovo	Moscow, Russia	55.898	37.587	86	Q2367455	Lyanosovo|Lyanozovo
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	தௌசா
+Lichterfelde	State of Berlin, Germany	52.433	13.308	86	Q155211
+Ogden	Utah, United States	41.223	-111.974	85	Q52471	Lynne
+Lido di Ostia	Lazio, Italy	41.732	12.277	85	Q11171297	Lido di Roma
+Lingdong	Heilongjiang, China	46.554	131.145	84	Q1332785	Ling-tung
+Shirvan	North Khorasan, Iran	37.397	57.93	83~	Q10881114	شیروان
+Lyon 07	Auvergne-Rhône-Alpes, France	45.745	4.842	83	Q3360	Lyon 7eme|Lyon 7e|Lyon 7
+Jangipur	West Bengal, India	24.47	88.077	83	Q2576052	جہانگیرپور، مغربی بنگال
+Limay	Central Luzon, Philippines	14.562	120.598	82	Q54459
+Avondale	Arizona, United States	33.436	-112.35	81	Q79449	Litchfield
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	বড়গড়
+Lynchburg	Virginia, United States	37.414	-79.142	80	Q844012	Lynchs Warehouse|Lynchs Ferry
+Zarzis	Medenine Governorate, Tunisia	33.504	11.112	79	Q148142	جرجيس
+Lisburn	Northern Ireland, United Kingdom	54.523	-6.035	78	Q1828035	Lios na gCearrbhach
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	বড়মুল্য
+Liangxiang	Beijing, China	39.736	116.133	77	Q4392206	Lyansyan|Liang-hsiang|Liangsiang|Liang-hsiang-chen|Liang-hsiang-hsien
+Badagara	Kerala, India	11.598	75.581	76	Q2283340	বড়করা
+San Ramon	California, United States	37.78	-121.978	76	Q605472	Lynchville
+Lintong	Shaanxi, China	34.378	109.209	76	Q194635	Lishan|Lin-t’ung|Lin-t’ung-hsien|Lin’tun|临潼
+Tezpur	Assam, India	26.633	92.8	76	Q1021162	ತೇಜ್ಪುರ್
+Al Lith	Mecca Region, Saudi Arabia	20.148	40.272	72	Q3543653	Lith
+Lynwood	California, United States	33.93	-118.211	72	Q849619
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	شیوپور
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838	બડવેલ
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749	തെൻകാശി|ತೆಂಕಾಶಿ|தென்காசி
+Auraiya	Uttar Pradesh, India	26.465	79.509	71	Q582908	ઔરૈયા|औरैया|औरया|ಔರೈಯಾ|ਔਰਿਆ|ఔరయ
+Linares	Nuevo León, Mexico	24.858	-99.568	70	Q991413
+Linares	Maule Region, Chile	-35.847	-71.593	70	Q14494
+Linjiang	Jilin, China	41.807	126.908	69	Q594843	Lin-chiang-hsien|Lin-chiang
+Libon	Bicol Region, Philippines	13.3	123.439	69	Q493095
+Lys'va	Perm Krai, Russia	58.107	57.811	69	Q157771
+Buldhana	Maharashtra, India	20.529	76.185	67	Q47934	বুলদানা|બુલઘાણા|बुल्ढाना|ಬುಲ್ಧಾನ|बुलढाणा|ਬੁਲਢਾਣਾ|బుల్ధాన
+Liepāja	Latvia	56.505	21.011	67	Q167668	Lietaja|Liyepaya|Liepaiya|Libava|Liepaya|Lietaya|Liepoja|Libau
+Liuhe	Jilin, China	42.285	125.745	67	Q1361265	Liu-ho|Liu-ho-hsien|Liu-shu-ho-tzu|Liu-ho-chen|Liu-hu-ch’eng
+Lincoln Park	Illinois, United States	41.922	-87.648	67	Q1795453
+Lianyuan	Hunan, China	27.688	111.664	67	Q1344742	Lien-yüan
+Liberdade	São Paulo, Brazil	-23.563	-46.632	66	Q192146
+Lichtenburg	North West, South Africa	-26.152	26.16	66	Q2671213
+Tohana	Haryana, India	29.713	75.904	64	Q527194	ತೋನಾ
+Leszno	Greater Poland, Poland	51.84	16.575	64	Q52892	Lissa
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	বড়সাদ
+Limón	Limón Province, Costa Rica	9.991	-83.036	63	Q30620
+Sheikhpura	Bihar, India	25.14	85.841	63	Q2341756	شیخ پورہ
+Dmitrov	Moscow Oblast, Russia	56.345	37.52	62	Q102334	Дмитров|Дмитров балһсн
+Chinch'ŏn	North Chungcheong, South Korea	36.857	127.443	61	Q50327	진천|진천군
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	جفعاتايم
+Littlehampton	England, United Kingdom	50.811	-0.541	59	Q990112
+Huangpi	Hubei, China	30.885	114.378	58	Q325432	黄陂|黄陂区
+Jahangirabad	Uttar Pradesh, India	28.405	78.106	57	Q2016849	جہانگیربد
+Sherkot	Uttar Pradesh, India	29.327	78.574	57	Q2717652	شیرکوٹ
+Jahangira	Khyber Pakhtunkhwa, Pakistan	33.964	72.221	57	Q4159993	جہانگیرا
+Barbil	Kendujhar, Odisha, India	22.112	85.387	57	Q708828	ବଡ଼ବିଲ|बड़बिल
+Livingston	Scotland, United Kingdom	55.903	-3.523	57	Q848287
+Lingayen	Ilocos, Philippines	16.022	120.232	57	Q41978
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622
+Ełk	Warmia-Masuria, Poland	53.828	22.365	56	Q61480	Lik
+Barwani	Madhya Pradesh, India	22.032	74.9	56	Q809660	বড়ওয়ানি|बड़वानी|बडवानी
+Goshogawara	Aomori, Japan	40.804	140.441	54	Q496702	五所川原市|五所川原
+Little Havana	Florida, United States	25.768	-80.233	53	Q665413
+Lyon 06	Auvergne-Rhône-Alpes, France	45.768	4.851	53	Q3358	Lyon 6eme|Lyon 6e|Lyon 6
+Lichtenrade	State of Berlin, Germany	52.398	13.406	52	Q821101
+Lyon 09	Auvergne-Rhône-Alpes, France	45.773	4.803	52	Q3366	Lyon 9eme|Lyon 9e|Lyon 9
+Lytkarino	Moscow Oblast, Russia	55.577	37.912	51	Q157779	Lytkorino
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	L'Isle de Sainte Croix
+GJuc Trong	Lam Dong, Vietnam	11.736	108.373	50	Q32059305	Liên Nghĩa
+Gucheng Chengguanzhen	Hubei, China	32.266	111.635	50	Q10929532	古城城关镇
+Inuyama	Aichi, Japan	35.38	136.943	50	Q49354466	犬山市|犬山
+Jiangbei	Chongqing, China	29.728	106.635	50		Liang-lu-k’ou|Lianglu
+Latina	Lazio, Italy	41.466	12.904	50	Q49280652	Littoria
+Liancheng	Fujian, China	25.718	116.749	50		Lien-ch’eng|Lien-ch’eng-hsien|Lianfeng
+Lianghu	Zhejiang, China	29.992	120.898	50	Q11114209
+Liangji	Jiangsu, China	33.964	117.969	50
+Liangping	Chongqing, China	30.661	107.766	50
+Liangzhai	Jiangsu, China	34.5	116.75	50		Liang-chai
+Lianshan	Liaoning, China	40.764	120.853	50	Q13804088	Lien-shan
+Liaolan	Shandong, China	36.674	119.875	50		Liao-lan-chai|Liao-lan-chi
+Libertad	Caraga, Philippines	8.944	125.502	50	Q31811852
+Licha	Shandong, China	36.057	119.783	50
+Licheng	Guangdong, China	23.295	113.825	50	Q49279111
+Licheng	Jiangsu, China	31.428	119.484	50	Q49279113	Li-ch’eng-chen|Li-yang-hsien|Li-yang-ch’eng|Liyang|Liyang Shi
+Lichuan	Hubei, China	30.3	108.85	50	Q28794584	Lichwan-hsien|Li-ch’uan-hsien
+Lidu	Chongqing, China	29.739	107.295	50		Li-tu-chen|Litu
+Ligezhuang	Shandong, China	36.358	120.143	50		Li-ko-chuang
+Liguo	Shandong, China	34.553	117.333	50
+Likhobory	Moscow, Russia	55.85	37.567	50	Q4264200
+Limeira	São Paulo, Brazil	-22.565	-47.402	50	Q32096399
+Limoeiro	Pernambuco, Brazil	-7.875	-35.45	50	Q22017523
+Limoeiro do Norte	Ceará, Brazil	-5.146	-38.098	50	Q22017529
+Limão	São Paulo, Brazil	-23.493	-46.669	50
+Linares	Andalusia, Spain	38.095	-3.636	50	Q23984641
+Lingao	Hainan, China	19.909	109.687	50	Q28794595	Limkou|Limko|Lin-kae|Limkao-hsien|Lin-kao-hsien|Lin-kao|Limkow|Lin-kao-chen|Limkohsien|Lincheng|Lincheng Zhen
+Lingcheng	Jiangsu, China	33.816	118.114	50		Ling-ch’eng-chi|Lin-ch’eng|Ling-ch’eng-chen
+Lingen	Lower Saxony, Germany	52.523	7.326	50	Q4185
+Linghai	Liaoning, China	41.165	121.367	50	Q28809657
+Linghe	Shandong, China	36.364	119.077	50		Ling-ho
+Lingwu	Ningxia, China	38.102	106.34	50
+Linh Đàm	Hanoi, Vietnam	20.964	105.831	50		Linh GJam
+Linjiacun	Shandong, China	35.994	119.65	50		Lin-chia-ts’un
+Linjiang	Chongqing, China	31.1	108.22	50		Lin-chiang-ssu|Lin-chiang-shih|Lin-chiang
+Linkou	Heilongjiang, China	45.276	130.273	50	Q28809661	Lin-k’ou-hsien|Linkow|Lin-k’ou-chen
+Linping	Zhejiang, China	30.422	120.297	50	Q10877062	Lin-p’ing-chen
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709
+Linqu	Shandong, China	36.516	118.54	50	Q28798782	Lin-ch’ü|Lin-ch’ü-hsien
+Lins	São Paulo, Brazil	-21.679	-49.742	50	Q22064675
+Linshui	Hebei, China	36.425	114.205	50	Q12716532
+Linxi	Hebei, China	39.712	118.45	50	Q28794615	Lin-hsi|Lin-hsi-chuang|Linsi
+Liping	Guizhou, China	26.231	109.131	50		Li-p’ing-hsien
+Lippstadt	North Rhine-Westphalia, Germany	51.674	8.345	50
+Lishi	Chongqing, China	29.079	106.262	50	Q31853256
+Lishu	Jilin, China	43.307	124.334	50	Q28809662	Li-shu-chen|Li-shu-hsien
+Lisovyi Masyv	Kyiv City, Ukraine	50.472	30.631	50		Lisovyy Masyv
+Liuji	Jiangsu, China	34.358	117.053	50
+Liuku	Yunnan, China	25.851	98.856	50
+Liuquan	Jiangsu, China	34.434	117.298	50		Liu-ch’üan|Liuchun
+Liuxin	Jiangsu, China	34.369	117.115	50		Liu-hsin-chuang|Liu-hsing-chuang
+Liuzhi	Guizhou, China	26.234	105.426	50
+Livyi Bereh	Donetsk, Ukraine	47.109	37.643	50		Livoberezhnyi|Livoberezhnyi rayon|Livoberezhnyi District|Livyy Bereh
+Livyi Bereh	Dnipropetrovsk, Ukraine	48.594	34.56	50		Livyy Bereh
+Lixian	Gansu, China	34.19	105.172	50		Li-hsien-ch’eng|Li-hsien|Lisyan’|Li
+Lizhi	Chongqing, China	29.703	107.395	50
+Lüeyang Chengguanzhen	Shaanxi, China	33.332	106.155	50		Lioyan|Liao-yang
+Sant'Ana do Livramento	Rio Grande do Sul, Brazil	-30.891	-55.533	50	Q22034828	Livramento
+Shuangliao	Jilin, China	43.511	123.501	50	Q13863021	Liao-yüan|Liao-yüan-hsien|双辽
+Shuifu	Yunnan, China	28.632	104.408	50	Q2598093	水富县|水富|水富市
+Tekstylnyk	Donetsk, Ukraine	47.946	37.698	50		Little Vietnam
+Thodupuzha	Kerala, India	9.894	76.722	50	Q2568281	തൊടുപുഴ|தொடுபுழா
+Xiazhuang	Linyi Shi, Shandong, China	34.916	118.639	50	Q49371092	Linshu
+Xilinhot	Inner Mongolia, China	43.939	116.07	50		希日塔拉|希日塔拉街道
+Xishan	Hunan, China	27.667	113.5	50	Q49279577	Li-ling-ch’eng|Li-ling-hsien|Liling|Liling Shi
+Lincoln	California, United States	38.892	-121.293	50	Q966492
+Lydenburg	Mpumalanga, South Africa	-25.096	30.444	50	Q1836921
+Libertador General San Martin	Jujuy, Argentina	-23.813	-64.794	49	Q600706
+Liloan	Central Visayas, Philippines	10.399	123.999	49
+Teluk Panglima Garang	Selangor, Malaysia	2.908	101.469	49	Q7697911	தெலுக் பாங்லிமா காராங்
+Yamaga	Kumamoto, Japan	33.017	130.689	49	Q861214	ヤマガ
+Barpeta	Assam, India	26.323	91.006	49	Q4128071	বড়পেটা
+Liutuan	Shandong, China	36.933	119.383	48		Liutwan
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Dnyeszterfehérvár
+Aného	Maritime, Togo	6.228	1.592	48	Q1018574	Little Popo
+Jodhpur	Gujarat, India	21.902	70.033	47	Q1609645	जोधपुर
+Livny	Oryol oblast, Russia	52.424	37.6	47	Q157576	Liwny
+Burla	Odisha, India	21.51	83.873	47	Q1937513	বুরলা|बुर्ला|ବୁର୍ଲା
+Joda	Odisha, India	22.017	85.422	47	Q2480567	जोड़ा
+Littleton	Colorado, United States	39.613	-105.017	46	Q953583
+Limache	Valparaiso, Chile	-33.013	-71.261	46	Q23660239
+King's Lynn	England, United Kingdom	52.752	0.395	46	Q157341	Lynn Regis
+Brighton	Massachusetts, United States	42.35	-71.156	46	Q915760	Little Cambridge
+La Lima	Cortés Department, Honduras	15.433	-87.917	46	Q25284933	Lima Vieja
+Liberia	Guanacaste Province, Costa Rica	10.635	-85.438	45~	Q1387526
+West Seneca	New York, United States	42.85	-78.8	45	Q3300204	Limestone Hill
+Linden	Upper Demerara-Berbice, Guyana	6.008	-58.307	45	Q741134
+Libaspur	Delhi, India	28.751	77.146	44
+Zhushan	Taiwan	23.756	120.682	44		Lin-ch’i-pu
+Livramento de Nossa Senhora	Bahia, Brazil	-13.641	-41.843	44
+Kamaishi	Iwate, Japan	39.277	141.868	43	Q329790	釜石|釜石市
+Barhiya	Bihar, India	25.288	86.021	43	Q638709	বড়হিয়া|बड़हिया प्रखण्ड (लखीसराय)
+Limbdi	Gujarat, India	22.565	71.811	43	Q715228	Limri
+Lytham St Annes	England, United Kingdom	53.743	-2.997	43	Q1757473	Lytham
+Lidingö	Stockholm, Sweden	59.367	18.133	42	Q54349
+Durian Tunggal	Melaka, Malaysia	2.312	102.281	42	Q4449161	Liulian Dongge
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	జోరా
+Linden	New Jersey, United States	40.622	-74.245	42	Q1004712
+Bar Bigha	Bihar, India	25.219	85.733	42	Q712433	বড়বিঘা
+Linshi	Chongqing, China	29.667	107.192	42	Q13659802	Lin-shih-chen
+Lyudinovo	Kaluga Oblast, Russia	53.866	34.448	41	Q157841
+Chengxi	Chongqing, China	30.209	107.259	41	Q13699100	澄溪|澄溪镇
+Liwonde	Southern Region, Malawi	-15.067	35.225	41	Q1377361
+Jolarpettai	Tamil Nadu, India	12.57	78.573	41	Q2308195	जोलारपेट्टै
+Hondomachi-hondo	Kumamoto, Japan	32.46	130.167	41	Q27920233	本渡町本渡
+Sherghati	Bihar, India	24.559	84.792	41	Q2560001	شیرگھاٹی
+Lisakovsk	Kostanay, Kazakhstan	52.545	62.499	40	Q657052	Lisakovka|Līsakov
+Liji	Jiangsu, China	33.767	117.783	40		Li-chi
+Livry-Gargan	Île-de-France, France	48.919	2.543	40	Q180005	Livry-en-Launois|Livry-en-Aulnoye|Livry
+Líbano	Tolima Department, Colombia	4.922	-75.062	39	Q23687760
+José de Freitas	Piauí, Brazil	-4.756	-42.576	39	Q22021465	Livramento
+Jogbani	Bihar, India	26.399	87.265	39	Q2286929	जोगबनी
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	বুদ্ধ গয়া
+Little Elm	Texas, United States	33.163	-96.938	38	Q979944
+Lyantor	Khanty-Mansia, Russia	61.619	72.155	38	Q157850
+Limbang	Sarawak, Malaysia	4.755	115.01	38	Q2181642
+Lima	Ohio, United States	40.743	-84.105	38	Q983974
+Phenix City	Alabama, United States	32.471	-85.001	38	Q79252	Lively
+Taman Tun Dr Ismail	Kuala Lumpur, Malaysia	3.145	101.626	38		Ttdi
+Lissone	Lombardy, Italy	45.612	9.24	37	Q30026673
+Libenge	Sud-Ubangi, Democratic Republic of the Congo	3.653	18.636	37	Q3237716	Líbɛngɛ
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	شیرور، مہاراشٹر
+Lincoln Park	Michigan, United States	42.251	-83.179	37	Q1642036
+Lynnwood	Washington, United States	47.821	-122.315	37	Q852607
+Liufeng	Gansu, China	34.735	105.386	37
+Licata	Sicily, Italy	37.103	13.94	37	Q30026631
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	बड़नगर
+Sheyban	Khuzestan, Iran	31.408	48.795	36	Q2421271	شیبان
+Česká Lípa	Liberec Region, Czechia	50.686	14.538	36	Q740863	Lipa
+Libeň	Prague, Czechia	50.108	14.475	36	Q2003486
+Jhabua	Madhya Pradesh, India	22.768	74.591	36	Q1922267	جہابوا
+Linton Hall	Virginia, United States	38.76	-77.575	36	Q1374440
+Budhana	Uttar Pradesh, India	29.288	77.475	35	Q861968	बुधना|बुढाना|বুধানা|બુધાના|ಬುಧಾನ|బుదాన
+Lingasugur	Karnataka, India	16.159	76.522	35	Q46641	Lingsugūr
+Lichfield	England, United Kingdom	52.682	-1.825	35	Q207371
+Lianhua	Gansu, China	35.062	105.791	34
+Liévin	Hauts-de-France, France	50.42	2.781	34	Q217841
+Liushan	Shandong, China	36.45	118.76	34
+Limburg an der Lahn	Hesse, Germany	50.384	8.05	34
+Lier	Flanders, Belgium	51.131	4.57	33	Q31824079
+Lincoln	Buenos Aires, Argentina	-34.868	-61.529	33	Q2786965
+Santana do Acaraú	Ceará, Brazil	-3.461	-40.212	33	Q22016381	Licania
+Rome	New York, United States	43.213	-75.456	33	Q6586	Lynchville
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	和硕|和硕县
+Limbiate	Lombardy, Italy	45.6	9.125	32	Q30026652
+Zentsujichó	Kagawa, Japan	34.227	133.778	32		善通寺町|善通寺
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	جہانجہارپور
+Jinan-gun	Jeollabuk-do, South Korea	35.792	127.425	31	Q27288655	진안군
+Likino-Dulevo	Moscow Oblast, Russia	55.708	38.954	31	Q157590
+Liverpool	New South Wales, Australia	-33.919	150.926	31	Q3227602
+Gerik	Perak, Malaysia	5.417	101.133	31	Q5550859	宜力
+Liberty	Missouri, United States	39.246	-94.419	30	Q959398
+Bandar-e Lengeh	Hormozgan, Iran	26.562	54.884	30	Q388620	Linjah|Linja
+Liptovský Mikuláš	Žilina Region, Slovakia	49.081	19.622	30	Q272040	Liptovský Svätý Mikuláš|Liptószentmiklós
+Limoeiro do Ajuru	Pará, Brazil	-1.895	-49.381	29	Q22017528
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	شینډنډ|شیندند
+Leighton Hill	Wan Chai, Hong Kong	22.276	114.184	29	Q6519759	Lidunshan
+Chŏngju-si	P'yŏngan-bukto, North Korea	39.693	125.214	29	Q27245981	정주|정주시|정주읍
+Lillehammer	Innlandet, Norway	61.115	10.466	29	Q3745117
+Jhalod	Gujarat, India	23.101	74.155	29	Q3808247	جہالود
+Englewood	New Jersey, United States	40.893	-73.973	29	Q986210	Liberty Pole
+Zlatopil	Kharkiv, Ukraine	49.376	36.218	29	Q889579	Likacheve
+Jowai	Meghalaya, India	25.436	92.191	28	Q2070576	जोवाई|जोवाइ|જોવાઈ|జోవై
+Shiggaon	Karnataka, India	14.991	75.225	28	Q1122693	شیججاون
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944	شیوہار
+Lipkovo	North Macedonia	42.157	21.586	28	Q3044293	Lipkovë
+Livingston	New Jersey, United States	40.796	-74.315	28	Q35718445
+Vadnagar	Gujarat, India	23.786	72.639	28	Q2570726	ବଡ଼ନଗର
+Lijun	Ningxia, China	38.186	106.12	28
+Liangshui	Gansu, China	33.432	104.809	27	Q10871441
+Lindenhurst	New York, United States	40.687	-73.373	27	Q2336904
+Jarash	Jerash, Jordan	32.281	35.899	27	Q31565	جرش
+Williston	North Dakota, United States	48.147	-103.618	27	Q1999172	Little Muddy
+Marabella	San Fernando, Trinidad and Tobago	10.306	-61.447	27	Q3493518	马拉贝拉
+West Linn	Oregon, United States	45.366	-122.612	27	Q932097	Linn City
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	बड़वाह
+Liwá	Al Batinah North, Oman	24.531	56.563	26	Q49344078
+Tekkalakote	Karnataka, India	15.534	76.877	26	Q429171	ತೆಕ್ಕಲಕೋಟೆ|తెక్కలకోట
+Budhlada	Punjab, India	29.928	75.562	26	Q783187	বুঢলাড়া|બુધલાડા|बुढलाडा|ਬੁਢਲਾਡਾ
+Linxi	Inner Mongolia, China	43.517	118.033	26	Q119442580	Lin-hsi|Linsi|Lin-hsi-hsien
+Linjiang	Chongqing, China	29.245	105.957	26		Lin-chiang-ch’ang
+Limonar	Matanzas Province, Cuba	22.95	-81.411	25	Q23794472
+Limoeiro de Anadia	Alagoas, Brazil	-9.741	-36.503	25	Q22017527	Limoeira
+Liwale	Lindi, Tanzania	-9.767	37.933	25	Q35718516	Livale
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	جرابلس
+Wakefield	Massachusetts, United States	42.506	-71.073	25	Q2426909	Lynn Village
+Keirao Bitra	Manipur, India	24.711	93.975	25		Lilong
+Reading	Massachusetts, United States	42.526	-71.095	25	Q2318684	Lynn Village
+Líšeň	South Moravian, Czechia	49.207	16.695	25
+Lindau	Bavaria, Germany	47.546	9.684	25	Q138686279
+Litoměřice	Ústí nad Labem Region, Czechia	50.533	14.132	24	Q384403
+Lisieux	Normandy, France	49.147	0.229	24	Q188743
+Lixi	Chongqing, China	28.531	108.611	24	Q11097310
+Libourne	New Aquitaine, France	44.914	-0.242	24	Q6544	Liborna
+Licenciado Benito Juárez	Sinaloa, Mexico	24.657	-107.545	24	Q18803101
+Ligang	Ningxia, China	38.646	106.43	24
+Linfeng	Chongqing, China	29.891	107.22	24	Q13681405
+Limbach-Oberfrohna	Saxony, Germany	50.859	12.762	24	Q32096306	Limbach
+Lyskovo	Nizhny Novgorod Oblast, Russia	56.029	45.042	24	Q157764
+Todaraisingh	Rajasthan, India	26.024	75.482	24	Q2719131	ತೋದರಾಯ್ಸಿಂಘ್|தொடராய்சிங்
+Shishgarh	Uttar Pradesh, India	28.729	79.315	23	Q2717725	شیش گڑھ
+Librazhd	Elbasan County, Albania	41.179	20.315	23	Q18772	Libohov|Librash|Libraždi|Libokhovon|Librazhet|Libohovo
+Lihe	Chongqing, China	30.816	108.262	23	Q11097206
+Jurm	Badakhshan, Afghanistan	36.865	70.834	23	Q10308323	جرم
+Lintan Chengguanzhen	Gansu, China	34.689	103.352	23	Q10929357	Lin-t’an Chiu-ch’eng|Lintan|Lintan Xian
+Lidköping	Västra Götaland, Sweden	58.505	13.158	23	Q29988	Lidkoeping
+Llíria	Valencia, Spain	39.629	-0.598	23	Q23984648	Liria
+Litherland	England, United Kingdom	53.47	-2.998	23	Q6647845
+Lisle	Illinois, United States	41.801	-88.075	23	Q1023953
+Hanwella Ihala	Western Province, Sri Lanka	6.901	80.085	23	Q5651423	හංවැල්ල බලකොටුව
+Lincolnia	Virginia, United States	38.818	-77.143	23	Q1374806	Linconia
+Lubartów	Lublin, Poland	51.46	22.61	23	Q283885	Lyubartov
+Lisse	South Holland, The Netherlands	52.26	4.557	22	Q332730
+Litvínov	Ústí nad Labem Region, Czechia	50.604	13.618	22	Q986082
+Lý Sơn	Quang Ngai, Vietnam	15.372	109.119	22
+Hillside	New Jersey, United States	40.701	-74.23	22	Q1089749	Lyons Farms
+Lai Chi Van	Saint Francis Xavier, Macao	22.12	113.551	22		Lizhiwan
+Dongta	Ningxia, China	38.081	106.344	22	Q609421	Linchow|Lin-wu|Linchzhou|Ling-wu-hsien|Ling-chou|Lin’u|Lingwu Shi
+Linevo	Novosibirsk Oblast, Russia	54.459	83.376	22	Q1826775
+Lincoln	Rhode Island, United States	41.921	-71.435	22	Q1816735
+Lindlar	North Rhine-Westphalia, Germany	51.02	7.378	22	Q32097570
+Dhekiajuli	Assam, India	26.704	92.478	22	Q1258219	தெகியாஜூலி
+Livadeia	Central Greece, Greece	38.436	22.877	21	Q210698	Livadiá
+Liuping	Gansu, China	34.891	105.719	21
+Klamath Falls	Oregon, United States	42.225	-121.782	21	Q846146	Linkville
+Lichtenfels	Bavaria, Germany	50.146	11.059	21	Q32094997
+Oxford	Alabama, United States	33.614	-85.835	21	Q79358	Lickskillet|Lick Skillet
+Telhara	Maharashtra, India	21.027	76.839	21	Q2544731	ತೆಲ್ಹರ|తెల్హర
+Grivegnée	Wallonia, Belgium	50.621	5.611	21	Q2744963	Liège (Grivegnée)
+Bundu	Jharkhand, India	23.161	85.59	21	Q859071	बुंडू|ବୁନ୍ଦୁ
+Lino Lakes	Minnesota, United States	45.16	-93.089	21	Q1992863
+Linda-a-Velha	Lisbon, Portugal	38.714	-9.242	21	Q134511483
+Liberal	Kansas, United States	37.043	-100.921	21	Q1003630
+Lĩnh Nam	Hanoi, Vietnam	20.98	105.89	21
+Suntu	Oromiya, Ethiopia	8.1	36.95	21	Q3100565	Līmu Genet|Limmu
+Lieto	Southwest Finland, Finland	60.51	22.462	21	Q123494075
+Linstead	Saint Catherine Parish, Jamaica	18.137	-77.032	21	Q769578
+Jahazpur	Rajasthan, India	25.62	75.276	21	Q2007612	جہازپر
+Liễu Giai	Hanoi, Vietnam	21.033	105.817	21
+Xincheng	Gansu, China	34.674	103.587	21		Lin-t’an|Lintanhsien
+Barhalganj	Uttar Pradesh, India	26.282	83.506	21	Q709260	बड़हलगंज
+Libertyville	Illinois, United States	42.283	-87.953	20	Q1787181
+Jarajus	Qena, Egypt	25.872	32.756	20	Q11984971	جراجوس‎|جراجوس
+Lindsay	Ontario, Canada	44.35	-78.733	20	Q3241437
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783	Line City
+Levanger	Trøndelag, Norway	63.746	11.3	20	Q6534878	Lievenge
+Lynn Haven	Florida, United States	30.245	-85.648	20	Q994786
+Lyman	Donetsk, Ukraine	48.99	37.808	20	Q2234641	Liman
+Liubotyn	Kharkiv, Ukraine	49.947	35.929	20	Q889542	Lyobotin|Lyubotin|Lyubotyn
+Lavinio	Lazio, Italy	41.504	12.59	20	Q1157164	Lido di Enea
+Limhamn	Skåne, Sweden	55.583	12.95	20	Q1798980
+Lyndhurst	New Jersey, United States	40.812	-74.124	20	Q139150638
+Takhatpur	Chhattisgarh, India	22.129	81.87	20	Q2734491	तखतपुर|তখতপুর|ತಖತ್ಪುರ್|તખતપુર
+Livramento do Brumado	Bahia, Brazil	-13.651	-41.846	20	Q22040445	Liveramento do Brumado|Livramento
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	జోగిందర్ నగర్
+L'Île-Bizard–Sainte-Geneviève	Quebec, Canada	45.494	-73.896	20
+Likak	Kohgiluyeh and Boyer-Ahmad, Iran	30.895	50.093	20	Q2630625	Līrkak
+Aurad	Karnataka, India	18.254	77.418	20	Q582573	ঔরাদ|ઔરાદ|औराद|ಔರಾದ|ఔరద్
+Lirang	Chongqing, China	30.685	107.631	20	Q13694248
+Lichuan Zhen	Gansu, China	34.248	104.319	20	Q13950944
+Gombi	Adamawa, Nigeria	10.168	12.737	20	Q5608733	Little Gombi
+Lichtenvoorde	Gelderland, The Netherlands	51.987	6.567	20	Q684984
+Lynbrook	New York, United States	40.655	-73.672	20	Q1878794
+Liversedge	England, United Kingdom	53.705	-1.693	19	Q3835533
+Baddomalhi	Punjab, Pakistan	31.99	74.664	19	Q4840703	ਬੱਦੋਮੱਲੀ
+Burhar	Madhya Pradesh, India	23.215	81.532	19	Q861346	बुढ़ार|বুড়ার
+Linguère	Louga, Senegal	15.395	-15.119	19	Q3233968	Lynguère|Lingnéré
+Tonggu	Chongqing, China	28.782	108.683	19	Q13714015	铜鼓|铜鼓乡
+Limeil-Brévannes	Île-de-France, France	48.745	2.487	19	Q549536	Limeil-Breyannes|Limeil
+Likisa	Liquiçá, Timor Leste	-8.588	125.342	19	Q49277836	Liquissa|Likisia
+Petworth	of Columbia, United States	38.946	-77.025	19	Q7179432	Linden Farm
+Berea	Ohio, United States	41.366	-81.854	19~	Q818897	Lyceum Village
+Syosset	New York, United States	40.826	-73.502	19	Q3056724	Little East Woods
+Lezhë	Lezhë County, Albania	41.784	19.644	19	Q169160	Lisi|Lyesh
+Tonggu	Chongqing, China	30.934	109.731	19		铜鼓|铜鼓镇
+Limay	Île-de-France, France	48.996	1.741	19
+Jogipet	Telangana, India	17.836	78.068	18	Q6214813	जोगिपेट
+Tondi	Tamil Nadu, India	9.742	79.018	18	Q608219	തൊണ്ടി|தொண்டி
+Lingquan	Inner Mongolia, China	49.405	117.677	18
+Guchang	Chongqing, China	29.487	105.589	18	Q10913348	Liangjiachang
+Lilienthal	Lower Saxony, Germany	53.142	8.903	18	Q32095955
+Tezu	Arunachal Pradesh, India	27.913	96.129	18	Q13221	ತೇಝು
+Limerick	Pennsylvania, United States	40.231	-75.522	18	Q6549276
+Lackawanna	New York, United States	42.826	-78.823	18	Q1380568	Limestone Hill
+Lívingston	Izabal Department, Guatemala	15.828	-88.75	18	Q25177642
+Anamizu	Ishikawa, Japan	37.233	136.9	18		穴水町
+Libiąż	Lesser Poland, Poland	50.104	19.316	18	Q991998
+Leer	Unity, South Sudan	8.303	30.141	18	Q3228987	Līr
+Linda	California, United States	39.128	-121.551	18	Q514215
+Dniprorudne	Zaporizhzhia, Ukraine	47.39	35.001	18	Q760599	Dniprohrad
+Liulin	Gansu, China	34.59	103.504	18
+Lindenwold	New Jersey, United States	39.824	-74.998	18	Q1088281
+Shirhatti	Karnataka, India	15.234	75.58	18	Q2571876	شیراہاتتی
+Jarwal	Uttar Pradesh, India	27.163	81.542	18	Q2441603	جرول
+Liuyin	Chongqing, China	29.962	106.61	18	Q11110026
+Lyepyel'	Vitebsk, Belarus	54.881	28.699	17		Liepieĺ
+Takhatgarh	Rajasthan, India	25.322	73.005	17	Q2720802	तखतगढ़
+Lingolsheim	Grand Est, France	48.558	7.683	17	Q21388
+Lima Duarte	Minas Gerais, Brazil	-21.843	-43.793	17	Q22040393
+Live Oak	California, United States	36.984	-121.981	17	Q81644
+L'Isle-sur-la-Sorgue	Provence-Alpes-Côte d'Azur, France	43.92	5.051	17	Q504204	L'Illa de Sòrga
+Linnei	Taiwan	23.762	120.619	17	Q709970	Lin-Nai|Lin-nei
+Clarksdale	Mississippi, United States	34.2	-90.571	17	Q990145	Little New York
+Liang	Belait, Brunei	4.677	114.496	17	Q12689046
+Liangping	Chongqing, China	31.121	109.969	17	Q10871360
+Lixin	Gansu, China	34.912	105.081	17
+Lillerød	Capital Region, Denmark	55.875	12.346	17	Q656234
+Linhe	Ningxia, China	38.321	106.368	17
+Lidzbark Warmiński	Warmia-Masuria, Poland	54.126	20.58	17	Q751123	Licbark
+Kuoshi'airike	Xinjiang, China	38.623	77.279	16		阔什艾日克
+Lice	Diyarbakır Province, Turkey	38.458	40.639	16	Q1012828	Lijje
+Lyantonde	Central Region, Uganda	-0.403	31.157	16	Q6687695
+Littau	Lucerne, Switzerland	47.05	8.263	16	Q688652
+Lijia	Chongqing, China	29.679	106.493	16	Q31856032
+Linxi	Chongqing, China	30.406	108.35	16	Q13711334
+Lianhu	Chongqing, China	29.698	108.435	16	Q13715053
+Jodiya Bandar	Gujarat, India	22.717	70.283	16	Q2758600	જોડિયા|जोड़िया
+Bhudgaon	Maharashtra, India	16.907	74.6	16	Q862083	বুধগাঁও|बुधगाँव
+Lido	Veneto, Italy	45.41	12.366	16	Q16866834
+Bari Sadri	Rajasthan, India	24.413	74.473	16	Q712396	बड़ी सादड़ी
+Libres	Puebla, Mexico	19.466	-97.687	16	Q20262455
+Lithia Springs	Georgia, United States	33.794	-84.66	15	Q3130627
+Lille	Flanders, Belgium	51.242	4.823	15	Q21765583
+Live Oak	Texas, United States	29.565	-98.336	15	Q981467
+Budgam	Jammu and Kashmir, India	34.015	74.721	15	Q2577678	বড়গাম|बडगाम|బుద్గాం
+Lilio	Calabarzon, Philippines	14.131	121.436	15	Q31811877	Liliw
+Buguda	Odisha, India	19.808	84.791	15	Q858514	বুগুদা|बुगुड़ा|ବୁଗୁଡ଼ା
+Bad Lippspringe	North Rhine-Westphalia, Germany	51.783	8.817	15	Q31897533	Lippspringe
+Lyasny	Minsk, Belarus	54.007	27.696	15	Q3919901
+Thottiyam	Tamil Nadu, India	10.99	78.334	15	Q2229634	தொட்டியம்
+Shergarh	Uttar Pradesh, India	28.651	79.368	14	Q2717323	شیر گڑھ، اترپردیش
+Joshimath	Uttarakhand, India	30.555	79.564	14	Q1026878	જોશીમઠ|जोशीमठ|ਜੋਸ਼ੀਮਠ
+Jahanabad	Uttar Pradesh, India	28.63	79.718	14	Q3806140	جہان آباد، پیلی بھیت
+Badarwas	Madhya Pradesh, India	24.975	77.565	14	Q583295	বড়রওয়াস
+Dhakuakhana	Assam, India	27.201	94.457	14		Dnakuākhana
+Ladhaura	Madhya Pradesh, India	25.073	78.868	13		Lidhora Khas
+Barjora	West Bengal, India	23.428	87.29	12	Q712475	বড়জোড়া|बड़जोड़ा
+Jobat	Madhya Pradesh, India	22.416	74.568	12	Q2314355	जोबट|જોબટ|జోబత్
+Lido Town	Assam, India	27.294	95.742	12
+Thondamuthur	Tamil Nadu, India	10.991	76.842	11	Q2715755	தொண்டாமுத்தூர்|തൊണ്ടമുത്തൂർ
+Baragaon	Varanasi, Uttar Pradesh, India	25.429	82.817	11	Q625916	बड़ागाँव
+Jobner	Rajasthan, India	26.973	75.388	11	Q2442024	जोबनेर
+Buria	Haryana, India	30.159	77.358	11	Q861355	বুরিয়া|बुरिया
+Lilia	Gujarat, India	21.537	71.364	10		Liliya
+Buxwaha	Madhya Pradesh, India	24.251	79.286	10	Q857776	बुक्सवाहा
+Jahangirpur	Uttar Pradesh, India	28.179	77.705	10	Q1925049	جہانگیرپور، اتر پردیش
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	தௌலதாபாத்
+Shivrinarayan	Chhattisgarh, India	21.721	82.593	9.7	Q2734545	شیوری ناراین
+Limbodi	Madhya Pradesh, India	22.667	75.89	9.5
+Joka	West Bengal, India	22.453	88.302	9.3		जोका
+Jorethang	Sikkim, India	27.107	88.323	9.0	Q2342106	जोरेथांग
+Baragaon	Jhansi, Uttar Pradesh, India	25.476	78.712	8.7	Q627748	बड़ागाँव
+Shirud	Maharashtra, India	20.735	74.892	8.5	Q7498993	شیروڈ
+Doiwala	Uttarakhand, India	30.177	78.117	8.2	Q1258676	தொய்வாலா
+Barkot	Uttarakhand, India	30.809	78.206	7.7	Q2552248	बड़कोट
+Barpathar	Assam, India	26.287	93.888	7.7	Q707805	बड़पथार
+Badhni Kalan	Punjab, India	30.681	75.291	6.8	Q585375	ਬੱਧਨੀ ਕਲਾਂ
+Auras	Uttar Pradesh, India	26.914	80.508	6.6	Q582879	औरास
+Jogindarnagar	Himachal Pradesh, India	31.987	76.789	5.3	Q2087722	જોગીન્દરનગર|जोगिंदर नगर|జోగిందర్ నగర్
+Lido Tikok	Assam, India	27.288	95.736	5.1

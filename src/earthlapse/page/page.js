@@ -121,6 +121,7 @@ function show(place, focus) {
 
 // OpenStreetMap's full match, shortened to what tells one place from another: "Dubai, United Arab Emirates".
 function about(place) {
+  if (place.region) return place.region; // from the website's list of cities
   if (!place.matched) return `Around ${place.center.map((degrees) => degrees.toFixed(3)).join(", ")}`;
   const parts = place.matched.replace(/ \([^()]*\)$/, "").split(", ").filter((part) => part !== place.title && !/^[\d\s-]+$/.test(part));
   return parts.slice(-2).join(", ");
@@ -141,6 +142,7 @@ function detail(place) {
   return [
     `${w} × ${h} km around ${place.center.join(", ")}, taken in ${place.months} of each year.`,
     place.matched ? `OpenStreetMap calls it: ${place.matched}.` : "",
+    place.region ? `The place is from GeoNames' list of cities: ${place.title}, ${place.region}.` : "",
     `Each picture is made from several satellite passes, so that clouds drop out. It took ${passes.join(", ")}.`,
   ].join(" ");
 }
@@ -499,7 +501,7 @@ async function home() {
 }
 
 function withoutGlobe(from) {
-  if (search && search.linked) $("empty").hidden = false; // no other place while a link's own is on its way
+  if ((search || looking || {}).linked) $("empty").hidden = false; // no other place while a link's own is on its way
   else show(from || places[0], false);
 }
 
@@ -695,7 +697,10 @@ async function openLink(order) {
   }
   if (globeFile) home(); // it loads while the timelapse is being made
   working({ stage: "starting", percent: 0 });
-  make(order);
+  const mine = looking = { linked: true };
+  const region = await inCities((cities) => cities.regionOf(order.title, POINT.exec(order.place).slice(1).map(Number)));
+  if (looking !== mine) return;
+  make({ ...order, region });
   if (!globeFile && !shown) withoutGlobe();
 }
 
@@ -770,12 +775,13 @@ async function follow(job) {
 
 // The website's way: a worker makes it here in the browser, while the globe goes to the place and waits.
 function make(order) {
+  looking = null;
   let worker;
   const failed = () => { giveUp(); problem("This browser can't make timelapses. Try a newer one."); };
   try { worker = new Worker(searchFile); } catch { return failed(); }
   const mine = search = { worker, found: null, linked: order.linked };
-  let job = order.linked ? { name: order.title } : {};
-  const named = !order.linked && !POINT.test(order.place.trim());
+  let job = order.linked || order.region ? { name: [order.title, order.region].filter(Boolean).join(", ") } : {};
+  const named = order.guessed || (!order.linked && !POINT.test(order.place.trim()));
   text("wait", `${named ? "Another place of that name? Stop, and add the city or country." : "Your browser is making it now."} It takes about half a minute and 3 to 30 MB of data.`);
   worker.onerror = failed;
   worker.onmessage = ({ data }) => {
@@ -808,6 +814,7 @@ function make(order) {
 
 // A search is over: its timelapse is there, something else is on screen, or nothing came of it.
 function endSearch() {
+  if (looking) working(looking = null);
   if (!search) return;
   search.worker.terminate();
   search = null;
@@ -822,7 +829,7 @@ function giveUp() {
 }
 
 $("stop").addEventListener("click", () => {
-  if (search.linked) setAddress(HOME); // a reload shouldn't start it again
+  if (!search || search.linked) setAddress(HOME); // a link: a reload shouldn't start it again
   giveUp();
   $("place").focus();
 });
@@ -839,17 +846,69 @@ function add(place) {
   else show(place, true);
 }
 
+// ---- the website's list of cities ----
+
+// site/search/cities.js: what it finds needs no question to OpenStreetMap's search, which all visitors share.
+let citiesFile = "", cities = null, looking = null; // the last is a search that hasn't gone to its worker yet
+
+// Asks the list something. It is a help and no more: without it, or when it takes long, the answer is null.
+async function inCities(question) {
+  if (!citiesFile) return null;
+  const late = new Promise((over) => { setTimeout(over, 2500, null); });
+  return Promise.race([cities.then(question).catch(() => null), late]);
+}
+
+const normal = new Map(); // what the form's options are before anybody changes them
+
+const ofCity = (order, city, size) => ({
+  ...order, place: `${city.lat}, ${city.lon}`, title: city.title, region: city.region, wiki: city.wiki, size: order.size === "auto" ? `${size}km` : order.size,
+});
+
+// The form was sent: a place that is ready, a city that the name leaves no doubt about, or something for OpenStreetMap.
+async function find(order) {
+  if (order.place === here) return make({ ...order, private: true }); // nobody's own location goes into a link
+  const mine = looking = {};
+  const found = await inCities(async ({ fold, sure, sizeOf }) => {
+    const name = fold(order.place), usual = [...$("form").querySelectorAll("select")].every((select) => select.value === normal.get(select));
+    const ready = usual && places.find((place) => place.page && [place.title, place.short].some((title) => title && fold(title) === name));
+    if (ready) return { ready };
+    const city = await sure(order.place);
+    return city && { city, size: sizeOf(city) };
+  });
+  if (looking !== mine) return; // stopped, or another place was opened
+  if (found && found.ready) return choose(found.ready);
+  make(found ? { ...ofCity(order, found.city, found.size), guessed: true } : order);
+}
+
+function readForm() {
+  const order = Object.fromEntries(new FormData($("form")));
+  order.from = Number(order.from);
+  order.to = order.to ? Number(order.to) : null;
+  if (order.place === here) order.title = "My location";
+  return order;
+}
+
+function helpWithCities({ suggestUnder, sizeOf }) {
+  const start = (search) => {
+    problem("");
+    working({ stage: "starting", percent: 0 });
+    search(readForm());
+  };
+  suggestUnder($("place"), {
+    ready: places.filter((place) => place.page),
+    choose(place) { $("place").value = ""; choose(place); },
+    take(city) { $("place").value = city.title; start((order) => make(ofCity(order, city, sizeOf(city)))); },
+    ask() { start(make); },
+  });
+}
+
 $("form").addEventListener("submit", async (event) => {
   event.preventDefault();
   if ($("go").disabled) return;
   problem("");
-  const form = new FormData($("form"));
-  const order = Object.fromEntries(form);
-  order.from = Number(order.from);
-  order.to = order.to ? Number(order.to) : null;
-  if (order.place === here) order.title = "My location";
+  const order = readForm();
   working({ stage: "starting", percent: 0 });
-  if (searchFile) return make({ ...order, private: order.place === here }); // nobody's own location goes into a link
+  if (searchFile) return find(order);
   let job;
   try {
     const response = await fetch("timelapses", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(order) });
@@ -927,6 +986,12 @@ async function start() {
     $("ask").classList.add("short");
     $("ask-title").hidden = $("ask-lead").hidden = $("place-help").hidden = $("file-kind").hidden = true;
   }
+  if (searchFile && data.cities) {
+    citiesFile = new URL(data.cities, HOME).href;
+    for (const select of $("form").querySelectorAll("select")) normal.set(select, select.value);
+    cities = import(citiesFile);
+    cities.then(helpWithCities).catch(() => { citiesFile = ""; }); // then every name goes to OpenStreetMap, as before
+  }
   if (searchFile) {
     $("stop").hidden = $("cutter").hidden = false;
     $("place").placeholder = "City, lake or airport";
@@ -959,7 +1024,7 @@ addEventListener("popstate", () => { // Back, Forward, or an address that was ty
   address = location.href;
   fresh = null;
   problem("");
-  if (search && search.linked) giveUp(); // the link that started it is gone from the address bar
+  if ((search || looking || {}).linked) giveUp(); // the link that started it is gone from the address bar
   const place = atAddress(), order = searchFile && readLink(asked());
   if (place) {
     if (place !== shown) endSearch();

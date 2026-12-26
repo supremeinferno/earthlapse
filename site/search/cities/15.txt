@@ -1,0 +1,852 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Kouang-chou
+Istanbul	Turkey	41.014	28.95	15702	Q406	Konstantinopel|Konstantinoupolis
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Koningin van het Oosten
+Hong Kong	Asia	22.278	114.175	7396	Q8646
+Kunming	Yunnan, China	25.039	102.718	5951	Q182852	كۈنمىڭ شەھىرى
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Szeming-hsien
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	Kobul
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Kökxot shehiri
+Surabaya	East Java, Indonesia	-7.249	112.751	3018	Q11462	Kota Surabaya
+Kyiv	Kyiv City, Ukraine	50.455	30.524	2952	Q1899	Kő
+Bekasi	West Java, Indonesia	-6.235	106.99	2648	Q10392	Kota Bekasi
+Bandung	West Java, Indonesia	-6.922	107.607	2528	Q10389	Kota Bandung
+Medan	North Sumatra, Indonesia	3.583	98.667	2486	Q5972	Kota Medan
+Kowloon	Hong Kong	22.317	114.183	2232	Q239143
+Depok	West Java, Indonesia	-6.4	106.819	2164	Q10396	Kota Depok
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885	Koyambattūr|Koyamuttūr|Koimbatore|Kovai
+Conakry	Guinea	9.538	-13.677	1928	Q3733	Konakry|Konakri
+Tangerang	Banten, Indonesia	-6.178	106.63	1928	Q10127	Kota Tangerang
+Palembang	South Sumatra, Indonesia	-2.917	104.746	1801	Q8131	Kota Palembang
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Kongmun|Kongmoon City|Kongmoon
+Semarang	Central Java, Indonesia	-6.993	110.421	1695	Q11025	Kota Semarang
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458	Kotah
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164	Koyiu-hsien|Koyiu|Koynihsien
+Kobe	Hyogo, Japan	34.691	135.183	1525	Q48320
+Makassar	South Sulawesi, Indonesia	-5.149	119.432	1474	Q14634	Kota Makassar
+Konya	Turkey	37.871	32.485	1434	Q79857	Konieh|Konia
+Gwangju	South Korea	35.155	126.916	1401	Q41283	Kōsyū
+Heze	Shandong, China	35.239	115.474	1347	Q332753	Ko-tse-hsien|Ko-tse
+Batam	Riau, Indonesia	1.149	104.025	1297	Q10103	Kota Batam
+Hong Kong Island	Hong Kong	22.263	114.184	1196	Q19483
+Pekanbaru	Riau, Indonesia	0.517	101.442	1168	Q7786	Kota Pekanbaru
+Copenhagen	Capital Region, Denmark	55.676	12.566	1154	Q1748	København|Kopenhagen
+Bandar Lampung	Lampung, Indonesia	-5.429	105.261	1088	Q8156	Kota Bandar Lampung
+Bogor	West Java, Indonesia	-6.594	106.789	1078	Q10393	Kota Bogor
+Ciudad Nezahualcoyotl	México, Mexico	19.401	-99.015	1077	Q210307	Cd. Nezahualcóyotl|Cd. Neza
+Rangpur	Rangpur Division, Bangladesh	25.747	89.252	1031	Q994514	Kotwāli
+Cologne	North Rhine-Westphalia, Germany	50.933	6.95	1025	Q365	Köln|Koeln
+Kota	Rajasthan, India	25.183	75.839	1002	Q330531
+Jerusalem	Israel	31.769	35.216	972	Q1218	Kouds
+Huludao	Liaoning, China	40.752	120.836	944	Q75379	Koroto
+Padang	West Sumatra, Indonesia	-0.949	100.354	943	Q7253	Kota Padang
+Malang	East Java, Indonesia	-7.98	112.63	889	Q11445	Kota Malang
+Samarinda	East Kalimantan, Indonesia	-0.492	117.146	865	Q14499	Kota Samarinda
+Kolwezi	Lualaba, Democratic Republic of the Congo	-10.715	25.467	790	Q271404
+Tasikmalaya	West Java, Indonesia	-7.327	108.221	771	Q10399	Kota Tasikmalaya
+Aligarh	Uttar Pradesh, India	27.881	78.075	753	Q201832	Koil
+São José dos Campos	São Paulo, Brazil	-23.179	-45.887	727	Q191642	SJCampos
+Balikpapan	East Kalimantan, Indonesia	-1.268	116.829	695	Q14492	Kota Balikpapan
+Pontianak	West Kalimantan, Indonesia	-0.032	109.325	686	Q14168	Kota Pontianak
+Cotonou	Littoral, Benin	6.365	2.418	679	Q43595	Kotonu|Kotonou
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	Korakhpur
+Denpasar	Bali, Indonesia	-8.65	115.217	670	Q11506	Kota Denpasar
+Kochi	Kerala, India	9.94	76.26	634~	Q1800
+Siping	Jilin, China	43.161	124.378	628	Q92297	Szeping|Szepingkai
+Kagoshima	Japan	31.567	130.55	595	Q15674	かごしまし|かごしま
+Cimahi	West Java, Indonesia	-6.872	107.543	582	Q10394	Kota Cimahi
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131	Kota Bahru|Kota Baharu
+Sishui	Shandong, China	35.649	117.276	552	Q745725	Szeshuihsien
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	枋橋
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	Kolikod|Kozhikkot
+Korla	Xinjiang, China	41.761	86.152	549	Q837425	K’o-erh-lo|Koria|Kourla|كورلا شەھىرى|كورلا
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698
+Sevastopol	Sevastopol City, Ukraine	44.608	33.521	548	Q7525	Szevasztopol
+Kota Kuala Muda	Kedah, Malaysia	5.588	100.371	545	Q6433806
+Koto	Kumamoto, Japan	32.779	130.745	544	Q215175
+Himeji	Hyogo, Japan	34.817	134.7	530	Q209801	姫路市|姫路
+Surakarta	Central Java, Indonesia	-7.556	110.832	527	Q4803	Kota Surakarta
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Kona Shahr|K’o-shih
+Kota Kinabalu	Sabah, Malaysia	5.975	116.072	500	Q137271
+Kota Damansara	Selangor, Malaysia	3.155	101.58	500	Q6433791
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	Kodial
+Kaliningrad	Kaliningrad Oblast, Russia	54.706	20.511	475	Q1829	Körigsberg
+Kupang	East Nusa Tenggara, Indonesia	-10.171	123.607	475	Q14155	Koepang|Kota Kupang
+Manado	North Sulawesi, Indonesia	1.482	124.849	459	Q15847	Kota Manado
+Mataram	West Nusa Tenggara, Indonesia	-8.583	116.117	441	Q14126	Kota Mataram
+Korhogo	Savanes, Ivory Coast	9.458	-5.63	441	Q985627
+Toyota	Aichi, Japan	35.083	137.15	426	Q201117	Koromo
+Korba	Chhattisgarh, India	22.346	82.696	419	Q2008189
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	Kota Setar
+Koumassi	Abidjan Autonomous, Ivory Coast	5.297	-3.968	412	Q1283513
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Kotabaru|Kota Jayapura
+Kom Ombo	Aswan, Egypt	24.477	32.946	409	Q138833
+Szczecin	West Pomerania, Poland	53.429	14.553	396	Q393
+Tallinn	Harjumaa, Estonia	59.437	24.754	394	Q1770	Kolyvan
+Palu	Central Sulawesi, Indonesia	-0.908	119.871	390	Q15826	Kota Palu
+Cotabato	Autonomous Region in Muslim Mindanao, Philippines	7.224	124.246	383	Q726993	Kota-Bato
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568	Kota Yogyakarta
+Kollam	Kerala, India	8.881	76.585	367	Q321475
+Sukabumi	West Java, Indonesia	-6.918	106.927	366	Q10397	Kota Sukabumi
+Kendari	Southeast Sulawesi, Indonesia	-3.978	122.515	351	Q15379	Kota Kendari
+Dumai	Riau, Indonesia	1.667	101.443	349	Q7782	Kota Dumai
+Ambon	Maluku, Indonesia	-3.696	128.183	347	Q18970	Kota Ambon
+Koshigaya	Saitama, Japan	35.89	139.789	345	Q497952
+Kosti	White Nile, Sudan	13.163	32.663	345	Q587715
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979	七台河
+Cirebon	West Java, Indonesia	-6.706	108.557	345	Q10395	Kota Cirebon
+Simferopol	Crimea, Ukraine	44.957	34.111	336	Q19566	Szimferopol
+Konak	İzmir Province, Turkey	38.4	27.1	332	Q2279529
+Ciudad Victoria	Tamaulipas, Mexico	23.741	-99.144	332	Q331661	Cd. Victoria
+Kochi	Japan	33.55	133.533	332	Q200251	Kôti
+Ciudad Obregón	Sonora, Mexico	27.486	-109.941	329	Q681340	Cd Obregon
+Koriyama	Fukushima, Japan	37.4	140.383	328	Q264206
+Córdoba	Andalusia, Spain	37.892	-4.773	326~	Q5818	Kordoba
+Pekalongan	Central Java, Indonesia	-6.889	109.675	325	Q11026	Kota Pekalongan
+Palangkaraya	Central Kalimantan, Indonesia	-2.208	113.917	318	Q14409	Kota Palangka Raya
+Constanţa	Constanța County, Romania	44.181	28.634	318	Q79808	Konstanca
+Al-Kut	Wasit, Iraq	32.513	45.818	315	Q328030	كوت
+Kediri	East Java, Indonesia	-7.817	112.017	301	Q11443	Kota Kediri
+Tegal	Central Java, Indonesia	-6.869	109.14	297	Q11027	Kota Tegal
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926	Szemao-hsien|Szemao
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135	Kochow|Kochowfu
+Kaunas	Lithuania	54.902	23.909	289	Q4115712	Kowno|Kovno
+Cluj-Napoca	Cluj County, Romania	46.767	23.6	287	Q100188	Kolozsvár|Koloszvár
+Xinyuan	Xinjiang, China	43.426	83.25	283	Q575600	كۈنەس
+Binjai	North Sumatra, Indonesia	3.6	98.485	279	Q5954	Kota Binjai
+Kostroma	Kostroma Oblast, Russia	57.766	40.928	277	Q2592	Kostromna
+Komsomolsk-on-Amur	Khabarovsk, Russia	50.55	137.01	276	Q154801	Komsomol’sk
+Banda Aceh	Aceh, Indonesia	5.542	95.333	268	Q5779	Koetaradja|Kota Banda Aceh
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	K’o-erh-ch’in-yu-i-ch’ien-ch’i|K’o-erh-ch’in-yu-ch’ien-ch’i
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	K'o-la-ma-i-shih|K'o-na-ma-i|K'o-la-ma-i
+Qo‘qon	Fergana, Uzbekistan	40.529	70.942	260	Q489890	Kokand
+Hiratsuka	Kanagawa, Japan	35.328	139.337	258	Q502199	平塚市|平塚
+Sumy	Ukraine	50.917	34.799	256	Q156752	Szumi
+Tarakan	North Kalimantan, Indonesia	3.313	117.592	255	Q14501	Kota Tarakan
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404	Szabadfalu
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Komul|Koumoul
+Probolinggo	East Java, Indonesia	-7.754	113.216	244	Q11450	Kota Probolinggo
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Sztanyiszló|Sztanyiszlav|Sztaniszlaviv
+Lubuklinggau	South Sumatra, Indonesia	-3.295	102.861	234	Q8129	Kota Lubuklinggau
+Purwokerto	Central Java, Indonesia	-7.421	109.234	230	Q650908	Kota Purwokerto
+Batu	East Java, Indonesia	-7.87	112.528	225	Q11434	Kota Batu
+Bitung	North Sulawesi, Indonesia	1.441	125.128	225	Q15845	Kota Bitung
+Košice	Košice Region, Slovakia	48.714	21.258	225	Q25409
+Sorong	Southwest Papua, Indonesia	-0.88	131.261	220	Q26837	Kota Sorong
+Koutiala	Sikasso, Mali	12.387	-5.465	218	Q281000
+Khouribga	Beni Mellal-Khenifra, Morocco	32.881	-6.906	214	Q595974	Kourigha|Kouriga
+Pasuruan	East Java, Indonesia	-7.645	112.907	213	Q11449	Kota Pasuruan
+Konibodom	Sughd, Tajikistan	40.294	70.431	211	Q1015752
+Ternate	North Maluku, Indonesia	0.791	127.384	211	Q19151	Kota Ternate
+Kostanay	Kazakhstan	53.214	63.625	210	Q488990
+Kanggye	Chagang, North Korea	40.969	126.585	210	Q489825	Kōkai
+Gangneung	Gangwon-do, South Korea	37.753	128.872	208	Q42056	Kōryō
+Kon Tum	Quang Ngai, Vietnam	14.355	108.008	206	Q36493
+Madiun	East Java, Indonesia	-7.63	111.524	203	Q11444	Kota Madiun
+Koronadal	Soccsksargen, Philippines	6.503	124.847	202	Q542154
+Lhokseumawe	Aceh, Indonesia	5.18	97.151	201	Q5784	Kota Lhokseumawe
+Ciudad Madero	Tamaulipas, Mexico	22.247	-97.837	197	Q985365	Cd Madero
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Kodja-Eli|Koja-Ili
+Kumarapalayam	Tamil Nadu, India	11.445	77.711	195	Q2236175	Komarapalayam
+Bontang	East Kalimantan, Indonesia	0.132	117.485	195	Q14495	Kota Bontang
+Ciudad del Carmen	Campeche, Mexico	18.646	-91.83	191	Q991435	Cd Carmen|Cd del Carmen
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Kojend
+Kofu	Yamanashi, Japan	35.667	138.567	190	Q201932	Kōhu
+Purwakarta	West Java, Indonesia	-6.557	107.443	179	Q1199917	Kota Purwakarta
+Bata	Litoral, Equatorial Guinea	1.864	9.766	173	Q320792	Kokapipa
+Kamakura	Kanagawa, Japan	35.311	139.547	173	Q200267	Komakura
+Wan Chai	Hong Kong	22.281	114.173	167	Q281527	灣仔
+Saqqez	Kurdistan Province, Iran	36.25	46.273	165	Q348972	سقز|سقّز (1)|سقّز (٢)
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Kosta-Khetagurovo
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	Kondoz|Kondūz
+Blitar	East Java, Indonesia	-8.098	112.168	161	Q11441	Kota Blitar
+Szeged	Csongrád, Hungary	46.253	20.148	161	Q81581
+Koudougou	Centre-Ouest, Burkina Faso	12.252	-2.367	160	Q460697	Kondougou
+Ereğli	Konya, Turkey	37.513	34.047	156	Q996056	Konyaereğlisi
+Kovrov	Vladimir Oblast, Russia	56.358	41.319	154	Q102445	Kowrow
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	ଫୈଜାବାଦ
+Kohat	Khyber Pakhtunkhwa, Pakistan	33.582	71.449	151	Q1195983
+Koforidua	Eastern, Ghana	6.094	-0.259	151	Q406358
+Kokshetau	Aqmola, Kazakhstan	53.284	69.394	151	Q490643	Kochetayev|Köshetaū|Kokchetau|Kokchetav|Kokchetar
+Kızıltepe	Mardin, Turkey	37.188	40.577	150	Q693929	Kochkhisar|Koçhisar
+Komaki	Aichi, Japan	35.283	136.917	149	Q389537
+Kalaban-Koro	Bamako, Mali	12.566	-8.018	148	Q1862075
+Mbanza Kongo	Zaire, Angola	-6.267	14.238	148	Q500189
+Kolomna	Moscow Oblast, Russia	55.071	38.784	148	Q133026
+Mojokerto	East Java, Indonesia	-7.466	112.434	142	Q11447	Kota Mojokerto
+Korolyov	Moscow Oblast, Russia	55.914	37.826	140	Q155309	Korolev
+Payakumbuh	West Sumatra, Indonesia	-0.216	100.633	140	Q7261	Kota Payakumbuh
+Koga	Ibaraki, Japan	36.183	139.717	139	Q836836
+Huadian	Jilin, China	42.972	126.741	139	Q1020350	Koangai
+Kousséri	Far North, Cameroon	12.077	15.031	139	Q697662
+Kolpino	St. Petersburg, Russia	59.751	30.589	139	Q154738
+Kolar	Karnataka, India	13.138	78.13	138	Q727181
+Gejiu	Yunnan, China	23.361	103.154	136	Q1016730	Kokiu|Kokiu-hsien|Ko-chiu-hsien|Ko-chiu-shih|Kokiuchang|Ko-chiu
+Sibiu	Sibiu County, Romania	45.8	24.15	134	Q83324	Szeben
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	Kombolcah
+Kokubunji	Tokyo, Japan	35.702	139.476	129	Q317834
+Shahr-e Kord	Chaharmahal and Bakhtiari, Iran	32.326	50.857	129	Q386649
+Copacabana	Rio de Janeiro, Brazil	-22.969	-43.186	129	Q202730	Kobokabana
+Magelang	Central Java, Indonesia	-7.471	110.218	129	Q11017	Kota Magelang
+Koidu	Eastern Province, Sierra Leone	8.644	-10.971	128	Q1002580	Koldu
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Koyat|Korat
+Koreatown	California, United States	34.058	-118.301	124	Q872664
+Óbuda-Békásmegyer	Budapest, Hungary	47.542	19.045	124	Q580770	3rd District of Budapest
+Kotamobagu	North Sulawesi, Indonesia	0.742	124.312	122	Q15846	Kotamobago|Kotamobagoe|Kotamobogoe
+Bukittinggi	West Sumatra, Indonesia	-0.309	100.371	121	Q7248	Kota Bukittinggi
+Shahdad Kot	Sindh, Pakistan	27.847	67.907	121	Q3050819
+Sri Jayewardenepura Kotte	Western Province, Sri Lanka	6.883	79.907	116	Q41963	Kotte
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Konkahen
+Chorzów	Silesia, Poland	50.306	18.974	113	Q104302	Königshütte
+Porz am Rhein	North Rhine-Westphalia, Germany	50.886	7.058	113	Q458242	Köln-Porz
+Satu Mare	Satu Mare County, Romania	47.799	22.863	112	Q185332	Szatmár|Szatmár-Németi|Szatmárnémeti
+Ciudad Guzmán	Jalisco, Mexico	19.704	-103.464	112	Q1094355	Cd Guzman
+Kuningan	West Java, Indonesia	-6.976	108.483	112	Q879867	Koeningan
+Komatsu	Ishikawa, Japan	36.403	136.451	109	Q646898
+Koszalin	West Pomerania, Poland	54.194	16.172	107	Q62868	Köslin
+Koblenz	Rheinland-Pfalz, Germany	50.354	7.579	107	Q3104
+Mitrovicë	Mitrovica, Kosovo	42.883	20.867	107	Q178168	Kosovska Mitrovica
+Kotri	Sindh, Pakistan	25.366	68.308	107	Q2657702	Koti
+Alchevsk	Luhansk, Ukraine	48.469	38.797	106	Q161144	Kommunarsk
+Kot Addu	Punjab, Pakistan	30.469	70.967	104	Q1260951	Kot-Adu
+Kolda	Senegal	12.894	-14.941	104	Q1011890
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	Kocha|库车县|库车
+Kot Radha Kishan	Punjab, Pakistan	31.171	74.101	102	Q3321421
+Székesfehérvár	Fejér, Hungary	47.19	18.41	102	Q130212
+Phagwara	Punjab, India	31.225	75.774	100	Q338696	ફગવાડા|फगवाड़ा|ଫଗୱାରା|ਫਗਵਾੜਾ
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Szabadka|Szent-Mária
+Novoshakhtinsk	Rostov, Russia	47.76	39.933	99	Q155809	Kominternovskiy|Komintern
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Szawle
+Siverskodonetsk	Luhansk, Ukraine	48.944	38.488	99	Q160584	Sziverszkodoneck|Szjevjerodoneck
+Kohima	Nagaland, India	25.675	94.111	99	Q234056
+Kontagora	Niger State, Nigeria	10.403	5.471	99	Q994129
+Konan	Aichi, Japan	35.332	136.87	98	Q820496
+Kâhta	Adıyaman Province, Turkey	37.786	38.624	98	Q375432	Kolik|Kölük
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	Koilpatti
+Michurinsk	Tambov Oblast, Russia	52.908	40.482	93	Q159124	Koslov|Kozlov
+Sibolga	North Sumatra, Indonesia	1.74	98.781	92	Q5984	Kota Sibolga
+Kudus	Central Java, Indonesia	-6.805	110.841	92	Q10620	Koedoes
+Körfez	Kocaeli, Turkey	40.767	29.783	91	Q27161	Koerfez
+Hongseong	Chungcheongnam-do, South Korea	36.602	126.661	89	Q50343	Kōjō
+Kozan	Adana, Turkey	37.455	35.816	88	Q926426
+Ende	East Nusa Tenggara, Indonesia	-8.843	121.662	87	Q1340301	Kota Ende
+Kongolo	Tanganyika, Democratic Republic of the Congo	-5.385	27	87	Q3088094
+Birni N Konni	Tahoua Region, Niger	13.796	5.25	85	Q865804	Konni
+Konotop	Sumy, Ukraine	51.233	33.2	85	Q162083
+Qus	Qena, Egypt	25.915	32.763	84	Q1816589	Kousa
+Feni	Chittagong, Bangladesh	23.014	91.397	84	Q1404724	ফেনী
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Kona Shahr
+Konin	Greater Poland, Poland	52.223	18.251	81	Q52845
+Kotkapura	Punjab, India	30.582	74.833	81	Q2235570
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	Kottagūdem
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	Koch Bihār
+Kőbánya	Budapest, Hungary	47.484	19.139	78	Q249498
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Korovakan
+Szombathely	Vas County, Hungary	47.231	16.622	78	Q42007
+Coyah	Kindia, Guinea	9.706	-13.385	77	Q1021470	Koyah
+Zhlobin	Homyel’ Voblasc’, Belarus	52.893	30.024	76	Q837765	Korpilovka
+Konnagar	West Bengal, India	22.705	88.344	76	Q2235942
+Kotido	Northern Region, Uganda	2.981	34.133	76	Q2505963
+Kampong Chhnang	Cambodia	12.25	104.667	75	Q1048147	Kompon Chnang|Kompong Chhang|Kompong Chhnang
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	Kom Pong Song|Kompong Somville|Kompong Som
+Koch'ang	Jeollabuk-do, South Korea	35.433	126.7	73	Q50210	Kōshō
+Gongju	Chungcheongnam-do, South Korea	36.456	127.125	72	Q42062	Kochu|Kong-dschu|Kong Tjou|Kōsyū|Kongju
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Kolarovgrad
+K'olito	Central Ethiopia Regional State, Ethiopia	7.317	38.083	72	Q2829449
+Kyosai	Gyeongsangnam-do, South Korea	34.85	128.589	72	Q42057	Kŏje
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Korgas|K̩orƣas
+Szolnok	Jász-Nagykun-Szolnok, Hungary	47.181	20.198	71	Q181276
+Kopeysk	Chelyabinsk, Russia	55.117	61.618	71	Q155148	Kopeisk|Kopi
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	Kopbal
+Koson	Qashqadaryo, Uzbekistan	39.038	65.585	69	Q722982
+Ishim	Tyumen Oblast, Russia	56.113	69.487	68	Q143334	Korkina Sloboda
+Kovel	Volyn, Ukraine	51.215	24.701	68	Q156704	Kowel
+Kostyantynivka	Donetsk, Ukraine	48.527	37.706	67	Q165243	Konstantinowka|Kostiantynivka
+Kstovo	Nizhny Novgorod Oblast, Russia	56.148	44.199	67	Q155893	Kostova
+Köpenick	State of Berlin, Germany	52.446	13.575	67	Q521521	Koepenick
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	K’o-la-k’o-shih
+Koratla	Telangana, India	18.822	78.712	67	Q2235879
+Korba	Nabeul Governorate, Tunisia	36.579	10.859	66	Q1343921	Kourba
+Kopargaon	Maharashtra, India	19.882	74.476	65	Q2241490
+Kolonnawa	Western Province, Sri Lanka	6.933	79.885	65	Q1153291
+Kotikawatta	Western Province, Sri Lanka	6.927	79.909	65	Q6434058
+Koboko	Northern Region, Uganda	3.414	30.96	64	Q2391998
+Kodad	Telangana, India	16.998	79.966	64	Q3250597	Kodār
+Koulikoro	Mali	12.863	-7.56	64	Q740974
+Kotlovka	Moscow, Russia	55.659	37.604	64	Q1963145
+Korydallos	Attica, Greece	37.985	23.647	63	Q659042
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Koriat
+Sorgun	Yozgat, Turkey	39.81	35.186	63	Q1004526	Köhne
+Kosong	Gangwon-do, South Korea	38.379	128.468	62	Q50209
+Kogon	Bukhara, Uzbekistan	39.727	64.555	62	Q1658752
+Okha	Gujarat, India	22.468	69.07	62	Q2726034	ওখা|ઓખા (તા. દ્વારકા)|ओखा|ഓഖ
+Korogwe	Tanga, Tanzania	-5.15	38.483	62	Q1027843
+Smederevo	Central Serbia, Serbia	44.664	20.928	62	Q190774	Szendrő
+Kokstad	KwaZulu-Natal, South Africa	-30.547	29.424	62	Q1671256
+Kampong Cham	Cambodia	11.993	105.463	62	Q855724	Kompong Cham|Kompon Cam
+Kolea	Tipaza, Algeria	36.639	2.768	62	Q3198497
+Kolding	South Denmark, Denmark	55.49	9.472	62	Q27119
+Korosten	Zhytomyr Oblast, Ukraine	50.951	28.639	61	Q158904	Koroszteny
+Stryi	Lviv, Ukraine	49.261	23.848	61	Q158923	Sztrij
+Kolomyya	Ivano-Frankivsk, Ukraine	48.525	25.037	61	Q52193	Kołomyja|Kolomyia
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	Koweit
+Kosai	Shizuoka, Japan	34.701	137.523	60	Q850515
+Köpenick	State of Berlin, Germany	52.443	13.582	60	Q521521
+Kotlas	Arkhangelskaya, Russia	61.257	46.654	59	Q155455
+Koga	Koga-shi, Fukuoka, Japan	33.733	130.467	59	Q768356
+Korçë	Korçë County, Albania	40.619	20.781	58	Q116341	Korche|Korytsa|Korica|Körice|Koritza|Koritsa|Korrça|Korcha|Korça|Korrçë
+Kokomo	Indiana, United States	40.486	-86.134	58	Q913209
+Veles	North Macedonia	41.717	21.772	58	Q157050	Köprülü
+Kogalym	Khanty-Mansia, Russia	62.265	74.479	58	Q154630
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928
+Kawm Hamadah	Beheira, Egypt	30.761	30.7	56	Q5601247	Kôm Ḥamâda|كوم حماده
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Sznizsne
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	Kotayam
+Šabac	Central Serbia, Serbia	44.747	19.69	55	Q204472	Szabács
+Koumra	Mandoul, Chad	8.916	17.55	54	Q1070175	Koumbra
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606	Koalna
+Kotharia	Gujarat, India	22.234	70.819	54	Q2729203
+Kongoussi	Centre-Nord, Burkina Faso	13.326	-1.535	54	Q163352
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864
+Kota Tinggi	Johor, Malaysia	1.738	103.9	53	Q935184	Kota Tuiggi
+Kosi	Uttar Pradesh, India	27.794	77.437	52	Q2237390
+Kobryn	Brest, Belarus	52.212	24.356	52	Q955992	Kobrin
+Gjilan	Kosovo	42.46	21.47	52	Q739808	Komuna e Gjilanit
+Qoryooley	Lower Shabeelle, Somalia	1.788	44.53	52	Q2054709	Koriolay
+Qulsary	Atyrau Oblisi, Kazakhstan	46.953	54.02	51	Q1268163	Kol'sary|Құлсары
+Gostivar	North Macedonia	41.796	20.908	51	Q157058	Kostovon
+Kosonsoy	Namangan, Uzbekistan	41.249	71.547	51	Q609892
+Dunaújváros	Fejér, Hungary	46.965	18.94	50	Q187812	Sztálinváros
+Colmar	Grand Est, France	48.081	7.356	50		Kolmar
+Cottbus	Brandenburg, Germany	51.758	14.329	50	Q31939750	Kottbus
+Drobeta-Turnu Severin	Mehedinți County, Romania	44.627	22.653	50	Q16898403	Szörényvár
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Ko-chen
+Hongch’ŏn	Gangwon-do, South Korea	37.692	127.886	50	Q27283701	Kōsen
+Hongwŏn	South Hamgyong, North Korea	40.025	127.956	50	Q27248046	Kōgen
+Kabbasin	Aleppo, Syria	36.433	37.569	50		Koulessine|Koulissîne
+Kahror Pakka	Punjab, Pakistan	29.624	71.914	50	Q35698055	Kohror Pakka
+Kampung Baru Subang	Selangor, Malaysia	3.15	101.533	50	Q33450445	SZB
+Kangnyŏng	South Hwanghae, North Korea	37.907	125.51	50		Korei-ri
+Ko Samui	Surat Thani, Thailand	9.536	99.936	50	Q13025347
+Kobo	Amhara, Ethiopia	10.028	39.853	50
+Kodaira	Tokyo, Japan	35.726	139.485	50
+Koganei	Tokyo, Japan	35.7	139.511	50	Q242874
+Koka	Shiga, Japan	34.98	136.158	50
+Kokubu-matsuki	Kagoshima, Japan	31.733	130.767	50	Q35698173	Kokubo|Kokubun|Kokubu
+Kolaboui	Boké Region, Guinea	10.796	-14.4	50
+Kolar	Madhya Pradesh, India	23.165	77.419	50
+Komae	Tokyo, Japan	35.634	139.575	50	Q86536
+Komendantsky aerodrom	St. Petersburg, Russia	60.004	30.275	50	Q4229524
+Konan	Shiga, Japan	34.999	136.097	50
+Kondoa	Dodoma, Tanzania	-4.9	35.783	50	Q35699139
+Konosu	Saitama, Japan	36.069	139.517	50
+Konstanz	Baden-Wurttemberg, Germany	47.66	9.176	50	Q32066622	Kostnitz
+Korabelna Storona	Sevastopol City, Ukraine	44.609	33.543	50		Korabelnaia|Korabyelo|Korabel’naya
+Korolyov	Zhytomyr Oblast, Ukraine	50.245	28.7	50		Koroliovskyi raion|Koroliovskyi|Koroliov
+Kortrijk	Flanders, Belgium	50.828	3.265	50	Q21767298
+Koshi	Kumamoto, Japan	32.893	130.776	50~
+Kosmichnyi	Zaporizhzhia, Ukraine	47.784	35.218	50
+Kot Kapura	Punjab, India	30.581	74.826	50
+Kot Malik Barkhurdar	Balochistan, Pakistan	30.204	66.987	50	Q49005878	Kot Malik
+Kot Mumin	Punjab, Pakistan	32.188	73.03	50	Q35700691	Kot Mamin|Kot-Moman
+Kota Sambas	West Kalimantan, Indonesia	1.363	109.301	50
+Kotari	Kyoto, Japan	34.921	135.705	50
+Kotka	Kymenlaakso, Finland	60.466	26.946	50	Q18660210
+Kouvola	Kymenlaakso, Finland	60.867	26.7	50	Q11872915
+Kovpakivskyi	Sumy, Ukraine	50.925	34.795	50		Kovpak District
+Kowloon City Centre	Kowloon City, Hong Kong	22.33	114.189	50
+Kowloon West End	Kowloon City, Hong Kong	22.328	114.185	50
+Koyilandy	Kerala, India	11.438	75.693	50		Koyilāndi|Kovilkandi
+Kozeyevo	Moscow, Russia	55.867	37.617	50	Q4226500
+Kozhukhovo	Moscow, Russia	55.706	37.676	50	Q4226431
+Kwangyang	Jeollanam-do, South Korea	34.975	127.589	50		Kōyō
+Licheng	Jiangsu, China	31.428	119.484	50	Q49279113	凓城|凓城镇
+Metro	Lampung, Indonesia	-5.113	105.307	50	Q26761539	Kota Metro
+Pariaman	West Sumatra, Indonesia	-0.619	100.12	50	Q65299834	Kota Pariaman
+Phu Quoc	Thành Phố Phú Quốc, An Giang, Vietnam	10.224	103.972	50		Koh Trol
+Suceava	Romania	47.633	26.25	50	Q16898541	Szucsáva
+Suiling	Heilongjiang, China	47.235	127.108	50	Q13992688	K’o-yin-ho
+Svyatoshyn	Kyiv City, Ukraine	50.463	30.346	50		Szvjatosinszkij kerület|Szvjatosin
+Tanjung Pinang	Riau Islands, Indonesia	0.917	104.458	50	Q26761486	Kota Tanjungpinang
+Tomakomai	Hokkaido, Japan	42.637	141.603	50	Q49369190	苫小牧|苫小牧市
+Zhongxing	Jiangsu, China	33.704	118.679	50	Q49371675	Szeyang
+‘Ayn al ‘Arab	Aleppo, Syria	36.891	38.353	50	Q126415	Kobani|Kobane
+Horishni Plavni	Poltava, Ukraine	49.008	33.629	50	Q998227	Komsomolsk|Komsomolsk-na-Dnipri|Komsomolsk-on-Dnieper
+Koupela	Centre-Est, Burkina Faso	12.179	-0.351	49	Q116524
+Kotputli	Rajasthan, India	27.702	76.199	49	Q2241196
+Kolokani	Koulikoro, Mali	13.574	-8.033	49	Q642276	Kokolani
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Szentmihály
+Kokkola	Central Ostrobothnia, Finland	63.838	23.131	48	Q97203207
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Kopah
+Ratnapura	Sabaragamuwa Province, Sri Lanka	6.686	80.404	48	Q508753	රත්නපුර
+Koraput	Odisha, India	18.812	82.71	47	Q2090260
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Koloneia
+Nagykanizsa	Zala County, Hungary	46.453	16.991	47	Q14424	Korpavár
+Komalapuram	Kerala, India	9.542	76.342	47
+Kongtan	Sichuan, China	29.144	104.675	47
+Kotli	Azad Kashmir, Pakistan	33.518	73.902	47	Q2586558
+Kyustendil	Bulgaria	42.283	22.692	47	Q189305	Köstendil
+Noboribetsu	Hokkaido, Japan	42.452	141.179	46	Q428989	登別市|登別
+Komoro	Nagano, Japan	36.317	138.433	46	Q838657
+Koumbia	Boké Region, Guinea	11.8	-13.5	46
+Kol'chugino	Vladimir Oblast, Russia	56.304	39.377	46	Q154747	Koltschugino
+Vahdat	Republican Subordination, Tajikistan	38.556	69.014	46	Q1018025	Kofarnikhon|Kofarnihon
+Komotini	East Macedonia and Thrace, Greece	41.118	25.406	46	Q208403	Komotina|Komotēnē|Komotinē
+Kodur	Kerala, India	11.015	76.07	45
+Koysinceq	Erbil, Iraq	36.083	44.629	45	Q1778824	Kou Senjaq|Kou Senaq|Koy Senjaq|Koi Sanjaq|Koysinjaq|Koye|كويسنجق|Koisnjaq|كوية
+Marhanets	Dnipropetrovsk, Ukraine	47.631	34.624	45	Q610813	Komintern
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	K’o-lu-lun
+Sentani	Papua, Indonesia	-2.569	140.513	45	Q26756958	Kojaboeti|Kojabuti|Koejaboe
+Koesan	North Chungcheong, South Korea	36.811	127.795	44	Q50213
+Kottangara	Kerala, India	8.924	76.647	44		Kottamkara
+Kottakkal	Kerala, India	11.001	76.006	44	Q6434267
+Kołobrzeg	West Pomerania, Poland	54.176	15.583	44	Q110011
+Kobayashi	Miyazaki, Japan	31.983	130.983	44	Q861283
+Şereflikoçhisar	Ankara, Turkey	38.939	33.539	44	Q388999	Koçhisar
+Pattani	Thailand	6.868	101.25	44	Q1025966	ปัตตานี
+Konongo	Ashanti, Ghana	6.617	-1.217	44	Q1016732
+Cové	Zou, Benin	7.221	2.34	44	Q22088254	Kové
+Sabang	Aceh, Indonesia	5.89	95.316	44	Q5787	Kota Sabang
+Konarak	Sistan and Baluchestan, Iran	25.36	60.4	43	Q2112791
+Kopali	Jharkhand, India	22.837	86.192	43
+Kottuvalli	Kerala, India	10.111	76.246	43
+Su-ngai Kolok	Narathiwat, Thailand	6.03	101.966	43	Q1770801	Kolok
+Koryazhma	Arkhangelskaya, Russia	61.312	47.148	43	Q155349	Koryazhemka|Koryazma|Koryazhemskaya
+Comé	Collines, Benin	6.408	1.882	43	Q2991511	Komé
+Shimo-tsuma	Ibaraki, Japan	36.183	139.967	43		下妻
+Kota	Aichi, Japan	34.875	137.171	42
+Kotabumi	Lampung, Indonesia	-4.825	104.882	42	Q24886305	Kotaboemi
+Konakovo	Tver Oblast, Russia	56.702	36.773	42	Q155095
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Konaev
+Kikinda	Vojvodina, Serbia	45.83	20.465	42	Q309355	Kökénd
+Köniz	Bern, Switzerland	46.924	7.415	42	Q22565315	Koeniz
+Korenovsk	Krasnodar Krai, Russia	45.467	39.449	42	Q16971	Korenowskaja
+Komono	Mie, Japan	35	136.517	42	Q1204099
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	Korinar|Kodina
+Königswinter	North Rhine-Westphalia, Germany	50.677	7.192	41	Q33453943	Koenigswinter
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	Kouseir|Koussaie|Kousseir
+Shepetivka	Khmelnytskyi, Ukraine	50.181	27.065	41	Q161965	Szepetówka
+Sighetu Marmaţiei	Maramureş, Romania	47.932	23.886	41	Q16898380	Sziget
+Ara-dong	Jeju-do, South Korea	33.469	126.528	40		Kŏma-dong
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664
+Szigetszentmiklós	Pest County, Hungary	47.344	19.043	40	Q740853	Szigetsentmiklos|Szigentmiklos
+Corfu	Ionian Islands, Greece	39.624	19.92	40	Q205832	Korfu
+Korkino	Chelyabinsk, Russia	54.892	61.392	40	Q155276
+Kopavogur	Capital Region, Iceland	64.112	-21.913	40	Q163852	Kópavogskaupstaður|Kópavogi|Kópavog|Kópavogs
+Kord Kuy	Golestan, Iran	36.793	54.112	40		Kord Kū|Kordkuy
+Podilsk	Odesa, Ukraine	47.75	29.531	39	Q889588	Kotowsk
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Szávaszentdemeter
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	Kothamangalam
+Kondapalle	Andhra Pradesh, India	16.62	80.542	39	Q6428948	Kondapalli
+Szczecinek	West Pomerania, Poland	53.708	16.699	38	Q848999
+Kollancode	Tamil Nadu, India	8.289	77.108	38
+Køge	Zealand, Denmark	55.458	12.182	38	Q21184
+Kondli	Delhi, India	28.612	77.327	38	Q2241214
+Weixinghu	Chongqing, China	29.244	105.88	38		卫星湖
+Köneürgenç	Dasoguz, Turkmenistan	42.326	59.153	37	Q48472	Konye-Urgench|Koeneuergenc
+Qorof	Somali, Ethiopia	6.582	46.433	37		Koraf
+Serik	Antalya, Turkey	36.917	31.105	37	Q1850419	Koles|Kokes
+Coesfeld	North Rhine-Westphalia, Germany	51.943	7.168	37	Q31934904	Koesfeld
+Peringottupulam	Kerala, India	11.027	76.099	37		Koottilangadi
+Kouango	Ouaka, Central African Republic	4.993	19.962	37	Q1772378
+Odorheiu Secuiesc	Harghita County, Romania	46.3	25.3	37	Q16898296	Székelyudvarhely
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	Kodaikān
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Korchahinsk
+Kozani	West Macedonia, Greece	40.299	21.79	36	Q180176
+Kouroussa	Kankan Region, Guinea	10.65	-9.883	36	Q731232
+Komatsushimacho	Tokushima, Japan	34	134.583	36	Q823493	Komatusima|Komatsujima|Komatsushima
+Heunghae	Gyeongsangbuk-do, South Korea	36.109	129.345	36	Q27264645	Kōkai
+Görükle	Bursa Province, Turkey	40.231	28.84	36	Q5626673	Körükle
+Hwangju-ŭp	North Hwanghae, North Korea	38.67	125.776	36	Q27245649	Koshyu|Kōsyū
+Kualakapuas	Central Kalimantan, Indonesia	-3.009	114.388	36	Q12492716	Koealakapoeas
+Korem	Tigray, Ethiopia	12.506	39.523	36	Q3198925	Koram
+Kovur	Andhra Pradesh, India	14.501	79.985	36	Q2733330
+Kohtla-Järve	Ida-Virumaa, Estonia	59.399	27.273	35	Q201391	Kokhtla|Kochtel|Kotayarvi|Kokhtla-Yarve|Kohtla-Jaerve
+Korsakov	Sakhalin Oblast, Russia	46.634	142.783	35	Q155331	Korusakofu|Korskov
+Slavuta	Khmelnytskyi, Ukraine	50.296	26.866	35	Q856018	Szlavuta
+Paxtaobod	Andijan Region, Uzbekistan	40.929	72.497	34	Q867159	Kokankishlak|Koran-Kishlak
+Kondopoga	Karelia, Russia	62.204	34.269	34	Q155108
+Kochani	North Macedonia	41.916	22.413	34	Q214344	Kočane|Kočani
+Starokostyantyniv	Khmelnytskyi, Ukraine	49.755	27.212	34	Q997429	Konstantynów
+Szekszárd	Tolna County, Hungary	46.347	18.712	34	Q189761
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Szambir|Szambor
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994
+Kornwestheim	Baden-Wurttemberg, Germany	48.862	9.186	34	Q32066708
+Hikiso	Nara, Japan	34.544	135.738	34		Kōryō
+Kuala Tungkal	Jambi, Indonesia	-0.816	103.461	34	Q24886844	Koealatoengkal
+Kopaganj	Uttar Pradesh, India	26.019	83.566	34	Q388795
+Korschenbroich	North Rhine-Westphalia, Germany	51.191	6.514	33
+Kolín	Central Bohemia, Czechia	50.028	15.2	33	Q470369
+Kampong Speu	Kampong Speu Province, Cambodia	11.453	104.521	33	Q2344811	Kŏmpon Spu|Kompong Speu
+Kosamba	Gujarat, India	21.462	72.958	33	Q431049
+Koh Kong	Cambodia	11.615	102.984	33	Q1375645	Koville
+Kotovsk	Tambov Oblast, Russia	52.59	41.503	33	Q155489
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Korasuv
+Königs Wusterhausen	Brandenburg, Germany	52.301	13.633	33	Q32595496	Koenigs Wusterhausen
+Komárno	Okres Komárno, Nitra Region, Slovakia	47.764	18.123	32	Q210796
+Komárno	Okres Nové Zámky, Nitra Region, Slovakia	48.117	18.317	32
+Komagane	Nagano, Japan	35.717	137.937	32	Q838684
+Nkhotakota	Central Region, Malawi	-12.927	34.296	32	Q1022510	Kota Kota
+Pekan	Pahang, Malaysia	3.484	103.4	32	Q3235637	ปกัน
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	K’o-la-sha-erh
+Kotma	Madhya Pradesh, India	23.204	81.979	32	Q2240936
+Kottaikuppam	Tamil Nadu, India	11.961	79.839	32
+Kop’ung	Chagang, North Korea	40.604	125.947	32		Kohō
+Koshu	Yamanashi, Japan	35.724	138.771	32
+Airmadidi	North Sulawesi, Indonesia	1.428	124.978	31		Koemĕlĕmboeai
+Bektemir	Tashkent, Uzbekistan	41.21	69.334	31	Q12819576	Kolkhoz Imeni Akhunbabayeva
+Kutoarjo	Central Java, Indonesia	-7.717	109.913	31	Q24881868	Koeta’ardja|Koetoardjo
+Kolenté	Kindia, Guinea	10.286	-12.437	31
+Koungheul	Kaffrine, Senegal	13.983	-14.8	31	Q3100527	Koungueul
+Kula	Manisa, Turkey	38.547	28.65	31	Q64831	Kovla
+Port Alfred	Eastern Cape, South Africa	-33.586	26.883	31	Q1693203	Kowie
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	Kondegaon
+Yugorsk	Khanty-Mansia, Russia	61.312	63.331	31	Q198776	Komsomol’skiy
+Kostopil	Rivne Oblast, Ukraine	50.877	26.448	31	Q148985	Kostopel|Kostopol’
+Koulamoutou	Ogooué-Lolo, Gabon	-1.137	12.464	31	Q985614	Koula Mouta|Koulamotou|Koula Moubou|Koula Moutou
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430	Kommunizm
+Nok Kundi	Balochistan, Pakistan	28.827	62.75	31	Q4327118	Kondi
+Konéfla	Sassandra-Marahoue, Ivory Coast	6.652	-5.605	30		Konéfra
+Corinth	Peloponnese, Greece	37.94	22.951	30	Q103011	Kórinthos
+Kostomuksha	Karelia, Russia	64.571	30.577	30	Q155379	Kostomuksa
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Szentsimon
+Kuta	Bali, Indonesia	-8.723	115.172	30	Q994499	Koeta
+Metamorfosi	Attica, Greece	38.066	23.764	30	Q2290700	Koukouváounes|Koukouváounai
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Kobdo
+Kottarakara	Kerala, India	9.004	76.774	30
+Waegwan	Gyeongsangbuk-do, South Korea	35.993	128.398	30	Q27266966	왜관
+Uychi	Namangan, Uzbekistan	41.029	71.85	30	Q4470303	Уйчи
+Kuttuparamba	Kerala, India	11.828	75.566	30		Koothuparamba
+Dzyarzhynsk	Minsk, Belarus	53.685	27.132	30	Q200891	Koydanava|Koydanovo|Kojdanava
+Kozluk	Batman, Turkey	38.191	41.478	30	Q477171
+Komtikas	South West Ethiopia Peoples' Region, Ethiopia	6.958	35.557	29
+Koovappady	Kerala, India	10.155	76.485	29	Q6430878
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		Koumpa Ouapi
+Kokhma	Ivanovo Oblast, Russia	56.932	41.095	29	Q155515
+Kotagiri	Tamil Nadu, India	11.421	76.86	29	Q279106
+Kondotty	Kerala, India	11.142	75.966	29	Q6429029	Kondotti
+Köthen	Saxony-Anhalt, Germany	51.752	11.971	29	Q49277802	Koethen
+Kombissiri	Centre-Sud, Burkina Faso	12.069	-1.336	29	Q1642022	Kombisiri|Kombissiguiri
+Kopargo	Donga, Benin	9.841	1.542	29
+Kurunegala	North Western Province, Sri Lanka	7.484	80.368	29	Q776887	Kornegalle
+Kochubeyevskoye	Stavropol Kray, Russia	44.644	41.845	28	Q378194
+Zheleznogorsk-Ilimskiy	Irkutsk Oblast, Russia	56.577	104.13	28	Q135968	Korshunikha
+Saky	Crimea, Ukraine	45.134	33.6	28	Q161970	Szaki
+Kottaikadu	Tamil Nadu, India	12.256	79.982	28
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Kolkhoznoye|Kolxoznoe
+Koynanagar	Maharashtra, India	17.4	73.767	28	Q6435154
+Kamyshlov	Sverdlovsk Oblast, Russia	56.847	62.712	28	Q144209	Komyschlow
+Kofele	Oromiya, Ethiopia	7.067	38.783	28	Q934205	Kofale
+Szentes	Csongrád, Hungary	46.658	20.261	28	Q377834
+Königsbrunn	Bavaria, Germany	48.275	10.892	28	Q33453829	Koenigsbrunn
+Kolpashevo	Tomsk Oblast, Russia	58.32	82.903	28	Q154725	Kolpashev
+Sisak	Sisak-Moslavina, Croatia	45.466	16.377	28	Q49280775	Sziszek
+Zhengxing	Chongqing, China	29.457	106.129	28	Q11123325	正兴|正兴镇
+Kotel'nich	Kirov Oblast, Russia	58.303	48.337	28	Q155437
+Shakhtarske	Dnipropetrovsk, Ukraine	48.348	36.396	28	Q604607	Szachtarśke
+Kullattur	Tamil Nadu, India	12.942	80.195	27		Koilambakkam
+K’ola Diba	Amhara, Ethiopia	12.424	37.325	27		Kolla Debba
+Kouandé	Atlantique, Benin	6.4	2.067	27
+Kobylisy	Prague, Czechia	50.124	14.452	27	Q174248
+Kotdwar	Uttarakhand, India	29.746	78.522	27	Q2087739
+Kotovo	Volgograd Oblast, Russia	50.316	44.81	27	Q155470
+Komló	Baranya, Hungary	46.193	18.265	27	Q430207
+Ash Shaykh Zuwayd	North Sinai, Egypt	31.216	34.111	27		Korûm el-Sheikh
+Goseong	Gyeongsangnam-do, South Korea	34.976	128.324	27	Q50208	Kozyō|Kojō
+Kottur	Tamil Nadu, India	10.536	76.98	27
+Kotturu	Karnataka, India	14.824	76.22	26	Q2475108	Kothur
+Kokopo	East New Britain Province, Papua New Guinea	-4.343	152.269	26	Q49280632
+Kaouara	Savanes, Ivory Coast	10.091	-5.195	26	Q3192832	Kouara
+Kodoli	Satara Division, Maharashtra, India	17.67	74.035	26
+Szczytno	Warmia-Masuria, Poland	53.563	20.987	26	Q953181	Szczyton
+Kokologo	Centre-Ouest, Burkina Faso	12.194	-1.877	26	Q1778964	Kokolgho
+Koregaon	Pune Division, Maharashtra, India	18.646	74.059	26	Q15239667
+Amizour	Béjaïa, Algeria	36.64	4.901	26	Q2214578	كولمار
+Koper	Urban Municipality of Koper, Slovenia	45.548	13.73	26	Q1015	Kopar
+Tchamba	Centrale, Togo	9.033	1.417	26	Q2711981	Kouboni
+Kot Diji	Sindh, Pakistan	27.342	68.708	26	Q1017084
+Koilwar	Bihar, India	25.581	84.798	25	Q2241472	Koelwār
+Hŭkkyo-ri	North Hwanghae, North Korea	38.799	125.792	25	Q27245624	Kokkyō-ri|Kokukyori
+Koothanallur	Tamil Nadu, India	10.72	79.516	25	Q2235726
+Salamina	Attica, Greece	37.964	23.496	25	Q3500883	Koúlouri
+Vezirköprü	Samsun, Turkey	41.144	35.455	25	Q2086353	Köprü
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188
+Kosan	Kangwŏn-do, North Korea	38.856	127.418	25	Q27245301
+Koro	Mopti, Mali	14.064	-3.075	25	Q2629026
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751	Koseir
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	Koderma
+Korbach	Hesse, Germany	51.276	8.873	24
+Slavutych	Kyiv Oblast, Ukraine	51.523	30.718	24	Q70231	Szlavutics
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Kompong Preng|Kompong Pranak|Kompong Prena
+Korostyshiv	Zhytomyr Oblast, Ukraine	50.317	29.058	24	Q149190	Korostyshev|Korostyszów|Korostyschew|Korostychev
+Krolevets	Sumy, Ukraine	51.552	33.38	24	Q2235501	Korolevets
+Kungälv	Västra Götaland, Sweden	57.871	11.981	24	Q27455	Konghelle
+Kościan	Greater Poland, Poland	52.088	16.649	24	Q52889	Kos’tsyan
+Kourou	Guyane, French Guiana	5.163	-52.643	24	Q273312	Kouro
+Kogota-ekimae	Miyagi, Japan	38.533	141.067	24
+Yufengshan	Chongqing, China	29.72	106.723	24	Q13676736	石坪
+Gherla	Cluj County, Romania	47.033	23.917	24	Q16898195	Szamosújvár
+Mkoani	Pemba South, Tanzania	-5.367	39.65	24	Q1681898	Kobani
+Szentendre	Pest County, Hungary	47.669	19.076	24	Q390798
+Koło	Greater Poland, Poland	52.2	18.639	23	Q52853
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	Komlasai
+Koster	North West, South Africa	-25.863	26.898	23	Q3643783
+Yesagyo	Magway, Myanmar	21.632	95.246	23	Q8052787	ရေစကြိုမြို့
+Kościerzyna	Pomerania, Poland	54.122	17.981	23	Q935784
+Kozyatyn	Vinnytsia, Ukraine	49.716	28.839	23	Q369383	Koziatyn
+Kouri	Sikasso, Mali	12.184	-4.803	23	Q1767994	Koury
+Kovancılar	Elazığ, Turkey	38.719	39.863	23	Q1003954
+Kot Samaba	Punjab, Pakistan	28.552	70.468	23	Q35700709
+Comrat	Gagauzia, Moldova	46.295	28.657	23	Q241122	Komrat|Komrad
+Koz'modem'yansk	Mariy-El Republic, Russia	56.332	46.561	23	Q154682	Kozmedemyansk
+Kampot	Cambodia	10.61	104.181	23	Q876549	Kompong Bai
+Kone Ta La Paung	Yangon, Myanmar	17.008	96.15	23
+Koundara	Boké Region, Guinea	12.483	-13.3	22	Q985374
+Koprivnica	Koprivnica-Križevci, Croatia	46.164	16.83	22	Q5640	Kopriwnitza|Koprivnicza
+Snina	Prešov Region, Slovakia	48.989	22.151	22	Q754788	Szinna
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Kodjiger|Kojiger|Kodziger|Kochiger
+Hoxtolgay	Xinjiang, China	46.519	86.002	22	Q5922700	Kosh-tologoy
+Koekelberg	Brussels Capital, Belgium	50.861	4.331	22	Q219244
+Koksijde	Flanders, Belgium	51.116	2.638	22	Q15071298
+Kollivayal	Tamil Nadu, India	11.5	76.482	22
+Kopawor	Jammu and Kashmir, India	34.529	74.264	22
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Kolkhozabad
+Kodamacho-kodamaminami	Saitama, Japan	36.185	139.132	22	Q35697994	Kodama
+Kowŏn-ŭp	South Hamgyong, North Korea	39.438	127.243	21	Q27245319	Kōgen|Kowŏn
+Kotli Loharan	Punjab, Pakistan	32.589	74.495	21	Q35700779
+Berestyn	Kharkiv, Ukraine	49.378	35.445	21	Q1104739	Kostiantynohrad|Konstantinograd
+Kovylkino	Mordoviya Republic, Russia	54.037	43.919	21	Q153787	Kovykino
+Concarneau	Brittany, France	47.875	-3.919	21	Q17393	Konk-Kerne
+Kondasamudram	Tamil Nadu, India	12.946	78.879	21
+Kodamthuruth	Kerala, India	9.801	76.302	21
+Conda	Kwanza Sul, Angola	-11.109	14.336	21		Konda
+Kopřivnice	Moravian-Silesian Region, Czechia	49.599	18.145	21	Q849439
+Lenger	Turkistan, Kazakhstan	42.182	69.886	21	Q2378015	Kopi-Lenger
+Kottappally	Kerala, India	11.613	75.661	21
+Koungneul Sossé	Kaffrine, Senegal	13.967	-14.817	21
+Kot Ghulam Muhammad	Punjab, Pakistan	32.333	74.547	21	Q35700684
+Końskie	Świętokrzyskie, Poland	51.192	20.406	21	Q776499	Konsk
+Koduvayur	Kerala, India	10.687	76.659	21
+koppana Agrahara	Karnataka, India	12.855	77.667	21
+T’ongch’ŏn-ŭp	Kangwŏn-do, North Korea	38.954	127.892	21	Q27244015	Kotei|Kojŏ
+Komatipoort	Mpumalanga, South Africa	-25.433	31.955	21	Q1779827
+Ushtobe	Zhetysu Region, Kazakhstan	45.253	77.983	20	Q254928	Уштобе
+Korkuteli	Antalya, Turkey	37.065	30.196	20	Q1004462	Korkudeli
+Korochi	Maharashtra, India	16.719	74.445	20
+Khombole	Thies, Senegal	14.764	-16.692	20	Q2277705	Kombole
+Kondalampatti	Tamil Nadu, India	11.635	78.124	20	Q2232419
+Senta	Vojvodina, Serbia	45.928	20.077	20	Q571136	Szénta|Szintarév
+Kontich	Flanders, Belgium	51.132	4.447	20	Q31824055
+Kojomkul	Chuy Region, Kyrgyzstan	42.874	74.441	20	Q3195173
+Senec	Bratislava Region, Slovakia	48.22	17.4	20	Q754790	Szenc
+Cuemba	Bíe, Angola	-12.15	18.083	20	Q931987	Koemba
+Kollo	Tillabéri Region, Niger	13.304	2.339	20	Q987243
+Kampong Thom	Cambodia	12.711	104.889	20	Q976223	Kompong Thom
+Kolavallúr	Kerala, India	11.751	75.62	20		Kolavelloor
+Onsŏng	North Hamgyong, North Korea	42.957	129.993	20	Q27247975	Kosŏng-ni
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Kol-Yelendorf
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592
+Chodzież	Greater Poland, Poland	52.995	16.92	20	Q51434	Kolmar
+Fuyun	Xinjiang, China	46.992	89.521	20		Koktokay
+Kogota	Miyagi, Japan	38.55	141.05	20	Q6425818
+Kivsharivka	Kharkiv, Ukraine	49.63	37.678	20	Q4225908	Kovsharovka|Kovsharov
+Kotu	Banjul, Gambia	13.459	-16.705	20
+Kotel’nikovo	Volgograd Oblast, Russia	47.63	43.142	20	Q155426	Kotelnikowskij|Kotelnikowo|Kotel’nikovskiy
+Kovdor	Murmansk, Russia	67.566	30.478	20	Q153749
+Kozel'sk	Kaluga Oblast, Russia	54.037	35.771	20	Q154661
+Couëron	Pays de la Loire, France	47.215	-1.725	19	Q631274	Koeron
+Konnur	Karnataka, India	16.201	74.749	19	Q2238933
+Senica	Trnava Region, Slovakia	48.679	17.367	19	Q750407	Szenice
+Ahigbé Koffikro	Comoé, Ivory Coast	5.408	-3.38	19		Koffikro|Kofikro
+Kos	South Aegean, Greece	36.893	27.288	19	Q568212
+Kottayam	Kannur, Kerala, India	11.825	75.548	19		Kotayem
+Koropí	Attica, Greece	37.899	23.872	19	Q2670586
+Kothakota	Telangana, India	16.38	77.94	19	Q3424142	Kothkoota
+Augusta	Maine, United States	44.311	-69.779	19	Q28206	Koussinock
+Koath	Bihar, India	25.326	84.26	19	Q2239138
+Konstantinovsk	Rostov, Russia	47.581	41.093	19	Q155133	Konstantinowskaja|Konstantinowskoje
+Korsimoro	Centre-Nord, Burkina Faso	12.825	-1.067	19	Q3199015
+Kowloon Tong	Kowloon City, Hong Kong	22.333	114.18	19
+Komárom	Komárom-Esztergom, Hungary	47.743	18.119	19	Q625154	Szőny
+Koga	Onga-gun, Fukuoka, Japan	33.864	130.687	19
+Szamotuły	Greater Poland, Poland	52.612	16.578	19	Q51427
+Kokyar	Xinjiang, China	36.819	81.633	19	Q1584688
+Konz	Rheinland-Pfalz, Germany	49.7	6.577	19	Q32066624
+Szczepin	Lower Silesia, Poland	51.116	17.01	18	Q9351094
+Kolkhozobod	Khatlon Province, Tajikistan	37.588	68.659	18	Q1935682	Kolkhozabad
+Kota	Chhattisgarh, India	22.295	82.024	18	Q2236924
+Szigethalom	Pest County, Hungary	47.322	19.003	18	Q784229	Szilágyitelep
+Köping	Västmanland, Sweden	59.514	15.993	18	Q174126	Koeping
+Konstantynów Łódzki	Łódź Voivodeship, Poland	51.748	19.326	18	Q867349	Konstantynów
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008	Kodru
+Kotel’niki	Moscow Oblast, Russia	55.654	37.862	18	Q155405	Kotel`nika
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Korela
+Százhalombatta	Pest County, Hungary	47.329	18.939	18	Q773203
+Szarvas	Bekes County, Hungary	46.867	20.55	18	Q843014
+Koipadi	Kerala, India	12.593	74.963	18
+Koungou	Mayotte	-12.734	45.204	18	Q770411	Kongo
+Ishitsuka	Ibaraki, Japan	36.483	140.383	18		石塚
+Korntal	Baden-Wurttemberg, Germany	48.832	9.121	18	Q32066705
+Koersel	Flanders, Belgium	51.059	5.271	18
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Széphalom
+Konakli	Antalya, Turkey	36.593	31.895	18	Q1781149
+Kolbermoor	Bavaria, Germany	47.85	12.067	18
+Arcata	California, United States	40.867	-124.083	18	Q631752	Kori
+Kulattuppalaiyam	Tamil Nadu, India	10.761	77.584	18		Kolathupalayam
+Qo’shko’pir	Xorazm Region, Uzbekistan	41.533	60.347	18	Q650339	Koshkupyr|Kosh Kunir
+Kostrzyn nad Odrą	Lubusz, Poland	52.587	14.65	18	Q156837
+Kortenberg	Flanders, Belgium	50.89	4.544	18	Q21767295
+Korsun-Shevchenkivskyi	Cherkasy, Ukraine	49.418	31.252	18	Q219766	Korsuń Szewczenkowski|Korsun-Shevchenkivskyy
+Kongsberg	Buskerud, Norway	59.669	9.65	18	Q3916095
+Kothanallur	Tamil Nadu, India	8.279	77.31	18
+Kobyłka	Mazovia, Poland	52.34	21.196	18	Q953221
+Kotsyubynske	Kyiv Oblast, Ukraine	50.488	30.33	18	Q2026969	Kotsyubinskogo|Kotsyubinskoye|Kotsiubynske|Kociubynśke|Kocjubinske
+Koratti	Kerala, India	10.266	76.348	18
+Gobu	Abşeron, Azerbaijan	40.405	49.713	18	Q4120862	Kobi|Kobu
+Kobuleti	Adjara, Georgia	41.833	41.778	18	Q328975	Kobulyety
+Kodoli	Kolhapur, Maharashtra, India	16.876	74.191	18	Q2237032
+Kommunar	Leningradskaya Oblast', Russia	59.621	30.39	17	Q7705
+Kouka	Centre-Nord, Burkina Faso	13.434	-1.614	17	Q10909174
+Simin Shahr	Golestan, Iran	37.014	54.23	17		Kotūk
+Kochkor-Ata	Jalal-Abad Region, Kyrgyzstan	41.037	72.483	17	Q2224040
+Korsholm	Ostrobothnia, Finland	63.114	21.682	17	Q4410925
+Kolaccheri	Kerala, India	11.976	75.417	17		Kolacherry
+Kozienice	Mazovia, Poland	51.583	21.548	17	Q990651	Kozenitse
+Svalyava	Zakarpattia, Ukraine	48.547	22.987	17	Q146551	Szolyva
+Kokotamangalam South	Kerala, India	9.679	76.359	17		Kokkothamangalam
+Kalodzishchy	Minsk, Belarus	53.944	27.782	17	Q4228181	Kolodishchi
+Kavalerovo	Primorye, Russia	44.272	135.051	17	Q1737281	Kovalevo|Kovalerovo
+Samobor	Zagreb County, Croatia	45.803	15.718	17	Q33478677	Szamobor
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Kotovskoye
+Konark	Odisha, India	19.89	86.098	17	Q749189
+Kwun Tong	Hong Kong	22.312	114.222	17		Koon Tong|Kon Tong
+Korgan	Ordu, Turkey	40.825	37.347	17	Q1921284
+Konstancin-Jeziorna	Mazovia, Poland	52.094	21.118	17	Q985687
+Koppies	Free State, South Africa	-27.242	27.574	17	Q3642525	Kopjes
+Kotekara	Karnataka, India	12.793	74.872	17
+Sekimachi-minami	Tokyo, Japan	35.721	139.581	17		セキマチミナミ
+Kochenëvo	Novosibirsk Oblast, Russia	55.014	82.208	16	Q916706	Konchenevo|Koyschenewo|Kochenova
+Königslutter am Elm	Lower Saxony, Germany	52.251	10.817	16	Q33453887	Königslutter|Koenigslutter am Elm
+Yabase	Tottori, Japan	35.5	133.683	16		Kotoura
+Kot Khaira	Punjab, Pakistan	31.188	72.248	16		Kot Khera
+Kotpad	Chhattisgarh, India	19.143	82.325	16	Q2232499	Kotapād|Kotapārh
+Kosovo Polje	Pristina, Kosovo	42.664	21.096	16	Q786124
+Košíře	Prague, Czechia	50.067	14.363	16	Q2403918
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	Kouteifé
+Kukawa	Borno State, Nigeria	12.925	13.566	16	Q128665	Koukawa|Koukaoua
+Kasumi	Hyogo, Japan	35.633	134.633	16		Kosumi
+Kombai	Tamil Nadu, India	9.847	77.296	16	Q1930255	Komebai
+Konjic	Federation of B&H, Bosnia and Herzegovina	43.651	17.961	16	Q974745
+Koothappar	Tamil Nadu, India	10.797	78.792	16	Q2236755
+Koge	Tottori, Japan	35.41	134.255	16
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ওদালগুৰি|ওদালগুড়ি|ઓદાલગુરિ
+Slobozhanske	Kharkiv, Ukraine	49.591	36.522	16	Q4230273	Komsomol’skoye|Komsomol's'ke
+Koumpentoum	Tambacounda, Senegal	13.983	-14.567	16	Q3199296	Koumpenntoun|Koupentoun|Koumpenntoum
+Şimleu Silvaniei	Sălaj County, Romania	47.233	22.8	16	Q16898515	Szilágysomlyó
+Kolia	Savanes, Ivory Coast	9.765	-6.464	16	Q131758541
+Koolauloa	Hawaii, United States	21.606	-157.927	16
+Kodinsk	Krasnoyarsk Krai, Russia	58.606	99.174	16	Q154648
+Königstein im Taunus	Hesse, Germany	50.179	8.471	16		Königstein|Koenigstein im Taunus
+Govlar	Tovuz, Azerbaijan	40.946	45.732	16	Q4140877	Kovlar|Kovlyar|Koylyar
+Nikel	Murmansk, Russia	69.413	30.222	16	Q1002571	Kolosjoki|Kolosjokki
+Kuchinda	Odisha, India	21.744	84.348	16	Q2241549	Kochinda
+Kompalli	Telangana, India	17.545	78.488	16
+Çaşgyn	Mary, Turkmenistan	37.797	61.549	15	Q17070452	Kommunizm
+Kosigi	Andhra Pradesh, India	15.855	77.245	15	Q6433178	Kosgi
+Gomboussougou	Centre-Sud, Burkina Faso	11.426	-0.773	15		Komboussougou
+Kouibly	Montagnes, Ivory Coast	7.256	-7.235	15	Q3199252	Kouibli|Kouilly
+Dvůr Králové nad Labem	Hradec Králové Region, Czechia	50.432	15.814	15	Q143664	Königinhof an der Elbe
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163
+Kong	Savanes, Ivory Coast	9.149	-4.61	15	Q1781511
+Kudali	Kerala, India	11.92	75.472	15		Koodali
+Sereď	Trnava Region, Slovakia	48.291	17.733	15	Q429676	Szered
+Shihui	Chongqing, China	29.572	108.61	15	Q13679881	石会|石会镇
+Korwai	Madhya Pradesh, India	24.118	78.04	15	Q949810
+Kora	Western Province, Rwanda	-1.61	29.445	15
+Shchuchyn	Grodnenskaya, Belarus	53.601	24.747	15	Q431779	Szczuczyn
+Kozan	Hiroshima, Japan	34.583	133.05	15
+Phek	Manipur, India	25.667	94.5	15	Q2726376	फेक जिला|ফেক|ફેક|ఫేక్
+Kontiolahti	North Karelia, Finland	62.76	29.847	15	Q12367381	Kontiolax
+Kocaali	Sakarya, Turkey	41.053	30.853	15	Q94593	Kocalı
+Kompienga	Est, Burkina Faso	11.082	0.724	15
+Kopoky	Androy, Madagascar	-25.2	45.2	15	Q3198865
+Sânpetru	Brașov County, Romania	45.711	25.637	15	Q15279385	Szentpeter
+Kundalwadi	Maharashtra, India	18.807	77.77	15	Q2241450	Kondalwādi
+Kottaiyur	Tamil Nadu, India	10.11	78.796	15	Q583767
+Kodavasal	Tamil Nadu, India	10.862	79.48	15	Q2236517
+Kota	Uttar Pradesh, India	24.446	83.131	15	Q3816622
+Kottavalasa	Andhra Pradesh, India	17.89	83.191	14		Kothavalasa
+Aliyabad	Tamil Nadu, India	12.632	79.216	14	Q2543874	Kolambur
+Kozhukkallur	Kerala, India	11.515	75.708	14
+Kodala	Odisha, India	19.624	84.941	14	Q1170466
+Kotwa	Madhya Pradesh, India	25.031	81.319	14	Q2231837
+Kumaralingam	Tamil Nadu, India	10.489	77.35	14	Q2236779	Komaralingam
+Kodumudi	Tamil Nadu, India	11.078	77.884	13	Q2236709
+Kot Ise Khan	Punjab, India	30.947	75.138	13	Q26786267	Kot Ïsa Khān
+Kulattur	Salem, Tamil Nadu, India	11.849	77.751	13		Kolathur
+Kottapeta	Telangana, India	17.306	78.491	13		Kothapet
+Kodikkulam	Tamil Nadu, India	9.649	77.586	13
+Kondur	Tamil Nadu, India	11.754	79.704	13
+Odlabari	West Bengal, India	26.836	88.629	12	Q26780991	ওদলাবাড়ী|ओदलाबाड़ी
+Kovilpalaiyampudur	Tamil Nadu, India	11.508	77.363	12
+Kozhancheri	Kerala, India	9.35	76.7	12		Kozhencheri
+Kolazhi	Kerala, India	10.572	76.219	12
+Kuttali	Kerala, India	11.585	75.767	11		Koothali
+Konaje	Karnataka, India	12.797	75.51	11
+Chhutmalpur	Uttar Pradesh, India	30.032	77.753	11	Q1105774	छुटमलपुर
+Kottaram	Tamil Nadu, India	8.119	77.524	11
+Kothri Kalan	Madhya Pradesh, India	23.072	76.83	11		Kotri Kalān|Kothri
+Kotur	Telangana, India	17.148	78.287	11	Q6434380	Kothur
+Kondhi	Maharashtra, India	20.015	79.286	10		Kondumal
+Kusavampatti	Tamil Nadu, India	11.219	78.181	10		Kosavampatti
+Kondichettippatti	Tamil Nadu, India	11.201	78.163	10
+Koteshwar	Karnataka, India	13.589	74.696	10
+Kozhukkully	Kerala, India	10.521	76.278	9.9
+Kottapalli	Telangana, India	18.495	79.094	9.9	Q12994384	Kothapalli (Haveli)
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658
+Kondamallapally	Telangana, India	16.718	79.002	9.7
+Kolappalur	Tamil Nadu, India	11.379	77.429	9.6
+Konanur	Karnataka, India	12.63	76.05	9.6	Q6428771
+Konganapuram	Tamil Nadu, India	11.571	77.9	9.3	Q2234048
+Kollankoil	Tamil Nadu, India	11.128	77.744	9.2
+Kodivalasa	Tamil Nadu, India	13.255	79.425	9.0
+Kosmi	Madhya Pradesh, India	21.804	80.207	9.0
+Koora	Chhattisgarh, India	21.432	81.665	8.9
+Koolimuttam	Kerala, India	10.286	76.136	8.8
+Kothi	Madhya Pradesh, India	24.753	80.778	8.8	Q2233986
+Kolvi	Rajasthan, India	23.942	75.599	8.6
+Korukollu	Andhra Pradesh, India	16.5	81.25	8.5	Q6432751
+Kotra	Uttar Pradesh, India	25.808	79.309	8.5	Q2725557
+Konra	Jharkhand, India	24.31	85.422	8.3
+Kolki	Maharashtra, India	17.979	74.45	8.1
+Kottaikavundanpatti	Tamil Nadu, India	11.72	78.069	7.9		Kottagoundampatty
+Kodannur	Kerala, India	10.466	76.184	7.7
+Kochpara	Assam, India	26.089	91.532	7.5
+Koonimedu	Tamil Nadu, India	12.085	79.889	7.5
+Kotar	Madhya Pradesh, India	24.698	80.981	7.5	Q1924838
+Kot Fatah	Punjab, India	30.113	75.087	7.4		Kot Fateh|Kot Fatta
+Kotla Mahigiran	Delhi, India	28.537	77.281	7.4
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863	ছুইখাদান|છુઇખાદાન|छुईखदान
+Koni	Chhattisgarh, India	22.122	82.134	7.1
+Kurgahalli	Karnataka, India	12.355	76.577	7.1		Koorgalli
+Kodiyal	Karnataka, India	14.517	75.79	7.1
+Konta	Telangana, India	17.805	81.387	7.0	Q6430315
+Kondamanayakkanpatti	Tamil Nadu, India	11.71	78.177	6.9		Kondappanaickenpatti
+Kotba	Chhattisgarh, India	22.439	83.74	6.8
+Koira	Odisha, India	21.905	85.242	6.8	Q6426340	Koida
+Kottapuram	Kerala, India	10.68	76.194	6.7
+Kokernag	Jammu and Kashmir, India	33.578	75.318	6.6		Kokarnag
+Koradacheri	Tamil Nadu, India	10.77	79.492	6.5	Q2233889	Koradāchcheri
+Koradi	Maharashtra, India	21.248	79.106	6.3	Q26786422
+Kovalam	Kerala, India	8.367	76.997	6.0	Q1785641	Kovilam
+Kauranwali	Punjab, India	30.384	74.064	5.8		Korianwali
+Kodigenahalli	Karnataka, India	13.721	77.386	5.7	Q2234072	Kodiganballi
+Kolambe	Karnataka, India	12.965	74.909	5.6
+Kot	Punjab, India	32.4	75.722	5.4
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036	Kosauli
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998
+Kovilpalaiyam	Tamil Nadu, India	10.738	77.035	5.0		Koilpalayam

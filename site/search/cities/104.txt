@@ -1,0 +1,165 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Taipei	Taiwan	25.053	121.526	7872~	Q1867	台北市
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	廈門
+Wuxi	Jiangsu, China	31.569	120.289	4397	Q42651	无锡|无锡市
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903	ⴰⵏⴼⴰ
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	銀川
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	ఘాజియాబాద్|ಘಾಜಿಯಾಬಾದ್
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	و شاکھا پٹنم
+Luzhou	Sichuan, China	28.89	105.426	999	Q425492	瀘州
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Шахтарська столиця
+Niigata	Japan	37.923	139.041	798	Q179691	新潟市|新潟
+Panzhihua	Sichuan, China	26.585	101.713	787	Q425415	攀枝花
+Hlaingthaya	Yangon, Myanmar	16.85	96.067	688	Q5873484	Hlaing Tharyar|Hlaing Thar Yar
+Balbala	Djibouti	11.562	43.107	554	Q804669	بلبالا
+Bilimora	Gujarat, India	20.77	72.961	511	Q862141	بلیمورا
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	甘州
+Belagavi	Karnataka, India	15.852	74.504	490	Q270176	بلگام
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	永定|永定区
+Ballari	Karnataka, India	15.142	76.924	410	Q429063	بللاری
+Bilaspur	Chhattisgarh, India	22.08	82.155	366	Q860452	بلاسپور، چھتیس گڑھ
+Shinjuku	Tokyo, Japan	35.691	139.709	349	Q179645	新宿|新宿区
+New Delhi	Delhi, India	28.621	77.215	318	Q987	নতুন দিল্লী
+Ratlam	Madhya Pradesh, India	23.33	75.04	265	Q652376	రట్లాం
+Shakhty	Rostov, Russia	47.719	40.216	221	Q198206	Шахты
+Bulandshahr	Uttar Pradesh, India	28.404	77.858	199	Q861248	بلند شہر
+Hyesan	Yanggang-do, North Korea	41.402	128.178	193	Q489829	惠山市|惠山
+Bilbeis	Sharqia, Egypt	30.42	31.562	185	Q393495	بلبيس
+Béchar	Algeria	31.617	-2.217	165	Q638704	بشار
+Piraeus	Attica, Greece	37.942	23.646	164	Q58976	Πειραιάς|Πειραιεύς
+Dibrugarh	Assam, India	27.48	94.908	145	Q1266637	ڈبروگڑھ
+Shahrisabz	Qashqadaryo, Uzbekistan	39.058	66.834	143	Q569766	Шахрисабз|Шаҳрисабз
+Peristeri	Attica, Greece	38.015	23.692	140	Q652895	Περιστέρι Αττικής|Περιστέριον|Περιστέρι
+Bilqas	Dakahlia, Egypt	31.215	31.358	137	Q950839	بلقاس
+Kisarazu	Chiba, Japan	35.383	139.933	136	Q335427	木更津市|木更津
+Dokri	Sindh, Pakistan	27.374	68.097	125	Q3249928	ڈوکری
+Rishra	West Bengal, India	22.724	88.346	117	Q2453443	রিষড়া|रिषड़ा
+Balkh	Afghanistan	36.756	66.897	115	Q182159	بلخ
+Bou Saâda	M'Sila, Algeria	35.209	4.174	112	Q401741	بلد السعادة
+Ghazipur	Uttar Pradesh, India	25.583	83.585	103	Q1006321	ಘಾಜಿಪುರ್
+Ballarpur	Maharashtra, India	19.847	79.346	92	Q633427	بلارپور
+Balaghat	Madhya Pradesh, India	21.816	80.188	84	Q640943	بلاغت
+Shadrinsk	Kurgan Oblast, Russia	56.086	63.638	79	Q198155	Шадринск|Шадрин
+Phuket	Thailand	7.891	98.398	79	Q844430	ภูเก็ต
+Reutov	Moscow Oblast, Russia	55.763	37.863	78	Q193293	Реутов|Реутов балһсн
+Balrampur	Uttar Pradesh, India	27.429	82.185	77	Q612328	بلرام پور
+Xinying	Taiwan	23.307	120.311	75	Q701497	新營|新營區
+Shakhtarsk	Donetsk, Ukraine	48.057	38.438	72	Q29756	Шахтерск|Шахтарськ
+Baladruz	Diyala, Iraq	33.696	45.078	68	Q804598	بلدروز
+Rishikesh	Uttarakhand, India	30.108	78.293	66	Q502141	ರಿಷಿಕೇಶ|ਰਿਸ਼ੀਕੇਸ਼|ரிசிகேசு|రిషికేశ్
+Rechytsa	Homyel’ Voblasc’, Belarus	52.362	30.392	65	Q909612	Речица
+Bishnupur	West Bengal, India	23.074	87.32	64	Q533087	بشنو پور
+Revda	Sverdlovsk Oblast, Russia	56.802	59.938	62	Q193277	Ревда
+Apatity	Murmansk, Russia	67.583	33.413	61	Q103661	Апатиты
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732	ڈون
+Petroúpolis	Attica, Greece	38.042	23.685	59	Q1997297	Πετρούπολη
+Beledweyne	Hiiraan, Somalia	4.736	45.204	55	Q815370	بلد وين
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	泰康|泰康镇
+Šabac	Central Serbia, Serbia	44.747	19.69	55	Q204472	Шабац
+Ghatal	West Bengal, India	22.662	87.734	55	Q1707341	ঘাটাল|ઘાતલ|घाटाल
+Baltim	Kafr el-Sheikh, Egypt	31.556	31.089	51	Q2510445	بلطيم
+Ness Ziona	Central, Israel	31.929	34.799	50	Q168162	נס ציונה
+Baljurashi	Al Bahah Region, Saudi Arabia	19.859	41.557	50	Q97291158	بلجرشي
+Tahara	Aichi, Japan	34.668	137.267	50	Q49368696	田原市|田原
+Tanghe	Henan, China	32.685	112.832	50	Q13911133	唐河
+Yanghang	Shanghai, China	31.37	121.437	50		杨行
+Yanghe	Ningxia, China	38.279	106.248	50	Q31852306	杨和
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	ڈونڈ
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Ուչքիլիսա
+Dungarpur	Rajasthan, India	23.843	73.715	48	Q741991	ڈونگرپور
+Takashima	Shiga, Japan	35.413	136.016	47	Q845794	高島|高島市
+Dondaicha	Maharashtra, India	21.324	74.568	47	Q1264572	ڈونڈائچا-ورواڑے
+Douéra	Algiers, Algeria	36.67	2.944	46	Q1649106	بلدية دويرة
+Hlotse	Leribe, Lesotho	-28.872	28.045	44	Q993076
+Gaojia	Chongqing, China	30.02	107.86	44	Q13697599	高家|高家镇
+Sharypovo	Krasnoyarsk Krai, Russia	55.54	89.201	43	Q198173	Шарыпово|Шарып
+Balad	Salah ad Din, Iraq	34.015	44.146	42	Q1029645	بلد
+Shakhtinsk	Karaganda, Kazakhstan	49.707	72.593	42	Q1019377	Шахтинск
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Шамкир
+Ghatshila	Jharkhand, India	22.585	86.477	41	Q12425262	ঘাটশিলা|घाटशिला
+Apsheronsk	Krasnodar Krai, Russia	44.46	39.73	40	Q15764	Апшеронск|Апшеронск балһсн
+Ghatampur	Uttar Pradesh, India	26.153	80.168	40	Q1707190	ઘાટમપુર|घाटमपुर|ಘಾತಂಪುರ್
+Sasayama	Hyogo, Japan	35.067	135.217	40		篠山市|篠山
+Revelganj	Bihar, India	25.79	84.636	39	Q2453460	रिविलगंज
+Hlegu	Yangon, Myanmar	17.096	96.221	39	Q1621427
+Pweto	Haut-Katanga, Democratic Republic of the Congo	-8.466	28.901	38	Q1015063
+Gharaunda	Haryana, India	29.537	76.971	38	Q1708340	ঘারাউনদা
+Rezh	Sverdlovsk Oblast, Russia	57.371	61.404	37	Q193288	Реж
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	ڈونگر گڑھ
+Ratia	Haryana, India	29.69	75.577	37	Q2557870	ରଟିଆ
+Pylaia	Central Macedonia, Greece	40.599	22.986	37	Q1637671	Πυλαία
+Loei	Thailand	17.491	101.727	35	Q598784	เลย
+Risod	Maharashtra, India	19.977	76.788	34	Q2545016	রিসোদ|રિસોદ|रिसोड|ರಿಸೊಡ್|ରିସୋଦ|ரிசாட்|రిసోద్
+Biltine	Wadi Fira, Chad	14.527	20.926	34	Q1809024	بلتن
+Ayagoz	Abai Region, Kazakhstan	47.964	80.434	33	Q2391391	Аягоз|Аягөз|Аягуз
+Hlukhiv	Sumy, Ukraine	51.68	33.917	32	Q864827
+Xingang	Taiwan	23.557	120.346	31	Q718212	新港
+Shatura	Moscow Oblast, Russia	55.573	39.534	30	Q198190	Шатура
+Rais Hamidou	Algiers, Algeria	36.817	3.013	30		بلدية الرئيس حميدو
+Shar'ya	Kostroma Oblast, Russia	58.368	45.516	30	Q198182	Шарья
+Bilari	Uttar Pradesh, India	28.621	78.804	30	Q796749	بلاری
+Sachin	Gujarat, India	21.087	72.882	28	Q2774361	സച്ചിൻ|సచిన్|સચીન(તા.ચોર્યાસી)|सचीन
+Shakhtarske	Dnipropetrovsk, Ukraine	48.348	36.396	28	Q604607	Шахтарське|Шахтерское
+Shalqar	Aktobe, Kazakhstan	47.832	59.619	27	Q2374447	Шалкар|Шалқар
+Bilgram	Uttar Pradesh, India	27.175	80.032	27	Q795814	بلگرام
+Shalkar	Atyrau Oblisi, Kazakhstan	48.033	48.9	27	Q27348185	Шалкар
+Baloda Bazar	Chhattisgarh, India	21.657	82.161	27	Q625680	بلودا بازا
+Rēzekne	Latvia	56.51	27.34	26	Q180379	Резекне
+Bilsi	Uttar Pradesh, India	28.129	78.911	26	Q859148	بلسی
+Dunga Bunga	Punjab, Pakistan	29.75	73.243	26	Q1985683	ڈونگا بونگا
+Pérama	Attica, Greece	37.968	23.572	25	Q1960123	Πέραμα
+Shardara	Turkistan, Kazakhstan	41.258	67.97	25	Q1047741	Шардара
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Шали|Шали балһсн
+Kutkai	Shan State, Myanmar	23.458	97.938	25	Q6448467	ကွတ်ခိုင်မြို့
+Hitokawame	Aomori, Japan	40.636	141.445	24		一川目
+Natham	Tamil Nadu, India	10.228	78.23	24	Q2554788	नत्तम|நத்தம்
+Balod	Chhattisgarh, India	20.731	81.206	24	Q921009	بلود
+Huimin	Chongqing, China	29.462	106.705	23		惠民|惠民镇
+Shahriston	Sughd, Tajikistan	39.774	68.809	23	Q7462245	Шаҳристон|Шахристон
+Shakhun'ya	Nizhny Novgorod Oblast, Russia	57.676	46.612	22	Q198210	Шахунья
+Pýrgos	West Greece, Greece	37.675	21.441	22	Q216307	Πύργος
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751	ڈوڈہ
+Hlanganani	Mpumalanga, South Africa	-24.959	31.17	22
+Péfki	Attica, Greece	38.06	23.793	21	Q2338831	Πεύκη
+Ghatanji	Maharashtra, India	20.142	78.313	21	Q1707151	ઘાટનજી|घाटंजी|ঘাটানজি
+Hlohlolwane	Free State, South Africa	-28.916	27.57	21	Q1102116
+Mers el Kebir	Oran, Algeria	35.728	-0.708	20	Q31085	بلدية المرسى الكبير
+Bsharri	North Lebanon, Lebanon	34.251	36.011	20	Q181167	بشري
+Belonia	Tripura, India	23.252	91.454	20	Q757844	بلونیا، بھارت
+Hlohovec	Trnava Region, Slovakia	48.432	17.803	20	Q754773
+Ghatkesar	Telangana, India	17.451	78.684	20	Q1707290	घाटकेसर
+Richha	Uttar Pradesh, India	28.695	79.523	19	Q2718149	रिछा
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Шабат
+Bilhaur	Uttar Pradesh, India	26.843	80.064	19	Q858170	بلہور
+Biswanath Chariali	Assam, India	26.726	93.147	19	Q859133	بشواناتھ چاریلی
+Cuiyun	Chongqing, China	29.688	106.589	19		翠云
+Reni	Odesa, Ukraine	45.454	28.277	19		Рені|Рени
+Babor	Sétif, Algeria	36.49	5.539	18	Q23835648	بلدية بابور
+Peraía	Central Macedonia, Greece	40.499	22.926	18	Q3554474	Περαία
+Apatin	Vojvodina, Serbia	45.673	18.978	18	Q372110	Апатин
+Dumjor	West Bengal, India	22.62	88.246	18	Q677375	ڈومجور
+Hlybokaye	Vitebsk, Belarus	55.139	27.691	18	Q954114	Hlybokaje
+Aprelevka	Moscow Oblast, Russia	55.552	37.08	18	Q103676	Апрелевка|Апрелевка балһсн
+Reftinskiy	Sverdlovsk Oblast, Russia	57.09	61.677	18	Q617472	Рефтинский
+Kadogawa	Miyazaki, Japan	32.471	131.655	18	Q1205839	門川町
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Hlomsak
+Phu Khiao	Chaiyaphum, Thailand	16.377	102.129	17	Q28732567	ภูเขียว
+Tadaoka-higashi	Osaka, Japan	34.487	135.399	17		忠岡東
+Resen	North Macedonia	41.09	21.009	17	Q161827	Ресен
+Boshruyeh	South Khorasan Province, Iran	33.868	57.429	16	Q81444	بشرویه
+Phu Kradueng	Loei, Thailand	16.884	101.885	16	Q28727059	ภูกระดึง
+Apostolove	Dnipropetrovsk, Ukraine	47.66	33.72	16	Q475572	Апостолове|Апостолово
+Xinsheng	Chongqing, China	29.957	105.751	16	Q11084174	新生|新生镇
+Bilsanda	Uttar Pradesh, India	28.243	79.951	16	Q861856	بلساندا
+Nakhon Luang	Phra Nakhon Si Ayutthaya, Thailand	14.463	100.609	15	Q28737728	Hlūang
+Pergamos	Larnaka, Cyprus	35.042	33.708	15	Q629564	Πέργαμος
+Biloli	Maharashtra, India	18.774	77.725	15	Q861330	بلولی
+Baloda	Chhattisgarh, India	22.139	82.482	14	Q622838	بلودا
+Bilariaganj	Uttar Pradesh, India	26.196	83.227	13	Q795717	بلریا گنج
+Isagarh	Madhya Pradesh, India	24.839	77.883	13	Q1753790	ईसागढ़
+Bishnah	Jammu and Kashmir, India	32.611	74.856	12	Q861136	بشناہ
+Bilga	Punjab, India	31.05	75.654	10	Q4907699	بلگا، جالندھر
+Reodhar	Rajasthan, India	24.62	72.526	8.1	Q7313864	রিওদার|રિયોદર|రియోధర్
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900	रियासी|রিয়াসি|ರಿಯಾಸಿ|ரியாசி|રિયાસી|రియాసీ
+Ghansor	Madhya Pradesh, India	22.66	79.95	7.1	Q2313263	ঘানসোর
+Rhenok	Sikkim, India	27.178	88.647	5.9	Q3248884	रिनाक

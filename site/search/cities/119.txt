@@ -1,0 +1,1107 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Cairo	Egypt	30.063	31.25	9607	Q85
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	Swnjyangh
+Shijiazhuang	Hebei, China	38.041	114.479	5758	Q58401	Swzgyahcuengh
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	Cangzcenh
+Kano	Kano State, Nigeria	12	8.517	4910	Q182984	Cano
+Cape Town	Western Cape, South Africa	-33.926	18.423	4773	Q5465
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	Cabul|Caubul|Cabool
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	Swatow
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903
+Changsha	Hunan, China	28.199	112.971	3094	Q174091	Cangzsah
+Caracas	Distrito Federal, Venezuela	10.488	-66.879	3000	Q1533
+Kanpur	Uttar Pradesh, India	26.465	80.35	2823	Q66568	Cawnpore|Cawnporne
+Cali	Valle del Cauca Department, Colombia	3.431	-76.52	2393	Q51103
+Ganzhou	Jiangxi, China	25.847	114.933	1977	Q363166	贛州
+Khartoum	Sudan	15.552	32.532	1975	Q1963	Cartum
+Caloocan	National Capital Region, Philippines	14.65	120.968	1713	Q1478
+Kampala	Central Region, Uganda	0.316	32.582	1681	Q3894	كمبالا
+Can Tho	Can Tho City, Vietnam	10.037	105.788	1507	Q216075
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	KL
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Caesarea|Casarea
+Heze	Shandong, China	35.239	115.474	1347	Q332753	Caozhou
+Calgary	Alberta, Canada	51.05	-114.085	1307	Q36312
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	阳江|阳江市
+Maputo	Maputo City, Mozambique	-25.966	32.583	1255	Q3889	Can Pfumo
+Callao	Peru	-12.052	-77.135	1226	Q105037
+Santiago de los Caballeros	Santiago Province, Dominican Republic	19.45	-70.691	1200	Q42763
+Kirkuk	Iraq	35.468	44.392	1031	Q173310	كەركوك
+Fort Worth	Texas, United States	32.725	-97.321	1008	Q16558	Camp Worth
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Catherinoslav
+Cartagena	Bolívar, Colombia	10.398	-75.493	915	Q657461
+Campo Grande	Mato Grosso do Sul, Brazil	-20.443	-54.646	906	Q168929
+Cancún	Quintana Roo, Mexico	21.174	-86.847	889	Q8969
+Duque de Caxias	Rio de Janeiro, Brazil	-22.786	-43.312	866	Q193021
+Weihai	Shandong, China	37.509	122.114	844	Q373023	ۋېيخەي شەھىرى
+São Bernardo do Campo	São Paulo, Brazil	-23.694	-46.565	840	Q184403
+Çankaya	Ankara, Turkey	39.918	32.863	792	Q1020646
+Erzurum	Turkey	39.909	41.277	768	Q122803	Carana
+Cagayan de Oro	Northern Mindanao, Philippines	8.482	124.647	742	Q1645
+São José dos Campos	São Paulo, Brazil	-23.179	-45.887	727	Q191642
+Suez	Egypt	29.974	32.526	700	Q134514	Klysma
+Zaragoza	Aragon, Spain	41.656	-0.877	687	Q10305	Caesaraugusta|Caesarea Augusta
+Cotonou	Littoral, Benin	6.365	2.418	679	Q43595	Catonou
+Camama	Luanda, Angola	-8.936	13.265	667	Q9675019
+Calumbo	Bengo, Angola	-9.147	13.419	652	Q9674755	Catumbo
+Kerman	Iran	30.283	57.079	578	Q171714	Carmana
+Calamba	Calabarzon, Philippines	14.212	121.165	575	Q75978
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Ырынбур|Ырымбур
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	Calicut
+Cabinda	Angola	-5.562	12.195	550	Q459360
+Calabar	Cross River State, Nigeria	4.959	8.327	540	Q844091
+Kandahar	Afghanistan	31.613	65.71	523	Q45604	Candahar
+Edinburgh	Scotland, United Kingdom	55.952	-3.196	515	Q23436	Caeredin
+Carrefour	Ouest, Haiti	18.533	-72.4	511	Q986207
+Atlanta	Georgia, United States	33.749	-84.388	511	Q23556	Canebrake
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	Campichu
+Arak	Markazi, Iran	34.095	49.698	504	Q212628	سُلطان آباد
+Shanwei	Guangdong, China	22.782	115.347	492	Q59189	Swabue
+Campos dos Goytacazes	Rio de Janeiro, Brazil	-21.752	-41.33	484	Q689868	Campos dos Goitacazes
+Caxias do Sul	Rio Grande do Sul, Brazil	-29.168	-51.179	480	Q110017	Caxius do Sul
+Pereira	Risaralda Department, Colombia	4.814	-75.695	467	Q51111	Cartago Viejo
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274	Cap-Saint-Jacques|Cape Saint James
+Campina Grande	Paraíba, Brazil	-7.231	-35.881	444	Q193016
+Venustiano Carranza	Mexico City, Mexico	19.444	-99.105	431	Q10832464
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Caparra
+Kassala	Sudan	15.451	36.4	401	Q686813	Cassala
+Wichita	Kansas, United States	37.692	-97.338	396	Q49266	Camp Davidson|Camp Beecher
+Cazenga	Luanda, Angola	-8.838	13.284	394	Q1005786
+Abomey-Calavi	Atlantique, Benin	6.449	2.356	386	Q2473939
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703	Caesarea Germanicia
+Las Palmas de Gran Canaria	Canary Islands, Spain	28.102	-15.416	384	Q11974
+Cotabato	Autonomous Region in Muslim Mindanao, Philippines	7.224	124.246	383	Q726993	Catabate|Catabato
+Caucaia	Ceará, Brazil	-3.736	-38.653	378	Q817233
+Cariacica	Espírito Santo, Brazil	-20.264	-40.42	376	Q841222
+Cardiff	Wales, United Kingdom	51.48	-3.18	372	Q10690	Caerdydd
+Leicester	England, United Kingdom	52.639	-1.132	369	Q83065	Caerlŷr
+Cascavel	Paraná, Brazil	-24.956	-53.455	368	Q205681
+Canberra	Australian Capital Territory, Australia	-35.283	149.128	368	Q3114
+Cleveland	Ohio, United States	41.499	-81.695	365	Q37320	Klivland
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	Cambarão
+Cabimas	Zulia, Venezuela	10.399	-71.452	352	Q723588	Caramas
+Anaheim	California, United States	33.835	-117.915	351	Q49247	Campo Aleman
+Camagüey	Cuba	21.381	-77.917	348	Q115329	Camagueey
+Cabanatuan City	Central Luzon, Philippines	15.486	120.966	344	Q55595	Cabanatuan
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Гянджа|Գանձակ
+Ciudad Obregón	Sonora, Mexico	27.486	-109.941	329	Q681340	Cajeme
+Pucallpa	Ucayali, Peru	-8.379	-74.554	326	Q217071	Callaria
+Córdoba	Andalusia, Spain	37.892	-4.773	326~	Q5818	Cardoue
+Kluang	Johor, Malaysia	2.03	103.317	324	Q1200738
+Villavicencio	Meta Department, Colombia	4.132	-73.626	322	Q749224	Caserio Villavicencio|Cantarrana
+Camaçari	Bahia, Brazil	-12.697	-38.324	322	Q1136204	Camacary|Camassari|Camassary
+New Cairo	Cairo, Egypt	30.03	31.47	313	Q12191144
+Catania	Sicily, Italy	37.492	15.07	312	Q1903	Catane
+Kashan	Isfahan, Iran	33.982	51.428	304	Q240475	Cassan
+Santa Catarina	Nuevo León, Mexico	25.673	-100.458	304~	Q1798241
+Swansea	Wales, United Kingdom	51.621	-3.943	300	Q23051
+Malir Cantonment	Sindh, Pakistan	24.943	67.206	300	Q6743810
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Carbanum
+Kaunas	Lithuania	54.902	23.909	289	Q4115712	Caunas
+Katowice	Silesia, Poland	50.26	19.022	287	Q588	Catowice
+Cluj-Napoca	Cluj County, Romania	46.767	23.6	287	Q100188	Klausenburg
+Haifa	Israel	32.813	34.999	285	Q41621	Caiffa
+Karlsruhe	Baden-Wurttemberg, Germany	49.009	8.404	284	Q1040	Carlsruhe
+Qibao	Shanghai, China	31.153	121.357	283	Q1875153	七宝
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	سده
+Klein	Texas, United States	30.048	-95.532	275	Q6420123
+Capao Redondo	São Paulo, Brazil	-23.669	-46.781	271	Q9696391
+São Carlos	São Paulo, Brazil	-22.017	-47.891	266	Q194338
+Batu Caves	Selangor, Malaysia	3.238	101.682	254	Q687629
+Carabanchel	Madrid, Spain	40.391	-3.724	254	Q1001991
+Qina	Qena, Egypt	26.164	32.727	253	Q336661	Caene
+A Coruña	Galicia, Spain	43.371	-8.396	250	Q8757	Caronium
+Kelar	Sulaymaniyah, Iraq	34.628	45.319	250	Q2625872	Klar|كەلار
+Klang	Selangor, Malaysia	3.037	101.443	240	Q856003
+Cabo Frio	Rio de Janeiro, Brazil	-22.887	-42.026	238	Q735025
+Campo Limpo	São Paulo, Brazil	-23.636	-46.766	236	Q5028448
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Çärjew
+Klerksdorp	North West, South Africa	-26.852	26.667	227	Q1015647
+Ca Mau	Vietnam	9.177	105.152	226	Q25262	Camo
+Klungkung	Bali, Indonesia	-8.533	115.4	224	Q11503	Kloengkoeng
+Campeche	Mexico	19.841	-90.517	220	Q61301
+San Cristóbal de las Casas	Chiapas, Mexico	16.73	-92.638	216	Q524894
+Cartagena	Murcia, Spain	37.602	-0.984	214	Q162615	Cartaxena
+Cape Coast	Central, Ghana	5.105	-1.247	212	Q221283	Cabo Corso
+Cao Lanh	Dong Thap, Vietnam	10.46	105.633	212	Q35656
+Kostanay	Kazakhstan	53.214	63.625	210	Q488990	Қостанай
+Cabo San Lucas	Baja California Sur, Mexico	22.891	-109.912	203	Q1020776
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	ছাপরা|છાપ્રા|ಛಾಪ್ರ
+Fayetteville	North Carolina, United States	35.053	-78.878	202	Q331104	Campbellton
+Swindon	England, United Kingdom	51.558	-1.781	202	Q200942
+Cajamarca	Cajamarca Department, Peru	-7.164	-78.5	201	Q205119
+Capiatá	Central Department, Paraguay	-25.355	-57.445	199	Q723811	Capista
+Cachoeiro de Itapemirim	Espírito Santo, Brazil	-20.849	-41.113	198	Q1439193	Cachoeiro do Itapemirim|Cacheiro
+Kassel	Hesse, Germany	51.317	9.5	197	Q2865	Cassel
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053	Camp Vancouver
+Ciudad Lázaro Cárdenas	Michoacán, Mexico	17.963	-102.199	196	Q1785340
+Benfica	Luanda, Angola	-8.944	13.164	192	Q9654308	Cabolombo
+Ciudad del Carmen	Campeche, Mexico	18.646	-91.83	191	Q991435	Carmen
+Cẩm Phả	Quảng Ninh, Vietnam	21.01	107.273	190	Q1031051
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101	Cài Cuò Gǎng
+Castelló de la Plana	Valencia, Spain	39.986	-0.049	184	Q15092	Castellón|Castellón de la Plana|Castellon - Castello de la Plana
+Reggio Calabria	Calabria, Italy	38.11	15.661	182	Q8471
+Carletonville	Gauteng, South Africa	-26.361	27.398	182	Q536114
+Ciudad Camilo Cienfuegos	Havana, Cuba	23.161	-82.328	178	Q1566695
+Cape Coral	Florida, United States	26.563	-81.95	175	Q462789	Cabo Coral
+Senador Canedo	Goiás, Brazil	-16.708	-49.093	175	Q985503
+Puerto Cabello	Carabobo, Venezuela	10.473	-68.013	174	Q995695
+São Caetano do Sul	São Paulo, Brazil	-23.623	-46.551	173	Q967648
+Poços de Caldas	Minas Gerais, Brazil	-21.788	-46.561	172	Q817216
+Klaipėda	Klaipėda County, Lithuania	55.707	21.139	172	Q776965	Kłajpeda|Klaipada|Klaypeda
+Fort Collins	Colorado, United States	40.585	-105.084	171	Q490732	Camp Collins
+Calabozo	Guárico, Venezuela	8.924	-67.429	169	Q1026185
+Carúpano	Sucre, Venezuela	10.665	-63.254	167	Q153511
+Fatehpur	Uttar Pradesh, India	25.928	80.813	166	Q1525461	फतेहपुर|फतेहपूर|ఫతేపూర్ (ఉత్తరప్రదేశ్)
+Calama	Antofagasta, Chile	-22.457	-68.924	166	Q3685
+Murfreesboro	Tennessee, United States	35.846	-86.39	165	Q501766	Cannonsburgh
+Caxias	Maranhão, Brazil	-4.859	-43.356	164	Q997107
+Capas	Central Luzon, Philippines	15.331	120.59	163	Q56427	Capaz
+Hortaleza	Madrid, Spain	40.474	-3.641	162	Q1928529	Casco histórico de Hortaleza
+Newport	Wales, United Kingdom	51.588	-2.998	162	Q101254	Casnewydd
+Camaragibe	Pernambuco, Brazil	-8.022	-34.981	160	Q1761143
+Cary	North Carolina, United States	35.792	-78.781	160	Q852665
+Catamarca	Argentina	-28.47	-65.785	159	Q44162
+San Blas-Canillejas	Madrid, Spain	40.439	-3.615	157	Q2001937
+Villa Canales	Guatemala	14.483	-90.534	155	Q174266
+Cairns	Queensland, Australia	-16.924	145.766	153	Q189133
+Playa del Carmen	Quintana Roo, Mexico	20.627	-87.08	150	Q989988
+Cagliari	Sardinia, Italy	39.231	9.119	149	Q1897	Càller|Casteddu
+Cacuaco	Luanda, Angola	-8.78	13.375	147	Q1005770
+Cam Ranh	Khanh Hoa, Vietnam	11.921	109.159	147	Q136680042	Cam Linh
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	كەسنەزانى اسماعيل|كەسنەزان تەحسين
+Cambridge	England, United Kingdom	52.2	0.117	146	Q350	Caergrawnt
+Campo Largo	Paraná, Brazil	-25.46	-49.53	145	Q1026376
+Çanakkale	Turkey	40.156	26.413	144	Q199712	Çanaxqele|Çanaqqala
+Attock City	Punjab, Pakistan	33.767	72.36	142	Q3248233	Campbellpore|Campbellpur
+Cachoeirinha	Rio Grande do Sul, Brazil	-29.951	-51.094	142	Q957697
+Cangaiba	São Paulo, Brazil	-23.497	-46.52	141	Q9694268
+Catacamas	Olancho Department, Honduras	14.851	-85.894	141	Q772672
+Candelaria	Calabarzon, Philippines	13.931	121.423	138	Q103841
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Candia|Candie
+St. Catharines	Ontario, Canada	43.171	-79.243	137	Q126805
+San José del Cabo	Baja California Sur, Mexico	23.054	-109.704	136	Q2088134
+Dayton	Ohio, United States	39.759	-84.192	136	Q34739	Cabintown
+Ahuntsic-Cartierville	Quebec, Canada	45.567	-73.667	135	Q2827732
+Cartago	Valle del Cauca Department, Colombia	4.745	-75.912	135	Q2004074
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835	Cap-Français|Cape Haytien|Cape Haitien
+Carrollton	Texas, United States	32.954	-96.89	133	Q128261
+Kingston	Ontario, Canada	44.23	-76.481	132~	Q202973	Cataraqui
+Gloucester	England, United Kingdom	51.866	-2.243	132	Q170497	Caerloyw
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	Cambolcia
+Isidro Casanova	Buenos Aires, Argentina	-34.7	-58.587	132	Q2700395
+Exeter	England, United Kingdom	50.724	-3.528	131	Q134672	Caerwysg
+Lao Cai	Vietnam	22.486	103.971	131	Q140607337
+Caála	Huambo, Angola	-12.852	15.561	130	Q1052090	Cahala
+Cambridge	Ontario, Canada	43.36	-80.313	130	Q1028279
+Zwolle	Overijssel, The Netherlands	52.513	6.094	130	Q793	Swol
+Gapan	Central Luzon, Philippines	15.307	120.946	130	Q55596	Capan
+Acilia-Castel Fusano-Ostia Antica	Lazio, Italy	41.763	12.331	129	Q3604570
+Carnot	Mambéré, Central African Republic	4.943	15.877	129	Q521702
+Bingoel	Bingöl, Turkey	38.885	40.494	129	Q208472	Çapakçur
+San Carlos del Zulia	Zulia, Venezuela	9.001	-71.927	126	Q1005022
+Les Cayes	Sud, Haiti	18.192	-73.749	126	Q984786	Cayes
+Kastamonu	Turkey	41.378	33.775	126	Q155915	Castamuni|Castamoni|Castamon
+Caraguatatuba	São Paulo, Brazil	-23.62	-45.413	123	Q983498	Caragua
+Carora	Lara, Venezuela	10.173	-70.081	122	Q1044689
+Catchiungo	Huambo, Angola	-12.566	16.226	121	Q1619881	Cachiungo
+San Carlos	Cojedes, Venezuela	9.664	-68.587	120	Q995718
+Cabudwaaq	Galguduud, Somalia	6.246	46.225	120	Q335731	Cabuud Waaq|Caabudwaaq
+Catanduva	São Paulo, Brazil	-21.138	-48.973	119	Q983683
+Cagua	Aragua, Venezuela	10.186	-67.459	119	Q979808
+Camboriú	Santa Catarina, Brazil	-27.025	-48.654	117	Q744097
+Čačak	Central Serbia, Serbia	43.891	20.35	117	Q208038
+Gabela	Kwanza Sul, Angola	-10.851	14.38	117	Q1009549	Cabela
+Carlsbad	California, United States	33.158	-117.351	115	Q491099
+Catalão	Goiás, Brazil	-18.166	-47.946	114	Q35135
+Punta Cardón	Falcón, Venezuela	11.658	-70.215	114	Q3410865	Cardon
+Carmona	Calabarzon, Philippines	14.313	121.058	112	Q62611
+Al Fqih Ben Çalah	Beni Mellal-Khenifra, Morocco	32.502	-6.688	111	Q2895854
+Cambé	Paraná, Brazil	-23.276	-51.278	111	Q1773340
+Caen	Normandy, France	49.186	-0.359	111	Q41185
+Cambridge	Massachusetts, United States	42.375	-71.106	110	Q49111
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604
+Móng Cái	Quảng Ninh, Vietnam	21.525	107.966	109	Q33204
+Kanpur Cantonment	Uttar Pradesh, India	26.459	80.375	109	Q6364351
+Catbalogan	Eastern Visayas, Philippines	11.775	124.886	108	Q1020709
+Castelar	Buenos Aires, Argentina	-34.651	-58.641	108	Q371354
+Catia La Mar	Vargas, Venezuela	10.605	-67.032	107	Q2725457	Catia de la Mar
+Santa Cruz do Capibaribe	Pernambuco, Brazil	-7.957	-36.205	105	Q2082237	Capibaribe
+Campo Mourão	Paraná, Brazil	-24.043	-52.379	104	Q1773327
+El Cajon	California, United States	32.795	-116.963	104	Q369947
+Turgutlu	Manisa, Turkey	38.495	27.7	103	Q17396881	Cassaba|Caesarea Trocetta
+Cabudare	Lara, Venezuela	10.027	-69.262	103	Q580968
+Ukhta	Komi, Russia	63.569	53.691	102	Q197018	Ухта
+Worcester	England, United Kingdom	52.189	-2.22	102	Q1646181	Caerwrangon
+Bath	England, United Kingdom	51.375	-2.362	102	Q22889	Caerfaddon
+Queenstown Estate	Singapore	1.294	103.802	101	Q9079137	女皇镇
+Calasiao	Ilocos, Philippines	16.011	120.36	101	Q41855
+Klagenfurt am Wörthersee	Carinthia, Austria	46.625	14.305	100	Q41753	Klagenfurt|Klagenfurt am Woerthersee
+Caçapava	São Paulo, Brazil	-23.101	-45.707	100	Q1759103
+Punta Cana	La Altagracia Province, Dominican Republic	18.582	-68.404	100	Q1568095
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	Cambay
+Catarman	Eastern Visayas, Philippines	12.499	124.638	98	Q174886
+Swabi	Khyber Pakhtunkhwa, Pakistan	34.12	72.47	97	Q2665241
+Kars	Kars Province, Turkey	40.598	43.085	97	Q127063	Cars
+Caloundra	Queensland, Australia	-26.803	153.122	96	Q5023889
+Gafsa	Tunisia	34.425	8.784	95	Q466006	Capsa
+Daanbantayan	Central Visayas, Philippines	11.247	124.015	95	Q315981	Candaya
+Catumbela	Benguela, Angola	-12.43	13.547	95	Q1051360	Catumbella
+Carson	California, United States	33.831	-118.282	93	Q494690
+Fatehpur	Rajasthan, India	27.995	74.956	93	Q2720811	ফতেহপুর|फतेहपुर शेखावाटी
+Cárdenas	Tabasco, Mexico	18.001	-93.376	92	Q1962471
+Çankırı	Turkey	40.6	33.615	91	Q209925
+Chester	England, United Kingdom	53.191	-2.892	91	Q170263	Caer
+Cafunfo	Luanda Norte, Angola	-8.767	17.996	90	Q2944595
+Calauan	Calabarzon, Philippines	14.15	121.315	90	Q69739
+Hongseong	Chungcheongnam-do, South Korea	36.602	126.661	89	Q50343	CaminodeFloresta
+Calabanga	Bicol Region, Philippines	13.707	123.209	89	Q208727	Calabunga
+Carmel	Indiana, United States	39.978	-86.118	89	Q537853
+Canarsie	New York, United States	40.644	-73.901	87	Q5031191
+Canton	Michigan, United States	42.309	-83.482	87	Q2086257
+Cannock	England, United Kingdom	52.69	-2.031	86	Q992665
+Sidi Kacem	Rabat-Salé-Kénitra, Morocco	34.221	-5.708	83	Q2089594	سدي قاسم
+Klin	Moscow Oblast, Russia	56.332	36.729	81	Q153698
+Lynchburg	Virginia, United States	37.414	-79.142	80	Q844012	Campbell Court House
+Carlisle	England, United Kingdom	54.895	-2.938	78	Q192896	Caerliwelydd|Cathair Luail
+Scranton	Pennsylvania, United States	41.409	-75.665	77	Q271395	Capouse
+Caledon	Ontario, Canada	43.865	-79.993	77	Q424659
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367
+Cannes	Provence-Alpes-Côte d'Azur, France	43.551	7.013	75	Q39984	Canes
+Calais	Hauts-de-France, France	50.952	1.856	74	Q6454
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	河西|河西街道
+Cao Bang	Cao Bằng Province, Vietnam	22.666	106.258	74	Q1034096	Cao Pang
+Canary Wharf	England, United Kingdom	51.505	-0.021	73	Q124377
+Caidian	Hubei, China	30.583	114.033	72	Q1025837
+Canton	Ohio, United States	40.799	-81.378	72	Q491239
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Қорғас
+Fatehabad	Haryana, India	29.515	75.456	71	Q1320989	ફતેહાબાદ|फतेहाबाद|ಫತೇಹಾಬಾದ್|ଫତେହାବାଦ|ఫతేహాబాద్|ফতেহাবাদ
+Cahama	Cunene, Angola	-16.286	14.31	70	Q2350857
+Kladno	Central Bohemia, Czechia	50.147	14.103	70	Q155993
+Calauag	Calabarzon, Philippines	13.957	122.288	69	Q103833	Calavag
+Cantaura	Anzoátegui, Venezuela	9.306	-64.358	69	Q2919593	Cantura
+Dothan	Alabama, United States	31.223	-85.39	69	Q79519	Cawthons Cowpen
+Calbayog City	Eastern Visayas, Philippines	12.067	124.596	68	Q577336	Calbayog
+Camarillo	California, United States	34.216	-119.038	68	Q846040
+Caicara del Orinoco	Bolívar, Venezuela	7.635	-66.168	67	Q1290928	Caicara de Orinoco
+Oum el Bouaghi	Algeria	35.875	7.114	67	Q5478122	Canrobert
+Kenner	Louisiana, United States	29.994	-90.242	67	Q991464	Cannes Brulees
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Casco
+Casas Adobes	Arizona, United States	32.323	-110.995	67	Q79406
+Siddipet	Telangana, India	18.105	78.849	67	Q260547	سدی پیٹ
+Klintsy	Bryansk Oblast, Russia	52.76	32.239	66	Q153715	Klinzy|Klintsi
+Castellammare di Stabia	Campania, Italy	40.702	14.487	66	Q547910	Castellammare
+Calapan	Mimaropa, Philippines	13.412	121.18	66	Q107624
+Capelle aan den IJssel	South Holland, The Netherlands	51.929	4.578	65	Q734860	Capelle|Capelle a/d IJssel|Capelle aan de IJssel|Capelle aan den Yssel|Capelle a/d Yssel|Capelle aan de Yssel
+Čair	Grad Skopje, North Macedonia	42.015	21.441	65	Q1419314
+Santa Cruz	California, United States	36.974	-122.031	64~	Q159232	Swantacruz
+Shimodate	Ibaraki, Japan	36.3	139.983	64	Q7496952	下館市
+Carol City	Florida, United States	25.941	-80.246	63	Q1012122
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241	Klibia
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	Cannanore
+Benslimane	Casablanca-Settat, Morocco	33.616	-7.122	62	Q1970952	Camp Boulhaut
+Ras Tanura	Eastern Province, Saudi Arabia	26.707	50.067	62	Q27222	Cape Tannura
+Carmichael	California, United States	38.617	-121.328	62	Q1006574
+Cayenne	Guyane, French Guiana	4.938	-52.335	62	Q44401
+Kispest	Budapest, Hungary	47.452	19.14	61	Q831737	Klein-Pest
+Castro Valley	California, United States	37.694	-122.086	61	Q1020700
+Irvington	New Jersey, United States	40.732	-74.235	61	Q1086276	Camptown
+Canoga Park	California, United States	34.201	-118.598	61	Q2457268
+Swidnica	Lower Silesia, Poland	50.844	16.489	60	Q387396
+Casper	Wyoming, United States	42.867	-106.313	60	Q223177
+Heroica Caborca	Sonora, Mexico	30.718	-112.158	60	Q1024929	Caborca
+Canyon Country	California, United States	34.423	-118.472	60	Q5034183
+Suwayda	Syria	32.709	36.57	59	Q311099	Sweida
+Camacupa	Bíe, Angola	-12.017	17.483	59	Q10313689
+Carson City	Nevada, United States	39.164	-119.767	59	Q40881
+Serres	Central Macedonia, Greece	41.085	23.548	58	Q206957	Σέρρες|Σέρραι|Σέρρα
+Catacaos	Piura, Peru	-5.267	-80.683	57	Q3312424
+Caacupe	Cordillera Department, Paraguay	-25.386	-57.142	57	Q135959
+Caleta Olivia	Santa Cruz, Argentina	-46.448	-67.523	56	Q1026633
+Świętochłowice	Silesia, Poland	50.296	18.917	56	Q45197
+Castle Rock	Colorado, United States	39.372	-104.856	56	Q994457
+Klimovsk	Moscow Oblast, Russia	55.364	37.53	55	Q153684
+Canterbury	England, United Kingdom	51.279	1.08	55~	Q29303	Caergaint
+Caxito	Bengo, Angola	-8.578	13.664	55	Q956745
+Caaguazú	Caaguazú Department, Paraguay	-25.471	-56.016	55	Q858120
+Swedru	Central, Ghana	5.537	-0.7	54	Q395265
+Kavala	East Macedonia and Thrace, Greece	40.94	24.407	54	Q187352	Cavalla
+Chania	Crete, Greece	35.511	24.029	54	Q182299	Canea
+Cathedral City	California, United States	33.78	-116.465	54	Q578518
+Charikar	Parwan, Afghanistan	35.014	69.171	54	Q944395	Čahārikār|Cāṟikāṟ
+Swakopmund	Erongo Region, Namibia	-22.678	14.527	53	Q59698
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	Cap Matifou
+Kalamansig	Soccsksargen, Philippines	6.552	124.051	52	Q173438	Calamansig
+Cangandala	Malanje, Angola	-9.783	16.433	52	Q1621362	Cagandala
+Calvià	Balearic Islands, Spain	39.566	2.506	52	Q6162461
+Caldwell	Idaho, United States	43.663	-116.687	52	Q849592
+Cardona	Calabarzon, Philippines	14.486	121.228	51	Q106796
+Casa Grande	Arizona, United States	32.88	-111.757	51	Q79889	Casagrande
+Fatwa	Bihar, India	25.51	85.305	51	Q1924604	ফতওয়া|फतुहा
+Catalina Foothills	Arizona, United States	32.298	-110.919	51	Q1050250
+Abovyan	Kotayk, Armenia	40.272	44.633	51	Q31493	Իլար
+Çarşamba	Samsun, Turkey	41.199	36.722	50	Q272649	Çarşanba|Carsampa
+Kirkcaldy	Scotland, United Kingdom	56.117	-3.16	50	Q691685	Cair Chaladain
+Akita	Japan	39.717	140.117	50	Q49344041	秋田市|秋田
+Andradas	Minas Gerais, Brazil	-22.068	-46.569	50	Q22050284	Caracol
+Andulo	Bíe, Angola	-11.487	16.697	50		Caunde
+Baidi	Chongqing, China	31.058	109.591	50	Q803707	浣花溪
+Ban Khlong Prawet	Bangkok, Thailand	13.719	100.681	50		Klong Pra Wek
+Bayiji	Jiangsu, China	34.267	117.683	50		Caobaji
+Bianzhuang	Shandong, China	34.849	118.045	50	Q28804460	Cangshan
+Bình Minh	Vinh Long, Vietnam	10.068	105.822	50		Cái Vồn
+Cabedelo	Paraíba, Brazil	-6.981	-34.834	50	Q22061516	Cabedello
+Cabo de Santo Agostinho	Pernambuco, Brazil	-8.288	-35.029	50	Q22027822	Cabo
+Cabuyao	Calabarzon, Philippines	14.273	121.126	50	Q25096
+Cachoeira do Sul	Rio Grande do Sul, Brazil	-30.039	-52.894	50	Q18484329
+Cachoeiras de Macacu	Rio de Janeiro, Brazil	-22.462	-42.653	50	Q22046842	Cachoeiras
+Cachoeirinha	São Paulo, Brazil	-23.454	-46.662	50
+Cacoal	Rondônia, Brazil	-11.439	-61.447	50		Cacual
+Cacém	Lisbon, Portugal	38.767	-9.298	50	Q34789102
+Cadereyta	Nuevo León, Mexico	25.583	-99.983	50	Q20147277
+Cadereyta Jiménez	Nuevo León, Mexico	25.591	-100.001	50	Q27797571	Cadereyta de Jiménez
+Cadiz	Western Visayas, Philippines	10.947	123.288	50
+Cadiz	Andalusia, Spain	36.527	-6.289	50	Q31915930	Cadis|Cai
+Caetité	Bahia, Brazil	-14.069	-42.475	50	Q22046893	Caiteté
+Caguas	Puerto Rico	18.234	-66.049	50	Q33661961
+Cai Lay	Dong Thap, Vietnam	10.4	106.117	50
+Caicó	Rio Grande do Norte, Brazil	-6.458	-37.098	50	Q22027957
+Caieiras	São Paulo, Brazil	-23.364	-46.741	50	Q22046952
+Cainta	Calabarzon, Philippines	14.579	121.122	50
+Cajamar	São Paulo, Brazil	-23.356	-46.877	50	Q22046979
+Cajazeiras	Paraíba, Brazil	-6.89	-38.555	50	Q22023521
+Cajicá	Cundinamarca, Colombia	4.919	-74.028	50	Q23696182
+Calarcá	Quindío Department, Colombia	4.529	-75.64	50	Q23696203
+Caldas	Antioquia, Colombia	6.091	-75.636	50	Q23696210
+Caldas Novas	Goiás, Brazil	-17.744	-48.628	50
+Caltanissetta	Sicily, Italy	37.49	14.062	50	Q18510584	Caltanisetta
+Calumpit	Central Luzon, Philippines	14.916	120.766	50	Q142285857
+Cam Le	Da Nang City, Vietnam	16.018	108.204	50
+Camaquã	Rio Grande do Sul, Brazil	-30.851	-51.812	50	Q22047028
+Camayenne	Conakry, Guinea	9.535	-13.688	50	Q24854316	Camayen
+Cametá	Pará, Brazil	-2.244	-49.496	50	Q55526494
+Camocim	Ceará, Brazil	-2.902	-40.841	50	Q22023676
+Campana	Buenos Aires, Argentina	-34.163	-58.959	50	Q21829054
+Campinas	São Paulo, Brazil	-22.906	-47.061	50	Q31928127
+Campiña	Andalusia, Spain	38.219	-2.981	50	Q23988183	Caserío Campiña
+Campo Belo	São Paulo, Brazil	-23.628	-46.668	50
+Campo Belo	Minas Gerais, Brazil	-20.897	-45.277	50	Q31928134	Campo Bello
+Campo Bom	Rio Grande do Sul, Brazil	-29.679	-51.053	50	Q22047103
+Campo Formoso	Bahia, Brazil	-10.508	-40.321	50	Q22047108
+Campo Grande	São Paulo, Brazil	-23.675	-46.688	50
+Campo Limpo Paulista	São Paulo, Brazil	-23.206	-46.784	50
+Campo di Marte	Tuscany, Italy	43.777	11.277	50
+Campos do Jordão	São Paulo, Brazil	-22.739	-45.591	50	Q22064811
+Camucuio	Namibe, Angola	-14.114	13.241	50		Camacuio
+Can Gio	Ho Chi Minh City (HCMC), Vietnam	10.411	106.955	50	Q31909442	Cần Thạnh
+Can Giuoc	Tay Ninh, Vietnam	10.609	106.671	50	Q31909438	Can Gioc
+Candeias	Bahia, Brazil	-12.668	-38.551	50
+Canguçu	Rio Grande do Sul, Brazil	-31.395	-52.676	50	Q22066859	Cangussú
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494
+Canindé	Ceará, Brazil	-4.359	-39.312	50	Q22023796	Caninae
+Canoas	Rio Grande do Sul, Brazil	-29.918	-51.184	50	Q31928245
+Canoinhas	Santa Catarina, Brazil	-26.177	-50.39	50	Q22047233
+Caohe	Hubei, China	30.23	115.433	50	Q10396799	Caojiahe
+Caoqiao	Jiangsu, China	34.34	118.11	50
+Caotun	Taiwan	23.977	120.688	50
+Capanema	Pará, Brazil	-1.196	-47.181	50	Q22023839
+Capitão Poço	Pará, Brazil	-1.746	-47.059	50	Q22023885
+Capivari	São Paulo, Brazil	-22.995	-47.508	50	Q22064802	Capivary
+Capão da Canoa	Rio Grande do Sul, Brazil	-29.746	-50.01	50	Q22047264	Capo da Canoa
+Carapicuíba	São Paulo, Brazil	-23.523	-46.835	50
+Caratinga	Minas Gerais, Brazil	-19.79	-42.139	50	Q22062693
+Carazinho	Rio Grande do Sul, Brazil	-28.284	-52.786	50	Q22047462	Carasinho
+Caringin	West Java, Indonesia	-6.706	106.821	50	Q11270829
+Carolina	Puerto Rico	18.381	-65.957	50	Q49281760
+Carpi	Emilia-Romagna, Italy	44.782	10.878	50	Q49281761
+Carpina	Pernambuco, Brazil	-7.851	-35.255	50	Q22024079
+Carrao	São Paulo, Brazil	-23.551	-46.538	50
+Carrara	Tuscany, Italy	44.079	10.098	50	Q30023842	Carrare
+Caruaru	Pernambuco, Brazil	-8.283	-35.976	50
+Casa Nova	Bahia, Brazil	-9.174	-40.975	50
+Casa Verde	São Paulo, Brazil	-23.501	-46.657	50
+Cascavel	Ceará, Brazil	-4.133	-38.242	50	Q22024111
+Caserta	Campania, Italy	41.073	14.332	50	Q49280520	Caserte
+Casoria	Campania, Italy	40.908	14.293	50	Q30024034
+Castanhal	Pará, Brazil	-1.294	-47.926	50	Q31929008
+Castelldefels	Catalonia, Spain	41.278	1.97	50	Q24001933
+Castlereagh	Northern Ireland, United Kingdom	54.574	-5.885	50	Q125526580
+Castro	Paraná, Brazil	-24.789	-50.012	50	Q22047585
+Castrop-Rauxel	North Rhine-Westphalia, Germany	51.557	7.312	50	Q31929153
+Cataguases	Minas Gerais, Brazil	-21.389	-42.697	50	Q22047588	Cataguazes
+Catanzaro	Calabria, Italy	38.882	16.601	50	Q49295400
+Caucagüito	Miranda, Venezuela	10.487	-66.738	50	Q34790494	Caucaguita|Caucagueito
+Caucasia	Antioquia, Colombia	7.987	-75.193	50	Q23695546	Cañafístola
+Cava Dè Tirreni	Campania, Italy	40.7	14.708	50	Q49281782	Cava dei Tirreni|Cava|Cava de'Tirreni
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Cavite|Cavite Lakanbalen
+Caçador	Santa Catarina, Brazil	-26.775	-51.015	50	Q22049016
+Ciampea	West Java, Indonesia	-6.555	106.701	50	Q24989478	Campea
+Cogan	Central Visayas, Philippines	10.593	124.018	50	Q28842444	Carmen
+Cáceres	Mato Grosso, Brazil	-16.071	-57.679	50
+Cáceres	Extremadura, Spain	39.476	-6.372	50	Q31915927
+Cái Răng	Can Tho City, Vietnam	10.001	105.751	50
+Cárdenas	Matanzas Province, Cuba	23.036	-81.206	50	Q23800707
+Cần Đước	Tay Ninh, Vietnam	10.51	106.603	50		Can GJuoc
+Cầu Giấy	Hanoi, Vietnam	21.032	105.801	50
+Cẩm Phả Mines	Quảng Ninh, Vietnam	21.017	107.3	50	Q31909451
+Ipirá	Bahia, Brazil	-12.158	-39.737	50	Q22042564	Camisão
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	Klēng
+Klangenan	West Java, Indonesia	-6.709	108.44	50	Q24884861
+Klaten	Central Java, Indonesia	-7.706	110.606	50	Q13094346	Klathen
+Klinteby Frihed	Zealand, Denmark	55.197	11.596	50
+La Calera	Valparaiso, Chile	-32.787	-71.198	50		Calera
+Peruíbe	São Paulo, Brazil	-24.32	-46.998	50	Q22035995	caraguava
+Pingnan	Guangxi, China	23.542	110.389	50	Q11060696	平南|平南镇
+Ribeira do Pombal	Bahia, Brazil	-10.834	-38.536	50	Q22034291	Canna Brava|Canabrava de Santa Teresa de Jesus dos Quiriris
+Rolândia	Paraná, Brazil	-23.31	-51.369	50	Q22034398	Caviúna
+Shilin	Yunnan, China	24.819	103.332	50	Q38839215	石林|石林镇
+Shimotoda	Saitama, Japan	35.815	139.685	50	Q21653267	下戸田
+Suwaylih	Balqa, Jordan	32.022	35.844	50		Sweileh
+Tobias Barreto	Sergipe, Brazil	-11.184	-37.998	50	Q22033541	Campos
+Unaí	Minas Gerais, Brazil	-16.358	-46.906	50	Q22030717	Capim Branco
+Wangkui	Heilongjiang, China	46.832	126.477	50	Q11092399	望奎|望奎镇|望奎县
+Weining	Guizhou, China	26.85	104.233	50	Q28805093	Caohai
+Yecheon	Gyeongsangbuk-do, South Korea	36.657	128.455	50		예천
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769	ছাত্র
+Cabiao	Central Luzon, Philippines	15.249	120.855	50	Q55545
+Niksar	Tokat Province, Turkey	40.592	36.952	50	Q513980	Cabeira
+Carmen de Viboral	Antioquia, Colombia	6.082	-75.335	50	Q23730840	Carmen Viboral
+Qasr al Qarabulli	Tripoli, Libya	32.745	13.715	50	Q117397	Castelverde
+Carcassonne	Occitanie, France	43.216	2.349	50	Q6582	Carcasonne|Carcassona|Carcasona
+Xebat	Erbil, Iraq	36.278	43.671	49		كەلەك
+Campobasso	Molise, Italy	41.559	14.667	49
+Kleve	North Rhine-Westphalia, Germany	51.788	6.139	49
+Asadabad	Kunar, Afghanistan	34.873	71.147	48	Q685808	Čaghasarāy
+Catu	Bahia, Brazil	-12.353	-38.379	48	Q22047609
+El Carmen de Bolívar	Bolívar, Colombia	9.717	-75.12	48	Q23692049	Carmen
+Karmi’el	Northern, Israel	32.91	35.298	48	Q152418	Carmiel
+Aného	Maritime, Togo	6.228	1.592	48	Q1018574	Klein-Popo
+Candaba	Central Luzon, Philippines	15.096	120.827	47	Q55699
+Castres	Occitanie, France	43.605	2.241	47		Castras
+Lancaster	England, United Kingdom	54.046	-2.8	47	Q205905	Caerhirfryn
+Cabreúva	São Paulo, Brazil	-23.308	-47.133	47	Q22064820	Cabriúva
+Cagnes-sur-Mer	Provence-Alpes-Côte d'Azur, France	43.664	7.148	47	Q193832	Cagnes|Canha de Mar
+Campo Maior	Piauí, Brazil	-4.828	-42.169	47	Q22023708
+Capão Bonito	São Paulo, Brazil	-24.006	-48.349	46	Q1798802
+Neath	Wales, United Kingdom	51.663	-3.804	46	Q2003342	Castell-nedd
+Casimiro de Abreu	Rio de Janeiro, Brazil	-22.481	-42.204	46	Q22047550	Casemiro de Abreu
+Winchester	England, United Kingdom	51.065	-1.319	46	Q172157	Caerwynt
+Brighton	Massachusetts, United States	42.35	-71.156	46	Q915760	Kleines Cambridge
+Casalnuovo di Napoli	Campania, Italy	40.91	14.342	46	Q30023945	Casalnuovo
+Caranavi	La Paz Department, Bolivia	-15.834	-67.566	46	Q1014468
+Campo Verde	Mato Grosso, Brazil	-15.547	-55.169	46
+Carshalton	England, United Kingdom	51.368	-0.168	46	Q2220276
+Canela	Rio Grande do Sul, Brazil	-29.356	-50.814	45	Q22047192	Canella
+Castleford	England, United Kingdom	53.726	-1.363	45	Q546485
+Sykies	Central Macedonia, Greece	40.649	22.951	45	Q1021683	Συκιές|Συκιές Θεσσαλονίκης
+Candi Prambanan	Central Java, Indonesia	-7.75	110.494	45	Q24847591
+Catford	England, United Kingdom	51.445	-0.02	45	Q305029
+Canlaon	Central Visayas, Philippines	10.387	123.223	45	Q991602
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Cangwat Khukhan
+Salisbury	England, United Kingdom	51.069	-1.796	45	Q160642	Caersallog
+Cabaiguán	Sancti Spíritus Province, Cuba	22.078	-79.496	45	Q23803942
+Caojie	Chongqing, China	29.998	106.39	44
+Marino	Lazio, Italy	41.77	12.659	44	Q30027266	Castromenio
+Calulo	Kwanza Sul, Angola	-10.001	14.895	44
+Caijia	Chongqing, China	28.909	106.34	44	Q13683266
+Kemise	Amhara, Ethiopia	10.717	39.87	44	Q3194987	Cascim
+Campina Grande do Sul	Paraná, Brazil	-25.306	-49.055	44	Q22047080
+Caripito	Monagas, Venezuela	10.111	-63.1	43	Q2938844	Carapito
+Bozeman	Montana, United States	45.68	-111.039	43	Q569678	Sweet Pea City
+Caluire-et-Cuire	Auvergne-Rhône-Alpes, France	45.795	4.846	43	Q244717	Caluire
+Canning Town	England, United Kingdom	51.514	0.019	43	Q1792879
+Boujdour	Western Sahara	26.131	-14.485	43		Cape Blanc
+Cacocum	Holguín Province, Cuba	20.737	-76.326	43	Q281104
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Қонаев
+Cantel	Quetzaltenango, Guatemala	14.812	-91.455	42	Q25182100
+Canning	West Bengal, India	22.314	88.665	42	Q4886236
+Carmen De La Legua Reynoso	Callao, Peru	-12.054	-77.098	42
+Canuelas	Buenos Aires, Argentina	-35.054	-58.762	42	Q933355
+Castro	Los Lagos Region, Chile	-42.472	-73.773	42	Q3744
+Úcua	Bengo, Angola	-8.652	14.157	42		Castendo
+Cariaco	Sucre, Venezuela	10.497	-63.553	42	Q984943
+Catonsville	Maryland, United States	39.272	-76.732	42	Q755075
+Câmpina	Prahova, Romania	45.126	25.735	42	Q16898471
+Campbell	California, United States	37.287	-121.95	41	Q988721
+Capannori	Tuscany, Italy	43.842	10.573	41	Q30023634
+Bou Ismaïl	Tipaza, Algeria	36.643	2.69	41	Q1438489	Castiglione
+Carrollwood Village	Florida, United States	28.068	-82.521	41	Q5046672
+Świnoujście	West Pomerania, Poland	53.911	14.247	41	Q41599	Swinmunde|Swinioujscie|Swinemünde|Swinemüde
+Swords	Leinster, Ireland	53.46	-6.218	41	Q987745
+Carcar	Central Visayas, Philippines	10.106	123.64	41
+Carrizal	Miranda, Venezuela	10.35	-66.986	41	Q31890312
+Cascina	Tuscany, Italy	43.676	10.555	41	Q18490101
+Carol Stream	Illinois, United States	41.913	-88.135	40	Q195144
+Capacho Nuevo	Táchira, Venezuela	7.825	-72.308	40
+Calexico	California, United States	32.679	-115.499	40	Q753034
+Świdnik	Lublin, Poland	51.219	22.696	40	Q387387
+Cantù	Lombardy, Italy	45.741	9.131	40	Q30023621
+Çatalca	Istanbul, Turkey	41.141	28.46	40	Q272681
+Camiling	Central Luzon, Philippines	15.687	120.413	40
+Capelinha	Minas Gerais, Brazil	-17.691	-42.516	40	Q22047275	Capellinha
+Cape Girardeau	Missouri, United States	37.306	-89.518	39	Q866294	Cap-Girardeau
+Yesan	Chungcheongnam-do, South Korea	36.678	126.843	39	Q50307	예산|예산군
+Roi Et	Thailand	16.057	103.653	39	Q1017738	ร้อยเอ็ด
+Cacuso	Malanje, Angola	-9.421	15.747	39	Q383610	Cacoso
+Caibarién	Villa Clara Province, Cuba	22.52	-79.466	39	Q23800400	Caibairien
+Caeté	Minas Gerais, Brazil	-19.88	-43.67	39	Q22046890
+Klebang Besar	Melaka, Malaysia	2.219	102.2	39	Q33452026
+Cauquenes	Maule Region, Chile	-35.967	-72.322	39	Q141557545
+Carpentersville	Illinois, United States	42.121	-88.258	39	Q1044751
+Caltagirone	Sicily, Italy	37.238	14.516	38	Q30023383
+Iturama	Minas Gerais, Brazil	-19.728	-50.196	38	Q22042857	Camélia
+Rio Brilhante	Mato Grosso do Sul, Brazil	-21.802	-54.546	38	Q22034329	Caiuás
+Canvey Island	England, United Kingdom	51.522	0.581	38	Q1033978
+Canaã dos Carajás	Pará, Brazil	-6.524	-49.852	38
+Khlong Yai	Trat, Thailand	11.777	102.887	38	Q6401844	Klongyai
+Caraballeda	Vargas, Venezuela	10.612	-66.852	38	Q8262813
+Calaca	Calabarzon, Philippines	13.932	120.813	37
+Cansanção	Bahia, Brazil	-10.667	-39.499	37
+Calumet City	Illinois, United States	41.616	-87.529	37	Q577862	Calumet
+Yuanyang	Chongqing, China	29.666	106.557	37	Q11174515	鸳鸯|鸳鸯街道
+Campos Novos	Santa Catarina, Brazil	-27.402	-51.225	37	Q22047128
+Castelo	Espírito Santo, Brazil	-20.604	-41.185	37	Q22047574	Castello
+Juan Jose Castelli	Chaco, Argentina	-25.947	-60.62	37	Q568624	Castelli
+Cambrai	Hauts-de-France, France	50.176	3.235	36	Q181285	Cambria
+Cái Đôi Vàm	Ca Mau, Vietnam	8.857	104.812	36		Cai GJoi Vam
+Cascais	Lisbon, Portugal	38.697	-9.421	36	Q134577491	Cascaes
+Campo Novo do Parecis	Mato Grosso, Brazil	-13.675	-57.892	36
+Sadabad	Uttar Pradesh, India	27.438	78.038	36	Q2543436	سد آباد، بھارت
+Canada de Gomez	Santa Fe, Argentina	-32.82	-61.395	36	Q971555
+Calcutta	Mpumalanga, South Africa	-24.983	31.235	36
+Saddat al Hindiyah	Babil, Iraq	32.716	44.279	36	Q4404528	سدة الهندية
+Ciudad Mendoza	Veracruz, Mexico	18.806	-97.179	36	Q4448359	Camerino Z. Mendoza
+Caijiagang	Chongqing, China	29.742	106.475	36	Q13670580	Caijiachang
+Camajuaní	Villa Clara Province, Cuba	22.483	-79.75	36	Q23800503
+Harper	Maryland County, Liberia	4.378	-7.711	36	Q1019486	Cape Palmas
+Camamu	Bahia, Brazil	-13.947	-39.103	35	Q22047018
+Carini	Sicily, Italy	38.132	13.183	35	Q18467565
+Lichfield	England, United Kingdom	52.682	-1.825	35	Q207371	Caerlwytgoed
+Cartierville	Quebec, Canada	45.531	-73.704	35	Q2940595
+Caivano	Campania, Italy	40.958	14.306	35	Q30023324
+Swadlincote	England, United Kingdom	52.774	-1.557	35	Q2569065
+Capela	Sergipe, Brazil	-10.503	-37.053	35	Q22047273	Capella
+Cahul	Moldova	45.905	28.195	34	Q503469
+Çay	Afyonkarahisar Province, Turkey	38.592	31.029	34	Q1915489
+Caja Seca	Zulia, Venezuela	9.142	-71.067	34	Q16300999
+Fatehpur	Bara Banki, Uttar Pradesh, India	27.173	81.211	34	Q1524065	फतेहपुर
+Cazombo	Moxico, Angola	-11.899	22.902	34	Q17122629
+Cazombo	Cuanza Norte, Angola	-8.732	15.371	34		Cazemba
+Nagua	María Trinidad Sánchez, Dominican Republic	19.383	-69.847	34	Q23764659	callejon a
+Hikiso	Nara, Japan	34.544	135.738	34		疋相
+Casalecchio di Reno	Emilia-Romagna, Italy	44.476	11.275	34	Q30023914
+Caracal	Olt, Romania	44.117	24.35	34	Q16898453
+Cachoeira	Bahia, Brazil	-12.601	-38.966	34	Q22063160
+Caçapava do Sul	Rio Grande do Sul, Brazil	-30.514	-53.485	34	Q22049025
+Castelo Branco	Portugal	39.824	-7.491	33	Q12899232
+Mawang	Chongqing, China	28.893	108.951	33	Q11175714	麻旺|麻旺镇
+Campbell River	British Columbia, Canada	50.016	-125.245	33	Q1030509
+Carrollwood	Florida, United States	28.05	-82.493	33	Q2010308
+Calpulalpan	Tlaxcala, Mexico	19.589	-98.57	33	Q1997497	Calpulalpam|Calpulápam
+Capim Grosso	Bahia, Brazil	-11.381	-40.013	33	Q22047292
+Socorro	Texas, United States	31.655	-106.303	33	Q979579	Casey
+Casale Monferrato	Piedmont, Italy	45.133	8.453	33	Q30023910	Casale
+Năvodari	Constanța County, Romania	44.317	28.6	33	Q16898214	Caracoium|Caracoim
+Catende	Pernambuco, Brazil	-8.667	-35.717	33	Q22024155
+Calbuco	Los Lagos Region, Chile	-41.773	-73.13	33	Q3691
+Canicattì	Sicily, Italy	37.358	13.848	33	Q30023582
+Salisbury	Maryland, United States	38.361	-75.599	33	Q755566	Carrs Landing
+Campi Bisenzio	Tuscany, Italy	43.825	11.13	33	Q30023480	Campo Bisénzio
+Víctor Rosales	Zacatecas, Mexico	22.949	-102.702	33	Q116475046	Calera|Calera Víctor Rosales
+Itatiaia	Rio de Janeiro, Brazil	-22.496	-44.563	33	Q22042814	Campo Bello
+Canavieiras	Bahia, Brazil	-15.675	-38.947	33	Q22063143	Cannavieiras
+Caucete	San Juan, Argentina	-31.651	-68.282	32	Q2498538
+Careiro	Amazonas, Brazil	-3.768	-60.369	32
+Cambrils	Catalonia, Spain	41.07	1.059	32	Q24015224
+Caicedonia	Valle del Cauca Department, Colombia	4.333	-75.826	32	Q23695454
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797	ছাবরা|છાબ્રા
+Câmara de Lobos	Madeira, Portugal	32.65	-16.977	32	Q34799706
+Campo Alegre	Alagoas, Brazil	-9.782	-36.351	32	Q22023696
+Casilda	Santa Fe, Argentina	-33.045	-61.164	32	Q2097797
+Castro-Urdiales	Cantabria, Spain	43.383	-3.22	32	Q24014633
+Cañete	Biobio, Chile	-37.8	-73.383	32
+Caucagua	Miranda, Venezuela	10.283	-66.376	32	Q1028164
+Cabrobó	Pernambuco, Brazil	-8.514	-39.31	32	Q22027837
+Castelvetrano	Sicily, Italy	37.681	12.792	32	Q30024340
+Cachoeira Paulista	São Paulo, Brazil	-22.665	-45.009	32
+Cananea	Sonora, Mexico	30.984	-110.298	32	Q176924
+Lexington	Massachusetts, United States	42.447	-71.225	31	Q16302292	Cambridge Farms
+Sakai-nakajima	Gunma, Japan	36.267	139.25	31	Q49366732	境中島
+Carballo	Galicia, Spain	43.213	-8.691	31	Q20549559
+Carangola	Minas Gerais, Brazil	-20.733	-42.029	31	Q22047439
+Cabadbaran	Caraga, Philippines	9.123	125.535	31	Q1692
+’Aïn Benian	Algiers, Algeria	36.803	2.922	31	Q2876264	Castiglione
+Caerphilly	Wales, United Kingdom	51.575	-3.218	31	Q909119	Caerffili
+Caluquembe	Huíla, Angola	-13.867	14.433	31
+Mompós	Bolívar, Colombia	9.242	-74.427	31		Caserio Jaime
+Careiro da Várzea	Amazonas, Brazil	-3.197	-59.827	31	Q22023999
+Cambuslang	Scotland, United Kingdom	55.81	-4.161	31	Q1018505	Camas Lang
+Ithaca	New York, United States	42.441	-76.497	31	Q217346	Cayuga City
+Quedas do Iguaçu	Paraná, Brazil	-25.453	-52.905	31		Campo Novo
+Catolé do Rocha	Paraíba, Brazil	-6.344	-37.747	31	Q22024175	Catulé-do-Rocha
+Campo Alegre de Lourdes	Bahia, Brazil	-9.517	-43.01	31		Catita
+Caarapó	Mato Grosso do Sul, Brazil	-22.634	-54.822	31	Q22067420
+Tantoyuca	Veracruz, Mexico	21.351	-98.226	31	Q1962159	carretera platon sanchez
+Caetés	Pernambuco, Brazil	-8.773	-36.623	31	Q22061369
+Carlos Barbosa	Rio Grande do Sul, Brazil	-29.297	-51.504	30	Q22047485
+Camargo	Cantabria, Spain	43.407	-3.885	30	Q5741721
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Swischtow
+Camberley	England, United Kingdom	51.337	-0.743	30	Q741400	Camberly
+Cam Lo	Quang Tri, Vietnam	16.808	106.994	30
+Fatehpur Sikri	Uttar Pradesh, India	27.094	77.66	30	Q179046	ಫತೇಪುರ್ ಸಿಕ್ರಿ|ഫത്തേപ്പൂർ സിക്രി|ফতেপুর সিকরি|ફતેહપૂર સિક્રી|फत्तेपूर सिक्री|ఫతేపూర్ సిక్రీ|ফতেহপুৰ ছিক্ৰী
+Kavajë	Tirana, Albania	41.186	19.557	30	Q46702	Cavaia|Cavaja
+Atamaría	Murcia, Spain	37.6	-0.807	30	Q31912792	Caserío Atamaría
+Cát Bà	Hai Phong, Vietnam	20.728	107.048	30	Q32175898	Cac Ba
+Carney	Maryland, United States	39.394	-76.524	30	Q755947	Carny
+Canosa di Puglia	Apulia, Italy	41.22	16.068	30	Q30023603	Canosa de Pulla
+Campo Magro	Paraná, Brazil	-25.369	-49.451	30
+Carpentras	Provence-Alpes-Côte d'Azur, France	44.055	5.048	30	Q202560
+Canguaretama	Rio Grande do Norte, Brazil	-6.38	-35.129	30	Q22023791
+Campanhã	Porto, Portugal	41.157	-8.575	30
+Caotang	Chongqing, China	31.09	109.624	30	Q13706728
+Nalong	Guangdong, China	22.037	112.209	30	Q14416101	那龙|那龙镇
+Cativá	Colón, Panama	9.362	-79.832	30	Q4977479
+Cambuí	Minas Gerais, Brazil	-22.612	-46.057	30	Q22047056	Cambuhy
+Cândido Mota	São Paulo, Brazil	-22.746	-50.387	29	Q22064807	Candido Motta
+Sagwara	Rajasthan, India	23.68	74.02	29	Q2718968	سگوارہ
+Ingenio	Canary Islands, Spain	27.919	-15.434	29	Q23984831	Carrizal de Ingenio
+Mapun	Mimaropa, Philippines	6.975	118.514	29	Q155241	Cagayan de Sulu|Cagayan|Cagayan de Tawi-Tawi
+Carrickfergus	Northern Ireland, United Kingdom	54.716	-5.806	29	Q1020354	Carraig Fhearghais
+Carmo do Paranaíba	Minas Gerais, Brazil	-19.001	-46.316	29	Q22047494	Carmo do Paranahyba
+Swarzędz	Greater Poland, Poland	52.413	17.085	29	Q50991
+Carlsbad	New Mexico, United States	32.421	-104.229	29	Q852577
+Candelária	Rio Grande do Sul, Brazil	-29.669	-52.789	29	Q22047185
+Carinhanha	Bahia, Brazil	-14.305	-43.765	29	Q22047475
+Catabola	Bíe, Angola	-12.15	17.283	29
+Allston	Massachusetts, United States	42.358	-71.126	29	Q572788	Cambridge Crossing
+Camas	Andalusia, Spain	37.402	-6.033	29	Q24014388
+Carmona	Andalusia, Spain	37.471	-5.646	29	Q23986680
+Cajati	São Paulo, Brazil	-24.736	-48.123	29	Q22064815
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Sweti Wratsch
+Carauari	Amazonas, Brazil	-4.883	-66.896	29	Q22056135	Carauary|Caravari
+Catano	Puerto Rico	18.441	-66.118	28	Q49281781
+Casa Branca	São Paulo, Brazil	-21.774	-47.086	28	Q22047528
+Camiri	Santa Cruz Department, Bolivia	-20.041	-63.524	28	Q1026256
+El Campello	Valencia, Spain	38.429	-0.398	28	Q24008528	Campello
+Monção	Maranhão, Brazil	-3.492	-45.251	28	Q22018294	Carará
+Nova Prata	Rio Grande do Sul, Brazil	-28.784	-51.61	28	Q22038555	Caibate
+Catemaco	Veracruz, Mexico	18.421	-95.114	28	Q20221358
+Cabrero	Biobio, Chile	-37.034	-72.405	28	Q23660147	Carrero
+Caransebeş	Caraș-Severin County, Romania	45.417	22.217	28	Q16898167	Carensebes
+Campos Sales	Ceará, Brazil	-7.074	-40.376	27	Q22023719	Campos Salles
+Caldas da Rainha	Leiria, Portugal	39.403	-9.138	27	Q49281710	Caldad da Rainha
+Carlow	Leinster, Ireland	52.841	-6.926	27	Q211703
+Castillejos	Central Luzon, Philippines	14.934	120.198	27	Q56561	Caslillejos
+Santo Amaro da Imperatriz	Santa Catarina, Brazil	-27.688	-48.779	27	Q22034896	Cambirela
+Capitán Bermúdez	Santa Fe, Argentina	-32.823	-60.719	27	Q1620664
+Casselberry	Florida, United States	28.678	-81.328	27	Q1823331
+Catarroja	Valencia, Spain	39.4	-0.4	27	Q24020097
+Cầu Diễn	Hanoi, Vietnam	21.039	105.767	27
+Caririaçu	Ceará, Brazil	-7.042	-39.284	27	Q22024016
+Canindé de São Francisco	Sergipe, Brazil	-9.66	-37.789	27	Q22023803
+Catanauan	Calabarzon, Philippines	13.593	122.322	27	Q31537284	Catanuan
+Camaiore	Tuscany, Italy	43.943	10.298	27	Q30023425
+Cavaillon	Provence-Alpes-Côte d'Azur, France	43.831	5.036	27	Q208798	Cavalhon
+Cartago	Cartago Province, Costa Rica	9.864	-83.919	27	Q30617
+Cayambe	Pichincha, Ecuador	0.041	-78.146	27	Q1051957
+Cachan	Île-de-France, France	48.796	2.337	27	Q209005	Cachon
+Câmpia Turzii	Cluj County, Romania	46.55	23.883	26	Q16898191	Câmpia Turzei|Câmpia Turzi
+Canidelo	Porto, Portugal	41.123	-8.647	26	Q34789734	Canidello
+Caravaca	Murcia, Spain	38.106	-1.863	26	Q23986652
+Kapellen	Flanders, Belgium	51.314	4.435	26	Q31824040	Cappellen
+Carbondale	Illinois, United States	37.727	-89.217	26	Q577511
+Yuanyang	Gansu, China	34.788	104.775	26	Q11174519	鸳鸯镇
+Canarana	Bahia, Brazil	-11.685	-41.769	26	Q22047160	Canna Brava do Miranda|Canabrava do Miranda
+Gediz	Kütahya, Turkey	38.994	29.391	26	Q49277488	Cadi
+Carrollton	Georgia, United States	33.58	-85.077	26	Q1852070
+Çan	Canakkale, Turkey	40.033	27.052	26	Q272568
+Camden Town	England, United Kingdom	51.541	-0.143	26	Q149836
+Craíbas	Alagoas, Brazil	-9.618	-36.768	26		Caraíba|Caraíbas
+Campos Gerais	Minas Gerais, Brazil	-21.235	-45.759	26	Q22047126	Campos Geraes
+Camanducaia	Minas Gerais, Brazil	-22.755	-46.145	26	Q22047020
+Carmen de Patagones	Buenos Aires, Argentina	-40.803	-62.983	26	Q2342211
+Kluczbork	Opole Voivodeship, Poland	50.973	18.218	26	Q79322	Klauczbork|Kluozborek
+Catandica	Manica, Mozambique	-18.058	33.174	26	Q1050352	Catambica
+Canarana	Mato Grosso, Brazil	-13.552	-52.268	26
+Świecie	Kujawsko-Pomorskie, Poland	53.41	18.447	26	Q387502
+Gueznaia	Tanger-Tetouan-Al Hoceima, Morocco	35.702	-5.89	26		Sgouennaia
+Key West	Florida, United States	24.555	-81.782	26	Q485186	Cayo Hueso|Cayo de Huesos|Cayo Huesso
+Koper	Urban Municipality of Koper, Slovenia	45.548	13.73	26	Q1015	Capodistria
+Cangas do Morrazo	Galicia, Spain	42.264	-8.785	26	Q12385168	Cangas
+Kłodzko	Lower Silesia, Poland	50.435	16.661	26	Q284604	Kładzko
+Cangkat Jong	Perak, Malaysia	3.985	101.124	26
+Cabot	Arkansas, United States	34.975	-92.017	26	Q79423
+Castelfranco Veneto	Veneto, Italy	45.671	11.928	26	Q30024183
+Canton	Georgia, United States	34.237	-84.491	25	Q2207351
+Capão do Leão	Rio Grande do Sul, Brazil	-31.763	-52.484	25
+Sundarnagar	Himachal Pradesh, India	31.535	76.905	25	Q972593	سُندر نگر
+Cabagan	Cagayan Valley, Philippines	17.428	121.77	25	Q49361
+Cândido Sales	Bahia, Brazil	-15.505	-41.239	25
+Gelibolu	Canakkale, Turkey	40.408	26.672	25	Q216907	Callipolis
+Canhotinho	Pernambuco, Brazil	-8.882	-36.191	25	Q22023792
+Campechuela	Granma Province, Cuba	20.233	-77.279	25	Q12888448
+West Memphis	Arkansas, United States	35.146	-90.185	25	Q80050	Campo de Esperanza
+Daliyat al Karmel	Haifa, Israel	32.694	35.047	25	Q1026821	Carmel City
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	Carablus
+Cave Spring	Virginia, United States	37.228	-80.013	25	Q1374740	Cavespring
+João Dourado	Bahia, Brazil	-11.345	-41.663	25		Canal
+Calahorra	La Rioja, Spain	42.305	-1.965	25	Q52555450	Calagurris
+Northport	Alabama, United States	33.229	-87.577	25	Q79870	Canetuck
+Castro Alves	Bahia, Brazil	-12.766	-39.428	25	Q22047586
+Caledonia	Wisconsin, United States	42.808	-87.924	25	Q3345863
+Casigua El Cubo	Zulia, Venezuela	8.746	-72.519	25		Casigua
+Çayeli	Rize Province, Turkey	41.086	40.722	25	Q49278500	Çaybaşı
+Casablanca	Valparaiso, Chile	-33.317	-71.403	25	Q23660187
+G‘uzor	Qashqadaryo, Uzbekistan	38.621	66.252	24	Q2631365	Ғузор
+São Sebastião do Caí	Rio Grande do Sul, Brazil	-29.587	-51.376	24	Q22032634	Caí
+Carahue	Araucania, Chile	-38.711	-73.161	24	Q23660270	Carahuo
+Birkirkara	Malta	35.897	14.461	24	Q31503499	Casal Birchircara
+Candelaria	Canary Islands, Spain	28.355	-16.373	24	Q24014660	Cancelaria
+Calafell	Catalonia, Spain	41.2	1.568	24	Q24015226
+Carutapera	Maranhão, Brazil	-1.207	-46.024	24	Q22024108
+Newport	Rhode Island, United States	41.49	-71.313	24	Q54264	Carolina Hospital
+Carthage	Tunis Governorate, Tunisia	36.861	10.332	24	Q28151514
+Calliaqua	Saint George Parish, Saint Vincent and the Grenadines	13.129	-61.192	24	Q5021973
+Colonia Caroya	Cordoba, Argentina	-31.022	-64.062	24		Caroya
+Canelones	Uruguay	-34.524	-56.282	24	Q841342
+Carteret	New Jersey, United States	40.577	-74.228	24	Q661096
+Carolina	Maranhão, Brazil	-7.336	-47.462	24~	Q22024077
+Cachoeira do Arari	Pará, Brazil	-1.011	-48.963	24
+Castellar del Vallès	Catalonia, Spain	41.617	2.083	24	Q24001928
+Abou el Hassan	Chlef, Algeria	36.417	1.196	24	Q2821729	Cavaignac
+Caazapa	Paraguay	-26.197	-56.368	24	Q135939
+Candelaria	Valle del Cauca Department, Colombia	3.408	-76.348	24	Q23695854
+Capivari de Baixo	Santa Catarina, Brazil	-28.445	-48.958	24
+Casa Santa	Sicily, Italy	38.025	12.548	24	Q3661163
+Cajuru	São Paulo, Brazil	-21.275	-47.304	24	Q22064813
+Carambeí	Paraná, Brazil	-24.953	-50.116	24	Q22047427	Carambehy
+Carandaí	Minas Gerais, Brazil	-20.954	-43.806	24	Q22047433	Carandahy
+Fatehganj West	Uttar Pradesh, India	28.466	79.307	24	Q1525479	फतेहगंज पश्चिमी
+Castricum	North Holland, The Netherlands	52.548	4.669	24	Q33429472
+Klouékanmè	Kouffo, Benin	6.98	1.842	24
+Calw	Baden-Wurttemberg, Germany	48.714	8.74	24
+Carnaxide	Lisbon, Portugal	38.727	-9.247	24	Q34790026
+Castaños	Coahuila, Mexico	26.789	-101.432	24	Q1999604
+Caicara	Monagas, Venezuela	9.818	-63.613	24	Q986043
+Kayar	Thies, Senegal	14.919	-17.12	24	Q3194399	Cayar
+Carmo do Cajuru	Minas Gerais, Brazil	-20.184	-44.771	23	Q22047493	Carmo de Cajurú
+Kingston	New York, United States	41.927	-73.997	23~	Q868660	Swanenburgh
+Caniço	Madeira, Portugal	32.651	-16.837	23	Q34789754
+Zwevegem	Flanders, Belgium	50.813	3.338	23	Q31596787	Sweveghem
+Cahors	Occitanie, France	44.449	1.437	23	Q23047	Caors
+Calp	Valencia, Spain	38.645	0.044	23	Q24008530
+Capinzal	Santa Catarina, Brazil	-27.344	-51.612	23	Q22047297
+Katrineholm	Södermanland, Sweden	58.996	16.207	23	Q54758	Cathrineholm
+Calimete	Matanzas Province, Cuba	22.534	-80.911	23	Q4999
+Cambre	Galicia, Spain	43.294	-8.347	23	Q20547398
+Świebodzice	Lower Silesia, Poland	50.86	16.32	23	Q387449
+Cambará	Paraná, Brazil	-23.046	-50.074	23	Q22047043
+Cabricán	Quetzaltenango, Guatemala	15.075	-91.648	23	Q25182033
+Candler-McAfee	Georgia, United States	33.727	-84.272	23	Q2551891
+Carmagnola	Piedmont, Italy	44.85	7.72	23	Q30023785	Carmagnole
+Enna	Sicily, Italy	37.566	14.274	23		Castrugiuvanni
+Swinton	England, United Kingdom	53.5	-2.35	23	Q2575363
+Klatovy	Plzeň Region, Czechia	49.396	13.295	23	Q602976
+Kachisi	Oromiya, Ethiopia	9.6	37.833	23	Q3106713	Caccisi
+Capela do Alto	São Paulo, Brazil	-23.471	-47.735	23	Q22064803
+El Calafate	Santa Cruz, Argentina	-50.341	-72.277	23	Q81561	Calafate|Caserío de Calafates
+Campo de la Cruz	Atlántico, Colombia	10.378	-74.884	23	Q23696256
+Campo Verde	Mato Grosso do Sul, Brazil	-20.417	-54.067	23	Q22047130
+Ponda	Goa, India	15.403	74.015	23	Q2287007	Cassabé de Pondá
+Čadca	Žilina Region, Slovakia	49.435	18.789	23
+Carbonara di Bari	Apulia, Italy	41.067	16.867	23		Carbonara
+Camacan	Bahia, Brazil	-15.419	-39.496	23
+Campoalegre	Huila Department, Colombia	2.685	-75.323	23	Q23696254
+Caculé	Bahia, Brazil	-14.503	-42.222	22	Q22046880
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	Cape Comorin|Cap Comorin
+Candeias do Jamari	Rondônia, Brazil	-8.81	-63.696	22
+Catete	Rio de Janeiro, Brazil	-22.925	-43.181	22	Q991717
+Koprivnica	Koprivnica-Križevci, Croatia	46.164	16.83	22	Q5640	Caprontza
+Carira	Sergipe, Brazil	-10.361	-37.701	22	Q22047481
+Sidhauli	Uttar Pradesh, India	27.282	80.835	22	Q2717642	سدھولی
+Shigang	Chongqing, China	31.136	109.364	22	Q31855096	石岗|石岗乡
+Cantanhede	Maranhão, Brazil	-3.633	-44.377	22	Q22023816
+Kalispell	Montana, United States	48.196	-114.313	22	Q853175	Calispel
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	ছাত্রাপুর
+Silva Jardim	Rio de Janeiro, Brazil	-22.651	-42.392	22	Q22032901	Capivary
+Carrizal	Canary Islands, Spain	27.912	-15.406	22
+Fatehabad	Uttar Pradesh, India	27.026	78.303	22	Q1527171	ফতেহাবাদ|ફતેહાબાદ|फतेहाबाद|ಫತೇಬಾದ್|ఫతేబాద్
+Caaporã	Paraíba, Brazil	-7.516	-34.908	22	Q22027792
+Christiansburg	Virginia, United States	37.13	-80.409	22	Q1376400	Cambria
+Castel Volturno	Campania, Italy	41.033	13.944	22	Q30024150
+Camas	Washington, United States	45.587	-122.4	22	Q1507709
+Swanley	England, United Kingdom	51.397	0.173	22	Q1020364
+Fort Walton Beach	Florida, United States	30.421	-86.617	22	Q984368	Camp Walton
+Çaycuma	Zonguldak Province, Turkey	41.426	32.076	22	Q272709
+Camabatela	Cuanza Norte, Angola	-8.188	15.375	22	Q1619833
+Świebodzin	Lubusz, Poland	52.248	15.534	22	Q387463	Swiboßin
+Cazin	Federation of B&H, Bosnia and Herzegovina	44.967	15.943	22	Q994203
+Carcaixent	Valencia, Spain	39.122	-0.448	22	Q23986665	Carcaixén|Carcagente
+Căuşeni	Moldova	46.637	29.411	22	Q657744	Căuşani-Novi|Căuşanii-Noui
+Canton	Massachusetts, United States	42.158	-71.145	22	Q2429670
+Carbonia	Sardinia, Italy	39.165	8.521	22	Q49280518
+Suai	Cova Lima, Timor Leste	-9.313	125.256	22	Q582712	Swai
+Cardito	Campania, Italy	40.946	14.295	21	Q30023749
+Garston	England, United Kingdom	53.333	-2.9	21	Q5524303	Carston
+Klamath Falls	Oregon, United States	42.225	-121.782	21	Q846146
+Cabra	Andalusia, Spain	37.472	-4.442	21	Q23988057
+Kinston	North Carolina, United States	35.263	-77.582	21	Q2048581	Caswell
+Cártama	Andalusia, Spain	36.711	-4.633	21	Q24012613
+Canyon Lake	Texas, United States	29.875	-98.263	21	Q970199
+Capunda	Kwanza Sul, Angola	-11.133	14.467	21
+Chhata	Uttar Pradesh, India	27.724	77.508	21	Q888816	ছাটা|છાતા|छाता
+San Ignacio	Cayo, Belize	17.159	-89.07	21	Q724815	Cayo Town
+Cassano Magnago	Lombardy, Italy	45.672	8.827	21	Q30024047
+Caia	Sofala, Mozambique	-17.82	35.344	21
+Caparica	Setúbal, Portugal	38.662	-9.2	21	Q34789837
+Cauto Cristo	Granma Province, Cuba	20.557	-76.473	21	Q1332179	Cauto del Cristo|Cauto el Cristo
+Carrboro	North Carolina, United States	35.91	-79.075	21	Q780330
+Cassino	Lazio, Italy	41.486	13.828	21
+Klotzsche	Saxony, Germany	51.111	13.769	21	Q8931
+Caxambu	Minas Gerais, Brazil	-21.977	-44.932	21	Q22045901
+Caohui	Chongqing, China	30.397	107.47	21
+Klaukkala	Uusimaa, Finland	60.382	24.751	21	Q6419813	Klövskog
+Swellendam	Western Cape, South Africa	-34.023	20.442	21	Q1023257
+Cassilândia	Mato Grosso do Sul, Brazil	-19.113	-51.734	21	Q22047557
+São Simão	Goiás, Brazil	-18.991	-50.544	21		Canal de São Simão
+Caracaraí	Roraima, Brazil	1.816	-61.128	21		Caracarahy
+Caterham	England, United Kingdom	51.282	-0.079	21	Q1996975
+Carmo do Rio Claro	Minas Gerais, Brazil	-20.972	-46.119	21	Q22047495
+Tadmaït	Tizi Ouzou, Algeria	36.744	3.9	21	Q3513734	Camp du Maréchal
+Canacassala	Bengo, Angola	-8.163	14.117	21
+Catarina	Ceará, Brazil	-6.131	-39.877	21
+Sweetwater	Florida, United States	25.763	-80.373	21	Q2180831
+Camaguán	Guárico, Venezuela	8.107	-67.607	21
+Carei	Satu Mare County, Romania	47.683	22.467	21	Q16898498
+Capulhuac de Mirafuentes	México, Mexico	19.193	-99.465	21	Q20275232	Capulhuac
+Campestre	Minas Gerais, Brazil	-21.711	-46.246	21	Q22047077
+Cachoeirinha	Pernambuco, Brazil	-8.486	-36.233	21	Q22027885
+Carepa	Antioquia, Colombia	7.758	-76.653	21	Q23730185
+Casanay	Sucre, Venezuela	10.504	-63.417	21	Q2940807
+Governador Mangabeira	Bahia, Brazil	-12.6	-39.042	21		Cabeças
+Casal di Principe	Campania, Italy	41.01	14.13	21	Q30023886
+Camborne	England, United Kingdom	50.213	-5.297	20	Q1774403
+São Joaquim do Monte	Pernambuco, Brazil	-8.432	-35.804	20	Q22013901	Camaratuba
+Camrose	Alberta, Canada	53.017	-112.835	20	Q775610
+Zishui	Chongqing, China	31.413	108.315	20	Q13704455	紫水|紫水乡
+Carcavelos	Lisbon, Portugal	38.691	-9.322	20	Q33794624
+Castrovillari	Calabria, Italy	39.816	16.202	20	Q30024413
+Cartersville	Georgia, United States	34.165	-84.802	20	Q932346
+Canas	Guanacaste Province, Costa Rica	10.431	-85.098	20	Q1706524
+Karachayevsk	Karachayevo-Cherkesiya Republic, Russia	43.772	41.914	20	Q145073	Klukhori
+Carolina	Mpumalanga, South Africa	-26.069	30.115	20~	Q2119900
+Camarate	Lisbon, Portugal	38.804	-9.128	20	Q34789349	Camrate
+Puerto Leguízamo	Putumayo Department, Colombia	-0.193	-74.782	20	Q23730825	Caucayá
+Calatayud	Aragon, Spain	41.354	-1.643	20	Q24016460	Calataiud|Calatayú
+Campinas	Santa Catarina, Brazil	-27.594	-48.607	20	Q22397700
+Cassanguidi	Luanda Norte, Angola	-7.484	21.303	20		Cassinguidi|Cassanguide
+Castries	Saint Lucia	13.996	-61.006	20	Q41699
+Ganvié	Atlantique, Benin	6.464	2.393	20	Q1493703	Canvie
+Cantagalo	Rio de Janeiro, Brazil	-21.981	-42.368	20	Q22066886	Cantagallo
+Castilho	São Paulo, Brazil	-20.872	-51.487	20	Q22064798
+Cândido Mendes	Maranhão, Brazil	-1.453	-45.728	20	Q22023770
+Capesterre-Belle-Eau	Guadeloupe	16.045	-61.564	20	Q1014795	Capesterre
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Swankalauk|Swankhalok
+Campulung Moldovenesc	Suceava, Romania	47.533	25.567	20	Q16898543	Câmpulung|Câmpulungul Moldovenesc|Câmpulungul Moldov
+Chhapar	Rajasthan, India	27.819	74.439	20	Q888928	ছাপার
+Calvillo	Aguascalientes, Mexico	21.846	-102.719	20	Q2312679
+Caraúbas	Rio Grande do Norte, Brazil	-5.793	-37.557	20	Q22023982	Carahubas|Caraúba
+Castelo do Piauí	Piauí, Brazil	-5.322	-41.553	20	Q22024144	Castello
+Cachoeira do Piriá	Pará, Brazil	-1.76	-46.545	20
+Kirkintilloch	Scotland, United Kingdom	55.939	-4.153	20	Q2422689	Cathair Cheann Tulaich
+San Francisco	Central Luzon, Philippines	15.356	120.84	20	Q31503705	Caysyan
+Caraí	Minas Gerais, Brazil	-17.189	-41.695	20	Q22047418	Carahy
+Herceg Novi	Montenegro	42.453	18.538	20	Q193103	Castelnuovo|Castelnuovo di Cattaro
+Carnaíba	Pernambuco, Brazil	-7.805	-37.794	20		Carnahyba
+Taquarana	Alagoas, Brazil	-9.645	-36.497	19	Q22014503	Cana Brava dos Pais|Cana-Brava|Canna Brava
+Carlos Casares	Buenos Aires, Argentina	-35.622	-61.365	19	Q3287283
+Canto do Buriti	Piauí, Brazil	-8.11	-42.944	19	Q22023831
+Casarano	Apulia, Italy	40.011	18.162	19	Q30023983
+Carouge	Geneva, Switzerland	46.181	6.139	19	Q22444695
+Cabildo	Valparaiso, Chile	-32.431	-71.072	19
+Qandala	Bari, Somalia	11.472	49.873	19	Q1668870	Candala
+Alamo	Texas, United States	26.184	-98.123	19	Q981989	Swallow
+Capanema	Paraná, Brazil	-25.672	-53.809	19
+Carlisle	Pennsylvania, United States	40.201	-77.189	19	Q1010228
+Caiapônia	Goiás, Brazil	-16.957	-51.81	19	Q22046941
+Fairwood	Washington, United States	47.448	-122.157	19	Q1515735	Cascade-Fairwood
+Sedeh Lanjan	Isfahan, Iran	32.379	51.316	19	Q81028	سده لنجان|سده
+Camp Springs	Maryland, United States	38.804	-76.907	19	Q753851
+José Cardel	Veracruz, Mexico	19.368	-96.37	19		Cardel
+Castaic	California, United States	34.489	-118.623	19	Q3242084	Castac
+Melville	New York, United States	40.793	-73.415	19	Q3101080	Sweet Hollow
+Cabaceiras do Paraguaçu	Bahia, Brazil	-12.536	-39.191	19		Cabeceiras do Paraguaçu
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632	下木造
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565	Գավառ
+Capitol Riverfront	of Columbia, United States	38.878	-77.003	19
+Changloon	Kedah, Malaysia	6.434	100.431	19	Q4921700	Canglun
+Capoeiras	Pernambuco, Brazil	-8.735	-36.627	19	Q22023909	Capoeira
+Casa de Oro-Mount Helix	California, United States	32.764	-116.969	19	Q1046519
+Calella	Catalonia, Spain	41.614	2.654	19	Q24002268	Callella
+Cariús	Ceará, Brazil	-6.537	-39.497	19		Carios
+Cantá	Roraima, Brazil	2.61	-60.597	19
+Casavatore	Campania, Italy	40.899	14.277	19	Q30023994
+Calafat	Dolj, Romania	43.991	22.933	19	Q16898253
+Carlos Chagas	Minas Gerais, Brazil	-17.703	-40.766	19	Q22047486
+Catamayo	Loja, Ecuador	-3.987	-79.358	19	Q15207968
+Carvin	Hauts-de-France, France	50.492	2.958	19	Q243566
+Castiglione delle Stiviere	Lombardy, Italy	45.39	10.486	19	Q30024361
+Cafarnaum	Bahia, Brazil	-11.694	-41.468	19	Q22046896	Capernaúm
+Cayey	Puerto Rico	18.112	-66.166	18	Q2020924
+Cafelândia	Paraná, Brazil	-24.618	-53.32	18
+Khali Kachigam	Dadra and Nagar Haveli and Daman and Diu, India	20.383	72.867	18		Calicaxigão
+Casamassima	Apulia, Italy	40.957	16.921	18	Q30023966	Cassamassima
+Carrigaline	Munster, Ireland	51.812	-8.399	18	Q1756344	Carraig Uí Leighin
+Cameron Park	California, United States	38.669	-120.987	18	Q1028791
+Zacoalco de Torres	Jalisco, Mexico	20.226	-103.57	18	Q20295068	Capilla del Cerrito
+Campo do Brito	Sergipe, Brazil	-10.733	-37.493	18	Q22047105
+Gämi	Ahal, Turkmenistan	37.907	58.47	18	Q5625912	Гями
+Campos Belos	Goiás, Brazil	-13.037	-46.772	18	Q22067230	Campos Bellos
+Carquefou	Pays de la Loire, France	47.297	-1.492	18	Q540940
+Fatehgarh Churian	Punjab, India	31.864	74.957	18	Q1524046	ফতেহগড় চুরিয়ান
+Carmelo	Colonia, Uruguay	-34	-58.284	18	Q1043575
+Carnide	Lisbon, Portugal	38.767	-9.183	18
+Camocim de São Félix	Pernambuco, Brazil	-8.359	-35.762	18	Q22023678	Camocituba
+Campina Verde	Minas Gerais, Brazil	-19.538	-49.488	18	Q22047081
+Castelnau-le-Lez	Occitanie, France	43.636	3.901	18	Q474555	Castelnau|Castèlnòu de Les
+Carmópolis de Minas	Minas Gerais, Brazil	-20.541	-44.635	18
+Capalaba	Queensland, Australia	-27.543	153.203	18	Q5034501
+Carlos A. Carrillo	Veracruz, Mexico	18.375	-95.754	18	Q20256568
+Cartagena	Valparaiso, Chile	-33.554	-71.608	18	Q23660549	Cartajena
+Cary	Illinois, United States	42.212	-88.238	18	Q2282347	Carey Station
+Callosa de Segura	Valencia, Spain	38.125	-0.878	18	Q24008529
+Cartaya	Andalusia, Spain	37.281	-7.151	18	Q23986716
+Kleinmachnow	Brandenburg, Germany	52.408	13.225	18	Q32065965
+Capistrano	Ceará, Brazil	-4.47	-38.901	18
+Kasterlee	Flanders, Belgium	51.241	4.967	18	Q21767175	Casterle
+Cairu	Bahia, Brazil	-13.487	-39.044	18		Cayru
+Carmo	Rio de Janeiro, Brazil	-21.934	-42.609	18	Q22047488
+Liulin	Gansu, China	34.59	103.504	18		柳林|柳林镇
+Calverton	Maryland, United States	39.058	-76.936	18	Q754233
+El Carmen de Chucurí	Santander Department, Colombia	6.697	-73.511	18	Q23730123	Carmen
+Cariré	Ceará, Brazil	-3.951	-40.473	18	Q22024013
+Candelaria	Toa Baja, Puerto Rico	18.404	-66.209	18	Q34789640
+Yondó	Antioquia, Colombia	7.006	-73.91	18	Q23680925	Casabe
+Gameleira	Pernambuco, Brazil	-8.584	-35.387	18	Q22020385	Camelleira
+Carigara	Eastern Visayas, Philippines	11.298	124.679	17	Q212969
+Kalmthout	Flanders, Belgium	51.384	4.476	17	Q21767145	Calmpthout
+Calangute	Goa, India	15.544	73.755	17	Q861976
+Delcevo	Delchevo, North Macedonia	41.967	22.769	17	Q157738	Carevo Selo
+Chhala	Gujarat, India	23.308	72.774	17	Q2757294	છાલા (તા. ગાંધીનગર)
+Castelfranco Emilia	Emilia-Romagna, Italy	44.594	11.05	17	Q30024179	Castelfranco d'Emilia|Castelfranco dell'Emilia
+Calceta	Manabí, Ecuador	-0.846	-80.164	17	Q5018764
+Calne	England, United Kingdom	51.439	-2.006	17	Q1235307
+Canby	Oregon, United States	45.263	-122.693	17	Q2005284
+Cassano d'Adda	Lombardy, Italy	45.526	9.515	17	Q30024043
+Casa Blanca	Puebla, Mexico	19.042	-98.119	17	Q20229170
+Cambundi	Malanje, Angola	-10.895	17.764	17
+Cambundi	Malanje, Angola	-7.469	17.038	17
+Cambundi Catembo	Malanje, Angola	-10.075	17.551	17	Q1621393
+Carnaubal	Ceará, Brazil	-4.167	-40.943	17		Carnauba
+Cacimba de Dentro	Paraíba, Brazil	-6.642	-35.79	17	Q22027905	Cacimbo de Dentro
+Cássia	Minas Gerais, Brazil	-20.583	-46.922	17	Q22047556
+Castilleja de la Cuesta	Andalusia, Spain	37.386	-6.053	17	Q24014381	Castilleja
+Veracruz	Panamá Oeste Province, Panama	8.893	-79.623	17~	Q33511607	Camerón|Camarón
+Belo Campo	Bahia, Brazil	-15.038	-41.26	17		Campos Bellos
+Caconde	São Paulo, Brazil	-21.529	-46.644	17	Q22081058
+Svalyava	Zakarpattia, Ukraine	48.547	22.987	17	Q146551	Swalawa
+Bicholim	Goa, India	15.593	73.946	17	Q796819	Cassabé de Bicholim
+Carmópolis	Sergipe, Brazil	-10.648	-36.989	17
+Katsuura	Chiba, Japan	35.146	140.315	17	Q696418	カツウラ
+Caldes de Montbui	Catalonia, Spain	41.633	2.167	17	Q24002258	Caldes de Montbuy
+Cariamanga	Loja, Ecuador	-4.328	-79.556	17	Q54884	Calvas
+Cafayate	Salta, Argentina	-26.073	-65.978	17	Q1025501	Cafayete
+Caledon	Western Cape, South Africa	-34.23	19.427	17	Q777884
+Cabeceiras de Basto	Braga, Portugal	41.514	-7.989	17	Q49363569
+Alvarães	Amazonas, Brazil	-3.221	-64.804	17	Q22055694	Caissara
+Barrington	Rhode Island, United States	41.741	-71.309	17	Q641871	Swansey
+Cafelândia	São Paulo, Brazil	-21.802	-49.61	17	Q22046905
+Camoapa	Boaco Department, Nicaragua	12.384	-85.513	17	Q31530163	Camaopa
+Swift Current	Saskatchewan, Canada	50.283	-107.801	17	Q619937
+Cardedeu	Catalonia, Spain	41.64	2.357	17	Q24002465
+Cacahoatán	Chiapas, Mexico	14.994	-92.166	17	Q20254830	Cacahuatán
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Catabathmus Magna
+Cabayangan	Davao Region, Philippines	7.407	125.733	17	Q31523219
+Swansea	Massachusetts, United States	41.748	-71.19	17	Q2302325	Swansey Village|Swansey|Swanzea
+Camaná	Arequipa, Peru	-16.624	-72.711	16	Q1028011
+Cajari	Maranhão, Brazil	-3.321	-45.011	16
+Cañon City	Colorado, United States	38.441	-105.242	16	Q1003240	Canyon City
+Zvenigorod	Moscow Oblast, Russia	55.734	36.859	16	Q136834	Swenigorod
+Klosterneuburg	Lower Austria, Austria	48.305	16.325	16	Q21879575	Klosterneuberg
+Caridade	Ceará, Brazil	-4.232	-39.193	16
+Caronno Pertusella	Lombardy, Italy	45.598	9.046	16	Q30023799
+San Pedro Carchá	Alta Verapaz, Guatemala	15.477	-90.311	16	Q25175851	Carchá
+Calhoun	Georgia, United States	34.503	-84.951	16	Q1022996
+Kloten	Zurich, Switzerland	47.452	8.585	16	Q49356500
+Cattolica	Emilia-Romagna, Italy	43.962	12.736	16
+Brunswick	Georgia, United States	31.15	-81.491	16	Q994144	Carrs Field
+Caldera	Atacama, Chile	-27.068	-70.819	16	Q23660218
+Svatove	Luhansk, Ukraine	49.409	38.155	16	Q2414524	Swatowo|Swatowe
+San Vicente	Central Luzon, Philippines	15.292	120.655	16	Q31508678	Caluis
+Calatagan	Calabarzon, Philippines	13.832	120.632	16	Q59279	Calalagan
+Canudos	Bahia, Brazil	-9.897	-39.026	16
+Cage Mazumbo	Bengo, Angola	-8.3	14.345	16		Caje|Cage
+San Juan de Flores	Francisco Morazán Department, Honduras	14.267	-87.033	16	Q25268907	Cantarranas|Cantaranas
+Castel Maggiore	Emilia-Romagna, Italy	44.577	11.361	16	Q30024125
+Cajueiro	Alagoas, Brazil	-9.397	-36.154	16
+Canovelles	Catalonia, Spain	41.617	2.283	16	Q5962158	Canovellas
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Çaçan-Yurt
+Candiac	Quebec, Canada	45.383	-73.516	16	Q142076
+Campanha	Minas Gerais, Brazil	-21.836	-45.401	16	Q22047070
+Shan Chaung	Yangon, Myanmar	16.86	96.09	16		ရှမ်းချောင်း
+Parole	Maryland, United States	38.981	-76.545	16	Q749977	Camp Parole
+Carmen de Areco	Buenos Aires, Argentina	-34.377	-59.823	16	Q858650
+Carmarthen	Wales, United Kingdom	51.856	-4.305	16	Q835835	Caerfyrddin|Caermarthen
+Canutama	Amazonas, Brazil	-6.534	-64.383	16	Q22056096
+Swanscombe	England, United Kingdom	51.447	0.31	16	Q1083051
+Cala	Eastern Cape, South Africa	-31.524	27.695	16
+Canteleu	Normandy, France	49.441	1.025	16	Q744205
+Orizona	Goiás, Brazil	-17.031	-48.296	16	Q22038703	Campo Formosa
+Świdwin	West Pomerania, Poland	53.775	15.777	16	Q387406	Swibowina
+Campinápolis	Mato Grosso, Brazil	-14.541	-52.795	16
+Carterton	England, United Kingdom	51.759	-1.594	16	Q2462636
+Klingenstein	Baden-Wurttemberg, Germany	48.418	9.908	16
+Candelaria	Atlántico, Colombia	10.459	-74.88	16	Q23695855
+Carcarañá	Santa Fe, Argentina	-32.857	-61.151	16	Q3658334
+Calumpang	National Capital Region, Philippines	14.623	121.09	16	Q5024112	Calumbang
+Canapi	Alagoas, Brazil	-9.117	-37.602	16		Carapi
+Çat	Erzurum, Turkey	39.614	40.978	16	Q272652
+Çağlayancerit	Kahramanmaraş, Turkey	37.745	37.286	16	Q272745	Çağlıyan Çerit
+Carlet	Valencia, Spain	39.227	-0.521	16	Q24017194
+Campo Grande	Lisbon, Portugal	38.755	-9.167	16
+Çaşgyn	Mary, Turkmenistan	37.797	61.549	15	Q17070452	Çaşkent
+Cárdenas	San Luis Potosí, Mexico	22.001	-99.642	15	Q20275246
+Carrières-sous-Poissy	Île-de-France, France	48.95	2.041	15		Carrières|Carrieres sur Poissy
+Kestel	Antalya, Turkey	36.509	32.083	15		Çamyolu
+Capua	Campania, Italy	41.105	14.213	15	Q30023700	Capoue
+Jamestown	North Dakota, United States	46.911	-98.708	15	Q1052658	Camp Thomas|Camp Sykes
+Carate Brianza	Lombardy, Italy	45.676	9.237	15	Q30023716	Carate
+Carugate	Lombardy, Italy	45.55	9.34	15	Q30023864
+Fukawa	Ibaraki, Japan	35.85	140.15	15		布川
+Cambridge	Waikato Region, New Zealand	-37.878	175.44	15	Q1028261
+Catriel	Rio Negro, Argentina	-37.876	-67.795	15	Q3663629
+Čakovec	Međimurje, Croatia	46.384	16.434	15	Q167839
+Cambuci	Rio de Janeiro, Brazil	-21.575	-41.911	15	Q22047054	Cambucy
+Capela	Alagoas, Brazil	-9.408	-36.074	15	Q22023842
+Cajueiro	Limoeiro de Anadia, Alagoas, Brazil	-9.709	-36.448	15	Q22023546	Caldeirão
+Campo de Criptana	Castille-La Mancha, Spain	39.405	-3.125	15	Q24011808
+Caconda	Huíla, Angola	-13.736	15.062	15	Q21415181
+Cacongo	Cabinda, Angola	-5.239	12.144	15
+Calonamba	Huíla, Angola	-13.774	15.091	15
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	Caghcaṟān|Cakhcaṟān
+Fatehgarh	Uttar Pradesh, India	27.364	79.631	15	Q1023671	ফতেহগড়|फतेहगढ|ఫతేగఢ్
+Sidhpura	Uttar Pradesh, India	27.633	78.869	15	Q2733455	سدھپورا
+Calapor	Goa, India	15.465	73.847	14
+Canacona	Karnataka, India	14.996	74.051	12	Q5029212
+Captainganj	Uttar Pradesh, India	26.926	83.713	12	Q2544447
+Cavelossim	Goa, India	15.173	73.942	12	Q5054993	Caveloesim
+Ganjam	Odisha, India	19.387	85.051	12	Q12422937	Canjam
+Chhachhrauli	Haryana, India	30.245	77.36	11	Q885359	ছাছরাউলি
+Candolim	Goa, India	15.518	73.763	9.2	Q858424
+Swamimalai	Tamil Nadu, India	10.957	79.329	7.3	Q771388
+Swroop Nagar	Madhya Pradesh, India	23.827	77.942	7.3
+Surankot	Jammu and Kashmir, India	33.627	74.275	6.7		سُورنکوٹ
+Fatehpur Chaurasi	Uttar Pradesh, India	26.789	80.265	5.9	Q1524332	फतेहपुर चौरासी
+Campbell Bay	Andaman and Nicobar, India	7.008	93.894	5.7
+Carapur	Goa, India	15.566	73.987	5.6	Q861379
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166	Cassabé-de-Pernem
+Candola	Goa, India	15.521	73.964	5.4

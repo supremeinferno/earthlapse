@@ -1,0 +1,277 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Rawalpindi	Punjab, Pakistan	33.597	73.048	3358	Q93230	ਰਾਵਲਪਿੰਡੀ
+Mogadishu	Banaadir, Somalia	2.037	45.344	2587	Q2449	Xamar
+Rajkot	Gujarat, India	22.292	70.793	1391	Q11854	ராஜ்கோட்|രാജ്കോട്|ରାଜକୋଟ|রাজকোট|રાજકોટ|राजकोट|ರಾಜಕೋಟ್|ਰਾਜਕੋਟ|రాజ్ కోట్
+Ranchi	Jharkhand, India	23.343	85.309	1120	Q174461	राँची|ராஞ்சி|রাঁচি|ରାଞ୍ଚି|రాంచీ|ರಾಂಚಿ|રાંચી|रांची|ਰਾਂਚੀ
+Raipur	Chhattisgarh, India	21.233	81.633	1027	Q372773	रायपुर|রায়পুর|રાયપુર|ರಾಯ್ಪುರ್|रायपूर|ରାୟପୁର|ਰਾਇਪੁਰ|ராய்ப்பூர்|రాయ్‌పుర్
+Marrakesh	Marrakesh-Safi, Morocco	31.634	-8	996	Q101625	ⴰⵎⵓⵔⴰⴽⵓⵛ
+Rajshahi	Rajshahi Division, Bangladesh	24.374	88.601	764	Q322155	রাজশাহী
+Meknes	Fes-Meknes, Morocco	33.894	-5.547	568	Q178663	ⴰⵎⴽⵏⴰⵙ
+Qui Nhon	Gia Lai, Vietnam	13.776	109.224	519	Q36081	歸仁市
+Saharanpur	Uttar Pradesh, India	29.968	77.545	485	Q242895	सहारनपुर|સહરાનપુર|'ಸಹಾರಣ್ ಪುರ್'|सहारनपूर|ସହାରନପୁର|ਸਹਾਰਨਪੁਰ|సహారన్పూర్
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274	Xa Vung Tau
+Ramagundam	Peddapalli, Telangana, India	18.801	79.452	452	Q1780338	రామగుండం|রামাগুন্ডাম|રામાગુંડામ|रामगुंडम|ರಾಮಗುಂಡಮ್|ରାମଗୁଣ୍ଡମ|ராமகுண்டம்
+Xalapa	Veracruz, Mexico	19.531	-96.916	425	Q221051
+Rajpur Sonarpur	West Bengal, India	22.438	88.432	424	Q261988	রাজপুর সোনারপুর|राजपुर सोनारपुर|ராஜ்பூர் சோனார்பூர்
+Rajahmundry	Andhra Pradesh, India	17.005	81.778	376	Q1639492	రాజమహేంద్రవరం|ராஜமுந்திரி|രാജമന്ദ്രി|রাজামুন্দ্রি|રાજમુન્ડ્રી|राजमुंदरी|ರಾಜಮಂಡ್ರಿ|राजमहेंद्री|ରାଜମହେନ୍ଦ୍ରୀ|ਰਾਜਮੁੰਦਰੀ
+Wad Medani	Al Jazirah, Sudan	14.401	33.52	333	Q852528	ود مدني
+Kochi	Japan	33.55	133.533	332	Q200251	高知市|高知
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	సహజనపూర్
+Rampur	Uttar Pradesh, India	28.81	79.027	296	Q1487593	রামপুর|રામપુર|रामपुर|ರಾಂಪುರ್|रामपुर जिल्हा|ରାମପୁର|ராம்பூர்|రాంపూర్
+Chapecó	Santa Catarina, Brazil	-27.096	-52.618	283	Q817387	Xapecó
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	রাউরকেলা|राउरकेला|ରାଉରକେଲା|ராவுர்கேலா
+Ratlam	Madhya Pradesh, India	23.33	75.04	265	Q652376	রৎলাম
+Ranipet	Tamil Nadu, India	12.925	79.333	264	Q1421308	राणीपेट|ରାଣୀପେଟ|రాణిపేట|राणिप्पेट्ट
+Ramagundam	Peddapalli, Telangana, India	18.755	79.474	243	Q1780338	ରାମଗୁଣ୍ଡମ|ராமகுண்டம்|రామగుండం|রামাগুন্ডাম|રામાગુંડામ|रामगुंडम|ರಾಮಗುಂಡಮ್
+Raichur	Karnataka, India	16.205	77.356	234	Q916838	रायचूर|ராய்ச்சூர்|রায়চুর|રાયચૂર|ರಾಯಚೂರ|ରାଇଚୁର|ਰਾਏਚੂਰ|రాయచూర్
+Phan Thiết	Lam Dong, Vietnam	10.929	108.102	229	Q136721539	Xa Phan Thiet
+Chang-hua	Taiwan	24.073	120.563	227	Q195215	彰化
+Biskra	Algeria	34.85	5.728	205	Q312759	بسكرة
+Kaiyuan	Yunnan, China	23.698	103.304	198	Q1359454	开远
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	रायबरेली|রায়বেরেলি|ରାଏ ବରେଲି|ರಾಯ್ಬರೇಲಿ|રાયબરેલી|రాయ్‌బరేలీ|ਰਾਏਬਰੇਲੀ
+Nala Sopara	Maharashtra, India	19.416	72.801	185	Q12435629	நள சோப்ரா
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879	ศรีราชา
+Khanaqin	Diyala, Iraq	34.348	45.391	175	Q1004283	Xaneqîn
+Raiganj	West Bengal, India	25.613	88.124	170	Q2304045	రాయ్గంజ్|রায়গঞ্জ|રાયગંજ|रायगंज|ରାଇଗଞ୍ଜ|ராய்காஞ்ச்
+Hirosaki	Aomori, Japan	40.593	140.472	169	Q194087	弘前市|弘前
+Moratuwa	Western Province, Sri Lanka	6.773	79.882	168	Q867213	මොරටුව
+Rajnandgaon	Chhattisgarh, India	21.097	81.029	163	Q1949009	রাজনন্দগাঁও|રાજનાંદગાંવ|राजनांदगाँव|ರಾಜನಾಂದ್ಗಾಂವ್|राजनांदगांव|ରାଜନନ୍ଦଗାଓଁ|ராஜ்நந்தகாவுன்|రాజ్ నంద్ గావ్
+Robertsonpet	Karnataka, India	12.956	78.275	162	Q2557879	ರಾಬರ್ಟ್ಸನ್ ಪೇಟೆ|ராபர்ட்சன்பேட்டை
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422	সহর্সা|સહરસા|सहरसा|सहर्सा|సహర్సా|ಸಹರ್ಸಾ
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471	ودیشا
+Xai-Xai	Gaza Province, Mozambique	-25.052	33.644	154	Q318299
+Kariya	Aichi, Japan	34.983	136.983	154	Q389515	刈谷市|刈谷
+Raigarh	Chhattisgarh, India	21.898	83.397	150	Q1922254	রায়গড়|રાયગઢ|रायगढ़|रायगढ|ରାୟଗଢ|ರಾಯ್ಗಢ್|ராய்கர்|రాయఘర్
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044	永安|永安镇
+Raniganj	West Bengal, India	23.616	87.131	131	Q2287252	রাণীগঞ্জ|रानीगंज|ராணிகஞ்ச்|రాణిగంజ్
+Rajapalayam	Tamil Nadu, India	9.453	77.553	130	Q2237707	राजपालयम|ରାଜାପାଲାୟମ|രാജപാളയം|రాజపాలయం
+Pforzheim	Baden-Wurttemberg, Germany	48.884	8.699	119	Q3046
+Basti	Uttar Pradesh, India	26.788	82.716	115	Q2574579	بستی، اترپردیش
+Jaén	Andalusia, Spain	37.769	-3.79	113	Q15681	Xaén
+Kazo	Saitama, Japan	36.117	139.6	113	Q851680	加須市|加須
+Ranebennur	Karnataka, India	14.622	75.63	106	Q2737504	রাণীবেন্নুর|राणेबेन्नूर|ರಾಣೇಬೆನ್ನೂರು|ରାନିବେନ୍ନୁର|ரானேபென்னூர்
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	新城
+Raja Jang	Punjab, Pakistan	31.221	74.255	100	Q7285457	ਰਾਜਾ ਜੰਗ
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Шяуляй
+Nawada	Bihar, India	24.887	85.544	98	Q1929549	নওয়াদা
+Closepet	Karnataka, India	12.722	77.281	95	Q13371953	രാമനഗരം|रामनगर|রামনগর|રામનગર|ರಾಮನಗರ|ରାମାନଗରମ|ਰਾਮਨਗਰ|ராம்நகர்|రామనగర
+Kalaw	Shan State, Myanmar	20.635	96.565	93	Q6351676	ကလောမြို့
+Rajpura	Punjab, India	30.479	76.593	92	Q2546585	ਰਾਜਪੁਰਾ|राजपुरा|রাজপুরা|રાજપુરા|ರಾಜ್ಪುರಾ|ରାଜପୁରା|ராஜ்புரா|రాజ్పుర
+Rayachoti	Andhra Pradesh, India	14.057	78.751	91	Q2349951	రాయచోటి|রায়চোটি|રાયાચોટી|रायचोटी|ರಾಯಚೌಟಿ|रायाचोटी|ରାୟାଚୋଟି|ਰਾਯਾਚੋਟੀ|ராயக்கோடி
+Ramgarh Cantonment	Jharkhand, India	23.63	85.522	89	Q1026876	రాంగఢ్ కంటోన్మెంట్|रामगढ़ छावनी|ராம்கர் பாசறை
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	ସଙ୍ଗରୁର
+Batticaloa	Eastern Province, Sri Lanka	7.71	81.692	87	Q810963	මඩකලපුව නගරය|මඩකලපුව
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	盈江
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	เคนินโก
+Rayagada	Odisha, India	19.171	83.414	71	Q2352184	রায়গড়া|રાયગઢા|रायगड़ा|ರಾಯಗಡ|ରାୟଗଡ଼|రాయగడ
+Ranaghat	West Bengal, India	23.176	88.567	71	Q2036954	রাণাঘাট|રાણાઘાટ|राणाघाट|ରାଣାଘାଟ|ராநக்ஹ்அட்
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521	بسو کلیان
+Shajapur	Madhya Pradesh, India	23.426	76.278	69	Q2349914	సహజపూర్
+Bogale	Ayeyarwady, Myanmar	16.294	95.397	69	Q3358197	ဘိုကလေးမြို့
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370	بسمتھ
+Bisalpur	Uttar Pradesh, India	28.293	79.805	68	Q858297	بسالپور
+Rajsamand	Rajasthan, India	25.071	73.88	68	Q2440875	রাজসমন্দ|રાજસમન્દ|राजसमन्द|ರಾಜ್ಸಾಮಂದ್|राजसमंद|ରାଜସମନ୍ଦ|ராஜசமண்ட்|రాజ్సమంద్
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160
+Sangamner	Maharashtra, India	19.568	74.212	67	Q2466083	সঙ্গমনের|ସଙ୍ଗମନେର
+Ramanathapuram	Tamil Nadu, India	9.372	78.831	65	Q775255	રામનાથપુરમ|रामनाथपुरम|ରାମନାଥପୁରମ|रामनाथपुरम्|രാമനാഥപുരം|రామనాథపురం|রামনাথপুরাম|रामानाथपुरम|ರಾಮನಾಥಪುರಂ
+Raghogarh-Vijaypur	Madhya Pradesh, India	24.443	77.198	64	Q583739	राघोगढ़|ରାଘୋଗଡ଼-ବିଜୟପୁର
+Rayadurg	Andhra Pradesh, India	14.7	76.852	62	Q13008117	रायदुर्ग|ਰਾਏਦੁਰਗ|రాయదుర్గం
+Rath	Uttar Pradesh, India	25.595	79.567	62	Q3930467	ராத்|రాత్|রাথ|राठ|ರಾತ್
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953	સહસવાન|सहसवान|ಸಹಸ್ವಾನ್|సహస్వాన్
+Mikhaylovsk	Stavropol Kray, Russia	45.131	42.027	59	Q159112	Шпаковское
+Rajgarh	Churu, Rajasthan, India	28.642	75.386	59	Q3813160	ਰਾਜਗੜ੍ਹ|ରାଜଗଡ଼|রাজগড় (চুরু)|राजगढ़
+Pflugerville	Texas, United States	30.439	-97.62	57	Q772596
+Xam Nua	Houaphan, Laos	20.416	104.045	57	Q14842846	Xam Neua
+Raxaul	Bihar, India	26.98	84.851	56	Q2087576	ରାଜାଉଲ ବଜାର
+Rajampet	Andhra Pradesh, India	14.195	79.159	54	Q11102384	രാജാംപേട്ട്|রাজামপেট|રાજમપેટ|ರಾಜಂಪೇಟ್|राजमपेट|ରାଜାମପେଟ|ராஜம்பேட்|రాజంపేట
+Rampur Hat	West Bengal, India	24.177	87.783	53	Q2120473	রামপুরহাট|રામપુરહટ|रामपुरहाट|ರಾಂಪುರ್ಹಾತ್|ରାମପୁରହାଟ|ராமபுர்ஹாட்|రాంపుర్హట్
+Dabhel	Dadra and Nagar Haveli and Daman and Diu, India	20.41	72.883	53	Q5207473	ڈابھیل
+Biswan	Uttar Pradesh, India	27.496	80.996	53	Q858291	بسواں
+Ramnagar	Uttarakhand, India	29.392	79.128	51	Q2669058	रामनगर|রামনগর|રામનગર|రాంనగర్|ராம்நகர் வட்டம்|ರಾಮ್ನಗರ|ରାମନଗର
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	ରାସିପୁରମ|రాసిపురం|রাশিপুরাম|रासीपुरम|ರಾಸಿಪುರಂ
+Dancheng	Henan, China	33.644	115.182	50	Q11081988	新城
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589	合德
+Huaiyuan Chengguanzhen	Anhui, China	32.959	117.166	50	Q10929441	怀远城关镇
+Ikeda	Osaka, Japan	34.822	135.43	50	Q49354360	池田|池田市
+Jianguang	Jiangxi, China	28.194	115.784	50	Q49355473	丰城市|丰城
+Kageleke	Xinjiang, China	37.301	79.601	50		喀格勒克
+Koshi	Kumamoto, Japan	32.893	130.776	50~		合志
+Moriya	Ibaraki, Japan	35.933	140	50	Q11450116	守谷市|守谷
+Nara-shi	Nara, Japan	34.685	135.805	50	Q49295303	奈良市|奈良
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	रास अल खैमाह
+Sagamihara	Kanagawa, Japan	35.567	139.242	50		相模原
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50		ศรีมหาโพธิ
+Tokushima	Japan	34.067	134.567	50	Q49295344	トクシマ|トクシマシ
+Trảng Bom	Dong Nai, Vietnam	10.954	107.006	50		Xã Trảng Bôm
+T’aet’an-ŭp	South Hwanghae, North Korea	38.088	125.298	50		태탄|태탄읍
+Xanxerê	Santa Catarina, Brazil	-26.877	-52.404	50	Q22031130	Xaneré
+Xinye	Henan, China	32.529	112.365	50	Q11133194	新野
+Xinzhou	Hainan, China	19.714	109.311	50	Q11082391	新州|新州镇
+Xuan Loc	Dong Nai, Vietnam	10.933	107.233	50		Xa Xuan Loc
+T’aebaek	Gangwon-do, South Korea	37.176	128.989	49	Q42150	태백
+Ramnagar	Bihar, India	27.164	84.323	48	Q2228976	रामनगर|ରାମ୍ନଗର
+Xánthi	East Macedonia and Thrace, Greece	41.135	24.888	48	Q210296	Xanthē
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Xauen
+Nawanshahr	Punjab, India	31.125	76.116	46	Q2301731	নওয়ানশাহর
+Ranavav	Gujarat, India	21.687	69.745	46	Q2570700	রানাভব|રાણાવાવ|राणावाव|ରାଣାଭାବ
+Rampura Phul	Bathinda, Punjab, India	30.256	75.241	46	Q2545513	রামপুরা ফুল|રામપુરા ફુલ|रामपुरा फूल|ರಾಂಪುರ ಫೂಲ್|ରାମପୁରା ଫୁଲ|ਰਾਮਪੁਰਾ ਫੂਲ|ராம்புறா பிஹுல்|రాంపుర పూల్
+Rameswaram	Tamil Nadu, India	9.289	79.313	45	Q1435144	രാമേശ്വരം|రామేశ్వరము|रामेश्वरम शहर|રામેશ્વરમ|रामेश्वरम तीर्थ|ରାମେଶ୍ୱରମ|ರಾಮೇಶ್ವರಮ್|रामेश्वरम|রামেশ্বরম|രാമേശ്വരം രാമനാഥസ്വാമി ക്ഷേത്രം|ରାମେଶ୍ଵର|ਰਾਮੇਸ਼ਵਰਮ|రామేశ్వరం
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	ศรีสะเกษ
+Koesan	North Chungcheong, South Korea	36.811	127.795	44	Q50213	괴산|괴산군
+Shinshiro	Aichi, Japan	34.9	137.5	44	Q694923	新城市|新城
+Ramnagar	Varanasi, Uttar Pradesh, India	25.269	83.03	44	Q1749044	रामनगर|ராம்நகர்
+Raisen	Madhya Pradesh, India	23.33	77.781	44	Q2350113	রায়সেন|રાયસેન|रायसेन|ରାଇସେନ
+Ramachandrapuram	Andhra Pradesh, India	16.836	82.029	44	Q542856	రామచంద్రాపురం (బిహెచ్ఇఎల్) టౌన్షిప్
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	सॉजत
+Rajam	Andhra Pradesh, India	18.449	83.66	42	Q58871178	రాజాం|राजाम
+Diamond Harbour	West Bengal, India	22.193	88.19	42	Q1264213	ڈائمنڈ ہاربر
+Rajgir	Bihar, India	25.028	85.421	42	Q863683	রাজগির|રાજગીર|राजगीर|ରାଜଗିର|ਰਾਜਗੀਰ|ராஜகிரகம்|రాజగిరి|രാജ്ഗിർ
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	Ẋalxa-Marta
+Ramganj Mandi	Rajasthan, India	24.646	75.943	41	Q2718708	রামগঞ্জ মান্দি|રામગંજ મંડી|रामगंज मंडी|ರಾಮ್ ಗಂಜ್ ಮಂಡಿ|ରାମଗଞ୍ଜ ମଣ୍ଡି|ராம்கஞ் மாண்டி|రాంగంజ్
+Nowgong	Madhya Pradesh, India	25.061	79.441	41	Q2446450	নওগাঁও
+Sciacca	Sicily, Italy	37.507	13.084	41	Q432681	Xaca
+Chenshi	Chongqing, China	29.314	105.993	40		陈食|陈食镇
+Radhanpur	Gujarat, India	23.832	71.605	40	Q2068178	রাধনপুর|રાધનપુર|राधनपुर|ರಾಧಾನ್ಪುರ್|राधनपूर|ରାଧନପୁର|ਰਾਧਨਪੁਰ
+Revelganj	Bihar, India	25.79	84.636	39	Q2453460	রাভেলগঞ্জ
+Rahuri	Maharashtra, India	19.391	74.65	39	Q2544979	রাহুরি|રાહુરી|राहुरी|ରାହୁରି
+Rajula	Gujarat, India	21.039	71.443	38	Q2734999	राजुला|রাজুলা|રાજુલા|ರಾಜುಲಾ|ରାଜୁଲା|ਰਾਜੁਲਾ|రాజుల
+Rajakilpakkam	Tamil Nadu, India	12.919	80.17	38	Q7285664	রাজাকীলবক্কম
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	राबर्ट्स्गञ्ज|राबर्ट्सगंज|ರಾಬರ್ಟ್ಸ ಗಂಜ್|రాబర్ట్స్ గంజ్
+Rawatbhata	Rajasthan, India	24.93	75.592	38	Q2554975	রাউতভাটা|रावतभाटा|ରାୱାତଭାତା|ராவத்பாட்டா
+Ellenabad	Haryana, India	29.453	74.661	38	Q1524663	ऐलनाबाद
+Ratia	Haryana, India	29.69	75.577	37	Q2557870	রাতিয়া|રાતિયા|ராடியா|రాటియా
+Xalisco	Nayarit, Mexico	21.445	-104.9	36
+Det Udom	Ubon Ratchathani, Thailand	14.906	105.078	36	Q15310409	เดชอุดม
+Rajpipla	Gujarat, India	21.867	73.5	35	Q1816866	রাজপিপলা|રાજપીપલા|राजपीपला|ರಾಜ್ಪಿಪ್ಲಾ|राजपीपळा|ରାଜପିପ୍ଲା|ராஜ்பிப்லா|రాజ్పిప్ప్ల
+Xã Long Hải	Ho Chi Minh City (HCMC), Vietnam	10.387	107.239	35	Q2202392
+Rawatsar	Rajasthan, India	29.267	74.403	35	Q667224	રાવતસાર|रावतसर|ರಾವತ್ಸರ್|ରାୱତସାର|రావత్సర్|রাওয়াতসর
+Charqueadas	Rio Grande do Sul, Brazil	-29.955	-51.625	35	Q22046055	Xarqueda|Xarqueada
+Xangongo	Cunene, Angola	-16.744	14.975	35	Q1458892
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	राइरंगपुर|রায়রঙ্গপুর|ରାଇରଙ୍ଗପୁର|રાયરંગપુર|రాయిరంగ్పూర్
+Hirara	Okinawa, Japan	24.804	125.302	34	Q714329	Pїsara
+Rajakhera	Rajasthan, India	26.898	78.171	34	Q2718772	রাজখেরা|राजाखेड़ा|ରାଜାଖେରା
+Basavan Bagewadi	Karnataka, India	16.573	75.973	33	Q712019	بساونا باگیواڑی
+Shingu	Fukuoka, Japan	33.714	130.431	33	Q179185	新宮|新宮町
+Bisauli	Uttar Pradesh, India	28.308	78.937	32	Q862048	بسولی
+Xaxim	Santa Catarina, Brazil	-26.962	-52.535	32
+Rasra	Uttar Pradesh, India	25.858	83.855	32	Q2718120	রাসরা|રાસરા|ರಾಸ್ರ|ରାସ୍ରା|ராஷ்ரா
+Raiwind	Punjab, Pakistan	31.249	74.215	32	Q4688896	ਰਾਏਵਿੰਡ
+Rahatgarh	Madhya Pradesh, India	23.79	78.395	32	Q632752	রাহাতগড়|राहतगढ़|ରାହାତଗଡ଼
+Mengla	Yunnan, China	21.462	101.564	30		勐腊
+Ptolemaida	West Macedonia, Greece	40.515	21.679	30	Q573182	Πτολεμαΐδα
+Ramgarh	Sikar, Rajasthan, India	27.251	75.179	30	Q2119813	ରାମଗଡ଼|রামগড়|रामगढ़ शेखावाटी
+Rajgarh	Madhya Pradesh, India	24.008	76.733	30	Q2468221	રાજગઢ|राजगढ़|राजगढ|ରାଜଗଡ଼|ராஜ்கார்|రాజ్గఢ్
+Rajura	Maharashtra, India	19.779	79.365	30	Q2570708	రాజుర|রাজুরা|રાજુરા|राजुरा|ರಾಜುರಾ|ରାଜୁରା|ராஜுரா
+Raisinghnagar	Rajasthan, India	29.536	73.449	30	Q2551329	রায়সিংহনগর|રાયસિંગનગર|रायसिंह नगर|ರಾಯ್ಸಿಂಗ್ ನಗರ್|ରାଇସିଂହନଗର|ਰਾਏਸਿੰਘਨਗਰ
+Rajaori	Jammu and Kashmir, India	33.375	74.309	29	Q1949395	রাজৌরি|રાજૌરી|राजौरी|ରାଯୌରି|ਰਾਜੌਰੀ|ராஜவுரி|రాజౌరీ
+Xàtiva	Valencia, Spain	38.99	-0.519	29	Q23984886
+Basni	Rajasthan, India	27.172	73.645	29	Q712619	بسنی بیلیما
+Raikot	Punjab, India	30.65	75.6	29	Q2442782	রায়কোট|रायकोट|ରାଇକୋଟ|ਰਾਏਕੋਟ
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Xanne Sandanski
+Rapar	Gujarat, India	23.573	70.647	28	Q2724400	ராப்பர்|রাপার|રાપર|रापर|ರಾಪಾರ್|ରାପାର|రాపర్
+Ramanayyapeta	Andhra Pradesh, India	16.945	82.239	28	Q2229781	രാമനയ്യപ്പേട്ട|రమణయ్యపేట
+Javea	Valencia, Spain	38.783	0.167	28	Q851020	Xàbia
+Rangia	Assam, India	26.449	91.614	28	Q2475022	ରାଙ୍ଗିଅ|ராஞ்சியா
+Raipur	Uttarakhand, India	30.311	78.09	28	Q3929684	रायपुर
+Shingu	Wakayama, Japan	33.733	135.983	27	Q823526	新宮市|新宮
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577	સૉસર
+Rajaldesar	Rajasthan, India	28.028	74.474	27	Q931170	রাজালদেসার|राजलदेसर|ରାଜାଲଦେସର
+Raver	Maharashtra, India	21.248	76.035	27	Q2362462	রাভের|રાવેર|रावेर|ରାବେର|ராவேர்|రావేర్
+Rajgarh	Alwar, Rajasthan, India	27.237	76.622	27	Q3813222	রাজগড়|राजगढ़|ରାଜଗଡ଼
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	সঙ্গাধ
+Yong’an	Chongqing, China	30.353	107.513	26		永安|永安镇
+Haqqulobod	Namangan, Uzbekistan	40.917	72.117	26	Q2892693	Xaqqulobod
+Rampur Maniharan	Uttar Pradesh, India	29.806	77.453	26	Q2543456	रामपुर मनिहारान|ରାମପୁର ମାନିହାରନ
+Tianwei	Taiwan	23.893	120.524	26		田尾
+Si Satchanalai	Sukhothai, Thailand	17.517	99.76	26	Q13025272	ศรีสัชนาลัย
+Dakor	Gujarat, India	22.753	73.15	26	Q1192377	ڈاکور
+Pfungstadt	Hesse, Germany	49.806	8.603	25
+Panjim	Xinjiang, China	44.008	81.425	25		潘津
+Rajgurunagar	Maharashtra, India	18.867	73.9	25	Q2719101	রাজগুরুনগর|રાજગુરુનગર|राजगुरूनगर|ರಾಜ್ಗುರುನಗರ್|ராஜகுருநகர்|రాజ్ గురునగర్
+Rania	Haryana, India	29.525	74.837	25	Q2232515	রানিয়া|रानिया|ରାଣୀଆ
+Rampachodavaram	Andhra Pradesh, India	17.441	81.776	25	Q58658337	রাম্পাচোদাভরম|રામ્પાચોડાવરમ|रम्पचोड़वरम|ರಾಂಪಚೋದಾವರಮ್|ரம்பச்சோதவரம்
+Sahaspur	Uttar Pradesh, India	29.121	78.623	24	Q2717638	सहासपुर
+Gaoqiao	Chongqing, China	31.369	108.242	24	Q1493802	高桥|高桥镇
+Ikedacho	Tokushima, Japan	34.028	133.806	24	Q626473	池田町
+Ramtek	Maharashtra, India	21.396	79.327	23	Q2545077	రాంటెక్|রামটেক|રામટેક|रामटेक|ರಾಮ್ಟೆಕ್|ରାମଟେକ|ராம்டெக்
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	بسكال
+Ron	Karnataka, India	15.699	75.734	23	Q2624337	ரான்
+Pfaffenhofen an der Ilm	Bavaria, Germany	48.531	11.505	23	Q32222430
+Mu’er	Chongqing, China	29.806	106.644	23	Q31853074	木耳|木耳镇
+Raghunathpur	West Bengal, India	23.539	86.674	23	Q3929423	ରାଘୁନାଥପୁର
+Rajmahal	Jharkhand, India	25.053	87.83	23	Q2355927	রাজমহল|રાજમહલ|राजमहल|ರಾಜ್ಮಾಹಲ್|ராஜ்மஹல்|రాజ్యమహళ్
+Yongjia	Chongqing, China	29.572	106.001	22	Q11131387	永嘉|永嘉镇
+Rahata	Maharashtra, India	19.717	74.481	22	Q7283322	राहाता
+Sahawar	Uttar Pradesh, India	27.796	78.834	22	Q2717629	सहावर
+Bostanabad	East Azerbaijan, Iran	37.846	46.835	22	Q2717320	بستان آباد
+Xanten	North Rhine-Westphalia, Germany	51.659	6.453	22
+Rajpur	Madhya Pradesh, India	21.94	75.136	21	Q9298598	राजपुर|રાજપુર|রাজপুর|ರಾಜ್ಪುರ್|ராஜ்புர்|రాజ్ పూర్
+Nova Xavantina	Mato Grosso, Brazil	-14.664	-52.359	21		Xavantina
+Xincheng	Gansu, China	34.674	103.587	21		新城
+Basi	Fatehgarh Sahib, Punjab, India	30.689	76.401	20	Q708589	بسی پٹھاناں
+Thi Tran GJat GJo	Ho Chi Minh City (HCMC), Vietnam	10.491	107.27	20		Xã Phước Thọ
+Raya	Uttar Pradesh, India	27.556	77.79	20	Q1925374	राया
+Ranikhet	Uttarakhand, India	29.641	79.432	20	Q1923840	रानीखेत|রানীক্ষেত|રાણીખેત|ರಾಣಿಖೇತ್|ਰਾਣੀਖੇਤ|ராணிக்ஹ்ட்|రానిఖేట్
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Xanlar
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942
+Tatsuno	Nagano, Japan	35.984	137.997	19	Q1347504	辰野|辰野町
+Si Mahosot	Prachin Buri, Thailand	13.888	101.405	19		ศรีมโหสถ
+Ranipur	Uttar Pradesh, India	25.25	79.062	19	Q2231200	रानीपुर
+Rangapara	Assam, India	26.838	92.669	19	Q2732997	রাঙ্গাপাড়া
+Raybag	Karnataka, India	16.492	74.774	19	Q2340181	ராய்பக்|రాయ బాగ్|রায়বাগ|रायबाग|ರಾಯಬಾಗ್
+Rampura	Madhya Pradesh, India	24.467	75.44	18	Q1925431	রামপুরা|रामपुरा
+Naldurg	Maharashtra, India	17.817	76.282	18	Q2572967	नळदुर्ग
+Ramjibanpur	West Bengal, India	22.828	87.609	18	Q2016742	রামজীবনপুর|रामजीबनपुर
+Pfullingen	Baden-Wurttemberg, Germany	48.465	9.228	18	Q32223350
+Xapuri	Acre, Brazil	-10.652	-68.504	18	Q22057179	Xapury
+Long Diền	Ho Chi Minh City (HCMC), Vietnam	10.483	107.217	18		Xã Long Diền
+Rahimatpur	Maharashtra, India	17.592	74.2	18	Q2573077	রাহিমতপুর
+Rajgarh	Dhar, Madhya Pradesh, India	22.678	74.945	17	Q3813162	রাজগড়|राजगढ़
+Den Chai	Phrae, Thailand	17.984	100.052	17	Q28727709	เด่นชัย
+Ranpur	Gujarat, India	22.352	71.712	17	Q2770373	રાણપુર|राणपुर
+Tin Wan	Southern, Hong Kong	22.251	114.147	17		田湾
+Shpola	Cherkasy, Ukraine	49.013	31.393	17	Q145957	Шпола
+Changlong	Chongqing, China	30.306	107.413	17	Q13699667	高桥坝
+Muhe	Gansu, China	35.023	106.135	17		木河
+Xangri-lá	Rio Grande do Sul, Brazil	-29.801	-50.044	16
+Santa Ana Xalmimilulco	Puebla, Mexico	19.213	-98.382	16	Q20232783	Xalminilulco|Xalmimilulco
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ودالجوری
+Rahon	Punjab, India	31.053	76.119	16	Q2545885	ਰਾਹੋਂ|राहों|রাহোন
+Charqueada	São Paulo, Brazil	-22.51	-47.778	16	Q22046052	Xarqueada
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	રાયરાખોલ
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324	Xamir
+Dalkola	West Bengal, India	25.876	87.84	15	Q1193793	ڈالکھولا
+Rekhasim	Haifa, Israel	32.75	35.101	15	Q135485	רכסים
+Xalatlaco	México, Mexico	19.184	-99.414	15	Q20284103
+Rajasansi	Punjab, India	31.72	74.801	14	Q387676	রাজসানসি|राजासांसी|ਰਾਜਾਸਾਂਸੀ
+Rajnagar	Madhya Pradesh, India	24.889	79.912	14	Q1320706	রাজনগর|राजनगर
+Razole	Andhra Pradesh, India	16.476	81.839	14	Q3425896	రాజోలు|રાજોલુ|राज़ोल|ராஜோலு
+Rajim	Chhattisgarh, India	20.964	81.88	14	Q7286150	রাজিম|રાજિમ|राजिम|ರಾಜಿಮ್|ராஜிம்|రాజిం
+Rajapur	Uttar Pradesh, India	25.389	81.145	14	Q3630964	राजापुर चित्रकूट
+Ramkola	Uttar Pradesh, India	26.902	83.838	14	Q729633	रामकोला
+Rani	Rajasthan, India	25.35	73.309	14	Q1936774	रानी|রানি
+Iglas	Uttar Pradesh, India	27.711	77.94	14	Q1755803	ઈગ્લાસ
+Radaur	Haryana, India	30.027	77.152	14	Q2735019	रादौर|রাদাউর
+Ramnagar	Bara Banki, Uttar Pradesh, India	27.085	81.406	13	Q1748733	रामनगर बाराबंकी
+Ranirbazar	Tripura, India	23.835	91.366	13	Q733323	রাণীরবাজার|रानीरबाज़ार|ராணிர்பசார்
+Ranapur	Madhya Pradesh, India	22.647	74.521	12	Q2719656	রানাপুর|राणापुर
+Rambha	Odisha, India	19.517	85.1	12	Q3929858	রাম্ভা|रम्भा|ରମ୍ଭା
+Rajur	Maharashtra, India	20.111	78.893	12	Q2719488	রাজুর|राजुर|ராஜூர்
+Ramanujganj	Chhattisgarh, India	23.806	83.7	12	Q2561381	রামানুজগঞ্জ|रामानुजगंज
+Rampura	Uttar Pradesh, India	26.35	79.182	11	Q3929948	रामपुरा
+Bisenda Buzurg	Uttar Pradesh, India	25.404	80.619	11	Q859094	بساندا بزرگ
+Raha	Assam, India	26.233	92.517	11	Q7283287	राहा
+Rajapur	Maharashtra, India	16.657	73.517	11	Q963674	రాజాపూర్|রাজপুর|राजापूर|ராஜ்புர்|રાજાપુર|राजापुर|ರಾಜಾಪುರ್
+Raia	Goa, India	15.305	73.971	11	Q7283687	राय
+Naliya	Gujarat, India	23.261	68.827	11	Q6960925	నళియ
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	রাংপো|ராங்போ
+Pfutsero	Nagaland, India	25.57	94.298	10
+Ramamangalam	Kerala, India	9.933	76.5	10.0	Q7288856	രാമമംഗലം|राममंगलम|రామమంగళమ్
+Ramnagar	Jammu and Kashmir, India	32.807	75.311	8.2	Q3929900	रामनगर|ராம்நகர்
+Ramban	Jammu and Kashmir, India	33.243	75.235	7.3	Q2731777	রামবান|રામબાણ તહેસીલ|रामबन|ರಾಂಬನ್ ತೆಹಸೀಲ್|ਰਾਮਬਨ|ரம்பன் டெஹசில்|రాంబాన్ తెహసిల్
+Ray	Jharkhand, India	23.684	85.055	7.0	Q26780734	राय
+Radha Kund	Uttar Pradesh, India	27.524	77.491	6.4	Q2037248	রাধা কুণ্ড|राधाकुंड|రాధా కుండ్
+Ramdass	Punjab, India	31.967	74.909	6.4	Q2719367	রামদাস|रामदास|ਰਾਮਦਾਸ
+Rampur Bushahr	Himachal Pradesh, India	31.449	77.631	6.2	Q2566469	রামপুর|रामपुर|ରାମପୁର
+Ramapuram	Nandyal, Andhra Pradesh, India	15.287	77.867	6.0	Q1605050	రామాపురం|રામાપુરમ|रामापुरम
+Ramnagar	West Bengal, India	22.778	88.246	5.2	Q26792211	রামনগর

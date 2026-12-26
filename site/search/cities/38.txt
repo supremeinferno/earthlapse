@@ -1,0 +1,450 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	Feng-t’ien
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	Fu-shan-chen|Fuk Shan|Fut Shan
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	Fu-chou|Fu-chou-shih|Fuchau|Fuzcouh
+Ningbo	Zhejiang, China	29.878	121.549	3731	Q42780	نىڭبو شەھىرى
+Busan	South Korea	35.102	129.03	3285	Q16520	Fuzan|Fusan
+Kunshan	Jiangsu, China	31.378	120.954	2092	Q42773	昆山
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Fuyan|Fu-yang-shih
+Fukuoka	Japan	33.6	130.417	1612	Q26600
+Dazhou	Sichuan, China	31.211	107.463	1589	Q427488	达州市
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	Federal Territory of Kuala Lumpur
+Fushun	Liaoning, China	41.887	123.944	1401	Q75026	Fu-shan|Fu-shun-shih|Fu-shun-hsien
+Fes	Fes-Meknes, Morocco	34.033	-5	1192	Q80985	Fez
+Fuzhou	Jiangxi, China	27.96	116.333	1090	Q363391	Fuchow|Fu-chou|Fu-chou-shih|Fu-chow-fu
+Feicheng	Tai’an Shi, Shandong, China	36.249	116.766	968	Q1198379	Feychen|Fei-ch’eng-hsien
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	मैसूर|मैसूरु|મૈસૂર|மைசூர்|മൈസൂരു|ਮੈਸੂਰ
+Washington	of Columbia, United States	38.895	-77.036	690~	Q61	Federal Town|Federal City|Federal Capital
+Fuxin	Liaoning, China	42.016	121.659	689	Q34750	Fu-hsin
+Honcho	Chiba, Japan	35.701	139.986	645	Q271417	Furabeshi|Funabashi
+Feira de Santana	Bahia, Brazil	-12.267	-38.967	616	Q194343	Feira de Sant'Anna|Feira De Saint Anna
+Luancheng	Hebei, China	37.885	114.646	597	Q3622137	栾城
+Tucson	Arizona, United States	32.222	-110.926	543	Q18575	Fucson
+Lisbon	Portugal	38.725	-9.15	518	Q597	Felicitas Julia
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	मैंगलूर|ਮੈਂਗਲੋਰ/ਮੈਂਗਲੂਰ
+Pindi Bhattian	Punjab, Pakistan	31.898	73.273	493	Q7195018	پنڈی بھٹیاں
+Yan’an	Shaanxi, China	36.599	109.492	475	Q515388	Fu-shih|Fushi|Fu-shih-hsien
+Fukuyama	Hiroshima, Japan	34.483	133.367	469	Q661038
+Wafangdian	Liaoning, China	39.618	122.008	454	Q616048	Fu-hsien|Fu|Fuxian
+Fujisawa	Kanagawa, Japan	35.349	139.477	440	Q386661
+Ningde	Fujian, China	26.662	119.523	429	Q68919	نىڭدې شەھىرى
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	خوتەن شەھىرى|خوتەن
+Sejong	Sejong-si, South Korea	36.592	127.292	395	Q20929	世宗
+Fengshan	Takao, Taiwan	22.627	120.361	356	Q633500	Feng-shan-chieh|Feng-shan|Fung-sân-khî
+Man’gyŏngdae-ri	Pyongyang, North Korea	38.992	125.659	322	Q1142667	만경대리
+Miri	Sarawak, Malaysia	4.399	113.992	301	Q986803	美里
+Fergana	Uzbekistan	40.384	71.784	299	Q486329
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926	Fu-hsing-chen
+Darbhanga	Bihar, India	26.152	85.897	296	Q1136189	দ্বারভাঙা|দ্বারভাঙ্গা
+Fukushima	Japan	37.75	140.467	294	Q161176
+Hulan Ergi	Heilongjiang, China	47.204	123.633	265	Q34761	Fu-la-erh-chi|Fularki|Fu-erh-la-chi
+Reno	Nevada, United States	39.53	-119.814	264	Q49225	Fullers Crossing
+Fanling	North, Hong Kong	22.495	114.139	263	Q2192801	Fen-ling
+Fuchu	Tokyo, Japan	35.675	139.482	263	Q208818
+Fukui-shi	Fukui, Japan	36.064	136.223	262	Q201618
+San Fernando	Central Luzon, Philippines	15.034	120.684	251~	Q55740
+Fuji	Shizuoka, Japan	35.167	138.683	245	Q328613
+Matsumoto	Nagano, Japan	36.233	137.967	241	Q213324	Fukashi|Fukase
+Nacala	Nampula, Mozambique	-14.563	40.685	240	Q990080	Fernão Veloso
+Fuencarral	Madrid, Spain	40.5	-3.683	239	Q2059161
+San Fernando de Apure	Apure, Venezuela	7.89	-67.472	229	Q990764
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417	Fedhala|Fedalah
+Fuencarral-El Pardo	Madrid, Spain	40.498	-3.731	220	Q656196
+Passo Fundo	Rio Grande do Sul, Brazil	-28.263	-52.407	215	Q525647
+Panchkula	Haryana, India	30.695	76.85	211	Q882172	پنچکولہ
+San Felipe	Yaracuy, Venezuela	10.34	-68.743	206	Q965754
+Khuy	West Azerbaijan, Iran	38.55	44.952	199	Q605105	خوی
+Fengcheng	Liaoning, China	40.454	124.072	196	Q1362431	Fenghwangcheng|Feng-ch’eng-hsien|Feng-huang-ch’eng|Feng-ch’eng-chen
+Panvel	Maharashtra, India	18.989	73.11	195	Q297511	پنویل
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	মসুলিপত্তনম
+Humen	Guangdong, China	22.819	113.673	192	Q1637048	Fumunchai|Fumuntschai
+Fuenlabrada	Madrid, Spain	40.284	-3.794	190	Q54902
+Al Fallujah	Anbar, Iraq	33.349	43.786	190	Q191170	Feludja|Feluja|Feluce
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	आडोनी
+Fengcheng	Chongqing, China	29.826	107.06	176	Q10896203
+Parnaíba	Piauí, Brazil	-2.905	-41.777	170	Q1643864	Feitoria
+Fès al Bali	Fes-Meknes, Morocco	34.07	-4.955	156	Q29080943	Fès le Vieux|Fès-l’Ancien
+Fu’an	Fujian, China	27.091	119.644	154	Q1374581	Fu-an-hsien
+Musashino	Tokyo, Japan	35.706	139.559	150	Q210661	武蔵野市|武蔵野
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Fuenfkirchen|Fünfkirchen
+Fujieda	Shizuoka, Japan	34.867	138.267	145	Q734432
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044	Fengjie Xian|Fengkieh|Fengkieh-hsien|Feng-chien|Feng-chieh-hsien|Fengjie|Feng-Chieh
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	मन्दसौर
+Fullerton	California, United States	33.87	-117.925	141	Q494723
+Phu Ly	Ninh Binh, Vietnam	20.545	105.912	137	Q35659	Fu Li
+Fujinomiya	Shizuoka, Japan	35.217	138.617	133	Q496072	Fujimiya
+São Félix do Xingu	Pará, Brazil	-6.645	-51.995	132	Q1807317
+Fürth	Bavaria, Germany	49.476	10.989	132	Q3075	Fuerth
+Ferrara	Emilia-Romagna, Italy	44.838	11.621	132	Q13362	Ferrare
+Iranshahr	Sistan and Baluchestan, Iran	27.202	60.685	131	Q643687	Fehruj
+Foumban	West, Cameroon	5.727	10.899	130	Q1439847	Fumban
+Acilia-Castel Fusano-Ostia Antica	Lazio, Italy	41.763	12.331	129	Q3604570
+Lalitpur	Uttar Pradesh, India	24.69	78.419	126	Q1025286	ᱞᱚᱞᱤᱛᱯᱩᱨ
+Yushu	Jilin, China	44.828	126.541	125	Q1022251	榆树
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355	Fu-ch’eng-chen|Fu-ch’eng
+Fernando de la Mora	Central Department, Paraguay	-25.339	-57.522	120	Q47062
+Fujairah	United Arab Emirates	25.116	56.341	119	Q4045	Fujaira|Fujayrah
+Funza	Cundinamarca, Colombia	4.716	-74.212	117	Q608955
+Manp’o	Chagang, North Korea	41.155	126.289	117	Q698064	만포
+Fujimino	Saitama, Japan	35.902	139.525	114	Q873590	Fujimi
+Firozpur	Punjab, India	30.926	74.613	110	Q652098	Ferozepur|Fērūzpur|Ferozepore
+Khurja	Uttar Pradesh, India	28.254	77.855	106	Q2235607	خورجہ
+Funchal	Madeira, Portugal	32.666	-16.925	106	Q25444
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	普兰店
+Venlo	Limburg, The Netherlands	51.37	6.168	102	Q9777	Fenlo
+Székesfehérvár	Fejér, Hungary	47.19	18.41	102	Q130212	Fehérvár
+Albany	New York, United States	42.653	-73.756	101	Q24861	Fuyck
+Zhukovsky	Moscow Oblast, Russia	55.595	38.12	97	Q136435	Жуковский
+Khost	Khowst, Afghanistan	33.34	69.92	96	Q386682	خوست
+Federal Way	Washington, United States	47.322	-122.313	95	Q821112
+Mainpuri	Uttar Pradesh, India	27.229	79.029	95	Q2287173	मैनपुरी|মৈনপুরী|மைன்புரி|મૈનપુરી
+Fuwwah	Kafr el-Sheikh, Egypt	31.204	30.549	93	Q4119537	Fuwa|Fuwah
+Huazhou	Guangdong, China	21.633	110.583	92	Q1374792	Fu-ch’eng-chen
+Fulad Shahr	Isfahan, Iran	32.487	51.397	88	Q80816
+Fukuroi	Shizuoka, Japan	34.75	137.917	88	Q821337
+Fulham	England, United Kingdom	51.48	-0.199	87	Q3367868
+Feni	Chittagong, Bangladesh	23.014	91.397	84	Q1404724	Fenny
+Manmad	Maharashtra, India	20.253	74.438	80	Q2317441	మన్మాడ్|मनमाड
+Fukuchiyama	Kyoto, Japan	35.3	135.117	77	Q3355306
+Fenghua	Zhejiang, China	29.656	121.406	77	Q713372	Fenghwa|Fenghwahsien|Feng-hua-hsien
+Fuorigrotta	Campania, Italy	40.833	14.2	77	Q1054523
+Furukawa	Miyagi, Japan	38.572	140.956	76	Q446566
+Feriana	Kasserine Governorate, Tunisia	34.945	8.568	75	Q606165	Furrīyānah
+Fuentes del Valle	México, Mexico	19.633	-99.139	74	Q2445418
+General Roca	Rio Negro, Argentina	-39.033	-67.583	73	Q52506	Fuerte General Roca
+Ferkessédougou	Savanes, Ivory Coast	9.593	-5.194	72	Q2855736
+Khopoli	Maharashtra, India	18.786	73.346	71	Q12422734	খোপোলি
+Panjim	Goa, India	15.496	73.826	71	Q214681	پنجی
+Fuyang	Zhejiang, China	30.053	119.952	70	Q1011103	Fu-yang-hsien
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Feodosia|Feodosija|Feodossia
+Sabae	Fukui, Japan	35.946	136.185	68	Q847598	鯖江市|鯖江
+Al Fahahil	Al Ahmadi, Kuwait	29.082	48.13	68	Q3495485	Fuḩayḩīl
+Ji’an	Jilin, China	41.128	126.195	68	Q1016720	集安|集安市
+Fuqing	Fujian, China	25.729	119.375	67	Q262208	Fu-ch’ing|Fu-ch’ing-hsien|Fu-ch’ing-hsien-ch’eng|Futsing
+Mannargudi	Tamil Nadu, India	10.666	79.451	67	Q2673456	મન્નારગુડી|मन्नारगुडी|ಮನ್ನಾರ್ಗುಡಿ|మన్నార్ గుడి
+Tataouine	Tunisia	32.93	10.452	67	Q817149	Fumm Tattauin|Fum Taţāwīn
+Mandamarri	Telangana, India	18.965	79.475	66	Q2483821	மந்தமர்ரி
+Fengrun	Hebei, China	39.827	118.138	65	Q1196668	Feng-jun|Feng-jun-ch’eng-kuan|Feng-jun-hsien
+Fujioka	Gunma, Japan	36.246	139.072	65	Q596486
+Feltham	England, United Kingdom	51.446	-0.414	63	Q2545812
+Bin Xian	Heilongjiang, China	45.743	127.461	62	Q863489	宾州
+Hasuda	Saitama, Japan	35.971	139.649	62	Q857256	蓮田市|蓮田
+Felege Neway	South Ethiopia Regional State, Ethiopia	6.3	36.883	61	Q3474658	Felege Niway
+Fethiye	Muğla, Turkey	36.64	29.128	60	Q207998	Fethieh|Fethy|Fetiye
+Panruti	Tamil Nadu, India	11.777	79.553	60	Q2229494	پنروتی
+Masaurhi Buzurg	Bihar, India	25.354	85.032	60	Q2453418	মসুরহি|મસૌરી|मसौढ़ी|மஸுர்ஹி|మసౌరి
+Kosai	Shizuoka, Japan	34.701	137.523	60	Q850515	湖西
+Pachora	Maharashtra, India	20.667	75.353	60	Q2719146	پچوڑا
+Ferizaj	Kosovo	42.371	21.155	60	Q738901	Ferizovik|Ferezaj
+Panna	Madhya Pradesh, India	24.721	80.188	59	Q593695	پنا
+Ferencváros	Budapest, Hungary	47.478	19.091	59	Q301411
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435	Ferryville
+Finote Selam	Amhara, Ethiopia	10.7	37.267	58	Q2354276	Fenote Selam
+Fiche	Oromiya, Ethiopia	9.8	38.733	57	Q3073074	Fechē
+Fussa	Tokyo, Japan	35.737	139.324	57	Q317813
+Charkhi Dadri	Haryana, India	28.592	76.272	56	Q888946	چرخی دادری
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	दभोई
+Arcot	Tamil Nadu, India	12.906	79.319	56	Q589185	ஆற்காடு
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197	মন্দলা
+Punganur	Andhra Pradesh, India	13.367	78.572	55	Q2566460	پنگنور
+Florissant	Missouri, United States	38.789	-90.323	52	Q636684	Ferdinand
+Futtsu	Chiba, Japan	35.311	139.819	52	Q498023	Futtso
+Khagaul	Bihar, India	25.579	85.046	52	Q2120482	खगौल
+Khurai	Madhya Pradesh, India	24.044	78.33	51	Q2234625	خورای
+Mannarkkad	Kerala, India	10.992	76.464	51	Q6750774	મન્નારકાડ|मन्नारकाड|ಮನ್ನಾರ್ಕಡ್|మన్నార్క్కడ్
+Fuchucho	Hiroshima, Japan	34.574	133.235	51	Q1204737
+Fungurume	Lualaba, Democratic Republic of the Congo	-10.618	26.321	50	Q3090897
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791	आँवला
+Beichengqu	Inner Mongolia, China	40.439	113.154	50	Q10902638	Feng-chen-hsien|Feng-chen|Fengzhen|Fengzhen Shi
+Buyeo	Chungcheongnam-do, South Korea	36.275	126.909	50	Q27270480	Fuyo
+Donghe	Sichuan, China	32.233	106.301	50		Feng-chia-pa|Fengjiaba
+Feicheng	Linyi Shi, Shandong, China	35.261	117.968	50	Q28798457	Feixian|Fei|Fei-hsien-ch’eng|Fei-hsien
+Felgueiras	Porto, Portugal	41.368	-8.194	50	Q134984068
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031
+Fengcheng	Jiangsu, China	34.704	116.587	50	Q29616698	Feng-hsien|Feng|Fengxian
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754
+Fenghuang	Hunan, China	27.936	109.6	50	Q28809412
+Fengkou	Hubei, China	30.083	113.333	50	Q11052195	Fengkow
+Fengping	Yunnan, China	24.397	98.518	50
+Fengxiang	Shanghai, China	30.858	121.468	50		Fengsien
+Fengyi	Yunnan, China	25.584	100.312	50		Feng-i|Feng-i-hsien|Feng-ming-chen
+Fenshui	Chongqing, China	30.72	108.083	50	Q10896872	Fen-shui-ling
+Fenyi	Jiangxi, China	27.811	114.668	50	Q10896811	Fen-i-chen|Fen-i
+Fernandópolis	São Paulo, Brazil	-20.284	-50.246	50	Q22064763
+Ferraz de Vasconcelos	São Paulo, Brazil	-23.541	-46.369	50
+Ferrol	Galicia, Spain	43.485	-8.233	50	Q31916306
+Fuchu	Hiroshima, Japan	34.388	132.51	50
+Fuding	Fujian, China	27.327	120.214	50	Q28794390	Fu-ting-hsien|Fu-ting
+Fuefuki	Yamanashi, Japan	35.635	138.639	50
+Fuengirola	Andalusia, Spain	36.54	-4.625	50	Q24012598
+Fuji	Sichuan, China	29.148	105.374	50		Fu-chi
+Fujiidera	Osaka, Japan	34.568	135.597	50	Q634011
+Fujin	Heilongjiang, China	47.247	132.03	50	Q28809418	Fu-chin|Fu-k’o-chin|Fu-chin-hsien|Fu-chin-chen|Fukin
+Fukutsu	Fukuoka, Japan	33.783	130.491	50
+Fulda	Hesse, Germany	50.552	9.675	50	Q122166335
+Fuling	Chongqing, China	29.71	107.394	50	Q28798480	Fuchou|Fuchow
+Fundación	Magdalena Department, Colombia	10.521	-74.185	50	Q23691539
+Funtua	Katsina State, Nigeria	11.524	7.312	50	Q49277476
+Fusagasugá	Cundinamarca, Colombia	4.336	-74.364	50	Q32125268
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Fu-yü-chen|Fu-yü-hsien
+Fuyu	Heilongjiang, China	47.795	124.458	50	Q1475676	Fu-yü-chen
+Fünfhaus	Vienna, Austria	48.196	16.318	50	Q1481965	Fuenfhaus
+Gangu Chengguanzhen	Gansu, China	34.736	105.326	50	Q31853714	Futsyan|Fu-k’iang-hién|Fu-ch’iang
+Jianguang	Jiangxi, China	28.194	115.784	50	Q49355473	Feng-ch’eng-hsien|Fengcheng Shi
+Jixian	Heilongjiang, China	46.726	131.133	50	Q28809419	Fu-li-chen|Fulitun|Fuli
+Kavaklı	Istanbul, Turkey	41.093	28.332	50	Q49356317	Feteköy
+Lishu	Jilin, China	43.307	124.334	50	Q28809662	Feng-hua|Fenghwa
+Lizhi	Chongqing, China	29.703	107.395	50		Fuling Qu
+Masan	Gwangju, South Korea	35.127	126.831	50		마산
+Musashimurayama	Tokyo, Japan	35.742	139.426	50		武蔵村山|武蔵村山市
+Nanqiao	Shanghai, China	30.916	121.449	50		Feng-hsien|Feng-hsien-ch’eng|Fengxian|Feng-hsien-hsien|Fengsien
+Pucheng	Fujian, China	27.923	118.533	50	Q10908440	Fu-chang
+Putuo	Shanghai, China	31.251	121.39	50		普陀
+Qingyang	Shandong, China	37.496	121.258	50	Q14759586	Fu-shan-hsien|Fushan|Fushan Qu
+Sanhe	Chongqing, China	29.869	107.73	50		Fengdu Xian|Fengtuhein
+Songcheng	Fujian, China	26.882	120.001	50	Q14462303	Funing-fu|Funing
+São Gonçalo do Amarante	Rio Grande do Norte, Brazil	-5.793	-35.329	50	Q22016569	Felipe Camarão
+Tongren	Qinghai, China	35.515	102.016	50		隆务|隆务镇
+Wulingyuan	Hunan, China	29.349	110.544	50		武陵源|武陵源区
+Yuci	Shanxi, China	37.68	112.732	50	Q28795640	榆次|榆次区
+Zhulebino	Moscow, Russia	55.7	37.85	50	Q4181590	Жулебино
+Khagaria	Bihar, India	25.502	86.467	50	Q2070587	খগড়িয়া|खगड़िया|खगरिया|ఖగరియా
+Troy	New York, United States	42.728	-73.692	50	Q600301	Ferry Hook
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115	Fuerte Miro
+Xebat	Erbil, Iraq	36.278	43.671	49		خبات
+Puryŏng-ŭp	North Hamgyong, North Korea	42.062	129.705	49	Q27247325	Funei
+Fujiyoshida	Yamanashi, Japan	35.44	138.796	49
+Montana	Bulgaria	43.413	23.222	47	Q220121	Ferdinandovo|Ferdinand
+Manvi	Karnataka, India	15.991	77.05	46	Q2451070	ମନ୍ଵୀ
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	ଖୋର୍ଦ୍ଧା|خوردہ
+Fouchana	Ben Arous Governorate, Tunisia	36.7	10.168	45	Q3079830	Fūshānah
+Potomac	Maryland, United States	39.018	-77.209	45	Q755844	N Potomac
+Fayzabad	Badakhshan, Afghanistan	37.117	70.58	44	Q156558	Feyẕābād
+Fenoarivo Atsinanana	Analanjirofo, Madagascar	-17.381	49.408	44	Q1404813	Fénérive-Est|Fenerive|Fénérive-Atsinanana
+Fellbach	Baden-Wurttemberg, Germany	48.809	9.277	44
+North Lauderdale	Florida, United States	26.217	-80.226	44	Q606186	N Lauderdale
+Fundong	North-West, Cameroon	6.28	10.283	44	Q2445752
+Luntai	Xinjiang, China	41.78	84.27	43	Q1023121	轮台
+Nishifukuma	Fukuoka, Japan	33.766	130.475	43	Q49358003	Fukuma
+Khekra	Uttar Pradesh, India	28.866	77.284	42	Q2232961	खेकड़ा
+Luobei	Heilongjiang, China	47.576	130.813	42	Q1404716	Feng-huang-chen|Feng-hsiang|Feng-hsiang-chen|Fengxiang Zhen
+Baisheng	Chongqing, China	29.814	107.393	41	Q13659537	百家场
+Kannabecho-yahiro	Hiroshima, Japan	34.558	133.418	41	Q49356043	神辺町八尋
+Khurmuj	Bushehr, Iran	28.654	51.38	41	Q720039	خورموج
+Manapparai	Tamil Nadu, India	10.608	78.426	41	Q2554965	मनप्पारै|ಮನಪಾರೈ|మనప్పరై
+Maihar	Madhya Pradesh, India	24.266	80.761	40	Q747140	মৈহার|मैहर|ਮੈਹਰ
+Maner	Bihar, India	25.646	84.873	40	Q2317827	मनेर
+North Fort Myers	Florida, United States	26.667	-81.88	39	Q282266	N Ft Myers
+Sipitang	Sabah, Malaysia	5.079	115.55	39	Q1011941	實必丹
+Dwarka	Gujarat, India	22.239	68.968	39	Q817247	ദ്വാരക|द्वारका|দ্বারকা|ద్వారక|ದ್ವಾರಕಾ|દ્વારકા|ଦ୍ଵାରକା
+Furmanov	Ivanovo Oblast, Russia	57.254	41.111	38	Q197393
+Mizunami	Gifu, Japan	35.367	137.25	38	Q853821	瑞浪市|瑞浪
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	Felāvarjān
+Attingal	Kerala, India	8.696	76.815	37	Q534444	ആറ്റിങ്ങൽ|ஆற்றிங்கல்
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841	Fu-hsing-chen|Fuxingzhen
+Fengolo	Montagnes, Ivory Coast	6.786	-7.393	37	Q3068369	Feuglo
+Feldkirch	Vorarlberg, Austria	47.236	9.597	37	Q21881819
+Dadamtu	Xinjiang, China	43.98	81.314	37	Q14138460	达达木图|达达木图乡
+Haomen	Qinghai, China	37.376	101.622	37	Q11149193	Fu-yuan
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401	خونتی
+Heunghae	Gyeongsangbuk-do, South Korea	36.109	129.345	36	Q27264645	Funhai
+Pinjaur	Haryana, India	30.799	76.918	36	Q2557889	پنجور
+Fuman	Gilan Province, Iran	37.224	49.312	36	Q2151629	Fumen
+Feijó	Acre, Brazil	-8.165	-70.355	35	Q22054092
+Funaishikawa	Ibaraki, Japan	36.467	140.567	35	Q49350668
+Manali	Tamil Nadu, India	13.167	80.267	35	Q986582	ਮਨਾਲੀ ਤਾਮਿਲ ਨਾਡੂ|मनली
+Ferreñafe	Lambayeque, Peru	-6.639	-79.789	34	Q2143690
+Felling	England, United Kingdom	54.953	-1.572	34	Q931049
+Ferdowsiyeh	Tehran, Iran	35.601	51.065	34
+Fuso	Aichi, Japan	35.358	136.91	34
+Fereydun Kenar	Mazandaran, Iran	36.685	52.519	34	Q2714615	Fereidun Kenar|Fereydūnkenār
+Fuxing	Chongqing, China	29.819	106.557	34
+Fürstenwalde	Brandenburg, Germany	52.361	14.062	34	Q49350733	Fuerstenwalde
+Fürstenfeldbruck	Bavaria, Germany	48.179	11.255	34		Fuerstenfeldburg|Furstenfeld|Fuerstenfeldbruck
+Khvaf	Razavi Khorasan, Iran	34.572	60.144	33	Q2421210	خواف
+Fujishiro	Ibaraki, Japan	35.917	140.117	33	Q5507483
+Feteşti	Ialomița County, Romania	44.383	27.833	33	Q16898339
+Hoi An	Da Nang City, Vietnam	15.879	108.335	33	Q36160	Feifu
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	خوشۇت
+Manuguru	Telangana, India	17.93	80.827	33	Q2483781	ਮਨੁਗੁਰ
+Manwath	Maharashtra, India	19.301	76.497	32	Q2546880	ମନ୍ୱଥ୍
+Futian	Chongqing, China	31.222	109.711	32	Q13708557
+Manamadurai	Tamil Nadu, India	9.673	78.471	32	Q2444092	মনমাধুরাই|મનામદુરાઈ|ಮನಾಮಧುರೈ|మనమదురై
+Ferokh	Kerala, India	11.18	75.841	32	Q1525568	Feroke|Ferok
+Fenhe	Chongqing, China	31.137	109.522	32	Q11137540
+Eisenhüttenstadt	Brandenburg, Germany	52.15	14.65	32	Q16106	Fuerstenberg
+Ciudad Fernández	San Luis Potosí, Mexico	21.94	-100.012	32	Q20258263	Fernández
+Fenggao	Chongqing, China	29.427	105.675	32		Feng-kao-p’u
+Fushimi	Shizuoka, Japan	35.114	138.897	32
+Mangrulpir	Maharashtra, India	20.314	77.342	31	Q2546668	মনগ্রুলপির|મન્ગ્રુલપિર
+Manavadar	Gujarat, India	21.498	70.138	31	Q1330938	ಮನಾವಡರ್|మనావడర్
+Matthews	North Carolina, United States	35.117	-80.724	31	Q2028173	Fullwoods Store|Fullwood
+Manawar	Madhya Pradesh, India	22.236	75.089	30	Q2446481	मनावर|ಮನ್ವಾರ್|మనావర్
+North Royalton	Ohio, United States	41.314	-81.725	30	Q1004057	N Royalton
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936	ଖେର୍
+Shangpa	Yunnan, China	26.919	98.952	30		Fugong|Fu-kung
+Fuyuan	Heilongjiang, China	48.363	134.298	30	Q737131	Fu-yüan-hsien|Fu-yüan-chen
+Khedbrahma	Gujarat, India	24.03	73.046	29	Q9461	খেদব্রহ্ম|ખેડબ્રહ્મા|खेडब्रह्मा|ఖేడ్ బ్రహ్మ
+Khowrzuq	Isfahan, Iran	32.778	51.647	29	Q2620521	خورزوق
+Ponmana	Kerala, India	9.008	76.52	29	Q7131338	پنمانا
+Ferdows	South Khorasan Province, Iran	34.019	58.172	29	Q720397
+Ferry Pass	Florida, United States	30.51	-87.212	29	Q1408146
+Xizhou	Taiwan	24.277	120.689	29		Feng-chou
+Fukiage-fujimi	Saitama, Japan	36.1	139.45	28	Q49350650	Fukiage
+Mima	Tokushima, Japan	34.055	134.14	28		美馬
+North Kingstown	Rhode Island, United States	41.55	-71.466	28	Q2000741	N Kingstown
+Ojinaga	Chihuahua, Mexico	29.567	-104.545	28		Fuerte del Norte
+Arumuganeri	Tamil Nadu, India	8.569	78.091	27	Q582527	ஆறுமுகநேரி
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	پنجوین
+Garden City	Kansas, United States	37.972	-100.873	27	Q983784	Fulton
+Feidh el Botma	Djelfa, Algeria	34.5	3.767	27
+Fukuecho	Nagasaki, Japan	32.697	128.846	27	Q27920379	Fukae|Fukaye|Fukuego|Fukue
+Manihari	Bihar, India	25.339	87.62	27	Q2453339	মনিহারী|मनिहारी
+Manasa	Madhya Pradesh, India	24.478	75.141	27	Q5265542	মনসা|मनासा|ಮನಸಾ
+Fujikawaguchiko	Yamanashi, Japan	35.489	138.688	27	Q1004231
+Dhrol	Gujarat, India	22.567	70.418	26	Q927778	ద్రోల్
+Kheri	Uttar Pradesh, India	27.904	80.798	26	Q1928876	ખેરી|खेरी
+Felana	Oromiya, Ethiopia	9.465	42.184	26
+Fedj M’Zala	Mila, Algeria	36.409	5.945	26		Ferdj M’Zala
+Fukagawa	Hokkaido, Japan	43.708	142.039	26	Q817268
+Khoni	Maharashtra, India	19.317	73.06	26	Q2248426	খোনি
+Toyo	Tokyo, Japan	35.67	139.815	26		Fukagawa-Tōyōchō|Fukagawa-Susakibentenchō|Fukagawa-Shiozakichō|Fukagawa-Hiraichō
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	મસૂરી|मसूरी|മസൂറി|ਮਸੂਰੀ|ಮಸ್ಸೂರಿ
+Felipe Carrillo Puerto	Quintana Roo, Mexico	19.578	-88.045	26	Q1403187	Felipe Carillo Puerto
+Kheda	Gujarat, India	22.752	72.685	26	Q775759	ਖੇੜਾ|खेड़ा|खेडा|ખેડા|ഖേദ|ఖేడా
+Fuhuan	Chongqing, China	28.834	106.755	25
+Rajgurunagar	Maharashtra, India	18.867	73.9	25	Q2719101	खेड तालुका
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181
+Funyan Bira	Oromiya, Ethiopia	9.402	42.318	25		Funyan Jebe|Fugnan Hujuba|Fugnanbira|Funyan Jeba|Fun’yam-Dzheba
+Charkhari	Uttar Pradesh, India	25.403	79.749	25	Q886602	چرکھاری
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	Ferozepur|Fērozpur Jhirka
+Wuling	Chongqing, China	30.506	108.259	25	Q11125034	武陵|武陵镇
+Chharra	Uttar Pradesh, India	27.925	78.401	25	Q885492	چرا رفعت پور
+Felixstowe	England, United Kingdom	51.964	1.351	25	Q1000656
+Finnkolo	Sikasso, Mali	11.268	-5.511	24	Q2918915	Fenkolo
+Wofo	Chongqing, China	29.908	105.787	24	Q10910151	Fu-hsing|Fuxingchang
+Kogota-ekimae	Miyagi, Japan	38.533	141.067	24		Fujigasaki
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	ხაშური
+Fuquay-Varina	North Carolina, United States	35.584	-78.8	24	Q2028768	Fuquay Springs
+Ferizli	Sakarya, Turkey	40.941	30.486	24	Q2340133
+Fougères	Brittany, France	48.352	-1.2	24	Q4043	Felger
+Fujia	Gansu, China	33.819	105.954	24	Q10885272	Fuzhen
+Matsuura	Nagasaki, Japan	33.341	129.695	24	Q850465	松浦|松浦市
+Mairwa	Bihar, India	26.232	84.163	24	Q2563828	मैरवा
+Panchla	West Bengal, India	22.537	88.138	24	Q2733443	پنچلا
+Funehikimachi-funehiki	Fukushima, Japan	37.447	140.577	24	Q5509092	Funahiki|Funehiki
+Easton	Massachusetts, United States	42.025	-71.129	23	Q2418423	Furnace Village|Furnace
+Fedorovskiy	Khanty-Mansia, Russia	61.606	73.714	23
+Monoharpur	West Bengal, India	22.108	88.079	23	Q1125517	মনোহরপুর|મનોહરપુર|మనోహర్పూర్
+Feira Grande	Alagoas, Brazil	-9.9	-36.678	23
+Al Fintas	Al Ahmadi, Kuwait	29.174	48.121	23	Q5450984	Funtás
+Furukawa	Gifu, Japan	36.233	137.183	23	Q11411172
+Feira Nova	Pernambuco, Brazil	-7.951	-35.389	22	Q22020124
+Fécamp	Normandy, France	49.758	0.375	22	Q269732	Fécan
+Khansar	Isfahan, Iran	33.221	50.315	22	Q2718227	خوانسار
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264	খেরালু|ખેરાલુ|खेरालु
+Fubang	Yunnan, China	22.904	99.803	22
+Göd	Pest County, Hungary	47.683	19.134	22	Q604258	Felsőgöd
+Fengjia	Chongqing, China	29.393	108.785	22	Q10895319
+Feraoun	Béjaïa, Algeria	36.56	4.855	22	Q2215098
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603
+Nahiyat al Fuhud	Dhi Qar, Iraq	30.97	46.723	22	Q25450206	Fuhūd
+Juma Shahri	Samarqand Region, Uzbekistan	39.716	66.664	22	Q892020	Жума Шаары
+Akaike	Fukuoka, Japan	33.692	130.765	21		Fukuchi
+Furano	Hokkaido, Japan	43.35	142.383	21	Q654738
+Ferguson	Missouri, United States	38.744	-90.305	21	Q954855
+La Felguera	Asturias, Spain	43.307	-5.691	21	Q1018102	Felguera
+Fergus	Ontario, Canada	43.706	-80.378	21	Q5444155
+Codlea	Brașov County, Romania	45.7	25.45	21	Q16898140	Feketehalom
+Maniar	Uttar Pradesh, India	25.985	84.172	20	Q2551277	मनियर
+Fulu	Chongqing, China	30.654	107.968	20
+Ferndale	Michigan, United States	42.461	-83.135	20	Q1406927
+Khowai	Tripura, India	24.08	91.6	20	Q643369	খোয়াই|ଖୋୱାଇ|خوائی
+Charthaval	Uttar Pradesh, India	29.547	77.594	20	Q766888	چرتھاول
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	মৈরাং|मैराङ
+Fengle	Chongqing, China	31.19	108.415	20	Q10876862
+Fuyun	Xinjiang, China	46.992	89.521	20
+Zhukovka	Bryansk Oblast, Russia	53.534	33.731	20	Q136411	Жуковка
+Fenoarivo Be	Bongolava, Madagascar	-18.433	46.567	20	Q27574113	Fenoarivo Afovoany|Fenoarivo
+Fukumitsu	Toyama, Japan	36.558	136.869	20	Q5507667
+Pinahat	Uttar Pradesh, India	26.885	78.376	20	Q2718289	پناہت
+Fazelabad	Golestan, Iran	36.898	54.75	19		Feyzābād
+Fernley	Nevada, United States	39.608	-119.252	19	Q1948662
+Nishitawara	Hyogo, Japan	34.956	134.768	19		Fukusaki
+Al Fuḩayş	Balqa, Jordan	32.005	35.781	19	Q986769	Feheis|Fuḥeiṣ
+Fukura	Hyogo, Japan	34.258	134.715	19	Q17209185
+Phan Thong	Chon Buri, Thailand	13.47	101.093	19	Q28736016	พานทอง
+FELDA Chini	Pahang, Malaysia	3.375	102.943	18
+Mandapam	Tamil Nadu, India	9.276	79.124	18	Q2540938	मन्दपम
+Fern Creek	Kentucky, United States	38.16	-85.588	18	Q1976316
+Fujioka	Tochigi, Japan	36.25	139.65	18	Q851769
+Felanitx	Balearic Islands, Spain	39.47	3.148	18	Q23985849
+Fulwood	England, United Kingdom	53.35	-1.55	18	Q22676642
+Khetri	Rajasthan, India	28.001	75.786	18	Q2234697	খেত্রি|खेतड़ी|ખેત્રી|ఖేత్రి
+Puzi	Chongqing, China	29.633	108.328	18	Q11089654	普子|普子镇
+Fermo	The Marches, Italy	43.163	13.723	18	Q49280556
+Jalq	Sistan and Baluchestan, Iran	27.603	62.71	18		خوشاب
+Santa Fe Springs	California, United States	33.947	-118.085	18	Q948045	Fulton Sulphur Springs
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Futak
+Fundão	Espírito Santo, Brazil	-19.934	-40.405	18	Q22045406
+Fuki	Nara, Japan	34.63	135.696	18
+Westerly	Rhode Island, United States	41.378	-71.827	18	Q1028023	Feversham
+Fushë-Krujë	Durrës County, Albania	41.478	19.718	18	Q597122	Fuš e Krujs|Fush’ e Krujës|Fushë e Krujës|Fush-Kruja|Fushë-Kruja
+Velp	Gelderland, The Netherlands	51.995	5.974	18	Q2375289	Felp
+Ferndown	England, United Kingdom	50.807	-1.9	18	Q1406936
+Arroio Grande	Rio Grande do Sul, Brazil	-32.237	-53.087	18	Q22047908	Federação
+Viljandi	Viljandimaa, Estonia	58.363	25.592	17	Q44840	Felin|Fellin
+Fomboni	Mohéli, Comoros	-12.288	43.743	17	Q1002823	Fumboni
+Fuyong	Guangdong, China	22.672	113.815	17	Q5510976	Fukwing|Fu-yung
+Khabarabad	Tehran, Iran	35.543	51.148	17		خبر آباد
+Maghar	Uttar Pradesh, India	26.756	83.128	17	Q1748623	মঘর
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431	মনজাহানপুর
+Khed	Ratnagiri, Maharashtra, India	17.719	73.397	17	Q2245536	খেদ|ખેડ|खेड|ఖేడ్
+Fudong	Yunnan, China	23.123	100	17
+Baia Sprie	Maramureş, Romania	47.662	23.692	17	Q16898384	Felsőbánya
+Ferndale	Maryland, United States	39.183	-76.64	17	Q755132
+Hondarribia	Basque Country, Spain	43.369	-1.796	16	Q24000962	Fuenterrabía
+Feira	Aveiro, Portugal	40.925	-8.543	16	Q134880525
+Matsushima	Miyagi, Japan	38.374	141.061	16	Q1349082	松島
+Federal	Entre Rios, Argentina	-30.956	-58.78	16~	Q2158248
+Pandaria	Chhattisgarh, India	22.225	81.41	16	Q520157	پنڈاریا
+Kosovo Polje	Pristina, Kosovo	42.664	21.096	16	Q786124	Fushë-Kosova|Fushë Kosovë
+Ferreiros	Pernambuco, Brazil	-7.447	-35.244	16
+Khetia	Maharashtra, India	21.671	74.585	16	Q2231812	खेतिया|খেতিয়া
+Fernie	Mpumalanga, South Africa	-26.39	30.787	16
+Manthani	Telangana, India	18.651	79.665	16	Q6752062	মন্থনি
+Fu Cheong Estate	Sham Shui Po, Hong Kong	22.329	114.154	16
+Füssen	Bavaria, Germany	47.571	10.702	16	Q136696242	Fuessen
+Fengling	Chongqing, China	31.319	109.555	16
+Fengping	Chongqing, China	30.835	109.505	15	Q10895287
+Mani Majra	Haryana, India	30.714	76.838	15	Q6749404	मनीमाजरा|ਮਨੀਮਾਜਰਾ ਕਿਲ੍ਹਾ
+Vişeu de Sus	Maramureş, Romania	47.708	24.43	15	Q16898401	Felsövisó
+Fukawa	Ibaraki, Japan	35.85	140.15	15
+Charam	Kohgiluyeh and Boyer-Ahmad, Iran	30.756	50.745	15	Q888941	چرام
+Pachperwa	Uttar Pradesh, India	27.512	82.643	15	Q2718275	پچپیروا
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	Feyruz Kuh
+Panchgani	Maharashtra, India	17.924	73.801	15	Q463437	پنچ گنی
+Mairang	Meghalaya, India	25.562	91.636	14	Q2606858	মৈরাং|मैरांग|மைரங்
+Mailani	Uttar Pradesh, India	28.291	80.344	14	Q2606817	मैलानी
+Chirgaon	Uttar Pradesh, India	25.572	78.814	14	Q932111	چرگاؤں
+Mangawan	Madhya Pradesh, India	24.668	81.546	14	Q2552252	मनगवां
+Khem Karan	Punjab, India	31.144	74.559	13	Q581774	খেম করন|खेमकरन|खेमकरण|ਖੇਮਕਰਨ
+Khaga	Uttar Pradesh, India	25.772	81.104	13	Q2120073	ಖಗಾ
+Manoharpur	Jharkhand, India	22.375	85.192	13	Q26783832	मनोहरपुर|ਮਨੋਹਰਪੁਰ
+Maindargi	Maharashtra, India	17.457	76.293	12	Q2546729	मैंदर्गी|மைந்தர்கி
+Pachmarhi	Madhya Pradesh, India	22.468	78.433	12	Q1949041	پچمڑھی
+Aduthurai	Tamil Nadu, India	11.015	79.481	12	Q2444048	आडुतुरई
+Panamaram	Kerala, India	11.74	76.074	12	Q7130006	پنامارم
+Charari Sharief	Jammu and Kashmir, India	33.863	74.765	12	Q886556	چرار شریف
+Manohar Thana	Rajasthan, India	24.24	76.802	11	Q931999	মনোহর থানা|मनोहरथाना
+Fulkumari	Tripura, India	23.523	91.505	11
+Khawzawl	Mizoram, India	23.518	93.189	11		খৌজাই
+Manor	Maharashtra, India	19.724	72.91	10	Q3844824	मनोर
+Khonsa	Arunachal Pradesh, India	27.017	95.567	10	Q2231406	খোনসা|خونسا|ଖୋନସା
+Mankapur	Uttar Pradesh, India	27.052	82.23	9.7	Q926951	मनकापुर
+Manappakkam	Tamil Nadu, India	13.011	80.169	8.9	Q2541763	মনবক্কম|मनपाक्कम|മനപക്കം
+Manalurpet	Tamil Nadu, India	12.008	79.092	8.5	Q2540962	मनलूरपेट
+Manali	Himachal Pradesh, India	32.257	77.175	8.1	Q83443	മനാലി|मनाली|મનાલી|ಮನಾಲಿ|ਮਨਾਲੀ|మనాలి
+Kawnpur	Mizoram, India	24.048	92.676	7.7		N. Kawnpui
+Mansar	Maharashtra, India	21.396	79.263	6.9	Q1320187	मनसर
+Fulchur	Maharashtra, India	21.437	80.204	5.5

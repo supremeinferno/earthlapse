@@ -1,0 +1,586 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	深圳|深圳市
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	హైదరాబాదు|హైదరాబాద్|ಹೈದರಾಬಾದ್
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	Amadavad
+Bangkok	Thailand	13.754	100.501	5104	Q1861	Amphoe Phra Nakhon
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Amoy
+Iztapalapa	Mexico City, Mexico	19.355	-99.062	1835	Q741771	Ixtapalapa
+Diyarbakır	Diyarbakır Province, Turkey	37.914	40.217	1834	Q83387	Amida|Amed
+Yiwu	Zhejiang, China	29.315	120.077	1481	Q1011138	义乌
+Xinyang	Henan, China	32.123	114.066	1417	Q404873	信陽
+Faridabad	Haryana, India	28.411	77.313	1414	Q200663	فریدآباد
+Yixing	Jiangsu, China	31.361	119.82	1286	Q1015788	Ihing
+Amman	Jordan	31.955	35.945	1276	Q3805
+Jiaxing	Zhejiang, China	30.752	120.75	1180	Q58178	嘉兴|嘉兴市
+Amritsar	Punjab, India	31.622	74.875	1159	Q48403
+Jerusalem	Israel	31.769	35.216	972	Q1218	שָׁלֵם
+Erzurum	Turkey	39.909	41.277	768	Q122803	Ərzurum
+Amsterdam	North Holland, The Netherlands	52.374	4.89	742	Q727	Amstardām|Âmesterdâm|Āmǔsītèdān
+Amravati	Maharashtra, India	20.933	77.75	647	Q269899
+Donghe	Inner Mongolia, China	40.566	110.02	484	Q1201657	東河
+Ambattur	Tamil Nadu, India	13.098	80.162	466	Q456737
+Amagasaki	Hyogo, Japan	34.717	135.417	460	Q213318
+Udaipur	Rajasthan, India	24.586	73.713	451	Q200340	உதயப்பூர்
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	山打根
+Kuching	Sarawak, Malaysia	1.55	110.333	403	Q220445	กูชิง
+Samsun	Turkey	41.28	36.336	394	Q160450	Amisus
+Ambato	Tungurahua Province, Ecuador	-1.249	-78.617	387	Q210161
+Ambon	Maluku, Indonesia	-3.696	128.183	347	Q18970	Amboina|Amboyna|Ambun
+Annaba	Algeria	36.9	7.767	343	Q45942	عنابة
+Amarah	Maysan, Iraq	31.836	47.145	323	Q366010	Amara|Amaré
+Ixtapaluca	México, Mexico	19.313	-98.884	322	Q1130484
+Komsomolsk-on-Amur	Khabarovsk, Russia	50.55	137.01	276	Q154801
+Ambarnath	Maharashtra, India	19.2	73.167	253	Q584008	Amarnāth|Ambernath
+Farrukhabad	Uttar Pradesh, India	27.391	79.579	241	Q4549	فرخ آباد
+Amarapura	Mandalay Region, Myanmar	21.907	96.049	238	Q454949	Amayabuya
+Amol	Mazandaran, Iran	36.47	52.351	238	Q331078	Amul
+Uluberiya	West Bengal, India	22.476	88.099	235	Q2318927	உழுபேரியா
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	உதகமண்டலம்|உதகை
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	ಹೊಸೂರು|ഹൊസൂർ
+Blagoveshchensk	Amur Oblast, Russia	50.276	127.526	225	Q6934	Благовещенск
+Chon Buri	Thailand	13.362	100.983	219	Q138589	Amphoe Muang Chon Buri
+Hosapete	Karnataka, India	15.27	76.387	206	Q33414	ಹೊಸ್ಪೇಟೆ|ಹೊಸಪೇಟೆ|ஹொசபேட்டை
+Nagareyama	Chiba, Japan	35.856	139.903	200	Q328625	流山|流山市
+Amarillo	Texas, United States	35.222	-101.831	199	Q51691
+Kaiyuan	Yunnan, China	23.698	103.304	198	Q1359454	Ami-hsien|Amichow
+Higashihiroshima	Hiroshima, Japan	34.409	132.737	197	Q653372	東広島
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892	Amphoe Phra Padaeng|Amphoe Bhra Pradēng|Amphoe Phra Pradaeng
+Ambala	Haryana, India	30.361	76.798	195	Q456624	Ambata
+Yamaguchi	Japan	34.183	131.467	194	Q207876	山口市|山口
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286	Amphoe Hat Yai
+Pak Kret	Nonthaburi, Thailand	13.912	100.498	190	Q3360716	Amphoe Pak Kret
+Haridwar	Uttarakhand, India	29.948	78.16	186	Q273030	ہریدوار|ہری دوار
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879	Amphu Sri Maha Raja|Amphoe Si Racha
+Amadora	Lisbon, Portugal	38.754	-9.231	179	Q189166
+Amroha	Uttar Pradesh, India	28.903	78.47	176	Q584515
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	ಹೋಶಿಯಾರ್ಪುರ್
+Ang Mo Kio New Town	Singapore	1.38	103.84	159	Q4761845	AMK
+Lampang	Thailand	18.292	99.493	156	Q1012610	Amphoe Muang Lampang|Amphoe Mueang Lampang
+Sanshui	Guangdong, China	23.155	112.892	154	Q769621	三水
+Enschede	Overijssel, The Netherlands	52.218	6.896	154	Q10002	Ynskedee
+Amsterdam Nieuw-West	North Holland, The Netherlands	52.356	4.806	152	Q478593
+Erzincan	Turkey	39.739	39.49	151	Q136217	Ərzincan
+Umarkot	Sindh, Pakistan	25.363	69.742	145	Q2625910	Amarkot
+Amsterdam-Zuid	North Holland, The Netherlands	52.347	4.877	144	Q478636
+Amsterdam-West	North Holland, The Netherlands	52.378	4.866	144	Q478621
+Amiens	Hauts-de-France, France	49.9	2.3	143	Q41604	Amians
+Amersfoort	Utrecht, The Netherlands	52.155	5.388	140	Q992
+Amsterdam-Oost	North Holland, The Netherlands	52.352	4.934	136	Q478608	Amsterdam East
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Amphoe Ban Don|Amphoe Muang Surat Thani
+Amaigbo	Abia State, Nigeria	5.789	7.838	127	Q3510947
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Amphoe Muang Chiang Mai|แม่ริม เชียงใหม่
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Amphoe Muang Nakhon Ratchasima
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576	Amphoe Hua Hin
+Ampang	Kuala Lumpur, Malaysia	3.15	101.767	126	Q4748042
+Hardoi	Uttar Pradesh, India	27.395	80.132	123	Q1708143	ہردوئی
+Amherst	New York, United States	42.978	-78.8	122	Q470592
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590	Amphoe Phasi Charoen
+Ambikapur	Chhattisgarh, India	23.119	83.195	121	Q2088480
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	ಹೋಶಂಗಾಬಾದ್
+Amreli	Gujarat, India	21.6	71.212	118	Q589163
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	Amphoe Muang Nakhon Pathom
+Gabela	Kwanza Sul, Angola	-10.851	14.38	117	Q1009549	Amboim
+Noord	North Holland, The Netherlands	52.391	4.91	117	Q478607	Amsterdam-Noord
+Amasya	Turkey	40.653	35.833	115	Q170532	Amasiyah|Amasia
+Ambur	Tamil Nadu, India	12.792	78.716	115	Q584854
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Amphoe Phralap|Amphoe Pralap|Amphoe Muang Khon Kaen
+Sembawang Estate	Singapore	1.451	103.829	110	Q2591642	三巴旺
+Amaravati	Andhra Pradesh, India	16.514	80.516	103	Q19881964
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	Amphoe Muang Nakhon Si Thammarat
+Inda Silase	Tigray, Ethiopia	14.103	38.283	100	Q743859	Ynda Syllase
+Hagere Hiywet	Oromiya, Ethiopia	8.983	37.85	100	Q1266796	Āmbo
+Chanthaburi	Thailand	12.61	102.104	100	Q1015899	Amphoe Muang Chanthaburi
+Amalner	Maharashtra, India	21.04	75.059	97	Q589095
+Amozoc de Mota	Puebla, Mexico	19.046	-98.045	95	Q2844093	Amozoc
+Yala	Thailand	6.54	101.281	94	Q1207083	Amphoe Mueang Yala|Amphoe Yala
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Благовещенское
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	Amphoe Muang Rat Buri
+Porto Amboim	Kwanza Sul, Angola	-10.733	13.768	92	Q1018592	Ambonim|Ambouim
+'Amran	Omran, Yemen	15.659	43.944	91	Q172597
+Amsterdam-Zuidoost	North Holland, The Netherlands	52.307	4.972	88	Q478670
+Buzuluk	Orenburg Oblast, Russia	52.778	52.259	88	Q42234	Быҙаулыҡ
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350	فرید کوٹ
+Ixelles	Brussels Capital, Belgium	50.833	4.367	87	Q208713
+Ama	Aichi, Japan	35.183	136.8	86	Q451661
+Udhampur	Jammu and Kashmir, India	32.924	75.136	84	Q1938135	உதம்பூர்
+Ihiala	Anambra, Nigeria	5.855	6.859	83	Q3056230
+Nakhon Sawan	Thailand	15.705	100.137	82	Q1012434	Amphoe Muang Nakhon Sawan
+Ambalantota	Southern Province, Sri Lanka	6.12	81.021	81	Q4740974
+Amstelveen	North Holland, The Netherlands	52.301	4.864	80	Q9898
+Phuket	Thailand	7.891	98.398	79	Q844430	Amphoe Muang Phuket
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	Amphoe Muang Chiang Rai|Amphoe Chiang Rai
+Shrewsbury	England, United Kingdom	52.71	-2.752	77	Q201970	Amwythig
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Amphoe Muang Sakhon Nakhon
+Feriana	Kasserine Governorate, Tunisia	34.945	8.568	75	Q606165	فريانة
+Am Timan	Salamat, Chad	11.043	20.283	75	Q451529	Am Timmane
+Harda	Madhya Pradesh, India	22.344	77.095	74	Q1707802	ہردہ
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	Ambejogai|Ambe
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Qsībā
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	Amphor Kathum Baen
+Marousi	Attica, Greece	38.05	23.8	72	Q992348	Amaroúsion|Amarousio
+Faridpur	Uttar Pradesh, India	28.21	79.541	72	Q741724	فریدپور، اترپردیش
+Farshut	Qena, Egypt	26.055	32.163	71	Q6050110	فرشوط
+Ambovombe	Androy, Madagascar	-25.178	46.087	69	Q458507
+Ihnasya al Madinah	Beni Suweif, Egypt	29.09	30.943	69	Q249480	Ihnasya el Madîna|Ihnāsiyat al Madīnah|Ihnāsyat al Madīnah
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277	Благоевград
+Ixtapa-Zihuatanejo	Guerrero, Mexico	17.643	-101.552	67	Q202831
+Trang	Thailand	7.556	99.611	67	Q1014322	Amphoe Muang Trang
+Ambilobe	Diana, Madagascar	-13.2	49.05	66	Q457534
+Sokhumi	Abkhazia, Georgia	43.007	40.989	65	Q40811	სოხუმი
+Ames	Iowa, United States	42.035	-93.62	65	Q470273
+Ambanja	Diana, Madagascar	-13.669	48.453	64	Q456642
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Amphoe Muang Nong Khai
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Amphoe Muang Phitsanulok|Amphoe Mueang Phitsanulok
+Songkhla	Thailand	7.199	100.595	62	Q795595	Amphoe Muang Songkhla
+Tiptur	Karnataka, India	13.256	76.478	61	Q2475078	ٹپٹور
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	উত্তৰ লখিমপুৰ|উত্তর লখিমপুর|उत्तरी लखीमपुर|ଉତ୍ତର ଲକ୍ଷ୍ମୀପୁର|उत्तर लखिम्पुर्|उत्तर लखीमपूर|ఉత్తర లఖింపూర్
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	Amphoe Muang Kamphaeng Phet|Amphoe Mueang Kamphaeng Phet
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Amphoe Muang Chaiyaphum
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	Amphoe Mueang Uttaradit
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Amphoe Muang Lop Buri
+Dublin	California, United States	37.702	-121.936	58	Q837109	Amador
+Paris 09 Opéra	Île-de-France, France	48.872	2.34	57	Q2756450	IXe
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	Amrūjān
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186	ಹೊಸಕೋಟೆ
+Ambalangoda	Southern Province, Sri Lanka	6.236	80.054	57	Q4740977	Ambalangoddi
+Chumphon	Thailand	10.496	99.18	56	Q637500	Amphoe Muang Chumphon
+Bossangoa	Ouham, Central African Republic	6.493	17.455	55	Q894513	Amangba
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Amphoe Muang Kalasin|Amphoe Hlup|Amphoe Lup|Amphoe Kalasin
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606	Ambika Kalna
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Amphoe Muang Suphan Buri
+Amalapuram	Andhra Pradesh, India	16.579	82.006	53	Q588625
+Perth Amboy	New Jersey, United States	40.507	-74.265	53	Q985592	Amboy|Amboy Perth|Ambo Point
+Shiogama	Miyagi, Japan	38.317	141.033	53	Q496448	塩竈
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Amphoe Muang Maha Sarakham
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Amphoe Phra Nakhon Si Ayutthaya|Amphoe Rop Krung|Amphoe Krung Kao
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	Amphoe Muang Phetchabun
+Ambatondrazaka	Alaotra Mangoro, Madagascar	-17.833	48.417	50	Q456731	Ambatonoradrazaka
+Alexandroupoli	East Macedonia and Thrace, Greece	40.85	25.876	50	Q190847	Αλεξανδρούπολη|Αλεξανδρούπολις
+Amahai	Maluku, Indonesia	-3.34	128.92	50	Q4195252	Amahei
+Amakusa	Kumamoto, Japan	32.459	130.193	50	Q452634
+Amanfrom	Greater Accra, Ghana	5.535	-0.398	50		Amanfro
+Amatitlán	Guatemala	14.477	-90.635	50	Q25181930
+Ambala Sadar	Haryana, India	30.335	76.863	50
+Ambarawa	Central Java, Indonesia	-7.263	110.397	50	Q25135266	Ambarava
+Americana	São Paulo, Brazil	-22.739	-47.331	50	Q31857648
+Amora	Setúbal, Portugal	38.63	-9.116	50	Q135206469
+Amparo	São Paulo, Brazil	-22.701	-46.764	50	Q22050259
+Amsterdam-Centrum	North Holland, The Netherlands	52.374	4.899	50		Amsterdam City Centre
+Amuntai	South Kalimantan, Indonesia	-2.418	115.249	50	Q4064550	Amoentai
+Amur	Telangana, India	18.793	78.277	50
+Ban Pong	Ratchaburi, Thailand	13.816	99.877	50		Amphoe Ban Pong
+Bang Kapi	Bangkok, Thailand	13.765	100.647	50		Amphoe Bang Kapi
+Bang Khun Thian	Bangkok, Thailand	13.663	100.434	50		Amphoe Bang Khun Thian
+Bang Kruai	Nonthaburi, Thailand	13.805	100.473	50	Q15199204	Amphoe Bang Kruai|Amphoe Bang Yai
+Bang Phlat	Bangkok, Thailand	13.794	100.504	50		Amphoe Bang Phlat
+Bang Rak	Bangkok, Thailand	13.731	100.524	50		Amphoe Bang Rak
+Bangkok Noi	Bangkok, Thailand	13.763	100.478	50		Amphoe Bangkok Noi
+Bangkok Yai	Bangkok, Thailand	13.723	100.476	50		Amphoe Bangkok Yai
+Dusit	Bangkok, Thailand	13.777	100.52	50		Amphoe Dusit
+Fardis	Tehran, Iran	35.755	50.997	50		فردیس
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	Ihwang-hsien|Ihwang
+Hanamaki	Iwate, Japan	39.383	141.117	50	Q49353321	花巻市|花巻
+Hengyang	Hunan, China	26.889	112.619	50	Q28798606	衡陽
+Ihnasiyah	Beni Suweif, Egypt	29.093	31.02	50		Ihnâsya el Khadra
+Iztacalco	Mexico City, Mexico	19.395	-99.098	50	Q20237037	Ixtacalco
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713	Amphoe Kabin Buri
+Khlong Luang	Pathum Thani, Thailand	14.065	100.646	50	Q11980574	Amphoe Khlong Luang|Amphoe Bang Wai
+Khlong San	Bangkok, Thailand	13.73	100.509	50		Amphoe Khlong San
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	Amphoe Klaeng|แกลง
+Ko Samui	Surat Thani, Thailand	9.536	99.936	50	Q13025347	Amphoe Koh Sa-mui|Amphoe Koksamui|Amphoe Ko Samui
+Lat Krabang	Bangkok, Thailand	13.722	100.785	50		Amphoe Lat Krabang|Amphoe Lat Kabang
+Lushar	Qinghai, China	36.484	101.563	50	Q31853162	鲁沙尔
+Na Di	Prachin Buri, Thailand	14.116	101.782	50		Amphoe Na Di
+Nong Chok	Bangkok, Thailand	13.856	100.862	50		Amphoe Nong Chok
+Nong Prue	Kanchanaburi, Thailand	14.608	99.458	50		Amphoe Nong Prue
+Nyzhnodniprovsk	Dnipropetrovsk, Ukraine	48.475	35.117	50		Amur-Nizhne Dneprovsk
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	Amphoe Phra Phutthabat
+Prachantakham	Prachin Buri, Thailand	14.064	101.516	50		Amphoe Prachantakham
+Prakanong	Bangkok, Thailand	13.702	100.602	50		Amphoe Phra Khanong
+Qishan	Anhui, China	29.844	117.719	50		祁山
+Rat Burana	Bangkok, Thailand	13.682	100.506	50		Amphoe Rat Burana
+Santo Antonio	Guangdong, China	22.202	113.544	50~		花王堂區
+Sattahip	Chon Buri, Thailand	12.666	100.902	50	Q13025387	Amphoe Sattahip
+Shanhecun	Heilongjiang, China	45.711	128.58	50	Q29635619	山河村
+Shaping	Guangdong, China	22.77	112.958	50	Q11139739	沙坪|沙坪街道
+Shenliu	Hunan, China	29.414	112.164	50	Q28804350	深柳
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50		Amphoe Si Maha Phot
+Taling Chan	Bangkok, Thailand	13.777	100.457	50		Amphoe Taling Chan
+Tha Maka	Kanchanaburi, Thailand	13.9	99.767	50	Q12005687	Amphoe Tha Maka
+Thon Buri	Bangkok, Thailand	13.725	100.485	50		Amphoe Thon Buri
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Amphoe Muang Chachoengsao
+Cha-am	Phetchaburi, Thailand	12.8	99.967	49	Q927810	Amphoe Cha-am|Amphoe Na Yang|Amphoe Nong Chok
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371	Amphoe Pak Chong
+Amboasary	Anosy, Madagascar	-25.033	46.383	49	Q988775
+Ami	Ibaraki, Japan	36.033	140.2	49	Q1203814
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Amphoe Takuapa|Amphoe Talad Yai
+Pran Buri	Prachuap Khiri Khan, Thailand	12.385	99.902	47	Q28731267	Amphoe Pranburi
+Ambah	Madhya Pradesh, India	26.704	78.227	47	Q583837
+Amursk	Khabarovsk, Russia	50.232	136.897	47	Q103493
+Yuqunweng	Xinjiang, China	43.874	81.621	47	Q11073571	愉群翁|愉群翁回族乡
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Amphoe Muang Phet Buri|Amphoe Khlong Krachaeng
+Chum Phae	Khon Kaen, Thailand	16.544	102.099	46	Q13025353	Amphoe Chum Phae
+Ambalavao	Upper Matsiatra, Madagascar	-21.833	46.933	46	Q2092364	Ambalava
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Amphoe Muang Sisaket|Amphoe Sisaket
+Amberg	Bavaria, Germany	49.443	11.863	45	Q120798543
+Mae Sot	Tak, Thailand	16.717	98.567	45	Q1015445	Amphoe Mae Sot|Amphoe Mesoht|Amphoe Mae Saut|Amphoe Ban Mae Sot|แม่สอด
+Thatta	Sindh, Pakistan	24.747	67.924	44	Q27212	ٹھٹہ
+Amadeo	Calabarzon, Philippines	14.171	120.924	44	Q62606
+Amontada	Ceará, Brazil	-3.362	-39.832	44	Q22026814
+Ampara	Eastern Province, Sri Lanka	7.298	81.682	44	Q696444	Ampari
+Jingguan	Chongqing, China	29.895	106.564	44	Q13670873	静观|静观镇
+Farah	Afghanistan	32.375	62.116	44	Q593156	فراه|فراہ
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Amphoe Muang Phatthalung|Amphoe Klang Mueang|Amphoe Lampam
+Ambositra	Amoron'i Mania, Madagascar	-20.53	47.243	44	Q458440
+Lamphun	Thailand	18.581	99.007	43	Q1211214	Amphoe Muang Lamphun|Amphoe Mueang Lamphun
+Warin Chamrap	Ubon Ratchathani, Thailand	15.193	104.863	43	Q13025393	Amphoe Warinjamrap|Amphoe Warin Chamrap|Amphoe Thaksin Ubon
+Su-ngai Kolok	Narathiwat, Thailand	6.03	101.966	43	Q1770801	Amphoe Sungai Kolok
+Tha Yang	Phetchaburi, Thailand	12.958	99.906	43	Q15212080	Amphoe Tha Yang
+Famagusta	Ammochostos, Cyprus	35.125	33.941	43	Q193190	Ammokhostos|Ammochostus
+Amagi	Fukuoka, Japan	33.418	130.654	42	Q1208957	Amaki
+Amangarh	Khyber Pakhtunkhwa, Pakistan	34.006	71.93	42	Q49344199	Aman Garh
+Ban Phaeo	Samut Sakhon, Thailand	13.591	100.107	42		Amphoe Ban Phaeo
+Ihosy	Ihorombe, Madagascar	-22.403	46.126	42	Q1657947
+Amarante do Maranhão	Maranhão, Brazil	-5.567	-46.742	42	Q22026796	Amarante do Grajau
+Alimos	Attica, Greece	37.91	23.724	42	Q21597769	Άλιμος
+Bang Bua Thong	Nonthaburi, Thailand	13.918	100.424	42	Q15199201	Amphoe Bang Bua Thong
+Amancio	Las Tunas Province, Cuba	20.829	-77.579	42	Q108743928
+Ibara	Okayama, Japan	34.6	133.467	41	Q863754	Ihara
+Amami	Kagoshima, Japan	28.377	129.494	41	Q453502
+Nong Khae	Saraburi, Thailand	14.34	100.867	41	Q13025286	Amphoe Nong Khae
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Amphoe Mukdahan|Amphoe Mueang Mukdahan
+Ampana	Central Sulawesi, Indonesia	-0.869	121.584	40	Q12471851
+Autazes	Amazonas, Brazil	-3.58	-59.131	40	Q22027139	Ambrósio Aires
+Ampanihy	Atsimo-Andrefana, Madagascar	-24.694	44.746	40	Q2844105
+Imzouren	Tanger-Tetouan-Al Hoceima, Morocco	35.146	-3.851	40		Amzourhèn-Khémis-Mrabtèn
+Thakurdwara	Uttar Pradesh, India	29.192	78.861	40	Q2716924	ٹھاکردواڑہ
+Amherst	Massachusetts, United States	42.367	-72.519	40	Q49164
+Amadalavalasa	Andhra Pradesh, India	18.41	83.903	40	Q582993	Amudālavalasa
+Bang Lamung	Chon Buri, Thailand	13.047	100.929	40	Q1390973	Amphoe Ban Lamung|Amphoe Naklua|Amphoe Bang Lamung
+Ambatofinandrahana	Amoron'i Mania, Madagascar	-20.553	46.804	40	Q456709
+Fariman	Razavi Khorasan, Iran	35.707	59.85	40	Q430494	فریمان
+Amambai	Mato Grosso do Sul, Brazil	-23.104	-55.226	39	Q22067434
+Wichian Buri	Phetchabun, Thailand	15.658	101.106	39	Q13025390	Amphoe Wichian|Amphoe Wijiern|Amphoe Tha Rong|Amphoe Wichian Buri
+Khao Saming	Trat, Thailand	12.354	102.434	39		Amphoe Khao Saming|Amphoe Si Bua Thong|Amphoe Thung Yai
+Phrae	Thailand	18.146	100.141	39	Q1207145	Amphoe Muang Phrae|Amphoe Mueang Phrae
+Ban Sang	Prachin Buri, Thailand	13.996	101.221	38		Amphoe Ban Sang
+Khlong Yai	Trat, Thailand	11.777	102.887	38	Q6401844	Amphoe Khlong Yai
+Ksour Essaf	Mahdia Governorate, Tunisia	35.418	10.995	38	Q3141573	Qsour Essaf
+Mae Chan	Chiang Rai, Thailand	20.147	99.853	38	Q15310472	Amphoe Chiang Saen|Amphoe Mae Chan|แม่จัน
+Yihe	Chongqing, China	29.737	107.219	37		义和|义和镇
+Sam Phran	Nakhon Pathom, Thailand	13.727	100.215	37	Q13025385	Amphoe Sam Phran|Amphoe Talat Mai
+Sukhothai	Thailand	17.008	99.823	37	Q986737	Amphoe Sukhothai|Amphoe Muang Sukhothai|Amphoe Sukhodhai|Amphoe Mueang Sukhothai
+Hojai	Assam, India	26.003	92.856	37	Q640538	ஹொஜாய்
+Kantharalak	Si Sa Ket, Thailand	14.641	104.65	37	Q11980393	Amphoe Kantharalak|Amphoe Nam Om
+Amargosa	Bahia, Brazil	-13.03	-39.605	37	Q22050239
+Aminpur	Telangana, India	17.524	78.323	36		Ameenapur
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414	Amphu Po Ta-ram|Amphoe Photharam
+Ameca	Jalisco, Mexico	20.548	-104.046	36	Q27787563
+Blagodarnyy	Stavropol Kray, Russia	45.098	43.436	36	Q105208	Благодарный
+Phichit	Thailand	16.442	100.349	36	Q1365823	Amphoe Muang Phichit|Amphoe Ta Luang|Amphoe Tha Luang
+Det Udom	Ubon Ratchathani, Thailand	14.906	105.078	36	Q15310409	Amphoe Det Udon|Amphoe Det Udom
+Ambasamudram	Tamil Nadu, India	8.711	77.452	36	Q590143	Ambassamudram
+Ban Phai	Khon Kaen, Thailand	16.06	102.731	36		Amphoe Ban Phai
+Ambato Boeny	Boeny, Madagascar	-16.467	46.717	35	Q4741163	Ambato Boeni|Ambatoboeny
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359	Amphoe Tha Bo
+Loei	Thailand	17.491	101.727	35	Q598784	Amphoe Muang Loei
+Amparafaravola	Alaotra Mangoro, Madagascar	-17.588	48.224	35	Q474396	Amparafarovola|Amparofaravola
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Amphoe Lam Thuan|Amphoe Ban Prok
+Ixmiquilpan	Hidalgo, Mexico	20.484	-99.218	35	Q4968045	Iximiquilpan
+Amnat Charoen	Thailand	15.859	104.629	35	Q473674	Amanat Charoem|Amphoe Amnat Charoen|Amphoe Bung
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Amphoe Muang Nakhon Phanom|Amphoe Nong Buek
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Amphoe Nong Bua Lamphu
+Blagoveshchensk	Bashkortostan Republic, Russia	55.035	55.977	34	Q105179	Благовещенск|Благовещен|Благовещенск балһсн
+Ferdowsiyeh	Tehran, Iran	35.601	51.065	34		فردوس|فردوسیه
+Ambatolampy	Vakinankaratra, Madagascar	-19.383	47.417	34	Q427722
+Fereydun Kenar	Mazandaran, Iran	36.685	52.519	34	Q2714615	فريدونكنار|فريدون كنار
+Américo Brasiliense	São Paulo, Brazil	-21.724	-48.102	34	Q22064871
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	ಹೇಲಾಕಂಡಿ|హైలకండి
+Amli	Dadra and Nagar Haveli and Daman and Diu, India	20.283	73.017	33	Q367624
+Beigang	Taiwan	23.57	120.302	33	Q473035	YNL
+Marrero	Louisiana, United States	29.899	-90.1	33	Q1902531	Amesville|Ames Plantation
+Ambodimanga II	Analanjirofo, Madagascar	-17.267	49.167	33	Q2842178	Ambodimanga
+San Kamphaeng	Chiang Mai, Thailand	18.745	99.12	33	Q13025277	Amphoe San Kamphaeng
+Udaipur	Tripura, India	23.533	91.483	33	Q2248438	உதய்ப்பூர்
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Amphoe Muang Prachin Buri|มลฑลปราจิณ|มลฑลปราจีนบุรี
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	特吾里克
+Farrokh Shahr	Chaharmahal and Bakhtiari, Iran	32.272	50.98	32	Q2614253	فرّخ شهر
+Amlapura	Kabupaten Karang Asem, Bali, Indonesia	-8.45	115.617	32	Q24899042
+Amlapura	Kabupaten Karang Asem, Bali, Indonesia	-8.449	115.606	32
+Anbyŏn-ŭp	Kangwŏn-do, North Korea	39.042	127.524	32	Q27245793	Ampen
+Amecameca	México, Mexico	19.124	-98.766	32	Q4064121
+Ambad	Maharashtra, India	19.613	75.789	32	Q583887
+Baqa el Gharbiya	Haifa, Israel	32.421	35.043	31	Q2916599	בקה אל ע’רביה
+Krabi	Thailand	8.073	98.911	31	Q1000353	Amphoe Muang Krabi|Amphoe Mueang Krabi|Amphoe Pak Nam
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	Amphoe Yaring|Amphoe Yamu
+Yushan	Chongqing, China	29.533	108.425	31	Q13714765	郁山|郁山镇
+Shaping	Chongqing, China	30.475	107.436	31	Q11139750	沙坪|沙坪镇
+Amir Kola	Mazandaran, Iran	36.597	52.666	30	Q2633407	Amir Qal‘en|Amīr Kalā
+Luís Correia	Piauí, Brazil	-2.879	-41.667	30	Q22017590	Amarração
+Amlai	Madhya Pradesh, India	23.198	81.581	30
+Kaeng Khoi	Saraburi, Thailand	14.586	100.998	30	Q15225134	Amphoe Kaeng Khoi|แก่งคอย
+Udaipur	Jhunjhunu, Rajasthan, India	27.723	75.472	30	Q2718797	உதய்பூர்வாடி
+Amla	Madhya Pradesh, India	21.925	78.128	30	Q583603
+Holenarasipura	Karnataka, India	12.786	76.243	30	Q1708089	ಹೊಳೇನರಸೀಪುರ
+Amdjarass	Ennedi-Est, Chad	16.067	22.835	30	Q2842496	Am Djarass
+Betong	Yala, Thailand	5.774	101.072	30	Q2900126	Amphoe Betong|Amphoe Yarom
+Bang Phae	Ratchaburi, Thailand	13.692	99.93	30	Q28574210	Amphoe Bang Phae|Amphoe Lam Phraya|Amphoe Hua Pho
+Komtikas	South West Ethiopia Peoples' Region, Ethiopia	6.958	35.557	29		Aman
+Amballur	Kerala, India	10.434	76.263	29
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		Amphoe Kumphawapi|Amphoe Kumbhawapi
+Kaeng Khro	Chaiyaphum, Thailand	16.109	102.258	29	Q15260331	Amphoe Kaeng Khlo|Amphoe Kaeng Khro|แก้งคร้อ
+Uthamapalayam	Tamil Nadu, India	9.807	77.327	29	Q2715956	উত্তমাপলায়াম|उतमपालयम|உத்தமபாளையம்|ഉത്തമപലയം
+Ixtapa	Jalisco, Mexico	20.716	-105.205	29	Q20148028
+Ferdows	South Khorasan Province, Iran	34.019	58.172	29	Q720397	فردوس
+N'zeto	Zaire, Angola	-7.228	12.87	29	Q55627165	Ambrisette|Ambrizete|Ambrizette
+Amphoe Sikhiu	Nakhon Ratchasima, Thailand	14.899	101.708	29	Q13025400
+Ambikapuram	Kerala, India	10.794	76.653	29
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	Amphoe Sa Kaeo|Amphoe Mueang Sa Kaeo
+Utraula	Uttar Pradesh, India	27.319	82.419	28	Q2717708	उतरैला
+Ambodifotatra	Analanjirofo, Madagascar	-16.983	49.85	28	Q12359026	Ambodifototra
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	ಹೊಸದುರ್ಗ
+American Fork	Utah, United States	40.377	-111.796	28	Q464598
+Buri Ram	Buriram, Thailand	14.994	103.104	28	Q1026460	Amphoe Muang Buriram|Amphoe Mueang Buriram
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	Amphoe Dhung Song|Amphoe Thung Song|Amphoe Tungsong
+Ban Chang	Rayong, Thailand	12.725	101.055	28		Amphoe Ban Chang
+Amirdzhan	Baki, Azerbaijan	40.426	49.984	28	Q3131176	Amiradzhan|Amirabdzhan|Amiradzhany
+Umargam	Gujarat, India	20.197	72.75	28		Ambargaon
+Nong Phai	Phetchabun, Thailand	15.99	101.062	28	Q20680206	Amphoe Nong Phai
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	ಹೊಸ ಟಿಹರಿ
+Ammi Moussa	Relizane, Algeria	35.868	1.111	28	Q4747238
+Mae Sai	Chiang Rai, Thailand	20.434	99.876	28	Q15273763	Amphoe Mae Sai|แม่สาย
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363	हदगाँव|हदगाव
+Amba Giorgis	Amhara, Ethiopia	12.769	37.624	27		Āmba Gīyorgīs|Amba Ghiorghis|Amba Georgis
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	عنة|عنه الجديدة
+'Amuda	Al-Hasakah, Syria	37.104	40.93	27	Q481427	Amude|Amouda
+Tha Muang	Kanchanaburi, Thailand	13.961	99.641	27	Q28735554	Amphoe Wang Khanai|Amphoe Tha Muang|Amphoe Tai
+Ron Phibun	Nakhon Si Thammarat, Thailand	8.179	99.854	27	Q13025268	Amphoe Ron Phibun
+Mukai-awagasaki	Ishikawa, Japan	36.632	136.637	27		向粟崎
+Yihe	Chongqing, China	31.157	108.083	26		义和|义和镇
+Ixtaczoquitlán	Veracruz, Mexico	18.854	-97.062	26	Q5923645	Ixtac Zoquitlán
+Si Satchanalai	Sukhothai, Thailand	17.517	99.76	26	Q13025272	Amphoe Si Satchanalai
+Amizour	Béjaïa, Algeria	36.64	4.901	26	Q2214578
+Bang Pakong	Chachoengsao, Thailand	13.543	100.993	26	Q28735471	Amphoe Bang Pakong
+Amandelbult	Limpopo, South Africa	-24.818	27.297	26
+Lamu	Kenya	-2.272	40.902	25	Q272799	Amu
+Ixtepec	Oaxaca, Mexico	16.561	-95.104	25	Q528875
+Amarpur	Bihar, India	25.04	86.902	25	Q1609229
+Uttiramerur	Tamil Nadu, India	12.614	79.757	25	Q17075659	উত্তিরামেরুর|ઉત્તિરામેરુર|உத்திரமேரூர்|ఉత్తిరమెరూర్
+Ambohidratrimo	Analamanga, Madagascar	-18.818	47.434	25		Ambohidratimo
+Ambam	South, Cameroon	2.383	11.283	25	Q2841553
+Pak Phanang	Nakhon Si Thammarat, Thailand	8.351	100.202	25	Q13025378	Amphoe Pak Phanang|Amphoe Bia Sad
+Ampahana	Sava, Madagascar	-14.75	50.217	25	Q2844078	Ampaha
+Kut Chap	Udon Thani, Thailand	17.426	102.567	25	Q28727267	Amphoe Kut Chap
+Nan	Thailand	18.784	100.779	25	Q1014345	Amphoe Muang Nam|Amphoe Mueang Nam
+Ranong	Ranong province, Thailand	9.966	98.635	25	Q1012440	Amphoe Muang Ranong
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Amphoe Pathum Thani|Amphoe Muang Pathum Thani|Amphoe Bang Kadi
+Tak	Thailand	16.87	99.129	24	Q118901	Amphoe Mueang Tak
+Amélia Rodrigues	Bahia, Brazil	-12.399	-38.755	24
+San Juan Ixtayopan	Mexico City, Mexico	19.232	-98.999	24		Ixtayopan
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853	Amphoe Dok Kham Tai
+Ammanford	Wales, United Kingdom	51.793	-3.988	24	Q2472406
+Ban Bueng	Chon Buri, Thailand	13.312	101.113	24	Q13025368	Amphoe Ban Bung|Amphoe Ban Bueng
+Harappa	Punjab, Pakistan	30.633	72.87	24	Q185562	ہڑپہ
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	Amphoe Kamalasai
+Iharan̈a	Sava, Madagascar	-13.35	50	23	Q218954
+Chok Chai	Nakhon Ratchasima, Thailand	14.728	102.165	23	Q15861673	Amphoe Chok Chai
+Ixtlán del Río	Nayarit, Mexico	21.035	-104.369	23	Q20148129	Ixtlán
+Damnoen Saduak	Ratchaburi, Thailand	13.518	99.955	23	Q16022987	Amphoe Damnoen Saduak
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	拉卜楞|拉卜楞镇
+Ardahan	Turkey	41.109	42.702	23	Q202188	Ərdəhan
+Bang Kho Laem	Bangkok, Thailand	13.693	100.501	23		Amphoe Yan Nawa
+Tha Mai	Chanthaburi, Thailand	12.622	102.005	22	Q15980679	Amphoe Tha Mai|Amphoe Khamong|Amphoe Phloi Waen
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	Amphoe Nam Sum
+Nang Rong	Buriram, Thailand	14.638	102.791	22	Q6664179	Amphoe Nang Rong
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	Amphoe Phanat Nikhom|Amphu Panas Nikom
+Ban Na San	Surat Thani, Thailand	8.8	99.364	22		Amphoe Ban Na
+Taphan Hin	Phichit, Thailand	16.221	100.42	22	Q15980698	Amphoe Taphan Hin
+Khanu Woralaksaburi	Kamphaeng Phet, Thailand	16.062	99.861	22	Q28572792	Amphoe Khanuworalak Buri
+Farakka	West Bengal, India	24.817	87.9	22	Q26789969	فرکا
+Camabatela	Cuanza Norte, Angola	-8.188	15.375	22	Q1619833	Ambaca
+Amersham	England, United Kingdom	51.667	-0.617	22	Q470188
+Feraoun	Béjaïa, Algeria	36.56	4.855	22	Q2215098	فرعون
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	فرون آباد
+Yasothon	Thailand	15.794	104.145	22	Q1017730	Amphoe Yasothon|Amphoe Yasodhom|Amphoe Muang Yasothon|Amphoe Yasodhorn
+Nakhon Nayok	Thailand	14.205	101.213	21	Q595853	Amphoe Muang Nakhon Nayok|Amphoe Nakhon Nayok
+Amposta	Catalonia, Spain	40.71	0.579	21	Q24003614
+Phayao	Thailand	19.192	99.879	21	Q1207122	Amphoe Moeang Bha Yao|Amphoe Muang Pra Yao|Amphoe Muang Phayao|Amphoe Phayao
+Caohui	Chongqing, China	30.397	107.47	21		曹回|曹回乡
+Ampasimanolotra	Atsinanana, Madagascar	-18.817	49.067	21	Q474422
+Sanjianzai	Guangdong, China	22.729	113.776	21		三间仔
+American Canyon	California, United States	38.175	-122.261	21	Q463679
+Kuchinarai	Kalasin, Thailand	16.541	104.05	21		Amphoe Kuchinarai
+Bang Pa-in	Phra Nakhon Si Ayutthaya, Thailand	14.228	100.576	20	Q2658511	Amphoe Bang Pa-In|Amphoe Phra Ratchawang
+Farrashband	Fars, Iran	28.86	52.095	20		فراشبند
+Kanaya	Shizuoka, Japan	34.82	138.128	20	Q6360837	金谷|金谷町
+Aranyaprathet	Sa Kaeo, Thailand	13.693	102.501	20	Q4784166	Amphoe Aranpradbet|Amphoe Aranyaprathet|Amphoe Ban Aranyaprathet
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Ihaid
+Daran	Isfahan, Iran	32.987	50.411	20	Q2407798	فریدن
+Sing Buri	Thailand	14.888	100.405	20	Q1210752	Amphoe Muang Sing Buri
+‘Inak	Eastern Province, Saudi Arabia	26.52	50.027	20		عنك
+Ampthill	England, United Kingdom	52.027	-0.496	20	Q477350
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Amalienburg|Amalienborg
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	Amphoe Phibun Mangsahan|Amphoe Bhimunmangsaharn|Amphoe Phimun Mangahan|Amphoe Phimun Mangsahan
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Amphoe Sawankhalok
+Ranot	Songkhla, Thailand	7.778	100.321	20	Q28599020	Amphoe Ranot
+Sam Roi Yot	Prachuap Khiri Khan, Thailand	12.271	99.872	20	Q28731258	Amphoe Sam Roi Yot
+Ampére	Paraná, Brazil	-25.915	-53.473	20	Q22050262
+Ban Dung	Udon Thani, Thailand	17.699	103.26	19		Amphoe Ban Dung
+Amarpatan	Madhya Pradesh, India	24.314	80.977	19	Q589830
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739	Amphoe Phak Hai|Amphu Phak Hai|Amphoe Sena Yai
+Nam Som	Udon Thani, Thailand	17.77	102.189	19	Q28727294	Amphoe Nam Som
+Ammainaickanur	Tamil Nadu, India	10.167	77.913	19
+Wiset Chaichan	Ang Thong, Thailand	14.595	100.338	19	Q28722068	Amphoe Wiset Chai Chan|Amphoe Phai Cham Sin
+Tha Ruea	Phra Nakhon Si Ayutthaya, Thailand	14.567	100.726	19	Q15980706	Amphoe Tha Rua|Amphoe Nakhon Noi
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	ಹೊನ್ನಾವರ|ஹொன்னாவரா
+Amherst Center	Massachusetts, United States	42.375	-72.519	19	Q4746019
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	Amphoe Kui Buri
+Amlagora	West Bengal, India	22.846	87.336	19	Q26791803
+Amargadhi	Sudurpashchim Pradesh, Nepal	29.299	80.583	19	Q1750388
+Yoichi	Hokkaido, Japan	43.204	140.77	19	Q1348748	余市町
+Si Mahosot	Prachin Buri, Thailand	13.888	101.405	19		Amphoe Khok Pip|Amphoe Si Mahosot
+Bang Krathum	Phitsanulok, Thailand	16.578	100.3	19	Q28732635	Amphoe Bang Krathum
+Takenotsuka	Tokyo, Japan	35.794	139.796	19		竹の塚
+Embi	Aktobe, Kazakhstan	48.83	58.15	19	Q2378028	Amba
+Amod	Gujarat, India	21.993	72.87	19	Q2724262
+Phan Thong	Chon Buri, Thailand	13.47	101.093	19	Q28736016	Amphoe Phan Thong|Amphoe Tha Ta Kut
+Andéranboukan	Ménaka, Mali	15.428	3.018	19	Q2418721	Amderamboukan|Amdéramboukane
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19		Amphoe Khon Buri
+Kaset Wisai	Roi Et, Thailand	15.656	103.584	19	Q28732540	Amphoe Kaset Wisai
+Khao Yoi	Phetchaburi, Thailand	13.24	99.824	19	Q13025313	Amphoe Khao Yoi|Amphoe Huai Luang
+Thoen	Lampang, Thailand	17.613	99.216	18		Amphoe Moeangthenn|Amphoe Moeang Theun|Amphoe Thoen|Amphoe Muang Thoen
+Non Sung	Nakhon Ratchasima, Thailand	15.18	102.257	18	Q15966556	Amphoe Non Sung|Amphoe Non Wat
+Ban Tak	Tak, Thailand	17.043	99.081	18		Amphoe Ban Tak
+Amaraji	Pernambuco, Brazil	-8.383	-35.453	18	Q22026794	Amaragy|Amaragi
+Amesbury	Massachusetts, United States	42.858	-70.93	18	Q54176
+'Anbarabad	Kerman, Iran	28.476	57.848	18		Ambārābād|عنبر آباد
+Amsterdam	New York, United States	42.939	-74.188	18	Q478456
+Amvrosiyivka	Donetsk, Ukraine	47.791	38.479	18	Q1996358	Amvrosiyevka|Amvrosiivka
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	Amphoe Hang Dong
+Honnāli	Karnataka, India	14.24	75.645	18	Q386529	ಹೊನ್ನಾಳಿ|ஹொன்னாலி
+Amos	Quebec, Canada	48.567	-78.116	18	Q132681711
+Bang Len	Nakhon Pathom, Thailand	14.022	100.172	18	Q28726670	Amphoe Bang Len|Amphoe Bang Phai Nat|Amphoe Bang Pla
+Amorebieta	Basque Country, Spain	43.217	-2.733	18	Q24016818
+San Pa Tong	Chiang Mai, Thailand	18.628	98.896	18	Q28721656	Amphoe San Pa Tong
+Youchou	Chongqing, China	28.963	109.141	18	Q13713599	酉酬|酉酬镇
+Ambaji	Gujarat, India	24.332	72.846	18
+Amersham on the Hill	England, United Kingdom	51.675	-0.607	18	Q24662598
+Ixtapan de la Sal	México, Mexico	18.845	-99.676	18	Q20148035
+‘Anjarah	Ajloun, Jordan	32.307	35.754	18	Q6049649	عنجرة
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638	Amphoe Chon Daen
+North Guwahati	Assam, India	26.197	91.72	18	Q2733384	উত্তৰ গুৱাহাটী|উত্তর গুয়াহাটি|उत्तर गुवाहाटी
+Lat Yao	Nakhon Sawan, Thailand	15.751	99.789	18	Q28735869	Amphoe Lat Yao
+Akhaltsikhe	Samtskhe-Javakheti, Georgia	41.64	42.986	17	Q212546	Ախալցխա
+Amet	Rajasthan, India	25.306	73.926	17	Q583756
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176	Amphoe Mae Ramat|แม่ระมาด
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Amphoe Lom Sak|Amphoe Wat Pa
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	Amphoe Tak Bai|Ampur Takbai|Amphoe Kampong Chehe
+Amarante	Piauí, Brazil	-6.243	-42.845	17	Q22026795
+Laem Ngop	Trat, Thailand	12.171	102.395	17		Amphoe Laem Ngop|Amphoe Kohjang|Amphoe Ko Chang|Amphoe Kau Chang
+Uttarkashi	Uttarakhand, India	30.73	78.443	17	Q1949097	উত্তরকাশী|ઉત્તરકાશી|उत्तरकाशी|உத்தரகாசி|ఉత్తరకాశి
+Phu Khiao	Chaiyaphum, Thailand	16.377	102.129	17	Q28732567	Amphoe Phu Khieo
+Amroli	Gujarat, India	21.251	72.839	17	Q2722516
+Den Chai	Phrae, Thailand	17.984	100.052	17	Q28727709	Amphoe Den Chai
+Amboanjo	Fitovinany Region, Madagascar	-22	47.85	17	Q2842137
+Ambohitrolomahitsy	Analamanga, Madagascar	-18.7	47.683	17	Q4741661
+Kaset Sombun	Chaiyaphum, Thailand	16.281	101.954	17	Q28732564	Amphoe Kaset Sombun
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Amphoe Rangae
+Bang Rakam	Phitsanulok, Thailand	16.758	100.117	17	Q28732633	Amphoe Bang Rakam|Amphu Bang Raka|Amphoe Chum Saeng
+Bua Yai	Nakhon Ratchasima, Thailand	15.586	102.426	17	Q13025363	Amphoe Bua Yai
+Sawang Daen Din	Sakon Nakhon, Thailand	17.475	103.458	17	Q28726658	Amphoe Sawang Daen Din
+Bo Phloi	Kanchanaburi, Thailand	14.325	99.515	17	Q28735553	Amphoe Bo Phloi
+Amaliáda	West Greece, Greece	37.798	21.351	17	Q162933	Amaliás
+Amta	West Bengal, India	22.583	88.01	17	Q25247439
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763	Amphu Tap Tan|Amphoe Thap Than
+Bang Ban	Phra Nakhon Si Ayutthaya, Thailand	14.374	100.485	17	Q28737753	Amphoe Bang Ban|Amphoe Sena Nai
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663	Amphoe Khau Khaw|Amphoe Khao Khao|Amphoe Huai Yot
+Seymour	Connecticut, United States	41.397	-73.076	17	Q2275932	Amaug Suck
+Seka	Bueng Kan, Thailand	17.929	103.955	16	Q28722399	Amphoe Seka
+Ryotsu-minato	Niigata, Japan	38.078	138.439	16	Q11362657	両津湊
+Longxi	Chongqing, China	31.302	109.636	16	Q11181551	龙溪|龙溪镇
+Wang Nam Yen	Sa Kaeo, Thailand	13.505	102.181	16	Q13025388	Amphoe Wang Nam Yen
+Bykhov	Mogilev, Belarus	53.521	30.231	16	Q954948	Быхов|Быхаў
+Ambassa	Tripura, India	23.936	91.854	16	Q582186	Āmbāsa
+Ampliación San Mateo	México, Mexico	19.616	-99.147	16	Q20274497
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	Amphoe Khan Ngoen|Amper Khan Ngern|Amphoe Khanngeun|Amphoe Lang Suan
+Ambarakaraka	Diana, Madagascar	-13.5	48.867	16	Q456634
+Phumĭ Âmpĭl Leu	Kampong Cham, Cambodia	12.009	105.434	16		Âmpĭl Leu
+Phu Kradueng	Loei, Thailand	16.884	101.885	16	Q28727059	Amphoe Phu Kradueng
+Laem Sing	Chanthaburi, Thailand	12.482	102.074	16	Q28732570	Amphoe Laem Sing|Amphoe Phlio
+Phanom Sarakham	Chachoengsao, Thailand	13.749	101.349	16	Q28735477	Amphu Panom Sarakam|Amphoe Phanom Sarakham
+Americus	Georgia, United States	32.072	-84.233	16	Q123067
+Ban Mo	Saraburi, Thailand	14.616	100.726	16		Amphoe Ban Mo
+Wang Noi	Phra Nakhon Si Ayutthaya, Thailand	14.227	100.716	16		Amphoe Wang Noi|Amphoe Uthai Noi
+Holalkere	Karnataka, India	14.043	76.185	16	Q1122103	ಹೊಳಲ್ಕೆರೆ
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		Amphoe Waritchaphum
+Wang Saphung	Loei, Thailand	17.301	101.769	16	Q15265045	Amphoe Wang Saphung
+Amizmiz	Marrakesh-Safi, Morocco	31.217	-8.232	16		Amismiz|Amimiz
+Tieshan	Chongqing, China	29.689	105.501	16	Q31854229	铁山|铁山镇
+Amstetten	Lower Austria, Austria	48.123	14.872	16	Q31870105	Amšteta
+Bang Mun Nak	Phichit, Thailand	16.028	100.379	16	Q15980700	Amphoe Bang Mun Nak|Amphoe Mueang Phum
+Pa Sang	Lamphun, Thailand	18.526	98.939	16	Q28727197	Amphoe Pa Sang
+Haripad	Kerala, India	9.284	76.455	16	Q500806	ہرپاڈ
+Dan Khun Thot	Nakhon Ratchasima, Thailand	15.209	101.771	16	Q13025204	Amphoe Dan Khun Thot|Amphoe Ban Han|Amphoe Phan Chana
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Amphoe Prakhon Chai|Amphoe Talung
+Thap Khlo	Phichit, Thailand	16.16	100.597	16	Q28735724	Amphoe Thap Khlo
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	Amphoe Ban Kluai|Amphoe Muang Chainat
+Amlash	Gilan Province, Iran	37.097	50.187	15	Q2549164	Amlesh|Amlish
+Mikuriya	Tottori, Japan	35.512	133.497	15		御来屋
+Bang Racham	Sing Buri, Thailand	14.892	100.317	15	Q16363550	Amphoe Bang Rachan|Amphoe Sing
+Astara	Azerbaijan	38.456	48.875	15	Q266896	Աստարա
+Khao Wong	Kalasin, Thailand	16.7	104.09	15		Amphoe Khao Wong
+Chom Bueng	Ratchaburi, Thailand	13.62	99.592	15	Q28574152	Amphoe Chom Bung|Amphoe Chom Bueng
+América Dourada	Bahia, Brazil	-11.455	-41.436	15	Q22050247
+Erawan	Loei, Thailand	17.302	101.954	15		Amphoe Erawan
+Bang Saphan	Prachuap Khiri Khan, Thailand	11.213	99.512	15		Amphu Bangspan|Amphoe Bang Saphan
+Amingarh	Karnataka, India	16.057	75.948	15		Amingad|Aminagad
+Nakhon Luang	Phra Nakhon Si Ayutthaya, Thailand	14.463	100.609	15	Q28737728	Amphoe Nakhon Luang|Amphu Luang|Amphoe Nakhon Klang
+Amudat	Northern Region, Uganda	1.95	34.95	15	Q4748920	Amdat
+Utran	Gujarat, India	21.233	72.867	15	Q2231121	ઉત્રાણ|उत्राण|உத்ரான்
+Amloh	Punjab, India	30.608	76.232	15	Q582278
+Ammapettai	Thanjavur, Tamil Nadu, India	10.795	79.32	15	Q653744	Ammapet
+Heggadadevankote	Karnataka, India	12.088	76.33	14	Q1707117	ಹೆಗ್ಗಡದೇವನಕೋಟೆ|ஹெக்கடேதேவனா கோட்டே|హెగ్గడదేవన కోటే
+Ambahta	Uttar Pradesh, India	29.857	77.336	14	Q585809	Ambehta
+Ambikapur Part-X	Assam, India	24.799	92.792	14
+Amarwara	Madhya Pradesh, India	22.298	79.169	14	Q585696
+Amanganj	Madhya Pradesh, India	24.427	80.036	14	Q583720
+Amethi	Uttar Pradesh, India	26.157	81.805	14	Q588636
+Farrukhnagar	Haryana, India	28.447	76.824	14	Q1525392	فرخ نگر
+Uthukkottai	Tamil Nadu, India	13.336	79.89	13	Q2715069	ഉത്തുക്കോട്ടൈ
+Ammur	Tamil Nadu, India	12.975	79.363	13		Ammoor
+Harduaganj	Uttar Pradesh, India	27.944	78.158	12	Q1707052	ہردوا گنج
+Atmakur	Telangana, India	16.338	77.809	12		Amatkur
+Amethi	Kheri, Uttar Pradesh, India	28.017	81.05	12	Q26791801
+Amarpur	Tripura, India	23.526	91.659	12	Q589674
+Ambicapur Pt VIII	Assam, India	24.821	92.775	12
+Harji	Rajasthan, India	25.292	72.86	11	Q5658069	ہرجی
+Faridnagar	Uttar Pradesh, India	28.769	77.629	11	Q1523007	فرید نگر
+Amgaon	Maharashtra, India	21.372	80.384	11
+Ammavarikuppam	Tamil Nadu, India	13.178	79.413	11
+Amha	Bihar, India	26.052	86.691	10
+Amanpur	Uttar Pradesh, India	27.712	78.738	10	Q582840
+Uthukuli	Tamil Nadu, India	11.169	77.454	10	Q683249	ഉതുക്കുളി
+Ambagarh Chowki	Chhattisgarh, India	20.776	80.746	9.9	Q590056	Ambāgarh Chauki
+Haringhata	West Bengal, India	22.965	88.575	9.7	Q15223039	ہرین گھاٹا
+Harbatpur	Uttarakhand, India	30.439	77.741	9.5	Q1707100	ஹெர்பெர்த்பூர்
+Farah	Uttar Pradesh, India	27.321	77.762	9.2~	Q1522971	فراہ، بھارت
+Haraiya	Uttar Pradesh, India	26.795	82.464	9.0	Q1708550	ہریا
+Amkhera	Madhya Pradesh, India	23.213	79.933	9.0
+Amingaon	Assam, India	26.185	91.679	8.9	Q4746415
+Ammapettai	Erode, Tamil Nadu, India	11.62	77.743	8.6	Q581779
+Amguri	Assam, India	26.815	94.526	8.5	Q585858
+Amarkantak	Madhya Pradesh, India	22.675	81.759	8.4	Q588826
+Ambicapur Pt VI	Assam, India	24.783	92.789	8.0
+Amini	Lakshadweep, India	11.114	72.719	7.8
+Ammanur	Tamil Nadu, India	13.065	79.653	7.7
+Amargarh	Punjab, India	30.462	76.014	7.3
+Harnai	Maharashtra, India	17.813	73.097	7.1	Q24950170	ہرنائی، مہاراشٹر
+Ambaliyasan	Gujarat, India	23.45	72.423	7.1
+Ammapattinam	Tamil Nadu, India	10.015	79.231	6.7	Q4747173	Ammapatam|Ammāpatnam
+Ambivali T. Tungartan	Maharashtra, India	18.898	73.173	6.5
+Fariha	Uttar Pradesh, India	27.322	78.473	6.4	Q1523018	فریحا (قصبہ)
+Ambara	Madhya Pradesh, India	22.19	78.671	6.3		Ambada
+Amboli	Gujarat, India	21.289	72.951	6.1
+Amardad	Gujarat, India	21.697	69.721	5.9
+Hosanagara	Karnataka, India	13.914	75.065	5.8	Q1706414	ಹೊಸನಗರ
+Ambepur	Maharashtra, India	18.688	72.986	5.0

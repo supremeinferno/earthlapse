@@ -1,0 +1,256 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Pudong	Shanghai, China	31.24	121.501	5682	Q125378	浦东新区|浦东
+Lianyungang	Jiangsu, China	34.598	119.216	2001	Q57756	连云港
+Puning	Guangdong, China	23.311	116.169	1999	Q1346536	普寧
+Xuchang	Henan, China	34.032	113.863	1266	Q404529	将官池
+Meerut	Uttar Pradesh, India	28.98	77.706	1223	Q200237	ମିରଟ|ಮೀರತ್
+Huaibei	Anhui, China	33.974	116.792	1113	Q360268	淮北|淮北市
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Царицын
+Anqing	Anhui, China	30.514	117.047	804	Q360374	Nganking
+Wuzhou	Guangxi, China	23.481	111.288	762	Q571652	Ngouzcouh
+Sarajevo	Federation of B&H, Bosnia and Herzegovina	43.849	18.356	697	Q11194	Vrh Bosna
+Wroclaw	Lower Silesia, Poland	51.103	17.03	673	Q1799	Vrotslav
+Chunian	Punjab, Pakistan	30.966	73.979	634	Q3695904	چونیاں
+Florianópolis	Santa Catarina, Brazil	-27.597	-48.549	509	Q132997	Floripa
+Asansol	West Bengal, India	23.683	86.983	504	Q202139	आसनसोल|আসানসোল|આસનસોલ|ଆସନସୋଲ
+Thai Nguyen	Vietnam	21.594	105.848	420	Q26581
+Uşak	Turkey	38.674	29.406	369	Q189134	Flaviopolis
+Florence	Tuscany, Italy	43.779	11.246	367	Q2044	Florenz|Florentia
+Mingora	Khyber Pakhtunkhwa, Pakistan	34.779	72.363	361	Q31356	ਮਿੰਗੋਰਾ
+Aurora	Colorado, United States	39.729	-104.832	359	Q49246	Fletcher
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Flavia
+Akashi	Hyogo, Japan	34.655	135.007	304	Q26406	明石市|明石
+Miri	Sarawak, Malaysia	4.399	113.992	301	Q986803	മിറി
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	ਆਈਜ਼ੋਲ
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994
+Floridablanca	Santander Department, Colombia	7.062	-73.086	268	Q1006661
+Donghai	Guangdong, China	22.946	115.642	265	Q10870671	陆丰
+Ngaoundéré	Adamaoua, Cameroon	7.328	13.585	238	Q745906	Ngaundere
+Mymensingh	Mymensingh Division, Bangladesh	24.756	90.406	225	Q1006303	ময়মনসিংহ
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908	ਮਿਰਜ਼ਾਪੁਰ|मिर्ज़ापुर|মির্জাপুর|मिर्झापूर|મિર્જાપુર|ಮಿರ್ಜಾಪುರ್|மிர்சாபூர்
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	ആനന്ദ്|আনন্দ|ಆನಂದ್|ఆనంద్
+Sumbe	Kwanza Sul, Angola	-11.206	13.844	206	Q780534	Ngunza
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551	খান্দোওয়া|खांडवा|খাণ্ডোয়া|ಖಾಂಡ್ವಾ|ఖాండ్వా
+Khammam	Telangana, India	17.248	80.144	196	Q1921496	ఖమ్మం|खम्मम|ଖମ୍ମମ|খাম্মাম|ખમ્મામ|ಖಮ್ಮಮ್
+Dunhuang	Gansu, China	40.167	94.683	186	Q319114	敦煌市|敦煌
+East Flatbush	New York, United States	40.654	-73.93	178	Q5328357
+Florencia	Caquetá, Colombia	1.615	-75.604	168	Q849859
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537	மிடினப்போர்|మిడ్నాపూర్|മിഡ്നാപൂർ
+Vryheid	KwaZulu-Natal, South Africa	-27.77	30.792	150	Q1023254
+Mbanza-Ngungu	Bas-Congo, Democratic Republic of the Congo	-5.258	14.858	143	Q857577
+Khanna	Punjab, India	30.705	76.222	128	Q1101873	খান্না|ଖାନ୍ନା
+Tsaritsyno	Moscow, Russia	55.625	37.65	123	Q147994	Царицино|Царицыно
+Ondjiva	Cunene, Angola	-17.067	15.733	122	Q635045	N’Giva
+Churu	Rajasthan, India	28.304	74.967	120	Q1192416	چورو
+Nguru	Yobe State, Nigeria	12.877	10.455	111	Q3508977	N’gourou
+Miryalaguda	Telangana, India	16.872	79.562	105	Q15528101	মিরালাগুদা|મિર્યાલાગુદા|मिरयालगुडा|ಮಿರಿಯಾಲಗುಡಾ|ମିରୟାଲଗୁଡା|மிரியலகுடா|మిర్యాలగూడ
+Ngong	Kajiado County, Kenya	-1.353	36.67	102	Q1279716
+Ngã Bảy	Can Tho City, Vietnam	9.814	105.821	101	Q10800290
+Huacheng	Guangdong, China	24.067	115.613	101	Q5924961	Ngwa|Ngfah|Nghwa
+Hong Ngu	Dong Thap, Vietnam	10.8	105.35	101	Q136783317
+Datia	Madhya Pradesh, India	25.673	78.459	100	Q1192238	દતિયા|दतिया
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	খাম্বাত
+Flint	Michigan, United States	43.013	-83.687	98	Q490584
+Khamgaon	Maharashtra, India	20.707	76.568	95	Q2138775	খামগাঁও|ખામગાંવ|खामगाँव|ಖಮ್ಗಾಂವ್
+Yilan	Taiwan	24.757	121.753	94	Q680842	Ngì-làn-sṳ
+Flatbush	New York, United States	40.652	-73.959	93	Q840381
+Negage	Uíge, Angola	-7.759	15.272	93	Q748830	N’gáje|N’gage
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Царское Село
+New Plymouth	Taranaki Region, New Zealand	-39.067	174.083	90	Q212984	Ngāmotu
+Kozan	Adana, Turkey	37.455	35.816	88	Q926426	Flaviopolis
+Madgaon	Goa, India	15.275	73.958	88	Q515117	மட்காவ்
+Batticaloa	Eastern Province, Sri Lanka	7.71	81.692	87	Q810963	மட்டக்களப்பு
+Mayiladuthurai	Tamil Nadu, India	11.104	79.655	87	Q339986	மயிலாடுதுறை|मयीलाडूतुरै|मयिलाडुतुरै|മയിലാടുതുറൈ
+Anakapalle	Andhra Pradesh, India	17.691	83.004	87	Q589133	আনাকাপল্লী|ଆନାକାପାଲ୍ଲେ
+Gia Nghia	Lam Dong, Vietnam	12.004	107.691	85	Q1822996	Nghiã Đức
+Owariasahi	Aichi, Japan	35.208	137.03	83	Q694893	尾張旭
+Kharghar	Maharashtra, India	19.05	73.07	81	Q2722343	ખારઘર|खारघर|ഖാർഘർ
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073	栖霞市
+Goma	North Kivu, Democratic Republic of the Congo	-1.674	29.228	78	Q204381	Ngoma
+Kharar	Punjab, India	30.746	76.647	74	Q2722011	খারার|ଖାରାର୍|ખારર
+Chopda	Maharashtra, India	21.246	75.299	73	Q1192614	چوپڑا
+Flower Mound	Texas, United States	33.015	-97.097	71	Q976183
+Flagstaff	Arizona, United States	35.198	-111.651	70	Q79842
+Mettupalayam	Coimbatore, Tamil Nadu, India	11.3	76.935	69	Q198131	মিত্তুপালায়াম
+Nghia Lo	Lao Cai, Vietnam	21.6	104.517	68	Q7022345
+Florence-Graham	California, United States	33.968	-118.244	63	Q601787
+Ngozi	Burundi	-2.908	29.831	62	Q929689
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654	Vriddhāchalam
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	Vrindāban
+Volzhsk	Mariy-El Republic, Russia	55.867	48.359	58	Q133293	Юлсер-Ола
+Minokamo	Gifu, Japan	35.482	137.022	57	Q857305	美濃加茂|美濃加茂市
+Vranje	Central Serbia, Serbia	42.551	21.9	56	Q211645	Vranya
+Vryburg	North West, South Africa	-26.957	24.728	56	Q1027291
+Ashta	Madhya Pradesh, India	23.018	76.722	53	Q582291	আস্তা|ಆಸ್ಥಾ|ఆస్తా
+Florissant	Missouri, United States	38.789	-90.323	52	Q636684	Florisant|Fleurissant
+Khagaul	Bihar, India	25.579	85.046	52	Q2120482	খাগাউল
+Flagami	Florida, United States	25.762	-80.316	51	Q2749961
+Pèlèngana	Ségou, Mali	13.427	-6.222	51	Q2425903	Flangana
+Bohuniya	Zhytomyr Oblast, Ukraine	50.277	28.61	50		Vrangelevka
+Flatlands	New York, United States	40.621	-73.935	50	Q5457933
+Fleetwood	British Columbia, Canada	49.167	-122.8	50
+Flensburg	Schleswig-Holstein, Germany	54.788	9.437	50		Flensborg
+Floriano	Piauí, Brazil	-6.767	-43.023	50	Q22020210
+Florida	Camagüey, Cuba	21.526	-78.226	50~	Q23797069
+Floridsdorf	Vienna, Austria	48.25	16.4	50	Q1430105
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	Ng kng
+Lianshan	Liaoning, China	40.764	120.853	50	Q13804088	连山|连山区
+Nga Nam	Can Tho City, Vietnam	9.565	105.599	50
+Nganjuk	East Java, Indonesia	-7.605	111.903	50		Ngandjuk|Ngandjoek
+Nghi Sơn	Thanh Hóa Province, Vietnam	19.327	105.821	50
+Nghĩa Đô	Hanoi, Vietnam	21.05	105.8	50		Nghia GJo
+Songlingcun	Hebei, China	40.294	118.271	50	Q28809878	松岭|松岭村
+Utsunomiya	Tochigi, Japan	36.567	139.883	50	Q49295349	ウツノミヤ|ウツノミヤシ
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.515	79.328	50		Vriddhachalam
+Vratsa	Bulgaria	43.211	23.563	50	Q189502	Vrattsa|Vratza|Vratca|Vraca
+Thi Tran Ngai Giao	Ho Chi Minh City (HCMC), Vietnam	10.647	107.246	49	Q3224765	Ngải Giao
+Summerville	South Carolina, United States	33.019	-80.176	49	Q947304	Flower Town In the Pines
+Nguékhokh	Thies, Senegal	14.513	-17.004	48	Q3339368	Nguékohe|Nguékorh|Nguékoh|Nguékokh
+Florin	California, United States	38.496	-121.409	48	Q3460991
+Okhtyrka	Sumy, Ukraine	50.309	34.895	47	Q1013471	Охтирка
+Nga Sơn	Thanh Hóa Province, Vietnam	20.007	105.97	47
+Florida	Valle del Cauca Department, Colombia	3.324	-76.234	47~	Q23691486
+Mattanur	Kerala, India	11.93	75.572	47	Q2475713	മട്ടന്നൂർ|মট্টনূর|மட்டனூர்|ಮಟ್ಟನ್ನೂರ್|मट्टन्नूर
+Agrinio	West Greece, Greece	38.621	21.408	47	Q396807	Vrachori
+Vredenburg	Western Cape, South Africa	-32.907	17.99	46	Q2620432
+Vlissingen	Zeeland, The Netherlands	51.443	3.574	45	Q33512335	Flushing|Flissingen
+Anekal	Karnataka, India	12.711	77.696	44	Q588701	আনেকাল|ಆನೇಕಲ್|आनॆकल्|आनॆकल
+Okino	Kumamoto, Japan	32.87	130.792	43		沖野
+Ohrid	North Macedonia	41.117	20.802	42	Q1223508	Охрид
+Mahé	Kerala, India	11.702	75.535	42	Q277480	മയ്യഴി
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	খামভালিয়া|ಖಾಮ್ಭಾಲಿಯ
+Uryupinsk	Volgograd Oblast, Russia	50.806	42.009	42	Q105538	Vrjupinsk
+Ngaoundal	Adamaoua, Cameroon	6.5	13.267	40	Q7022029
+Florence	Alabama, United States	34.8	-87.677	40	Q79743
+Choa Saidan Shah	Punjab, Pakistan	32.72	72.986	40	Q3311334	چوئا سعيدان|چوآسیدن شاہ
+Nguruka	Kigoma, Tanzania	-5.109	31.042	39	Q15925835
+Ngororero	Western Province, Rwanda	-1.863	29.625	39	Q7022579	Ngoholero
+Fleet	England, United Kingdom	51.283	-0.833	39	Q734696
+Florence	South Carolina, United States	34.195	-79.763	38	Q597842
+Vršovice	Prague, Czechia	50.067	14.46	37	Q580728
+Florida	Uruguay	-34.1	-56.215	36	Q842472
+Vršac	Vojvodina, Serbia	45.117	21.304	36	Q209329
+Madipakkam	Tamil Nadu, India	12.962	80.199	36	Q2231394	மடிப்பாக்கம்
+Khachrod	Madhya Pradesh, India	23.423	75.282	34	Q2120413	খাচরোড|खाचरोड
+Oakton	Virginia, United States	38.881	-77.301	34	Q1376287	Flint Hill
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	മടിക്കേരി|மடிக்கேரி
+Ngur	Mizoram, India	23.538	93.373	33
+Ngudu	Mwanza, Tanzania	-2.967	33.333	32	Q49357732
+Florence	Kentucky, United States	38.999	-84.627	32	Q985560
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	ھەرير
+Nguigmi	Diffa, Niger	14.25	13.109	32	Q646915	Ngigmi
+Floresta	Pernambuco, Brazil	-8.601	-38.569	32	Q22020204
+Juneau	Alaska, United States	58.302	-134.42	32	Q29445	Fliptown
+Florence	Arizona, United States	33.031	-111.387	31	Q845754
+Flores da Cunha	Rio Grande do Sul, Brazil	-29.029	-51.182	31	Q22045206
+Vrilissia	Attica, Greece	38.034	23.83	31	Q1405893
+Masaki	Ehime, Japan	33.788	132.711	31	Q1350953	松前町
+Maynaguri	West Bengal, India	26.563	88.82	29	Q587516	ময়নাগুড়ি|मयनागुड़ी
+N’Gaous	Batna, Algeria	35.555	5.611	29	Q3178467
+Flandes	Tolima Department, Colombia	4.29	-74.816	29	Q23691473
+Khandela	Rajasthan, India	27.605	75.502	29	Q2120436	খানদেলা
+Chodavaram	Andhra Pradesh, India	17.829	82.935	29	Q5103763	چوڑاورم، وشاکھاپٹنم
+Maddur	Karnataka, India	12.583	77.043	29	Q591656	மட்டுர்
+Milak	Uttar Pradesh, India	28.61	79.17	29	Q670604	मिलक|মিলাক|ಮಿಲಾಕ್|மிலாக்|મિલક|మిలాక్
+Minjur	Tamil Nadu, India	13.28	80.258	28	Q2554830	മിഞ്ഞൂർ
+Lucas	Mato Grosso, Brazil	-16.333	-55.933	28	Q22040474	Flexas
+Fleming Island	Florida, United States	30.093	-81.719	27	Q5458590
+Assandh	Haryana, India	29.521	76.606	27	Q583672	আসানধ
+Okha	Sakhalin Oblast, Russia	53.595	142.953	27	Q177782	Оха
+Mevaseret Zion	Jerusalem, Israel	31.802	35.151	27	Q1025294	מבשרת ציון
+Flint	Wales, United Kingdom	53.245	-3.132	26	Q1428848
+Ngunut	East Java, Indonesia	-8.106	112.016	26	Q24853408	Ngoenoet
+Mirganj	Bihar, India	26.373	84.335	26	Q1924859	ମିର୍ଗଞ୍ଜ
+Fleetwood	England, United Kingdom	53.925	-3.011	26	Q1012507
+Zawyat an Nwaçer	Casablanca-Settat, Morocco	33.38	-7.619	26	Q33697609	Nwaçer
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216
+Khajuraho Group of Monuments	Madhya Pradesh, India	24.848	79.934	26	Q167298	খাজুরাহো স্মারকসমূহ|খাজুৰাহো স্মাৰকসমূহ
+Khategaon	Madhya Pradesh, India	22.596	76.913	25	Q939294	খাতেগাঁও|ખાતેગાંવ|खातेगांव|ಖಾತೆಗಾವ್
+Flémalle-Haute	Wallonia, Belgium	50.6	5.445	25	Q2356647	Flémalle (Flémalle-Haute)
+Funyan Bira	Oromiya, Ethiopia	9.402	42.318	25		Flambiro
+Zafar	Tashkent Region, Uzbekistan	40.983	68.9	25	Q4062707	Vrevskiy
+Dataganj	Uttar Pradesh, India	28.025	79.408	25	Q1192215	ದತ್ತಗನ್ಜ್|దత్తగంజ్
+Laitan	Chongqing, China	30.176	106.486	24	Q11151858	涞滩|涞滩镇
+Mayang Imphal	Manipur, India	24.61	93.889	24	Q2564021	मयंग इम्फाल|ମୟାଙ୍ଗ୍ ଇମ୍ଫାଲ୍
+Ngemplak	Central Java, Indonesia	-7.55	110.716	24	Q25080319
+Qadian	Punjab, India	31.822	75.377	24	Q1026436	ഖാദിയാൻ|ఖాదియన్
+Mairwa	Bihar, India	26.232	84.163	24	Q2563828	মিরওয়া
+Balik Pulau	Penang, Malaysia	5.349	100.239	24	Q4850899	浮罗山背
+Asifabad	Telangana, India	19.359	79.284	23	Q589709	আসিফাবাদ|આસિફાબાદ|आसिफ़ाबाद|ಆಸಿಫಾಬಾದ್|आसिफाबाद|ਆਸਿਫਾਬਾਦ|ఆసిఫాబాద్
+Ngoro	East Java, Indonesia	-7.684	112.258	23	Q12500639
+Frederikshavn	North Denmark, Denmark	57.441	10.537	23	Q27452	Fladstrand
+Ngawi	East Java, Indonesia	-7.404	111.446	22	Q24853376
+Vreden	North Rhine-Westphalia, Germany	52.038	6.828	22	Q33512576
+Floridia	Sicily, Italy	37.083	15.153	22	Q30025755
+Fleurus	Wallonia, Belgium	50.484	4.55	22	Q31583129
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	พนัสนิคม
+Vredendal	Western Cape, South Africa	-31.668	18.501	22	Q1341350
+Dattapur Dhamangaon	Maharashtra, India	20.781	78.141	22	Q1192152	দত্তপুর ধামানগাঁও|दत्तापुर धामनगाँव
+Cazin	Federation of B&H, Bosnia and Herzegovina	44.967	15.943	22	Q994203	Цазин
+Asika	Odisha, India	19.611	84.66	21	Q588678	ଆସିକା|आसिका
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	چوتیلا
+Vrede	Free State, South Africa	-27.426	29.166	21	Q1983656
+Fleury-les-Aubrais	Centre-Val de Loire, France	47.933	1.918	21	Q857771
+Flores	Pernambuco, Brazil	-7.868	-37.975	21	Q22020192
+Mino	Gifu, Japan	35.533	136.917	21	Q853835	美濃
+Vrakuňa	Bratislava Region, Slovakia	48.138	17.209	21	Q1020906
+Vranov nad Topľou	Prešov Region, Slovakia	48.888	21.685	21	Q842005	Vranov
+Floresta do Araguaia	Pará, Brazil	-7.554	-49.712	21
+Flores	Petén, Guatemala	16.923	-89.899	20	Q25180031
+Rongxi	Chongqing, China	28.525	108.88	20	Q13712498	溶溪|溶溪镇
+La Cañada Flintridge	California, United States	34.199	-118.188	20	Q1011181	Flintridge
+Flörsheim	Hesse, Germany	50.013	8.428	20		Floersheim
+Vrangel'	Primorye, Russia	42.73	133.084	20	Q4126992
+Florencia	Ciego de Ávila Province, Cuba	22.146	-78.972	20	Q108691423
+Yonabaru	Okinawa, Japan	26.204	127.753	20		与那原|与那原町
+Khanapur	Karnataka, India	15.64	74.508	19	Q2120803	ఖానాపూర్|ખાનપુર|খানাপুর|खानापुर|ಖಾನಾಪುರ
+Nghèn	Hà Tĩnh Province, Vietnam	18.451	105.78	19
+Kharsia	Chhattisgarh, India	21.99	83.105	19	Q2317203	খার্সিয়া|ખારસિયા
+Kharupatia	Assam, India	26.518	92.147	19	Q2120118	খাৰুপেটীয়া|খারুপেটীয়া|खारुपेटिया
+Florida Ridge	Florida, United States	27.58	-80.387	18	Q2443731
+Vrouo	Sassandra-Marahoue, Ivory Coast	7.696	-6.554	18
+Ngora	Eastern Region, Uganda	1.431	33.777	18	Q6693037
+Florina	West Macedonia, Greece	40.782	21.41	18	Q202272
+Vredefort	Free State, South Africa	-27.008	27.365	18	Q1689721
+Flers	Normandy, France	48.737	-0.575	17	Q49350196
+Anaimalai	Tamil Nadu, India	10.583	76.934	17	Q584411	आनेमलई|ആനമലൈ
+Ngerengere	Morogoro, Tanzania	-6.75	38.117	17	Q3875760
+Mihona	Madhya Pradesh, India	26.284	78.98	17	Q2548623	मिहोना|মিহোনা
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		达来呼布|达来呼布镇
+Ngara	Kagera, Tanzania	-2.512	30.656	17	Q4810507
+Floresti	Moldova	47.892	28.293	17	Q2072887	Floresht’|Floreshti|Floreshty
+Asind	Rajasthan, India	25.734	74.333	17	Q589902	আসিন্দ|આસિંદ|आसींद
+Floirac	New Aquitaine, France	44.831	-0.527	16	Q49350213
+Khatra	West Bengal, India	22.976	86.855	16	Q6400935	খাতড়া|खातड़ा|ਖਾਤੜਾ
+Flowing Wells	Arizona, United States	32.294	-111.01	16	Q1430353
+Anandpur	Punjab, India	31.239	76.503	16	Q589664	আনন্দপুর সাহিব|આનંદપુર સાહિબ|आनन्दपुर साहिब|ಆನಂದಪುರ್ ಸಾಹಿಬ್|ఆనందపూర్ సాహిబ్
+Phanom Sarakham	Chachoengsao, Thailand	13.749	101.349	16	Q28735477	พนมสารคาม
+Fléron	Wallonia, Belgium	50.615	5.681	16	Q21768865
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Цацан-Юрт
+Floral Park	New York, United States	40.724	-73.705	16	Q991627
+Flakièdougou	Zanzan, Ivory Coast	8.483	-3.127	16
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388	খাতিমা|ખાતિમા
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Vruchy|Vruchay|Vruchev
+Khapa	Maharashtra, India	21.422	78.982	15	Q2135471	খাপা|खापा
+Khariar	Odisha, India	20.288	82.761	15	Q2120387	খারিয়ার
+Misrikh	Uttar Pradesh, India	27.431	80.532	15	Q2544307	মিসরিখ|મિશ્રીખ નીમસર|मिश्रिख|ಮಿಸ್ರಿಖ್ ನೆಮೆಸರ್|மிஸ்ரிக்ஹ்  நீம்சார்|మిస్రిఖ్ పురి
+Khanpur	Rajasthan, India	24.732	76.396	15	Q26787497	खानपुर
+Khanpur	Uttar Pradesh, India	28.534	78.065	15	Q3418055	खानपुर
+Chopan	Uttar Pradesh, India	24.52	83.023	14	Q1193786	چوپن
+Khaga	Uttar Pradesh, India	25.772	81.104	13	Q2120073	খাগা|ખાગા|खागा|ఖాగా
+Asangaon	Maharashtra, India	19.439	73.306	13	Q4803517	आसनगांव रेलवे स्टेशन|आसनगाव
+Khallikot	Odisha, India	19.609	85.086	13	Q2119974	খালিকোটে
+Khudaganj	Uttar Pradesh, India	28.146	79.715	13	Q2234182	خداگنج
+Anandnagar	Uttar Pradesh, India	27.101	83.272	11	Q581106	आनंदनगर
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	ആന്ത്രോത്ത്|ஆந்தரோத்
+Minicoy	Lakshadweep, India	8.289	73.062	10	Q7195866	मिनीकॉय
+Kharod	Chhattisgarh, India	21.744	82.579	10	Q2120445	খারোদ
+Khamanon	Punjab, India	30.817	76.355	10	Q542614	খামানোন|ખામાનોન|खमानों|ಖಮನೊನ್|ਖਮਾਣੋਂ|ఖమనోన్
+Mirik	West Bengal, India	26.888	88.19	10	Q2733296	মিরিক|મિરિક|मिरिक|மிரிக்
+Qazigund	Jammu and Kashmir, India	33.638	75.143	9.9	Q63066	ఖాజిగుండ్
+Chabua	Assam, India	27.483	95.175	9.0	Q861884	چبوا
+Mataundh	Uttar Pradesh, India	25.436	80.157	8.6	Q2673424	मटौंध
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863	چوئی کھدان
+Asarganj	Bihar, India	25.15	86.686	6.3	Q589912	আসরগঞ্জ|ଆସର୍‌ଗଞ୍ଜ
+Madkai	Goa, India	15.414	73.94	6.2	Q6728253	மட்காய்
+Miao	Arunachal Pradesh, India	27.493	96.181	5.8	Q6827718	মিয়াও|मियाव

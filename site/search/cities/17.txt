@@ -1,0 +1,376 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hangzhou	Zhejiang, China	30.294	120.161	11936	Q4970	杭州|杭州市
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	旅大
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	汕頭
+Zunyi	Guizhou, China	27.687	106.907	2038	Q28994	遵义市|遵義
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	વડોદરા|वडोदरा|വഡോദര|वड़ोदरा|వడోదర|ଭଦୋଦରା|ವಡೋದರಾ|ਵਡੋਦਰਾ
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	ಭೊಪಾಲ್
+Ecatepec de Morelos	México, Mexico	19.6	-99.049	1645	Q15121208	Ecatepec Morelos|Ecatepec
+Damascus	Damascus Governorate, Syria	33.51	36.291	1569	Q3766	Esh Shām
+Isfahan	Iran	32.652	51.675	1547	Q42053	Eşfehān|Eşfahān|Espahān
+Neijiang	Sichuan, China	29.584	105.062	1251	Q426756	内江市|内江
+Esenyurt	Istanbul, Turkey	41.027	28.677	984	Q268983	Eskiyüz
+Guwahati	Assam, India	26.184	91.746	962	Q199605	கவுகாத்தி
+Eskişehir	Turkey	39.777	30.521	922	Q168866	Eski-chéhir|Eski shehr|Eskischehir|Eski Shahr|Eski Shehir|Eskişeher
+Santo Domingo Este	Santo Domingo Province, Dominican Republic	18.485	-69.848	700	Q2713354
+Suez	Egypt	29.974	32.526	700	Q134514	Es Suweis
+Mudanjiang	Heilongjiang, China	44.548	129.626	666	Q217646	مۇدەنجياڭ شەھىرى
+Osogbo	Osun State, Nigeria	7.771	4.557	645	Q868203	Eshogbo
+Essen	North Rhine-Westphalia, Germany	51.457	7.012	593	Q2066
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131	哥打巴鲁
+Hamadan	Hamadan Province, Iran	34.799	48.515	528	Q28587	Ecbatana
+Esenler	Istanbul, Turkey	41.044	28.876	520	Q378714
+Malegaon	Maharashtra, India	20.55	74.535	481	Q580965	مالیگاؤں
+Esna	Qena, Egypt	25.293	32.554	463	Q626031	Esneh
+Ciudad General Escobedo	Nuevo León, Mexico	25.797	-100.318	455	Q778941
+Eslamshahr	Tehran, Iran	35.552	51.235	450	Q862519
+Uyo	Akwa Ibom State, Nigeria	5.051	7.934	437	Q1999000
+Zagazig	Sharqia, Egypt	30.588	31.502	430	Q140304	Es Zaqiziq
+Aswan	Egypt	24.091	32.899	380	Q29888	Es-Suan
+Espoo	Uusimaa, Finland	60.205	24.652	324	Q211489	Esbo
+Uíge	Angola	-7.609	15.061	323	Q911191	Uije
+Ciudad del Este	Alto Paraná Department, Paraguay	-25.504	-54.651	302	Q192235
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	அய்சால்
+Kariega	Eastern Cape, South Africa	-33.756	25.401	291	Q1020192	Uitenhage
+Wiesbaden	Hesse, Germany	50.086	8.244	289	Q1721	Uisibada
+Sfax	Sfax Governorate, Tunisia	34.741	10.76	281	Q46325	صفاقس
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	مهربین
+Strasbourg	Grand Est, France	48.584	7.746	275	Q6602	Estrasburg|Estrasburgo|Estrasborg
+Tampines Estate	Singapore	1.358	103.94	265	Q5110386
+Rishon LeTsiyyon	Central, Israel	31.971	34.789	259	Q201051	‘Uyūn Qāra
+Santiago del Estero	Argentina	-27.8	-64.263	252	Q44253
+Mau	Uttar Pradesh, India	25.942	83.561	246	Q138315	ماؤ|ماؤ ناتھ بھنجن
+Pakdasht	Tehran, Iran	35.479	51.683	236	Q720714	مامازان
+Varamin	Tehran, Iran	35.324	51.646	226	Q518985	Esfandābād
+Esmeraldas	Ecuador	0.959	-79.654	219	Q149955
+Bulandshahr	Uttar Pradesh, India	28.404	77.858	199	Q861248	ᱵᱩᱞᱚᱸᱫᱽᱥᱚᱦᱚᱨ
+Moundou	Logone Occidental, Chad	8.574	16.077	196	Q333074	ماوندو
+Ezhou	Huanggang Shi, Hubei, China	30.4	114.833	194	Q122504	Echeng-hsien|Echeng
+Chlef	Algeria	36.165	1.335	179	Q849561	Ech Chlef
+Malda	West Bengal, India	25.004	88.146	170	Q1525057	مالدا
+Mahabad	West Azerbaijan, Iran	36.763	45.722	168	Q335518	مهاباد
+Bhadravathi	Karnataka, India	13.848	75.705	164	Q2284099	ಭದ್ರಾವತಿ|భద్రావతి|ভদ্রাবতী|ભદ્રવાથી|भद्रावती
+Khoroshëvo-Mnevniki	Moscow, Russia	55.784	37.471	159	Q630277
+Escuintla	Guatemala	14.301	-90.788	156	Q780771	Esquintla
+Escondido	California, United States	33.119	-117.086	151	Q372454
+Iruma	Saitama, Japan	35.818	139.368	147	Q696925	入間|入間市
+Mandya	Karnataka, India	12.522	76.897	137	Q1006277	مانڈیا
+Malerkotla	Punjab, India	30.531	75.879	135	Q1470987	مالیرکوٹلہ
+Tyre	South Governorate, Lebanon	33.273	35.194	135	Q82070	Es Sur
+Kutaisi	Imereti, Georgia	42.268	42.695	135	Q172415	ქუთაისი
+East Los Angeles	California, United States	34.024	-118.172	126	Q690991	Este de Los Ángeles
+As Sinbillawayn	Dakahlia, Egypt	30.883	31.463	124	Q950953	Es Simbillāwein
+Bhadreswar	West Bengal, India	22.824	88.338	122	Q2453308	ভদ্রেশ্বর|भद्रेश्वर
+Stara Zagora	Bulgaria	42.432	25.643	122	Q170415	Eski Zagra
+Bhadrak	Odisha, India	21.054	86.516	121	Q759556	भद्रक|ভদ্রক|ଭଦ୍ରକ|ಭದ್ರಕ್|ભદ્રક|భద్రక్
+Geylang	Singapore	1.32	103.887	110	Q525295	芽笼
+Sembawang Estate	Singapore	1.451	103.829	110	Q2591642
+As Salţ	Balqa, Jordan	32.039	35.727	108	Q867586	Es Salt
+Queenstown Estate	Singapore	1.294	103.802	101	Q9079137
+Medina Estates	Greater Accra, Ghana	5.666	-0.163	101	Q1316141
+Mahuva	Gujarat, India	21.09	71.769	99	Q1924998	ماہووا، بھاونگر
+Jharsuguda	Odisha, India	21.855	84.007	98	Q2088489	झर्सुगुडा
+Escalante	Western Visayas, Philippines	10.84	123.499	97	Q1027743
+Eslamabad-e Gharb	Kermanshah Province, Iran	34.109	46.53	91	Q720689	Eslāmābād
+Kavali	Andhra Pradesh, India	14.916	79.994	90	Q2138686	કવળી|ಕವಲಿ
+Mahoba	Uttar Pradesh, India	25.291	79.875	89	Q1814470	ماہوبا
+Madgaon	Goa, India	15.275	73.958	88	Q515117	مارگاو
+Jharia	Jharkhand, India	23.741	86.415	87	Q12429699	झरिया|ঝরিয়া
+Essaouira	Marrakesh-Safi, Morocco	31.512	-9.77	85	Q216939	Es Suira
+Madaba	Jordan	31.716	35.794	82	Q1683958	مادبا|مأدبا
+Matay	Minya, Egypt	28.419	30.779	82	Q3498842	مطاي
+Yessentuki	Stavropol Kray, Russia	44.048	42.856	81	Q135787	Ессентуки
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	কথাগুদেম
+Bhadohi	Uttar Pradesh, India	25.395	82.57	79	Q759217	भदोही
+Surman	Az Zawiyah, Libya	32.757	12.572	77	Q2075535	صرمان
+Midyat	Mardin, Turkey	37.419	41.339	76	Q743601	Estil
+Ash Shuhada'	Monufia, Egypt	30.597	30.899	76	Q7504702	Esh-Shuhada
+Esbjerg	South Denmark, Denmark	55.47	8.452	72	Q26234	Esbjærg
+Yilan	Heilongjiang, China	46.322	129.561	71	Q8053588	依兰|依兰镇|依兰县
+Markapur	Andhra Pradesh, India	15.735	79.268	71	Q11103996	مارک پور
+Mangrol	Gujarat, India	21.123	70.115	70	Q2577440	مانگرول
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	مايتاغ
+Eskilstuna	Södermanland, Sweden	59.367	16.508	67	Q26498
+Mannargudi	Tamil Nadu, India	10.666	79.451	67	Q2673456	ماننارجودی
+Castellammare di Stabia	Campania, Italy	40.702	14.487	66	Q547910	Estàbia
+Qionghu	Hunan, China	28.841	112.355	66	Q14267854	沅江市
+Wik’ro	Tigray, Ethiopia	13.795	39.603	64	Q978759	Uikro
+Mahdasht	Tehran, Iran	35.728	50.813	63	Q2430889	ماهدشت
+Attur	Salem, Tamil Nadu, India	11.594	78.601	62	Q282637	ಅಟ್ಟೂರ್
+Aş Şaff	Giza, Egypt	29.565	31.281	62	Q5599705	Es Saff
+Ech Chettia	Chlef, Algeria	36.196	1.255	60	Q2962891	Ech Chétia
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901	कथुआ|ಕಥುವಾ|కథువా
+Esfarayen	North Khorasan, Iran	37.076	57.51	59	Q42284
+Una	Gujarat, India	20.823	71.038	59	Q1622928	వునా
+Jhargram	West Bengal, India	22.454	86.995	58	Q2287060	ఝర్గ్రామ్
+Macharla	Andhra Pradesh, India	16.476	79.435	57	Q2241562	ماچیرلا
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197	مانڈلا
+Kavanur	Tamil Nadu, India	12.996	80.075	55	Q6379109	కవనూరు|कवनुर
+Estancia	Western Visayas, Philippines	11.455	123.152	55	Q82506	Estacia
+Umred	Maharashtra, India	20.854	79.325	54	Q2544787	వుమ్రాడ్
+Ayodhya	Uttar Pradesh, India	26.799	82.205	53	Q186040	अयोध्या|ಅಯೋಧ್ಯೆ|அயோத்தி|અયોધ્યા|অযোধ্যা|അയോദ്ധ്യ|ਅਯੋਧਿਆ|ଅଯୋଧ୍ୟା|అయోధ్య|ਅਯੋਧਯਾ
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	ماتيفو
+Esher	England, United Kingdom	51.37	-0.367	52	Q637482
+Mandvi	Kutch, Gujarat, India	22.833	69.352	51	Q2570689	مانڈوی
+Mao	Kanem, Chad	14.123	15.312	51	Q1786045	ماو
+Matli	Sindh, Pakistan	25.043	68.656	50	Q6787679	ماتلي|ماتلی
+Bhadrachalam	Telangana, India	17.668	80.889	50	Q759204	ભદ્રચલામ|भद्राचलम|ಭದ್ರಾಚಲಂ|ਭਦ੍ਰਾਚਲਮ|భద్రాచలం|ভদ্রকালাম
+Akishima	Tokyo, Japan	35.721	139.38	50		昭島|昭島市
+As Sahil	Asyut, Egypt	27.063	31.344	50		Es Sāhil
+Echizen	Fukui, Japan	35.886	136.171	50
+Ecunna	Huambo, Angola	-12.679	15.506	50		Ecunha
+Escada	Pernambuco, Brazil	-8.359	-35.224	50	Q22024951
+Eschweiler	North Rhine-Westphalia, Germany	50.819	6.272	50
+Esmeraldas	Minas Gerais, Brazil	-19.762	-44.314	50~	Q22044873
+Espinal	Tolima Department, Colombia	4.149	-74.884	50	Q23691418
+Esslingen	Baden-Wurttemberg, Germany	48.74	9.305	50	Q31999807	Eszlingen|Eszlingen am Neckar
+Esteio	Rio Grande do Sul, Brazil	-29.861	-51.179	50	Q22044931
+Esteli	Estelí Department, Nicaragua	13.093	-86.356	50	Q137660786
+Estepona	Andalusia, Spain	36.428	-5.146	50	Q31916251
+Estância	Sergipe, Brazil	-11.268	-37.438	50	Q22044927
+Estância Velha	Rio Grande do Sul, Brazil	-29.648	-51.174	50	Q22044929
+Esuk Oron	Akwa Ibom State, Nigeria	4.803	8.253	50	Q33435517
+Lüeyang Chengguanzhen	Shaanxi, China	33.332	106.155	50		略阳城关镇|略阳
+Mnihla	Ariana Governorate, Tunisia	36.848	10.111	50
+Osijek	County of Osijek-Baranja, Croatia	45.551	18.694	50	Q49280711	Eszek|Esseg|Essegg|Essek
+Padre Hurtado	Santiago Metropolitan, Chile	-33.568	-70.806	50		Estación Padre Hurtado
+Souq Sebt Oulad Nemma	Beni Mellal-Khenifra, Morocco	32.297	-6.703	50		Es Sebt
+Taling Chan	Bangkok, Thailand	13.777	100.457	50		ตลิ่งชัน
+Tân Uyên	Ho Chi Minh City (HCMC), Vietnam	11.084	106.788	50		Uyên Hưng
+Uijeongbu-si	Gyeonggi-do, South Korea	37.742	127.047	50	Q27266917	Uijeongbu
+Uiju	P'yŏngan-bukto, North Korea	40.199	124.532	50	Q27247024	Ui-tsiu
+Uiwang	Gyeonggi-do, South Korea	37.365	126.948	50
+Uyovu	Geita, Tanzania	-3.283	31.526	50	Q49369772
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999	భైంసా
+La Estrella	Antioquia, Colombia	6.158	-75.643	49	Q23688405	Estrella
+Xebat	Erbil, Iraq	36.278	43.671	49		Eski Kalak|Eski Kellek
+eSikhaleni	KwaZulu-Natal, South Africa	-28.871	31.9	49	Q985865	Esikhawini Township|eSikhawini|Eslkhawini
+Xánthi	East Macedonia and Thrace, Greece	41.135	24.888	48	Q210296	Eskije
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Echmiadzin|Echmiatsin
+Atrauli	Uttar Pradesh, India	28.03	78.286	48	Q585063	અટ્રુલી|ಅಟ್ರಾಲಿ|அட்ரௌலி|అట్రౌలీ
+Umarkhed	Maharashtra, India	19.601	77.689	47	Q2718792	వుమర్ఖేడ్
+Mattanur	Kerala, India	11.93	75.572	47	Q2475713	ماٹانور
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Ech Chaouene
+Kawardha	Chhattisgarh, India	22.009	81.231	47	Q1929610	કવર્ધા|कवर्धा|ಕವರ್ಧ|கவார்தா|కవర్ద
+Maku	Bushehr, Iran	27.849	52.423	47		ماکویه|ماهکوه
+Maku	West Azerbaijan, Iran	39.29	44.46	47	Q720318	ماکو
+Manglaur	Uttarakhand, India	29.791	77.878	46	Q2552130	مانگلور
+Esplugues de Llobregat	Catalonia, Spain	41.377	2.088	46	Q24001303
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	थोउबाल
+Şafwá	Eastern Province, Saudi Arabia	26.65	49.955	46	Q27234	صفوى
+As Sanţah	Gharbia, Egypt	30.746	31.13	46		Es Santa
+Mutubas	Kafr el-Sheikh, Egypt	31.294	30.522	44		مطوبس
+Esperanza	Valverde Province, Dominican Republic	19.585	-70.985	42	Q23774152
+Smara	Laayoune-Sakia El Hamra, Morocco	26.738	-11.672	42	Q842810	Esmara
+Mahé	Kerala, India	11.702	75.535	42	Q277480	ماہے
+Istalif	Kabul, Afghanistan	34.833	69.078	41	Q1674831	Estālef
+Esperantina	Piauí, Brazil	-3.902	-42.234	41	Q22024973
+Baihe	Chongqing, China	31.263	108.464	41	Q13702316	白鹤|白鹤街道
+Thottada	Kerala, India	11.839	75.421	41	Q2720741	થોટ્ટાડા
+Bhadra	Rajasthan, India	29.103	75.171	41	Q777668	ಭದ್ರ|ভদ্রা|ભદ્ર|भदरा
+Manapparai	Tamil Nadu, India	10.608	78.426	41	Q2554965	ماناپپارای
+Mapusa	Goa, India	15.592	73.809	40	Q2087705	ماپسا
+Écija	Andalusia, Spain	37.542	-5.083	40	Q23987299
+Espírito Santo do Pinhal	São Paulo, Brazil	-22.196	-46.749	40	Q22036135
+Essex	Maryland, United States	39.309	-76.475	39	Q754704
+Es Senia	Oran, Algeria	35.648	-0.624	39	Q649874
+Esperanza	Sonora, Mexico	27.58	-109.931	39	Q27940770
+Safed	Northern, Israel	32.965	35.496	39	Q188336	صفد
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	கவுரிபிதனுர்
+Esplanada	Bahia, Brazil	-11.796	-37.945	38	Q22044915
+Zira	Punjab, India	30.969	74.991	37	Q2201222	ઝીરા
+Attingal	Kerala, India	8.696	76.815	37	Q534444	અટ્ટીંગલ|ಅಟ್ಟಿಂಗಲ್|అట్టింగల్
+Eccles	England, United Kingdom	53.483	-2.333	37	Q2342197
+Castelo	Espírito Santo, Brazil	-20.604	-41.185	37	Q22047574	Estancia do Castello
+Nové Zámky	Nitra Region, Slovakia	47.985	18.162	37	Q31926901	Uyvar
+Vuyyuru	Andhra Pradesh, India	16.363	80.844	37	Q3418817	वुय्यूरु
+Esch-sur-Alzette	Luxembourg	49.496	5.981	37	Q16010	Esch|Esch an der Alzette|Esch-Uelzecht|Esch-an-der-Alzig
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	વડનગર
+Estahban	Fars, Iran	29.127	54.042	36	Q888711	Estehbanat
+Heunghae	Gyeongsangbuk-do, South Korea	36.109	129.345	36	Q27264645	Ŭich’ang
+Malpura	Rajasthan, India	26.284	75.365	36	Q2544554	مالپورہ
+Esperanza	Santa Fe, Argentina	-31.45	-60.932	36	Q1368165
+Kakrala	Uttar Pradesh, India	27.893	79.195	36	Q2441509	ककराला
+Prestea	Western, Ghana	5.434	-2.143	36	Q2109005	Esamang
+Esim	Western, Ghana	4.866	-2.242	35	Q792509
+Umarga	Maharashtra, India	17.838	76.623	35	Q1109355	వుమర్గ
+Targovishte	Bulgaria	43.251	26.572	35	Q185114	Eski Džumaja|Eski Dzumaya|Eski Dzhumaya|Eski Djoumaïa|Eski Dschumaja|Eski Džuma|Eski Cuma
+Esposende	Braga, Portugal	41.536	-8.782	35	Q49282910	Espozende
+San Jose de Metan	Salta, Argentina	-25.497	-64.971	35		Estación Metán
+Aymanam	Kerala, India	9.607	76.501	34	Q4831479	അയ്മനം
+Mahriz	Yazd Province, Iran	31.584	54.443	34	Q888964	مهريز
+As Suki	Sennar, Sudan	13.317	33.883	34	Q31890580	Es Suki
+Estreito	Maranhão, Brazil	-6.556	-47.441	33
+Échirolles	Auvergne-Rhône-Alpes, France	45.146	5.714	33
+Esik	Almaty Region, Kazakhstan	43.355	77.452	33	Q1688290	Есик
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919	ಭೋಕಾರ್
+Eunos	Singapore	1.323	103.898	33		芽笼东
+Espinho	Aveiro, Portugal	41.008	-8.641	33	Q49282908
+Manuguru	Telangana, India	17.93	80.827	33	Q2483781	مانوگرو
+Heba	Gansu, China	33.936	105.216	33		何坝
+Safadasht	Tehran, Iran	35.692	50.848	32		صفادشت
+Komárno	Okres Komárno, Nitra Region, Slovakia	47.764	18.123	32	Q210796	Észak-Komárom
+Manamadurai	Tamil Nadu, India	9.673	78.471	32	Q2444092	مانامادورای
+Estrela	Rio Grande do Sul, Brazil	-29.502	-51.966	32		Estrella
+Kakching	Manipur, India	24.498	93.981	32	Q2466061	ककचिंग
+Mamu Kanjan	Punjab, Pakistan	30.83	72.799	32	Q6745993	ماموں کانجن
+Maur	Punjab, India	30.083	75.25	32	Q3852404	ماؤر منڈی
+Esperança	Paraíba, Brazil	-7.033	-35.857	31	Q22024970
+Zhong’ao	Chongqing, China	29.765	105.666	31	Q10875586	中敖|中敖镇
+Malakanagiri	Odisha, India	18.364	81.888	31	Q2366445	مالکانجیری
+Manavadar	Gujarat, India	21.498	70.138	31	Q1330938	ماناؤدر
+Estero	Florida, United States	26.438	-81.807	31	Q2375832
+Escuinapa de Hidalgo	Sinaloa, Mexico	22.835	-105.778	31	Q7467918	Escuinapa
+Oued Sly	Chlef, Algeria	36.101	1.199	31	Q1649555	مالاكف
+Espinosa	Minas Gerais, Brazil	-14.926	-42.819	30	Q22044905
+Yanwo	Chongqing, China	30.332	106.074	30	Q13685597	燕窝|燕窝镇
+Mugala	Xinjiang, China	36.855	81.664	30		مۇغاللا
+Eshtehard	Alborz Province, Iran	35.725	50.366	30	Q2625453
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949	ಭೊಂಗಾವ್
+Mavoor	Kerala, India	11.267	75.917	30	Q2475602	ماوور
+Uychi	Namangan, Uzbekistan	41.029	71.85	30	Q4470303	Uichi
+Meijiang	Chongqing, China	28.264	109.027	30	Q11114983	梅江|梅江镇
+Adoor	Kerala, India	9.156	76.732	30	Q490941	അടൂർ|அடூர்
+Escárcega	Campeche, Mexico	18.609	-90.745	29	Q2312727
+Maynaguri	West Bengal, India	26.563	88.82	29	Q587516	مایناگوری
+Vadakkuvalliyur	Tamil Nadu, India	8.383	77.612	29	Q2716330	वडक्कुवल्लियूर|വഡക്കുവള്ളിയൂർ
+Espigão dOeste	Rondônia, Brazil	-11.525	-61.013	29
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	ماری گاؤں
+Esztergom	Komárom-Esztergom, Hungary	47.793	18.741	29	Q171353
+Foça	İzmir Province, Turkey	38.67	26.757	29	Q1921294	Eski Foka|Eski Foja|Eski Foça
+Esquel	Chubut, Argentina	-42.911	-71.319	28	Q81656
+Uithoorn	North Holland, The Netherlands	52.237	4.826	28	Q33510004
+Mavelikkara	Kerala, India	9.259	76.556	28	Q2283384	ماویلیکارا
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	‘Uyūn al ‘Atrūs
+Kitsuki	Oita, Japan	33.42	131.618	28	Q850359	杵築
+Eséka	Centre, Cameroon	3.65	10.767	28	Q3591508
+Vadnagar	Gujarat, India	23.786	72.639	28	Q2570726	વડનગર|वड़नगर|वडनगर
+Safashahr	Fars, Iran	30.613	53.195	27	Q888080	صفاشهر
+Margherita	Assam, India	27.285	95.668	27	Q1924981	مارگریٹا
+Vadipatti	Tamil Nadu, India	10.085	77.961	27	Q2715963	ವಡಿಪಟ್ಟಿ|వడిపట్టి
+Echemmaia Est	Marrakesh-Safi, Morocco	32.081	-8.625	27
+Estcourt	KwaZulu-Natal, South Africa	-29.013	29.866	26	Q985827
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	ماؤ گنج
+Esquina	Corrientes, Argentina	-30.015	-59.529	26	Q55860
+Espelkamp	North Rhine-Westphalia, Germany	52.381	8.623	26	Q31999510
+Hazro City	Punjab, Pakistan	33.91	72.492	26	Q3695085	حضرو
+Aş Şanamayn	Daraa, Syria	33.072	36.183	26	Q2561767	Es Sanamein|Es Sannamain
+Mochibaru	Miyazaki, Japan	31.755	131.13	26		餅原
+Mangrol	Rajasthan, India	25.331	76.51	25	Q674716	مانگرول، راجستھان
+Nyuzen	Toyama, Japan	36.937	137.501	25	Q1203765	入膳
+Ecopark	Hưng Yên Province, Vietnam	20.962	105.932	25
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	ماؤنٹ آبو
+Machhiwara	Punjab, India	30.916	76.2	25	Q2241537	ماچھیوارا
+Mahwa	Rajasthan, India	27.046	76.932	25	Q2234118	ماہوا
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627	صفی پور
+Espargos	Sal, Cabo Verde	16.755	-22.945	24	Q498968
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	ಭೋಕರ್ದನ್
+Maheshwar	Madhya Pradesh, India	22.176	75.587	24	Q1023674	ماہیشوار
+Estrela	Vacaria, Rio Grande do Sul, Brazil	-28.061	-50.938	24	Q22044973
+Espera Feliz	Minas Gerais, Brazil	-20.65	-41.907	24	Q22062573
+Yauri	Cuzco Department, Peru	-14.791	-71.41	24	Q3345555	Espinar
+Estoril	Lisbon, Portugal	38.706	-9.398	24	Q136687315	Estroil|Estorís
+Mariani	Assam, India	26.657	94.315	24	Q2330626	ماریانی، جورہٹ
+Jhinjhak	Uttar Pradesh, India	26.561	79.734	23	Q269511	झींझक
+Kingston	New York, United States	41.927	-73.997	23~	Q868660	Esopus
+Avellaneda	Santa Fe, Argentina	-29.118	-59.658	23	Q932398	Estación Ewald
+Estácio	Rio de Janeiro, Brazil	-22.918	-43.204	23	Q453462
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	ڕەواندوز
+Safwan	Basra, Iraq	30.116	47.716	23	Q2669409	صفوان
+Iglesias	Sardinia, Italy	39.309	8.537	23	Q49280602	Esglèsies
+Mathabhanga	West Bengal, India	26.342	89.216	23	Q2453407	ماتھابھنگا
+Eschborn	Hesse, Germany	50.143	8.571	22
+Ecoporanga	Espírito Santo, Brazil	-18.373	-40.831	22	Q22044724
+Esparreguera	Catalonia, Spain	41.538	1.87	22	Q24001286
+Mamuniyeh	Markazi, Iran	35.305	50.499	22		مامونیه
+As Siba'iyah	Aswan, Egypt	25.194	32.677	22		Es Sibā‘īya
+Eckernförde	Schleswig-Holstein, Germany	54.469	9.838	22	Q33434512	Eckernfoerde
+Eschwege	Hesse, Germany	51.184	10.053	21
+Esquías	Comayagua Department, Honduras	14.744	-87.371	21	Q25275945
+Mahdishahr	Semnan, Iran	35.711	53.354	21	Q888688	مهدیشهر
+Echigawa	Shiga, Japan	35.167	136.2	21		Echikawa
+Esquipulas	Chiquimula, Guatemala	14.566	-89.352	21	Q31873317
+Maham	Haryana, India	28.969	76.295	20	Q429091	ماہام
+Mahajeran	Markazi, Iran	34.05	49.435	20	Q4305009	مهاجران
+Esmeralda	Camagüey, Cuba	21.852	-78.117	20	Q23796973
+Sebt Gzoula	Marrakesh-Safi, Morocco	32.108	-9.084	20		Es Sebt|Es Sebt Gzoula
+Yessentukskaya	Stavropol Kray, Russia	44.026	42.875	20	Q1249948	Ессентукская
+Selma	Alabama, United States	32.407	-87.021	20	Q79941	Ecor de Bienville
+Écully	Auvergne-Rhône-Alpes, France	45.774	4.778	19	Q273748
+Mahan	Kerman, Iran	30.059	57.292	19	Q1816961	ماهان
+As Samu'	West Bank, Palestinian Territory	31.397	35.066	19	Q1768653	Eshtemoa‘|Es Samū‘
+Maholi	Sitapur, Uttar Pradesh, India	27.664	80.474	19	Q2543369	ماہولی
+Uva	Udmurtiya Republic, Russia	56.991	52.185	19	Q2503912	Uya
+Eselsberg	Baden-Wurttemberg, Germany	48.41	9.951	19
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462	ಭೋರ್
+Marehra	Uttar Pradesh, India	27.737	78.569	19	Q2543304	مارہرہ
+Eslöv	Skåne, Sweden	55.839	13.304	19	Q79237	Esloev
+Bhadaur	Punjab, India	30.477	75.33	19	Q757840	ભદૌડ|भदौड़|ਭਦੌੜ
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Эвтара
+Lingquan	Inner Mongolia, China	49.405	117.677	18		灵泉
+Shaoyu	Gansu, China	34.064	105.365	18		稍峪
+Esperantinópolis	Maranhão, Brazil	-4.877	-44.882	18	Q22024975
+Nookat	Osh Region, Kyrgyzstan	40.266	72.618	18		Eski-Nookat
+Escuque	Trujillo, Venezuela	9.297	-70.672	18
+Baohe	Chongqing, China	30.061	107.702	18		保合|保合乡
+Eslam Qaleh	Herat, Afghanistan	34.667	61.067	18	Q4115284	Eslamqal‘a
+Vadamadurai	Tamil Nadu, India	10.441	78.098	18	Q682755	वडमदुरा
+Masal	Gilan Province, Iran	37.363	49.133	18	Q2715420	ماسال
+Vadlapudi	Andhra Pradesh, India	14.311	79.804	18	Q13009144	వడ్లపూడి
+La Baule-Escoublac	Pays de la Loire, France	47.292	-2.364	18	Q35707368	Escoublac|Escoublac-la-Baule
+Mahis	Balqa, Jordan	31.986	35.77	18	Q2068805	ماحص
+Eshowe	KwaZulu-Natal, South Africa	-28.886	31.47	18	Q1367652
+Esquimalt	British Columbia, Canada	48.436	-123.412	18	Q14944797
+Estreito	Parnarama, Maranhão, Brazil	-5.783	-43.25	18	Q22025015
+Esperanza	Bicol Region, Philippines	11.736	124.042	18	Q191501
+Mareth	Gabès Governorate, Tunisia	33.618	10.285	17	Q3105874	مارث
+Mehtar Lam	Laghman, Afghanistan	34.671	70.209	17	Q1982155	مهتر لام
+Kemer	Antalya, Turkey	36.598	30.561	17	Q49356458	Eskiköy
+Mahiari	West Bengal, India	22.588	88.235	17	Q2563988	ماہیاری
+Maghar	Uttar Pradesh, India	26.756	83.128	17	Q1748623	ماگھر، بھارت
+Tapiramutá	Bahia, Brazil	-11.847	-40.791	17	Q22033285	Espera d'Anta
+Este	Veneto, Italy	45.223	11.664	17	Q33672460
+Ma'rib	Yemen	15.463	45.326	17	Q335478	مأرب
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Es Sollūm|Es Sallum
+Bhainsdehi	Madhya Pradesh, India	21.645	77.63	16	Q759139	ಭೈನ್ಸ್ದೇಹಿ|భైన్స్దేహి
+Estelle	Louisiana, United States	29.846	-90.107	16	Q2423597
+Ayyampettai	Tamil Nadu, India	10.901	79.18	16	Q3631399	अय्यमपेट्टई|அய்யம்பேட்டை|അയ്യമ്പേട്ടൈ
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	ಭೈಕಂಗಾವ್
+Les Escaldes	Escaldes-Engordany, Andorra	42.507	1.534	16	Q1050185	Escaldes
+El Escorial	Provincia de Madrid, Madrid, Spain	40.583	-4.128	16	Q48886443	Escorial
+Svetogorsk	Leningradskaya Oblast', Russia	61.112	28.863	16	Q15306	Esno
+Estrela de Alagoas	Alagoas, Brazil	-9.39	-36.76	16
+Manthani	Telangana, India	18.651	79.665	16	Q6752062	مانتھانی
+'Uyun al Jiwa'	Al-Qassim Region, Saudi Arabia	26.498	43.631	16		‘Uyun|‘Uyūn al Qasīm
+Espumoso	Rio Grande do Sul, Brazil	-28.725	-52.85	16	Q22044918
+Esparza	Puntarenas Province, Costa Rica	9.992	-84.666	16	Q5839888	Esparta
+Çat	Erzurum, Turkey	39.614	40.978	16	Q272652	Uyuklu
+Fengling	Chongqing, China	31.319	109.555	16		谭家祠堂
+Tanjia	Chongqing, China	31.456	108.499	15		谭家|谭家乡
+Safi	Karak, Jordan	31.036	35.465	15	Q27125336	Es Sāfiye|Es-Safi
+Mahabalipuram	Tamil Nadu, India	12.621	80.193	15	Q208000	مامالاپورم
+Espiye	Giresun, Turkey	40.947	38.703	15	Q2901145
+Echuca	Victoria, Australia	-36.141	144.752	15	Q991600
+Wadgaon	Pune Division, Maharashtra, India	18.739	73.639	15	Q2719142	वडगाव|वड़गाँव
+Manikpur Sarhat	Uttar Pradesh, India	25.061	81.1	14	Q2544364	مانک پور سرہت
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	ઝીરો
+Attayampatti	Tamil Nadu, India	11.533	78.054	14	Q585898	അട്ടയകംപാട്ടി
+Bhaderwah	Jammu and Kashmir, India	32.979	75.717	13	Q760372	भद्रवाह|ਭਦ੍ਰਵਾਹ|ভদরবাহ
+Adalaj	Gujarat, India	23.165	72.581	12	Q2350169	அடலஜ்
+Atraulia	Uttar Pradesh, India	26.333	82.947	12	Q526685	அட்ரௌலியா
+Kakching Khunou	Manipur, India	24.405	93.9	11	Q2453274	ककचिंग खुनोउ
+Kavaratti	Lakshadweep, India	10.567	72.642	11	Q271287	कवरत्ती|ಕವರಟ್ಟಿ|കവരത്തി|ਕਵਰੱਤੀ|கவரத்தி|કવારાટી|కవరట్టి
+Mandu	Madhya Pradesh, India	22.341	75.401	11	Q147886	مانڈو، مدھیہ پردیش
+Madhogarh	Uttar Pradesh, India	26.275	79.186	11	Q2237064	ماڈھوگڑھ
+vadlamuru	Andhra Pradesh, India	17.095	82.166	10	Q7908331	వడ్లమూరు
+Mankapur	Uttar Pradesh, India	27.052	82.23	9.7	Q926951	مانکاپور
+Masinigudi	Tamil Nadu, India	11.568	76.641	9.6	Q26783851	ماسیناگوڈی
+Kawant	Gujarat, India	22.093	74.051	9.6	Q18011653	કવાંટ (તા. કવાંટ)
+Machalpur	Madhya Pradesh, India	24.128	76.317	9.5	Q2231756	ماچالپور
+Mandrem	Goa, India	15.653	73.723	8.3	Q6748193	مانڈریم
+Malhargarh	Madhya Pradesh, India	24.283	74.99	8.3	Q2548648	مالہارگڑھ
+Mamit	Mizoram, India	23.927	92.49	7.9	Q2483873	مامیت
+Ateli Mandi	Haryana, India	28.101	76.26	7.6	Q590003	अटेली
+Malpur	Gujarat, India	23.36	73.466	7.0	Q2234238	مالپور، آراولی
+Mayakonda	Karnataka, India	14.289	76.083	6.4	Q6796800	مایاکونڈا
+Magam	Jammu and Kashmir, India	34.093	74.59	5.5	Q2229351	ماگام

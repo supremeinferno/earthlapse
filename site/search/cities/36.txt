@@ -1,0 +1,940 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Lagos	Nigeria	6.454	3.395	15388	Q8673
+Lahore	Punjab, Pakistan	31.558	74.351	13004	Q11739	Lāhaur
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	جىنەن شەھىرى
+Zibo	Shandong, China	36.791	118.063	4704	Q198370	淄博|淄博市
+Lanzhou	Gansu, China	36.057	103.84	4359	Q183584	Lan-chou-shih|Lanchow|Lanchowfu|Lan-chou|Lanzcouh
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	LA|La Reina de Los Angeles de Porciuncula
+Madrid	Spain	40.416	-3.703	3256	Q2807	La Villa y Corte de Madrid
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	Lan-shan
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	Lakhnau
+Havana	Cuba	23.133	-82.383	2164	Q1563	La Habana
+La Paz	La Paz Department, Bolivia	-16.5	-68.15	2005	Q1491
+Jilin	China	43.847	126.561	1896	Q92277	جىلىن شەھىرى
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	താനെ|தாணே
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	阜阳市
+Barcelona	Catalonia, Spain	41.389	2.159	1686	Q1492	la Ciudad Condal
+Makkah	Mecca Region, Saudi Arabia	21.427	39.826	1579	Q5806	La Mecque
+N'Djamena	Chad	12.107	15.044	1360	Q3659	Lamy
+Madinah	Medina Region, Saudi Arabia	24.469	39.614	1300	Q35484	Lathrippa
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	襄樊|襄樊市
+Barranquilla	Atlántico, Colombia	10.969	-74.781	1206	Q62823	La Arenosa
+Bandar Lampung	Lampung, Indonesia	-5.429	105.261	1088	Q8156
+Yongzhou	Hunan, China	26.424	111.613	1021	Q266014	Langlin
+Huzhou	Zhejiang, China	30.87	120.093	1016	Q42664	吴兴区|吴兴
+Laiwu	Shandong, China	36.193	117.657	990	Q373234	Lai-wu-hsien
+Laibin	Guangxi, China	23.747	109.222	910	Q572140	Lai-pin-hsien|Lai-pin-chen|Laiping|Lai-pin
+Laiyang	Shandong, China	36.976	120.714	872	Q371640	Lai-yang-hsien|Lai-yank
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	ଜଳନ୍ଧର
+Lhasa	Tibet, China	29.65	91.1	868	Q5869	La-sa-shih|Lasa
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	宜賓
+Latakia	Syria	35.531	35.791	709	Q200030	Ladhiqiye|Laodicée|Laodikeia|Ladikis|Ladikiya|Lattakia|Latakieh|Lattaquié|Լաթակիա|Laziqiye
+Dharavi	Maharashtra, India	19.05	72.867	700	Q649632	தாராவி
+Liaoyang	Liaoning, China	41.272	123.173	688	Q75203	لياۋياڭ شەھەر
+Tlaquepaque	Jalisco, Mexico	20.641	-103.293	650	Q155277
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768
+Jingmen	Hubei, China	31.034	112.205	633	Q71323	جىڭمېن شەھىرى
+Las Piñas	National Capital Region, Philippines	14.451	120.983	616	Q8854
+Tlalpan	Mexico City, Mexico	19.295	-99.162	575	Q408187	Tlalpam
+Donghe	Inner Mongolia, China	40.566	110.02	484	Q1201657	东河
+Cilegon	Banten, Indonesia	-6.014	106.054	470	Q10124	Tlilegon
+Esna	Qena, Egypt	25.293	32.554	463	Q626031	Latónpolis|Latopolia|Latopolis
+Jalgaon	Maharashtra, India	21.003	75.566	460	Q30951	जळगाव|ஜள்காவ்
+Laval	Quebec, Canada	45.57	-73.692	438	Q141810
+Davangere	Karnataka, India	14.467	75.927	435	Q519486	தாவண்கரே
+Buon Ma Thuot	Dak Lak, Vietnam	12.667	108.038	434	Q33469	Lạc Giao
+Nuevo Laredo	Tamaulipas, Mexico	27.476	-99.516	416	Q328846
+Kisumu	Kisumu County, Kenya	-0.102	34.762	398	Q214485	Lady Whitehouse
+Las Palmas de Gran Canaria	Canary Islands, Spain	28.102	-15.416	384	Q11974	Las Palmas|Las Palmas de G.C.
+Latur	Maharashtra, India	18.397	76.568	383	Q61394
+Tawau	Sabah, Malaysia	4.245	117.891	373	Q995163	தாவாவ்
+Larkana	Sindh, Pakistan	27.559	68.212	364	Q696605
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	La Nouvelle-Orléans
+Cabanatuan City	Central Luzon, Philippines	15.486	120.966	344	Q55595	Lakanbalen ning Cabanatuan
+Laixi	Shandong, China	36.859	120.527	341	Q1198038	Lai-hsi
+Patan	Bagmati Province, Nepal	27.677	85.314	299	Q6647	Lalitapura
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Dƶohargala|Dƶoxar
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	തഞ്ചാവൂർ|தஞ்சாவூர்|তাঞ্জাবুর|તાંજાવુર|तञ्चावूर
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022	Lacledes Village
+Neihu	Taiwan	25.081	121.588	275	Q271094	Lāi-ô͘-khu
+Reno	Nevada, United States	39.53	-119.814	264	Q49225	Lakes Crossing
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	Lalbahadur Nagar
+Da Lat	Lam Dong, Vietnam	11.946	108.442	258	Q25281
+Latina	Madrid, Spain	40.389	-3.746	257	Q794954
+Laredo	Texas, United States	27.506	-99.508	256	Q16868
+A Coruña	Galicia, Spain	43.371	-8.396	250	Q8757	La Coruña|La Coronha
+La Paz	Baja California Sur, Mexico	24.142	-110.313	250	Q214215
+Laferrere	Buenos Aires, Argentina	-34.75	-58.585	248	Q2484567
+Jiyuan	Henan, China	35.089	112.588	242	Q997623	双桥|双桥街道
+Laohekou	Hubei, China	32.386	111.668	241	Q1359204	Lao-ho-k’ou|Laohokow
+Sete Lagoas	Minas Gerais, Brazil	-19.466	-44.247	239	Q841226
+Puerto Vallarta	Jalisco, Mexico	20.617	-105.23	224	Q853258	Las Peñas
+La Ceiba	Atlántida Department, Honduras	15.76	-86.782	222	Q916536
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462
+Yamuna Nagar	Haryana, India	30.128	77.284	217	Q1807929	یمنہ نگار
+Ciudad Acuña	Coahuila, Mexico	29.323	-100.952	216	Q179841	Las Vacas
+La Ceiba	Atlántida Department, Honduras	15.767	-86.833	216	Q916536
+Salt Lake City	Utah, United States	40.761	-111.891	216	Q23337
+Lanus	Buenos Aires, Argentina	-34.708	-58.391	212	Q1622565
+Cao Lanh	Dong Thap, Vietnam	10.46	105.633	212	Q35656
+La Romana	Dominican Republic	18.423	-68.966	208	Q40508
+Latacunga	Cotopaxi, Ecuador	-0.934	-78.615	206	Q379338
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	La Petit Roche
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381	Labdah
+Lang Son	Lang Son Province, Vietnam	21.853	106.761	200	Q33383
+Laayoune	Western Sahara	27.142	-13.188	196	Q47837	La’Youn
+Ciudad Lázaro Cárdenas	Michoacán, Mexico	17.963	-102.199	196	Q1785340
+La Plata	Buenos Aires, Argentina	-34.921	-57.954	195	Q44059
+Labuan Bajo	East Nusa Tenggara, Indonesia	-8.496	119.888	189	Q24881909	Laboean Bajo|Labuhanbadjo|Labuanbajo|Laboehanbadjo|Labuhanbajo
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	Lai-chow-fu|Lai-chou|Laichow
+Langsa	Aceh, Indonesia	4.468	97.968	184	Q5781
+Mobile	Alabama, United States	30.694	-88.043	183	Q79875	La Mobila|La Mobile
+Fort Lauderdale	Florida, United States	26.122	-80.143	183	Q165972
+Bahraigh	Uttar Pradesh, India	27.574	81.595	182	Q638621	बहराइच|બહરૈચ|ಬಹ್ರಾಯ್ಚ್|बहराईच|బహరాయ్
+Baharampur	West Bengal, India	24.105	88.252	181	Q633530	বহরমপুর|बहरामपूर|ବହରମ୍‌ପୁର୍|बहरामपुर|બહરામપુર
+La Rioja	Argentina	-29.413	-66.856	179	Q44236
+Chlef	Algeria	36.165	1.335	179	Q849561	شلف
+Ciudad Camilo Cienfuegos	Havana, Cuba	23.161	-82.328	178	Q1566695	La Habana del Este
+Lander	Miranda, Venezuela	10.183	-66.7	176	Q1811782
+Karaman	Turkey	37.181	33.215	175	Q262579	Laranda
+Tambaram	Tamil Nadu, India	12.925	80.127	175	Q2229754	தாம்பரம்|तांबरम|তাম্বরম|ताम्बरम
+Tlemcen	Algeria	34.878	-1.315	174	Q185134	Tlemsen
+Lang'ata	Nairobi County, Kenya	-1.367	36.733	173	Q6485576
+Ongata Rongai	Kajiado County, Kenya	-1.395	36.764	173	Q3882702	Langata Rongai
+Lages	Santa Catarina, Brazil	-27.816	-50.326	172	Q762009
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471	बहादुरगढ़|ಬಹದ್ದೂರ್ಗಡ್|બહાદુરગઢ|బహదూర్ ఘర్
+Lancaster	California, United States	34.698	-118.137	161	Q494711
+La Gi	Lam Dong, Vietnam	10.66	107.772	161	Q6462754	La Ghi|Lag|Lagi
+Sukrah	Ariana Governorate, Tunisia	36.877	10.247	160	Q678697	La Soukra
+Lampang	Thailand	18.292	99.493	156	Q1012610	Lakhon Lampang|Lakhon
+Nek'emte	Oromiya, Ethiopia	9.083	36.55	156	Q376295	Lakemti
+Thanesar	Haryana, India	29.973	76.832	155	Q2088448	താനേസർ|தானேசர்
+La Serena	Coquimbo Region, Chile	-29.906	-71.25	155	Q14467
+Dinapore	Bihar, India	25.637	85.048	153	Q1022305	தானாபூர்
+Lakewood	Colorado, United States	39.705	-105.081	153	Q462804
+Layyah	Punjab, Pakistan	30.961	70.939	151	Q631087
+La Laguna	Canary Islands, Spain	28.485	-16.32	151	Q54898
+Jaranwala	Punjab, Pakistan	31.333	73.419	150	Q1251242	جڙانوالا
+Lárisa	Thessaly, Greece	39.628	22.421	147	Q178405	Lárissa
+Nakhodka	Primorye, Russia	42.844	132.918	147	Q156658	Langouwai
+Dibrugarh	Assam, India	27.48	94.908	145	Q1266637	Lakhinpur
+Medea	Algeria	36.264	2.754	145	Q1982137	Lambdia
+Campo Largo	Paraná, Brazil	-25.46	-49.53	145	Q1026376
+Três Lagoas	Mato Grosso do Sul, Brazil	-20.788	-51.703	144	Q22067368	Lagoas
+Ladysmith	KwaZulu-Natal, South Africa	-28.559	29.779	143	Q874262
+La Trinidad	Cordillera, Philippines	16.455	120.588	143	Q30351
+Lakhimpur	Uttar Pradesh, India	27.948	80.779	140	Q8584167
+Lausanne	Vaud, Switzerland	46.516	6.633	139	Q807
+Conselheiro Lafaiete	Minas Gerais, Brazil	-20.66	-43.786	139	Q570312	Lafaiete
+Ponce	Puerto Rico	18.01	-66.624	137	Q7227588	La Ciudad Senorial|La Ciudad de las Quenepas|La Perla del Sur
+Larache	Tanger-Tetouan-Al Hoceima, Morocco	35.193	-6.156	137	Q606775	Lavache
+Tasek Glugor	Penang, Malaysia	5.48	100.498	136	Q7687128	தாசேக் குளுகோர்
+Laghouat	Algeria	33.8	2.865	134	Q402733	Larhouat
+Langley	British Columbia, Canada	49.101	-122.659	133	Q923243
+Lashio	Shan State, Myanmar	22.936	97.75	131	Q1209397	Lasho
+Lao Cai	Vietnam	22.486	103.971	131	Q140607337	Lao Kay|Laokai
+Dongyang	Zhejiang, China	29.268	120.225	130	Q1023774	东阳|东阳市
+Arcahaie	Ouest, Haiti	18.77	-72.512	130	Q1122728	L’Arcahaie|Lakayè
+Lafia	Nasarawa State, Nigeria	8.494	8.515	127	Q1023721
+La Victoria	Aragua, Venezuela	10.227	-67.331	127	Q590133
+Lalitpur	Uttar Pradesh, India	24.69	78.419	126	Q1025286
+Lambaré	Central Department, Paraguay	-25.347	-57.606	126	Q47052
+Santa Tecla	La Libertad Department, El Salvador	13.677	-89.283	125	Q723246	La Ciudad de Nueva San Salvador
+Haveli Lakha	Punjab, Pakistan	30.451	73.694	122	Q5683547
+Lahti	Paijat-Hame, Finland	60.983	25.662	122	Q28911
+Lafayette	Louisiana, United States	30.224	-92.02	121	Q128891	La Fayette
+Dohad	Gujarat, India	22.833	74.26	119	Q1262380	தாகோத்
+Lasnamäe	Harjumaa, Estonia	59.434	24.86	115	Q1017526
+Aryanah	Ariana Governorate, Tunisia	36.86	10.193	114	Q627487	L’Ariana
+Zhaozhou	Heilongjiang, China	45.706	125.266	114	Q13942909	Lao-chieh-chi|Lao-ch’eng-chi
+Tadepalligudem	Andhra Pradesh, India	16.815	81.527	113	Q2235626	তাদেপল্লীগুদেম|ତାଡେପାଲ୍ଲିଗୁଡ଼େମ|தாடேபள்ளிகூடம்|తాడేపల్లిగూడెం
+Lansing	Michigan, United States	42.733	-84.556	113	Q28237
+Lawang	East Java, Indonesia	-7.835	112.695	113	Q3361940
+Laoag	Ilocos, Philippines	18.198	120.596	112	Q39738	Laog
+Chiquimula	Guatemala	14.801	-89.546	112	Q261613	La Perla de Oriente
+Lavras	Minas Gerais, Brazil	-21.245	-45	111	Q1638425
+La Cité-Limoilou	Quebec, Canada	46.829	-71.226	108	Q3114194
+Tadpatri	Andhra Pradesh, India	14.908	78.01	108	Q2336339	తాడిపత్రి|তাদপত্রি|તાડપત્રી|ತಾಡಪತ್ರಿ|ତାଡ଼ପତ୍ରି
+Labé	Labé Region, Guinea	11.318	-12.283	108	Q1020384
+Nantou	Taiwan	23.916	120.664	106	Q715171	Lâm-tâu-chhī
+Lahad Datu	Sabah, Malaysia	5.023	118.329	106	Q1018501
+Lakeland	Florida, United States	28.039	-81.95	104	Q639452
+Kara	Togo	9.551	1.186	104	Q303284	Lama-Kara
+Jagtial	Telangana, India	18.795	78.917	104	Q2016650	ஜஃடியால்
+Lahan	Madhesh, Nepal	26.72	86.483	103	Q1748922
+La Vega	Dominican Republic	19.22	-70.531	102	Q538953
+Lampa	Santiago Metropolitan, Chile	-33.286	-70.876	102	Q14477
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	Lakon|Lakawn
+Dhamtari	Chhattisgarh, India	20.707	81.549	102	Q1264075	தாம்தாரி
+Las Cruces	New Mexico, United States	32.312	-106.778	102	Q33264
+Lahijan	Gilan Province, Iran	37.204	50.009	101	Q569040
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	Lakhisarai
+Lagos de Moreno	Jalisco, Mexico	21.359	-101.933	98	Q1962295
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	তালসেরি|तालासेरी
+Ventura	California, United States	34.278	-119.293	97	Q490434	La Pueblo de los Canoas|La Asuncionde Nuestra Senora|La Asumpta
+Lawton	Oklahoma, United States	34.609	-98.39	97	Q503336
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	La Purisima Concepcion
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	یممگنر
+Labuan	Malaysia	5.28	115.248	95	Q2363616
+Lindi	Tanzania	-9.997	39.716	95	Q829886	ليندي
+Wuchang	Heilongjiang, China	44.928	127.16	95	Q10881778	五常|五常市|五常镇
+Dhar	Madhya Pradesh, India	22.594	75.298	94	Q617987	தார்
+Lawrence	Kansas, United States	38.972	-95.235	94	Q493840
+La Marsa	Tunis Governorate, Tunisia	36.878	10.325	93	Q27230
+Santa Barbara	California, United States	34.421	-119.698	92	Q159288	La Laguna de la Concepcion *
+Redding	California, United States	40.587	-122.392	92	Q495361	Latona
+Launceston	Tasmania, Australia	-41.439	147.135	91	Q339527	Launcestown
+Trenton	New Jersey, United States	40.217	-74.743	90	Q25330	Lamberton
+Lankaran	Lənkəran, Azerbaijan	38.754	48.851	89	Q228811
+Livermore	California, United States	37.682	-121.768	88	Q138901	Laddville
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776	தாண்டா|તાંડા|తాండ
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	La Villa de Santa Fe|La Villa Real de Santa Fe de San Francisco|La Villa
+Maghnia	Tlemcen, Algeria	34.85	-1.728	87	Q179604	Lalla Maghnia
+Menglang	Yunnan, China	22.562	99.91	87	Q1200512	Lan-ts’ang|Lan-ts’ang-hsien|Lancang|Lancang Lahuzu Zizhixian
+Qamdo	Tibet, China	31.13	97.18	86	Q2003385	昌都
+Dengzhou	Shandong, China	37.808	120.759	85	Q14763425	蓬莱|蓬莱市
+Tlaxcala	Mexico	19.318	-98.238	85	Q689987
+Trinidad	Beni Department, Bolivia	-14.832	-64.903	84	Q34986	La Santisima Trinidad
+La Villa del Rosario	Zulia, Venezuela	10.326	-72.313	83	Q5410028
+Lake Forest	California, United States	33.647	-117.689	82	Q752671
+Laksham	Chittagong, Bangladesh	23.24	91.121	82	Q4253369	Laksam
+Kaspiysk	Dagestan, Russia	42.882	47.639	82	Q145507	Dvigatel’stroy
+Lakewood	California, United States	33.854	-118.134	82	Q838757
+Lalupon	Oyo State, Nigeria	7.468	4.066	81	Q20614448
+Largo	Florida, United States	27.91	-82.788	81	Q932577
+Lawrence	Massachusetts, United States	42.707	-71.163	80	Q49163
+Langarud	Gilan Province, Iran	37.195	50.153	79	Q721125	Langarood|Langerūd
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Dvinsk
+Tanuku	Andhra Pradesh, India	16.754	81.681	78	Q2566481	ତାନୁକୁ|তানুকু|તાનુકુ
+La Rochelle	New Aquitaine, France	46.163	-1.152	77	Q82185	La Rochèla
+Lae	Morobe Province, Papua New Guinea	-6.723	146.996	76	Q612250
+Lake Charles	Louisiana, United States	30.213	-93.204	76	Q864106
+La Libertad	Guayas, Ecuador	-2.233	-80.91	76~	Q1798895
+Lapa	São Paulo, Brazil	-23.524	-46.707	76	Q3429727
+Layton	Utah, United States	41.06	-111.971	74	Q52474
+Lanxi	Zhejiang, China	29.216	119.472	74	Q1023793	Lan-ch’i-hsien-ch’eng|Lan-ch’i|Lan-ch’i-hsien|Lan-hsi
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Lao-hsi-hu
+Taliparamba	Kerala, India	12.042	75.359	72	Q2568358	তালিপরম্ব|તાલીપારંબા|तालीपरम्बा|ತಾಲಿಪರಂಬಾ|ତାଲିପାରାମ୍ବା|తాలిపరాంబ
+Dharapuram	Tamil Nadu, India	10.738	77.532	72	Q325951	தாராபுரம்
+Larnaca	Larnaka, Cyprus	34.922	33.628	72	Q171882	Lapithou
+La Paz	Central Luzon, Philippines	15.441	120.729	72	Q28733
+Lauderhill	Florida, United States	26.14	-80.213	72	Q1001267
+Lafayette	Indiana, United States	40.417	-86.875	71	Q638187	La Fayette
+Las Piedras	Canelones, Uruguay	-34.73	-56.219	70~	Q615470
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	独山子|独山子区
+Las Cumbres	Panamá, Panama	9.092	-79.539	69	Q3916792
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	বঙাইগাঁও
+Dambulla	Central Province, Sri Lanka	7.86	80.652	67	Q377343	தம்புள்ளை
+La Mohammedia	Tunis Governorate, Tunisia	36.674	10.156	67	Q3099965
+Lianyuan	Hunan, China	27.688	111.664	67	Q1344742	Lan-t’ien-shih|Lan-t’ien|Lan-t’ien-chen|Lantian
+Lahat	South Sumatra, Indonesia	-3.785	103.543	66	Q26757216
+Laguna Niguel	California, United States	33.523	-117.708	66	Q948086
+Saint Charles	Missouri, United States	38.784	-90.481	66	Q773432	Las Pequenas Cuestas
+Ladnu	Rajasthan, India	27.653	74.4	66	Q2238743
+Lala Musa	Punjab, Pakistan	32.701	73.957	65	Q3695697	Lalamusa
+Lalmonirhat	Rangpur Division, Bangladesh	25.917	89.446	65	Q4253423	Lalmanirat|Lālmanir Hāt|Lalmanirhat
+Tandur	Telangana, India	17.248	77.577	65	Q720922	താണ്ടൂര്|তান্দুর|ताण्डूर|ತಾಂಡೂರ್|தாண்டூர்|తాండూరు
+Wrzeszcz	Pomerania, Poland	54.376	18.608	65	Q541765	Langfuhr
+North Hollywood	California, United States	34.172	-118.379	65	Q1319697	Lankershim
+Tadepalle	Andhra Pradesh, India	16.483	80.6	64	Q3425864	తాడేపల్లి|ताडेपल्ली|தாடேபல்லி
+Baheri	Uttar Pradesh, India	28.774	79.497	64	Q625710	बहेड़ी|బహేరి
+La Seyne-sur-Mer	Provence-Alpes-Côte d'Azur, France	43.103	5.878	62	Q208866	La Seyne|La Sanha
+La Habra	California, United States	33.932	-117.946	62	Q948071
+Lar	Fars, Iran	27.683	54.342	62	Q721029
+Lake Elsinore	California, United States	33.668	-117.327	62	Q948102	Laguna Grande
+Labinsk	Krasnodar Krai, Russia	44.636	40.736	62	Q16985
+Lakshmipur	Chittagong, Bangladesh	22.944	90.83	62	Q4253378
+La Fría	Táchira, Venezuela	8.215	-72.249	62	Q525112
+La Chorrera	Panamá Oeste Province, Panama	8.878	-79.78	61	Q774405
+Lakeville	Minnesota, United States	44.65	-93.243	61	Q983776	Lake Ville
+Lokoja	Kogi State, Nigeria	7.797	6.74	61	Q994085	Lairdstown
+Langzhong	Sichuan, China	31.55	105.994	61	Q1200170	Lang-chung-hsien|Lang-chung
+Las Anod	Sool, Somalia	8.477	47.36	60	Q1017223	Laascaanood
+La Mesa	California, United States	32.768	-117.023	60	Q850929	Lamesa
+Lakewood	Washington, United States	47.172	-122.518	60	Q983791
+Katiola	Vallée du Bandama, Ivory Coast	8.137	-5.101	60	Q2409805	Lafouka
+La Roche-sur-Yon	Pays de la Loire, France	46.67	-1.428	59	Q190118
+Lancaster	Pennsylvania, United States	40.038	-76.306	59	Q320514
+Lamongan	East Java, Indonesia	-7.117	112.417	59	Q11086
+Larbaâ	Blida, Algeria	36.565	3.154	58	Q6488718	L’Arba
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Lavo|Lava Pura
+Talegaon Dabhade	Maharashtra, India	18.735	73.676	56	Q2719127	তালেগাঁও দাভাদে|ତାଳେଗାଓଁ ଦାଭାଡେ
+Boudouaou	Boumerdes, Algeria	36.727	3.41	56	Q311984	L’Alma
+Zibihu	Yunnan, China	26.114	99.953	56	Q1200766	Lankiunghsien|Lang-ch’iung|Langkiunghsien|Lan-ch’iung|Lankiung
+Laharpur	Uttar Pradesh, India	27.708	80.903	56	Q2236872
+Tlokweng	South-East, Botswana	-24.669	25.971	56	Q859785
+Reghaïa	Algiers, Algeria	36.736	3.34	55	Q1649935	La Reghia-Alma|La Reghaïa
+Chania	Crete, Greece	35.511	24.029	54	Q182299	La Canée
+Lakewood	New Jersey, United States	40.098	-74.218	54	Q14705694
+Lake Havasu City	Arizona, United States	34.484	-114.322	54	Q79435
+Little Havana	Florida, United States	25.768	-80.233	53	Q665413	La Pequeña Habana
+Laxmangarh	Rajasthan, India	27.823	75.028	53	Q2237414	Lachmangarh|Lachhmangarh|Lachhmangarh Sīkar
+Lalian	Punjab, Pakistan	31.825	72.801	53	Q3298223
+Lautoka	Western, Fiji	-17.617	177.45	52	Q856662
+La Crosse	Wisconsin, United States	43.801	-91.24	52	Q936780	Lacrosse|Lac Rosse
+Lamia	Central Greece, Greece	38.899	22.433	52	Q192980
+Thi Tran Phuoc Buu	Ho Chi Minh City (HCMC), Vietnam	10.535	107.402	52	Q4428182	Làng Phước Bửu
+Futtsu	Chiba, Japan	35.311	139.819	52	Q498023	富津市|富津
+Lakewood	Ohio, United States	41.482	-81.798	51	Q570990
+Acopiara	Ceará, Brazil	-6.095	-39.453	50	Q22026606	Lajes
+Arecibo	Puerto Rico	18.472	-66.716	50	Q31887497	La Ribera del A recibo|La Villa del Capitan Correa
+Bageqi	Xinjiang, China	37.141	79.835	50		巴格其
+Balcón de la Lisa	Havana, Cuba	23.053	-82.448	50		La Lisa
+Ban Lam Luk Ka	Pathum Thani, Thailand	13.977	100.778	50		Lam Luk Ka
+Bonan	Yunnan, China	25.463	99.528	50		Laojie
+Cadiz	Andalusia, Spain	36.527	-6.289	50	Q31915930	La tacita de plata
+Daxing	Yunnan, China	27.264	100.864	50		Lang-ch’ü|Langkü
+Donghe	Sichuan, China	32.233	106.301	50		东河镇
+Donostia / San Sebastian	Basque Country, Spain	43.313	-1.975	50	Q24013530	La Bella Easo
+Dusit	Bangkok, Thailand	13.777	100.52	50		ดุสิต
+El Pueblito	Querétaro, Mexico	20.54	-100.441	50	Q20246301	La Corregidora
+Florida	Camagüey, Cuba	21.526	-78.226	50~	Q23797069	La Florida
+Fuyu	Heilongjiang, China	47.795	124.458	50	Q1475676	富裕|富裕镇|富裕县
+Huyen Lam Ha	Lam Dong, Vietnam	11.816	108.214	50	Q6480651	Lam Ha District|Lâm Hà
+Kampung Larkin Lama	Johor, Malaysia	1.502	103.744	50		Larkin
+Katano	Osaka, Japan	34.793	135.686	50	Q819646	交野
+Kyotango	Kyoto, Japan	35.606	135.044	50		京丹後
+La Calera	Valparaiso, Chile	-32.787	-71.198	50
+La Carlota	Western Visayas, Philippines	10.424	122.921	50	Q1789908	La Calota
+La Concepción	Zulia, Venezuela	10.619	-71.838	50
+La Dolorita	Miranda, Venezuela	10.488	-66.786	50	Q31939038
+La Dorada	Caldas Department, Colombia	5.448	-74.663	50	Q23688383
+La Habana Vieja	Havana, Cuba	23.13	-82.353	50
+La Haute-Saint-Charles	Quebec, Canada	46.89	-71.372	50
+La Louvière	Wallonia, Belgium	50.487	4.188	50	Q21921673
+La Línea de la Concepción	Andalusia, Spain	36.168	-5.348	50	Q24011939	La Línea
+La Piedad de Cabadas	Michoacán, Mexico	20.341	-102.023	50	Q1799019	La Piedad Cabadas|La Piedad|La Piedad Cavadas
+La Pintana	Santiago Metropolitan, Chile	-33.583	-70.634	50	Q31918218
+La Spezia	Liguria, Italy	44.103	9.824	50	Q49280645
+Laem Chabang	Chon Buri, Thailand	13.088	100.884	50
+Lafiagi	Kwara State, Nigeria	8.853	5.416	50	Q11752609
+Lagarto	Sergipe, Brazil	-10.917	-37.65	50	Q32072983
+Lagoa Santa	Minas Gerais, Brazil	-19.63	-43.901	50	Q22040119
+Lagoa da Prata	Minas Gerais, Brazil	-20.023	-45.544	50	Q22040104
+Lahbab	Dubai, United Arab Emirates	25.038	55.591	50
+Lahr	Baden-Wurttemberg, Germany	48.34	7.869	50	Q32079460
+Lahraouyine	Casablanca-Settat, Morocco	33.541	-7.528	50
+Lai Vung	Dong Thap, Vietnam	10.257	105.593	50	Q134889257
+Lajeado	Rio Grande do Sul, Brazil	-29.467	-51.961	50	Q22040166	Lageado
+Lajeado	São Paulo, Brazil	-23.534	-46.409	50
+Lak Si	Bangkok, Thailand	13.887	100.579	50
+Lakang	Kachin State, Myanmar	24.661	97.189	50	Q6474549	La Kang-gahtawng
+Lakewood	Saskatchewan, Canada	52.108	-106.59	50
+Lambayong	Soccsksargen, Philippines	6.519	125.044	50	Q31811760
+Lamezia Terme	Calabria, Italy	38.963	16.309	50	Q30026479	Lamezia
+Landshut	Bavaria, Germany	48.53	12.162	50
+Landstraße	Vienna, Austria	48.202	16.388	50
+Langenfeld	North Rhine-Westphalia, Germany	51.108	6.948	50	Q32086445
+Langenhagen	Lower Saxony, Germany	52.442	9.737	50
+Langfang	Hebei, China	39.521	116.715	50	Q28794536	Lang-fang-chen
+Langtoucun	Liaoning, China	40.041	124.335	50	Q28809622	Lang-t’ou-chen|Langtou
+Langxiang	Heilongjiang, China	46.95	128.868	50	Q11092296	Lang-hsiang
+Lanshan	Jiangsu, China	33.936	117.725	50
+Lanxi	Heilongjiang, China	46.258	126.281	50	Q10893722	Lan-hsi-hsien|Lan-hsi-chen|Lansi|Lan-hsi
+Laojunmiao	Gansu, China	39.833	97.733	50	Q13924650	Lao-chün-miao
+Lappeenranta	South Karelia, Finland	61.059	28.189	50	Q23085466	Lappenranta
+Lapu-Lapu City	Central Visayas, Philippines	10.31	123.949	50		Lapu-Lapu
+Las Rozas de Madrid	Madrid, Spain	40.493	-3.874	50	Q24012694	Las Rozas
+Las Tunas	Las Tunas Province, Cuba	20.961	-76.952	50
+Las Águilas	Madrid, Spain	40.382	-3.771	50
+Lat Krabang	Bangkok, Thailand	13.722	100.785	50		Lat Kabing|Lat Kabang|Lartkrabang
+Lat Phrao	Bangkok, Thailand	13.803	100.607	50
+Latina	Lazio, Italy	41.466	12.904	50	Q49280652
+Latkrabang	Bangkok, Thailand	13.728	100.746	50
+Lauro de Freitas	Bahia, Brazil	-12.894	-38.327	50	Q32089629
+Laval	Pays de la Loire, France	48.072	-0.77	50	Q49277107
+Lqoliaa	Souss-Massa, Morocco	30.298	-9.466	50		Lqliâa
+Neuwied	Rheinland-Pfalz, Germany	50.434	7.471	50	Q32185007	Langendorf
+Rawad	Ariana Governorate, Tunisia	36.895	10.186	50		La Gazelle
+Rosario	Calabarzon, Philippines	13.632	121.221	50		Lagadlaun|Lagadlanin|Lagadlarin
+San Bernardino Tlaxcalancingo	Puebla, Mexico	19.029	-98.277	50	Q20232596	Tlazcalancingo
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274	Lang-kuang
+Tlalnepantla	México, Mexico	19.54	-99.195	50		Tlanepantla de baz
+Tláhuac	Mexico City, Mexico	19.287	-99.005	50	Q6119569
+Zitong	Chongqing, China	30.178	105.83	50		潼南县
+la Nova Esquerra de l'Eixample	Catalonia, Spain	41.383	2.149	50
+la Vila de Gràcia	Catalonia, Spain	41.403	2.157	50
+Dhampur	Uttar Pradesh, India	29.309	78.511	50	Q1259747	தாம்பூர்
+Labuhan Deli	North Sumatra, Indonesia	3.879	98.633	50	Q12493359	Laukaban|Labuhan|Laboehandeli|Laboean Deli|Labuan Deli|Laboehan
+La Mirada	California, United States	33.917	-118.012	50	Q517569
+La Estrella	Antioquia, Colombia	6.158	-75.643	49	Q23688405
+Lashibi	Greater Accra, Ghana	5.685	-0.04	49	Q1295219
+Tamluk	West Bengal, India	22.301	87.926	49	Q118278	তমলুক|તમલુક|तमलुक|ತಮ್ಲುಕ್|ତାମଲୁକ|தாம்லுக்|తమ్లుక్
+Puerto Francisco de Orellana	Orellana Province, Ecuador	-0.45	-76.997	48	Q1014564	La Coca
+Lawrence	Indiana, United States	39.839	-86.025	48	Q1806779
+Lecherías	Anzoátegui, Venezuela	10.192	-64.692	48		La Lechería
+Florida	Valle del Cauca Department, Colombia	3.324	-76.234	47~	Q23691486	La Florida
+Lancaster	England, United Kingdom	54.046	-2.8	47	Q205905
+Tlapa de Comonfort	Guerrero, Mexico	17.546	-98.582	47	Q2446447	Tlapa
+Lábrea	Amazonas, Brazil	-7.264	-64.796	47
+Lambaréné	Moyen-Ogooué, Gabon	-0.7	10.241	47	Q874197
+Langford	British Columbia, Canada	48.45	-123.503	47	Q115788
+Lacey	Washington, United States	47.034	-122.823	46	Q970086
+La Lima	Cortés Department, Honduras	15.433	-87.917	46	Q25284933
+Portugalete	Basque Country, Spain	43.321	-3.021	46	Q24016792	la villa jarrillera
+La Goulette	Tunis Governorate, Tunisia	36.819	10.306	46	Q798445	La Gouletta
+Puttalam	North Western Province, Sri Lanka	8.036	79.828	46	Q3088741	පුත්තලම
+Cutler Bay	Florida, United States	25.578	-80.338	45	Q1986600	Lakes by the Bay
+Lapa	Paraná, Brazil	-25.77	-49.716	45	Q22040298
+Inabe	Mie, Japan	35.113	136.572	45	Q281817	いなべ|いなべ市
+Tumsar	Maharashtra, India	21.383	79.733	45	Q338371	తమ్సర్
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	বঙ্গারপেট
+Lago da Pedra	Maranhão, Brazil	-4.56	-45.132	44	Q22021608	Lagoa de Pedra|Lagoa da Pedra
+Daman	Dadra and Nagar Haveli and Daman and Diu, India	20.414	72.832	44	Q463252	தமன்
+Lagunillas	Zulia, Venezuela	10.13	-71.259	44	Q9020046
+Faya-Largeau	Borkou, Chad	17.926	19.104	44	Q516769	Largeau
+Lashkar Gah	Helmand, Afghanistan	31.594	64.372	44	Q476800	Lashkargakh|Laškargāh|لښکرگاه بسټ|Las̲h̲kargāh Busṯ
+Lambayeque	Peru	-6.701	-79.906	44	Q768086	Lampalliqi
+Las Tejerías	Aragua, Venezuela	10.254	-67.173	43	Q3218244
+Lamphun	Thailand	18.581	99.007	43	Q1211214	Lampoon|Lampun|Lambhun
+Lai Chau	Lai Châu Province, Vietnam	22.396	103.458	43
+Lakhdaria	Bouira, Algeria	36.565	3.593	43	Q2522066
+Laguna	Santa Catarina, Brazil	-28.483	-48.781	43	Q32078918
+Ait Ourir	Marrakesh-Safi, Morocco	31.565	-7.662	43	Q260908	Tleta des Ait Ourir
+Las Choapas	Veracruz, Mexico	17.912	-94.096	43	Q3847143
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	Labu Dalin|Lablarin|La-pu-ta-jen
+Lalmohan	Barisal Division, Bangladesh	22.338	90.737	42	Q4253424
+Gutao	Shanxi, China	37.203	112.178	42	Q49278919	古陶|古陶镇
+Lajedo	Pernambuco, Brazil	-8.664	-36.32	42	Q22021637	Lagedo
+Brea	California, United States	33.917	-117.9	42	Q302612	La Brea
+Laatzen	Lower Saxony, Germany	52.315	9.797	42	Q32072251
+La Orotava	Canary Islands, Spain	28.391	-16.523	42	Q24014653
+Lago Norte	Federal, Brazil	-15.739	-47.857	42
+Tazoult-Lambese	Batna, Algeria	35.482	6.261	42	Q1309744	Lambèse
+Landau in der Pfalz	Rheinland-Pfalz, Germany	49.198	8.117	42	Q32084512	Landau
+Guye	Hebei, China	39.741	118.451	41	Q10913082	古冶
+Laisu	Chongqing, China	29.266	105.778	41	Q11100001
+Lake Ridge	Virginia, United States	38.688	-77.298	41	Q1374531
+La Unión	Valle del Cauca Department, Colombia	4.533	-76.103	41~	Q23687681	La Unicion
+Talcher	Odisha, India	20.949	85.234	41	Q2352219	ତାଳଚେର|তালচের|तालचेर|ਤਾਲਚੇਰ
+La Puente	California, United States	34.02	-117.95	41	Q475724
+Le Lamentin	Martinique	14.613	-61	41	Q947069	Lamentin
+La Quinta	California, United States	33.663	-116.31	40	Q983614
+Buzi	Taiwan	24.21	120.573	40		埔子
+Dongyang	Chongqing, China	29.833	106.451	40	Q10871085	东阳|东阳街道
+Taki	West Bengal, India	22.589	88.933	40	Q3980318	ତାକି
+Káto Lakatámeia	Nicosia, Cyprus	35.118	33.325	40	Q349503	Lakadamya|Lakatamia|Lakkatamía
+Langepas	Khanty-Mansia, Russia	61.254	75.212	40	Q157395
+Sama	Asturias, Spain	43.296	-5.684	40	Q3775049	Langreo
+Lancaster	Ohio, United States	39.714	-82.599	40	Q986005
+Ocozocoautla de Espinosa	Chiapas, Mexico	16.761	-93.374	39	Q27768283	La Ventosa
+Lalibela	Amhara, Ethiopia	12.032	39.048	39	Q207590	Labibela|Lālibalā|Laalibalaa
+Es Senia	Oran, Algeria	35.648	-0.624	39	Q649874	La Sénia
+Lancaster	Texas, United States	32.592	-96.756	39	Q976739
+Langen	Hesse, Germany	49.99	8.669	39
+Kailua	Hawaii, United States	21.402	-157.741	39	Q532459	Lanikai
+Lake Oswego	Oregon, United States	45.421	-122.671	38	Q983805
+Lasoano	Somali, Ethiopia	6.255	45.385	38		Laasacaano|Laasocaanood|Laso Ano|Laso Anod|Laasacaanood|Laasocaano
+Las Guacamayas	Michoacán, Mexico	18.019	-102.21	38	Q17072520
+Tasgaon	Maharashtra, India	17.037	74.602	38	Q2544755	তাসগাঁও|તાસગાંવ|तासगाँव|ತಾಸ್ಗಾವ್|तासगांव|ତାସଗାଓଁ|தாஸ்கன்
+La Chaux-de-Fonds	Neuchâtel, Switzerland	47.1	6.826	38	Q68124
+Tarikere	Karnataka, India	13.71	75.814	38	Q2552592	તારીકેર|ତାରିକେରେ
+La Grita	Táchira, Venezuela	8.133	-71.984	38	Q3134346
+Lake Worth Beach	Florida, United States	26.617	-80.072	37	Q984358	Lake Worth
+Yingpan	Yunnan, China	26.45	99.15	37		Lakitsing|La-chi-ching
+Dar el Beïda	Algiers, Algeria	36.713	3.212	37	Q59419	La Maison Blanche
+La Courneuve	Île-de-France, France	48.928	2.396	37	Q244725
+Lalganj	Bihar, India	25.869	85.174	37	Q720183
+Lagkadás	Central Macedonia, Greece	40.75	23.067	37	Q2643058	Langadás
+Bahadurganj	Bihar, India	26.262	87.824	37	Q622603	बहादुरगंज
+Laval-des-Rapides	Quebec, Canada	45.556	-73.7	37	Q3219746
+Lanka	Assam, India	25.929	92.949	37
+Lakshmeshwar	Karnataka, India	15.127	75.469	37	Q2237516	Lakshmeshvar
+La Ceja	Antioquia, Colombia	6.031	-75.433	37	Q23688313
+Lakki	Khyber Pakhtunkhwa, Pakistan	32.607	70.912	36	Q49277816	Laki-Marwat
+La Troncal	Canar, Ecuador	-2.425	-79.342	36	Q6465543
+’Aïn Deheb	Tiaret, Algeria	34.842	1.547	36	Q1649496	La Fontaine
+Ausa	Maharashtra, India	18.247	76.499	36	Q591243	औसा|ঔসা|ಔಸಾ|ઔસા|ఔసా
+La Rinconada	Andalusia, Spain	37.486	-5.981	36	Q24014336
+Labranza	Araucania, Chile	-38.765	-72.753	36
+Lahar	Madhya Pradesh, India	26.194	78.941	36	Q2446370
+Langao Chengguanzhen	Shaanxi, China	32.3	108.893	35	Q31853319	Lan-kao|Lan-kao-hsien|Lan-kao-hsien-ch’eng|Langao|Langao Xian
+Tlapacoyan	Veracruz, Mexico	19.963	-97.211	35	Q27767730
+La Possession	Reunion	-20.929	55.335	35	Q429770
+La Barca	Jalisco, Mexico	20.29	-102.542	35	Q20244479
+Lębork	Pomerania, Poland	54.539	17.75	35	Q497148	Lauenburg|Lauenburg in Pommern
+La Porte	Texas, United States	29.666	-95.019	35	Q970829
+Laranjal do Jari	Amapá, Brazil	-0.826	-52.506	35
+La Asunción	Nueva Esparta, Venezuela	11.033	-63.863	35	Q860689
+Lage	North Rhine-Westphalia, Germany	51.992	8.793	35	Q32072999
+La Unión	Piura, Peru	-5.402	-80.742	35~	Q27194506
+Lauderdale Lakes	Florida, United States	26.166	-80.208	35	Q994944
+La Vergne	Tennessee, United States	36.016	-86.582	35	Q1025773	Lavergne|Laveren
+Lanciano	Abruzzo, Italy	42.227	14.39	35	Q30026487
+La Guardia	Nueva Esparta, Venezuela	10.997	-64.018	35	Q6462978
+La Vela de Coro	Falcón, Venezuela	11.461	-69.566	35	Q3213480
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Lakhon
+Lalsot	Rajasthan, India	26.56	76.329	34	Q2229760
+Lautaro	Araucania, Chile	-38.531	-72.437	34	Q23660611
+Alghero	Sardinia, Italy	40.56	8.32	34	Q30022122	l'Alguer
+Ladispoli	Lazio, Italy	41.951	12.075	34	Q30026452
+La Presa	California, United States	32.708	-116.997	34	Q178785
+Villajoyosa	Valencia, Spain	38.508	-0.233	34	Q23978009	La Vila Joiosa
+Bahjoi	Uttar Pradesh, India	28.395	78.627	34	Q632831	बहज़ोई|बहजोई
+L'Aquila	Abruzzo, Italy	42.351	13.4	34	Q49295407
+Tangyan	Shan State, Myanmar	22.494	98.393	34		Lan-ts’ang-hsien
+Labuan	Banten, Indonesia	-6.378	105.83	34~	Q24881908	Laboean|Laboehan|Labuhan
+Lagdo	North, Cameroon	9.058	13.666	34	Q6471958
+Lagos	Faro, Portugal	37.102	-8.674	33~	Q35710384	Lacobriga
+Lawndale	California, United States	33.887	-118.353	33	Q985356
+La Sebala du Mornag	Ben Arous Governorate, Tunisia	36.679	10.292	33	Q1153888	La Cebala du Mornag|La Cebala
+La Oroya	Junin, Peru	-11.519	-75.899	33	Q1759360
+Le Port	Reunion	-20.938	55.294	33		La Point-aux-galets
+Lakhyabad	West Bengal, India	23.667	86.667	33	Q2238975	Layabad
+Thi Tran Lam Son	Thanh Hóa Province, Vietnam	19.905	105.406	33		Lam Sơn
+La Ciotat	Provence-Alpes-Côte d'Azur, France	43.175	5.604	33	Q231554	La Ciutat
+Laâttaouia	Marrakesh-Safi, Morocco	31.835	-7.314	33
+Buyo	Bas-Sassandra, Ivory Coast	6.275	-6.997	33		Lagoguhé
+LaSalle	Ontario, Canada	42.245	-83.061	33	Q1435042
+Léré	Mayo-Kebbi Ouest, Chad	9.645	14.215	33	Q679586	ليري
+La Verne	California, United States	34.101	-117.768	33	Q985347
+Taranagar	Rajasthan, India	28.669	75.032	33	Q2248494	তারানগর|તારાનગર|तारानगर|ತಾರಾನಗರ್|ତାରାନଗର|தாரணகர்|తారానగర్
+Villa de San Antonio	Comayagua Department, Honduras	14.326	-87.614	32	Q25267164	La Villa de San Antonio
+Lampertheim	Hesse, Germany	49.598	8.473	32
+Lakota	Goh-Djiboua, Ivory Coast	5.848	-5.682	32	Q23188658
+Komárno	Okres Nové Zámky, Nitra Region, Slovakia	48.117	18.317	32		Dvor Komárno
+Landskrona	Skåne, Sweden	55.871	12.83	32	Q54352
+Colonia del Sacramento	Colonia, Uruguay	-34.463	-57.84	32	Q56064	La Ciudad de Colonia
+Laramie	Wyoming, United States	41.311	-105.591	32	Q327515
+Laranjeiras do Sul	Paraná, Brazil	-25.408	-52.416	32	Q22040335	Laranginha
+La Ligua	Valparaiso, Chile	-32.452	-71.231	32	Q14463
+Helena	Montana, United States	46.593	-112.036	32	Q38733	Last Chance Gulch
+Yamoto	Miyagi, Japan	38.427	141.215	32	Q11584136	やもと
+Manouba	Tunisia	36.81	10.096	32	Q27159	La Manouba
+Land O' Lakes	Florida, United States	28.219	-82.458	32	Q2375799
+Laguna Hills	California, United States	33.613	-117.713	32	Q862679
+Talikota	Karnataka, India	16.473	76.311	32	Q1026891	তালিকোটা|ತಾಳಿಕೋಟ|तालिकोट|ତାଲିକୋତା|तालिकोटा
+Lavras da Mangabeira	Ceará, Brazil	-6.753	-38.964	31	Q22021681
+Lang Thuong	Hanoi, Vietnam	21.024	105.804	31
+Tigre	Buenos Aires, Argentina	-34.426	-58.58	31	Q54106	Las Conchas
+Goleta	California, United States	34.436	-119.828	31	Q983840	La Patera Village
+Lakeside	Florida, United States	30.13	-81.768	31	Q2464071
+Ladybrand	Free State, South Africa	-29.194	27.457	31	Q608877
+Lake Stevens	Washington, United States	48.015	-122.064	31	Q1507935
+Miguel Alemán (La Doce)	Sonora, Mexico	28.84	-111.478	31	Q20252359	La Doce
+Baie-Mahault	Guadeloupe	16.267	-61.585	31	Q660165	La Baie Mahault
+New Iberia	Louisiana, United States	30.004	-91.819	31	Q991355	La Nouvelle-Ibérie
+Parkville	Maryland, United States	39.377	-76.54	31	Q755039	Lavender Hill
+Lahat	Perak, Malaysia	4.539	101.037	31
+L’Arbaa Naït Irathen	Tizi Ouzou, Algeria	36.631	4.199	31	Q764741	L’Arbaa Irathen Naït|Larbaa Nath Iraten
+Lawrenceville	Georgia, United States	33.956	-83.988	30	Q970174
+Tarakeswar	West Bengal, India	22.886	88.014	30	Q2453287	তারকেশ্বর|ତାରକେଶ୍ଵର|तारकेश्वर|ತಾರಕೇಶ್ವರ
+Tlajomulco de Zúñiga	Jalisco, Mexico	20.474	-103.447	30	Q1962285	Tlajomulco
+Tharamangalam	Tamil Nadu, India	11.694	77.97	30	Q2716067	तारमंगलम|தாரமங்கலம்
+Kuah	Kedah, Malaysia	6.326	99.843	30	Q1790824	Langkawi
+Meskiana	Oum el Bouaghi, Algeria	35.631	7.666	30	Q3306857	La Meskiana
+Barnet	England, United Kingdom	51.65	-0.2	30	Q2884709	La Barnette
+Lardjem	Tissemsilt, Algeria	35.749	1.548	30	Q3217877
+Lazarevskoye	Krasnodar Krai, Russia	43.909	39.331	30	Q3220035	Lasarewskaja|Lazarevskaya|Lazarevka
+Talaja	Gujarat, India	21.353	72.035	30	Q766933	ତାଲାଜା
+Laplace	Louisiana, United States	30.067	-90.481	30	Q2279189	La Place
+Soledad	Anzoátegui, Venezuela	8.162	-63.565	30		La Soledad
+Laylá	Riyadh Region, Saudi Arabia	22.292	46.724	30	Q26958	Lailah|Laila
+La Rinconada	Puno, Peru	-14.631	-69.446	30	Q852929
+Labutta	Ayeyarwady, Myanmar	16.149	94.759	30	Q6467699
+LaGrange	Georgia, United States	33.039	-85.031	30	Q593529
+Lakheri	Rajasthan, India	25.672	76.177	30	Q2234659
+Lawksawk	Shan State, Myanmar	21.248	96.867	30	Q6503613
+Behror	Rajasthan, India	27.888	76.281	30	Q760169	बहरोड़
+Bela	Balochistan, Pakistan	26.227	66.312	29	Q815082	Las Bela
+Lamerd	Fars, Iran	27.334	53.179	29	Q740660	Lāmard
+Dhari	Gujarat, India	21.329	71.026	29	Q2761749	தாரி
+Bielawa	Lower Silesia, Poland	50.691	16.623	29	Q857331	Langenbielau
+Leighton Hill	Wan Chai, Hong Kong	22.276	114.184	29	Q6519759	礼顿山
+Layka	Xinjiang, China	37.077	79.732	29	Q11076859	Layika|Layqa|Layike Xiang
+Lake in the Hills	Illinois, United States	42.182	-88.33	29	Q746488
+Lasem	Central Java, Indonesia	-6.692	111.453	29	Q24882122
+Ladwa	Haryana, India	29.994	77.046	29	Q2235937
+El Marsa	Western Sahara	27.096	-13.416	29	Q3544425	Laayoune Plage
+La Salud	Mayabeque, Cuba	22.874	-82.42	29	Q23794891
+Laon	Hauts-de-France, France	49.563	3.627	29	Q167141
+Lambersart	Hauts-de-France, France	50.65	3.033	29	Q244311
+Lake Magdalene	Florida, United States	28.074	-82.472	29	Q2463958
+Lamin	North Bank, Gambia	13.352	-16.434	28	Q629571
+Lalgola	West Bengal, India	24.422	88.252	28	Q6480291
+Nalut	Libya	31.868	10.981	28	Q132409	Lalút
+Lansing	Illinois, United States	41.565	-87.539	28	Q2668483
+American Fork	Utah, United States	40.377	-111.796	28	Q464598	Lake City
+La Garde	Provence-Alpes-Côte d'Azur, France	43.125	6.01	28	Q35708592
+Lagunillas	Mérida, Venezuela	8.505	-71.389	28	Q549002
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	La‘yūn
+Tharad	Gujarat, India	24.396	71.626	28	Q2557742	తారాడ్
+Labasa	Northern, Fiji	-16.433	179.365	28	Q579556	Lambase|Lambasa Mill|Lambassa|Lambasa
+Tapah Road	Perak, Malaysia	4.167	101.2	28	Q7684410	தாப்பா ரோடு
+Termas de Rio Hondo	Santiago del Estero, Argentina	-27.494	-64.86	28	Q169334	Las Termas de Río Hondo|Las Termas
+Lafayette	Colorado, United States	39.994	-105.09	28	Q9019841
+Lagoa Vermelha	Rio Grande do Sul, Brazil	-28.209	-51.526	28	Q22040123
+Lagoa Seca	Paraíba, Brazil	-7.171	-35.854	28	Q22021607
+Lake Jackson	Texas, United States	29.034	-95.434	28	Q970581
+Lambari d'Oeste	Mato Grosso, Brazil	-15.323	-58.004	28
+Lapão	Bahia, Brazil	-11.383	-41.832	27	Q22040303
+La Teste-de-Buch	New Aquitaine, France	44.633	-1.145	27	Q233133	La Teste|La Tèsta de Bug|La Tèsta
+Spanaway	Washington, United States	47.104	-122.435	27	Q1515461	Lakepark|Lake Park
+Laitumkhrah	Meghalaya, India	25.571	91.898	27
+La Tebaida	Quindío Department, Colombia	4.452	-75.787	27	Q25370014
+Laï	Tandjilé, Chad	9.397	16.301	27	Q1856972
+Labytnangi	Yamalo-Nenets, Russia	66.657	66.418	27	Q156602
+La Peca	Amazonas, Peru	-5.611	-78.435	27	Q11982882
+Landsberg am Lech	Bavaria, Germany	48.048	10.883	27		Landsberg
+Latehar	Jharkhand, India	23.744	84.5	27	Q8787204	لتہار
+Las Brenas	Chaco, Argentina	-27.088	-61.082	27	Q1017552
+Dubrovnik	Dubrovnik-Neretva, Croatia	42.641	18.109	27	Q1722	Laus
+La Joya	Baja California, Mexico	32.444	-117.004	27		La Gloria
+La Union	El Salvador	13.339	-87.843	27	Q2420477
+La Iguala	Lempira Department, Honduras	14.617	-88.467	27	Q25277485
+La Mesa	Cundinamarca, Colombia	5.267	-73.917	27	Q23688527
+Lar	Uttar Pradesh, India	26.204	83.969	27	Q3827036
+Shuanglu	Chongqing, China	29.485	105.763	27	Q10912557	双桥区
+Ocho Rios	Saint Ann Parish, Jamaica	18.408	-77.103	27	Q602783	Las Chorreras
+Las Pintitas	Jalisco, Mexico	20.564	-103.302	26	Q20246292
+Lauf an der Pegnitz	Bavaria, Germany	49.514	11.282	26	Q117751124	Lauf
+La Garenne-Colombes	Île-de-France, France	48.905	2.247	26		La Garenne
+Taloda	Maharashtra, India	21.561	74.212	26	Q2570716	তালোদে|ତାଲୋଦେ
+La Unión	Los Ríos Region, Chile	-40.293	-73.082	26~	Q14469
+Laranjal Paulista	São Paulo, Brazil	-23.05	-47.837	26	Q22064680	Laranjal
+Reforma	Chiapas, Mexico	17.859	-93.154	26	Q49977759	La Reforma
+Lago Sul	Federal, Brazil	-15.846	-47.884	26
+Laurel	Maryland, United States	39.099	-76.848	26	Q755275
+Lawas	Sarawak, Malaysia	4.86	115.409	26	Q6503576
+La Virginia	Risaralda Department, Colombia	4.9	-75.883	26	Q23687719
+La Oliva	Canary Islands, Spain	28.611	-13.929	26	Q24013884
+Lafayette	California, United States	37.886	-122.118	26	Q284803	La Fayette
+Jaleshwar	Odisha, India	21.802	87.222	26	Q2008618	ଜଳେଶ୍ଵର
+Lemoore	California, United States	36.301	-119.783	26	Q986940	La Tache|Latache
+Moskháton	Attica, Greece	37.948	23.679	25	Q1027210	Μοσχάτο|Μοσχάτον
+Lamu	Kenya	-2.272	40.902	25	Q272799
+Ouled Mimoun	Tlemcen, Algeria	34.905	-1.034	25	Q2110236	Lamoricière|Lamaricière
+La Guaira	Vargas, Venezuela	10.602	-66.933	25	Q873405	La Guayra
+Dasuya	Punjab, India	31.817	75.653	25	Q1190082	தாஸுயா
+Las Flores	Buenos Aires, Argentina	-36.014	-59.1	25	Q2036271
+Lady Frere	Eastern Cape, South Africa	-31.703	27.233	25	Q3642180
+Lainate	Lombardy, Italy	45.572	9.027	25	Q30026466
+Encarnación de Díaz	Jalisco, Mexico	21.526	-102.24	25	Q20134678	La Chona
+Lagoa Grande	Pernambuco, Brazil	-8.997	-40.272	25
+La Banda	San Martín Department, Peru	-6.493	-76.342	25	Q137684962
+Tarana	Madhya Pradesh, India	23.334	76.043	25	Q2248410	তারানা|ତାରାନା|తారనా
+La Calera	Cordoba, Argentina	-31.346	-64.338	25	Q365146
+Lanaken	Flanders, Belgium	50.893	5.647	25	Q31824076	Lanaeken
+Talwara	Punjab, India	31.938	75.887	25	Q2465707	তালওয়ারা|ତାଲ୍ୱାରା
+Las Heras	Santa Cruz, Argentina	-46.541	-68.932	25	Q2204862
+La Paz	Entre Rios, Argentina	-30.742	-59.645	25	Q2440276
+New Yekepa	Nimba, Liberia	7.579	-8.538	25	Q3179587	Lamco|Lamco Community
+Laredo	La Libertad, Peru	-8.09	-78.96	25	Q6488869
+Lami	Central, Fiji	-18.111	178.409	25	Q26703
+La Isla	Veracruz, Mexico	18.6	-96.15	25	Q20269861
+Lahewa	North Sumatra, Indonesia	1.394	97.168	24
+Laitan	Chongqing, China	30.176	106.486	24	Q11151858
+La Castellana	Western Visayas, Philippines	10.324	123.022	24
+Lanester	Brittany, France	47.763	-3.339	24	Q71535	Lannarstêr
+La Unión	Buenos Aires, Argentina	-34.876	-58.542	24~
+Saint-Laurent-du-Maroni	Guyane, French Guiana	5.502	-54.029	24	Q319959	Laurent
+Nueva Loja	Sucumbíos, Ecuador	0.086	-76.895	24	Q683938	Lago Agrio
+Loha	Maharashtra, India	18.945	77.116	24		Lawha
+Mórfou	Nicosia, Cyprus	35.199	32.993	24	Q830638	Μόρφου
+Laje	Bahia, Brazil	-13.182	-39.425	24
+La Gomera	Escuintla, Guatemala	14.082	-91.054	24	Q25177395
+Laranjeiras	Sergipe, Brazil	-10.806	-37.17	24	Q22040323	Larangeiras
+Lalgudi	Tamil Nadu, India	10.874	78.819	24	Q2242627
+Lalganj	Pratapgarh, Uttar Pradesh, India	25.932	81.705	24	Q1749831
+Lanyang	Hainan, China	19.461	109.66	24	Q10893685
+La Madeleine	Hauts-de-France, France	50.646	3.076	24
+Lazarevac	Central Serbia, Serbia	44.385	20.256	24	Q714606
+La Paz Centro	León Department, Nicaragua	12.34	-86.675	23	Q31810120	La Paz Central
+Laukkai	Shan State, Myanmar	23.696	98.762	23
+Lahij	Yemen	13.057	44.882	23	Q249175	Lahaj|Lahej|Lahj
+Laguna Beach	California, United States	33.542	-117.783	23	Q1908566	Lagona
+La Prairie	Quebec, Canada	45.417	-73.499	23	Q142092
+Berehove	Zakarpattia, Ukraine	48.205	22.645	23	Q146497	Lampertsháza
+Librazhd	Elbasan County, Albania	41.179	20.315	23	Q18772	Labrazhd
+Ladang Seri Kundang	Selangor, Malaysia	3.286	101.519	23	Q33454839
+Chiffa	Blida, Algeria	36.463	2.739	23	Q2963503	La Chiffa
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	తారగంబాడి
+La Valette-du-Var	Provence-Alpes-Côte d'Azur, France	43.138	5.983	23		La Valette|La Valeta
+Lalganj	Azamgarh, Uttar Pradesh, India	25.799	82.998	23
+Larvik	Vestfold, Norway	59.053	10.035	23	Q2284798
+La Mornaghia	Manouba, Tunisia	36.759	10.017	23	Q3105883	La Mornarhia
+Landover	Maryland, United States	38.934	-76.897	23	Q1811669
+Ladera Ranch	California, United States	33.571	-117.636	23	Q3313468
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	Labran|La-pu-leng|Lapulengsze|Labrang
+Lafey	Mandera County, Kenya	3.151	41.186	23	Q24236454
+El Calafate	Santa Cruz, Argentina	-50.341	-72.277	23	Q81561	Lago Argentino
+Shima	Chongqing, China	29.631	105.831	23	Q13674673	马跑场
+Lathi	Gujarat, India	21.723	71.388	23	Q2240989	Lati
+Laguna City	Kwun Tong, Hong Kong	22.306	114.229	23
+Lama	Chittagong, Bangladesh	21.774	92.219	23
+Lormont	New Aquitaine, France	44.877	-0.519	23	Q235300	Larmont
+Lajas	Cienfuegos Province, Cuba	22.414	-80.294	23~	Q23789202
+Taoru	Haryana, India	28.212	76.95	23	Q2557937	তাউরু
+Lalago	Simiyu, Tanzania	-3.45	33.95	23	Q35710909
+Lunsar	Northern Province, Sierra Leone	8.684	-12.535	22	Q995392	Lansar
+Ladyzhyn	Vinnytsia, Ukraine	48.684	29.236	22	Q1020083	Ładyżyn
+Valadares	Porto, Portugal	41.093	-8.632	22	Q2257407	Lavadoures|Lavadoras
+Chebba	Mahdia Governorate, Tunisia	35.237	11.115	22	Q516356	La Chebba
+Lai Chi Van	Saint Francis Xavier, Macao	22.12	113.551	22
+Lauri	Madhya Pradesh, India	25.14	80.001	22		Lavkushnagar|Laundi
+Łaziska Górne	Silesia, Poland	50.15	18.842	22	Q345293	Lagissa|Laziskagorna
+La Porte	Indiana, United States	41.608	-86.714	22	Q2018808
+Labis	Johor, Malaysia	2.385	103.021	22	Q2393834
+Laungowal	Punjab, India	30.194	75.681	22	Q26786355	Lālgarh
+Lavradio	Setúbal, Portugal	38.668	-9.052	22
+Camas	Washington, United States	45.587	-122.4	22	Q1507709	La Camas
+Las Matas de Farfán	San Juan Province, Dominican Republic	18.873	-71.517	22	Q23767955	Las Matas
+Lake Sebu	Soccsksargen, Philippines	6.225	124.71	22	Q31515335
+Laguna de Duero	Castille and León, Spain	41.582	-4.723	22	Q24017036
+La Celle-Saint-Cloud	Île-de-France, France	48.85	2.145	22	Q367553	La Celle
+Ladário	Mato Grosso do Sul, Brazil	-19.005	-57.602	22	Q22040070
+Lannion	Brittany, France	48.733	-3.457	21	Q207581	Lannuon
+Kovylkino	Mordoviya Republic, Russia	54.037	43.919	21	Q153787	Lashma
+Lalru	Punjab, India	30.492	76.799	21
+La Jagua de Ibirico	Cesar Department, Colombia	9.562	-73.334	21	Q23730878	La Jagua
+Ban Laongam	Salavan Province, Laos	15.465	106.167	21		Lao Ngam
+Las Torres de Cotillas	Murcia, Spain	38.028	-1.242	21	Q24012536	La Torres de Cotillas
+Alagoa Nova	Paraíba, Brazil	-7.071	-35.758	21	Q22026709	Larangeiras
+l'Alfàs del Pi	Valencia, Spain	38.581	-0.103	21	Q24019113
+La Felguera	Asturias, Spain	43.307	-5.691	21	Q1018102
+Laventille	San Juan/Laventille, Trinidad and Tobago	10.649	-61.499	21	Q6502566
+Laranjeiro	Setúbal, Portugal	38.656	-9.154	21
+Langue	Valle Department, Honduras	13.621	-87.653	21	Q25277655
+Lathrop	California, United States	37.823	-121.277	21	Q986862
+Lajinha	Minas Gerais, Brazil	-20.151	-41.623	21	Q22040256	Laginha
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120
+Conselheiro Pena	Minas Gerais, Brazil	-19.172	-41.472	21	Q22046359	Lajão
+Las Margaritas	Chiapas, Mexico	16.313	-91.982	21	Q1962619
+La Unión	Antioquia, Colombia	5.974	-75.362	21~	Q23687683
+Pleasantville	New Jersey, United States	39.39	-74.524	21	Q1084372	Lakestown
+Latham	New York, United States	42.747	-73.759	21	Q14706769
+A Estrada	Galicia, Spain	42.689	-8.488	21	Q24013863	La Estrada
+Lagny-sur-Marne	Île-de-France, France	48.867	2.717	21	Q9155
+Lakeside	California, United States	32.857	-116.922	21	Q2499052
+Métouia	Gabès Governorate, Tunisia	33.959	9.996	21	Q3127824	La Méthouïa
+Lake Worth Corridor	Florida, United States	26.616	-80.101	21	Q2329916
+Lawa	Punjab, Pakistan	32.697	71.933	21
+Laranjeiro	Faro, Portugal	37.068	-7.808	20	Q35711970
+La Pobla de Vallbona	Valencia, Spain	39.597	-0.555	20	Q24017144
+Lambari	Minas Gerais, Brazil	-21.976	-45.35	20	Q22081263	Lambary
+Tanhaçu	Bahia, Brazil	-14.021	-41.248	20	Q22033253	Laços
+Canas	Guanacaste Province, Costa Rica	10.431	-85.098	20	Q1706524	Las Cañas
+Esmeralda	Camagüey, Cuba	21.852	-78.117	20	Q23796973	La Esmeralda
+La Cañada Flintridge	California, United States	34.199	-118.188	20	Q1011181	La Canada
+East Northport	New York, United States	40.877	-73.325	20	Q3459309	Larkfield
+San Antonio de la Cal	Oaxaca, Mexico	17.029	-96.701	20	Q1193761	La Cal
+Las Vegas	Cojedes, Venezuela	9.537	-68.63	20	Q3218245
+Lalín	Galicia, Spain	42.661	-8.113	20	Q23996046
+Lake Ronkonkoma	New York, United States	40.835	-73.131	20	Q3459304
+La Orilla	Michoacán, Mexico	17.996	-102.227	20	Q20129255
+Lavinio	Lazio, Italy	41.504	12.59	20	Q1157164
+Varadero	Matanzas Province, Cuba	23.157	-81.244	20	Q726751	La Varadero
+Lake Zurich	Illinois, United States	42.197	-88.093	20	Q1111226
+Takhatpur	Chhattisgarh, India	22.129	81.87	20	Q2734491	తాకత్పూర్
+La Paz	Canelones, Uruguay	-34.76	-56.226	20	Q997833
+Laboulaye	Cordoba, Argentina	-34.127	-63.391	20	Q2520086
+Lagoa do Itaenga	Pernambuco, Brazil	-7.936	-35.29	20	Q22021598
+Likak	Kohgiluyeh and Boyer-Ahmad, Iran	30.895	50.093	20	Q2630625	Lakak|Lak Lak|ليکک
+Lirang	Chongqing, China	30.685	107.631	20	Q13694248	Laoyingchang
+La Ermita	Guanajuato, Mexico	21.152	-101.733	20	Q20207750
+La Crescenta-Montrose	California, United States	34.232	-118.235	20	Q1798748	Lacrescenta
+Lawar	Uttar Pradesh, India	29.111	77.778	20	Q2244269
+Langgar	Xinjiang, China	36.7	81.5	20
+Lake Shore	Maryland, United States	39.107	-76.485	19	Q756566	Lakeshore
+Lake Forest	Illinois, United States	42.259	-87.841	19	Q575355
+Tamenglong	Manipur, India	25.016	93.485	19	Q633446	താമെങ്ലോങ്|તમેન્ગલોન્ગ|तमेंगलोंग|ತಾಮೆನ್ಗ್ಲೋನ್ಗ್|तामेंगलाँग|தமெங்கலாங்|తమెంగ్లాంగ్
+Laqiyya	Southern, Israel	31.319	34.859	19	Q925908	Lakiyya|Laqiya|Lakiya|Laqye
+La Plata	Huila Department, Colombia	2.393	-75.892	19	Q23687413
+Laksar	Uttarakhand, India	29.759	78.041	19	Q656164
+Laur	Central Luzon, Philippines	15.586	121.183	19	Q55556
+Laela	Rukwa, Tanzania	-8.567	32.05	19	Q35710248
+Lagawe	Cordillera, Philippines	16.8	121.119	19
+Laupheim	Baden-Wurttemberg, Germany	48.228	9.879	19	Q32089539
+Zubia	Andalusia, Spain	37.119	-3.584	19	Q24011298	La Zubia
+Lauchhammer	Brandenburg, Germany	51.488	13.766	19	Q32089107
+Lagoa Formosa	Minas Gerais, Brazil	-18.779	-46.407	19	Q22040110
+Laukaa	Central Finland, Finland	62.414	25.952	19	Q11874903	Laukas
+Langen	Lower Saxony, Germany	53.606	8.595	19	Q20617983
+Lateri	Madhya Pradesh, India	24.061	77.41	19	Q2237508
+Laurel	Mississippi, United States	31.694	-89.131	19	Q934987	Lawurell
+Lagoa da Canoa	Alagoas, Brazil	-9.83	-36.738	19	Q22021595	Lagôa de Canôa
+Las Rosas	Chiapas, Mexico	16.366	-92.371	19	Q49977782
+Langley Park	Maryland, United States	38.989	-76.981	19	Q753918
+Lahnstein	Rheinland-Pfalz, Germany	50.3	7.617	19	Q32079405
+Latri Sabiji	Western, Gambia	13.413	-16.679	19		Latra Sabiji|Latrikunda Sabiji|Latra Sibige|Latri
+Lobakuya	Bas-Sassandra, Ivory Coast	5.091	-6.344	19	Q3257600	Labakuya
+Frontera Comalapa	Chiapas, Mexico	15.66	-92.142	19	Q538031	Laguna Camalapa
+Lancing	England, United Kingdom	50.829	-0.322	19	Q1020014
+Lam Tin	Kwun Tong, Hong Kong	22.309	114.236	19	Q6480708
+Las Varillas	Cordoba, Argentina	-31.87	-62.72	19	Q10316445
+La Paragua	Bolívar, Venezuela	6.833	-63.333	19	Q113941007
+Łask	Łódź Voivodeship, Poland	51.591	19.133	19	Q324897
+Catamayo	Loja, Ecuador	-3.987	-79.358	19	Q15207968	La Toma
+Lachi	Khyber Pakhtunkhwa, Pakistan	33.383	71.337	19	Q35721911
+La Flèche	Pays de la Loire, France	47.698	-0.076	19	Q343
+La Chapelle-sur-Erdre	Pays de la Loire, France	47.3	-1.552	18	Q681819
+Lali	Khuzestan, Iran	32.33	49.093	18	Q585002
+Thoen	Lampang, Thailand	17.613	99.216	18		Lau Raet
+Larne	Northern Ireland, United Kingdom	54.85	-5.817	18	Q935686	Latharna
+Tlaquiltenango	Morelos, Mexico	18.633	-99.163	18	Q20236641
+Laudio / Llodio	Basque Country, Spain	43.143	-2.962	18	Q16572595	Laudio
+Łańcut	Subcarpathia, Poland	50.069	22.229	18	Q345331
+Lanham-Seabrook	Maryland, United States	38.968	-76.851	18	Q755882
+Joinville-le-Pont	Île-de-France, France	48.825	2.475	18	Q609134	La Branche-du-Pont-de-Saint-Maur
+Lavasan	Tehran, Iran	35.822	51.644	18	Q2566415
+Labo	Bicol Region, Philippines	14.153	122.83	18	Q356708
+Laguna Verde	Kowloon City, Hong Kong	22.307	114.191	18
+L'Eliana	Valencia, Spain	39.567	-0.533	18	Q24017180	La Eliana
+Carmelo	Colonia, Uruguay	-34	-58.284	18	Q1043575	Las Víboras
+Laja	La Paz Department, Bolivia	-16.533	-68.383	18	Q1545913	Laia
+Yasnogorsk	Tula Oblast, Russia	54.481	37.698	18	Q199016	Laptevo
+Lagoa do Carro	Pernambuco, Brazil	-7.845	-35.32	18
+Lackawanna	New York, United States	42.826	-78.823	18	Q1380568
+Murudeshwara	Karnataka, India	14.094	74.484	18	Q2992986	தமி்ழ்
+La Crau	Provence-Alpes-Côte d'Azur, France	43.15	6.074	18	Q636893
+Remígio	Paraíba, Brazil	-6.966	-35.795	18	Q22016019	Lagôa do Remigio
+la Nucia	Valencia, Spain	38.614	-0.127	18	Q23985057
+Lasarte	Basque Country, Spain	43.268	-2.022	18	Q23995822
+La Baule-Escoublac	Pays de la Loire, France	47.292	-2.364	18	Q35707368	La Baule
+Laguilayan	Soccsksargen, Philippines	6.672	124.525	18	Q6472743	Lagilayan
+Labattoir	Dzaoudzi, Mayotte	-12.777	45.282	18	Q15241190
+La Unión	Murcia, Spain	37.619	-0.878	18~	Q24012533
+Gbabam	Bas-Sassandra, Ivory Coast	5.467	-5.587	18		Lagbam
+La Concepción	Chiriquí Province, Panama	8.517	-82.624	18	Q33454327
+La Breita	Piura, Peru	-4.257	-80.886	18	Q33454239	La Brea
+La Paz	La Paz Department, Honduras	14.321	-87.676	18	Q25277692
+Heroica Ciudad de Tlaxiaco	Oaxaca, Mexico	17.269	-97.68	18	Q2652096	Tlaxiaco
+Lat Yao	Nakhon Sawan, Thailand	15.751	99.789	18	Q28735869
+Laflèche	Quebec, Canada	45.5	-73.466	17	Q3413072
+Arbatache	Boumerdes, Algeria	36.638	3.371	17	Q1649334	L’Arbetache|L’Arbatach|Larbatache
+Maitland	Florida, United States	28.628	-81.363	17	Q2152022	Lake Maitland
+Lattes	Occitanie, France	43.568	3.903	17
+Lasalgaon	Maharashtra, India	20.143	74.239	17	Q2235584
+La Cruz	Valparaiso, Chile	-32.827	-71.226	17
+La Pineda	Catalonia, Spain	41.077	1.179	17	Q4251779
+LAKHNADON	Madhya Pradesh, India	22.6	79.601	17	Q2234278
+Takhatgarh	Rajasthan, India	25.322	73.005	17	Q2720802	ତାଖତଗଡ଼|তাখাতগড়
+Talwandi Bhai	Punjab, India	30.856	74.93	17	Q2545086	তাওয়ান্দি ভাই
+Nhà Bè	Ho Chi Minh City (HCMC), Vietnam	10.697	106.74	17		Lazaret
+Lalla Mimouna	Rabat-Salé-Kénitra, Morocco	34.846	-6.066	17		Lalla miouna-adachra|Lal-la Mimuna
+Laem Ngop	Trat, Thailand	12.171	102.395	17		Laem Ngorb|Laem Ngaup
+La Azulita	Mérida, Venezuela	8.714	-71.444	17	Q3206321
+Taxkowrük	Xinjiang, China	43.893	81.306	17		塔什科瑞克
+Bage'awati	Xinjiang, China	38.489	77.54	17		巴格阿瓦提
+La Sierpe	Sancti Spíritus Province, Cuba	21.772	-79.268	17	Q12893013
+La Vista	Nebraska, United States	41.184	-96.031	17	Q959456
+La Libertad	La Libertad Department, El Salvador	13.488	-89.322	17~	Q2631462
+La Magdalena Tlaltelulco	Tlaxcala, Mexico	19.283	-98.196	17	Q20224581	Tlaltelolco|Tlaltelulco
+La Providencia Siglo XXI	Hidalgo, Mexico	20.064	-98.717	17	Q20293446
+Laoang	Eastern Visayas, Philippines	12.57	125.014	17	Q174940
+Bad Langensalza	Thuringia, Germany	51.108	10.646	17	Q31897438	Langensalza
+Laurel	Virginia, United States	37.643	-77.509	17	Q1376144
+Lakinsk	Vladimir Oblast, Russia	56.019	39.948	17	Q152906
+Lalpettai	Tamil Nadu, India	11.301	79.556	17		Lalpet
+L'Ancienne-Lorette	Quebec, Canada	46.794	-71.352	17	Q142218
+Lansdale	Pennsylvania, United States	40.242	-75.284	17	Q1182077
+San Francisco Tlalcilalcalpan	México, Mexico	19.293	-99.768	17	Q20240094	Tlalcilalcalpa|Tlalzilalcalpan|Tlalzilalcalpa|Tlalcilalcalpan
+Langru	Xinjiang, China	36.893	79.621	17		Lang-ju|Lang-lu|Lan-ka-lu|Lan-k’o-lu|Langhru
+La Esperanza	Quetzaltenango, Guatemala	14.872	-91.561	16	Q25177384
+La Maná	Cotopaxi, Ecuador	-0.941	-79.227	16	Q2523409
+Lapai	Niger State, Nigeria	9.044	6.571	16	Q13140504
+Łapy	Podlasie, Poland	52.991	22.884	16	Q345243
+Laguna Woods	California, United States	33.61	-117.725	16	Q983826
+Tlaltenango de Sánchez Román	Zacatecas, Mexico	21.781	-103.304	16	Q4459029	Tlaltenango
+Jutou	Gansu, China	34.821	105.034	16		嘴头
+Bou Hadjar	El Tarf, Algeria	36.504	8.107	16		Lamy
+Las Cabezas de San Juan	Andalusia, Spain	36.984	-5.939	16	Q24014389	Las Cabezas San Juan
+Las Gabias	Andalusia, Spain	37.135	-3.67	16	Q5873059
+Zandvoort	North Holland, The Netherlands	52.371	4.533	16	Q33525262	Landvoort
+Laxou	Grand Est, France	48.684	6.149	16	Q752544
+Loboc	Central Visayas, Philippines	9.638	124.035	16	Q405197	Laboc
+Labaro	Lazio, Italy	41.994	12.485	16
+La Algaba	Andalusia, Spain	37.463	-6.011	16	Q24014401
+Lázaro Cárdenas	Baja California, Mexico	30.527	-115.931	16	Q16919546
+Bahula	West Bengal, India	23.652	87.165	16	Q627065	বহুলা|बहुला|ਬਹੁਲਾ
+Sparta	Peloponnese, Greece	37.074	22.43	16	Q5690	Lakedaímon|Lacedaemon
+Laconia	New Hampshire, United States	43.528	-71.47	16	Q993431
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624
+Laem Sing	Chanthaburi, Thailand	12.482	102.074	16	Q28732570
+La Roda	Castille-La Mancha, Spain	39.207	-2.157	16	Q24008450
+Landerneau	Brittany, France	48.452	-4.252	16	Q325946	Landerne
+Tonga	West, Cameroon	4.967	10.7	16~	Q23663889	Lagosdorf
+Lake Mary	Florida, United States	28.759	-81.318	16	Q989484
+Phú Đô	Hanoi, Vietnam	21.017	105.767	16		làng Phú Đô
+La Marque	Texas, United States	29.369	-94.971	16	Q970625	LaMarque
+L'Assomption	Quebec, Canada	45.823	-73.429	16	Q141754
+La Palma	California, United States	33.846	-118.047	16	Q595175
+Tlokoeng	Eastern Cape, South Africa	-30.693	28.506	16	Q3643045
+Lake Country	British Columbia, Canada	50.009	-119.397	16
+Lagoa Real	Bahia, Brazil	-14.035	-42.142	16
+Thandla	Madhya Pradesh, India	23.01	74.577	16	Q530401	தாண்டலா
+La Grange	Illinois, United States	41.805	-87.869	16	Q968621
+La Cruz	Sinaloa, Mexico	23.921	-106.892	16	Q2012391
+Lakhipur	Goalpara, Assam, India	26.03	90.306	16	Q3826225
+Dan Khun Thot	Nakhon Ratchasima, Thailand	15.209	101.771	16	Q13025204	ด่านขุนทด
+Lagoa Nova	Rio Grande do Norte, Brazil	-6.094	-36.472	16	Q22021601
+Logoysk	Minsk, Belarus	54.206	27.851	16	Q200968	Lahoysk|Lahojsk
+Lake Wales	Florida, United States	27.901	-81.586	16	Q1647959
+La Solana	Castille-La Mancha, Spain	38.944	-3.238	16	Q24011758
+Laurinburg	North Carolina, United States	34.774	-79.463	16	Q1904873	Laurenburg
+Pargas	Southwest Finland, Finland	60.3	22.3	15	Q1010550	Länsi-Turunmaa
+Las Delicias	Baja California, Mexico	32.409	-116.944	15	Q1024157
+Lake Butler	Florida, United States	28.501	-81.568	15	Q2211304	Lake Butter
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132	ಬಹ್
+Teolândia	Bahia, Brazil	-13.602	-39.492	15		Laje do Rio Prêto
+Dvůr Králové nad Labem	Hradec Králové Region, Czechia	50.432	15.814	15	Q143664	Dvŭr Králové
+La Carolina	Andalusia, Spain	38.276	-3.615	15	Q24013277
+Lauda-Königshofen	Baden-Wurttemberg, Germany	49.565	9.708	15	Q33456079
+Lancenigo-Villorba	Veneto, Italy	45.713	12.257	15	Q902660
+Bad Laasphe	North Rhine-Westphalia, Germany	50.931	8.425	15	Q31897405	Laasphe
+Pointe-à-Pitre	Guadeloupe	16.236	-61.535	15	Q335322	La Pointe à Pitre
+Presidente Dutra	Bahia, Brazil	-11.295	-41.986	15		Lagoa|Lagoa da Canabrava
+Lamont	California, United States	35.26	-118.914	15	Q2079113
+La Falda	Cordoba, Argentina	-31.093	-64.484	15	Q48294
+Lalpur	Gujarat, India	22.191	69.964	15	Q2771361
+La Unión	Nariño, Colombia	1.605	-77.132	15~	Q23687682
+La Trinité	Martinique	14.738	-60.963	15	Q27729194
+Larkhall	Scotland, United Kingdom	55.733	-3.967	15	Q1012019
+Cacongo	Cabinda, Angola	-5.239	12.144	15		Lândana
+La Punta	San Luis, Argentina	-33.184	-66.313	15	Q4811974
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118
+Lanja	Maharashtra, India	16.861	73.55	14	Q2237794
+Talbehat	Uttar Pradesh, India	25.044	78.434	14	Q2717509	तालबेहात
+Lanji	Madhya Pradesh, India	21.502	80.541	14
+Laxmidevipally	Telangana, India	17.57	80.622	13
+Thathaiyangarpet	Tamil Nadu, India	11.124	78.449	13	Q2715573	तातैयंगारपेट|தாத்தையங்கார்ப் பேட்டை
+Ladhaura	Madhya Pradesh, India	25.073	78.868	13
+Lakhipur	Cachar, Assam, India	24.793	93.009	13	Q12450962
+Lakshminarayanapuram	Tamil Nadu, India	11.791	79.555	13
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504	জওহার
+Lakhmipur Maheshpatti Deal	Bihar, India	25.797	85.799	12
+Labbaikkudikkadu	Tamil Nadu, India	11.392	79.022	12
+Lala	Assam, India	24.554	92.616	12	Q1929695
+Lakkampatti	Tamil Nadu, India	11.446	77.412	12
+Lakhna	Uttar Pradesh, India	26.648	79.148	11	Q2234647
+Lakshettipet	Telangana, India	18.867	79.217	11	Q6706382	Lakhsetipet|Laxettipet
+Laukaha	Bihar, India	26.034	86.647	11
+Talgram	Uttar Pradesh, India	27.048	79.648	11	Q2717357	तालग्राम
+Lamshang	Manipur, India	24.816	93.874	11		Lamjaotongba
+Talen	Madhya Pradesh, India	23.569	76.728	11	Q2720317	তালেন
+Bahua	Uttar Pradesh, India	25.839	80.623	10	Q625684	बहुवा
+Lassodyameri	Madhya Pradesh, India	22.783	75.913	10		Lasudiya Mori
+Lahauran Bara	Punjab, India	30.397	76.156	10
+Thanniyam	Kerala, India	10.417	76.133	9.7	Q7710613	താന്നിയം
+Laruara	Bihar, India	25.454	86.121	9.4
+Lawan	Chhattisgarh, India	21.641	82.341	9.0
+Lalam	Kerala, India	9.717	76.7	8.6	Q6480174
+Lavachha	Gujarat, India	20.296	72.99	8.5
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	बॉमडिला
+Lelanga	Chhattisgarh, India	22.392	83.581	8.2		Lailunga|Lailanga
+Lansdowne	Uttarakhand, India	29.842	78.68	8.2	Q2233977
+Lapanga	Jharkhand, India	23.633	85.377	8.0
+Tarapur	Maharashtra, India	19.865	72.684	7.5	Q993332	தாராப்பூர்|তারাপুর|तारापूर|तारापुर
+Lathikata	Odisha, India	22.131	84.89	7.4
+Lalsingi	Odisha, India	19.947	84.571	7.1
+Ladrawan	Haryana, India	28.787	76.937	6.9
+Lawa Sardargarh	Rajasthan, India	25.239	73.989	6.6
+Lakhanpur	Chhattisgarh, India	22.988	83.036	6.3		Lakshmanpur
+Londa	Karnataka, India	15.469	74.519	6.1	Q13770162	Landa
+Lau	Bihar, India	24.946	84.876	5.9		Law
+Bangomunda	Odisha, India	20.343	82.911	5.8	Q4855523	ବଙ୍ଗୋମୁଣ୍ଡା
+Ladpur	Delhi, India	28.738	76.995	5.5		Lad Pur
+Patsoi	Manipur, India	24.786	93.88	5.5		Langjing
+Lakhi Nepali	Assam, India	27.833	95.224	5.3
+Lasjan	Jammu and Kashmir, India	34.042	74.87	5.3
+Lakema	Nagaland, India	25.567	93.761	5.1

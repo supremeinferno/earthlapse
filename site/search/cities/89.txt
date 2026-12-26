@@ -1,0 +1,912 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	宝安
+Cairo	Egypt	30.063	31.25	9607	Q85	El Kahirah|El-Qâhira|El Kahira
+Alexandria	Egypt	31.202	29.916	5264	Q87	El Iskandarīya
+Giza	Egypt	30.009	31.209	4367	Q81788	El-Gîza|El Gizeh
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	Urunchi|Urumptsi|Urumtsi|Urumutsi|Urumchi|Urumi City
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	El Pueblo de Nuestra Señora de los Ángeles de Porciúncula|El Pueblo del Rio de Nuestra Senora
+Kanpur	Uttar Pradesh, India	26.465	80.35	2823	Q66568	कानपुर|கான்பூர்|कानपूर|കാൺപൂർ|କାନପୁର|કાનપુર|কানপুর|ಕಾನ್ಪುರ|ਕਾਨਪੁਰ|కాన్పూరు
+Lubumbashi	Haut-Katanga, Democratic Republic of the Congo	-11.661	27.479	2222	Q187593	Élisabethville|Elizabethville
+Ciudad Juárez	Chihuahua, Mexico	31.72	-106.461	1512	Q26590	El Paso del Norte
+Yekaterinburg	Sverdlovsk Oblast, Russia	56.857	60.615	1495	Q887	Екатеринбург
+Kathmandu	Bagmati Province, Nepal	27.702	85.321	1442	Q3037	काठमाडौं
+Kharkiv	Ukraine	49.982	36.255	1421	Q42308	Харьков|Харків
+Madinah	Medina Region, Saudi Arabia	24.469	39.614	1300	Q35484	El Medina
+Callao	Peru	-12.052	-77.135	1226	Q105037	El Callao
+Virar	Maharashtra, India	19.456	72.811	1222	Q2487341	ভিরার
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	காசியாபாத்
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	काशी|కాశీ
+Mwanza	Tanzania	-2.517	32.9	1105	Q110218	Mwansa|Mwamza
+Ulsan	South Korea	35.539	129.312	1098	Q41278	Urusan
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Екатеринослав
+Jerusalem	Israel	31.769	35.216	972	Q1218	El Quds esh Sherif|El Kuds
+Baoshan	Yunnan, China	25.116	99.164	936	Q496576	保山|保山市
+Odesa	Ukraine	46.486	30.744	907	Q1874	Хаджибей
+El Alto	La Paz Department, Bolivia	-16.504	-68.161	885	Q30996
+Bhiwandi	Maharashtra, India	19.3	73.059	874	Q645725	ভিওয়াদি|ભિવંડી|भिवंडी|ଭିୱାନ୍ଦି|భివాండి|ভিওয়ান্ডি|ಭಿವಾಂಡಿ
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Uranbatoru|Urga|Uruga
+Uberlândia	Minas Gerais, Brazil	-18.919	-48.277	755	Q194328
+Al Hudaydah	Yemen	14.798	42.955	735	Q270041	El-Ḥodeidah
+Latakia	Syria	35.531	35.791	709	Q200030	El Lādhaqiyé|El Lādhiqīya
+Suez	Egypt	29.974	32.526	700	Q134514	El-Qulzum|El Seweis|El Suweis
+El Paso	Texas, United States	31.759	-106.487	679	Q16562
+Madinat an Nasr	Cairo, Egypt	30.067	31.3	668	Q1309979	El Nasr City
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144	ভিলাই নগর|भिलाई|ଭିଲାଇ|ಭಿಲಾಯಿ|ഭിലായി|భిలాయి
+Al Mansurah	Dakahlia, Egypt	31.036	31.381	622	Q223587	El-Manṣûra|El-Masûra
+Khabarovsk	Russia	48.462	135.097	618	Q4454	Хабаровск|Хабаровскай
+Al Maḩallah al Kubrá	Gharbia, Egypt	30.971	31.167	593	Q312723	El-Maḥalla el-Kubra|El Mahalla|El Mehalla el Kubra
+Orumiyeh	West Azerbaijan, Iran	37.553	45.076	577	Q179665	Urūmiyeh|Urmia|Ûrmiye
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	কালিকট
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	ಕಾಲಬೂರ್ಗಿ
+Van	Turkey	38.495	43.383	525	Q83061	Urartu
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	El Faiyûm
+Asansol	West Bengal, India	23.683	86.983	504	Q202139	അസൻസോൾ|ಅಸನ್ಸೋಲ್|అసన్సోల్
+Eldoret	Uasin Gishu County, Kenya	0.52	35.27	476	Q322149
+Tieling	Liaoning, China	42.293	123.841	460	Q75268	鐵嶺
+Batman	Turkey	37.887	41.132	452	Q159835	Êlih
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Urfeh|Urfa
+Elazığ	Turkey	38.674	39.223	443	Q174060	Elâzız|Elezîz
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	Elopura
+Ismailia	Egypt	30.604	32.272	429	Q217156	El Ismalia
+Al-Hasakah	Syria	36.502	40.748	422	Q311321	El Haseke
+Luxor	Egypt	25.699	32.642	422	Q130514	El Kusur|El Uqsor|El Aqsur|El Qusur|El-Aksur
+El Obeid	North Kordofan, Sudan	13.184	30.217	393	Q309475	El Ubeiyad|‘Ubêd
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018	కాకినాడ|କାକିନାଡ଼ା|ਕਾਕੀਨਾੜਾ|காக்கிநாடா|কাকিনাড়া|કાકીનાડા|काकीनाडा|ಕಾಕಿನಾಡ|काकिनाडा
+Al Qadarif	Sudan	14.035	35.383	364	Q311199	El Gedaref
+Bhilwara	Rajasthan, India	25.347	74.641	359	Q760146	भिलवाडा|ভিলওয়ারা|ભિલવાડા|ಭಿಲ್ವಾರ|భిల్వారా
+Uberaba	Minas Gerais, Brazil	-19.748	-47.932	357	Q22065012
+Bilbao	Basque Country, Spain	43.263	-2.925	347	Q8692	El Bocho
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	কাডাপা
+Hada'iq al Qubbah	Cairo, Egypt	30.088	31.284	340	Q4115211	حدائق القبة
+Kamarhati	West Bengal, India	22.671	88.375	333	Q68953	কামারহাটি|कमारहाटी
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Elisavetpol|Elizavetpol’|Ելիզավետպոլ
+Oral	West Kazakhstan, Kazakhstan	51.246	51.426	330	Q487439	Ural’sk
+Eloy Alfaro	Guayas, Ecuador	-2.169	-79.84	316	Q1120810
+Karnal	Haryana, India	29.692	76.984	302	Q256194	কার্নাল
+Uruapan	Michoacán, Mexico	19.417	-102.058	300	Q399270
+Gandhinagar	Gujarat, India	23.217	72.683	293	Q11910	காந்திநகர்|காந்தி நகர்
+Bathinda	Punjab, India	30.207	74.939	286	Q709319	ଭଟିଣ୍ଡା
+Minya	Egypt	28.092	30.758	284	Q310117	El Minia|El-Minya
+Istaravshan	Sughd, Tajikistan	39.914	69.003	274	Q936510	Ŭroteppa|Ura-Tyube
+Kapar	Selangor, Malaysia	3.133	101.383	270	Q6366466	காப்பார்
+Anantapur	Andhra Pradesh, India	14.678	77.608	267	Q760144	అనంతపురం|అనంతపూర్|ಅನಂತಪುರ|ଅନନ୍ତପୁର|अनंतपूर|अनन्तपुरम्|अनन्तपुर जिला|অনন্তপুর|અનંતપુર
+El Daein	Eastern Darfur, Sudan	11.462	26.126	265	Q288196
+Gajuwaka	Andhra Pradesh, India	17.7	83.217	259	Q1657003	காஜுவாகா
+El Fasher	Northern Darfur, Sudan	13.628	25.349	253	Q311204
+Gandhidham	Gujarat, India	23.083	70.133	248	Q41543	காந்திதாம்
+Katihar	Bihar, India	25.539	87.57	241	Q172903	কাটিহার
+Elche	Valencia, Spain	38.262	-0.701	235	Q10509	Elx|Elig
+Karur	Tamil Nadu, India	10.958	78.081	234	Q817218	কারুর
+El Tigre	Anzoátegui, Venezuela	8.889	-64.253	222	Q1020297
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581	காத்னி
+Kanchipuram	Tamil Nadu, India	12.835	79.7	222	Q212332	காஞ்சிபுரம்|कांचिपुरम|കാഞ്ചീപുരം|कांचीपुरम|কাঞ্চীপুরম|काञ्ची|କାଞ୍ଚିପୁରମ|ಕಾಂಚೀಪುರಂ|કાંચીપુરમ|కాంచిపురం
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Elisavetgrad|Elizabethgrad
+Eluru	Andhra Pradesh, India	16.713	81.104	218	Q1003496	Ellore
+El Jadida	Casablanca-Settat, Morocco	33.257	-8.509	213	Q219583	El Jadid
+Oruro	Bolivia	-17.972	-67.093	209	Q35246	Ururu|Uru Uru
+Hurghada	Red Sea, Egypt	27.257	33.813	207	Q187284	El-Ghardaqa|Urgada
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381	El Choms
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551	கான்ட்வா
+El Dibir	Bari, Somalia	11.767	51.217	200	Q5351148
+Arish	North Sinai, Egypt	31.132	33.798	199	Q238452	El-‘Arîsh|El-Arich
+Yuzhno-Sakhalinsk	Sakhalin Oblast, Russia	46.954	142.736	199	Q7859	Urajimirofuka
+Bhind	Madhya Pradesh, India	26.567	78.787	198	Q796501	भिण्ड|ভিন্দ|ଭିଣ୍ଡ|ભિંડ|భిండ్|ভিণ্ড|भिंड
+Laayoune	Western Sahara	27.142	-13.188	196	Q47837	El Aiún|El Aium|El Aaiún
+Khammam	Telangana, India	17.248	80.144	196	Q1921496	கம்மம்
+Bhiwani	Haryana, India	28.793	76.14	196	Q796669	ভিওয়ানি|ભિવાની|भिवानी|ಭಿವಾನಿ|ଭିୱାନି|భివాని
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Ursaten
+Mwene-Ditu	Lomami, Democratic Republic of the Congo	-7.009	23.453	189	Q969880
+El Oued	Algeria	33.356	6.863	187	Q1642636	El Qued
+Zawiya	Az Zawiyah, Libya	32.752	12.728	186	Q221503	El-Hára
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	El Qamishliye
+Kamensk-Uralsky	Sverdlovsk Oblast, Russia	56.406	61.933	182	Q105444
+Karaikudi	Tamil Nadu, India	10.066	78.768	182	Q1023693	কারাকুদি|ಕಾರೈಕುಡಿ|காரைக்குடி|കാരൈക്കുടി
+Qianjiang	Hubei, China	30.421	112.892	179	Q71489	园林|园林街道
+Chlef	Algeria	36.165	1.335	179	Q849561	El Asnam
+Ube	Yamaguchi, Japan	33.943	131.251	174	Q468765	Ubi
+Urayasu	Chiba, Japan	35.659	139.901	171	Q319729
+Yopal	Casanare Department, Colombia	5.336	-72.394	168	Q13591	El Yopal
+Mahabad	West Azerbaijan, Iran	36.763	45.722	168	Q335518	مِه آباد
+Elk Grove	California, United States	38.409	-121.372	167	Q671314	Elkgrove
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	El Medjdel|El Majdal
+Kamalia	Punjab, Pakistan	30.727	72.646	167	Q2573596	ਕਮਾਲੀਆ
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Несара
+Sidon	South Governorate, Lebanon	33.558	35.371	164	Q163490	صيدا
+Geneina	Western Darfur, Sudan	13.453	22.447	163	Q311309	El Geneina
+El Vigía	Mérida, Venezuela	8.614	-71.657	162	Q2124390
+Al Matariyah	Dakahlia, Egypt	31.183	32.031	162	Q2562082	El-Maṭarîya|El Mataria
+Unnao	Uttar Pradesh, India	26.547	80.488	162	Q939610	ಅನ್ನೋ
+Hebron	West Bank, Palestinian Territory	31.529	35.094	160	Q168225	El Khulil|El Khalil
+El Achir	Bordj Bou Arréridj, Algeria	36.064	4.627	158	Q3049676
+Ar Ramtha	Irbid, Jordan	32.559	36.008	156	Q31594	El Remteh
+Al Hawamidiyah	Giza, Egypt	29.9	31.25	155	Q337458	El-Ḥawâmdîya|El Hawamdeya
+Anantnag	Jammu and Kashmir, India	33.731	75.154	151	Q11360899	અનંતનાગ|अनन्तनाग|അനന്ത്നാഗ്|अनंतनाग|ਅਨੰਤਨਾਗ|অনন্তনাগ|ಅನಂತನಾಗ್|అనంతనాగ్
+Ursynów	Mazovia, Poland	52.151	21.05	150	Q1280107
+Sabha	Libya	27.038	14.428	149	Q208389	El-Gedíd
+El Limón	Aragua, Venezuela	10.306	-67.632	148	Q1324317
+Urdaneta	Ilocos, Philippines	15.976	120.571	146	Q43168
+El Eulma	Sétif, Algeria	36.153	5.69	145	Q401747
+Urganch	Xorazm Region, Uzbekistan	41.552	60.631	145	Q472925	Urgench
+Elektrostal'	Moscow Oblast, Russia	55.786	38.457	144	Q198419	Электросталь
+Ilam	Ilam Province, Iran	33.637	46.423	141	Q499470	Elām
+Ksar El Kebir	Tanger-Tetouan-Al Hoceima, Morocco	35	-5.904	138	Q52603	El Ksar El Kbir|El Ksar El Kebir
+Kanchrapara	West Bengal, India	22.96	88.428	137	Q2088474	কাঁচড়াপাড়া|काँचड़ापाड़ा|ਕਾਂਚੜਾਪਾੜਾ
+Larache	Tanger-Tetouan-Al Hoceima, Morocco	35.193	-6.156	137	Q606775	El Aaraich|El Araish
+Nevinnomyssk	Stavropol Kray, Russia	44.633	41.944	134	Q165806	Невинномысск|Невинномысск балһсн
+Al Bab	Aleppo, Syria	36.371	37.516	131	Q310892	El Bāb
+Al Ajaylat	An Nuqat al Khams, Libya	32.757	12.376	131	Q1051137	El Ajelat|El Agelat
+Umeå	Västerbotten, Sweden	63.828	20.26	130	Q25579	Ubmi
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	El Beida
+Elizabeth	New Jersey, United States	40.664	-74.211	129	Q138311	Elizabets Towne
+Al Manaqil	Al Jazirah, Sudan	14.246	32.989	128	Q4119840	El Managil|El Manāqil
+Elblag	Warmia-Masuria, Poland	54.152	19.409	128	Q104712	El’blëng|Elblong|Elbing
+Al Manzalah	Dakahlia, Egypt	31.158	31.936	127	Q3494688	El-Manzala
+Khasavyurt	Dagestan, Russia	43.249	46.586	127	Q147756	Хасавюрт
+Neftekamsk	Bashkortostan Republic, Russia	56.089	54.264	127	Q172601	Нефтекамск|Нефтекама|Нефтекамск балһсн
+Kanhangad	Kerala, India	12.308	75.106	126	Q720627	കാഞ്ഞങ്ങാട്|কাঞ্জনগড়|कांयनगाड|ಕಾಞ್ಞಂಗಾಡು|कान्हागड|କାହ୍ନନଗଡ଼|காஞ்ஞங்காடு
+Uruma	Okinawa, Japan	26.376	127.859	125	Q694313
+As Sinbillawayn	Dakahlia, Egypt	30.883	31.463	124	Q950953	El-Simbillâwein
+Az Zubayr	Basra, Iraq	30.392	47.702	123	Q227509	El Zubair
+Hardoi	Uttar Pradesh, India	27.395	80.132	123	Q1708143	கார்தோய்
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	Ubolrajdhani|Ubol Rachatani|Ubol|Ubol Rajadhani|Ubonrajthani|Ubonrajathani|Ubonrajdhani|Ubon|Ubon Rachatani|Ubon Rachpani
+Ekibastuz	Pavlodar Region, Kazakhstan	51.724	75.323	121	Q496442	Екібастұз
+Uruguaiana	Rio Grande do Sul, Brazil	-29.755	-57.088	121	Q622823	Uruguayana
+El Mourouj	Ben Arous Governorate, Tunisia	36.714	10.21	121	Q2536406
+El Monte	California, United States	34.069	-118.028	117	Q595550	Elmonte
+Urasoe	Okinawa, Japan	26.259	127.73	116	Q695895
+Aryanah	Ariana Governorate, Tunisia	36.86	10.193	114	Q627487	El Ariana
+Codó	Maranhão, Brazil	-4.455	-43.886	114	Q440078	Urubu
+Punta Cardón	Falcón, Venezuela	11.658	-70.215	114	Q3410865	El Cardón
+Elmhurst	New York, United States	40.736	-73.878	113	Q2180242
+Al Fashn	Beni Suweif, Egypt	28.823	30.899	113	Q953625	El Fashn
+Nefteyugansk	Khanty-Mansia, Russia	61.1	72.603	113	Q172616	Нефтеюганск
+Achalpur	Maharashtra, India	21.257	77.51	112	Q490886	Ellichpur
+Elgin	Illinois, United States	42.037	-88.281	112	Q499887
+Uromi	Edo State, Nigeria	6.7	6.333	109	Q3510262
+An Nuhud	West Kordofan, Sudan	12.7	28.433	108	Q287343	Elnihood
+Hadera	Haifa, Israel	32.442	34.904	108	Q471886	El Khudeira
+Ubá	Minas Gerais, Brazil	-21.12	-42.943	107	Q922944
+Elista	Kalmykiya Republic, Russia	46.308	44.255	107	Q3977	Элиста|Элст балһсн
+Bhiwadi	Rajasthan, India	28.21	76.861	105	Q796761	भिवाड़ी
+El Cajon	California, United States	32.795	-116.963	104	Q369947	Elcajon
+Kashipur	Uttarakhand, India	29.214	78.957	103	Q1026180	काशीपुर|काशीपूर|କାଶିପୁର|কাশিপুর|ಕಾಶಿಪುರ್|காஷிபூர்|કાશીપુર|కాశీ పూర్|ਕਾਸ਼ੀਪੁਰ
+Ghazipur	Uttar Pradesh, India	25.583	83.585	103	Q1006321	காசிப்பூர்
+Al Jumayl	An Nuqat al Khams, Libya	32.853	12.061	102	Q3495154	El-Gemìl
+Khanty-Mansiysk	Khanty-Mansia, Russia	61.002	69.027	101	Q6329	Ханты-Мансийск|Ханти-Мансийск
+Elbasan	Elbasan County, Albania	41.111	20.082	101	Q114257	Elbassan
+Suifenhe	Heilongjiang, China	44.4	131.148	100	Q1024736	绥芬河
+Al Jammaliyah	Dakahlia, Egypt	31.181	31.865	100	Q12185626	El-Gamalîya
+Al Qusiyah	Asyut, Egypt	27.44	30.817	100	Q310844	El Qūsīya
+Kasganj	Uttar Pradesh, India	27.809	78.646	99	Q2019118	कासगंज|কাসগঞ্জ|कासगञ्ज|ಕಾಸ್ಗನ್ಜ್|காஸ்கஞ்|કાસગંજ|కాస్ గంజ్|ਕਾਸਗੰਜ
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	காம்பாட்
+Kapurthala Town	Punjab, India	31.38	75.381	99	Q781354	কাপুরথালা
+Aïn Oussera	Djelfa, Algeria	35.451	2.906	98	Q651497	El Oussera
+Villupuram	Tamil Nadu, India	11.94	79.492	97	Q1325683	ভিলুপ্পুরাম
+Ciudad Río Bravo	Tamaulipas, Mexico	25.985	-98.09	96	Q1963086	El Ebano
+Al Qurayn	Sharqia, Egypt	30.616	31.735	95	Q13634887	El-Qurein|El Qurein and Tawaḥîn el Heiṣamîya|El-Qurein wa Ṭawâḥîr
+Khamgaon	Maharashtra, India	20.707	76.568	95	Q2138775	காம்கான்
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715	El Menstir
+Galle	Southern Province, Sri Lanka	6.046	80.21	93	Q319366	காலி
+Al Badrashayn	Giza, Egypt	29.85	31.267	91	Q4165238	El-Badrshein|El Badrashein
+El Khroub	Constantine, Algeria	36.263	6.694	90	Q391129	El-Kroub
+Wajir	Wajir County, Kenya	1.747	40.057	90	Q730791	El Sadi
+Kavali	Andhra Pradesh, India	14.916	79.994	90	Q2138686	காவலி|কাভালি|कावली|ਕਾਵਲੀ|కావలి
+Kadiri	Andhra Pradesh, India	14.112	78.16	89	Q2351757	কাদ্রি|કાદરી|കാദിരി|कादिरी|କାଦିରି|ਕਾਦਿਰੀ
+Nikaia	Attica, Greece	37.967	23.65	89	Q985462	Νέα Κοκκινιά
+Contai	West Bengal, India	21.78	87.749	89	Q1192104	কাঁথি|काँथि
+Bhimdatta	Sudurpashchim Pradesh, Nepal	28.964	80.177	88	Q1447167	भिमदत्त
+Balkanabat	Balkan, Turkmenistan	39.511	54.367	88	Q199762	Небит-Даг
+Ad Douiem	White Nile, Sudan	14.001	32.312	87	Q2501279	El Dweim
+Karaikal	Puducherry, India	10.917	79.833	87	Q277258	കാരക്കൽ|ಕಾರೈಕಾಲ್|காரைக்கால்
+Kamptee	Maharashtra, India	21.216	79.197	87	Q2283184	কাম্পটে|कामठी|காம்ட்டி
+Ixelles	Brussels Capital, Belgium	50.833	4.367	87	Q208713	Elsene
+Anakapalle	Andhra Pradesh, India	17.691	83.004	87	Q589133	అనకాపల్లి|અનાકાપલ્લે|अनकपले|ಅನಕಪಲ್ಲಿ
+El Bayadh	Algeria	33.683	1.019	86	Q648784
+Al Marj	Libya	32.493	20.829	85	Q427646	El Merj
+Ílion	Attica, Greece	38.033	23.7	85	Q556471	Νέα Λιόσια
+Ciudad Mante	Tamaulipas, Mexico	22.743	-98.972	85	Q736594	El Mante
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461	El-Qanâṭir el-Khairîya
+San José de Guanipa	Anzoátegui, Venezuela	8.887	-64.165	83	Q3067441	El Tigrito
+Kimitsu	Chiba, Japan	35.35	139.87	83	Q637928	キミツ
+Karauli	Rajasthan, India	26.498	77.028	83	Q378646	কারৌলি
+Lake Forest	California, United States	33.647	-117.689	82	Q752671	El Toro|Eltoro
+Ar Rass	Al-Qassim Region, Saudi Arabia	25.869	43.497	82	Q1878991	El Russ
+Al Khankah	Qalyubia, Egypt	30.21	31.368	82	Q12186906	El-Khânkâh|El-Khânka
+Kadi	Gujarat, India	23.299	72.334	81	Q2726621	কাদি
+Mweka	Kasai, Democratic Republic of the Congo	-4.852	21.559	81	Q2977263
+Kharghar	Maharashtra, India	19.05	73.07	81	Q2722343	கார்கர
+Khemis Miliana	Aïn Defla, Algeria	36.261	2.22	81	Q954285	El Khemis Miliana|El Khemis
+Elbistan	Kahramanmaraş, Turkey	38.206	37.198	80	Q117181
+Kairana	Uttar Pradesh, India	29.395	77.205	80	Q2450872	কাইরানা
+Kamareddy	Telangana, India	18.32	78.342	80	Q2564921	কামরেড্ডী|કામારેડ્ડી|कामारेड्डी|ಕಾಮರೆಡ್ಡಿ|କାମରେଡ୍ଡୀ|ਕਮਾਰੇਡੀ|காம்ரேட்டி|కామారెడ్డి
+Khrustalnyi	Luhansk, Ukraine	48.142	38.924	80	Q612773	Хрустальний
+Katwa	West Bengal, India	23.646	88.133	78	Q2138465	কাটোয়া|કાટવા|काटोया
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617	காஞ் பாஸோடா
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Невгин
+Karwar	Karnataka, India	14.814	74.13	77	Q2727978	ಕಾರವಾರ|কারওয়ার|कारवारम्|કારવાર|कारवार|கார்வார்|కార్వార్|ਕਾਰਵਾਰ
+Visnagar	Gujarat, India	23.699	72.552	77	Q2452712	ভিসানগর
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	കാനൗജ്
+Ash Shuhada'	Monufia, Egypt	30.597	30.899	76	Q7504702	El Shohada|El-Shuhada
+El Tocuyo	Lara, Venezuela	9.787	-69.793	75	Q1324653
+Ubud	Bali, Indonesia	-8.51	115.265	75	Q210654
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Νέος Κουκλουτζάς
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	El Qa’im|El Kaim
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	贵溪|贵溪市
+Virudunagar	Tamil Nadu, India	9.585	77.958	73	Q937745	ভিরুধুনগর
+Néa Smýrni	Attica, Greece	37.945	23.714	73	Q546634	Νέα Σμύρνη
+Yelabuga	Tatarstan Republic, Russia	55.762	52.044	73	Q135650	Elabuga
+Al Qanayat	Sharqia, Egypt	30.619	31.462	71	Q12191485	El-Qanâyât
+Cherry Hill	New Jersey, United States	39.935	-75.031	70	Q2710598	Ellisburg
+Ad Dilinjat	Beheira, Egypt	30.828	30.536	69	Q7174045	El-Dilingât
+Kayamkulam	Kerala, India	9.182	76.501	69	Q672672	കായംകുളം|কায়মকুলাম|कायमकुलम|ಕಾಯಂಕುಲಂ|காயம்குளம்
+Al Balyana	Sohag, Egypt	26.236	32.004	68	Q2210877	El Balyana
+Cumbum	Tamil Nadu, India	9.736	77.285	68	Q2282438	കമ്പം|कम्बम|கம்பம்
+Karanja Lad	Maharashtra, India	20.483	77.489	68	Q2317517	কারানজা|कारंजा लाड|ಕಾರಂಜಾ ಲ್ಯಾಡ್|కారంజల్యాడ్
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160	Хачмас|Хачмаз
+Kiyosu	Aichi, Japan	35.217	136.833	67	Q502407	清須市|清須
+Nea Ionia	Attica, Greece	38.036	23.757	67	Q530191	Νέα Ιωνία
+Nizhyn	Chernihiv Oblast, Ukraine	51.048	31.888	67	Q952457	Нежин
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Elbow
+Neryungri	Sakha, Russia	56.658	124.725	66	Q172470	Нерюнгри
+Kitamoto	Saitama, Japan	36.033	139.538	66	Q857285	キタモト
+Ellicott City	Maryland, United States	39.267	-76.798	66	Q730938	Ellicott|Ellicotts Lower Mills|Ellicotts Mills|Ellicott Mills
+Ellesmere Port Town	England, United Kingdom	53.279	-2.901	65	Q1011600	Ellesmere Port
+Urgut Shahri	Samarqand Region, Uzbekistan	39.419	67.261	65	Q263808
+Haskovo	Bulgaria	41.934	25.556	65	Q186254	Хасково
+Afula	Northern, Israel	32.609	35.289	64	Q152462	El ‘Affūle
+Kangar	Perlis, Malaysia	6.441	100.199	64	Q921155	ਕਾਂਗਾਰ
+Gadwal	Telangana, India	16.235	77.796	63	Q1525224	காட்வல்
+Urla	İzmir Province, Turkey	38.323	26.764	63	Q996670
+Al Bajur	Monufia, Egypt	30.43	31.037	63	Q4164479	El-Bâgûr|El Baqur
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	କାନ୍ନର
+Vinukonda	Andhra Pradesh, India	16.053	79.74	63	Q2566502	ভিনুকুন্ড
+Aş Şaff	Giza, Egypt	29.565	31.281	62	Q5599705	El-Saff
+Stupino	Moscow Oblast, Russia	54.897	38.068	61	Q196498	Elektrovoz
+El Wak	Mandera County, Kenya	2.809	40.929	61	Q5352348
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	El Fahm
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901	କାଠୁଆ|কাঠুয়া
+Great Falls	Montana, United States	47.5	-111.301	60	Q466190	Electric City
+Ferizaj	Kosovo	42.371	21.155	60	Q738901	Uroševac
+El Palomar	Buenos Aires, Argentina	-34.618	-58.602	59	Q2609530
+Uzlovaya	Tula Oblast, Russia	53.984	38.16	58	Q196815	Хрущëвская
+Al Hamul	Kafr el-Sheikh, Egypt	31.311	31.148	58	Q4703973	El-Ḥâmûl
+Larbaâ	Blida, Algeria	36.565	3.154	58	Q6488718	El-Arba
+El Hatillo	Miranda, Venezuela	10.424	-66.826	58	Q975765
+Kaghaznagar	Telangana, India	19.332	79.466	58	Q2290801	कागज़नगर|କାଘଜ୍ନଗର|ਕਾਗਜ਼ਨਗਰ|காகஸ்நகர்|కాగజ్ నగర్
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847	ಭಟಪಾರ
+El Menia	Algeria	30.576	2.884	57	Q1324185	El Golea
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821	କାନ୍ଦୁକୁର୍
+Mafraq	Jordan	32.343	36.208	57	Q276747	El-Fedein
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	Urūjān
+Anjangaon	Maharashtra, India	21.165	77.309	56	Q583982	अनजानगांव
+Khartsyzk	Donetsk, Ukraine	48.043	38.14	56	Q1003757	Харцызск|Харцизьк
+Al Badari	Asyut, Egypt	26.993	31.416	56	Q5350647	El Badâri
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	Elath|Elat
+Viramgam	Gujarat, India	23.126	72.05	56	Q2451172	ভিরামগাম
+San Rafael	Zulia, Venezuela	10.962	-71.73	56	Q30588	El Moján
+Ełk	Warmia-Masuria, Poland	53.828	22.365	56	Q61480
+Karad	Maharashtra, India	17.289	74.182	56	Q2445542	காரட்|কারাদ
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	ଭିମୁନିପାଟନମ୍|ಭೀಮುನಿಪಟ್ನಮ್|भिमुनीपटणम
+Kavanur	Tamil Nadu, India	12.996	80.075	55	Q6379109	കാവനൂർ|காவனூர்
+Kandi	West Bengal, India	23.959	88.04	55	Q1464395	কান্দি|कांदी|கான்தி
+Jelgava	Latvia	56.65	23.713	55	Q179830	Elgava
+Ghatal	West Bengal, India	22.662	87.734	55	Q1707341	காட்டல்
+Kasaragod	Kerala, India	12.498	74.99	54	Q317217	കാസർഗോഡ്|কাসারগড়|कासरगोड|ಕಾಸರಗೋಡು|कासारगोड|ਕਾਸਰਗੋਡ|காசர்கோடு|కాసరగోడ|কাছাৰগোড়
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606	কালনা|કાલ્ના|कालना
+Al Ibrahimiyah	Sharqia, Egypt	30.719	31.563	54	Q12201321	El-Ibrâhîmîya
+Elyria	Ohio, United States	41.368	-82.108	54	Q932561
+Al Maraghah	Sohag, Egypt	26.7	31.605	54	Q3645531	El Marâgha
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155
+Ar Rastan	Homs, Syria	34.927	36.732	53	Q1867822	El Rastane
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	কঞ্চ
+Tarhuna	Al Marqab, Libya	32.435	13.633	52	Q1642670	El-Buerát|El-Ubberát
+Al 'Aziziyah	Al Jafarah, Libya	32.532	13.018	52	Q312307	El Azizia
+Elkhart	Indiana, United States	41.682	-85.977	52	Q2008706
+Kaliyaganj	West Bengal, India	25.634	88.327	52	Q2330594	কালিয়াগঞ্জ|कालियागंज
+Haabersti	Harjumaa, Estonia	59.426	24.646	51	Q1566254	Хааберсти
+Uriangato	Guanajuato, Mexico	20.142	-101.179	51	Q973918
+El Nido	Mimaropa, Philippines	11.186	119.396	51	Q111483
+Ubauro	Sindh, Pakistan	28.164	69.731	51	Q7876431
+Abovyan	Kotayk, Armenia	40.272	44.633	51	Q31493	Elar
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791	అన్ల|অনলা
+Al Burj	Kafr el-Sheikh, Egypt	31.582	30.981	50		El-Burg
+Al Ghanayim	Asyut, Egypt	26.875	31.33	50		El-Ghanâyim Qibli
+Al Husayniyah	Sharqia, Egypt	30.862	31.918	50		El Ḥuseinîya
+Al Jadid	Sabha, Libya	27.05	14.4	50	Q27499627	El-Gedíd
+Al Kharjah	New Valley, Egypt	25.451	30.547	50	Q4063326	El-Charge|El Khârga
+Al Khusus	Qalyubia, Egypt	30.153	31.315	50		El-Khuṣûṣ
+Al Minshah	Sohag, Egypt	26.477	31.804	50	Q23955470	El Manshāh
+Al Qatif	Eastern Province, Saudi Arabia	26.565	50.009	50	Q31875721	El Katif
+Al Wasitah	Faiyum, Egypt	29.338	31.206	50	Q4105094	El Wāsta
+Al-'Ubur	Qalyubia, Egypt	30.229	31.481	50		El Ubour
+Al-Manakh	Port Said, Egypt	31.268	32.285	50		El-Manâkh
+Alahabad	Punjab, Pakistan	30.877	74.055	50		Elah Abad
+Arecibo	Puerto Rico	18.472	-66.716	50	Q31887497	El Arecibo
+Arujá	São Paulo, Brazil	-23.396	-46.321	50	Q22064857	Urujá
+As Sahil	Asyut, Egypt	27.063	31.344	50		El Sâhil
+Asakura	Fukuoka, Japan	33.414	130.719	50		朝倉
+Baidi	Chongqing, China	31.058	109.591	50	Q803707	白帝|白帝镇
+El Bagre	Antioquia, Colombia	7.603	-74.81	50	Q23730187
+El Banco	Magdalena Department, Colombia	9.001	-73.976	50	Q23692958
+El Cafetal	Miranda, Venezuela	10.465	-66.83	50	Q31913249
+El Ejido	Andalusia, Spain	36.776	-2.815	50	Q24009297
+El Geneina Fort	Western Darfur, Sudan	13.475	22.457	50		El Geneina
+El Kelaa des Srarhna	Marrakesh-Safi, Morocco	32.051	-7.411	50		El Kelaa des Srharna|El Kelaa des Sraghna
+El Mgarsa	Medenine Governorate, Tunisia	33.817	10.992	50
+El Negrito	Yoro Department, Honduras	15.317	-87.7	50	Q25280958
+El Prat de Llobregat	Catalonia, Spain	41.328	2.095	50		el Prat
+El Progreso	Yoro Department, Honduras	15.4	-87.8	50~	Q25281037	El Progress
+El Pueblito	Querétaro, Mexico	20.54	-100.441	50	Q20246301
+El Puerto de Santa María	Andalusia, Spain	36.594	-6.233	50	Q24011935	El Puerto
+El Shorouk	Cairo, Egypt	30.138	31.616	50
+El Viejo	Chinandega Department, Nicaragua	12.663	-87.167	50	Q31576423
+Elda	Valencia, Spain	38.478	-0.792	50	Q24008518
+Eldorado	Misiones, Argentina	-26.405	-54.618	50
+Electronic City Phase I	Karnataka, India	12.855	77.663	50
+El‘ad	Central, Israel	32.051	34.957	50
+Espinal	Tolima Department, Colombia	4.149	-74.884	50	Q23691418	El Espinal
+Evora	Portugal	38.566	-7.904	50	Q3349362	Elbora
+Ferrol	Galicia, Spain	43.485	-8.233	50	Q31916306	El Ferrol
+Ghazieh	South Governorate, Lebanon	33.517	35.369	50	Q5556099	El Rhaziye|El Ghâzîyé
+Itay al Barud	Beheira, Egypt	30.887	30.667	50		El Barûd
+Khanzhonkivskyi	Donetsk, Ukraine	48.095	38.042	50		Ханжонківський район|Ханжонківський
+Kharkivskyi Masyv	Kyiv City, Ukraine	50.408	30.66	50		Харківський масив|Харкивский Масив
+Le Kram	Tunis Governorate, Tunisia	36.836	10.316	50		El Kram
+Lençóis Paulista	São Paulo, Brazil	-22.599	-48.8	50	Q22064676	Ubirama
+Maebashi	Gunma, Japan	36.4	139.083	50	Q49295288	前橋市|前橋
+Mdiq	Tanger-Tetouan-Al Hoceima, Morocco	35.683	-5.329	50		El Rincon|El Medik
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		مِشگين آباد
+Msalatah	Al Marqab, Libya	32.583	14.036	50		El-Gusbát
+Mwala	Machakos County, Kenya	-1.353	37.455	50
+Mwene	Lualaba, Democratic Republic of the Congo	-9.817	22.87	50
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	Elunchun Zizhiqi
+Runan	Henan, China	33	114.346	50	Q49279320	汝宁
+Srikalahasti	Andhra Pradesh, India	13.755	79.701	50	Q1772763	कालाहस्ती मंदिर
+Talavera de la Reina	Castille-La Mancha, Spain	39.963	-4.831	50	Q23979439	Elbora
+Ubatuba	São Paulo, Brazil	-23.434	-45.071	50	Q22064390
+Ureña	Táchira, Venezuela	7.922	-72.444	50	Q3552274
+Uritsk	St. Petersburg, Russia	59.839	30.175	50	Q4477041
+Urun-Islampur	Maharashtra, India	17.05	74.267	50
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644	ઝહિરાબાદ|ಝಹೀರಾಬಾದ್|झहीराबाद
+Carmen de Viboral	Antioquia, Colombia	6.082	-75.335	50	Q23730840	El Carmen de Viboral
+Kapadvanj	Gujarat, India	23.023	73.071	49	Q2341421	কাপদভাঞ্জ
+Eltham	England, United Kingdom	51.451	0.052	49	Q2057625
+El Empalme	Guayas, Ecuador	-1.045	-79.638	49	Q5351224
+Elmshorn	Schleswig-Holstein, Germany	53.749	9.662	49
+Vite	Maharashtra, India	17.273	74.538	48	Q7936679	ভিতা
+El Carmen de Bolívar	Bolívar, Colombia	9.717	-75.12	48	Q23692049	El Carmen
+Bhinmal	Rajasthan, India	24.999	72.271	48	Q797437	ভিনমাল|ಭಿನ್ಮಾಲ್|భిన్మల్
+Lecherías	Anzoátegui, Venezuela	10.192	-64.692	48		El Morro de Barcelona
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301	காடர்வாரா
+Al Hasaheisa	Al Jazirah, Sudan	14.753	33.298	47	Q12186462	El Hasiheisa|El Hasaheisa
+Ursus	Mazovia, Poland	52.195	20.884	47	Q1851596
+Ar Rumaythah	Muthanna, Iraq	31.528	45.204	47	Q4532299	Ubaiyidh
+El Hamma	Gabès Governorate, Tunisia	33.892	9.796	47	Q1324239
+At Tall al Kabir	Sharqia, Egypt	30.543	31.785	47	Q3983043	El-Tell el-Kebîr
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	El Taiyiba
+Al Jubayhah	Amman, Jordan	32.011	35.898	47	Q3505791	El Jebeihe|El Jubeiha
+Kawardha	Chhattisgarh, India	22.009	81.231	47	Q1929610	কাওয়ার্ধা|कावर्धा
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634	কার্শিয়াং
+Jacobo Hunter	Arequipa, Peru	-16.441	-71.553	46	Q131412528	Urbanización Hunter
+Elmhurst	Illinois, United States	41.899	-87.94	46	Q579542
+El Milia	Jijel, Algeria	36.755	6.272	46	Q2215434
+As Sanţah	Gharbia, Egypt	30.746	31.13	46		El-Sanṭa
+Al 'Ayyat	Giza, Egypt	29.62	31.258	46	Q12242255	El-‘Aiyaṭ|El ‘Ayyat
+La Goulette	Tunis Governorate, Tunisia	36.819	10.306	46	Q798445	El Aouina
+El Aïoun	Oriental, Morocco	34.583	-2.506	46	Q3049730
+As Salahat	Dakahlia, Egypt	31.002	31.626	46		El-Ṣalâḥât
+Khalilabad	Uttar Pradesh, India	26.773	83.072	45	Q2483802	காலிலாபாத்
+Elmina	Selangor, Malaysia	3.185	101.525	45
+Mwandege	Pwani, Tanzania	-6.976	39.289	45
+Kafr al Kurdi	Dakahlia, Egypt	31.168	31.765	45		El-Kurdi
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Urgo
+Ar Rahmaniyah	Beheira, Egypt	31.105	30.641	44		El-Raḥmânîya
+Angul	Odisha, India	20.841	85.102	44	Q518237	অনুগুল|अनुगुल|ଅନୁଗୋଳ|ਅਨੁਗੁਲ
+Kalpi	Uttar Pradesh, India	26.117	79.733	44	Q2281643	कालपी|কালপি|କାଲ୍ପି|கால்பி
+Anekal	Karnataka, India	12.711	77.696	44	Q588701	అనేకల్
+Urbandale	Iowa, United States	41.627	-93.712	44	Q985556
+Souq Larb’a al Gharb	Rabat-Salé-Kénitra, Morocco	34.687	-6.003	44	Q27511993	El Arba du Gharb|El Arboa du Rharb|El Arbaa du Rharb|El Arba du Rharb
+El Centro	California, United States	32.792	-115.563	44	Q495369
+San Germán	Holguín Province, Cuba	20.6	-76.135	44~	Q280929	Urbano Noris
+Ampara	Eastern Province, Sri Lanka	7.298	81.682	44	Q696444	අම්පාර
+Kanuru	Krishna, Andhra Pradesh, India	16.286	81.255	44	Q2564832	कानुरू|కానూరు
+Uruará	Pará, Brazil	-3.717	-53.737	44
+Kandhla	Uttar Pradesh, India	29.321	77.271	43	Q2309869	কান্ধলা|कांधला
+Nakatogari	Shizuoka, Japan	35.135	138.903	43		中土狩
+El Ain	Sfax Governorate, Tunisia	34.8	10.783	43
+Katol	Maharashtra, India	21.274	78.586	43	Q2445558	কাতোল|काटोल|కాటోల్
+Svitlovodsk	Kirovohrad, Ukraine	49.063	33.246	43	Q1011435	Хрущов
+Kalimpong	West Bengal, India	27.035	88.631	43	Q500877	কালিম্পং|કાલિમપોંગ|कालिंपोंग|ಕಾಲಿಂಪಾಂಗ್|ਕਾਲਿੰਪੋੰਗ|காலிம்போங்|కాలింపాంగ్
+Urbana	Illinois, United States	40.111	-88.207	42	Q462184
+El Dorado Hills	California, United States	38.686	-121.082	42	Q2218053
+Kannad	Maharashtra, India	20.257	75.138	42	Q2340084	কান্নাদ
+Eldorado do Sul	Rio Grande do Sul, Brazil	-30.084	-51.616	42
+Pueblo Nuevo El Chivo	Zulia, Venezuela	8.962	-71.608	42	Q6090930	El Chivo
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	காம்பாலியம்|కమ్బాలియా
+Urmston	England, United Kingdom	53.449	-2.354	42	Q4006479
+Uryupinsk	Volgograd Oblast, Russia	50.806	42.009	42	Q105538	Urjupinsk
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	El Quseir|El Qoussair
+Uruaçu	Goiás, Brazil	-14.525	-49.141	41	Q22030739	Uruçu
+Yelizovo	Kamchatka, Russia	53.189	158.383	41	Q135657	Elizovo
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	कायलपट्टनम|காயல்பட்டினம்|കായൽപട്ടിണം
+Kallakkurichchi	Tamil Nadu, India	11.74	78.959	40	Q2308206	কালাকিরিচি
+Hagerstown	Maryland, United States	39.642	-77.72	40	Q755559	Elizabeth Town|Elizabeth Hagers Town
+Al Mijlad	West Kordofan, Sudan	11.033	27.733	40	Q14624862	El Muglad
+Uray	Khanty-Mansia, Russia	60.13	64.789	40	Q196833	Urai
+El Hadjira	Ouargla, Algeria	32.613	5.513	40	Q3049930
+Kampli	Karnataka, India	15.406	76.6	39	Q2316852	কাম্পিলি|कांपली
+El Abiodh Sidi Cheikh	El Bayadh, Algeria	32.893	0.548	39	Q3049673	El Abiod Sidi Cheïkr|El Abrod Sidi Cheikr|El Abiodh|El Abiod Sidi Cheikh|El Abiod Sidi Cheiki|El-Abiod-Sidi-Cheik
+El Meghaïer	El Mghair, Algeria	33.951	5.922	39		El Meghaïr
+Katpadi	Tamil Nadu, India	12.97	79.146	39	Q2445403	കാട്പാടി|কাটপাড়ি|काटपाड़ी|காட்பாடி
+El Hajeb	Fes-Meknes, Morocco	33.688	-5.371	39	Q2606723
+El Cerrito	Valle del Cauca Department, Colombia	3.685	-76.312	38	Q23692057
+Padang Rengas	Perak, Malaysia	4.767	100.85	38	Q7123233	硝山
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	El-Tûr
+Sidi Barani	Matruh, Egypt	31.612	25.925	38	Q1018010	El Bomba
+Al Birah	West Bank, Palestinian Territory	31.91	35.216	38	Q311326	El Bīra
+Kaman	Rajasthan, India	27.658	77.269	38	Q8104138	कामवन|কামান|કમાન|ಕಾಮನ್|காமன்|కమాన్
+Kanda	Fukuoka, Japan	33.783	130.983	38	Q49356013	苅田
+Ellenabad	Haryana, India	29.453	74.661	38	Q1524663
+Kanker	Chhattisgarh, India	20.272	81.492	37	Q609848	कांकेर जिला|কাঙ্কের|કાંકેર|कांकेर|ਕਾਂਕੇਰ|కాంకేర్
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	கார்ஹமுகடேஸ்வர்
+Elixku	Xinjiang, China	38.709	77.371	37		Élishqu|Элишқу
+Kathivakkam	Tamil Nadu, India	13.217	80.317	37	Q658886	কাতিবক্কম
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Нетішин|Нетешин
+Temblador	Monagas, Venezuela	9.005	-62.645	36	Q3517441	El Temblador
+Kamunting	Perak, Malaysia	4.883	100.733	36	Q6359857	கமுந்திங்
+’Aïn Deheb	Tiaret, Algeria	34.842	1.547	36	Q1649496	El Ousseukh|El Ousseukhr|El Ousseukr
+Quneitra	Syria	33.126	35.825	36	Q576368	El Quneitra|El Kuneitra|El Qnaïtra
+El Vendrell	Catalonia, Spain	41.217	1.533	36	Q23991945
+Gariadhar	Gujarat, India	21.539	71.577	36	Q536870	காரியாதார்
+Ganaur	Haryana, India	29.13	77.018	36	Q1657099	காநாயர்
+Uravakonda	Andhra Pradesh, India	14.943	77.255	36	Q736330
+El Kala	El Tarf, Algeria	36.896	8.443	35	Q3050005
+Kasimov	Ryazan Oblast, Russia	54.944	41.403	35	Q145457	Ханкирмән
+Paris 08 Élysée	Île-de-France, France	48.876	2.318	35	Q270230	Élysée
+Karamadai	Tamil Nadu, India	11.241	76.96	35	Q2308150	காரமடை|कारमडै|കാരമടൈ
+Vijapur	Gujarat, India	23.562	72.748	35	Q2234286	ভিজাপুর
+El Affroun	Blida, Algeria	36.47	2.625	35	Q3049687	El Alfroun|El Afroun
+Elsinore	Capital Region, Denmark	56.036	12.614	35	Q26881
+Ubajara	Ceará, Brazil	-3.854	-40.921	35	Q22014836
+Al Burayj	Gaza Strip, Palestinian Territory	31.439	34.403	35	Q2928440	El Bureij
+Al Waqf	Qena, Egypt	26.087	32.423	35	Q6019934	El Waqf and El Qilamîna|El-Waqf
+Al Mahmudiyah	Beheira, Egypt	31.184	30.524	35		El-Maḥmûdîya
+Úbeda	Andalusia, Spain	38.013	-3.37	35	Q24013224
+Karjat	Maharashtra, India	18.911	73.324	35	Q2283155	কারজাত|କାର୍ଜାତ
+Karabulak	Ingushetiya Republic, Russia	43.305	44.899	35	Q144969	Элдархан-ГӀала|Eldarxan-Ġala|Эльдархан-ГӀала
+Elmina	Central, Ghana	5.085	-1.351	34	Q968662
+Mahriz	Yazd Province, Iran	31.584	54.443	34	Q888964	مِهريز
+Khachrod	Madhya Pradesh, India	23.423	75.282	34	Q2120413	காசரோட்
+Kadur	Karnataka, India	13.553	76.012	34	Q2340166	কাদুর|કાદુર|காடூர்
+Kalka	Himachal Pradesh, India	30.84	76.941	34	Q1026888	कालका|കാൽക്ക|কালকা|કાલકા|ਕਾਲਕਾ|கால்கா
+Kagal	Maharashtra, India	16.577	74.315	34	Q2442675	காகல்|కాగల్|কাগাল|કાગલ|कागल|ಕಾಗಲ್
+Asilah	Tanger-Tetouan-Al Hoceima, Morocco	35.465	-6.034	34	Q730328	صيلة
+Elampalloor	Kerala, India	8.956	76.674	34
+Eldorado dos Carajás	Pará, Brazil	-6.104	-49.355	34
+El Mirage	Arizona, United States	33.613	-112.325	34	Q79434
+Elayavur	Kerala, India	11.889	75.412	34		Elayavoor
+Ubari	Wadi al Hayat, Libya	26.59	12.775	34	Q1424460
+Urbano Santos	Maranhão, Brazil	-3.208	-43.404	33	Q22014892
+El Attaf	Aïn Defla, Algeria	36.224	1.672	33	Q1029528
+La Oroya	Junin, Peru	-11.519	-75.899	33	Q1759360	Uruya|Uruya llaqta
+Anupgarh	Rajasthan, India	29.191	73.209	33	Q583742	অনুপগড়|અનુપગઢ|अनूपगढ़|ಅನೂಪ್ಘರ್|ਅਨੂਪਗੜ੍ਹ|అనూప్ ఘర్
+Elk Grove Village	Illinois, United States	42.004	-87.97	33	Q328455
+Elmont	New York, United States	40.701	-73.713	33	Q3300920
+El Arrouch	Skikda, Algeria	36.653	6.836	33
+El Aouinet	Tébessa, Algeria	35.867	7.887	33	Q921801
+Al Basaliyah Bahri	Aswan, Egypt	25.15	32.717	33		El Bisalīya Bahari
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754	कायमगंज|কাইমগঞ্জ|காய்ம்கஞ்|ਕਾਇਮ ਗੰਜ
+Al Abyar	Al Marj, Libya	32.19	20.597	33	Q1050731	El Abiar
+Anta	Rajasthan, India	25.15	76.3	32	Q585836	অন্তাহ|அந்தா
+El Triunfo	Guayas, Ecuador	-1.933	-79.967	32	Q5352286
+Kangayam	Tamil Nadu, India	11.006	77.561	32	Q2308140	कांगेयम|காங்கேயம்
+Kakching	Manipur, India	24.498	93.981	32	Q2466061	কাকচিং|કાકચિંગ|ಕಾಕ್ಚಿಂಗ್|काक्चिंग|కాక్చింగ్
+Bhatkal	Karnataka, India	13.985	74.555	32	Q759255	ভটকল|ભટકલ|भटकल|ಭಟ್ಕಳ
+Castro-Urdiales	Cantabria, Spain	43.383	-3.22	32	Q24014633	Urdialaitz
+el hed	Béjaïa, Algeria	36.65	4.774	32	Q23782972	El Maten
+Nea Ionia	Thessaly, Greece	39.379	22.928	32	Q2418603	Νέα Ιωνία
+Al Qanţarah	Ismailia, Egypt	30.857	32.312	32	Q1324574	El Qanṭara|El Kantara|El-Qanṭara el-Sharqîya
+El Sombrero	Guárico, Venezuela	9.386	-67.058	32
+General Jose de San Martin	Chaco, Argentina	-26.536	-59.341	32	Q2330916	El Zapallar
+Urambo	Tabora, Tanzania	-5.067	32.05	32	Q49369712
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	El Qaryatein
+Kalpatta	Kerala, India	11.609	76.083	32	Q911025	কালপেত্তা|কালপেট্টা
+Eloor	Kerala, India	10.067	76.283	31	Q1525338	Elūr
+Kharagpur	Bihar, India	25.124	86.556	31	Q2120147	காராக்புர்
+Souk et Tnine Jorf el Mellah	Rabat-Salé-Kénitra, Morocco	34.492	-5.508	31		El Zoco el Tenin de Yorf el-lah
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	El-Brega
+Hadithah	Anbar, Iraq	34.137	42.377	31	Q944368	حديثة
+Élancourt	Île-de-France, France	48.784	1.955	31	Q240546
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714	কাইজ|காய்ஜ்|కాజి
+Dulce Nombre de Culmí	Olancho Department, Honduras	15.1	-85.533	31	Q25280661	El Dulce Nombre
+Eldersburg	Maryland, United States	39.404	-76.95	31	Q754876
+Uran	Maharashtra, India	18.878	72.939	30	Q1113891
+Karjan	Gujarat, India	22.047	73.118	30	Q2295886	কার্জন
+Görele	Giresun, Turkey	41.031	39.003	30	Q1921314	Elevi|Elehu
+Tahla	Fes-Meknes, Morocco	34.05	-4.422	30	Q27512271	El Ayba Tahalla
+Al Hawatah	Al Qadarif, Sudan	13.417	34.633	30	Q11684818	El Hawata
+Corinth	Peloponnese, Greece	37.94	22.951	30	Q103011	Νέα Κόρινθος
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936	காய்ர்
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Uraj
+El Rosario	Comayagua Department, Honduras	14.579	-87.727	30
+Kareli	Madhya Pradesh, India	22.915	79.064	30	Q2548603	কারেলি
+El Idrissia	Djelfa, Algeria	34.445	2.527	30	Q1884792
+Elizabethtown	Kentucky, United States	37.694	-85.859	30	Q946319
+Chaotian	Sichuan, China	32.645	105.885	29		朝天
+Arvayheer	Övörhangay, Mongolia	46.264	102.775	29	Q123694513	Ubur Khangaiin|Ubur-hangayin|Ubur Khangayin|Ubur Khangaün|Ubur-hangaajin
+Oak Ridge	Tennessee, United States	36.01	-84.27	29	Q48809	Elza
+As Sarw	Damietta, Egypt	31.239	31.654	29	Q12188359	El-Sirw
+Timbiras	Maranhão, Brazil	-4.255	-43.941	29	Q22014606	Urubú
+Urakam	Malappuram, Kerala, India	11.051	75.988	29
+Unamaucheri	Tamil Nadu, India	12.861	80.107	29		Urapakkam
+El Marsa	Western Sahara	27.096	-13.416	29	Q3544425
+Karera	Madhya Pradesh, India	25.458	78.136	29	Q2313234	কারেরা
+El Charco	Nariño, Colombia	2.481	-78.11	29	Q23692061
+Tula de Allende	Hidalgo, Mexico	20.056	-99.344	29	Q2002665	El Tule
+El Copey	Cesar Department, Colombia	10.15	-73.961	29	Q23730078
+Elburgon	Nakuru County, Kenya	-0.3	35.809	28	Q5353833
+Kalavad	Gujarat, India	22.208	70.383	28	Q2251785	কালাবাধ|કાલાવડ|कालावड|காலாவட்
+Annigeri	Karnataka, India	15.425	75.433	28	Q589122	অন্নিগেরী|అన్నిగెరి
+Ganderbal	Jammu and Kashmir, India	34.226	74.775	28	Q2308228	காந்தர்பல்
+Elmira	New York, United States	42.09	-76.808	28	Q934135
+El Campello	Valencia, Spain	38.429	-0.398	28	Q24008528
+Elorza	Apure, Venezuela	7.061	-69.498	28	Q3051658
+Neftekumsk	Stavropol Kray, Russia	44.756	44.992	28	Q172608	Нефтекумск|Нефтекумск балһсн
+Al Asabi'ah	Jabal al Gharbi, Libya	32.033	12.867	28	Q104658979	El-Asábaa
+El Dabaa	Matruh, Egypt	31.028	28.445	28		El Dab‘a
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680	El Dahaheriya
+Horyuji	Nara, Japan	34.612	135.738	28		法隆寺
+Huruta	Oromiya, Ethiopia	8.15	39.35	28	Q3143438	Uruta Mariam
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758	Хрестівка
+Kalanwali	Haryana, India	29.836	74.972	27	Q2452176	কালান ওয়ালি|कालांवाली|ਕਾਲਾਂਵਾਲੀ
+Kattumannarkoil	Tamil Nadu, India	11.276	79.558	27	Q2138458	काट्टुमन्नारकोइल|কাট্টূরমান্নাকলি|காட்டுமன்னார்கோயில்|കാട്ടുമണ്ണാർകോവിൽ
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001
+Ubatã	Bahia, Brazil	-14.209	-39.526	27	Q22033875
+Krasnoural'sk	Sverdlovsk Oblast, Russia	58.364	60.041	27	Q155774	Uralmed’stroy
+El Abadia	Aïn Defla, Algeria	36.27	1.686	27	Q1649058
+Gadhinglaj	Maharashtra, India	16.223	74.35	27	Q1523294	காதிங்கலாஜ்
+Kerkera	Skikda, Algeria	36.929	6.586	27	Q1649432	El Achra
+Paso Robles	California, United States	35.627	-120.691	27	Q586528	El Paso de Robles
+Assandh	Haryana, India	29.521	76.606	27	Q583672	અસંધ|असंध|ಅಸ್ಸಾನ್ದ್|ਅਸੰਧ|అస్సాంద్
+Katsuyama	Fukui, Japan	36.062	136.501	27	Q847543	勝山市|勝山
+Villagrán	Guanajuato, Mexico	20.514	-100.996	27	Q2651613	El Guaje
+Elamkunnapuzha	Kerala, India	10.027	76.222	27
+Urachiche	Yaracuy, Venezuela	10.158	-69.008	27
+Ash Shaykh Zuwayd	North Sinai, Egypt	31.216	34.111	27		El Sheikh Zuwaiyid
+Kartarpur	Punjab, India	31.443	75.498	27	Q3813164	কার্টাপুর
+Karhal	Uttar Pradesh, India	27.001	78.939	27	Q2441548	কারহাল|கார்கல்
+Guabo	El Oro, Ecuador	-3.244	-79.829	27	Q5351356	El Guabo
+Ceeldheer	Galguduud, Somalia	3.849	47.181	27	Q1325602	El Dere
+El Monte	Santiago Metropolitan, Chile	-33.68	-70.985	26	Q23645886
+El Amria	Aïn Témouchent, Algeria	35.524	-1.016	26	Q1657351	El Amiria
+Elói Mendes	Minas Gerais, Brazil	-21.61	-45.565	26	Q22044739	Eloy Mendes
+Haqqulobod	Namangan, Uzbekistan	40.917	72.117	26	Q2892693	Хаққулобод
+Al ‘Idwah	Minya, Egypt	28.699	30.767	26		El ‘Idwa
+El Hadjar	Annaba, Algeria	36.804	7.737	26	Q3043115
+El Kseur	Béjaïa, Algeria	36.679	4.856	26	Q1649095
+Al Fulah	Southern Kordofan, Sudan	11.733	28.358	26	Q290849	El Fula
+El Zulia	Norte de Santander Department, Colombia	7.932	-72.601	26	Q23691357
+Kalol	Panch Mahals, Gujarat, India	22.608	73.463	26	Q2724740	કાલોલ|कालोल
+Nev'yansk	Sverdlovsk Oblast, Russia	57.492	60.214	26	Q165844	Невьянск
+Ellendale	Tennessee, United States	35.231	-89.826	26	Q5365107
+Ureshinomachi-shimojuku	Saga, Japan	33.114	130.003	26	Q634130	Ureshino
+Kandla	Gujarat, India	23.033	70.217	26	Q581480	ಕಾಂಡ್ಲಾ|ਕਾਂਡਲਾ|కాండ్లా
+Neapoli	Central Macedonia, Greece	40.653	22.942	26	Q1633145	Νεάπολη|Νεάπολη Θεσσαλονίκης
+Karkala	Karnataka, India	13.214	74.992	26	Q2284508	കാർക്കല|कार्कल|ಕಾರ್ಕಳ|கார்கால
+Néa Filadélfeia	Attica, Greece	38.035	23.738	26	Q1021592	Νέα Φιλαδέλφεια
+Ḩaql	Al Jawf Region, Saudi Arabia	29.286	34.947	26	Q2759519	El Haql
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	El Yehūdīye
+Urucurituba	Amazonas, Brazil	-3.129	-58.155	26	Q22014945
+Kamalapura	Karnataka, India	15.304	76.476	26	Q3812660	ಕಮಲಾಪುರ|कमलापुरा
+Übach-Palenberg	North Rhine-Westphalia, Germany	50.918	6.123	26	Q204966
+At Tafilah	Tafielah, Jordan	30.838	35.604	25	Q2550996	El Tafile
+Mwinilunga	North-Western, Zambia	-11.736	24.429	25	Q1956313
+Khategaon	Madhya Pradesh, India	22.596	76.913	25	Q939294	காடெக்கன்
+Elmadağ	Ankara, Turkey	39.921	33.231	25	Q2900989
+Nerekhta	Kostroma Oblast, Russia	57.458	40.572	25	Q172448	Нерехта
+Nelidovo	Tver Oblast, Russia	56.228	32.775	25	Q172366	Нелидово
+Anupshahr	Uttar Pradesh, India	28.357	78.269	25	Q585153	অনুপশহর|અનુપશહર|अनूपशहर|ಅನುಪ್ಶಾಹರ್|అనూప్ షహర్
+El Fahs	Zaghouan Governorate, Tunisia	36.374	9.907	25	Q657250
+Raqo	Somali, Ethiopia	6.419	45.853	25		El Rago
+Elgin	Scotland, United Kingdom	57.649	-3.318	25	Q841074
+Ellwangen	Baden-Wurttemberg, Germany	48.962	10.132	25	Q31993930
+Gajwel	Telangana, India	17.848	78.683	25	Q5517641	காஜ்வெல்
+Elefsina	Attica, Greece	38.041	23.543	25	Q204905	Eleusis|Elefis|Elevsís|Elefsís
+Kanth	Uttar Pradesh, India	29.059	78.63	25	Q2725679	কান্থ|કાંઠ|काँठ|ಕಾಂತ್|காந்|కాంత్
+Puyo	Pastaza Province, Ecuador	-1.492	-78.003	25	Q676931	El Puyo
+Elmwood Park	Illinois, United States	41.921	-87.809	25	Q1013490
+Kalamnuri	Maharashtra, India	19.674	77.311	25	Q2442616	কারামনুরি|காலம்னுறி
+Ubiratã	Paraná, Brazil	-24.545	-52.988	25
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751	El Qoseir
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Urvinsa
+Al Qubbah	Darnah, Libya	32.757	22.241	25	Q2552984	El-Gúbba
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	El Khalisa
+Kant	Uttar Pradesh, India	27.81	79.792	24	Q1748620	काँट
+Al Qassasin	Sharqia, Egypt	30.564	31.934	24	Q5601921	El-Qaṣṣâṣîn
+Ébano	San Luis Potosí, Mexico	22.218	-98.377	24		Elbano
+Gampola	Central Province, Sri Lanka	7.164	80.57	24	Q8264065	கம்பளை
+Kaithoon	Rajasthan, India	25.124	75.972	24	Q2442050	কাইথূন
+El Salto	Durango, Mexico	23.778	-105.36	24	Q5352072
+Elk River	Minnesota, United States	45.304	-93.567	24	Q985516
+Elubo	Western, Ghana	5.285	-2.767	24	Q5367909
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Хашури
+Al Hirak	Daraa, Syria	32.749	36.306	24	Q4119860	El Hrâk
+Mgandu	Singida, Tanzania	-5.95	34.133	24	Q6826825
+Khromtau	Aktobe, Kazakhstan	50.252	58.436	24	Q1087785	Хромтау
+Qadian	Punjab, India	31.822	75.377	24	Q1026436	कादियां|কাদিয়ান|କାଡ଼ିଆଁ|காதியன்|કાદિયાં|ਕਾਦੀਆਂ
+Al Bayadiyah	Luxor, Egypt	25.665	32.635	24		El Bayâdîya
+El Cerrito	California, United States	37.916	-122.312	24	Q996569	El Cerito
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	El Mansura|Mghar
+Urmar	Punjab, India	31.681	75.635	23
+Eloise	Florida, United States	27.995	-81.738	23
+El Palmar	Murcia, Spain	37.939	-1.161	23	Q1324420
+El Masnou	Catalonia, Spain	41.48	2.319	23	Q24009570
+Kalanaur	Haryana, India	28.828	76.395	23	Q368353	কালানউর
+Chitrakoot Dham	Uttar Pradesh, India	25.215	80.916	23	Q2341590	কারবি
+Mwadui	Shinyanga, Tanzania	-3.55	33.6	23	Q35736054
+Karmala	Maharashtra, India	18.408	75.194	23	Q2283149	কারমালা
+El Bahay	Somali, Ethiopia	6.347	45.478	23		El Bahai|El Bahi|Elbahi
+Urunda	Mbeya, Tanzania	-8.65	34.3	23
+Rodolfo Sánchez Taboada	Baja California, Mexico	31.723	-116.572	23	Q5991337	El Maneadero
+El ’Ayoûn	Assaba, Mauritania	15.558	-11.18	23
+Karanjia	Odisha, India	21.763	85.973	23	Q2563358	কারান্জিয়া
+Ubaidullahganj	Madhya Pradesh, India	22.998	77.586	23		Ubaidullaganj
+El Calafate	Santa Cruz, Argentina	-50.341	-72.277	23	Q81561
+El Gara	Casablanca-Settat, Morocco	33.277	-7.232	23		El-Guara
+Kasrawad	Madhya Pradesh, India	22.127	75.611	23	Q2313249	কাসরাওয়াদ|కాసర్ వాడ్
+Curchorem	Goa, India	15.263	74.109	23	Q1190690	কারচোরেম কাকোরা
+Katghora	Chhattisgarh, India	22.502	82.543	23	Q2317239	কাথগড়া|கான்டக்ஹோர|કાટઘોરા
+Qir Moav	Ma’an, Jordan	31.182	35.7	23	Q27125240	El Kerak
+El Salto	Atenguillo, Jalisco, Mexico	20.333	-104.5	23	Q20256746
+Kailashahar	Tripura, India	24.332	92.004	22	Q2576072	କାଇଲାସହର
+El Hermel	Baalbek-Hermel Governorate, Lebanon	34.394	36.385	22	Q26117
+Urk	Flevoland, The Netherlands	52.663	5.601	22	Q273746
+Bhinga	Uttar Pradesh, India	27.703	81.934	22	Q795811	भिनगा|ভিঙ্গা|ಭಿನ್ಗ|ભિંગા|భింగా
+Carrizal	Canary Islands, Spain	27.912	-15.406	22		El Carrizal
+Elsdorf	North Rhine-Westphalia, Germany	50.937	6.568	22	Q49282863
+Makurazaki	Kagoshima, Japan	31.267	130.317	22	Q548493	枕崎
+Ortigueira	Paraná, Brazil	-24.208	-50.949	22	Q22038710	Urtigueira
+Elburg	Gelderland, The Netherlands	52.447	5.843	22	Q13188262
+El Ksiba	Beni Mellal-Khenifra, Morocco	32.573	-6.019	22	Q3050022
+Kantabanjhi	Odisha, India	20.467	82.92	22	Q1723964	কান্তবানজি|कांटाबांजी|ਕਾਂਤਾਬੰਝੀ
+Ubiaja	Edo State, Nigeria	6.656	6.385	22	Q7876516
+Khadyzhensk	Krasnodar Krai, Russia	44.426	39.536	22	Q120299	Хадыженск|Хадыженск балһсн
+El Mansouria	Casablanca-Settat, Morocco	33.746	-7.302	22
+Mwanhuzi	Simiyu, Tanzania	-3.527	34.315	22
+Uruçuí	Piauí, Brazil	-7.229	-44.556	22	Q22014935	Urussuhy|Urussuí
+El Salto	Jalisco, Mexico	20.519	-103.182	22	Q50012179
+As Siba'iyah	Aswan, Egypt	25.194	32.677	22		El Siba‘iya
+El Jem	Mahdia Governorate, Tunisia	35.3	10.717	22	Q291012	El Djem
+Überlingen	Baden-Wurttemberg, Germany	47.77	9.171	22	Q33730295
+Asika	Odisha, India	19.611	84.66	21	Q588678	அஸ்கா|अस्का
+Pilar de la Horadada	Valencia, Spain	37.866	-0.793	21	Q24009366	El Pilar de Horadada|El Pilar de la Foradada
+Eldama Ravine	Baringo, Kenya	0.052	35.727	21	Q1009186	Eldama
+Fortín de las Flores	Veracruz, Mexico	18.908	-97	21	Q2652472	El Fortín
+El Bolsón	Rio Negro, Argentina	-41.961	-71.533	21	Q1323928
+San Ignacio	Cayo, Belize	17.159	-89.07	21	Q724815	El Cayo de San Ignacio
+Lephalale	Limpopo, South Africa	-23.666	27.745	21	Q1820072	Ellisras
+Anthiyur	Tamil Nadu, India	11.575	77.59	21	Q585742	അന്തിയൂർ|அந்தியூர்
+Jēkabpils	Jēkabpils Municipality, Latvia	56.499	25.857	21	Q191120	Екабпилс
+Al Brouj	Casablanca-Settat, Morocco	32.505	-7.192	21		El Borch|El Borouj
+El Grullo	Jalisco, Mexico	19.807	-104.216	21	Q20219580
+Urussanga	Santa Catarina, Brazil	-28.518	-49.321	21	Q22030770	Uruçanga
+Kapasan	Rajasthan, India	24.889	74.317	21	Q2308523	কাপাসান
+Halaç	Lebap, Turkmenistan	38.072	64.879	21	Q5641122	Халач
+Kaikalur	Andhra Pradesh, India	16.552	81.214	21	Q3430290	কাইকালুরু
+Kapren	Rajasthan, India	25.405	76.074	21	Q2442096	কাপরাইন|कापरैन
+Elektrogorsk	Moscow Oblast, Russia	55.884	38.786	21	Q198412	Elektroperedacha|Elektroperedachr|Электрогорск|Электрогорск балһсн
+Retiro	Antioquia, Colombia	6.059	-75.503	21	Q23684430	El Retiro
+Elele	Rivers State, Nigeria	5.101	6.814	21	Q5358800
+Ely	England, United Kingdom	52.4	0.262	21	Q209176
+El Estor	Izabal Department, Guatemala	15.532	-89.331	20	Q25179789
+Elst	Gelderland, The Netherlands	51.919	5.842	20	Q130580
+Villa de San Diego de Ubaté	Cundinamarca, Colombia	5.309	-73.816	20	Q23730816	Ubaté
+Uruçuca	Bahia, Brazil	-14.593	-39.284	20	Q22030758	Uryçuca
+Mwanza	Southern Region, Malawi	-15.603	34.525	20~	Q1416015
+Elko	Nevada, United States	40.832	-115.763	20	Q945084
+Elmwood Park	New Jersey, United States	40.904	-74.118	20	Q576499
+Uruburetama	Ceará, Brazil	-3.625	-39.508	20	Q22014925
+Kaimori	Madhya Pradesh, India	23.385	79.744	20	Q2234399	কায়মোরে
+Annur	Tamil Nadu, India	11.236	77.105	20	Q585798	अन्नूर
+El Pedregal	Arequipa, Peru	-16.363	-72.192	20	Q27194761
+Az Zayniyah Qibli	Luxor, Egypt	25.751	32.678	20	Q28747894	El Zeinîya Qibli
+Elektrougli	Moscow Oblast, Russia	55.724	38.209	20	Q198427	Электроугли|Электроугли балһсн
+Anuppur	Madhya Pradesh, India	23.103	81.691	20	Q588944	अनूपपुर|অনুপপুর|અનૂપપુર|ಅನುಪ್ಪುರ್|अनुपपूर|అనుపూర్
+Ubaíra	Bahia, Brazil	-13.268	-39.663	20	Q22033873
+Paikeqi	Xinjiang, China	38.55	77.208	20		拍克其
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Elenendorf|Ханлар|Ելենենդորֆ|Elenenfeld|Elendorf
+An-Najaylah	Matruh, Egypt	31.407	26.583	20		El Negaila
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Ելենովկա
+Yajiang	Chongqing, China	29.455	107.374	20	Q13700000	鸭江|鸭江镇
+Beni Yakhlef	Casablanca-Settat, Morocco	33.684	-7.339	20		Ellouizia|Elluoizia
+Kalmeshwar	Maharashtra, India	21.232	78.92	20	Q2317479	কালামেশ্বর|காலமேஸ்வர்
+El Soberbio	Misiones, Argentina	-27.297	-54.198	20	Q3050254
+El Arahal	Andalusia, Spain	37.263	-5.545	20	Q24014398
+Neftegorsk	Samara Oblast, Russia	52.801	51.166	20	Q172575	Нефтегорск
+Negotino	North Macedonia	41.485	22.091	20	Q164954	Неготино
+Visavadar	Gujarat, India	21.34	70.75	20	Q2452720	ভিসাভাদর
+El Malah	Aïn Témouchent, Algeria	35.391	-1.092	19	Q1649298	El Melah
+Kakdwip	West Bengal, India	21.879	88.191	19	Q6349333	কাকদ্বীপ|काकद्वीप
+El Retén	Magdalena Department, Colombia	10.611	-74.268	19	Q23732244
+Khanapur	Karnataka, India	15.64	74.508	19	Q2120803	கானாபூர்
+Pinole	California, United States	38.004	-122.299	19	Q629763	El Pinole
+El Dividive	Trujillo, Venezuela	9.475	-70.735	19	Q5672060
+El Viso del Alcor	Andalusia, Spain	37.391	-5.72	19	Q24015557
+Nesterovskaya	Ingushetiya Republic, Russia	43.239	45.05	19	Q1978438	Нестеровская
+Mene de Mauroa	Falcón, Venezuela	10.681	-71.036	19	Q985996	El Mene
+El Bauga	River Nile, Sudan	18.262	33.908	19	Q49349576
+Bhitarwar	Madhya Pradesh, India	25.792	78.111	19	Q796805	ভিতরওয়ার|भितरवार
+El Goloso	Madrid, Spain	40.553	-3.7	19	Q10271137
+Ellensburg	Washington, United States	46.997	-120.548	19	Q868684	Ellen's Burgh
+Kharsia	Chhattisgarh, India	21.99	83.105	19	Q2317203	கார்ஸியா
+Harmanli	Haskovo, Bulgaria	41.932	25.902	19	Q406239	Харманли
+Al Fuḩayş	Balqa, Jordan	32.005	35.781	19	Q986769	El Fuheis
+Urrao	Antioquia, Colombia	6.317	-76.134	19	Q23681547
+El Paraíso	El Paraíso Department, Honduras	13.867	-86.55	19	Q25280988
+Neftcala	Azerbaijan	39.377	49.247	19	Q2087800	Нефтечала
+Kalayat	Haryana, India	29.677	76.256	19	Q2452265	কালায়াত
+Carlos Chagas	Minas Gerais, Brazil	-17.703	-40.766	19	Q22047486	Urucú
+Rokugo	Akita, Japan	39.417	140.55	19		六郷
+Néa Erythraía	Attica, Greece	38.093	23.822	19	Q956620	Νέα Ερυθραία
+Kharupatia	Assam, India	26.518	92.147	19	Q2120118	காருபேடியா
+El Pao	Cojedes, Venezuela	9.639	-68.129	19	Q964729
+El Reno	Oklahoma, United States	35.532	-97.955	19	Q1017220	Elreno
+Kelaat Mgouna	Drâa-Tafilalet, Morocco	31.246	-6.133	19	Q1018286	El Kelaa|El Kelaa des Mgouna
+Nezlobnaya	Stavropol Kray, Russia	44.118	43.403	18	Q3335224	Незлобная
+El Alia	Bizerte Governorate, Tunisia	37.169	10.035	18	Q3049704
+Al Hammam	Matruh, Egypt	30.845	29.388	18	Q12186702	El Ḥammâm
+El Dorado	Arkansas, United States	33.208	-92.666	18	Q79489
+Santa Rosa	Bolívar, Colombia	10.445	-75.37	18	Q23683091	El Uvero
+Kakori	Uttar Pradesh, India	26.868	80.786	18	Q2450968	काकोरी|ਕਾਕੋਰੀ
+Al Qiţena	White Nile, Sudan	14.865	32.367	18	Q683880	El Qeteina|El Geteina
+Al Hazm	Al Jawf, Yemen	16.164	44.777	18	Q2038689	El-Ḥazm
+Galaat el Andeless	Ariana Governorate, Tunisia	37.063	10.118	18	Q3051293	El Gelaah
+Kharabali	Astrakhan Oblast, Russia	47.408	47.254	18	Q197410	Харабали|Харабали балһсн
+Kariapatti	Tamil Nadu, India	9.675	78.1	18	Q2441061	कारियापट्टी|காரியாப்பட்டி
+Nea Makri	Attica, Greece	38.087	23.976	18	Q2292363	Νέα Μάκρη
+Baohe	Chongqing, China	30.061	107.702	18		何家场
+El Astillero	Cantabria, Spain	43.401	-3.821	18	Q5820892
+Bhattiprolu	Andhra Pradesh, India	16.103	80.781	18	Q3429099	ભટ્ટીપ્રોલુ|भट्टिप्रोलु|ഭട്ടിപ്രോളു|భట్టిప్రోలు
+Elizabeth City	North Carolina, United States	36.295	-76.251	18	Q1018467
+El Escorial	Provincia de Madrid, Madrid, Spain	40.591	-4.147	18	Q31923752
+Bhinder	Rajasthan, India	24.502	74.186	18	Q3639294	ভিন্দের|ਭਿੰਡਰ
+V.S.K.Valasai (Dindigul-Dist.)	Tamil Nadu, India	10.315	78.151	18	Q490708	ভি.এস.কে.বালাসাই - Dindigul জেলা
+Nevel'	Pskov Oblast, Russia	56.02	29.928	18	Q165773	Невель
+Bhikhi	Punjab, India	30.059	75.535	18	Q2546717	ভিখি
+El Doncello	Caquetá, Colombia	1.678	-75.285	18	Q23718573
+Kannod	Madhya Pradesh, India	22.668	76.743	18	Q2447720	কান্নোদ
+Kampung Jeli	Kelantan, Malaysia	5.7	101.833	18		日里
+Elias Fausto	São Paulo, Brazil	-23.043	-47.374	18	Q42307012
+El Carmen de Chucurí	Santander Department, Colombia	6.697	-73.511	18	Q23730123	El Carmen
+Negotin	Central Serbia, Serbia	44.226	22.531	18	Q649168	Неготин
+Ubaitaba	Bahia, Brazil	-14.312	-39.323	18	Q22033874
+Kanke	Jharkhand, India	23.435	85.321	18	Q660473	काँके
+Negotino	Vrapchishte, North Macedonia	41.878	20.884	18~	Q3136745	Неготино-Полошко|Неготино
+Urucuia	Minas Gerais, Brazil	-16.133	-45.742	17
+Al 'Ayzariyah	West Bank, Palestinian Territory	31.771	35.269	17	Q2181579	El ‘Eizarīye
+Calangute	Goa, India	15.544	73.755	17	Q861976	কালাঙ্গুত
+El Asintal	Retalhuleu, Guatemala	14.596	-91.727	17	Q25179689	El Acintal
+Al Hilaliyya	Al Jazirah, Sudan	14.94	33.234	17	Q31872977	El Hilāliya
+San Salvador El Seco	Puebla, Mexico	19.133	-97.642	17	Q20231884	El Seco
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	ଭିରାଜପେଟ
+Elbeuf	Normandy, France	49.287	1.003	17	Q733414
+Khowa	Eastern Cape, South Africa	-31.333	27.85	17	Q1880498	Elliot
+Gualaceo	Azuay, Ecuador	-2.894	-78.779	17	Q13191114	El Jardin del Azuay
+Elmschenhagen	Schleswig-Holstein, Germany	54.289	10.19	17	Q1333074
+Eloy	Arizona, United States	32.756	-111.555	17	Q80072	Eloi
+El Segundo	California, United States	33.919	-118.416	17	Q983859
+Mwingi	Kitui County, Kenya	-0.936	38.06	17	Q2804642
+Nevel'sk	Sakhalin Oblast, Russia	46.68	141.856	17	Q165790	Невельск
+Ubrique	Andalusia, Spain	36.678	-5.446	17	Q24011925
+El Quisco	Valparaiso, Chile	-33.398	-71.694	17
+Garhshankar	Punjab, India	31.215	76.141	17	Q1655903	கார்ஹஷன்கேர்
+Kalghatgi	Karnataka, India	15.183	74.971	17	Q2452207	காலாகாதகி
+Eltville	Hesse, Germany	50.029	8.118	17
+Gandevi	Gujarat, India	20.812	72.998	17	Q721365	காந்தேவி
+Mwandiga	Kigoma, Tanzania	-4.83	29.658	17	Q20621755
+Kamakshyanagar	Odisha, India	20.934	85.545	17	Q2480576	କାମାକ୍ଷାନଗର|কামাক্ষ্যানগর|કામાક્ષ્યાનગર|कामाख्यानगर|ಕಾಮಾಕ್ಷಿನಗರ್|காமாக்ஷியாநகர்|కామాక్ష్యనగర్
+El Harhoura	Rabat-Salé-Kénitra, Morocco	33.945	-6.931	17
+Urziceni	Ialomița County, Romania	44.717	26.633	17	Q16898341
+Ellinikó	Attica, Greece	37.89	23.744	17	Q659728
+Ürgüp	Nevşehir Province, Turkey	38.63	34.912	17	Q335010
+Cuncolim	Goa, India	15.177	73.994	17	Q1190666	কান্কোলিম
+Asind	Rajasthan, India	25.734	74.333	17	Q589902	ಅಸಿಂದ್|அஸ்இந்து|అసింద్
+Elmalı	Antalya, Turkey	36.736	29.918	17	Q1013462
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	El Sollum|El Sellûm
+Khatra	West Bengal, India	22.976	86.855	16	Q6400935	காத்ரா
+El Crucero	Managua Department, Nicaragua	11.99	-86.31	16	Q31576199	El Cirucero
+Midar	Oriental, Morocco	34.94	-3.533	16	Q2152433	El Arba de Midar
+Kankauli	Maharashtra, India	16.266	73.712	16	Q2549200	কানকাওলি
+Kargil	Ladakh, India	34.558	76.126	16	Q2088176	કારગિલ|कारगिल|കാർഗിൽ|ਕਾਰਗਿਲ|कार्गिलनगरम्|கார்கில்|কাৰ্গিল|কার্গিল|ಕಾರ್ಗಿಲ್|కార్గిల్
+Annamalai Nagar	Tamil Nadu, India	11.4	79.733	16	Q582822	अन्नामलई नगर
+Anandpur	Punjab, India	31.239	76.503	16	Q589664	അനന്തപൂർ സാഹിബ്|ਅਨੰਦਪੁਰ ਸਾਹਿਬ
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Uriyasutai
+Ellakkudi	Tamil Nadu, India	10.806	78.75	16
+Kamalganj	Uttar Pradesh, India	27.262	79.631	16	Q2441528	કમાલગંજ|कमालगंज
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	ভিকানগাঁও|ભિકાનગાંવ
+Ar Radisiyah Qibli	Red Sea, Egypt	24.907	32.886	16		El Ridîsîya Qibli
+Al Yamun	West Bank, Palestinian Territory	32.486	35.23	16	Q4703350	El Yāmūn
+Elandakuttai	Tamil Nadu, India	11.406	77.775	16		Ellandaikuttai
+Urucará	Amazonas, Brazil	-2.536	-57.76	16	Q22014929
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	El Qtaïfé
+El Dorado	Bolívar, Venezuela	6.716	-61.637	16	Q5351162
+Mwansabombwe	Luapula Province, Zambia	-9.822	28.76	16
+El Grao	Valencia, Spain	39.974	0.013	16
+El Rosario	Sinaloa, Mexico	22.99	-105.854	16	Q1858643
+Kalabagh	Punjab, Pakistan	32.962	71.546	16	Q1542553	ਕਾਲ਼ਾ ਬਾਗ਼
+Nakaiburi	Wakayama, Japan	34.303	135.533	16		中飯降
+Nesvizh	Minsk, Belarus	53.222	26.677	16	Q201230	Несвиж
+Mahires	Sfax Governorate, Tunisia	34.528	10.501	16	Q3176075	El Mahres
+El Escorial	Provincia de Madrid, Madrid, Spain	40.583	-4.128	16	Q48886443
+Elkton	Maryland, United States	39.607	-75.833	16	Q754338	Elk Town|Elktown
+Darien	Valle del Cauca Department, Colombia	3.931	-76.485	16~		El Darién
+Elumalai	Tamil Nadu, India	9.865	77.699	16	Q1525119
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388	காடிமா
+Al Bawiti	Giza, Egypt	28.348	28.869	16	Q4116186	El Bawîti
+El Tejar	Chimaltenango, Guatemala	14.647	-90.791	16	Q25179953
+Elland	England, United Kingdom	53.685	-1.839	16	Q2265847
+Kasara	Maharashtra, India	19.645	73.474	16	Q2390873	কাসারা বুদরুক
+Elkridge	Maryland, United States	39.213	-76.714	16	Q755962	Elk Ridge|Elk Ridge Landing
+El Torno	Santa Cruz Department, Bolivia	-18	-63.387	16	Q1002076
+Elghabra	Assaba, Mauritania	16.647	-12.671	15	Q3049869	El Ghabra
+Obock	Djibouti	11.967	43.288	15	Q860179	Ūbūk|Ubukh
+Nerchinsk	Zabaykalskiy (Transbaikal) Kray, Russia	51.98	116.587	15	Q146043	Нерчинск
+Urandi	Bahia, Brazil	-14.771	-42.655	15		Urandy
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Uruchiy
+Katangi	Balaghat, Madhya Pradesh, India	21.774	79.805	15	Q2311273	কাটাঙ্গি
+Vilattikulam	Tamil Nadu, India	9.132	78.166	15	Q2715973	ভিলাঠিকুলাম
+Safi	Karak, Jordan	31.036	35.465	15	Q27125336	El Safieh|El Safie
+El Palmar	Quetzaltenango, Guatemala	14.651	-91.578	15	Q25179877
+Al Qawasim	Jabal al Gharbi, Libya	32.184	13.06	15		El-Guásem
+Tulchyn	Vinnytsia, Ukraine	48.674	28.868	15	Q997568	Нестервар
+Kaveripattinam	Tamil Nadu, India	12.422	78.219	15	Q3535883	कावेरीपट्टिनम|காவேரிப்பட்டணம்|കാവേരിപട്ടണം
+El Gouna	Red Sea, Egypt	27.394	33.678	15	Q286510
+Kamuthi	Tamil Nadu, India	9.407	78.373	15	Q2443802	കമുത്തി|கமுதி|কামুথি|કામુઠી|कमुती|ಕಮುಥಿ|కాముతి
+Kamalapuram	Andhra Pradesh, India	14.598	78.669	15	Q2673715	కమలాపురం|কমলপুরম|કમલાપુરમ|कमलापुरम|ಕಮಲಾಪುರಂ|கமலாபுரம்
+Kankipadu	Andhra Pradesh, India	16.435	80.767	15	Q3428285	काँकीपाडु
+Kalanaur	Punjab, India	32.012	75.151	14	Q2625405	কালানৌর
+Handwara	Jammu and Kashmir, India	34.397	74.281	14	Q720828	அந்த்துவார்
+Khaga	Uttar Pradesh, India	25.772	81.104	13	Q2120073	காகா
+Kanor	Rajasthan, India	24.434	74.265	13	Q1928835	কানোর|कानोर
+Urakam	Thrissur, Kerala, India	10.433	76.217	13		Urakom
+Asangaon	Maharashtra, India	19.439	73.306	13	Q4803517	അസംഗോൺ റെയിൽവേ സ്റ്റേഷൻ
+Kanina khas	Haryana, India	28.331	76.311	13	Q1320976	কানিনা
+Elavalli	Kerala, India	10.566	76.091	13
+Canacona	Karnataka, India	14.996	74.051	12	Q5029212	কানাকোনা|काणकोण
+Kanodar	Gujarat, India	24.089	72.394	12	Q2564896	કાણોદર
+Kambainallur	Tamil Nadu, India	12.207	78.317	12	Q2441082	कम्बैनल्लूर|கம்பைநல்லூர்
+Elandacheri	Tamil Nadu, India	13.19	80.271	12
+Ilampillai	Tamil Nadu, India	11.607	78.007	12	Q1753768	Elampillai
+Kakching Khunou	Manipur, India	24.405	93.9	11	Q2453274	কাকচিং খুনৌ
+Kavaratti	Lakshadweep, India	10.567	72.642	11	Q271287	কাবারাত্তি
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	অন্ধ্রোত দ্বীপ|अन्दरोत
+Kattuputhur	Tamil Nadu, India	10.994	78.219	11	Q2138603	காட்டுப்புத்தூர்
+Kamalpur	Tripura, India	24.196	91.834	11	Q2564042	कमालपुर|কমলপুর|கமல்பூர்
+Karrapur	Madhya Pradesh, India	23.949	78.866	11	Q2447696	কারারপুর
+Khamanon	Punjab, India	30.817	76.355	10	Q542614	காமனோன்
+Qazigund	Jammu and Kashmir, India	33.638	75.143	9.9	Q63066	काज़ीगुंड|ਕਾਜ਼ੀਗੁੰਡ|காசிகுண்ட்
+Elivala	Karnataka, India	12.358	76.541	9.8		Elwala
+Kangra	Himachal Pradesh, India	32.091	76.263	9.5	Q662868	ਕਾਂਗੜਾ|কাংরা|કાંગડા|काँगड़ा|కాంగ్రా
+Gharghoda	Chhattisgarh, India	22.174	83.352	9.5	Q1706460	காரஃஹோடா
+Uri	Jammu and Kashmir, India	34.086	74.032	9.4~	Q2226434
+Kampil	Uttar Pradesh, India	27.613	79.277	9.2	Q2544221	காம்பில்யம்
+Candolim	Goa, India	15.518	73.763	9.2	Q858424	কান্দোলিম|കാൻഡൊലിം
+Kantilo	Odisha, India	20.362	85.192	9.2	Q2549190	কান্তিলো
+Katra	Jammu and Kashmir, India	32.992	74.932	9.1	Q2668323	কাটরা
+Annavasal	Tamil Nadu, India	10.461	78.7	8.9	Q589776	अन्नवासल|അന്നവാസൽ
+Bhigvan	Maharashtra, India	18.301	74.767	8.8	Q24895718	भिगवण
+Kalundre	Maharashtra, India	18.98	73.127	8.1	Q2442587	কালুন্দ্রে|कालुन्द्रे
+Bhatgaon	Raipur, Chhattisgarh, India	21.15	81.7	8.0	Q13403597	भटगाँव
+Elattur	Tamil Nadu, India	11.387	77.308	7.8
+Kandanur	Tamil Nadu, India	10.104	78.825	7.7	Q2441073	കാന്ദനൂർ
+Kangpokpi	Manipur, India	25.153	93.972	7.5	Q6362853	কাংপকপি|કાંગપોક્પી|ಕಾಂಗ್ಪೋಕಿ|कांगपोक्पी|காங்கிபோக்பி|కాంగ్పోక్పి
+Kadipur	Uttar Pradesh, India	26.168	82.37	7.5	Q2308537	কাদিপুর|कादीपुर
+Elayirampannai	Tamil Nadu, India	9.27	77.825	6.8	Q1525566
+Kaladungi	Uttarakhand, India	29.284	79.351	6.8	Q2449425	कालाढ़ूँगी
+Asarganj	Bihar, India	25.15	86.686	6.3	Q589912	असरगंज|અસરગંજ|ਅਸਰਗੰਜ
+Carapur	Goa, India	15.566	73.987	5.6	Q861379	কারাপুর|कारापुर|காரபூர்
+Kanadukattan	Tamil Nadu, India	10.172	78.779	5.3	Q981017	கானாடுகாத்தான்
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036	કાસોલી
+Kasipet	Telangana, India	19.027	79.438	5.1	Q2893051	કાસીપેટ|काशीपेट|కాశిపేట (కాశిపేట మండలం)
+Kalaigaon	Assam, India	26.574	91.976	5.1	Q6350176	কালাইগাঁও|कालाइगाँव

@@ -1,0 +1,2124 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	Sam Zan
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	Saigon|Sài Gòn
+São Paulo	Brazil	-23.547	-46.636	12400	Q174	San Paulo|Sampa
+Bogotá	Bogota D.C., Colombia	4.61	-74.082	7674	Q2841	Santafé de Bogotá
+Rio de Janeiro	Brazil	-22.906	-43.182	6748	Q8678	São Sebastião do Rio de Janeiro
+Dar es Salaam	Dar es Salaam Region, Tanzania	-6.823	39.27	5384	Q1960
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Sankt-Peterburg|Sankt Petersburg
+Santiago	Santiago Metropolitan, Chile	-33.457	-70.648	4837	Q2887
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	Santau|San Tau
+Caracas	Distrito Federal, Venezuela	10.488	-66.879	3000	Q1533	Santiago de León de Caracas
+Buenos Aires	Buenos Aires F.D., Argentina	-34.613	-58.377	2891~	Q1486	Santa María del Buen Ayre
+Luanda	Angola	-8.837	13.234	2776	Q3897	São Paolo de Loanda|São Paulo de Luanda|São Paulo de Loanda|São Paulo da Assunção de Luanda|Saint Paul de Loanda
+Salvador	Bahia, Brazil	-12.976	-38.491	2712	Q36947	Sao Salvador
+Cali	Valle del Cauca Department, Colombia	3.431	-76.52	2393	Q51103	Santiago de Cali
+Mashhad	Razavi Khorasan, Iran	36.298	59.606	2307	Q121157	Sanaabad
+Santo Domingo	Nacional, Dominican Republic	18.472	-69.892	2202	Q34820
+Sapporo	Hokkaido, Japan	43.067	141.35	1974	Q37951
+Sanaa	Amanat Alasimah, Yemen	15.355	44.206	1937	Q2471	San’ah
+Santa Cruz de la Sierra	Santa Cruz Department, Bolivia	-17.786	-63.181	1831	Q170688
+Chengtangcun	Shandong, China	35.084	117.191	1756	Q1207076	程堂村
+Semarang	Central Java, Indonesia	-6.993	110.421	1695	Q11025	Samarang
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Salt River
+Ecatepec de Morelos	México, Mexico	19.6	-99.049	1645	Q15121208	San Cristóbal Ecatepec
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848	Sa-erh-t’u|Sartu
+Santiago de Querétaro	Querétaro, Mexico	20.588	-100.388	1594	Q173121
+Damascus	Damascus Governorate, Syria	33.51	36.291	1569	Q3766	Şam
+San Antonio	Texas, United States	29.424	-98.494	1527	Q975
+Belém	Pará, Brazil	-1.456	-48.504	1500	Q12829733	Santa Maria de Belém do Grão Pará
+San Diego	California, United States	32.716	-117.165	1404	Q16552
+Antalya	Turkey	36.908	30.696	1335	Q6487	Satalia
+Sadr City	Baghdad, Iraq	33.389	44.458	1212	Q1017715	Sadr
+Santiago de los Caballeros	Santiago Province, Dominican Republic	19.45	-70.691	1200	Q42763
+Samara	Samara Oblast, Russia	53.208	50.136	1163	Q894
+Fuzhou	Jiangxi, China	27.96	116.333	1090	Q363391	撫州
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	Samah|San-ya-chiang-shih|San-ah|San-ya-chiang|San-ya-chen
+Changwon	Gyeongsangnam-do, South Korea	35.228	128.681	1026	Q243327	Sangwon
+San Jose	California, United States	37.339	-121.895	997~	Q16553
+Guatemala City	Guatemala	14.641	-90.513	995	Q1555	Santiago de Guatimala
+Ciudad Guayana	Bolívar, Venezuela	8.351	-62.641	978	Q507080	San Tomé|San Tomé de Guayana|Santo Tomé de Guayana|San Félix de Guayana|Santo Tomo
+Sargodha	Punjab, Pakistan	32.086	72.674	976	Q855997
+Salé	Rabat-Salé-Kénitra, Morocco	34.053	-6.798	972	Q466046	Sallee
+Sanhe	Hebei, China	39.98	117.069	965	Q132381	San-ho|San-ho-hsien|San-ho-ch’eng-kuan
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	Saratsi
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863
+São Luís	Maranhão, Brazil	-2.53	-44.303	917	Q28441	São Luiz|São Luiz de Maranhão|São Luiz do Maranhão
+Samarinda	East Kalimantan, Indonesia	-0.492	117.146	865	Q14499
+Saratov	Saratov Oblast, Russia	51.54	45.99	845	Q5332	Saratow|Saretow
+São Bernardo do Campo	São Paulo, Brazil	-23.694	-46.565	840	Q184403
+Naucalpan de Juárez	México, Mexico	19.479	-99.24	834	Q219574	San Bartolo Naucalpan
+San Francisco	California, United States	37.775	-122.419	828	Q62	San Fransisco
+San Pedro Sula	Cortés Department, Honduras	15.506	-88.026	801	Q274584
+Port Said	Egypt	31.265	32.302	781	Q134509
+Cúcuta	Norte de Santander Department, Colombia	7.907	-72.505	777	Q216847	San José de Cùcuta|San José de Guacimal
+Yangquan	Shanxi, China	37.858	113.563	731	Q72907	阳泉|阳泉市
+São José dos Campos	São Paulo, Brazil	-23.179	-45.887	727	Q191642
+Álvaro Obregón	Mexico City, Mexico	19.359	-99.203	727	Q14906254	San Angel
+San Luis Potosí	Mexico	22.152	-100.971	723	Q204271
+General Santos	Soccsksargen, Philippines	6.113	125.172	722	Q594275
+Zhumadian	Henan, China	32.984	114.026	722	Q198240	驻马店
+Saltillo	Coahuila, Mexico	25.426	-100.98	710	Q53077
+Santo Domingo Este	Santo Domingo Province, Dominican Republic	18.485	-69.848	700	Q2713354
+Sarajevo	Federation of B&H, Bosnia and Herzegovina	43.849	18.356	697	Q11194
+Zaragoza	Aragon, Spain	41.656	-0.877	687	Q10305	Saragossa|Saragosse|Salduba
+Sanmenxia	Henan, China	34.781	111.193	669	Q404636	San’myn’sya|San-men-hsia-shih|San-men-hsia
+Cuenca	Azuay, Ecuador	-2.895	-78.996	637	Q1014957	Santa Ana de los cuatro ríos de Cuenca
+Feira de Santana	Bahia, Brazil	-12.267	-38.967	616	Q194343
+Jhang Sadr	Punjab, Pakistan	31.27	72.317	607	Q6190853
+Sanming	Fujian, China	26.249	117.619	602	Q68614	San-yüan-hsien|San-ming-hsien|San-ming-shih|San-yüan
+Sangli	Maharashtra, India	16.854	74.564	601	Q429215	Sangla
+Lubango	Huíla, Angola	-14.917	13.492	601	Q122044	Sá da Bandeira
+Samarkand	Samarqand Region, Uzbekistan	39.655	66.964	595	Q5753	Samarqand
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	San Felipe de Neri|San Francisco de Albuquerque|San Francisco Xavier
+Sukkur	Sindh, Pakistan	27.703	68.859	564	Q868631	سکر|سکھر
+Santiago de Cuba	Santiago de Cuba Province, Cuba	20.023	-75.822	556	Q117040
+Cuautitlán Izcalli	México, Mexico	19.644	-99.216	555	Q1321216	San Francisco Tepoiaco
+Benguela	Angola	-12.577	13.403	555	Q214248	São Félipe de Benguela
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	San-kuang-li|San-kuang
+Korla	Xinjiang, China	41.761	86.152	549	Q837425	Sayibage
+San Miguel de Tucumán	Tucuman, Argentina	-26.816	-65.211	549	Q44255
+Xinzhou	Shanxi, China	38.409	112.733	545	Q73119	忻府区
+Tucson	Arizona, United States	32.222	-110.926	543	Q18575	San Casme del Tucson
+Sahiwal	Punjab, Pakistan	30.666	73.102	538	Q523778
+San Salvador	San Salvador Department, El Salvador	13.689	-89.187	526~	Q3110
+Sacramento	California, United States	38.582	-121.494	525	Q18013
+Salta	Argentina	-24.806	-65.42	521	Q36307
+Florianópolis	Santa Catarina, Brazil	-27.597	-48.549	509	Q132997	Santa Catherina
+Santa Marta	Magdalena Department, Colombia	11.239	-74.194	499	Q209016
+Montería	Córdoba, Colombia	8.751	-75.878	491	Q852725	San Jerónimo de Buenavista
+Sancaktepe	Istanbul, Turkey	41.002	29.232	490	Q253182
+Jeju City	Jeju-do, South Korea	33.51	126.522	489	Q42142	Saisyū Yū|Saishū|Saisyū
+Saharanpur	Uttar Pradesh, India	29.968	77.545	485	Q242895
+Campos dos Goytacazes	Rio de Janeiro, Brazil	-21.752	-41.33	484	Q689868	São Salvador dos Campos
+Kanazawa	Ishikawa, Japan	36.6	136.617	466	Q191130	かなざわし|かなざわ
+Mandaluyong City	National Capital Region, Philippines	14.583	121.041	466	Q9085	San Felipe Neri
+Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas, Ecuador	-0.254	-79.176	459	Q1015654
+Sanliurfa	Turkey	37.167	38.794	450	Q133118
+Bissau	Guinea-Bissau	11.864	-15.598	440	Q3739	São José de Bissáu
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	Samdakan
+Sham Shui Po	Hong Kong	22.33	114.159	431	Q1185317	Sam shui po
+Santos	São Paulo, Brazil	-23.961	-46.334	419	Q81882
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Saint Iuan|San Ioanni|Sainte Jean de Porto-rico|San Ian de Porto Rico|Saint John de Porto Rico|San Jean de Portorico
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	Saiburu
+San Nicolás de los Garza	Nuevo León, Mexico	25.742	-100.302	412	Q914055	San Nicolás de los Garsas
+Chaoyang	Liaoning, China	41.57	120.459	410	Q75336	San-tso-t’a
+Saltivka	Kharkiv, Ukraine	50.022	36.349	409	Q7406153	Saltovskiy|Saltovka|Saltivskyi masyv
+Samsun	Turkey	41.28	36.336	394	Q160450	Samsoun|Sams
+Saurimo	Lunda Sul, Angola	-9.661	20.392	393	Q635017	Saurimu
+Santa Fe	Argentina	-31.649	-60.709	391	Q44244
+San-Pedro	Bas-Sassandra, Ivory Coast	4.749	-6.636	391	Q609831
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	Samudh Prakarn|Samut|Samutpraken
+Ambato	Tungurahua Province, Ecuador	-1.249	-78.617	387	Q210161	San Juan de Ambato
+Xico	México, Mexico	19.279	-98.943	384	Q1932224	San Miguel Xico Viejo|San Miguel Xico
+Savar	Dhaka Division, Bangladesh	23.849	90.25	379	Q1027100	Sābhār
+Santarém	Pará, Brazil	-2.443	-54.708	361~	Q659450
+San Jose del Monte	Central Luzon, Philippines	14.814	121.045	358	Q2193
+Fengshan	Takao, Taiwan	22.627	120.361	356	Q633500	鳳山|鳳山區
+São José dos Pinhais	Paraná, Brazil	-25.53	-49.208	350	Q478818	São José dos Pinhaes
+Sanandaj	Kurdistan Province, Iran	35.315	46.999	349	Q272093	Sanandij
+San Pedro	Calabarzon, Philippines	14.36	121.047	349	Q75933
+São Vicente	São Paulo, Brazil	-23.963	-46.392	338~	Q272254
+Safi	Marrakesh-Safi, Morocco	32.299	-9.237	337	Q183405
+San José	Costa Rica	9.934	-84.085	335	Q3070
+Soledad de Graciano Sánchez	San Luis Potosí, Mexico	22.189	-100.938	332	Q1962080
+San Miguelito	Panamá, Panama	9.05	-79.471	322	Q932699
+Saransk	Mordoviya Republic, Russia	54.185	45.172	319	Q5343
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Saloníki|Salonique|Salonika|Salonica
+Santa Ana	California, United States	33.746	-117.868	310	Q49244
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	Sā-ri-uen|Sariwŏn|Sariwŏn-ŭp
+Sapele	Delta, Nigeria	5.894	5.677	305	Q3495356
+Santa Catarina	Nuevo León, Mexico	25.673	-100.458	304~	Q1798241
+Saint Paul	Minnesota, United States	44.944	-93.093	303	Q28848
+San Pablo	Calabarzon, Philippines	14.068	121.326	300	Q76001
+São José	Santa Catarina, Brazil	-27.615	-48.627	296	Q173849
+Cholula	Puebla, Mexico	19.064	-98.304	293	Q1007232	San Pedro Cholula
+San Cristóbal	Táchira, Venezuela	7.766	-72.236	290~	Q820235
+São Gonçalo	Rio de Janeiro, Brazil	-22.827	-43.054	285	Q83114
+Satna	Madhya Pradesh, India	24.577	80.827	283	Q58794
+Narsingdi	Dhaka Division, Bangladesh	23.923	90.718	281	Q2042638	Satirpāra
+Sfax	Sfax Governorate, Tunisia	34.741	10.76	281	Q46325	Şafāqis
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022	Saint Lewis
+Santa Teresa del Tuy	Miranda, Venezuela	10.233	-66.665	279	Q1390081
+San Francisco Coacalco	México, Mexico	19.63	-99.104	278	Q14920600
+Saugor	Madhya Pradesh, India	23.839	78.739	275	Q1006355	Sāgar
+Saddiqabad	Punjab, Pakistan	28.309	70.127	274	Q1251234	Sādikābād|Sādiqābād
+Santa Maria	Rio Grande do Sul, Brazil	-29.684	-53.807	272	Q740833
+Quan Sau	Ho Chi Minh City (HCMC), Vietnam	10.747	106.649	271	Q1319931
+Sohag	Egypt	26.557	31.695	267	Q388108	Sawhāj
+Saint-Marc	Artibonite, Haiti	19.111	-72.701	267	Q132189
+São Carlos	São Paulo, Brazil	-22.017	-47.891	266	Q194338
+Saskatoon	Saskatchewan, Canada	52.132	-106.669	266	Q10566
+Shimonoseki	Yamaguchi, Japan	33.955	130.937	266	Q203308	下関市
+Sacomã	São Paulo, Brazil	-23.631	-46.598	261	Q10366796
+Skardu	Gilgit-Baltistan, Pakistan	35.298	75.634	260	Q976955	سکردو
+Jardim Sao Luis	São Paulo, Brazil	-23.681	-46.739	259	Q10306135
+São José de Ribamar	Maranhão, Brazil	-2.556	-44.06	259	Q1006367	São-José-do-Ribamar
+San Salvador de Jujuy	Jujuy, Argentina	-24.193	-65.293	258	Q44217
+St. Petersburg	Florida, United States	27.771	-82.679	257~	Q49236	Saint Pete
+Sari	Mazandaran, Iran	36.563	53.06	255	Q168843
+Saint-Louis	Senegal	16.018	-16.49	254	Q273779	SanLuis
+Santiago del Estero	Argentina	-27.8	-64.263	252	Q44253
+San Fernando	Central Luzon, Philippines	15.034	120.684	251~	Q55740	Santo Rosario
+Santa Clara	Villa Clara Province, Cuba	22.407	-79.966	251	Q211590
+San Bernardo	Santiago Metropolitan, Chile	-33.592	-70.7	250	Q56136
+San Miguel	San Miguel Department, El Salvador	13.483	-88.182	247	Q672458	San Miquel
+Coro	Falcón, Venezuela	11.408	-69.678	247	Q1134454	Santa Ana de Coro
+Sikar	Rajasthan, India	27.612	75.14	244	Q33334	سکار
+Manisa	Turkey	38.612	27.426	244	Q147089	Saruhan|Sarouhan
+Sabzevar	Razavi Khorasan, Iran	36.213	57.682	244	Q765553	Sabzawār
+Sasebo	Nagasaki, Japan	33.168	129.725	243	Q328000	Saseho
+Winston-Salem	North Carolina, United States	36.1	-80.244	241	Q49227
+Halle (Saale)	Saxony-Anhalt, Germany	51.482	11.979	238	Q2814
+Sahiwal	Sargodha, Punjab, Pakistan	31.974	72.331	236	Q7399661
+San Fernando de Apure	Apure, Venezuela	7.89	-67.472	229	Q990764	San Fernando Apure
+Sabya	Jazan Region, Saudi Arabia	17.149	42.625	228	Q1020805	Sabiya
+San Lorenzo	Central Department, Paraguay	-25.34	-57.509	228~	Q938739
+Heihe	Heilongjiang, China	50.244	127.49	224	Q349983	Sakhalyan|Sa-ha-liang|Sachaljan
+Sandton	Gauteng, South Africa	-26.104	28.054	222	Q1026420
+Soyo	Zaire, Angola	-6.135	12.369	222	Q1015108	Sazaire|Saint Antonio do Zaire|Santo António do Zaire|Santo Antoni|São Antônio
+Saveh	Markazi, Iran	35.021	50.357	221	Q765518
+Campeche	Mexico	19.841	-90.517	220	Q61301	San Francisco de Campeche
+San Pedro de Macorís	Dominican Republic	18.454	-69.309	218	Q680596	San Pedro Macoris
+Santa Rosa	Calabarzon, Philippines	14.312	121.111	217	Q76010
+San Bernardino	California, United States	34.108	-117.29	216	Q486168
+San Cristóbal de las Casas	Chiapas, Mexico	16.73	-92.638	216	Q524894	San Cristóbal las Casas
+Salt Lake City	Utah, United States	40.761	-111.891	216	Q23337	Salt Lake
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630
+Sa Dec	Dong Thap, Vietnam	10.291	105.756	215	Q10830564
+Cobán	Alta Verapaz, Guatemala	15.47	-90.375	212	Q867077	Santo Domingo de Cobán
+Sabadell	Catalonia, Spain	41.543	2.109	212	Q12258
+Santa Cruz de Tenerife	Canary Islands, Spain	28.468	-16.255	211	Q14328	Santa Cruz Tenerifekoa
+San Felipe	Yaracuy, Venezuela	10.34	-68.743	206	Q965754
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502	سکندر آباد
+Cabo San Lucas	Baja California Sur, Mexico	22.891	-109.912	203	Q1020776	San Lucas
+Yuen Long San Hui	Yuen Long, Hong Kong	22.433	114.033	200	Q3849453
+Saidpur	Rangpur Division, Bangladesh	25.778	88.892	199	Q3347049
+Yuzhno-Sakhalinsk	Sakhalin Oblast, Russia	46.954	142.736	199	Q7859
+Salatiga	Central Java, Indonesia	-7.332	110.493	199	Q11021
+Rio Grande	Rio Grande do Sul, Brazil	-32.035	-52.099	199~	Q869571	São Pedro do Rio Grande do Sul|San Pedro do Rio Grande
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	Sandzhi|Sanji|Sanji Shehiri
+Sawangan	West Java, Indonesia	-6.403	106.774	197	Q2096658
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248
+Santa Bárbara d'Oeste	São Paulo, Brazil	-22.754	-47.414	189	Q983747	Santa Bárbara do Oeste
+Sambalpur	Odisha, India	21.465	83.976	189	Q876483	Sambalpore
+Ilhéus	Bahia, Brazil	-14.799	-39.032	189	Q373705	São Jorgé dos Ilhéos
+St Helens	England, United Kingdom	53.45	-2.733	183	Q153647	Saint Helens
+Sants-Montjuïc	Catalonia, Spain	41.373	2.155	183	Q753075
+Saarbrücken	Saarland, Germany	49.233	7.01	183	Q1724	Saarbruecken
+Santa Clarita	California, United States	34.392	-118.543	182	Q491132	Sanita Clarita
+Sacaba	Cochabamba, Bolivia	-17.398	-66.038	181	Q995727	Sakawa
+Saki	Oyo State, Nigeria	8.668	3.394	179	Q3500788
+Santa Rosa	California, United States	38.44	-122.714	178	Q212991
+Sambizanga	Luanda, Angola	-8.789	13.275	178	Q1021218
+San Luis Río Colorado	Sonora, Mexico	32.456	-114.77	177	Q995380
+Santa Ana	Santa Ana Department, El Salvador	13.988	-89.557	177	Q739664
+Saint-Etienne	Auvergne-Rhône-Alpes, France	45.434	4.39	176	Q42716	Sant-Etiève|Sant Estève|Sainté
+Salem	Oregon, United States	44.943	-123.035	176	Q43919
+San Miguel de Allende	Guanajuato, Mexico	20.915	-100.744	175	Q753891	San Miguel Allende
+Sakura	Chiba, Japan	35.717	140.233	174	Q498011
+Santander	Cantabria, Spain	43.466	-3.805	174	Q12233	Sanandere
+Chicoloapan de Juárez	México, Mexico	19.417	-98.902	173	Q20295608	San Vicente Chiloloapan|San Vicente Chicoloapan
+São Caetano do Sul	São Paulo, Brazil	-23.623	-46.551	173	Q967648
+Temirtau	Karaganda, Kazakhstan	50.052	72.955	171	Q1001104	Samarkandskoye|Samarka|Samarand
+Parnaíba	Piauí, Brazil	-2.905	-41.777	170	Q1643864	São Joao da Parnahiba
+San Luis	Argentina	-33.291	-66.325	170	Q44243
+San Miguel	Buenos Aires, Argentina	-34.543	-58.712	169	Q1967802
+Cuauhtémoc	Chihuahua, Mexico	28.406	-106.867	168	Q147955	San Antonio de los Arenales
+Mahabad	West Azerbaijan, Iran	36.763	45.722	168	Q335518	Sāūjbulāgh
+Sampit	Central Kalimantan, Indonesia	-2.531	112.95	167	Q3470926
+Saqqez	Kurdistan Province, Iran	36.25	46.273	165	Q348972	Sakīz|Saqqiz|Saghez
+Port Saint Lucie	Florida, United States	27.294	-80.35	165	Q667749
+Santana de Parnaíba	São Paulo, Brazil	-23.444	-46.918	164	Q526318	Sant'Ana-de-Paranaíba
+Sidon	South Governorate, Lebanon	33.558	35.371	164	Q163490	Şaydā
+Salalah	Dhofar, Oman	17.015	54.092	163	Q1294439	Salala
+N'dalatando	Cuanza Norte, Angola	-9.298	14.912	162	Q985803	Salazar
+San Juan de los Morros	Guárico, Venezuela	9.912	-67.354	161	Q999117	San Juan de los Moros
+Sayama	Saitama, Japan	35.853	139.412	161	Q824009
+Salamanca	Guanajuato, Mexico	20.57	-101.198	161	Q1801321
+Salavat	Bashkortostan Republic, Russia	53.383	55.911	160	Q193443
+Tuxtepec	Oaxaca, Mexico	18.088	-96.125	159	Q1963359	San Juan Bautista Tuxtla|San Juan Bautista Tuxtepec
+San Miguel del Padrón	Havana, Cuba	23.095	-82.327	159	Q2234391
+Catamarca	Argentina	-28.47	-65.785	159	Q44162	San Fernando del Valle de Catamarca
+Samarra'	Salah ad Din, Iraq	34.196	43.886	159	Q170047	Saimarreh
+Salzburg	Austria	47.799	13.044	158	Q34713
+Salinas	California, United States	36.678	-121.656	157~	Q488125
+San Blas-Canillejas	Madrid, Spain	40.439	-3.615	157	Q2001937
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422
+San Pablo de las Salinas	México, Mexico	19.666	-99.09	156	Q2360105	San Pablo de Salinas
+San Martin Texmelucan	Puebla, Mexico	19.284	-98.439	156	Q1962265
+Hanumangarh	Rajasthan, India	29.582	74.329	156	Q1707848	Sadulgarh
+São Mateus	São Paulo, Brazil	-23.606	-46.479	156	Q7665632
+Saint-Denis	Reunion	-20.882	55.45	155	Q47045
+San Cristobal	Dominican Republic	18.417	-70.107	154	Q373759
+Sanshui	Guangdong, China	23.155	112.892	154	Q769621	Sainam|Sainan
+As Samawah	Muthanna, Iraq	31.332	45.294	153	Q750679	Samawa|Samāwah
+La Laguna	Canary Islands, Spain	28.485	-16.32	151	Q54898	San Cristóbal de La Laguna
+Santipur	West Bengal, India	23.247	88.433	150	Q2035284
+Sabha	Libya	27.038	14.428	149	Q208389
+Saguenay	Quebec, Canada	48.417	-71.066	149	Q139229
+Mbanza Kongo	Zaire, Angola	-6.267	14.238	148	Q500189	São Salvador do Congo|São Salvador
+Sarrià-Sant Gervasi	Catalonia, Spain	41.401	2.139	148	Q1765582	Sarrià|sant gervasi
+Savannah	Georgia, United States	32.084	-81.1	148~	Q83813	Sawanna|Sarannah|Savanah
+Salamanca	Madrid, Spain	40.43	-3.68	148	Q1773521
+As Salimiyah	Hawalli, Kuwait	29.334	48.076	148	Q3505782	Salimiyah|Salmiya|Salmiyah|Salmiyyeh
+Sasaram	Bihar, India	24.949	84.016	147	Q1949410
+Matanzas	Matanzas Province, Cuba	23.044	-81.583	147	Q272471	San Carlos y San Severino de Matanzas
+Saint-Quentin-en-Yvelines	Île-de-France, France	48.772	2.019	147	Q1120022
+El Eulma	Sétif, Algeria	36.153	5.69	145	Q401747	Saint-Arnaud
+Spanish Town	Saint Catherine Parish, Jamaica	17.991	-76.957	145	Q846939	Saint Jago de la Vega
+Salamanca	Castille and León, Spain	40.969	-5.664	145	Q15695	Salamanka
+Ashikaga	Tochigi, Japan	36.333	139.45	145	Q374477	足利市|足利
+San Jose	Mimaropa, Philippines	12.353	121.068	143~	Q107511
+Sant Andreu	Catalonia, Spain	41.435	2.19	143	Q1650230
+Saida	Algeria	34.83	0.152	142	Q401452	سعيدة
+Samalut	Minya, Egypt	28.312	30.71	142	Q950924
+Chichicastenango	Quiché, Guatemala	14.943	-91.111	142	Q603423	Santo Tomás Chichicastenango
+Salto	São Paulo, Brazil	-23.201	-47.287	141	Q1994826
+Saham	Al Batinah North, Oman	24.172	56.889	140	Q3461496	Şaḩm|Sahb
+Sabah Al Salem	Mubarak al Kabir, Kuwait	29.257	48.057	139	Q3495478	Şabāḩ as Salim aş Sabbāḩ|Şabāḩ as Sālim
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	Sahr|Sagh
+San Juan del Río	Querétaro, Mexico	20.389	-99.996	139	Q1815099
+Santa Cruz do Sul	Rio Grande do Sul, Brazil	-29.718	-52.426	138	Q781510
+Jieshi	Guangdong, China	22.81	115.831	137	Q6192219	碣石|碣石镇
+San Juan Sacatepéquez	Guatemala	14.719	-90.644	137	Q127622
+St. Catharines	Ontario, Canada	43.171	-79.243	137	Q126805	Sainte-Catharine
+San José del Cabo	Baja California Sur, Mexico	23.054	-109.704	136	Q2088134
+Saaba	Centre, Burkina Faso	12.371	-1.415	136	Q833900
+Sasolburg	Free State, South Africa	-26.814	27.817	136	Q963786
+Petapa	Guatemala	14.502	-90.562	135	Q921966	San Miguel Petapa
+Andimeshk	Khuzestan, Iran	32.462	48.354	135	Q371112	Salehābād
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	Savan
+São Mateus	Espírito Santo, Brazil	-18.72	-39.859	134	Q1763574	São Matheus
+San Mateo	Calabarzon, Philippines	14.698	121.124	134	Q106832
+San Juan	National Capital Region, Philippines	14.6	121.033	134~	Q749283
+San Nicolás de los Arroyos	Buenos Aires, Argentina	-33.334	-60.211	134	Q377965
+Thandwe	Rakhine, Myanmar	18.465	94.366	133	Q2357749	Sandoway
+Sandacho	Hyogo, Japan	34.884	135.227	133	Q847607	Sanda
+São Félix do Xingu	Pará, Brazil	-6.645	-51.995	132	Q1807317	São Felix
+San Pedro Garza García	Nuevo León, Mexico	25.662	-100.403	132	Q1944489
+Sapucaia do Sul	Rio Grande do Sul, Brazil	-29.818	-51.146	132	Q370680
+Jiroft	Kerman, Iran	28.678	57.741	130	Q720007	Sabzvārān|Sabzevārān-e Jiroft|Sabzevārān|Sabzāwārān
+Sennar	Sudan	13.569	33.567	130	Q611867	Sannar
+Nankana Sahib	Punjab, Pakistan	31.45	73.707	130	Q2353077
+Sầm Sơn	Thanh Hóa Province, Vietnam	19.733	105.9	130	Q4358513
+Salford	England, United Kingdom	53.488	-2.29	130	Q47952
+Satkhira	Khulna Division, Bangladesh	22.708	89.072	129	Q478066
+Sakakah	Al Jawf Region, Saudi Arabia	29.97	40.206	128	Q27469	Sakākā
+Pulong Santa Cruz	Calabarzon, Philippines	14.273	121.076	127	Q75938
+Santa Cruz	National Capital Region, Philippines	14.6	120.983	127~	Q3545567
+San Carlos del Zulia	Zulia, Venezuela	9.001	-71.927	126	Q1005022
+Santa Clara	California, United States	37.354	-121.955	126	Q159260
+Salerno	Campania, Italy	40.675	14.793	126	Q1083	Salerne|Salern
+Savannakhet	Savannakhet Province, Laos	16.57	104.762	126	Q750443	Savannaket
+Saint Peters	England, United Kingdom	51.367	1.417	125	Q7595373	Saint Peter Extra
+Sakiet ed Daier	Sfax Governorate, Tunisia	34.794	10.806	125	Q3107356	Sāqiyat ad Dā’ir|Sakiet ed Daïr
+Santa Tecla	La Libertad Department, El Salvador	13.677	-89.283	125	Q723246
+Salvaleón de Higüey	La Altagracia Province, Dominican Republic	18.615	-68.708	124	Q1020261	Salvaleon de Higueey
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	Şamān Dāghī
+Tsaritsyno	Moscow, Russia	55.625	37.65	123	Q147994	Sartino
+Shahr-e Sadra	Fars, Iran	29.8	52.502	122	Q4521363	Sadra
+San Pedro de la Paz	Biobio, Chile	-36.839	-73.1	122	Q19344
+Ruse	Bulgaria	43.849	25.953	121	Q160173	Saray-Makhle
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827
+San Carlos	Cojedes, Venezuela	9.664	-68.587	120	Q995718
+Satara	Maharashtra, India	17.686	73.993	120	Q581562
+Sambrial	Punjab, Pakistan	32.478	74.353	120	Q3246527
+Salihli	Manisa, Turkey	38.483	28.148	119	Q1012935
+Santa Coloma de Gramenet	Catalonia, Spain	41.452	2.208	119	Q15473	Santa Coloma
+Santana	Amapá, Brazil	-0.038	-51.175	119	Q1994845
+São Lourenço da Mata	Pernambuco, Brazil	-8.002	-35.018	118	Q1796467	São Lourenço da Matta
+San Rafael	Mendoza, Argentina	-34.615	-68.332	118	Q23044
+Saanich	British Columbia, Canada	48.55	-123.369	118	Q179553	Sanytsh
+Sano	Tochigi, Japan	36.317	139.583	118	Q646912
+Santana	São Paulo, Brazil	-23.49	-46.639	116	Q7420040
+Sanxia	Taipei, Taiwan	24.934	121.371	115	Q570349	San-hsia-chen|San-chiao-yung|Sansia|San-hsia|Sâm-hia̍p-khî|Sam-kiap-khu
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Գիմրի
+Salto	Salto Department, Uruguay	-31.388	-57.96	114	Q335506
+Siirt	Turkey	37.929	41.941	114	Q185084	Sairt
+Pingshan	Guangdong, China	22.994	114.713	114	Q424854	平山
+Itumbiara	Goiás, Brazil	-18.419	-49.215	113	Q193350	Santa Rita do Paranaiha|Santa Rita do Paranaíba|Santa Rita do Paranaib|Santa Rita do Paranahyba
+Santa Lucía Cotzumalguapa	Escuintla, Guatemala	14.335	-91.023	113	Q404550
+Satu Mare	Satu Mare County, Romania	47.799	22.863	112	Q185332	Satul Mare|Sătmar
+Bou Saâda	M'Sila, Algeria	35.209	4.174	112	Q401741
+Sainte-Foy	Quebec, Canada	46.781	-71.292	111	Q14875569
+São Pedro da Aldeia	Rio de Janeiro, Brazil	-22.839	-42.103	111	Q581213	São Pedro d'Aldeia
+St. John's	Newfoundland and Labrador, Canada	47.565	-52.709	111	Q2082	Saint-Jean de Terre-Neuve|Saint-Jean
+Santo Antônio de Jesus	Bahia, Brazil	-12.969	-39.261	110	Q1764163
+San Juan	Argentina	-31.537	-68.526	109	Q44241
+Baghlan	Afghanistan	36.131	68.708	108	Q732879	Şanā ‘Ati|Şanā‘atī
+As Salţ	Balqa, Jordan	32.039	35.727	108	Q867586
+Balsas	Maranhão, Brazil	-7.532	-46.036	106	Q1813001	Sant' Antonio de Balsas|Santo Antonio de Balsas
+Sandy Springs	Georgia, United States	33.924	-84.379	105	Q914884
+San Justo	Buenos Aires, Argentina	-34.681	-58.564	105	Q2466841
+Saint-Paul	Reunion	-21.01	55.271	105	Q316887
+Santa Maria	California, United States	34.953	-120.436	105	Q643953
+Chinautla	Guatemala	14.703	-90.5	105	Q1027001	Santa Cruz de Chinautla
+Salzgitter	Lower Saxony, Germany	52.157	10.415	105	Q3200
+Santa Cruz do Capibaribe	Pernambuco, Brazil	-7.957	-36.205	105	Q2082237
+Salaqi	Inner Mongolia, China	40.541	110.511	104	Q14203457	Sa-la-ch’i|Saratsi|Sa-la-ch’i-hsien|Saratsi-ting|Sa-hsien|Salatsi
+Sangla Hill	Punjab, Pakistan	31.717	73.383	104	Q99735485
+San Mateo	California, United States	37.563	-122.326	104	Q169943	San Matheo
+San	Ségou, Mali	13.297	-4.896	103	Q950460
+Santa Rosa	La Pampa, Argentina	-36.616	-64.29	103	Q44215
+Shahzadpur	Rajshahi Division, Bangladesh	24.177	89.599	102	Q78914028	Sahzadpur
+Sabanalarga	Atlántico, Colombia	10.631	-74.922	102	Q1027007	Sabanalargo
+Maldonado	Uruguay	-34.898	-54.95	102	Q16258	San Fernando de Maldonado
+Zonguldak	Zonguldak Province, Turkey	41.451	31.793	102	Q187895	Sandaraca
+South Bend	Indiana, United States	41.683	-86.25	102	Q486877	Saint Joseph's
+Sangju	Gyeongsangbuk-do, South Korea	36.415	128.161	101	Q42163	Sang-dschu
+São Cristóvão	Sergipe, Brazil	-11.015	-37.206	101	Q839003	São Christovão
+Barakaldo	Basque Country, Spain	43.296	-2.988	100	Q487801	Sanbi|San Bizente|San Vicente de Baracaldo|San Bizenti-Barakaldo
+Sakata	Yamagata, Japan	38.917	139.855	100	Q504690
+Phagwara	Punjab, India	31.225	75.774	100	Q338696	ফাগুওয়ারা|ಫಾಗ್ವಾರಾ
+P’yŏngsŏng	South Pyongan, North Korea	39.246	125.872	100	Q514136	Sanchon|Sain-ni|Sainjang
+Sakiet ez Zit	Sfax Governorate, Tunisia	34.802	10.764	100	Q3100259	Sāqiyat az Zayt
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Sawaditz
+San Angelo	Texas, United States	31.464	-100.437	100	Q925598
+Kfar Saba	Central, Israel	32.175	34.907	99	Q152436	Kfar Sava
+Saku	Nagano, Japan	36.217	138.483	99	Q495821
+Sarapul	Udmurtiya Republic, Russia	56.476	53.798	99	Q193505
+Saint-Laurent	Quebec, Canada	45.5	-73.666	99	Q2117999
+Saint-Jean-sur-Richelieu	Quebec, Canada	45.307	-73.263	98	Q141977
+Soligorsk	Minsk, Belarus	52.79	27.536	96	Q201393	Salihorsk
+Sardarshahar	Rajasthan, India	28.441	74.491	96	Q2718805	Sardārshahr
+Sahebganj	Jharkhand, India	25.244	87.635	96	Q2341439
+Sanand	Gujarat, India	22.992	72.382	96	Q2228906
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	San Dionisio|San Dionysio
+San Carlos de Bariloche	Rio Negro, Argentina	-41.146	-71.308	95	Q47772
+As Salamiyah	Hama, Syria	35.011	37.053	95	Q75621	Salamiyeh|Salamias|Salamiyah
+Sanjo	Niigata, Japan	37.617	138.95	95	Q817273	Sanzyō|Sandscho|Sandyo
+Nemby	Central Department, Paraguay	-25.395	-57.536	95	Q123643626	San Lorenzo de la Frontera
+Santa Monica	California, United States	34.019	-118.491	93	Q47164
+San Marcos	California, United States	33.143	-117.166	93~	Q506411
+Santa Barbara	California, United States	34.421	-119.698	92	Q159288
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Şagadam
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	Sawrān
+Sablayan	Mimaropa, Philippines	12.835	120.769	91	Q107505
+San Leandro	California, United States	37.725	-122.156	91	Q851034
+San Juan Bautista	Nueva Esparta, Venezuela	11.012	-63.944	90	Q3471521
+San Vicente	Buenos Aires, Argentina	-35.025	-58.424	90	Q2763109
+Trenton	New Jersey, United States	40.217	-74.743	90	Q25330	Santhickan
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	Sahdol
+Sambava	Sava, Madagascar	-14.267	50.167	89	Q254480	Sahambavany|Sambaha|Sahambava
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398
+Sarov	Nizhny Novgorod Oblast, Russia	54.948	43.315	88	Q193522
+Samannud	Gharbia, Egypt	30.962	31.241	88	Q1243772	Samnūd
+Yozgat	Turkey	39.82	34.804	88	Q210292	Saralus
+San Antonio	Valparaiso, Chile	-33.595	-71.607	88	Q56135
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	San daxeye *
+Sandy	Utah, United States	40.592	-111.884	87	Q52470
+Orán	Salta, Argentina	-23.137	-64.324	87~	Q1755283	San Ramón de la Nueva Orán
+Helong	Jilin, China	42.54	128.997	86	Q699125	San-tao-kou
+Adwa	Tigray, Ethiopia	14.163	38.899	86	Q380096	ዓድዋ
+Sandnes	Rogaland, Norway	58.852	5.735	85	Q14955813
+Santo Amaro	São Paulo, Brazil	-23.645	-46.704	85	Q2223621
+Salina Cruz	Oaxaca, Mexico	16.175	-95.194	84	Q1640261
+Saint-Pierre	Reunion	-21.339	55.478	84~	Q249884
+San Pedro	California, United States	33.736	-118.292	84	Q290356
+Sabratah	Az Zawiyah, Libya	32.793	12.488	83	Q192918	Sabratha|Şabrah|Sábra
+San José de Guanipa	Anzoátegui, Venezuela	8.887	-64.165	83	Q3067441
+San Martin	Mendoza, Argentina	-33.083	-68.473	83	Q1806934
+Saint-Hubert	Quebec, Canada	45.5	-73.416	83	Q3462426
+Salmas	West Azerbaijan, Iran	38.197	44.765	82	Q765806
+San Tan Valley	Arizona, United States	33.191	-111.528	81	Q5241708
+São Miguel	São Paulo, Brazil	-23.494	-46.432	81~	Q7665638
+Sama'il	Ad Dakhiliyah, Oman	23.298	57.953	81	Q3470608
+Sangmélima	South, Cameroon	2.933	11.983	80	Q2708780	Sangmelina
+San Francisco	Caraga, Philippines	8.536	125.95	80	Q627190
+Saint-Léonard	Quebec, Canada	45.588	-73.595	79	Q1325316
+Netrakona	Mymensingh Division, Bangladesh	24.884	90.729	79	Q4317947	Sātpāi
+Sagaing	Sagaing Region, Myanmar	21.879	95.98	79	Q1018173	Sagang
+Szombathely	Vas County, Hungary	47.231	16.622	78	Q42007	Sabaria
+San Miguel de Cozumel	Quintana Roo, Mexico	20.5	-86.943	77	Q929946	San Miguel Cozumel
+Seyid Sadiq	Sulaymaniyah, Iraq	35.353	45.867	77	Q25630332	Saiyid Sadiq|Sayyid Şādiq|Said Sadiq
+Sarqant	Zhetysu Region, Kazakhstan	45.413	79.917	77	Q1340535	Sarqan|Sarkanskaya|Sarkand
+Saint Joseph	Missouri, United States	39.769	-94.847	77~	Q745120
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	ফাজিলকা|फाजिल्का
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Sakon Nakhaun|Sakon Nakawn|Sakol Nagorn|Sakol Nakorn|Sakol|Sakhon Nakhon|Sakon Nakorn
+San Ramon	California, United States	37.78	-121.978	76	Q605472
+Sarai Alamgir	Punjab, Pakistan	32.905	73.755	74	Q3243456
+Sikandrabad	Uttar Pradesh, India	28.452	77.7	73	Q2717646	سکندرآباد
+Ishioka	Ibaraki, Japan	36.183	140.267	73	Q819658	石岡市|石岡
+Saint George	Utah, United States	37.104	-113.584	73~	Q52472
+Sangareddy	Telangana, India	17.625	78.087	72	Q59061593	Sangareddipet|Sangāreddi
+Sagay	Western Visayas, Philippines	10.945	123.424	72	Q1787527
+Sarnia	Ontario, Canada	42.979	-82.404	72	Q34106
+Sault Ste. Marie	Ontario, Canada	46.517	-84.333	72	Q463165	Sault-Sainte-Marie
+Sakrand	Sindh, Pakistan	26.138	68.274	72	Q3696284	Sakrano
+Larnaca	Larnaka, Cyprus	34.922	33.628	72	Q171882	Salines
+Saint John	New Brunswick, Canada	45.271	-66.056	72~	Q203403	Saint-Jean
+Madinat as Sadat	Beheira, Egypt	30.367	30.509	72	Q4166063	Sadat New Industrial City|Sadat City
+Yilan	Heilongjiang, China	46.322	129.561	71	Q8053588	San-hsing|Sansing|Sang-hsing
+San Francisco del Rincón	Guanajuato, Mexico	21.019	-101.858	71	Q2384255
+Samar	Dnipropetrovsk, Ukraine	48.629	35.259	71	Q640680
+Santa María Chimalhuacán	México, Mexico	19.422	-98.95	71	Q195769
+San Joaquín	Carabobo, Venezuela	10.261	-67.793	70	Q778540
+Satpayev	Ulytau Region, Kazakhstan	47.904	67.541	70	Q1020484	Sätbayev|Sätbaev
+Las Piedras	Canelones, Uruguay	-34.73	-56.219	70~	Q615470	San Isidrio
+Sayyan	Sanaa Governorate, Yemen	15.172	44.324	69	Q3474752	Saiyān
+San Leonardo	Central Luzon, Philippines	15.363	120.964	69	Q55573
+Sabae	Fukui, Japan	35.946	136.185	68	Q847598
+Saldanha	Western Cape, South Africa	-33.012	17.944	68	Q1643816
+Samastipur	Bihar, India	25.862	85.78	68	Q1925191
+Santo Domingo Tehuantepec	Oaxaca, Mexico	16.325	-95.241	68	Q629479
+Sangamner	Maharashtra, India	19.568	74.212	67	Q2466083	Sangamnor
+Saint-Nazaire	Pays de la Loire, France	47.275	-2.218	67	Q152027	Sant-Nazer
+Saiki	Oita, Japan	32.95	131.9	67	Q847546	Saeki
+Sayhat	Eastern Province, Saudi Arabia	26.483	50.048	67	Q2744182	Saihat
+Santa Cruz	Province of Zambales, Central Luzon, Philippines	15.765	119.909	67~	Q56656	Sant Cruz
+Oshkosh	Wisconsin, United States	44.025	-88.543	67	Q936741	Sawdust City
+San Antonio del Táchira	Táchira, Venezuela	7.811	-72.444	66	Q2602785	San Antonio de Táchira
+Saint Cloud	Minnesota, United States	45.561	-94.162	66	Q736834
+Saint Charles	Missouri, United States	38.784	-90.481	66	Q773432	San Carlos del Missouri|San Carlos del Misuri
+San Miguel	Province of Bulacan, Central Luzon, Philippines	15.142	120.976	66	Q54763	San Muigel Mayumo
+Ioannina	Epirus, Greece	39.663	20.852	66	Q183199	Γιάννενα|Γιάννινα
+San Clemente	California, United States	33.427	-117.612	66	Q675070
+Yangzhou	Shaanxi, China	33.222	107.543	64	Q11145577	洋洲|洋洲镇
+Sandefjord	Vestfold, Norway	59.131	10.217	64	Q13100072
+Enrique B. Magalona	Western Visayas, Philippines	10.879	122.977	64	Q195304	Saravia
+Santa Cruz	California, United States	36.974	-122.031	64~	Q159232
+San Antonio de Los Altos	Miranda, Venezuela	10.389	-66.952	64	Q2895437
+As Safirah	Aleppo, Syria	36.077	37.373	64	Q575774	Şafīr|Safira|Safīrah
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Samudh Sagorn
+Sale	England, United Kingdom	53.425	-2.324	63	Q1022733
+San Juan de Colón	Táchira, Venezuela	8.031	-72.261	63	Q3072164
+Sanghar	Sindh, Pakistan	26.047	68.949	62	Q3472203	Sangar
+San Andrés Tuxtla	Veracruz, Mexico	18.449	-95.213	62	Q2652055
+Songkhla	Thailand	7.199	100.595	62	Q795595	Sawng Kla
+Sig	Mascara, Algeria	35.528	-0.194	61	Q2744832	Saint-Denis-du-Sig
+Dembi Dolo	Oromiya, Ethiopia	8.533	34.8	61	Q2563156	Saio
+Felege Neway	South Ethiopia Regional State, Ethiopia	6.3	36.883	61	Q3474658	Sawla Felege Neway|Sawla
+Sal'sk	Rostov, Russia	46.475	41.542	61	Q193473
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953
+Sarandí	Buenos Aires, Argentina	-34.682	-58.346	61	Q2488555
+San Marcos	Texas, United States	29.883	-97.941	61~	Q982353
+Redmond	Washington, United States	47.674	-122.122	61	Q223718	Salmonberg
+Tacuarembó	Tacuarembó Department, Uruguay	-31.719	-55.979	61	Q833016	San Fructuoso
+Saravan	Sistan and Baluchestan, Iran	27.371	62.331	60	Q765671
+Villa Vicente Guerrero	Tlaxcala, Mexico	19.121	-98.166	60	Q2474056	San Pablo del Monte
+Santutxu	Basque Country, Spain	43.253	-2.916	60	Q968311	Santuchu
+Saint Clair Shores	Michigan, United States	42.497	-82.889	60	Q1022954	Saint Clr Shores
+San Felipe	Valparaiso, Chile	-32.75	-70.726	59	Q187802
+Rajgarh	Churu, Rajasthan, India	28.642	75.386	59	Q3813160	Sadulpur
+San Rafael	California, United States	37.974	-122.531	59	Q631915
+Santo Tomé	Santa Fe, Argentina	-31.663	-60.765	59	Q2540118
+San Francisco	Cordoba, Argentina	-31.425	-62.084	59	Q949535
+Sayama	Osaka, Japan	34.517	135.563	58	Q385864
+San Pedro de Jujuy	Jujuy, Argentina	-24.231	-64.866	58	Q1020263
+Kırklareli	Turkey	41.735	27.225	58	Q206903	Saranta Ekklēsiai
+Sanford	Florida, United States	28.801	-81.273	58	Q786770
+Yavné	Central, Israel	31.878	34.74	58	Q167677	Kfar Yavneh|Kfar Yavne
+Sarcelles	Île-de-France, France	48.997	2.378	58	Q107501
+Santee	California, United States	32.838	-116.974	58	Q923799
+St. Albert	Alberta, Canada	53.633	-113.635	58	Q939127	Saint-Albert
+Sakaidecho	Kagawa, Japan	34.323	133.836	57	Q855059	Sakaide-chō|Sakaide|Sakate
+Xam Nua	Houaphan, Laos	20.416	104.045	57	Q14842846	Samnua|Sammeua|Sam Neua
+Samarlakota	Andhra Pradesh, India	17.057	82.176	57	Q2563400	Sāmalkot
+Sattenapalle	Andhra Pradesh, India	16.394	80.152	57	Q3445011	Sattenapalli
+Sukuta	Western, Gambia	13.41	-16.708	56	Q1013940	Sabiji
+Saint-Michel	Quebec, Canada	45.568	-73.622	56	Q176603
+Gelan	Chongqing, China	30.036	107.116	56	Q13682023	葛兰|葛兰镇
+San Francisco	Heredia Province, Costa Rica	9.994	-84.127	56	Q586184
+San Rafael	Zulia, Venezuela	10.962	-71.73	56	Q30588
+San Antonio	Central Department, Paraguay	-25.421	-57.547	56	Q1093479
+San Fernando	Trinidad and Tobago	10.28	-61.468	55	Q1023712
+Satte	Saitama, Japan	36.073	139.726	55	Q868971
+Sarasota	Florida, United States	27.336	-82.531	55	Q491540
+Šabac	Central Serbia, Serbia	44.747	19.69	55	Q204472
+Saint-Jérôme	Quebec, Canada	45.78	-74.004	55	Q141724
+Sabinas	Coahuila, Mexico	27.856	-101.117	55	Q2010445
+Sangarédi	Boké Region, Guinea	11.1	-13.767	55	Q1152642	Sangaridi|Sangarehedi
+San Marcos	San Salvador Department, El Salvador	13.661	-89.183	55~	Q1157132
+Sagara	Karnataka, India	14.165	75.029	55	Q1648262	Sāgar
+San Miguel Zinacantepec	México, Mexico	19.285	-99.735	54	Q9073639	San Miguel Zicantepec
+Sau Mau Ping	Kwun Tong, Hong Kong	22.32	114.235	54	Q835485
+Koumra	Mandoul, Chad	8.916	17.55	54	Q1070175	كُمرا
+Samana	Punjab, India	30.154	76.199	54~	Q520197
+Sartrouville	Île-de-France, France	48.948	2.192	54	Q209101
+Saint-Louis	Reunion	-21.286	55.411	54~	Q1617681
+Santiago Teyahualco	México, Mexico	19.659	-99.125	54	Q7420360	Santiago Atocan
+Safaga	Red Sea, Egypt	26.749	33.939	54	Q986325
+São Tomé	São Tomé Island, Sao Tome and Principe	0.338	6.73	53	Q3932	Sào Thomé|Salazar|Saint Anna de Chaves
+Phaltan	Maharashtra, India	17.991	74.432	53	Q2341367	ফালটান|ಫಾಲ್ಟನ್
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	Saint Jean d’Acre
+Saint-Brieuc	Brittany, France	48.515	-2.768	53	Q29234	Saint-Brieu|Sant-Brieg
+Saint Peters	Missouri, United States	38.8	-90.627	53	Q963597
+Florissant	Missouri, United States	38.789	-90.323	52	Q636684	San Fernando de Florissant|Saint Ferdinand Florissant|Saint Ferdinand de Florissant|Saint Ferdinand
+Sammamish	Washington, United States	47.642	-122.08	52	Q988209
+Sar-e Pul	Sar-e Pol Province, Afghanistan	36.215	65.932	52	Q1649301	Sar-i-Pul|Sar-e Pol|Saripo'l
+Sa'dah	Yemen	16.94	43.764	52	Q991395	Saada
+Palm Desert	California, United States	33.723	-116.377	52	Q399976	Sand Hole
+Saint John's	Saint John Parish, Antigua and Barbuda	17.121	-61.843	52	Q36262
+Samfya	Luapula Province, Zambia	-11.365	29.557	51	Q2093156
+Ozar	Maharashtra, India	20.095	73.928	51	Q2719433	ओझर
+Kapchorwa	Eastern Region, Uganda	1.401	34.45	51	Q2203142	Sabei
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	Sancta Crux|Sanct Croix|Sainte Croix|Saint Croix
+Forbesganj	Bihar, India	26.303	87.266	50	Q721265	फारबिसगंज|ଫାରବିସଗଞ୍ଜ
+San Mateo	Aragua, Venezuela	10.213	-67.424	50	Q3471566
+Saint-Gilles	Brussels Capital, Belgium	50.828	4.344	50	Q237674
+Saluru	Andhra Pradesh, India	18.517	83.205	50	Q2563482	Sālūr
+Amatitlán	Guatemala	14.477	-90.635	50	Q25181930	San Juan Amatitlán
+Aracruz	Espírito Santo, Brazil	-19.82	-40.273	50	Q22050456	Sauaçu
+As Sahil	Asyut, Egypt	27.063	31.344	50		Sahil Siliim|Sāḥīl Salim
+Ban Samae Dam	Bangkok, Thailand	13.59	100.387	50		Samae Dam
+Bandar Saujana Utama	Selangor, Malaysia	3.207	101.477	50		Saujana Utama|Saujana Utama City
+Camaquã	Rio Grande do Sul, Brazil	-30.851	-51.812	50	Q22047028	São João de Camaquam
+Carolina	Puerto Rico	18.381	-65.957	50	Q49281760	San Fernando de la Carolina
+Casa Nova	Bahia, Brazil	-9.174	-40.975	50		São José da Casa Nova
+Chaeryŏng-ŭp	South Hwanghae, North Korea	38.399	125.616	50	Q27245812	Sainei-men|Sainei|Sainei-yū
+Changsha	Guangdong, China	22.381	112.685	50	Q14372478	San-pu|San-pu-chen|Sanbu
+Chaohu	Anhui, China	31.6	117.867	50	Q28804536	Sao Ho
+Chimaltenango	Guatemala	14.659	-90.822	50	Q25182232	Santa Ana Chimaltenango
+Ciénaga	Magdalena Department, Colombia	11.007	-74.248	50	Q23695460	San Juan de Ciénaga
+Cáceres	Mato Grosso, Brazil	-16.071	-57.679	50		São Luís do Paraguai|São Luiz de Cáceres|São Luís de Cáceres
+Donostia / San Sebastian	Basque Country, Spain	43.313	-1.975	50	Q24013530	Sanse|Sant Sebastià
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		Samhyang-dong
+Ibiporã	Paraná, Brazil	-23.269	-51.048	50	Q22042363	São Pedro de Alcantara
+Itapajé	Ceará, Brazil	-3.687	-39.586	50	Q22021101	Santa Cruz do Uruburetama|São Francisco do Uruburetama
+Katori-shi	Chiba, Japan	35.898	140.499	50	Q49356304	Sawara-shi
+Luomen	Gansu, China	34.754	105.025	50		洛门
+Mikkeli	South Savo, Finland	61.689	27.272	50		Sankt Michel
+Montenegro	Rio Grande do Sul, Brazil	-29.689	-51.461	50~	Q22038221	São João do Monte Negro
+Nanbin	Chongqing, China	29.999	108.109	50		石柱土家族自治县
+Ostuncalco	Quetzaltenango, Guatemala	14.869	-91.621	50	Q25177989	San Juan Ostuncalco
+Ota	Ogun State, Nigeria	6.689	3.232	50		Sango Otta|Sango Ota
+Pasto	Nariño, Colombia	1.215	-77.278	50	Q23684651	San Juan de Pasto
+Puerto Plata	Dominican Republic	19.793	-70.688	50	Q23761059	San Felipe de Puerto Plata
+Quixeramobim	Ceará, Brazil	-5.199	-39.293	50	Q22015939	Santo Antônio do Bogueirão de Quixeramobim
+Russas	Ceará, Brazil	-4.94	-37.976	50	Q22016129	São Bernardo das Russas
+Sabaneta	Antioquia, Colombia	6.152	-75.617	50	Q23730181
+Sabará	Minas Gerais, Brazil	-19.886	-43.807	50
+Sabbashahr	Tehran, Iran	35.58	51.114	50
+Sabt Alalayah	'Asir Region, Saudi Arabia	19.577	41.964	50		Sabt Al Alaya
+Sadatpur Gujran	Delhi, India	28.728	77.248	50
+Sado	Niigata, Japan	38.025	138.359	50
+Saga	Japan	33.233	130.3	50	Q49295328
+Sagamihara	Kanagawa, Japan	35.567	139.242	50
+Sagrada Família	Catalonia, Spain	41.404	2.173	50	Q2470217
+Sagua la Grande	Villa Clara Province, Cuba	22.806	-80.074	50	Q23789657	Sagua
+Sagunto	Valencia, Spain	39.683	-0.267	50	Q31923541	Sagunt
+Sahagún	Córdoba, Colombia	8.946	-75.443	50	Q23683642
+Sahand	East Azerbaijan, Iran	37.951	46.11	50
+Sahibabad Daulotpur	Delhi, India	28.747	77.115	50
+Sahuayo de Morelos	Michoacán, Mexico	20.057	-102.716	50	Q20286690	Sahuayo|Sahuayo de Porfirio Díaz|Sahuayo de Díaz|Sahuayo de José María Morelos
+Sai Mai	Bangkok, Thailand	13.921	100.646	50
+Saijo	Ehime, Japan	33.917	133.183	50	Q49364953	Saizyô
+Saint-André	Reunion	-20.963	55.65	50
+Saint-Denis	Île-de-France, France	48.936	2.354	50
+Saint-Hyacinthe	Quebec, Canada	45.631	-72.957	50	Q22382377
+Saint-Louis-de-Terrebonne	Quebec, Canada	45.702	-73.787	50
+Saint-Malo	Brittany, France	48.647	-2.009	50	Q49272231	Sant-Maloù
+Saint-Maur-des-Fossés	Île-de-France, France	48.794	2.493	50		Saint-Maur|Saint-Maur-les-Fossés
+Saint-Michel de l'Atalaye	Artibonite, Haiti	19.371	-72.335	50		Saint Michel de L’Attaiaye
+Saint-Quentin	Hauts-de-France, France	49.849	3.288	50
+Sainte-Foy–Sillery–Cap-Rouge	Quebec, Canada	46.758	-71.349	50
+Saitama	Japan	35.908	139.657	50	Q49295329
+Sakado	Saitama, Japan	35.957	139.389	50	Q49366727
+Sakai	Osaka, Japan	34.582	135.467	50	Q49366730
+Sakai	Fukui, Japan	36.147	136.194	50
+Sakurai	Nara, Japan	34.5	135.85	50	Q49366733	Sakuri
+Salamá	Baja Verapaz, Guatemala	15.102	-90.319	50	Q25175649
+Salehieh	Tehran, Iran	35.505	51.191	50
+Salgueiro	Pernambuco, Brazil	-8.074	-39.119	50	Q22016233	Salqueiro
+Salo	Southwest Finland, Finland	60.383	23.133	50	Q12374643
+Salé Al Jadida	Rabat-Salé-Kénitra, Morocco	33.997	-6.74	50
+Samambaia	Federal, Brazil	-15.882	-48.104	50
+Samara	Afar, Ethiopia	11.793	41.006	50	Q2750619
+Samba	Luanda, Angola	-8.88	13.196	50
+Samch’ŏn	South Hwanghae, North Korea	38.359	125.326	50		Samcheon
+Sampang	East Java, Indonesia	-7.187	113.239	50	Q24843671	Sampand
+San Andrés	San Andres y Providencia, Colombia	12.579	-81.7	50	Q32143142
+San Bartolomé de Tirajana	Canary Islands, Spain	27.925	-15.573	50	Q2113494	San Bartolomé Tirajana
+San Bernardino Tlaxcalancingo	Puebla, Mexico	19.029	-98.277	50	Q20232596	San Bernandino Tlaxcalancingo
+San Carlo All'Arena	Campania, Italy	40.865	14.263	50
+San Chaung	Yangon, Myanmar	17.095	96.099	50		Sanchaung|Sang Young
+San Cristobal	Artemisa, Cuba	22.717	-83.056	50~	Q23789747
+San Fernando	Ucayali, Peru	-8.398	-74.538	50~	Q6118715
+San Fernando	Ilocos, Philippines	16.616	120.317	50~	Q40584
+San Fernando	Andalusia, Spain	36.476	-6.198	50~	Q24011931	San Fernanando
+San Francisco De Borja	Lima region, Peru	-12.089	-76.999	50
+San Francisco El Alto	Totonicapán, Guatemala	14.945	-91.443	50	Q25175736
+San Francisco Tesistán	Jalisco, Mexico	20.797	-103.477	50	Q16628333
+San Francisco de Macorís	Duarte Province, Dominican Republic	19.294	-70.253	50	Q23761079
+San Ildefonso	Central Luzon, Philippines	15.081	120.941	50
+San Isidro	Lima region, Peru	-12.097	-77.043	50	Q33479520
+San Jose de las Lajas	Mayabeque, Cuba	22.961	-82.152	50	Q23789806
+San Josecito	Táchira, Venezuela	7.661	-72.22	50		San Josesito
+San José Pinula	Guatemala	14.546	-90.413	50
+San José del Guaviare	Guaviare Department, Colombia	2.568	-72.64	50	Q23717643
+San Juan	Loreto, Peru	-3.776	-73.281	50~	Q1245683
+San Juan	Calabarzon, Philippines	14.564	121.134	50~
+San Juan de la Maguana	San Juan Province, Dominican Republic	18.806	-71.226	50	Q23761102
+San Luis	Santiago de Cuba Province, Cuba	20.188	-75.85	50~	Q23789115
+San Marcos	Sucre Department, Colombia	8.66	-75.128	50~	Q23683979
+San Martin	Piura, Peru	-5.186	-80.669	50	Q125754332
+San Mateo Atenco	México, Mexico	19.264	-99.529	50	Q20146559
+San Miguel	Puno, Peru	-15.478	-70.125	50	Q131400060
+San Pedro Ayampuc	Guatemala	14.779	-90.453	50	Q25175850
+San Pedro de Copán	Copán Department, Honduras	14.617	-88.867	50	Q2392555
+San Salvador Tizatlalli	México, Mexico	19.26	-99.591	50	Q20295356
+San Sebastián de los Reyes	Madrid, Spain	40.556	-3.627	50	Q24012689
+San Severo	Apulia, Italy	41.686	15.381	50	Q30030163
+San Timoteo	Zulia, Venezuela	9.79	-71.071	50
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50
+San Vicent del Raspeig	Valencia, Spain	38.396	-0.525	50	Q24008542	San Vicente del Raspeig|Sant Vicent del Raspeig|Sanvi
+Sanchazi	Jilin, China	42.082	126.6	50	Q28804950	San-ch’a-tzu|San-ch’a-tze
+Sanchuan	Yunnan, China	26.75	100.659	50
+Sancti Spíritus	Sancti Spíritus Province, Cuba	21.934	-79.44	50	Q23789750
+Sandaohezi	Xinjiang, China	44.326	85.62	50	Q49289091	San-tao-ho|San-tao-ho-tzu-hsiang|San-tao-ho-tzu-chen|San-tao-ho-tzu|Sandukhoza|San-tu-ho-tzu
+Sandu	Hainan, China	19.789	109.215	50	Q10866991	Sandou
+Sandwip	Chittagong, Bangladesh	22.514	91.455	50	Q4407503	Sandvip
+Sandy Hills	Utah, United States	40.581	-111.851	50	Q49006031
+Sangkapura	East Java, Indonesia	-5.845	112.652	50		Sangkapoera
+Sangyoung	Yangon, Myanmar	16.806	96.134	50		Sanchaung
+Sanhe	Chongqing, China	29.869	107.73	50
+Sanhui	Chongqing, China	30.082	106.591	50		San-hui-pa
+Sankarankovil	Tamil Nadu, India	9.17	77.541	50		Sankaranāyinarkovil|Sankaranayinarkovyil|Sankaranainer Koil
+Sankt Augustin	North Rhine-Westphalia, Germany	50.775	7.197	50	Q32278238
+Sankt Gallen	Saint Gallen, Switzerland	47.424	9.375	50		San Gallo|Saint-Gall
+Sanlúcar de Barrameda	Andalusia, Spain	36.778	-6.351	50	Q12896923	Sanlúcar
+Sant Boi de Llobregat	Catalonia, Spain	41.344	2.037	50	Q23992295
+Sant Cugat del Vallès	Catalonia, Spain	41.471	2.086	50	Q23992317	Sant Cugat
+Sant'Ana do Livramento	Rio Grande do Sul, Brazil	-30.891	-55.533	50	Q22034828
+Santa Anita - Los Ficus	Lima region, Peru	-12.05	-76.973	50
+Santa Catarina Pinula	Guatemala	14.57	-90.499	50	Q25174843
+Santa Cecilia	São Paulo, Brazil	-23.532	-46.653	50
+Santa Cruz	Calabarzon, Philippines	14.281	121.416	50~
+Santa Cruz Xoxocotlán	Oaxaca, Mexico	17.03	-96.735	50	Q20296763
+Santa Cruz de Barahona	Barahona Province, Dominican Republic	18.209	-71.101	50	Q31903246
+Santa Cruz de Mara	Zulia, Venezuela	10.793	-71.685	50	Q25406881
+Santa Cruz de Yojoa	Cortés Department, Honduras	14.981	-87.891	50	Q25268999
+Santa Cruz del Quiché	Quiché, Guatemala	15.03	-91.149	50	Q25174852
+Santa Inês	Maranhão, Brazil	-3.667	-45.38	50	Q22016311
+Santa Isabel	São Paulo, Brazil	-23.316	-46.221	50~	Q22034719	Santa Izabel
+Santa Isabel do Pará	Pará, Brazil	-1.299	-48.161	50
+Santa Lucia	San Juan, Argentina	-31.541	-68.498	50	Q763722
+Santa Lucía	Canary Islands, Spain	27.912	-15.541	50	Q24013880
+Santa Luzia	Minas Gerais, Brazil	-19.77	-43.851	50	Q27865943
+Santa Luzia	Maranhão, Brazil	-3.963	-45.658	50
+Santa Maria	Federal, Brazil	-16.031	-48.029	50
+Santa Rita	Paraíba, Brazil	-7.114	-34.978	50~
+Santa Rosa	Rio Grande do Sul, Brazil	-27.871	-54.481	50	Q22034851
+Santa Rosa de Cabal	Risaralda Department, Colombia	4.869	-75.622	50	Q23683099	Santa Rosa Cabal
+Santander de Quilichao	Cauca Department, Colombia	3.01	-76.485	50	Q23683079
+Santiago	Cuzco Department, Peru	-13.527	-71.984	50	Q13190717
+Santiago	Cagayan Valley, Philippines	16.688	121.549	50	Q50180
+Santiago de Compostela	Galicia, Spain	42.881	-8.546	50	Q23992507	Santiago de Compostel·la
+Santiago de Surco	Lima region, Peru	-12.136	-77.007	50	Q49006072
+Santo Amaro	Bahia, Brazil	-12.547	-38.712	50	Q22034892
+Santo André	São Paulo, Brazil	-23.664	-46.538	50	Q32149047
+Santo Antonio	Guangdong, China	22.202	113.544	50~
+Santo Antônio do Descoberto	Goiás, Brazil	-15.94	-48.255	50
+Santo Domingo Oeste	Santo Domingo Province, Dominican Republic	18.5	-70	50
+Santo Estêvão	Bahia, Brazil	-12.43	-39.251	50	Q22034985
+Santo Tomas	Calabarzon, Philippines	14.108	121.141	50		Santa Tomas
+Santo Ângelo	Rio Grande do Sul, Brazil	-28.299	-54.263	50	Q32149137
+Santol	Central Luzon, Philippines	15.162	120.567	50	Q31513133
+Sanyoonoda	Yamaguchi, Japan	34.032	131.16	50		San'yō-Onoda
+Sanzhuang	Shandong, China	35.503	119.172	50		San-chuang
+Sao Domingos	São Paulo, Brazil	-23.493	-46.748	50~
+Sao Lourenco	Guangdong, China	22.189	113.535	50~
+Sao Lucas	São Paulo, Brazil	-23.595	-46.544	50
+Sao Rafael	São Paulo, Brazil	-23.628	-46.454	50
+Saphan Sung	Bangkok, Thailand	13.77	100.685	50
+Sapiranga	Rio Grande do Sul, Brazil	-29.638	-51.007	50	Q22032695	Sapyranga
+Sapopemba	São Paulo, Brazil	-23.596	-46.525	50
+Sapé	Paraíba, Brazil	-7.096	-35.233	50
+Saquarema	Rio de Janeiro, Brazil	-22.899	-42.47	50	Q22032722
+Sarandi	Paraná, Brazil	-23.444	-51.874	50	Q22032729
+Sarishabari	Mymensingh Division, Bangladesh	24.751	89.831	50	Q4408606	Sarsabari|Sarisabari|Sarisabar
+Sarni	Madhya Pradesh, India	22.103	78.172	50
+Sarpsborg	Østfold, Norway	59.284	11.11	50	Q10661956
+Sassari	Sardinia, Italy	40.726	8.556	50		Sàsser
+Sathon	Bangkok, Thailand	13.709	100.526	50
+Sathorn	Bangkok, Thailand	13.75	100.517	50
+Satkania	Chittagong, Bangladesh	22.076	92.05	50	Q4409023
+Sattahip	Chon Buri, Thailand	12.666	100.902	50	Q13025387	Satahib|Sattahib|Sattahiep|Sattaheeb|Sattaheep
+Saunda	Jharkhand, India	23.665	85.327	50
+Savarkundla	Gujarat, India	21.337	71.303	50	Q2734216
+Savona	Liguria, Italy	44.309	8.477	50		Savone|Sann-a|Saona
+Sek’ot’a	Amhara, Ethiopia	12.631	39.035	50		Sacaya|Sak’ot’ā|Saqot’a
+Shagamu	Ogun State, Nigeria	6.848	3.646	50	Q49278195	Sagamu
+Shenjiamen	Zhejiang, China	29.958	122.298	50	Q11138177	San Ka Mun
+Shima	Fujian, China	24.446	117.812	50	Q14427320	石码
+Skanes	Monastir Governorate, Tunisia	35.775	10.795	50	Q21095801	Şaqānis
+Sumayl	Duhok, Iraq	36.858	42.848	50		Samīl|Saymayl
+São Bento do Sul	Santa Catarina, Brazil	-26.25	-49.379	50	Q22035032
+São Borja	Rio Grande do Sul, Brazil	-28.661	-56.004	50	Q22035037
+São Francisco	Minas Gerais, Brazil	-15.949	-44.864	50	Q22035118
+São Francisco do Sul	Santa Catarina, Brazil	-26.243	-48.638	50	Q22035152	San Francisco del Sur
+São Gabriel	Rio Grande do Sul, Brazil	-30.336	-54.32	50	Q22035156
+São Gabriel da Cachoeira	Amazonas, Brazil	-0.118	-67.085	50	Q22051123
+São Gonçalo do Amarante	Rio Grande do Norte, Brazil	-5.793	-35.329	50	Q22016569
+São José	Braço do Norte, Santa Catarina, Brazil	-28.213	-49.164	50	Q22035261
+São José do Rio Pardo	São Paulo, Brazil	-21.596	-46.889	50	Q22064438
+São José do Rio Preto	São Paulo, Brazil	-20.82	-49.379	50	Q32152442
+São João da Boa Vista	São Paulo, Brazil	-21.969	-46.798	50	Q22066863
+São João de Meriti	Rio de Janeiro, Brazil	-22.804	-43.372	50	Q32152514
+São João del Rei	Minas Gerais, Brazil	-21.136	-44.262	50	Q60967180	São José del Rey
+São Leopoldo	Rio Grande do Sul, Brazil	-29.76	-51.147	50	Q32152572
+São Miguel do Guamá	Pará, Brazil	-1.627	-47.483	50	Q22013984
+São Miguel dos Campos	Alagoas, Brazil	-9.781	-36.094	50	Q22013985	Sao Miguel De Campos
+São Roque	São Paulo, Brazil	-23.529	-47.135	50	Q22032619
+São Sebastião	São Paulo, Brazil	-23.76	-45.41	50	Q32152746
+São Sebastião	Federal, Brazil	-15.903	-47.776	50
+São Sebastião do Paraíso	Minas Gerais, Brazil	-20.917	-46.991	50	Q22032635	São Sebastião Paraíso|São Sebastião do Paraizo
+Tekstil’shchiki	Moscow, Russia	55.7	37.743	50		Sadki
+Tongchuan	Sichuan, China	31.094	105.087	50	Q49279446	Santai|San’tay|San-t’ai-hsien
+Tultepec	México, Mexico	19.685	-99.128	50	Q1818778	San Pedro de Tultepec
+Xichang	Guangxi, China	21.633	108.95	50		Saichong
+Sayanogorsk	Khakasiya Republic, Russia	53.1	91.407	50	Q193580
+Phalodi	Rajasthan, India	27.131	72.368	50	Q2718721	ফালোদি|ଫାଲୋଡ଼ି
+San Luis de la Paz	Guanajuato, Mexico	21.298	-100.515	50	Q1962484
+Sardhana	Uttar Pradesh, India	29.146	77.614	50	Q2307984
+São Bento do Una	Pernambuco, Brazil	-8.523	-36.444	49
+Satka	Chelyabinsk, Russia	55.041	59.047	49	Q193569
+Saginaw	Michigan, United States	43.419	-83.951	49	Q719
+Salekhard	Yamalo-Nenets, Russia	66.534	66.61	49	Q6494
+Samaniego	Nariño, Colombia	1.338	-77.596	49	Q23683713
+Soloma	Huehuetenango, Guatemala	15.658	-91.43	49	Q25174627	San Pedro Soloma
+Verkhnyaya Salda	Sverdlovsk Oblast, Russia	58.045	60.551	49	Q133045	Salda
+Santiago	Rio Grande do Sul, Brazil	-29.192	-54.867	49	Q22034884
+São Gonçalo do Amarante	Ceará, Brazil	-3.607	-38.968	49	Q22016568
+San Pedro	Coahuila, Mexico	25.756	-102.984	49	Q2449386
+San Juan de los Lagos	Jalisco, Mexico	21.249	-102.33	49	Q1709669
+São Joaquim da Barra	São Paulo, Brazil	-20.581	-47.855	49	Q22064442
+Sanmu	Chiba, Japan	35.628	140.418	48	Q873528
+Nihammatsu	Kanagawa, Japan	35.373	139.392	48		Samukawa
+Mao	Valverde Province, Dominican Republic	19.549	-71.078	48	Q23765188	Santa Cruz de Mao
+Saipan	Northern Mariana Islands	15.212	145.755	48	Q49755159
+Catu	Bahia, Brazil	-12.353	-38.379	48	Q22047609	Sant'Anna de Catú
+Santa Ana Chiautempan	Tlaxcala, Mexico	19.307	-98.188	48	Q2605356
+Santangpu	Hunan, China	27.406	111.987	48
+Sadasivpet	Telangana, India	17.619	77.953	48	Q2229196	Sadāseopet|Sadashivpet
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	Samagan
+Salina	Kansas, United States	38.84	-97.611	48	Q1650620	Saline|Saliena
+Saonré	Centre, Burkina Faso	12.275	-1.577	48
+São Benedito	Ceará, Brazil	-4.049	-40.865	48		São Benedicto
+San Lorenzo	Corrientes, Argentina	-28.134	-58.767	48~	Q6119201
+San Pedro	Buenos Aires, Argentina	-33.679	-59.666	47	Q54119
+Santana do Ipanema	Alagoas, Brazil	-9.378	-37.245	47	Q22016383	Sant'Anna do Ipanema
+São Francisco de Itabapoana	Rio de Janeiro, Brazil	-21.302	-40.961	47
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Şarki Karahissar
+San Luis Obispo	California, United States	35.283	-120.66	47	Q49012
+São José de Mipibu	Rio Grande do Norte, Brazil	-6.075	-35.238	47	Q22013939	Sao Jose Do Mipibu
+Sawara	Chiba, Japan	35.883	140.5	47	Q1203453
+Santa Ana	Central Luzon, Philippines	15.095	120.767	47	Q55727
+San Marcos	Guatemala	14.964	-91.795	47	Q25175803
+Sanremo	Liguria, Italy	43.817	7.777	47	Q30030141
+Shido	Kagawa, Japan	34.323	134.173	47	Q11490891	Sanuki
+Inashiki	Ibaraki, Japan	35.956	140.324	47	Q838675	sakuragawa-mura
+Santurtzi	Basque Country, Spain	43.328	-3.032	47	Q23992535	Santurce|Santurce-Antiguo
+San Jacinto	California, United States	33.784	-116.959	47	Q985265
+Selu	Maharashtra, India	19.455	76.441	47	Q2718737	Sailu
+Saint-Herblain	Pays de la Loire, France	47.212	-1.651	47	Q273922	Sant-Ervlan
+São Domingos de Rana	Lisbon, Portugal	38.702	-9.341	47	Q33502987
+São Mateus do Sul	Paraná, Brazil	-25.874	-50.383	47	Q22035362	São Matheus
+Sarakhs	Razavi Khorasan, Iran	36.545	61.158	46	Q765536
+Sanjiao	Chongqing, China	29.488	105.868	46	Q36016110
+Santa Cruz do Rio Pardo	São Paulo, Brazil	-22.899	-49.633	46	Q22064464
+Sardasht	West Azerbaijan, Iran	36.155	45.479	46	Q862516
+Sankeshu	Guizhou, China	26.564	108.066	46
+Sadao	Songkhla, Thailand	6.639	100.423	46	Q13025392
+São Lourenço	Minas Gerais, Brazil	-22.116	-45.054	46~	Q22035307
+San Gil	Santander Department, Colombia	6.56	-73.136	46	Q23683839
+Antigua Guatemala	Sacatepéquez, Guatemala	14.556	-90.733	46	Q25181942	Santiago de los Caballeros de Guatemala
+Safonovo	Smolensk Oblast, Russia	55.111	33.237	46	Q193575
+Şafwá	Eastern Province, Saudi Arabia	26.65	49.955	46	Q27234
+San Benedetto del Tronto	The Marches, Italy	42.957	13.877	46
+Santa Bárbara	Barinas, Venezuela	7.813	-71.178	46	Q3472573
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	ফারুকনগর|ફારુકનગર|ଫାରୁକନଗର
+São Bento	Maranhão, Brazil	-2.696	-44.821	46	Q22016481	São Benito dos Perizes
+Sarpol-e Zahab	Kermanshah Province, Iran	34.461	45.863	45	Q765582	Sar-e Pol-e Z̄ahāb|Sar-ī-Pūl Zūhāb|Sarpol|Sarī-Pūl
+Santo Domingo	Villa Clara Province, Cuba	22.587	-80.243	45	Q23789256
+San Giorgio a Cremano	Campania, Italy	40.833	14.342	45	Q30029915
+Santiago	Veraguas Province, Panama	8.1	-80.983	45	Q685509
+Salcedo	Hermanas Mirabal, Dominican Republic	19.378	-70.417	45	Q23762393
+Goianira	Goiás, Brazil	-16.496	-49.426	45	Q22041940	São Geraldo
+Saint Louis Park	Minnesota, United States	44.948	-93.348	45	Q988741
+San Isidro	Buenos Aires, Argentina	-34.47	-58.521	45	Q2164117
+Sarab	East Azerbaijan, Iran	37.941	47.537	45	Q863240
+Sariaya	Calabarzon, Philippines	13.962	121.526	45
+Sayreville	New Jersey, United States	40.459	-74.361	45	Q1013228
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Sain Beise|San Beisa-Urgo|San Beise|San-beyse|Say-Beyse
+Santana do Paraíso	Minas Gerais, Brazil	-19.364	-42.569	45	Q22034829
+Salinópolis	Pará, Brazil	-0.621	-47.354	45	Q22016250
+San Buenaventura	México, Mexico	19.302	-98.863	45	Q20136336
+Salisbury	England, United Kingdom	51.069	-1.796	45	Q160642
+Sakura	Tochigi, Japan	36.721	139.988	45
+São Sebastião do Passé	Bahia, Brazil	-12.512	-38.495	44	Q22032636
+Santo Antônio da Platina	Paraná, Brazil	-23.295	-50.077	44	Q22034971	Santo Antonio da Platino
+São Miguel d'Oeste	Santa Catarina, Brazil	-26.725	-53.518	44		São Miguel do Oeste
+Sonqor	Kermanshah Province, Iran	34.782	47.599	44	Q3964916	Sanghūr
+San Vicente de Tagua Tagua	O'Higgins Region, Chile	-34.439	-71.078	44		San Vicente de Taguatagua
+Sarikei	Sarawak, Malaysia	2.117	111.517	44	Q7424083
+Calulo	Kwanza Sul, Angola	-10.001	14.895	44		Santo Antonio de Callulo
+Sayansk	Irkutsk Oblast, Russia	54.113	102.178	44	Q193586
+Artigas	Uruguay	-30.404	-56.469	44	Q712567	San Eugenio
+San Germán	Holguín Province, Cuba	20.6	-76.135	44~	Q280929
+Salinas	Santa Elena, Ecuador	-2.215	-80.952	44~	Q1026284
+Amontada	Ceará, Brazil	-3.362	-39.832	44	Q22026814	São Bento da Amontada|São Bento d'Amontada
+Beaumont	California, United States	33.929	-116.977	44	Q813431	San Gorgonio
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	Saint Thomas’s Mount
+Great Sankey	England, United Kingdom	53.392	-2.64	44	Q2597228	Sankey
+Salto de Pirapora	São Paulo, Brazil	-23.649	-47.573	44	Q22064474
+Santa Quitéria	Ceará, Brazil	-4.332	-40.157	44	Q22016388
+Santo Antônio de Pádua	Rio de Janeiro, Brazil	-21.539	-42.18	44	Q22034975	Santo Antonio do Padua
+Sagae	Yamagata, Japan	38.373	140.273	44	Q49364937
+Sakété	Plateau, Benin	6.736	2.659	44	Q959156
+São Lourenço do Sul	Rio Grande do Sul, Brazil	-31.365	-51.978	44	Q22067514
+Sabang	Aceh, Indonesia	5.89	95.316	44	Q5787	Sabong
+Samal	Davao Region, Philippines	7.074	125.708	44	Q1020674
+Sainthia	West Bengal, India	23.948	87.68	43	Q740450
+San Bruno	California, United States	37.63	-122.411	43	Q667738
+Sandıklı	Afyonkarahisar Province, Turkey	38.465	30.269	43	Q1012846	Sandykly
+Santo Antônio da Patrulha	Rio Grande do Sul, Brazil	-29.817	-50.52	43		Santa Antonio da Patrulha
+Sant Feliu de Llobregat	Catalonia, Spain	41.383	2.05	43	Q23992325	Sant Feliu|San Feliú de Llobregat
+Sayreville Junction	New Jersey, United States	40.465	-74.33	43	Q21022008
+Salem	Massachusetts, United States	42.52	-70.896	43	Q54140
+Salaberry-de-Valleyfield	Quebec, Canada	45.25	-74.133	43	Q142039
+Santa Maria da Boa Vista	Pernambuco, Brazil	-8.808	-39.826	43	Q22016348	Santa Maria Boa Vista
+San Antonio de los Baños	Artemisa, Cuba	22.889	-82.506	43	Q23789737
+Cacocum	Holguín Province, Cuba	20.737	-76.326	43	Q281104	San Pedro de Cacocum
+Saran	Karaganda, Kazakhstan	49.802	72.832	43	Q1703483
+Santa Helena	Maranhão, Brazil	-2.231	-45.3	42	Q22016308
+Suakin	Red Sea, Sudan	19.106	37.332	42	Q571215	Sawākin
+Armação dos Búzios	Rio de Janeiro, Brazil	-22.747	-41.882	42		Saco de Fora
+Santos Dumont	Minas Gerais, Brazil	-21.457	-43.553	42	Q22065169
+Sangarébougou	Koulikoro, Mali	12.706	-7.903	42
+Paranaíba	Mato Grosso do Sul, Brazil	-19.677	-51.191	42	Q22037281	Sant'Anna do Paranaiba|Santa Ana do Paranaiba|Santana do Paranaíba|Sant'Anna do Paranahyba
+Juventino Rosas	Guanajuato, Mexico	20.643	-100.995	42	Q20207490	Santa Cruz de Juventino Rosas
+Sikandra Rao	Uttar Pradesh, India	27.689	78.38	42	Q2717618	سکندر راؤ
+Santa Elena	Ecuador	-2.227	-80.858	42	Q135864
+Zacatelco	Tlaxcala, Mexico	19.216	-98.24	42	Q2879423	Santa Inés Zacatelco
+Samcheok	Gangwon-do, South Korea	37.441	129.171	42	Q27270559	Sanchoku|Samuchoku|Santyoku|Sansho|Samch’ŏk
+Saint-Eustache	Quebec, Canada	45.565	-73.906	42	Q141505
+San Donà di Piave	Veneto, Italy	45.63	12.568	42	Q30029853
+Tadjenanet	Mila, Algeria	36.121	5.987	42	Q2215457	Saint-Donat
+Santa Rosa	El Oro, Ecuador	-3.456	-79.964	42	Q7419863
+Sali	Thies, Senegal	14.441	-17.019	42	Q2654892	Saly
+Saint-Priest	Auvergne-Rhône-Alpes, France	45.697	4.944	42	Q331083
+Santa Maria de Jetibá	Espírito Santo, Brazil	-20.027	-40.743	42
+San Vicente	San Vicente Department, El Salvador	13.641	-88.785	42	Q1094372	San Vincente
+Salima	Central Region, Malawi	-13.78	34.459	41	Q979028
+Shahin Dezh	West Azerbaijan, Iran	36.679	46.567	41	Q862551	Sahin Dazh|Sāīn Kaleh|Şā’īn Dezh|Şā’īn Qal‘eh
+Xinglong	Chongqing, China	30.657	109.446	41		Sanjiaoba
+Salon-de-Provence	Provence-Alpes-Côte d'Azur, France	43.642	5.095	41
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Şamxor
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286
+São Fidélis	Rio de Janeiro, Brazil	-21.646	-41.747	41	Q22035113
+San Pedro	Matamoros, Coahuila, Mexico	25.433	-103.217	41	Q27780207
+Santo António dos Olivais	Coimbra, Portugal	40.218	-8.405	41	Q367493
+Saint-Germain-en-Laye	Île-de-France, France	48.896	2.09	41	Q60847808	Saint-Germain
+Or Yehuda	Tel Aviv, Israel	32.029	34.853	41	Q950347	Sāqiya|Saqiyyah
+Sengkurong	Brunei-Muara, Brunei	4.883	114.833	41		Sangkurong
+São Gotardo	Minas Gerais, Brazil	-19.311	-46.049	41	Q22035167	São Gothardo
+Sakhipur	Dhaka Division, Bangladesh	24.32	90.169	41	Q21745886
+Samal	Central Luzon, Philippines	14.768	120.543	41	Q54465
+Uruaçu	Goiás, Brazil	-14.525	-49.141	41	Q22030739	Sant'Anna
+Ouled Moussa	Boumerdes, Algeria	36.684	3.367	41	Q3055250	Saint-Pierre-Saint-Paul
+Savelugu	Northern, Ghana	9.624	-0.827	41	Q2228059	Saveluga
+Santa Rita do Sapucaí	Minas Gerais, Brazil	-22.252	-45.703	41	Q22065179	Santa Rita do Sapucahy
+Savanur	Karnataka, India	14.973	75.337	41	Q1026882
+San Gabriel	California, United States	34.096	-118.106	40	Q953437
+Paris 06 Luxembourg	Île-de-France, France	48.849	2.33	40	Q245546	Saint-Sulpice
+Almenara	Minas Gerais, Brazil	-16.184	-40.694	40	Q22050199	São João de Vigia
+Sabalgarh	Madhya Pradesh, India	26.249	77.408	40	Q2548310
+Autazes	Amazonas, Brazil	-3.58	-59.131	40	Q22027139	Sao Longuilho
+Warren	Ohio, United States	41.238	-80.818	40	Q862733	Salt Lick Town|Saltlick Town
+Sahab	Amman, Jordan	31.87	36.005	40	Q1020853
+Santa Rosalía de Camargo	Chihuahua, Mexico	27.679	-105.172	40	Q2528602	Santa Rosalía
+San Javier	Maule Region, Chile	-35.595	-71.729	40	Q187831
+Salinas	Minas Gerais, Brazil	-16.17	-42.29	40~	Q22034521
+Vargem Grande do Sul	São Paulo, Brazil	-21.832	-46.894	40	Q22030838	Santa Ana do Vargem Grande
+São Paulo de Olivença	Amazonas, Brazil	-3.378	-68.873	40	Q22051154
+San Juan del Cesar	La Guajira Department, Colombia	10.771	-73.003	40	Q23683938	San Juan de César
+Sasayama	Hyogo, Japan	35.067	135.217	40
+San Pedro Sacatepéquez	San Marcos, Guatemala	14.968	-91.762	40	Q25175856	San Pedra
+Choa Saidan Shah	Punjab, Pakistan	32.72	72.986	40	Q3311334	Saiyidān Shāh|Saidān Shāh
+Sathupalli	Telangana, India	17.25	80.869	40	Q3430148	Sathupalle|Sathupally
+Sama	Asturias, Spain	43.296	-5.684	40	Q3775049
+San Andrés Cholula	Puebla, Mexico	19.051	-98.295	40	Q6959881
+Kord Kuy	Golestan, Iran	36.793	54.112	40		كُرد كو
+Sanjiang	Chongqing, China	28.945	106.711	40		San-chiang|San-ch’i-ch’ang|San-hsi-ch’ang
+Santa Maria da Vitória	Bahia, Brazil	-13.388	-44.199	40	Q22034764
+Samalkha	Haryana, India	29.236	77.013	40	Q2557930
+Savigny-sur-Orge	Île-de-France, France	48.677	2.348	40	Q243956	Savigny
+Sanok	Subcarpathia, Poland	49.556	22.206	40	Q201729
+Umán	Yucatán, Mexico	20.881	-89.748	40	Q3548253	San Antonio Tedzidz
+San Clemente	Maule Region, Chile	-35.538	-71.487	40	Q23660250
+São Gonçalo dos Campos	Bahia, Brazil	-12.434	-38.951	40	Q22035166
+Sabaneta	Barinas, Venezuela	8.752	-69.934	39	Q728412
+San Fernando de Henares	Madrid, Spain	40.424	-3.533	39	Q23992326
+San Pascual	Calabarzon, Philippines	13.81	121.022	39
+San Martín	Cuscatlan, El Salvador	13.783	-88.917	39	Q31943460
+Saint-Ouen	Île-de-France, France	48.907	2.333	39	Q208889
+Soanierana Ivongo	Analanjirofo, Madagascar	-16.917	49.583	39	Q2387366	Saanierana
+San José del Castillo	Jalisco, Mexico	20.512	-103.237	39	Q15274845
+Saña	Lambayeque, Peru	-6.919	-79.582	39	Q6171043
+Sakuragawa	Ibaraki, Japan	36.251	140.116	39	Q990350
+Araioses	Maranhão, Brazil	-2.89	-41.903	39	Q22026960	São Bernardo do Parnaíba
+São Raimundo Nonato	Piauí, Brazil	-9.015	-42.699	39	Q22014020	Sao Raymundo Nonato
+Aliamanu / Salt Lakes / Foster Village	Hawaii, United States	21.36	-157.918	39		Salt Lake
+São Mateus do Maranhão	Maranhão, Brazil	-4.042	-44.475	39	Q22013967
+Sagauli	Bihar, India	26.764	84.743	39	Q7399079	Sagowlee|Saghauli|Saganli
+Saint-Joseph	Reunion	-21.378	55.617	39~
+Sanawad	Madhya Pradesh, India	22.174	76.07	39	Q2465668	Sanavad
+São Francisco do Conde	Bahia, Brazil	-12.627	-38.68	39	Q22035151
+São João da Barra	Rio de Janeiro, Brazil	-21.64	-41.051	39	Q22035246	São Joao De Barra
+Sankt Ingbert	Saarland, Germany	49.277	7.117	39	Q32278322
+Safed	Northern, Israel	32.965	35.496	39	Q188336	Safad
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932
+San Antonio	Province of Zambales, Central Luzon, Philippines	14.947	120.087	39	Q56581
+São João Batista	Santa Catarina, Brazil	-27.276	-48.849	39	Q22035245	São João Baptista
+Santo Ovídio	Porto, Portugal	41.114	-8.602	39		Santo Oviedo
+Santa Helena de Goiás	Goiás, Brazil	-17.814	-50.597	38	Q22034715
+Saarlouis	Saarland, Germany	49.314	6.752	38
+São Pedro	São Paulo, Brazil	-22.549	-47.914	38	Q22035409
+San Vicente	Departamento de San Pedro, Misiones, Argentina	-26.617	-54.133	38	Q3115657
+Savalou	Collines, Benin	7.928	1.976	38	Q21788741	Savalu
+Saronno	Lombardy, Italy	45.625	9.035	38	Q30030428
+Saint-Chamond	Auvergne-Rhône-Alpes, France	45.476	4.513	38
+San José de los Cerrillos	Salta, Argentina	-24.897	-65.484	38	Q1055688
+Yŏnsa-ŭp	North Hamgyong, North Korea	41.908	129.011	38		Sajip’yŏng|Saji-dong|Sajiryŏng
+Santa Rosa de Osos	Antioquia, Colombia	6.647	-75.46	38	Q23683100
+Sint-Truiden	Flanders, Belgium	50.817	5.186	38	Q15281225	Saint-Trond
+Santaluz	Bahia, Brazil	-11.256	-39.375	38	Q22034732	Santa Luiza
+Sathyamangalam	Tamil Nadu, India	11.505	77.238	38	Q242563
+Saray	Abşeron, Azerbaijan	40.533	49.717	38	Q4120861	Sarai
+Mango	Savanes, Togo	10.359	0.471	38	Q1392195	Sanssané-Mango|Sansane-Mangu|Sansanné-Mango
+San Antonio de Padua	Buenos Aires, Argentina	-34.663	-58.698	38	Q1017367
+Saint-Raphaël	Nord, Haiti	19.439	-72.199	38	Q26225154
+Narón	Galicia, Spain	43.502	-8.191	38	Q23993972	San Julian de Naron|San Julian
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428
+Severna Park	Maryland, United States	39.07	-76.545	38	Q755102	Saverna Park
+St Albans	Victoria, Australia	-37.745	144.8	38	Q474528	Saint Albans
+Sarangpur	Madhya Pradesh, India	23.567	76.473	37	Q2548329
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	Sandūr
+Santa Cruz	Rio Grande do Norte, Brazil	-6.229	-36.023	37~	Q22061586
+São Manuel	São Paulo, Brazil	-22.731	-48.571	37	Q22064435	São Manoel do Paraizo
+Santos Lugares	Buenos Aires, Argentina	-34.603	-58.541	37	Q2606380
+Salvatierra	Guanajuato, Mexico	20.216	-100.882	37	Q2447267	Salvatiera
+San Pablo	Bolívar, Colombia	10.052	-75.268	37	Q23682938
+São Caitano	Pernambuco, Brazil	-8.326	-36.143	37		São-Caetano|São Caetano da Raposa
+Sam Phran	Nakhon Pathom, Thailand	13.727	100.215	37	Q13025385
+Santa Rita	Maranhão, Brazil	-3.139	-44.325	37~
+Saint-Benoît	Reunion	-21.038	55.715	37
+Beşikdüzü	Trabzon, Turkey	41.052	39.233	37	Q1948440	Şarlı
+Sassuolo	Emilia-Romagna, Italy	44.543	10.785	37	Q30030446
+Golbahar	Razavi Khorasan, Iran	36.57	59.19	37	Q29396461	Sāyebān Golī
+Santa Teresa	México, Mexico	19.845	-99.233	37	Q20132198
+Sarzedo	Minas Gerais, Brazil	-20.035	-44.145	37	Q22032747
+Santiago	Nuevo León, Mexico	25.426	-100.154	37	Q3241435
+San Jerónimo Cuatro Vientos	México, Mexico	19.293	-98.842	37	Q20240116
+Sant Adrià de Besòs	Catalonia, Spain	41.431	2.219	37		Sant Adrià|San Adrián de Besós
+Kaarina	Southwest Finland, Finland	60.407	22.369	37		Saint Karin|Sankt Karins
+San Juan	Texas, United States	26.189	-98.155	37~	Q581862
+Salyan	Azerbaijan	39.596	48.985	37	Q1017678	Salian
+Sarankhola	Khulna Division, Bangladesh	22.31	89.791	36	Q4408333
+San Juan Capistrano	California, United States	33.502	-117.663	36	Q923780
+Estahban	Fars, Iran	29.127	54.042	36	Q888711	Savānāt
+Luhuan	Saint Francis Xavier, Macao	22.118	113.552	36	Q135907986	São Francisco Xavier
+Saint Charles	Maryland, United States	38.603	-76.939	36	Q755927
+Sakaiminato	Tottori, Japan	35.538	133.231	36	Q496431	Sakae
+Sadabad	Uttar Pradesh, India	27.438	78.038	36	Q2543436
+Issaquah	Washington, United States	47.53	-122.033	36	Q40251	Squowh|Squawk|Squak
+Ramsar	Mazandaran, Iran	36.918	50.648	36	Q951051	Sakht Sar
+San Jose de Mayo	San José Department, Uruguay	-34.339	-56.713	36	Q983435
+Sanmiao	Chongqing, China	30.238	106.127	36	Q10866009
+Santa Teresa	Rio de Janeiro, Brazil	-22.918	-43.188	36	Q980992
+Sanare	Lara, Venezuela	9.752	-69.652	36	Q1023631
+Sai Kung	Hong Kong	22.383	114.267	36	Q1753151
+San Jose	Bicol Region, Philippines	13.35	123.55	36~	Q31504892
+Saddat al Hindiyah	Babil, Iraq	32.716	44.279	36	Q4404528
+Eirunepé	Amazonas, Brazil	-6.66	-69.874	36	Q22054047	São Felippe|São Phelippe
+Saint-Martin-d'Hères	Auvergne-Rhône-Alpes, France	45.179	5.763	36
+Şaḩneh	Kermanshah Province, Iran	34.481	47.691	36	Q889731	Sahna
+Sanjiao	Chongqing, China	29.05	106.736	35	Q31852887	San-chiao|San-chiao-chen
+Santa Ana	Táchira, Venezuela	7.643	-72.276	35	Q3472567
+San Martín Azcatepec	México, Mexico	19.687	-98.973	35	Q20293310
+Safranbolu	Karabük Province, Turkey	41.251	32.694	35	Q192501
+Santiago de las Vegas	Havana, Cuba	22.97	-82.387	35	Q1747267
+Saint Cloud	Florida, United States	28.249	-81.281	35	Q928701
+San Pablo Autopan	México, Mexico	19.357	-99.657	35	Q6119502
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Samut Songkram|Samudh Sŏnggrām
+Sabanagrande	Atlántico, Colombia	10.791	-74.761	35	Q23683609
+Gero	Gifu, Japan	35.8	137.233	35	Q819639	下呂市|下呂
+Niquelândia	Goiás, Brazil	-14.474	-48.46	35	Q22038506	São José do Tocantins|Sao Jose De Tocantins
+Shahabad	Rampur, Uttar Pradesh, India	28.567	79.01	35	Q3958993	Sāhābād
+Yepocapa	Chimaltenango, Guatemala	14.502	-90.954	35	Q25173824	San Pedro Yepocapa
+San Pedro Alcántara	Andalusia, Spain	36.488	-4.991	35	Q992775	San Pedro de Alcántara
+Saint-Raphaël	Provence-Alpes-Côte d'Azur, France	43.423	6.774	35		Saint Raphell
+Santa Cruz	O'Higgins Region, Chile	-34.639	-71.366	35~	Q23660178
+Saint-Leu	Reunion	-21.171	55.288	35
+San Isidro	San José, Costa Rica	9.367	-83.697	35	Q2518620
+Sabana de Mendoza	Trujillo, Venezuela	9.435	-70.775	35	Q16511153
+Saïoua	Sassandra-Marahoue, Ivory Coast	6.485	-6.278	35	Q3474869	Saouia
+São José do Belmonte	Pernambuco, Brazil	-7.861	-38.76	35	Q22013941
+Sinop	Turkey	42.027	35.163	35	Q599416	Sanub
+Santa Fé do Sul	São Paulo, Brazil	-20.211	-50.926	35	Q22064462
+Safidon	Haryana, India	29.406	76.67	35	Q2557947
+Sankeshwar	Karnataka, India	16.256	74.482	35	Q721843	Sankeshvar
+Boca do Acre	Amazonas, Brazil	-8.752	-67.398	35	Q22055933	Santa Maria da Bôca do Acre
+San Dimas	California, United States	34.107	-117.807	35	Q923845
+Salgótarján	Nógrád, Hungary	48.099	19.803	35	Q189769	Salgó
+San Miguel Topilejo	Mexico City, Mexico	19.203	-99.142	35	Q16937303
+San Jose de Metan	Salta, Argentina	-25.497	-64.971	35
+Santa Cruz del Sur	Camagüey, Cuba	20.715	-77.996	35	Q643313
+Satun	Thailand	6.623	100.067	35	Q1365666	Satul
+Sassandra	Bas-Sassandra, Ivory Coast	4.954	-6.085	34	Q586448
+San Vicente	San José, Costa Rica	9.962	-84.049	34	Q23734992
+San Vicente de Moravia	San José, Costa Rica	9.962	-84.049	34	Q3211297
+Elmina	Central, Ghana	5.085	-1.351	34	Q968662	Saint George Del Mina
+São Domingos do Maranhão	Maranhão, Brazil	-5.576	-44.385	34	Q22016525
+São Joaquim de Bicas	Minas Gerais, Brazil	-20.049	-44.274	34	Q22035257
+Sainte-Marie	Reunion	-20.897	55.551	34
+Afurada de Baixo	Porto, Portugal	41.144	-8.646	34		São Pedro da Afurada
+Same	Kilimanjaro, Tanzania	-4.067	37.733	34	Q6120947
+Sangole	Maharashtra, India	17.439	75.194	34	Q2544948	Sāngola
+Saqultah	Sohag, Egypt	26.658	31.671	34	Q4166068	Saqulta|Saqulta and el ‘Arab
+São Desidério	Bahia, Brazil	-12.363	-44.973	34	Q22035046
+San Nicolas	Ilocos, Philippines	18.172	120.595	34
+Saraqib	Idlib, Syria	35.864	36.806	34	Q1895761	Saraquib|Sarakeb|Sarâqeb
+San Antero	Córdoba, Colombia	9.374	-75.759	34	Q23683743
+São Luís de Montes Belos	Goiás, Brazil	-16.525	-50.372	34	Q22035339
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Sambor
+San Juan Nepomuceno	Bolívar, Colombia	9.952	-75.082	34	Q23683942
+Remedios	Villa Clara Province, Cuba	22.495	-79.545	34	Q23790162	San Juan de los Remedios
+Salto	Buenos Aires, Argentina	-34.292	-60.255	34	Q1025531
+Salisbury	North Carolina, United States	35.671	-80.474	34	Q2028813
+Matões	Maranhão, Brazil	-5.519	-43.199	34		São Jose dos Matões|Sao José Dos Mattoes
+Sabá	Colón Department, Honduras	15.467	-86.25	34~	Q25269051
+Gurupá	Pará, Brazil	-1.405	-51.64	34	Q22020839	Santo Antonio De Gurupa
+San Isidro	México, Mexico	19.34	-98.951	34	Q27823218
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	Sahrin|Saknīn
+Sainte-Geneviève-des-Bois	Île-de-France, France	48.647	2.32	34		Sainte-Geneviève
+Sant'Antimo	Campania, Italy	40.942	14.235	34	Q30030335
+San Luis	Central Luzon, Philippines	15.04	120.788	33~	Q55724
+La Sebala du Mornag	Ben Arous Governorate, Tunisia	36.679	10.292	33	Q1153888	Sabālat Murnāq
+San Sebastián de Mariquita	Tolima Department, Colombia	5.199	-74.893	33	Q23686108
+Santiago Atitlán	Sololá, Guatemala	14.638	-91.229	33	Q25174888
+São Luiz Gonzaga	Rio Grande do Sul, Brazil	-28.408	-54.961	33	Q22035340	São Luiz
+Calpulalpan	Tlaxcala, Mexico	19.589	-98.57	33	Q1997497	San Antonio Calpulápam
+Salaya	Gujarat, India	22.31	69.604	33	Q2734222
+Saumur	Pays de la Loire, France	47.259	-0.078	33	Q193821
+Araguatins	Tocantins, Brazil	-5.651	-48.111	33		São Vicente do Araguaya
+Sao Lazaro	Guangdong, China	22.2	113.549	33~
+Ciudad Sabinas Hidalgo	Nuevo León, Mexico	26.502	-100.181	33	Q2391830	Sabinas Hidalgo
+San Onofre	Sucre Department, Colombia	9.736	-75.526	33	Q23682936
+San Kamphaeng	Chiang Mai, Thailand	18.745	99.12	33	Q13025277	Sankambhēng
+Imbituva	Paraná, Brazil	-25.23	-50.604	33	Q22042442	Santo Antonio de Imbituva
+Srvanampatti	Tamil Nadu, India	11.076	77.004	33		Saravanampatti
+Salisbury	Maryland, United States	38.361	-75.599	33	Q755566	Salsbury
+Sakumona	Greater Accra, Ghana	5.621	-0.052	33	Q15045730	Sakumono Estates
+Sanchore	Rajasthan, India	24.754	71.773	33	Q2566539	Sānchor
+Gdyel	Oran, Algeria	35.781	-0.426	33		Saint-Cloud-d’Algérie
+Şarkîkaraağaç	Isparta, Turkey	38.079	31.366	33	Q388528
+São Sebastião	Alagoas, Brazil	-9.934	-36.554	33	Q22014028	Salomé
+Santana do Acaraú	Ceará, Brazil	-3.461	-40.212	33	Q22016381	Sant'Anna
+Sélibaby	Guidimaka, Mauritania	15.158	-12.184	33	Q1010137	Saylibābī
+Saoner	Maharashtra, India	21.385	78.922	32	Q2544743
+Safadasht	Tehran, Iran	35.692	50.848	32
+Santa Rosa Beach	Florida, United States	30.396	-86.229	32	Q7419873
+Santana do Araguaia	Pará, Brazil	-9.335	-50.35	32
+Kazincbarcika	Borsod-Abaúj-Zemplén, Hungary	48.25	20.633	32	Q214942	Sajókazinc
+Saknepalli	Telangana, India	18.929	79.457	32
+Saybag	Xinjiang, China	37.15	79.658	32		Saybaƣ|Sayibage
+São Gabriel da Palha	Espírito Santo, Brazil	-19.018	-40.537	32
+São Bento	Paraíba, Brazil	-6.283	-37.75	32	Q22016482
+San Narciso	Central Luzon, Philippines	15.014	120.08	32	Q56647	San Narcisco
+Zaqatala	Azerbaijan	41.632	46.645	32	Q147548	Sakataly
+São Domingos do Capim	Pará, Brazil	-1.674	-47.771	32		São Domingos da Bôa Vista
+Żywiec	Silesia, Poland	49.685	19.192	32	Q373059	Saybusch
+San Pawl il-Bahar	Malta	35.951	14.416	32	Q54556713	Saint Paul's Bay|San Paul Amere|San Paul à Mare|San Pawl il-Baħar
+São Miguel Arcanjo	São Paulo, Brazil	-23.878	-47.997	32	Q22064434	São Miguel Archanjo
+Sant Joan Despí	Catalonia, Spain	41.367	2.057	32	Q23992365
+Djidiouia	Relizane, Algeria	35.93	0.829	32	Q3032949	Saint-Aimé
+San Isidro	Catamarca, Argentina	-28.458	-65.725	32	Q2287613
+Saint-Dizier	Grand Est, France	48.638	4.949	32	Q208310
+Santo Antônio do Tauá	Pará, Brazil	-1.152	-48.129	32	Q22016471	Santo Antônio de Tauá
+Watertown	Massachusetts, United States	42.371	-71.183	32	Q54172	Saltonstall Plantation
+Saḩar	Sanaa Governorate, Yemen	15.316	44.309	32	Q20306887
+Sadpalli	Telangana, India	17.21	80.836	32		Sathupalle
+Sattur	Tamil Nadu, India	9.356	77.925	32	Q2229604
+Saswad	Maharashtra, India	18.344	74.031	32	Q2544796	Sāsvad
+Santa Rita	Zulia, Venezuela	10.536	-71.511	32~	Q976847
+São Luís do Quitunde	Alagoas, Brazil	-9.318	-35.561	32	Q22013960	São Luiz de Quitunde|São Luiz do Quitunde
+Santa Pola	Valencia, Spain	38.192	-0.566	32	Q23979215
+Santa Maria Capua Vetere	Campania, Italy	41.082	14.253	32	Q30030258
+San Carlos de Bolivar	Buenos Aires, Argentina	-36.231	-61.116	32	Q1884316
+Salqin	Idlib, Syria	36.139	36.452	32	Q1498128	Salkîne
+San Lorenzo	Salta, Argentina	-24.736	-65.487	32~	Q1981480
+Naugatuck	Connecticut, United States	41.486	-73.051	32	Q753957	Salem Bridge
+San Luis	Arizona, United States	32.487	-114.782	32~	Q80018
+San Carlos	Ñuble, Chile	-36.425	-71.958	32	Q6118518
+Sapezal	Mato Grosso, Brazil	-13.542	-58.82	31
+Samjiyŏn-ŭp	Yanggang-do, North Korea	41.804	128.319	31	Q700618	Samjiyŏn
+Parambu	Ceará, Brazil	-6.211	-40.694	31	Q22017098	São Pedro da Cachoeirinha
+Savé	Collines, Benin	8.034	2.487	31	Q21788742
+San Javier	Murcia, Spain	37.806	-0.837	31	Q23980294
+San José	Alajuela Province, Costa Rica	10.952	-85.136	31~	Q3947406
+Pindaré-Mirim	Maranhão, Brazil	-3.608	-45.343	31	Q22015476	São Pedro de Alcantara
+Santa Eulària des Riu	Balearic Islands, Spain	38.985	1.534	31	Q24009589	Santa Eulalia del Río|Santa Eulària del Riu
+San José Guadalupe Otzacatipan	México, Mexico	19.345	-99.592	31	Q20240140
+Savonlinna	South Savo, Finland	61.87	28.88	31	Q97205204
+Sarahs	Ahal, Turkmenistan	36.524	61.215	31	Q2588491	Saragt
+Sakai-nakajima	Gunma, Japan	36.267	139.25	31	Q49366732
+Sasaguri	Fukuoka, Japan	33.616	130.551	31	Q1206130
+Saint-Georges	Quebec, Canada	46.114	-70.665	31~	Q143227
+Barbera Del Valles	Catalonia, Spain	41.516	2.125	31	Q23993262	Santa María de Barberà
+San Giuliano Milanese	Lombardy, Italy	45.394	9.291	31	Q30029965	San Giuliano
+São José do Egito	Pernambuco, Brazil	-7.479	-37.274	31	Q22013943	São José das Queimadas|São José da Ingàzeira|São José do Egypto
+San al Hajar al Qibliyah	Sharqia, Egypt	30.975	31.872	31	Q210598	Ṣân el-Ḥagar|Ṣân el-Ḥagar el-Qiblîya|Şān al Ḩajar|Ṣān al-Ḥajar al-Qibliyyah
+Saratoga	California, United States	37.264	-122.023	31	Q927163
+Mompós	Bolívar, Colombia	9.242	-74.427	31		Santa Cruz de Mompox|Santa Cruz de Mompós
+San Andrés del Rabanedo	Castille and León, Spain	42.612	-5.617	31	Q24013119	San Andrés de Rabanedo
+Saint Neots	England, United Kingdom	52.217	-0.267	31	Q1018225
+San Luis de Sincé	Sucre Department, Colombia	9.244	-75.147	31	Q23730820
+San Benito	Petén, Guatemala	16.917	-89.919	31	Q25175705
+Suran	Hama, Syria	35.292	36.748	31	Q7645373	Şawrān
+Salt	Catalonia, Spain	41.975	2.793	31	Q23993226
+Sabirabad	Azerbaijan	40.009	48.477	31	Q2148635
+São José da Tapera	Alagoas, Brazil	-9.558	-37.381	31	Q22013938
+Santa Paula	California, United States	34.354	-119.059	31	Q985348
+San Pedro de Urabá	Antioquia, Colombia	8.275	-76.376	31	Q23730178
+Sahnaya	Rif-dimashq, Syria	33.425	36.226	31	Q7399701	Sahnaiya
+Sandaoling Lutiankuang Wuqi Nongchang	Xinjiang, China	43.015	92.883	31
+Sam Sen Nai	Bangkok, Thailand	13.777	100.551	30
+Santa Bárbara	Minas Gerais, Brazil	-19.959	-43.415	30
+San Pablo	California, United States	37.962	-122.346	30	Q983863
+Savage	Minnesota, United States	44.779	-93.336	30	Q2045683
+Saladillo	Buenos Aires, Argentina	-35.639	-59.779	30
+Sarkhej	Gujarat, India	22.983	72.502	30	Q3107283
+Kifri	Diyala, Iraq	34.69	44.961	30	Q2626532	Salāhīya|Salahiyeh|Sallahiya|Sallahiyah|Salahie
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Sajóvárkony
+San Carlos	California, United States	37.507	-122.261	30	Q383234
+Săcele	Brașov County, Romania	45.617	25.711	30	Q16898142
+Sasovo	Ryazan Oblast, Russia	54.354	41.92	30	Q193557	Sasowo
+San Rafael del Sur	Managua Department, Nicaragua	11.849	-86.438	30	Q131561439
+Kfar Yona	Central, Israel	32.315	34.936	30	Q2640074
+San Paolo	Apulia, Italy	41.125	16.793	30	Q3947760
+Santa Elena de Uairén	Bolívar, Venezuela	4.602	-61.11	30	Q2568748	Santa Elena de Guairén
+San Miguel Ajusco	Mexico City, Mexico	19.222	-99.202	30
+Mathba	Barisal Division, Bangladesh	22.286	89.959	30	Q4285105	Sankibhanga
+Saint-Médard-en-Jalles	New Aquitaine, France	44.895	-0.718	30	Q238434	Saint-Médard
+Sardrud	East Azerbaijan, Iran	38.026	46.148	30	Q2407286	Sardārūd|Sardari|Sard Rood
+Sanana	North Maluku, Indonesia	-2.059	125.978	30	Q1357603
+Armavir	Armenia	40.156	44.039	30	Q15771	Sardar-Abad|Sardarapat
+Port Chester	New York, United States	41.002	-73.666	30	Q2037513	Saw Pit|Saw Pitts|Saw Log Swamp|Sawpits
+Pinotepa Nacional	Oaxaca, Mexico	16.34	-98.053	30	Q2074180	Santiago Pinotepa Nacional
+São Gabriel do Oeste	Mato Grosso do Sul, Brazil	-19.395	-54.566	30
+Salem	New Hampshire, United States	42.788	-71.201	30	Q1013102
+Saint-Laurent-du-Var	Provence-Alpes-Côte d'Azur, France	43.673	7.19	30	Q217755	Sant Laurenç de Var
+Saintes	New Aquitaine, France	45.747	-0.635	30	Q191126
+Santa Vitória do Palmar	Rio Grande do Sul, Brazil	-33.519	-53.368	29	Q22034883	Santa Victoria|Santa Victoria do Palmar
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	Sankari
+Sagwara	Rajasthan, India	23.68	74.02	29	Q2718968
+Santarém	Portugal	39.234	-8.686	29	Q863744
+Santa Isabel	Baja California, Mexico	32.631	-115.57	29~	Q2514296
+Saint-Leu	Bourgogne-Franche-Comté, France	46.731	4.501	29	Q49365845
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	Sabzavār|Sabzawar
+Saito	Miyazaki, Japan	32.082	131.4	29
+San Roque	Andalusia, Spain	36.21	-5.385	29	Q23980419
+Saint-Sébastien-sur-Loire	Pays de la Loire, France	47.208	-1.503	29	Q337636	Saint-Sébastien|Sant-Sebastian-an-Enk
+Santiago Sacatepéquez	Sacatepéquez, Guatemala	14.635	-90.677	29	Q25174890
+San Vicente	Departamento de Guaraní, Misiones, Argentina	-26.996	-54.477	29
+Tequila	Jalisco, Mexico	20.882	-103.836	29	Q847764	Santiago de Tequila
+São João dos Inhamuns	Ceará, Brazil	-6	-40.283	29	Q22014537
+Santa Cruz Cabrália	Bahia, Brazil	-16.278	-39.025	29	Q22034706	Santa Cruz de Cabrália
+San Fernando	Tamaulipas, Mexico	24.847	-98.149	29~	Q745811
+San Sebastián	Retalhuleu, Guatemala	14.562	-91.649	29~	Q25175870
+Sanford	North Carolina, United States	35.48	-79.18	29	Q2022913
+San Simon	Central Luzon, Philippines	15	120.781	29	Q55725
+Tocache	San Martín Department, Peru	-8.188	-76.52	29	Q3344048	San Juan de Tocache
+Sainte-Julie	Quebec, Canada	45.583	-73.332	29	Q142156
+Santa Clara	Kwanza Sul, Angola	-10.192	15.434	29
+Saint-Étienne-du-Rouvray	Normandy, France	49.378	1.105	29	Q1058186
+Sarny	Rivne Oblast, Ukraine	51.339	26.607	29	Q997512	Sarnv
+Santa Cruz das Palmeiras	São Paulo, Brazil	-21.827	-47.249	29	Q22064465
+Saint-Cloud	Île-de-France, France	48.846	2.203	29	Q189153
+Sarno	Campania, Italy	40.807	14.622	29	Q30030424
+San Miguel	San José, Costa Rica	9.871	-84.061	29	Q3947697
+La Salud	Mayabeque, Cuba	22.874	-82.42	29	Q23794891	Salud
+Sabaa Aiyoun	Fes-Meknes, Morocco	33.903	-5.369	29
+Santo Tomás	Atlántico, Colombia	10.758	-74.755	29	Q23682533
+Santo Antônio do Sudoeste	Paraná, Brazil	-26.074	-53.725	29	Q22034979
+Sanqu	Chongqing, China	29.642	105.622	29	Q10867135	San-ch’ü-chen
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	Sara Kaeo|Sa Keo
+San Felipe	Guanajuato, Mexico	21.479	-101.216	28	Q2651377
+Sant Pere de Ribes	Catalonia, Spain	41.26	1.774	28	Q23992442	San Pedro de Ribas
+San Donato Milanese	Lombardy, Italy	45.41	9.268	28	Q30029861
+Saky	Crimea, Ukraine	45.134	33.6	28	Q161970
+Zaventem	Flanders, Belgium	50.884	4.473	28	Q31596381	Saventhem
+Sachin	Gujarat, India	21.087	72.882	28	Q2774361	Sachīr|Sachim
+Saalfeld	Thuringia, Germany	50.648	11.365	28	Q32273521
+Santa Maria	Ilocos, Philippines	16.952	120.445	28	Q31511531
+Sahavato	Vatovavy Region, Madagascar	-20.6	48.333	28	Q3461530
+Saint Helier	St Helier, Jersey	49.188	-2.105	28	Q147738
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	Kfar Kassem
+San Francisco Acuautla	México, Mexico	19.347	-98.856	28	Q6118756
+Sanctorum	Puebla, Mexico	19.099	-98.254	28	Q20231908	Sanctorium
+Sant Vicenç dels Horts	Catalonia, Spain	41.393	2.007	28	Q23992544
+Sabana de Torres	Santander Department, Colombia	7.391	-73.496	28	Q23730951
+Giannitsá	Central Macedonia, Greece	40.792	22.407	28	Q929022	Γιαννιτσά
+Safita	Tartus, Syria	34.821	36.118	28	Q1002557	Satita
+Saratoga Springs	New York, United States	43.083	-73.785	28	Q1144357	Salatogi|Saratoga Spgs
+Santa Rosa de Copán	Copán Department, Honduras	14.774	-88.776	28	Q25269024	Santa Rosa Copán
+São José do Norte	Rio Grande do Sul, Brazil	-32.015	-52.042	28
+Samungli	Balochistan, Pakistan	30.244	66.918	28
+Mutum	Minas Gerais, Brazil	-19.8	-41.438	28	Q22038395	São Manoel do Mutum|Sao Manoel du Mutum|Sao Manuel do Mutum
+Contla	Tlaxcala, Mexico	19.329	-98.166	28	Q5165559	San Bernardino Contla
+São Miguel do Iguaçu	Paraná, Brazil	-25.348	-54.238	28	Q22035381
+Pombos	Pernambuco, Brazil	-8.141	-35.396	28	Q22015672	São João dos Pombos
+Sankrail	West Bengal, India	22.55	88.225	28	Q26780570
+San Pedro	San José, Costa Rica	9.928	-84.051	27	Q1815110
+San Carlos	Maldonado, Uruguay	-34.791	-54.918	27	Q374670
+Xiaodu	Chongqing, China	29.962	105.887	27	Q10959550	Sanhuichang
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577
+San Rafael Abajo	San José, Costa Rica	9.831	-84.29	27	Q3947880
+Jardim	Ceará, Brazil	-7.582	-39.283	27		Santo Antônio do Jardim
+Sadri	Rajasthan, India	25.186	73.453	27	Q2551307
+Santa Rita de Cássia	Bahia, Brazil	-11.009	-44.519	27		Santa Rita do Rio Prêto|Santa Rita Tatuí
+Santiago de Tolú	Sucre Department, Colombia	9.524	-75.581	27	Q23730819
+Saint-Josse-ten-Noode	Brussels Capital, Belgium	50.854	4.373	27	Q272243
+Saint-Constant	Quebec, Canada	45.367	-73.566	27	Q142064
+K’ola Diba	Amhara, Ethiopia	12.424	37.325	27		Sarua
+Santo Antônio do Monte	Minas Gerais, Brazil	-20.087	-45.294	27	Q22065173
+Santo Amaro da Imperatriz	Santa Catarina, Brazil	-27.688	-48.779	27	Q22034896	Santo Amaro do Cubatão
+São Joaquim	Santa Catarina, Brazil	-28.294	-49.932	27	Q22035254
+Moyotzingo	Puebla, Mexico	19.248	-98.405	27	Q4407868	Santa María Moyotzingo
+San Giovanni Rotondo	Apulia, Italy	41.706	15.728	27	Q30029959
+Zomin Shaharchasi	Jizzakh Region, Uzbekistan	39.961	68.396	27	Q891867	Saamin
+Santa Uxía de Ribeira	Galicia, Spain	42.554	-8.991	27		Santa Eugenia de Riveira|Santa Eugenia de Reviera|Santa Eugenia de Ribeira
+Caririaçu	Ceará, Brazil	-7.042	-39.284	27	Q22024016	São Pedro do Carirí
+São Sebastião da Boa Vista	Pará, Brazil	-1.715	-49.532	27
+Samitah	Jazan Region, Saudi Arabia	16.596	42.944	27	Q97291193	Samta
+São Bernardo	Maranhão, Brazil	-3.361	-42.418	27	Q22016498
+Semirom	Isfahan, Iran	31.417	51.567	27	Q26879172	Samirum
+Safashahr	Fars, Iran	30.613	53.195	27	Q888080
+Sinkassé	Savanes, Togo	11.104	0.009	27		Sankassa|Sankassé
+Sankt Wendel	Saarland, Germany	49.466	7.168	27
+Samba	Jammu and Kashmir, India	32.562	75.12	27	Q2731787
+San Giuseppe Vesuviano	Campania, Italy	40.836	14.505	27	Q30029968	San Giuseppe
+Sannois	Île-de-France, France	48.967	2.25	27	Q259216
+La Union	El Salvador	13.339	-87.843	27	Q2420477	San Carlos de La Unión
+Sayula	Jalisco, Mexico	19.884	-103.601	27	Q20248948
+Salou	Catalonia, Spain	41.077	1.142	27	Q24015200
+Santa Helena	Paraná, Brazil	-24.86	-54.333	27
+Samokov	Sofia, Bulgaria	42.339	23.558	27	Q388070	Samakov|Samovkov
+San Jose	Caraga, Philippines	10.18	125.568	27~
+Sacramento	Minas Gerais, Brazil	-19.865	-47.44	27	Q2007808
+Bristol	Tennessee, United States	36.595	-82.189	27	Q917821	Sapling Grove
+Saugus	Massachusetts, United States	42.465	-71.01	27	Q257438
+Sankarapatti	Tamil Nadu, India	10.048	78.747	27		Sankarapuram
+Salor	Tashkent Region, Uzbekistan	41.375	69.352	26	Q4405699	Salar
+Danvers	Massachusetts, United States	42.575	-70.93	26	Q1066487	Salem Village
+São Martinho	Madeira, Portugal	32.645	-16.938	26
+Santa Catalina	Central Visayas, Philippines	9.334	122.864	26	Q195074
+Sant Andreu de la Barca	Catalonia, Spain	41.447	1.972	26	Q23992278	San Andrés de la Barca
+Marneuli	Kvemo Kartli, Georgia	41.488	44.798	26	Q24683473	Sarvan|Sarwan|მარნეული
+San Miniato Basso	Tuscany, Italy	43.693	10.841	26	Q3947707
+Sapouy	Centre-Ouest, Burkina Faso	11.554	-1.774	26	Q2183729	Sapui|Sapoui
+Sanchez-Mira	Cagayan Valley, Philippines	18.562	121.232	26	Q49336
+Saikai	Nagasaki, Japan	32.984	129.681	26
+San Antonio	Province of Nueva Ecija, Central Luzon, Philippines	15.306	120.856	26	Q30923
+Sangzhe	Chongqing, China	29.278	108.398	26	Q11113073	Sang-chia-p’ing|Sang-che-p’ing
+Shituo	Chongqing, China	29.716	107.136	26	Q13659911	石沱|石沱镇
+Santiago Papasquiaro	Durango, Mexico	25.044	-105.419	26	Q2465593
+São José da Lapa	Minas Gerais, Brazil	-19.7	-43.96	26
+San Juan	San José, Costa Rica	9.962	-84.079	26~	Q3947434
+Saaxo	Mudug, Somalia	6.773	46.797	26		Saaho|Saho|Saxo
+São João dos Patos	Maranhão, Brazil	-6.495	-43.702	26	Q22013889
+Marín	Galicia, Spain	42.391	-8.701	26	Q23995594	San Xiao Ancorados
+Santo António	Madeira, Portugal	32.661	-16.935	26~
+São Mamede de Infesta	Porto, Portugal	41.192	-8.611	26	Q200414	Santo Mamede de Infesta|São Mamede da Infesta|São Mamede
+Savigny-le-Temple	Île-de-France, France	48.574	2.583	26	Q328010	Savigny
+Sagara	Shizuoka, Japan	34.685	138.205	26	Q7399037
+Sham Tseng	Tsuen Wan, Hong Kong	22.367	114.05	26	Q1305649	Sam Cheung
+Luotang	Gansu, China	33.068	105.265	26	Q13943779	洛塘|洛塘镇
+Santa Isabel do Rio Negro	Amazonas, Brazil	-0.414	-65.019	26	Q22053601	Santa Izabel|Santa Isabel Rio Negro
+Acatzingo	Puebla, Mexico	18.982	-97.784	26	Q16487291	San Juan Acatzingo
+Sarubetsu	Hokkaido, Japan	42.872	143.338	26
+Santa Quitéria do Maranhão	Maranhão, Brazil	-3.496	-42.562	26	Q22016390
+Felipe Carrillo Puerto	Quintana Roo, Mexico	19.578	-88.045	26	Q1403187	Santa Cruz de Bravo
+Sahuarita	Arizona, United States	31.958	-110.956	26	Q914860	Saurita|Sahuarito
+Aş Şanamayn	Daraa, Syria	33.072	36.183	26	Q2561767	Sanameïne|Sanamein|Sanmayn|Şanamayn
+São João Nepomuceno	Minas Gerais, Brazil	-21.54	-43.011	26	Q22065094
+San Vicente de Cañete	Lima region, Peru	-13.076	-76.385	26	Q1853969
+Subaykhan	Deir ez-Zor, Syria	34.853	40.6	26	Q12219781	Sabikhan
+Sendafa	Oromiya, Ethiopia	9.152	39.023	26	Q3478522	Sandafe
+Bungku	Central Sulawesi, Indonesia	-2.547	121.972	25		Sakita
+Salaga	Savannah, Ghana	8.551	-0.519	25	Q995578
+Saddleworth	England, United Kingdom	53.548	-2.005	25	Q1880083
+Salem	Virginia, United States	37.293	-80.055	25	Q502230
+San Rafael	San José, Costa Rica	9.928	-84.135	25	Q3947868
+Saratoga Springs	Utah, United States	40.349	-111.905	25	Q482618
+Ixtepec	Oaxaca, Mexico	16.561	-95.104	25	Q528875	San Geronimo Ixtepec
+Salamina	Attica, Greece	37.964	23.496	25	Q3500883	Salamís
+Ituporanga	Santa Catarina, Brazil	-27.414	-49.602	25		Salto Grande
+Profesor Salvador Mazza	Salta, Argentina	-22.049	-63.691	25	Q2038147	Salvador Mazza|Salvador Maza
+Sainte-Thérèse	Quebec, Canada	45.639	-73.828	25	Q142087
+Sapanca	Sakarya, Turkey	40.691	30.267	25	Q2384347	Sabanca
+Sandusky	Ohio, United States	41.449	-82.708	25	Q608207
+Santa Ana	Cuzco Department, Peru	-12.867	-72.717	25	Q33481113
+Saryaghash	Turkistan, Kazakhstan	41.46	69.168	25	Q630676	Saryagach|Saryagash
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192
+Cuautlancingo	Puebla, Mexico	19.09	-98.273	25	Q20229516	San Juan Cuautlancingo|San Juan B. Cuautlancingo
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181	Sardar
+Sanchaba	Western, Gambia	13.422	-16.71	25
+Sandomierz	Świętokrzyskie, Poland	50.683	21.749	25	Q193177	Sandomir
+Santa Perpètua de Mogoda	Catalonia, Spain	41.533	2.183	25	Q23992501	Santa Perpetua de Moguda
+Santa Cruz de los Taques	Falcón, Venezuela	11.823	-70.256	25	Q3472621
+Sandi	Uttar Pradesh, India	27.289	79.952	25	Q2717539
+Satuba	Alagoas, Brazil	-9.563	-35.824	25	Q22014073
+Santa Maria do Pará	Pará, Brazil	-1.35	-47.576	25	Q22016349
+Saginaw Township North	Michigan, United States	43.46	-84.007	25	Q3279635
+San Andrés Itzapa	Chimaltenango, Guatemala	14.622	-90.843	25	Q25175673
+San Felipe	San José, Costa Rica	9.904	-84.106	25	Q3947040
+Sadulshahar	Rajasthan, India	29.909	74.176	25
+Sanger	California, United States	36.708	-119.556	25	Q174427
+Sakleshpur	Karnataka, India	12.941	75.785	25	Q2475072	Saklaspur|سکلیشپور
+Santeramo in Colle	Apulia, Italy	40.792	16.759	25	Q30030358
+Sagure	Oromiya, Ethiopia	7.75	39.15	25	Q3461465	Saggure
+Jucás	Ceará, Brazil	-6.525	-39.528	25	Q22021496	São Matheus
+Santa Rita do Passa Quatro	São Paulo, Brazil	-21.71	-47.478	25	Q22064456
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627
+São Lourenço do Oeste	Santa Catarina, Brazil	-26.359	-52.851	25	Q22035324
+Solenzo	Boucle du Mouhoun, Burkina Faso	12.181	-4.078	25	Q2102129	Salanso
+Sarandi	Rio Grande do Sul, Brazil	-27.944	-52.923	25	Q22032730
+Santana	Bahia, Brazil	-12.983	-44.051	25		Sant'Anna dos Brejos
+San Francisco de Yojoa	Cortés Department, Honduras	15.014	-87.972	25	Q25268838	San Francisco Yojoa
+Sandviken	Gävleborg, Sweden	60.617	16.767	25	Q54756
+São Geraldo do Araguaia	Pará, Brazil	-6.401	-48.555	25	Q22016551
+Saltpond	Central, Ghana	5.209	-1.061	25	Q340149
+San Luis Jilotepeque	Jalapa, Guatemala	14.647	-89.725	25	Q25175800
+Saint-Dié-des-Vosges	Grand Est, France	48.284	6.949	25	Q34427	Saint-Dié
+San Borja	Beni Department, Bolivia	-14.852	-66.75	25	Q2307472
+San Luis	Santa Bárbara Department, Honduras	15.127	-88.439	25~	Q25268925
+Sankt Pölten	Lower Austria, Austria	48.208	15.637	25	Q21865352	Sankt Pölton|Saint Pölten|Sankt Poelten
+Sevlievo	Gabrovo, Bulgaria	43.023	25.104	25	Q326312	Savlievo
+Salzkotten	North Rhine-Westphalia, Germany	51.672	8.601	25	Q32276246
+Sachse	Texas, United States	32.976	-96.595	25	Q620327
+San Benito	Texas, United States	26.133	-97.631	24	Q981827
+Sastamala	Pirkanmaa, Finland	61.349	22.909	24
+Sahaspur	Uttar Pradesh, India	29.121	78.623	24	Q2717638
+San Felipe	Retalhuleu, Guatemala	14.623	-91.595	24	Q25175725
+Sarreguemines	Grand Est, France	49.11	7.067	24	Q22642	Saargemines|Sarrequemines|Saargemünd|Saargemuend
+São Sebastião do Caí	Rio Grande do Sul, Brazil	-29.587	-51.376	24	Q22032634	São Sebastião do Cahy
+São Jerônimo	Rio Grande do Sul, Brazil	-29.959	-51.722	24	Q22035169	São Jeronymo
+San Antonio Tecómitl	Mexico City, Mexico	19.218	-98.988	24	Q6118383
+Saint-Bruno-de-Montarville	Quebec, Canada	45.533	-73.349	24	Q142333
+St Austell	England, United Kingdom	50.343	-4.774	24	Q772614	Saint Austell
+Santa Luzia do Paruá	Maranhão, Brazil	-2.544	-45.775	24
+Sainte-Suzanne	Reunion	-20.906	55.608	24
+South Plainfield	New Jersey, United States	40.579	-74.412	24	Q770262	Samptown
+Saint-Laurent-du-Maroni	Guyane, French Guiana	5.502	-54.029	24	Q319959	Sainte Laurent
+Sabana de Parra	Yaracuy, Venezuela	10.121	-69.036	24	Q9072438
+Santa Terezinha de Itaipu	Paraná, Brazil	-25.44	-54.402	24
+Sakai	Ibaraki, Japan	36.1	139.8	24	Q1203337
+Sikandarpur	Uttar Pradesh, India	26.043	84.053	24	Q3960453	سکندرپور، اترپردیش
+Samphanthawong	Bangkok, Thailand	13.737	100.512	24
+Salvaterra	Pará, Brazil	-0.753	-48.517	24
+San Juan Ixtayopan	Mexico City, Mexico	19.232	-98.999	24
+Samborondón	Guayas, Ecuador	-1.961	-79.726	24	Q368320	Samrondón
+Jequitinhonha	Minas Gerais, Brazil	-16.434	-41.003	24	Q22039881	São Miguel de Jequitinhonha
+Alotenango	Sacatepéquez, Guatemala	14.486	-90.804	24	Q25181908	San Juan Alotenango
+San Miguel el Alto	Jalisco, Mexico	21.031	-102.402	24	Q20248642
+São Gonçalo do Sapucaí	Minas Gerais, Brazil	-21.892	-45.595	24	Q22065156
+Chaves	Pará, Brazil	-0.16	-49.988	24		Santo Antônio de Aruans|Santo Antônio de Aruãs
+Sabanagrande	Francisco Morazán Department, Honduras	13.808	-87.259	24	Q25268701	Sabanu Grande
+Miahuatlán de Porfirio Díaz	Oaxaca, Mexico	16.329	-96.596	24	Q27768603	San Andrés Miahuatlán
+São João da Ponte	Minas Gerais, Brazil	-15.929	-44.008	24	Q22065153
+São João do Paraíso	Minas Gerais, Brazil	-15.314	-42.014	24	Q2131667	São João do Paraizo
+Puerto San José	Escuintla, Guatemala	13.922	-90.819	24	Q25175756	San José de Guatemala
+Sawantwadi	Maharashtra, India	15.904	73.822	24	Q1130165	Sāvantvādi
+San Giovanni a Teduccio	Campania, Italy	40.838	14.306	24	Q1631800
+São João	Pernambuco, Brazil	-8.876	-36.367	24	Q22016572
+Squamish	British Columbia, Canada	49.699	-123.156	24	Q1342280
+Şarkışla	Sivas, Turkey	39.352	36.41	24	Q388598
+Sadalgi	Karnataka, India	16.559	74.532	24	Q385985	Sadalga
+Sarjamda	Jharkhand, India	22.748	86.226	24
+Motozintla de Mendoza	Chiapas, Mexico	15.364	-92.247	24	Q3866443	San Francisco Motozintla
+San Pedro del Pinatar	Murcia, Spain	37.836	-0.791	24	Q23980417	San Pedro del Pintar
+San Pedro	Misiones, Argentina	-26.622	-54.109	24	Q3112883
+San Fernando	Central Visayas, Philippines	10.162	123.708	24~	Q316318
+Semi	Ouémé, Benin	6.367	2.617	24		Sami
+Saint-Pol-sur-Mer	Hauts-de-France, France	51.031	2.34	24	Q1112729	Saint-Pol
+Santa Gertrudes	São Paulo, Brazil	-22.457	-47.53	24	Q22064461
+San Jacinto	Bolívar, Colombia	9.828	-75.122	24	Q23683855
+San Ignacio de Velasco	Santa Cruz Department, Bolivia	-16.378	-60.965	24	Q995752	San Ignacio Velasco|San Ignacio de Loyola|San Inasyu
+Santa Cruz de El Seibo	El Seíbo, Dominican Republic	18.765	-69.04	24	Q23774625	Santa Cruz del Seybo|Santa Cruz del Seibo
+São Miguel	Rio Grande do Norte, Brazil	-6.212	-38.497	24~
+San Carlos	Córdoba, Colombia	8.796	-75.699	24	Q23683782
+San Martín de los Andes	Neuquen, Argentina	-40.158	-71.353	24	Q1019152
+Derby	Kansas, United States	37.546	-97.269	24	Q137775	Sand Ford
+San Martín Cuautlalpan	México, Mexico	19.273	-98.834	24	Q21573857
+San José Iturbide	Guanajuato, Mexico	21	-100.386	23	Q2651304	San Jose de Iturbide
+Sakran	Balochistan, Pakistan	25.064	66.958	23
+San Lorenzo	California, United States	37.674	-122.133	23~	Q2075078	Squattersville
+Sanzhi	Taipei, Taiwan	25.258	121.502	23	Q570355	San-chih-hsiang|Sanjhih|San-chih|Sâm-chṳ-khî|Sam-chi-khu
+Santa Rosa de Viterbo	São Paulo, Brazil	-21.473	-47.363	23	Q22064455
+San Marcos	Carazo Department, Nicaragua	11.909	-86.204	23~	Q21054761
+Sangerhausen	Saxony-Anhalt, Germany	51.472	11.295	23	Q32278129
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526
+Shurugwi	Midlands Province, Zimbabwe	-19.67	30.006	23	Q1188217	Salukwe
+Divichibazar	Shabran, Azerbaijan	41.201	48.987	23	Q387971	Sabran
+Santo Antônio de Posse	São Paulo, Brazil	-22.606	-46.919	23	Q22064452
+São João de Pirabas	Pará, Brazil	-0.775	-47.177	23	Q22013887
+San Sebastiano	Lombardy, Italy	45.652	10.257	23	Q28670677
+Sahibganj	Bihar, India	26.308	84.927	23
+Tatsuno-kita	Nara, Japan	34.597	135.693	23		Sangō
+Santa Fe de Antioquia	Antioquia, Colombia	6.557	-75.828	23	Q23696905
+San Jorge Pueblo Nuevo	México, Mexico	19.254	-99.628	23	Q20141028
+Sanza Pombo	Uíge, Angola	-7.315	16.002	23	Q1621564	Sanza
+Saint-Ouen-l'Aumône	Île-de-France, France	49.044	2.121	23
+Papalotla	Tlaxcala, Mexico	19.169	-98.204	23	Q20224679	San Fransico Papalotla
+Safwan	Basra, Iraq	30.116	47.716	23	Q2669409
+San Antonio de Areco	Buenos Aires, Argentina	-34.251	-59.469	23	Q2501423	San A. de Areco
+Santa Luzia	Riachão, Maranhão, Brazil	-7.643	-47.217	23	Q22016319
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927
+San Antonio de Cortés	Cortés Department, Honduras	15.116	-88.041	23	Q25268789
+Sainte-Anne	Guadeloupe	16.226	-61.381	23	Q24854881
+Sangaria	Jodhpur, Rajasthan, India	26.189	73.026	23
+Sambhar	Rajasthan, India	26.908	75.191	23	Q1925370
+Santa Teresa	Espírito Santo, Brazil	-19.936	-40.6	23	Q22034875	Santa Tereza|Santa Thereza
+São José do Vale do Rio Preto	Rio de Janeiro, Brazil	-22.152	-42.923	23
+Tequixquiac	México, Mexico	19.909	-99.145	23	Q844166	Santiago Tequixquiac
+San Mateo Otzacatipan	México, Mexico	19.327	-99.605	23	Q6119380
+Santo Tome	Corrientes, Argentina	-28.551	-56.041	23	Q2031463
+Shibao	Gansu, China	34.108	105.316	23		石堡
+San Miguel Coatlinchán	México, Mexico	19.451	-98.874	23	Q20146893	San Miguel Coatlinchoan
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Saranda|Saranta|Santi Quaranta|Santa Quaranta
+Lajas	Cienfuegos Province, Cuba	22.414	-80.294	23~	Q23789202	Santa Isabel de las Lajas
+Saint-Nicolas	Wallonia, Belgium	50.628	5.532	23	Q21764685
+San José del Valle	Nayarit, Mexico	20.764	-105.228	23
+San Francisco Zapotitlán	Suchitepeque, Guatemala	14.589	-91.521	23	Q25175738
+Saint-Ghislain	Wallonia, Belgium	50.448	3.819	22	Q31499143
+Sanehwal	Punjab, India	30.841	75.985	22		Sahnewal
+Sisauli	Haryana, India	30.143	77.26	22		Sasauli
+Saiku	Mie, Japan	34.533	136.633	22	Q3135853
+Dianópolis	Tocantins, Brazil	-11.628	-46.821	22		São José do Duro
+San José de Barlovento	Miranda, Venezuela	10.301	-65.991	22	Q1008368
+San Lazzaro	Emilia-Romagna, Italy	44.471	11.409	22	Q30029980
+São Vicente Ferrer	Maranhão, Brazil	-2.894	-44.88	22		Sao Vincente Ferrer
+San Lorenzo	Valle Department, Honduras	13.424	-87.447	22~	Q25268914
+Sandyford	Leinster, Ireland	53.275	-6.225	22	Q2566728
+San Martín	Meta Department, Colombia	3.696	-73.7	22	Q23683988
+Ibiá	Minas Gerais, Brazil	-19.478	-46.539	22	Q22042351	São Pedro d'Alcantara
+Sahawar	Uttar Pradesh, India	27.796	78.834	22	Q2717629
+Santo Antônio	Rio Grande do Norte, Brazil	-6.311	-35.479	22~	Q22016432
+Sarapaka	Telangana, India	17.691	80.87	22
+Mena	Oromiya, Ethiopia	6.417	39.85	22	Q113656987	Sacchegillo
+Saginaw	Texas, United States	32.86	-97.364	22	Q970802
+San Cataldo	Sicily, Italy	37.484	13.985	22	Q30029808
+São João da Madeira	Aveiro, Portugal	40.901	-8.49	22	Q33503054	São João de Madeira|São João da Madeiro|Santo João da Madeira
+San Giovanni la Punta	Sicily, Italy	37.577	15.094	22	Q478828	San Giovanni
+Santiago de Cao	La Libertad, Peru	-7.959	-79.239	22	Q15275280
+Sant Feliu de Guíxols	Catalonia, Spain	41.783	3.033	22	Q23992324
+Sakti	Chhattisgarh, India	22.027	82.961	22	Q2734644	سکتی
+Fidenza	Emilia-Romagna, Italy	44.867	10.06	22	Q30025702	San Donnino
+Sant Joan d'Alacant	Valencia, Spain	38.401	-0.436	22	Q23980331	San Juan de Alicante
+Ashland	California, United States	37.695	-122.114	22	Q1006582	San Leandro South
+Sancoale	Goa, India	15.378	73.904	22	Q2573142
+São Miguel do Araguaia	Goiás, Brazil	-13.275	-50.163	22	Q22035380
+Sainte-Foy-lès-Lyon	Auvergne-Rhône-Alpes, France	45.734	4.803	22	Q387460	Saint-Foy|Sainte-Foy-lez-Lyon
+São Francisco de Paula	Rio Grande do Sul, Brazil	-29.448	-50.584	22	Q22035148	São Francisca da Paulo
+Sant Antoni de Portmany	Balearic Islands, Spain	38.981	1.304	22	Q11145023	San Antonio Abad
+Santa Maria das Barreiras	Pará, Brazil	-8.872	-49.713	22		Santa Anna da Barriera|Santa Maria da Barreira
+Sangod	Rajasthan, India	24.927	76.286	22	Q2718817
+Sakaraha	Atsimo-Andrefana, Madagascar	-22.9	44.533	22	Q2762606	Sakaray
+San Justo	Santa Fe, Argentina	-30.79	-60.593	22	Q2134760
+Santa María de Jesús	Sacatepéquez, Guatemala	14.495	-90.71	22	Q25174874
+San Miguel del Monte	Buenos Aires, Argentina	-35.439	-58.807	22	Q7414997	San M. del Monte|San Miguel de Monte
+Dashu	Chongqing, China	31.211	109.322	22	Q31855867	Sandonghe
+Santa María Atzompa	Oaxaca, Mexico	17.102	-96.777	22		Santa María Azompa
+Sakri	Maharashtra, India	20.991	74.315	22	Q13121881
+Chiconcuac	México, Mexico	19.559	-98.899	22	Q8345331	San Miguel Chiconcuac
+Saint-Lô	Normandy, France	49.116	-1.09	22	Q181704
+San Pablo	Heredia Province, Costa Rica	9.996	-84.097	22	Q23736985
+São Miguel do Guaporé	Rondônia, Brazil	-11.694	-62.711	22
+Anagé	Bahia, Brazil	-14.612	-41.136	22	Q22050265	São João da Vila Nova|São José da Villa Nova
+Samthar	Uttar Pradesh, India	25.843	78.907	22	Q2543468
+Santa Rita	Yoro Department, Honduras	15.2	-87.883	22~	Q25269016
+Bandar Baru Salak Tinggi	Selangor, Malaysia	2.812	101.736	22		Salak Tinggi
+Sahline	Monastir Governorate, Tunisia	35.752	10.711	22	Q49364945	Sahaline|Sahalin
+São João do Piauí	Piauí, Brazil	-8.358	-42.247	21	Q22013888	São Joao Do Piauhy
+Zabrat	Baki, Azerbaijan	40.477	49.942	21	Q4026836	Sabrat
+Assab	Southern Red Sea, Eritrea	13.009	42.739	21	Q738496	ዓስብ
+Saint-Mandé	Île-de-France, France	48.839	2.416	21		Sant Manden
+Santo Antônio do Içá	Amazonas, Brazil	-3.102	-67.94	21	Q22053630	Santo Antonio do Inca
+San Ignacio	Cayo, Belize	17.159	-89.07	21	Q724815
+Santa Cruz de Mora	Mérida, Venezuela	8.399	-71.641	21	Q2475168	Santa Cruz de Tovar
+Sampués	Sucre Department, Colombia	9.184	-75.382	21	Q108131669
+Sanaur	Punjab, India	30.302	76.458	21	Q2545523
+São José da Laje	Alagoas, Brazil	-9.01	-36.058	21	Q22013937	São José da Lage
+Saint Andrews	South Carolina, United States	34.043	-81.101	21	Q49364963
+San Jose de Ocoa	Dominican Republic	18.547	-70.507	21	Q109207210
+San Nicola la Strada	Campania, Italy	41.052	14.333	21	Q30030071
+Sasmuan	Central Luzon, Philippines	14.944	120.623	21	Q55734	Sasmoan
+São Domingos do Araguaia	Pará, Brazil	-5.538	-48.733	21
+Santa Bárbara do Pará	Pará, Brazil	-1.224	-48.294	21
+Sulmona	Abruzzo, Italy	42.049	13.926	21	Q30030961	Salmona
+São Marcos	Rio Grande do Sul, Brazil	-28.971	-51.068	21	Q22035345	São Marecas
+Kuseifa	Southern, Israel	31.245	35.093	21		כְּסֵיפָה
+San Pedro Totoltepec	México, Mexico	19.312	-99.573	21	Q61236022	San Pedro Tololtepec
+Samtredia	Imereti, Georgia	42.154	42.335	21	Q513727
+Hansestadt Salzwedel	Saxony-Anhalt, Germany	52.853	11.153	21	Q32276333	Salzwedel
+Bayaguana	Monte Plata Province, Dominican Republic	18.75	-69.635	21	Q23779048	San Juan de Bayaguana|San Juan Bautista de Bayaguana
+Mahdishahr	Semnan, Iran	35.711	53.354	21	Q888688	Sangsar
+Sanjianzai	Guangdong, China	22.729	113.776	21
+Sabunçu	Baki, Azerbaijan	40.443	49.948	21	Q260503	Sabunchi|Sabunchy
+Solin	Split-Dalmatia, Croatia	43.543	16.493	21	Q642828	Salona
+São Simão	Goiás, Brazil	-18.991	-50.544	21
+Santa Vitória	Minas Gerais, Brazil	-18.839	-50.121	21	Q2063952	Santa Victoria
+Santa Bárbara	Bahia, Brazil	-11.958	-38.975	21
+Sarauli	Uttar Pradesh, India	28.494	79.092	21	Q567954	Saranli
+Kurchaloy	Chechnya, Russia	43.205	46.088	21	Q1794350	Çkalovo
+Sanford	Maine, United States	43.439	-70.774	21	Q2018200
+Saint-Genis-Laval	Auvergne-Rhône-Alpes, France	45.695	4.793	21	Q910089	Saint Genis
+San Rafael	México, Mexico	19.209	-98.756	21	Q6119647
+Saint-Louis	Grand Est, France	47.592	7.559	21~		Saint-Ludwig
+Salamedu	Tamil Nadu, India	11.909	79.492	21
+Sahoua	Bas-Sassandra, Ivory Coast	5.062	-6.26	21		Saoua|Sakoua
+Saint-Michel-sur-Orge	Île-de-France, France	48.635	2.308	21	Q275562
+Saclepea	Nimba, Liberia	6.963	-8.841	21	Q7399319	Sakriple|Sakalapie|Sacleipie|Saklape|Sakripie|Sagleipie
+Sandhurst	England, United Kingdom	51.347	-0.787	21	Q995488
+San Juan de Aznalfarache	Andalusia, Spain	37.358	-6.037	21	Q24014331
+Sant'Anastasia	Campania, Italy	40.868	14.402	21	Q30030312
+San Lucas Sacatepéquez	Sacatepéquez, Guatemala	14.611	-90.657	21	Q25175791	San Lucas
+Saparmyrat Türkmenbaşy	Dasoguz, Turkmenistan	42.38	58.814	21		Saparmyrat Tuerkmenbasy
+Katalem va Sadat Shahr	Mazandaran, Iran	36.889	50.696	21		Sādāt Maḩalleh-ye Sakht Sar|Sādāt Maḩalleh|Sādāt Shahr
+São João Batista	Maranhão, Brazil	-2.955	-44.807	21	Q22013884
+Samalapuram	Tamil Nadu, India	11.072	77.198	21
+Xonacatlán	México, Mexico	19.405	-99.53	21	Q20293994	San Francisco Xonacatlán
+Savda	Maharashtra, India	21.151	75.889	21	Q3238579
+Sapulpa	Oklahoma, United States	35.999	-96.114	21	Q3240318
+Hashtrud	East Azerbaijan, Iran	37.478	47.051	21	Q720586	Sarāskand|Sar Eskandar|Sar Eskand|Sar Eskand Khān
+Sampla	Rohtak, Haryana, India	28.777	76.772	21
+San Buenaventura	Coahuila, Mexico	27.062	-101.549	20	Q7413489
+Peritoró	Maranhão, Brazil	-4.383	-44.333	20		Santa Filomena
+San Martín	Cesar Department, Colombia	8.002	-73.511	20	Q23730190
+São Joaquim do Monte	Pernambuco, Brazil	-8.432	-35.804	20	Q22013901
+Sarzana	Liguria, Italy	44.112	9.962	20	Q30030435
+San Pablo Jocopilas	Suchitepeque, Guatemala	14.589	-91.452	20	Q25175839
+São Pedro	Rio de Janeiro, Brazil	-22.423	-42.966	20
+Sainte-Marie	Martinique	14.784	-60.992	20	Q27729025
+Sarwar	Rajasthan, India	26.243	75.129	20
+São José de Piranhas	Paraíba, Brazil	-7.121	-38.502	20	Q22013940
+Santa Anita	Jalisco, Mexico	20.55	-103.444	20	Q9073986
+Saatli	Azerbaijan	39.932	48.369	20	Q1993517	Saatly|Saotly
+São Felipe	Bahia, Brazil	-12.847	-39.089	20		São Felippe
+Žďár nad Sázavou	Vysocina, Czechia	49.563	15.939	20	Q394453	Saar
+Tsuruda	Kagoshima, Japan	31.95	130.483	20		Satsuma
+Šaľa	Nitra Region, Slovakia	48.151	17.881	20	Q391361
+San Lorenzo de Esmeraldas	Esmeraldas, Ecuador	1.286	-78.835	20	Q7414682
+Saperna Slobidka	Kyiv City, Ukraine	50.401	30.535	20
+San Antonio de la Cal	Oaxaca, Mexico	17.029	-96.701	20	Q1193761
+Sainte-Rose	Guadeloupe	16.333	-61.697	20	Q24854885
+Uruburetama	Ceará, Brazil	-3.625	-39.508	20	Q22014925	São João de Uruburetama
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Kvirily
+Sampaloc	Calabarzon, Philippines	14.54	121.36	20	Q31501174	Sampalok
+Medina	Minas Gerais, Brazil	-16.223	-41.477	20	Q22037953	Santa Rita do Medina|Santa Rita do Itinga
+Sandown	England, United Kingdom	50.652	-1.161	20	Q516605
+Lexington	South Carolina, United States	33.982	-81.236	20	Q731091	Saxe-Gotha
+Ajiki	Chiba, Japan	35.833	140.233	20		Sakae
+Falakata	West Bengal, India	26.52	89.204	20	Q1525281	ফালাকাটা|फालाकाटा
+Saraipali	Chhattisgarh, India	21.315	83.006	20	Q2559019	Saraipaili
+San Giovanni Lupatoto	Veneto, Italy	45.382	11.045	20	Q30029958
+Hebian	Chongqing, China	29.657	106.197	20	Q11142419	河边|河边镇
+Salgado	Sergipe, Brazil	-11.032	-37.475	20	Q22034497
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Savan|Saint Thomas City|Sanct Thomas
+Sambiase	Calabria, Italy	38.967	16.283	20
+Sawar	Rajasthan, India	25.756	75.223	20	Q2544188
+San Juan de Urabá	Antioquia, Colombia	8.759	-76.53	20	Q23730179
+Sarigam INA	Gujarat, India	20.288	72.85	20		Sarigam
+Saynshand	East Gobi Aymag, Mongolia	44.882	110.116	20		Sain-Shand|Sain Shanda|Sayn Shanda|Sayn-Shenda
+Saint-Lazare	Quebec, Canada	45.4	-74.133	20	Q142426
+Saint-Jean-de-Braye	Centre-Val de Loire, France	47.913	1.977	20	Q787817
+Sarat 'Abidah	'Asir Region, Saudi Arabia	18.089	43.132	20
+Sankaraperi	Tamil Nadu, India	8.839	78.105	20
+Santa Luzia do Pará	Pará, Brazil	-1.524	-46.898	20
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Sawankalauk|Sawarngalok|Sawankaloke|Sawankhalor
+Sand Springs	Oklahoma, United States	36.14	-96.109	20	Q2220501
+Saint-Gratien	Île-de-France, France	48.974	2.287	20
+Sam Roi Yot	Prachuap Khiri Khan, Thailand	12.271	99.872	20	Q28731258
+Sarai Naurang	Khyber Pakhtunkhwa, Pakistan	32.826	70.781	20	Q33481912
+Salmon Creek	Washington, United States	45.711	-122.649	20	Q1510736
+Samrala	Punjab, India	30.836	76.193	20	Q2545261
+San Cristóbal Verapaz	Alta Verapaz, Guatemala	15.367	-90.478	20	Q25175720
+Beni Yakhlef	Casablanca-Settat, Morocco	33.684	-7.339	20		Saint-Jean de Fedala
+Samuyuzi	Xinjiang, China	43.719	81.864	20
+San Tin	Yuen Long, Hong Kong	22.502	114.069	20
+San Juan Zitlaltepec	México, Mexico	19.81	-99.147	20	Q2183319	San Juan Citlaltepec
+San Francisco	Central Luzon, Philippines	15.356	120.84	20	Q31503705
+San Isidro	Canary Islands, Spain	28.076	-16.558	20	Q6118899
+São José da Coroa Grande	Pernambuco, Brazil	-8.898	-35.148	20	Q22013936
+Barrancas	Monagas, Venezuela	8.699	-62.197	19	Q2885485	San Rafael de Barrancas
+Santrampur	Gujarat, India	23.19	73.895	19
+Salcajá	Quetzaltenango, Guatemala	14.88	-91.457	19	Q25175655
+Salmon Arm	British Columbia, Canada	50.7	-119.269	19	Q3010939
+Tuen Mun San Hui	Tuen Mun, Hong Kong	22.399	113.976	19		San Hui
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193
+Chapada dos Guimarães	Mato Grosso, Brazil	-15.461	-55.75	19	Q22046029	Santana da Chapada|Santa Ana Da Chapada|Santa Anna da Chapada
+As Samu'	West Bank, Palestinian Territory	31.397	35.066	19	Q1768653	Samu'a
+Sabaudia	Lazio, Italy	41.3	13.028	19	Q30029668
+Sansheng	Chongqing, China	29.893	106.626	19
+Central Falls	Rhode Island, United States	41.891	-71.392	19	Q54273	Saintrelle
+Sardulgarh	Punjab, India	29.692	75.236	19	Q2546476
+Santa Ana	Nueva Esparta, Venezuela	11.068	-63.923	19	Q3472563
+Laur	Central Luzon, Philippines	15.586	121.183	19	Q55556	San Estaban
+Ipil	Zamboanga Peninsula, Philippines	7.784	122.586	19	Q131850	Sanito
+Sabalpur	Bihar, India	25.561	85.27	19	Q6116430
+Sanary-sur-Mer	Provence-Alpes-Côte d'Azur, France	43.12	5.802	19	Q659484	Sanary|Sant Nari
+San Rafael Oriente	San Miguel Department, El Salvador	13.383	-88.35	19	Q949719	San Rafael de Oriente
+Saco	Maine, United States	43.501	-70.443	19	Q1001891	Sawguatock|Sawaguatock|Sawco
+Itatinga	São Paulo, Brazil	-23.102	-48.616	19	Q22064696	São João de Itatinga|São João do Itatinga
+Samho-rodongjagu	South Hamgyong, North Korea	39.947	127.871	19	Q27244299	Samho-nodongjagu|Samho-dong|Sanko|Samho
+Saratok	Sarawak, Malaysia	1.733	111.333	19	Q10818265
+São Tiago de Custoias	Porto, Portugal	41.2	-8.633	19
+São Raimundo das Mangabeiras	Maranhão, Brazil	-7.022	-45.481	19	Q22014019	São Raymundo do Rio Neves
+Sanxi	Chongqing, China	31.132	110.094	19	Q10866418
+Sarayköy	Denizli, Turkey	37.924	28.925	19	Q1639909	Saraykoey
+São João da Talha	Lisbon, Portugal	38.824	-9.097	19	Q33503069
+Sabie	Mpumalanga, South Africa	-25.1	30.78	19	Q1013366
+Montanha	Espírito Santo, Brazil	-18.127	-40.363	19	Q22038194	Santo Antônio da Montanha
+Sant'Antonio Abate	Campania, Italy	40.722	14.54	19	Q30030338
+Yafa	Northern, Israel	32.689	35.278	19		Kfar Yafia
+San José de Colinas	Santa Bárbara Department, Honduras	15.041	-88.302	19	Q25268877	San José Colinas
+São Gabriel	Bahia, Brazil	-11.229	-41.876	19
+Sai Wan Ho	Eastern, Hong Kong	22.284	114.223	19
+Presidente Olegário	Minas Gerais, Brazil	-18.418	-46.418	19	Q22036716	Santa Rita de Patos|Santa Rita dos Patos
+San Marcelino	Central Luzon, Philippines	14.974	120.157	19	Q56623
+Sarstedt	Lower Saxony, Germany	52.235	9.854	19	Q32280279
+São Benedito do Rio Preto	Maranhão, Brazil	-3.334	-43.528	19	Q22016480	São Benedicto
+Samraong	Ŏtâr Méanchey, Cambodia	14.182	103.518	19	Q604429	Samrong
+San Mariano	Davao Region, Philippines	7.5	126	19
+Juan Aldama	Chihuahua, Mexico	28.838	-105.912	19	Q2450385	San Jerónimo de Aldama
+Sanharó	Pernambuco, Brazil	-8.361	-36.566	19
+Saylac	Awdal, Somalia	11.354	43.473	19	Q157800
+Sachsenheim	Baden-Wurttemberg, Germany	48.96	9.065	19
+Szamotuły	Greater Poland, Poland	52.612	16.578	19	Q51427	Samter
+San Miguel	Province of Tarlac, Central Luzon, Philippines	15.444	120.599	19	Q31506715
+Santa Iria da Azóia	Lisbon, Portugal	38.841	-9.099	19	Q49367001	Santa Iria|Santa Iria de Azoia
+Matipó	Minas Gerais, Brazil	-20.284	-42.341	19	Q22040948	São João do Matipo
+San Diego	Cesar Department, Colombia	10.334	-73.18	19	Q23730102
+San Mauro Torinese	Piedmont, Italy	45.104	7.768	19	Q30030050
+San Bartolomé	Canary Islands, Spain	29.001	-13.613	19	Q2434144
+Santa Rosa Jáuregui	Querétaro, Mexico	20.742	-100.448	19	Q7419898	Santa Rosa de Jáuregui
+Savli	Gujarat, India	22.562	73.223	18	Q7428379	Sauli
+Sant Quirze del Vallès	Catalonia, Spain	41.533	2.083	18	Q23992450	San Quirico de Tarrasa
+Águas Formosas	Minas Gerais, Brazil	-17.082	-40.936	18	Q22050047	São Bôaventura d'Agua Bella|São José das Aguas Belas
+Saint Andrews	Scotland, United Kingdom	56.339	-2.799	18	Q207736
+Santa Elena	Entre Rios, Argentina	-30.944	-59.788	18~	Q2475908
+San José de los Olvera	Querétaro, Mexico	20.553	-100.415	18
+Santa Cruz del Norte	Mayabeque, Cuba	23.154	-81.923	18	Q12896967
+Santa Rosa	Bolívar, Colombia	10.445	-75.37	18	Q23683091
+Saladas	Corrientes, Argentina	-28.255	-58.624	18	Q544023
+Say	Tillabéri Region, Niger	13.101	2.369	18	Q1003576
+Santa Brígida	Canary Islands, Spain	28.032	-15.504	18	Q23979162
+Sapucaia	Rio de Janeiro, Brazil	-21.995	-42.914	18	Q22032704
+Sagua de Tánamo	Holguín Province, Cuba	20.583	-75.241	18	Q12896496	Sagua de Temamo
+Saint-Avold	Grand Est, France	49.105	6.704	18	Q22485
+San Martín de la Vega	Madrid, Spain	40.207	-3.571	18	Q24012691
+Saint-Omer	Hauts-de-France, France	50.748	2.261	18	Q208793
+Santiago Ixcuintla	Nayarit, Mexico	21.811	-105.208	18	Q2301531
+Altepexi	Puebla, Mexico	18.37	-97.3	18	Q20134945	San Francisco Altepexi
+São Francisco de Assis	Rio Grande do Sul, Brazil	-29.55	-55.131	18	Q22035147
+San Po Kong	Wong Tai Sin, Hong Kong	22.335	114.197	18	Q7415183
+Sarvestan	Fars, Iran	29.273	53.22	18	Q765487	Sarvistān
+San Benito Abad	Sucre Department, Colombia	8.929	-75.027	18	Q23683771	San Benito Abab
+São Luís Gonzaga do Maranhão	Maranhão, Brazil	-4.379	-44.671	18
+São Caetano de Odivelas	Pará, Brazil	-0.75	-48.02	18	Q22016507	São Caetano de Odivellas
+Anacortes	Washington, United States	48.513	-122.613	18	Q483595	Squaw Harbor
+Salamina	Caldas Department, Colombia	5.407	-75.487	18	Q23683679
+Santa Rosa	Junin, Peru	-10.919	-74.885	18
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Satoraijaujhely
+San Vicente	Antioquia, Colombia	6.285	-75.334	18	Q23682540
+Santa Fe Springs	California, United States	33.947	-118.085	18	Q948045	Santa Fe Spgs
+São João do Rio do Peixe	Paraíba, Brazil	-6.729	-38.449	18
+Nigrán	Galicia, Spain	42.142	-8.807	18	Q24013854	San Félix
+San Andrés Cuexcontitlán	México, Mexico	19.356	-99.625	18		San Andrés Cuescontitlán
+Satyamangala	Karnataka, India	13.019	76.124	18
+Sakchu-ŭp	P'yŏngan-bukto, North Korea	40.389	125.047	18	Q27247348	Sakushū|Sakchu
+Hanahan	South Carolina, United States	32.919	-80.022	18	Q2360629	Saxon
+Sir Muttra	Rajasthan, India	26.515	77.372	18		Sarmathura
+Westbrook	Maine, United States	43.677	-70.371	18	Q663724	Saccarrappa|Saccarabigg
+Sandbach	England, United Kingdom	53.145	-2.363	18	Q2321266
+St. Marys	Georgia, United States	30.731	-81.546	18	Q921619	Saint Marys|Saint Mary|Saint Patrick
+Santo Anastácio	São Paulo, Brazil	-21.976	-51.651	18
+Westerly	Rhode Island, United States	41.378	-71.827	18	Q1028023	Squamicut
+Samdari	Rajasthan, India	25.813	72.579	18	Q7409136
+Saiyad-ul-ajaib	Delhi, India	28.519	77.204	18		Saidul Azaib
+Bad Saulgau	Baden-Wurttemberg, Germany	48.017	9.501	18	Q138822880	Saulgau
+Masal	Gilan Province, Iran	37.363	49.133	18	Q2715420	Sar-i-Bāzar|Sārī Bāzār Mūsār
+Sanniquellie	Nimba, Liberia	7.362	-8.713	18	Q1968465	Sanaquelli|Sanquilly|Sanoquelli|Sangbui|Sanokwelle|Sanniguellie|Sanokwele|Saniquellie|Sanokole
+El Escorial	Provincia de Madrid, Madrid, Spain	40.591	-4.147	18	Q31923752	San Lorenzo del Escorial|San Lorenzo de El Escorial
+Pontalina	Goiás, Brazil	-17.525	-49.447	18	Q22036439	Santa Rita do Pontal
+Sarai Mir	Uttar Pradesh, India	26.027	82.918	18	Q2717644
+São José dos Quatro Marcos	Mato Grosso, Brazil	-15.621	-58.176	18
+Salaspils	Salaspils Municipality, Latvia	56.86	24.365	18	Q732986	Salaspilis
+Saint-Amand-les-Eaux	Hauts-de-France, France	50.447	3.431	18		Saint-Amand
+Jucurutu	Rio Grande do Norte, Brazil	-6.034	-37.02	18	Q22021499	São Miguel de Jucurutú
+Santa Rosa	Salta, Argentina	-23.394	-64.425	18	Q2875302
+Santa María Ajoloapan	México, Mexico	19.763	-98.96	18
+Sa'ir	West Bank, Palestinian Territory	31.579	35.14	18	Q7395443	سعير
+San Pa Tong	Chiang Mai, Thailand	18.628	98.896	18	Q28721656
+Saýat	Lebap, Turkmenistan	38.784	63.88	18	Q4409652
+Santuario	Antioquia, Colombia	6.138	-75.264	18	Q25343626
+Luganville	Sanma, Vanuatu	-15.52	167.162	18	Q876557	Santo
+Sacavém	Lisbon, Portugal	38.792	-9.108	18	Q49364896	Sacaben
+Santana do Cariri	Ceará, Brazil	-7.188	-39.737	18		Sant'Anna do Cariry|Santanópole
+Salpêtrière	Île-de-France, France	48.837	2.358	18
+Sint-Gillis-Waas	Flanders, Belgium	51.219	4.124	18	Q21764811	Saint-Gilles-Waes|Saint-Gillis-Waas
+Alto Araguaia	Mato Grosso, Brazil	-17.315	-53.215	18	Q22050218	Santa Rita do Araguaya|Santa Rita do Araguaia
+São Miguel do Tapuio	Piauí, Brazil	-5.504	-41.323	18	Q22013986
+Parets del Vallès	Catalonia, Spain	41.575	2.233	18		Sant Esteve de Parets
+Santiago Momoxpan	Puebla, Mexico	19.074	-98.267	18	Q20232102
+San Vito dei Normanni	Apulia, Italy	40.656	17.708	18	Q30030191	San Vito de' Normanni
+Sagrada Familia	Maule Region, Chile	-34.999	-71.384	18
+Salonta	Bihor County, Romania	46.8	21.65	18	Q16898116
+Heroica Ciudad de Tlaxiaco	Oaxaca, Mexico	17.269	-97.68	18	Q2652096	Santa María Asunción Tlaxiaco
+Saint-Jean-de-la-Ruelle	Centre-Val de Loire, France	47.911	1.865	18	Q1423260	Saint-Jean
+Nizhnyaya Salda	Sverdlovsk Oblast, Russia	58.078	60.72	17	Q173008	Salda
+Saint Matthews	Kentucky, United States	38.253	-85.656	17	Q1144389
+Saint-Lin-Laurentides	Quebec, Canada	45.85	-73.766	17	Q142072
+Safety Harbor	Florida, United States	27.991	-82.693	17	Q952992
+Sarai Aquil	Uttar Pradesh, India	25.379	81.51	17	Q2717527	Sarāi Ākil
+Nova Era	Minas Gerais, Brazil	-19.75	-43.038	17	Q22038547	São José da Lagôa
+San Pedro	Belize	17.916	-87.966	17	Q677300
+Saraktash	Orenburg Oblast, Russia	51.787	56.36	17	Q2224562
+Sapeaçu	Bahia, Brazil	-12.727	-39.182	17
+San Rafael de Onoto	Portuguesa, Venezuela	9.678	-68.973	17
+São Domingos do Prata	Minas Gerais, Brazil	-19.865	-42.968	17	Q22035101	Sao Domingos da Prata
+San Giovanni in Fiore	Calabria, Italy	39.254	16.697	17	Q30029949
+San Bonifacio	Veneto, Italy	45.396	11.274	17	Q30029791	Sambonifacio
+Saint-Cyr-sur-Loire	Centre-Val de Loire, France	47.4	0.667	17		Saint-Cyr
+Sanhe	Chongqing, China	30.037	108.182	17
+Santo Antônio do Amparo	Minas Gerais, Brazil	-20.946	-44.919	17	Q22065177
+Saint-Augustin-de-Desmaures	Quebec, Canada	46.741	-71.451	17	Q142102
+San Salvador El Seco	Puebla, Mexico	19.133	-97.642	17	Q20231884
+Otrokovice	Zlín, Czechia	49.209	17.539	17	Q1009095	Kvítkovice
+Sanxenxo	Galicia, Spain	42.4	-8.807	17	Q20548973	Sangenjo
+Santa Bárbara	Suchitepeque, Guatemala	14.436	-91.227	17	Q25175891
+Tena	Napo, Ecuador	-0.996	-77.813	17	Q994312	San Juan de Tena
+Juquiá	São Paulo, Brazil	-24.321	-47.635	17	Q22064681	Santo António de Juquia
+São Paulo de Frades	Coimbra, Portugal	40.247	-8.394	17	Q136338901
+Sake	North Kivu, Democratic Republic of the Congo	-1.574	29.043	17	Q84082
+Bristol	Virginia, United States	36.596	-82.188	17	Q503366	Sappling Grove
+Sa'adat Shahr	Fars, Iran	30.079	53.135	17		سعادت شهر|Sa‘ādatābād|Sa’ādat Ābād
+San Salvador Atenco	México, Mexico	19.552	-98.919	17	Q1835597
+San Salvo	Abruzzo, Italy	42.044	14.733	17	Q30030152
+Sashiogi	Saitama, Japan	35.914	139.58	17
+Sakassou	Vallée du Bandama, Ivory Coast	7.455	-5.293	17	Q3469360	Sakassu|Sakasso
+San Esteban	Valparaiso, Chile	-32.799	-70.581	17
+Samalka	Delhi, India	28.535	77.091	17		Sambhalka
+Sumé	Paraíba, Brazil	-7.672	-36.88	17	Q22014305	São Thomé
+São Sepé	Rio Grande do Sul, Brazil	-30.161	-53.565	17	Q22032637
+São Pedro da Cova	Porto, Portugal	41.143	-8.5	17	Q33503188
+San Fernando de Monte Cristi	Monte Cristi Province, Dominican Republic	19.848	-71.646	17	Q23761060
+Sadabe	Analamanga, Madagascar	-18.633	47.7	17	Q7397489
+San Diego	Cartago Province, Costa Rica	9.9	-84.002	17	Q26760326
+Saint-Joseph	Martinique	14.671	-61.039	17~	Q27729030
+San Antonio Oeste	Rio Negro, Argentina	-40.732	-64.948	17	Q1894082
+Samobor	Zagreb County, Croatia	45.803	15.718	17	Q33478677
+San Miniato	Tuscany, Italy	43.68	10.85	17	Q30030057
+São João do Soter	Maranhão, Brazil	-5.114	-43.81	17
+San Jorge	Santa Fe, Argentina	-31.897	-61.86	17	Q1449543
+Sant Celoni	Catalonia, Spain	41.689	2.49	17	Q23992302	San Celoni
+Sayville	New York, United States	40.736	-73.082	17	Q3469089
+Sabana Grande de Boyá	Monte Plata Province, Dominican Republic	18.945	-69.793	17	Q23762283	Sabana Grande Boyá
+Sawang Daen Din	Sakon Nakhon, Thailand	17.475	103.458	17	Q28726658	Sawang Din Daen
+San Carlos Park	Florida, United States	26.467	-81.801	17	Q2443708
+Salinas de Hidalgo	San Luis Potosí, Mexico	22.628	-101.714	17	Q1997557	Salinas del Peñón Blanco
+Saint Ives	England, United Kingdom	52.333	-0.077	17	Q2569095
+Saoula	Algiers, Algeria	36.705	3.025	17	Q1884982
+Savigliano	Piedmont, Italy	44.648	7.657	17	Q30030454
+Santo Antônio do Leverger	Mato Grosso, Brazil	-15.866	-56.077	17	Q22034977	Santo Antonio do Rio Abaixo
+Sartell	Minnesota, United States	45.622	-94.207	17	Q1911131
+São Paulo do Potengi	Rio Grande do Norte, Brazil	-5.895	-35.763	17	Q22013992
+Sainte-Catherine	Montérégie, Quebec, Canada	45.4	-73.582	17	Q142190
+Santa Maria	Davao Region, Philippines	6.554	125.471	17	Q314980
+Sallanches	Auvergne-Rhône-Alpes, France	45.944	6.632	17	Q845855	Salenches
+Samburvadakara	Tamil Nadu, India	8.999	77.388	17		Sambavar Vadagarai
+Saint Pierre	Moka, Mauritius	-20.221	57.534	17~	Q1154985
+San Felipe	Baja California, Mexico	31.025	-114.842	17	Q586007
+Tobetsu	Hokkaido, Japan	43.217	141.517	17	Q1348675	当別町
+Santa Rosa Treinta	Morelos, Mexico	18.702	-99.182	17
+São Vicente Férrer	Pernambuco, Brazil	-7.591	-35.491	17
+Sarangpore	Gujarat, India	21.636	73.048	17
+San Lorenzo	Nariño, Colombia	1.503	-77.215	17~	Q23683949
+Salitre	Ceará, Brazil	-7.285	-40.457	17
+Santa Clara del Mar	Buenos Aires, Argentina	-37.834	-57.507	17
+San Tin	Sha Tin, Hong Kong	22.372	114.184	17
+Sacile	Friuli Venezia Giulia, Italy	45.954	12.503	17	Q30029674
+Saffron Walden	England, United Kingdom	52.023	0.242	17	Q183329
+San Juan Bautista	Misiones Department, Paraguay	-26.67	-57.141	17	Q530895
+Samurou	Manipur, India	24.701	93.903	17
+Sandalfoot Cove	Florida, United States	26.339	-80.187	17	Q2418764
+San Felice A Cancello	Campania, Italy	41.017	14.487	17	Q49289041
+Salumbar	Rajasthan, India	24.135	74.044	17	Q2544199
+Savanna-la-Mar	Westmoreland, Jamaica	18.219	-78.133	17	Q305508	Savannah la Mar|Sav-la-Mar|Sav
+Bad Säckingen	Baden-Wurttemberg, Germany	47.554	7.946	17	Q32386027	Säckingen
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Salûm|Sallum
+Santa Maria	Catamarca, Argentina	-26.695	-66.048	17	Q1012407
+Saluzzo	Piedmont, Italy	44.647	7.493	17	Q30029735	Saluces
+Hidalgo	Nuevo León, Mexico	25.972	-100.452	17~	Q3311595	San Nicolás Hidalgo
+San Estanislao	Bolívar, Colombia	10.398	-75.151	17	Q23683806
+San Francisco Tlalcilalcalpan	México, Mexico	19.293	-99.768	17	Q20240094	San Francisco Tlalcilalcalpa
+Saint Peter Port	St Peter Port, Guernsey	49.46	-2.535	16	Q174262
+San Antonio Acahualco	México, Mexico	19.277	-99.774	16	Q20287258
+Santa Lucía	Canelones, Uruguay	-34.453	-56.391	16	Q1014315
+Sam Shing	Tuen Mun, Hong Kong	22.381	113.979	16
+Saint Michael	Minnesota, United States	45.21	-93.665	16~	Q2038082
+Tlaltenango de Sánchez Román	Zacatecas, Mexico	21.781	-103.304	16	Q4459029	Sánchez Román
+Santa Margarida	Minas Gerais, Brazil	-20.384	-42.251	16
+San Ignacio de Sabaneta	Santiago Rodríguez, Dominican Republic	19.478	-71.339	16	Q23762308
+Feira	Aveiro, Portugal	40.925	-8.543	16	Q134880525	Santa Maria da Feira
+Saint-Cyr-l'École	Île-de-France, France	48.799	2.068	16		Saint-Cyr
+San Pedro Carchá	Alta Verapaz, Guatemala	15.477	-90.311	16	Q25175851
+Sananduva	Rio Grande do Sul, Brazil	-27.95	-51.807	16	Q22034616	Savanduva
+São Francisco do Guaporé	Rondônia, Brazil	-12.052	-63.568	16
+Pindaí	Bahia, Brazil	-14.492	-42.687	16		São José da Gameleira
+San Martín de Pangoa	Junin, Peru	-11.429	-74.488	16	Q27194446
+San Pedro de Lloc	La Libertad, Peru	-7.429	-79.504	16	Q1014474	San Pedro Lluq
+Saran	Centre-Val de Loire, France	47.95	1.876	16
+Teolocholco	Tlaxcala, Mexico	19.243	-98.191	16	Q20224883	San Luis Teolocholco
+San Mateo	Cagayan Valley, Philippines	16.882	121.587	16
+Cesson-Sévigné	Brittany, France	48.121	-1.603	16	Q227795	Saozon-Sevigneg
+Sa'idabad	Tehran, Iran	35.668	51.186	16		سعيد آباد
+Sainte-Catherine	Mauricie, Quebec, Canada	46.318	-72.566	16	Q22384735
+San Miguel De Abona	Canary Islands, Spain	28.098	-16.617	16	Q18224899
+San Francisco	Morazan, El Salvador	13.694	-88.104	16	Q969396
+Sawer	Madhya Pradesh, India	22.974	75.827	16	Q2571707	Sānwer
+Santa Ana Xalmimilulco	Puebla, Mexico	19.213	-98.382	16	Q20232783
+San Francisco de los Romo	Aguascalientes, Mexico	22.072	-102.272	16	Q736725	San Francisco de Romos
+San Vicente	Central Luzon, Philippines	15.292	120.655	16	Q31508678
+Santiago Tulantepec	Hidalgo, Mexico	20.036	-98.357	16	Q16694511
+Saint-Leu-la-Forêt	Île-de-France, France	49.017	2.25	16
+San Juan de Flores	Francisco Morazán Department, Honduras	14.267	-87.033	16	Q25268907	San Juan Flores
+São Lourenço da Serra	São Paulo, Brazil	-23.852	-46.943	16	Q22035323
+Saint-Fons	Auvergne-Rhône-Alpes, France	45.709	4.853	16	Q828676
+Sátiro Dias	Bahia, Brazil	-11.604	-38.583	16
+Saint-Avertin	Centre-Val de Loire, France	47.364	0.74	16	Q932130
+San Giovanni Valdarno	Tuscany, Italy	43.568	11.53	16	Q30029961	San Giovanni V.no
+Sarigerme	Muğla, Turkey	36.715	28.704	16	Q1418540
+Sint-Kruis	Flanders, Belgium	51.214	3.249	16	Q2505670	Sainte-Croix
+San Rafael Tlanalapan	Puebla, Mexico	19.292	-98.468	16	Q20231874
+Sangre Grande	Sangre Grande Regional Corporation, Trinidad and Tobago	10.587	-61.13	16	Q2957578	Sangre Grand
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Šahrak
+Saint-Égrève	Auvergne-Rhône-Alpes, France	45.233	5.682	16	Q49366562	Sainte-Égrève
+Sava	Apulia, Italy	40.402	17.553	16~	Q30030451
+Sayo	Hyogo, Japan	35.003	134.359	16	Q1184480
+Santiago Tlacotepec	México, Mexico	19.224	-99.671	16	Q20283878
+Sanarate	El Progreso, Guatemala	14.788	-90.199	16	Q25175698
+Sagalo	Kayes, Mali	12.2	-10.7	16	Q1759932	Sagallo
+San Clemente	Ica, Peru	-13.667	-76.15	16	Q27194739
+San Nicandro Garganico	Apulia, Italy	41.838	15.565	16	Q18447679
+Sant Just Desvern	Catalonia, Spain	41.384	2.068	16	Q23992519
+San Giovanni in Persiceto	Emilia-Romagna, Italy	44.638	11.184	16	Q30029953
+Elkton	Maryland, United States	39.607	-75.833	16	Q754338	Sahakitko
+Salgar	Antioquia, Colombia	5.965	-75.965	16	Q23683687
+Santa Lucía	Atlántico, Colombia	10.324	-74.96	16	Q23730171
+Salsomaggiore Terme	Emilia-Romagna, Italy	44.816	9.986	16	Q30029728	Salsomaggiore
+Santa Juliana	Minas Gerais, Brazil	-19.309	-47.525	16	Q22065199
+Sashiki	Kumamoto, Japan	32.302	130.504	16		Sashichi|Sasiki
+Santa Cruz de la Palma	Canary Islands, Spain	28.684	-17.764	16	Q23979177
+San Antonio	Moquegua Department, Peru	-17.217	-70.926	16	Q137715084
+Sarai Sidhu	Punjab, Pakistan	30.595	71.97	16	Q10368421
+Satalkheri	Rajasthan, India	24.652	75.998	16
+Salangaippalaiyam	Tamil Nadu, India	11.426	77.571	16		Salangapalayam
+Pa Sang	Lamphun, Thailand	18.526	98.939	16	Q28727197	ป่าซาง
+San Javier	Santa Fe, Argentina	-30.581	-59.93	16	Q2527694
+Saint-Basile-le-Grand	Quebec, Canada	45.533	-73.282	16	Q142170
+Zinacatepec	Puebla, Mexico	18.335	-97.246	16	Q20295457	San Sebastián Zinacatepec
+Santa María Tulantongo	México, Mexico	19.532	-98.878	16	Q99485704
+Sabanitas	Colón, Panama	9.345	-79.805	16	Q4977864	Sabanita
+São Pedro do Sul	Rio Grande do Sul, Brazil	-29.621	-54.179	16	Q22032615
+Williamstown	New Jersey, United States	39.686	-74.995	16	Q1085623	Squankum|Squankum Neck|Squankum Village
+Saltash	England, United Kingdom	50.41	-4.225	16	Q1994597
+Santa Cecília	Santa Catarina, Brazil	-26.961	-50.427	16	Q22034679
+Sanjan	Gujarat, India	20.192	72.818	16
+El Torno	Santa Cruz Department, Bolivia	-18	-63.387	16	Q1002076	Santiago del Torno
+Libres	Puebla, Mexico	19.466	-97.687	16	Q20262455	San Juan de los Llanos
+Monte Plata	Monte Plata Province, Dominican Republic	18.807	-69.784	16	Q23764954	San Antonio de Monte Plata
+Satipo	Junin, Peru	-11.252	-74.639	16	Q3057885	San Francisco de Satipo
+Sant Carles de la Ràpita	Catalonia, Spain	40.617	0.6	16	Q23992301	San Carlos des la Rapida
+Sassenheim	South Holland, The Netherlands	52.225	4.522	16	Q1615386
+San Pablo Oztotepec	Mexico City, Mexico	19.187	-99.074	16		San Pablo Ostotepec
+Venustiano Carranza	Chiapas, Mexico	16.339	-92.563	15	Q27767560	San Bartolo
+Lithia Springs	Georgia, United States	33.794	-84.66	15	Q3130627	Salt Springs
+San Juan de Dios	San José, Costa Rica	9.878	-84.084	15	Q3947445
+Santiago Tuxtla	Veracruz, Mexico	18.466	-95.301	15	Q20272984
+Madera	Chihuahua, Mexico	29.193	-108.143	15	Q2447269	San Pedro Madera
+Santa Barbara	Ilocos, Philippines	16.001	120.402	15	Q122401
+Coremas	Paraíba, Brazil	-7.014	-37.946	15	Q22024515	Santa Rita da Curema
+Sarıkamış	Kars Province, Turkey	40.328	42.587	15	Q844542
+Juan Aldama	Zacatecas, Mexico	24.291	-103.393	15	Q6298792	San Juan del Mezquital|San Juan del Mezquita
+Santafé	Andalusia, Spain	37.189	-3.719	15	Q31924142
+Santa Luzia	Paraíba, Brazil	-6.872	-36.919	15	Q22016318
+Santa Cruz	Province of Pampanga, Central Luzon, Philippines	14.913	120.567	15~	Q31510639
+San Mateo Huitzilzingo	México, Mexico	19.228	-98.926	15	Q6119376
+Sang-e Charak	Sar-e Pol Province, Afghanistan	35.85	66.437	15	Q21748359
+Sayla	Gujarat, India	22.549	71.483	15	Q2775259
+San Luis del Palmar	Corrientes, Argentina	-27.508	-58.556	15	Q1016055
+Sárvár	Vas County, Hungary	47.254	16.935	15	Q843043
+Sayan	Gujarat, India	21.32	72.882	15
+Santo Cristo	Rio Grande do Sul, Brazil	-27.824	-54.663	15		Santo Christo
+Santomera	Murcia, Spain	38.061	-1.049	15	Q24012531
+São João Evangelista	Minas Gerais, Brazil	-18.548	-42.763	15	Q22035250
+São Martinho do Bispo	Coimbra, Portugal	40.21	-8.457	15	Q135840255
+Kadınhanı	Konya, Turkey	38.24	32.211	15	Q2313597	Saiteli|Saideli
+Saint-Charles-Borromée	Quebec, Canada	46.05	-73.466	15
+Saint-Pierre-des-Corps	Centre-Val de Loire, France	47.386	0.748	15
+Shrivardhan	Raigarh, Maharashtra, India	18.046	73.016	15	Q2566453	Savardhan
+Pereiro	Ceará, Brazil	-6.042	-38.46	15		Santos Cosme e Damião|Santos Cosme e Damião da Serra do Pereiro
+Saint John West	New Brunswick, Canada	45.259	-66.078	15
+Coscomatepec de Bravo	Veracruz, Mexico	19.073	-97.047	15	Q5789868	San Juan Coscomatepec
+Sayama	Kyoto, Japan	34.875	135.75	15
+Santa Cruz	Aruba	12.51	-69.981	15~	Q3558364
+Glória	Bahia, Brazil	-9.338	-38.255	15		Santo Antonio da Gloria
+Saint-Maximin-la-Sainte-Baume	Provence-Alpes-Côte d'Azur, France	43.448	5.861	15	Q848718	Saint-Maximin|Sant Maissemin de la Santa Bauma|Sant Maissimin
+Salto do Lontra	Paraná, Brazil	-25.784	-53.309	15
+Santa Teresita	Buenos Aires, Argentina	-36.541	-56.693	15	Q2223279
+Saram	Jharkhand, India	23.763	85.83	15
+Salesópolis	São Paulo, Brazil	-23.529	-45.849	15		Sallesopolis
+Safi	Karak, Jordan	31.036	35.465	15	Q27125336	Safa
+Saint-Vincent-de-Paul	Quebec, Canada	45.617	-73.649	15	Q3463505
+São Félix do Coribe	Bahia, Brazil	-13.401	-44.195	15
+Tetla	Tlaxcala, Mexico	19.442	-98.103	15	Q20224871	Santiago Tetla
+Sant Agustí	Balearic Islands, Spain	39.551	2.597	15
+Sarykemer	Zhambyl, Kazakhstan	43.009	71.51	15	Q4408883	Sarykamar
+Saligram	Karnataka, India	13.499	74.709	15
+Santa Bárbara	Santa Bárbara Department, Honduras	14.922	-88.238	15	Q25268980
+Sanyang	Western, Gambia	13.268	-16.76	15	Q1668386	Saniang
+San Andrés Xecul	Totonicapán, Guatemala	14.905	-91.483	15	Q25175678
+Sabou	Centre-Ouest, Burkina Faso	12.067	-2.233	15	Q3460692	Sabu
+San Rafael Arriba	San José, Costa Rica	9.876	-84.075	15	Q3947881
+Santiago de María	Usulutan, El Salvador	13.483	-88.467	15	Q1438464
+Sakaki	Nagano, Japan	36.467	138.183	15
+Saidpur	Islamabad, Pakistan	33.742	73.07	15	Q7399985	Saiyidpur
+San Jose	Tinian, Northern Mariana Islands	14.968	145.62	15~	Q7414433
+Sânpetru	Brașov County, Romania	45.711	25.637	15	Q15279385
+Sarangarh	Chhattisgarh, India	21.586	83.079	15	Q2317301
+Sadhaura	Haryana, India	30.385	77.222	15		Sadaura
+Sayalgudi	Tamil Nadu, India	9.169	78.447	15	Q2716110	Sāyalkudi
+Satlapur	Madhya Pradesh, India	23.113	77.527	15
+Sakharkherda	Maharashtra, India	20.206	76.398	15
+Sakoli	Maharashtra, India	21.087	79.991	15	Q7403046
+Samsikapuram	Tamil Nadu, India	9.416	77.592	15		Samusigapuram
+Saidpur	Bulandshahr, Uttar Pradesh, India	28.611	77.909	14	Q26780778
+Bhimnagar	Maharashtra, India	20.724	78.584	14		Sawangi
+Salon	Uttar Pradesh, India	26.029	81.454	14	Q1925383
+Saraikela	Jharkhand, India	22.7	85.931	14	Q2575928
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	Sāttānkulam
+Satwas	Madhya Pradesh, India	22.536	76.685	14	Q2720094
+Saij	Gujarat, India	23.218	72.522	14
+Savgadh	Gujarat, India	23.616	72.95	14
+Sanquelim	Goa, India	15.564	74.008	14	Q720140
+Sanaswadi	Maharashtra, India	18.664	74.109	14
+Farrukhnagar	Haryana, India	28.447	76.824	14	Q1525392	ফারুখনগর
+Sasni	Uttar Pradesh, India	27.703	78.083	13	Q2717855
+Sambra	Karnataka, India	15.87	74.611	13	Q7409088	Sāmbre
+Sakri	Chhattisgarh, India	22.105	82.082	13		Sakari
+Sawyerpuram	Tamil Nadu, India	8.682	78.027	13	Q7428745	Sāyarpuram
+Sabaur	Bihar, India	25.243	87.045	13		Sabour
+Samarvarni	Dadra and Nagar Haveli and Daman and Diu, India	20.256	73.008	13
+Sikandra	Uttar Pradesh, India	26.367	79.63	12	Q16726968	سکندارا
+Sapatgram	Assam, India	26.337	90.124	12	Q2732976
+Sankheda	Gujarat, India	22.17	73.578	12	Q2774237
+Saurikh	Uttar Pradesh, India	27.031	79.488	12	Q2717561	Saurnikh
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299
+Satraud Kalan	Haryana, India	29.103	75.815	12		Satrod Kalan
+Sawa	Rajasthan, India	24.759	74.58	12
+Santirbazar	Tripura, India	23.312	91.561	12
+Satgawan	Jharkhand, India	24.548	84.282	12
+Sarjapur	Karnataka, India	12.86	77.787	12
+Salpara Molandubi Pt.-I	Assam, India	26.028	90.673	12
+Saitual	Mizoram, India	23.683	92.967	12
+Sargur	Karnataka, India	12	76.396	11	Q7423978	Saragur
+Sanrha	Bihar, India	25.798	84.75	11
+Sadat	Uttar Pradesh, India	25.671	83.303	11	Q1925358
+Saitual	Mamit, Mizoram, India	23.972	92.575	11	Q2726255	Sāitlaw
+Satrikh	Uttar Pradesh, India	26.86	81.196	11	Q2717886
+Satrod Khas	Haryana, India	29.131	75.792	11
+Sampla	Rohtak, Haryana, India	28.778	76.776	11	Q26792647
+Sakkimangalam	Tamil Nadu, India	9.881	78.192	11
+Sangmeshwar	Maharashtra, India	20.55	74.528	11
+Sarai Ekdil	Uttar Pradesh, India	26.744	79.094	11	Q26780573
+Satai	Madhya Pradesh, India	24.722	79.631	11	Q2720768
+Safapur	Jammu and Kashmir, India	34.261	74.664	10		Safa Pora
+Saravli	Maharashtra, India	19.777	72.753	10		Salwad
+Agrahara Samakkulam	Tamil Nadu, India	11.153	77.011	10		Sarcarsamakulam
+Sankaramanallur	Tamil Nadu, India	10.481	77.362	10
+Islampur	Rajasthan, India	28.15	75.54	10		Salāmpur
+São José de Areal	Goa, India	15.255	74.015	10
+Saidabad	Delhi, India	28.528	77.29	10
+Sarupathar	Golaghat, Assam, India	26.193	93.864	9.9
+Sarupathar	Karbi Anglong, Assam, India	26.206	96.81	9.8	Q638291
+Santokhgarh	Himachal Pradesh, India	31.352	76.318	9.4	Q2558670	Santokgarh
+Samayanallur	Tamil Nadu, India	9.979	78.036	9.2	Q7408927
+Santpur	Rajasthan, India	24.471	72.77	9.2
+Sayadpur	Odisha, India	20.728	86.401	8.8
+Saori	Maharashtra, India	21.112	79.546	8.8		Sawari Jawharnagar
+Sarupathar Bengali	Assam, India	27.341	95.314	8.8
+Satiawala	Punjab, India	30.927	74.646	8.7		Satyewala
+Sanchi Town	Madhya Pradesh, India	23.486	77.738	8.4	Q16899727	Sānchi
+Saraiya	Bihar, India	24.801	84.082	8.3
+Sanivarapupeta	Andhra Pradesh, India	16.73	81.078	8.1
+Sarbhog	Assam, India	26.489	90.884	8.1
+Saha	Haryana, India	30.312	76.977	8.1
+Satghara	Bihar, India	26.398	86.168	8.1
+Sarimpur	Bihar, India	25.588	83.993	8.0
+Sarila	Uttar Pradesh, India	25.776	79.675	8.0	Q2717870
+Sahapur	West Bengal, India	22.524	88.167	7.9	Q2733967
+Sedaikavundanur	Tamil Nadu, India	11.64	78.181	7.8		Sanniyasigundu
+Sakit	Uttar Pradesh, India	27.435	78.779	7.8	Q2717655	سکیت
+Sargaon	Chhattisgarh, India	21.901	81.977	7.5
+Sanjeli	Gujarat, India	23.058	73.97	7.4		Sanjell
+Saidpura	Bihar, India	25.577	85.045	7.4
+Sardarpur	Madhya Pradesh, India	22.666	74.977	7.3	Q2546396
+Saragaon	Chhattisgarh, India	21.987	82.756	7.2
+Sathamba	Gujarat, India	23.171	73.328	7.2	Q7426123
+Sabroom	Tripura, India	23.002	91.724	7.1	Q2733025	Sabrūm
+Sankarnagar	Tamil Nadu, India	8.797	77.734	7.1
+Sarai Khas	Punjab, India	31.409	75.511	7.0
+Lohara	Chhattisgarh, India	21.85	81.133	7.0		Sahaspur-Lohara
+Saria	Chhattisgarh, India	21.64	83.363	6.9		Sariya
+Sarthebari	Assam, India	26.363	91.223	6.9
+Sanoor	Karnataka, India	13.175	74.992	6.9	Q7418891	Sānūru
+Sahnidih	Jharkhand, India	23.782	86.251	6.8
+Sapotra	Rajasthan, India	26.293	76.752	6.7
+Sabathu	Himachal Pradesh, India	30.975	76.991	6.7	Q514228
+Lawa Sardargarh	Rajasthan, India	25.239	73.989	6.6		Sardārgarh
+Sater	Madhya Pradesh, India	22.57	75.779	6.5		Santer
+Sarpara	Assam, India	26.095	91.518	6.5
+Sangramnagar	Maharashtra, India	17.892	75.006	6.5
+Sanguem	Goa, India	15.229	74.151	6.4	Q614055
+Saranga	Odisha, India	20.926	85.264	6.4
+Salvador do Mundo	Goa, India	15.53	73.836	6.4
+Saligao	Goa, India	15.554	73.79	6.3	Q2734462
+Sanri	Jharkhand, India	23.683	85.506	6.2
+Sangrampur	Jharkhand, India	24.674	87.847	6.2		Sagarmpur
+Sarkar Periyapalaiyam	Tamil Nadu, India	11.131	77.404	6.0
+Sairang	Mizoram, India	23.81	92.652	6.0	Q2726267
+Sattiyavijayanagaram	Tamil Nadu, India	12.676	79.318	5.9
+Sajipanadu	Karnataka, India	12.854	74.996	5.8
+Sarna	Punjab, India	32.263	75.583	5.8
+Saktasanala	Gujarat, India	22.787	70.803	5.8
+Sansari	Maharashtra, India	19.906	73.84	5.8
+Samattur	Tamil Nadu, India	10.603	77.014	5.8
+Salamba	Haryana, India	28.115	77.046	5.7
+Satraud Khurd	Haryana, India	29.131	75.788	5.6		Satrod Khurd
+Samayapuram	Tamil Nadu, India	10.924	78.743	5.5	Q7408932
+Salvav	Gujarat, India	20.409	72.922	5.5
+Saidapur	Karnataka, India	16.564	77.265	5.4
+Samrai	Punjab, India	31.179	75.632	5.4
+Sangvi	Madhya Pradesh, India	21.808	75.613	5.4
+Sanjali	Gujarat, India	21.548	72.99	5.3
+Saja	Chhattisgarh, India	21.667	81.317	5.3
+Saraura Kalan	Uttar Pradesh, India	27.419	80.841	5.2
+Samangaon	Maharashtra, India	19.968	73.876	5.2
+Sanvordem	Goa, India	15.263	74.12	5.1	Q720846	Sanvarden

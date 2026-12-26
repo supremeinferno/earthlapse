@@ -1,0 +1,948 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Cairo	Egypt	30.063	31.25	9607	Q85	Al Qāhirah
+Johannesburg	Gauteng, South Africa	-26.202	28.044	9418	Q34647	IGoli
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Санкт-Петербург
+Alexandria	Egypt	31.202	29.916	5264	Q87	Al Iskandarīyah|Alexandrie
+Giza	Egypt	30.009	31.209	4367	Q81788	Al Jīzah
+Shiyan	Hubei, China	32.648	110.778	3460	Q71227	十堰|十堰市
+Yunfu	Guangdong, China	22.928	112.038	2613	Q59233	云浮|云浮市
+Algiers	Algeria	36.732	3.087	2364	Q3561	Algier|Al-jezair|Algeri|Al Jazair
+Aleppo	Syria	36.201	37.161	2098	Q41183	Alep|Aleppe
+Almaty	Kazakhstan	43.252	76.912	1977	Q35493	Alma-Ata
+Khartoum	Sudan	15.552	32.532	1975	Q1963	Al Kharţūm|Al Khurţūm
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	Al Sharjah
+Mosul	Nineveh, Iraq	36.335	43.119	1683	Q83317	Al Mawşil|Al Mūşil|Al Mosul
+Rabat	Rabat-Salé-Kénitra, Morocco	34.013	-6.833	1656	Q3551	al-Rabāṭ|al-Ribāṭ
+León de los Aldama	Guanajuato, Mexico	21.122	-101.683	1580	Q189128
+Damascus	Damascus Governorate, Syria	33.51	36.291	1569	Q3766	Al-Shām
+Isfahan	Iran	32.652	51.675	1547	Q42053	al-Yahūdīya
+Porto Alegre	Rio Grande do Sul, Brazil	-30.033	-51.23	1488	Q40269
+Yiwu	Zhejiang, China	29.315	120.077	1481	Q1011138	義烏縣
+Basrah	Basra, Iraq	30.509	47.78	1327	Q48195	Al Başrah
+Madinah	Medina Region, Saudi Arabia	24.469	39.614	1300	Q35484	Al Madīnah al Munawwarah|Al Medina|Al Madina
+Amman	Jordan	31.955	35.945	1276	Q3805	عمّان
+Karbala	Iraq	32.616	44.025	1219	Q199909	al-Ghadiriya
+Samara	Samara Oblast, Russia	53.208	50.136	1163	Q894	Самара|Самар|Самарҕа|Самар ош
+Anyang	Henan, China	36.096	114.383	1147	Q324293	安阳市
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	Alla Abba Habab|Allahabad
+Howrah	West Bengal, India	22.577	88.319	1028	Q205697	ஹவுரா
+Longyan	Fujian, China	25.075	117.018	1025	Q68862	龙岩|龙岩市
+Xinyi	Guangdong, China	22.373	110.947	1015	Q1023896	信宜
+Jerusalem	Israel	31.769	35.216	972	Q1218	Al Quds|Al-Kuds|יבוס|al-Quds aš-Šarīf|al-Balat
+Sanhe	Hebei, China	39.98	117.069	965	Q132381	三河
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Aleksandrovka
+El Alto	La Paz Department, Bolivia	-16.504	-68.161	885	Q30996
+Al Ain City	Abu Dhabi, United Arab Emirates	24.192	55.761	847	Q234600	Al Ain|Al ‘Ayn
+Saratov	Saratov Oblast, Russia	51.54	45.99	845	Q5332	Саратов|Сарăту|Сарытау|Саратов ош|Саратов балһсн
+Nova Iguaçu	Rio de Janeiro, Brazil	-22.759	-43.451	843	Q188897
+Aligarh	Uttar Pradesh, India	27.881	78.075	753	Q201832
+Shah Alam	Selangor, Malaysia	3.085	101.533	741	Q500033
+Al Hudaydah	Yemen	14.798	42.955	735	Q270041
+Álvaro Obregón	Mexico City, Mexico	19.359	-99.203	727	Q14906254
+Zaporizhzhya	Zaporizhzhia, Ukraine	47.852	35.117	710	Q157835	Alexandrovsk
+Latakia	Syria	35.531	35.791	709	Q200030	Al Lādhiqīyah|Al-Laziqiyah
+Suez	Egypt	29.974	32.526	700	Q134514	Al Qulzum
+Sarajevo	Federation of B&H, Bosnia and Herzegovina	43.849	18.356	697	Q11194	Сарајево
+Al Ahmadi	Kuwait	29.077	48.084	637	Q980396	Al Aħmadi
+Al Mansurah	Dakahlia, Egypt	31.036	31.381	622	Q223587
+Samarkand	Samarqand Region, Uzbekistan	39.655	66.964	595	Q5753	Самарканд|Самарқанд
+Mukalla	Muhafazat Hadramaout, Yemen	14.542	49.124	595	Q310772	Al Mukalla
+Al Maḩallah al Kubrá	Gharbia, Egypt	30.971	31.167	593	Q312723
+Puente Alto	Santiago Metropolitan, Chile	-33.612	-70.576	568	Q51594
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	Alburquerque
+Nasiriyah	Dhi Qar, Iraq	31.058	46.257	558	Q38811	Al-Nasiriya
+Jebel Ali	Dubai, United Arab Emirates	25.003	55.108	541	Q665502
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927	Әстерхан
+Ar Raqqah	Raqqa, Syria	35.953	39.008	532	Q283368	Ալ-Ռակկա|Al-Rakka
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171	Al Ajman
+Najaf	Iraq	32.026	44.346	483	Q168193	Al Najaf al Ashraf
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207	Al Qunayţirah
+Seeb	Muscat, Oman	23.67	58.189	471	Q948050	Al-Sīb
+Al Hillah	Babil, Iraq	32.464	44.42	456	Q243846
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	al-Rūhā
+Ismailia	Egypt	30.604	32.272	429	Q217156	Al Ismā‘īlīyah|Al Ismā‘īlīya
+Al Kharj	Riyadh Region, Saudi Arabia	24.155	47.335	425	Q2162128
+Al-Hasakah	Syria	36.502	40.748	422	Q311321	Ալ-Հասաքա|Al-Hasakeh
+Tando Allahyar	Sindh, Pakistan	25.46	68.717	422	Q1250417
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	Alor Star|Alur Setar|Alostar
+Saltivka	Kharkiv, Ukraine	50.022	36.349	409	Q7406153	Салтівка|Салтівський масив|Салтовка
+Ivanovo	Ivanovo Oblast, Russia	57	40.973	406	Q2630	Iwanowo
+Al Hoceima	Tanger-Tetouan-Al Hoceima, Morocco	35.252	-3.937	396	Q310350	Alhacemas|Al Ḩusaymāt|Al Huceima|Alhucemas
+El Obeid	North Kordofan, Sudan	13.184	30.217	393	Q309475	Al Obayyid|Al Ubayd|Al-‘Obêd|Al-Ubayyid
+Bakersfield	California, United States	35.373	-119.019	374	Q49256	Alkali City
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	芙蓉市
+Alanya	Antalya, Turkey	36.544	32	364	Q171810	Alaya|Alaia|Alâiye
+Al Qadarif	Sudan	14.035	35.383	364	Q311199
+Alicante	Valencia, Spain	38.345	-0.481	349	Q3555926	Alacant|Alacante
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	Al-Muhammarah
+Amarah	Maysan, Iraq	31.836	47.145	323	Q366010	Al ‘Amārah
+Alwar	Rajasthan, India	27.562	76.625	323	Q2722762
+Saransk	Mordoviya Republic, Russia	54.185	45.172	319	Q5343	Саранск|Саранош|Саран ош|Саранск балһсн
+Al Diwaniyah	Al-Qadisiyah, Iraq	31.993	44.926	319	Q694939
+Eloy Alfaro	Guayas, Ecuador	-2.169	-79.84	316	Q1120810	Alfaro
+Al-Kut	Wasit, Iraq	32.513	45.818	315	Q328030
+Shahriar	Tehran, Iran	35.659	51.058	310	Q2663243	Ali Shāh ‘Iwaz|‘Alī Shāh ‘Avaẕ
+Alimosho	Lagos, Nigeria	6.607	3.302	308	Q3509580	Alimoso
+Pittsburgh	Pennsylvania, United States	40.441	-79.996	304	Q1342	Allegheny
+Foz do Iguaçu	Paraná, Brazil	-25.548	-54.588	297	Q202316	Iguassú
+Hofuf	Eastern Province, Saudi Arabia	25.365	49.588	293	Q27136	Al Hufūf|Al Hofuf
+Semey	Abai Region, Kazakhstan	50.421	80.25	293	Q61944	Alash-kala
+Al Mubarraz	Eastern Province, Saudi Arabia	25.408	49.59	291	Q794958
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Alaska City
+Minya	Egypt	28.092	30.758	284	Q310117	Al Minyā
+Bukhara	Uzbekistan	39.77	64.431	280	Q5764	Alt-Buchara
+Efon-Alaaye	Ekiti State, Nigeria	7.656	4.922	279	Q1296439
+Ar Rayyan	Baladiyat ar Rayyan, Qatar	25.292	51.424	272	Q311272	Al Raiyan|Al Rayyan
+Ratlam	Madhya Pradesh, India	23.33	75.04	265	Q652376	رتلام
+El Fasher	Northern Darfur, Sudan	13.628	25.349	253	Q311204	Al-Fashir
+İskenderun	Hatay, Turkey	36.587	36.173	252	Q174341	Alexandretta|Alexandrette|Alessandretta|Alexandria ad Issum
+Iwo	Osun State, Nigeria	7.635	4.182	250	Q1665608
+Altona	Hamburg, Germany	53.55	9.933	250	Q1630
+Thuqbah	Eastern Province, Saudi Arabia	26.26	50.205	249	Q601130	Al Thaqbah
+Yamagata	Japan	38.233	140.367	249	Q205526	山形|山形市
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539
+Alappuzha	Kerala, India	9.49	76.326	241	Q585026	Alappula|Aleppi|Alleppi|Alapulai|Alapalli|Alapolai|Allapuza|Alleppey
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Iwano-Frankiwsk
+Jubail	Eastern Province, Saudi Arabia	27.017	49.623	237	Q27430	Al Jubayl|Al Jubail
+Sabya	Jazan Region, Saudi Arabia	17.149	42.625	228	Q1020805	Al-Sabya
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417	Al Muḩammadīyah
+Ramadi	Anbar, Iraq	33.421	43.308	224	Q192961	Al-Rumadi
+Shakhty	Rostov, Russia	47.719	40.216	221	Q198206	Aleksandrovsk-Grushevskoy|Aleksandrovsk-Grushevskiy
+Yingtan	Jiangxi, China	28.233	117	214	Q363076	鷹潭
+El Jadida	Casablanca-Settat, Morocco	33.257	-8.509	213	Q219583	Al Yadida|Al Jadida
+Cape Coast	Central, Ghana	5.105	-1.247	212	Q221283	Igua Ogwa
+Hurghada	Red Sea, Egypt	27.257	33.813	207	Q187284	Al-Ghardaqa|Al Ghardaqah|Al-Ghurdaqah
+Qa'em Shahr	Mazandaran, Iran	36.467	52.868	205	Q720937	‘Alīābād
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381
+Arish	North Sinai, Egypt	31.132	33.798	199	Q238452	Al ‘Arīsh
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	Санҗи
+Almería	Andalusia, Spain	36.838	-2.46	197	Q10400
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053	Alashikash
+Laayoune	Western Sahara	27.142	-13.188	196	Q47837	Al Ayoun
+Alcalá de Henares	Madrid, Spain	40.482	-3.36	194	Q46940
+Al Fallujah	Anbar, Iraq	33.349	43.786	190	Q191170	Al Fallūja|Al Falooja
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	Ālètài|Altai-Sharasume|Aletai Zhen
+Zawiya	Az Zawiyah, Libya	32.752	12.728	186	Q221503	Al Ḩārah
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	Al-Kamishly
+Alexandra	Gauteng, South Africa	-26.105	28.099	180	Q2307316
+Chlef	Algeria	36.165	1.335	179	Q849561	al-Aṣnām
+Al Muharraq	Muharraq, Bahrain	26.257	50.612	177	Q270500	Al-Muḥarrak
+Almere Stad	Flevoland, The Netherlands	52.37	5.214	176	Q2511595	Almere
+San Miguel de Allende	Guanajuato, Mexico	20.915	-100.744	175	Q753891
+Albacete	Castille-La Mancha, Spain	38.994	-1.856	173	Q15095
+Alcorcón	Madrid, Spain	40.346	-3.825	172	Q10372
+Olsztyn	Warmia-Masuria, Poland	53.784	20.493	170	Q82765	Allenshteyn|Allenstein
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Altarad
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	Al Majdal
+Iwata	Shizuoka, Japan	34.7	137.85	167	Q386651
+Khobar	Eastern Province, Saudi Arabia	26.279	50.208	166	Q311266	Al Khobar|Al Khubar|Alkhobar
+Alandur	Tamil Nadu, India	13.002	80.206	164	Q584845	Alandoor
+Salalah	Dhofar, Oman	17.015	54.092	163	Q1294439	Āl Kathīr
+Geneina	Western Darfur, Sudan	13.453	22.447	163	Q311309	Al Junaynah|Al Geneina|Al Jeneina|Al Jinēna
+Pouso Alegre	Minas Gerais, Brazil	-22.23	-45.936	162	Q949798
+Al Matariyah	Dakahlia, Egypt	31.183	32.031	162	Q2562082
+Unnao	Uttar Pradesh, India	26.547	80.488	162	Q939610	உண்ணவோ
+Alagoinhas	Bahia, Brazil	-12.136	-38.419	161	Q22050101
+Kalemie	Tanganyika, Democratic Republic of the Congo	-5.947	29.195	161	Q732801	Albertstad
+Hebron	West Bank, Palestinian Territory	31.529	35.094	160	Q168225	Al Khalīl
+Salavat	Bashkortostan Republic, Russia	53.383	55.911	160	Q193443	Салават|Салауат|Салават балһсн
+Alexandria	Virginia, United States	38.805	-77.047	159~	Q88	Allexandria
+Al Miqdadiyah	Diyala, Iraq	33.979	44.937	156	Q2353893
+Ar Ramtha	Irbid, Jordan	32.559	36.008	156	Q31594	Alramtha|Al ramtha
+Al Hawamidiyah	Giza, Egypt	29.9	31.25	155	Q337458
+Chincha Alta	Ica, Peru	-13.41	-76.132	153	Q990685
+As Salimiyah	Hawalli, Kuwait	29.334	48.076	148	Q3505782	Al Salmiya
+Manama	Bahrain	26.228	50.586	147	Q3882	Al Manāmah|Al Manāma
+Khemisset	Rabat-Salé-Kénitra, Morocco	33.824	-6.066	144	Q1046653	Al Khmissat
+Aalborg	North Denmark, Denmark	57.048	9.919	143	Q25410	Ålborg
+Alto Hospicio	Tarapacá, Chile	-20.269	-70.105	142	Q2217
+Al'met'yevsk	Tatarstan Republic, Russia	54.904	52.318	140	Q103483	Al’met’yevo
+Al Hindiyah	Karbala, Iraq	32.542	44.225	140	Q2617657
+Kairouan	Tunisia	35.678	10.096	139	Q179570	Al Qayrawān|Al-Kayrawān
+Altamira	Pará, Brazil	-3.203	-52.206	139	Q434285
+Ksar El Kebir	Tanger-Tetouan-Al Hoceima, Morocco	35	-5.904	138	Q52603	Alcazarquivir|Alcazquivir|Alcazarquebir
+Igboho	Oyo State, Nigeria	8.838	3.756	137	Q5991613
+Larache	Tanger-Tetouan-Al Hoceima, Morocco	35.193	-6.156	137	Q606775	Al ‘Arā’īsh
+Al Qurnah	Basra, Iraq	31.015	47.434	134	Q2574863	Al Qurna
+Olmaliq	Tashkent Region, Uzbekistan	40.845	69.598	133	Q986429	Almalyk
+Al Bab	Aleppo, Syria	36.371	37.516	131	Q310892	Al Bālo
+Al Ajaylat	An Nuqat al Khams, Libya	32.757	12.376	131	Q1051137	Al ‘Ujaylāt
+Aley	Mount Lebanon, Lebanon	33.805	35.6	130	Q26338	Alley|‘Āleih|‘Ālayh|Alia|Aliye|‘Āliyah
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	Al-Baida
+Iwakuni	Yamaguchi, Japan	34.163	132.22	129	Q329797
+Al Manaqil	Al Jazirah, Sudan	14.246	32.989	128	Q4119840
+Alhambra	Arizona, United States	33.498	-112.134	128	Q2836049
+Al Manzalah	Dakahlia, Egypt	31.158	31.936	127	Q3494688	Al Manzilah
+Ala'er	Xinjiang, China	40.542	81.266	126	Q625554
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	Alevışık
+Relizane	Algeria	35.737	0.556	123	Q402738	Ighil Izane
+Igarassu	Pernambuco, Brazil	-7.834	-34.906	123	Q1787619	Igaraçu|Iguaraçu|Iguarassú
+Alberton	Gauteng, South Africa	-26.268	28.122	122	Q1637702
+Algeciras	Andalusia, Spain	36.133	-5.451	121	Q484552	Al Jezita|Alxeciras|Algecires|Algesires
+Allentown	Pennsylvania, United States	40.608	-75.49	120	Q142811
+Fujairah	United Arab Emirates	25.116	56.341	119	Q4045	Al-Fudjayra|Al Fujayrah|Al Fujairah City
+Iguala de la Independencia	Guerrero, Mexico	18.345	-99.538	118	Q607167	Iguala
+Ciudad de Villa de Álvarez	Colima, Mexico	19.267	-103.738	118	Q1853445
+Alcobendas	Madrid, Spain	40.547	-3.642	116	Q487679
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Aleksandropol’|Alexandropol’|Alek’sandrobol|Alek’sandrapol|Ալեքսանդրաբոլ|Ալեքպոլ|Alek’pol
+Al Fashn	Beni Suweif, Egypt	28.823	30.899	113	Q953625
+Planaltina	Goiás, Brazil	-15.453	-47.614	112	Q1004078	Alta Mir
+Al Fqih Ben Çalah	Beni Mellal-Khenifra, Morocco	32.502	-6.688	111	Q2895854
+São Pedro da Aldeia	Rio de Janeiro, Brazil	-22.839	-42.103	111	Q581213
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664	Al Bughaylah
+Kufa	Najaf, Iraq	32.051	44.44	110	Q186234	Al Kūfa
+Ijebu-Igbo	Ogun State, Nigeria	6.972	3.999	109	Q3320832
+Iwatsuki	Saitama, Japan	35.965	139.696	109	Q3156410
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270	Al Sohar
+An Nuhud	West Kordofan, Sudan	12.7	28.433	108	Q287343	Al Nihood
+As Salţ	Balqa, Jordan	32.039	35.727	108	Q867586	Al-Salt
+Hammamet	Nabeul Governorate, Tunisia	36.4	10.617	106	Q339535	Al Ḩammāmāt
+Alchevsk	Luhansk, Ukraine	48.469	38.797	106	Q161144	Alcsevszk
+Al Faw	Basra, Iraq	29.974	48.473	105	Q1164081
+Al-Damir	River Nile, Sudan	17.599	33.972	104	Q311312
+Qurayyat	Al Jawf Region, Saudi Arabia	31.332	37.343	103	Q97290671	Al Qurayyāt
+Al Jumayl	An Nuqat al Khams, Libya	32.853	12.061	102	Q3495154	Al Jamīl
+Al-Musayab	Babil, Iraq	32.779	44.29	102	Q4120374	Al Musaiyib|Al Musayyib
+Iğdır	Turkey	39.924	44.045	102	Q483331
+Los Puertos de Altagracia	Zulia, Venezuela	10.715	-71.522	102	Q10319806	Altagracia
+Albany	New York, United States	42.653	-73.756	101	Q24861
+Nahiyat al Iskandariyah	Babil, Iraq	32.887	44.346	101	Q1029787	Al Iskandarīyah
+Alamar	Havana, Cuba	23.158	-82.278	100	Q4705825
+Alasia	Lagos, Nigeria	6.475	3.169	100	Q137782715
+Al Jammaliyah	Dakahlia, Egypt	31.181	31.865	100	Q12185626	Al Jamālīyah|al-Jammāliyyah
+Al Qusiyah	Asyut, Egypt	27.44	30.817	100	Q310844	Al-Qūsiyyah
+Tucuruvi	São Paulo, Brazil	-23.475	-46.606	100	Q3309828	Alcobaço
+Sarapul	Udmurtiya Republic, Russia	56.476	53.798	99	Q193505	Сарапул
+Allen	Texas, United States	33.103	-96.671	98	Q33147
+Soligorsk	Minsk, Belarus	52.79	27.536	96	Q201393	Салігорск
+Al Qurayn	Sharqia, Egypt	30.616	31.735	95	Q13634887
+Al-Qasim	Babil, Iraq	32.298	44.683	94	Q4120086
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715	Al Munastīr
+La Marsa	Tunis Governorate, Tunisia	36.878	10.325	93	Q27230	Al Marsá
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Сарская Мыза|Сарское Село
+Igbo-Ora	Oyo State, Nigeria	7.434	3.288	93	Q5991559	Igbo-Awra
+Al Harithah	Basra, Iraq	30.585	47.761	92	Q3744534	Al Hārthah
+Al Badrashayn	Giza, Egypt	29.85	31.267	91	Q4165238
+'Amran	Omran, Yemen	15.659	43.944	91	Q172597	عمران
+Alabel	Soccsksargen, Philippines	6.102	125.29	90	Q174393
+Alvand	Qazvin Province, Iran	36.189	50.064	90	Q1773455	Alborz
+Kadiri	Andhra Pradesh, India	14.112	78.16	89	Q2351757	کدری
+Aligudarz	Lorestan Province, Iran	33.404	49.692	89	Q643166	‘Ali Gudār|Aligoodarz
+Al Bahah	Al Bahah Region, Saudi Arabia	20.013	41.468	88	Q27176
+Sarov	Nizhny Novgorod Oblast, Russia	54.948	43.315	88	Q193522	Саров|Сарыкылыч|Саров ош
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Al-Tabbaqah|Al Tabaqah|Al-Thawra
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Alavija *
+Ad Douiem	White Nile, Sudan	14.001	32.312	87	Q2501279	Al Dewaym
+Ad Dawadimi	Riyadh Region, Saudi Arabia	24.508	44.392	87	Q97290974	Al-Dawādimi
+Al Farwaniyah	Kuwait	29.277	47.959	87	Q1195526	Al-Farawaniyah|Al-Farwaniyyah|Al Farwania
+Alhambra	California, United States	34.095	-118.127	86	Q752681
+Al Marj	Libya	32.493	20.829	85	Q427646
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	Iwamisawa
+Kasserine	Kasserine Governorate, Tunisia	35.168	8.837	84	Q852735	Al Qaşrayn
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	温宿|温宿县
+Algorta	Basque Country, Spain	43.349	-3.009	83	Q29353
+Ratodero	Sindh, Pakistan	27.802	68.289	82	Q3246396	رتوديرو|رتودیرو
+Ar Rass	Al-Qassim Region, Saudi Arabia	25.869	43.497	82	Q1878991	Al Russ
+Al Khankah	Qalyubia, Egypt	30.21	31.368	82	Q12186906
+Pleasanton	California, United States	37.662	-121.875	80	Q747444	Alisal
+Alameda	California, United States	37.771	-122.261	79	Q490744
+Al Ḩayy	Wasit, Iraq	32.174	46.043	78	Q2350519	Al Hay|Al Hai
+Alafaya	Florida, United States	28.564	-81.211	78	Q4705552
+Donggongon	Sabah, Malaysia	5.907	116.101	78	Q989415	東貢岸
+Matala	Huíla, Angola	-14.733	15.035	78	Q1016739	Aldeia da Matala
+Aalst	Flanders, Belgium	50.936	4.035	78	Q13121	Alost
+Sarqant	Zhetysu Region, Kazakhstan	45.413	79.917	77	Q1340535	Сарканд|Сарқан|Сарқант
+Ratnagiri	Maharashtra, India	16.992	73.31	76	Q1922257	رتناگری
+Al Karama	Dubai, United Arab Emirates	25.24	55.301	76	Q3781299
+Igbo-Ukwu	Anambra, Nigeria	6.018	7.02	75	Q1024641	Igbo
+Albany	Georgia, United States	31.579	-84.156	75	Q285599
+Alicia	Cagayan Valley, Philippines	16.779	121.697	75	Q49354
+Asbest	Sverdlovsk Oblast, Russia	57.008	61.463	75	Q104059	Әсбест
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771
+Al Buraymi	Al Buraimi, Oman	24.251	55.793	74	Q166427
+K'olito	Central Ethiopia Regional State, Ethiopia	7.317	38.083	72	Q2829449	Alaba Kolito|Alaba|Ālaba K’ulīto
+Al Lith	Mecca Region, Saudi Arabia	20.148	40.272	72	Q3543653
+Ratangarh	Rajasthan, India	28.081	74.619	71	Q3930456	رتن گڑھ، چورو
+Ain Temouchent	Algeria	35.297	-1.14	71	Q770504	Albulae
+Al Qanayat	Sharqia, Egypt	30.619	31.462	71	Q12191485
+Samar	Dnipropetrovsk, Ukraine	48.629	35.259	71	Q640680	Самарчик|Самар
+Alamata	Tigray, Ethiopia	12.416	39.56	70	Q2503561	Alemata|Alomata|Alomato
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Ali Bairamly|Aly-Bayramly|Ali-Bairamli|Ali-Bayramly|Ali-Bayramli
+Khalis	Diyala, Iraq	33.808	44.533	70	Q2617652	Al Khāliş
+Satpayev	Ulytau Region, Kazakhstan	47.904	67.541	70	Q1020484	Сатпаев
+Al Balyana	Sohag, Egypt	26.236	32.004	68	Q2210877
+Al Fahahil	Al Ahmadi, Kuwait	29.082	48.13	68	Q3495485	Al Ifhaihil|Al-Fahaheel|Al Fuḩayḩīl|Al Fuħaiħil|Al-Fahahhel
+Belogorsk	Amur Oblast, Russia	50.912	128.512	68	Q104735	Aleksandrovka
+Haveri	Karnataka, India	14.794	75.404	67	Q1026885	హవేరి
+Aleksin	Tula Oblast, Russia	54.505	37.067	67	Q103439
+La Mohammedia	Tunis Governorate, Tunisia	36.674	10.156	67	Q3099965	Al Muḩammadīyah
+Oshkosh	Wisconsin, United States	44.025	-88.543	67	Q936741	Algoma
+Iganga	Eastern Region, Uganda	0.609	33.469	66	Q1657091	Igang
+Alipurduar	West Bengal, India	26.483	89.523	65	Q548210	Alipur Duars|Alīpur Duār
+Aleksandrov	Vladimir Oblast, Russia	56.397	38.714	64	Q103377	Alexandrov
+Palaio Faliro	Attica, Greece	37.928	23.701	64	Q1014231	Alt Phaleron
+As Safirah	Aleppo, Syria	36.077	37.373	64	Q575774	Al-Safira
+Alpharetta	Georgia, United States	34.075	-84.294	64	Q1003649
+Kelaa Kebira	Sousse Governorate, Tunisia	35.873	10.537	63	Q2718742	Al Qal‘ah al Kubrá|Al Qal‘ah al Kabīrah
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Al Quraiyāt|Al Qurayyāt
+Al Bajur	Monufia, Egypt	30.43	31.037	63	Q4164479
+Moknine	Monastir Governorate, Tunisia	35.633	10.9	63	Q2718752	Al Muknīn
+Rath	Uttar Pradesh, India	25.595	79.567	62	Q3930467	رتھ، بھارت
+Ad Dir'iyah	Riyadh Region, Saudi Arabia	24.752	46.539	62	Q277505	Al-Dir‘iyya
+Svobodnyy	Amur Oblast, Russia	51.375	128.14	61	Q193636	Alekseyevsk
+Sal'sk	Rostov, Russia	46.475	41.542	61	Q193473	Сальск
+La Mesa	California, United States	32.768	-117.023	60	Q850929	Allison Springs
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	Al Kuwayt|Al Kuwait
+Altamira	Tamaulipas, Mexico	22.393	-97.939	60	Q434225
+Wendo	Sidama Region, Ethiopia	6.6	38.417	59	Q2832862	Aleta Wendo
+Oltinko‘l	Karakalpakstan, Uzbekistan	43.069	58.904	59	Q3660788	Altynkul’
+Ullal	Karnataka, India	12.806	74.861	59	Q2738747	உள்ளால்
+Al Warqaa	Dubai, United Arab Emirates	25.193	55.42	59	Q4117361
+Suwayda	Syria	32.709	36.57	59	Q311099	Ալ-Սուեյդա
+Una	Gujarat, India	20.823	71.038	59	Q1622928	உணா
+Al Hamul	Kafr el-Sheikh, Egypt	31.311	31.148	58	Q4703973
+Yavné	Central, Israel	31.878	34.74	58	Q167677	יבנה
+Hagere Maryam	Oromiya, Ethiopia	5.634	38.236	58	Q3125692	Alghe|Algheremariam|Algā|Alge
+Albu Kamal	Deir ez-Zor, Syria	34.452	40.919	58	Q152828	Al-bu-Kamal|Al-Bukamal
+Myaydo	Magway, Myanmar	19.368	95.215	57	Q6947282	Allanmyo
+Paris 09 Opéra	Île-de-France, France	48.872	2.34	57	Q2756450	9ème Arr
+Mafraq	Jordan	32.343	36.208	57	Q276747	Al Mafraq
+Reyhanlı	Hatay, Turkey	36.268	36.567	57	Q945375	ريحانية
+Al Badari	Asyut, Egypt	26.993	31.416	56	Q5350647
+At Tall	Rif-dimashq, Syria	33.61	36.311	56	Q2650067	Al-Tal|al-Tell
+Narail	Khulna Division, Bangladesh	23.155	89.495	55	Q3294802	Alādātpur
+Al Mayadin	Deir ez-Zor, Syria	35.02	40.452	55	Q310895	Al-Mayadeen
+Allapattah	Florida, United States	25.815	-80.224	54	Q1660549	Allapatah
+Iwade	Wakayama, Japan	34.25	135.317	54	Q579623
+Al Ibrahimiyah	Sharqia, Egypt	30.719	31.563	54	Q12201321
+Al Maraghah	Sohag, Egypt	26.7	31.605	54	Q3645531
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155	Al Kāf
+Ar Rastan	Homs, Syria	34.927	36.732	53	Q1867822	Al-Rastan
+'Ali Abad-e Katul	Golestan, Iran	36.91	54.867	53	Q2159819	‘Alīābād-e Katūl|‘Alīābād
+Ålesund	Møre og Romsdal, Norway	62.472	6.155	53	Q42900680
+Albi	Occitanie, France	43.93	2.148	52	Q132801
+Al 'Aziziyah	Al Jafarah, Libya	32.532	13.018	52	Q312307
+Albany	Oregon, United States	44.637	-123.106	52	Q516817
+Albany Park	Illinois, United States	41.968	-87.723	52	Q2830803
+Ar Riqqah	Al Ahmadi, Kuwait	29.146	48.095	52	Q3495496	Al-Riqqah
+Lyon 09	Auvergne-Rhône-Alpes, France	45.773	4.803	52	Q3366	9ème
+Mahdia	Mahdia Governorate, Tunisia	35.505	11.062	52	Q466054	Al Mahdīyah
+Aliso Viejo	California, United States	33.565	-117.727	50	Q948231
+Alt-Hohenschönhausen	State of Berlin, Germany	52.546	13.501	50	Q675118	Alt-Hohenschoenhausen
+Ali Sabih	Ali Sabieh, Djibouti	11.156	42.712	50	Q842854	Ali Sabiet|Ali Sabiè
+Ad-Dawahy	Port Said, Egypt	31.244	32.277	50		Al Dawahi
+Al Aaroui	Oriental, Morocco	35.011	-3.009	50
+Al Burj	Kafr el-Sheikh, Egypt	31.582	30.981	50
+Al Ghanayim	Asyut, Egypt	26.875	31.33	50		Al Ghanā’im Qiblī
+Al Husayniyah	Sharqia, Egypt	30.862	31.918	50		Al Huseinīya
+Al Jadid	Sabha, Libya	27.05	14.4	50	Q27499627
+Al Khaburah	Al Batinah North, Oman	23.971	57.093	50	Q26201571	Al Khābūra|Al-Khabourah
+Al Khafji	Eastern Province, Saudi Arabia	28.439	48.491	50	Q31873774
+Al Kharjah	New Valley, Egypt	25.451	30.547	50	Q4063326	Al-Kharga
+Al Khusus	Qalyubia, Egypt	30.153	31.315	50
+Al Madinah	Basra, Iraq	30.963	47.27	50		Al Madina
+Al Mahmudiyah	Baghdad, Iraq	33.062	44.366	50		Al Mahmūdīya
+Al Majaz	Sharjah, United Arab Emirates	25.324	55.388	50
+Al Mansurah	Baladiyat ad Dawhah, Qatar	25.268	51.532	50
+Al Matar al 'Atiq	Baladiyat ad Dawhah, Qatar	25.251	51.556	50
+Al Mawsil al Jadidah	Nineveh, Iraq	36.333	43.106	50	Q26840649
+Al Minshah	Sohag, Egypt	26.477	31.804	50	Q23955470	Al Manshāh
+Al Qahirah al Jadidah	Egypt	30.042	31.444	50
+Al Qatif	Eastern Province, Saudi Arabia	26.565	50.009	50	Q31875721
+Al Sajaah	Sharjah, United Arab Emirates	25.315	55.632	50
+Al Shamkhah City	Abu Dhabi, United Arab Emirates	24.393	54.708	50
+Al Wasitah	Faiyum, Egypt	29.338	31.206	50	Q4105094
+Al Ḩurshah	Az Zawiyah, Libya	32.765	12.674	50
+Al-'Ubur	Qalyubia, Egypt	30.229	31.481	50		Al Ubour
+Al-Hamdaniya	Nineveh, Iraq	36.271	43.378	50	Q2995584
+Al-Kharijah	New Valley, Egypt	25.25	30.55	50
+Al-Manakh	Port Said, Egypt	31.268	32.285	50
+Alaghsas	Agadez, Niger	17.019	8.017	50	Q33420748	Alarsas
+Alahabad	Punjab, Pakistan	30.877	74.055	50
+Alba Iulia	Alba County, Romania	46.067	23.583	50	Q16897566
+Alcalá de Guadaira	Andalusia, Spain	37.338	-5.84	50	Q24014403
+Alcoy	Valencia, Spain	38.705	-0.474	50	Q106870493	Alco|Alcoi
+Alegrete	Rio Grande do Sul, Brazil	-29.783	-55.792	50	Q22067759
+Alekseyevka	Moscow Oblast, Russia	55.63	37.8	50	Q4061778	Alekseyevo
+Alenquer	Pará, Brazil	-1.942	-54.738	50	Q22026733	Alemquer
+Alessandria	Piedmont, Italy	44.909	8.61	50	Q49280459	Alexandrie
+Alexandroupoli	East Macedonia and Thrace, Greece	40.85	25.876	50	Q190847	Alexandhroúpolis
+Alfenas	Minas Gerais, Brazil	-21.429	-45.947	50	Q22050160
+Algueirão	Lisbon, Portugal	38.798	-9.344	50
+Ali Mendjeli	Constantine, Algeria	36.246	6.567	50
+Aliayabiagba	Lagos, Nigeria	6.45	3.333	50		Alaiyabiagba
+Alief	Texas, United States	29.711	-95.596	50	Q4726383
+Alkmaar	North Holland, The Netherlands	52.632	4.749	50	Q16977290	Alkmar
+Allinagaram	Tamil Nadu, India	10.027	77.478	50
+Almelo	Overijssel, The Netherlands	52.357	6.662	50	Q33421017
+Almendares	Havana, Cuba	23.11	-82.423	50
+Almirante Tamandaré	Paraná, Brazil	-25.325	-49.31	50	Q31857541
+Alphen aan den Rijn	South Holland, The Netherlands	52.129	4.655	50	Q15156199	Alphen aan der Rijn|Alfen|Alphen aan de Rijn|Alphen|Alphen a/d Rijn
+Altagracia de Orituco	Guárico, Venezuela	9.86	-66.381	50	Q433758
+Altamura	Apulia, Italy	40.827	16.55	50	Q30022158
+Alto Barinas	Barinas, Venezuela	8.593	-70.226	50
+Altuf’yevskiy	Moscow, Russia	55.883	37.583	50	Q19906994
+Aluche	Madrid, Spain	40.392	-3.757	50	Q31140
+Alvorada	Rio Grande do Sul, Brazil	-30	-51.076	50
+Az Za'ayin	Al Daayen, Qatar	25.577	51.483	50		Al Da‘ain|Al Dha’Sin
+Az-Zuhur	Port Said, Egypt	31.265	32.264	50		Al Zohur
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Alxa Zuoqi|Alashanzuo Qi
+El Geneina Fort	Western Darfur, Sudan	13.475	22.457	50		Al Junaynah Fort
+El Mgarsa	Medenine Governorate, Tunisia	33.817	10.992	50		Al Maqārisah
+Ghazieh	South Governorate, Lebanon	33.517	35.369	50	Q5556099	Al Ghāzīyah
+Hafar Al-Batin	Eastern Province, Saudi Arabia	28.433	45.971	50	Q97290550	Al Hafar
+Iga	Mie, Japan	34.758	136.135	50
+Igarapé Miri	Pará, Brazil	-1.975	-48.96	50	Q22020894	Igarapé Miry
+Igbara-Odo	Ekiti State, Nigeria	7.503	5.063	50	Q33447700	Igbarra-Odo
+Igede-Ekiti	Ekiti State, Nigeria	7.668	5.126	50	Q49277597	Igbede|Igede
+Iguatemi	São Paulo, Brazil	-23.613	-46.427	50
+Iguatu	Ceará, Brazil	-6.359	-39.299	50	Q32061521
+Iwaki	Fukushima, Japan	37.05	140.883	50	Q49354590
+Içara	Santa Catarina, Brazil	-28.713	-49.3	50	Q22042382	Aliatar
+Jihlava	Vysocina, Czechia	49.396	15.591	50		Igława
+Jinding	Yunnan, China	26.439	99.441	50		金顶
+Le Kram	Tunis Governorate, Tunisia	36.836	10.316	50		Al Karm
+Lins	São Paulo, Brazil	-21.679	-49.742	50	Q22064675	Albuquerque Lins
+Longquan	Yunnan, China	24.672	102.161	50	Q11181414	龙泉
+Marl	North Rhine-Westphalia, Germany	51.657	7.09	50	Q32123602	Alt-Marl
+Mdiq	Tanger-Tetouan-Al Hoceima, Morocco	35.683	-5.329	50		Al Mediq
+Msalatah	Al Marqab, Libya	32.583	14.036	50		Al Qasabat
+Muadamiyat al-Sham	Rif-dimashq, Syria	33.465	36.202	50		Al Mu‘aḑḑamīyah
+Oleksiyivka	Kharkiv, Ukraine	50.045	36.193	50	Q4061843	Alekseevka
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	Alihe|Alihe Zhen
+Reef Al Fujairah City	Fujairah, United Arab Emirates	25.145	56.248	50		ريف الفجيرة
+Sandaohezi	Xinjiang, China	44.326	85.62	50	Q49289091	三道河子|三道河子镇
+Shizuoka	Japan	34.983	138.383	50	Q49295336	静岡市|静岡
+Tianfu	Shandong, China	37.264	122.052	50	Q49279428	天福|天福街道
+Yarmouk	Damascus Governorate, Syria	33.47	36.302	50	Q2918779	Al Yarmūk
+Yigou	Henan, China	35.811	114.317	50	Q28795594	Igoui
+Ávila	Castille and León, Spain	40.657	-4.7	50	Q55695431	Albicella
+‘Alemaya	Oromiya, Ethiopia	9.393	42.01	50		Alem Maya
+Sayanogorsk	Khakasiya Republic, Russia	53.1	91.407	50	Q193580	Саяногорск
+Altrincham	England, United Kingdom	53.388	-2.348	50	Q445058
+Aloha	Oregon, United States	45.494	-122.867	49	Q2272266
+Uzgen	Osh Region, Kyrgyzstan	40.77	73.301	49	Q765887	Өзгөн шаары
+Satka	Chelyabinsk, Russia	55.041	59.047	49	Q193569	Сатка
+An Nabk	Rif-dimashq, Syria	34.024	36.728	49	Q2317068	Al-Nabek
+Salekhard	Yamalo-Nenets, Russia	66.534	66.61	49	Q6494	Салехард
+Alytus	Lithuania	54.396	24.039	49	Q450625	Alitus|Alytaus
+Alto Molocue	Zambezia Province, Mozambique	-15.636	37.688	49		Alto Molokwe
+Al Bada'i' al Wusta	Al-Qassim Region, Saudi Arabia	25.985	43.737	48		Al Badaeya|Al Badā’i‘
+Alaşehir	Manisa, Turkey	38.351	28.517	48	Q138280	Alashehir|Ala Shehr|Alachehir|Aleşehir|Alachehr|Alaschehir
+Shinas	Al Batinah North, Oman	24.743	56.467	48	Q3482179	Al Shinas
+Iwakura	Aichi, Japan	35.283	136.867	48	Q648275
+Alexandria	Louisiana, United States	31.311	-92.445	48~	Q985351
+Alajuela	Alajuela Province, Costa Rica	10.017	-84.213	47	Q37104
+Umarkhed	Maharashtra, India	19.601	77.689	47	Q2718792	عمرکھیڑ
+Altos	Piauí, Brazil	-5.038	-42.46	47	Q22026784
+Al Hasaheisa	Al Jazirah, Sudan	14.753	33.298	47	Q12186462	Al Ḩaşāḩīşa
+Alangad	Kerala, India	10.102	76.291	47
+Alengad	Kerala, India	10.119	76.302	47
+Ar Rumaythah	Muthanna, Iraq	31.528	45.204	47	Q4532299	Al-Rumitha
+El Hamma	Gabès Governorate, Tunisia	33.892	9.796	47	Q1324239	Al Ḩāmmah
+Albstadt	Baden-Wurttemberg, Germany	48.216	9.026	47	Q31874147
+Al Jubayhah	Amman, Jordan	32.011	35.898	47	Q3505791	Al-Jubaiha|Al Jubeiha
+Alsdorf	North Rhine-Westphalia, Germany	50.877	6.164	46
+Safonovo	Smolensk Oblast, Russia	55.111	33.237	46	Q193575	Сафоново
+Mairena del Aljarafe	Andalusia, Spain	37.345	-6.064	46	Q24014354	Aljarafe
+Igarapé	Minas Gerais, Brazil	-20.07	-44.302	46	Q22042389
+Al 'Ayyat	Giza, Egypt	29.62	31.258	46	Q12242255
+El Aïoun	Oriental, Morocco	34.583	-2.506	46	Q3049730	Al ’Youn
+Al ‘Ayn as Sukhnah	Suez, Egypt	29.589	32.336	46	Q405881
+Altoona	Pennsylvania, United States	40.519	-78.395	45	Q444210
+Igunga	Tabora, Tanzania	-4.283	33.883	45	Q49354354
+Jedeïda	Manouba, Tunisia	36.831	9.924	45	Q3032873	Al Judayyidah
+Altay	East Kazakhstan, Kazakhstan	49.736	84.254	45	Q2139924
+Kafr al Kurdi	Dakahlia, Egypt	31.168	31.765	45		Al Kurdī|Al Kurdy
+Aliağa	İzmir Province, Turkey	38.8	26.972	45	Q996748
+Al 'Aziziyah	Wasit, Iraq	32.909	45.064	45	Q4120367	Al ‘Aziziya|Al-Azīzya
+Ar Rahmaniyah	Beheira, Egypt	31.105	30.641	44		Al Rahmaniyah
+Aliwal North	Eastern Cape, South Africa	-30.694	26.711	44	Q2143142	Aliwal-Noord
+Alcamo	Sicily, Italy	37.978	12.965	44	Q30022106
+Alzira	Valencia, Spain	39.15	-0.433	44	Q16527142	Alcira
+Kalaa Srira	Sousse Governorate, Tunisia	35.822	10.557	44		Al Qal‘ah aş Şughrá|Al Qal‘ah aş Şaghīrah
+Iwanuma	Miyagi, Japan	38.105	140.859	44	Q49354603
+Alapayevsk	Sverdlovsk Oblast, Russia	57.85	61.694	44	Q103212	Alpaevsk
+Sayansk	Irkutsk Oblast, Russia	54.113	102.178	44	Q193586	Саянск
+El Ain	Sfax Governorate, Tunisia	34.8	10.783	43		Al ‘Ayn
+Al Bukayriyah	Al-Qassim Region, Saudi Arabia	26.139	43.658	43	Q20397010
+Altamonte Springs	Florida, United States	28.661	-81.366	43	Q434355	Altamont Springs
+Altadena	California, United States	34.19	-118.131	43	Q433701
+Saran	Karaganda, Kazakhstan	49.802	72.832	43	Q1703483	Сарань|Саран
+Iwai	Ibaraki, Japan	36.05	139.9	42	Q851928
+Alès	Occitanie, France	44.125	4.081	42		Alais
+Aland	Karnataka, India	17.564	76.569	42	Q2738477	Alland
+Alatyr'	Chuvash Republic, Russia	54.842	46.581	42	Q103255
+Al Jawf	Al Kufrah, Libya	24.199	23.291	42~	Q134086	Al-Jof|Al Ğawf
+Teboulba	Monastir Governorate, Tunisia	35.64	10.967	42	Q2400416	ريج
+Alimos	Attica, Greece	37.91	23.724	42	Q21597769
+Valentín Alsina	Buenos Aires, Argentina	-34.671	-58.409	41	Q2129610	Alsina
+Alcantarilla	Murcia, Spain	37.969	-1.217	41	Q23988727
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	Al-Kuseir
+Gremda	Sfax Governorate, Tunisia	34.791	10.721	41	Q3100382	Al Qarmadah
+Al Mijlad	West Kordofan, Sudan	11.033	27.733	40	Q14624862	Al Mujlad
+Alexandria	Teleorman County, Romania	43.983	25.333	40~	Q16898573
+Alta Gracia	Cordoba, Argentina	-31.65	-64.43	40	Q48293
+Almenara	Minas Gerais, Brazil	-16.184	-40.694	40	Q22050199
+Aldershot	England, United Kingdom	51.248	-0.764	40	Q646980
+Alexeyevka	Belgorod Oblast, Russia	50.631	38.69	40	Q103427
+Zvolen	Banská Bystrica Region, Slovakia	48.574	19.153	40	Q11874	Altsohl
+Sŭngho 1-tong	Pyongyang, North Korea	38.991	125.978	40	Q27243863	승호1동
+Zhuyuan	Chongqing, China	31.302	109.258	39	Q13706980	竹园|竹园镇|竹园坪
+Iwase	Ibaraki, Japan	36.35	140.1	39	Q11475420
+Al Manqaf	Al Ahmadi, Kuwait	29.096	48.133	39	Q4116005	Al Manjaf|Al-Mangaf
+Metlaoui	Gafsa, Tunisia	34.321	8.402	39	Q983673	Al Metlaoui
+Igualada	Catalonia, Spain	41.581	1.617	39	Q23999318
+At Tarif	New Valley, Egypt	25.738	32.637	39	Q286169	Al-Qarnuh al-Jadīdah
+Aliamanu / Salt Lakes / Foster Village	Hawaii, United States	21.36	-157.918	39		Āliamanu
+Altenburg	Thuringia, Germany	50.988	12.437	39
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Al-Tur
+Al Birah	West Bank, Palestinian Territory	31.91	35.216	38	Q311326	Al Bira
+Al Bayda	Yemen	13.985	45.573	38	Q1752951	Al Beidha|Al-Baidā|Al-Baidhah
+Saray	Abşeron, Azerbaijan	40.533	49.717	38	Q4120861	Сарай
+Staré Strašnice	Prague, Czechia	50.076	14.51	38		Alt-Straschnitz
+Aliança	Pernambuco, Brazil	-7.603	-35.231	37		Alliança
+Alfortville	Île-de-France, France	48.806	2.42	37	Q233909
+Hanawa	Akita, Japan	40.184	140.787	37	Q496499	花輪
+Elixku	Xinjiang, China	38.709	77.371	37		Alixihu
+Alto Hama	Huambo, Angola	-12.233	15.55	37		Alto-Uama
+Salyan	Azerbaijan	39.596	48.985	37	Q1017678	Сальян
+Igangan	Oyo State, Nigeria	7.681	3.184	36
+Quneitra	Syria	33.126	35.825	36	Q576368	Al Qunayţirah|Ալ-Կունեյտրա
+Yamarugley	Somali, Ethiopia	6.808	46.085	36		Ymaarugle
+Igarapé-Açu	Pará, Brazil	-1.129	-47.62	36	Q22020893	Igarapé-Assú
+Uravakonda	Andhra Pradesh, India	14.943	77.255	36	Q736330	ुरावकोण्डा
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158
+Alhaurín de la Torre	Andalusia, Spain	36.664	-4.561	35	Q23988820
+Albany	Western Australia, Australia	-35.027	117.884	35	Q704257
+Alam Damai	Kuala Lumpur, Malaysia	3.06	101.741	35
+Al Burayj	Gaza Strip, Palestinian Territory	31.439	34.403	35	Q2928440	Al-Bureij|Al Buraij
+Spišská Nová Ves	Košice Region, Slovakia	48.945	20.562	35	Q462840	Igló
+Al Waqf	Qena, Egypt	26.087	32.423	35	Q6019934
+Al Mahmudiyah	Beheira, Egypt	31.184	30.524	35		Al-Maḥmūdiyyah
+Sertânia	Pernambuco, Brazil	-8.074	-37.264	34	Q22014166	Alagoa de Baixo
+Alghero	Sardinia, Italy	40.56	8.32	34	Q30022122	Alguer|Alighera
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Самбір|Самбор
+Zhuxi	Chongqing, China	29.536	105.667	34		朱溪|朱溪镇
+Almeirim	Pará, Brazil	-1.523	-52.582	34	Q22026763	Almerim
+Aliaga	Central Luzon, Philippines	15.5	120.843	34	Q55543
+Almada	Setúbal, Portugal	38.679	-9.157	34	Q31879307
+Alankod	Kerala, India	10.746	76.035	34		Alamcode
+Alipur	Punjab, Pakistan	29.382	70.911	34	Q47545784
+Almendralejo	Extremadura, Spain	38.683	-6.407	33	Q24008859
+Monteiro	Paraíba, Brazil	-7.889	-37.12	33	Q22018317	Alagôa do Monteiro
+Al Mithnab	Al-Qassim Region, Saudi Arabia	25.86	44.222	33	Q31875194	Al Miznab|Al Midnab
+Alcabideche	Lisbon, Portugal	38.734	-9.409	33	Q31877422	Aloabidèche
+Al Basaliyah Bahri	Aswan, Egypt	25.15	32.717	33
+Igrejinha	Rio Grande do Sul, Brazil	-29.574	-50.79	33	Q22042395
+Arraial do Cabo	Rio de Janeiro, Brazil	-22.966	-42.028	33	Q22047895	Aldeia do Cabo
+Alabaster	Alabama, United States	33.244	-86.816	33	Q79936
+Alindao	Basse-Kotto, Central African Republic	5.027	21.209	33	Q153512	Alindo|Alinda
+Al Abyar	Al Marj, Libya	32.19	20.597	33	Q1050731	Alabia
+Almora	Uttarakhand, India	29.597	79.659	32	Q588817
+Al-`Ula	Medina Region, Saudi Arabia	26.609	37.923	32	Q27242	Al Ola
+Saybag	Xinjiang, China	37.15	79.658	32		Сайбағ
+Laranjeiras do Sul	Paraná, Brazil	-25.408	-52.416	32	Q22040335	Iguaçu|Iguassú
+Puerto Iguazú	Misiones, Argentina	-25.599	-54.574	32	Q55378	Iguassu|Iguazú
+Longju	Chongqing, China	30.611	108.635	32	Q11181912	龙驹|龙驹镇
+Alto Alegre do Pindaré	Maranhão, Brazil	-3.671	-45.847	32
+IJmuiden	North Holland, The Netherlands	52.46	4.61	32	Q282461	Ymuiden
+Alvalade	Lisbon, Portugal	38.753	-9.144	32
+Al Qanţarah	Ismailia, Egypt	30.857	32.312	32	Q1324574	Al-Qanatarah East
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079
+Allanridge	Free State, South Africa	-27.754	26.644	32	Q2331526
+Aldaia	Valencia, Spain	39.466	-0.46	31	Q23988775	Aldaya
+Alaminos	Calabarzon, Philippines	14.064	121.246	31	Q63750
+Guojia	Chongqing, China	31.295	108.481	31	Q13702637	花坪坝
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219
+Sarahs	Ahal, Turkmenistan	36.524	61.215	31	Q2588491	Сарахс
+Tracuateua	Pará, Brazil	-1.076	-46.903	31		Alto Quatipurú
+Allapuram	Tamil Nadu, India	12.895	79.128	31
+Al Mahawil	Babil, Iraq	32.661	44.409	31	Q2507006
+Iguape	São Paulo, Brazil	-24.708	-47.555	31	Q22064724
+Hadithah	Anbar, Iraq	34.137	42.377	31	Q944368	Al Ḩadīthah
+Nahiyat Ghammas	Al-Qadisiyah, Iraq	31.743	44.62	31	Q4133105	Al Ghammās
+Alençon	Normandy, France	48.435	0.093	31	Q181269
+Alamogordo	New Mexico, United States	32.9	-105.96	31	Q467617	Alamo Gordo
+Além Paraíba	Minas Gerais, Brazil	-21.888	-42.704	31	Q22050158	Alem Parahyba
+Alcázar de San Juan	Castille-La Mancha, Spain	39.39	-3.208	31	Q24011830	Alcázar|Alcázar de Consuegra
+Un	Gujarat, India	23.887	71.77	31	Q2725833	ઉણ (તા. કાંકરેજ)
+Al-Faw	Al Qadarif, Sudan	14.108	34.092	31
+Sabirabad	Azerbaijan	40.009	48.477	31	Q2148635	Сабирабад
+Algonquin	Illinois, United States	42.166	-88.294	31	Q328446
+Anwen	Chongqing, China	28.68	106.757	31	Q10947149	安稳|安稳镇
+Sandaoling Lutiankuang Wuqi Nongchang	Xinjiang, China	43.015	92.883	31		三道岭露天矿五七农场
+Al Hawatah	Al Qadarif, Sudan	13.417	34.633	30	Q11684818	Al Hawwata
+Albertslund	Capital Region, Denmark	55.657	12.364	30	Q3196726
+Dibba Al-Fujairah	Fujairah, United Arab Emirates	25.592	56.262	30	Q3696182	Al-Fujairah
+Sasovo	Ryazan Oblast, Russia	54.354	41.92	30	Q193557	Сасово|Саз|Сасово балһсн
+Alushta	Crimea, Ukraine	44.677	34.41	30	Q46001	Alshta|Aluschta|Aloushta|Ałuszta
+Iguaba Grande	Rio de Janeiro, Brazil	-22.839	-42.229	30	Q22042396
+Alma	Quebec, Canada	48.55	-71.649	30	Q141973
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Alt-Palanka
+Alaquàs	Valencia, Spain	39.456	-0.461	29	Q23988636	Alacuás
+Alegre	Espírito Santo, Brazil	-20.764	-41.533	29	Q22050129
+Aldoar	Porto, Portugal	41.167	-8.669	29	Q1973519
+Sarny	Rivne Oblast, Ukraine	51.339	26.607	29	Q997512	Сарни|Сарны
+Allston	Massachusetts, United States	42.358	-71.126	29	Q572788
+Alandi	Maharashtra, India	18.678	73.899	29	Q589653
+Chuk Yuen	Wong Tai Sin, Hong Kong	22.345	114.193	29	Q5116002	竹园
+Alangulam	Tamil Nadu, India	8.864	77.499	29	Q584054
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Сандански
+Alirajpur	Madhya Pradesh, India	22.304	74.356	28	Q582800	Ali Rajpur
+Al Khurmah	Mecca Region, Saudi Arabia	21.911	42.031	28
+Saky	Crimea, Ukraine	45.134	33.6	28	Q161970	Саки
+Álvares Machado	São Paulo, Brazil	-22.079	-51.472	28	Q22050227
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	Al ‘Ayūn|Al ‘Uyūn
+Longsha	Chongqing, China	30.64	108.237	28		龙沙|龙沙镇
+Aleysk	Altai Krai, Russia	52.496	82.775	28	Q102603	Aleisk
+Aleksandrovskoye	Stavropol Kray, Russia	44.714	43.001	28	Q2643856	Alexandrowskoje|Alyeksandrovskoe
+Presidente Tancredo Neves	Bahia, Brazil	-13.453	-39.421	28		Almeida
+Al Asabi'ah	Jabal al Gharbi, Libya	32.033	12.867	28	Q104658979
+Allen	Rio Negro, Argentina	-38.977	-67.827	28	Q2837875
+West Scarborough	Maine, United States	43.57	-70.388	28	Q7986437	Alger Settlement
+Aleshtar	Lorestan Province, Iran	33.864	48.263	28	Q967701	Alishtār|Alashtar
+El Dabaa	Matruh, Egypt	31.028	28.445	28		Al-Dab‘ah
+Almuñécar	Andalusia, Spain	36.732	-3.692	28	Q24011416
+Hanwang	Gansu, China	33.343	105.01	28	Q11133353	汉王|汉王镇
+Allen Park	Michigan, United States	42.258	-83.211	27	Q795403
+Algemesí	Valencia, Spain	39.19	-0.436	27	Q31910560
+El Abadia	Aïn Defla, Algeria	36.27	1.686	27	Q1649058	Al Abadia
+Ali	Delhi, India	28.516	77.31	27
+Alfornelos	Lisbon, Portugal	38.761	-9.205	27
+Alaca	Çorum, Turkey	40.168	34.843	27	Q1012817
+Alexânia	Goiás, Brazil	-16.082	-48.507	27
+Alton	Illinois, United States	38.891	-90.184	27	Q443852
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	ريحانة
+Iguaí	Bahia, Brazil	-14.756	-40.089	27	Q22042398
+Albania	La Guajira Department, Colombia	11.161	-72.592	27~	Q31866948	Albanio
+Aldridge	England, United Kingdom	52.605	-1.917	27	Q1807596
+Al-Qutaynah	White Nile, Sudan	14.728	32.269	27
+Samokov	Sofia, Bulgaria	42.339	23.558	27	Q388070	Самоков
+Alattur	Kerala, India	10.65	76.533	27		Alatur
+Albano Laziale	Lazio, Italy	41.727	12.659	27	Q30022065	Albano
+Aliganj	Uttar Pradesh, India	27.494	79.171	27	Q589296
+Al Wajh	Tabuk Region, Saudi Arabia	26.231	36.465	27	Q27251	Alwejh
+Veranópolis	Rio Grande do Sul, Brazil	-28.936	-51.549	27	Q22030935	Alfredo Chaves
+Al Wakrah	Qatar	25.172	51.603	26	Q7961210	Al Waqrah|Al Waqra
+Liwá	Al Batinah North, Oman	24.531	56.563	26	Q49344078	Al Liwā’
+Iwŏn-ŭp	South Hamgyong, North Korea	40.323	128.655	26	Q27248114	Iwŏn
+Alingsås	Västra Götaland, Sweden	57.93	12.533	26	Q54743
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127
+Al 'Awwamiyah	Eastern Province, Saudi Arabia	26.591	49.98	26	Q288287	Al ‘Awāmīyah
+Igarapava	São Paulo, Brazil	-20.038	-47.747	26	Q22060564
+Altınşehir	Adıyaman Province, Turkey	37.741	38.229	26
+Al ‘Idwah	Minya, Egypt	28.699	30.767	26
+Alagoa Grande	Paraíba, Brazil	-7.042	-35.627	26	Q22026707
+Al Fulah	Southern Kordofan, Sudan	11.733	28.358	26	Q290849
+Alice Springs	Northern Territory, Australia	-23.697	133.884	26	Q17872
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Alt-Werbass
+Allerød	Capital Region, Denmark	55.87	12.357	26
+Almassora	Valencia, Spain	39.947	-0.063	26	Q24011915	Almazora
+Alvin	Texas, United States	29.424	-95.244	26	Q449033
+Bečej	Vojvodina, Serbia	45.616	20.033	26	Q477142	Alt-Betsche
+Almonte	Andalusia, Spain	37.265	-6.517	26	Q24013515
+Al-'Alam	Salah ad Din, Iraq	34.709	43.695	26		Albū ‘Ajīl
+Ḩaql	Al Jawf Region, Saudi Arabia	29.286	34.947	26	Q2759519	Al Haql
+Igaci	Alagoas, Brazil	-9.537	-36.634	26	Q22020891
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	Al Yahudiya
+Shahedshahr	Tehran, Iran	35.573	51.085	26	Q4371417	‘Alīābād|‘Alīābād-e Derāzeh|‘Alīābād-e Shahīdābād
+Oltiariq	Fergana, Uzbekistan	40.392	71.474	26	Q4063019	Altyaryk
+Ouled Mimoun	Tlemcen, Algeria	34.905	-1.034	25	Q2110236	Altava
+Álamo	Veracruz, Mexico	20.912	-97.676	25	Q4060480
+Saryaghash	Turkistan, Kazakhstan	41.46	69.168	25	Q630676	Сарыагаш|Сарыағаш|Сарыагач
+El Fahs	Zaghouan Governorate, Tunisia	36.374	9.907	25	Q657250	Al Faḩş
+Xianglong	Chongqing, China	30.261	106.576	25	Q13685311	香龙|香龙镇
+Igurusi	Mbeya, Tanzania	-8.85	33.85	25	Q11048426	Igurunzi
+Alba	Piedmont, Italy	44.7	8.035	25	Q30022058
+Gar	Tibet, China	32.501	80.098	25	Q2279283	Ali Diqu
+Ar Ram wa Dahiyat al Barid	West Bank, Palestinian Territory	31.849	35.234	25	Q31886636	Al Ram
+Zafar	Tashkent Region, Uzbekistan	40.983	68.9	25	Q4062707	Almazar
+Kut Chap	Udon Thani, Thailand	17.426	102.567	25	Q28727267	กุดจับ
+Igbeti	Oyo State, Nigeria	8.749	4.131	25	Q13140983	Igbetti
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751
+Ratanpur	Chhattisgarh, India	22.287	82.168	25	Q720204	رتن پور
+Al Qubbah	Darnah, Libya	32.757	22.241	25	Q2552984	Al Gubbah
+Almansa	Castille-La Mancha, Spain	38.869	-1.097	25	Q24008381
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Al Khalisa
+Aldan	Sakha, Russia	58.612	125.4	24	Q103273
+Al Qassasin	Sharqia, Egypt	30.564	31.934	24	Q5601921	Al-Qaṣāṣīn al-Jadīdah|Al-Qaṣāṣīn
+Al Jahra'	Al Jahra Governorate, Kuwait	29.337	47.658	24	Q1077024	Al-Jaharah|Al Jahara
+Alboraya	Valencia, Spain	39.5	-0.35	24	Q24017229	Alboraia
+Alot	Madhya Pradesh, India	23.763	75.557	24	Q583826
+Aluva	Kerala, India	10.108	76.352	24
+Alto Alegre do Maranhão	Maranhão, Brazil	-4.213	-44.446	24
+Alotenango	Sacatepéquez, Guatemala	14.486	-90.804	24	Q25181908
+Al Hirak	Daraa, Syria	32.749	36.306	24	Q4119860	Al Ḩarāk
+Altea	Valencia, Spain	38.599	-0.052	24	Q23988912
+Al-Barka	Autonomous Region in Muslim Mindanao, Philippines	6.486	122.176	24
+Alwaye	Kerala, India	10.106	76.355	24	Q588793
+'Alem T'ena	Oromiya, Ethiopia	8.3	38.95	24	Q2832644	Alem Tenna
+Allende	Veracruz, Mexico	18.154	-94.394	24	Q20268891
+Alamaiti	Xinjiang, China	38.582	77.476	24
+Al Bayadiyah	Luxor, Egypt	25.665	32.635	24		Al-Bayāḍiyyah
+Al Kiswah	Rif-dimashq, Syria	33.358	36.242	24	Q2915767
+Funehikimachi-funehiki	Fukushima, Japan	37.447	140.577	24	Q5509092	船引町船引|船引町
+‘Alem Ketema	Amhara, Ethiopia	10.083	39.033	24		Alām Katma|Alem Catema
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	Al-Maghar
+Al Ghurayfah	Wadi al Hayat, Libya	26.522	13.011	23	Q28747858
+Lahij	Yemen	13.057	44.882	23	Q249175	Al Ḩawţah
+Alhaurín el Grande	Andalusia, Spain	36.643	-4.687	23	Q31910595
+Allada	Atlantique, Benin	6.665	2.151	23	Q31891882
+Aldeias Altas	Maranhão, Brazil	-4.628	-43.471	23
+Al Mash'iliyah	Najran Region, Saudi Arabia	17.756	44.468	23		Al-Mish'alīah
+Ah Lel	Yangon, Myanmar	16.922	96.063	23		Ale-ywa
+Al Mishkhab	Najaf, Iraq	31.804	44.489	23	Q4166184	Al Fayşalīyah
+'Ali Shahr	Bushehr, Iran	28.931	51.066	23	Q3441110
+Alvarado	Veracruz, Mexico	18.771	-95.762	23	Q448370
+Igaraçu do Tietê	São Paulo, Brazil	-22.509	-48.558	23	Q22064726
+La Mornaghia	Manouba, Tunisia	36.759	10.017	23	Q3105883	Al Murnāqīyah
+Al Fintas	Al Ahmadi, Kuwait	29.174	48.121	23	Q5450984	Al Fantas
+Igugunu	Singida, Tanzania	-4.567	34.633	23	Q13123047	Iguguno
+Raghunathpur	West Bengal, India	23.539	86.674	23	Q3929423	رغوناتھ پور، پرولیا
+Alcalá la Real	Andalusia, Spain	37.461	-3.923	23	Q24013293
+Iglesias	Sardinia, Italy	39.309	8.537	23	Q49280602
+Qir Moav	Ma’an, Jordan	31.182	35.7	23	Q27125240	Al Karak
+Alfreton	England, United Kingdom	53.098	-1.384	23	Q2462661
+Alcobaça	Bahia, Brazil	-17.519	-39.196	22
+Diamantino	Mato Grosso, Brazil	-14.409	-56.446	22	Q22044534	Alto Paraguai do Diamantino
+Ar Ruţbah	Anbar, Iraq	33.037	40.286	22	Q1029634	Al Rutbah
+El Hermel	Baalbek-Hermel Governorate, Lebanon	34.394	36.385	22	Q26117	Al Harmal|Al Hirmil
+Al Jumum	Mecca Region, Saudi Arabia	21.62	39.697	22	Q12185747	Al Jumūn
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Iwacewicze
+Hamidiyeh	Khuzestan, Iran	31.483	48.433	22	Q888408	Allāh
+Alliance	Ohio, United States	40.915	-81.106	22	Q985230
+Kalispell	Montana, United States	48.196	-114.313	22	Q853175	Alkali Flat
+Igra	Udmurtiya Republic, Russia	57.555	53.054	22	Q1414257
+Göd	Pest County, Hungary	47.683	19.134	22	Q604258	Alsógöd
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	al-Ḥūlāh
+Alfter	North Rhine-Westphalia, Germany	50.733	7.017	22	Q31874989
+South Lake Tahoe	California, United States	38.933	-119.984	22	Q983602	Al Tahoe
+Al Jazeera Aba	White Nile, Sudan	13.319	32.613	22
+El Mansouria	Casablanca-Settat, Morocco	33.746	-7.302	22		Al Mançouriya
+Karak	Jordan	31.164	35.762	22	Q27125481	Al-Karak
+Shahrak-e 'Ala'in	Tehran, Iran	35.582	51.456	22		‘Alā’īn
+Allison Park	Pennsylvania, United States	40.56	-79.959	22	Q4732809
+Nahiyat al Fuhud	Dhi Qar, Iraq	30.97	46.723	22	Q25450206	Al Fuhūd
+El Jem	Mahdia Governorate, Tunisia	35.3	10.717	22	Q291012	Al Jamm
+Alta Floresta d'Oeste	Rondônia, Brazil	-11.968	-61.954	21
+Albertville	Alabama, United States	34.268	-86.209	21	Q79675
+Allauch	Provence-Alpes-Côte d'Azur, France	43.336	5.482	21	Q269862	Alaug
+Aţ Ţaraf	Eastern Province, Saudi Arabia	25.362	49.728	21	Q20381582	Al-Taraf
+Igreja Nova	Alagoas, Brazil	-10.125	-36.662	21	Q22042394
+Assab	Southern Red Sea, Eritrea	13.009	42.739	21	Q738496	عصب
+Altinho	Pernambuco, Brazil	-8.49	-36.059	21	Q22026773
+Al-Fashaqah	Al Qadarif, Sudan	14.397	35.867	21
+Alto Alegre	Roraima, Brazil	2.896	-61.498	21
+Samtredia	Imereti, Georgia	42.154	42.335	21	Q513727	Самтредиа
+Alagoa Nova	Paraíba, Brazil	-7.071	-35.758	21	Q22026709
+l'Alfàs del Pi	Valencia, Spain	38.581	-0.103	21	Q24019113	Alfaz del Pi|Alfas Del Pi|Alfaz
+Al Brouj	Casablanca-Settat, Morocco	32.505	-7.192	21
+Sabunçu	Baki, Azerbaijan	40.443	49.948	21	Q260503	Сабунчи
+Alaplı	Zonguldak Province, Turkey	41.181	31.385	21	Q49277155
+Altena	North Rhine-Westphalia, Germany	51.295	7.673	21	Q31877244
+Alfafar	Valencia, Spain	39.417	-0.383	21	Q24017223
+Alibag	Maharashtra, India	18.648	72.876	21	Q385394
+Alipur	Delhi, India	28.799	77.133	21	Q583709
+Allende	Coahuila, Mexico	28.341	-100.851	21	Q2448272
+Qaisumah	Eastern Province, Saudi Arabia	28.311	46.127	21	Q3543647	Al Qaysumah
+Métouia	Gabès Governorate, Tunisia	33.959	9.996	21	Q3127824	Al Maţwīyah
+Almoradí	Valencia, Spain	38.109	-0.792	21	Q23988880	Almordi
+Kuchinarai	Kalasin, Thailand	16.541	104.05	21		กุฉินารายณ์
+Bekalta	Monastir Governorate, Tunisia	35.617	10.995	21	Q1203138	Al Baqāliţah|al-Biqāliṭa
+Albardón	San Juan, Argentina	-31.437	-68.526	20	Q3032070
+Alloa	Scotland, United Kingdom	56.116	-3.79	20	Q1009331	Allmhagh Mòr
+Saatli	Azerbaijan	39.932	48.369	20	Q1993517	Саатлы
+Aleksandrów Łódzki	Łódź Voivodeship, Poland	51.82	19.304	20	Q664371	Aleksandrów
+Alampalaiyam	Tamil Nadu, India	11.364	77.768	20
+Alcalde Díaz	Panamá, Panama	9.123	-79.557	20	Q49277083	Alcaldedíaz
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	Al Judeida
+Algete	Madrid, Spain	40.597	-3.497	20	Q24012783
+Saperna Slobidka	Kyiv City, Ukraine	50.401	30.535	20		Саперна Слобідка|Саперна Слобидка
+Sredneuralsk	Sverdlovsk Oblast, Russia	56.989	60.467	20	Q196466	Среднеуральск
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Al-Dhayd|Al Daid
+Alor Gajah	Melaka, Malaysia	2.38	102.209	20	Q2251607	Alor Gajeh|Alur Gajah
+Rensha	Chongqing, China	30.053	107.594	20		沙滩场
+Evaz	Fars, Iran	27.762	54.004	20	Q720652	‘Iwaz
+Castilho	São Paulo, Brazil	-20.872	-51.487	20	Q22064798	Alfredo Castilho
+Saynshand	East Gobi Aymag, Mongolia	44.882	110.116	20		Сайншанд
+Ingabu	Ayeyarwady, Myanmar	17.812	95.27	20	Q15228674	အင်္ဂပူမြို့
+Alhama de Murcia	Murcia, Spain	37.851	-1.425	20	Q24012555	Alhama
+Alcúdia	Balearic Islands, Spain	39.853	3.121	20	Q23988766
+Ibicoara	Bahia, Brazil	-13.413	-41.286	20		Igaraçu
+Albany	California, United States	37.887	-122.298	20	Q671480
+Alhandra	Paraíba, Brazil	-7.439	-34.914	20	Q22026752
+Altotonga	Veracruz, Mexico	19.766	-97.245	20	Q20251503
+'Ali al Gharbi	Maysan, Iraq	32.462	46.688	20	Q26840630	Ali el Gharbi|Ali Gharbi
+Alagir	North Ossetia–Alania, Russia	43.043	44.22	20	Q103196
+Beni Yakhlef	Casablanca-Settat, Morocco	33.684	-7.339	20		Al Lwiziya|Al Luwayzīyah
+Al Qararah	Gaza Strip, Palestinian Territory	31.374	34.341	20	Q1814845	Al Qarara
+Alton	England, United Kingdom	51.149	-0.975	19	Q443840
+El Malah	Aïn Témouchent, Algeria	35.391	-1.092	19	Q1649298	ريو سالادو
+Alice	Texas, United States	27.752	-98.07	19	Q981528
+Igusa	Saitama, Japan	35.967	139.467	19
+As Samu'	West Bank, Palestinian Territory	31.397	35.066	19	Q1768653	Al-Samou’|al-Samu'
+Alsip	Illinois, United States	41.669	-87.739	19	Q2668403
+Algés	Lisbon, Portugal	38.702	-9.229	19	Q49344139
+Nam Som	Udon Thani, Thailand	17.77	102.189	19	Q28727294	น้ำโสม
+Sansheng	Chongqing, China	29.893	106.626	19		三圣
+Al 'Aqiq	Al Bahah Region, Saudi Arabia	20.274	41.664	19	Q65040831
+Al 'Aqiq	Al Bahah Region, Saudi Arabia	20.65	41.417	19
+Altamont	Oregon, United States	42.207	-121.737	19	Q2260547
+Alamo	Texas, United States	26.184	-98.123	19	Q981989
+Kuala Kedah	Kedah, Malaysia	6.1	100.3	19	Q1078157	吉打港口
+Altus	Oklahoma, United States	34.638	-99.334	19	Q446314
+Aleg	Brakna, Mauritania	17.053	-13.913	19	Q986384	Alāk
+El Bauga	River Nile, Sudan	18.262	33.908	19	Q49349576	Al Bauga
+Alfeld	Lower Saxony, Germany	51.984	9.82	19	Q31874866
+Albertville	Auvergne-Rhône-Alpes, France	45.675	6.391	19	Q159469
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	กุยบุรี
+Leposaviq	Mitrovica, Kosovo	43.104	20.803	19	Q991313	Albaniku
+Alzenau in Unterfranken	Bavaria, Germany	50.089	9.065	19	Q31879228	Alzenau
+Al Khawr	Al Khor, Qatar	25.684	51.506	19	Q311717	Al-Khaur
+Al Fuḩayş	Balqa, Jordan	32.005	35.781	19	Q986769
+Jiaping	Chongqing, China	28.992	106.348	19		嘉平
+Alliston	Ontario, Canada	44.15	-79.866	19	Q1490411
+Altônia	Paraná, Brazil	-23.874	-53.902	19	Q22050222
+Fairhope	Alabama, United States	30.523	-87.903	19	Q79502	Alabama City
+Lezhë	Lezhë County, Albania	41.784	19.644	19	Q169160	Alessio
+Juan Aldama	Chihuahua, Mexico	28.838	-105.912	19	Q2450385	Alddama|Aldama
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254	Aligina Makhala
+Alang	Gujarat, India	21.399	72.175	18
+Alcântara	Maranhão, Brazil	-2.404	-44.417	18	Q22059994
+Along	Arunachal Pradesh, India	28.17	94.801	18	Q519770
+El Alia	Bizerte Governorate, Tunisia	37.169	10.035	18	Q3049704	Al ‘Āliyah
+Al Hammam	Matruh, Egypt	30.845	29.388	18	Q12186702
+Alblasserdam	South Holland, The Netherlands	51.866	4.661	18	Q736131
+Alangayam	Tamil Nadu, India	12.622	78.752	18	Q590029
+Al Qiţena	White Nile, Sudan	14.865	32.367	18	Q683880
+Amesbury	Massachusetts, United States	42.858	-70.93	18	Q54176	Almsbury
+Alpinópolis	Minas Gerais, Brazil	-20.864	-46.388	18	Q22050206
+Ouardenine	Monastir Governorate, Tunisia	35.709	10.674	18	Q49344084	Al Wardānīn
+Al Hazm	Al Jawf, Yemen	16.164	44.777	18	Q2038689
+Alzey	Rheinland-Pfalz, Germany	49.747	8.115	18	Q31879237
+Altepexi	Puebla, Mexico	18.37	-97.3	18	Q20134945
+Allschwil	Basel-Landschaft, Switzerland	47.551	7.536	18	Q22394150
+Al Mahbulah	Al Ahmadi, Kuwait	29.145	48.13	18	Q4116012	Al-Mahabūlah
+Alice	Eastern Cape, South Africa	-32.787	26.834	18	Q2003910
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Alt-Futok|Altfuttak
+Aljaraque	Andalusia, Spain	37.27	-7.023	18	Q24013518
+Aldrich Bay	Eastern, Hong Kong	22.282	114.225	18
+Khasab	Musandam Governorate, Oman	26.18	56.248	18	Q426646	Al Khaşab|Al Khasal
+Salaspils	Salaspils Municipality, Latvia	56.86	24.365	18	Q732986	Саласпилс
+Albert Lea	Minnesota, United States	43.648	-93.368	18	Q913476
+Bad Aibling	Bavaria, Germany	47.864	12.011	18		Albling
+Igbor	Benue State, Nigeria	7.451	8.608	18	Q33447728
+Dolný Kubín	Žilina Region, Slovakia	49.21	19.303	18	Q589309	Alsókubin
+Alto Araguaia	Mato Grosso, Brazil	-17.315	-53.215	18	Q22050218
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Alexandropolis
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861
+Alumínio	São Paulo, Brazil	-23.535	-47.262	18	Q22399843
+Allendale	Michigan, United States	42.972	-85.954	18	Q515596
+Maharda	Hama, Syria	35.248	36.572	18		Al Karmah
+Alipur	Islamabad, Pakistan	33.649	73.178	18
+Al-Minya al-Jadidah	Minya, Egypt	28.086	30.815	17
+Al 'Ayzariyah	West Bank, Palestinian Territory	31.771	35.269	17	Q2181579	Al ‘Eizariya
+Saraktash	Orenburg Oblast, Russia	51.787	56.36	17	Q2224562	Саракташ
+Al Hilaliyya	Al Jazirah, Sudan	14.94	33.234	17	Q31872977	Al Hilālīyah
+Sanhe	Chongqing, China	30.037	108.182	17		三河
+Polyarnyy	Murmansk, Russia	69.203	33.437	17	Q182935	Alexandrovsk
+Alnavar	Karnataka, India	15.427	74.741	17	Q583849
+Altinópolis	São Paulo, Brazil	-21.026	-47.374	17	Q22050213
+Albadéria	Faranah, Guinea	9.55	-10.1	17		Albadaria
+Al-'Aluas	Al Marqab, Libya	32.71	13.967	17
+Albenga	Liguria, Italy	44.05	8.218	17	Q241298	Albemga
+Albolote	Andalusia, Spain	37.231	-3.655	17	Q24013949
+Alfragide	Lisbon, Portugal	38.732	-9.219	17	Q142278541
+Altoona	Iowa, United States	41.644	-93.465	17	Q444186
+Iwai	Tokyo, Japan	35.75	139.233	17
+Samobor	Zagreb County, Croatia	45.803	15.718	17	Q33478677	Самобор
+Al Khabra'	Al-Qassim Region, Saudi Arabia	26.072	43.625	17
+Altınova	Balıkesir, Turkey	39.217	26.79	17	Q6920871	Altunova
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		Alxa Youqi|Alashanyou Qi
+Mocha	Ta‘izz, Yemen	13.318	43.25	17	Q339258	Al Mukhā
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019	שקיב א סלם
+Qasr Khiyar	Tripoli, Libya	32.697	13.846	17		Al-Akhyār
+Az Zuwaydah	Gaza Strip, Palestinian Territory	31.44	34.381	17	Q59623	Alzwaydt
+Alvarães	Amazonas, Brazil	-3.221	-64.804	17	Q22055694
+Al Battaliyah	Eastern Province, Saudi Arabia	25.433	49.633	17	Q12184505
+Alpignano	Piedmont, Italy	45.093	7.524	17	Q30022153
+Elmalı	Antalya, Turkey	36.736	29.918	17	Q1013462	Almalı
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Al-Salum
+Albignasego	Veneto, Italy	45.347	11.868	16	Q30022090
+Loma Plata	Boquerón Department, Paraguay	-22.383	-59.835	16	Q1704617	Aldea Loma Plata
+Alcañiz	Aragon, Spain	41.05	-0.133	16	Q24015190	Alcanyís|Alcanyiz
+Alto Paraíso	Rondônia, Brazil	-9.723	-63.31	16
+La Algaba	Andalusia, Spain	37.463	-6.011	16	Q24014401	Algaba
+Al Munayzilah	Eastern Province, Saudi Arabia	25.383	49.667	16	Q31875344	Al Munaizilah
+Stara Pazova	Vojvodina, Serbia	44.985	20.161	16	Q584694	Alt-Pasua|Alt-Pazua
+Al Yamun	West Bank, Palestinian Territory	32.486	35.23	16	Q4703350	Alyamoun|Al Yamoun
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	Al-Kutaifeh
+Itaeté	Bahia, Brazil	-12.986	-40.972	16		Iguaçu
+Kudal	Maharashtra, India	16.011	73.689	16	Q2239036	کدال
+Albemarle	North Carolina, United States	35.35	-80.2	16	Q921689	Albemarde
+Alarobia	Analamanga, Madagascar	-18.967	47.733	16	Q4708396	Alarobi
+Alsfeld	Hesse, Germany	50.752	9.271	16
+Mahires	Sfax Governorate, Tunisia	34.528	10.501	16	Q3176075	Al Maḩras
+Rosso	Trarza, Mauritania	16.514	-15.805	16	Q861580	Al-Quwarib
+Albufeira	Faro, Portugal	37.088	-8.25	16	Q31877390
+Alcobaça	Leiria, Portugal	39.552	-8.977	16	Q3344440
+Alton	Texas, United States	26.287	-98.313	16	Q980543
+Los Alcázares	Murcia, Spain	37.744	-0.85	16	Q24012530	Alcázares
+Al Bawiti	Giza, Egypt	28.348	28.869	16	Q4116186
+Igaporã	Bahia, Brazil	-13.773	-42.714	16		Igapo
+'Uyun al Jiwa'	Al-Qassim Region, Saudi Arabia	26.498	43.631	16		Al ‘Uyūn
+Allerton	England, United Kingdom	53.367	-2.894	16	Q4732138
+Kellabine	Sfax Governorate, Tunisia	34.709	11.215	16		Al Kallābīn
+Aleksandrovsk	Perm Krai, Russia	59.158	57.571	15	Q103390	Alexandrovsk
+Albal	Valencia, Spain	39.4	-0.417	15	Q24017231
+Ala-Buka	Jalal-Abad Region, Kyrgyzstan	41.41	71.486	15	Q1838800
+Hatta	Dubai, United Arab Emirates	24.801	56.127	15	Q770233	Al Ḥagarein|Al Ḩajarayn
+Altdorf bei Nürnberg	Bavaria, Germany	49.386	11.357	15	Q117751080	Altdorf|Altdorf bei Nuernberg
+Alquízar	Artemisa, Cuba	22.805	-82.584	15	Q23805356
+Alborada Jaltenco	México, Mexico	19.662	-99.069	15	Q16487070
+Alfena	Porto, Portugal	41.237	-8.525	15	Q31878495
+Al Qawasim	Jabal al Gharbi, Libya	32.184	13.06	15
+Sarykemer	Zhambyl, Kazakhstan	43.009	71.51	15	Q4408883	Сарыкемер
+Alta	Finnmark, Norway	69.969	23.272	15	Q3366952	Alattio
+Alur	Tamil Nadu, India	8.193	77.364	15
+Alvinópolis	Minas Gerais, Brazil	-20.107	-43.049	15	Q22050229
+Somerton	Arizona, United States	32.596	-114.71	15	Q79475	Algodones Land Grant
+Ighram	Béjaïa, Algeria	36.463	4.505	15	Q2215840
+Alto Lucero	Veracruz, Mexico	20.954	-97.442	15	Q20135149
+ALdinigila wad dhahi	White Nile, Sudan	13.882	32.377	15	Q125952487
+AlZwya	Salah ad Din, Iraq	35.261	43.407	15
+Shokat as-Sufi	Gaza Strip, Palestinian Territory	31.259	34.282	15	Q59769	Al Shuka
+Alapakam	Tamil Nadu, India	12.894	80.111	14
+Aliyabad	Tamil Nadu, India	12.632	79.216	14	Q2543874	Alliyābād
+Alampur	Telangana, India	15.88	78.134	14
+Allahganj	Uttar Pradesh, India	27.545	79.687	14	Q589789
+Iglas	Uttar Pradesh, India	27.711	77.94	14	Q1755803
+Alangudi	Tamil Nadu, India	10.361	78.985	12	Q589741
+Alanganallur	Tamil Nadu, India	10.047	78.09	12	Q582312
+Azhagiapandipuram	Tamil Nadu, India	8.301	77.444	11		Alagiapāndipuram
+Allipur	Telangana, India	17.676	77.629	11
+Allapalli	Maharashtra, India	19.432	80.064	11	Q4731123	Alāpillai
+Alampur	Madhya Pradesh, India	26.025	78.797	11	Q5071966
+Ala	Kerala, India	10.254	76.186	10
+Lahauran Bara	Punjab, India	30.397	76.156	10		Alhoran
+Alwarkurichchi	Tamil Nadu, India	8.784	77.395	10		Alvurkurchi|Alwarkurichi
+Allipura	Karnataka, India	13.488	77.459	9.9
+Alur	Kerala, India	10.603	76.096	9.8
+Alagappapuram	Tamil Nadu, India	8.147	77.541	9.6	Q518458
+Alappakkam	Tamil Nadu, India	12.676	79.995	9.4
+Alwa Tirunagari	Tamil Nadu, India	8.606	77.94	9.3	Q582634	Alvar Tirunagari|Ālwār Tirunagari|Alwarthirunagiri|Alwarthirunagari
+Alikherva	Gujarat, India	22.281	73.718	9.0
+Alagapuram	Tamil Nadu, India	11.887	78.918	8.3	Q26791780
+Alamelumangapuram	Tamil Nadu, India	12.942	79.187	7.9
+Alawalpur	Punjab, India	31.432	75.656	7.8	Q583873
+Aligarh	Rajasthan, India	25.965	76.083	7.6
+Kadipur	Uttar Pradesh, India	26.168	82.37	7.5	Q2308537	کدی پور
+Alamadi	Tamil Nadu, India	13.209	80.11	7.4		Alamathi
+Alandurai	Tamil Nadu, India	10.953	76.79	7.2		Alanthurai
+Aldona	Goa, India	15.593	73.875	6.6	Q584939
+Alur	Karnataka, India	12.978	75.991	6.6	Q1320963
+Alevur	Karnataka, India	13.31	74.789	6.3		Alevoor
+Alapakkam	Tamil Nadu, India	11.599	79.719	5.6	Q4708319

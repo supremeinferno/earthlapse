@@ -1,0 +1,396 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	Bhaganagar
+Zibo	Shandong, China	36.791	118.063	4704	Q198370
+Belo Horizonte	Minas Gerais, Brazil	-19.921	-43.938	2722	Q42800	BH|Bhte
+Yunfu	Guangdong, China	22.928	112.038	2613	Q59233	雲浮
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	लखनऊ|લખનૌ|लखनौ|ലഖ്‌നൗ|ਲਖਨਊ|ଲଖନଉ
+Nagoya	Aichi, Japan	35.181	136.906	2332	Q11751	なごやし
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	Zyu Hoi
+Ordos	Inner Mongolia, China	39.609	109.782	2154	Q570937	鄂尔多斯市
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	Bhojpal
+Zigong	Sichuan, China	29.342	104.777	1262	Q29015
+Ziyang	Sichuan, China	30.121	104.648	906	Q207030
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Zizikar
+Bhiwandi	Maharashtra, India	19.3	73.059	874	Q645725	Bhiwndi
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	ยะโฮร์บาห์รู|Bharu
+Bhayandar	Maharashtra, India	19.302	72.851	809	Q4901615	Bhayundar|Bhayndar|Bhayander
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	邢台市|邢台
+Zhaotong	Yunnan, China	27.317	103.717	788	Q197519	Zizipuwu
+Okayama	Japan	34.65	133.933	725	Q200078	オカヤマ|オカヤマシ
+Hwaseong-si	Gyeonggi-do, South Korea	37.207	126.817	641	Q42160	화성시|화성
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	Bhaunagar|Bharnagar|Bhunagar
+Pokhara	Gandaki Pradesh, Nepal	28.267	83.969	600	Q6640	पोखरा|पोखरा उपमहानगरपालिका
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131
+Mukim Pulai	Johor, Malaysia	1.533	103.667	506	Q61085248	蒲來
+Pindi Bhattian	Punjab, Pakistan	31.898	73.273	493	Q7195018
+Saharanpur	Uttar Pradesh, India	29.968	77.545	485	Q242895	சகாரன்பூர்
+Bhatpara	West Bengal, India	22.866	88.401	483	Q854914
+Rach Gia	An Giang, Vietnam	10.012	105.081	460	Q36093	迪石市
+Vinnytsya	Vinnytsia, Ukraine	49.232	28.469	430	Q157144	Вінниця
+Bhagalpur	Bihar, India	25.244	86.972	400	Q760714
+Bhawana	Punjab, Pakistan	31.569	72.649	374	Q854934	Bhowana
+Bharatpur	Bagmati Province, Nepal	27.68	84.436	369	Q250220
+Bhilwara	Rajasthan, India	25.347	74.641	359	Q760146
+Vitebsk	Belarus	55.19	30.205	359	Q102217	Віцебск
+Zanjan	Iran	36.676	48.496	357	Q146699	زنجان
+Zinder	Zinder Region, Niger	13.807	8.988	319	Q204365
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Żytomierz
+Bharatpur	Rajasthan, India	27.217	77.49	253	Q559834
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	ஊட்டி|ഊട്ടി|ఊటీ|ઊટકામંડ|ಊಟಿ|ਊਟੀ|ऊट्टी
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Zinowjewsk|Zinovievsk|Zinovyevsk
+Ziguinchor	Senegal	12.568	-16.273	215	Q202776	Zigiunchor|Zighinkor|Zinguinhor
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	Ziliten
+Bhind	Madhya Pradesh, India	26.567	78.787	198	Q796501
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892	Bhra Pradeng
+Bhiwani	Haryana, India	28.793	76.14	196	Q796669
+Panvel	Maharashtra, India	18.989	73.11	195	Q297511	പൻവേൽ
+Bhusawal	Maharashtra, India	21.044	75.785	187	Q796650	Bhusāval
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	Bharoch
+Bhadravathi	Karnataka, India	13.848	75.705	164	Q2284099
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422	சகார்சா
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471	Bhīlsa
+Zemun	Central Serbia, Serbia	44.846	20.401	156	Q189419	Zimony
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	पोरबन्दर|પોરબંદર|पोरबंदर|పోర్‌బందర్|ਪੋਰਬੰਦਰ
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	Bhooj
+Bhimavaram	Andhra Pradesh, India	16.541	81.523	147	Q757853	Bheemavaram
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	Bhir
+Ghardaïa	Algeria	32.491	3.673	143	Q622841	غرداية
+Lakhimpur	Uttar Pradesh, India	27.948	80.779	140	Q8584167	লখিমপুর|લખીમપુર|लखीमपुर-खीरी|ಲಖಿಂಪುರ್|ਲਖੀਮਪੁਰ ਖੀਰੀ|లఖింపూర్
+Bhisho	Eastern Cape, South Africa	-32.847	27.442	137	Q209533
+Bhakkar	Punjab, Pakistan	31.627	71.065	132	Q2428259
+Zipaquirá	Cundinamarca, Colombia	5.022	-74.005	130	Q205429
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Zimmé
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590	Bhasi Chareun
+Bhadreswar	West Bengal, India	22.824	88.338	122	Q2453308
+Bhadrak	Odisha, India	21.054	86.516	121	Q759556
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	சவாய் மாதோபூர்
+Zielona Góra	Lubusz, Poland	51.935	15.506	118	Q104720
+Aizu-Wakamatsu	Fukushima, Japan	37.491	139.945	118	Q237699	会津若松　
+Phool Nagar	Punjab, Pakistan	31.202	73.949	115	Q7187342	Bhar Pheru|Bhāi Pheru
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	पोर्ट ब्लेयर|पोर्टब्लेयर|पोर्ट ब्लेर|પોર્ટ બ્લૅર|ਪੋਰਟ ਬਲੇਅਰ|పోర్ట్ బ్లెయిర్
+Zefta	Gharbia, Egypt	30.714	31.244	112	Q2392142	Zifta
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	પોનાની|पोन्नानी
+Bhairab Bazar	Dhaka Division, Bangladesh	24.052	90.976	105	Q21746018	Bhairab Town|Bhairab
+Bhiwadi	Rajasthan, India	28.21	76.861	105	Q796761
+Kallithea	Attica, Greece	37.95	23.7	101	Q478518	Καλλιθέα
+Jaffa	Tel Aviv, Israel	32.05	34.752	100	Q180294	يافا
+Sakiet ez Zit	Sfax Governorate, Tunisia	34.802	10.764	100	Q3100259
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	લખીસરાય|लखीसराय|लखीसराई
+Bhola	Barisal Division, Bangladesh	22.688	90.644	99	Q21748569
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	ياسوج
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411	Zirakpur
+Yala	Thailand	6.54	101.281	94	Q1207083	ยะลา
+Bhandara	Maharashtra, India	21.168	79.649	92	Q759212
+Kalamaria	Central Macedonia, Greece	40.583	22.95	92	Q737468	Καλαμαριά
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780	पोल्लाची|પોલાચી
+Bhimdatta	Sudurpashchim Pradesh, Nepal	28.964	80.177	88	Q1447167
+Heróica Zitácuaro	Michoacán, Mexico	19.437	-100.356	84	Q1962272	Zitácuaro
+Žilina	Žilina Region, Slovakia	49.223	18.739	81	Q25797	Żylina
+Phuket	Thailand	7.891	98.398	79	Q844430	Bhuket
+Bhadohi	Uttar Pradesh, India	25.395	82.57	79	Q759217
+Bhalwal	Punjab, Pakistan	32.266	72.898	75	Q2791141
+Bhawanipatna	Odisha, India	19.907	83.167	69	Q759348
+Ixtapa-Zihuatanejo	Guerrero, Mexico	17.643	-101.552	67	Q202831	Zihuatanejo
+Kstovo	Nizhny Novgorod Oblast, Russia	56.148	44.199	67	Q155893	Кстово
+Siddharthanagar	Lumbini Province, Nepal	27.5	83.45	63	Q1530936	Bhairwa|Bhairhwa|Bhairāhawā|Bhairawa
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Bhisanulok
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	غفعتايم|غفعتاييم
+Hwasun	Jeollanam-do, South Korea	35.061	126.987	60	Q50345	화순
+Ponnur	Andhra Pradesh, India	16.071	80.549	60	Q720891	पोन्नूर|ਪੋਨੂਰ
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	લખિમપુર|लखीमपुर
+Lonavla	Maharashtra, India	18.753	73.406	59	Q1929511	ಲೋಣಾವಳ-ಖಂಡಾಳಾ
+Žižkov	Prague, Czechia	50.083	14.45	58	Q378120
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847
+Lohardaga	Jharkhand, India	23.433	84.68	57	Q920947	ಲೊಹಾರ್ಡಾಗಾ
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186	ஒசகோட்டே
+Chakradharpur	Jharkhand, India	22.676	85.629	57	Q278913	चक्रधरपुर|चक्रधरपूर|சக்ரதர்பூர்|চক্রধরপুর|ચક્રધરપુર|ಚಕ್ರಧರ್ಪುರ್|చక్రదర్ పూర్
+Zibihu	Yunnan, China	26.114	99.953	56	Q1200766
+Zile	Tokat Province, Turkey	40.303	35.886	56	Q203018
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	Bhīmunipatnam
+Bhamo	Kachin State, Myanmar	24.253	97.234	55	Q854791
+Sagara	Karnataka, India	14.165	75.029	55	Q1648262	சகாரா
+San Miguel Zinacantepec	México, Mexico	19.285	-99.735	54	Q9073639	Zinacantepec
+Kalamata	Peloponnese, Greece	37.039	22.113	54	Q167895	Καλαμάτα
+Kavala	East Macedonia and Thrace, Greece	40.94	24.407	54	Q187352	Καβάλα
+Bhongir	Telangana, India	17.515	78.886	53	Q797132
+Katerini	Central Macedonia, Greece	40.27	22.506	53	Q210470	Κατερίνη
+Kamifukuoka	Saitama, Japan	35.873	139.514	52	Q1349094	上福岡|上福岡市
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	Bhejaburn
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	Bhabua
+Bhadrachalam	Telangana, India	17.668	80.889	50	Q759204	Bhadrachellam Road
+An Nhơn	Gia Lai, Vietnam	13.886	109.108	50		Bhin-Dinh
+Az Zulfi	Riyadh Region, Saudi Arabia	26.299	44.815	50	Q31894563	Zilfi
+Baharkah	Erbil, Iraq	36.316	44.035	50		Bharka
+Bhadravati	Maharashtra, India	20.1	79.114	50
+Bhalswa Jahangirpur	Delhi, India	28.736	77.167	50
+Bhatara	Dhaka Division, Bangladesh	23.8	90.45	50
+Bhetia	Jharkhand, India	22.793	86.141	50
+Bhilai Charoda	Chhattisgarh, India	21.223	81.456	50
+Chonglong	Sichuan, China	29.781	104.852	50	Q49278756	Zizhong
+Gongyi	Henan, China	34.755	113.011	50	Q49279703	Zijinglu
+Hwadae	North Hamgyong, North Korea	40.838	129.497	50		화대
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		화성
+Mohammadiyeh	Qazvin Province, Iran	36.224	50.182	50		Zībāshahr
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	Bhra Bhudhābadh
+Prakanong	Bangkok, Thailand	13.702	100.602	50		Bhra Khanong
+Shunyi	Beijing, China	40.122	116.648	50	Q28804998	顺义
+Vidradnyi	Kyiv City, Ukraine	50.432	30.422	50		Відрадний
+Vilkhivskyi	Luhansk, Ukraine	48.543	39.282	50		Вільхівський район|Вільхівський
+Wayaobu	Shaanxi, China	37.136	109.66	50		Zichang
+Yokote	Akita, Japan	39.317	140.55	50	Q49371440	横手町|横手
+Zalău	Sălaj County, Romania	47.2	23.05	50	Q16898508	Zilah
+Ziauddin Pur	Delhi, India	28.709	77.277	50
+Zitong	Chongqing, China	30.178	105.83	50
+Ziway	Oromiya, Ethiopia	7.933	38.717	50	Q2570767
+Zizhuang	Jiangsu, China	34.362	117.488	50
+Zyablikovo	Moscow, Russia	55.617	37.767	50	Q4194998
+Zyuzino	Moscow, Russia	55.656	37.568	50	Q16654643
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999
+Bhinmal	Rajasthan, India	24.999	72.271	48	Q797437
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Bhej Buri
+Altay	East Kazakhstan, Kazakhstan	49.736	84.254	45	Q2139924	Zyranovskoye|Ziryanovsk|Zyryanovskoye|Zyryan|Zyranovsk|Zyryanovsk
+Polavaram	Andhra Pradesh, India	17.248	81.644	44	Q3420642	పోలవరం|પોલાવરમ|पोलवरम
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Bhadhalung
+Bhanga	Dhaka Division, Bangladesh	23.392	89.984	43
+Chavara	Kerala, India	8.967	76.542	43	Q5088466	ചവറ|சவறை
+Bhatpara Abhaynagar	Khulna Division, Bangladesh	23.015	89.439	43	Q4055238
+Bhupalpally	Telangana, India	18.429	79.864	42
+Bhawani Mandi	Madhya Pradesh, India	24.416	75.836	42	Q2442605
+Kamikoizumi	Gunma, Japan	36.264	139.429	42		上小泉
+Alimos	Attica, Greece	37.91	23.724	42	Q21597769	Καλαμάκιον|Καλαμάκι
+Yatta	West Bank, Palestinian Territory	31.446	35.094	41	Q2282208	يطا
+Żyrardów	Mazovia, Poland	52.049	20.446	41	Q393251
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285
+Bhadra	Rajasthan, India	29.103	75.171	41	Q777668
+Bhalki	Karnataka, India	18.043	77.206	40	Q760166
+Zugdidi	Samegrelo and Zemo Svaneti, Georgia	42.508	41.868	40	Q185336	Zygdidi
+Káto Lakatámeia	Nicosia, Cyprus	35.118	33.325	40	Q349503	Κάτω Λακατάμεια
+Bhavani	Tamil Nadu, India	11.446	77.682	40	Q1749241
+Porsa	Madhya Pradesh, India	26.674	78.371	40	Q2548362	पोरसा
+Chaklasi	Gujarat, India	22.653	72.945	40	Q607388	ચકલાસી (તા. નડીઆદ)|चकलासी
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550
+Phrae	Thailand	18.146	100.141	39	Q1207145	Bhre
+Bheramara	Khulna Division, Bangladesh	24.025	88.992	38	Q4100809	Bhairamara
+Kamiiso	Hokkaido, Japan	41.82	140.645	38	Q1000075	上磯町
+Chetwayi	Kerala, India	10.529	76.048	38	Q888436	ಚವಕ್ಕಾಡ್|చవక్కడ్
+Zira	Punjab, India	30.969	74.991	37	Q2201222
+Leh	Ladakh, India	34.165	77.584	37	Q230818	ಲೇಹ್
+Bhadgaon	Maharashtra, India	20.669	75.229	37	Q2766664
+Kalutara	Western Province, Sri Lanka	6.583	79.959	37	Q1295530	කළුතර
+Washinomiya	Saitama, Japan	36.099	139.66	37		鷲宮
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414	Bhōdhārām
+Izki	Ad Dakhiliyah, Oman	22.933	57.767	36	Q2709635	Ziki
+Gharyan	Jabal al Gharbi, Libya	32.172	13.02	36	Q867102	غريان
+Phichit	Thailand	16.442	100.349	36	Q1365823	Bhichit
+Hwangju-ŭp	North Hwanghae, North Korea	38.67	125.776	36	Q27245649	황주읍
+Ziyang Chengguanzhen	Shaanxi, China	32.519	108.532	35	Q13843540	Ziyang Xian
+Wakkanai	Hokkaido, Japan	45.409	141.674	34	Q267894	稚内市|稚内
+Bahjoi	Uttar Pradesh, India	28.395	78.627	34	Q632831	Bhajoi
+Chaksu	Rajasthan, India	26.605	75.948	33	Q861891	ಚಕ್ಸು|చక్సు
+Zima	Irkutsk Oblast, Russia	53.92	102.044	33	Q140012
+Ziniaré	Plateau-Central, Burkina Faso	12.582	-1.298	33	Q15647343	Zinarié|Zimaré
+Bhadasar	Rajasthan, India	28.315	74.29	33	Q26791706
+Zintan	Jabal al Gharbi, Libya	31.932	12.253	33	Q61102
+Al Basaliyah Bahri	Aswan, Egypt	25.15	32.717	33		Zīmām al Başalīyah Baḩrī
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919
+Karditsa	Thessaly, Greece	39.365	21.922	33	Q214212	Καρδίτσα
+Jagdispur	Bihar, India	25.468	84.419	32	Q5475354	சகதீசுபூர்
+Żywiec	Silesia, Poland	49.685	19.192	32	Q373059
+Bhatkal	Karnataka, India	13.985	74.555	32	Q759255
+Bhera	Punjab, Pakistan	32.482	72.909	32	Q3777358
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	ยะหริ่ง
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	पोन्नेरी
+Dharamsala	Himachal Pradesh, India	32.22	76.32	31	Q186182	Bhagsu
+Aspropyrgos	Attica, Greece	38.061	23.59	30	Q2087513	Καλύβια Χασιάς
+Bhandaria	Barisal Division, Bangladesh	22.489	90.063	30	Q4100799
+Ghormach	Badghis, Afghanistan	35.731	63.783	30	Q5556982	غرماچ
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949
+Az Zabadani	Rif-dimashq, Syria	33.725	36.1	30	Q374768	Zibdānī
+Arad	Southern, Israel	31.259	35.213	30	Q152473	ערד
+Zunheboto	Nagaland, India	25.967	94.517	29	Q2484053	زنہیبوتو
+Kamaterón	Attica, Greece	38.056	23.705	29	Q2087488	Καματερό
+Ogawamachi	Saitama, Japan	36.053	139.266	29	Q935037	オガワマチ|オガワ
+Zighout Youcef	Constantine, Algeria	36.533	6.712	29	Q166370	Zirout-Youcef|Zighoud Youcef|Zighet-Youssef
+Polur	Tamil Nadu, India	12.512	79.124	28	Q745163	પોલુર|पोलूर|పోలూర్
+Bhimber	Azad Kashmir, Pakistan	32.975	74.078	28	Q3631249	Bhimbar
+Ismayilli	Azerbaijan	40.785	48.151	28	Q2148072	Jsmailly
+Bhelai	Chhattisgarh, India	22.309	82.61	27
+Bhawanipur	Bihar, India	26.454	87.027	27	Q113464178
+Qinglian	Chongqing, China	31.191	109.237	27		青莲
+Kaisarianí	Attica, Greece	37.963	23.765	26	Q933566	Καισαριανή
+Zionsville	Indiana, United States	39.951	-86.262	26	Q971153
+Vileyka	Minsk, Belarus	54.491	26.911	26	Q181632	Вілейка
+Zirndorf	Bavaria, Germany	49.442	10.954	26	Q117729508
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	يهود
+Zittau	Saxony, Germany	50.898	14.808	25	Q33729131
+Bagha Purana	Punjab, India	30.688	75.098	25	Q625714	Bhagha Purana
+Bhander	Madhya Pradesh, India	25.736	78.746	25	Q759166
+Sakleshpur	Karnataka, India	12.941	75.785	25	Q2475072	சக்லேஷ்பூர்
+Ar'ara	Haifa, Israel	32.496	35.093	25	Q2915935	ערערה
+Soignies	Wallonia, Belgium	50.579	4.071	25	Q21764852	Zinnik
+Buzovna	Baki, Azerbaijan	40.519	50.114	25	Q2671322	Բուզովնա
+Bholav	Gujarat, India	21.72	73.011	25
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505
+Zikhron Ya‘aqov	Haifa, Israel	32.569	34.954	24	Q198399	Zikeron Ya‘akob|Zicron Jacob|Zikhron Ya'akov|Zikhron
+Zion	Illinois, United States	42.446	-87.833	24	Q205332
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Κάστρο
+Bhairunda	Madhya Pradesh, India	22.684	77.271	24	Q2446380
+Pokaran	Rajasthan, India	26.92	71.916	24	Q1779576	पोखरण|పోఖ్రాన్
+Lonar	Maharashtra, India	19.985	76.52	23	Q606819	ಲೋನಾರ್
+Kato Polemidia	Limassol, Cyprus	34.697	32.993	23	Q2423938	Κάτω Πολεμίδια
+Polasara	Odisha, India	19.694	84.814	23	Q954271	पोलसरा
+Motomachi	Hokkaido, Japan	43.826	144.096	23	Q1355074	モトマチ
+Hwacheon	Gangwon-do, South Korea	38.107	127.706	23	Q50346	화천|화천군
+Ponda	Goa, India	15.403	74.015	23	Q2287007	पोंडा|પોન્ડા|పోండ
+Pukhrayan	Uttar Pradesh, India	26.224	79.837	23	Q2718080	પોખરાયણ
+Bhawanigarh	Punjab, India	30.267	76.039	22	Q760176
+Bhuban	Odisha, India	20.882	85.833	22	Q796742
+Bhanvad	Gujarat, India	21.931	69.781	22	Q720917	Bhauwar|Bhanwar
+Vilnohirsk	Dnipropetrovsk, Ukraine	48.484	34.017	22	Q577225	Вільногірськ
+Bhinga	Uttar Pradesh, India	27.703	81.934	22	Q795811
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444	Z̧ibā’
+Bhuvanagiri	Tamil Nadu, India	11.442	79.648	22	Q1320456	Bhavanagiri
+Sakti	Chhattisgarh, India	22.027	82.961	22	Q2734644	சக்தி
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	Bhanasnigom
+Bhabhar	Gujarat, India	24.072	71.597	22		Bhābbar|Bhābar
+Bhaun	Punjab, Pakistan	32.86	72.757	22	Q4901468
+‘Ar‘ara BaNegev	Southern, Israel	31.16	35.023	21		ערערה בנגב
+Phayao	Thailand	19.192	99.879	21	Q1207122	Bhayao
+Bhanpura	Madhya Pradesh, India	24.513	75.747	21	Q674268
+Bhanjanagar	Odisha, India	19.927	84.582	21	Q760179
+Bhikkiwind Uttar	Punjab, India	31.349	74.703	21		Bhikkiwind
+Zishui	Chongqing, China	31.413	108.315	20	Q13704455
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Zistafoni
+Isil'kul'	Omsk Oblast, Russia	54.912	71.272	20	Q143247	Jssil-Kui
+Qir	Fars, Iran	28.483	53.035	20	Q888955	قیر|قیر و کارزین
+Bhusawar	Rajasthan, India	27.039	77.048	20	Q796779
+Zinjibar	Abyan Governorate, Yemen	13.129	45.381	20	Q204391	زنجبار
+Yisilamu'awati	Xinjiang, China	37.585	80.184	20		伊斯拉木阿瓦提
+Zinguédéssé	Centre, Burkina Faso	12.247	-1.584	20
+San Juan Zitlaltepec	México, Mexico	19.81	-99.147	20	Q2183319	Zitlaltepec
+Bhadrapur	Koshi, Nepal	26.544	88.094	20	Q1751446
+Bhayavadar	Gujarat, India	21.855	70.248	19	Q759168	Bhayawadar|Bhāyāradar|Bhaya nadar
+Bhit Shah	Sindh, Pakistan	25.806	68.491	19	Q49346108
+Tarumizu	Kagoshima, Japan	31.483	130.7	19	Q847591	垂水
+Bhitarwar	Madhya Pradesh, India	25.792	78.111	19	Q796805
+Vynnyky	Lviv, Ukraine	49.817	24.144	19	Q997412	Вінники
+Aizu-misato Machi	Fukushima, Japan	37.409	139.813	19	Q1205357	会津美里町
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462
+Židenice	South Moravian, Czechia	49.197	16.647	19	Q10284840
+Bhati	Delhi, India	28.43	77.226	19
+Yafa	Northern, Israel	32.689	35.278	19		يافة الناصرة‎|يافا
+Bhadaur	Punjab, India	30.477	75.33	19	Q757840
+Bhoom	Maharashtra, India	18.459	75.659	19	Q796520	Bhūm
+Savli	Gujarat, India	22.562	73.223	18	Q7428379	சவ்ளி
+Taku	Saga, Japan	33.277	130.109	18		多久
+Zinvié	Atlantique, Benin	6.617	2.358	18	Q4024500	Zivié-Zounmé|Zivie
+Bhogpur	Punjab, India	31.554	75.643	18	Q796770
+Bhattiprolu	Andhra Pradesh, India	16.103	80.781	18	Q3429099
+Bhinder	Rajasthan, India	24.502	74.186	18	Q3639294	Bhindār
+Bhikhi	Punjab, India	30.059	75.535	18	Q2546717
+Zimovniki	Rostov, Russia	47.146	42.47	18	Q1000856
+Bhuwana	Rajasthan, India	24.621	73.708	18
+Zielonka	Mazovia, Poland	52.304	21.16	18	Q199017
+Bhundsi	Haryana, India	28.351	77.061	17		Bhondsi
+Bhopalwala	Punjab, Pakistan	32.43	74.364	17	Q49346110
+LAKHNADON	Madhya Pradesh, India	22.6	79.601	17	Q2234278	লখনাদোন|લખનદૉન|लखनादौन|ಲಖ್ನದೊನ್|లఖ్నాదోన్
+Bhanpuri	Chhattisgarh, India	21.092	80.932	17	Q720123
+Bhikshandarkovil	Tamil Nadu, India	10.883	78.705	17
+Bhan	Sindh, Pakistan	26.558	67.721	17	Q49346116
+Žiar nad Hronom	Banská Bystrica Region, Slovakia	48.592	18.85	17	Q393925
+Łapy	Podlasie, Poland	52.991	22.884	16	Q345243	Zięciuki
+Bharwari	Uttar Pradesh, India	25.561	81.492	16	Q2442005
+Bhainsdehi	Madhya Pradesh, India	21.645	77.63	16	Q759139
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441
+Zir Ab	Mazandaran, Iran	36.18	52.973	16	Q2007480	Zīrāb
+Bhiloda	Gujarat, India	23.768	73.247	16
+Phanom Sarakham	Chachoengsao, Thailand	13.749	101.349	16	Q28735477	Bhanom Saragam
+Bharanikavu Tekku	Kerala, India	9.185	76.561	16		Bharanikkavu
+Zinapécuaro de Figueroa	Michoacán, Mexico	19.86	-100.827	16	Q20295499	Zinapecuaro
+Žytkavičy	Homyel’ Voblasc’, Belarus	52.217	27.856	16	Q955564	Żytkowicze
+Bhudgaon	Maharashtra, India	16.907	74.6	16	Q862083
+Lakhipur	Goalpara, Assam, India	26.03	90.306	16	Q3826225	लखीपुर|ਲਖੀਪੁਰ
+Zinacatepec	Puebla, Mexico	18.335	-97.246	16	Q20295457
+Tsimlyansk	Rostov, Russia	47.648	42.093	15	Q197637	Zymljanskaja
+Bhauri	Rajasthan, India	24.661	72.914	15		Bhavri
+Zigon	Bago Region, Myanmar	18.336	95.621	15	Q13065889
+Zimnicea	Teleorman County, Romania	43.656	25.365	15	Q16898581
+Głuchołazy	Opole Voivodeship, Poland	50.315	17.384	15	Q678425	Ziegenhals
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Вільнянськ
+Chakia	Uttar Pradesh, India	25.049	83.222	15	Q3665752	चकिया|ಚಕ್ಯಾ|சகியா|చకియా
+Bhucho Mandi	Punjab, India	30.213	75.097	15
+Bhalpara	Gujarat, India	20.914	70.387	15
+Sakoli	Maharashtra, India	21.087	79.991	15	Q7403046	சகோலி
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118	લખતર રાજ્ય|ಲಖ್ತರ್ ರಾಜ್ಯ
+Bhagta	Punjab, India	30.476	75.098	14
+Bilkha	Gujarat, India	21.442	70.601	14	Q11909377	Bhilka
+Bhimnagar	Maharashtra, India	20.724	78.584	14
+Bhanumukkala	Andhra Pradesh, India	15.312	78.228	14
+Bhairapura	Karnataka, India	12.22	76.899	14
+Bhulwal	Jammu and Kashmir, India	32.837	74.819	14
+Loharu	Haryana, India	28.43	75.808	14	Q2240876	ಲೋಹರು
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062
+Bhimavaram	Telangana, India	18.03	79.539	14		Bhimaram
+Bhaderwah	Jammu and Kashmir, India	32.979	75.717	13	Q760372	Bhadarwab|Bhadrawah|Bhadarwāh
+Bhadkodara	Gujarat, India	21.604	73.015	13
+Bhamian Kalan	Punjab, India	30.919	75.942	13
+Lakhipur	Cachar, Assam, India	24.793	93.009	13	Q12450962	लखिपुर|ਲਖ਼ੀਪੁਰ
+Ponnamaravathi	Tamil Nadu, India	10.28	78.536	13	Q2716549	पोन्नमरावती
+Bhagur	Maharashtra, India	19.876	73.834	12
+Bhagdawada	Gujarat, India	20.433	72.914	12
+Bhonrasa	Madhya Pradesh, India	22.993	76.21	12		Bhaurasa
+Bhim	Rajasthan, India	25.738	74.08	12
+Lakhna	Uttar Pradesh, India	26.648	79.148	11	Q2234647	લખના|లఖ్న
+Bhatgaon	Surajpur, Chhattisgarh, India	23.36	82.997	11
+Bhattian	Punjab, India	30.961	75.829	11
+Bhavra	Madhya Pradesh, India	22.53	74.328	11	Q760351	Bhābra|Bhābhra
+Bhagwanpur Desua	Bihar, India	25.812	85.838	11
+Bhimpur	Dadra and Nagar Haveli and Daman and Diu, India	20.45	72.883	11		Bhimpore
+Bhuja Bhuja Nellore	Andhra Pradesh, India	14.395	79.94	11
+Bhankarpur	Punjab, India	30.606	76.836	11
+Bhulath Gharbi	Punjab, India	31.543	75.508	11	Q796509	Bholath|Bhulath
+Bharweli	Madhya Pradesh, India	21.837	80.227	10
+Bhakli	Haryana, India	28.417	76.475	10.0		Bhakali
+Bhuragaon Rev. Town	Assam, India	26.404	92.239	9.8
+Bhalukdubi	Assam, India	26.157	90.613	9.6
+Bhilakhedi	Madhya Pradesh, India	22.599	77.704	9.5
+Bhanur	Telangana, India	17.49	78.177	9.2
+Bhojudih	Jharkhand, India	23.64	86.441	9.1	Q795805
+Bogadi	Karnataka, India	12.303	76.598	9.0		Bhogadi
+Bhairamgarh	Chhattisgarh, India	19.006	81.059	9.0	Q19359257
+Bhilad	Gujarat, India	20.277	72.886	9.0
+Bhuwaneshwar	Maharashtra, India	18.432	73.123	8.9
+Bicholi Hapsi	Madhya Pradesh, India	22.715	75.939	8.8	Q48725454	Bhicholi Hapsi
+Bhigvan	Maharashtra, India	18.301	74.767	8.8	Q24895718	Bhigwan
+Bhorgarh	Delhi, India	28.829	77.095	8.6
+Bhokra	Maharashtra, India	21.228	79.068	8.6		Bhokara
+Bhanupratappur	Chhattisgarh, India	20.31	81.073	8.1
+Bhatgaon	Raipur, Chhattisgarh, India	21.15	81.7	8.0	Q13403597
+Bhimarayanagudi	Karnataka, India	16.726	76.798	8.0
+Sahapur	West Bengal, India	22.524	88.167	7.9	Q2733967	சகாப்பூர்
+Bhavanisagar	Tamil Nadu, India	11.481	77.129	7.7
+Bhugor	Rajasthan, India	27.517	76.61	7.7		Bhoogar
+Bhakhara	Chhattisgarh, India	20.9	81.603	7.5		Bhakhra
+Bhadson	Punjab, India	30.507	76.247	7.3	Q4900570
+Bhakarsahi	Odisha, India	20.186	86.01	7.1
+Bhat	Gujarat, India	23.103	72.636	6.8
+Bheraghat	Madhya Pradesh, India	23.132	79.801	6.7
+Bhim Tal	Uttarakhand, India	29.344	79.563	6.6	Q26791346
+Bhuindhara	Bihar, India	25.852	85.761	6.6
+Bhagwantnagar	Uttar Pradesh, India	26.224	80.757	6.6	Q760193	Bhagwant Nagar
+Bhapur	Odisha, India	20.174	86.006	6.4
+Bhore	Jammu and Kashmir, India	32.667	74.829	6.4
+Bhagal Jagana	Gujarat, India	24.126	72.386	6.2		Bhagal
+Bhagwanpur Kamla	Bihar, India	25.771	85.783	5.9
+Bhuma	Rajasthan, India	27.783	74.933	5.7	Q4902137
+Bhurivel	Gujarat, India	21.226	73.585	5.7
+Bhowali	Uttarakhand, India	29.39	79.505	5.7	Q796801
+Bharthana Kosad	Gujarat, India	21.267	72.871	5.7
+Bhuran	Haryana, India	29.353	76.508	5.6
+Bhagirathpur	Bihar, India	25.894	85.776	5.3
+Bhardua	Bihar, India	24.92	83.795	5.3
+Bhim Kanari	Jharkhand, India	23.798	86.195	5.2
+Bhainsa	Madhya Pradesh, India	23.865	78.73	5.1
+Bhandardaha	West Bengal, India	22.615	88.192	5.1	Q759149

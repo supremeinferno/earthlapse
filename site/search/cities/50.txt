@@ -1,0 +1,787 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Istanbul	Turkey	41.014	28.95	15702	Q406	Byzantion|Byzantium
+New York City	New York, United States	40.714	-74.006	8804	Q60	Big Apple
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Big Durian
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	சென்னை|ಚೆನ್ನೈ|చెన్నై|ചെന്നൈ
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	揚州
+Yokohama	Kanagawa, Japan	35.433	139.65	3777	Q38283	横浜市|横浜
+Jaipur	Rajasthan, India	26.92	75.788	3046	Q66485	செய்ப்பூர்
+Rome	Lazio, Italy	41.892	12.511	2319	Q220	Roma|Rom
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323	Rongcheng
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883	青阳|青阳镇
+Bien Hoa	Dong Nai, Vietnam	10.945	106.824	1272	Q19316	Bia Hoa|Bienhoa
+Birmingham	England, United Kingdom	52.481	-1.9	1158	Q2256
+Bijie	Guizhou, China	27.302	105.286	1137	Q486319
+Rostov-on-Don	Rostov, Russia	47.22	39.708	1130	Q908	Rostow|Rostov-na-Donu|Rostow Am Don
+Ottawa	Ontario, Canada	45.411	-75.698	1017	Q1930	ᐊᑐᕚ/atavaa
+Jerusalem	Israel	31.769	35.216	972	Q1218	يبوس
+Tiruppur	Tamil Nadu, India	11.115	77.355	963	Q836527	تیروپور
+Rosario	Santa Fe, Argentina	-32.947	-60.639	948	Q52535
+Bishkek	Kyrgyzstan	42.87	74.59	900	Q9361
+Rotterdam	South Holland, The Netherlands	51.922	4.479	868	Q34370
+Rohini	Delhi, India	28.743	77.068	860	Q7359752
+Benghazi	Banghazi, Libya	32.115	20.069	757	Q40816	Binghāzī
+Shah Alam	Selangor, Malaysia	3.085	101.533	741	Q500033	ชะฮ์อาลัม
+Binzhou	Shandong, China	37.367	118.017	683	Q373687
+Bikaner	Rajasthan, India	28.018	73.315	644	Q200718
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Bīt Ḫamban
+Binh Thanh	Ho Chi Minh City (HCMC), Vietnam	10.811	106.706	552	Q2552692
+Zahedan	Sistan and Baluchestan, Iran	29.496	60.863	552	Q140561	زاهدان
+Belford Roxo	Rio de Janeiro, Brazil	-22.764	-43.399	518	Q737636
+Loni	Uttar Pradesh, India	28.751	77.29	516	Q61436	லோனி
+Bilimora	Gujarat, India	20.77	72.961	511	Q862141	Bilimor
+Bissau	Guinea-Bissau	11.864	-15.598	440	Q3739	Bissao
+Gaza	Gaza Strip, Palestinian Territory	31.502	34.467	410	Q47492	غزة
+Rohtak	Haryana, India	28.894	76.589	374	Q1453180
+Bilaspur	Chhattisgarh, India	22.08	82.155	366	Q860452
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	Big Easy
+Cuito	Bíe, Angola	-12.383	16.933	355	Q843980	Bihé
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196	ᱢᱩᱡᱚᱯᱷᱚᱨᱯᱩᱨ
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	Big Pineapple
+Bimbo	Ombella-M'Poko, Central African Republic	4.257	18.416	349	Q863461	Bimo
+Bilbao	Basque Country, Spain	43.263	-2.925	347	Q8692	Bilbo
+Brest	Belarus	52.109	23.717	347	Q140147	Byeras’tsye
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	红山区
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979	太和
+Bielefeld	North Rhine-Westphalia, Germany	52.033	8.533	332	Q2112
+Bydgoszcz	Kujawsko-Pomorskie, Poland	53.123	18.008	330	Q41252
+Roodepoort	Gauteng, South Africa	-26.163	27.872	326	Q2166182	Roodeport-Maraisburg|Rodipoto
+Birkenhead	England, United Kingdom	53.393	-3.015	325	Q746718
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Тэрчкъалэ
+Rosetta	Beheira, Egypt	31.4	30.417	302	Q243699	Rosette
+Biñan	Calabarzon, Philippines	14.343	121.081	300	Q75961	Binyang
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343
+Zaxo	Duhok, Iraq	37.149	42.686	297	Q167800	زاخو
+Bialystok	Podlasie, Poland	53.133	23.164	296	Q761	Byelostok
+Murmansk	Russia	68.968	33.099	295	Q1763	Romanov-on-Murman|Romanov
+Bergen	Vestland, Norway	60.393	5.324	294	Q26793	Birgon
+Villa Nicolás Romero	México, Mexico	19.626	-99.316	282	Q1962087
+Binjai	North Sumatra, Indonesia	3.6	98.485	279	Q5954	Bindjei|Bindjai
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	Rourkera|Rourella|Roukela
+Birgañj	Madhesh, Nepal	27.017	84.88	268	Q8252	Birgunj
+Sengkang New Town	Singapore	1.392	103.894	268	Q7450577	செங்காங்
+Rondonópolis	Mato Grosso, Brazil	-16.471	-54.636	264	Q983714	Rodonópolis
+Gasteiz / Vitoria	Basque Country, Spain	42.85	-2.673	257	Q14318	Bittorixa
+Biratnagar	Koshi, Nepal	26.455	87.27	245	Q8247	Biratnagur
+Rivne	Rivne Oblast, Ukraine	50.62	26.237	244	Q156739	Rovno|Rowne
+Rennes	Brittany, France	48.111	-1.674	228	Q647	Roazhon
+Baton Rouge	Louisiana, United States	30.443	-91.187	227	Q28218
+Bitung	North Sulawesi, Indonesia	1.441	125.128	225	Q15845	Bitsun|Bitoeng
+Binangonan	Calabarzon, Philippines	14.465	121.193	219	Q106783
+Santa Rosa	Calabarzon, Philippines	14.312	121.111	217	Q76010
+Bidar	Karnataka, India	17.908	77.515	216	Q461922
+Biysk	Altai Krai, Russia	52.534	85.197	215	Q102667	Biyusk|Bisk|Biisk
+Fontana	California, United States	34.092	-117.435	213	Q491128	Rosena
+Rochester	New York, United States	43.155	-77.616	210	Q49218
+La Romana	Dominican Republic	18.423	-68.966	208	Q40508	Romana
+Bishoftu	Oromiya, Ethiopia	8.752	38.978	207	Q740499	Biscioftù
+Bila Tserkva	Kyiv Oblast, Ukraine	49.799	30.116	207	Q33342	Biała Cerkiew
+Biskra	Algeria	34.85	5.728	205	Q312759
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	ᱢᱩᱨᱮᱱᱟ
+Birjand	South Khorasan Province, Iran	32.866	59.221	197	Q193806	Birdjand
+Birmingham	Alabama, United States	33.521	-86.802	196	Q79867
+Bytom	Silesia, Poland	50.348	18.933	189	Q102350
+Beersheba	Southern, Israel	31.252	34.791	187	Q41843	Bir es Sab`|Bir es Sabe|Bir el Saba|Biʾr as-Sabʿ
+Bilbeis	Sharqia, Egypt	30.42	31.562	185	Q393495	Bilbês|Bilbays
+Chattanooga	Tennessee, United States	35.046	-85.31	181	Q186702	Ross's Warehouse|Ross Landing|Ross's Landing|Ross's Store|Ross's Wharf
+Santa Rosa	California, United States	38.44	-122.714	178	Q212991
+Bielsko-Biala	Silesia, Poland	49.822	19.047	177	Q106583	Byala|Biała
+Béjaïa	Algeria	36.756	5.084	176	Q59975	Bijāya|Biǧāya
+Ongata Rongai	Kajiado County, Kenya	-1.395	36.764	173	Q3882702
+Mansa	Luapula Province, Zambia	-11.2	28.894	171	Q997069	Roseberry
+Bima	West Nusa Tenggara, Indonesia	-8.46	118.727	165	Q14128
+Thenali	Andhra Pradesh, India	16.243	80.64	165	Q1929712	تینالی
+Robertsonpet	Karnataka, India	12.956	78.275	162	Q2557879	Robertson Pet
+Bibirevo	Moscow, Russia	55.883	37.6	159	Q1187471
+Ueda	Nagano, Japan	36.403	138.282	157	Q844852	上田市|上田
+Birendranagar	Karnali Pradesh, Nepal	28.597	81.617	155	Q865146
+Bintulu	Sarawak, Malaysia	3.167	113.033	152	Q594209
+Serilingampalle	Telangana, India	17.493	78.302	151	Q2228801	செரிலிங்கம்பள்ளி
+Rockford	Illinois, United States	42.271	-89.094	148	Q233892
+Debre Birhan	Amhara, Ethiopia	9.68	39.533	147	Q1181637
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	Bid|Bidh|Bīr|Bid Rural
+Tinh Bien	An Giang, Vietnam	10.596	104.937	143	Q2496740
+Ghazni	Afghanistan	33.554	68.421	141	Q173731	غزنین|غزنی
+Bizerte	Bizerte Governorate, Tunisia	37.274	9.874	138	Q189546	Biserta|Bizerta|Bizert
+Bhisho	Eastern Cape, South Africa	-32.847	27.442	137	Q209533	Bisho
+Bilqas	Dakahlia, Egypt	31.215	31.358	137	Q950839
+Cheras	Kuala Lumpur, Malaysia	3.108	101.726	136	Q279392	செராஸ்
+Shiqiao	Guangdong, China	22.946	113.358	135	Q7498163	市桥|市桥街道
+Rodriguez	Calabarzon, Philippines	14.76	121.2	134	Q106825
+Bielany	Mazovia, Poland	52.292	20.935	132	Q857304
+New Haven	Connecticut, United States	41.308	-72.928	130	Q49145	Rodenburg|Rodeberg
+Roseville	California, United States	38.752	-121.288	130	Q491340
+Caála	Huambo, Angola	-12.852	15.561	130	Q1052090	Robert Williams|Roberto Williams
+Białołeka	Mazovia, Poland	52.321	20.972	129	Q855983
+Bingoel	Bingöl, Turkey	38.885	40.494	129	Q208472
+Titagarh	West Bengal, India	22.743	88.373	128	Q2287264	تیتا گڑھ
+Bălţi	Moldova	47.763	27.929	125	Q37801	Byelcy
+Birigui	São Paulo, Brazil	-21.289	-50.34	123	Q963648	Biriguy
+Tekirdağ	Turkey	40.978	27.511	122	Q182009	Rodosçuk
+Zabol	Sistan and Baluchestan, Iran	31.031	61.495	122	Q139024	زابل
+Ruse	Bulgaria	43.849	25.953	121	Q160173	Roussé|Roustchouk
+Rustaq	Al Batinah South, Oman	23.391	57.424	120	Q542678	Rostak
+Rotherham	England, United Kingdom	53.43	-1.357	118	Q217039	Rotherdam
+Rouiba	Algiers, Algeria	36.738	3.281	118	Q2215980
+Billings	Montana, United States	45.783	-108.501	117	Q166304
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Bielorsarsk
+Rouen	Normandy, France	49.443	1.099	116	Q30974	Roan|Rouan
+Tinsukia	Assam, India	27.489	95.36	116	Q2249428	تینسوکیا
+Round Rock	Texas, United States	30.508	-97.679	116	Q128334	Roundrock
+Bishah	'Asir Region, Saudi Arabia	20.001	42.605	116	Q97290752	Bisha
+Rochester	Minnesota, United States	44.022	-92.47	112	Q486479
+Beau Bassin-Rose Hill	Plaines Wilhems, Mauritius	-20.233	57.466	111	Q813337
+Rodenkirchen	North Rhine-Westphalia, Germany	50.893	6.995	110	Q446716
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	செஹோர்
+Birnin Kebbi	Kebbi, Nigeria	12.454	4.197	108	Q865828
+Robat Karim	Tehran, Iran	35.485	51.083	105	Q967688
+Hòa Bình	Phu Tho, Vietnam	20.817	105.338	105	Q130324
+Roorkee	Uttarakhand, India	29.866	77.891	104	Q1020718
+Santa Rosa	La Pampa, Argentina	-36.616	-64.29	103	Q44215
+South Bend	Indiana, United States	41.683	-86.25	102	Q486877	Big Saint Joseph Station
+Itaim Bibi	São Paulo, Brazil	-23.586	-46.682	101	Q6092447
+Rosarito	Baja California, Mexico	32.36	-117.046	101	Q1020753
+Qasr Bin Ghashir	Tripoli, Libya	32.683	13.183	100	Q84168
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	Big Lick
+Bislig	Caraga, Philippines	8.215	126.316	100	Q866414
+Roubaix	Hauts-de-France, France	50.694	3.175	100	Q34001
+Rochdale	England, United Kingdom	53.618	-2.155	98	Q474605
+Bekobod	Tashkent Region, Uzbekistan	40.221	69.27	97	Q815053	Bïgovat
+Binga	Mongala, Democratic Republic of the Congo	2.374	20.498	97	Q4086832
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Biltmore
+Biu	Borno State, Nigeria	10.613	12.195	95	Q2904965
+Romford	England, United Kingdom	51.575	0.186	95	Q1339305
+Biba	Beni Suweif, Egypt	28.924	30.985	95	Q4902946
+Roswell	Georgia, United States	34.023	-84.362	95	Q585176
+Semenyih	Selangor, Malaysia	2.952	101.843	92	Q737705	செமினி
+Rohri	Sindh, Pakistan	27.692	68.895	92	Q33687	Roree
+Roha	Maharashtra, India	18.437	73.12	90	Q15272986
+Biyala	Kafr el-Sheikh, Egypt	31.174	31.222	89	Q6022753
+Bibir Hat	Chittagong, Bangladesh	22.683	91.791	89	Q4481450
+Ben Arous	Ben Arous Governorate, Tunisia	36.755	10.222	88	Q816443	Bin ‘Arūs
+Ben Gardane	Medenine Governorate, Tunisia	33.138	11.22	87	Q1143002	Bin Qirdān|Bin Guirdan
+Bishan New Town	Singapore	1.35	103.849	87	Q3249777
+Tajrish	Tehran, Iran	35.804	51.426	86	Q1019120	تجريش
+Birni N Konni	Tahoua Region, Niger	13.796	5.25	85	Q865804	Birnin Koni|Birni-Koni|Birni n’Kenni|Birnin Konni
+Bonab	East Azerbaijan, Iran	37.34	46.056	85	Q720710	Bināb
+Bijnor	Uttar Pradesh, India	29.373	78.136	85	Q796664
+Bingerville	Abidjan Autonomous, Ivory Coast	5.356	-3.885	83	Q863795
+Presidencia Roque Sáenz Peña	Chaco, Argentina	-26.791	-60.441	82	Q1656936	Roque Sáenz Peña
+Rockhampton	Queensland, Australia	-23.38	150.506	81	Q606162
+Rouissat	Ouargla, Algeria	31.924	5.35	81	Q1649802
+Kropotkin	Krasnodar Krai, Russia	45.437	40.57	80	Q16973	Romanovskiy Khutor
+Rosh Ha‘Ayin	Central, Israel	32.095	34.954	79	Q168202	Rosh Ha Ayin
+Roosendaal	North Brabant, The Netherlands	51.531	4.465	78	Q6903267
+Saint Joseph	Missouri, United States	39.769	-94.847	77~	Q745120	Robidoux Landing
+Biruaca	Apure, Venezuela	7.845	-67.517	77	Q865928
+Bihać	Federation of B&H, Bosnia and Herzegovina	44.817	15.871	76	Q204434
+Tezpur	Assam, India	26.633	92.8	76	Q1021162	تیزپور
+Bismarck	North Dakota, United States	46.808	-100.784	75	Q37066	Bismark
+Bilecik	Turkey	40.142	29.979	74	Q208006	Bilejik|Biləcik
+Al Buraymi	Al Buraimi, Oman	24.251	55.793	74	Q166427	Bireimi
+Birobidzhan	Jewish Autonomous Oblast, Russia	48.793	132.92	74	Q7769	Birabidzhan|Birobijan|Birobidshansk|Birobidzan
+Rochester Hills	Michigan, United States	42.658	-83.15	73	Q993444
+Belek	Antalya, Turkey	36.863	31.065	73	Q815388	Bələk
+Chopda	Maharashtra, India	21.246	75.299	73	Q1192614	ಚೋಪ್ದ
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	చెన్నపట్న
+Birkhadem	Algiers, Algeria	36.715	3.05	72	Q2904515	Birkadem
+Rock Hill	South Carolina, United States	34.925	-81.025	72	Q960774	Rocky Hill|Rockhill
+Billstedt	Hamburg, Germany	53.55	10.133	71	Q1565
+Bir el Ater	Tébessa, Algeria	34.745	8.06	71	Q2904370
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749	تینکاسی
+Chaibasa	Jharkhand, India	22.55	85.802	70	Q532883	ಚೈಬಾಸಾ|చైబాస
+Bitola	North Macedonia	41.032	21.336	69	Q157246	Bitolj|Bitolya|Bitol
+Royal Tunbridge Wells	England, United Kingdom	51.133	0.263	69	Q665489
+Bisalpur	Uttar Pradesh, India	28.293	79.805	68	Q858297
+Bir el Djir	Oran, Algeria	35.72	-0.545	68	Q401759
+Rosales	Ilocos, Philippines	15.894	120.633	68	Q42024
+Rossendale	England, United Kingdom	53.685	-2.277	67	Q527423
+Fuqing	Fujian, China	25.729	119.375	67	Q262208	Rongcheng
+Rockville	Maryland, United States	39.084	-77.153	67	Q327022
+Taihe	Chongqing, China	30.099	106.049	67	Q31852670	太和|太和镇
+Beruniy	Karakalpakstan, Uzbekistan	41.691	60.752	66	Q18242285	Biruni|Biruniy
+Johor Jaya	Johor, Malaysia	1.539	103.809	66	Q7680631	Róufú zàiyě|Rou fu zai ye
+Rotorua	Bay of Plenty, New Zealand	-38.139	176.245	66	Q208948
+Chengalpattu	Tamil Nadu, India	12.692	79.977	66	Q888769	செங்கல்பட்டு|ಚೆಗಲ್ಪಾಟ್ಟು|చెంగల్పట్టు
+Rossosh	Voronezh Oblast, Russia	51.121	38.512	64	Q16692697
+Tirupattur	Tamil Nadu, India	12.492	78.568	64	Q1109865	تیروپاٹور، ویلور
+Bishnupur	West Bengal, India	23.074	87.32	64	Q533087
+Rogers	Arkansas, United States	36.332	-94.119	63	Q79497
+Graaff Reinet	Eastern Cape, South Africa	-32.252	24.531	63	Q1004667	Robert Sobukwe
+Semporna	Sabah, Malaysia	4.482	118.611	63	Q2140804	செம்பூர்ணா
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Bisnulok|Bisanulok
+Bin Xian	Heilongjiang, China	45.743	127.461	62	Q863489	Binsyan|Binxian
+Rossosh’	Voronezh Oblast, Russia	50.196	39.566	62	Q193333	Rossoh'
+Rocklin	California, United States	38.791	-121.236	61	Q984599	Rocklissa
+Gaalkacyo	Mudug, Somalia	6.77	47.431	61	Q865586	Rocca Littorio
+Biga	Canakkale, Turkey	40.228	27.242	61	Q859621
+Rowlett	Texas, United States	32.903	-96.564	60	Q976950
+La Roche-sur-Yon	Pays de la Loire, France	46.67	-1.428	59	Q190118	Roche-sur-Yon
+Royal Oak	Michigan, United States	42.489	-83.145	59	Q529165
+Woodland	California, United States	38.679	-121.773	59	Q837129	By Hell
+Lonavla	Maharashtra, India	18.753	73.406	59	Q1929511	ലോണാവാല|লোনাওয়ালা|ଲୋଣାବୋଳା|லோணாவளா
+Biała Podlaska	Lublin, Poland	52.032	23.117	58	Q209932
+Lohardaga	Jharkhand, India	23.433	84.68	57	Q920947	লোহারদাগা|ଲୋହାର୍ଡ଼ଗା|லோஹர்தக்கா
+Roslavl'	Smolensk Oblast, Russia	53.954	32.864	57	Q193328	Roslawl
+Rhodes	South Aegean, Greece	36.436	28.222	56	Q188731	Ródhos|Ródos|Rodos Town
+Tiruvallur	Tamil Nadu, India	13.144	79.909	56	Q608181	تیرووالور
+Tirur	Kerala, India	10.914	75.921	56	Q2722267	تیرور
+Ropar	Punjab, India	30.969	76.527	56	Q2341875
+Rocky Mount	North Carolina, United States	35.938	-77.791	56	Q1021026
+Bina-Etawa	Madhya Pradesh, India	24.184	78.203	55	Q858501
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	Bimlipatam
+Rosemead	California, United States	34.081	-118.073	55	Q910851
+Bỉm Sơn	Thanh Hóa Province, Vietnam	20.078	105.86	54	Q5005755	Biên Sơn
+Bitlis	Turkey	38.401	42.108	53	Q83531	Bıdlis
+Harrisonburg	Virginia, United States	38.45	-78.869	53	Q511935	Rocktown|Rockingham Court House
+Biswan	Uttar Pradesh, India	27.496	80.996	53	Q858291
+Nioro	Kayes, Mali	15.231	-9.594	52	Q614243	Ɲòoro
+Roskilde	Zealand, Denmark	55.642	12.08	52	Q26563
+Royal Leamington Spa	England, United Kingdom	52.285	-1.52	51	Q546635
+Bindura	Mashonaland Central, Zimbabwe	-17.302	31.331	50	Q863727
+Bijar	Kurdistan Province, Iran	35.867	47.605	50	Q720596
+'Akra	Nineveh, Iraq	36.734	43.88	50		Byok|Biuk|Biyuk
+Ageo	Saitama, Japan	35.971	139.614	50	Q49343997	アゲオシモ
+Akiruno	Tokyo, Japan	35.729	139.232	50		あきる野
+An Nhơn	Gia Lai, Vietnam	13.886	109.108	50		Binh Dinh|Bin Din
+Baljurashi	Al Bahah Region, Saudi Arabia	19.859	41.557	50	Q97291158	Biljurshī
+Bianzhuang	Shandong, China	34.849	118.045	50	Q28804460
+Bida	Niger State, Nigeria	9.08	6.01	50	Q49277273
+Biel/Bienne	Bern, Switzerland	47.137	7.246	50	Q56448968	Bienne|Bienna|Biel
+Biguaçu	Santa Catarina, Brazil	-27.494	-48.656	50	Q22048416	Biguassú
+Bihat	Bihar, India	25.425	86.021	50
+Bina	Madhya Pradesh, India	24.172	78.188	50
+Binonga	Western Visayas, Philippines	10.772	122.982	50	Q31502760
+Birgaon	Chhattisgarh, India	21.308	81.628	50	Q861405
+Birkat as Sab‘	Monufia, Egypt	30.629	31.082	50		Birket es-Sab‘a|Birket es Sab|Birket el-Sab‘
+Biryulëvo	Moscow, Russia	55.586	37.678	50	Q4087175
+Biryulëvo Zapadnoye	Moscow, Russia	55.587	37.646	50	Q4239618
+Bisceglie	Apulia, Italy	41.243	16.501	50	Q30022850
+Bishan	Chongqing, China	29.595	106.225	50		Bicheng Zhen|Bicheng|Bicheng Jiedao
+Bismil	Diyarbakır Province, Turkey	37.845	40.659	50	Q49277282
+Bistriţa	Bistrița-Năsăud County, Romania	47.133	24.5	50	Q16898125	Bistritz
+Bitonto	Apulia, Italy	41.11	16.691	50	Q30022860
+Boulogne-Billancourt	Île-de-France, France	48.835	2.241	50		Billancourt
+Bueng Kum	Bangkok, Thailand	13.785	100.67	50		บึงกุ่ม
+Byasanagar	Odisha, India	20.956	86.126	50
+Bârlad	Vaslui County, Romania	46.232	27.669	50	Q16898617	Bîrlad
+Bình Minh	Vinh Long, Vietnam	10.068	105.822	50
+Bình Thủy	Can Tho City, Vietnam	10.074	105.74	50
+Changyuan	Chongqing, China	29.405	105.588	50		Rongchang Xian
+Dingtao	Shandong, China	35.074	115.566	50	Q28798392	定陶
+Dongkan	Jiangsu, China	34	119.831	50	Q28798414	Binhai
+Hitachi-Naka	Ibaraki, Japan	36.397	140.535	50	Q49353845	ひたちなか|ひたちなか市
+Hòa Cường	Da Nang City, Vietnam	16.043	108.182	50		Bình Thuận
+Iga	Mie, Japan	34.758	136.135	50		伊賀市|伊賀
+Langtoucun	Liaoning, China	40.041	124.335	50	Q28809622	浪头村|浪头
+Nghi Sơn	Thanh Hóa Province, Vietnam	19.327	105.821	50		Bien Son
+Pingjin	Chongqing, China	30.612	107.545	50	Q11042998	Bintszinba
+Roeselare	Flanders, Belgium	50.947	3.123	50	Q12374162	Rouselare|Roeselave|Roulers|Roselare
+Rogers Park	Illinois, United States	42.009	-87.667	50	Q3030757	Rogers Grove|Rogersville|Rogers Retreat|Rogers Rendevouz|Rogers Ridge
+Rolim de Moura	Rondônia, Brazil	-11.804	-61.803	50
+Rolândia	Paraná, Brazil	-23.31	-51.369	50	Q22034398
+Roman	Neamț County, Romania	46.921	26.926	50	Q16898442
+Rondon do Pará	Pará, Brazil	-4.776	-48.067	50
+Roquetas de Mar	Andalusia, Spain	36.764	-2.615	50	Q24009373	Roquetas
+Rosario	Calabarzon, Philippines	13.632	121.221	50
+Rosemont–La Petite-Patrie	Quebec, Canada	45.537	-73.607	50
+Rosenheim	Bavaria, Germany	47.856	12.122	50
+Roshanpura	Delhi, India	28.601	76.989	50
+Rostock	Mecklenburg-Vorpommern, Germany	54.089	12.14	50	Q32265522
+Rovaniemi	Lapland, Finland	66.499	25.689	50	Q97205037	Rovanieni|Ronianemi
+Rovigo	Veneto, Italy	45.07	11.79	50	Q49280752
+Roxas City	Western Visayas, Philippines	11.585	122.751	50
+Sakai	Osaka, Japan	34.582	135.467	50	Q49366730	堺市
+Tanghe	Henan, China	32.685	112.832	50	Q13911133	Binhe
+Tonghua	Jilin, China	41.72	125.926	50	Q28805057	通化市|通化
+Tongren	Qinghai, China	35.515	102.016	50		Rongwo
+Yatou	Shandong, China	37.157	122.438	50	Q49279615	Rongcheng Shi|Rongcheng
+Yuktae-dong	South Hamgyong, North Korea	40.025	128.16	50	Q27247137	Rokudaitō-ri
+Zayed City	Abu Dhabi, United Arab Emirates	23.654	53.705	50		Bid’ Zayed
+Cha-am	Phetchaburi, Thailand	12.8	99.967	49	Q927810	ชะอำ
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769
+Rowland Heights	California, United States	33.976	-117.905	49	Q1251747
+Tonami	Toyama, Japan	36.62	136.943	49	Q526760	砺波
+Tamluk	West Bengal, India	22.301	87.926	49	Q118278	تیملوک
+Roswell	New Mexico, United States	33.394	-104.525	49	Q33561
+Bikramganj	Bihar, India	25.211	84.255	48	Q796526
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Białogród nad Dniestrem|Bilhorod-Dnyisztrovszkij
+Bireun	Aceh, Indonesia	5.203	96.701	48	Q4916209	Bireuen|Biröen
+Roseville	Michigan, United States	42.497	-82.937	48	Q1207486
+Bihta	Bihar, India	25.559	84.871	48	Q4907125
+Belaya Kalitva	Rostov, Russia	48.179	40.779	48	Q104658	Byelaya Kalitva
+Upper Bicutan	National Capital Region, Philippines	14.5	121.051	47		Bicutan
+Palm Springs	California, United States	33.83	-116.545	47	Q488004	Big Palm Spring
+Inashiki	Ibaraki, Japan	35.956	140.324	47	Q838675	稲敷|稲敷市
+Biantang	Jiangsu, China	34.423	117.645	46
+Binghamton	New York, United States	42.099	-75.918	46	Q213814
+Cherthala	Kerala, India	9.684	76.336	46	Q888665	ಚೆರ್ತಾಲ
+Biloxi	Mississippi, United States	30.396	-88.885	46	Q490720
+Rovenky	Luhansk, Ukraine	48.083	39.377	46	Q1012631	Rowenki|Roven’ki|Rovenyki
+Roermond	Limburg, The Netherlands	51.194	5.987	45	Q9783
+Sayreville	New Jersey, United States	40.459	-74.361	45	Q1013228	Roundabout
+Birecik	Şanlıurfa, Turkey	37.026	37.978	44	Q849497	Birijik|Birejik
+Binmaley	Ilocos, Philippines	16.032	120.269	44	Q41779
+Lashkar Gah	Helmand, Afghanistan	31.594	64.372	44	Q476800	Bist
+Nonsan	Chungcheongnam-do, South Korea	36.204	127.085	44	Q42088	Ronsan|Ronzan
+Tutayev	Yaroslavl Oblast, Russia	57.873	39.53	44	Q196724	Romanovo-Borisoglebsk
+Bietigheim-Bissingen	Baden-Wurttemberg, Germany	48.944	9.118	44	Q31912562
+Sagae	Yamagata, Japan	38.373	140.273	44	Q49364937	寒河江|寒河江市
+Rodgau	Hesse, Germany	50.026	8.886	43
+Byumba	Northern Province, Rwanda	-1.576	30.067	43	Q391747	Biumba
+Biella	Piedmont, Italy	45.563	8.058	43	Q49280497
+Rosário	Maranhão, Brazil	-2.94	-44.249	43
+Bishrampur	Jharkhand, India	24.253	83.925	43		Bisrāmpur
+Rottenburg	Baden-Wurttemberg, Germany	48.476	8.935	43	Q32266987
+Bieńczyce	Lesser Poland, Poland	50.088	20.028	43	Q9171472
+Rockwall	Texas, United States	32.931	-96.46	43	Q383014
+Rohnert Park	California, United States	38.34	-122.701	42	Q986835
+Bucha	Kyiv Oblast, Ukraine	50.547	30.209	42	Q1013474	Bychansk
+Bilajari	Baki, Azerbaijan	40.444	49.806	42	Q2653344	Biləcəri
+Rosa Zarate	Esmeraldas, Ecuador	0.328	-79.474	42	Q971410
+Rompin	Negeri Sembilan, Malaysia	2.708	102.505	42	Q7363312
+Tromsø	Troms, Norway	69.649	18.955	42	Q42328401	Romsa
+Bitkine	Guéra, Chad	11.98	18.214	42	Q2594463	Bitkin
+Biak	Papua, Indonesia	-1.177	136.082	42	Q2680327
+Linshi	Chongqing, China	29.667	107.192	42	Q13659802	蔺市|蔺市镇
+Bilara	Rajasthan, India	26.181	73.706	42	Q796497
+Rosny-sous-Bois	Île-de-France, France	48.87	2.499	42	Q275547	Rosny|Rôni
+Barda	Azerbaijan	40.376	47.126	42	Q842869	Bərdə
+Ruteng	East Nusa Tenggara, Indonesia	-8.611	120.464	42	Q25289944	Roeteng|Roeting
+Hatfield	England, United Kingdom	51.763	-0.224	41	Q19788	Bishops Hatfield
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286	சௌந்தட்டி
+Birsk	Bashkortostan Republic, Russia	55.42	55.542	41	Q105133
+Bishop's Stortford	England, United Kingdom	51.871	0.159	41	Q19797	Bishops Strotford
+Rødovre	Capital Region, Denmark	55.681	12.454	41	Q28230
+Yabrud	Rif-dimashq, Syria	33.969	36.657	41	Q172251	يبرود
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	చెన్నరాయపట్టణ
+Rouached	Mila, Algeria	36.458	6.043	40	Q1649916
+Bilychi	Kyiv City, Ukraine	50.465	30.347	40		Biliychi
+Billerica	Massachusetts, United States	42.558	-71.269	40	Q403428	Billirrikey|Billerika
+Norwich	Connecticut, United States	41.524	-72.076	40	Q631402	Rose of New England
+Bilaspur	Rampur, Uttar Pradesh, India	28.887	79.27	40	Q795800
+Roanne	Auvergne-Rhône-Alpes, France	46.036	4.068	40	Q3581	Rouana|Roana
+Rozzano	Lombardy, Italy	45.382	9.156	40	Q30029645
+Romeoville	Illinois, United States	41.648	-88.09	40	Q1012403
+Robit	Amhara, Ethiopia	9.995	39.897	40	Q3482001	Robī
+Chelsea	Massachusetts, United States	42.392	-71.033	39	Q54156	Romney Marsh
+Roi Et	Thailand	16.057	103.653	39	Q1017738	Roi Ech|Roi-ed
+Rosário do Sul	Rio Grande do Sul, Brazil	-30.258	-54.914	39	Q22034437
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Rockaway Beach
+Podilsk	Odesa, Ukraine	47.75	29.531	39	Q889588	Birzula
+Bizen	Okayama, Japan	34.787	134.235	39
+Wausau	Wisconsin, United States	44.959	-89.63	39	Q998675	Big Bull Falls
+Vichuga	Ivanovo Oblast, Russia	57.215	41.926	39	Q133102	Bichuga
+Rock Island	Illinois, United States	41.509	-90.579	39	Q577878
+Kuroishi	Aomori, Japan	40.646	140.584	39	Q496412	黒石|黒石市
+Binalbagan	Western Visayas, Philippines	10.195	122.858	39	Q195243
+Romny	Sumy, Ukraine	50.74	33.495	38	Q161994	Rommy
+Al Birah	West Bank, Palestinian Territory	31.91	35.216	38	Q311326	Bīre|Bīra|Bīrah
+Nueva Rosita	Coahuila, Mexico	27.937	-101.217	38	Q2014880	Rosita
+Roy	Utah, United States	41.162	-112.026	38	Q130167
+Rolim de Moura do Guaporé	Rondônia, Brazil	-13.083	-62.277	38	Q22057033
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323
+Cheyyar	Tamil Nadu, India	12.661	79.543	38	Q5094634	ಚೆಯ್ಯಾರ್|செய்யாறு|చెయ్యార్
+Bilasipara	Assam, India	26.233	90.234	38	Q795803
+Bijeljina	Srpska, Bosnia and Herzegovina	44.759	19.214	38	Q21718762
+Royal Palm Beach	Florida, United States	26.708	-80.231	38	Q2385234
+Be’er Ya‘aqov	Central, Israel	31.944	34.839	37		Bir Jacob
+Považská Bystrica	Trenčín Region, Slovakia	49.122	18.422	37	Q319787	Bystrica
+Leh	Ladakh, India	34.165	77.584	37	Q230818	लेह|લેહ|லே|ലേ|ਲੇਹ|লেহ|లేహ్
+Reynoldsburg	Ohio, United States	39.955	-82.812	37	Q1007924	Roynoldsburg
+Biyang	Anhui, China	29.929	117.946	37
+Ronda	Andalusia, Spain	36.742	-5.167	37	Q23979825
+Tuensang	Nagaland, India	26.267	94.824	37	Q2726329	تیوینسانگ
+Bitterfeld-Wolfen	Saxony-Anhalt, Germany	51.624	12.324	37	Q836932	Bitterfelde|Bitterfeld
+Bichena	Amhara, Ethiopia	10.45	38.2	36	Q2901625	Bichana|Biccena
+Bibiani	Western North, Ghana	6.452	-2.316	36	Q4903040
+Billericay	England, United Kingdom	51.629	0.42	36	Q862832
+Rome	Georgia, United States	34.257	-85.165	36	Q6580
+Bindki	Uttar Pradesh, India	26.036	80.576	36	Q858148
+Clinton	Maryland, United States	38.765	-76.898	36	Q755090	Robeystown
+Mount Pleasant	of Columbia, United States	38.931	-77.041	36	Q1950651	Rosemont Park
+Billingham	England, United Kingdom	54.589	-1.29	36	Q862891
+Bidasar	Rajasthan, India	27.836	74.318	36	Q2544509
+Roseville	Minnesota, United States	45.006	-93.157	36	Q983979
+Rosenberg	Texas, United States	29.557	-95.809	36	Q637444
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	లగత్పూర్
+Zalinjay	Central Darfur, Sudan	12.909	23.471	35	Q4118131	زالنجي (مدينة)|زالنجي
+Romans-sur-Isère	Auvergne-Rhône-Alpes, France	45.05	5.066	35		Romans|Romas sur Isère
+Xangongo	Cunene, Angola	-16.744	14.975	35	Q1458892	Roçadas
+São Joaquim de Bicas	Minas Gerais, Brazil	-20.049	-44.274	34	Q22035257	Bicas
+Bimbila	Northern, Ghana	8.855	0.059	34	Q4913712	Bimbilla
+Rovereto	Trentino-Alto Adige, Italy	45.89	11.041	34	Q30029639
+Rolleston	Canterbury, New Zealand	-43.583	172.383	34	Q1099966
+Biharamulo	Kagera, Tanzania	-2.632	31.309	34	Q6273464	Biaramulo
+Bicester	England, United Kingdom	51.9	-1.154	34	Q251903
+Bla	Ségou, Mali	12.951	-5.756	34	Q497300	Bila
+Puerto Cabezas	North Caribbean Coast, Nicaragua	14.035	-83.389	34	Q139042248	Bilwi
+Kennesaw	Georgia, United States	34.023	-84.615	34	Q1001316	Big Shanty
+Bitam	Woleu-Ntem, Gabon	2.076	11.501	34	Q1023124
+Biltine	Wadi Fira, Chad	14.527	20.926	34	Q1809024
+Birmitrapur	Odisha, India	22.4	84.767	33	Q629911	Biramitrapur
+Robertson	Western Cape, South Africa	-33.803	19.885	33	Q2096823
+Biarritz	New Aquitaine, France	43.481	-1.557	33	Q132790
+Lakhyabad	West Bengal, India	23.667	86.667	33	Q2238975	লোয়াবাদ
+Villa Bisonó	Santiago Province, Dominican Republic	19.564	-70.876	33	Q23756782	Bisonó
+Ronglong	Chongqing, China	29.436	105.449	33	Q13692930
+Jukui	Chongqing, China	30.636	107.596	33	Q13694723	聚奎|聚奎镇
+Bihariganj	Bihar, India	25.734	86.988	33	Q4907104
+Bijuri	Madhya Pradesh, India	23.252	82.117	33
+Gillette	Wyoming, United States	44.291	-105.502	33	Q919040	Rocky Pile
+Rorainópolis	Roraima, Brazil	0.946	-60.418	33
+Midvale	Utah, United States	40.611	-111.9	33	Q482518	Bingham Junction
+Rome	New York, United States	43.213	-75.456	33	Q6586
+Biberach an der Riss	Baden-Wurttemberg, Germany	48.093	9.791	32	Q32399288	Biberach
+Rongjiang	Yunnan, China	26.55	101.25	32
+Bisauli	Uttar Pradesh, India	28.308	78.937	32	Q862048
+Bijaynagar	Rajasthan, India	25.93	74.649	32		Bijainagar
+Binche	Wallonia, Belgium	50.412	4.165	32	Q31502281
+Djidiouia	Relizane, Algeria	35.93	0.829	32	Q3032949	Jdiouia
+Juneau	Alaska, United States	58.302	-134.42	32	Q29445	Rockwell
+Rahachow	Homyel’ Voblasc’, Belarus	53.093	30.049	31	Q955468	Rogatschew|Rogachëv
+Chemmumiahpet	Andhra Pradesh, India	14.463	78.812	31	Q886385	చెమ్మూమియాపేట
+Bale Robe	Oromiya, Ethiopia	7.123	40.004	31	Q3434314	Robe
+Gedera	Central, Israel	31.815	34.78	31	Q921505	גדרה
+Bittou	Centre-Est, Burkina Faso	11.258	-0.306	31		Bitou|Bittu
+Bembèrèkè	Borgou, Benin	10.228	2.663	31	Q21787833	Bimbéréké
+Rosera	Bihar, India	25.755	86.032	31	Q2559014
+Rostov Veliky	Yaroslavl Oblast, Russia	57.191	39.413	31	Q193342	Rostov-Yaroslavskiy|Rostov Velikiy|Rostow
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430	Bishkala
+Rongai	Nakuru County, Kenya	-0.173	35.863	30	Q984201
+Robbah	El Oued, Algeria	33.28	6.91	30	Q2364827
+Binnish	Idlib, Syria	35.957	36.714	30	Q3012768	Binnesh|Binnich
+North Royalton	Ohio, United States	41.314	-81.725	30	Q1004057	Royalton|Royalton Center
+Rosignano Marittimo	Tuscany, Italy	43.407	10.472	30	Q30029600	Rosignano
+Rochester	New Hampshire, United States	43.305	-70.976	30	Q985354
+Bidur	Perak, Malaysia	4.117	101.283	30	Q1010806	Bidor
+Byadagi	Karnataka, India	14.673	75.487	30	Q858385	Byādgi
+Birpara	West Bengal, India	26.704	89.145	30	Q4916936
+Cherpulassery	Kerala, India	10.877	76.309	30	Q5092251	ചെർ പ്പുളശ്ശേരി|செர்ப்புளச்சேரி
+Yishikuli	Xinjiang, China	38.489	77.201	30		伊什库力
+Biritiba Mirim	São Paulo, Brazil	-23.573	-46.039	30	Q22064836
+Bilari	Uttar Pradesh, India	28.621	78.804	30	Q796749
+Bilzen	Flanders, Belgium	50.873	5.518	30	Q31501520	Bilsen
+Opelika	Alabama, United States	32.645	-85.378	30	Q80073	Big Swamp
+Rochefort	New Aquitaine, France	45.943	-0.968	29	Q207587
+Rosario de la Frontera	Salta, Argentina	-25.799	-64.974	29
+Bielawa	Lower Silesia, Poland	50.691	16.623	29	Q857331
+Bulung’ur Shahri	Samarqand Region, Uzbekistan	39.76	67.274	29	Q798042	Rostovtsevo
+Bibai	Hokkaido, Japan	43.325	141.859	29	Q817271
+Chodavaram	Andhra Pradesh, India	17.829	82.935	29	Q5103763	ಚೋಡವರಂ
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	Rocher Noir|Roche Noire
+Lasem	Central Java, Indonesia	-6.692	111.453	29	Q24882122	Binangun
+Crown Point	Indiana, United States	41.417	-87.365	29	Q957934	Robinsons Prairie
+Big Spring	Texas, United States	32.25	-101.479	29	Q859362	Bigspring
+Rota	Andalusia, Spain	36.624	-6.36	29~	Q24011932
+Bissikrima	Faranah, Guinea	10.85	-10.933	29	Q4918470	Bissikrinia
+Bideford	England, United Kingdom	51.017	-4.208	29	Q1234840
+Rochester	England, United Kingdom	51.388	0.505	29	Q507517
+Bignona	Ziguinchor, Senegal	12.81	-16.226	29	Q286563
+Qingshizui	Qinghai, China	37.467	101.433	29		青石嘴|青石嘴镇
+Losal	Rajasthan, India	27.4	74.917	29	Q2233448	ଲୋସାଲ୍|লোসাল
+Rodez	Occitanie, France	44.353	2.573	28	Q188780	Rodés
+Chamblee	Georgia, United States	33.892	-84.299	28	Q2527605	Roswell Junction
+Byaroza	Brest, Belarus	52.531	24.978	28	Q879406	Biaroza
+Round Lake Beach	Illinois, United States	42.372	-88.09	28	Q2049990
+Roslindale	Massachusetts, United States	42.291	-71.124	28	Q2167514
+Rodniki	Ivanovo Oblast, Russia	57.105	41.736	28	Q193318
+Roldanillo	Valle del Cauca Department, Colombia	4.414	-76.153	28	Q23684516
+Tarui	Gifu, Japan	35.367	136.533	27	Q1345531	垂井町
+Roșiorii de Vede	Teleorman County, Romania	44.117	24.983	27	Q16898574	Roşiori de Vede
+Bilgram	Uttar Pradesh, India	27.175	80.032	27	Q795814
+Bidhuna	Uttar Pradesh, India	26.802	79.508	27	Q796775
+Gingee	Tamil Nadu, India	12.253	79.417	27	Q1524976	செஞ்சி
+Bagepalli	Karnataka, India	13.783	77.797	27	Q633164	பஜேபள்ளி
+Biłgoraj	Lublin, Poland	50.541	22.722	27	Q319445	Bilgoray|Biłgora
+Latehar	Jharkhand, India	23.744	84.5	27	Q8787204	லேட்ஹர்
+Chengam	Tamil Nadu, India	12.309	78.791	27	Q888598	ಚೆಂಗಮ್|செங்கம்|చెంగం|ചെങ്ങം
+Rösrath	North Rhine-Westphalia, Germany	50.896	7.182	27	Q33477112	Roesrath
+Shenkottai	Tamil Nadu, India	8.977	77.246	27	Q2674690	செங்கோட்டை
+Rocha	Rocha Department, Uruguay	-34.48	-54.331	27	Q1017387
+Ružomberok	Žilina Region, Slovakia	49.075	19.308	27	Q27541	Roźahegy|Rózsahegy
+Birine	Djelfa, Algeria	35.635	3.225	27	Q1649303	Birin
+Ron Phibun	Nakhon Si Thammarat, Thailand	8.179	99.854	27	Q13025268	Ronipibon
+West Linn	Oregon, United States	45.366	-122.612	27	Q932097	Robins Nest
+Birnin Kudu	Jigawa State, Nigeria	11.452	9.479	27	Q4916902
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	சொந்கத்
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295	પૌડી|पौड़ी|पौडी|पौरी|ಪೌರಿ|పౌరి|ਪੌੜੀ
+Bielsk Podlaski	Podlasie, Poland	52.765	23.186	26	Q31915744	Bielsk
+Rēzekne	Latvia	56.51	27.34	26	Q180379	Rositten
+Bir Jdid	Casablanca-Settat, Morocco	33.374	-7.995	26	Q667275	Bir Jedid Chavent|Bir Jedíd Saint-Hubert
+Bingen am Rhein	Rheinland-Pfalz, Germany	49.967	7.899	26	Q31913573	Bingen
+Bi’r al ‘Abd	North Sinai, Egypt	31.019	33.01	26	Q5605018	Bîr el-‘Abd
+Bilsi	Uttar Pradesh, India	28.129	78.911	26	Q859148
+Romano Banco	Lombardy, Italy	45.423	9.107	26	Q3940648
+Rosario de Lerma	Salta, Argentina	-24.986	-65.578	26
+Bishop Auckland	England, United Kingdom	54.656	-1.677	26	Q866339
+Didouche Mourad	Constantine, Algeria	36.453	6.636	26	Q3027257	Bizot
+Az Zahra'	Al Jafarah, Libya	32.679	12.873	26		Bianchi
+Rustaq	Takhar, Afghanistan	37.126	69.83	26	Q2137857	Rostāq
+Rottweil	Baden-Wurttemberg, Germany	48.168	8.627	26	Q82960
+Ibra'	Northeastern Governorate, Oman	22.691	58.533	25		Bira
+Paonta Sahib	Himachal Pradesh, India	30.437	77.625	25	Q2734471	પૌન્તા સાહેબ|ಪೌಂಟಾ ಸಾಹಿಬ್|పౌంటా సాహిబ్
+Roth	Bavaria, Germany	49.248	11.091	25	Q32266223
+Chengannur	Kerala, India	9.316	76.615	25	Q888384	ചെങ്ങന്നൂർ|ಚೆಂಗಣ್ಣೂರ್|செங்கன்னூர்|చెంగన్నూర్
+Funyan Bira	Oromiya, Ethiopia	9.402	42.318	25		Bivio Fiambiro
+Radovis	Radovish, North Macedonia	41.638	22.465	25	Q991318	Rodoviš
+Rockledge	Florida, United States	28.351	-80.725	25	Q1979566	Rock Ledge
+Romainville	Île-de-France, France	48.885	2.435	25	Q372111
+Tijara	Rajasthan, India	27.934	76.855	25	Q2719176	تجارا
+Bintuni	West Papua, Indonesia	-2.11	133.525	25	Q4192395
+Bixby	Oklahoma, United States	35.942	-95.883	25	Q941310
+Bystrc	South Moravian, Czechia	49.226	16.53	25		Bisterz|Bystre
+Biny Selo	Baki, Azerbaijan	40.451	50.087	25	Q2339034	Bina Staraya|Binǝ|Binə
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	Bijbiāra
+Rocinha	Rio de Janeiro, Brazil	-22.989	-43.249	25	Q1238732
+Isa	Kagoshima, Japan	32.067	130.612	24		伊佐
+Białogard	West Pomerania, Poland	54.007	15.988	24	Q161919	Białogrod
+Birkirkara	Malta	35.897	14.461	24	Q31503499	Birchircara
+Ronse	Flanders, Belgium	50.746	3.6	24	Q31493468
+Rockville Centre	New York, United States	40.659	-73.641	24	Q961808	Rockville Center
+Rolling Meadows	Illinois, United States	42.084	-88.013	24	Q582006	Rolling Mdws
+Chettipalayam	Tamil Nadu, India	10.912	77.037	24	Q2443984	செட்டிபாளையம்|ചെട്ടിപ്പാളയം
+My Lai	Quang Ngai, Vietnam	15.188	108.889	24	Q10823351	Binhtay|Binh Tuong Tay
+Rock Springs	Wyoming, United States	41.587	-109.203	24	Q378071
+Longowal	Punjab, India	30.198	75.682	24	Q2241519	লোঙ্গোওয়াল|ଲୋଙ୍ଗୋୱାଲ୍|லோங்கோவால்
+Rossano Stazione	Calabria, Italy	39.599	16.635	24	Q18430123
+Le Robert	Martinique	14.678	-60.942	24	Q1617674	Robert
+Bezenchuk	Samara Oblast, Russia	52.981	49.432	24	Q829797	Byrodinskiy
+Bishopbriggs	Scotland, United Kingdom	55.907	-4.219	24	Q866347
+Tadotsu	Kagawa, Japan	34.275	133.75	24	Q49368683	多度津町
+Rouyn-Noranda	Quebec, Canada	48.237	-79.023	24	Q141804
+Birur	Karnataka, India	13.597	75.972	23	Q861119
+Podunajské Biskupice	Bratislava Region, Slovakia	48.132	17.21	23	Q683983	Biskupice pri Dunaji|Biskupice
+Pawni	Maharashtra, India	20.792	79.636	23	Q2719440	પૌની
+Romulus	Michigan, United States	42.222	-83.397	23	Q1544846
+Lonar	Maharashtra, India	19.985	76.52	23	Q606819	লোনার|லோனார்
+Ronnenberg	Lower Saxony, Germany	52.319	9.655	23	Q32263576
+Rosemount	Minnesota, United States	44.739	-93.126	23	Q1986505
+Visby	Gotland, Sweden	57.641	18.296	23	Q54757	Rosornas och ruinernas stad
+Marikana	North West, South Africa	-25.699	27.475	23	Q1014271	Rooikoppies
+Ron	Karnataka, India	15.699	75.734	23	Q2624337
+Bilthoven	Utrecht, The Netherlands	52.13	5.201	23	Q1075656
+Biankouma	Montagnes, Ivory Coast	7.739	-7.614	23	Q1102796
+Bissau	Rajasthan, India	28.247	75.077	23~	Q739697
+Biancavilla	Sicily, Italy	37.644	14.867	23	Q30022809
+Roselle	Illinois, United States	41.985	-88.08	23	Q2508487
+Motomachi	Hokkaido, Japan	43.826	144.096	23	Q1355074	Biboro|Bihoro|Biporo|Biholo
+Rodolfo Sánchez Taboada	Baja California, Mexico	31.723	-116.572	23	Q5991337
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	Rowandūz|Roandiz|Roanduz
+Royton	England, United Kingdom	53.565	-2.123	23	Q2338847
+Rosemont	California, United States	38.552	-121.365	23	Q973717
+Bikram	Bihar, India	25.447	84.863	22
+Bignay Uno	Calabarzon, Philippines	13.864	121.488	22	Q31500802	Bignay
+Sofo-Birnin-Gwari	Kaduna State, Nigeria	11.015	6.78	22	Q33490441	Birni-Gwari|Birnin-Gwari
+Pali	Madhya Pradesh, India	23.365	81.044	22	Q3786790	Birsinghapur
+Rotenburg	Lower Saxony, Germany	53.11	9.404	22	Q32265925
+Roseburg	Oregon, United States	43.217	-123.342	22	Q846170
+Rojas	Buenos Aires, Argentina	-34.198	-60.734	22	Q2280901
+Roshal'	Moscow Oblast, Russia	55.669	39.875	22	Q193363
+Rottingdean	England, United Kingdom	50.81	-0.059	22	Q1612583
+South Lake Tahoe	California, United States	38.933	-119.984	22	Q983602	Bijou|Rowland's|Bihou Park
+Tiran	Isfahan, Iran	32.703	51.154	22	Q2633350	تیران
+Roselle	New Jersey, United States	40.652	-74.259	22	Q1013233
+Biéby	Lagunes, Ivory Coast	6.079	-3.635	22	Q2905072	Biébi
+Rolante	Rio Grande do Sul, Brazil	-29.651	-50.576	21	Q22034399
+Bilohorodka	Kyiv Oblast, Ukraine	50.39	30.227	21		Bilhorod-Kyyivskyi|Bilhorod-Kyivskyi
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	சொட்டிலா
+Biddeford	Maine, United States	43.493	-70.453	21	Q856938
+Birkerød	Capital Region, Denmark	55.848	12.428	21	Q865630
+Pirkkala	Pirkanmaa, Finland	61.461	23.632	21		Birkala
+Bidbid	Ad Dakhiliyah, Oman	23.408	58.128	21	Q547202
+Romita	Guanajuato, Mexico	20.872	-101.517	21	Q2651353
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292	செர்ச்சிப்
+Hays	Kansas, United States	38.879	-99.327	21	Q1057071	Big Creek Station
+Bisalgarh	Tripura, India	23.676	91.283	21
+Roissy-en-Brie	Île-de-France, France	48.792	2.647	21		Roissy
+Hongbao	Gansu, China	34.752	106.06	21		红堡
+Birmingham	Michigan, United States	42.547	-83.211	21	Q593324
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Biblos|Bīblūs
+Rongo	Migori County, Kenya	-0.757	34.598	21
+Robit	Amhara, Ethiopia	12.017	39.633	21	Q24026674
+Shanghe	Chongqing, China	30.16	105.934	21	Q10867260	太和
+Rotterdam	New York, United States	42.787	-73.971	21	Q3460132
+Bijawar	Madhya Pradesh, India	24.624	79.49	21	Q797222
+Rojales	Valencia, Spain	38.088	-0.725	21	Q24008545	Rojals
+Rovira	Tolima Department, Colombia	4.239	-75.24	20	Q23684538
+Rongxi	Chongqing, China	28.525	108.88	20	Q13712498
+Rocky River	Ohio, United States	41.476	-81.839	20	Q1004761
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	ג’דידה מכר
+Rose Hill	Virginia, United States	38.789	-77.113	20	Q1375023
+Belen	Hatay, Turkey	36.489	36.195	20	Q815399	Bilan
+Rolla	Missouri, United States	37.951	-91.771	20	Q955386
+Bsharri	North Lebanon, Lebanon	34.251	36.011	20	Q181167	Bisharri
+Vinhomes Royal City	Hanoi, Vietnam	21.003	105.815	20		Royal City
+Romorantin-Lanthenay	Centre-Val de Loire, France	47.367	1.75	20		Romarantin|Romorantin
+Biskupin-Sępolno-Dąbie-Bartoszowice	Lower Silesia, Poland	51.108	17.091	20
+Birpur	Bihar, India	26.508	87.012	20	Q858315
+Rosignano Solvay-Castiglioncello	Tuscany, Italy	43.389	10.436	20	Q1064088	Rosignano Solvay|Rosignano
+Rosolini	Sicily, Italy	36.821	14.951	20	Q33711858
+Bieruń	Silesia, Poland	50.09	19.093	20	Q325108
+Bikin	Khabarovsk, Russia	46.813	134.25	20	Q105056
+Tadjoura	Tadjourah, Djibouti	11.788	42.882	20	Q820972	تجرة
+Birnin Gaouré	Dosso Region, Niger	13.082	2.911	20	Q865808	Birni Ngaouré|Birni Ngaure
+Bilhaur	Uttar Pradesh, India	26.843	80.064	19	Q858170
+Roses	Catalonia, Spain	42.262	3.177	19	Q23993123	Rosas
+Rosedale	Maryland, United States	39.32	-76.516	19	Q648142
+Rodas	Cienfuegos Province, Cuba	22.342	-80.556	19	Q23789563	Robas
+Biswanath Chariali	Assam, India	26.726	93.147	19	Q859133	Bishnāth
+Jiaogong	Gansu, China	33.565	104.646	19		角弓
+Ronkonkoma	New York, United States	40.821	-73.143	19	Q3459768
+Royan	New Aquitaine, France	45.628	-1.032	19	Q81909	Roian
+Ellensburg	Washington, United States	46.997	-120.548	19	Q868684	Robbers Roost
+Beshkent	Qashqadaryo, Uzbekistan	38.821	65.653	19	Q892026	Bish-Kent
+Vyselki	Krasnodar Krai, Russia	45.581	39.657	19	Q993797	Byselki
+Rokugo	Akita, Japan	39.417	140.55	19
+Rodeo del Medio	Mendoza, Argentina	-32.995	-68.686	19
+Zakiyah	Rif-dimashq, Syria	33.334	36.159	19		زاكية
+Round Lake	Illinois, United States	42.353	-88.093	18	Q2666736
+Ronchin	Hauts-de-France, France	50.599	3.091	18	Q548574
+Rhoon	South Holland, The Netherlands	51.858	4.422	18	Q687584	Roon
+Kurakhove	Donetsk, Ukraine	47.985	37.281	18	Q1023513	Roya
+Tezu	Arunachal Pradesh, India	27.913	96.129	18	Q13221	تیزو
+Pushkino	Bilasuvar, Azerbaijan	39.458	48.545	18	Q2043938	Biləsuvar
+Rosamond	California, United States	34.864	-118.163	18	Q2005156
+Bibo	Guizhou, China	26.531	107.631	18
+Bishan	Chongqing, China	30.771	107.457	18	Q13695040
+Bidestan	Qazvin Province, Iran	36.231	50.124	18	Q2428574
+Bingley	England, United Kingdom	53.849	-1.839	18	Q863832
+Rockland	Massachusetts, United States	42.131	-70.916	18	Q2536847
+Rozdilna	Odesa, Ukraine	46.855	30.071	18	Q737634
+Bilgi	Karnataka, India	16.347	75.618	18	Q796485	Bilg|Bilagi
+Biddulph	England, United Kingdom	53.117	-2.176	18	Q1109566
+Bishopstoke	England, United Kingdom	50.966	-1.328	18	Q2482964
+Bianouan	Comoé, Ivory Coast	6.012	-3.19	18	Q2900857	Byanouan|Bianuan
+Romano di Lombardia	Lombardy, Italy	45.521	9.754	18	Q30029549
+Rosana	São Paulo, Brazil	-22.58	-53.059	17
+Bischheim	Grand Est, France	48.616	7.753	17
+Yabuki	Fukushima, Japan	37.2	140.317	17		矢吹|矢吹町
+Rožnov pod Radhoštěm	Zlín, Czechia	49.459	18.143	17	Q1008696	Rožnov|Roznau
+Bilthra	Uttar Pradesh, India	26.127	83.891	17	Q26791369	Bilthar
+Romsey	England, United Kingdom	50.989	-1.5	17	Q1234718
+Rožňava	Košice Region, Slovakia	48.66	20.538	17	Q267888	Rozsnyó
+Ibititá	Bahia, Brazil	-11.547	-41.977	17		Rochedo
+Teonthar	Madhya Pradesh, India	24.982	81.642	17	Q2546511	تیونتھار
+Vila Real	Portugal	41.3	-7.743	17	Q49278400	Bila Rial
+Bicholim	Goa, India	15.593	73.946	17	Q796819
+Bijaipur	Madhya Pradesh, India	26.051	77.371	17
+Rochford	England, United Kingdom	51.582	0.707	17	Q1926981
+Bytów	Pomerania, Poland	54.171	17.492	17	Q326577
+Roxas	Cagayan Valley, Philippines	17.119	121.62	17	Q50154
+Roseau	Saint George Parish, Dominica	15.302	-61.388	17	Q36281
+Biggleswade	England, United Kingdom	52.087	-0.265	17	Q2224167
+Roseto degli Abruzzi	Abruzzo, Italy	42.672	14.015	17	Q30029598	Rosburgo
+Bilohirsk	Crimea, Ukraine	45.057	34.604	16	Q863330	Biełogorsk
+Bituruna	Paraná, Brazil	-26.161	-51.553	16
+Fort Thomas	Kentucky, United States	39.075	-84.447	16	Q1998331	Rossford
+Bykhov	Mogilev, Belarus	53.521	30.231	16	Q954948	Bychow|Bykhaw|Bychaŭ
+Chennimalai	Tamil Nadu, India	11.164	77.604	16	Q888377	ಚೆನ್ನಿಮಲೈ|சென்னிமலை|ചെന്നൈമലൈ
+Roosevelt	New York, United States	40.679	-73.589	16	Q3451834
+Bikou	Gansu, China	32.746	105.241	16	Q4907432
+Brak	Wadi ash Shati', Libya	27.55	14.271	16	Q1196877	Birāk
+Thiruvaiyaru	Tamil Nadu, India	10.884	79.104	16	Q2229514	تیروویارو
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	Byapur
+La Roda	Castille-La Mancha, Spain	39.207	-2.157	16	Q24008450	Roda
+Ahal	Turkmenistan	38.22	58.016	16		Birlyashik Pervyy|Birlyashik|Birleshik Pervyy
+Biliri	Gombe State, Nigeria	9.867	11.226	16	Q33424923	Billiri
+Parole	Maryland, United States	38.981	-76.545	16	Q749977	Roll Camp Station|Roll Camp Stan
+Conyers	Georgia, United States	33.668	-84.018	16	Q985304	Rockdale
+Rosso	Trarza, Mauritania	16.514	-15.805	16	Q861580	Roco
+Binyamina-Giv'at Ada	Haifa, Israel	32.518	34.954	16
+Royston	England, United Kingdom	52.048	-0.024	16	Q19804
+Binika	Odisha, India	21.026	83.812	16	Q860226	Binka
+La Grange	Illinois, United States	41.805	-87.869	16	Q968621	Robbville
+Biatorbágy	Pest County, Hungary	47.471	18.819	16	Q736635	Bia
+Bina	Bihar, India	26.079	86.633	16
+Bilopillia	Sumy, Ukraine	51.147	34.311	16	Q591896	Bilopillya
+Beylagan	Beyləqan, Azerbaijan	39.776	47.619	16	Q642164	Jdanov
+Binyamina-Giv‘at ‘Ada	Haifa, Israel	32.523	34.945	16	Q863890	Binyaminah|Binyamina
+Bilsanda	Uttar Pradesh, India	28.243	79.951	16	Q861856
+Bin Jawwad	Surt, Libya	30.804	18.077	16		Bin Quwad
+Hanover	Pennsylvania, United States	39.801	-76.983	15~	Q1182166	Rogues Resort|Rogues Harbor
+Bilicenii Vechi	Sîngerei, Moldova	47.656	28.047	15	Q2448288	Bilicheni|Bilichen’|Biliceni
+Bijelo Polje	Montenegro	43.038	19.748	15	Q207470
+Sayla	Gujarat, India	22.549	71.483	15	Q2775259	செயலா
+Roanoke Rapids	North Carolina, United States	36.462	-77.654	15	Q2028322
+Ấp Bình Châu	Ho Chi Minh City (HCMC), Vietnam	10.55	107.55	15		Binh Chau
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271	Rockfort Camp
+Romblon	Mimaropa, Philippines	12.575	122.271	15	Q174649
+Rockingham	Western Australia, Australia	-32.277	115.73	15	Q705385
+Ropczyce	Subcarpathia, Poland	50.052	21.609	15	Q336375
+Râșnov	Brașov County, Romania	45.583	25.45	15	Q16898146	Rozsnyó
+Roxbury Crossing	Massachusetts, United States	42.331	-71.091	15	Q3736876
+Susanville	California, United States	40.416	-120.653	15	Q629584	Rooptown
+Bigadiç	Balıkesir, Turkey	39.392	28.131	15	Q2248715
+Roxas	Mimaropa, Philippines	10.322	119.345	15	Q111689
+Rosário Oeste	Mato Grosso, Brazil	-14.836	-56.428	15	Q22034438	Rosario Oueste|Rosário do Rio Acima
+Rondebosch	Western Cape, South Africa	-33.963	18.476	15	Q3073398
+Lormi	Chhattisgarh, India	22.274	81.702	15	Q303819	লোরমি
+Rossville	Maryland, United States	39.337	-76.488	15	Q754985
+Biritinga	Bahia, Brazil	-11.617	-38.8	15	Q22063175
+Rocca di Papa	Lazio, Italy	41.766	12.702	15	Q243228
+Rotselaar	Flanders, Belgium	50.953	4.717	15	Q21764627	Rotselaer
+Weißwasser	Saxony, Germany	51.504	14.64	15	Q32753606	Białawoda
+Bình Long	Dong Nai, Vietnam	11.647	106.606	15	Q1760239
+Biloli	Maharashtra, India	18.774	77.725	15	Q861330
+Bilkha	Gujarat, India	21.442	70.601	14	Q11909377
+Bilpura	Madhya Pradesh, India	23.222	79.992	14
+Birsinghpur	Madhya Pradesh, India	24.798	80.973	14	Q861323
+Bisokhar	Uttar Pradesh, India	28.852	77.584	14	Q858174
+Bhairapura	Karnataka, India	12.22	76.899	14		Byrapura
+Bijolia	Rajasthan, India	25.161	75.323	14	Q757846
+Bilaspur	Himachal Pradesh, India	31.33	76.757	14	Q860424
+Loharu	Haryana, India	28.43	75.808	14	Q2240876	লোহারু|லோகாரு
+Cheruthuruthi	Kerala, India	10.746	76.274	14	Q5092634	ചെറുതുരുത്തി
+Bijni	Assam, India	26.496	90.703	13	Q797126
+Bilariaganj	Uttar Pradesh, India	26.196	83.227	13	Q795717	Bilrayāganj
+Bikapur	Uttar Pradesh, India	26.595	82.133	13	Q795718
+Birbhaddar	Uttarakhand, India	30.071	78.282	13	Q2552151
+Bilaua	Madhya Pradesh, India	26.05	78.275	13	Q796786
+Muri	West Bengal, India	23.371	85.862	13	Q1382206	ᱢᱩᱨᱤ
+Bishnupur	Manipur, India	24.628	93.762	12	Q1447582
+Bihpuria	Lakhimpur, Assam, India	27.017	93.915	12
+Bihpuria	Lakhimpur, Assam, India	27.017	93.917	12	Q796794
+Bilaspur	Haryana, India	30.305	77.304	12	Q3639927
+Bishnah	Jammu and Kashmir, India	32.611	74.856	12	Q861136	Bishna
+Roing	Arunachal Pradesh, India	28.143	95.845	11	Q2483845
+Bishrampur	Chhattisgarh, India	23.19	83.005	11	Q2561403
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723	சொரபா
+Bisenda Buzurg	Uttar Pradesh, India	25.404	80.619	11	Q859094	Bisenda|Bisanda|Bisanda Buzurg
+Cheyyur	Tamil Nadu, India	12.349	80.003	11	Q5308120	ಚೆಯ್ಯೂರ್|செய்யூர்|చెయ్యూరు
+Bilha	Chhattisgarh, India	21.95	82.05	11	Q858497
+Bhimpur	Dadra and Nagar Haveli and Daman and Diu, India	20.45	72.883	11		Bimpor
+Bithoor	Uttar Pradesh, India	26.607	80.271	11	Q861837	Bithūr
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	Rongphu
+Bichhia	Madhya Pradesh, India	22.45	80.702	10
+Champua	Odisha, India	22.067	85.665	10	Q860201	చెంపువా
+Bilga	Punjab, India	31.05	75.654	10	Q4907699
+Lodhikheda	Madhya Pradesh, India	21.582	78.859	10.0	Q2230836	লোধিখেদা
+Tirumakudalu Narasipura	Karnataka, India	12.212	76.902	10.0	Q2248455	تیروماکودالو ناراسیپورا
+Bidadi	Karnataka, India	12.799	77.387	9.9	Q462496
+Bishunpur Hakimabad	Bihar, India	25.845	85.843	9.7		Bisunpur Hakimabad
+Run	Rajasthan, India	26.843	73.793	9.2		Roon
+Loharda	Madhya Pradesh, India	22.592	76.596	9.2	Q2238757	লোহারদা
+Bhairamgarh	Chhattisgarh, India	19.006	81.059	9.0	Q19359257	Byramgarh
+Chelakkara	Kerala, India	10.693	76.344	8.9	Q5089799	ಚೇಳಕ್ಕರ
+Birvadi	Maharashtra, India	18.102	73.508	8.8
+Bicholi Hapsi	Madhya Pradesh, India	22.715	75.939	8.8	Q48725454
+Roha	Gujarat, India	23.196	69.271	8.7	Q15242853
+Bissamcuttack	Odisha, India	19.512	83.506	8.4		Bissamcutack|Bishamakatak
+Bijeraghogarh	Madhya Pradesh, India	23.996	80.607	8.4
+Bibinagar	Telangana, India	17.473	78.796	8.3	Q4903058
+Lansdowne	Uttarakhand, India	29.842	78.68	8.2	Q2233977	લેન્સડાઉન
+Rohru	Himachal Pradesh, India	31.203	77.755	8.2	Q2558692
+Bilaspur	Gautam Buddha Nagar, Uttar Pradesh, India	28.391	77.624	8.0
+Mahrajganj	Azamgarh, Uttar Pradesh, India	26.259	83.116	7.5	Q2606051	Bishunpur Urf Mahārājganj
+Birpur	Jammu and Kashmir, India	32.662	74.952	7.2
+Bijepur	Odisha, India	21.189	83.461	6.9
+Rosera	Madhya Pradesh, India	22.942	79.215	6.8
+Bighapur	Uttar Pradesh, India	26.347	80.657	6.4	Q796734
+Londa	Karnataka, India	15.469	74.519	6.1	Q13770162	লোণ্ডা
+Chelur	Karnataka, India	13.708	78.099	5.9	Q5090267	செலூர்
+Bikkatti	Tamil Nadu, India	11.277	76.626	5.9
+Bijrauni	Madhya Pradesh, India	24.933	77.644	5.7	Q26791362	Bijroni
+Bilaigarh	Chhattisgarh, India	21.638	82.724	5.5	Q12441885

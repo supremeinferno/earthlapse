@@ -1,0 +1,787 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Lahore	Punjab, Pakistan	31.558	74.351	13004	Q11739	ਲਹੌਰ
+Zibo	Shandong, China	36.791	118.063	4704	Q198370	زىبو شەھىرى
+Yangon	Myanmar	16.805	96.156	4478	Q37995	Rangoon
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	迪化
+Rawalpindi	Punjab, Pakistan	33.597	73.048	3358	Q93230	Ralalpindi
+Osaka	Japan	34.694	135.501	2754	Q35765	おおさかし
+Brooklyn	New York, United States	40.65	-73.95	2736	Q18419	Bklyn
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	تھانے
+Patna	Bihar, India	25.594	85.136	1684	Q80484	பாட்னா|পাটনা|ପାଟଣା|పాట్నా|पाटणा
+Rabat	Rabat-Salé-Kénitra, Morocco	34.013	-6.833	1656	Q3551
+Wuhu	Anhui, China	31.353	118.429	1598	Q359990	蕪湖
+Rajkot	Gujarat, India	22.292	70.793	1391	Q11854
+Amman	Jordan	31.955	35.945	1276	Q3805	Rabbah|Rabbath Ammon
+Ra's Bayrut	Beirut, Lebanon	33.9	35.483	1252	Q7294643
+Ranchi	Jharkhand, India	23.343	85.309	1120	Q174461
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	上饒
+Ciudad Nezahualcoyotl	México, Mexico	19.401	-99.015	1077	Q210307	Ranchería Netzahualcóyotl
+Rangpur	Rangpur Division, Bangladesh	25.747	89.252	1031	Q994514
+Raipur	Chhattisgarh, India	21.233	81.633	1027	Q372773
+Chandigarh	India	30.736	76.788	971	Q43433	চন্ডীগড়
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	齊齊哈爾
+Bhayandar	Maharashtra, India	19.302	72.851	809	Q4901615	பாயந்தர்
+Tyumen	Tyumen Oblast, Russia	57.152	65.527	768	Q5815	Түмэн
+Rajshahi	Rajshahi Division, Bangladesh	24.374	88.601	764	Q322155	Rampur Baolia|Rampur Bauleah|Rampur Boalia
+Washington	of Columbia, United States	38.895	-77.036	690~	Q61	Ranatakariáhshne
+Puducherry	India	11.934	79.83	657	Q639421	பாண்டிச்சேரி|ಪಾಂಡಿಚೆರಿ ನಗರ|పాండిచ్చేరి
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Ragtown
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	பாவ்நகர்
+Rasht	Gilan Province, Iran	37.276	49.589	595	Q178373	Rast
+Ar Raqqah	Raqqa, Syria	35.953	39.008	532	Q283368	Raqqah|Rakka
+Rahim Yar Khan	Punjab, Pakistan	28.42	70.303	517	Q989297	Rahīmyār Khān
+Raleigh	North Carolina, United States	35.772	-78.639	482	Q41087
+Oita	Japan	33.233	131.6	478	Q199609	おおいたし|おおいた
+Rach Gia	An Giang, Vietnam	10.012	105.081	460	Q36093	Rach Zhia
+Ramagundam	Peddapalli, Telangana, India	18.801	79.452	452	Q1780338	Rāmgundam
+Patiala	Punjab, India	30.336	76.392	446	Q208162	পাটিয়ালা
+Rajpur Sonarpur	West Bengal, India	22.438	88.432	424	Q261988
+Thoothukudi	Tamil Nadu, India	8.767	78.134	411	Q41562	تھووتحوکودی
+Bhagalpur	Bihar, India	25.244	86.972	400	Q760714	பாகல்பூர்
+Panihati	West Bengal, India	22.691	88.374	379	Q1801463	পানিহাটি|पानीहाटी|పానిహాటి
+Rajahmundry	Andhra Pradesh, India	17.005	81.778	376	Q1639492	Rājamahendravaram|Rajahmondry|Rajamandri|Rajamahendri|Rajahmundri
+Otsu	Shiga, Japan	35	135.867	345	Q202907	おおつし|おおつ
+Randburg	Gauteng, South Africa	-26.094	28.001	337	Q2296366
+Chandrapur	Maharashtra, India	19.951	79.295	328	Q861194	চন্দ্রপুর|चन्द्रपुर|चन्द्रपुरम्|சந்திரப்பூர்
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	قدس
+Parbhani	Maharashtra, India	19.269	76.771	307	Q1920284	পারভানি|ପାର୍ଭାନି
+Rosetta	Beheira, Egypt	31.4	30.417	302	Q243699	Rashīd
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	பார்தமன்
+Rampur	Uttar Pradesh, India	28.81	79.027	296	Q1487593
+Panipat	Haryana, India	29.387	76.968	296	Q139706	പാനിപ്പത്ത്|পানিপথ|પાનિપત|पानीपत|ಪಾಣೀಪತ್|पानिपत|ਪਾਣੀਪਤ|பானிப்பத்|పానిపట్
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	تھانجاور
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	Raurkella
+Ar Rayyan	Baladiyat ar Rayyan, Qatar	25.292	51.424	272	Q311272	Raiyan
+Ratlam	Madhya Pradesh, India	23.33	75.04	265	Q652376
+Ranipet	Tamil Nadu, India	12.925	79.333	264	Q1421308	Rānippettai
+Bharatpur	Rajasthan, India	27.217	77.49	253	Q559834	பாரெட்புற்
+Tiruvottiyur	Tamil Nadu, India	13.158	80.302	249	Q265743	تھرٹیور
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539	Ramadan 10 City|Ramadan the 10th City|Ramadan City
+Nizhnevartovsk	Khanty-Mansia, Russia	60.934	76.553	245	Q172637	Түбән Варта
+Ramagundam	Peddapalli, Telangana, India	18.755	79.474	243	Q1780338
+Bole	Xinjiang, China	44.893	82.07	236	Q894256	博乐
+Nizhnekamsk	Tatarstan Republic, Russia	55.638	51.815	234	Q172657	Түбән Кама
+Raichur	Karnataka, India	16.205	77.356	234	Q916838
+Dzerzhinsk	Nizhny Novgorod Oblast, Russia	56.244	43.455	233	Q76493	Rastyapino
+Pali	Rajasthan, India	25.773	73.323	230	Q6634626	पाली|పాలి|பாலி|পালি|પાલી|ಪಾಲಿ
+Turkistan	Kazakhstan	43.295	68.257	227	Q848638	Түркістан
+Radom	Mazovia, Poland	51.403	21.147	227	Q104740
+Atsugi	Kanagawa, Japan	35.443	139.369	224	Q389711	厚木市|厚木町|厚木
+Ramadi	Anbar, Iraq	33.421	43.308	224	Q192961
+Rancagua	O'Higgins Region, Chile	-34.169	-70.741	213	Q4582
+Panchkula	Haryana, India	30.695	76.85	211	Q882172	পঞ্চকুলা উপ শহর|ପଞ୍ଚକୁଲା|पञ्चकुला|പഞ്ച്കുല|পাঁচকুলা|பஞ்ச்குலா
+Modesto	California, United States	37.639	-120.997	211	Q204561	Ralston
+Phan Rang-Tháp Chàm	Khanh Hoa, Vietnam	11.564	108.989	208	Q19013
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	Zlītan
+Qadirpur Ran	Punjab, Pakistan	30.292	71.672	200	Q7265783
+Rawang	Selangor, Malaysia	3.321	101.577	199	Q2072124
+Panvel	Maharashtra, India	18.989	73.11	195	Q297511	পানওয়েল|ପାନବେଲ|পানভেল|పాన్వెల్
+Grand Rapids	Michigan, United States	42.963	-85.668	195	Q184587
+Zlatoust	Chelyabinsk, Russia	55.172	59.655	191	Q140087	Zlatoutsk
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	Rāe Bareli
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	ܒܝܬ ܙܠܝ̈ܢ
+Bahraigh	Uttar Pradesh, India	27.574	81.595	182	Q638621	பாஹ்ரைச்
+Chandannagar	West Bengal, India	22.862	88.368	181	Q695591	চন্দননগর|சந்தன்நகர்|ചന്ദൻനഗർ|ચન્દનનગર
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879
+Rancho Cucamonga	California, United States	34.106	-117.593	175	Q495365
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	Rathankot|পাঠানকোট
+Ramat Gan	Tel Aviv, Israel	32.082	34.811	172	Q192807
+Raiganj	West Bengal, India	25.613	88.124	170	Q2304045	Rayganj
+Bushehr	Iran	28.969	50.837	165	Q158928	Ram Ardashir
+Bhadravathi	Karnataka, India	13.848	75.705	164	Q2284099	பாத்திரவாதி
+Rajnandgaon	Chhattisgarh, India	21.097	81.029	163	Q1949009	Raj Nandga|Rāj Nāndgaon
+Ar Ramtha	Irbid, Jordan	32.559	36.008	156	Q31594	Ramtha
+Thanesar	Haryana, India	29.973	76.832	155	Q2088448	تھانیسر
+Balurghat	West Bengal, India	25.221	88.777	153	Q633291	பாலூர்காட்
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	பாய்சாபாட்
+Banda	Uttar Pradesh, India	25.478	80.335	152	Q2575623	பாண்டா
+Regensburg	Bavaria, Germany	49.015	12.102	151	Q2978	Ratisbon
+Raigarh	Chhattisgarh, India	21.898	83.397	150	Q1922254
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	பாராக்போர்
+Rafsanjan	Kerman, Iran	30.407	55.994	148	Q575804	Rafsinjān
+Cam Ranh	Khanh Hoa, Vietnam	11.921	109.159	147	Q136680042
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Rácváros
+Giá Rai	Ca Mau, Vietnam	9.234	105.458	145	Q137599955
+Balasore	Odisha, India	21.493	86.933	144	Q641098	பாலேஸ்வர்
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440	பாசிர் ரிஸ்
+Basirhat City	West Bengal, India	22.661	88.855	143	Q712515	பாசீர்ஹாட்
+Palanpur	Gujarat, India	24.171	72.438	142	Q949907	পালানপুর|પાલનપુર|पालनपुर|ಪಾಲನ್ಪುರ್|पालनपूर|ପାଲନପୁର|ਪਾਲਨਪੁਰ|பாலன்பூர்|పాలన్పూర్
+Payakumbuh	West Sumatra, Indonesia	-0.216	100.633	140	Q7261	Rayakumbuh
+Rangkasbitung	Banten, Indonesia	-6.359	106.249	137	Q3261115	Rangkas Betung|Rangkasibitoeng|Rangkasbitoeng
+Rabak	White Nile, Sudan	13.181	32.74	135	Q1004008	Rabaq
+Bankura	West Bengal, India	23.232	87.072	134	Q1949030	பாங்குரா
+Patan	Gujarat, India	23.851	72.13	134	Q579702	પાટણ|পাটান|पाटण|ಪಾಟನ್|ପାଟଣ
+Randfontein	Gauteng, South Africa	-26.184	27.702	134	Q744437
+Ome	Tokyo, Japan	35.784	139.243	134	Q237683	青梅市|青梅
+Palakkad	Kerala, India	10.773	76.654	133	Q1006240	പാലക്കാട്|पालक्काड़|পালঘাট|பாலக்காடு|పాలక్కాడ్|पालक्काड|ಪಾಲಕ್ಕಾಡ್
+Palwal	Haryana, India	28.145	77.325	132	Q2086217	পালওয়াল|ಪಾಲ್ವಾಲ್
+Raniganj	West Bengal, India	23.616	87.131	131	Q2287252
+Rajapalayam	Tamil Nadu, India	9.453	77.553	130	Q2237707	Rājapālaiyam
+Cedar Rapids	Iowa, United States	42.008	-91.644	130	Q486439
+Ramenki	Moscow, Russia	55.7	37.5	130	Q2359096	Ramenka
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036
+Rafah	Gaza Strip, Palestinian Territory	31.297	34.244	126	Q172343	Rafaa|Rafīah|Raphia|Rafa
+Ise	Mie, Japan	34.483	136.7	124	Q328067	伊勢市|伊勢
+Relizane	Algeria	35.737	0.556	123	Q402738	غليزان
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179
+Bhadrak	Odisha, India	21.054	86.516	121	Q759556	பாட்ரக்
+Barshi	Maharashtra, India	18.235	75.693	119	Q708645	பார்ஷி
+San Rafael	Mendoza, Argentina	-34.615	-68.332	118	Q23044
+Arvada	Colorado, United States	39.803	-105.087	115	Q590849	Ralston Station|Ralston Point
+Balkh	Afghanistan	36.756	66.897	115	Q182159	Bkahdi
+Ranyah	Sulaymaniyah, Iraq	36.255	44.882	114	Q1656131	Raniyeh|Rānya|Raniya|Rānīyah|Ṟaniye
+Chanduasi	Uttar Pradesh, India	28.452	78.783	113	Q858672	चन्दौसी|சந்தௌசி
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	பாகல்கோட்
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	பாங்கன்
+Jianchang	Jiangxi, China	27.558	116.64	109	Q521512	建昌|建昌镇
+As Salţ	Balqa, Jordan	32.039	35.727	108	Q867586	Rāmoth Gil‘ād
+Rayong	Thailand	12.681	101.258	107	Q1015123	Rayohng|Rayaung
+Ranebennur	Karnataka, India	14.622	75.63	106	Q2737504	Rānībennur|Raneebennur
+Rangamati	Chittagong, Bangladesh	22.643	92.192	106	Q1248027
+Isehara	Kanagawa, Japan	35.399	139.31	103	Q734520	伊勢原
+Rantauprapat	North Sumatra, Indonesia	2.1	99.833	103	Q4899310
+Kot Radha Kishan	Punjab, Pakistan	31.171	74.101	102	Q3321421
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	Rawrenock
+Raja Jang	Punjab, Pakistan	31.221	74.255	100	Q7285457
+Pandharpur	Maharashtra, India	17.679	75.331	99	Q1779418	পাধরপুর|ପାଣ୍ଢାରପୁର
+Barmer	Rajasthan, India	25.746	71.392	96	Q808365	பார்மர்
+Ramenskoye	Moscow Oblast, Russia	55.563	38.242	96	Q163643	Ramenskoe
+Paramagudi	Tamil Nadu, India	9.546	78.591	96	Q2719694	ପାରାମାକୁଦି
+Closepet	Karnataka, India	12.722	77.281	95	Q13371953	Rāmanagaram|Ramanagara
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Ramoth
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959	ପାରଲି|পার্লি
+Rahlstedt	Hamburg, Germany	53.602	10.157	93	Q1820
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	Rat Buri|Rajburi
+Pamekasan	East Java, Indonesia	-7.157	113.475	92	Q11112	Ramekasan
+Rajpura	Punjab, India	30.479	76.593	92	Q2546585
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Түркменбашы
+Rayachoti	Andhra Pradesh, India	14.057	78.751	91	Q2349951
+Ramgarh Cantonment	Jharkhand, India	23.63	85.522	89	Q1026876
+Rafaela	Santa Fe, Argentina	-31.253	-61.491	89	Q259498
+Redditch	England, United Kingdom	52.306	-1.946	88	Q865716	Radditch
+Gubkin	Belgorod Oblast, Russia	51.284	37.535	87	Q134679	Rabochiy Poselok Imeni Gubkina
+Paradip	Odisha, India	20.316	86.609	86	Q2726083	পারাদ্বীপ|पारादीप|ପାରାଦୀପ|பாராதீப்|పారాదీప్
+Balaghat	Madhya Pradesh, India	21.816	80.188	84	Q640943	பாலாகாட்
+Raanana	Central, Israel	32.184	34.874	83	Q309164	Ra‘ananna
+Kraljevo	Central Serbia, Serbia	43.726	20.689	83	Q206317	Rankovićevo
+Ratodero	Sindh, Pakistan	27.802	68.289	82	Q3246396	Rato
+Ar Rass	Al-Qassim Region, Saudi Arabia	25.869	43.497	82	Q1878991	Rass
+Palakollu	Andhra Pradesh, India	16.517	81.73	81	Q1945121	പാലക്കോല്ലു|পালাকল্লু|ಪಾಲಕೊಲ್ಲು|पालाकोल्लू|ପାଲାକୋଲେ|பாலகொல்லு|పాలకొల్లు
+Sylmar	California, United States	34.308	-118.449	80	Q3506894	Rancho Cascades
+Rosh Ha‘Ayin	Central, Israel	32.095	34.954	79	Q168202	Ras al-‘Ayn
+Kaambooni	Lower Juba, Somalia	-1.638	41.587	79	Q1719488	Raas-Kaambooni|Raas Jumbo
+Budapest XVII. kerület	Budapest, Hungary	47.48	19.254	78	Q851045	Rákosmente
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Ղարաքլիս
+Rahat	Southern, Israel	31.395	34.757	78	Q167617
+Racine	Wisconsin, United States	42.726	-87.783	78	Q40340
+Balrampur	Uttar Pradesh, India	27.429	82.185	77	Q612328	பால்ராம்பூர்
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	பாரமுல்லா
+Zhlobin	Homyel’ Voblasc’, Belarus	52.893	30.024	76	Q837765	Zlobin
+Ramla	Central, Israel	31.926	34.864	76	Q221447	Ramle
+Ratnagiri	Maharashtra, India	16.992	73.31	76	Q1922257
+Palvancha	Telangana, India	17.602	80.705	75	Q772160	પાલવંચા|पालवंचा|ପାଲୱାଞ୍ଚା|పాల్వంచ
+Ramhormoz	Khuzestan, Iran	31.28	49.604	74	Q888697	Rām Hormuz|Rāmuz
+Rabkavi	Karnataka, India	16.476	75.111	74	Q2475119
+Rapid City	South Dakota, United States	44.081	-103.231	74	Q213325	Rapid
+Pattukkottai	Tamil Nadu, India	10.424	79.319	73	Q2716570	ପାତ୍ତୁକୋଟ୍ଟାଇ|পাতু্ককোট্টাই
+Zlín	Czechia	49.226	17.671	73	Q171018
+Rabigh	Mecca Region, Saudi Arabia	22.799	39.035	73	Q27274	Rabegh
+Palghar	Maharashtra, India	19.697	72.765	72	Q2724596	પાલઘર|पालघर|ಪಾಲ್ ಘರ್|ପାଲଗଡ଼|ਪਾਲਘਰ|పాల్ఘర్
+Radès	Ben Arous Governorate, Tunisia	36.769	10.275	72	Q27062	Rādis
+Payyanur	Kerala, India	12.094	75.202	72	Q539909	পাইয়ানূর
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	चन्नपटण|ചന്നപട്ടണം|ಚನ್ನಪಟ್ಟಣ
+Faridpur	Uttar Pradesh, India	28.21	79.541	72	Q741724	பாரிட்ப்பூர்
+Rayagada	Odisha, India	19.171	83.414	71	Q2352184
+Ratangarh	Rajasthan, India	28.081	74.619	71	Q3930456
+Rancho Cordova	California, United States	38.589	-121.303	71	Q986928
+Panjim	Goa, India	15.496	73.826	71	Q214681	পানাজি|பானஜி|ପାଣାଜୀ
+Ranaghat	West Bengal, India	23.176	88.567	71	Q2036954
+Bapatla	Andhra Pradesh, India	15.904	80.467	71	Q633274	பாபட்லா
+Fatehabad	Haryana, India	29.515	75.456	71	Q1320989	பாட்டெஹாபாத்
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838	பாத்வெல்
+Palani	Tamil Nadu, India	10.45	77.521	70	Q298706	পালানি|ପାଲାନି|পালনি|પાલાની
+Rabwah	Punjab, Pakistan	31.755	72.914	70	Q1069835
+Rajbiraj	Madhesh, Nepal	26.54	86.748	70	Q2463109
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521	பாசவகல்யாண்
+Chaibasa	Jharkhand, India	22.55	85.802	70	Q532883	ચૈબાસા|चैबासा
+Odate	Akita, Japan	40.272	140.558	69	Q329996	おおだて
+Bhawanipatna	Odisha, India	19.907	83.167	69	Q759348	பாவாணிபட்னா
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370	பாஸ்மாத்
+Nabha	Punjab, India	30.376	76.153	68	Q1023691	பஞ்சிம்
+Rajsamand	Rajasthan, India	25.071	73.88	68	Q2440875
+Bakıxanov	Baki, Azerbaijan	40.419	49.967	67	Q3299602	Razın
+Ramos Arizpe	Coahuila, Mexico	25.539	-100.947	67	Q1013930
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379	Ramatayim
+Besbes	El Tarf, Algeria	36.702	7.847	66	Q1649634	Randon
+Palasa Kasibugga	Andhra Pradesh, India	18.773	84.41	66	Q2734083	ପାଲାସା-କାସିବୁଗା
+Ramanathapuram	Tamil Nadu, India	9.372	78.831	65	Q775255	Ramanthapuram|Ramnad
+Palitana	Gujarat, India	21.525	71.823	64	Q6730925	পালিতানা|પાલીતાણા|पालीताना|ಪಾಲಿಟಾನಾ|പാലിത്താന|ପାଲିତାଣା|பாலிதானா|పాలిటానా
+Tuapse	Krasnodar Krai, Russia	44.101	39.083	64	Q196702	ТӀуапсы
+Raghogarh-Vijaypur	Madhya Pradesh, India	24.443	77.198	64	Q583739	Rāghugarh|Rāghogarh
+Randers	Central Jutland, Denmark	56.461	10.036	63	Q27168
+Bari	Rajasthan, India	26.647	77.616	63~	Q707848	பாரி
+Ras Tanura	Eastern Province, Saudi Arabia	26.707	50.067	62	Q27222	Ra’s Tannūrah|Ras Tannura|Ra’s at Tannūrah|Ras at Tannura|Rahaima
+Nimbahera	Rajasthan, India	24.622	74.68	62	Q2441995	பாசில்கா
+Rayadurg	Andhra Pradesh, India	14.7	76.852	62	Q13008117	Rāyadrug
+Rath	Uttar Pradesh, India	25.595	79.567	62	Q3930467
+Yongning	Guangxi, China	22.761	108.484	62	Q7259786	蒲庙|蒲庙镇
+Barh	Bihar, India	25.483	85.709	61	Q709313	பார்
+Monterey Park	California, United States	34.063	-118.123	61	Q927213	Ramona Acres
+National City	California, United States	32.678	-117.099	61	Q430316	Rancho de la Nacion *
+Bardoli	Gujarat, India	21.123	73.112	61	Q712003	பார்டோலி
+Panruti	Tamil Nadu, India	11.777	79.553	60	Q2229494	ପାନରୁତି
+Rancho Penasquitos	California, United States	32.959	-117.115	60	Q7291165
+Pachora	Maharashtra, India	20.667	75.353	60	Q2719146	পাচোরা|पाचोरा
+Rajgarh	Churu, Rajasthan, India	28.642	75.386	59	Q3813160
+Panna	Madhya Pradesh, India	24.721	80.188	59	Q593695	ପାନ୍ନା|পান্না
+Thiruvarur	Tamil Nadu, India	10.773	79.637	59	Q1025399	تھرووارور
+Des Plaines	Illinois, United States	42.033	-87.883	59	Q386961	Rand
+Racibórz	Silesia, Poland	50.092	18.219	58	Q25302	Ratibor|Ratihor
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847	பாடப்பாரா
+Reyhanlı	Hatay, Turkey	36.268	36.567	57	Q945375	Rayḩānīyah
+Roslavl'	Smolensk Oblast, Russia	53.954	32.864	57	Q193328	Raslawl
+Laharpur	Uttar Pradesh, India	27.708	80.903	56	Q2236872	ଲହର୍ପୁର|लहरपुर
+Raxaul	Bihar, India	26.98	84.851	56	Q2087576	Rasaul
+Rîbniţa	Transnistria, Moldova	47.768	29.01	55	Q216363	Râbniţa
+Rajampet	Andhra Pradesh, India	14.195	79.159	54	Q11102384	Rāzampeta
+Palmaner	Andhra Pradesh, India	13.2	78.747	54	Q3429934	পালামনের|પાલમનેર|ਪਾਲਮਨੇਰ
+Parvathipuram	Andhra Pradesh, India	18.784	83.426	54	Q2483828	పార్వతీపురం|পার্বতীপুরাম|પાર્વતીપુરમ|पार्वतीपुरम|ପାର୍ବତୀପୁରମ|பார்வதிபுரம்|ಪಾರ್ವತೀಪುರಂ
+Rampur Hat	West Bengal, India	24.177	87.783	53	Q2120473	Rampurhat
+Phaltan	Maharashtra, India	17.991	74.432	53	Q2341367	பால்தான்
+Ar Rastan	Homs, Syria	34.927	36.732	53	Q1867822	Rastâne|Rastan
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	עכו
+Ramnagar	Uttarakhand, India	29.392	79.128	51	Q2669058
+Rajanpur	Punjab, Pakistan	29.104	70.33	51	Q2998238
+Oi	Saitama, Japan	35.851	139.52	51	Q3594022	おおい
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	Rāsīpur
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	பாபியா
+Al Khafji	Eastern Province, Saudi Arabia	28.439	48.491	50	Q31873774	Ra’s al Khafjī
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031	Ranghulu|Ranghulu Qu
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	Raoping
+Isesaki	Gunma, Japan	36.317	139.2	50	Q49354520	伊勢崎市|伊勢崎
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		Raion KhTZ
+Langfang	Hebei, China	39.521	116.715	50	Q28794536	廊坊市|廊坊
+Los Rastrojos	Lara, Venezuela	10.026	-69.242	50	Q31943619	Rastrojo|Rastrojos
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		Ramot Modi‘in
+Paralakhemundi	Odisha, India	18.776	84.095	50		पारलाखेमूंदी
+Rabkavi-Banhatti	Karnataka, India	16.47	75.12	50
+Ragusa	Sicily, Italy	36.926	14.724	50	Q49280739	Raguse
+Raha	Southeast Sulawesi, Indonesia	-4.838	122.721	50		Raba
+Raipur	Chittagong, Bangladesh	23.039	90.768	50	Q4389164	Raypur
+Rajgangpur	Odisha, India	22.2	84.583	50	Q2563345	Rajagangapur
+Rajin	Rason, North Korea	42.256	130.283	50	Q27247918	Rasin|Rashin
+Ramapuram	Tamil Nadu, India	13.032	80.182	50
+Ramganj	Chittagong, Bangladesh	23.101	90.85	50	Q4389649
+Ramiros	Luanda, Angola	-9.063	13.046	50
+Ramna Maidan	Dhaka Division, Bangladesh	23.733	90.4	50		Ramna
+Rampura Phul	Bathinda, Punjab, India	30.276	75.243	50	Q2545513
+Rangel	Luanda, Angola	-8.826	13.263	50
+Raniganj	Telangana, India	17.428	78.494	50
+Raposo Tavares	São Paulo, Brazil	-23.592	-46.786	50
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	Ra’s al Khaymah|Ras el-Kheima
+Rasapudipalem	Andhra Pradesh, India	17.733	83.316	50		Raspari Palao
+Rat Burana	Bangkok, Thailand	13.682	100.506	50		Ratburanah|Rasdorn Burana|Raiabuna
+Ratchathewi	Bangkok, Thailand	13.759	100.534	50
+Ratingen	North Rhine-Westphalia, Germany	51.297	6.849	50
+Raurkela Industrial Township	Odisha, India	22.2	84.862	50
+Ravenna	Emilia-Romagna, Italy	44.413	12.201	50	Q49280740	Ravenne
+Rawad	Ariana Governorate, Tunisia	36.895	10.186	50		Raoued
+Rawalakot	Azad Kashmir, Pakistan	33.858	73.76	50	Q49278111
+Rawson	San Juan, Argentina	-31.582	-68.542	50
+Rukban	Mafraq, Jordan	33.314	38.703	50		Rakban
+Râmnicu Vâlcea	Vâlcea County, Romania	45.1	24.367	50	Q16898625	Râmnicul Vâlcea
+Phalodi	Rajasthan, India	27.131	72.368	50	Q2718721	பாலோடி
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610	Razdan
+Rancho Santa Margarita	California, United States	33.641	-117.603	49	Q985344
+Ravensburg	Baden-Wurttemberg, Germany	47.782	9.611	49	Q32248231
+Ramnagar	Bihar, India	27.164	84.323	48	Q2228976
+Araci	Bahia, Brazil	-11.333	-38.967	48	Q22050454	Raso
+Ramat HaSharon	Tel Aviv, Israel	32.146	34.839	48	Q845866	Ramat Hash Sharon
+Rastatt	Baden-Wurttemberg, Germany	48.859	8.21	48	Q11076973
+Ratnapura	Sabaragamuwa Province, Sri Lanka	6.686	80.404	48	Q508753
+Raduzhny	Khanty-Mansia, Russia	62.096	77.475	48	Q184562
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393	পাদ্রুনা|ପାଦ୍ରାଉନା
+Padra	Gujarat, India	22.24	73.085	47	Q2247454	পাদ্র|પાદરા|पादरा|ಪಾಡ್ರ|ପାଦ୍ରା
+Ranavav	Gujarat, India	21.687	69.745	46	Q2570700	Rānāwāo
+Banka	Bihar, India	24.881	86.923	46	Q1609246	பாங்கா
+Rasskazovo	Tambov Oblast, Russia	52.664	41.889	46	Q193269
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	تھوبل
+Ranyah	'Asir Region, Saudi Arabia	21.25	42.848	46
+Pakur	Jharkhand, India	24.639	87.842	46	Q2575907	பாகூர்|পাকুর|પાકુર|पाकुड़|ಪಾಕೂರ್|पाकुर
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	பாறூக்நகர்
+Rampura Phul	Bathinda, Punjab, India	30.256	75.241	46	Q2545513
+Pandhurna	Madhya Pradesh, India	21.596	78.526	45	Q2445471	পান্ডুরর্ন|पांढुरना|पांढुर्णा|ପାନ୍ଧୁର୍ନା
+Pathardih	Jharkhand, India	23.666	86.432	45	Q2734924	পাথরডিহ
+Bangi	Selangor, Malaysia	2.9	101.783	45	Q1755453	பாங்கி
+Râs el Oued	Bordj Bou Arréridj, Algeria	35.944	5.031	45	Q655669	Rass el Oued|Raʾs al-Wādī
+Rameswaram	Tamil Nadu, India	9.289	79.313	45	Q1435144	Ramesvaram
+Ras Gharib	Red Sea, Egypt	28.358	33.078	45	Q1404020
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417	تھیروتانی
+Radomsko	Łódź Voivodeship, Poland	51.067	19.445	45	Q158796
+Ramnagar	Varanasi, Uttar Pradesh, India	25.269	83.03	44	Q1749044
+Rafaḩ	North Sinai, Egypt	31.282	34.239	44	Q2457100	Rafa|Rafīah|Rafaa|Raphia
+Raisen	Madhya Pradesh, India	23.33	77.781	44	Q2350113
+Ramallah	West Bank, Palestinian Territory	31.9	35.204	44	Q158119	Rahm Alla|Rām Allāh
+Ranchuelo	Villa Clara Province, Cuba	22.373	-80.15	44	Q23790094
+Ramachandrapuram	Andhra Pradesh, India	16.836	82.029	44	Q542856
+Freeport	New York, United States	40.658	-73.583	43~	Q1323073	Raynortown|Raynorville|Raynor's Neck|Raynor South
+Sainthia	West Bengal, India	23.948	87.68	43	Q740450	சைந்தியா
+Ranjangaon S	Maharashtra, India	19.844	75.215	43
+Rancho Palos Verdes	California, United States	33.744	-118.387	43	Q180226
+Thangadh	Gujarat, India	22.574	71.199	43	Q2231030	تھانگڑھ
+Naju	Jeollanam-do, South Korea	35.029	126.718	42	Q42083	Rashū
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	Rabudarin
+Palladam	Tamil Nadu, India	10.992	77.286	42	Q278755	পাল্লাদাম|ପାଲ୍ଲାଦମ
+Rajam	Andhra Pradesh, India	18.449	83.66	42	Q58871178	Rāzām
+Ramsgate	England, United Kingdom	51.336	1.418	42	Q736439
+Rajgir	Bihar, India	25.028	85.421	42	Q863683	Rajgriha|Rājagriha
+Istalif	Kabul, Afghanistan	34.833	69.078	41	Q1674831	تخت استالف
+Ramganj Mandi	Rajasthan, India	24.646	75.943	41	Q2718708
+Rahimah	Eastern Province, Saudi Arabia	26.708	50.062	41	Q32157126	Rahaima
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285	பார்தானா
+Patti	Punjab, India	31.281	74.858	41	Q942642	பாட்டி|পাত্তি|ପାତ୍ତି
+Bhadra	Rajasthan, India	29.103	75.171	41	Q777668	பாட்ரா
+Rantepao	South Sulawesi, Indonesia	-2.97	119.898	40	Q26729914
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	चन्नरायपट्टणा|ಚನ್ನರಾಯಪಟ್ಟಣ
+Bhalki	Karnataka, India	18.043	77.206	40	Q760166	பால்கி
+Ravar	Kerman, Iran	31.266	56.805	40	Q2628801
+Ndop	North-West, Cameroon	5.988	10.439	40	Q2450615	Ramunka
+Raub	Pahang, Malaysia	3.79	101.857	40	Q2352205
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722	பான்சி
+Rajapolah	West Java, Indonesia	-7.221	108.19	40	Q24847750	Radjapolah|Radjapoloh
+Meridian	Mississippi, United States	32.364	-88.704	40	Q118152	Ragsdale City
+Radhanpur	Gujarat, India	23.832	71.605	40	Q2068178
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550	பாச்சாவு
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405	பாலாசினோர்
+Paravur	Kerala, India	8.795	76.668	39	Q1939468	পারাভুর
+São Raimundo Nonato	Piauí, Brazil	-9.015	-42.699	39	Q22014020	Raimundo Nonato
+Rauma	Satakunta, Finland	61.127	21.511	39	Q97204897	Raumo
+Rangat	Andaman and Nicobar, India	12.506	92.915	39	Q4389855
+Rahuri	Maharashtra, India	19.391	74.65	39	Q2544979
+Râmnicu Sărat	Buzău County, Romania	45.383	27.05	39	Q16898160
+Rajula	Gujarat, India	21.039	71.443	38	Q2734999
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Ras Umm Sidd|Ras Muhammad
+Padang Rengas	Perak, Malaysia	4.767	100.85	38	Q7123233	பாடாங் ரெங்காஸ்
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Raithu
+Pathanamthitta	Kerala, India	9.267	76.783	38	Q1025266	ପାଥାନାମଥିତ୍ତା
+Rajakilpakkam	Tamil Nadu, India	12.919	80.17	38	Q7285664
+Rawatbhata	Rajasthan, India	24.93	75.592	38	Q2554975	Rawatbhaia|Rawat Bhatta
+Parola	Maharashtra, India	20.881	75.119	38	Q2764242	पारोला|পারোলে|પારોલા|પારોળા|पारोळा
+Pathri	Maharashtra, India	19.259	76.434	38	Q2719439	পাথারি|પાથરી|पाथरी|ಪಾಥ್ರಿ|ପାଥରି|పాత్రి
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	சந்துரு
+Ratia	Haryana, India	29.69	75.577	37	Q2557870
+Kamizawa	Shizuoka, Japan	35.102	138.954	37		上沢
+Pattamundai	Odisha, India	20.578	86.561	37	Q2563308	পাত্তামুন্দাই
+Ar Rahad	North Kordofan, Sudan	12.717	30.65	37	Q657012	Rahad
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	பாட்நகர்
+Ramon	Cagayan Valley, Philippines	16.784	121.535	36	Q50152
+Ravu	Madhya Pradesh, India	22.637	75.815	36		Rau
+Ramsar	Mazandaran, Iran	36.918	50.648	36	Q951051	Rānsar
+Ramanattukara	Kerala, India	11.178	75.869	36
+Partur	Maharashtra, India	19.599	76.215	36	Q2719414	পারতুর|પાર્તુર|ಪಾರ್ಥುರ್|ପାରତୁର|பார்டுர்|పార్తూర్
+Lahar	Madhya Pradesh, India	26.194	78.941	36	Q2446370	लहर|লহর|ಲಹಾರ್|ଲହର୍|லஹர்|లహర్
+Ramu	Mandera County, Kenya	3.931	41.223	36
+Barpeta Road	Assam, India	26.503	90.969	36	Q712460	பார்பேட்டா ரோடு
+Babina	Uttar Pradesh, India	25.239	78.47	36	Q585789	பாபினா
+Rafiganj	Bihar, India	24.818	84.634	36	Q2560697
+Rajpipla	Gujarat, India	21.867	73.5	35	Q1816866
+Rajasan	Dhaka Division, Bangladesh	23.845	90.274	35		Rajason
+Ozu	Kumamoto, Japan	32.88	130.872	35	Q1156406	おおづ
+Pappinisseri Grama Panchayat	Kerala, India	11.957	75.34	35	Q2475612	পাপ্পিনিসেরি|പാപ്പിനിശ്ശേരി ഗ്രാമ പഞ്ചായത്ത്|ପାପ୍ପିନିସେରି|பாப்பினிச்சேரி
+Rawatsar	Rajasthan, India	29.267	74.403	35	Q667224
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074
+Ramdurg	Karnataka, India	15.946	75.298	35		Rāmdrug
+Rapperswil	Saint Gallen, Switzerland	47.226	8.822	35	Q688539	Rappi
+Oizumi-gakuencho	Tokyo, Japan	35.765	139.589	35		おおいずみがくえんちょう
+Trëkhgornyy	Chelyabinsk, Russia	54.817	58.448	34	Q196686	Zlatoust’-26
+’Aïn Merane	Chlef, Algeria	36.163	0.97	34	Q374598	Rabelais
+Ranipur	Sindh, Pakistan	27.287	68.506	34	Q7293069	Raripur
+Razzakov	Batken, Kyrgyzstan	39.839	69.528	34	Q1647776
+Râs el Aïoun	Batna, Algeria	35.674	5.645	34	Q982735	Rass el Aïoun|Ras el Ayoun
+Ranam	North Hamgyong, North Korea	41.714	129.684	34	Q27247939
+Panadura	Western Province, Sri Lanka	6.713	79.903	34	Q7129771	பாணந்துறை
+Rajakhera	Rajasthan, India	26.898	78.171	34	Q2718772
+Thana Bhawan	Uttar Pradesh, India	29.586	77.418	33	Q2231193	تھانہ بھون
+Ramotswa	South-East, Botswana	-24.872	25.87	33	Q170714	Ramoutsa
+Basavan Bagewadi	Karnataka, India	16.573	75.973	33	Q712019	பாசவன் பஜேவாடி
+Chanderi	Madhya Pradesh, India	24.713	78.138	33	Q860192	चन्देरी|சந்தேரி
+Ramgarh	Sikar, Rajasthan, India	28.171	74.98	33
+Radebeul	Saxony, Germany	51.107	13.66	33	Q32244302
+Gdyel	Oran, Algeria	35.781	-0.426	33		قديل
+Randallstown	Maryland, United States	39.367	-76.795	32	Q755604
+Rayleigh	England, United Kingdom	51.586	0.605	32	Q2117331
+Tiruchchendur	Tamil Nadu, India	8.497	78.119	32	Q1792360	تھیروچندر
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448	تھورائیار
+Randolph	Massachusetts, United States	42.163	-71.041	32	Q54191
+Pavagada	Karnataka, India	14.1	77.28	32	Q2475098	পাবাগাড়া|પાવાગડા|पावगडा|ಪಾವಗಡ|ପାବାଗାଦା|பாவகடா|పావగడ
+Rasra	Uttar Pradesh, India	25.858	83.855	32	Q2718120
+Radolfzell	Baden-Wurttemberg, Germany	47.742	8.971	32	Q32244519
+Sidi Bin Zinah	An Nuqat al Khams, Libya	32.887	11.987	32		Raqdālīn
+Raiwind	Punjab, Pakistan	31.249	74.215	32	Q4688896
+Rass el Djebel	Bizerte Governorate, Tunisia	37.216	10.125	32		Ras Djebel|Ras el Jebel|Ras el Djebel|Ra’s al Jabal
+Rahatgarh	Madhya Pradesh, India	23.79	78.395	32	Q632752
+Rahachow	Homyel’ Voblasc’, Belarus	53.093	30.049	31	Q955468
+Ceylanpınar	Şanlıurfa, Turkey	36.847	40.05	31	Q917838	Raselain|Rass-el-Aïn
+Ramapuram	Chittoor, Andhra Pradesh, India	13.101	79.184	31	Q15700404
+Badami	Karnataka, India	15.915	75.677	31	Q590751	பாதமி
+Pasan	Chhattisgarh, India	22.844	82.198	31	Q2720089	পাসান
+Pamban	Tamil Nadu, India	9.279	79.211	31	Q7129068	पाम्बन|பாம்பன்|പമ്പൻ
+Radnor	Pennsylvania, United States	40.046	-75.36	31	Q7281474
+Raposa	Maranhão, Brazil	-2.423	-44.103	31
+Tharamangalam	Tamil Nadu, India	11.694	77.97	30	Q2716067	تھرمنگلم
+Narimasu	Tokyo, Japan	35.784	139.632	30		ナリマス
+Rajauli	Bihar, India	24.645	85.5	30	Q12448673
+Rais Hamidou	Algiers, Algeria	36.817	3.013	30
+Ramallo	Buenos Aires, Argentina	-33.485	-60.006	30	Q2297669
+Radcliffe	England, United Kingdom	53.562	-2.325	30	Q968937
+Ramgarh	Sikar, Rajasthan, India	27.251	75.179	30	Q2119813
+Rajgarh	Madhya Pradesh, India	24.008	76.733	30	Q2468221
+Rajura	Maharashtra, India	19.779	79.365	30	Q2570708
+East Palo Alto	California, United States	37.469	-122.141	30	Q988697	Ravenswood
+Raisinghnagar	Rajasthan, India	29.536	73.449	30	Q2551329
+Rahway	New Jersey, United States	40.608	-74.278	30	Q1003082	Raway|Rahwack
+Rajaori	Jammu and Kashmir, India	33.375	74.309	29	Q1949395	Rājauri
+Raytown	Missouri, United States	39.009	-94.464	29	Q959906
+Palakonda	Andhra Pradesh, India	18.604	83.756	29	Q3415029	పాలకొండ|পালাকোন্ডা|પાલાકોન્ડા|पालकोंडा|ಪಾಲಕೊಂಡ|പാലകോണ്ട|ਪਾਲਕੋਂਡਾ
+Razgrad	Bulgaria	43.533	26.518	29	Q189650	Rasgrad
+Raikot	Punjab, India	30.65	75.6	29	Q2442782
+Rancharia	São Paulo, Brazil	-22.229	-50.893	29	Q22064510
+Sanqu	Chongqing, China	29.642	105.622	29	Q10867135	汪家坝
+Randudongkal	Central Java, Indonesia	-7.098	109.324	29	Q24847783	Randoedonggal|Randoedongkal|Randudongkol
+Zlatopil	Kharkiv, Ukraine	49.376	36.218	29	Q889579
+Pardi	Gujarat, India	20.509	72.946	28	Q1925363	પારડી|पारडी|ପାର୍ଦି|பார்டி
+Rapar	Gujarat, India	23.573	70.647	28	Q2724400
+Ramanayyapeta	Andhra Pradesh, India	16.945	82.239	28	Q2229781
+Buri Ram	Buriram, Thailand	14.994	103.104	28	Q1026460	บุรีรัมย์
+Pandua	West Bengal, India	23.075	88.286	28	Q2227534	পাণ্ডুয়া|पांडुआ|ପାନ୍ଦୁଆ|ਪਾਂਡੁਆ. ਹੁਗਲੀ|పాండువా
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156	পঞ্চ
+Patran	Punjab, India	29.958	76.049	28	Q2546535	পাত্তারান|पातड़ाँ|ପାତ୍ତରାଣ|ਪਾਤੜਾਂ
+Tharad	Gujarat, India	24.396	71.626	28	Q2557742	تھراد
+Panagar	Madhya Pradesh, India	23.285	79.995	28	Q2548319	পানাগর|ପାନଗଡ଼
+Rangia	Assam, India	26.449	91.614	28	Q2475022	Rangiya|Rangā Nadī
+Raipur	Uttarakhand, India	30.311	78.09	28	Q3929684
+Awara	Fukui, Japan	36.223	136.192	28	Q538623	あわら市|あわら
+Kętrzyn	Warmia-Masuria, Poland	54.077	21.375	27	Q319397	Rastembork
+Rajaldesar	Rajasthan, India	28.028	74.474	27	Q931170
+Pathardi	Maharashtra, India	19.173	75.174	27	Q368499	পাথারদি|पाथर्डी|ପାଥାର୍ଡ଼ି|ਪਾਥਰਡੀ|பாதர்டி
+Rathenow	Brandenburg, Germany	52.607	12.337	27	Q32247316
+Raver	Maharashtra, India	21.248	76.035	27	Q2362462
+Payakaraopeta	Andhra Pradesh, India	17.368	82.568	27		పాయకారావుపేట
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	Rayḩānah
+Rapallo	Liguria, Italy	44.35	9.228	27	Q30029277
+Raseborg	Uusimaa, Finland	59.977	23.44	27	Q633371	Raasepori
+Rajgarh	Alwar, Rajasthan, India	27.237	76.622	27	Q3813222
+La Joya	Baja California, Mexico	32.444	-117.004	27		Rancho La Gloria
+Rambouillet	Île-de-France, France	48.644	1.83	27	Q191119
+Baloda Bazar	Chhattisgarh, India	21.657	82.161	27	Q625680	பாலோட பஜார்
+Ron Phibun	Nakhon Si Thammarat, Thailand	8.179	99.854	27	Q13025268	Raun Phibun
+Akyurt	Ankara, Turkey	40.135	33.086	27	Q557607	Ravli
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295	ପାଉରି|பாரி
+Rawson	Chubut, Argentina	-43.3	-65.106	26	Q44208
+Rampur Maniharan	Uttar Pradesh, India	29.806	77.453	26	Q2543456
+Iradan	Batken, Kyrgyzstan	40.267	72.1	26	Q15228786	Radinan
+Raisio	Southwest Finland, Finland	60.486	22.169	26	Q31845197
+Ramsey	Minnesota, United States	45.261	-93.45	26~	Q1992875
+Randolph	New Jersey, United States	40.848	-74.581	26	Q1073908
+Raojan	Chittagong, Bangladesh	22.535	91.919	26	Q4390000	Raozan|Raajān|Rauzan
+Pasighat	Arunachal Pradesh, India	28.066	95.327	26	Q1936930	பாசிகாட்|পাছিঘাট|পাসিঘাট|પાસીઘાટ|पासीघाट|ಪಾಸಿಘಾಟ್|ପାସିଘାଟ|ਪਾਸੀਘਾਟ|పాసిఘాట్
+Parangipettai	Tamil Nadu, India	11.491	79.761	26	Q2542786	पारंगीपेट्टई|ପାରାଙ୍ଗିପେତ୍ତାଇ
+Babra	Gujarat, India	21.846	71.305	25	Q8239185	பாப்ரா
+Bhander	Madhya Pradesh, India	25.736	78.746	25	Q759166	பாந்தர்
+Paonta Sahib	Himachal Pradesh, India	30.437	77.625	25	Q2734471	পাওন্তা সাহিব|पाओन्ता साहिब|ପାଓନ୍ତା ସାହିବ|ਪਾਉਂਟਾ ਸਾਹਿਬ
+Rajgurunagar	Maharashtra, India	18.867	73.9	25	Q2719101
+Rania	Haryana, India	29.525	74.837	25	Q2232515	Raniya
+Raqo	Somali, Ethiopia	6.419	45.853	25		Rako|Raqqo
+Rampachodavaram	Andhra Pradesh, India	17.441	81.776	25	Q58658337
+Chandauli	Uttar Pradesh, India	25.258	83.268	25	Q2733368	चन्दौली|চন্ডাউলি|ચન્દૌલી
+Ramshir	Khuzestan, Iran	30.893	49.408	25	Q862341	Ram Shahr
+Padam	Ladakh, India	33.467	76.885	25	Q1297208	পাদুম
+Radovis	Radovish, North Macedonia	41.638	22.465	25	Q991318
+Ar Ram wa Dahiyat al Barid	West Bank, Palestinian Territory	31.849	35.234	25	Q31886636	Rām
+Rahad al Bardi	Southern Darfur, Sudan	11.3	23.883	25	Q42341572	Rahad el Berdi
+Pakala	Andhra Pradesh, India	13.449	79.115	25	Q3430034	పాకాల|પાકલા|பாகாலா
+Ratanpur	Chhattisgarh, India	22.287	82.168	25	Q720204
+Biny Selo	Baki, Azerbaijan	40.451	50.087	25	Q2339034	Բինե
+Oyanomachi-noboritate	Kumamoto, Japan	32.596	130.434	25		おおやのまちのぼりたて
+Ranong	Ranong province, Thailand	9.966	98.635	25	Q1012440	Ranaong|Ranawng|Ranaung|Ranohng
+Tiruppuvanam	Tamil Nadu, India	9.826	78.258	25	Q3535783	تھیروپوانم، سیواگنگا
+Ravansar	Kermanshah Province, Iran	34.715	46.653	25	Q889039	Rawānsīr
+Thiruthuraipoondi	Tamil Nadu, India	10.528	79.633	24	Q2716554	تھیروتھورایپونڈی
+Birkirkara	Malta	35.897	14.461	24	Q31503499	B’Kara
+Rajakheri	Madhya Pradesh, India	23.859	78.785	24
+Tak	Thailand	16.87	99.129	24	Q118901	Raheng|Rahaeng|Rahaong
+Radevormwald	North Rhine-Westphalia, Germany	51.202	7.36	24	Q32244428
+Radauti	Suceava, Romania	47.85	25.917	24	Q16898547	Radóc
+Raychikhinsk	Amur Oblast, Russia	49.796	129.403	24	Q184617	Raychikhihsk
+Raahe	North Ostrobothnia, Finland	64.683	24.483	24	Q17984057	Rakhe
+Balik Pulau	Penang, Malaysia	5.349	100.239	24	Q4850899	பாலிக் புலாவ்
+Panchla	West Bengal, India	22.537	88.138	24	Q2733443	পাঁচলা|पाँचला|ପାଞ୍ଚାଳ|ਪਾਂਚਲਾ
+Pawni	Maharashtra, India	20.792	79.636	23	Q2719440	পাওনি|ಪಾವನಿ|ପାଉନି|பாணி|పావని
+Raul Soares	Minas Gerais, Brazil	-20.102	-42.453	23
+Ramtek	Maharashtra, India	21.396	79.327	23	Q2545077
+Turabah	Mecca Region, Saudi Arabia	21.214	41.633	23	Q7856500	Ramadan
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	تھرنگامبدی
+Masis	Ararat, Armenia	40.066	44.437	23	Q2001643	Razdan
+Rawtenstall	England, United Kingdom	53.701	-2.284	23	Q2201943
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	Rāwandūz|Rawandoz|Rawāndiz|Rawndoz|Rawanduze
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927	சைத்ப்பூர்
+Raghunathpur	West Bengal, India	23.539	86.674	23	Q3929423
+Zolochiv	Lviv, Ukraine	49.807	24.904	23	Q623594	Zlochuv|Złoczów|Zlochev
+Nizhnyaya Tura	Sverdlovsk Oblast, Russia	58.624	59.852	23	Q173015	Түбән Түре
+Raman	Punjab, India	29.95	74.979	23
+Rajmahal	Jharkhand, India	25.053	87.83	23	Q2355927
+Okuchi-shinohara	Kagoshima, Japan	32.068	130.624	22	Q49371929	おおくちしのはら
+Radcliff	Kentucky, United States	37.84	-85.949	22	Q1003654	Rad Cliffe
+Ratu	Jharkhand, India	23.42	85.215	22
+Ras el Ma	Fes-Meknes, Morocco	33.974	-5.096	22		Rasse-Ma
+Rahata	Maharashtra, India	19.717	74.481	22	Q7283322	Rahta Pimplas
+Pali	Madhya Pradesh, India	23.365	81.044	22	Q3786790	পালি|ପାଲି
+Orahovac	Gjakova, Kosovo	42.399	20.655	22	Q733155	Rahovec|Rahavec|Rahoveci
+Fatehabad	Uttar Pradesh, India	27.026	78.303	22	Q1527171	பாடேஹாபாத்
+Oizumimachi	Tokyo, Japan	35.765	139.602	22		おおいずみまち
+Chandrakona	West Bengal, India	22.733	87.517	22	Q859119	চন্দ্রকোণা|चन्द्रकोणा
+Patur	Maharashtra, India	20.461	76.937	22	Q2544958	পাতুর|પાટુર|पातूर|ಪಾತೂರ್|ପାତୁର|பாடூர்|పాతూర్
+Balachaur	Punjab, India	31.061	76.302	22	Q632824	பாலாசயூர்
+Rawicz	Greater Poland, Poland	51.609	16.859	21	Q52898	Ravich|Rawitsch
+Padmanabhapuram	Tamil Nadu, India	8.245	77.326	21	Q1815867	ପାଦ୍ମନାଭପୁରମ
+Channagiri	Karnataka, India	14.024	75.926	21	Q885604	चन्नगिरि|ಚನ್ನಗಿರಿ|ચન્નાગિરિ|చన్నగిరి
+Rancho San Diego	California, United States	32.747	-116.935	21	Q1489677
+Patharia	Madhya Pradesh, India	23.899	79.194	21	Q2443517	পাথারিয়া
+Patnagarh	Odisha, India	20.708	83.133	21	Q2038554	ପାଟଣାଗଡ଼|পাটনাগড়|પાટણગઢ|पाटणागढ़|ಪಾಟ್ನಾಘರ್
+Bhanpura	Madhya Pradesh, India	24.513	75.747	21	Q674268	பான்புறா
+Palakkodu	Tamil Nadu, India	12.307	78.07	21	Q2718151	పాలక్కాడ్|പാലക്കോട്|পালককোদু|પાલકકોડુ|पालक्कोडु|ಪಾಲಕ್ಕಾಡು|பாலக்கோடு
+Rajpur	Madhya Pradesh, India	21.94	75.136	21	Q9298598
+Badnawar	Madhya Pradesh, India	23.022	75.233	21	Q584989	பாட்னவார்
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	लॉङ्गतलाई
+Kamiichi	Toyama, Japan	36.7	137.367	21	Q1204302	上市町
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Բիբլոս
+Shisui	Chiba, Japan	35.717	140.267	21	Q782157	酒々井
+Gevgelija	North Macedonia	41.143	22.501	21	Q157061	Ђевђелија
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	Raynah
+Sobinka	Vladimir Oblast, Russia	55.99	40.021	20	Q196359	Rabochiy Posëlok Sobinka
+Rama	South Caribbean Coast, Nicaragua	12.16	-84.22	20	Q21054015
+French Rocks	Karnataka, India	12.501	76.674	20	Q2449488	পাণ্ডবপুরা|પાંડવપુરા|पांडवपुरा|ಪಾಂಡವಪುರ|பாண்டவபுரா|పాండవపుర
+Raymore	Missouri, United States	38.802	-94.453	20	Q955130
+Ramona	California, United States	33.042	-116.868	20	Q1928388
+Raipur Domana	Jammu and Kashmir, India	32.798	74.783	20
+Ohara	Chiba, Japan	35.248	140.393	20	Q8081483	おおはら
+Rrashbull	Durrës County, Albania	41.323	19.51	20	Q13045161	Rashbulle
+Rayevskiy	Bashkortostan Republic, Russia	54.064	54.934	20	Q1018495	Raevka
+Rastede	Lower Saxony, Germany	53.245	8.197	20	Q32247191
+Raalte	Overijssel, The Netherlands	52.386	6.275	20	Q18012068
+Raya	Uttar Pradesh, India	27.556	77.79	20	Q1925374
+Bsharri	North Lebanon, Lebanon	34.251	36.011	20	Q181167	Բիշարի
+Takhatpur	Chhattisgarh, India	22.129	81.87	20	Q2734491	تخت پور
+Bali	Rajasthan, India	25.197	73.291	20~	Q632862	பாலி
+Ranikhet	Uttarakhand, India	29.641	79.432	20	Q1923840	Rāwikhet
+Ranot	Songkhla, Thailand	7.778	100.321	20	Q28599020	Rahnot|Ranod
+Raval	Gujarat, India	21.919	69.482	20
+Castelo do Piauí	Piauí, Brazil	-5.322	-41.553	20	Q22024144	Rancho dos Patos
+Rafael Jambeiro	Bahia, Brazil	-12.408	-39.501	20
+Rezvanshahr	Gilan Province, Iran	37.549	49.137	20	Q2630688	Razvand
+Rameswaram	Andhra Pradesh, India	14.74	78.543	19
+Raja Pur Khurd	Delhi, India	28.635	77.033	19
+Rangiora	Canterbury, New Zealand	-43.304	172.584	19	Q2034575
+Ranau	Sabah, Malaysia	5.954	116.664	19	Q1185989
+Papar	Sabah, Malaysia	5.733	115.933	19	Q1025365	'பாப்பார்
+Rijokri	Delhi, India	28.514	77.115	19		Rajokri
+Ranipur	Uttar Pradesh, India	25.25	79.062	19	Q2231200
+Chandurbazar	Maharashtra, India	21.239	77.747	19	Q888920	சந்தூர்பசார்
+Rakkiyapalaiyam	Tamil Nadu, India	11.106	76.943	19
+Rangapara	Assam, India	26.838	92.669	19	Q2732997
+Raybag	Karnataka, India	16.492	74.774	19	Q2340181
+Radeberg	Saxony, Germany	51.111	13.912	19	Q32244287
+Turinsk	Sverdlovsk Oblast, Russia	58.046	63.696	19	Q196711	Түре
+Rawmarsh	England, United Kingdom	53.461	-1.344	18	Q3930610
+Rampura	Madhya Pradesh, India	24.467	75.44	18	Q1925431
+Złotów	Greater Poland, Poland	53.363	17.041	18	Q249166
+Ramjibanpur	West Bengal, India	22.828	87.609	18	Q2016742
+Rancho Mirage	California, United States	33.74	-116.413	18	Q506446
+Rano	Kano State, Nigeria	11.557	8.581	18	Q49278098
+Rangiro	Western Province, Rwanda	-2.405	29.161	18
+Ranzan	Saitama, Japan	36.055	139.315	18
+Rozdilna	Odesa, Ukraine	46.855	30.071	18	Q737634	Razdel’naya
+Raduzhnyy	Vladimir Oblast, Russia	56.004	40.339	18	Q184537
+Ramachettipalaiyam	Tamil Nadu, India	10.958	76.92	18
+Aïn Beni Mathar	Oriental, Morocco	34.01	-2.032	18		Ras el Aïn des Beni Mathar
+Rawa Mazowiecka	Łódź Voivodeship, Poland	51.764	20.255	18	Q149059	Rawa
+Rahimatpur	Maharashtra, India	17.592	74.2	18	Q2573077	Rahunatpur
+Słubice	Lubusz, Poland	52.351	14.561	18	Q200709	Zliwice
+Papanasam	Tamil Nadu, India	10.927	79.271	18	Q2717803	பாபநாசம்|পাপনাসাম|पापनासम|ಪಾಪನಾಶಂ|పాపనాశనం
+Raipur	Rajasthan, India	26.043	74.024	18	Q7285039
+Ramada	Lisbon, Portugal	38.804	-9.188	18	Q49363374
+Banki	Odisha, India	20.379	85.53	18	Q2563333	பாங்கி
+Palera	Madhya Pradesh, India	25.02	79.228	17	Q2548639	পালেরা
+Radlin	Silesia, Poland	50.05	18.476	17	Q49288639
+Panoor	Kerala, India	11.759	75.578	17	Q2568336	পানূর|പാനൂർ നഗരസഭ
+Aoi	Tokyo, Japan	35.774	139.817	17	Q11661084	青井
+Ranst	Flanders, Belgium	51.19	4.565	17	Q21764475
+Radford	Virginia, United States	37.132	-80.576	17	Q586070
+Rathfarnham	Leinster, Ireland	53.301	-6.283	17	Q1317787	Ráth Fearnáin
+Takhatgarh	Rajasthan, India	25.322	73.005	17	Q2720802	تخت گڑھ
+Nilagiri	Odisha, India	21.462	86.768	17	Q2563320	Raj Nilgiri
+Balugaon	Odisha, India	20.178	85.113	17	Q632799	பாலுகான்
+Radzionków	Silesia, Poland	50.4	18.902	17	Q584055
+Rajgarh	Dhar, Madhya Pradesh, India	22.678	74.945	17	Q3813162
+Ramsbottom	England, United Kingdom	53.648	-2.317	17	Q2736093
+Beckley	West Virginia, United States	37.778	-81.188	17	Q813745	Raleigh Court House
+Ranpur	Gujarat, India	22.352	71.712	17	Q2770373
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Raionul Hîncești
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Rangek
+Bang Rakam	Phitsanulok, Thailand	16.758	100.117	17	Q28732633	Rakam
+Nanaku	Aomori, Japan	40.401	141.273	17		ナナク
+Bo Phloi	Kanchanaburi, Thailand	14.325	99.515	17	Q28735553	บ่อพลอย
+Goth Radhan	Sindh, Pakistan	27.198	67.953	17	Q33477390	Rādhan
+Bawal	Haryana, India	28.072	76.583	17	Q759164	பாவால்
+Makhan Nagar	Madhya Pradesh, India	22.703	77.935	17	Q765367	பாபை
+Pathalgaon	Chhattisgarh, India	22.557	83.464	17	Q2558945	পাতালগাঁও|પાથલગાંવ|ಪಾತಾಲ್ ಗಾವ್
+Rani Khera	Delhi, India	28.706	77.026	16
+Bhainsdehi	Madhya Pradesh, India	21.645	77.63	16	Q759139	பாய்ந்சதேஹீ
+Radviliskis	Siauliai, Lithuania	55.817	23.533	16	Q318686	Radvilishkis|Radviliškio|Radziwiliszki|Radvilai|Radvilišks
+Raposos	Minas Gerais, Brazil	-19.967	-43.804	16	Q22036968	Raposas
+Ransiki	West Papua, Indonesia	-1.508	134.171	16		Ranasiki
+Pandaria	Chhattisgarh, India	22.225	81.41	16	Q520157	পান্ডারিয়া
+Rahden	North Rhine-Westphalia, Germany	52.434	8.613	16	Q2127372
+Radzyń Podlaski	Lublin, Poland	51.783	22.617	16	Q983866	Radzyń
+Riverdale	Georgia, United States	33.573	-84.413	16	Q3260888	Rapes Crossing
+Chanasma	Gujarat, India	23.715	72.113	16	Q859113	చనస్మ
+Ratekau	Schleswig-Holstein, Germany	53.946	10.731	16	Q32247271
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953
+Thandla	Madhya Pradesh, India	23.01	74.577	16	Q530401	تھاندلا
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625	Rauza
+Bari Sadri	Rajasthan, India	24.413	74.473	16	Q712396	பாரி  ஸடரி
+Rakovník	Central Bohemia, Czechia	50.104	13.733	16	Q985465
+Rahon	Punjab, India	31.053	76.119	16	Q2545885	Rabon
+Rakhiv	Zakarpattia, Ukraine	48.055	24.203	16	Q146510
+Złotoryja	Lower Silesia, Poland	51.126	15.92	16	Q161899	Złota Góra
+Parvatsar	Rajasthan, India	26.886	74.766	15	Q2718760	பார்பட்சர்
+Ramachandrapuran	Telangana, India	17.513	78.289	15		Ramachandrapuram BHEL Township
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708
+Râșnov	Brașov County, Romania	45.583	25.45	15	Q16898146
+Radomyshl	Zhytomyr Oblast, Ukraine	50.496	29.23	15	Q149163	Radomishl|Radomyśl
+Charam	Kohgiluyeh and Boyer-Ahmad, Iran	30.756	50.745	15	Q888941	تَل گَرد|تَل گِرد|تَل گِرد چُرام
+Villa Hidalgo	Jalisco, Mexico	21.676	-102.588	15	Q20249350	Raso de Sotos
+Rabinal	Baja Verapaz, Guatemala	15.085	-90.493	15	Q25178217
+Ramsey	New Jersey, United States	41.057	-74.141	15~	Q636122
+Kenora	Ontario, Canada	49.767	-94.49	15	Q993714	Rat Portage
+Ramos	Central Luzon, Philippines	15.665	120.641	15	Q56465
+Thottiyam	Tamil Nadu, India	10.99	78.334	15	Q2229634	تھوٹیئم
+Panchgani	Maharashtra, India	17.924	73.801	15	Q463437	पाचगणी|பஞ்ச்கனி|പഞ്ചഗണി|পঞ্চগনি
+Thiruvidaimaruthur	Tamil Nadu, India	10.999	79.452	15	Q2715676	تھیروویدایمارودور
+Rajopatti urf Kota Bazar	Bihar, India	26.584	85.505	15
+Rajasingamangalam	Tamil Nadu, India	9.636	78.846	15
+Raya	Punjab, India	31.542	75.236	15		Rayya
+Pawai	Madhya Pradesh, India	24.266	80.162	14	Q2720731	পাওয়াই|ಪಾವಾಯಿ|பாவை
+Rajasansi	Punjab, India	31.72	74.801	14	Q387676	Rāja Sānsi
+Bansgaon	Uttar Pradesh, India	26.55	83.345	14	Q625687	பாண்ஸ்கன்
+Rajnagar	Madhya Pradesh, India	24.889	79.912	14	Q1320706
+Razole	Andhra Pradesh, India	16.476	81.839	14	Q3425896
+Rajim	Chhattisgarh, India	20.964	81.88	14	Q7286150
+Rajapur	Uttar Pradesh, India	25.389	81.145	14	Q3630964
+Rabupura	Uttar Pradesh, India	28.252	77.603	14	Q2551301
+Ramkola	Uttar Pradesh, India	26.902	83.838	14	Q729633
+Rani	Rajasthan, India	25.35	73.309	14	Q1936774
+Radhakishorenagar	Tripura, India	23.868	91.343	14
+Patan	Maharashtra, India	17.375	73.901	14	Q3788531	பாட்டன்|পাতান|પાટણ|पाटन
+Pandhana	Madhya Pradesh, India	21.698	76.225	14	Q2720747	পান্ডনা
+Radaur	Haryana, India	30.027	77.152	14	Q2735019
+Rampur	Satna, Madhya Pradesh, India	24.502	81.055	14
+Ramnagar	Bara Banki, Uttar Pradesh, India	27.085	81.406	13	Q1748733
+Ranirbazar	Tripura, India	23.835	91.366	13	Q733323	Rānīr Bāzār
+Ratannagar	Rajasthan, India	28.213	74.955	13	Q2718924	Ratonnagar
+Raghudebbati	West Bengal, India	22.526	88.196	13	Q593506
+Ranapur	Madhya Pradesh, India	22.647	74.521	12	Q2719656
+Parnera	Gujarat, India	20.561	72.948	12	Q2735009	પારનેરા|पारनेरा|பார்னேரா
+Ravapara	Gujarat, India	22.796	70.826	12
+Papparapatti	Tamil Nadu, India	12.221	78.059	12	Q1749154	पाप्पारट्टी|பாப்பாரப்பட்டி|পাপ্পারট্টী
+Pansemal	Madhya Pradesh, India	21.66	74.699	12	Q2720790	পানসেমাল|पानसेमल|பான்ஸேமல்
+Rambha	Odisha, India	19.517	85.1	12	Q3929858
+Barghat	Madhya Pradesh, India	22.031	79.733	12	Q613463	பார்காத்
+Sankheda	Gujarat, India	22.17	73.578	12	Q2774237	சந்கஹெடா
+Pachmarhi	Madhya Pradesh, India	22.468	78.433	12	Q1949041	পাচমাড়ি সেনানিবাস
+Balimila	Odisha, India	18.252	82.107	12	Q622840	பாலிமேலா
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299	சைலநா
+Rampur	Sidhi, Madhya Pradesh, India	24.34	81.475	12
+Rajur	Maharashtra, India	20.111	78.893	12	Q2719488
+Ramanujganj	Chhattisgarh, India	23.806	83.7	12	Q2561381	Rāmānuj Ganj
+Ranoli	Gujarat, India	22.401	73.135	12
+Panamaram	Kerala, India	11.74	76.074	12	Q7130006	পানমরম
+Rajgamar	Chhattisgarh, India	22.382	82.833	12	Q2734510
+Patrasayer	West Bengal, India	23.197	87.533	12	Q26780824	পাত্রসায়ের
+Rampura	Uttar Pradesh, India	26.35	79.182	11	Q3929948
+Rayagiri	Tamil Nadu, India	9.304	77.448	11
+Raj Pur Khurd	Delhi, India	28.494	77.191	11
+Saitual	Mamit, Mizoram, India	23.972	92.575	11	Q2726255	சைத்துவல்
+Raha	Assam, India	26.233	92.517	11	Q7283287
+Pandatarai	Chhattisgarh, India	22.187	81.328	11	Q7130519	पांडातराई
+Bhavra	Madhya Pradesh, India	22.53	74.328	11	Q760351	பாப்ரா
+Rahanal	Maharashtra, India	19.27	73.027	11
+Paliyad	Gujarat, India	22.258	71.56	11	Q15132884	પાળીયાદ (તા. ભાવનગર)
+Partapur	Rajasthan, India	23.593	74.174	11	Q2228748	পার্তাপুর
+Rajapur	Maharashtra, India	16.657	73.517	11	Q963674
+Raia	Goa, India	15.305	73.971	11	Q7283687
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916	পাদ্ধ্যরি
+Pavuluru	Andhra Pradesh, India	15.853	80.165	11	Q13002108	పావులూరు
+Palamedu	Tamil Nadu, India	10.105	78.113	10	Q2718076	पालमेडु|பாலமேடு|പാലമേട്
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240
+Panposh	Odisha, India	22.248	84.81	10	Q2719244	পানপোষ|पानपोष
+Ramanapeta	Telangana, India	17.289	79.094	10
+Patan	Chhattisgarh, India	21.033	81.533	10	Q3786789	पाटन
+Raja Ranapur	Odisha, India	20.062	85.344	10		Ranapurgada
+Ramamangalam	Kerala, India	9.933	76.5	10.0	Q7288856
+Thanniyam	Kerala, India	10.417	76.133	9.7	Q7710613	تھانیام
+Ras	Rajasthan, India	26.306	74.195	9.5
+Pappireddipatti	Tamil Nadu, India	11.918	78.369	9.4	Q2716945	पाप्पिरेड्डिपट्टी|பாப்பிரெட்டிப்பட்டி
+Pali	Maharashtra, India	18.538	73.222	9.2	Q3891768	पाली|పాలి|பாலி|পালি|પાલી|ಪಾಲಿ
+Rakhabh Dev	Rajasthan, India	24.076	73.693	9.2
+Pali	Uttar Pradesh, India	24.492	78.416	9.1	Q946357	पाली
+Radhakishorepur	Tripura, India	23.537	91.492	9.1		Radha Kishorpur|Rahdakisorpur
+Raipur Rani	Haryana, India	30.586	77.022	9.0
+Rajabhita	Jharkhand, India	23.867	86.333	8.8		Rajbhita
+Bageshwar	Uttarakhand, India	29.837	79.772	8.7	Q638649	பாகேசுவர்
+Ramgarh	Bihar, India	25.289	83.654	8.7
+Parbatipur	West Bengal, India	22.663	88.222	8.7	Q26792210	পার্বতীপুর
+Ran	Gujarat, India	22.179	69.333	8.6
+Jetpur	Chhotaudepur, Gujarat, India	22.345	73.841	8.4	Q26788214	પાવી જેતપુર
+Ramgarh	Madhya Pradesh, India	25.891	78.329	8.4
+Ramsin	Rajasthan, India	25.005	72.547	8.4	Q7290294	Rāmsen
+Rakholi	Dadra and Nagar Haveli and Daman and Diu, India	20.217	73.033	8.3		Racoli
+Raghunandanpur	West Bengal, India	24.651	87.973	8.3
+Rasikpur	Jharkhand, India	24.285	87.254	8.3
+Parthibanur	Tamil Nadu, India	9.585	78.455	8.2	Q7140268	पार्तिबनूर|பார்த்திபனூர்|പാതന്ബനൂർ
+Ramnagar	Jammu and Kashmir, India	32.807	75.311	8.2	Q3929900
+Ratangarh	Madhya Pradesh, India	24.817	75.117	8.0	Q10357555
+Bamboo Flat	Andaman and Nicobar, India	11.7	92.717	8.0	Q721314	பாம்பூபிளாட்
+Rampur	Odisha, India	20.198	83.52	7.9
+Rasulabad	Uttar Pradesh, India	26.745	80.49	7.8	Q26780728
+Jamwa Ramgarh	Rajasthan, India	27.02	76.011	7.7	Q6148345	Rāmgarh Jamwa
+Rail	Punjab, India	30.999	76.468	7.6
+Rakh Gadi Garh	Jammu and Kashmir, India	32.669	74.839	7.6
+Parichha	Uttar Pradesh, India	25.508	78.76	7.4	Q2718662	पारीछा
+Ramban	Jammu and Kashmir, India	33.243	75.235	7.3	Q2731777
+Babugarh	Uttar Pradesh, India	28.724	77.847	7.2	Q584725	பாபுகர்
+Ray	Jharkhand, India	23.684	85.055	7.0	Q26780734
+Bambolim	Goa, India	15.464	73.853	6.9	Q627037	பாம்போலிம்
+Rangapahar	Assam, India	25.856	93.705	6.7
+Ramapuram	Nandyal, Andhra Pradesh, India	15.138	78.116	6.6
+Radha Kund	Uttar Pradesh, India	27.524	77.491	6.4	Q2037248	Rādhākund
+Ramdass	Punjab, India	31.967	74.909	6.4	Q2719367	Rām Dās|Ramdas
+Rathian	Jammu and Kashmir, India	32.895	75.131	6.4
+Raghunathpur	Bihar, India	25.645	87.918	6.4	Q14251178
+Sunakhala	Odisha, India	20.167	85.332	6.3		Rajasunakhala
+Rampur Bushahr	Himachal Pradesh, India	31.449	77.631	6.2	Q2566469
+Rahud	Chhattisgarh, India	21.813	82.506	6.2		Rahaud
+Patrapur	Andhra Pradesh, India	19.132	84.57	6.1	Q7145216	ପାତ୍ରପୁର
+Palle	Goa, India	15.467	74.083	6.0	Q1386327	পালে|पाले|பாலி
+Ramapuram	Nandyal, Andhra Pradesh, India	15.287	77.867	6.0	Q1605050
+Rampura	Haryana, India	28.19	76.602	6.0
+Raighar	Chhattisgarh, India	19.888	82.072	5.9
+Pal Lahara	Odisha, India	21.434	85.192	5.7	Q3825816	পাল লাহার্হা|પાલ લહારા|पाल लहड़ा|ಪಾಲ್ ಲಾಹರಾ|ପାଲ ଲହଡ଼ା|பாலா  லஹர்ஹ|పాల్ లహారా
+Behjoga	Punjab, India	31.938	75.815	5.7		Rakri
+Ramgarh	Jammu and Kashmir, India	32.508	74.964	5.6
+Thanna Mandi	Jammu and Kashmir, India	33.542	74.381	5.5	Q720851	تھنہ منڈی
+Ratnu Chak	Jammu and Kashmir, India	32.667	74.927	5.2
+Raiwala Bara	Uttarakhand, India	30.019	78.229	5.2	Q26780697	Rāiwāla
+Ramnagar	West Bengal, India	22.778	88.246	5.2	Q26792211
+Rawan	Chhattisgarh, India	21.684	82.087	5.1
+Rangapuram	Tamil Nadu, India	13.145	79.398	5.0

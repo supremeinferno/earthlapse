@@ -1,0 +1,412 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	HCMV
+Xi'an	Shaanxi, China	34.258	108.929	12953	Q5826	Hsi-an|Hsi-ching-shih|Hsi-an-shih|Hsi-ching|Hsi Gnan Fu|Hsingan
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	Hsin-ching|Hsin-chin|Hsinking
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Hsia-men|Hsia-men-shih
+Surat	Gujarat, India	21.196	72.83	4591	Q4629	સુરત|सुरत|সুরাট|ସୁରତ
+Lanzhou	Gansu, China	36.057	103.84	4359	Q183584	兰州|兰州市
+New Taipei City	Taipei, Taiwan	25.062	121.457	4004	Q244898	Xinbei City
+Zhongshan	Guangdong, China	22.523	113.379	3842	Q59223	Xiangshan
+Yokohama	Kanagawa, Japan	35.433	139.65	3777	Q38283	ヨコハマ|ヨコハマシ
+Xining	Qinghai, China	36.626	101.757	2468	Q69060	Hsi-ning-shih|Hsi-ning
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	Hsiang-chou-chen|Hsiang-chou|Hsiang-chou-fou
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	وادودارا
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Hsin-hui-hsien|Hsin-hui
+Taizhou	Jiangsu, China	32.491	119.908	1607	Q57931	泰州市|泰州
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850	Pnom Penh
+Putian	Fujian, China	25.439	119.01	1539	Q68579	Hsing-hua
+Taizhou	Zhejiang, China	28.663	121.433	1486	Q58273	台州|台州市
+Suqian	Jiangsu, China	33.949	118.296	1438	Q57787	Hsui-ch’ien
+Xinyang	Henan, China	32.123	114.066	1417	Q404873	Hsin-yang-shih|Hsin-yang-hsien|Hsin-yang
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	Hsi-ying
+Maoming	Guangdong, China	21.666	110.914	1308	Q38927	Hsin-p’o
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	Hsiang-fan|Hsiang-yang-hsien|Hsiang-yang|Xiangfan|Xiangfan Shi
+Xuchang	Henan, China	34.032	113.863	1266	Q404529	Hsü-ch’ang|Hsüchow|Hsü-chou|Hsü-ch’ang-hsien|Hsü-ch’ang-shih
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	وارانسی
+Ranchi	Jharkhand, India	23.343	85.309	1120	Q174461	ৰাঁচী
+Huaibei	Anhui, China	33.974	116.792	1113	Q360268	Hsü-kou
+Xinxiang	Henan, China	35.19	113.802	1047	Q404362	Hsin-hsiang-shih|Hsin-hsiang|Hsin-hsiang-hsien|Hsinghsiang
+Xianyang	Shaanxi, China	34.338	108.703	1034	Q497341	Hsien-yang-shih|Hsien-yang-hsien|Hsien-yang
+Xinyi	Guangdong, China	22.373	110.947	1015	Q1023896	Hsin-i
+Xiaogan	Hubei, China	30.927	113.922	908	Q71339	Hsiao-kan|Hsiao-kan-hsien
+Ankang	Shaanxi, China	32.68	109.017	870	Q515846	Xing’an|Hsing-an
+Xinyu	Jiangxi, China	27.804	114.933	839	Q362959	Hsin-yü-hsien-ch’eng|Hsin-yü-hsien|Hsin-yü-shih|Hsin-yü|Hsin-yü-chen
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	Hsü-chou
+Oran	Algeria	35.699	-0.636	803	Q131818	وهران
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Hsing-t’ai|Hsing-tai-shih|Hsing-t’ai-hsien
+Xuancheng	Anhui, China	30.953	118.755	774	Q360942	Hsüan-ch’eng|Hsüan-ch’eng-hsien
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Hsiangyuantun|Hsinganchen|Hsing-shan|Hsing-shan-chen|Hsian-yüan-t’un|Hsing-shan-chieh
+Zhumadian	Henan, China	32.984	114.026	722	Q198240	Hsin-chuang
+Shihezi	Xinjiang, China	44.302	86.037	573	Q848680	Xihənzə
+Xinmin	Liaoning, China	41.991	122.825	566	Q1362055	Hsin-min-chen|Hsin-min|Hsin-ming-t’ing|Hsin-min-hsien
+Xinzhou	Shanxi, China	38.409	112.733	545	Q73119	Xinxian|Hsin|Hsin-ting|Hsin-hsien-ch’eng|Hsin-hsien|Xinfu Qu
+Tanggu	Tianjin, China	39.021	117.647	535	Q1210368	塘沽
+Xianning	Hubei, China	29.843	114.322	513	Q71373	Hsien-ning
+Zhoukou	Henan, China	33.615	114.65	505	Q198061	周口|周口市
+Xichang	Sichuan, China	27.896	102.263	482	Q224603	Hsi-ch’ang|Hsi-ch’ang-hsien
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Hsi-an
+Hsinchu	Taiwan	24.804	120.969	454	Q249994	Hsin-chu-hsien|Hsin-chu|Xinzhushi|Hsin-chu-shih|Xinzhu|Hsin-Chuan City|Hsin-Chung
+Xico	México, Mexico	19.279	-98.943	384	Q1932224
+Rohtak	Haryana, India	28.894	76.589	374	Q1453180	ರೋಹ್ಟಕ್
+Tongshan	Jiangsu, China	34.18	117.157	330	Q1197650	Hsü-chou-shih|Hsü-chou
+Xingyi	Guizhou, China	25.096	104.906	323	Q1359367	Hsing-i|Hsing-i-hsien
+Toshima	Tokyo, Japan	35.761	139.745	302	Q236680	トシマ
+Xinyi	Jiangsu, China	34.384	118.346	301	Q1344902	Hsin-i|Hsin-i-hsien|Xin’an Zhen|Hsin-an-chen|Hsin-an|Xin’an
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	नोयडा|नोएडा|నోయిడా|ਨੋਇਡਾ|નોઇડા|नोइडा
+Xiuying	Hainan, China	20.001	110.294	290	Q1339902	Hsiu-ying
+Xinyuan	Xinjiang, China	43.426	83.25	283	Q575600	Hsin-yüan
+Xingning	Guangdong, China	24.148	115.723	274	Q1023920	Xingcheng Zhen
+Isfara	Sughd, Tajikistan	40.126	70.625	274	Q695330	Исфара
+Istaravshan	Sughd, Tajikistan	39.914	69.003	274	Q936510	Истаравшан
+Gijón	Asturias, Spain	43.536	-5.662	272	Q12273	Xixón
+Shiqi	Guangdong, China	22.517	113.385	257	Q7498162	Hsiang-shan
+Etawah	Uttar Pradesh, India	26.776	79.021	257	Q878237	ઈટાવા
+Xiulin	Hubei, China	29.717	112.4	240	Q1359319
+Xiantao	Hubei, China	30.371	113.443	239	Q71455	Hsien-t’ao-chen
+Rewa	Madhya Pradesh, India	24.533	81.292	236	Q1000495	ರೇವಾ
+Dali	Yunnan, China	25.585	100.212	235	Q855228	Xiaguan
+Xiangxiang	Hunan, China	27.733	112.533	235	Q1207051	Hsan-shan|Hsiang-hsiang-hsien|Hsiang-hsiang
+Xintai	Shandong, China	35.901	117.752	222	Q1344683	Hsin-t’ai-hsien|Hsin-t’ai|Hsing-t’ai
+Jiutepec	Morelos, Mexico	18.881	-99.178	215	Q984646	Xiutepec
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	Hsi-lin-kuo-ch’in|Hsi-lin-hao-t’e|Xilinhaote Shi
+Xizhi	Taipei, Taiwan	25.066	121.66	205	Q570601	Hsi-Tzu|Hsi-chih-chen|Hsi-Tzu-Chen|Hsi-chih-chieh|汐止|Hsi-chih|汐止區
+Khirdalan	Abşeron, Azerbaijan	40.448	49.755	196	Q642109	Xirdalan
+El Oued	Algeria	33.356	6.863	187	Q1642636	وادي سوف
+Sujangarh	Rajasthan, India	27.7	74.467	184	Q2248468	সুজনগড়|સુજાંગઢ|सुजानगढ़|ಸುಜನ್ ಘರ್|ସୁଜାନଗଡ଼|ஸுஜான்கர்ஹ்|సుజాన్ ఘర్
+Paris 13 Gobelins	Île-de-France, France	48.832	2.356	181	Q175129	XIIIe
+Wadi as Sir	Amman, Jordan	31.954	35.818	181	Q1020997	وادي السير
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278	सुरेन्द्रनगर|સુરેન્દ્રનગર|సురేంద్రనగర్ దూద్రేజ్
+Paris 19 Buttes-Chaumont	Île-de-France, France	48.882	2.382	179	Q204622	XIXe
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	Hsia-chiu-t’ai
+Vapi	Gujarat, India	20.372	72.905	164	Q2087696	واپی
+Xinqiao	Shanghai, China	31.065	121.308	156	Q2164997	Hsin-ch’iao|Hsin-ch’iao-chen
+Sanshui	Guangdong, China	23.155	112.892	154	Q769621	Xinan|Hsi-nan-chen|Hsin-nan|Hsi-man
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	ڀڄ
+Xinji	Hebei, China	37.926	115.219	146	Q8044604	Hsin-chi|Hsin-chi-chen
+Taishan	Guangdong, China	22.251	112.78	145	Q164904	Hsin-ning|台城|台城街道
+Rewari	Haryana, India	28.199	76.618	143	Q1949364	ರೇವಾರಿ
+Paris 11 Popincourt	Île-de-France, France	48.857	2.38	138	Q169293	XIe
+Paris 12 Reuilly	Île-de-France, France	48.841	2.388	138	Q171689	XIIe
+Paris 14 Observatoire	Île-de-France, France	48.833	2.326	136	Q187153	XIVe
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Xinghua Jiedao
+São Félix do Xingu	Pará, Brazil	-6.645	-51.995	132	Q1807317
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Xieng Mai
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355	Hsien-ch’eng-chen
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	Hsi-kuei-t’u|Xingong Jiedao
+Xiva	Xorazm Region, Uzbekistan	41.386	60.364	115	Q486195
+Budapest XIII. kerület	Budapest, Hungary	47.53	19.081	114	Q851023
+Suryapet	Telangana, India	17.141	79.62	112	Q2573090	ସୁରିଆପେଟ
+Sultanpur	Uttar Pradesh, India	26.258	82.073	110	Q1021406	সুলতানপুর|સુલ્તાનપુર|सुलतानपुर|ಸುಲ್ತಾನ್ಪುರ್|सुलतानपूर|ସୁଲତାନପୁର|ਸੁਲਤਾਨਪੁਰ|సుల్తాన్ పూర్
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	Xinjin|Hsin-chin
+Oued Zem	Beni Mellal-Khenifra, Morocco	32.863	-6.574	104	Q1724990	وادي زم|واد زم
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	Hsin-hsing
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546
+Vasco da Gama	Goa, India	15.396	73.816	100	Q978780	واسکو ڈے گاما
+Xinle	Hebei, China	38.349	114.685	99	Q1027327	Hsin-le
+Xingcheng	Liaoning, China	40.617	120.717	99	Q1375638	Hsing-ch’eng-hsien|Hsing-ch’eng|Hsing-ch’eng-chen
+Thimphu	Bhutan	27.466	89.642	99	Q9270	ཐིམ་ཕུུུུ
+Xinshi	Hubei, China	31.047	113.141	98	Q11082530
+Vaniyambadi	Tamil Nadu, India	12.682	78.62	95	Q282212	وانییامبادی
+Valparai	Tamil Nadu, India	10.327	76.951	90	Q282137	والپارائی
+Roha	Maharashtra, India	18.437	73.12	90	Q15272986	ರೋಹ
+Menglang	Yunnan, China	22.562	99.91	87	Q1200512	Hsia-kai-hsin
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	Hsien-nü-miao|Hsien-nü-chen|Hsien-nü-miao-chen
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Hsi-ko-tzü
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	Xieng Rai
+Washim	Maharashtra, India	20.111	77.133	78	Q2299018	واشم
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Hsin-an
+Badagara	Kerala, India	11.598	75.581	76	Q2283340	واڈاکارا
+Yangliuqing	Tianjin, China	39.138	117	76	Q3571554	杨柳青
+Shangmei	Hunan, China	27.743	111.296	75	Q10867524	Hsin-hua-hsien|Hsin-hua
+Xinying	Taiwan	23.307	120.311	75	Q701497	Hsing-ying|Hsin-ying
+Bhalwal	Punjab, Pakistan	32.266	72.898	75	Q2791141	ڀلوال
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	Hsi-hsien
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Hsaiba
+Xianshuigu	Tianjin, China	38.985	117.383	74	Q10921783	Hsien-shui-ku
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	Xiongshi
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Hsi-hu
+Guiping	Guangxi, China	23.395	110.074	71	Q963782	Hsün-chou
+Suratgarh	Rajasthan, India	29.322	73.9	71	Q2566526	ସୁରାଟଗଡ଼|সুরাটগড়|સુરતગઢ
+Shiguai	Inner Mongolia, China	40.706	110.286	70	Q1201630	Xiguit Kuangqu
+Haining	Zhejiang, China	30.536	120.686	70	Q286266	Hsia-shih|Hsia-shih-chen|Xiashi|Xiashi Jiedao
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118
+Sunam	Punjab, India	30.129	75.799	69	Q512825	সুনাম|ਸੁਨਾਮ|સુનમ|सुनाम|ಸುನಮ್|ସୁନାମ|సునం
+Xiaoshi	Liaoning, China	41.297	124.121	69	Q8044300	Hsiao-shih|Hsiao-shih-chen
+Kaga	Ishikawa, Japan	36.3	136.333	68	Q120103	加賀
+Xiaolingwei	Jiangsu, China	32.032	118.854	66	Q8044278	Hsiao-ling-wei
+Supaul	Bihar, India	26.115	86.595	65	Q2341909	सुपौल|সুপৌল|સુપૌલ|ସୁପାଉଲ|సుపౌల్
+Fengrun	Hebei, China	39.827	118.138	65	Q1196668	丰润
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851	સુરી|ಸುರೀ|ସୁରି|സുരി
+Nokha	Rajasthan, India	27.562	73.471	63	Q1749714	નોખા|नोखा|నోఖా
+Iskitim	Novosibirsk Oblast, Russia	54.643	83.304	62	Q143274	Искитим
+Wanparti	Telangana, India	16.367	78.069	61	Q2563513	واناپارتھی
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128	ईटानगर|ਈਟਾਨਗਰ
+Tokoname	Aichi, Japan	34.883	136.85	59	Q209683	常滑市|常滑
+Mutsu	Aomori, Japan	41.289	141.217	56	Q641992	むつ|むつ市
+Oued Rhiou	Relizane, Algeria	35.961	0.919	55	Q1571443	وادي رهيو|وادي ارهيو
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	Hsiao-hao-tzu
+Bhamo	Kachin State, Myanmar	24.253	97.234	55	Q854791	Hsinkai
+Sau Mau Ping	Kwun Tong, Hong Kong	22.32	114.235	54	Q835485	Xiumaoping
+Sultanganj	Bihar, India	25.238	86.736	53	Q721917	ସୁଲତାନପୁର|সুলতানগঞ্জ|सुल्तानगंज
+Repalle	Andhra Pradesh, India	16.018	80.83	51	Q2483836	ರೇಪಲ್ಲಿ
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	રશિપુરમ
+Anlong	Guizhou, China	25.1	105.517	50		Hsing-i
+Bianzhuang	Shandong, China	34.849	118.045	50	Q28804460	Hsia-chuang
+Changleng	Jiangxi, China	28.7	115.817	50	Q28804519	Hsin-chien|Xinjian
+Dongning	Heilongjiang, China	44.084	131.118	50	Q10869992	Hsiao-ch’eng-tzu
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Hsin-ch’eng|Hsin-ch’eng-hsien
+Gongyi	Henan, China	34.755	113.011	50	Q49279703	Hsiao-i-chen|Hsiao-i|Xiaoyi
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589	Hsia-ssu-chiang
+Hejiang	Sichuan, China	28.812	105.834	50		合江
+Jinfeng	Jiangxi, China	28.238	116.601	50		Xiaogang
+Lingao	Hainan, China	19.909	109.687	50	Q28794595	Hsien-ch’eng-chen
+Lixian	Gansu, China	34.19	105.172	50		Hsi-li
+Mingshui	Heilongjiang, China	47.179	125.903	50	Q28804844	Hsing-lung-chen
+Mishan	Heilongjiang, China	45.55	131.883	50	Q28804847	Hsin-mi-shan
+Nagar Naluakot	Dhaka Division, Bangladesh	24.156	90.773	50		সুটরিয়া
+Phu Quoc	Thành Phố Phú Quốc, An Giang, Vietnam	10.224	103.972	50		កោះត្រល់
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457	Hsiang-shan
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	Xishui|Hsi-shui-hsien|Hsi-shui|Xishui Xian
+Qishan	Jiangsu, China	34.633	116.8	50		Hsi-shan
+Renzhao	Shandong, China	36.639	120.204	50		Hsi-jen-chao
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50		Xindongchongkeng
+Sanchazi	Jilin, China	42.082	126.6	50	Q28804950	Hsia-tien-tzu
+Shuifu	Yunnan, China	28.632	104.408	50	Q2598093	Xiangjiaba
+Siu Lek Yuen	Sha Tin, Hong Kong	22.382	114.213	50		Xiaoliyuan
+Songcheng	Fujian, China	26.882	120.001	50	Q14462303	Xiapu|Hsia-p’u-hsien|Hsia-p’u
+Sujiatun	Liaoning, China	41.659	123.339	50	Q28805018	Hsu-chia-t’un
+Tanghe	Henan, China	32.685	112.832	50	Q13911133	滨河
+Wacheng Neighborhood	Henan, China	33.783	114.517	50	Q10943927	Hsi-hua-hsien|Hsi-hua|Xihua
+Wenxing	Hunan, China	28.682	112.879	50	Q49279471	Hsiang-yin-hsien|Xiangyin|Hsiang-yin|Xiangyin Xian
+Xiangcheng	Yunnan, China	25.467	100.562	50		Hsiang-yün-hsien|Hsiang-yün|Hsiang-ch’eng-chen|Xiangyun
+Xiangcheng	Henan, China	33.854	113.487	50	Q10929529	Hsiang-ch’eng-hsien|Hsiang-ch’eng
+Xiangtan	Hunan, China	27.85	112.9	50	Q28795380	Hsiang-t’an-hsien|Hsiang-t’an-shih|Hsiang-tan|Hsiang-t’an-ch’eng|湘潭|湘潭市
+Xiangzhou	Shandong, China	36.164	119.419	50		Hsiang-chou|Hsiang-chou-chen|Hsiangchouchi
+Xianju	Zhejiang, China	28.855	120.732	50	Q28795384	Hsien-chü|Hsien-chü-hsien|Hsien-chü-hsien-ch’eng
+Xiaoshan	Zhejiang, China	30.167	120.259	50	Q28795423	Hsiao-shan-hsien|Hsiao-shan|Hsiao-chan|Hsiao-shan-hsien-ch’eng|Hsiao-chi-shan
+Xiaoweizhai	Guizhou, China	26.19	107.513	50	Q10958450
+Xiayang	Shanghai, China	31.15	121.116	50
+Xiazhen	Shandong, China	34.802	117.112	50	Q28795444	Hsia-chen
+Xiazhuang	Yunnan, China	25.4	100.833	50
+Xiazhuang	Linyi Shi, Shandong, China	34.916	118.639	50	Q49371092	Hsia-chuang-chen|Hsia-chuang
+Xiazhuang	Weifang Shi, Shandong, China	36.449	119.836	50		Hsia-chuang
+Xichang	Guangxi, China	21.633	108.95	50		Hsi-ch’ang-hsü|Hsi-ch’ang
+Xiema	Chongqing, China	29.774	106.369	50	Q11122935	Hsieh-ma-ch’ang
+Xifeng	Liaoning, China	42.737	124.722	50	Q28805148	Hsi-feng-hsien|Hsi-feng|Hsi-feng-chen
+Xigang	Ningxia, China	38.553	106.348	50	Q10879735	Hsi-kang|Hsieh-kang-pao
+Xihe	Hubei, China	31.686	113.466	50	Q11152148	Hsi-ho|Hsi-ho-chen
+Xihu	Taiwan	23.957	120.479	50	Q715864	Hsi-hu
+Xilinhot	Inner Mongolia, China	43.939	116.07	50		Xiritala|Xiritala Jiedao|Xilinhaote Shi
+Ximeicun	Fujian, China	24.988	118.386	50	Q14421779	Ximei|Xizhai
+Xindi	Hubei, China	29.817	113.467	50	Q11082066	Hsin-ti|Hsin-ti-chen
+Xindian	Shandong, China	36.797	118.294	50	Q28795467	Hsin-tien|Hsingtien
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544
+Xinghua	Jiangsu, China	32.939	119.834	50	Q28795471	Hsin-hsing|Hsing-hua-hsien|Hsing-hua-ch’eng|Hsing-hua
+Xinglongshan	Jilin, China	43.956	125.466	50	Q28827402	Hsing-lung-shan
+Xingqiao	Zhejiang, China	30.399	120.252	50	Q49293746
+Xingren	Guizhou, China	25.433	105.233	50		Hsing-jen|Hsing-jen-hsien|Hsin-ch’eng
+Xinhe	Shandong, China	36.925	119.593	50		Hsin-ho
+Xinqing	Heilongjiang, China	48.287	129.523	50	Q11084527
+Xinxing	Gansu, China	34.776	105.322	50
+Xinye	Henan, China	32.529	112.365	50	Q11133194	Hsin-yeh-hsien|Hsin-yeh
+Xinzhai	Shandong, China	36.4	118.617	50		Hsingchai|Hsin-chai
+Xinzhi	Shanxi, China	36.499	111.705	50	Q14184959	Hsin-chih-ts’un|Hsin-chih
+Xinzhou	Hainan, China	19.714	109.311	50	Q11082391	Hsin-chou
+Xinzhou	Hubei, China	30.867	114.8	50	Q28795502	Hsin-chou-chen|Hsin-chou
+Xiongzhou	Guangdong, China	25.117	114.3	50	Q14333209
+Xishan	Hunan, China	27.667	113.5	50	Q49279577
+Xiugu	Jiangxi, China	27.911	116.776	50
+Xiuyan	Liaoning, China	40.293	123.274	50	Q28805165	Hsiu-yen|Hsiu-yen-chen|Hsiu-yen-hsien|Hsiujen
+Xixiang	Shaanxi, China	32.987	107.764	50	Q31852328	Hsi-hsiang-hsien|Hsi-hsiang
+Xixiang	Henan, China	35.163	112.865	50	Q13790911	Hsi-hsiang
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	Hsüan-hua-ch’eng|Hsüan-hua-shih|Hsüan-hua-hsien|Hsüan-hua
+Xuantan	Sichuan, China	29.209	105.57	50		Hsüan-t’an
+Xucheng	Guangdong, China	20.33	110.166	50	Q11070407	Hsü-wen-hsien|Hsü-wen
+Xuhui	Shanghai, China	31.196	121.447	50		Hsü-hui|Hsü-chia-hui-chen|Hsü-chia-t’ang|Hsü-chia-hui
+Xunyang	Shaanxi, China	32.824	109.365	50		Hsün-yang-hsien|Hsün-yang
+Xuyong	Sichuan, China	28.17	105.435	50		Hsü-yung-hsien|Hsü-yung
+Yanghe	Ningxia, China	38.279	106.248	50	Q31852306	永宁县
+Yanta	Shandong, China	36.241	115.667	50	Q28795569	Hsin-hsien-ch’eng|Hsin|Hsin-hsien
+Yicheng	Hubei, China	31.705	112.256	50	Q14096000	Hsüan-ch’eng
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644	ظہیر آباد
+Zhangfeng	Yunnan, China	24.191	97.802	50		Hsanghawng
+Zhonghe	Chongqing, China	28.45	108.989	50		Xiushan Tujiazu Miaozu Zizhixian|Hsiu-shan|Hsiu-shan-hsien
+Nohar	Rajasthan, India	29.183	74.771	50	Q2544415	नोहर|નોહર|నోహార్
+Xinglou	Jiangsu, China	34.567	117.828	50
+Haiyang	Anhui, China	29.786	118.177	49	Q31853611	Hsiu-ning|Xiuning|Hsiu-ning-hsien
+Xinhe	Jiangsu, China	34.186	117.988	49
+Xianfeng	Chongqing, China	29.21	106.3	49	Q10890015	Hsien-feng
+Gaoliu	Jiangsu, China	34.317	118.517	48		Xinshui
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496	وانکانیر
+Walajapet	Tamil Nadu, India	12.925	79.366	47	Q2716022	والاجاپت
+Tangba	Chongqing, China	30.017	105.797	45	Q10930999	塘坝|塘坝镇
+Xinguara	Pará, Brazil	-7.098	-49.944	45
+Sundergarh	Odisha, India	22.117	84.033	45	Q2352156	सुंदरगढ|সুন্দরগড়|ସୁନ୍ଦରଗଡ଼|ಸುಂದರ್ ಘರ್|સુન્દરગઢ|సుందర్‌గఢ్
+Rameswaram	Tamil Nadu, India	9.289	79.313	45	Q1435144	ৰামেশ্বৰম
+Digras	Maharashtra, India	20.104	77.718	45	Q1259725	ڈگرس
+Xique-Xique	Bahia, Brazil	-10.823	-42.728	45	Q22031142
+Oued Fodda	Chlef, Algeria	36.185	1.533	45	Q3358021	وادي الفضة|واد فدة|واد الفضة|وادي فدة
+Xindian	Jiangsu, China	34.143	118.335	44
+Raisen	Madhya Pradesh, India	23.33	77.781	44	Q2350113	ರೈಸೆನ್|రైసెన్
+Komono	Mie, Japan	35	136.517	42	Q1204099	菰野
+Xinglong	Chongqing, China	30.657	109.446	41
+Xunsi	Sichuan, China	28.101	104.561	41		Hsun-ssu-ch’ang
+Tuxiang	Chongqing, China	30.713	109.156	41	Q10918039	Xiongjiabang
+Ka'ersai	Xinjiang, China	37.484	79.596	41		喀尔赛
+Xili	Guangdong, China	22.588	113.948	41	Q8044434
+Daxing	Chongqing, China	29.556	106.16	40	Q31854234	Xinglongchang
+Istok	Pec, Kosovo	42.781	20.488	40	Q991332	Исток
+Xicotepec de Juárez	Puebla, Mexico	20.276	-97.961	40	Q20232831	Xicotepec
+Radhanpur	Gujarat, India	23.832	71.605	40	Q2068178	రదాన్పూర్
+Xilinji	Heilongjiang, China	52.991	123.235	39
+Sumerpur	Rajasthan, India	25.154	73.082	39	Q2720796	সুমেরপুর|सुमेरपुर|ସୁମେରପୁର
+Xihu	Chongqing, China	29.1	106.395	38
+Xinxing	Shandong, China	36.049	119.541	38
+Sullurpeta	Andhra Pradesh, India	13.7	80.017	38	Q3316919	ସୁଲ୍ଲୁରପେଟା
+Nongthymmai	Meghalaya, India	25.564	91.906	38	Q2454723	नोंगथिम्माई
+Wadi	Karnataka, India	17.052	76.99	38	Q2247593	وادی
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	ரொபேர்ட்ஸ்கஞ்
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841	Xinchengzhen
+Hanyuan	Gansu, China	34.011	105.292	37	Q31853606	Hsi-ho-hsien|Hsi-ho|Xihe Xian
+Xiluo	Taiwan	23.799	120.463	37		Hsi-lo-chieh|Hsi-lo
+Xianlong	Chongqing, China	29.151	105.784	37	Q10884377
+Mannar	Northern Province, Sri Lanka	8.989	79.878	36	Q1280127	මන්නාරම
+Hınıs	Erzurum, Turkey	39.358	41.693	35	Q49277572	Xinûs
+Surandai	Tamil Nadu, India	8.976	77.419	35	Q2715986	सुरनडई|ସୁରାନ୍ଦାଇ
+Warisaliganj	Bihar, India	25.017	85.64	35	Q2560534	وارث علی گنج
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	ರೈರಾಂಗ್ಪುರ್
+Xinmiao	Chongqing, China	29.655	107.05	34	Q11082176	Hsin-miao-chen
+Razzakov	Batken, Kyrgyzstan	39.839	69.528	34	Q1647776	Исфана
+Xintian	Chongqing, China	30.699	108.402	34	Q11083396
+Shuangjiang	Chongqing, China	30.218	105.745	34	Q10912169	Xiangjiaba
+Maruoka	Fukui, Japan	36.153	136.27	34	Q177273	丸岡町
+Istra	Moscow Oblast, Russia	55.92	36.869	33	Q143297	Истра
+Xiongjia	Chongqing, China	30.902	108.434	33	Q13658283
+Koh Kong	Cambodia	11.615	102.984	33	Q1375645	កោះកុង
+Esik	Almaty Region, Kazakhstan	43.355	77.452	33	Q1688290	Иссык
+Xiasi	Sichuan, China	32.29	105.513	32	Q10868501
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640	وانداواسی
+Wenfeng	Chongqing, China	31.405	109.235	31	Q11079796	Hsin-tien-tzu|Xindianzi
+Jinhu	Fujian, Taiwan	24.439	118.421	31	Q712993	Hsin-chieh
+Xiagezhuang	Shandong, China	36.693	120.435	31		Hsia-ko-chuang
+Xingyi	Chongqing, China	29.956	107.816	31	Q10894054
+Xingang	Taiwan	23.557	120.346	31	Q718212	Hsin-chiang-hsiang|Hsin-Kang-Hsiang|Hsin-chiang|Hsin-hsiang-chuang|Hsin-nan-kang|Hsin-kang
+Oued Sly	Chlef, Algeria	36.101	1.199	31	Q1649555	وادي سلي|واد سلي
+Rehli	Madhya Pradesh, India	23.637	79.063	30	Q2548659	ರೆಹ್ಲಿ|రెహ్లి
+Xirivella	Valencia, Spain	39.466	-0.426	30	Q23986918
+Xihu	Shandong, China	35.449	119.236	30
+Raisinghnagar	Rajasthan, India	29.536	73.449	30	Q2551329	రైసింగ్ నగర్
+Zunheboto	Nagaland, India	25.967	94.517	29	Q2484053	ஸுன்ஹெபோடோ
+Vadakkuvalliyur	Tamil Nadu, India	8.383	77.612	29	Q2716330	واڈاکووالییور
+Xichuan	Gansu, China	35.031	106.063	29
+Xindian	Yunnan, China	25.281	101.558	29
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469	সুয়ার|સુઆર
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	नोंग्स्टोइन|नोङ्गस्तोइन्|નોંગસ્ટોઇન|నోంగ్‌స్టోయిన్
+Xizhou	Taiwan	24.277	120.689	29		Hsia-ch’i-chou|Hsia-hsi-chou|Hsi-chou
+Isakogorka	Arkhangelskaya, Russia	64.446	40.653	29	Q3920430	Исакогорка
+Carauari	Amazonas, Brazil	-4.883	-66.896	29	Q22056135	Xibauá
+Xinmin	Chongqing, China	30.398	107.389	28
+Sulur	Tamil Nadu, India	11.024	77.126	28	Q2716112	सुलूर|സുലുർ
+Vadnagar	Gujarat, India	23.786	72.639	28	Q2570726	وادناگار
+Xinsheng	Chongqing, China	30.844	107.724	28
+Iskandar	Tashkent Region, Uzbekistan	41.554	69.701	28	Q4203822	Искандар
+Ismayilli	Azerbaijan	40.785	48.151	28	Q2148072	Исмаиллы
+Wara Seoni	Madhya Pradesh, India	21.762	80.043	27	Q2449438	واڑہ سیونی
+Xiaodu	Chongqing, China	29.962	105.887	27	Q10959550
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577	ஸுஸார்
+Nokha	Bihar, India	25.105	84.116	27	Q3726176	नोखा
+Xiaomian	Chongqing, China	30.123	106.534	27	Q10959418	Hsiao-mien-ch’i
+Raver	Maharashtra, India	21.248	76.035	27	Q2362462	ರೇವರ್
+Vadipatti	Tamil Nadu, India	10.085	77.961	27	Q2715963	واڈیپاٹی
+Chinguar	Bíe, Angola	-12.557	16.338	27	Q2342456	Xinguar
+Xialu	Chongqing, China	29.942	108.084	26	Q10868723
+Sutrapada	Gujarat, India	20.844	70.483	26	Q2775790	સુત્રાપાડા|सुत्रापाड़ा
+Itapuranga	Goiás, Brazil	-15.562	-49.949	26	Q22042799	Xixá
+Amizour	Béjaïa, Algeria	36.64	4.901	26	Q2214578	وادي أميزور
+Xituo	Chongqing, China	30.408	108.217	26	Q13711195	Hsi-t’o-chen
+Xiasi	Guizhou, China	26.517	107.783	25		Hsia-ssu-ch’ang|Hsia-ssu
+Sundarnagar	Himachal Pradesh, India	31.535	76.905	25	Q972593	സുന്ദർ നഗർ|সুন্দরনগর|સુંદર નગર|सुंदरनगर|ಸುಂದರ್ ನಗರ|ସୁନ୍ଦରନଗର|సుందర్ నగర్
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	ସୁହାଗପୁର
+Siwah	Matruh, Egypt	29.203	25.52	25	Q2008735	واحة سيوة
+Kanbalu	Sagaing Region, Myanmar	23.203	95.517	25	Q6360922	ကန့်ဘလူမြို့
+Xianglong	Chongqing, China	30.261	106.576	25	Q13685311
+Xiyu	Gansu, China	34.052	105.304	24
+Xingdaohu	Guangxi, China	21.715	109.132	24
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Xíos
+Xingfeng	Gansu, China	34.861	105.838	24
+Xilembene	Gaza Province, Mozambique	-24.689	33.258	24
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	وائپین
+Xinlin	Heilongjiang, China	51.667	124.4	24		Hsin-lin
+Sanzhi	Taipei, Taiwan	25.258	121.502	23	Q570355	Hsiaokeelung|Hsiao-chi-lung
+Xiaying	Shandong, China	37.042	119.477	23
+Ron	Karnataka, India	15.699	75.734	23	Q2624337	ರೋಣ
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	وائکم
+Zafarwal	Punjab, Pakistan	32.345	74.9	23	Q16319283	ظفروال
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	Xiahe|Hsia-ho-hsien|Hsia-ho|Xiahe Xian
+Yuli	Xinjiang, China	41.337	86.257	22		Hsin-p’ing
+Suket	Rajasthan, India	24.646	76.042	22	Q2718626	সুকেত|सुकेत
+Xiejiawan	Gansu, China	34.812	105.171	22
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	Hsi-ku|Hsi-ku-hsien|Hsi-ku-hsien-ch’eng
+Xinmin	Chongqing, China	30.903	109.467	22
+Digboi	Assam, India	27.393	95.618	22	Q1267577	ڈگبوئی
+Surajgarh	Rajasthan, India	28.31	75.733	22	Q1818140	সুরযগড়
+Xinshi	Chongqing, China	29.96	107.104	22	Q11082544	Hsin-ch’ang
+Jiangnan	Chongqing, China	29.793	107.037	22		Xinchang
+Ha Tsuen	Yuen Long, Hong Kong	22.447	113.992	21		Xiacun Shi
+Xinyingpan	Yunnan, China	27.168	100.92	21
+Hsipaw	Shan State, Myanmar	22.617	97.3	21	Q2746181
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	সুবর্ণপুর|સુવર્ણપુર|సుబర్నపూర్
+Xincheng	Gansu, China	34.674	103.587	21		Hsin-ch’eng
+Xinglong	Chongqing, China	29.169	107.006	20
+Xinglong	Chongqing, China	29.889	106.706	20		Hsing-lung
+Surajpur	Chhattisgarh, India	23.213	82.868	20	Q2559270	সুরজপুর|સુરજપુર
+Isil'kul'	Omsk Oblast, Russia	54.912	71.272	20	Q143247	Исилькуль
+Sungai Simpang	Singapore	1.438	103.827	20		Xīnbāng|新邦
+Sullya	Karnataka, India	12.561	75.387	20	Q2571896	সুলিয়া|ಸುಳ್ಯ|सुल्लिया|സുള്ള്യ|સુલિયા|సులియ
+Xinglong	Gansu, China	34.038	105.344	20
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942	Xənbəbazar|Xianbai Bazha|Xianbai Bazha Zhen
+Tai’an	Chongqing, China	30.796	108.659	20		Xinchang
+Xitole	Bafatá, Guinea-Bissau	11.733	-14.817	19
+Suriyawan	Uttar Pradesh, India	25.464	82.419	19	Q2717599	सुरियावाँ
+Sai Wan Ho	Eastern, Hong Kong	22.284	114.223	19		Xiwanhe
+Kaqun	Xinjiang, China	37.978	76.867	19		喀群
+Xico	Veracruz, Mexico	19.422	-97.008	19	Q2449120
+Xintian	Chongqing, China	29.196	108.27	18	Q11083382
+Xiaochuan	Gansu, China	33.681	105.562	18	Q10958861	Hsiao-ch’uan-chen|Hsiao-ch’uan
+Noamundi	Jharkhand, India	22.161	85.504	18	Q2738436	नोआमुंडी
+Mendefera	Debub, Eritrea	14.887	38.815	18	Q1019356	መንደፈራ
+Istiqlol	Sughd, Tajikistan	40.57	69.642	18	Q2391218	Истиқлол
+Tebela	South Ethiopia Regional State, Ethiopia	6.706	37.77	18	Q108239161	ጠበላ
+Xiaba	Chongqing, China	29.117	106.51	17	Q10931910
+Eman	Hainan, China	19.857	109.263	17	Q11052111	峨蔓|峨蔓镇
+Xiulin	Taiwan	24.12	121.626	17		Hsiu-Lin-Ts’un|Hsiu-lin
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	नोंगपो|నోంగ్‌పొ
+Xiangshui	Chongqing, China	30.655	108.193	17	Q10922306
+Sultanpur	Punjab, India	31.215	75.196	17	Q2545249	సుల్తాన్ పూర్|সুলতানপুর লোধি|સુલ્તાનપુર લોધી|सुल्तानपुर लोधी|ಸುಲ್ತಾನ್ಪುರ್ ಲೋಧಿ|സുൽത്താൻപുർ ലോധി|ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ
+Xigaoshan	Gansu, China	33.735	105.388	17
+Susner	Madhya Pradesh, India	23.947	76.088	16	Q426442	सुसनेर|সুসনের|ಸುಸ್ನರ್|સુસનેર|సుస్నేర్
+Tianjia	Chongqing, China	30.09	105.857	16		田家镇|田家
+Xiaojia	Chongqing, China	30.288	106.47	16	Q13684567
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	সুপিয়ান
+Xinhua	Yunnan, China	24.753	98.483	16
+Xiaochangshan	Liaoning, China	39.236	122.724	16
+Vaso	Gujarat, India	22.661	72.755	16	Q2772372	واسو، بھارت
+Sunel	Rajasthan, India	24.371	75.957	16	Q7639941	सुनेल
+Xinsheng	Chongqing, China	29.957	105.751	16	Q11084174
+Wadi Halfa	Northern State, Sudan	21.796	31.371	16	Q740865	وادي حلفا
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	ರೈರಖೋಲ್|రైరకోల్
+Xiping	Gansu, China	34.606	105.115	15
+Shchuchyn	Grodnenskaya, Belarus	53.601	24.747	15	Q431779	Шчучын
+Sumbal	Jammu and Kashmir, India	34.231	74.647	15	Q3976899	सुम्बल
+Soalkuchi	Assam, India	26.168	91.571	14	Q249311	सुआलकुची
+Rehti	Madhya Pradesh, India	22.738	77.434	12	Q2720270	ரெகிதி
+Sultanpur	Madhya Pradesh, India	23.138	77.934	10	Q3976891	সুলতানপুর|सुल्तानपुर
+vadlamuru	Andhra Pradesh, India	17.095	82.166	10	Q7908331	واڈلامورو
+Zafarabad	Uttar Pradesh, India	25.699	82.734	9.1	Q8064255	ظفرآباد، بھارت
+Sultanpur	Maharashtra, India	20.087	76.519	8.7		सुलतानपूर
+Rohru	Himachal Pradesh, India	31.203	77.755	8.2	Q2558692	ರೋಹ್ರು
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	والاپٹنم
+Reodhar	Rajasthan, India	24.62	72.526	8.1	Q7313864	ರೇವಧರ್
+Tira Sujanpur	Himachal Pradesh, India	31.834	76.505	7.9	Q592107	सुजानपुर टीहरा
+Surgana	Maharashtra, India	20.56	73.637	6.6	Q2341453	সুরগানা|સુરગાણા|सुरगाणा|ಸುರ್ಗಾನಾ|సుర్గానా
+Subulia	Odisha, India	20.896	84.169	5.1	Q7630726	सुबलया|ସୁବଳୟା

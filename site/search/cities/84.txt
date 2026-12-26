@@ -1,0 +1,373 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	جدة|جدّة
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	شيامېن شەھىرى
+Minsk	Minsk City, Belarus	53.9	27.567	1742~	Q2280	Менск
+Suzhou	Anhui, China	33.636	116.979	1648	Q360643	شيۇجۇ شەھىرى
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Tbilsi|Tblisi
+Tripoli	Libya	32.887	13.187	1303	Q3579
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	شياڭفان شەھىرى
+Vijayawada	Andhra Pradesh, India	16.507	80.647	1143	Q200017	বিজযবাডা|ବିଜୟୱାଡ଼ା|বিজয়ওয়াড়া
+Trujillo	La Libertad, Peru	-8.116	-79.03	1068~	Q214173	Truhillu
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	ବିଶାଖାପାଟଣା|ବିଶାଖାପଟନମ|বিশাখাপট্টনম|বিশাখাপত্তনম
+Tiruchirappalli	Tamil Nadu, India	10.816	78.697	1023	Q207754	Trinchinopoly|Trichinapalli|Trichinopoli|Trichinopoly|Trichy
+Lviv	Ukraine	49.838	24.023	986	Q36036	Lwów
+Xiaogan	Hubei, China	30.927	113.922	908	Q71339	شياۋگەن شەھىرى
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	Trivandrum
+Liaoyang	Liaoning, China	41.272	123.173	688	Q75203	遼陽
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Tramount|Tremont|Trimountain|Trimountaine
+Bikaner	Rajasthan, India	28.018	73.315	644	Q200718	বিকানীর|બિકાનેર|ಬಿಕಾನೆರ್|बिकानेर|ବିକାନେର|బికానెర్
+Luancheng	Hebei, China	37.885	114.646	597	Q3622137	Lwanchenghsien
+Shekhupura	Punjab, Pakistan	31.713	73.986	591	Q972756	شيخوپوره
+Nha Trang	Khanh Hoa, Vietnam	12.245	109.194	579	Q19491
+Bilimora	Gujarat, India	20.77	72.961	511	Q862141	बिलिमोरा|బిలిమోరా
+Namp’o	North Korea	38.737	125.408	455	Q109386	Treaty Port
+Basuo	Hainan, China	19.103	108.666	444	Q174123	东方市
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	Tringano|Trengganu|Tringganu
+Viet Tri	Phu Tho, Vietnam	21.323	105.402	415	Q36082
+Kampung Kangkar Teberau	Johor, Malaysia	1.532	103.755	412	Q24939584	Tbrau
+Bilaspur	Chhattisgarh, India	22.08	82.155	366	Q860452	बिलासपुर|বিলাসপুর|બિલાસપુર|ಬಿಲಾಸ್ಪುರ್|बिलासपूर|ବିଲାସପୁର|ਬਿਲਾਸਪੁਰ|బిలాస్ పూర్
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Trimontium
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	ಬಿಜಾಪುರ|ബിജാപ്പൂർ|बिजापुरम्|ബിജാപൂർ|বিজয়পুর|બિજાપુર|ବିଜାପୁର
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	Trichur
+Fergana	Uzbekistan	40.384	71.784	299	Q486329	Фарғона
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343	बिहार शरीफ|বিহার শরীফ|બિહાર શરીફ|बिहारशरीफ|ಬಿಹಾರ್ ಷೆರೀಫ್
+Chengzhong	Hubei, China	30.945	113.553	266	Q5091392	应城
+Stoke-on-Trent	England, United Kingdom	53.004	-2.185	258	Q134902
+Fuji	Shizuoka, Japan	35.167	138.683	245	Q328613	富士市|富士
+Biratnagar	Koshi, Nepal	26.455	87.27	245	Q8247	बिराटनगर उपमहानगरपालिका
+Trabzon	Turkey	41.005	39.727	244	Q45301	Trebizond|Trapezunt|Trapezund|Trapezus|Trébizonde|Trapezonte|Trebisonda
+Tri-Cities	Washington, United States	46.245	-119.196	244	Q1810131
+Vyhurivshchyna-Troyeshchyna	Kyiv City, Ukraine	50.511	30.603	240	Q62226	Troieshchyna
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Франківськ
+Tripoli	North Lebanon, Lebanon	34.434	35.844	229~	Q168954	Trâblous
+Vizianagaram	Andhra Pradesh, India	18.117	83.411	229	Q3619248	ବିଜୟନଗରମ|বিজয়নগরম
+Soc Trang	Can Tho City, Vietnam	9.6	105.972	221	Q33418
+Trondheim	Trøndelag, Norway	63.43	10.395	217	Q25804	Trondhjem|Troandin
+Bidar	Karnataka, India	17.908	77.515	216	Q461922	ಬೀದರ|ಬೀದರ್|বিদার|બિદર
+Trieste	Friuli Venezia Giulia, Italy	45.65	13.777	204	Q546	Trst|Triest
+Numazu	Shizuoka, Japan	35.1	138.867	189	Q241037	沼津市|沼津
+Miass	Chelyabinsk, Russia	55.046	60.108	168	Q105455	Мейәс
+Aydin	Turkey	37.845	27.84	163	Q170457	Tralleis|Tralles
+Trảng Bàng	Tay Ninh, Vietnam	11.03	106.358	162	Q286486
+Trà Vinh	Vinh Long, Vietnam	9.947	106.342	160	Q36136	Tra Vin
+Batala	Punjab, India	31.809	75.203	159	Q709254	বটালা|બટાલા|बटाला|ಬಟಾಲಾ|ਬਟਾਲਾ|బటలా
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471	বিদিশা
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	ಬೀವರ್
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349	Мелитополь|Мелітополь|Мелітопіль|Мелитопіль
+Trois-Rivières	Quebec, Canada	46.345	-72.548	144	Q44012
+Três Lagoas	Mato Grosso do Sul, Brazil	-20.788	-51.703	144	Q22067368
+La Trinidad	Cordillera, Philippines	16.455	120.588	143	Q30351
+Shinyanga	Tanzania	-3.664	33.421	140	Q818765	شينيانجا
+Yaizu	Shizuoka, Japan	34.869	138.32	140	Q696783	焼津市|焼津
+Fujinomiya	Shizuoka, Japan	35.217	138.617	133	Q496072	富士宮市|富士宮
+Dimitrovgrad	Ulyanovsk, Russia	54.214	49.618	132	Q135285	Мелекес
+Jagdalpur	Chhattisgarh, India	19.081	82.021	125	Q1006363	جگدلپور
+Jagadhri	Haryana, India	30.167	77.304	125	Q2016879	جگادھری
+Bến Tre	Vinh Long, Vietnam	10.241	106.376	124	Q36635	Trúc Giang
+Burton upon Trent	England, United Kingdom	52.807	-1.643	122	Q1000597
+Trento	Trentino-Alto Adige, Italy	46.068	11.121	121	Q3376	Trient|Trent|Trente
+Jhunjhunu	Rajasthan, India	28.126	75.398	118	Q1006350	ஜஹஞ்சதுன்னு
+Pyin Oo Lwin	Mandalay Region, Myanmar	22.035	96.457	117	Q1360318
+Pardis	Tehran, Iran	35.747	51.812	114	Q2629400	جديد پردیس
+Trincomalee	Eastern Province, Sri Lanka	8.578	81.229	108	Q323873	Trincomali
+Jagtial	Telangana, India	18.795	78.917	104	Q2016650	جگت یل
+Jehanabad	Bihar, India	25.214	84.987	103	Q1948999	जहानाबाद|ਜਹਾਨਾਬਾਦ|ஜஹானாபாத்|జహనాబాద్
+Mezhdurechensk	Kuzbass, Russia	53.69	88.062	101	Q158751	Междуреченск
+Trier	Rheinland-Pfalz, Germany	49.756	6.639	100	Q3138
+Acharnes	Attica, Greece	38.083	23.733	99	Q4670000	Μενίδι|Μενίδιον
+Trelew	Chubut, Argentina	-43.249	-65.305	98	Q1009276
+Trenton	New Jersey, United States	40.217	-74.743	90	Q25330	Trents Town|Trent Town
+Bibir Hat	Chittagong, Bangladesh	22.683	91.791	89	Q4481450	বিবিরহাট
+Tracy	California, United States	37.74	-121.426	87	Q953409
+Bijnor	Uttar Pradesh, India	29.373	78.136	85	Q796664	બિજનૌર|बिजनौर|बिजनोर|বিজনোর|ಬಿಜ್ನರ್|బిజ్నూర్
+Trinidad	Beni Department, Bolivia	-14.832	-64.903	84	Q34986
+Troy	Michigan, United States	42.606	-83.15	83	Q990271
+Jangipur	West Bengal, India	24.47	88.077	83	Q2576052	জঙ্গীপুর
+Troitsk	Chelyabinsk, Russia	54.092	61.568	82	Q196694	Troizk
+Yukuhashi	Fukuoka, Japan	33.729	130.983	71	Q851668	行橋市|行橋
+Triyuga	Koshi, Nepal	26.792	86.699	71	Q1457919
+Trujillo	Venezuela	9.366	-70.437	71	Q1020535
+Sougueur	Tiaret, Algeria	35.186	1.496	71	Q1483423	Trézel
+Chapayevsk	Samara Oblast, Russia	52.977	49.709	70	Q197677	Trotsk
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Мехмедабад
+Bisalpur	Uttar Pradesh, India	28.293	79.805	68	Q858297	বিসালপুর|ಬಿಸಾಲ್ಪುರ್|બિસલપુર|బిసాల్పూర్
+Glen Burnie	Maryland, United States	39.163	-76.625	68	Q754452	Traceys Station
+Trang	Thailand	7.556	99.611	67	Q1014322
+Meleuz	Bashkortostan Republic, Russia	52.965	55.933	65	Q158798	Мелеуз
+Jagraon	Punjab, India	30.788	75.474	65	Q2016667	جگروں
+Bishnupur	West Bengal, India	23.074	87.32	64	Q533087	বিষ্ণুপুর
+Chokwé	Gaza Province, Mozambique	-24.533	32.983	64	Q1022170	Trigo Morais|Trigo de Morais
+Trnava	Trnava Region, Slovakia	48.378	17.586	63	Q26175
+Trikala	Thessaly, Greece	39.555	21.768	62	Q207467	Trikálon|Trikkaíon|Tríkkala
+Troyes	Grand Est, France	48.301	4.085	61	Q5489	Tròias
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Trnova|Trnovo
+Trenčín	Trenčín Region, Slovakia	48.895	18.044	58	Q145002	Trentsen|Trencsén
+Jahangirabad	Uttar Pradesh, India	28.405	78.106	57	Q2016849	जहाँगीराबाद
+Valdosta	Georgia, United States	30.833	-83.28	56	Q1010240	Troupville
+Bina-Etawa	Madhya Pradesh, India	24.184	78.203	55	Q858501	বিনা এটাওয়া
+Vikarabad	Telangana, India	17.338	77.904	53	Q568778	বিকারাবাদ
+Biswan	Uttar Pradesh, India	27.496	80.996	53	Q858291	বিসবান|બિસ્વાન|बिसवाँ|ಬಿಸ್ವಾನ್|బిస్వాన్
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	ஜங்கன்
+Fryazino	Moscow Oblast, Russia	55.961	38.046	52	Q197386	Фрязино
+Tres Arroyos	Buenos Aires, Argentina	-38.377	-60.276	52	Q2077013
+Bachuan	Chongqing, China	29.849	106.05	50		铜梁县
+Changping	Beijing, China	40.216	116.235	50	Q34791751	昌平
+Changyuan	Chongqing, China	29.405	105.588	50		昌元|昌元街道
+Fryazevo	Moscow Oblast, Russia	55.733	38.465	50	Q4493170	Фрязево
+Hepingjie	Jilin, China	42.06	126.916	50	Q13873524	和平街
+Jiangshan	Shandong, China	36.678	120.529	50		姜山
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	澄迈县
+Majie	Yunnan, China	25.032	102.638	50	Q14179558	马街
+Metrogorodok	Moscow, Russia	55.81	37.787	50	Q2626887	Метрогородок
+Phu Quoc	Thành Phố Phú Quốc, An Giang, Vietnam	10.224	103.972	50		富國島
+Tongchuan	Sichuan, China	31.094	105.087	50	Q49279446	潼川
+Tongling	Anhui, China	30.95	117.783	50	Q14341998	五松
+Trairi	Ceará, Brazil	-3.278	-39.269	50	Q22014693	Trahiry
+Tramandaí	Rio Grande do Sul, Brazil	-29.985	-50.134	50	Q22033665	Tramandahy
+Trani	Apulia, Italy	41.277	16.41	50	Q49280804
+Trapani	Sicily, Italy	38.018	12.536	50	Q49280805	Tràpena
+Treptow	State of Berlin, Germany	52.494	13.445	50	Q677833
+Treviso	Veneto, Italy	45.667	12.242	50	Q49280808	Trévise
+Trichardt	Mpumalanga, South Africa	-26.492	29.229	50		Trichard
+Trindade	Goiás, Brazil	-16.649	-49.489	50	Q32153244
+Trinidad	Sancti Spíritus Province, Cuba	21.8	-79.983	50	Q31877141
+Trionfale	Lazio, Italy	41.921	12.441	50
+Tripunittura	Kerala, India	9.943	76.333	50		Tripunnittara
+Troisdorf	North Rhine-Westphalia, Germany	50.809	7.15	50	Q33507594
+Trujillo Alto	Puerto Rico	18.355	-66.007	50	Q49291817
+Três Corações	Minas Gerais, Brazil	-21.697	-45.253	50	Q22065021
+Três Pontas	Minas Gerais, Brazil	-21.367	-45.513	50	Q22033755
+Três Rios	Rio de Janeiro, Brazil	-22.117	-43.209	50	Q22033763
+Trảng Bom	Dong Nai, Vietnam	10.954	107.006	50
+Trần Văn Thời	Ca Mau, Vietnam	9.077	104.979	50
+Từ Sơn	Bac Ninh, Vietnam	21.1	105.967	50		Treabong
+Wucheng	Anhui, China	29.601	118.175	50	Q10881647	五城|五城镇
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644	జహీరాబాద్|জহিরাবাদ
+Troy	New York, United States	42.728	-73.692	50	Q600301
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769	বিওরা|ಬಿಯೋರಾ|బియోరా
+Trstenik	Central Serbia, Serbia	43.617	21.003	49	Q49291815
+Fujiyoshida	Yamanashi, Japan	35.44	138.796	49		富士吉田市
+Megion	Khanty-Mansia, Russia	61.034	76.107	49	Q158405	Мегион
+Trollhättan	Västra Götaland, Sweden	58.284	12.289	49	Q54339	Trollhaettan
+Bikramganj	Bihar, India	25.211	84.255	48	Q796526	বিক্রমগঞ্জ|बिक्रमगंज
+Tremembé	São Paulo, Brazil	-22.958	-45.549	48	Q22033691
+Bihta	Bihar, India	25.559	84.871	48	Q4907125	बिहटा
+Marine Parade	Singapore	1.303	103.908	47	Q6764201	马林百列
+Järvenpää	Uusimaa, Finland	60.474	25.09	47	Q123492786	Träskända
+Nilambur	Kerala, India	11.273	76.226	46	Q3525638	trip to nilumbur
+Fastiv	Kyiv Oblast, Ukraine	50.078	29.92	44	Q161984	Фастів|Фастов
+Tromsø	Troms, Norway	69.649	18.955	42	Q42328401	Tromssa
+Tres Cantos	Madrid, Spain	40.601	-3.708	42	Q24012644
+Bilara	Rajasthan, India	26.181	73.706	42	Q796497	বিলারা|બિલારા|बिलाड़ा|ಬಿಲಾರಾ|బిలారా
+Trikonavattam	Kerala, India	8.89	76.666	42
+Triprangod	Kerala, India	10.842	75.949	41
+Trowbridge	England, United Kingdom	51.319	-2.209	41	Q265647
+Frolovo	Volgograd Oblast, Russia	49.769	43.654	41	Q197385	Фролово|Фролово балһсн
+Hilton Head Island	South Carolina, United States	32.194	-80.738	41	Q1001134	Trenchs Island|Trenches Island
+Trenque Lauquen	Buenos Aires, Argentina	-35.973	-62.733	40	Q264679
+Bilaspur	Rampur, Uttar Pradesh, India	28.887	79.27	40	Q795800	బిలాస్పూర్|বিলাাসপুর|બિલાસપુર|बिलासपुर|ಬಿಲಾಸ್ಪುರ್
+Bayana	Rajasthan, India	26.908	77.29	39	Q760257	બયાના|बयाना|ಬಯಾನ|బయాన
+Bilasipara	Assam, India	26.233	90.234	38	Q795803	বিলাসীপাৰা|বিলাসীপাড়া|बिलासीपाड़ा
+Troitsk	Moscow, Russia	55.485	37.307	38	Q196691
+Jhalrapatan	Rajasthan, India	24.542	76.172	38	Q925884	ஜஹல்ர்ப்பதன்
+Bindki	Uttar Pradesh, India	26.036	80.576	36	Q858148	बिन्दकी|বিন্দকি|બિન્દકી|ಬಿಂದ್ಕಿ|బిండికి
+Trumbull	Connecticut, United States	41.243	-73.201	36	Q755134
+Jhabua	Madhya Pradesh, India	22.768	74.591	36	Q1922267	ஜஹாபுஹா
+Bidasar	Rajasthan, India	27.836	74.318	36	Q2544509	বিদাসার
+Tremblay-en-France	Île-de-France, France	48.95	2.568	36	Q242497
+Vijayapura	Bangalore Rural, Karnataka, India	13.297	77.802	35	Q2449175	বিজয়পুরা
+Targovishte	Bulgaria	43.251	26.572	35	Q185114	Trgovishte
+Trëkhgornyy	Chelyabinsk, Russia	54.817	58.448	34	Q196686
+Třebíč	Vysocina, Czechia	49.215	15.882	34	Q270704
+Jagatsinghapur	Odisha, India	20.256	86.171	34	Q2670444	جگت سنگھ پور
+Třinec	Moravian-Silesian Region, Czechia	49.678	18.671	34	Q986102	Trzyniec
+Trebinje	Srpska, Bosnia and Herzegovina	42.712	18.344	33	Q690052	Trebigne
+Janjgir	Chhattisgarh, India	22.009	82.578	33	Q3634114	ஜன்ஜகிர்
+Bihariganj	Bihar, India	25.734	86.988	33	Q4907104	बिहारीगंज
+Jagdispur	Bihar, India	25.468	84.419	32	Q5475354	جگدیس پور
+Chittur-Thathamangalam	Kerala, India	10.7	76.747	32	Q1193979	തത്തമംഗലം
+Trindade	Pernambuco, Brazil	-7.762	-40.268	32	Q22014745
+Bisauli	Uttar Pradesh, India	28.308	78.937	32	Q862048	बिसौली|বিসুলি|બિસૌલી|బిసువ్
+Kotma	Madhya Pradesh, India	23.204	81.979	32	Q2240936	बिजुरि
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	ஜஹஞ்ஹர்புர்
+Tracuateua	Pará, Brazil	-1.076	-46.903	31		Traquatéua|Trucuateua
+Travnik	Federation of B&H, Bosnia and Herzegovina	44.226	17.666	31	Q159818
+Jagdishpur	Uttar Pradesh, India	26.75	80.545	31	Q2452913	جگدیشپور (صنعتی علاقہ)
+Mednogorsk	Orenburg Oblast, Russia	51.406	57.588	31	Q158424	Медногорск
+Trâu Quỳ	Hanoi, Vietnam	21.02	105.937	30
+Metamorfosi	Attica, Greece	38.066	23.764	30	Q2290700	Μεταμόρφωση
+Triunfo	Rio Grande do Sul, Brazil	-29.943	-51.718	30	Q22033778	Triumpho|Triumfo
+Bilari	Uttar Pradesh, India	28.621	78.804	30	Q796749	বিলারি|બિલારી|बिलारी|ಬಿಲಾರಿ|బిలారి
+Trutnov	Hradec Králové Region, Czechia	50.561	15.913	29	Q320950
+Franklin Square	New York, United States	40.707	-73.676	29	Q3452120	Trimming Square
+Trelleborg	Skåne, Sweden	55.375	13.157	29	Q26943	Trälleborg
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	شيندند
+Dongwenquan	Chongqing, China	29.456	106.858	29		东温泉
+Trenggalek	East Java, Indonesia	-8.076	111.706	29		Trengalek
+Três Marias	Minas Gerais, Brazil	-18.206	-45.242	29
+Baikunthpur	Chhattisgarh, India	23.262	82.561	28	Q623920	બિકુંઢપુર
+Majie	Gansu, China	33.459	104.958	28		马街
+Trappes	Île-de-France, France	48.774	2.018	28
+Mytilene	North Aegean, Greece	39.108	26.555	28	Q189059	Μυτιλήνη
+Truskavets	Lviv, Ukraine	49.281	23.504	28	Q157440	Truskawiec|Truszkavec
+Traipu	Alagoas, Brazil	-9.971	-37.003	28	Q22014685
+Trittala	Kerala, India	10.803	76.129	28		Tritala
+Tristán Suárez	Buenos Aires, Argentina	-34.89	-58.568	28	Q7844233
+Quijingue	Bahia, Brazil	-10.752	-39.209	28	Q22036877	Triumpho
+Liangshui	Gansu, China	33.432	104.809	27	Q10871441	两水|两水镇
+Bilgram	Uttar Pradesh, India	27.175	80.032	27	Q795814	బిలాగ్రం|बिलग्राम|বিলগ্রাম|બિલગ્રામ|ಬಿಲ್ಗ್ರಾಮ್
+Bidhuna	Uttar Pradesh, India	26.802	79.508	27	Q796775	বিধুনা|બિધુના|बिधूना|ಬಿಧುನ|బిధున
+Tawakule	Xinjiang, China	37.759	80.217	27		塔瓦库勒
+Traralgon	Victoria, Australia	-38.195	146.542	27	Q249022
+Triggiano	Apulia, Italy	41.065	16.925	27	Q30031332
+Tripoli	Peloponnese, Greece	37.51	22.379	27~	Q193409
+Fujikawaguchiko	Yamanashi, Japan	35.489	138.688	27	Q1004231	富士河口湖町
+Metallostroy	St. Petersburg, Russia	59.801	30.548	26	Q1267630	Металлострой
+Bilsi	Uttar Pradesh, India	28.129	78.911	26	Q859148	बिल्सी
+Carrollton	Georgia, United States	33.58	-85.077	26	Q1852070	Troupsville
+Tralee	Munster, Ireland	52.27	-9.703	26	Q213358	Trá Lí
+Shaykh Miskin	Daraa, Syria	32.827	36.161	26	Q4703238	شيخ مسكين
+Treinta y Tres	Treinta y Tres Department, Uruguay	-33.231	-54.386	26	Q830390
+Troy	Ohio, United States	40.039	-84.203	26	Q473463
+Jandiala	Punjab, India	31.159	75.618	26	Q532365	ஜன்டியாளா
+Três Passos	Rio Grande do Sul, Brazil	-27.456	-53.932	25	Q22033750
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Междуречье
+Treviglio	Lombardy, Italy	45.521	9.591	25	Q18510074
+Três de Maio	Rio Grande do Sul, Brazil	-27.773	-54.24	25	Q22033726	Trez de Maio
+Gohyakkoku	Toyama, Japan	36.664	137.317	25		五百石
+Tres Isletas	Chaco, Argentina	-26.341	-60.432	25	Q169222
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	बिजबिहारा|ਬਿਜਬਿਹਾੜਾ
+Tbilisskaya	Krasnodar Krai, Russia	45.365	40.197	24	Q984417
+Três Coroas	Rio Grande do Sul, Brazil	-29.517	-50.778	24	Q22033724
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Tbaeng Mean Chey
+Triolet	Pamplemousses, Mauritius	-20.058	57.55	24	Q641130
+Amélia Rodrigues	Bahia, Brazil	-12.399	-38.755	24		Traripe
+Trotwood	Ohio, United States	39.797	-84.311	24	Q1977635
+Troitskaya	Ingushetiya Republic, Russia	43.307	44.984	24	Q651412
+Trucuk	Central Java, Indonesia	-7.718	110.659	24	Q24829573	Trutjuk
+L'govskiy	Kursk Oblast, Russia	51.631	35.278	24	Q157790
+Birur	Karnataka, India	13.597	75.972	23	Q861119	ಬೀರೂರು
+Megara	Attica, Greece	37.995	23.343	23	Q184864	Μέγαρα
+Bissau	Rajasthan, India	28.247	75.077	23~	Q739697	बिसाऊ|বিসাহু
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	Tranquebar|Trankebar
+Trångsund	Stockholm, Sweden	59.233	18.133	23
+Truro	England, United Kingdom	50.265	-5.054	23	Q180803
+Trikarpur South	Kerala, India	12.116	75.185	23
+Mendeleyevsk	Tatarstan Republic, Russia	55.897	52.311	23	Q158816	Менделеевск
+Vattalkundu	Tamil Nadu, India	10.161	77.759	23	Q298596	बटलागुंडु|ബട്ലഗുണ്ടു
+Trinidad	Flores Department, Uruguay	-33.517	-56.9	23	Q862508
+Trebišov	Košice Region, Slovakia	48.629	21.72	23	Q256301
+Melíssia	Attica, Greece	38.05	23.833	23	Q2338797	Μελίσσια
+Tràm Chim	Dong Thap, Vietnam	10.67	105.565	23
+Medvedevo	Mariy-El Republic, Russia	56.634	47.803	23	Q1024687	Медведево
+Trizidela do Vale	Maranhão, Brazil	-4.572	-44.621	22
+Triparappu	Tamil Nadu, India	8.395	77.266	22
+Farkhor	Khatlon Province, Tajikistan	37.492	69.404	22	Q1376803	Фархор
+Trat	Thailand	12.244	102.515	22	Q1025964	Trad
+Igreja Nova	Alagoas, Brazil	-10.125	-36.662	21	Q22042394	Triumpho|Triumfo
+Traunreut	Bavaria, Germany	47.963	12.592	21	Q55792046
+Iriona	Colón Department, Honduras	15.968	-85.093	21		Triona
+Merefa	Kharkiv, Ukraine	49.821	36.057	21	Q1019408	Мерефа
+Troyan	Lovech, Bulgaria	42.894	24.716	21	Q851855	Troïan|Trojan
+Trussville	Alabama, United States	33.62	-86.609	21	Q79691	Truss
+Begun	Rajasthan, India	24.983	75	21	Q759147	બિગન
+Trofa	Porto, Portugal	41.337	-8.56	21	Q13177165
+Jahazpur	Rajasthan, India	25.62	75.276	21	Q2007612	જહાઝપુર|जहाजपुर|ಜಹಜ್ಪುರ|ਜਹਾਜ਼ਪੁਰ|ஜஹஸ்ப்பூர்|జహాజ్ పూర్
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	বিরাটনগর
+Bijawar	Madhya Pradesh, India	24.624	79.49	21	Q797222	বিজাবর|बिजावर|ಬಿಜಾವಾರ್|బిజావర్
+Lwakyomba	Western Region, Uganda	1.117	31.4	20
+Mehdiabad	Abşeron, Azerbaijan	40.497	49.852	20	Q4541886	Мехдиабад
+Trezzano sul Naviglio	Lombardy, Italy	45.422	9.063	20	Q30031317
+Judita	Irbid, Jordan	32.408	35.708	20	Q12205073	جديتا
+Tropicana Indah	Selangor, Malaysia	3.142	101.591	20		Tropicana
+Belonia	Tripura, India	23.252	91.454	20	Q757844	বিলোনীয়া
+Birpur	Bihar, India	26.508	87.012	20	Q858315	બિરપુર
+Três Barras	Santa Catarina, Brazil	-26.106	-50.322	20	Q22033698
+Trostyanets	Sumy, Ukraine	50.485	34.966	20	Q606706	Trostjanez|Trostianets
+Gulou	Chongqing, China	30.176	106.172	19	Q10913397	古楼|古楼镇
+Trecate	Piedmont, Italy	45.434	8.736	19	Q30031277
+Bilhaur	Uttar Pradesh, India	26.843	80.064	19	Q858170	బిల్ హౌర్|বিলহর|બિલ્હૌર|बिल्हौर|ಬಿಲ್ಹೌರ್
+Biswanath Chariali	Assam, India	26.726	93.147	19	Q859133	বিশ্বনাথ চাৰিআলি|বিশ্বনাথ চারিআলি
+Fanipol	Minsk, Belarus	53.75	27.333	19	Q201439	Фаниполь|Фанiпаль
+Troy	Alabama, United States	31.809	-85.97	19	Q79862
+Trzebinia	Lesser Poland, Poland	50.159	19.47	19	Q686167
+Trudovoye	Primorye, Russia	43.303	132.079	18	Q1810079
+Kyakhta	Buryatiya Republic, Russia	50.35	106.451	18	Q156337	Troitskosavsk
+Traunstein	Bavaria, Germany	47.868	12.643	18
+Trenton	Michigan, United States	42.139	-83.178	18	Q547676
+Gazipaşa	Antalya, Turkey	36.269	32.318	18	Q844779	Trajanopolis
+Guchang	Chongqing, China	29.487	105.589	18	Q10913348	古昌|古昌镇
+Tromsdalen	Troms, Norway	69.65	19.017	18	Q1069544	Trondalen|Tromsdal
+Xintian	Chongqing, China	29.196	108.27	18	Q11083382	头党坝
+Trikarpur North	Kerala, India	12.146	75.175	18
+Tres de Mayo	Morelos, Mexico	18.869	-99.208	18	Q5777701
+Jadcherla	Telangana, India	16.774	78.137	18	Q3416192	جدچرلا
+Thi Tran Trung Khanh	Cao Bằng Province, Vietnam	22.835	106.525	18		Trùng Khánh Phủ|Trùng Khánh
+Tral tehsil	Jammu and Kashmir, India	33.927	75.116	18	Q123256412	Trāl
+Bilgi	Karnataka, India	16.347	75.618	18	Q796485	বিলগি|બિલાગી|बिलगी|ಬೀಳಗಿ|బిలగి
+Kobuleti	Adjara, Georgia	41.833	41.778	18	Q328975	Քոբուլեթ
+Tres Valles	Veracruz, Mexico	18.239	-96.136	17
+Loikaw	Kayah State, Myanmar	19.678	97.21	17	Q1017971	Lwègaw
+Jagalur	Karnataka, India	14.52	76.339	17	Q2010464	جگالور
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	বিরাজপেট
+Wudong	Chongqing, China	30.21	107.341	17	Q10881959	五洞|五洞镇
+Traiguén	Araucania, Chile	-38.25	-72.67	17	Q23660609
+Tradate	Lombardy, Italy	45.708	8.908	17	Q30031247
+Tirebolu	Giresun, Turkey	41.007	38.814	17	Q996077	Trebolu|Tripolis
+Trentola-Ducenta	Campania, Italy	40.975	14.175	17	Q30031291
+Trung Phung	Hanoi, Vietnam	21	105.833	17		Trung-Phuong
+Bicholim	Goa, India	15.593	73.946	17	Q796819	बिचोलिम|বিচোলিম|ಬಿಚೋಲಿಮ್|ବିଚୋଲିମ|બિચોલિમ|బిచోలిం
+Medvedovskaya	Krasnodar Krai, Russia	45.452	39.025	17	Q2817215	Медведовская
+Trzcianka	Greater Poland, Poland	53.041	16.456	17	Q934785
+Menzelinsk	Tatarstan Republic, Russia	55.728	53.102	17	Q158830	Мензелинск
+Santa Rosa Treinta	Morelos, Mexico	18.702	-99.182	17		Treinta
+Trajpar	Gujarat, India	22.816	70.867	17
+Troutdale	Oregon, United States	45.539	-122.387	17	Q426942
+Medvezh'yegorsk	Karelia, Russia	62.914	34.459	17	Q158411	Медвежьегорск
+Proletar	Sughd, Tajikistan	40.167	69.502	16	Q4122081	Мехрабад
+Truckee	California, United States	39.328	-120.183	16	Q506402
+Tremedal	Bahia, Brazil	-14.976	-41.411	16	Q22033688
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	বিজাপুর
+Trubchevsk	Bryansk Oblast, Russia	52.58	33.766	16	Q196700	Trubtschewsk
+Merke	Zhambyl, Kazakhstan	42.872	73.196	16	Q1921811	Мерке|Меркі
+Trento	Caraga, Philippines	8.046	126.064	16
+Melenki	Vladimir Oblast, Russia	55.336	41.627	16	Q158788	Меленки
+Linxi	Chongqing, China	30.406	108.35	16	Q13711334	临溪|临溪镇
+Mezgor'e	Bashkortostan Republic, Russia	54.05	57.817	16		Межгорье
+Binika	Odisha, India	21.026	83.812	16	Q860226	बिनिका|ବିନିକା|বিনিকা
+Gulgam	Jammu and Kashmir, India	34.55	74.217	16		Trehgam
+Bilsanda	Uttar Pradesh, India	28.243	79.951	16	Q861856	बिलसंडा
+Trairão	Pará, Brazil	-4.574	-55.944	15
+Traverse City	Michigan, United States	44.763	-85.621	15	Q984544
+Trbovlje	Municipality of Trbovlje, Slovenia	46.154	15.052	15	Q8011202
+Triunfo	Pernambuco, Brazil	-7.838	-38.102	15	Q22061260	Triumpho|Trumpho
+Lwengo	Central Region, Uganda	-0.416	31.408	15	Q6687528
+Trindade	Santa Catarina, Brazil	-27.586	-48.523	15	Q22072147
+Hatton	Central Province, Sri Lanka	6.892	80.596	15	Q390564	හැටන්
+La Trinité	Martinique	14.738	-60.963	15	Q27729194	Trinité
+Trossingen	Baden-Wurttemberg, Germany	48.077	8.644	15	Q32751459
+Biloli	Maharashtra, India	18.774	77.725	15	Q861330	बिलोली|বিলোলি|ಬಿಲೊಲಿ|બિલોલી|బిలోలి
+Bilkha	Gujarat, India	21.442	70.601	14	Q11909377	બિલખા
+Bijolia	Rajasthan, India	25.161	75.323	14	Q757846	बिजोलिया
+Bilaspur	Himachal Pradesh, India	31.33	76.757	14	Q860424	బిలాస్పూర్|બિલાસપુર|ಬಿಲಾಸ್ಪುರ್|বিলাসপুর|बिलासपुर (हिमाचल प्रदेश)|बिलासपुर|ਬਿਲਾਸਪੁਰ
+Jahanabad	Uttar Pradesh, India	28.63	79.718	14	Q3806140	जहानाबाद
+Bijni	Assam, India	26.496	90.703	13	Q797126	বিজনী|बिजनी
+Bilariaganj	Uttar Pradesh, India	26.196	83.227	13	Q795717	बिलारियागंज
+Bikapur	Uttar Pradesh, India	26.595	82.133	13	Q795718	বিকাপুর|બિકાપુર|ಬಿಕಪುರ್|బికాపూర్
+Trikur	Kerala, India	10.461	76.273	13		Trikkur
+Birbhaddar	Uttarakhand, India	30.071	78.282	13	Q2552151	ବିରଭଦ୍ର
+Vikasnagar	Uttarakhand, India	30.469	77.773	13	Q2552200	বিকাশনগর
+Thathaiyangarpet	Tamil Nadu, India	11.124	78.449	13	Q2715573	തത്തൈയാങ്കർപേറ്റ്
+Bilaua	Madhya Pradesh, India	26.05	78.275	13	Q796786	বিলোওয়া|बिलौआ
+B. Mallapuram	Tamil Nadu, India	11.982	78.248	13	Q590223	ബി. മല്ലാപുരം
+Trimbak	Maharashtra, India	19.933	73.529	12	Q2719283
+Bihpuria	Lakhimpur, Assam, India	27.017	93.917	12	Q796794	বিহপুৰীয়া|बिहपुरीया
+Bilaspur	Haryana, India	30.305	77.304	12	Q3639927	बिलासपुर|ਬਿਲਾਸਪੁਰ|বিলাসপুর
+Bishnah	Jammu and Kashmir, India	32.611	74.856	12	Q861136	बिशनाह
+Bisenda Buzurg	Uttar Pradesh, India	25.404	80.619	11	Q859094	बिसण्डा बुज़ुर्ग
+Bithoor	Uttar Pradesh, India	26.607	80.271	11	Q861837	बिठूर|ਬਿਠੂਰ
+Bilga	Punjab, India	31.05	75.654	10	Q4907699	ਬਿਲਗਾ
+Jahangirpur	Uttar Pradesh, India	28.179	77.705	10	Q1925049	जहाँगीरपुर
+Jagnair	Uttar Pradesh, India	26.864	77.602	10	Q2007114	جگنیر
+Bidadi	Karnataka, India	12.799	77.387	9.9	Q462496	बिड़दी|ಬಿಡದಿ
+Bilaigarh	Chhattisgarh, India	21.638	82.724	5.5	Q12441885	বিলাইগড়|બિલાઈગઢ|बिलाईगढ|ಬಿಲೈಗಢ್|బిలాయ్ ఘర్

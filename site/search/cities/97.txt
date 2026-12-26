@@ -1,0 +1,339 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Wuzhong	Ningxia, China	37.987	106.201	7203	Q604517	Uchzhunpu
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	अहमदाबाद|ಅಹ್ಮದಾಬಾದ್|അഹമ്മദാബാദ്|ଅହମଦାବାଦ|ਅਹਿਮਦਾਬਾਦ|अहमदाबाद्|అహ్మదాబాద్
+Nagoya	Aichi, Japan	35.181	136.906	2332	Q11751	名古屋市|名古屋
+Mianyang	Sichuan, China	31.468	104.682	1550	Q426130	绵阳|绵阳市
+Liupanshui	Guizhou, China	26.594	104.833	1321	Q485918	六盘水市
+Marrakesh	Marrakesh-Safi, Morocco	31.634	-8	996	Q101625	مراكش
+Jerusalem	Israel	31.769	35.216	972	Q1218	مريّا
+Homs	Syria	34.724	36.726	775	Q131301	Emesa
+Bujumbura	Bujumbura Mairie, Burundi	-3.382	29.361	769	Q3854	Usumbura
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	مراد آباد
+Izhevsk	Udmurtiya Republic, Russia	56.852	53.199	648	Q5426	Ustinov
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144	ભીલાઈ
+Cuttack	Odisha, India	20.465	85.879	610	Q207324	கட்டக்|କଟକ|ਕਟਕ|కటక్|കട്ടക്|কটক|कटक|કટક|कटकम्|ಕಟಕ್|கட்டாக்
+Üsküdar	Istanbul, Turkey	41.023	29.014	524	Q326339
+East London	Eastern Cape, South Africa	-33.015	27.912	479	Q209537	EMonti
+Skopje	Grad Skopje, North Macedonia	41.996	21.431	475	Q384	Usküb|Üsküp
+Gaya	Bihar, India	24.797	85.004	474	Q251329	கயை
+Maheshtala	West Bengal, India	22.509	88.253	448	Q1807947	مہیشٹالا
+Emalahleni	Mpumalanga, South Africa	-25.871	29.233	373	Q311700
+Uşak	Turkey	38.674	29.406	369	Q189134	Ushak|Ushaq|Uschak
+Bharatpur	Bagmati Province, Nepal	27.68	84.436	369	Q250220	भरतपुर|भरतपुर उपमहानगरपालिका
+Ahilyanagar	Maharashtra, India	19.095	74.738	367	Q223517	अहिल्यानगर|ಅಹ್ಮದ್ ನಗರ|ଅହମଦନଗର|ਅਹਿਮਦਨਗਰ|అహ్మద్నగర్|അഹമ്മദ്നഗർ|અહમદનગર
+Bhilwara	Rajasthan, India	25.347	74.641	359	Q760146	भीलवाड़ा
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	கடப்பா
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Елизаветполь
+Oskemen	East Kazakhstan, Kazakhstan	49.971	82.606	319	Q162548	Ust-Kamenogorsk
+Baicheng	Jilin, China	45.618	122.833	317	Q92381	白城|白城市
+Mardan	Khyber Pakhtunkhwa, Pakistan	34.198	72.05	300	Q993859	مردان
+Anantapur	Andhra Pradesh, India	14.678	77.608	267	Q760144	அனந்தபூர்
+Maragheh	Razavi Khorasan, Iran	35.829	59.633	263	Q5852354	مراغه
+Maragheh	East Azerbaijan, Iran	37.392	46.239	263	Q605021	مراغه
+Embu das Artes	São Paulo, Brazil	-23.649	-46.852	260	Q651860	Embu Arte
+Muridke	Punjab, Pakistan	31.803	74.258	254	Q2978509	مريدکی|مريدڪي|مریدکے
+Bharatpur	Rajasthan, India	27.217	77.49	253	Q559834	ભરતપુર|भरतपुर|ഭരത്പൂർ|भरतपूर|ਭਰਤਪੁਰ|भरतपुरम्|ভরতপুর|ಭರತ್ಪುರ್|భరత్‌పూర్
+Syktyvkar	Komi, Russia	61.664	50.816	245	Q2143	Ust’-Sysol’sk
+Katihar	Bihar, India	25.539	87.57	241	Q172903	કટિહાર|कटिहार|ਕਟਿਹਾਰ|கடிஹார்|కటిహార్
+Klang	Selangor, Malaysia	3.037	101.443	240	Q856003	கிள்ளான்
+Osan	Gyeonggi-do, South Korea	37.152	127.071	239	Q42129	Usan-ri
+Pathein	Ayeyarwady, Myanmar	16.779	94.732	237	Q870103	ပုသိမ်မြို့
+Garland	Texas, United States	32.913	-96.639	237	Q49274	Embree
+Merca	Lower Shabeelle, Somalia	1.716	44.772	230	Q657428	مركة‎
+Kasukabe	Saitama, Japan	35.983	139.75	230	Q376023	春日部市|春日部
+Takarazuka	Hyogo, Japan	34.799	135.357	226	Q823967	宝塚市|宝塚
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581	कटनी|કટની|ಕಟ್ನಿ|କଟନୀ|కట్ని
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908	مرزاپور
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Елисаветград
+Mehsana	Gujarat, India	23.599	72.385	191	Q1922283	مہسانا
+Marsa Matruh	Matruh, Egypt	31.353	27.237	176	Q393829	Mhadara|مرسى مطروح
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	കടലൂർ|கடலூர்
+Reggio Emilia	Emilia-Romagna, Italy	44.698	10.631	172	Q13360
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	भरूच|ભરૂચ|ಭರೂಚ್|ଭରୁଚ|భరూచ్
+Berezniki	Perm Krai, Russia	59.409	56.82	168	Q105002	Usol’ye-Solikamskoye
+Shahrud	Semnan, Iran	36.418	54.976	165	Q605002	Emāmshahr
+Miyakonojo	Miyazaki, Japan	31.733	131.067	161	Q638301	都城|都城市
+Ussuriysk	Primorye, Russia	43.805	131.957	157	Q196934
+Kishangarh	Ajmer, Rajasthan, India	26.59	74.854	155	Q927794	ਕਿਲ੍ਹਾ ਹਰਿਕ੍ਰਿਸ਼ਨਗੜ੍ਹ|किशनगढ़|কিষানগড়|கிஷன்கர்ட்|కిషన్గఢ్|किशनगढ
+Eminabad	Punjab, Pakistan	32.042	74.26	151	Q5372475
+Anantnag	Jammu and Kashmir, India	33.731	75.154	151	Q11360899	அனந்தநாக்
+Marvdasht	Fars, Iran	29.874	52.803	149	Q604990	مرودشت
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	مركز كسنزان
+Krishnanagar	West Bengal, India	23.406	88.491	146	Q1006338	கிருஷ்ணாநகர்
+eMbalenhle	Mpumalanga, South Africa	-26.533	29.067	142	Q2522086
+Usera	Madrid, Spain	40.389	-3.7	141	Q953368
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517	مریوان
+Shangzhi	Heilongjiang, China	45.206	128.002	131	Q1015925	Uchzukhe
+Ampang	Kuala Lumpur, Malaysia	3.15	101.767	126	Q4748042	Empangan
+Marand	East Azerbaijan, Iran	38.433	45.775	124	Q721024	مرند
+Dubai Marina	Dubai, United Arab Emirates	25.085	55.146	120	Q1135647	مرسى دبي
+Yelets	Lipetsk Oblast, Russia	52.614	38.509	116	Q102346	Елец|Елец балһсн
+Giridih	Jharkhand, India	24.186	86.309	115	Q202132	கிரிடிஹ்
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135	Usmanabad
+Kasuga	Fukuoka, Japan	33.526	130.461	111	Q47084	春日|春日市
+Kishanganj	Bihar, India	26.102	87.955	106	Q6416545	కిషన్గంజ్ శాసనసభ నియోజకవర్గం|किशनगंज (विधान सभा निर्वाचन क्षेत्र)|கிசன்கஞ்ச் சட்டமன்றத் தொகுதி
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Нікопіль|Нікополь
+Miryalaguda	Telangana, India	16.872	79.562	105	Q15528101	مريلاگڈا
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550	ଅଉରଙ୍ଗାବାଦ
+Solikamsk	Perm Krai, Russia	59.667	56.743	101	Q196384	Usol’ye Kamskoye
+Ust'-Ilimsk	Irkutsk Oblast, Russia	58.001	102.662	100	Q196946
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	Emmiganūr|Emmiganūru
+Ushirombo	Geita, Tanzania	-3.492	31.964	95	Q13125129
+Emure-Ekiti	Ekiti State, Nigeria	7.436	5.459	91	Q5374891	Emure
+Ústí nad Labem	Ústí nad Labem Region, Czechia	50.661	14.032	90	Q156974	Ústina Labe|Ústí
+Kadayanallur	Tamil Nadu, India	9.073	77.342	90	Q2445990	கடையநல்லூர்
+Kirovo-Chepetsk	Kirov Oblast, Russia	58.551	50.031	90	Q153565	Ust’-Cheptsa|Ust’-Chepetskoye
+Muradnagar	Uttar Pradesh, India	28.781	77.499	89	Q2450981	مراد نگر
+Ankleshwar	Gujarat, India	21.632	72.99	89	Q588924	അങ്കലേശ്വർ|অঙ্কলেশ্বর|அங்கலேஷ்வர்
+Anakapalle	Andhra Pradesh, India	17.691	83.004	87	Q589133	அனகாபள்ளி மண்டலம்
+Usol'ye-Sibirskoye	Irkutsk Oblast, Russia	52.752	103.645	86	Q196925	Usole Sibirskoe|Usol’ye|Usel’ye-Sibirskoye
+Ushiku	Ibaraki, Japan	35.967	140.133	85	Q844133
+Piet Retief	Mpumalanga, South Africa	-27.007	30.813	84	Q1395427	eMkhondo
+Uccle	Brussels Capital, Belgium	50.802	4.339	83	Q203312
+Mhow	Madhya Pradesh, India	22.559	75.765	82	Q2283203	مہو
+Kadi	Gujarat, India	23.299	72.334	81	Q2726621	கடி
+Katwa	West Bengal, India	23.646	88.133	78	Q2138465	ಕಟ್ವಾ
+Mbabane	Hhohho Region, Eswatini	-26.317	31.133	76	Q3904	Embabane
+Khadki	Maharashtra, India	18.564	73.852	76	Q2234392	কিরকী|किरकी छावनी|கட்கி
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	مركز قضاء القائم
+Yelabuga	Tatarstan Republic, Russia	55.762	52.044	73	Q135650	Елабуга
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Usu
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	霍尔果斯
+Zelenogorsk	Krasnoyarsk Krai, Russia	56.109	94.587	71	Q59704	Ust’-Barga
+Krishnagiri	Tamil Nadu, India	12.519	78.214	71	Q1020681	கிருட்டினகிரி|கிருஷ்ணகிரி
+Hashima	Gifu, Japan	35.329	136.681	68	Q819595	羽島|羽島市
+Nizhyn	Chernihiv Oblast, Ukraine	51.048	31.888	67	Q952457	Ніжин
+Embu	Embu County, Kenya	-0.54	37.457	65	Q186362
+Usta Muhammad	Balochistan, Pakistan	28.177	68.044	65	Q2580372	Ushda|Usta
+Anuradhapura	North Central Province, Sri Lanka	8.312	80.413	61	Q5724	அனுராதபுரம்
+Mirdif	Dubai, United Arab Emirates	25.224	55.414	60	Q645561	مردف
+Kiratpur	Uttar Pradesh, India	29.507	78.206	60	Q779417	किरतपुर
+Ushuaia	Tierra del Fuego, Argentina	-54.811	-68.316	57	Q44254
+Shibirghan	Jowzjan, Afghanistan	36.668	65.753	56	Q838954	مرکز ولايت شبرغان
+Eminönü	Istanbul, Turkey	41.018	28.971	56	Q1767191	Eminoenue
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	ਭੀਮੁਨੀਪਟਨਮ|భీమునిపట్నం|ভীমুনিপাটনাম|ભીમમુનિપટનામ|भीमुनिपट्टनम
+Jelgava	Latvia	56.65	23.713	55	Q179830	Елгава
+Mahasamund	Chhattisgarh, India	21.107	82.095	54	Q2237531	مہاسامند
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	વોખા જિલ્લો|వోఖా|वोखा
+Usulutan	El Salvador	13.345	-88.44	52	Q1018092
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070	泽普
+Futtsu	Chiba, Japan	35.311	139.819	52	Q498023	ふっつ
+Oshnaviyeh	West Azerbaijan, Iran	37.04	45.098	51	Q720699	Ushnūīyeh|Ushnū
+Awsim	Giza, Egypt	30.123	31.136	50	Q10423667	Usiim
+Baharkah	Erbil, Iraq	36.316	44.035	50		مركز بحركة
+Ducheng	Guangdong, China	23.242	111.528	50	Q14454194	都城|都城镇
+Embu-Guaçu	São Paulo, Brazil	-23.832	-46.811	50	Q120861482
+Emden	Lower Saxony, Germany	53.366	7.208	50	Q32067903
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540
+Emmen	Drenthe, The Netherlands	52.779	6.907	50	Q6807568
+Kaizuka	Osaka, Japan	34.45	135.35	50	Q49355792	貝塚市|貝塚
+Kasugai	Aichi, Japan	35.248	136.972	50	Q49356282	春日井市|春日井
+Marj Al Hamam	Amman, Jordan	31.903	35.846	50		مرج الحمام
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	清泉|清泉镇
+Saga	Japan	33.233	130.3	50	Q49295328	サガ|サガシ
+San Chaung	Yangon, Myanmar	17.095	96.099	50		စမ်းချောင်း
+Takizawa	Iwate, Japan	39.803	141.135	50		滝沢
+Wushan	Gansu, China	34.721	104.886	50		Ushan
+Yancheng	Jiangsu, China	33.358	120.157	50	Q49631287	鹽城
+Yokkaichi	Oita, Japan	33.535	131.328	50		Usa
+Emiliano Zapata	Morelos, Mexico	18.841	-99.184	49	Q20134374
+Ena	Gifu, Japan	35.447	137.383	49	Q819653	恵那|恵那市
+Nomimachi	Ishikawa, Japan	36.41	136.485	49		能美|能美町
+Ust'-Kut	Irkutsk Oblast, Russia	56.798	105.787	48	Q196964
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Üçkilise|Uch’k’ilisa
+Bhinmal	Rajasthan, India	24.999	72.271	48	Q797437	ભીનમલ|भीनमाल
+Belaya Kalitva	Rostov, Russia	48.179	40.779	48	Q104658	Ust’-Belokalitvenskaya
+Ucu Seles	Kwanza Sul, Angola	-11.412	14.307	47		Uco
+Emmeloord	Flevoland, The Netherlands	52.711	5.749	46	Q60705	Emmeloard
+Mehkar	Maharashtra, India	20.151	76.568	45	Q2673732	مہکر
+Angul	Odisha, India	20.841	85.102	44	Q518237	அனுகோள்|அங்குல்
+Ust'-Labinsk	Krasnodar Krai, Russia	45.214	39.688	44	Q196975
+Usinsk	Komi, Russia	66.009	57.531	44	Q196904
+Ahmadpur	Maharashtra, India	18.706	76.937	44	Q590521	અહમદપુર|अहमदपुर|ಅಹ್ಮದ್ಪುರ|अहमदपूर|அஹ்மட்ப்பூர்|అహమ్మద్ పూర్
+Katol	Maharashtra, India	21.274	78.586	43	Q2445558	કટોલ|ಕಟೊಲ್|கடோல்
+Empalme	Sonora, Mexico	27.962	-110.814	43	Q934086
+Kyathampalle	Telangana, India	19.668	78.529	42	Q2233371	கியாதம்பள்ளி
+Lesozavodsk	Primorye, Russia	45.472	133.398	42	Q157478	Ussuri
+Úcua	Bengo, Angola	-8.652	14.157	42
+Ibara	Okayama, Japan	34.6	133.467	41	Q863754	井原市|井原
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285	भरथना|ಭರ್ಥಾನಾ|ભર્થાના
+Yelizovo	Kamchatka, Russia	53.189	158.383	41	Q135657	Елизово
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	കയൽപട്ടണം
+Ghatampur	Uttar Pradesh, India	26.153	80.168	40	Q1707190	கடம்பூர்
+Murtizapur	Maharashtra, India	20.733	77.367	40	Q2445448	مرتضی پور
+Uchqŭrghon Shahri	Namangan, Uzbekistan	41.114	72.079	40	Q609406	Uchkurgan|Uchqŭrghon
+Murshidabad	West Bengal, India	24.184	88.272	40	Q1017175	مرشد آباد
+Kilakarai	Tamil Nadu, India	9.232	78.785	38	Q2135478	କିଲାକରାଇ
+Uchaly	Bashkortostan Republic, Russia	54.358	59.436	38	Q197345
+Yolöten	Mary, Turkmenistan	37.299	62.36	38	Q2985985	Ёлётен|Ёлoтен
+Struga	North Macedonia	41.178	20.679	37	Q156858	Ustrugha
+Usuki	Oita, Japan	33.123	131.804	36	Q49369754
+Mahalingapur(Rural)	Karnataka, India	16.389	75.109	36	Q63254836	مہالنگ پور
+Krishnarajasagara	Karnataka, India	12.44	76.383	36	Q2235615	கிருட்டிணராசசாகர்
+Emsdetten	North Rhine-Westphalia, Germany	52.173	7.528	36	Q31995364
+Mahemdavad	Gujarat, India	22.824	72.756	35	Q2233469	مہمد آباد
+Usilampatti	Tamil Nadu, India	9.969	77.786	35	Q2541109
+Giddaluru	Andhra Pradesh, India	15.374	78.926	35	Q31500354	கித்தலூர்
+Kichha	Uttarakhand, India	28.912	79.52	35	Q2237143	கிச்சா|किच्छा
+Uster	Zurich, Switzerland	47.347	8.721	35	Q64032
+Angamaly	Kerala, India	10.191	76.388	34	Q530464	അങ്കമാലി|অঙ্গমালী|அங்கமாலி
+Empoli	Tuscany, Italy	43.718	10.948	34	Q30025536
+Mehidpur	Madhya Pradesh, India	23.489	75.658	34	Q2311223	مہیدپور
+Imishli	İmişli, Azerbaijan	39.871	48.06	34	Q1996815	Emishti
+Biharamulo	Kagera, Tanzania	-2.632	31.309	34	Q6273464	Usuwi
+Ust'-Dzheguta	Karachayevo-Cherkesiya Republic, Russia	44.083	41.976	34	Q196938	Ust’-Dzhegutinskaya|Uste Dzhegutinskaya
+Strumica	North Macedonia	41.438	22.643	34	Q48814	Ustrumcha
+Fuxing	Chongqing, China	29.819	106.557	34		复兴|复兴镇|复兴场
+Anupgarh	Rajasthan, India	29.191	73.209	33	Q583742	அனுபகர்
+Empangeni	KwaZulu-Natal, South Africa	-28.762	31.893	33	Q1339143
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754	కయూం గంజ్
+Velikiy Ustyug	Vologda Oblast, Russia	60.762	46.314	33	Q111048	Usting Velikiĭ
+Barbacha	Béjaïa, Algeria	36.567	4.967	32	Q2214633	مرباشة مرباشة
+Emmerich	North Rhine-Westphalia, Germany	51.839	6.248	32	Q31995210
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	مرسى البريقة
+Unchagao	Maharashtra, India	16.697	74.273	31		Uchgaon
+Emmen	Lucerne, Switzerland	47.078	8.273	31	Q22406934
+Gerik	Perak, Malaysia	5.417	101.133	31	Q5550859	கிரிக்
+Mahrajganj	Maharajganj, Uttar Pradesh, India	27.145	83.562	31	Q1026177	مہاراج گنج، اتر پردیش
+Murzuk	Murzuq, Libya	25.916	13.918	30	Q526822	مرزق
+Marhaura	Bihar, India	25.973	84.868	30	Q2560728	مرہاورا
+Katra	Shajahanpur, Uttar Pradesh, India	28.03	79.668	30	Q1981885	कटरा
+Mharal Bk	Maharashtra, India	19.246	73.177	29
+Mahendragarh	Haryana, India	28.269	76.153	29	Q2249788	مہیندرا گڑھ
+Murliganj	Bihar, India	25.897	86.996	29	Q2560591	مرلی گنج
+Kinwat	Maharashtra, India	19.626	78.199	28	Q2237173	किनवट|কিনওয়াত|ಕಿನ್ವಾಟ್|கின்வட்|કિનવત|కిన్వత్
+Annigeri	Karnataka, India	15.425	75.433	28	Q589122	அன்னிகேரி
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Ustar-Gordoy|Ustrada-Ġala
+Mahad	Maharashtra, India	18.083	73.417	28	Q2238564	مہاڑ
+Miranpur	Uttar Pradesh, India	29.29	77.949	27	Q2544316	مران پور
+Emmendingen	Baden-Wurttemberg, Germany	48.121	7.854	27	Q15276466
+Kattumannarkoil	Tamil Nadu, India	11.276	79.558	27	Q2138458	ಕಟ್ಟುಮನನಾರ್ಕೋಯಿಲ್|કટ્ટુમાનારકોઇલ|కట్టుమన్నార్ కోయిల్
+Nayoro	Hokkaido, Japan	44.351	142.458	27	Q820725	名寄市|名寄
+Uchkuduk	Bukhara, Uzbekistan	41.05	62.783	27
+Mukai-awagasaki	Ishikawa, Japan	36.632	136.637	27		Uchinada
+Mevaseret Zion	Jerusalem, Israel	31.802	35.151	27	Q1025294	مفسيرت تصيون
+Sarubetsu	Hokkaido, Japan	42.872	143.338	26		サルベツ
+Utena	Lithuania	55.498	25.605	25	Q189157	Uciana|Uciany
+Kadakkavoor	Kerala, India	8.679	76.767	25	Q26812620	கடக்காவூர்|കടയ്ക്കാവൂർ
+Emiliano Zapata	México, Mexico	19.344	-98.975	25	Q20238407
+Anupshahr	Uttar Pradesh, India	28.357	78.269	25	Q585153	அனுபிஷஹர்
+Kithor	Uttar Pradesh, India	28.867	77.939	25	Q2234640	किठौर
+Murree	Punjab, Pakistan	33.908	73.39	25	Q1020224	مری
+Ahraura	Uttar Pradesh, India	25.016	83.033	25	Q587150	अहरौरा
+Ust'-Katav	Chelyabinsk, Russia	54.937	58.176	25	Q196953
+Marayur	Kerala, India	10.276	77.162	25	Q6755124	مرایور
+Mhalamba	Geita, Tanzania	-2.581	32.01	25
+Elefsina	Attica, Greece	38.041	23.543	25	Q204905	Ελευσίς|Ελευσίνα
+Emporia	Kansas, United States	38.404	-96.182	25	Q1583523
+Keshoraipatan	Rajasthan, India	25.293	75.939	25	Q2120381	கிஷோரைப்படன்
+Maharajganj	Bihar, India	26.11	84.504	24	Q2733647	مہاراج گنج، سیوان
+Wofo	Chongqing, China	29.908	105.787	24	Q10910151	复兴场
+Mhaswad	Maharashtra, India	17.634	74.788	24	Q2445514	Mhāsvād|مہسواڈ
+Embarcación	Salta, Argentina	-23.21	-64.1	24	Q3052011
+Emet	Kütahya, Turkey	39.343	29.258	24	Q49277440
+Gongmen	Gansu, China	34.941	106.296	23		恭门
+Katghora	Chhattisgarh, India	22.502	82.543	23	Q2317239	कटघोरा|ಕಟ್ಘೋರಾ|కట్ ఘోర
+Ankola	Karnataka, India	14.66	74.305	22	Q583926	অঙ্কোলা|அங்கோலா
+Mariahu	Uttar Pradesh, India	25.604	82.604	22	Q676662	مڑیاہوں
+Novaya Usman'	Voronezh Oblast, Russia	51.644	39.411	22	Q2003465	Usman’ Sobakino
+Ucuma	Huambo, Angola	-12.961	15.06	22	Q2351378
+Tsukumiura	Oita, Japan	33.075	131.869	22	Q840580	津久見浦|津久見
+Mhango	Shinyanga, Tanzania	-3.283	32.85	22	Q35728501
+Ghatanji	Maharashtra, India	20.142	78.313	21	Q1707151	கடஞ்சி
+Kiraoli	Uttar Pradesh, India	27.138	77.785	21	Q747765	किरौली|কিরাওলি|કિરોલી|ಕಿರೋಳಿ|கிரோலி|కిరైలి
+Usa River	Arusha, Tanzania	-3.367	36.85	21	Q1003067	Usa
+Usangi	Kilimanjaro, Tanzania	-3.7	37.667	21
+Kishtwar	Jammu and Kashmir, India	33.313	75.767	21	Q3815660	কিস্তবার|કિશ્તવર|किश्तवाड़|ಕಿಶ್ತ್ವಾರ್|கிஷ்த்வார்|కిస్థివర్
+Ushtobe	Zhetysu Region, Kazakhstan	45.253	77.983	20	Q254928	Ush-Tyube
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835	किल्ले धारूर
+eMkhomazi	KwaZulu-Natal, South Africa	-30.207	30.796	20	Q2096887
+Annur	Tamil Nadu, India	11.236	77.105	20	Q585798	அன்னூர்
+Emirdağ	Afyonkarahisar Province, Turkey	39.02	31.15	20	Q1911759
+Emiliano Zapata	Tabasco, Mexico	17.741	-91.766	20	Q2670191
+Usman'	Lipetsk Oblast, Russia	52.045	39.726	20	Q196907
+Anuppur	Madhya Pradesh, India	23.103	81.691	20	Q588944	அனுப்புர்
+Ho Man Tin	Kowloon City, Hong Kong	22.316	114.182	20	Q3051185	何文田
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Еленендорф
+Kattanam	Kerala, India	9.176	76.563	20	Q6378302	कट्टनम|కట్టనం
+eMuziwezinto	KwaZulu-Natal, South Africa	-30.31	30.663	19	Q3643553
+Yelizavetinskaya	Krasnodar Krai, Russia	45.046	38.795	19	Q4174801	Елизаветинская
+Kadikkad	Kerala, India	10.671	75.98	19	Q6345509	കടിക്കാട്
+Kirandul	Chhattisgarh, India	18.636	81.258	19	Q720820	কিরন্দুল|किरनदुल|కిరండూల్
+Katangi	Jabalpur, Madhya Pradesh, India	23.441	79.796	19	Q4155302	कटंगी विधानसभा निर्वाचन क्षेत्र|கட்டங்கி
+Khilchipur	Madhya Pradesh, India	24.039	76.578	19	Q2230387	కిల్చిపూర్
+Emsworth	England, United Kingdom	50.848	-0.937	19	Q1219676
+Embi	Aktobe, Kazakhstan	48.83	58.15	19	Q2378028	Emba|Эмба
+Kim	Gujarat, India	21.401	72.927	19	Q65062740	કિમ
+Uckfield	England, United Kingdom	50.969	0.096	18	Q1018490
+Emali	Makueni County, Kenya	-2.08	37.472	18	Q5368848
+Oytograk	Xinjiang, China	36.833	81.933	18	Q10942482	奥依托格拉克|奥依托格拉克乡
+Bhinder	Rajasthan, India	24.502	74.186	18	Q3639294	भीण्डर
+Bhikhi	Punjab, India	30.059	75.535	18	Q2546717	ભીખી|भीखी|ਭੀਖੀ
+Uchiza	San Martín Department, Peru	-8.459	-76.463	18	Q20621865	Uchisa
+Usevia	Katavi, Tanzania	-7.1	31.233	18	Q49369744	Usevya
+Toba	Mie, Japan	34.483	136.842	18	Q49369167	鳥羽市|鳥羽
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861	Usan Bulag
+Maharda	Hama, Syria	35.248	36.572	18		Mharada|Mharda|Mhardeh
+Kobuleti	Adjara, Georgia	41.833	41.778	18	Q328975	ქობულეთი
+Eman	Hainan, China	19.857	109.263	17	Q11052111
+Sashiogi	Saitama, Japan	35.914	139.58	17		さしおうぎ
+Ahor	Rajasthan, India	25.369	72.78	17	Q4696287	அஹோர்|అహోర్
+Uchana	Haryana, India	29.467	76.178	17	Q2557959
+Ellinikó	Attica, Greece	37.89	23.744	17	Q659728	Ελληνικόν|Ελληνικό
+Ushibukamachi	Kumamoto, Japan	32.201	130.022	17	Q1044026	Usibuka|Ushibuka|Ushibuka-shi
+Bharwari	Uttar Pradesh, India	25.561	81.492	16	Q2442005	भरवारी
+Anandpur	Punjab, India	31.239	76.503	16	Q589664	அனந்த்பூர் சாஹிப்
+Ustka	Pomerania, Poland	54.58	16.862	16	Q321010
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	भीकनगाँव
+Coos Bay	Oregon, United States	43.367	-124.218	16	Q913266	Empire
+Dianga	Gansu, China	34.064	103.214	16	Q13989512	迭部|迭部县
+Uslar	Lower Saxony, Germany	51.657	9.635	16	Q32752016
+Embalse	Cordoba, Argentina	-32.207	-64.401	16	Q1011693
+Ushitsu	Ishikawa, Japan	37.308	137.152	16		Usetu|Usetsu
+Sashiki	Kumamoto, Japan	32.302	130.504	16		さしき
+Ustroń	Silesia, Poland	49.722	18.802	16	Q1001297
+Usagara	Mwanza, Tanzania	-2.683	33	16	Q49369740
+Morteẕá Gerd	Tehran, Iran	35.602	51.35	16	Q5791498	مرتضی گرد
+Uchiko	Ehime, Japan	33.55	132.647	15
+Katangi	Balaghat, Madhya Pradesh, India	21.774	79.805	15	Q2311273	कटंगी
+Yelan'	Volgograd Oblast, Russia	50.949	43.737	15	Q1686625	Елань
+Uchkeken	Karachayevo-Cherkesiya Republic, Russia	43.945	42.517	15	Q1019438
+Usehat	Uttar Pradesh, India	27.798	79.238	15	Q2717176
+Empuluzu	Mpumalanga, South Africa	-26.305	30.774	15
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214	ಅಹ್ವಾ|అహ్వా
+Ahiri	Maharashtra, India	19.414	80.004	15	Q3606967	અહેરી|अहेरी|ಅಹೆರಿ|அஹீரி|అహేరి
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452	কিরাকাট
+Ghiror	Uttar Pradesh, India	27.189	78.793	14	Q1708635	கிரௌர்
+Mahabaleshwar	Ratnagiri, Maharashtra, India	17.56	73.4	14	Q463273	مہابلیشور
+Kadavallur Grama Panchayat	Kerala, India	10.717	76.07	13	Q13564448	കടവല്ലൂര് ഗ്രാമ പഞ്ചായത്ത്|கடவல்லூர்
+Murud	Maharashtra, India	18.328	72.962	13	Q1924853	مرود، رائے گڑ
+Usgao	Goa, India	15.433	74.067	12
+Mursan	Uttar Pradesh, India	27.578	77.941	12	Q2725627	مرسان
+Anandnagar	Uttar Pradesh, India	27.101	83.272	11	Q581106	அனந்த்நகர்
+Murgud	Maharashtra, India	16.396	74.191	11	Q2445568	مرگڑ
+Kattuputhur	Tamil Nadu, India	10.994	78.219	11	Q2138603	કટ્ટુપુથુર|കട്ടുപുതൂർ
+Mahagama	Jharkhand, India	25.034	87.319	11	Q6732805	مہگاواں
+Krishnarayapuram	Tamil Nadu, India	10.956	78.283	11	Q2236764	கிருஷ்ணராயபுரம்
+Kayatharu	Tamil Nadu, India	8.948	77.774	10	Q2125845	कयतारु|கயத்தார்
+Kishangarh	Alwar, Rajasthan, India	27.819	76.73	10	Q2238961	किशनगढ़
+Kishni	Uttar Pradesh, India	27.025	79.262	9.9	Q2236984	किशनी|கிசுயினி
+Kiri Buru	Odisha, India	22.083	85.35	9.7	Q2240983	किरीबुरू
+Mhasla	Maharashtra, India	18.133	73.112	9.7	Q2546690	Mhusla
+Mahaban	Uttar Pradesh, India	27.433	77.743	9.5	Q544790	مہابن
+Katra	Jammu and Kashmir, India	32.992	74.932	9.1	Q2668323	కట్రా|કટરા|कटरा|ಕಟ್ರಾ
+Annavasal	Tamil Nadu, India	10.461	78.7	8.9	Q589776	அன்னவாசல்
+Mahroni	Uttar Pradesh, India	24.586	78.728	8.9	Q2543313	مہرونی
+Mhasal	Maharashtra, India	20.75	78.636	8.9
+Ahmadpur	West Bengal, India	23.83	87.687	8.9	Q584907	ਅਹਿਮਦਪੁਰ|अहमदपुर|அஹ்மத்பூர்
+Katpur	Gujarat, India	21.059	71.795	8.7	Q2564861	कटपर
+Kilvelur	Tamil Nadu, India	10.767	79.742	8.3	Q2236200	കിളവേലൂർ
+Usuppur	Tamil Nadu, India	11.382	79.697	8.2
+Mahrajganj	Azamgarh, Uttar Pradesh, India	26.259	83.116	7.5	Q2606051	مہراج گنج، اعظم گڑھ
+Kadipur	Uttar Pradesh, India	26.168	82.37	7.5	Q2308537	கடிப்பூர்
+Guirim	Goa, India	15.576	73.807	7.1	Q1708211	கியுரிம்
+Katra	Shrawasti, Uttar Pradesh, India	27.509	82.026	6.9	Q1748834	कटरा बाज़ार
+Mahrajganj	Raebareli, Uttar Pradesh, India	26.381	81.274	6.4	Q692633	مہاراج گنج، رائے بریلی
+Kishanpur	Uttar Pradesh, India	25.642	81.023	6.1	Q12419686	किशुनपुर
+Alapakkam	Tamil Nadu, India	11.599	79.719	5.6	Q4708319	அனைவரி
+Kadaiyam	Tamil Nadu, India	8.82	77.373	5.4	Q6345266	கடையம்|കടയം
+Kadmat	Lakshadweep, India	11.225	72.775	5.4	Q3631656	கடமத்

@@ -1,0 +1,175 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	济南
+Patna	Bihar, India	25.594	85.136	1684	Q80484	پٹنہ
+Baoji	Shaanxi, China	34.368	107.237	1438	Q514796	寶雞
+Najafgarh	Delhi, India	28.609	76.98	1365	Q6959903	نجف گڑھ
+N'Djamena	Chad	12.107	15.044	1360	Q3659	نجامينا
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Юзовка|Юзівка|Юзів|Юзове
+Narela	Delhi, India	28.853	77.093	800	Q6965751	نیرلا
+Shah Alam	Selangor, Malaysia	3.085	101.533	741	Q500033	莎阿南
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	मोरादाबाद
+Puyang	Henan, China	35.756	115.044	656	Q404484	濮阳|濮阳市
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434	نیلور
+Najran	Najran Region, Saudi Arabia	17.493	44.128	506	Q27174	نجران
+Patiala	Punjab, India	30.336	76.392	446	Q208162	پٹیالہ
+Darbhanga	Bihar, India	26.152	85.897	296	Q1136189	दरभंगा|ದರ್ಬಂಗ|ਦਰਭੰਗਾ|దర్భాంగా|दरभङ्गा|દરભંગા
+Naihati	West Bengal, India	22.894	88.415	253	Q68593	نیہاٹی
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Івано-Франківськ
+Najafabad	Isfahan, Iran	32.635	51.365	235	Q721198	نجف آباد
+Neyshabur	Razavi Khorasan, Iran	36.213	58.796	221	Q131350	نیشابور
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	મોરબી|मोरबी
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	मोरेना
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	મછલીપટનમ|मछलीपट्टनम|मछलीपट्टणम|ମଛଲିପଟନମ
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	ஆதோனி
+Neyveli	Tamil Nadu, India	11.609	79.499	179	Q2326755	نیوالی
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	پٹھان کوٹ
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	મોહાલી|मोहाली|ਮੋਹਾਲੀ
+Moga	Punjab, India	30.814	75.169	163	Q259030	મોગા|मोगा|ਮੋਗਾ|మోగా
+Chishtian	Punjab, Pakistan	29.797	72.858	150	Q1250229	چشتيا|چشتيان|چشتیاں
+Huadian	Jilin, China	42.972	126.741	139	Q1020350	桦甸
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	दीमापुर|ਦੀਮਾਪੁਰ|దీమాపూర్
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330	எடஹ்
+Motihari	Bihar, India	26.649	84.917	126	Q1774606	मोतिहारी|મોતિહારી|मोतीहारी|మోతీహారి
+New Mirpur City	Azad Kashmir, Pakistan	33.148	73.752	124	Q2579925	نیا میرپر شہر
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	ஆதிலாபாத்
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618	দীসা|దీశ
+Nsukka	Enugu State, Nigeria	6.858	7.396	111	Q681198
+Obninsk	Kaluga Oblast, Russia	55.11	36.612	107	Q175651	Обнинск
+Berdyansk	Zaporizhzhia, Ukraine	46.756	36.788	106	Q33292	Осипенко
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	મોર્મુગાંવ|మోర్ముగావ్
+Njombe	Tanzania	-9.349	34.772	93	Q4623904	نجومبي
+Neyyattinkara	Kerala, India	8.399	77.086	88	Q2569280	نییاٹنکارا
+Najibabad	Uttar Pradesh, India	29.612	78.343	84	Q2543489	نجیب آباد
+Nchelenge	Luapula Province, Zambia	-9.345	28.734	78	Q287722
+Modasa	Gujarat, India	23.463	73.299	68	Q2320097	મોડાસા|मोडासा
+Sheikhpura	Bihar, India	25.14	85.841	63	Q2341756	ಶೇಖ್ಪುರಾ
+Diphu	Assam, India	25.843	93.431	62	Q1227167	दीफू
+Attur	Salem, Tamil Nadu, India	11.594	78.601	62	Q282637	ஆத்தூர்|আতুর|ஆத்தூர் (சேலம்)
+Mokameh	Bihar, India	25.397	85.922	61	Q2453482	मोकामा
+Akim Oda	Eastern, Ghana	5.927	-0.986	61	Q418402	Nsuaem
+Nedumangad	Kerala, India	8.603	77.001	60	Q932690	نیڈومنگڑ
+Ostankinskiy	Moscow, Russia	55.83	37.616	60	Q2704188	Останкинский
+Shegaon	Maharashtra, India	20.793	76.699	60	Q2566517	ಶೆಗಾನ್|శెగావ్
+Nag Hammâdi	Qena, Egypt	26.049	32.241	60	Q270754	نجع حمادى
+Pithapuram	Andhra Pradesh, India	17.117	82.253	55	Q2563530	پٹھاپورم
+Idappadi	Tamil Nadu, India	11.586	77.839	55	Q9904	எடப்பாடி
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	ಶೋರಾಪುರು
+Bai’anba	Chongqing, China	30.763	108.437	50	Q13657589	百安坝|百安坝街道
+Fenshui	Chongqing, China	30.72	108.083	50	Q10896872	分水|分水镇
+Obolon	Kyiv City, Ukraine	50.513	30.506	50		Оболонь|Оболонський район
+Osijek	County of Osijek-Baranja, Croatia	45.551	18.694	50	Q49280711	Осијек
+Puyang Chengguanzhen	Henan, China	35.706	115.028	50	Q10929498	濮阳城关镇|濮阳
+Yanliang	Shaanxi, China	34.659	109.229	50	Q28795565	阎良
+Yingshang Chengguanzhen	Anhui, China	32.629	116.27	50	Q11074077	颖上城关镇
+Yuzivskyi	Donetsk, Ukraine	48	37.8	50		Юзівський район|Юзівський
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	ఎయోల
+Chalakudy	Kerala, India	10.301	76.338	50	Q861830	چلاکوڑی
+Salekhard	Yamalo-Nenets, Russia	66.534	66.61	49	Q6494	Обдорск|Обдор
+Osinniki	Kuzbass, Russia	53.604	87.332	49	Q176753	Осинники
+Nsawam	Eastern, Ghana	5.809	-0.35	49	Q2003928
+Nihtaur	Uttar Pradesh, India	29.324	78.387	48	Q2542663	نیہتور
+Xánthi	East Macedonia and Thrace, Greece	41.135	24.888	48	Q210296	Ξάνθη
+Atrauli	Uttar Pradesh, India	28.03	78.286	48	Q585063	আত্রাউলি
+Nellikkuppam	Tamil Nadu, India	11.776	79.67	47	Q2541207	نیلیکوپم
+Nilambur	Kerala, India	11.273	76.226	46	Q3525638	نیلامبور
+Neyriz	Fars, Iran	29.199	54.328	46	Q888715	نیریز
+Deeg	Rajasthan, India	27.472	77.326	45	Q1192807	দীঘ
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	ಶೋರನೂರು
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Жітіқара
+Nainital	Uttarakhand, India	29.397	79.447	42	Q773213	نینیتال
+Patti	Punjab, India	31.281	74.858	41	Q942642	پٹی
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138	ਮੋਦਾਹਾ
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247	نیوائی
+Mango	Savanes, Togo	10.359	0.471	38	Q1392195	Nsara
+Attingal	Kerala, India	8.696	76.815	37	Q534444	আত্তিঙ্গল
+Morsi	Maharashtra, India	21.34	78.013	37	Q2546870	મોર્શી|मोर्शी|మోర్షి
+Nelamangala	Karnataka, India	13.1	77.394	37	Q2340194	نیلمانگالا
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Островськ
+Daryapur	Maharashtra, India	20.925	77.326	36	Q1190791	દરિયાપુર|दर्यापुर|ದರ್ಯಾಪುರ್|దర్యాపూర్
+Neem ka Thana	Rajasthan, India	27.74	75.787	36	Q2544374	نیم کا تھانہ
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	મોકોક્ચુંગ|मोकोकचुंग
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	ಶೋಲಿಂಗನಲ್ಲೂರ್
+Atmakuru	Andhra Pradesh, India	15.881	78.587	35	Q11028771	ఆత్మకూరు|आत्मकूर
+Ostrogozhsk	Voronezh Oblast, Russia	50.866	39.078	34	Q177737	Острогожск|Острогожск балһсн
+Khachrod	Madhya Pradesh, India	23.423	75.282	34	Q2120413	ખચરોદ|ಖಚ್ರೋಡ್|ఖచ్రోడ్
+Nzega	Southern Province, Rwanda	-2.479	29.556	34	Q49358527	Nseka
+Darsi	Andhra Pradesh, India	15.77	79.679	33	Q3298990	દરસી|దర్శి|ದರ್ಶಿ
+Nepanagar	Madhya Pradesh, India	21.454	76.393	33	Q2446357	نیپانگر
+Edapal	Kerala, India	10.783	76.008	33	Q5335694	എടപ്പാൾ|எடப்பாள்
+Obukhiv	Kyiv Oblast, Ukraine	50.116	30.633	32	Q1011303	Обухов|Обухів
+Nsoatre	Bono, Ghana	7.404	-2.466	31	Q7067574	Nsuatre
+Nsanje	Southern Region, Malawi	-16.92	35.262	30	Q1939876
+Nili	Daykundi, Afghanistan	33.722	66.13	30	Q3241119	نیلی
+Azhiyur Grama Panchayat	Kerala, India	11.693	75.56	30	Q16135476	ஆழியூர்
+Nedumbassery	Kerala, India	10.156	76.402	30	Q6986357	نیڈم باسیری
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	ਮੋਰੀਗਾਂਵ
+Longxing	Chongqing, China	30.192	106.059	29	Q13684851	隆兴|隆兴镇
+Osipovichi	Mogilev, Belarus	53.306	28.629	29	Q742161	Осиповичи
+Pattambi	Kerala, India	10.8	76.184	29	Q3370142	پٹامبی
+Mon	Nagaland, India	26.736	95.058	26~	Q3860362	મોન|मोन|మోన్
+Darwha	Maharashtra, India	20.31	77.773	26	Q1190716	દરવાહ|ದರ್ವಾ|దర్వా
+Nileshwaram	Kerala, India	12.26	75.135	25	Q12064134	نیلیشورم
+Machhlishahr	Uttar Pradesh, India	25.686	82.411	25	Q2233483	मछलीशहर|মছলীশহর
+Nainpur	Madhya Pradesh, India	22.43	80.106	25	Q2446391	نین پور
+Ostrov	Pskov Oblast, Russia	57.344	28.354	24	Q176773	Остров
+Ob'	Novosibirsk Oblast, Russia	54.989	82.713	24	Q175727	Обь
+Morinda	Punjab, India	30.79	76.499	24	Q1748062	मोरिंडा|ਮੋਰਿੰਡਾ
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	दीव|દીવ
+Dina Nagar	Punjab, India	32.137	75.473	24	Q1258159	દીના નગર|दीनानगर|ਦੀਨਾਨਗਰ
+Ntcheu	Central Region, Malawi	-14.82	34.636	24	Q1022517	Ncheu
+Osa	Perm Krai, Russia	57.284	55.459	23	Q176738	Оса
+Etmadpur	Uttar Pradesh, India	27.235	78.198	23	Q1524692	ಎಟ್ಮದ್ಪುರ|ఎట్మండ్పూర్
+Pukhrayan	Uttar Pradesh, India	26.224	79.837	23	Q2718080	پکھرایاں
+Nilakottai	Tamil Nadu, India	10.165	77.85	22	Q2541224	نیلاکوتتای
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Івацэвічы
+Shobu	Saitama, Japan	36.067	139.6	22	Q996464	菖蒲
+Mohammadabad	Uttar Pradesh, India	27.309	79.433	22	Q2228712	મોહમ્મદાબાદ|मोहम्मदाबाद
+Kam Tin	Yuen Long, Hong Kong	22.441	114.06	22		錦田|锦田
+Troyan	Lovech, Bulgaria	42.894	24.716	21	Q851855	Община Троян
+Adampur	Punjab, India	31.432	75.715	21	Q490783	ஆதம்பூர்
+Kisai	Saitama, Japan	36.1	139.583	21	Q996453	騎西
+Obanazawa	Yamagata, Japan	38.603	140.402	21	Q846342	尾花沢|尾花沢市
+Nellimarla	Andhra Pradesh, India	18.156	83.447	20	Q2563493	نیلی مرلا
+Nimaj	Rajasthan, India	26.15	74.001	20	Q7037551	نیماجم
+Morwa	Gujarat, India	22.905	73.839	20	Q2769626	મોરવા (હડફ)
+Najafshahr	Kerman, Iran	29.386	55.718	20		نجف آباد
+Nsunga	Kagera, Tanzania	-1.144	31.395	20	Q49358461
+Vnukovo	Moscow, Russia	55.612	37.296	20	Q861805
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	મોઇરંગ
+Nshamba	Kagera, Tanzania	-1.798	31.551	20	Q49358458
+Ostashkov	Tver Oblast, Russia	57.147	33.107	20	Q176761	Осташков
+Ncotshane	KwaZulu-Natal, South Africa	-27.342	31.58	20	Q665395
+Pattan	Jammu and Kashmir, India	34.161	74.556	20	Q2228603	پٹن
+Nainwa	Rajasthan, India	25.771	75.85	19	Q2544256	نینوا
+Aistala	West Bengal, India	23.18	88.58	19	Q585675	எய்சுதாலா
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Юзефґрод|Юзефград
+Neral	Maharashtra, India	19.025	73.317	18	Q2247572	نیرل، بھارت
+Shobudahama	Miyagi, Japan	38.284	141.062	18		菖蒲田浜
+Nilagiri	Odisha, India	21.462	86.768	17	Q2563320	نیلاجیری
+Nayagarh	Odisha, India	20.129	85.096	17	Q586859	نیاگڑھ
+Nikshahr	Sistan and Baluchestan, Iran	26.226	60.214	17	Q2422655	نیکشهر
+Challapalle	Andhra Pradesh, India	16.118	80.931	17	Q3424066	چلاپلی
+Obrenovac	Central Serbia, Serbia	44.655	20.2	17	Q714650	Обреновац
+Ivanovo	Brest, Belarus	52.147	25.532	16	Q956207	Іванава
+Pèkon	Shan State, Myanmar	19.868	97.007	15		ဖယ်ခုံမြို့
+Astraviec	Grodnenskaya, Belarus	54.614	25.955	15	Q261024	Островец|Островцы
+Moritake	Akita, Japan	40.097	140.077	15		森岳
+Berkovitsa	Montana, Bulgaria	43.237	23.125	15	Q407314	Община Берковица
+Mohiuddinnagar	Bihar, India	25.574	85.669	15	Q2564073	मोहिउद्दीन नगर
+Mohan	Uttar Pradesh, India	26.78	80.675	15	Q1925021	मोहान
+Mohanur	Tamil Nadu, India	11.059	78.14	14	Q2540986	मोहनूर
+Moth	Uttar Pradesh, India	25.726	78.95	14	Q2228666	મોથ|मोठ
+Patan	Maharashtra, India	17.375	73.901	14	Q3788531	پٹن، مہاراشٹر
+Patiyali	Uttar Pradesh, India	27.691	78.998	14	Q2718589	پٹیالی
+Ettaiyapuram	Tamil Nadu, India	9.144	77.991	13	Q1525166	ಎಟ್ಟಾಯಪುರಂ|எட்டயபுரம்|എട്ടയപുരം|ఎట్టయపురం
+Mohgaon	Madhya Pradesh, India	21.639	78.736	10	Q2552172	मोहगाँव
+Nyamati	Karnataka, India	14.149	75.576	10	Q7070840	نیاماتی
+Niwari	Uttar Pradesh, India	28.876	77.538	10	Q3877398	نیواری، اترپردیش
+Patti	Uttar Pradesh, India	25.922	82.2	9.7	Q3873181	پٹی، اترپردیش
+Alwa Tirunagari	Tamil Nadu, India	8.606	77.94	9.3	Q582634	ஆழ்வார்திருநகரி
+Mowad	Maharashtra, India	21.465	78.451	9.0	Q2546907	मोवाड
+Pithora	Chhattisgarh, India	21.25	82.517	8.4	Q745401	پٹھورا
+Mohpa	Maharashtra, India	21.31	78.83	7.1	Q751161	मोहपा
+Moranhat	Assam, India	27.187	94.916	7.1	Q2733400	मोरानहाट
+Morjim	Goa, India	15.631	73.739	6.8	Q6912471	ਮੋਰਜਿਮ
+Mohanpur	Uttar Pradesh, India	28.253	80.245	5.6	Q1925007	मोहनपुर

@@ -1,0 +1,509 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Dhaka	Dhaka Division, Bangladesh	23.71	90.407	10356	Q1354	ঢাকা
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Jacarta|Jayakarta
+Taipei	Taiwan	25.053	121.526	7872~	Q1867	臺北市
+Yantai	Shandong, China	37.476	121.441	7102	Q210493	يەنتەي شەھىرى
+Rio de Janeiro	Brazil	-22.906	-43.182	6748	Q8678
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	Jaddah
+Jaipur	Rajasthan, India	26.92	75.788	3046	Q66485	Jayapur
+Gazipur	Dhaka Division, Bangladesh	23.998	90.422	2675	Q2460416	Jaydebpur
+Tainan	Taiwan	22.993	120.205	1857	Q140631	臺南市
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	Jarnshedpur
+Yaoundé	Centre, Cameroon	3.867	11.517	1299	Q3808	Jaúnde
+Zigong	Sichuan, China	29.342	104.777	1262	Q29015	自贡市|自贡
+Jepara	Central Java, Indonesia	-6.592	110.671	1258	Q2662601	Japara
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878
+Jacksonville	Florida, United States	30.332	-81.656	1010	Q16568
+Chandigarh	India	30.736	76.788	971	Q43433	சண்டிகர்|ചണ്ഢീഗഡ്|ചണ്ഡീഗഢ്|চণ্ডীগড়|चण्डीगढ़|ଚଣ୍ଡୀଗଡ଼
+Taiz	Ta‘izz, Yemen	13.58	44.021	941	Q466216	تعز
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	Jahore Bahru
+Petaling Jaya	Selangor, Malaysia	3.107	101.607	808	Q864965
+Subang Jaya	Selangor, Malaysia	3.044	101.581	708	Q876876
+Puducherry	India	11.934	79.83	657	Q639421	પૉંડિચેરી|पॉण्डिचेरी|पॉन्डिचेरी
+Jajmau	Uttar Pradesh, India	26.43	80.409	653	Q6124373	Jajesmow
+Likasi	Haut-Katanga, Democratic Republic of the Congo	-10.983	26.738	636	Q18780	Jadotsville|Jadotville
+Jambi City	Jambi, Indonesia	-1.6	103.617	635	Q7578
+Djibouti	Africa	11.589	43.145	627	Q3604	Jabuuti
+Yaroslavl	Yaroslavl Oblast, Russia	57.63	39.874	609	Q2423	Jaroslavl
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	Jamnogar
+Jammu	Jammu and Kashmir, India	32.735	74.862	576	Q255455
+Jalalpur Pirwala	Punjab, Pakistan	29.505	71.222	500	Q3695832
+Jalgaon	Maharashtra, India	21.003	75.566	460	Q30951
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	சண்டாக்கான்
+Xalapa	Veracruz, Mexico	19.531	-96.916	425	Q221051	Jalapa Enríquez
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860
+Samsun	Turkey	41.28	36.336	394	Q160450	Janik
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Jászvásár|Jassy
+Taraz	Zhambyl, Kazakhstan	42.898	71.373	358	Q486545	Jambul
+Juazeiro do Norte	Ceará, Brazil	-7.213	-39.315	306	Q817227	Jaozeiro
+Aomori	Japan	40.817	140.733	298	Q146790	あおもりし|あおもり
+Jalna	Maharashtra, India	19.841	75.886	286	Q30771
+Xinyuan	Xinjiang, China	43.426	83.25	283	Q575600	Күнәс
+Jalalabad	Nangarhar, Afghanistan	34.426	70.452	272	Q183303	Jalakot|Jalālkot|Jalalkoat|Jalal-Kut|Jalolobod
+Jardim Sao Luis	São Paulo, Brazil	-23.681	-46.739	259	Q10306135
+Jacareí	São Paulo, Brazil	-23.305	-45.966	251	Q655363	Jacarehy
+Jessore	Khulna Division, Bangladesh	23.17	89.214	244	Q1688300	Jashore
+Jacobabad	Sindh, Pakistan	28.282	68.438	219	Q1017696	Jacobādad
+Yamuna Nagar	Haryana, India	30.128	77.284	217	Q1807929	Jamna Nagar
+Jamaica	New York, United States	40.691	-73.806	217~	Q1320403	Jamaick|Jaimaica|Jamaika|Jamanica|Jamaico|Jameco
+Sobral	Ceará, Brazil	-3.686	-40.35	217	Q1815899	Januária de Acaracu
+Jerez de la Frontera	Andalusia, Spain	36.686	-6.136	213	Q12303	Jarez de la Frontera
+El Jadida	Casablanca-Settat, Morocco	33.257	-8.509	213	Q219583
+Loa Janan	East Kalimantan, Indonesia	-0.583	117.095	213	Q3359155
+Konibodom	Sughd, Tajikistan	40.294	70.431	211	Q1015752	Кoнибодом
+Nangloi Jat	Delhi, India	28.68	77.068	206	Q375592
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	زليتن
+Puri	Odisha, India	19.798	85.825	201	Q207799	Jagannāth
+Jaraguá do Sul	Santa Catarina, Brazil	-26.486	-49.067	200	Q849584
+Janakpur	Madhesh, Nepal	26.729	85.926	195	Q378649
+Panvel	Maharashtra, India	18.989	73.11	195	Q297511	பன்வேல்
+Hyesan	Yanggang-do, North Korea	41.402	128.178	193	Q489829	혜산시|혜산
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388	仪征市
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471	பஹதூர்க்கர்
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	Jawnpur
+Jaffna	Northern Province, Sri Lanka	9.668	80.007	169	Q215277	යාපනය
+Jabalya	Gaza Strip, Palestinian Territory	31.527	34.483	169	Q1015472	Jabaliya|Jabalia
+Jamalpur	Mymensingh Division, Bangladesh	24.92	89.948	168	Q4159797	Jamaipur
+Jamuria	West Bengal, India	23.705	87.079	160	Q2286850	Jaykayanagar|Jaykaynagar
+Jalapa	Guatemala	14.635	-89.991	160	Q1023359
+Jaigaon	West Bengal, India	26.848	89.376	159	Q1026903
+Jampur	Punjab, Pakistan	29.642	70.595	155	Q3243452
+Janzur	Al Jafarah, Libya	32.819	13.017	154	Q1995276
+Jackson	Mississippi, United States	32.299	-90.185	154	Q28198
+Jaranwala	Punjab, Pakistan	31.333	73.419	150	Q1251242
+Jalalpur Jattan	Punjab, Pakistan	32.641	74.206	147	Q954036
+Jahrom	Fars, Iran	28.5	53.56	142	Q1020637	Jahrūm
+Jacmel	Sud-Est, Haiti	18.236	-72.537	138	Q923362	Jakmèl
+Jiagedaqi	Inner Mongolia, China	50.417	124.117	137	Q1283517	Jagdaqi
+Cizre	Şırnak, Turkey	37.33	42.185	134	Q821363	Jazirhe-a-ibn-a Omar
+Jaú	São Paulo, Brazil	-22.296	-48.558	133	Q445856	Jahú
+Zwolle	Overijssel, The Netherlands	52.513	6.094	130	Q793
+Jardim Helena	São Paulo, Brazil	-23.484	-46.413	129	Q10305714
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	يەكەن
+Jagdalpur	Chhattisgarh, India	19.081	82.021	125	Q1006363
+Jagadhri	Haryana, India	30.167	77.304	125	Q2016879
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689	Jalal-Abad|Jalolobod
+Jalingo	Taraba State, Nigeria	8.894	11.36	118	Q1023720
+Shahre Jadide Andisheh	Tehran, Iran	35.68	51.019	116	Q2672649
+Sri Jayewardenepura Kotte	Western Province, Sri Lanka	6.883	79.907	116	Q41963
+Pleiku	Gia Lai, Vietnam	13.983	108	114	Q30599	波來古市
+Jaén	Andalusia, Spain	37.769	-3.79	113	Q15681
+Jauharabad	Punjab, Pakistan	32.29	72.282	113	Q3075413
+Jalpaiguri	West Bengal, India	26.517	88.733	108	Q1949125
+Jalai Nur	Inner Mongolia, China	49.45	117.7	108	Q11075879
+Dera Murad Jamali	Balochistan, Pakistan	28.547	68.223	107	Q2580077
+Jamalpur	Bihar, India	25.313	86.489	105	Q2734136
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Jāzān|Jaizan
+Jagtial	Telangana, India	18.795	78.917	104	Q2016650
+Japeri	Rio de Janeiro, Brazil	-22.643	-43.653	102	Q1787673
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308	பன்ஸ்வாரா
+Torbat-e Jam	Razavi Khorasan, Iran	35.244	60.623	100	Q765715
+Sakata	Yamagata, Japan	38.917	139.855	100	Q504690	酒田市|酒田
+Jaffa	Tel Aviv, Israel	32.05	34.752	100	Q180294
+Raja Jang	Punjab, Pakistan	31.221	74.255	100	Q7285457
+Jaramana	Rif-dimashq, Syria	33.486	36.346	100	Q195531
+Jaworzno	Silesia, Poland	50.205	19.275	97	Q158006	Jaworzyna
+Jastrzębie Zdrój	Silesia, Poland	49.955	18.575	96	Q107106
+Gjakova	Kosovo	42.38	20.431	94	Q474651	Ђаковица
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	Jarbah Ḥawmat as-Sūq
+Jamui	Bihar, India	24.926	86.225	87	Q385987
+Qufu	Shandong, China	35.597	116.991	85	Q210287	曲阜市
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	ｲﾜﾐｻﾞﾜ
+Jeypore	Odisha, India	18.856	82.572	85	Q2352168	Jaypur
+Jangipur	West Bengal, India	24.47	88.077	83	Q2576052
+Zarzis	Medenine Governorate, Tunisia	33.504	11.112	79	Q148142	Jarjīs
+Aş Şuwayrah	Wasit, Iraq	32.926	44.776	77	Q4164616	Jazīra
+Yalta	Crimea, Ukraine	44.502	34.166	77	Q128499	Jałta
+Jaora	Madhya Pradesh, India	23.638	75.127	75	Q1287117
+Joypur Hat	Rajshahi Division, Bangladesh	25.101	89.027	73	Q4159735	Jaypur Hat|Jaipur Hāt
+Panjim	Goa, India	15.496	73.826	71	Q214681	பனாஜி
+Jamkhandi	Karnataka, India	16.505	75.291	69	Q2018128	Jamakhandi
+Jaisalmer	Rajasthan, India	26.918	70.904	68	Q242898
+Jacksonville	North Carolina, United States	34.754	-77.43	67	Q986369
+Jackson Heights	New York, United States	40.756	-73.885	67	Q1145574
+Jackson	Tennessee, United States	35.615	-88.814	67	Q985409
+Jidd Ḩafş	Manama, Bahrain	26.219	50.548	67	Q248302	Jadd Hafs
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	Jableh|Jablé
+Ioannina	Epirus, Greece	39.663	20.852	66	Q183199	Janina
+Kumertau	Bashkortostan Republic, Russia	52.765	55.788	65	Q155968	Күмертау
+Jagraon	Punjab, India	30.788	75.474	65	Q2016667
+Janesville	Wisconsin, United States	42.683	-89.019	64	Q257536
+Baheri	Uttar Pradesh, India	28.774	79.497	64	Q625710	பஹேரி
+Jatani	Odisha, India	20.16	85.707	64	Q2352196	Jātni
+Yambol	Bulgaria	42.482	26.5	64	Q186569	Jamboli|Jambol
+Korydallos	Attica, Greece	37.985	23.647	63	Q659042	Κορυδαλλός
+Yagoua	Far North, Cameroon	10.341	15.233	59	Q523657	Jágua
+Kayes	Bouenza, Republic of the Congo	-4.205	13.286	59~	Q6271177	Jacob
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Jayabhumi|Jaibhum|Jaiyabhum
+Korçë	Korçë County, Albania	40.619	20.781	58	Q116341	Κορυτσά
+Zgierz	Łódź Voivodeship, Poland	51.856	19.406	58	Q104407
+Jahangirabad	Uttar Pradesh, India	28.405	78.106	57	Q2016849
+Sakaidecho	Kagawa, Japan	34.323	133.836	57	Q855059	坂出町|坂出
+Jahangira	Khyber Pakhtunkhwa, Pakistan	33.964	72.221	57	Q4159993
+Jamrud	Khyber Pakhtunkhwa, Pakistan	34.002	71.38	57	Q142571
+Zvyahel	Zhytomyr Oblast, Ukraine	50.591	27.609	56	Q149024	Zwiahl|Zwiahel
+Jalaun	Uttar Pradesh, India	26.145	79.337	55	Q2016904
+Djemmal	Monastir Governorate, Tunisia	35.622	10.757	55	Q2545445	Jammāl
+Challakere	Karnataka, India	14.318	76.652	55	Q2340109	ಚಳ್ಳಕೆರೆ
+Jackson	New Jersey, United States	39.776	-74.862	55	Q28919032
+Jalor	Rajasthan, India	25.346	72.616	54	Q1025468	Jabalipura
+Eger	Heves County, Hungary	47.903	20.373	54	Q167109	Jager
+Jacona de Plancarte	Michoacán, Mexico	19.956	-102.306	54	Q61237708	Jacona
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	சண்டிலா
+Jaén	Cajamarca Department, Peru	-5.707	-78.808	52	Q1229885
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	Jangoon
+Takab	West Azerbaijan, Iran	36.401	47.113	52	Q766617	تکاب
+Legionowo	Mazovia, Poland	52.401	20.927	51	Q730944	Jabłonna-Legionowo
+Kingisepp	Leningradskaya Oblast', Russia	59.376	28.614	51	Q15270	Jamburg
+Banco Filipino Homes	National Capital Region, Philippines	14.434	121.022	50		BF Homes
+Chaeryŏng-ni	South Pyongan, North Korea	38.736	125.231	50		Jaeryeongni
+Chaohu	Anhui, China	31.6	117.867	50	Q28804536	巢湖市
+Dialakorodji	Koulikoro, Mali	12.704	-7.965	50		Jalakɔrɔji
+Echizen	Fukui, Japan	35.886	136.171	50		越前
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031	Jang-hu-lu
+Guixi	Chongqing, China	30.334	107.345	50		桂溪|桂溪镇
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	Jao-p’ing
+Hyesan-dong	Yanggang-do, North Korea	41.395	128.187	50	Q27248085	혜산동
+Jabaquara	São Paulo, Brazil	-23.651	-46.646	50
+Jaboatão dos Guararapes	Pernambuco, Brazil	-8.113	-35.015	50	Q22060661
+Jaboticabal	São Paulo, Brazil	-21.255	-48.322	50	Q22064691
+Jacobina	Bahia, Brazil	-11.181	-40.514	50	Q22039659
+Jacundá	Pará, Brazil	-4.447	-49.116	50
+Jafarabad	Delhi, India	28.679	77.271	50
+Jaggaiahpet	Andhra Pradesh, India	16.892	80.096	50
+Jaguaquara	Bahia, Brazil	-13.531	-39.971	50	Q22063021
+Jaguare	São Paulo, Brazil	-23.544	-46.749	50
+Jaguariúna	São Paulo, Brazil	-22.706	-46.986	50	Q32130159	Jaguarí|Jaguary|Jaquary
+Jagüey Grande	Matanzas Province, Cuba	22.526	-81.129	50	Q20597538	Jagueey Grande
+Jahanian	Punjab, Pakistan	30.039	71.817	50		Jahānia
+Jaitpur	Haryana, India	28.506	77.33	50		Jait Pur
+Jamirdia	Mymensingh Division, Bangladesh	24.294	90.395	50
+Janaúba	Minas Gerais, Brazil	-15.803	-43.309	50	Q22039757
+Jandira	São Paulo, Brazil	-23.527	-46.903	50
+Januária	Minas Gerais, Brazil	-15.479	-44.365	50	Q22039768
+Japekrom	Bono, Ghana	7.576	-2.785	50	Q25101778
+Jaraguá	São Paulo, Brazil	-23.441	-46.738	50		Jaraauá
+Jardim Angela	São Paulo, Brazil	-23.716	-46.769	50
+Jardim Botânico	Federal, Brazil	-15.865	-47.815	50
+Jardim Paulista	São Paulo, Brazil	-23.567	-46.664	50	Q10305954
+Jardim Presidente Dutra	São Paulo, Brazil	-23.431	-46.426	50
+Jardines de la Silla	Nuevo León, Mexico	25.629	-100.188	50	Q20148675	Jardines
+Jaru	Rondônia, Brazil	-10.439	-62.466	50	Q22056930
+Jatai	Goiás, Brazil	-17.879	-51.722	50	Q22039803	Jatahy
+Jatibarang	West Java, Indonesia	-6.475	108.315	50	Q24924073
+Jatiroto	Central Java, Indonesia	-7.883	111.117	50	Q24924081
+Jatiwangi	West Java, Indonesia	-6.734	108.263	50	Q24924084
+Javanrud	Kermanshah Province, Iran	34.807	46.491	50
+Jaçanã	São Paulo, Brazil	-23.46	-46.575	50
+Poyang	Jiangxi, China	28.992	116.668	50	Q14598891	Jaochow|Jao-chou
+Qinggang	Chongqing, China	29.468	106.236	50	Q13693154	青杠|青杠街道
+Shangsi	Guangxi, China	22.156	107.98	50		上思
+Viana	Espírito Santo, Brazil	-20.39	-40.496	50	Q22031053	Jabaeté
+Yancheng	Jiangsu, China	33.358	120.157	50	Q49631287	يەنچېن شەھىرى
+Yicheng	Hubei, China	31.705	112.256	50	Q14096000	鄢城|鄢城街道
+Ziway	Oromiya, Ethiopia	7.933	38.717	50	Q2570767	Zway|Zwai
+Zwickau	Saxony, Germany	50.727	12.488	50	Q33729394
+Jobabo	Las Tunas Province, Cuba	20.91	-77.285	49	Q600105	Jababo
+Jales	São Paulo, Brazil	-20.269	-50.546	49	Q22039749
+Jaisingpur	Maharashtra, India	16.776	74.554	49	Q547588	Jaysingpur|Jayasingpar
+Jasdan	Gujarat, India	22.037	71.208	48	Q1714838
+Jalandhar Cantonment	Punjab, India	31.294	75.62	48
+Jerada	Oriental, Morocco	34.31	-2.16	48	Q2287316	Jarada
+Jatoi Shimali	Punjab, Pakistan	29.518	70.845	47	Q49355199	Jatoi Shumali
+Jawhar	Middle Shabele, Somalia	2.781	45.5	47	Q646574
+Järvenpää	Uusimaa, Finland	60.474	25.09	47	Q123492786	Jaervenpaeae
+Jamner	Maharashtra, India	20.809	75.778	47
+Jablonec nad Nisou	Liberec Region, Czechia	50.724	15.171	46	Q147607	Jablonec
+Jacobo Hunter	Arequipa, Peru	-16.441	-71.553	46	Q131412528
+Jammalamadugu	Andhra Pradesh, India	14.847	78.383	46	Q2010440
+Zwijndrecht	South Holland, The Netherlands	51.818	4.633	46	Q33528808
+Komotini	East Macedonia and Thrace, Greece	41.118	25.406	46	Q208403	Κομοτηνή|Κουμουτζηνά|Κομοτηναί|Κομοτηνά
+Jardinópolis	São Paulo, Brazil	-21.018	-47.764	45	Q22066880
+Jaraguá	Goiás, Brazil	-15.757	-49.334	45	Q22039787
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	பங்காரப்பேட்டை
+Jamundí	Valle del Cauca Department, Colombia	3.262	-76.54	45	Q23689235
+Jawaharnagar	Telangana, India	17.51	78.566	45
+Jambusar	Gujarat, India	22.052	72.801	43	Q2013301
+Bowangshan	Sichuan, China	28.308	105.052	43		博望山
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475
+Jaspur	Uttarakhand, India	29.279	78.828	43	Q2450948
+Jamaame	Lower Juba, Somalia	0.07	42.745	42	Q1017154	Jamāme
+Jajpur	Odisha, India	20.849	86.337	42	Q2008623
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	Jaura
+Jangseong	Jeollanam-do, South Korea	35.298	126.784	42
+Dhaka	Bihar, India	26.675	85.167	42	Q1257018	ঢাকা|ઢાકા|ढाका|ಢಾಕಾ|ఢాకా
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093
+Jaggayyapeta	Andhra Pradesh, India	16.894	80.098	41	Q24908046
+Jolarpettai	Tamil Nadu, India	12.57	78.573	41	Q2308195	Jalārpet
+Jacarezinho	Paraná, Brazil	-23.161	-49.969	40	Q22039651	Jacaresinho
+Jaen	Central Luzon, Philippines	15.328	120.919	40	Q30871
+Jalalabad	Punjab, India	30.606	74.257	40	Q2016781
+Jalesar	Uttar Pradesh, India	27.473	78.303	39	Q2007607
+Zwedru	Grand Gedeh County, Liberia	6.068	-8.136	38	Q231884	Zwadhru
+Jasło	Subcarpathia, Poland	49.745	21.473	38	Q848983	Jasto
+Jaíba	Minas Gerais, Brazil	-15.338	-43.674	38
+Yasynuvata	Donetsk, Ukraine	48.127	37.859	38	Q1020077	Jasynuwata
+Jarinu	São Paulo, Brazil	-23.101	-46.728	38	Q22066879
+Jaito	Punjab, India	30.451	74.892	37	Q2008018	Jaitu
+Jacaltenango	Huehuetenango, Guatemala	15.667	-91.712	37	Q25180226
+Jawi	Penang, Malaysia	5.215	100.492	37
+Kozani	West Macedonia, Greece	40.299	21.79	36	Q180176	Κοζάνη
+Qiamdasht	Tehran, Iran	35.524	51.651	36		قيام دشت
+Marion	Ohio, United States	40.589	-83.129	36	Q985636	Jacobs Well
+Jalilabad	Azerbaijan	39.21	48.492	36	Q1020627
+Jagodina	Central Serbia, Serbia	43.977	21.261	36	Q390358
+Jarosław	Subcarpathia, Poland	50.016	22.678	35	Q721928	Jaroslau
+Kohtla-Järve	Ida-Virumaa, Estonia	59.399	27.273	35	Q201391	Jarve
+Zweibrücken	Rheinland-Pfalz, Germany	49.247	7.37	35	Q49278489	Zweibruecken
+Jaguariaíva	Paraná, Brazil	-24.244	-49.709	35	Q22039736	Jaguariahyva|Jajuaryahiva
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	قيدَر
+Jalajala	Calabarzon, Philippines	14.353	121.323	35	Q106804
+Targovishte	Bulgaria	43.251	26.572	35	Q185114	Търговище
+Jamadoba	Jharkhand, India	23.717	86.4	35	Q2008058
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748
+Huangdi	Xinjiang, China	38.809	77.449	35		荒地
+Jangheung	Jeollanam-do, South Korea	34.682	126.907	35	Q50322
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416	Jarkent
+Jamkhed	Maharashtra, India	18.735	75.313	34	Q510832
+Jayamkondacholapuram	Tamil Nadu, India	11.213	79.364	34	Q769532	Jayankondacholpuram|Jayankondam
+Jaguarari	Bahia, Brazil	-10.264	-40.196	34	Q22039728	Jaguarary
+Jaguaribe	Ceará, Brazil	-5.891	-38.622	34	Q22021278
+Jagatsinghapur	Odisha, India	20.256	86.171	34	Q2670444	Jagatsinghpur|Jagatsingpur
+Kandana	Western Province, Sri Lanka	7.048	79.894	33	Q6361287	කඳාන
+Zgorzelec	Lower Silesia, Poland	51.149	15.008	33	Q147929	Zgorzelice
+Kakuda	Miyagi, Japan	37.975	140.772	33	Q696425	角田|角田市
+Jackson	Michigan, United States	42.246	-84.401	33	Q984374
+Janjgir	Chhattisgarh, India	22.009	82.578	33	Q3634114
+Jáltipan de Morelos	Veracruz, Mexico	17.965	-94.714	33	Q2447248	Jáltipan
+Jagna	Central Visayas, Philippines	9.653	124.37	33	Q405110
+Jagdispur	Bihar, India	25.468	84.419	32	Q5475354
+Jaten	Central Java, Indonesia	-7.577	110.897	32	Q24924065
+Jayrud	Rif-dimashq, Syria	33.807	36.739	32	Q6167965	Jaïroud|Jairud
+Ja Ela	Western Province, Sri Lanka	7.074	79.892	32	Q6109487
+Żywiec	Silesia, Poland	49.685	19.192	32	Q373059	Zwyiec
+Jora Khurd	Madhya Pradesh, India	26.489	77.976	32		Jaura Khurd
+Midoun	Medenine Governorate, Tunisia	33.808	10.992	32	Q687088	Jarbah Madyūnī
+Jaridih	Jharkhand, India	23.766	85.939	32
+Jaguaruana	Ceará, Brazil	-4.834	-37.781	32	Q22021281
+Jam	Bushehr, Iran	27.83	52.325	31	Q862336
+Gedera	Central, Israel	31.815	34.78	31	Q921505	غديرا
+Jalalpur	Uttar Pradesh, India	26.312	82.739	31	Q2016869
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	Jaring
+Jagdishpur	Uttar Pradesh, India	26.75	80.545	31	Q2452913
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	પૉનેરી
+Jasim	Daraa, Syria	32.991	36.061	30	Q4116040	Jâssem|Jasem|Jacem|Jassim
+Corinth	Peloponnese, Greece	37.94	22.951	30	Q103011	Κόρινθος
+Jamestown	New York, United States	42.097	-79.235	30	Q983861	James Town
+Jarabacoa	La Vega, Dominican Republic	19.117	-70.636	30	Q23770738
+Metamorfosi	Attica, Greece	38.066	23.764	30	Q2290700	Κουκουβάουνες|Κουκουβάουναι
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Jargalant
+Jarrow	England, United Kingdom	54.98	-1.484	29	Q782155
+Jamtara	Jharkhand, India	23.963	86.803	29	Q2594860
+Pingshan	Chongqing, China	30.097	107.424	29	Q10928869	坪山|坪山镇
+Xàtiva	Valencia, Spain	38.99	-0.519	29	Q23984886	Játiva
+Jandiala Guru	Punjab, India	31.562	75.028	29	Q3806985
+Ponmana	Kerala, India	9.008	76.52	29	Q7131338	பன்மேனா
+Jahanian Shah	Punjab, Pakistan	31.805	72.277	29	Q49354834
+Jaguaré	Espírito Santo, Brazil	-18.906	-40.076	29
+Jalpatagua	Jutiapa, Guatemala	14.137	-90.009	29	Q25180231
+Jacksonville	Arkansas, United States	34.866	-92.11	29	Q79688
+Jammu Cantonment	Jammu and Kashmir, India	32.704	74.861	28
+Banswada	Telangana, India	18.377	77.88	28	Q3428196	பன்ஸ்வாடா
+Jashpur Nagar	Chhattisgarh, India	22.888	84.139	28	Q2413246	Jashpur|Jashpurnagar
+Jalgaon Jamod	Maharashtra, India	21.052	76.535	28	Q2016803
+Javea	Valencia, Spain	38.783	0.167	28	Q851020
+Jaciara	Mato Grosso, Brazil	-15.965	-54.968	28	Q22039655
+Jaswantnagar	Uttar Pradesh, India	26.883	78.903	28	Q2441652
+Jászberény	Jász-Nagykun-Szolnok, Hungary	47.5	19.917	27	Q281371
+Jardim	Ceará, Brazil	-7.582	-39.283	27
+Juquitiba	São Paulo, Brazil	-23.932	-47.068	27	Q22040040	Jacuitiba
+Santa Rita de Cássia	Bahia, Brazil	-11.009	-44.519	27		Jardim Santa Rita de Cassia
+Jafarabad	Gujarat, India	20.866	71.366	27		Jafrabad
+Jarash	Jerash, Jordan	32.281	35.899	27	Q31565
+Ibotirama	Bahia, Brazil	-12.185	-43.221	27	Q22042380	Jardinocolis
+Jaglot	Gilgit-Baltistan, Pakistan	35.688	74.624	27	Q1711444
+Latehar	Jharkhand, India	23.744	84.5	27	Q8787204	లతేహర్
+Gwanda	Matabeleland South Province, Zimbabwe	-20.936	29.007	27	Q1557796	Jawunda
+Jaguarão	Rio Grande do Sul, Brazil	-32.566	-53.376	26	Q22039721
+Jonava	Kaunas, Lithuania	55.08	24.275	26	Q743218	Janów
+Camanducaia	Minas Gerais, Brazil	-22.755	-46.145	26	Q22047020	Jaguary
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	Jaynagar|Jaynagar Mazilpur|Jaynagar Mojilpur|Jaynagar Mozilpur
+Jamjodhpur	Gujarat, India	21.902	70.036	26
+Jamul	Chhattisgarh, India	21.25	81.4	26	Q3806843
+Jaleshwar	Odisha, India	21.802	87.222	26	Q2008618	Jaleswar
+Jais	Uttar Pradesh, India	26.265	81.549	26	Q608760
+Jevargi	Karnataka, India	17.014	76.773	26	Q581554	Jalvergi
+Jandiala	Punjab, India	31.159	75.618	26	Q532365	Jandiali
+Jarocin	Greater Poland, Poland	51.973	17.503	26	Q52840
+Jacutinga	Minas Gerais, Brazil	-22.286	-46.612	26	Q22039702
+Taquaritinga do Norte	Pernambuco, Brazil	-7.903	-36.044	26	Q22014507	Jaquaritinga do Norte
+Ganei Tikva	Central, Israel	32.06	34.873	25	Q2920123	גני תקוה|גני תיקווה|גני תקווה
+Jalalabad	Uttar Pradesh, India	29.619	77.439	25	Q1981913
+Conde	Paraíba, Brazil	-7.26	-34.907	25	Q22015118	Jacoca
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	Jarablos|Jarablus
+Jardín América	Misiones, Argentina	-27.043	-55.227	25	Q3115487
+Gaz-e Borkhar	Isfahan, Iran	32.805	51.621	24	Q80825	Jaz
+Jalostotitlán	Jalisco, Mexico	21.168	-102.461	24	Q20284119	Jalostotilan
+Ajim	Medenine Governorate, Tunisia	33.726	10.757	24	Q979167	Jarbah Ajīm
+Al Jahra'	Al Jahra Governorate, Kuwait	29.337	47.658	24	Q1077024	Jahrah|Jahra Village
+Tai’an	Chongqing, China	30.066	105.809	24		太安|太安镇
+Jakobsberg	Stockholm, Sweden	59.423	17.835	24	Q1370248
+Jacareacanga	Pará, Brazil	-6.222	-57.753	24	Q22021215
+Jalapa	Nueva Segovia Department, Nicaragua	13.922	-86.123	24~	Q31811532
+Jalolquduq	Andijan Region, Uzbekistan	40.689	72.609	24
+Jardim	Mato Grosso do Sul, Brazil	-21.48	-56.138	24	Q22471507
+Jawor	Lower Silesia, Poland	51.051	16.193	24	Q731805	Jauer
+Jaleshwar	Madhesh, Nepal	26.649	85.8	24	Q2514515	Jaleswar
+Zwevegem	Flanders, Belgium	50.813	3.338	23	Q31596787
+Chok Chai	Nakhon Ratchasima, Thailand	14.728	102.165	23	Q15861673	โชคชัย
+Jacksonville Beach	Florida, United States	30.295	-81.393	23	Q988928
+Jurm	Badakhshan, Afghanistan	36.865	70.834	23	Q10308323	Jarm
+Tongyangdao	Inner Mongolia, China	41.77	109.97	23	Q14203191	通阳道|通阳道街道
+Jaitaran	Rajasthan, India	26.204	73.937	23	Q2007146
+Jamai	Madhya Pradesh, India	22.196	78.592	23	Q2446421
+Bhanvad	Gujarat, India	21.931	69.781	22	Q720917	பன்வாட்
+Jafaro	Androy, Madagascar	-24.917	45.517	22	Q3160443
+Khanu Woralaksaburi	Kamphaeng Phet, Thailand	16.062	99.861	22	Q28572792	ขาณุวรลักษบุรี
+Jainagar	Bihar, India	26.59	86.138	22	Q744260	Jaynagar
+La Jagua de Ibirico	Cesar Department, Colombia	9.562	-73.334	21	Q23730878	Jagua
+Hafshejan	Chaharmahal and Bakhtiari, Iran	32.227	50.793	21	Q2614231	Jasteh Jūn
+Jandaia do Sul	Paraná, Brazil	-23.603	-51.643	21	Q22039758	Jandaia
+Jauja	Junin, Peru	-11.776	-75.497	21	Q917434
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598	Zweytinah
+Namioka	Aomori, Japan	40.711	140.59	21	Q284665	浪岡|浪岡町
+Jahazpur	Rajasthan, India	25.62	75.276	21	Q2007612
+Jaral del Progreso	Guanajuato, Mexico	20.372	-101.064	20	Q2651205	Jaral
+Jarajus	Qena, Egypt	25.872	32.756	20	Q11984971
+Jaboticatubas	Minas Gerais, Brazil	-19.514	-43.745	20		Jaboticabas
+Jaguaruna	Santa Catarina, Brazil	-28.621	-49.025	20	Q22039744
+São José de Piranhas	Paraíba, Brazil	-7.121	-38.502	20	Q22013940	Jatobá
+Žďár nad Sázavou	Vysocina, Czechia	49.563	15.939	20	Q394453	Zgar nad Sazavou
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	Jadeidi-Makr
+Jaruco	Mayabeque, Cuba	23.044	-82.009	20	Q23795071
+Jakobstad	Ostrobothnia, Finland	63.675	22.703	20	Q97204511
+Jambes	Wallonia, Belgium	50.456	4.872	20	Q3160833
+Jatibonico	Sancti Spíritus Province, Cuba	21.943	-79.167	20	Q23795082
+Tai’an	Chongqing, China	30.796	108.659	20		太安|太安镇
+Jajarm	North Khorasan, Iran	36.95	56.38	20	Q720034
+Lake Shore	Maryland, United States	39.107	-76.485	19	Q756566	Jacobs Store
+Jansath	Uttar Pradesh, India	29.325	77.85	19	Q2441565
+Jalochi	Maharashtra, India	18.157	74.607	19
+Mâncio Lima	Acre, Brazil	-7.614	-72.896	19	Q22054572	Japiim|Japuim
+Pisz	Warmia-Masuria, Poland	53.627	21.813	19	Q985005	Janowa Gora|Jánsbork
+Jämsä	Central Finland, Finland	61.864	25.19	19	Q120835057	Jaemsae
+Jaicós	Piauí, Brazil	-7.359	-41.138	19	Q22021284
+Koropí	Attica, Greece	37.899	23.872	19	Q2670586	Κορωπίον|Κοροπίον|Κορωπί|Κορωπία
+Jacksonville	Illinois, United States	39.734	-90.229	19	Q577853
+Jalladiampet	Tamil Nadu, India	12.92	80.208	19
+Jasmine Estates	Florida, United States	28.293	-82.69	19	Q370271
+Jaguaripe	Bahia, Brazil	-13.113	-38.896	19
+Japaratuba	Sergipe, Brazil	-10.593	-36.94	19	Q22039774
+Jessore Cantonment	Khulna Division, Bangladesh	23.184	89.176	19		Jashore Cantonment
+Pahasu	Uttar Pradesh, India	28.172	78.064	19	Q2718317	पहासू
+Belém de São Francisco	Pernambuco, Brazil	-8.754	-38.966	19	Q22027417	Jatinã
+Jadugora	Jharkhand, India	22.654	86.356	19
+Janub as Surrah	Al Farwaniyah, Kuwait	29.269	47.978	18	Q27347142
+Kyakhta	Buryatiya Republic, Russia	50.35	106.451	18	Q156337	Кяхта
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Кякисалми
+Zwijndrecht	Flanders, Belgium	51.22	4.327	18	Q21756899	Zwyndrecht
+Hong’an	Chongqing, China	28.502	109.267	18	Q11146765	洪安|洪安镇
+Jalali	Uttar Pradesh, India	27.867	78.253	18	Q2544386
+Jand	Punjab, Pakistan	33.433	72.019	18	Q49354893
+Jaguaretama	Ceará, Brazil	-5.613	-38.767	18
+Jalq	Sistan and Baluchestan, Iran	27.603	62.71	18		Jālk|Jālaq|Jāleq
+Carmópolis de Minas	Minas Gerais, Brazil	-20.541	-44.635	18		Japão
+Jadcherla	Telangana, India	16.774	78.137	18	Q3416192
+Jobabo	Holguín Province, Cuba	20.969	-76.299	18	Q20598287	Jaboba
+Jagiroad	Assam, India	26.12	92.198	18
+Zwaag	North Holland, The Netherlands	52.669	5.076	18	Q2269794
+Jarwal	Uttar Pradesh, India	27.163	81.542	18	Q2441603
+Jatara	Madhya Pradesh, India	25.01	79.049	17	Q2314429
+Jalalpore	Gujarat, India	20.949	72.898	17	Q2013180
+Jagalur	Karnataka, India	14.52	76.339	17	Q2010464
+Sonobe	Saga, Japan	33.424	130.499	17		園部
+Itacarambi	Minas Gerais, Brazil	-15.102	-44.092	17	Q22042648	Jacare
+Jamay	Jalisco, Mexico	20.295	-102.709	17	Q3160815
+Jawad	Madhya Pradesh, India	24.599	74.863	17	Q2314365
+Jattial	Punjab, Pakistan	33.875	72.44	17		Jalial|Jatial
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961	Ђаково
+Janeng	South-East, Botswana	-25.417	25.55	17	Q21858552
+Jask	Hormozgan, Iran	25.645	57.776	17	Q719781
+Jambai	Tamil Nadu, India	11.468	77.643	17
+Zvenyhorodka	Cherkasy, Ukraine	49.078	30.961	16	Q219836	Zwinogródka
+Proletar	Sughd, Tajikistan	40.167	69.502	16	Q4122081	Jabbor Rasulov|Jabar Rasulov
+Jasaan	Northern Mindanao, Philippines	8.654	124.756	16	Q195717
+Jasidih	Jharkhand, India	24.514	86.646	16	Q2558207
+Jataúba	Pernambuco, Brazil	-7.99	-36.496	16		Jatobá
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Javhlant|Jawkhlant|Javkhlant
+Jalakandapuram	Tamil Nadu, India	11.698	77.873	16	Q2008545	Jalakantapuram
+Jacupiranga	São Paulo, Brazil	-24.692	-48.002	16	Q22039697
+Janakkala	Kanta-Häme, Finland	60.9	24.6	16
+Ivanovo	Brest, Belarus	52.147	25.532	16	Q956207	Janów
+Jalda	Odisha, India	22.187	84.844	16	Q2016794
+Jalpa de Méndez	Tabasco, Mexico	18.177	-93.064	16	Q4495185	Jalpa
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569	Jārīān
+Leteri	Madhya Pradesh, India	24.06	77.409	16	Q2237508	లతేరి
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	Jainat|Jai-Nādh
+Jasper	Indiana, United States	38.391	-86.931	15	Q941441
+Jamestown	North Dakota, United States	46.911	-98.708	15	Q1052658
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132	பஹ்
+Yashkino	Kuzbass, Russia	55.874	85.434	15	Q430857	Jaschkino
+Pupri	Bihar, India	26.471	85.703	15	Q2453330	Janakpur Road
+Inokura	Fukuoka, Japan	33.801	130.684	15		猪倉
+Xalatlaco	México, Mexico	19.184	-99.414	15	Q20284103	Jalatiaco|Jalatlaco
+Jabal Saraj	Parwan, Afghanistan	35.118	69.238	15	Q21754950	Jabl-us-Seraj|Jabal-us-Sirai|Jabul Saraj|Jabl-us-Siraj|Jabalussaṟāj|Jabal us Sirāj|Jabal os Sarāj
+Jamaica	Mayabeque, Cuba	22.976	-82.169	15~	Q23795053
+Jandli	Haryana, India	30.357	76.796	14
+Manjathala	Tamil Nadu, India	11.362	76.779	14		Jagathala
+Jahanabad	Uttar Pradesh, India	28.63	79.718	14	Q3806140
+Murud	Maharashtra, India	18.328	72.962	13	Q1924853	Janjira
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504
+Jainpur	Uttar Pradesh, India	26.154	83.335	12	Q2441673
+Panamaram	Kerala, India	11.74	76.074	12	Q7130006	பனமரம்
+Panapakkam	Tamil Nadu, India	12.921	79.566	12	Q2716926	பனப்பாக்கம்
+Jali	Karnataka, India	13.99	74.531	11
+Dhana	Madhya Pradesh, India	23.747	78.862	11	Q1259557	ढाना
+Janpur	Bihar, India	25.296	84.879	11
+Jahangirpur	Uttar Pradesh, India	28.179	77.705	10	Q1925049
+Jagnair	Uttar Pradesh, India	26.864	77.602	10	Q2007114	Jagner
+Jasrana	Uttar Pradesh, India	27.236	78.652	9.9	Q774370
+Jaitwari	Madhya Pradesh, India	24.724	80.861	9.7
+Jallaram	Telangana, India	18.724	79.571	9.3
+Pahalgam	Jammu and Kashmir, India	34.016	75.319	9.3	Q2085326	പഹൽഗാം|পহেলগাঁও|પહલગામ|पहलगाम|पहेलगाम|ਪਹਲਗਾਮ|పహల్గామ్
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035	Jāgīr
+Tikaitnagar	Uttar Pradesh, India	26.946	81.566	8.8	Q952853	تکیت نگر
+Jalukie	Nagaland, India	25.647	93.661	8.7
+Barajamda	Jharkhand, India	22.165	85.427	8.6	Q712439	Jamda
+Jaithari	Anuppur, Madhya Pradesh, India	23.041	81.798	8.4	Q2008051
+Jaithari	Raisen, Madhya Pradesh, India	23.209	78.615	8.4	Q26788838
+Jasai	Maharashtra, India	18.932	73.019	8.2
+Jaisinghnagar	Madhya Pradesh, India	23.686	81.391	8.2	Q26788837
+Iawar	Madhya Pradesh, India	23.009	76.501	8.2	Q26788204	Jāwar
+Jaffrabad	Tamil Nadu, India	12.691	78.608	8.1
+Jasrasar	Rajasthan, India	27.707	73.813	8.0	Q83774241
+Jaijepur	Chhattisgarh, India	21.831	82.816	7.9
+Jamwa Ramgarh	Rajasthan, India	27.02	76.011	7.7	Q6148345
+Jangalpur	Jharkhand, India	23.827	86.579	7.6
+Jalalgarh	Bihar, India	25.957	87.53	7.6
+Jajang	Odisha, India	21.938	85.442	7.5
+Jakhal Mandi	Haryana, India	29.796	75.824	7.4	Q2016886	Jākhal
+Jamunamukh	Assam, India	26.101	92.743	7.4
+Jagannathpur	Jharkhand, India	22.221	85.639	7.3	Q26788829
+Jarhi	Chhattisgarh, India	23.359	83.045	7.2
+Jarod	Gujarat, India	22.439	73.335	7.2	Q2757535
+Taipi Duidam	Arunachal Pradesh, India	27.291	96.044	7.2		Jairampur
+Jagatballabhpur	West Bengal, India	22.68	88.111	7.1		Jagatballabpur|Jagatballavpur
+Watargam	Jammu and Kashmir, India	34.319	74.374	7.0		Jāgir
+Jabera	Madhya Pradesh, India	23.558	79.678	6.8		Jabhera
+Jafarpur Kalan	Delhi, India	28.59	76.92	6.6		Jaffar Pur Kalan
+Jalah	Assam, India	26.238	91.72	6.5
+Jam	Telangana, India	19.193	78.279	6.4
+Jagadapatnam	Tamil Nadu, India	9.968	79.19	6.3
+Jhompra	Odisha, India	21.825	85.568	6.1		Jāmpura
+Jalgaon	Ratnagiri, Maharashtra, India	17.74	73.191	5.8	Q2008342
+Jarjapupeta	Andhra Pradesh, India	18.181	83.44	5.8
+Jawalamukhi	Himachal Pradesh, India	31.875	76.32	5.4	Q2286867	Jawalanukhi|Jawāla Mukhi
+Jainagar	Jharkhand, India	23.657	85.32	5.3		Jai Nagar
+Jaswantpura	Rajasthan, India	24.804	72.46	5.1	Q15229430
+Joshipur	Odisha, India	21.963	86.075	5.1	Q6161445	Jashīpur

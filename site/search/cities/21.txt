@@ -1,0 +1,228 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Tokyo	Japan	35.69	139.692	9733	Q1490	東京|東京都
+Hanoi	Vietnam	21.024	105.841	8054	Q1858	ទីក្រុងហានូយ
+Ningbo	Zhejiang, China	29.878	121.549	3731	Q42780	宁波|宁波市
+Aden	Yemen	12.78	45.039	1080	Q131694	عدن
+Athens	Attica, Greece	37.984	23.728	664	Q1524	Afini
+Cheonan	Chungcheongnam-do, South Korea	36.806	127.152	659	Q42146	天安市
+Cuttack	Odisha, India	20.465	85.879	610	Q207324	کٹک
+Rasht	Gilan Province, Iran	37.276	49.589	595	Q178373	رشت
+Ujjain	Madhya Pradesh, India	23.182	75.776	515	Q200119	ᱩᱡᱡᱮᱱ
+Skopje	Grad Skopje, North Macedonia	41.996	21.431	475	Q384	Скопје|Скопље
+Tel Aviv	Israel	32.081	34.781	433	Q33935
+Okazaki	Aichi, Japan	34.95	137.167	385	Q242783	岡崎市|岡崎
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852
+Iquitos	Loreto, Peru	-3.748	-73.253	378	Q193289
+Avellaneda	Buenos Aires, Argentina	-34.66	-58.367	368	Q753642
+Avadi	Tamil Nadu, India	13.115	80.11	346	Q584494
+Oskemen	East Kazakhstan, Kazakhstan	49.971	82.606	319	Q162548	Өскемен
+Hisar	Haryana, India	29.154	75.723	307	Q1772825	હિસાર|हिसार|ହିସାର|ஹிசார்|హిసార్|হিসার|ಹಿಸಾರ್|हिस्सार|ਹਿਸਾਰ
+Rosetta	Beheira, Egypt	31.4	30.417	302	Q243699	رشيد
+Afyonkarahisar	Afyonkarahisar Province, Turkey	38.757	30.543	252	Q166824	Afyon|Afiun Qarahisar|Afium Karahisar|Afiun-Carahissar|Afium Kara Hissar|Afioun-Kara-Hissar|Afiun Karahissar|Afıon Karahissar|Afyoncarahisar
+Batumi	Adjara, Georgia	41.641	41.631	236	Q25475	ბათუმი
+Bnei Brak	Tel Aviv, Israel	32.081	34.834	230	Q152467	בני ברק
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581	کٹنی
+Zhubei	Taiwan	24.838	121.008	213	Q29624	竹北|竹北市
+Iquique	Tarapacá, Chile	-20.213	-70.15	200	Q14440
+Beersheba	Southern, Israel	31.252	34.791	187	Q41843	באר שבע
+Skikda	Algeria	36.876	6.909	183	Q2292517	فيليبفيل
+Fatehpur	Uttar Pradesh, India	25.928	80.813	166	Q1525461	فتح پور، اتر پردیش
+Hindupur	Andhra Pradesh, India	13.828	77.491	152	Q760056	ହିନ୍ଦୁପୁର|হিন্দুপুর|હિન્દુપુર|हिन्दुपुर|ಹಿಂದೂಪುರ|ஹிண்டுப்பூர்|హిందూపురం
+Kusatsu	Shiga, Japan	35.017	135.967	144	Q386677	草津
+Al'met'yevsk	Tatarstan Republic, Russia	54.904	52.318	140	Q103483	Әлмәт
+Paris 14 Observatoire	Île-de-France, France	48.833	2.326	136	Q187153	14e Arrondissement|14ème Arr
+Gejiu	Yunnan, China	23.361	103.154	136	Q1016730	锡城
+Yevlakh	Yevlax City, Azerbaijan	40.618	47.15	127	Q175459	Avlakh
+Darjeeling	West Bengal, India	27.033	88.267	124	Q169997	ಡಾರ್ಜಿಲಿಂಗ್|డార్జిలింగ్|ഡാർജിലിംഗ്
+Dam Dam	West Bengal, India	22.633	88.423	123	Q649955	ಡಮ್ ಡಮ್|डमडम
+Paulo Afonso	Bahia, Brazil	-9.406	-38.215	119	Q956008
+Rishra	West Bengal, India	22.724	88.346	117	Q2453443	رشھرا
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	牙克石|牙克石市
+Vlorë	Vlorë County, Albania	40.47	19.484	115	Q159610	Avlonya|Avlona|Avlon
+Sanxia	Taipei, Taiwan	24.934	121.371	115	Q570349	三峽|三峽區
+Tung Chung	Islands, Hong Kong	22.288	113.942	114	Q2914815	東涌
+Shchyolkovo	Moscow Oblast, Russia	55.925	37.972	113	Q198369	Щёлково
+Hindaun	Rajasthan, India	26.734	77.035	105	Q1709662	হিন্দাউন|हिण्डौन सिटी|हिंडोन|हिण्डौननगरम्|હિન્દૌન|ಹಿಂದೂನ್|हिण्डौन|ஹின்டுன்|హిందోన్
+Hinganghat	Maharashtra, India	20.549	78.84	102	Q762823	হিঙ্গানঘাট|હિંગણઘાટ|हिंगणघाट|ಹಿಂಗಂಘಾಟ್|ஹிங்கன்காட்|హింగంఘాట్
+Aflou	Laghouat, Algeria	34.113	2.102	94	Q500560	Aflu
+Fatehpur	Rajasthan, India	27.995	74.956	93	Q2720811	فتح پور، راجستھان
+Sendai	Kagoshima, Japan	31.817	130.3	92	Q15720	薩摩川内
+Avignon	Provence-Alpes-Côte d'Azur, France	43.948	4.809	90	Q6397	Avinyó|Avinhon
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776	ٹانڈہ، امبیڈکر نگر
+Hingoli	Maharashtra, India	19.715	77.142	85	Q1708167	হিঙ্গোলি|હિંગોલી|हिंगोली|हिङ्गोली|ಹಿಂಗೊಲಿ|ஹிங்கோலி|హింగోలి
+Himatnagar	Gujarat, India	23.599	72.966	81	Q1708155	হিমাতনগর|હિંમતનગર|हिम्मतनगर|ಹಿಮತ್ನಗರ|హిమత్ నగర్
+Avondale	Arizona, United States	33.436	-112.35	81	Q79449
+Katwa	West Bengal, India	23.646	88.133	78	Q2138465	کٹوا
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	डाल्टनगंज|डाल्टनगञ्जनगरम्|ಡಾಲ್ಟೊಂಗಂಜ್|డాల్టన్ గంజ్|डाल्टेनगंज
+Yoshikawa	Saitama, Japan	35.892	139.842	73	Q873546	吉川
+Afikpo	Ebonyi State, Nigeria	5.893	7.935	72	Q4689247
+Fatehabad	Haryana, India	29.515	75.456	71	Q1320989	فتح آباد
+Agbor	Delta, Nigeria	6.254	6.194	68	Q3848215	Afbor
+Aflao	Volta, Ghana	6.12	1.19	67	Q383333	Aflahu|Afloa
+Rishikesh	Uttarakhand, India	30.108	78.293	66	Q502141	رشی کیش
+I`zaz	Aleppo, Syria	36.587	37.047	66	Q277674	Ազազ
+Tissemsilt	Algeria	35.607	1.811	66	Q770447	فيالار
+Afgooye	Lower Shabeelle, Somalia	2.138	45.121	65	Q383218	Afgōye|Afgoi
+Afula	Northern, Israel	32.609	35.289	64	Q152462	Afule|Afuli|Affula
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	กาญจนบุรี
+Yambol	Bulgaria	42.482	26.5	64	Q186569	Iambol
+Dabra	Madhya Pradesh, India	25.886	78.332	61	Q1190879	ડાબરા
+Shchëkino	Tula Oblast, Russia	54.007	37.506	61	Q198364	Щекино
+Avan	Yerevan, Armenia	40.214	44.578	59	Q1822949
+Annaka	Gunma, Japan	36.33	138.896	57	Q564234	安中|安中市
+Hiriyur	Karnataka, India	13.945	76.617	56	Q1708067	হিরিয়ুর|હિરિયુર|हिरियूर|ಹಿರಿಯೂರು|ஹிரியூர்|హిరియుర్
+Ujhani	Uttar Pradesh, India	28.003	79.008	56	Q2717168	उझानी
+Kalasin	Thailand	16.433	103.507	55	Q1012635	กาฬสินธุ์
+Avedøre	Capital Region, Denmark	55.627	12.456	53	Q4827976
+Mahdia	Mahdia Governorate, Tunisia	35.505	11.062	52	Q466054	Africa
+Hilsa	Bihar, India	25.316	85.282	51	Q2734910	হিলসা|હિલ્સા|हिलसा|ಹಿಲ್ಸಾ|ஹில்ஸா|హిల్స
+Fatwa	Bihar, India	25.51	85.305	51	Q1924604	فتوہ
+Acopiara	Ceará, Brazil	-6.095	-39.453	50	Q22026606	Affonso Penna|Afonso-Pena
+Afragola	Campania, Italy	40.923	14.309	50	Q30021977
+Amakusa	Kumamoto, Japan	32.459	130.193	50	Q452634	天草市役所|天草
+Avaniyapuram	Tamil Nadu, India	9.882	78.113	50
+Avaré	São Paulo, Brazil	-23.099	-48.926	50	Q22047952
+Aveiro	Portugal	40.646	-8.646	50	Q134913949
+Aversa	Campania, Italy	40.973	14.207	50	Q30022442
+Avilés	Asturias, Spain	43.555	-5.925	50	Q102309114
+Gongheyong	Guangdong, China	22.759	113.795	50		共和涌
+Jianshui	Yunnan, China	24.277	101.224	50		碱水
+Jinfeng	Jiangxi, China	28.238	116.601	50		金峰
+Sandu	Hainan, China	19.789	109.215	50	Q10866991	三都|三都镇
+Tamana	Kumamoto, Japan	32.947	130.574	50	Q49368770	玉名市|玉名
+Yunmen	Chongqing, China	30.083	106.324	50		云门|云门镇
+Yutan	Hunan, China	28.258	112.56	50	Q49279651	玉潭
+Yuxia	Shaanxi, China	34.062	108.629	50	Q10886480	余下|余下镇
+Ávila	Castille and León, Spain	40.657	-4.7	50	Q55695431	Avela
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	ಡಾಂಡ್
+`Afrin	Aleppo, Syria	36.512	36.87	49	Q302268
+Avellino	Campania, Italy	40.915	14.791	48	Q49280477
+Iwakura	Aichi, Japan	35.283	136.867	48	Q648275	岩倉
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Avan Vardgesi
+Narathiwat	Thailand	6.426	101.823	48	Q535747	นราธิวาส
+Affery	Lagunes, Ivory Coast	6.32	-3.952	47	Q2826105	Aféri
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	共和县
+Afif	Riyadh Region, Saudi Arabia	23.907	42.917	46	Q27139
+Tanda	Rampur, Uttar Pradesh, India	28.976	78.942	45	Q1925445	ٹانڈہ، رامپور
+Eqlid	Fars, Iran	30.899	52.697	44	Q720415	Iqlīd
+Daman	Dadra and Nagar Haveli and Daman and Diu, India	20.414	72.832	44	Q463252	ଡାମନ|డామన్
+Afogados da Ingazeira	Pernambuco, Brazil	-7.751	-37.639	42	Q22026634	Afogados
+Zhuhai	Chongqing, China	29.369	105.883	42		竹海
+Diamond Harbour	West Bengal, India	22.193	88.19	42	Q1264213	ডায়মন্ড হারবার|डायमंड हार्बर|ଡାଇମଣ୍ଡ ହାର୍ବର
+Afşin	Kahramanmaraş, Turkey	38.248	36.914	40	Q138429385
+Afuá	Pará, Brazil	-0.157	-50.387	40	Q22060319	Affua
+Wenquan	Chongqing, China	31.359	108.522	39	Q7982935	温泉|温泉镇
+Jiachuan	Sichuan, China	32.209	106.215	38	Q10924004	嘉川|嘉川镇
+Murata	Miyagi, Japan	38.119	140.724	38		村田
+Avezzano	Abruzzo, Italy	42.029	13.426	38	Q30022445
+Shahe	Guangdong, China	22.552	113.979	38		沙河|沙河街道
+Aventura	Florida, United States	25.956	-80.139	38	Q790541
+Yasynuvata	Donetsk, Ukraine	48.127	37.859	38	Q1020077	IAsinovataia
+Be’er Ya‘aqov	Central, Israel	31.944	34.839	37		באר יעקב
+Yabelo	Oromiya, Ethiopia	4.883	38.083	36	Q1067172	Iavello
+Avdiyivka	Donetsk, Ukraine	48.14	37.75	36	Q791673	Avdeyevka|Avdiivka
+Longhe	Chongqing, China	29.84	107.985	36		龙河|龙河镇
+Kakrala	Uttar Pradesh, India	27.893	79.195	36	Q2441509	ککرالا
+Af’abet	Debub, Eritrea	16.188	38.687	36	Q2634523	Af Abeb|Af Abed
+Longhe	Chongqing, China	30.018	107.18	36		龙河|龙河镇
+‘Afak	Al-Qadisiyah, Iraq	32.064	45.247	36	Q1029650	Afaq|Afag
+Afurada de Baixo	Porto, Portugal	41.144	-8.646	34		Afurada
+Fatehpur	Bara Banki, Uttar Pradesh, India	27.173	81.211	34	Q1524065	فتح پور، بارہ بنکی
+Hisua	Bihar, India	24.834	85.417	33	Q2317259	हिसुआ|হিসুওয়া
+Jagna	Central Visayas, Philippines	9.653	124.37	33	Q405110	Iagna
+Hatta	Madhya Pradesh, India	24.134	79.601	32	Q2228628	हटा|ಹಟ್ಟಾ|ہتی
+Lakota	Goh-Djiboua, Ivory Coast	5.848	-5.682	32	Q23188658	Iakota
+Wenquan	Inner Mongolia, China	47.176	119.948	32	Q717743	温泉|温泉街道
+Fianga	Mayo-Kebbi Est, Chad	9.915	15.14	32	Q3071111	فيانكا
+Baqa el Gharbiya	Haifa, Israel	32.421	35.043	31	Q2916599	באקה אל-גרביה
+Afonso Cláudio	Espírito Santo, Brazil	-20.074	-41.124	31	Q22049900	Affonso Claudio
+Hirakud	Odisha, India	21.525	83.873	30	Q1620116	হিরাকুদ
+Fatehpur Sikri	Uttar Pradesh, India	27.094	77.66	30	Q179046	فتح پور سیکری
+Fayfa'	Jazan Region, Saudi Arabia	17.281	43.137	30	Q107652304	فيفاء
+Augustów	Podlasie, Poland	53.843	22.98	30	Q49281035	Avgustov
+Avinashi	Tamil Nadu, India	11.193	77.269	29	Q278847	Avanāshi
+Avola	Sicily, Italy	36.908	15.139	29	Q30022454
+Shcherbinka	Moscow, Russia	55.498	37.558	28	Q198388	Щербинка
+Dasna	Uttar Pradesh, India	28.677	77.523	28	Q1190804	डासना
+Afzalgarh	Uttar Pradesh, India	29.394	78.674	28	Q490688
+Nuwara Eliya	Central Province, Sri Lanka	6.971	80.783	28	Q1340579	නුවරඑළිය
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363	ஹட்கோண்
+Yamagata	Gifu, Japan	35.476	136.772	27~	Q773311	山県|山県市
+Afzalpur	Karnataka, India	17.2	76.36	27	Q490654
+Avondale	Auckland, New Zealand	-36.883	174.7	26	Q4829275
+Avanigadda	Andhra Pradesh, India	16.021	80.918	26	Q3430115
+Dakor	Gujarat, India	22.753	73.15	26	Q1192377	ડાકોર|डाकोर|ଡାକୋର|ডাকোর
+Enzan	Yamanashi, Japan	35.7	138.733	25	Q1345990	塩山市
+Shahe	Chongqing, China	30.828	108.35	25		沙河
+Avilala	Andhra Pradesh, India	13.611	79.421	25
+Hinjilicut	Odisha, India	19.482	84.745	25	Q1708660	हिंजिलिकट|ହିଞ୍ଜିଳିକାଟୁ|হিন্জিলিকাট
+Iaçu	Bahia, Brazil	-12.767	-40.212	25	Q22042341	Iassí
+Skopin	Ryazan Oblast, Russia	53.825	39.553	24	Q194670	Скопин
+Al Jahra'	Al Jahra Governorate, Kuwait	29.337	47.658	24	Q1077024	Iahara
+Fatehganj West	Uttar Pradesh, India	28.466	79.307	24	Q1525479	فتح گنج پچھمی
+Kutiatodu	Kerala, India	9.8	76.333	24	Q6448434	کٹہیاٹہوڈے
+Avon Lake	Ohio, United States	41.505	-82.028	23	Q791279
+Sanzhi	Taipei, Taiwan	25.258	121.502	23	Q570355	三芝|三芝區
+Avellaneda	Santa Fe, Argentina	-29.118	-59.658	23	Q932398
+Katghora	Chhattisgarh, India	22.502	82.543	23	Q2317239	کٹگھورا
+Avon	Ohio, United States	41.452	-82.035	23	Q791271
+Fatehabad	Uttar Pradesh, India	27.026	78.303	22	Q1527171	فتح آباد، اترپردیش
+Renxian	Chongqing, China	30.661	107.679	21	Q10883892	沙河铺
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Թարթառ
+Avrankou	Ouémé, Benin	6.556	2.651	20	Q2375902	Avlanku
+Affton	Missouri, United States	38.551	-90.333	20	Q382985
+Iapala	Nampula, Mozambique	-15.025	38.042	20
+Rayevskiy	Bashkortostan Republic, Russia	54.064	54.934	20	Q1018495	Әльшәй
+Stadskanaal	Groningen, The Netherlands	52.989	6.95	20	Q485699	Afraai
+Evaz	Fars, Iran	27.762	54.004	20	Q720652	Avaz
+Dingshi	Chongqing, China	28.775	108.546	20	Q10864251	丁市|丁市镇
+Afrânio	Pernambuco, Brazil	-8.515	-41.005	19
+Hirekerur	Karnataka, India	14.455	75.395	19	Q1706912	હિરેકેરુર|हिरेकेरूर|ಹಿರೇಕೆರೂರು|ஹிரேகேருர்|హిరేకరూర్
+Avon	Connecticut, United States	41.81	-72.831	19	Q791265
+Changloon	Kedah, Malaysia	6.434	100.431	19	Q4921700	象隆
+Avion	Hauts-de-France, France	50.41	2.831	18	Q331624
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Avturi
+Wenquan	Gansu, China	34.652	105.054	18		温泉
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008	Скиноса
+Afipskiy	Krasnodar Krai, Russia	44.9	38.843	18	Q383315
+Fatehgarh Churian	Punjab, India	31.864	74.957	18	Q1524046	فتح گڑھ چوڑیاں
+Skadovsk	Kherson, Ukraine	46.113	32.91	18	Q669688	Скадовск|Скадівське|Скадовськ
+Avalepalli	Tamil Nadu, India	12.771	77.859	18
+Mendefera	Debub, Eritrea	14.887	38.815	18	Q1019356	عدي أوغري
+Iati	Pernambuco, Brazil	-9.046	-36.846	18
+Ovrin	Tehran, Iran	35.548	51.128	18	Q7114206	Avarīn
+Firuzkuh	Tehran, Iran	35.757	52.771	17	Q1026069	فيروزكوه
+Skvyra	Kyiv Oblast, Ukraine	49.734	29.664	17	Q70598	Сквира
+Arinos	Minas Gerais, Brazil	-15.917	-46.106	17	Q22047858	Affonso Arinos
+Avenel	New Jersey, United States	40.58	-74.285	17	Q509670
+Avon	Indiana, United States	39.763	-86.4	16	Q791269
+Aveiro	Pará, Brazil	-3.606	-55.332	16~	Q22066935
+Hatti	Karnataka, India	16.198	76.66	16	Q582009	हट्टी
+Hindoria	Madhya Pradesh, India	23.903	79.569	16	Q1706686	हिन्दोरिया|হিনদোরিয়া
+Binyamina-Giv'at Ada	Haifa, Israel	32.518	34.954	16		בנימינה-גבעת עדה
+Conceição do Almeida	Bahia, Brazil	-12.779	-39.17	16	Q22046315	Affonso Penna|Afonso Pena
+Avon Center	Ohio, United States	41.46	-82.02	16	Q49344993	Avon Centre
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789	ಡಾಪೋಲಿ
+'Uyun al Jiwa'	Al-Qassim Region, Saudi Arabia	26.498	43.631	16		عُيُون الجِواء
+Binyamina-Giv‘at ‘Ada	Haifa, Israel	32.523	34.945	16	Q863890	בנימינה|בנימינה-גבעת עדה
+Avocado Heights	California, United States	34.036	-117.991	15	Q791245
+Dalkola	West Bengal, India	25.876	87.84	15	Q1193793	ডালখোলা|डालखोला
+Hatton	Central Province, Sri Lanka	6.892	80.596	15	Q390564	ஹட்டன்
+Avon	Île-de-France, France	48.402	2.72	15	Q791277
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	فيروز کوه
+Fatehgarh	Uttar Pradesh, India	27.364	79.631	15	Q1023671	فتح گڑھ
+Avinissery	Kerala, India	10.47	76.23	14
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	ડાપોરીજો
+Hata	Uttar Pradesh, India	26.741	83.745	12	Q3783627	ಹಟಾ
+Avalpundurai	Tamil Nadu, India	11.231	77.718	12		Avalpoondurai
+Hinjawadi	Maharashtra, India	18.593	73.73	11		हिंजवडी
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794	ডালমাউ
+Avadattur	Tamil Nadu, India	11.701	77.864	9.9
+Hiranagar	Jammu and Kashmir, India	32.455	75.272	9.4	Q1707549	ஹிராநகர்
+Katra	Jammu and Kashmir, India	32.992	74.932	9.1	Q2668323	کٹرا
+Iawar	Madhya Pradesh, India	23.009	76.501	8.2	Q26788204
+Avanur	Kerala, India	10.602	76.175	7.9
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	ডালহৌসি
+Katra	Shrawasti, Uttar Pradesh, India	27.509	82.026	6.9	Q1748834	کٹرا، گونڈہ
+Hirapur	Maharashtra, India	21.555	79.786	6.1	Q1707583	হিরাপুর
+Fatehpur Chaurasi	Uttar Pradesh, India	26.789	80.265	5.9	Q1524332	فتح پور چوراسی

@@ -1,0 +1,649 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	چېڭدۇ شەھىر
+Hangzhou	Zhejiang, China	30.294	120.161	11936	Q4970	خاڭجۇ شەھىر
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	خاربىن شەھىرى
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	Nom Hoy
+New York City	New York, United States	40.714	-74.006	8804	Q60	Nouvelle Yorck|Nova Amsterda
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445	نوی ممبئی
+Shangqiu	Henan, China	34.414	115.656	1860	Q404817	商丘
+Pimpri-Chinchwad	Maharashtra, India	18.619	73.804	1728	Q119219	پمپری-چنچواڑ
+Novosibirsk	Novosibirsk Oblast, Russia	55.023	82.932	1613	Q883	Novo-Nikolaevsk|Novonikolayevsk|Nowosibirsk|Novo-Nikolaïevsk
+Putian	Fujian, China	25.439	119.01	1539	Q68579	莆田|莆田市
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	मधुरै|മധുര|ಮಧುರೈ
+Pimpri	Maharashtra, India	18.623	73.807	1285	Q11941642	پمپري|پمپری
+Nizhniy Novgorod	Nizhny Novgorod Oblast, Russia	56.329	44.002	1259	Q891
+Meerut	Uttar Pradesh, India	28.98	77.706	1223	Q200237	मेरठ|મેરઠ|ਮੇਰਠ
+Nowrangapur	Odisha, India	19.231	82.548	1221	Q2085319	Nowrangpur|نبرنگپور
+Changzhi	Changzhi Shi, Shanxi, China	36.184	113.105	1215	Q72945	潞安|潞安府
+Nouakchott	Mauritania	18.086	-15.979	1185	Q3688	Nouakchot|Nouakchat|نواكشوط
+Rui’an	Zhejiang, China	27.776	120.659	1125	Q713357	瑞安
+Pointe-Noire	Republic of the Congo	-4.776	11.864	1032	Q223920
+Huzhou	Zhejiang, China	30.87	120.093	1016	Q42664	湖州市
+Khartoum North	Khartoum, Sudan	15.649	32.535	1012	Q310114
+Fort Worth	Texas, United States	32.725	-97.321	1008	Q16558	Ft Worth
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Novyy Kodak|Novorosiynsk
+Jerusalem	Israel	31.769	35.216	972	Q1218	צִיּוֹן
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	ମୈସୁର
+Krasnodar	Krasnodar Krai, Russia	45.045	38.982	900	Q3646	Novorosyisk
+Jiaozuo	Henan, China	35.239	113.239	865	Q404429	焦作|焦作市
+Guang’an	Sichuan, China	30.474	106.637	858	Q427367	Nonghui
+Nova Iguaçu	Rio de Janeiro, Brazil	-22.759	-43.451	843	Q188897	Nova Iguassú
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	মোরাদাবাদ
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	خۇئاڭشى شەھىرى
+Jingmen	Hubei, China	31.034	112.205	633	Q71323	荆门市
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	Nowanuggur|Nowanagar
+Huambo	Angola	-12.776	15.739	595	Q207322	Nova Lisboa
+Novokuznetsk	Kuzbass, Russia	53.758	87.136	540	Q93910
+Florianópolis	Santa Catarina, Brazil	-27.597	-48.549	509	Q132997	Nossa Senhora do Destêrro
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	મેંગલોર|ମେଙ୍ଗଲୁର
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Noordwijk
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	Nouvelle Orleans
+Arkhangelsk	Arkhangelskaya, Russia	64.546	40.552	350	Q1851	Novyye Kholmogory|Novo-Kholmogory
+Nottingham	England, United Kingdom	52.954	-1.15	324	Q41262	Nottigham
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Ftohomána
+Hamburg-Nord	Hamburg, Germany	53.589	9.984	316	Q1627
+Nizamabad	Telangana, India	18.672	78.099	311	Q41473	نظام آباد
+Juazeiro do Norte	Ceará, Brazil	-7.213	-39.315	306	Q817227
+Fergana	Uzbekistan	40.384	71.784	299	Q486329	Novyy Margelan
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Novyj Hutor
+Greater Noida	Uttar Pradesh, India	28.496	77.536	294	Q2711899
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	نوئیڈا
+Nogales	Sonora, Mexico	31.309	-110.942	265	Q990001
+Porto-Novo	Ouémé, Benin	6.496	2.604	264~	Q3799
+Arrah	Bihar, India	25.556	84.663	261	Q588587	आरा|আররাহ|આરા|ଆର୍ରାହ୍|ਆਰਾ|আরা|ಆರಾಹ್|ఆరా
+North Shore	Auckland, New Zealand	-36.8	174.75	259	Q868671
+Nada	Hainan, China	19.521	109.579	257	Q1015132	Nodoa
+Nonthaburi	Thailand	13.861	100.515	254	Q768864	Nondaburi|Non Buri|Nondha Buri
+Mau	Uttar Pradesh, India	25.942	83.561	246	Q138315	মৌ
+Northampton	England, United Kingdom	52.25	-0.883	246	Q192240
+Novorossiysk	Krasnodar Krai, Russia	44.732	37.762	242	Q15760	Noworossiisk|Novorossisk|Noworossijsk|Novorossiisk
+Norfolk	Virginia, United States	36.847	-76.285	238	Q49231
+North Las Vegas	Nevada, United States	36.199	-115.118	235	Q143782
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Novo Chardzhou|Nov Chārjui|Novo-Chardzhuy
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417	Fdala
+Richmond	Virginia, United States	37.554	-77.46	227	Q43421	None Such
+Nadiad	Gujarat, India	22.694	72.862	225	Q219039	نڈياد
+Velikiy Novgorod	Novgorod Oblast, Russia	58.521	31.271	223	Q2235	Nowgorod|Novgorod
+Wuxue	Hubei, China	29.851	115.552	221	Q1367949	武穴|武穴街道
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Nový Sad
+Nazarabad	Alborz Province, Iran	35.954	50.606	213	Q2570924	نظر آباد
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	மோர்பி
+New Belgrade	Central Serbia, Serbia	44.806	20.424	210	Q252098	Novi Beograd|Novi Belgrade
+Sumbe	Kwanza Sul, Angola	-11.206	13.844	206	Q780534	Nova Redonda|Nova Redondo|Novo Redondo
+Nossa Senhora do Socorro	Sergipe, Brazil	-10.855	-37.126	204	Q1800687
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	মোরেনা|மோரினா
+Mehsana	Gujarat, India	23.599	72.385	191	Q1922283	মেহসানা|मेहसाना
+Nova Friburgo	Rio de Janeiro, Brazil	-22.282	-42.531	190	Q468563
+Novozavodskyi	Chernihiv Oblast, Ukraine	51.489	31.256	180	Q12134083
+Rancho Cucamonga	California, United States	34.106	-117.593	175	Q495365	North Cucamonga
+Khanaqin	Diyala, Iraq	34.348	45.391	175	Q1004283	خانقين|خانەقين
+Khan Yunis	Gaza Strip, Palestinian Territory	31.34	34.306	173	Q309348	خان يونس
+Navsari	Gujarat, India	20.942	72.925	171	Q1922248	Nosari
+Fort Collins	Colorado, United States	40.585	-105.084	171	Q490732	Ft Collins
+Springfield	Missouri, United States	37.215	-93.298	170	Q135615	North Springfield
+Novocherkassk	Rostov, Russia	47.422	40.094	167	Q175452	Novocherkask|Nowotscherkask|Nowotscherkassk
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	মোহালি|ମୋହାଲି
+Nou Barris	Catalonia, Spain	41.442	2.177	166	Q1641049
+Moga	Punjab, India	30.814	75.169	163	Q259030	ମୋଗା|மோகா|মোগা
+Madhyamgram	West Bengal, India	22.689	88.446	161	Q2230683	মধ্যমগ্রাম|मध्यमग्राम
+Fu’an	Fujian, China	27.091	119.644	154	Q1374581	城阳|城阳乡
+Noda	Chiba, Japan	35.949	139.868	154	Q328619
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537	মেদিনীপুর|મેદિનીપુર|मेदिनीपुर|मेदिनीपूर
+Dili	Dili Municipality, Timor Leste	-8.559	125.574	150	Q9310	Nova Dili
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349	Novoalexandrovka
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	North Barrackpore
+Nouadhibou	Dakhlet Nouadhibou, Mauritania	20.942	-17.038	146	Q184184	نواذيبو
+Urganch	Xorazm Region, Uzbekistan	41.552	60.631	145	Q472925	Novo-Urgench
+Norwich	England, United Kingdom	52.628	1.298	143	Q130191
+Norilsk	Krasnoyarsk Krai, Russia	69.353	88.203	141	Q175517
+Beni	North Kivu, Democratic Republic of the Congo	0.491	29.473	141	Q817269	Nouveau Beni
+Norzagaray	Central Luzon, Philippines	14.911	121.049	141	Q54598	Norzugaray
+Praia	Cabo Verde	14.932	-23.513	138	Q3751	Nossa Senhora da Graça
+Nor Nork	Yerevan, Armenia	40.197	44.567	137	Q1823206	Nor Norq|Nor Norq varchakan shrjan
+Freguesia do Ó	São Paulo, Brazil	-23.499	-46.7	137	Q10285869	Nossa Senhora do Ó
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161
+Novocheboksarsk	Chuvash Republic, Russia	56.111	47.478	128	Q175433
+Norman	Oklahoma, United States	35.223	-97.439	128	Q40347
+Motihari	Bihar, India	26.649	84.917	126	Q1774606	মোতিহারী|ମୋତିହାରି|மோதிஹாரி
+North Stamford	Connecticut, United States	41.138	-73.543	121	Q7056821
+Nova Lima	Minas Gerais, Brazil	-19.986	-43.847	121	Q1642662
+Allentown	Pennsylvania, United States	40.608	-75.49	120	Q142811	Northamptontown
+Madhyapur Thimi	Bagmati Province, Nepal	27.681	85.388	120	Q1457909	मध्यपुर ठिमी नगरपालिका
+Nobeoka	Miyazaki, Japan	32.583	131.667	120	Q653389
+Kitami	Hokkaido, Japan	43.803	143.891	119	Q265555	Notsukeushi|Nokkeushi|Nokkeusi
+Noord	North Holland, The Netherlands	52.391	4.91	117	Q478607	North Amsterdam
+Pattaya	Chon Buri, Thailand	12.933	100.883	116	Q170919	พัทยา
+Harlem	New York, United States	40.808	-73.945	116	Q189074	Northern Manhattan
+Noginsk	Moscow Oblast, Russia	55.865	38.449	116	Q175480
+Novo-Peredelkino	Moscow, Russia	55.645	37.336	116	Q2364381
+Nova Serrana	Minas Gerais, Brazil	-19.876	-44.984	115	Q1790206
+Taonan	Jilin, China	45.333	122.785	113	Q1004248	洮南市|洮南
+Itanhaém	São Paulo, Brazil	-24.183	-46.789	112	Q983491	Nossa Senhora da Conceição de Itanhaém
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822	Nossa Senhora do Carmo
+Novokuybyshevsk	Samara Oblast, Russia	53.097	49.94	112	Q175124	Novo-Kuybuyshev|Novo-Kuybyshevskiy
+Nabadwip	West Bengal, India	23.407	88.369	111	Q1006330	نودویپ
+Cambé	Paraná, Brazil	-23.276	-51.278	111	Q1773340	Nova Dantzig
+Noyabrsk	Yamalo-Nenets, Russia	63.193	75.437	110	Q175524
+Balombo	Benguela, Angola	-12.354	14.772	109	Q805495	Norton de Matos
+North Charleston	South Carolina, United States	32.855	-79.975	108	Q847538
+Novo Gama	Goiás, Brazil	-16.059	-48.039	108	Q986754
+Norwalk	California, United States	33.902	-118.082	107	Q494715
+Berdyansk	Zaporizhzhia, Ukraine	46.756	36.788	106	Q33292	Novo-Nogaisk
+Novotroitsk	Orenburg Oblast, Russia	51.201	58.313	106	Q175360	Novo-Troitskiy
+Zhanaozen	Mangystau, Kazakhstan	43.341	52.862	104	Q1000852	Novyy Uzen’
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	ମୋର୍ମୁଗାଓ
+Novara	Piedmont, Italy	45.447	8.621	102	Q6046	Novare
+Novyye Cherëmushki	Moscow, Russia	55.7	37.583	101	Q2549441
+Novoshakhtinsk	Rostov, Russia	47.76	39.933	99	Q155809	Nowoschachtinsk
+Nawada	Bihar, India	24.887	85.544	98	Q1929549	نوادہ
+Novopolotsk	Vitebsk, Belarus	55.526	28.593	95	Q750424
+Brockton	Massachusetts, United States	42.083	-71.018	95	Q49193	North Bridgewater
+Novogireyevo	Moscow, Russia	55.755	37.818	95	Q662318
+Khamgaon	Maharashtra, India	20.707	76.568	95	Q2138775	خامجاون
+Novyy Urengoy	Yamalo-Nenets, Russia	66.083	76.633	94	Q175470	Novy Urengoy|Noviy Urengoi
+Novoural'sk	Sverdlovsk Oblast, Russia	57.255	60.091	94	Q175393
+Norrköping	Östergötland, Sweden	58.594	16.183	94	Q25724	Norrkoeping
+Yakima	Washington, United States	46.602	-120.506	94	Q499203	North Yakima
+Praga Północ	Mazovia, Poland	52.254	21.035	93	Q2107497	North Praga
+Noumea	South Province, New Caledonia	-22.274	166.449	93	Q9733
+Cuamba	Niassa Province, Mozambique	-14.803	36.537	92	Q1142811	Nova Freixo
+Newton	Massachusetts, United States	42.337	-71.209	89	Q49196	Nonantum
+Toms River	New Jersey, United States	39.954	-74.198	89	Q7820392	North Branch Toms River
+Norwalk	Connecticut, United States	41.118	-73.408	88	Q54217	Norwaake
+North Vancouver	British Columbia, Canada	49.316	-123.069	88	Q2000891
+Norton	Mashonaland West, Zimbabwe	-17.883	30.7	87	Q994406
+Novi Pazar	Central Serbia, Serbia	43.137	20.512	86	Q202453
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	દૌસા|दौसा|దౌస|ਦੌਸਾ
+Hingoli	Maharashtra, India	19.715	77.142	85	Q1708167	ᱦᱤᱝᱜᱚᱞᱤ
+Nowy Sącz	Lesser Poland, Poland	49.622	20.697	84	Q802	Novyy Sandets|Novy-Sonch|Novyy Sonch
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Онсу
+New Rochelle	New York, United States	40.911	-73.782	80	Q744948	Nouvelle-Rochelle
+Nawabganj	Bara Banki, Uttar Pradesh, India	26.931	81.198	79	Q608154	نواب گنج، بارہ بنکی
+Arakkonam	Tamil Nadu, India	13.084	79.671	79	Q584823	আরাক্যনাম|ଆରାକ୍କୋନମ୍|ആരക്കോണം
+Araria	Bihar, India	26.149	87.513	79	Q4660870	আরারিয়া|ଆରାରିଅ
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	मेदिनीनगर|মেদিনীনগর
+Songling	Jiangsu, China	31.193	120.718	78	Q3024147	松陵
+Upland	California, United States	34.098	-117.648	76	Q747466	North Ontario
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858	मधुबनी|মধুবনী|મધુબની|ಮಧುಬನಿ
+Khanabad	Kunduz, Afghanistan	36.683	69.113	72	Q1247205	خان آباد|خانآباد
+Panjim	Goa, India	15.496	73.826	71	Q214681	Nova Goa
+Auraiya	Uttar Pradesh, India	26.465	79.509	71	Q582908	ஆரைய
+Khalis	Diyala, Iraq	33.808	44.533	70	Q2617652	خالص
+Khash	Sistan and Baluchestan, Iran	28.221	61.216	70	Q2112778	خاش
+Mettupalayam	Coimbatore, Tamil Nadu, India	11.3	76.935	69	Q198131	மேட்டுப்பாளையம்|मेट्टुपालयम|મેટ્ટુપલાયમ|മേട്ടപ്പാളയം
+North Richland Hills	Texas, United States	32.834	-97.229	69	Q26489
+Northridge	California, United States	34.228	-118.537	68	Q2050326
+Nabha	Punjab, India	30.376	76.153	68	Q1023691	نبہا
+Modasa	Gujarat, India	23.463	73.299	68	Q2320097	মোদাসা|ମୋଡାସା|மோதசா
+North Little Rock	Arkansas, United States	34.77	-92.267	67	Q79902
+Leninogorsk	Tatarstan Republic, Russia	54.597	52.451	66	Q157458	Novaya Pis’myanka|Novopis’myanka|Novaya Pis’menka
+Lesosibirsk	Krasnoyarsk Krai, Russia	58.235	92.484	66	Q157566	Novomaklakovo
+Nurabad	Lorestan Province, Iran	34.073	47.972	66	Q720657	نور آباد
+North Hollywood	California, United States	34.172	-118.379	65	Q1319697
+Nawalgarh	Rajasthan, India	27.852	75.274	64	Q2233964	نول گڑھ، راجستھان
+Arni	Tamil Nadu, India	12.668	79.285	64	Q581497	ஆரணி|আরানি|आरणी|ಆರಣಿ|ఆరణి|ആരാണി
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Nong Hai|Nong Kai
+North Bergen	New Jersey, United States	40.804	-74.012	63	Q2000528
+Balakhna	Nizhny Novgorod Oblast, Russia	56.49	43.601	63	Q104559	Novaya Balakhna
+Nokha	Rajasthan, India	27.562	73.471	63	Q1749714	Noka|نوکھا، بیکانیر
+North Miami	Florida, United States	25.89	-80.187	62	Q980428
+North Port	Florida, United States	27.044	-82.236	62	Q2155370
+Kogon	Bukhara, Uzbekistan	39.727	64.555	62	Q1658752	Novaya Bukhara
+Novoaltaysk	Altai Krai, Russia	53.414	83.941	61	Q173903
+Norfolk County	Ontario, Canada	42.833	-80.383	61	Q385229
+North Delta	British Columbia, Canada	49.167	-122.917	61	Q3343560	Nord Delta
+Mokameh	Bihar, India	25.397	85.922	61	Q2453482	মোকামেহ|ମୋକାମେହ
+Arambagh	West Bengal, India	22.883	87.783	61	Q582917	आरामबाग|આરામબાગ|ଆରମ୍ବାଗ୍|आरामबाग़|আরামবাগ
+Ostankinskiy	Moscow, Russia	55.83	37.616	60	Q2704188	Novoostankino
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889
+Noblesville	Indiana, United States	40.046	-86.009	59	Q1645069
+Verkhnyaya Pyshma	Sverdlovsk Oblast, Russia	56.97	60.582	59	Q133037	Югары Пышма
+Novi	Michigan, United States	42.481	-83.475	59	Q993575
+Nuzvid	Andhra Pradesh, India	16.789	80.846	59	Q2734090	نوزی ویڑو
+Nurabad	Fars, Iran	30.114	51.522	57	Q719764	نور آباد
+Nogata	Fukuoka, Japan	33.741	130.723	57	Q861296
+Mettur	Tamil Nadu, India	11.788	77.801	57	Q2725572	মেতুর|મેટુર|मेट्टूर|மேட்டூர்|മേതൂർ
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	దబోయ్
+Arcot	Tamil Nadu, India	12.906	79.319	56	Q589185	आर्कोट|ಆರ್ಕಾಟ್
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622	Novopokrovka
+Zvyahel	Zhytomyr Oblast, Ukraine	50.591	27.609	56	Q149024	Novograd-Volynskiy|Novograd Volynski|Novograd-Volynsk|Nowograd Wolynsk|Novohrad-Volyns’kyy|Nowogród Wołyński|Novohrad-Volynskyi
+Novato	California, United States	38.107	-122.57	56	Q851004
+Madhupur	Jharkhand, India	24.274	86.639	55	Q1883345	মধুপুর|मधुपुर
+Madhepura	Bihar, India	25.921	86.793	54	Q1929621	मधेपुरा|मधेपुरा जिला|મધેપુરા
+Normal	Illinois, United States	40.514	-88.991	54	Q575407	North Bloomington
+Revere	Massachusetts, United States	42.408	-71.012	53	Q54154	North Chelsea
+Arsikere	Karnataka, India	13.314	76.257	53	Q582968	আর্সিকেরে|ଆର୍ସିକିର୍|આર્સીકેર
+Novena	Singapore	1.317	103.844	53	Q2404134
+Daudnagar	Bihar, India	25.035	84.401	52	Q1191619	દૌડનગર|दौडनगर|దౌడ్ నగర్
+Oak Park	Illinois, United States	41.885	-87.784	52	Q331397	Noyesville
+Noshiro	Akita, Japan	40.208	140.027	52	Q819587	Nosiro
+Nioro	Kayes, Mali	15.231	-9.594	52	Q614243	Noiro
+North Bay	Ontario, Canada	46.317	-79.466	50	Q912253
+Ness Ziona	Central, Israel	31.929	34.799	50	Q168162	Noss Ziona
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Novosibirskiy Nauchnyy Tsentr
+Candeias	Bahia, Brazil	-12.668	-38.551	50		Nossa Senhora das Candeias
+Chengxian Chengguanzhen	Gansu, China	33.748	105.733	50		城关镇
+Hushitai	Liaoning, China	41.942	123.503	50	Q28809540	虎石台
+Nabaruh	Dakahlia, Egypt	31.098	31.303	50		نبروه
+Nagar Naluakot	Dhaka Division, Bangladesh	24.156	90.773	50		Nogor Noluakot
+Nehe	Heilongjiang, China	48.479	124.87	50	Q28804873	No-ho-hsien|No-ho|No-ho-chen
+Noisy-le-Grand	Île-de-France, France	48.85	2.563	50		Noisy
+Nong Chok	Bangkok, Thailand	13.856	100.862	50
+Nong Khaem	Bangkok, Thailand	13.706	100.349	50
+Nong Prue	Kanchanaburi, Thailand	14.608	99.458	50
+Nonoichi	Ishikawa, Japan	36.533	136.617	50	Q49358064
+Norderstedt	Schleswig-Holstein, Germany	53.702	9.993	50
+Nordhorn	Lower Saxony, Germany	52.431	7.068	50	Q32192721
+North Chicopee	Massachusetts, United States	42.183	-72.6	50	Q49358115
+North Hills	California, United States	34.236	-118.485	50	Q7055628
+North La Crosse	Wisconsin, United States	43.846	-91.248	50	Q49358139
+North Peoria	Illinois, United States	40.718	-89.584	50	Q33467962
+Nossa Senhora de Fátima	Guangdong, China	22.208	113.548	50~
+Notre-Dame-de-Grâce	Quebec, Canada	45.477	-73.614	50	Q3344587
+Nova Odessa	São Paulo, Brazil	-22.777	-47.296	50	Q22066876
+Nova Venécia	Espírito Santo, Brazil	-18.711	-40.401	50	Q22038560
+Nova Vida	Luanda, Angola	-8.906	13.222	50
+Novo Hamburgo	Rio Grande do Sul, Brazil	-29.678	-51.131	50	Q32134298	Novo Hamburg
+Novo Repartimento	Pará, Brazil	-4.331	-49.796	50
+Novokuz’minki	Moscow, Russia	55.717	37.783	50	Q4322926
+Novovladykino	Moscow, Russia	55.85	37.583	50	Q19908140
+Novyye Kuz’minki	Moscow, Russia	55.7	37.75	50
+Nowshera Kalan	Khyber Pakhtunkhwa, Pakistan	34.019	71.974	50
+Nunukan	North Kalimantan, Indonesia	4.138	117.651	50		Noenoekan
+Quixeramobim	Ceará, Brazil	-5.199	-39.293	50	Q22015939	Nova Vila do Campo Maior
+Speyer	Rheinland-Pfalz, Germany	49.321	8.431	50	Q49278241	Noviomagus
+Tallang-dong	Jeju-do, South Korea	33.49	126.475	50		Nohyeong-dong
+Tobias Barreto	Sergipe, Brazil	-11.184	-37.998	50	Q22033541	Nossa Senhora de Campos do Rio Real
+Nohar	Rajasthan, India	29.183	74.771	50	Q2544415	Nohor Tehsils|نوہار
+Novovolynsk	Volyn, Ukraine	50.729	24.16	50	Q591719
+Puławy	Lublin, Poland	51.417	21.969	50	Q320007	Nowo-Aleksandria
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	दौंड|દૌંડ|దౌండ్
+Gabú	Guinea-Bissau	12.28	-14.222	49	Q1015891	Nova Lamego
+Naugachhia	Bihar, India	25.388	87.099	49	Q2453298	نوگچھیا
+Verkhnyaya Salda	Sverdlovsk Oblast, Russia	58.045	60.551	49	Q133045	Югары Саллы
+Khan Shaykhun	Idlib, Syria	35.442	36.651	49	Q603516	خان شيخون
+Novyy Turtkul’	Karakalpakstan, Uzbekistan	41.55	61.017	49	Q31972515
+Nova Andradina	Mato Grosso do Sul, Brazil	-22.233	-53.343	49
+Nomimachi	Ishikawa, Japan	36.41	136.485	49		Nomi
+Norala	Soccsksargen, Philippines	6.522	124.659	48	Q173922
+Morar Cantonment	Madhya Pradesh, India	26.226	78.225	48	Q2725698	মোরার সেনানিবাস
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Norak’aghak’
+Takeo	Saga, Japan	33.19	130.021	48~	Q877220	武雄市
+Northwich	England, United Kingdom	53.259	-2.52	47	Q2009813
+Nawa	Daraa, Syria	32.886	36.039	47	Q1758024	نوى
+Medak	Telangana, India	18.045	78.261	47	Q2330577	मेदक जिला|ମେଦାକ୍|மேதக்|মেদাক|मेडक|મેડક|मेंडक
+Nova Mutum	Mato Grosso, Brazil	-13.829	-56.082	47
+Medianeira	Paraná, Brazil	-25.295	-54.094	47	Q22037952	Nova Santa Medianeira
+Noboribetsu	Hokkaido, Japan	42.452	141.179	46	Q428989
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	ಖೋರ್ದಾ
+Noveleta	Calabarzon, Philippines	14.429	120.88	46	Q63096
+Myrnohrad	Donetsk, Ukraine	48.31	37.265	46	Q45872	Novoekonomicheskyi
+Merta	Rajasthan, India	26.649	74.034	46	Q2544240	মেরটা সিটি|મેડતા સિટી|मेड़ता|ମେର୍ତା ସିଟି|மேர்ட்டா சிட்டி
+Nawanshahr	Punjab, India	31.125	76.116	46	Q2301731	نواں شہر
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	نوف الجليل|نوف هَچليل|نوف هجليل|نوف هغليل|Nof HaGalil
+Nocera Inferiore	Campania, Italy	40.745	14.645	46	Q30028211	Nocera
+Nongzhang	Yunnan, China	24.616	97.882	45
+Mehkar	Maharashtra, India	20.151	76.568	45	Q2673732	मेहकर|মেহকার|ମେହକାର୍|મેહકર
+Radomsko	Łódź Voivodeship, Poland	51.067	19.445	45	Q158796	Nowo Radomsko|Novoradomsk
+Ft. Pierce	Florida, United States	27.447	-80.326	44	Q584340
+Memari	West Bengal, India	23.176	88.097	44	Q2563886	মেমারী|मेमारी|ମେମାରି
+Nova Kakhovka	Kherson, Ukraine	46.76	33.356	44	Q987491	Nowa Kachowka
+Nidadavole	Andhra Pradesh, India	16.906	81.672	44	Q2563407	نڈاداولو
+North Miami Beach	Florida, United States	25.933	-80.163	44	Q988909
+Nordhausen	Thuringia, Germany	51.502	10.796	44	Q32192592
+North Brunswick	New Jersey, United States	40.454	-74.482	44	Q1088679
+Nonsan	Chungcheongnam-do, South Korea	36.204	127.085	44	Q42088
+North Bethesda	Maryland, United States	39.045	-77.119	44	Q602896
+Nova Viçosa	Bahia, Brazil	-17.892	-39.372	44	Q22038561
+North Lauderdale	Florida, United States	26.217	-80.226	44	Q606186
+Phatthalung	Thailand	7.618	100.078	44	Q179539	พัทลุง
+Nogoya	Entre Rios, Argentina	-32.394	-59.79	43	Q3112762
+East Boston	Massachusetts, United States	42.375	-71.039	43	Q1277756	Noddles Island|Noodle's Island
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124
+Arvi	Maharashtra, India	20.996	78.229	43	Q1935271	আর্বী|આર્વી (વર્ધા)|आर्वी|ಆರ್ವಿ|ଆର୍ବି|ఆర్వి
+North Highlands	California, United States	38.686	-121.372	43	Q530920
+Novozybkov	Bryansk Oblast, Russia	52.537	31.937	43	Q174138	Nowosybkoff|Novozibkov
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	Norbukyungzê
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	خامبہالیا
+Nong Khae	Saraburi, Thailand	14.34	100.867	41	Q13025286
+Nowgong	Madhya Pradesh, India	25.061	79.441	41	Q2446450	Nowgaon
+Crystal Lake	Illinois, United States	42.241	-88.316	40	Q577478	North Crystal Lake
+Nowa Sól	Lubusz, Poland	51.803	15.717	40	Q157190
+Maihar	Madhya Pradesh, India	24.266	80.761	40	Q747140	மேஹர்|મેહર
+Melur	Tamil Nadu, India	10.032	78.339	40	Q2554919	মেলুর|મેલૂર|मेलुर|மேலூர்|మేలూర్|മേളൂർ
+Nowshahr	Mazandaran, Iran	36.649	51.496	40	Q720381	نوشهر
+Norwich	Connecticut, United States	41.524	-72.076	40	Q631402	Norwick
+North Shields	England, United Kingdom	55.016	-1.449	40	Q746096
+Huixian Chengguanzhen	Gansu, China	33.768	106.081	40		城关镇
+North Fort Myers	Florida, United States	26.667	-81.88	39	Q282266
+Aroor	Kerala, India	9.869	76.305	39	Q588767	আরূর
+Northglenn	Colorado, United States	39.886	-104.987	39	Q994468
+Noorpur	Uttar Pradesh, India	29.15	78.408	39	Q2542987	نورپور، اترپردیش
+Noisy-le-Sec	Île-de-France, France	48.891	2.465	39		Noisy
+Safed	Northern, Israel	32.965	35.496	39	Q188336	צפת
+Novo Horizonte	São Paulo, Brazil	-21.468	-49.221	38	Q22064617
+Entre Rios	Bahia, Brazil	-11.942	-38.084	38~	Q22044837	Nossa Senhora dos Prazeres do Inhambupe
+Nova Olinda do Norte	Amazonas, Brazil	-3.892	-59.095	38	Q22016803
+Nongthymmai	Meghalaya, India	25.564	91.906	38	Q2454723	Nongmynsong
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138	মৌদহা
+Novovoronezh	Voronezh Oblast, Russia	51.315	39.219	37	Q173943	Novovoionezhskiy
+Morsi	Maharashtra, India	21.34	78.013	37	Q2546870	মোর্শি|ମୋର୍ଶି
+Nossa Senhora da Glória	Sergipe, Brazil	-10.218	-37.42	37	Q22038534
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841	城口县
+Nosy Varika	Vatovavy Region, Madagascar	-20.583	48.533	37	Q736946
+Nové Zámky	Nitra Region, Slovakia	47.985	18.162	37	Q31926901
+Nokia	Pirkanmaa, Finland	61.467	23.5	36	Q192870
+Novokubansk	Krasnodar Krai, Russia	45.113	41.036	36	Q174155	Novo-Kubanskaya
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	মোককচুং|ମୋକୋକ୍ଚୁଙ୍ଗ୍|மோகோக்சுங்
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922
+Medchal	Telangana, India	17.63	78.481	36	Q3430279	మేడ్చల్|মেদচাল|મેડચલ|मेडचल|மேட்ச்சால்
+Notsé	Plateaux, Togo	6.95	1.167	35	Q3173182	Nouatja
+Winter Springs	Florida, United States	28.699	-81.308	35	Q2152383	North Orlando
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Nong Buk
+Norristown	Pennsylvania, United States	40.121	-75.34	34	Q1010236	Norris|Norriton Plantation
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017
+Nova Cruz	Rio Grande do Norte, Brazil	-6.478	-35.434	34	Q22016797
+Navapur	Maharashtra, India	21.162	73.794	34	Q2722255	نواپور
+Khachrod	Madhya Pradesh, India	23.423	75.282	34	Q2120413	خاچرود
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Nowy Sambor|Novyi Sambir|Novyy Sambir
+Nawabganj	Bareilly, Uttar Pradesh, India	28.541	79.635	34	Q1748351	نواب گنج، بریلی
+North Providence	Rhode Island, United States	41.85	-71.466	34	Q1625652
+Nowy Targ	Lesser Poland, Poland	49.478	20.032	34	Q231593	Novyy Targ
+Northbrook	Illinois, United States	42.128	-87.829	34	Q570986
+Higashinozoe	Hyogo, Japan	34.718	134.882	34		Nozoe
+Exu	Pernambuco, Brazil	-7.512	-39.724	33	Q22025043	Novo Exu
+North Watford	England, United Kingdom	51.681	-0.394	33	Q7057205
+Nautanwa	Uttar Pradesh, India	27.428	83.418	33	Q2725709	نوتنوا
+Shamshabad	Telangana, India	17.252	78.418	33	Q7487753	శంషాబాద్ మండలం
+North Ridgeville	Ohio, United States	41.389	-82.019	32	Q1018262
+Nouna	Boucle du Mouhoun, Burkina Faso	12.729	-3.863	32	Q3344855
+Nova Russas	Ceará, Brazil	-4.707	-40.563	32	Q22016805
+Huilong	Chongqing, China	30.53	107.481	32		回龙|回龙镇
+North Olmsted	Ohio, United States	41.416	-81.923	32	Q998615
+Nola	Sangha-Mbaéré, Central African Republic	3.525	16.046	32	Q17306010
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		城关镇
+Uekimachi-mono	Kumamoto, Japan	32.9	130.689	32	Q857843	うえきまちもうの
+Nova Mamoré	Rondônia, Brazil	-10.402	-65.327	31
+Kharagpur	Bihar, India	25.124	86.556	31	Q2120147	خاراجپور
+Novoyavorivs'k	Lviv, Ukraine	49.93	23.574	31	Q1025851	Novoiavorivsk
+Wenxian Chengguanzhen	Gansu, China	32.947	104.681	31		城关镇
+Nogent-sur-Marne	Île-de-France, France	48.837	2.483	31	Q212274	Nogent
+Northeim	Lower Saxony, Germany	51.707	10	31
+Yugorsk	Khanty-Mansia, Russia	61.312	63.331	31	Q198776	Югорск
+Maduranthakam	Tamil Nadu, India	12.512	79.885	31	Q2242785	মধুরান্তকম
+North Tonawanda	New York, United States	43.039	-78.864	31	Q1378018
+New Iberia	Louisiana, United States	30.004	-91.819	31	Q991355	Nouvelle Iberie
+Moodubidire	Karnataka, India	13.067	74.995	31	Q1949058	মোড়বিদ্রি
+Nok Kundi	Balochistan, Pakistan	28.827	62.75	31	Q4327118	Nok Kondi|Norkundi
+Nowshera Cantonment	Khyber Pakhtunkhwa, Pakistan	33.998	71.998	31	Q7066930
+Fallbrook	California, United States	33.376	-117.251	31	Q1279784	North Fallbrook
+Madukkarai	Tamil Nadu, India	10.906	76.963	30	Q2236242	മധുക്കരൈ
+North Royalton	Ohio, United States	41.314	-81.725	30	Q1004057
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936	ಖೈರ್|ఖైర్
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Novensis Moesia Civitas|Novae
+Huyanghe	Xinjiang, China	44.698	84.834	30		خۇياڭخې شەھىرى
+North Cowichan	British Columbia, Canada	48.841	-123.686	30	Q7054960
+North Chicago	Illinois, United States	42.326	-87.841	29	Q338720
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	ಶಂಕಗಿರಿ
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Nova Palanka
+Khedbrahma	Gujarat, India	24.03	73.046	29	Q9461	ಖೇಡ್ಬ್ರಹ್ಮಾ
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	மோரிகோன்
+Madhugiri	Karnataka, India	13.66	77.212	29	Q2238951	मधुगिरि|মধুগিরি|मधुगिरिः|മധുഗിരി|ಮಧುಗಿರಿ|મધુગિરી|మధుగిరి
+Ariyalur	Tamil Nadu, India	11.138	79.076	29	Q589083	আরিয়ালুর
+Nova Santa Rita	Rio Grande do Sul, Brazil	-29.852	-51.277	29
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832
+Września	Greater Poland, Poland	52.325	17.565	29	Q52902	Vzhes’nya
+Norwood	Massachusetts, United States	42.195	-71.2	29	Q2415892
+Northampton	Massachusetts, United States	42.325	-72.641	29	Q49186	Nonatuck|Nonotuck|Norwottocke|Nolwottoge|Nonotuck City of Northampton
+Novyi Rozdil	Lviv, Ukraine	49.471	24.134	28	Q156809	Novyy Rozdil|Novyy Rozdol|Novyy Razdol|Nowy Rozdół
+North Andover	Massachusetts, United States	42.699	-71.135	28	Q2302167
+North Kingstown	Rhode Island, United States	41.55	-71.466	28	Q2000741
+Aron	Madhya Pradesh, India	24.381	77.417	28	Q581765	আরোন|आरोन
+Nong Phai	Phetchabun, Thailand	15.99	101.062	28	Q20680206
+Nova Prata	Rio Grande do Sul, Brazil	-28.784	-51.61	28	Q22038555
+Shaker Heights	Ohio, United States	41.474	-81.537	28	Q1065497	North Union
+Nowy Dwór Mazowiecki	Mazovia, Poland	52.43	20.717	28	Q690039	Novy Dvor|Nowy Dwór
+Novogrudok	Grodnenskaya, Belarus	53.594	25.819	28	Q278743	Novogrudek|Nowogródek|Novogroudok
+Novoaleksandrovsk	Stavropol Kray, Russia	45.497	41.225	28	Q173883	Nowo Aleksandrowskaja|Nowo-Alexandrowskaja|Novoalexandrovsk
+Magadi	Karnataka, India	12.957	77.224	28	Q2237425	મગડી|മഗദി
+Novo Oriente	Ceará, Brazil	-5.534	-40.774	28	Q22016818
+Campos Sales	Ceará, Brazil	-7.074	-40.376	27	Q22023719	Nova Roma
+Nokha	Bihar, India	25.105	84.116	27	Q3726176	نوکھا، روہتاس
+Arumuganeri	Tamil Nadu, India	8.569	78.091	27	Q582527	आरुमुगनेरी
+Novelda	Valencia, Spain	38.385	-0.768	27	Q23982201
+Nové Město	Prague, Czechia	50.078	14.421	27	Q753219
+Nova Soure	Bahia, Brazil	-11.233	-38.483	27	Q22038557
+Novo Cruzeiro	Minas Gerais, Brazil	-17.468	-41.875	27	Q22038583
+Nur	Mazandaran, Iran	36.572	52.015	27	Q1553458	نور
+Nocchad	Kerala, India	11.527	75.755	27		Nochad
+Stantsiya Novyy Afon	Abkhazia, Georgia	43.081	40.838	27	Q42194	Novyy Afon
+Nova Esperança	Paraná, Brazil	-23.184	-52.205	27
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	মৌগঞ্জ
+North Creek	Washington, United States	47.82	-122.176	26	Q1510602
+Balakliya	Kharkiv, Ukraine	49.456	36.844	26	Q986263	Novo-Serpukhov|Novo-Serpukhiv
+Mon	Nagaland, India	26.736	95.058	26~	Q3860362	মোন|மோன்
+Norco	California, United States	33.931	-117.549	26	Q983606
+Novo Aripuanã	Amazonas, Brazil	-5.121	-60.38	26	Q22053171
+Conde	Bahia, Brazil	-11.814	-37.611	26	Q22046331	Nossa Senhora do Monte de Itapicuru da Praia
+Northolt	England, United Kingdom	51.549	-0.368	26	Q83399
+Mehsi	Bihar, India	26.356	85.093	26	Q6809876	मेहसी
+Zawyat an Nwaçer	Casablanca-Settat, Morocco	33.38	-7.619	26	Q33697609	Nouaceur|Nouaseur
+Novi Ligure	Piedmont, Italy	44.762	8.787	26	Q30028270
+Nordenham	Lower Saxony, Germany	53.501	8.49	26	Q32192106
+Güroymak	Bitlis, Turkey	38.576	42.016	26	Q1023310	Norşin
+Novo Progresso	Pará, Brazil	-7.148	-55.381	26
+Noborito	Kanagawa, Japan	35.622	139.561	26	Q3815602
+Khan Neshin	Helmand, Afghanistan	30.549	63.789	26		خان نشین
+Ekazhevo	Ingushetiya Republic, Russia	43.212	44.823	26	Q1025929	Novoardonskoye|Novyy Ardon
+Nubl	Aleppo, Syria	36.379	36.993	26	Q7067856	Noubbol|Noubbel|نبل
+Mehdawal	Uttar Pradesh, India	26.976	83.11	25	Q2544297	মেহদাভাল|मेहदावल
+Khategaon	Madhya Pradesh, India	22.596	76.913	25	Q939294	خاتیجاون
+Panjim	Xinjiang, China	44.008	81.425	25		پەنجىم
+Ban Xénô	Savannakhet Province, Laos	16.676	104.988	25		Nong Seno
+Nohsar	Balochistan, Pakistan	30.241	66.891	25
+Nossa Senhora das Dores	Sergipe, Brazil	-10.492	-37.193	25	Q22038536
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	മൗണ്ട് ആബു
+North Tustin	California, United States	33.764	-117.794	25	Q2295817
+Nørresundby	North Denmark, Denmark	57.059	9.923	25	Q1246235
+Northport	Alabama, United States	33.229	-87.577	25	Q79870	North Tuskaloosa
+Norden	Lower Saxony, Germany	53.595	7.206	25	Q32192050
+Nowa Ruda	Lower Silesia, Poland	50.58	16.502	25	Q246264	Nowy Ruda
+Oyanomachi-noboritate	Kumamoto, Japan	32.596	130.434	25		Nobotate|Noboritate
+Novo Mesto	Urban Municipality of Novo Mesto, Slovenia	45.804	15.169	24	Q5266	Nova Mesta
+North Potomac	Maryland, United States	39.101	-77.244	24	Q518064
+Novopavlovsk	Stavropol Kray, Russia	43.959	43.632	24	Q175191	Novopavloskaya|Novopavoskaya
+Norfolk	Nebraska, United States	42.028	-97.417	24	Q959951
+Noordwijk-Binnen	South Holland, The Netherlands	52.234	4.445	24	Q33467683	Noordwijk
+Norton Shores	Michigan, United States	43.169	-86.264	24	Q1816275
+North Platte	Nebraska, United States	41.124	-100.765	24	Q989960
+Noord	Aruba	12.566	-70.032	24	Q2656618
+Muhammadabad	Mau, Uttar Pradesh, India	26.034	83.381	24	Q2542966	মোহাম্মাদাবাদ
+Nola	Campania, Italy	40.926	14.528	24	Q30028227
+North Haven	Connecticut, United States	41.391	-72.86	24	Q754769
+Morinda	Punjab, India	30.79	76.499	24	Q1748062	ମୋରିନ୍ଦା|মোরিন্দা
+Ft. Washington	Maryland, United States	38.707	-77.023	24	Q754010
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Nowa Sagora
+Norland	Florida, United States	25.949	-80.212	24	Q154515
+Nocera Superiore	Campania, Italy	40.742	14.674	23	Q30028212
+Northwest One	of Columbia, United States	38.904	-77.012	23
+Monoharpur	West Bengal, India	22.108	88.079	23	Q1125517	ମୋନୋହରପୁର
+Nova Petrópolis	Rio Grande do Sul, Brazil	-29.376	-51.114	23	Q22038554
+Lihe	Chongqing, China	30.816	108.262	23	Q11097206	李河|李河镇
+Nový Jičín	Moravian-Silesian Region, Czechia	49.594	18.01	23	Q3584
+Madhira	Telangana, India	16.923	80.363	23	Q3317083	મધીરા|ಮಧಿರ|మధిర
+Onega	Arkhangelskaya, Russia	63.906	38.099	23	Q176592	Онега
+Novotitarovskaya	Krasnodar Krai, Russia	45.238	38.981	23	Q984871	Nowo-titarowskaja
+Khairagarh	Chhattisgarh, India	21.419	80.979	23	Q3195939	ఖైరాగఢ్
+North Augusta	South Carolina, United States	33.502	-81.965	23	Q2698647
+Nova Milanese	Lombardy, Italy	45.589	9.198	22	Q30028248
+Novaya Usman'	Voronezh Oblast, Russia	51.644	39.411	22	Q2003465	Novo-Usman’
+North Plainfield	New Jersey, United States	40.63	-74.427	22	Q368099
+Acworth	Georgia, United States	34.066	-84.678	22	Q344933	Northcutt Station
+Nawa	Rajasthan, India	27.02	75.002	22	Q3873467	نوا
+Nogales	Veracruz, Mexico	18.828	-97.163	22	Q2448280
+Northdale	Florida, United States	28.094	-82.506	22
+Noicattaro	Apulia, Italy	41.034	16.99	22	Q30028226
+Nalambur	Tamil Nadu, India	13.087	80.17	22		Nolambur
+Rembertów	Mazovia, Poland	52.261	21.164	22	Q1494474	Nowy Rembertów
+Nowrozabad	Madhya Pradesh, India	23.352	80.981	22
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264	ఖెరలు
+Nova Alvorada do Sul	Mato Grosso do Sul, Brazil	-21.466	-54.384	22
+Fort Walton Beach	Florida, United States	30.421	-86.617	22	Q984368	Ft Walton Beach
+Ban Nong Wua So	Udon Thani, Thailand	17.267	103.225	22		Nong Wua So
+Căuşeni	Moldova	46.637	29.411	22	Q657744	Novyye Kaushany|Novyye Keushani|Novo Kaushani|Noui Căuşanii
+Pampur	Jammu and Kashmir, India	34.015	74.919	22	Q2558539	پمپور
+Punakha	Bhutan	27.591	89.877	22	Q826112	སྤུ་ན་ཁ་
+Mehgaon	Madhya Pradesh, India	26.495	78.616	21	Q736251	মেহগাঁও|મેહગાંવ|मेहगाँव
+Zhuantang	Chongqing, China	28.896	106.668	21		篆塘镇|篆塘
+Novy Oskol	Belgorod Oblast, Russia	50.763	37.864	21	Q60005	Novo Oskol|Novyy Oskol
+Caohui	Chongqing, China	30.397	107.47	21		回龙场
+Nova Xavantina	Mato Grosso, Brazil	-14.664	-52.359	21
+Novomichurinsk	Ryazan Oblast, Russia	54.038	39.748	21	Q175141	Novomikhurinsk
+NoMa	of Columbia, United States	38.904	-77.006	21
+Nova Esperança do Piriá	Pará, Brazil	-2.268	-46.968	20
+Nottuln	North Rhine-Westphalia, Germany	51.933	7.35	20	Q32195124
+Northfield	Minnesota, United States	44.458	-93.162	20	Q996544
+Nördlingen	Bavaria, Germany	48.851	10.489	20	Q33468355	Noerdlingen
+Naantali	Southwest Finland, Finland	60.467	22.024	20	Q12370819	Nodendal'
+Thi Tran Nuoc Hai	Cao Bằng Province, Vietnam	22.737	106.152	20		Nouc Hai
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	মৌ
+Nova Hartz	Rio Grande do Sul, Brazil	-29.584	-50.903	20
+North Bellmore	New York, United States	40.691	-73.533	20	Q3825900
+Novo Airão	Amazonas, Brazil	-2.621	-60.944	20
+Norwood	Ohio, United States	39.156	-84.46	20	Q740980
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	மோஇறங்
+Aurad	Karnataka, India	18.254	77.418	20	Q582573	ஆராட்
+Norton	Massachusetts, United States	41.967	-71.187	20	Q2282049
+North Salt Lake	Utah, United States	40.849	-111.907	20	Q482763
+Novate Milanese	Lombardy, Italy	45.531	9.14	20	Q30028259
+Nogent-sur-Oise	Hauts-de-France, France	49.272	2.471	20	Q693488	Nogent
+North Battleford	Saskatchewan, Canada	52.78	-108.297	19	Q999654
+Nova Granada	São Paulo, Brazil	-20.534	-49.314	19	Q22064623	Novo Granaoa
+Norrtälje	Stockholm, Sweden	59.758	18.705	19	Q3588743	Norrtelje|Norrtelge|Norrtaelje
+Novopokrovskaya	Krasnodar Krai, Russia	45.958	40.698	19	Q477166
+Nové Mesto nad Váhom	Trenčín Region, Slovakia	48.758	17.831	19	Q376987
+Khanapur	Karnataka, India	15.64	74.508	19	Q2120803	خاناپور
+Novoanninskiy	Volgograd Oblast, Russia	50.528	42.675	19	Q173925	Novaya Annenskaya|Novoannenskaya|Novoannenka|Novo-Annenskiy
+Arang	Chhattisgarh, India	21.196	81.969	19	Q589854	आरंग
+Hawthorne	New Jersey, United States	40.949	-74.154	19	Q1086688	North Paterson
+Nootdorp	South Holland, The Netherlands	52.045	4.396	19	Q1615172
+North Druid Hills	Georgia, United States	33.817	-84.313	19	Q2212696
+North Bay Shore	New York, United States	40.753	-73.26	19	Q3460347
+Avon	Connecticut, United States	41.81	-72.831	19	Q791265	Nod Society|Northington
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565	Nor Bayazet, Novo Bayazet|Nor-Bajaset
+Vyselki	Krasnodar Krai, Russia	45.581	39.657	19	Q993797	Novosuvorovskaya|Novosuvorovskoye
+Lancing	England, United Kingdom	50.829	-0.322	19	Q1020014	North Lancing
+Kaset Wisai	Roi Et, Thailand	15.656	103.584	19	Q28732540	Nong Waeng
+North Ogden	Utah, United States	41.307	-111.96	18	Q483349
+Noto	Sicily, Italy	36.892	15.07	18	Q30028246
+Non Sung	Nakhon Ratchasima, Thailand	15.18	102.257	18	Q15966556
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Novosadovoye|Novosadovoe
+Daboh	Madhya Pradesh, India	26.002	78.877	18	Q385237	दबोह
+Nookat	Osh Region, Kyrgyzstan	40.266	72.618	18
+Kurakhove	Donetsk, Ukraine	47.985	37.281	18	Q1023513	Novo-Ulakly
+Trikarpur North	Kerala, India	12.146	75.175	18		North Thrikkaripur
+Khetri	Rajasthan, India	28.001	75.786	18	Q2234697	ಖೆಟ್ರಿ
+Norak	Khatlon Province, Tajikistan	38.389	69.323	18	Q1018201
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Nové Mesto Pod Šiatrom
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Novi Futok
+Noamundi	Jharkhand, India	22.161	85.504	18	Q2738436
+Arukutti	Kerala, India	9.867	76.35	18	Q2449457	আরূকুট্টি|आरुकुट्टी
+North Massapequa	New York, United States	40.701	-73.462	18	Q3452229
+Luz	Minas Gerais, Brazil	-19.801	-45.686	18	Q22040494	Nossa Senhora da Luz do Aterrado
+North Amityville	New York, United States	40.698	-73.425	18	Q3461350
+Hannibal	Missouri, United States	39.708	-91.358	18	Q961975	North Hannibal
+Itanhém	Bahia, Brazil	-17.166	-40.33	18	Q22042742	Nossa Senhora do Itanhem
+Takoma Park	Maryland, United States	38.978	-77.007	18	Q754271	North Takoma
+North Guwahati	Assam, India	26.197	91.72	18	Q2733384	North Gauhāti
+Madhuban	Bihar, India	26.439	85.136	18	Q6727440	मधुबन विधानसभा निर्वाचन क्षेत्र|మధుబన్ శాసనసభ నియోజకవర్గం|মধুবন বিধানসভা কেন্দ্র
+North Babylon	New York, United States	40.716	-73.322	18	Q3460922
+North Aurora	Illinois, United States	41.806	-88.327	17	Q2668907
+North Canton	Ohio, United States	40.876	-81.402	17	Q586285
+Nova Era	Minas Gerais, Brazil	-19.75	-43.038	17	Q22038547
+Amet	Rajasthan, India	25.306	73.926	17	Q583756	મેટ
+Nordstadt	Lower Saxony, Germany	52.386	9.716	17	Q97762617
+Lyepyel'	Vitebsk, Belarus	54.881	28.699	17		Novy Liepieĺ
+Athagad	Odisha, India	20.52	85.63	17	Q583798	ଆଠଗଡ଼|आठगढ़
+Cambundi Catembo	Malanje, Angola	-10.075	17.551	17	Q1621393	Nova Gaia
+Mendarda	Gujarat, India	21.321	70.441	17	Q2768932	মেন্দার্দা|મેંદરડા|मेंदरडा
+Perdizes	Minas Gerais, Brazil	-19.353	-47.293	17		Nossa Senhora do Conceição|Nossa Senhora da Conceição
+Novoul'yanovsk	Ulyanovsk, Russia	54.148	48.386	17	Q175380
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	نونگپوہ
+Nawabganj	Gonda, Uttar Pradesh, India	26.864	82.141	17	Q1748552	نواب گنج، گونڈہ
+Maghar	Uttar Pradesh, India	26.756	83.128	17	Q1748623	मगहर|ਮਗਹਰ|মগহৰ
+Nong Kung Si	Kalasin, Thailand	16.65	103.3	17	Q28736761
+Novouzensk	Saratov Oblast, Russia	50.463	48.142	17	Q175371
+Khed	Ratnagiri, Maharashtra, India	17.719	73.397	17	Q2245536	ಖೇಡ್
+Nova Ipixuna	Pará, Brazil	-4.921	-49.077	17
+Northallerton	England, United Kingdom	54.339	-1.432	17	Q920381
+Norwalk	Ohio, United States	41.243	-82.616	17	Q388091
+Arkalgud	Karnataka, India	12.762	76.06	17	Q582261	আর্কলগুড়ু|આર્કલગુડ|ஆர்கள்கூட
+North Attleborough Center	Massachusetts, United States	41.973	-71.325	17	Q7054008
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Novosel’skoye|Novosel’skoe
+Nowogard	West Pomerania, Poland	53.674	15.116	17	Q989427
+North Decatur	Georgia, United States	33.79	-84.306	17	Q3302345
+Nohsa	Bihar, India	25.565	85.056	17	Q17199111
+Norcross	Georgia, United States	33.941	-84.214	17	Q2581974
+North Valley Stream	New York, United States	40.685	-73.702	17	Q3452362
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763	Nong Kradi
+Nochistlán de Mejía	Zacatecas, Mexico	21.364	-102.848	17	Q10977548	Nochistlán
+Novoukrayinka	Kirovohrad, Ukraine	48.317	31.524	16	Q591863
+Nova Resende	Minas Gerais, Brazil	-21.126	-46.42	16
+Xiaojia	Chongqing, China	30.288	106.47	16	Q13684567	肖家|肖家镇
+Nova Olímpia	Mato Grosso, Brazil	-14.797	-57.288	16	Q22038552
+Atsabe	Ermera, Timor Leste	-8.925	125.398	16	Q757768	Nova Ourém
+Naroli	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.942	16		Norali|Noroli
+Nuh	Haryana, India	28.103	77.001	16	Q629396	نوہ
+Novaliches Proper	National Capital Region, Philippines	14.723	121.046	16		Novaliches
+North Liberty	Iowa, United States	41.749	-91.598	16	Q1913915
+North Arlington	New Jersey, United States	40.788	-74.133	16	Q182289
+Petushki	Vladimir Oblast, Russia	55.927	39.461	16	Q179372	Novyye Petushki
+Nobres	Mato Grosso, Brazil	-14.72	-56.328	16	Q22038510
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388	خاتِمَہ
+Anadyr	Chukotka, Russia	64.734	177.51	16	Q7978	Novo-Mariinsk|Novo-Mariinskiy
+Northam	Limpopo, South Africa	-24.958	27.265	16
+North Myrtle Beach	South Carolina, United States	33.816	-78.68	16	Q2690579
+Nova Timboteua	Pará, Brazil	-1.208	-47.392	16		Novo Timboteua
+Nova Pazova	Vojvodina, Serbia	44.944	20.219	15	Q917500
+Nova Olinda	Ceará, Brazil	-7.092	-39.681	15
+Noci	Apulia, Italy	40.794	17.127	15	Q30028218
+Schwechat	Lower Austria, Austria	48.14	16.477	15	Q27869298	Nova Schwechat
+Noisiel	Île-de-France, France	48.849	2.624	15
+Tsimlyansk	Rostov, Russia	47.648	42.093	15	Q197637	Цимлянск
+Julau	Sarawak, Malaysia	2.017	111.917	15	Q6305615	芦楼县
+Udachny	Sakha, Russia	66.43	112.402	15	Q196792	Novyy
+Novosilikatnyy	Altai Krai, Russia	53.31	83.624	15	Q4325499
+Nowy Tomyśl	Greater Poland, Poland	52.319	16.128	15	Q52893
+Novhorod-Siverskyi	Chernihiv Oblast, Ukraine	52.007	33.263	15	Q147758	Novogorod-Severskiy|Novgorod-Severskiy|Nowgorod Sewerski|Novhorod-Sivers’kyy|Novgorod-Seversk|Novhorod-Sziverszki|Nowogród Siewierski|Novhorod|Novy Horod|Novyy Horod|Novyi Horod|Novhorodok
+Noyon	Hauts-de-France, France	49.583	3	15	Q49831
+Khash	Nimroz, Afghanistan	31.529	62.791	15	Q21752345	خاش
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883	Nov Pokrovka|Novo-Pokrovskoye
+Novi Kodaky	Dnipropetrovsk, Ukraine	48.487	34.956	15		Novi Kaydaky|Novi Kaidaky|Novyi Kodak
+Mehnagar	Uttar Pradesh, India	25.879	83.116	15	Q1122593	मेहनगर
+Mohan	Uttar Pradesh, India	26.78	80.675	15	Q1925021	மோகான்
+Khanpur	Uttar Pradesh, India	28.534	78.065	15	Q3418055	خانپور، اترپردیش
+Nurmahal	Punjab, India	31.097	75.594	15	Q10938567	نورمحل
+Mohanur	Tamil Nadu, India	11.059	78.14	14	Q2540986	மோகனூர்|മോഹനൂർ
+Shankargarh	Uttar Pradesh, India	25.182	81.618	14	Q2717353	शंकरगढ़
+Nizamabad	Uttar Pradesh, India	26.053	83.058	14	Q2424539	نظام آباد، اترپردیش
+Daulatpur	Punjab, India	32.267	75.633	13	Q3702998	దౌలత్పూర్
+Maindargi	Maharashtra, India	17.457	76.293	12	Q2546729	মেইনদারগি
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	आठमल्लिक|আঠমল্লিক|ଆଠମଲ୍ଲିକ
+Meghraj	Gujarat, India	23.498	73.514	11	Q2673443	মেঘরাজ|મેઘરજ|मेघरज|மேகிஹ்ராஜ்|మేఘ్రాజ్
+Daurala	Uttar Pradesh, India	29.113	77.705	11	Q1190900	दौराला
+Mohgaon	Madhya Pradesh, India	21.639	78.736	10	Q2552172	মোহগাঁও
+Naushahra	Jammu and Kashmir, India	33.157	74.24	10		Nowshehra
+Arambol	Goa, India	15.687	73.704	10	Q4784002	ఆరంబల్
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	दौलताबाद
+Nurpur	Himachal Pradesh, India	32.301	75.885	9.8	Q2391202	نورپور
+Arnia	Jammu and Kashmir, India	32.521	74.798	9.7	Q585098	Noria
+Mettupalayam	Tiruchirappalli, Tamil Nadu, India	11.168	78.449	9.6	Q1321125	મેત્તુપલયમ|மேட்டுப்பாளையம்|മേട്ടുപാലയം
+Nohan	Punjab, India	31.034	76.571	9.4
+Mowad	Maharashtra, India	21.465	78.451	9.0	Q2546907	মোওয়াদ
+Nongumlong	Meghalaya, India	25.564	91.831	7.4
+Mohpa	Maharashtra, India	21.31	78.83	7.1	Q751161	মোহপা
+Nua	Rajasthan, India	28.044	75.272	6.0		Nooan
+Nowangabra	Jammu and Kashmir, India	34.362	73.845	5.6
+No.2 Goreswar	Assam, India	26.531	91.725	5.6
+Mohanpur	Uttar Pradesh, India	28.253	80.245	5.6	Q1925007	মোহনপুৰ

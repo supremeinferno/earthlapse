@@ -1,0 +1,449 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	মুম্বাই|মুম্বই|મુંબઈ|ಮು೦ಬೈ|ਮੁੰਬਈ|मुम्बई|மும்பை|मुंबई|ಮುಂಬೈ|ముంబై|മുംബൈ|ମୁମ୍ବାଇ
+Delhi	India	28.652	77.231	11035	Q1353	ದೆಹಲಿ
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	淮安市|淮安
+Ningbo	Zhejiang, China	29.878	121.549	3731	Q42780	Ning-po|Ning-hsien|Ning-po-shih|Ningpo
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	Ning-hsia|Ningsia-hsien|Ningsia|Ningsiafu
+Khartoum	Sudan	15.552	32.532	1975	Q1963	خرطوم
+Manhattan	New York, United States	40.783	-73.966	1488	Q11299	nyc
+N'Djamena	Chad	12.107	15.044	1360	Q3659	Niǧāmīnā
+Niamey	Niger	13.514	2.11	1324	Q3674
+Nizhniy Novgorod	Nizhny Novgorod Oblast, Russia	56.329	44.002	1259	Q891	Nishni-Nowgorod|Nižnij Nowgorod|Nishnii Nowgorod|Nijni Novgorod|Nizhnii Novgorod|Nishnij Nowgorod|Nijnii Novgorod|Nizhni Novgorod|Nizhny Novgorod
+Setagaya	Tokyo, Japan	35.642	139.647	940	Q231645	世田谷|世田谷区
+Cheongju-si	North Chungcheong, South Korea	36.637	127.49	852	Q42147	청주시|청주
+Niigata	Japan	37.923	139.041	798	Q179691	Niahi-niigata|Nigita
+Xuancheng	Anhui, China	30.953	118.755	774	Q360942	Ningkwofu|Ning-kuo|Ningkwo
+Muzaffarabad	Azad Kashmir, Pakistan	34.37	73.471	725	Q461307	ਮੁਜ਼ੱਫ਼ਰਾਬਾਦ
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	मुरादाबाद|મુરાદાબાદ|ಮುರಾದಾಬಾದ್|మురాదాబాద్|ਮੁਰਾਦਾਬਾਦ
+Cheonan	Chungcheongnam-do, South Korea	36.806	127.152	659	Q42146	천안시|천안
+Yingkou	Liaoning, China	40.665	122.232	591	Q75150	Niu-chuang
+Nyala	Southern Darfur, Sudan	12.049	24.881	566	Q851576	Niyālā
+Nilüfer	Bursa Province, Turkey	40.214	28.916	536	Q2183942	Niluefer
+Ar Raqqah	Raqqa, Syria	35.953	39.008	532	Q283368	Nicephorium
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	ದೆಹರಾದೂನ್‌
+Niterói	Rio de Janeiro, Brazil	-22.883	-43.104	515	Q178725	Nictheroy|Nictheroi
+Asansol	West Bengal, India	23.683	86.983	504	Q202139	ஆசன்சோல்
+Xichang	Sichuan, China	27.896	102.263	482	Q224603	Ning-yüan|Ningyuanfu
+Gonder	Amhara, Ethiopia	12.6	37.467	466	Q218861	ጎንደር ከተማ
+Ningde	Fujian, China	26.662	119.523	429	Q68919	Ning-te|Ning-te-hsien|Ningteh|Ningtehhsien
+San Nicolás de los Garza	Nuevo León, Mexico	25.742	-100.302	412	Q914055
+Nizhny Tagil	Sverdlovsk Oblast, Russia	57.919	59.965	381	Q98967	Nizhne-Tagil’skiy|Nizhni Tagil|Nizhnii Tagil|Nizhniy Tagil
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	Nieuw Orleans
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196	मुजफ्फरपुर|मुझफ्फरपूर|मुझफ्फरपुर|ಮುಜಫರ್ ಪುರ್|முசாபர்பூர்|મુજફ્ફરપુર|ముజఫర్పూర్|முசாப்பர்பூர்
+Muzaffarnagar	Uttar Pradesh, India	29.471	77.703	350	Q2768828	મુજફ્ફરનગર|ମୁଜଫରନଗର|मुजफ्फरनगरम्|मुज़फ़्फ़र नगर|मुझफ्फरनगर|ಮುಝಪ್ಪರ್ ನಗರ|முசாப்பார்நகர்|ముజాఫర్ నగర్
+Nice	Provence-Alpes-Côte d'Azur, France	43.703	7.266	343	Q33959	Niça|Niza|Nisa
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	خرمشهر
+Khorramabad	Lorestan Province, Iran	33.488	48.356	330	Q502212	خرم آباد
+Chongjin	North Hamgyong, North Korea	41.796	129.776	327	Q109336	청진시
+Hoa Lư	Ninh Binh, Vietnam	20.258	105.98	319	Q131417547	Nin Bin|Ninbinh
+Nizamabad	Telangana, India	18.672	78.099	311	Q41473
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413	ದೇವಸ್
+Bac Ninh	Vietnam	21.186	106.076	288	Q33381
+Newark	New Jersey, United States	40.736	-74.172	282	Q25395	Nieworke
+Villa Nicolás Romero	México, Mexico	19.626	-99.316	282	Q1962087	Nicolás Romero
+Chengzhong	Hubei, China	30.945	113.553	266	Q5091392	城中|城中街道
+Nianbo	Qinghai, China	36.48	102.416	260	Q984788	Nyan’bo|Nienpaihsien|Nien-po-chen|Nien-po|Nianbai
+Niš	Central Serbia, Serbia	43.325	21.903	250	Q129259	Nich
+Nizhnevartovsk	Khanty-Mansia, Russia	60.934	76.553	245	Q172637	Nizhne-Vartovskoye|Nizhne-Vartovskaya
+Nizhnekamsk	Tatarstan Republic, Russia	55.638	51.815	234	Q172657
+Fremont	California, United States	37.548	-121.989	232	Q49220	Nikes
+Ninh Hòa	Khanh Hoa, Vietnam	12.492	109.125	231	Q10801338
+Mutare	Manicaland, Zimbabwe	-18.971	32.671	225	Q399322	Nyautare
+NIA Valencia	Northern Mindanao, Philippines	7.906	125.094	224	Q2158
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581	মুরওয়ারা
+Neyshabur	Razavi Khorasan, Iran	36.213	58.796	221	Q131350	Nīshābūr|Nīshāpūr
+Kharagpur	West Bengal, India	22.34	87.325	220	Q588477	ಖರಗ್‌ಪುರ|खरगपूर|خراگپور|ఖరగ్పూర్|ಖರಗ್ ಪುರ
+Trondheim	Trøndelag, Norway	63.43	10.395	217	Q25804	Nidaros
+Khouribga	Beni Mellal-Khenifra, Morocco	32.881	-6.906	214	Q595974	خريبكة
+Munger	Bihar, India	25.375	86.475	213	Q36796	മുംഗർ|ముంగేర్|মুঙ্গের|મુંગેર|मुंगेर|ಮುಂಗರ್|ਮੁੰਗੇਰ|முன்கேர்
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	Nishitokyo-shi|Nishitokyo
+Deoghar	Jharkhand, India	24.49	86.699	203	Q1192453	ದೇವ್ಘರ್
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	મુરૈના|मुरैना
+Nicosia	Cyprus	35.173	33.354	200	Q3856
+Nyingchi	Tibet, China	29.649	94.355	200	Q1012465	Nyingtri|Nying khri
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	Ning-pien-i
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Nikomedeia|Nikomedia
+Yawnghwe	Shan State, Myanmar	20.66	96.934	188	Q652202	Nyaungshwe
+Khuraybat as Suq	Amman, Jordan	31.879	35.921	186	Q12210432	خريبة السوق
+Nijmegen	Gelderland, The Netherlands	51.843	5.853	177	Q47887	Nymegen|Nimwegen|Nijmeyen|Nimègue|Nymwegen
+Nishio	Aichi, Japan	34.867	137.05	170	Q317844
+Niiza	Saitama, Japan	35.821	139.558	166	Q386691
+Hadano	Kanagawa, Japan	35.371	139.224	164	Q460806	秦野市|秦野
+Chittoor	Andhra Pradesh, India	13.211	79.096	161	Q11198998	چتور
+Ussuriysk	Primorye, Russia	43.805	131.957	157	Q196934	Nikolaevsk-Ussuri|Nikol’sk-Ussuriyskiy
+Nilópolis	Rio de Janeiro, Brazil	-22.808	-43.414	156	Q983459
+Amsterdam Nieuw-West	North Holland, The Netherlands	52.356	4.806	152	Q478593
+Nîmes	Occitanie, France	43.837	4.358	148	Q42807	Nismes
+Chitradurga	Karnataka, India	14.223	76.4	146	Q46415	چترادرگا
+Nigel	Gauteng, South Africa	-26.431	28.477	141	Q1989529
+Habra	West Bengal, India	22.842	88.656	139	Q1708439	ஆப்ரா
+Negombo	Western Province, Sri Lanka	7.208	79.836	137	Q668616	Nīrkoḻumpu
+Tay Ninh	Vietnam	11.31	106.098	135	Q130391
+San Nicolás de los Arroyos	Buenos Aires, Argentina	-33.334	-60.211	134	Q377965
+Matsubara	Osaka, Japan	34.567	135.55	131	Q774952	松原
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685	ದೇವ್ರಿಯಾ
+Khanna	Punjab, India	30.705	76.222	128	Q1101873	ਖੰਨਾ
+Niihama	Ehime, Japan	33.96	133.305	123	Q386628
+Nyíregyháza	Szabolcs-Szatmár-Bereg, Hungary	47.955	21.717	118	Q171223	Nyírszőllős|Nyírszőlős
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676	મુક્તસર|मुक्तसर|ମୁକ୍ତସର|ముక్త్సర్
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757	ஆசம்கர்ஹ்
+Chittorgarh	Rajasthan, India	24.89	74.624	116	Q41827	چتور گڑھ
+Harlem	New York, United States	40.808	-73.945	116	Q189074	Nieuw Haarlem|Nieu Haarlem
+Khargone	Madhya Pradesh, India	21.823	75.614	116	Q1949134	খরগোন|ખરગોન|खरगोन|खरगौन|ఖర్గోన్
+Ochakovo-Matveyevskoye	Moscow, Russia	55.684	37.447	114	Q1963371	Очаково-Матвеевское
+Songyuan	Jilin, China	45.129	124.828	114	Q92364	松原
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	મુગલસરાય|मुघलसराई|முகல்சராய்
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Nyikopol|Nykopil
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	मुरगांव|मुरगाव
+Nyagatare	Eastern Province, Rwanda	-1.295	30.323	100	Q3562393	Nyakatale|Nyakatare
+Niagara Falls	Ontario, Canada	43.1	-79.066	100	Q274120
+Xingcheng	Liaoning, China	40.617	120.717	99	Q1375638	Ning-yüan|Ning-yüan-chou
+Ozerki	St. Petersburg, Russia	60.039	30.311	95	Q4332035	Озерки
+Doddaballapura	Karnataka, India	13.295	77.538	93	Q1264006	ದೊಡ್ಡಬಳ್ಳಾಪುರ
+Niğde	Niğde Province, Turkey	37.966	34.679	91	Q194146	Nigdah|Niğdə
+Masvingo	Masvingo Province, Zimbabwe	-20.064	30.828	90	Q601142	Nyanda
+Nyaunglebin	Bago Region, Myanmar	17.954	96.722	90	Q11794247
+Muradnagar	Uttar Pradesh, India	28.781	77.499	89	Q2450981	मुरादनगर|முராத் நகர்|ਮੁਰਾਦਨਗਰ
+Nikaia	Attica, Greece	37.967	23.65	89	Q985462	Nikea
+Nusaybin	Mardin, Turkey	37.07	41.215	89	Q1553052	Nissibine|Nisibin|Nisibis
+Nirmal	Telangana, India	19.097	78.344	88	Q2087729
+Madgaon	Goa, India	15.275	73.958	88	Q515117	മഡ്ഗാവ്|મડગાંવ|मडगांव
+Nitra	Nitra Region, Slovakia	48.308	18.085	86	Q26397	Nyitra
+Fnidek	Tanger-Tetouan-Al Hoceima, Morocco	35.849	-5.357	85	Q513678	Fnideq|Fnides
+Nizip	Gaziantep, Turkey	37.01	37.794	82	Q1012831
+Naqadeh	West Azerbaijan, Iran	36.955	45.388	82	Q1820789	نقده
+Ozersk	Chelyabinsk, Russia	55.756	60.703	81	Q175802	Озёрск
+Nyeri	Nyeri County, Kenya	-0.42	36.948	80	Q380130	Nyiri
+Amstelveen	North Holland, The Netherlands	52.301	4.864	80	Q9898	Nieuwer Amstel
+Nikko	Tochigi, Japan	36.75	139.617	78	Q235753
+Nahavand	Hamadan Province, Iran	34.191	48.374	76	Q720045	Nīhāvand
+Kharar	Punjab, India	30.746	76.647	74	Q2722011	खरड़|ಖರಾರ್|ਖਰੜ|ఖరార్
+Nizwa	Ad Dakhiliyah, Oman	22.933	57.533	72	Q1915327	نزوى|نزوی
+Satpayev	Ulytau Region, Kazakhstan	47.904	67.541	70	Q1020484	Nīkol’skīy
+Munnar	Kerala, India	10.088	77.062	68	Q1025124	मुन्नार|મુનાર|మున్నార్|मुन्नार्|মুন্নার|ಮುನ್ನಾರ್|ମୁନ୍ନାର|ਮੁਨਾਰ|মুন্নাৰ
+Songjianghe	Jilin, China	42.186	127.479	68	Q11104677	松江河|松江河镇
+Nizhyn	Chernihiv Oblast, Ukraine	51.048	31.888	67	Q952457	Nizhin|Nieżyn
+Nikki	Borgou, Benin	9.94	3.211	66	Q2378608
+Skokie	Illinois, United States	42.033	-87.733	65	Q985536	Niles Centre|Niles Center
+Nipani	Maharashtra, India	16.399	74.383	63	Q2283213	Nimpani
+Nyunzu	Tanganyika, Democratic Republic of the Congo	-5.956	28.016	63	Q3346723
+Nioki	Mai-Ndombe, Democratic Republic of the Congo	-2.72	17.69	62	Q7039359
+Nianzishan	Heilongjiang, China	47.513	122.888	62	Q1236898	Nien-tzu-shan|Nien-tzu-shan-chan
+Nimbahera	Rajasthan, India	24.622	74.68	62	Q2441995
+Nieuwegein	Utrecht, The Netherlands	52.029	5.081	61	Q10050	Nieuwegen
+Neka	Mazandaran, Iran	36.651	53.299	61	Q531943	Nīkā
+Nikšić	Opština Nikšić, Montenegro	42.773	18.944	58	Q200733	Nikshiqi
+Mulbagal	Karnataka, India	13.164	78.393	57	Q2558254	মুলবাগাল|મુલબાગલ|मुलबागल|ಮುಳುಬಾಗಿಲು|मुलबागिलु|ମୁଲ୍ବଗଲ୍|முளுபகிலு|ముళబాగిలు
+Chitral	Khyber Pakhtunkhwa, Pakistan	35.852	71.786	57	Q12126543	چترال
+Hutang	Jiangsu, China	31.534	119.49	56	Q5950517	湖塘
+Niort	New Aquitaine, France	46.323	-0.459	55	Q184159
+Deglur	Maharashtra, India	18.548	77.577	54	Q1192446	ದೇಗಲೂರ್
+Nirgua	Yaracuy, Venezuela	10.15	-68.565	54	Q1409152
+Mubarakpur	Uttar Pradesh, India	26.089	83.291	53	Q12447218	মুবারকপুর|मुबारकपुर
+Niono	Ségou, Mali	14.251	-5.987	53	Q278746
+Mudhol	Karnataka, India	16.334	75.283	52	Q1514203	মুধোল|ಮುಧೋಳ|ମୁଧୋଲ୍|मुधोल|முதோல்|મુધોલ|ముధోల్
+Nyagan	Khanty-Mansia, Russia	62.141	65.394	52	Q175576	Nyakhyn’|Nyakh
+Nioro	Kayes, Mali	15.231	-9.594	52	Q614243
+Devakottai	Tamil Nadu, India	9.947	78.823	52	Q1260517	ದೇವಕೋಟೈ
+Nichinan	Miyazaki, Japan	31.6	131.367	51	Q860669
+Khorramdarreh	Zanjan, Iran	36.208	49.195	51	Q862503	خرمدره
+Modimolle	Limpopo, South Africa	-24.7	28.4	50	Q1111613	Nylstroom
+Ch’ŏngdan-ŭp	South Hwanghae, North Korea	37.97	125.938	50		청단읍
+Daxing	Yunnan, China	27.264	100.864	50		Ninglang|Ning-lang-she-chih-chü|Ning-lang-hsien|Ning-lang-i-tsu-tzu-chih-hsien
+Fuyu	Heilongjiang, China	47.795	124.458	50	Q1475676	Ning-nien|Ning-nien Chan
+Ganshui	Chongqing, China	28.742	106.711	50	Q7210094	赶水|赶水镇
+Hanyuan	Shaanxi, China	32.834	106.25	50		Ning-ch’iang|Ningkiang-hsien|Ning-ch’iang-hsien|Ningkiang|Nintsyan|Ningkiangchow|Ningqiang|Ningqiang Xian
+Hepingjie	Jilin, China	42.06	126.916	50	Q13873524	湾沟|湾沟镇
+Joyo	Kyoto, Japan	34.844	135.806	50		城陽
+Kotari	Kyoto, Japan	34.921	135.705	50		神足
+Matsue	Shimane, Japan	35.483	133.05	50	Q49295290	松江市|松江
+Nianzhuang	Jiangsu, China	34.297	117.772	50
+Nihommatsu	Fukushima, Japan	37.583	140.433	50	Q49357980	Nihonmatsu
+Niitsu-honcho	Niigata, Japan	37.8	139.122	50	Q17229560	Niitu|Niizu|Niitsu
+Nikol’skoye	Moscow, Russia	55.683	37.483	50	Q20644718	Nikolskiy
+Nimach	Rajasthan, India	24.459	74.866	50
+Ninghai	Zhejiang, China	29.289	121.425	50	Q28794830	Ning-hai-hsien
+Ninghai	Shandong, China	37.384	121.609	50	Q10946056	Ning-hai
+Ningyang	Shandong, China	35.764	116.791	50	Q28794834	Ninyan|Ning-yang-hsien
+Ning’er	Yunnan, China	23.041	101.037	50		Ning-erh-hsien|Ning-erh-chen|Ning-erh
+Nioko I	Centre, Burkina Faso	12.395	-1.439	50		Nyoko
+Nippes	North Rhine-Westphalia, Germany	50.965	6.953	50~	Q32190739
+Nishinomiya	Hyogo, Japan	34.716	135.332	50	Q11627660
+Nisshin	Aichi, Japan	35.137	137.052	50
+Nithari	Delhi, India	28.705	77.053	50
+Nyvky	Kyiv City, Ukraine	50.465	30.406	50
+Nyzhnodniprovsk	Dnipropetrovsk, Ukraine	48.475	35.117	50		Nishnedneprovsk|Nizhnednepsovsk|Nizhnedneprovsk Volitsovka|Nijne-Dneprovsk|Nizhnedneprovsk
+Pucheng	Fujian, China	27.923	118.533	50	Q10908440	浦城|浦城县
+Songjiang	Shanghai, China	31.034	121.223	50	Q28795167	松江|松江区
+Tyoply Stan	Moscow, Russia	55.62	37.493	50	Q39211733	Nizhniy Teplyy Stan
+Untolovo	Leningradskaya Oblast', Russia	60.012	30.209	50	Q4534670	Юнтолово
+Vaasa	Ostrobothnia, Finland	63.096	21.616	50	Q97205754	Nikolainkaupunki|Nikolaistad
+Val Dor	Penang, Malaysia	5.252	100.49	50		华都
+Wushan	Gansu, China	34.721	104.886	50		Ning-yüan-hien|Ning-yüan|Nin’yuan’
+Yutan	Hunan, China	28.258	112.56	50	Q49279651	Ningxiang|Ningsiang|Ning-hsiang-hsien|Ningsiang-hsien|Ning-hsiang|Ningxiang Xian
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769	چترا
+Niksar	Tokat Province, Turkey	40.592	36.952	50	Q513980
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610	Nizhne Akhti|Nizhnyaya Akhta|Nizhniye Akhty
+Niagara Falls	New York, United States	43.094	-79.057	49	Q128133
+Niah	Sarawak, Malaysia	3.862	113.715	49
+Ningdong	Ningxia, China	38.161	106.585	49
+Nyaung-U	Mandalay Region, Myanmar	21.201	94.908	49	Q864548	Nyaungoo|Nyoungoo|Nyaungu
+Morar Cantonment	Madhya Pradesh, India	26.226	78.225	48	Q2725698	मुरार कैंट
+Asadabad	Kunar, Afghanistan	34.873	71.147	48	Q685808	چغه سرای
+Nihtaur	Uttar Pradesh, India	29.324	78.387	48	Q2542663
+Nihammatsu	Kanagawa, Japan	35.373	139.392	48
+Nichelino	Piedmont, Italy	45	7.653	48	Q30028191
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Nyeszterfehérvár|Nyisztrafehérvár
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Nikopolis
+Nysa	Opole Voivodeship, Poland	50.474	17.334	47	Q815721	Niesse
+Singkil	Aceh, Indonesia	2.287	97.788	47	Q24818371	Nieuw Singkil|Nieuw Singkel
+Nilambur	Kerala, India	11.273	76.226	46	Q3525638
+Neyriz	Fars, Iran	29.199	54.328	46	Q888715	Nīrīz
+Chittaranjan	West Bengal, India	23.857	86.903	45	Q277935	چترنجن
+Nefas Mewch’a	Amhara, Ethiopia	11.733	38.467	44	Q10891328	Nifas Mewch’a
+Nidadavole	Andhra Pradesh, India	16.906	81.672	44	Q2563407	Nidadavol
+Nevers	Bourgogne-Franche-Comté, France	46.99	3.159	44	Q166997	Nivèrns
+Nyaung	Yangon, Myanmar	16.835	96.088	44
+Ch’ŏsal-li	South Pyongan, North Korea	39.403	125.509	44		처산리
+Nilithi	Delhi, India	28.652	77.056	43		Nilothi
+Nishifukuma	Fukuoka, Japan	33.766	130.475	43	Q49358003
+Pu’an	Sichuan, China	32.037	105.467	43		普安|普安镇
+Niakoul Rab	Dakar, Senegal	14.784	-17.274	42	Q16645100	Niakoul Rap|Niakoulrab|Niacoulrab
+Woonsocket	Rhode Island, United States	42.003	-71.515	41	Q54276	Niswosaket
+Peddapalli	Telangana, India	18.614	79.374	41	Q7159046	پداپلی
+Cheorwon	Gangwon-do, South Korea	38.209	127.218	41		철원
+Murtizapur	Maharashtra, India	20.733	77.367	40	Q2445448	মুর্ত্তিজাপুর|મુર્તજાપુર|ಮುರ್ತಾಜಾಪುರ|मुर्तिजापूर|ମୁର୍ତିଜାପୁର୍|முர்தஜாபூர்|ముర్తుజాపూర్
+Nyaungdon	Ayeyarwady, Myanmar	17.045	95.64	40	Q7070939	Nyanngdon|Nyaung-dun
+Nibong Tebal	Penang, Malaysia	5.166	100.478	40	Q848853	Nibong Tepal|Nibung Tebal
+Uray	Khanty-Mansia, Russia	60.13	64.789	40	Q196833	Nizhnyaya Arpa
+Murshidabad	West Bengal, India	24.184	88.272	40	Q1017175	মুর্শিদাবাদ|മുർഷിദാബാദ്|মুৰ্শিদাবাদ|મુર્શિદાબાદ|मुर्शिदाबाद|ಮುರ್ಷಿದಾಬಾದ್|ਮੁਰਸ਼ਿਦਾਬਾਦ|முர்ஷிதாபாத்|ముర్సిదాబాద్
+Yuzhnoural'sk	Chelyabinsk, Russia	54.448	61.264	39	Q198820	Nizhne-Uvel’skoye
+Nyköping	Södermanland, Sweden	58.753	17.008	39	Q54356	Nykoeping
+Nizhneudinsk	Irkutsk Oblast, Russia	54.907	99.034	39	Q172671
+Nishiwaki	Hyogo, Japan	34.984	134.974	39	Q869020
+Kampung Baharu Nilai	Negeri Sembilan, Malaysia	2.803	101.797	39	Q33450412	Nilai
+Nijkerk	Gelderland, The Netherlands	52.22	5.486	38	Q16220881
+Nildoh	Maharashtra, India	21.111	78.989	38	Q2546617
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247
+Nyahururu	Laikipia, Kenya	0.038	36.363	38	Q948344
+Niederkassel	North Rhine-Westphalia, Germany	50.815	7.038	36	Q32187966
+Mungeli	Chhattisgarh, India	22.066	81.685	36	Q2452734	मुंगेली|মুঙ্গেলি|મુંગેલી|ಮುಂಗಲಿ|ମୁଙ୍ଗେଲି|ముంగేలి
+Nilanga	Maharashtra, India	18.117	76.753	36	Q2546766
+Ausa	Maharashtra, India	18.247	76.499	36	Q591243	ஆசா
+Nishishinminato	Toyama, Japan	36.78	137.076	36	Q49358008
+Nishihara	Okinawa, Japan	26.254	127.744	35	Q11627331	Nishibara|Nishibaru
+Niquelândia	Goiás, Brazil	-14.474	-48.46	35	Q22038506
+Date	Hokkaido, Japan	42.468	140.868	35	Q693178	Nishi-mombetsu
+Ninove	Flanders, Belgium	50.828	4.027	35	Q31812647
+Zhmerynka	Vinnytsia, Ukraine	49.035	28.114	34	Q956117	Жмеринка
+Muddebihal	Karnataka, India	16.338	76.132	34	Q2340069	মুদ্দেবিহাল|મુદેબીહલ|मुद्दॆबिहाळ|ಮುದ್ದೇಬಿಹಾಳ|ମୁଦ୍ଦେବିହାଲ୍|முட்டேபீஹால்|ముద్దేబిహళ్
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	ಮಡಿಕೇರಿ|मडिकेरी|మడికేరి
+Niangoloko	Cascades Region, Burkina Faso	10.283	-4.917	33	Q1016827
+Musabani	Jharkhand, India	22.511	86.457	33	Q2738423	मुसाबनी|ମୁସାବାନି
+Nienburg	Lower Saxony, Germany	52.644	9.217	33	Q16079
+Nyanza	Southern Province, Rwanda	-2.352	29.751	32	Q528679	Nyabisindu
+Nísia Floresta	Rio Grande do Norte, Brazil	-6.091	-35.209	32	Q22016780
+Nieuw-Vennep	North Holland, The Netherlands	52.264	4.631	32	Q545457
+Kharagpur	Bihar, India	25.124	86.556	31	Q2120147	खरगपुर|ಖರಗ್ಪುರ|ఖరగ్పూర్
+Cheongsong gun	Gyeongsangbuk-do, South Korea	36.434	129.057	31	Q50331	청송|청송읍|청송군
+Savonlinna	South Savo, Finland	61.87	28.88	31	Q97205204	Nyslott
+Songbai	Hubei, China	31.757	110.673	31		松柏
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972	ದೆಲ್ಗಾವಾನ್ ರಾಜಾ
+Moodubidire	Karnataka, India	13.067	74.995	31	Q1949058	मुदबिद्री|ମୁଦାବିଦ୍ରି
+Xingyi	Chongqing, China	29.956	107.816	31	Q10894054	Nibaxi
+Niimi	Okayama, Japan	34.983	133.467	31	Q873596
+Nyachera	Western Region, Uganda	-0.9	30.417	31	Q49358505	Nyakyera
+Kemalpaşa	İzmir Province, Turkey	38.426	27.417	30	Q1014125	Nymphaeum|Nif
+Muvattupuzha	Kerala, India	9.98	76.574	30	Q2341743	মুবাত্তুপুয্হ|ମୁବାତ୍ତୁପୁଝା|મુવાટ્ટુપુઝા|ಮುವತ್ತುಪುರ|మువత్తుపుజ|মুভাট্টুপুঝা
+Musiri	Tamil Nadu, India	10.953	78.444	30	Q2554808	முசிறி|ముసిరి|মুসিরি|મુસીરી|मुसिरी|ಮುಸಿರಿ|മുസിറി
+Nili	Daykundi, Afghanistan	33.722	66.13	30	Q3241119
+Nyêmo	Tibet, China	29.437	90.148	30		Nimu
+Multai	Madhya Pradesh, India	21.775	78.258	30	Q2446460	मुल्ताई|মুলতাই|ମୁଲ୍‌ତାଇ|முள்டாய்|મુલ્તાઇ|ముల్తై
+Niles	Illinois, United States	42.019	-87.803	30	Q601166
+Mukerian	Punjab, India	31.954	75.617	30	Q2442516	মুকেরিয়ান|मुकेरियाँ|ମୁକେରିଆନ୍|ਮੁਕੇਰੀਆਂ
+Nicholasville	Kentucky, United States	37.881	-84.573	30	Q988752
+Devarkonda	Telangana, India	16.692	78.921	30	Q1254798	ದೇವರಕೊಂಡ
+Nirasaki	Yamanashi, Japan	35.7	138.45	29	Q290326	Nirazakimachi|Nirazaki
+N’Gaous	Batna, Algeria	35.555	5.611	29	Q3178467	نقاوس
+Nyabitekeli	Western Province, Rwanda	-2.354	29.03	29
+Devadurga	Karnataka, India	16.423	76.936	29	Q2558263	ದೇವದುರ್ಗ
+Matsubushi	Saitama, Japan	35.919	139.811	29		松伏|松伏町
+Maddur	Karnataka, India	12.583	77.043	29	Q591656	മഡ്ഡുർ
+Murliganj	Bihar, India	25.897	86.996	29	Q2560591	মুরলীগঞ্জ|मुरलीगंज|ମୁର୍ଲିଗଞ୍ଜ
+Mukher	Maharashtra, India	18.706	77.368	29	Q2725579	মুখেদ|मुखेड़|मुखेड|ମୁଖେଦ୍
+Devanahalli	Karnataka, India	13.247	77.712	28	Q2087756	ದೇವನಹಳ್ಳಿ
+Ninomiya	Kanagawa, Japan	35.301	139.256	28	Q1354853
+Yunji	Chongqing, China	29.919	107.34	28	Q31856031	华中村
+Nikolayevsk-on-Amur	Khabarovsk, Russia	53.147	140.723	27	Q173037	Nikolaievsk|Nikolaevsk-on-Amur|Nikolaevsk
+Njombé	Littoral, Cameroon	4.581	9.665	27~	Q7042482	Nyombé
+Niscemi	Sicily, Italy	37.146	14.394	27	Q30028202
+Shuikou	Guizhou, China	25.913	109.314	27		Ni-tung-chai
+Naqadah	Qena, Egypt	25.901	32.724	27	Q959859	نقادة
+Níjar	Andalusia, Spain	36.967	-2.206	27	Q23982180
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	முகன்ஜ்
+Kheri	Uttar Pradesh, India	27.904	80.798	26	Q1928876	खीरी
+Diawala	Savanes, Ivory Coast	10.107	-5.473	26	Q3026444	Niandégogo
+Mungaoli	Madhya Pradesh, India	24.408	78.096	26	Q2446412	মুঙ্গাওলি|મુંગોલી|मुंगावली|ಮುಂಗೊಲಿ|முன்கவ்லி|ముంగోలి
+Matsubase	Kumamoto, Japan	32.65	130.667	26	Q6788021	松原
+Kaltan	Kuzbass, Russia	53.528	87.276	26	Q143722	Nizhniy Kaltan
+Ozëry	Moscow Oblast, Russia	54.86	38.551	26	Q176264	Озеры
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	முசோரி|মুসৌরী|ముస్సోరీ
+Imsil	Jeollabuk-do, South Korea	35.613	127.279	26	Q50319	Ninjitsu
+Ninohe	Iwate, Japan	40.291	141.313	26	Q695907
+Mul	Maharashtra, India	20.07	79.678	25	Q2768880	મુલ|ମୁଲ୍|முள்
+Nileshwaram	Kerala, India	12.26	75.135	25	Q12064134	Nīlēshwar
+Coudekerque-Branche	Hauts-de-France, France	51.023	2.394	25	Q243851	Nieuw-Koudekerke
+Mugalivakkam	Tamil Nadu, India	13.021	80.165	25	Q6932073	মুঘলীবক্কম|முகலிவாக்கம்
+Kharkhauda	Haryana, India	28.879	76.911	25	Q3814962	খরখোদা হরিয়ানা|खरखौदा
+Nyuzen	Toyama, Japan	36.937	137.501	25	Q1203765
+Marayur	Kerala, India	10.276	77.162	25	Q6755124	മറയൂർ|மறையூர்
+Nijverdal	Overijssel, The Netherlands	52.36	6.468	25	Q1850290
+Mundargi	Karnataka, India	15.207	75.884	25	Q2558174	মুন্ডারগি|ಮುಂಡರಗಿ|ମୁନ୍ଦାର୍ଗି|মুণ্ডারগি|મુન્દાર્ગી|मुंडरगी|முண்டர்கி|ముండరగి
+Gar	Tibet, China	32.501	80.098	25	Q2279283	Ni-k’o-li|Nikri
+Niellé	Savanes, Ivory Coast	10.198	-5.623	25	Q967503	Niélé
+Kirovsk	Leningradskaya Oblast', Russia	59.88	30.995	25	Q15273	Vtoroy Gorodok
+Nyalikungu	Simiyu, Tanzania	-3.183	33.783	25	Q49358510	Nyarikungu
+Nyamira	Nyamira county, Kenya	-0.563	34.936	24	Q657924
+Nikol'sk	Penza Oblast, Russia	53.719	46.071	24	Q173064
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	ದೆಂಕನಿಕೊಟೈ
+Newport	Rhode Island, United States	41.49	-71.313	24	Q54264	Niew-Port
+Nivelles	Wallonia, Belgium	50.598	4.328	24	Q31824124	Nijvel
+Muhammadabad	Mau, Uttar Pradesh, India	26.034	83.381	24	Q2542966	મુહમદાબાદ|ಮುಹಮ್ಮದಾಬಾದ್|முஹம்மதாபாத்|मुहम्मदाबाद
+Ntcheu	Central Region, Malawi	-14.82	34.636	24	Q1022517	Nitcheu
+Nizhniy Lomov	Penza Oblast, Russia	53.53	43.677	24	Q172696	Nizhni Lamov
+Nivari	Madhya Pradesh, India	25.349	78.8	24
+Muluppilagadu	Kerala, India	11.798	75.451	24	Q2568413	മുഴപ്പിലങ്ങാട്|মুড়প্পিলঙ্ঘাট|ಮುಳಪ್ಪಿಲಂಗಾಡ್
+Mudkhed	Maharashtra, India	19.157	77.503	24	Q2546606	মুদখাদে|मुदखेड़
+Nikaho	Akita, Japan	39.271	139.939	23
+Chitrakoot Dham	Uttar Pradesh, India	25.215	80.916	23	Q2341590	چترکوٹ دھام
+Niamtougou	Kara, Togo	9.768	1.105	23	Q201342	Nyamtouhou|Niamtuu
+Asifabad	Telangana, India	19.359	79.284	23	Q589709	ஆசிபாபட்
+Mudgal	Karnataka, India	16.012	76.442	23	Q2451106	মুদগাল|ಮುದಗಲ್|मुद्गल|ముద్గల్|முத்கல்
+Nizhnyaya Tura	Sverdlovsk Oblast, Russia	58.624	59.852	23	Q173015	Nizhnaya Tura
+Nuku'alofa	Tongatapu, Tonga	-21.137	-175.201	22	Q38834	Niukalofa
+Deogarh	Odisha, India	21.538	84.733	22	Q1193197	ದೇಬಗಢ್
+Mariahu	Uttar Pradesh, India	25.604	82.604	22	Q676662	মড়িয়াহুঁ|मड़ियाहूँ
+İznik	Bursa Province, Turkey	40.429	29.721	22	Q217125	Nicaea
+Nilakottai	Tamil Nadu, India	10.165	77.85	22	Q2541224	Nilakkottai-Madura|Nilakkottai
+Nyandoma	Arkhangelskaya, Russia	61.672	40.212	22	Q175601
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Ning-hsi-hsien|Ning-hsi
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264	ಖರಲು
+Niakaramandougou	Vallée du Bandama, Ivory Coast	8.658	-5.291	22	Q3339444	Niankaramandougou|Niankaramadougou|Niankaramadugu|Niankarama Kaha
+Muthupet	Tamil Nadu, India	10.395	79.494	22	Q2554800	मुतुपेट|முத்துப்பேட்டை
+Nyamata	Eastern Province, Rwanda	-2.204	30.145	22	Q2356928	Niamata
+Padmanabhapuram	Tamil Nadu, India	8.245	77.326	21	Q1815867	پدمنابھاپورم
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	ದೇವಗಢ ಬರಿಯಾ
+Nixa	Missouri, United States	37.043	-93.294	21	Q924239
+East Ridge	Tennessee, United States	35.014	-85.252	21	Q2360439	Nickel Row
+Kumakura	Fukushima, Japan	37.153	140.168	21		Nishigō
+Nijlen	Flanders, Belgium	51.161	4.67	21	Q31824122	Nylen
+Nioro du Rip	Kaolack, Senegal	13.75	-15.8	21	Q3090358	Nioro-du Pup
+Nytva	Perm Krai, Russia	57.938	55.341	21	Q175541
+Nimaj	Rajasthan, India	26.15	74.001	20	Q7037551	Nimbāj
+Niablé	Comoé, Ivory Coast	6.661	-3.27	20
+Mundra	Gujarat, India	22.839	69.722	20	Q2234250	মুন্দ্রা|મુન્દ્રા|मुन्द्रा|ಮುಂದ್ರಾ|முந்திரா|ముంద్రా
+Nirmali	Bihar, India	26.314	86.585	20	Q545770
+Nidderau	Hesse, Germany	50.238	8.867	20
+Nykøbing Falster	Zealand, Denmark	54.769	11.874	20	Q986435	Nykjobing|Nykøbing F
+Nyahuka	Western Region, Uganda	0.675	29.993	20
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Nyýazow
+Nishitawara	Hyogo, Japan	34.956	134.768	19		Nishi-tawara
+Shitan	Chongqing, China	30.069	106.503	19	Q13685048	狮滩|狮滩镇
+Nimapada	Odisha, India	20.058	86.004	19	Q2563369	Nimapāra|Nimāparha
+Deoli	Maharashtra, India	20.649	78.48	19	Q2429122	ದೆಯೋಲಿ
+Nikol'skoye	Leningradskaya Oblast', Russia	59.701	30.785	19	Q15281
+Nyimba	Eastern Province, Zambia	-14.557	30.815	19	Q31975013
+Niu	Hawaii, United States	21.284	-157.737	19
+Kharsia	Chhattisgarh, India	21.99	83.105	19	Q2317203	खरसिया|ಖರ್ಷಿಯಾ|ఖర్సియా
+Mulgund	Karnataka, India	15.281	75.521	19	Q2552545	মুলগুন্দ|मुलगुंड
+Mundgod	Karnataka, India	14.971	75.037	19	Q2282297	मुंडगोड|মুণ্ডগোড়|ಮುಂಡಗೋಡು|முந்துகோட்|મુંગોડ|ముంద్గోడ్
+Niquero	Granma Province, Cuba	20.046	-77.58	19	Q23793483	Niguero
+Murbad	Maharashtra, India	19.254	73.39	19	Q2546816	মুরবাড়|મુરબાદ|मुरबाड़|ಮುರ್ಬಾದ್|முற்பட்|ముర్బాద్
+Choghadak	Bushehr, Iran	28.986	51.036	19	Q862356	چغادک
+Niles	Ohio, United States	41.183	-80.765	19	Q548790
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254	Nikolaevo|Nikolaewo
+Kherameh	Fars, Iran	29.499	53.312	18	Q888794	خرامه
+Mukandgarh	Rajasthan, India	27.952	75.224	18	Q2442041	মুকুন্দগড়|मुकुंदगढ़
+Nyakabindi	Simiyu, Tanzania	-2.633	33.983	18	Q49358507
+Moram	Maharashtra, India	17.788	76.471	18	Q2546781	মুরুম|मुरुम
+Niapidou	Bas-Sassandra, Ivory Coast	5.348	-6.056	18		Niapadou
+Nidda	Hesse, Germany	50.413	9.006	18
+Bad Wildungen	Hesse, Germany	51.12	9.125	18		Nieder-Wildungen
+Nigrán	Galicia, Spain	42.142	-8.807	18	Q24013854
+Murudeshwara	Karnataka, India	14.094	74.484	18	Q2992986	മുരുഡേശ്വരം|মুরুদেশ্বর|मुरुदेश्वर|ಮುರುಡೇಶ್ವರ|మురుడేశ్వర
+Nilokheri	Haryana, India	29.837	76.932	18	Q2558245	Nilokhera|Nilokeri|Nīlū Kheri
+Nishinoomote	Kagoshima, Japan	30.733	131	18	Q847602	Nisinoomote
+Nima	Gansu, China	34.001	102.071	18		Nyinma
+Devgarh	Rajasthan, India	25.525	73.908	18	Q1007981	ದೇವಘರ್
+Nichlaul	Uttar Pradesh, India	27.312	83.725	18	Q691786
+Nyborg	South Denmark, Denmark	55.313	10.79	18	Q3530435
+Niagara-on-the-Lake	Ontario, Canada	43.257	-79.085	18	Q448372
+Nizhnyaya Salda	Sverdlovsk Oblast, Russia	58.078	60.72	17	Q173008
+Mundwa	Rajasthan, India	27.063	73.823	17	Q2544352	মুন্দাওয়া
+Nisang	Haryana, India	29.692	76.755	17		Nissing
+East Cleveland	Ohio, United States	41.533	-81.579	17	Q998878	Nine Mile Creek
+Mulki	Karnataka, India	13.091	74.794	17	Q2558126	মুল্কি|मुल्की
+Nilagiri	Odisha, India	21.462	86.768	17	Q2563320	Nīlgiri
+Nikshahr	Sistan and Baluchestan, Iran	26.226	60.214	17	Q2422655	Nīk
+Nyamunuka	Western Region, Uganda	-0.835	30.092	17
+Nyon	Vaud, Switzerland	46.383	6.24	17	Q2984231
+Nipomo	California, United States	35.043	-120.476	17	Q2316538	Nipoma|Nimpomo
+Nambingué	Savanes, Ivory Coast	10.05	-5.338	17	Q3335432	Nianpéréqué
+Nyamuswa	Mara, Tanzania	-1.9	34.017	17	Q49358511
+Nyangao	Lindi, Tanzania	-10.333	39.283	16	Q20622671
+Nikolayevsk	Volgograd Oblast, Russia	50.028	45.461	16	Q173026	Nikolayevka|Nikolaevski|Nikolajevska|Nikolaevsk|Nikolaevskaya
+Hajo	Assam, India	26.245	91.525	16	Q12059365	Nij Hājo
+Nesvizh	Minsk, Belarus	53.222	26.677	16	Q201230	Nieśwież|Nyasvizh|Niasviž
+Nymburk	Central Bohemia, Czechia	50.186	15.042	16	Q430864
+Handlová	Trenčín Region, Slovakia	48.728	18.76	16	Q842011	Nyitrabánya
+Nikel	Murmansk, Russia	69.413	30.222	16	Q1002571	Nikkeli
+Nisko	Subcarpathia, Poland	50.52	22.14	16	Q983983
+Niederkrüchten	North Rhine-Westphalia, Germany	51.2	6.217	15		Niederkirchen
+Ocher	Perm Krai, Russia	57.882	54.718	15	Q177829	Очёр
+Nicoya	Guanacaste Province, Costa Rica	10.15	-85.451	15	Q2486629
+Nizahon II	Montagnes, Ivory Coast	6.372	-7.399	15
+Mulanur	Tamil Nadu, India	10.794	77.712	15	Q2541013	मुलनूर
+Nizhnesortymskiy	Khanty-Mansia, Russia	62.44	71.76	15	Q1292268
+Niz-Hajo	Assam, India	26.249	91.524	15
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	چغچران
+Khargapur	Madhya Pradesh, India	24.823	79.144	15	Q2120489	खरगापुर
+Nirsa	Jharkhand, India	23.784	86.707	15	Q2451059
+Mudukulathur	Tamil Nadu, India	9.342	78.514	15	Q944801	मुदुकुलातूर|মুদুকুলাথুর|ಮುಡುಕುಲತ್ತೂರ್|முதுகுளத்தூர்|મુદૂકુલાથુર|ముదుకులతూర్|മുടുകുൽത്തൂർ
+Nilaiyur	Tamil Nadu, India	9.857	78.06	15
+Nizamabad	Uttar Pradesh, India	26.053	83.058	14	Q2424539
+Kharela	Uttar Pradesh, India	25.543	79.812	14	Q2135557	खरेला
+Kharkhauda	Uttar Pradesh, India	28.836	77.742	13	Q2441889	খরখোদা উত্তরপ্রদেশ|खरखौदा
+Ningthoukhong	Manipur, India	24.572	93.764	13
+Mundi	Madhya Pradesh, India	22.067	76.493	13	Q2552231	ମୁନ୍ଦି|মুন্দী
+Muri	West Bengal, India	23.371	85.862	13	Q1382206	मुरी|ମୁରି|মুরি
+Murud	Maharashtra, India	18.328	72.962	13	Q1924853	মুরুদ|मुरुद जंजीरा|मुरूड
+Mursan	Uttar Pradesh, India	27.578	77.941	12	Q2725627	मुरसान
+Keeranur	Pudukkottai, Tamil Nadu, India	10.57	78.787	12	Q2125840	ഖരനൂർ
+Murgud	Maharashtra, India	16.396	74.191	11	Q2445568	মুরগুদ|मुरगूड़|ಮುರ್ಗುಡ್|मुरगूड
+Mudki	Punjab, India	30.78	74.881	10	Q6907135	मुदकी
+Nai Garhi	Madhya Pradesh, India	24.787	81.779	10	Q2552156	Niagurhi
+Nyamati	Karnataka, India	14.149	75.576	10	Q7070840	Nyāmti
+Niwari	Uttar Pradesh, India	28.876	77.538	10	Q3877398
+Muragacha	West Bengal, India	23.536	88.394	10	Q26782349	মুড়াগাছা
+Kharod	Chhattisgarh, India	21.744	82.579	10	Q2120445	खरौद
+Muddanur	Andhra Pradesh, India	14.687	78.393	9.8	Q6931599	ముద్దనూరు
+Mudgere	Karnataka, India	13.134	75.642	9.7	Q2552562	મુદગીરે|मुडिगेरे|ముడిగేర్
+Khargupur	Uttar Pradesh, India	27.376	81.988	9.6	Q2120241	खरगूपुर
+Needamangalam	Tamil Nadu, India	10.774	79.419	9.3	Q2540773	Nīdāmāngalam
+Mustafabad	Haryana, India	30.202	77.149	9.0	Q3868703	মুস্তফাবাদ
+Munirabad	Karnataka, India	15.309	76.338	8.7	Q2738447	મુનિરાબાદ|ਮੁਨਿਰਾਬਾਦ
+Nilpur	Punjab, India	30.469	76.58	8.4
+Nilambur	Tamil Nadu, India	11.059	77.084	8.4
+Niwas	Madhya Pradesh, India	23.046	80.445	8.2
+Musafirkhana	Uttar Pradesh, India	26.378	81.796	8.1	Q2542407	मुसाफिरखाना|মুসাফিরখানা|મુસાફિરખાના|ಮುಸಾಫಿರ್ಖಾನಾ|முஸாபிர்காணா
+Nidanpur Pt-II	Assam, India	26.023	90.304	8.0
+Nizampur	Maharashtra, India	21.113	74.331	7.7
+Nimbhora Budrukh	Maharashtra, India	21.049	75.842	7.5
+Kharsawan	Jharkhand, India	22.791	85.831	7.2	Q2120338	खरसावाँ
+Neemrana	Rajasthan, India	27.992	76.385	7.1	Q12063672	Nīmrāna
+Hesla	Jharkhand, India	24.063	85.879	6.3	Q1707332	ᱦᱮᱥᱞᱟ
+Madkai	Goa, India	15.414	73.94	6.2	Q6728253	मडकई
+Niz - Mankata	Assam, India	27.464	94.921	5.9
+Niz Katigorah Pt III	Assam, India	24.877	92.57	5.7
+Niramargar	Karnataka, India	12.886	74.915	5.5
+Niz-Bahjani	Assam, India	26.381	91.416	5.2

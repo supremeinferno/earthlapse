@@ -1,0 +1,214 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Dhaka	Dhaka Division, Bangladesh	23.71	90.407	10356	Q1354
+Abu Dhabi	United Arab Emirates	24.451	54.397	1807	Q1519
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	Dhanbaid|Dhanabad
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Дінецьк|Дінецьке
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	ਤੀਰੂਵੰਥਪੁਰਮ
+Dharavi	Maharashtra, India	19.05	72.867	700	Q649632
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	बोरिवली|બોરિવલી|बोरीवली|బోరివాలి
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	બોકારો|बोकारो
+Dhule	Maharashtra, India	20.901	74.777	376	Q773603	Dhūlia
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	Դուհոկ
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Джовхар-ГӀала|Джохар|Джохаргала
+Darbhanga	Bihar, India	26.152	85.897	296	Q1136189	தர்பங்கா
+Dindigul	Tamil Nadu, India	10.369	77.98	293	Q853945	Dhundgal
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	ਤੰਜਾਵੁਰ
+Xingning	Guangdong, China	24.148	115.723	274	Q1023920	兴城|兴城镇
+Thika	Nairobi County, Kenya	-1.033	37.069	251	Q589616	Dhika
+Tongchuanshi	Shaanxi, China	35.075	109.085	224	Q514608	铜川市
+Dhangadhi	Sudurpashchim Pradesh, Nepal	28.702	80.59	205	Q1446993	Dhantardhi|Dhangarhi
+Punggol	Singapore	1.414	103.907	204	Q7260156	榜鹅
+Jizzax	Jizzakh Region, Uzbekistan	40.134	67.83	179	Q572380	Джизак
+Dharan	Koshi, Nepal	26.814	87.28	173	Q8254
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	ஜவுன்பூர்
+Dhamar	Yemen	14.543	44.405	160	Q955523
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	Dholpur
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	兴华街道|兴华
+Botad	Gujarat, India	22.169	71.667	130	Q858162	બોટાદ|बोटाद|బోటాద్
+Jagadhri	Haryana, India	30.167	77.304	125	Q2016879	ஜகதிரி
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689	Джалал-Абад
+Dharmavaram	Andhra Pradesh, India	14.414	77.72	122	Q1948238	தர்மாவரம்
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135
+Duma	Rif-dimashq, Syria	33.572	36.403	112	Q403446	Դումա
+Yevpatoriya	Crimea, Ukraine	45.201	33.367	107	Q33345	Євпаторія
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Джезказган
+Dhamtari	Chhattisgarh, India	20.707	81.549	102	Q1264075
+Dhahran	Eastern Province, Saudi Arabia	26.289	50.114	100	Q268915	Dhahram
+Balangir	Odisha, India	20.704	83.49	98	Q632816	બોલાંગિર
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	یاسوج
+Dhar	Madhya Pradesh, India	22.594	75.298	94	Q617987
+Imizu	Toyama, Japan	36.768	137.126	91	Q851411	射水町|射水
+Qiongshan	Hainan, China	20.009	110.354	88	Q1022262	琼山区|琼山
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	Dhorail
+Londonderry	Northern Ireland, United Kingdom	54.998	-7.309	84	Q163584	Dhoire
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568
+Bodhan	Telangana, India	18.662	77.886	78	Q859167	బోధన్|બોઢાણ|बोधन|ਬੋਧਨ
+Dhulian	West Bengal, India	24.681	87.954	77	Q1265617
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	தர்மபுரி
+Bodinayakkanur	Tamil Nadu, India	10.012	77.35	76	Q859153	बोडिनायक्कनूर
+Dhrangadhra	Gujarat, India	22.992	71.468	76	Q1265559	Dhrāngadra|தரங்கத்திரா
+Yadgir	Karnataka, India	16.77	77.138	74	Q564781	یادگیر
+Marousi	Attica, Greece	38.05	23.8	72	Q992348	Μαρούσι
+Dharapuram	Tamil Nadu, India	10.738	77.532	72	Q325951
+Bolpur	West Bengal, India	23.663	87.697	71	Q858304	बोलपुर पश्चिम बंगाल|బోల్పూర్
+Tsurugashima	Saitama, Japan	35.96	139.403	70	Q869027	鶴ヶ島
+Dharmapuri	Tamil Nadu, India	12.128	78.158	69	Q9894	தர்மபுரி
+Dhenkanal	Odisha, India	20.657	85.597	67	Q1931717
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	બોંગાઇગાંવ|बोंगाइगांव
+Tarn Taran	Punjab, India	31.452	74.928	67	Q2341728	তরন তারন সাহিব|તર્ણ તરણ સાહિબ|तरनतारन|ತರನ್  ತರನ್ ಸಾಹಿಬ್|तरन तारन|ତରଣ ତାରଣ ସାହିବ|ਤਰਨ ਤਾਰਨ ਸਾਹਿਬ|తరన్ తరన్ సాహిబ్
+Jagraon	Punjab, India	30.788	75.474	65	Q2016667	ஜக்ரான்
+Shendi	River Nile, Sudan	16.692	33.434	64	Q997838	شندي
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Dha-chin
+Dhubri	Assam, India	26.019	89.986	63	Q1266586	Dhuburi
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	બોરસદ|बोरसद|బోర్సాద్
+Ad Dir'iyah	Riyadh Region, Saudi Arabia	24.752	46.539	62	Q277505	Dhahara|Dharīyah
+Wuzhen	Zhejiang, China	30.745	120.485	60	Q1371343	乌镇|乌镇镇
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	બોબિલી|बोब्बिली
+Dhuri	Punjab, India	30.368	75.868	55	Q1259563
+Tomiya	Miyagi, Japan	38.393	140.886	52	Q1205173	富谷市
+Az Za'ayin	Al Daayen, Qatar	25.577	51.483	50		Dha‘an|Dha‘ain
+Chenzhou	Hunan, China	25.8	113.033	50	Q28804558	郴州
+Dhanmondi	Dhaka Division, Bangladesh	23.742	90.369	50
+Dhirkot	Azad Kashmir, Pakistan	34.039	73.577	50	Q5269617
+Dongying	Shandong, China	37.463	118.492	50	Q14748782	东营市
+Thon Buri	Bangkok, Thailand	13.725	100.485	50		Dhonhuri|Dhonburi
+Tongchuan	Shaanxi, China	34.899	108.951	50	Q49295347	铜川
+Dhampur	Uttar Pradesh, India	29.309	78.511	50	Q1259747
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	Dhond
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016	ஜகஜ்ஜர்
+Shinas	Al Batinah North, Oman	24.743	56.467	48	Q3482179	شناص
+Degeh Bur	Somali, Ethiopia	8.221	43.557	47	Q1182807	Dhagaxbuur
+Pardés H̱anna Karkur	Haifa, Israel	32.474	34.978	47		פרדס חנה כרכור
+Dhanpuri	Madhya Pradesh, India	23.185	81.555	45
+Deeg	Rajasthan, India	27.472	77.326	45	Q1192807	தீக்
+Drama	East Macedonia and Thrace, Greece	41.153	24.147	45	Q212841	Dhráma
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417	ਤੀਰੁੱਟਨੀ
+Guxian	Shandong, China	36.734	120.226	45		古岘
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Джетыгара
+Lalmohan	Barisal Division, Bangladesh	22.338	90.737	42	Q4253424	Dhar Lalmohan
+Dhaka	Bihar, India	26.675	85.167	42	Q1257018
+Dzhankoy	Crimea, Ukraine	45.713	34.393	42	Q161978	Джанкой
+Dhupguri	West Bengal, India	26.589	89.007	41	Q1259697	Dhupgāri
+Dharmanagar	Tripura, India	24.367	92.167	41	Q1258127	தர்மநகர்
+Sakuragawa	Ibaraki, Japan	36.251	140.116	39	Q990350	桜川|桜川市
+Gongping	Chongqing, China	31.127	109.197	39	Q10892901	公平|公平镇
+Katpadi	Tamil Nadu, India	12.97	79.146	39	Q2445403	Dharapadavedu
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	बोधगया|બોધ ગયા|బోధ్ గయ
+Dhi as Sufal	Ibb Governorate, Yemen	13.834	44.115	38	Q20302206	Dhī Sifal|Dhī Sufāl|Dhī es-Sifāl
+Tarikere	Karnataka, India	13.71	75.814	38	Q2552592	তরীকেরে|तरिकेरे|ತರೀಕೆರೆ|தரிகெரெ|తరికెర
+Leh	Ladakh, India	34.165	77.584	37	Q230818	لیہہ|لیہ
+Zhetysay	Turkistan, Kazakhstan	40.776	68.328	36	Q2378055	Джетысай
+Jalilabad	Azerbaijan	39.21	48.492	36	Q1020627	Джалильабад
+Boisar	Maharashtra, India	19.804	72.756	36	Q858592	बोइसर|बोईसर|બોઈસર
+Dhabad	Galguduud, Somalia	6.432	46.462	36		Dhabbad|Dhabat
+Dharangaon	Maharashtra, India	21.012	75.274	35	Q1264596
+Wujia	Chongqing, China	29.635	105.391	35	Q31852543	吴家|吴家镇
+Yanamalakuduru	Andhra Pradesh, India	16.485	80.667	34	Q13007197	یانہملکدڑو
+Ust'-Dzheguta	Karachayevo-Cherkesiya Republic, Russia	44.083	41.976	34	Q196938	Джёгетей Аягъы
+Dharmabad	Maharashtra, India	18.891	77.849	34	Q1266630
+Jagatsinghapur	Odisha, India	20.256	86.171	34	Q2670444	ஜகத்சிங்பூர்
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584
+Dhamnod	Madhya Pradesh, India	22.209	75.471	32	Q1259705
+Dharmadam	Kerala, India	11.775	75.465	31	Q1265354	Dharmadom|தர்மடம்
+Dharamsala	Himachal Pradesh, India	32.22	76.32	31	Q186182	Dharmsāla|Dharamshala|தரம்சாலா
+Dharuhera	Haryana, India	28.206	76.797	30	Q1258723
+Labutta	Ayeyarwady, Myanmar	16.149	94.759	30	Q6467699	လပွတ္တာမြို့
+Dhanera	Gujarat, India	24.51	72.023	30	Q1266017
+Dhari	Gujarat, India	21.329	71.026	29	Q2761749
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	شندند
+Bachhraon	Uttar Pradesh, India	28.927	78.235	29	Q582043	बछराँव
+Dhanaura	Uttar Pradesh, India	28.959	78.256	28	Q1258768
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	Dhūng Song
+Tharad	Gujarat, India	24.396	71.626	28	Q2557742	ತರಾದ್|தரட்
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680	Dhāhirīya
+Jiangxi	Gansu, China	33.999	105.2	27~		姜席
+Dhamas	Gedo, Somalia	3.153	41.336	27
+Dhrol	Gujarat, India	22.567	70.418	26	Q927778
+Tarana	Madhya Pradesh, India	23.334	76.043	25	Q2248410	तराणा|તરાણા|तराना|ತರಾನಾ|தரானா
+Dharampur	Gujarat, India	20.537	73.174	24	Q2465676	Dharampore|Dhurrumpur|தரம்பூர்
+Jalolquduq	Andijan Region, Uzbekistan	40.689	72.609	24		Джалалкудук
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	தரங்கம்பாடி|तरंगमबाड़ी|ತರಂಗಂಬಡಿ
+Dhamanagar	Odisha, India	20.917	86.45	23	Q1264969
+Dafni	Attica, Greece	37.95	23.734	23	Q2338667	Dhafní
+Dhankuta	Koshi, Nepal	26.983	87.333	22	Q1530717	Dhankutta
+Maguan	Gansu, China	35.066	106.033	22		马关
+Digih Habar Es	Somali, Ethiopia	6.443	45.983	22		Dhigih Habar Esse|Dhigix Habar Ciise
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444	Dhaba
+Dhekiajuli	Assam, India	26.704	92.478	22	Q1258219
+Dhulagari	West Bengal, India	22.582	88.171	21	Q26792208
+Dhing	Assam, India	26.468	92.473	21	Q1259385
+Dhariwal	Punjab, India	31.956	75.324	21	Q3860181
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Dhaid|Dhayd
+Dhaurahra	Uttar Pradesh, India	27.998	81.09	20	Q1258440	Dhaurehra
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Джусалы
+Diinsoor	Bay, Somalia	2.409	42.977	20	Q503381	Dhiinsoor
+Sook Kalan	Punjab, Pakistan	32.597	74.147	20	Q19898433	Dhera Virkan
+Dhanaula	Punjab, India	30.282	75.573	20	Q1265949
+Dhoro Naro	Sindh, Pakistan	25.505	69.571	20	Q34801709
+Bokajan	Assam, India	26.021	93.779	20	Q633816	बोकाजान
+Dhaunkal	Punjab, Pakistan	32.406	74.137	20	Q5269450	Dhaonkal
+Likak	Kohgiluyeh and Boyer-Ahmad, Iran	30.895	50.093	20	Q2630625	لیکک بهمنی
+Henichesk	Kherson, Ukraine	46.168	34.809	20	Q761130	Дженіче
+Tha Ruea	Phra Nakhon Si Ayutthaya, Thailand	14.567	100.726	19	Q15980706	Dhā Roēa
+Dharmkot	Punjab, India	30.946	75.232	19
+Weiwu'eryuqiwen	Xinjiang, China	43.756	81.861	19		维吾尔玉其温乡|维吾尔玉其温
+Shuanglong	Chongqing, China	31.195	109.881	19		巴雾河
+Jorat	Sumqayit, Azerbaijan	40.572	49.705	18	Q4120953	Джорат
+Darchula	Sudurpashchim Pradesh, Nepal	29.83	80.55	18	Q33434243	Dhārchul
+Tral tehsil	Jammu and Kashmir, India	33.927	75.116	18	Q123256412	ਤਰਾਲ
+Dharmapuram	Tamil Nadu, India	8.12	77.389	17
+Dadhar	Balochistan, Pakistan	29.475	67.652	17	Q254504	Dhadar
+Jagalur	Karnataka, India	14.52	76.339	17	Q2010464	ஜகளூர்
+Jawad	Madhya Pradesh, India	24.599	74.863	17	Q2314365	જવાદ|ಜವಾದ್|ஜவாட்|జవాద్
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763	Dhapdhan
+Dharampuri	Madhya Pradesh, India	22.15	75.344	16	Q1266025
+Dhulikhel	Bagmati Province, Nepal	27.622	85.543	16	Q576437
+Dharni	Madhya Pradesh, India	21.553	76.89	16
+Dhanot	Punjab, Pakistan	29.58	71.752	16	Q5269015
+Thirthahalli	Karnataka, India	13.688	75.245	15	Q2350142	তীর্থহাল্লি|तीर्थहल्ली
+Yulong	Gansu, China	33.51	105.181	15		鱼龙
+Darasuram	Tamil Nadu, India	10.95	79.356	15		Dharasuram
+Dure	Xinjiang, China	46.512	88.534	15	Q11099280	杜热|杜热乡
+Bodri	Madhya Pradesh, India	23.165	81.433	14	Q858405	बोद्री
+Dhasa	Gujarat, India	21.805	71.516	14	Q15121082
+Dharamjaigarh	Chhattisgarh, India	22.464	83.211	14
+Shankargarh	Uttar Pradesh, India	25.182	81.618	14	Q2717353	شنکر گڑھ
+Dhakuakhana	Assam, India	27.201	94.457	14
+Dundigal	Telangana, India	17.608	78.415	13		Dhundgol
+Dhemaji	Assam, India	27.483	94.583	13	Q1264822
+Bachhrawan	Uttar Pradesh, India	26.471	81.116	13	Q582783	बछरावाँ
+B. Mallapuram	Tamil Nadu, India	11.982	78.248	13	Q590223	बोम्मिडी
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504	जव्हार|ಜವಹರ್|జవహర్
+Titron	Uttar Pradesh, India	29.668	77.324	12	Q2717487	तीतरों
+Dharmaram	Telangana, India	18.304	79.489	12
+Talaiyur	Tamil Nadu, India	11.01	76.849	12		Dhaliyur
+Dhuwaran	Gujarat, India	22.238	72.759	11	Q2761882	Dhuvaran
+Dariawad	Rajasthan, India	24.101	74.443	11		Dhariawad
+Dhana	Madhya Pradesh, India	23.747	78.862	11	Q1259557
+Bokakhat	Assam, India	26.64	93.601	10	Q859160	बोकाखात|बोकाखाट
+Dhamda	Chhattisgarh, India	21.45	81.317	10.0		Dhamdha
+Dhanegaon	Maharashtra, India	19.127	77.337	9.8
+Borigumma	Chhattisgarh, India	19.047	82.553	9.8	Q4945128	बोरिगुम्मा
+Radhakishorepur	Tripura, India	23.537	91.492	9.1		Dhwajnagar
+Dhanwar	Jharkhand, India	24.411	85.982	8.8	Q720234
+Dharmaragar	Tripura, India	24.349	92.131	8.8
+Dhilwan	Punjab, India	31.514	75.346	8.4	Q1258759
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	बोमडिला|બોમદિલા|ਬੋਮਡਿਲਾ
+Tarabha	Odisha, India	20.733	83.674	8.3	Q132295	তরভা|ତରଭା
+Borim	Goa, India	15.367	74	8.3	Q4945134	बोरिम
+Dhola	Gujarat, India	21.881	71.773	8.2	Q2355879
+Lansdowne	Uttarakhand, India	29.842	78.68	8.2	Q2233977	لینس ڈاؤن، گارہوال
+Dharapur	Assam, India	26.15	91.642	8.1
+Dharchula	Uttarakhand, India	29.847	80.52	7.3	Q684523	தர்ச்சுலா
+Banbasa	Uttar Pradesh, India	28.991	80.076	7.1	Q637818	ബൻബാസ
+Dhorimanna	Rajasthan, India	25.204	71.437	6.5		Dhorimana
+Dhali	Tamil Nadu, India	10.51	77.188	6.5	Q2554844
+Dhanal	Maharashtra, India	21.151	79.542	6.3
+Dhin	Punjab, India	31.266	75.609	6.0
+Dhodra Mohar	Madhya Pradesh, India	22.274	77.886	6.0		Dhodaramohar
+Pugalur Agraharam	Tamil Nadu, India	11.088	78.006	5.6		TNPL Pugalur
+Dalavaypuram	Tamil Nadu, India	9.392	77.498	5.5		Dhalavoipuram
+Dharampur	Bihar, India	25.875	85.769	5.3
+Dhatau	Maharashtra, India	18.428	73.151	5.1

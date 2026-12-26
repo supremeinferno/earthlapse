@@ -1,0 +1,345 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Changsha	Hunan, China	28.199	112.971	3094	Q174091	長沙
+Chicago	Illinois, United States	41.85	-87.65	2664	Q1297	Windy City
+Nanyang	Henan, China	33.005	112.547	1812	Q404763	南陽
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	江门|江门市
+Vienna	Austria	48.208	16.372	1691	Q1741	Wien
+Onitsha	Anambra, Nigeria	6.15	6.786	1553	Q852238	Onicha
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	Wilayah Persekutuan Kuala Lumpur
+Tripoli	Libya	32.887	13.187	1303	Q3579	طرابلس
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	ധൻബാദ്
+Gwalior	Madhya Pradesh, India	26.23	78.173	1054	Q158467	ਗਵਾਲੀਅਰ
+Vientiane	Vientiane Prefecture, Laos	17.967	102.6	841~	Q9326	Wiang Chan
+Winnipeg	Manitoba, Canada	49.884	-97.147	750	Q2135
+Edogawe	Tokyo, Japan	35.692	139.873	698	Q214056	江戸川区
+Guntur	Andhra Pradesh, India	16.3	80.457	670	Q3120966	گنٹور
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Winnipesaukee
+Vilnius	Lithuania	54.689	25.28	542	Q216	Wilno
+Kansas City	Missouri, United States	39.1	-94.579	475	Q41819	Winnwood|Winnetonka
+Long Beach	California, United States	33.767	-118.189	474	Q16739	Willmore City
+Tartus	Syria	34.889	35.887	458	Q174916	طرطوس
+Kashiwa	Chiba, Japan	35.862	139.977	433	Q319743	柏市
+Vinnytsya	Vinnytsia, Ukraine	49.232	28.469	430	Q157144	Winnica
+Kisumu	Kisumu County, Kenya	-0.102	34.762	398	Q214485	Winam
+Wichita	Kansas, United States	37.692	-97.338	396	Q49266
+Windhoek	Khomas Region, Namibia	-22.559	17.083	386	Q3935	Windhuk
+Ondo	Ondo State, Nigeria	7.093	4.835	375	Q1853310
+Emalahleni	Mpumalanga, South Africa	-25.871	29.233	373	Q311700	Witbank
+Vitebsk	Belarus	55.19	30.205	359	Q102217	Witebsk
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374	Onsan
+Winejok	Northern Bahr al Ghazal, South Sudan	9.012	27.571	300	Q1515546
+Wiesbaden	Hesse, Germany	50.086	8.244	289	Q1721	Wisibada
+Sinuiju	P'yŏngan-bukto, North Korea	40.101	124.398	288	Q156243	Wi-ju|Wi-dschu
+Etawah	Uttar Pradesh, India	26.776	79.021	257	Q878237	இட்டாவா|ఇటావా|इटावा|ইটাওয়া|ಇಟಾವಾ|ਇਟਾਵਾ
+Winston-Salem	North Carolina, United States	36.1	-80.244	241	Q49227	Winston
+Windsor	Ontario, Canada	42.3	-83.017	230	Q182625
+Tripoli	North Lebanon, Lebanon	34.434	35.844	229~	Q168954	طرابلس
+Ongole	Andhra Pradesh, India	15.504	80.045	208	Q1920249
+Deoghar	Jharkhand, India	24.49	86.699	203	Q1192453	டீயோகார்
+Guna	Madhya Pradesh, India	24.647	77.311	181	Q2038816	گنا
+Wigan	England, United Kingdom	53.543	-2.637	175	Q208143
+Ongata Rongai	Kajiado County, Kenya	-1.395	36.764	173	Q3882702
+Ontario	California, United States	34.063	-117.651	171~	Q488134
+Viranşehir	Şanlıurfa, Turkey	37.223	39.755	154	Q497731	Wiranschehir
+Gonbad-e Kavus	Golestan, Iran	37.25	55.167	152	Q1975291	گنبد کاووس|گنبد قابوس
+Huelva	Andalusia, Spain	37.266	-6.94	144	Q12246	Onuba
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	Ongniud Qi
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Ηράκλειο Κρήτης|Ηράκλειο
+High Wycombe	England, United Kingdom	51.629	-0.749	133	Q64116	Wycombe
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	ધોલપુર|धोलपूर
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685	டீயோரியா
+Titagarh	West Bengal, India	22.743	88.373	128	Q2287264	टीटागढ़|ਟੀਟਾਗੜ੍ਹ
+Guntakal	Andhra Pradesh, India	15.171	77.362	126	Q586397	گنتاکل
+Willemstad	Curacao	12.122	-68.886	125	Q132679
+Ondjiva	Cunene, Angola	-17.067	15.733	122	Q635045	Ondyiva|Ongiva|Onjiva
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	யெலகங்கா
+Wilmington	North Carolina, United States	34.236	-77.946	116	Q659400
+Gorzów Wielkopolski	Lubusz, Poland	52.734	15.225	115	Q104731
+Winterthur	Zurich, Switzerland	47.506	8.724	112	Q9125	Winterthour
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618	டீசா
+Wichita Falls	Texas, United States	33.914	-98.493	105	Q128349
+Onojo	Fukuoka, Japan	33.536	130.479	102	Q385762
+Wilmersdorf	State of Berlin, Germany	52.483	13.317	102	Q693628
+Albany	New York, United States	42.653	-73.756	101	Q24861	Williamstadt|William Stadt
+Itarsi	Madhya Pradesh, India	22.615	77.762	101	Q928162	இட்டார்சி|ઇટારસી|इटारसी|ಇಟಾರ್ಸಿ|ਇਟਾਰਸੀ|ఇటార్సి
+Asan	Chungcheongnam-do, South Korea	36.784	127.004	98~	Q42114	Onyang|Onyō
+Dogonbadan	Kohgiluyeh and Boyer-Ahmad, Iran	30.359	50.798	97	Q719982	گچساران
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	ಯೆಮ್ಮಿಗನೂರು
+Viacha	La Paz Department, Bolivia	-16.65	-68.3	86	Q1002035	Wiyacha
+Duluth	Minnesota, United States	46.783	-92.107	86	Q485708	Onigamiinsing
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	ધોરાજી|धोराजी
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Onsu
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568	ધોળકા
+Willowdale	Ontario, Canada	43.767	-79.399	79	Q3569134
+Tikamgarh	Madhya Pradesh, India	24.743	78.831	79	Q2287213	ટીકમગઢ|टीकमगढ़|टीकमगढ|ਟੀਕਮਗੜ੍ਹ|టీకమ్ గడ్
+Vyborg	Leningradskaya Oblast', Russia	60.708	28.753	79	Q14657	Wiborg
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617	گنج باسودا
+Ünye	Ordu, Turkey	41.14	37.289	78	Q334985	Onieh
+Wyoming	Michigan, United States	42.913	-85.705	75~	Q1022953
+Hihya	Sharqia, Egypt	30.671	31.588	75	Q4165655	ههيا
+Winneba	Central, Ghana	5.351	-0.623	71	Q1188560
+Hala	Sindh, Pakistan	25.815	68.422	71	Q3250492	هالا
+Wilmington	Delaware, United States	39.746	-75.547	71	Q174224	Willington|Willingtown
+Wimbledon	England, United Kingdom	51.422	-0.208	68	Q736742
+Jacksonville	North Carolina, United States	34.754	-77.43	67	Q986369	Onslow Court House
+Rockville	Maryland, United States	39.084	-77.153	67	Q327022	Williamsburgh
+Tarn Taran	Punjab, India	31.452	74.928	67	Q2341728	டர்ன்  தரன்  சாஹிப்
+Lianyuan	Hunan, China	27.688	111.664	67	Q1344742	涟源|涟源市
+Gangarampur	West Bengal, India	25.401	88.53	65	Q1656762	گنگارام پور
+Wik’ro	Tigray, Ethiopia	13.795	39.603	64	Q978759
+Widnes	England, United Kingdom	53.362	-2.734	61	Q1022741
+Tiptur	Karnataka, India	13.256	76.478	61	Q2475078	ટીપતુર
+Nag Hammâdi	Qena, Egypt	26.049	32.241	60	Q270754	Χηνοβόσκιον
+Gangoh	Uttar Pradesh, India	29.78	77.263	60	Q1654816	گنگوہ
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128	ইটানগর|इटानगरम्|இட்டாநகர்|ইটানগৰ|ઇટાનગર|ಇಟಾನಗರ|इटानगर|ଇଟାନଗର|ఇటానగర్
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732	ધોણે
+Vinto	Cochabamba, Bolivia	-17.391	-66.317	59	Q125924	Wint'u
+Toki	Gifu, Japan	35.35	137.183	59	Q847332	土岐市|土岐
+Reston	Virginia, United States	38.969	-77.341	58	Q1375280	Wiehle
+Winterhude	Hamburg, Germany	53.594	10.011	56	Q1148
+Dongola	Northern State, Sudan	19.182	30.477	56	Q821321	دنقلا
+Vyshniy Volochëk	Tver Oblast, Russia	57.589	34.569	54	Q134181	Wyschni-Wolotschek
+Butterworth	Eastern Cape, South Africa	-32.331	28.15	53	Q1018158	Gcuwa
+Wilhelmsburg	Hamburg, Germany	53.493	10.014	53	Q1068
+Shujalpur	Madhya Pradesh, India	23.407	76.71	51	Q2720813	ஷுஜால்பூர்
+Ubauro	Sindh, Pakistan	28.164	69.731	51	Q7876431	اٻاوڙو
+Alt-Hohenschönhausen	State of Berlin, Germany	52.546	13.501	50	Q675118	Wilhelmsberg
+Wiener Neustadt	Lower Austria, Austria	47.805	16.232	50	Q131612
+Chóngfú	Zhejiang, China	30.531	120.431	50	Q11053146	崇福|崇福镇
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	دۆربىلجىن
+Guangshui	Hubei, China	31.62	113.998	50	Q11062290	广水|广水街道
+Longnan	Gansu, China	33.398	104.917	50		 陇南
+Mito	Ibaraki, Japan	36.35	140.45	50	Q49295294	ミト|ミトシ
+Miyazaki	Japan	31.917	131.417	50	Q49295295	みやざきし|みやざき
+Namyang-nodongjagu	North Hamgyong, North Korea	42.954	129.857	50		Onsŏng-ŭp
+Nanchuan	Chongqing, China	29.152	107.103	50	Q10869906	南川区
+Ongjin	South Hwanghae, North Korea	37.935	125.362	50	Q27244824
+Onomichi	Hiroshima, Japan	34.417	133.2	50	Q24887789	Onomiti
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	阿里河|阿里河镇
+Pongch’ŏn-ŭp	South Hwanghae, North Korea	38.124	126.205	50		Onsei-ri|Onjŏng-ni
+Uiju	P'yŏngan-bukto, North Korea	40.199	124.532	50	Q27247024	Wi-dschu|Wi-ju
+Wenjiang	Sichuan, China	28.388	104.563	50		文江
+Wenxing	Hunan, China	28.682	112.879	50	Q49279471	文星
+Wilhelmshaven	Lower Saxony, Germany	53.548	8.104	50	Q32067994
+Willich	North Rhine-Westphalia, Germany	51.264	6.547	50
+Willowdale East	Ontario, Canada	43.771	-79.401	50
+Wilmington	California, United States	33.78	-118.263	50	Q8022724
+Witten	North Rhine-Westphalia, Germany	51.444	7.353	50
+Zhaobaoshan	Zhejiang, China	29.97	121.688	50	Q49279671	镇海|镇海区
+Zhicheng	Zhejiang, China	31.008	119.909	50	Q14232581	长兴县
+Ŭnch’ŏn-ŭp	South Hwanghae, North Korea	38.566	125.427	50		Onjŏng-ni|Onsei-ri
+Gangakhed	Maharashtra, India	18.97	76.749	50	Q1657013	گنگاکھیڑ
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	ಯೆಯೋಲಾ
+Wilson	North Carolina, United States	35.721	-77.916	50	Q595348
+Irakleio	Attica, Greece	38.053	23.765	50	Q1021614	Ηράκλειο
+Willenhall	England, United Kingdom	52.585	-2.059	50	Q617799
+Jasdan	Gujarat, India	22.037	71.208	48	Q1714838	যশদন
+Ouidah	Atlantique, Benin	6.363	2.085	48	Q850031	Wida
+Ono	Hyogo, Japan	34.85	134.933	48	Q911717
+Wylie	Texas, United States	33.015	-96.539	47	Q620323
+Nankoku	Kochi, Japan	33.569	133.649	47		南国
+Ganj Dundawara	Uttar Pradesh, India	27.733	78.941	46	Q1654851	گنج ڈنڈ واڑا
+Winchester	England, United Kingdom	51.065	-1.319	46	Q172157
+Wismar	Mecklenburg-Vorpommern, Germany	53.892	11.456	45	Q32761623
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Wystruć
+Onoda	Yamaguchi, Japan	34.001	131.184	44	Q856023
+Willesden	England, United Kingdom	51.533	-0.233	44	Q146702
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	ಯೆಲ್ಲಂಡು
+Gonabad	Razavi Khorasan, Iran	34.353	58.684	43	Q721046	گناباد
+Vyshneve	Kyiv Oblast, Ukraine	50.388	30.368	43	Q997440	Wysznewe
+Dinhata	West Bengal, India	26.135	89.461	42	Q1264946	دنہاٹا
+Idar	Gujarat, India	23.841	73.001	42	Q1755548	இடர்
+Danville	Virginia, United States	36.586	-79.395	42	Q511922	Wynne's Falls
+Wilrijk	Flanders, Belgium	51.167	4.395	41	Q2687417	Wilryck
+Turaif	Northern Borders Region, Saudi Arabia	31.673	38.664	41	Q27255	طريف‎‎
+Wilkes-Barre	Pennsylvania, United States	41.246	-75.881	41	Q745594	Wilkesbarre
+Winter Garden	Florida, United States	28.565	-81.586	40	Q2152414
+Wiradesa	Central Java, Indonesia	-6.892	109.619	39	Q24825906	Wirodeso
+Chelsea	Massachusetts, United States	42.392	-71.033	39	Q54156	Winnissimmet|Winnisemit|Winisemit|Winnisimmet|Winne-ashim-ut|Winnet Semet
+Wichian Buri	Phetchabun, Thailand	15.658	101.106	39	Q13025390	Wichian|Wi-jiērn
+Ibusuki	Kagoshima, Japan	31.233	130.65	39	Q19712	指宿市|指宿
+Wichit	Phuket, Thailand	7.889	98.385	39	Q15141380
+Ontinyent	Valencia, Spain	38.822	-0.606	38	Q23982250	Onteniente
+Winter Haven	Florida, United States	28.022	-81.733	38	Q1778769
+Uto	Kumamoto, Japan	32.683	130.667	37	Q861262	宇土
+Wigston Magna	England, United Kingdom	52.581	-1.092	37	Q2223506	Wigston Two Steeples
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Җелилюзи
+Yawal	Maharashtra, India	21.168	75.698	37	Q596783	ইয়াওয়াল
+Commack	New York, United States	40.843	-73.293	36	Q3459193	Winnecomac Win-Ne-Co-Mack|Winnie Comac|Winne - Comack
+Willowbrook	California, United States	33.917	-118.255	36	Q1898553
+Wildwood	Missouri, United States	38.583	-90.663	36	Q475443
+Miyama	Fukuoka, Japan	33.121	130.5	36		みやま
+Oregon City	Oregon, United States	45.357	-122.607	36	Q849596	Willamette|Willamette Falls
+Wildomar	California, United States	33.599	-117.28	36	Q648835
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	Wigatpura
+Vidin	Bulgaria	43.992	22.882	35	Q178531	Widin
+Winter Springs	Florida, United States	28.699	-81.308	35	Q2152383
+Hadishahr	East Azerbaijan, Iran	38.848	45.662	34	Q2407877	هادیشهر|هادی شهر
+Ono	Fukui, Japan	35.981	136.487	34	Q385684
+Minamikyushu	Kagoshima, Japan	31.347	130.456	33		南九州
+Ventspils	Latvia	57.395	21.561	33		Windau
+Windsor	Colorado, United States	40.477	-104.901	33	Q1012003
+Wijchen	Gelderland, The Netherlands	51.809	5.725	33	Q15981302
+Winsen	Lower Saxony, Germany	53.358	10.212	33	Q32760937
+Wisbech	England, United Kingdom	52.666	0.159	32	Q1012031
+Dajin	Chongqing, China	31.51	108.446	32	Q10938130	大进|大进镇
+Willingboro	New Jersey, United States	40.028	-74.869	32	Q1072819
+Windsor	England, United Kingdom	51.483	-0.6	32	Q464955
+Dade	Chongqing, China	31.213	108.34	32		土地垭
+Wenxian Chengguanzhen	Gansu, China	32.947	104.681	31		文县城关镇|文县
+Ţafas	Daraa, Syria	32.737	36.067	31	Q4120104	طفس
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215	Winichahanat
+Nanyo	Yamagata, Japan	38.043	140.113	30		南陽
+Winsford	England, United Kingdom	53.191	-2.524	30	Q2011679
+Villazón	Potosí Department, Bolivia	-22.087	-65.594	30	Q431553	Willasun
+Wishaw	Scotland, United Kingdom	55.767	-3.917	30	Q2305226
+Wittenberg	Saxony-Anhalt, Germany	51.866	12.65	30	Q6837
+Winter Park	Florida, United States	28.6	-81.339	30	Q986641
+Winnenden	Baden-Wurttemberg, Germany	48.876	9.398	30	Q32760839
+Gloucester	Massachusetts, United States	42.614	-70.663	30	Q49156	Wingaersheek
+Winterswijk	Gelderland, The Netherlands	51.972	6.719	30	Q15910469
+Williamsport	Pennsylvania, United States	41.241	-77.001	29	Q1016159	Williams Port
+Witney	England, United Kingdom	51.784	-1.485	29	Q990166
+Gagarin	Smolensk Oblast, Russia	55.553	34.997	29	Q134318	Gshatsk
+Windsor	Connecticut, United States	41.853	-72.644	29	Q1787206
+Vinkovci	Vukovar-Srijem, Croatia	45.288	18.805	28	Q49370215	Winkowzi
+Winchester	Nevada, United States	36.13	-115.119	28	Q774784
+Welingara	Western, Gambia	13.404	-16.674	28	Q2557769	Willingara
+Gangapur	Maharashtra, India	19.697	75.01	28	Q2546805	گنگاپور، مہاراشٹر
+Wiesloch	Baden-Wurttemberg, Germany	49.295	8.698	28	Q32757770
+Wickford	England, United Kingdom	51.611	0.523	28	Q932841
+Windsor	California, United States	38.547	-122.816	27	Q986852
+Wilmette	Illinois, United States	42.072	-87.723	27	Q578301
+Sŏnbong	Rason, North Korea	42.351	130.383	27	Q1149302	Ongei
+Winchester	Virginia, United States	39.186	-78.163	27	Q492355
+Winona	Minnesota, United States	44.05	-91.639	27	Q773527
+Ondangwa	Oshana Region, Namibia	-17.908	15.98	27	Q2023773	Ondangua|Ondonga
+Williston	North Dakota, United States	48.147	-103.618	27	Q1999172
+Tosayamadacho-nakano	Kochi, Japan	33.6	133.683	27		土佐山田町中野
+Wyszków	Mazovia, Poland	52.593	21.458	26	Q910997
+Onyar	Xinjiang, China	43.85	81.783	26
+Wiehl	North Rhine-Westphalia, Germany	50.95	7.551	26	Q33515746
+Ongallur-II	Kerala, India	10.79	76.219	26
+Ono-hara	Hiroshima, Japan	34.283	132.267	26	Q49371944
+Vileyka	Minsk, Belarus	54.491	26.911	26	Q181632	Wilejka
+Neenah	Wisconsin, United States	44.186	-88.463	26	Q1570604	Winnebago Rapids
+Tosa	Kochi, Japan	33.505	133.445	26		土佐
+Wilmslow	England, United Kingdom	53.328	-2.231	26	Q2011497
+White River	Mpumalanga, South Africa	-25.332	31.012	26	Q2046203	Witrivier
+Witham	England, United Kingdom	51.8	0.64	25	Q1861278
+Wierden	Overijssel, The Netherlands	52.359	6.593	25	Q33516342
+Vynohradiv	Zakarpattia, Ukraine	48.141	23.036	25	Q752334	Wynohradiw
+Wyandotte	Michigan, United States	42.214	-83.15	25	Q594249
+Gar	Tibet, China	32.501	80.098	25	Q2279283	阿里地区
+Onda	Valencia, Spain	39.965	-0.26	25	Q23982245
+Williamnagar	Meghalaya, India	25.495	90.617	25	Q2484012
+Ongwediva	Oshana Region, Namibia	-17.772	15.766	24	Q841557	Onguedira|Onguediva
+Wil	Saint Gallen, Switzerland	47.462	9.046	24	Q64077
+Bainbridge Island	Washington, United States	47.626	-122.521	24	Q803903	Winslow
+Wipperfürth	North Rhine-Westphalia, Germany	51.116	7.399	24	Q33517639	Wipperfuerth
+Mkoani	Pemba South, Tanzania	-5.367	39.65	24	Q1681898	Wilaya ya Mkoani
+Kingston	New York, United States	41.927	-73.997	23~	Q868660	Wildwyck|Wiltwyck|Wildwijk
+Weilheim	Bavaria, Germany	47.841	11.155	23		Wilheim
+Windham	Connecticut, United States	41.7	-72.157	23	Q1898521
+Willebroek	Flanders, Belgium	51.06	4.36	23	Q31588325	Willebroeck
+Undurkhaan	Hentiy, Mongolia	47.319	110.656	23	Q297632	Öndörkhaan
+Wilsonville	Oregon, United States	45.3	-122.774	23	Q1762801
+Onega	Arkhangelskaya, Russia	63.906	38.099	23	Q176592
+Kadima Zoran	Central, Israel	32.278	34.919	23	Q2670398	קדימה צורן
+Willoughby	Ohio, United States	41.64	-81.406	23	Q2233824
+Port Hueneme	California, United States	34.148	-119.195	22	Q983853	Wynema
+Wilmington	Massachusetts, United States	42.546	-71.174	22	Q951858
+Mira Loma	California, United States	33.993	-117.516	22	Q1928372	Wineville
+Dasheng	Chongqing, China	29.89	106.897	22	Q10936995	大盛|大盛镇
+Fengjia	Chongqing, China	29.393	108.785	22	Q10895319	冯家|冯家街道
+Wieluń	Łódź Voivodeship, Poland	51.221	18.57	22	Q101530
+Wilnsdorf	North Rhine-Westphalia, Germany	50.817	8.1	22
+Orós	Ceará, Brazil	-6.244	-38.914	21	Q22059539	Onos
+Winchester	Massachusetts, United States	42.452	-71.137	21	Q991443
+Wittmund	Lower Saxony, Germany	53.577	7.776	21	Q32762010
+Ţorqabeh	Razavi Khorasan, Iran	36.31	59.373	21	Q2420673	طرقبه
+Gunnaur	Uttar Pradesh, India	28.24	78.44	21	Q1708842	گنور
+Edosaki	Ibaraki, Japan	35.95	140.317	21	Q5340204	江戸崎町
+Virú	La Libertad, Peru	-8.416	-78.752	21	Q3344843	Wiru llaqta
+Winter Gardens	California, United States	32.831	-116.933	21	Q1957613
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	ইয়েল্লাপুর
+Kaynaşlı	Düzce, Turkey	40.769	31.322	20		Withboiling
+Wittenberge	Brandenburg, Germany	53	11.749	20
+Ukmerge	Vilnius, Lithuania	55.25	24.75	20	Q213127	Wiłkomierz|Wilkomir
+Cumberland	Maryland, United States	39.653	-78.763	20	Q754868	Wills Creek
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Wirtshaus
+Diinsoor	Bay, Somalia	2.409	42.977	20	Q503381	دنسور
+Waikiki	Hawaii, United States	21.285	-157.836	20	Q254861	Wytiti
+Onsŏng	North Hamgyong, North Korea	42.957	129.993	20	Q27247975	Onjō
+Willmar	Minnesota, United States	45.122	-95.043	20	Q1986492
+Wisch	Gelderland, The Netherlands	51.926	6.417	19	Q33517681
+Gannavaram	Andhra Pradesh, India	16.541	80.802	19	Q5521417	گناورم
+Great Wyrley	England, United Kingdom	52.663	-2.011	19	Q3497842	Wyrley
+Wiset Chaichan	Ang Thong, Thailand	14.595	100.338	19	Q28722068	Wises Jai-jān|Wiset Chai Chan
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	Onore
+Vynnyky	Lviv, Ukraine	49.817	24.144	19	Q997412	Winniki
+Gangapur	Rajasthan, India	25.22	74.26	19	Q1655885	گنگا پور بھیلوارہ
+Koga	Onga-gun, Fukuoka, Japan	33.864	130.687	19		Onga
+Wieliczka	Lesser Poland, Poland	49.987	20.065	19	Q472621
+Apengjiang	Chongqing, China	29.152	108.743	19	Q13679801	阿蓬江|阿蓬江镇
+Winschoten	Groningen, The Netherlands	53.144	7.035	19	Q73817	Wynskoat
+Onalaska	Wisconsin, United States	43.884	-91.235	18	Q1569538
+Winchester	Kentucky, United States	37.99	-84.18	18	Q985302
+Wildeshausen	Lower Saxony, Germany	52.894	8.434	18	Q32758593
+Wilton	Connecticut, United States	41.195	-73.438	18	Q2396722
+Visaginas	Utena, Lithuania	55.597	26.44	18		Wisaginia
+Wisconsin Rapids	Wisconsin, United States	44.384	-89.817	18	Q1003702
+Wittlich	Rheinland-Pfalz, Germany	49.986	6.893	18	Q49278431
+Willimantic	Connecticut, United States	41.711	-72.208	18	Q754078
+Winthrop	Massachusetts, United States	42.375	-70.983	18	Q54170
+Vysočany	Prague, Czechia	50.109	14.517	17	Q2782104	Wysočan
+Wijk bij Duurstede	Utrecht, The Netherlands	51.974	5.342	17	Q33516912	Wyk by Duerstede
+Broken Hill	New South Wales, Australia	-31.965	141.451	17	Q270734	Willyama
+Viljandi	Viljandimaa, Estonia	58.363	25.592	17	Q44840	Wiljandi
+Wilton	New York, United States	43.18	-73.744	17	Q3710319
+Wittstock	Brandenburg, Germany	53.161	12.483	17	Q32762046
+Onex	Geneva, Switzerland	46.184	6.102	17
+Wyckoff	New Jersey, United States	41.01	-74.173	17	Q1021563	Wikoff
+Teonthar	Madhya Pradesh, India	24.982	81.642	17	Q2546511	ટીનથર
+Ongallur-I	Kerala, India	10.803	76.219	17
+Winburg	Free State, South Africa	-28.518	27.009	17	Q238991
+Aberdeen	Washington, United States	46.975	-123.816	16	Q233808	Wishkah
+Witzenhausen	Hesse, Germany	51.341	9.855	16
+Wittenheim	Grand Est, France	47.811	7.328	16	Q659533
+Wilkinsburg	Pennsylvania, United States	40.442	-79.882	16	Q1184857
+Willow Grove	Pennsylvania, United States	40.144	-75.116	16	Q1182534
+North Myrtle Beach	South Carolina, United States	33.816	-78.68	16	Q2690579	Windy Hill Beach
+Williamstown	New Jersey, United States	39.686	-74.995	16	Q1085623	Williams Town
+Wimborne Minster	England, United Kingdom	50.783	-1.983	16	Q535233	Wimborne
+Boulder City	Nevada, United States	35.979	-114.832	16	Q858801	Wilbur
+Winnie Mandela	Free State, South Africa	-28.7	26.458	15	Q2805770
+Winder	Georgia, United States	33.993	-83.72	15	Q2443384
+Greenwood	Mississippi, United States	33.516	-90.18	15	Q986376	Williams Landing
+Awuliya	Xinjiang, China	43.93	81.693	15		阿乌利亚
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271	Win-quatt
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Збручий
+Wickede	North Rhine-Westphalia, Germany	51.534	7.616	15	Q884517
+Wilmington Island	Georgia, United States	32.004	-80.974	15	Q2365290
+Ono	Iwate, Japan	40.285	141.629	15	Q8081653
+Williamsburg	Virginia, United States	37.271	-76.707	15	Q492346	Williamsbourg
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	ইয়েলবার্গা
+Tikri	Uttar Pradesh, India	29.229	77.355	14	Q656788	टीकरी
+Gandai	Chhattisgarh, India	21.667	81.1	13	Q1656707	گنڈئی
+Dankaur	Uttar Pradesh, India	28.351	77.555	13	Q1190816	دنکور
+Jobat	Madhya Pradesh, India	22.416	74.568	12	Q2314355	ಯೋಬಾತ್
+Ganjam	Odisha, India	19.387	85.051	12	Q12422937	گنجام
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878	ಯೆರ್ಕಾಡ್
+Yol	Himachal Pradesh, India	32.164	76.196	11	Q126673494	ইয়ল
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	ഇടുക്കി
+Guntupalle	Andhra Pradesh, India	16.568	80.548	11	Q5619488	گنٹوپلی
+Kallupatti	Tamil Nadu, India	9.717	77.867	11	Q2229715	टी कल्लुपट्टी
+Itamati	Odisha, India	20.138	85.152	10	Q6093938	इटामाटी|ଇଟାମାଟି ଗ୍ରାମ
+Ganj Muradabad	Uttar Pradesh, India	26.957	80.184	10.0	Q268045	گنج مرادآباد
+Jasrana	Uttar Pradesh, India	27.236	78.652	9.9	Q774370	যশরানা
+Yairipok	Manipur, India	24.678	94.048	9.6	Q2563956	ইয়াইরিপোক
+Tikaitnagar	Uttar Pradesh, India	26.946	81.566	8.8	Q952853	ਟੀਕੈਤ ਨਗਰ
+Gawan	Uttar Pradesh, India	28.42	78.352	8.7	Q1654847	गवाँ
+Dhola	Gujarat, India	21.881	71.773	8.2	Q2355879	ધોળા ગોદડજી (તા. ઉમરાળા)
+Gangadharpur	West Bengal, India	22.76	88.22	7.9	Q19891544	گنگادھر پور
+Itaunja	Uttar Pradesh, India	27.083	80.897	6.7	Q1756056	इटौंजा
+Onda	Goa, India	15.556	74.058	5.9

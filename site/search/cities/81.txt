@@ -1,0 +1,188 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Lagos	Nigeria	6.454	3.395	15388	Q8673	Eko
+Weifang	Shandong, China	36.71	119.102	9387	Q217698	潍坊市|潍坊
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	鄭州
+Lanzhou	Gansu, China	36.057	103.84	4359	Q183584	蘭州
+Ouagadougou	Centre, Burkina Faso	12.366	-1.534	2415	Q3777	Uagadougou
+Algiers	Algeria	36.732	3.087	2364	Q3561	مدينة الجزائر
+Multan	Punjab, Pakistan	30.197	71.478	2170	Q185453	مُلتان
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	مدينة الشارقة
+Yekaterinburg	Sverdlovsk Oblast, Russia	56.857	60.615	1495	Q887	Ekaterinburg
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	مدورائی|مدورائے
+Sadr City	Baghdad, Iraq	33.389	44.458	1212	Q1017715	مدينة الصدر
+Mombasa	Mombasa County, Kenya	-4.055	39.664	1208	Q225641	Mvita
+Esenyurt	Istanbul, Turkey	41.027	28.677	984	Q268983	Ekşinoz
+Jerusalem	Israel	31.769	35.216	972	Q1218	مدينة القدس
+Krasnodar	Krasnodar Krai, Russia	45.045	38.982	900	Q3646	Ekaterinodar
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	Ekamra-Kshetra
+Al Ain City	Abu Dhabi, United Arab Emirates	24.192	55.761	847	Q234600	مدينة العين
+Bhayandar	Maharashtra, India	19.302	72.851	809	Q4901615	भाईंदर|ভাঈন্দর
+Homs	Syria	34.724	36.726	775	Q131301	مدينة حمص
+Zanzibar	Zanzibar Urban/West, Tanzania	-6.164	39.198	710	Q2222874	مدينة زنجبار
+Warangal	Telangana, India	18	79.583	705	Q25563103	Ekasila Nagaram
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	ભાવનગર|భావ్‌నగర్|भावनगर|ভাবনগর|ಭಾವನಗರ|ਭਾਵਨਗਰ
+Yingkou	Liaoning, China	40.665	122.232	591	Q75150	营口|营口市
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	কঝিকড
+Bhatpara	West Bengal, India	22.866	88.401	483	Q854914	ভাটপাড়া|भाटपाड़ा
+Lishui	Zhejiang, China	28.46	119.91	451	Q58294	丽水|丽水县|丽水市
+Warder	Somali, Ethiopia	6.974	45.341	450	Q635334	Uardere
+Ado-Ekiti	Ekiti State, Nigeria	7.623	5.221	435	Q359955
+Ismailia	Egypt	30.604	32.272	429	Q217156	مدينة الإسماعيلية
+Bhagalpur	Bihar, India	25.244	86.972	400	Q760714	भागलपूर|ଭାଗଲପୁର|ভাগলপুর|ભાગલપુર|भागलपुर|ಭಾಗಲ್ಪುರ್|ਭਾਗਲਪੁਰ|భాగల్పూర్
+Agartala	Tripura, India	23.836	91.279	400	Q170454	अगरतला|अगर्तला|അഗർത്തല|અગરતલા|ଅଗରତାଲା|ਅਗਰਤਲਾ|ಅಗರ್ತಲ|అగర్తలా
+Nakano	Tokyo, Japan	35.704	139.669	345	Q234087	中野|中野区
+Bathinda	Punjab, India	30.207	74.939	286	Q709319	ভাটিণ্ডা
+Ise-Ekiti	Ekiti State, Nigeria	7.465	5.423	190	Q3140630
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	ಅಧೋನಿ
+Madanapalle	Andhra Pradesh, India	13.55	78.503	180	Q1017723	مدنپلی
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	九台
+Hitachi	Ibaraki, Japan	36.6	140.65	175	Q633922	日立|日立市
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	ভারুচ
+Ijero-Ekiti	Ekiti State, Nigeria	7.815	5.067	168	Q5995177
+Hawalli	Kuwait	29.333	48.029	164	Q3235220	حَوَلِّي
+Madhyamgram	West Bengal, India	22.689	88.446	161	Q2230683	مدھیامگرام
+Lampang	Thailand	18.292	99.493	156	Q1012610	ลำปาง
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537	مدناپور، مغربی بنگال
+Akhmim	Sohag, Egypt	26.562	31.746	151	Q340572	Ekhmin
+Madinat Hamad	Northern, Bahrain	26.115	50.507	134	Q2088687	مدینہ حمد|مدینه حمد
+Ekibastuz	Pavlodar Region, Kazakhstan	51.724	75.323	121	Q496442	Экибастуз
+Madhavaram	Tamil Nadu, India	13.148	80.231	119	Q1701113	مدھاوارام
+Fujairah	United Arab Emirates	25.116	56.341	119	Q4045	مدينة الفجيرة
+Queenstown	Eastern Cape, South Africa	-31.898	26.875	119	Q610600	EKomani
+Bou Saâda	M'Sila, Algeria	35.209	4.174	112	Q401741	مدينة العظماء
+Weldiya	Amhara, Ethiopia	11.828	39.592	104	Q2429241	Ualdia
+Ikere-Ekiti	Ekiti State, Nigeria	7.497	5.23	103	Q946097
+Yono	Saitama, Japan	35.883	139.633	102	Q976945	中央区
+Vasco da Gama	Goa, India	15.396	73.816	100	Q978780	ভাস্কো দা গামা
+Vaniyambadi	Tamil Nadu, India	12.682	78.62	95	Q282212	ভানিয়ামবাদী
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	কভিলপট্টী
+Bhandara	Maharashtra, India	21.168	79.649	92	Q759212	ভাণ্ডারা
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Ualiso
+Bhadohi	Uttar Pradesh, India	25.395	82.57	79	Q759217	ভাদোহী
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858	مدھوبانی، بھارت
+Ekpé	Ouémé, Benin	6.392	2.537	75	Q59394
+Chiryu	Aichi, Japan	35	137.033	72	Q223496	知立|知立市
+Medenine	Medenine Governorate, Tunisia	33.355	10.505	71	Q846653	مدنين
+Krishnagiri	Tamil Nadu, India	12.519	78.214	71	Q1020681	క్రిష్ణగిరి
+Ouezzane	Tanger-Tetouan-Al Hoceima, Morocco	34.796	-5.578	65	Q602426	Uazán
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	مدينة الكويت
+Ekpoma	Edo State, Nigeria	6.743	6.14	60	Q3511311
+Baimajing	Hainan, China	19.712	109.218	60	Q4848510	白马井|白马井镇
+Ekangala	Gauteng, South Africa	-25.668	28.73	58	Q2683075
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847	ভাতাপারা|ભાટાપરા|भाटापारा|ଭାତପାରା
+Sribhumi	Assam, India	24.869	92.355	57	Q1729385	க்ரீம்கஞ்
+Madhupur	Jharkhand, India	24.274	86.639	55	Q1883345	مدھوپور، دیوگھر
+Madhepura	Bihar, India	25.921	86.793	54	Q1929621	مدھیپورا
+Ashta	Madhya Pradesh, India	23.018	76.722	53	Q582291	અષ્ટા|அஷ்டா
+Sa'dah	Yemen	16.94	43.764	52	Q991395	صعده
+Khurai	Madhya Pradesh, India	24.044	78.33	51	Q2234625	க்ஹுராய்
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	ভাবুয়া|ಭಾಬುವಾ|ଭାବୁଆ|భాబువా
+Al Shamkhah City	Abu Dhabi, United Arab Emirates	24.393	54.708	50		مدينة الشامخة
+Bani Yas City	Abu Dhabi, United Arab Emirates	24.31	54.629	50		مدينة بني ياس
+Chuo	Tokyo, Japan	35.67	139.775	50		中央区
+Ecunna	Huambo, Angola	-12.679	15.506	50		Ekunha
+Khalifah A City	Abu Dhabi, United Arab Emirates	24.426	54.605	50		مدينة خليفة أ|مدينة خليفة أ/ مطار أبوظبي الدولي
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		مُشكين آباد
+Miyang	Yunnan, China	24.404	103.443	50	Q11067843	弥阳
+Pengpu	Shanghai, China	31.285	121.437	50		彭浦
+Ualog	Western Visayas, Philippines	10.574	123.393	50	Q31567264
+Umm Al Quwain City	Umm Al Quwain, United Arab Emirates	25.565	55.555	50	Q49278591	مدينة ام القيوين
+Yaxing	Hainan, China	19.448	109.263	50	Q14583589	雅星|雅星镇
+Zayed City	Abu Dhabi, United Arab Emirates	23.654	53.705	50		مدينة زايد
+Zhenxi	Chongqing, China	29.899	107.465	50	Q13659583	珍溪|珍溪镇
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999	ଭାଇନ୍ସା
+Yuqunweng	Xinjiang, China	43.874	81.621	47	Q11073571	Üqon Huizu Xiang|Üqon
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	க்ஹோர்தா
+Eqlid	Fars, Iran	30.899	52.697	44	Q720415	Eklīd
+Kalpi	Uttar Pradesh, India	26.117	79.733	44	Q2281643	കൽപി
+Lamphun	Thailand	18.581	99.007	43	Q1211214	ลำพูน
+Nakano	Nagano, Japan	36.75	138.367	43	Q838652	中野
+Bhawani Mandi	Madhya Pradesh, India	24.416	75.836	42	Q2442605	ভাওয়ানি মান্দি
+Kyathampalle	Telangana, India	19.668	78.529	42	Q2233371	क्यातनपल्ली|କ୍ୟାଥମ୍ପଲ୍ଲେ|క్యాతన్పల్లి
+Canning	West Bengal, India	22.314	88.665	42	Q4886236	ক্যানিং
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	ХӀахӀа-Марта
+Madinat Wadi an Natrun	Beheira, Egypt	30.377	30.35	41		مدينة وادي النطرون
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285	ভারতথানা
+Khawr Fakkan	Sharjah, United Arab Emirates	25.331	56.342	41	Q764279	مدينة خور فكان
+Bhadra	Rajasthan, India	29.103	75.171	41	Q777668	భాద్ర
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	কভুর
+Bhalki	Karnataka, India	18.043	77.206	40	Q760166	ভাল্কি|ભાલ્કી|भाल्की|ಭಾಲ್ಕಿ
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550	ভাচু
+Madinat `Isa	Southern Governorate, Bahrain	26.174	50.548	38	Q1017673	مدینہ عیسیٰ
+Agar	Madhya Pradesh, India	23.712	76.016	38	Q489236	ಅಗಾರ್|અગાર|అగార్
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401	க்ஹுன்டி
+Kangle	Chongqing, China	31.113	109.43	36	Q11063564	郭家沟
+Soo	Kagoshima, Japan	31.646	130.991	33		曽於
+Kalpatta	Kerala, India	11.609	76.083	32	Q911025	കൽപറ്റ
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161	Ualankit
+Guojia	Chongqing, China	31.295	108.481	31	Q13702637	郭家|郭家镇
+Mvomero	Pwani, Tanzania	-6.25	38.667	31	Q35736045
+Chuo	Yamanashi, Japan	35.595	138.503	31		中央区
+Khedbrahma	Gujarat, India	24.03	73.046	29	Q9461	க்ஹெட்ப்ரம்மா
+Madhugiri	Karnataka, India	13.66	77.212	29	Q2238951	مدھوگیری
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	مدينة بومرداس|مدينة أبو مرداس|مدينة بو مرداس
+Makuhari	Chiba, Japan	35.65	140.05	29		幕張
+Magadi	Karnataka, India	12.957	77.224	28	Q2237425	مگدائی
+Mu'aydhir Rawdat Rashid	Baladiyat ar Rayyan, Qatar	25.262	51.397	28		مُعَيْذِر أَبُو اَلدَّوْم
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	مدينة عنة الجديدة
+Vadipatti	Tamil Nadu, India	10.085	77.961	27	Q2715963	ভাদিপত্তি
+Makubetsu	Hokkaido, Japan	45.371	141.821	27	Q35723157	幕別町
+Waka	South West Ethiopia Peoples' Region, Ethiopia	7.067	37.167	26		Uaca
+Krishnarajapet	Karnataka, India	12.666	76.488	26	Q2238940	க்ரிஷ்ணராஜ்பேட்
+Baima	Chongqing, China	29.396	107.539	26	Q4415297	白马|白马镇
+Eket	Akwa Ibom State, Nigeria	4.642	7.924	26	Q3321199
+Ekazhevo	Ingushetiya Republic, Russia	43.212	44.823	26	Q1025929	Экажево
+King Khalid Military City	Eastern Province, Saudi Arabia	27.905	45.553	25	Q993737	مدينة الملك خالد العسكرية
+Bhander	Madhya Pradesh, India	25.736	78.746	25	Q759166	ভানদের|ભાનંદર|ಭಾಂದರ್|भांडेर
+Hun	Al Jufrah, Libya	29.127	15.948	24	Q1991249	مدينة هون
+Uauá	Bahia, Brazil	-9.841	-39.482	24	Q22014829
+Ekondo Titi	South-West, Cameroon	4.603	9.04	24	Q5350540	Ekoundon Titi|Ekundu-Titi
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	ভাইপিন
+Mudkhed	Maharashtra, India	19.157	77.503	24	Q2546606	مدکھیڑ
+Shirahama	Wakayama, Japan	33.683	135.35	23		白浜町
+Ekeren	Flanders, Belgium	51.281	4.418	23	Q1797837
+Shirahamacho-usazakiminami	Hyogo, Japan	34.783	134.717	23	Q49367655	白浜町宇佐崎南
+Wenago	South Ethiopia Regional State, Ethiopia	6.317	38.267	23	Q3567215	Uanago
+Madhira	Telangana, India	16.923	80.363	23	Q3317083	مدھیرا
+Nakagusuku	Okinawa, Japan	26.25	127.783	22		中城
+Bhanvad	Gujarat, India	21.931	69.781	22	Q720917	ભાણવડ|भाणवड|ಭಾನ್ವಾದ್
+Wanlaweyn	Lower Shabeelle, Somalia	2.619	44.894	22	Q1444410	Uanle Uen
+Bhanpura	Madhya Pradesh, India	24.513	75.747	21	Q674268	भानपुरा|ভানপুরা|ભાનપુરા|ಭಾನ್ಪುರಾ|భాన్పుర
+Clement Town	Uttarakhand, India	30.264	78.009	21	Q1190648	क्लेमेंट टाऊन|କ୍ଳେମେଣ୍ଟ ଟାଉନ
+Bhanjanagar	Odisha, India	19.927	84.582	21	Q760179	ଭଞ୍ଜନଗର|ভঞ্জনগর
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687	مدينة القمر
+Bhayavadar	Gujarat, India	21.855	70.248	19	Q759168	ભાયાવદર|भायावदर
+Bhadaur	Punjab, India	30.477	75.33	19	Q757840	ভাদাউর
+Ouardenine	Monastir Governorate, Tunisia	35.709	10.674	18	Q49344084	Uardenine
+Khetri	Rajasthan, India	28.001	75.786	18	Q2234697	க்ஹெட்ரி
+Memuro-minami	Hokkaido, Japan	42.907	143.036	18	Q1210480	芽室南
+Bhattiprolu	Andhra Pradesh, India	16.103	80.781	18	Q3429099	ଭାତ୍ତିପ୍ରୋଲୁ
+Jiuchi	Chongqing, China	30.798	108.371	18	Q10878941	九池|九池乡
+Bhanpuri	Chhattisgarh, India	21.092	80.932	17	Q720123	ভানপুরি
+Khed	Ratnagiri, Maharashtra, India	17.719	73.397	17	Q2245536	க்ஹெட்
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		Ekenhu Duge Zhen
+Mazkeret Batya	Central, Israel	31.854	34.846	16	Q1914736	Ekron
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625	க்ஹுல்டாபேட்
+Mvurwi	Mashonaland Central, Zimbabwe	-17.033	30.85	16	Q6944595
+Baituo	Gansu, China	34.851	106.002	16		白驼
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132	ভাহ
+Uarini	Amazonas, Brazil	-2.99	-65.108	15	Q22051452
+Yongxi	Chongqing, China	29.739	105.979	15	Q13675009	雍溪|雍溪镇
+Quepem	Goa, India	15.213	74.077	15	Q2561452	ક્વેપેમ|क्यूपेम|ಕ್ವೆಪೆಮ್|క్యూపెం
+Bhavra	Madhya Pradesh, India	22.53	74.328	11	Q760351	ভাওরা|भाबरा
+Mudki	Punjab, India	30.78	74.881	10	Q6907135	مدکی
+Madhoganj	Uttar Pradesh, India	27.118	80.141	10	Q2232340	مدھوگنج
+Ekma	Bihar, India	26.054	86.612	10
+Muddanur	Andhra Pradesh, India	14.687	78.393	9.8	Q6931599	مدانور
+Eklahare	Maharashtra, India	19.98	73.882	9.4
+Candolim	Goa, India	15.518	73.763	9.2	Q858424	ಕ್ಯಾಂಡಲಿಮ್
+Valpoi	Goa, India	15.532	74.137	8.5	Q2734533	ভাল্পোই
+Bhatgaon	Raipur, Chhattisgarh, India	21.15	81.7	8.0	Q13403597	ভাতগাঁও
+Eklahra	Madhya Pradesh, India	22.204	78.689	8.0		Eklaira
+Agatti	Lakshadweep, India	10.835	72.182	7.7	Q2370885	अगत्ती|ਅਗੱਤੀ ਦ੍ਵੀਪ|અગત્તી ટાપુ|अगत्ति द्वीप|ಅಗತ್ತಿ ದ್ವೀಪ|അഗത്തി ദ്വീപ്|అగత్తి ద్వీపం
+Krishnapur	West Bengal, India	22.67	88.269	7.3	Q3817017	ਕ੍ਰਿਸ਼ਨਾਪੁਰ
+Bhadson	Punjab, India	30.507	76.247	7.3	Q4900570	भादसों|ਭਾਦਸੋਂ
+Queula	Goa, India	15.39	73.986	6.9	Q2734444	क्यूला
+Ekangar Sarai	Bihar, India	25.223	85.23	6.7
+Varca	Goa, India	15.232	73.943	5.4	Q2558931	ভারকা
+Bhandardaha	West Bengal, India	22.615	88.192	5.1	Q759149	ভাণ্ডারদহ|भाण्डारदहा

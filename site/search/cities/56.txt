@@ -1,0 +1,1255 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chongqing	China	29.56	106.558	22000	Q11725	Pa-hsien
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	成都|成都市
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	P’an-yü
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	Pao-an-hsien|Pao-an|新安
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	بَمبَے
+São Paulo	Brazil	-23.547	-46.636	12400	Q174
+Seoul	South Korea	37.566	126.978	10349	Q8684	경성
+Taipei	Taiwan	25.053	121.526	7872~	Q1867	Pan-ch’iao-chieh|Pan Kiao|Pan-ch’iao|Pan-ch’iao-chen
+Baotou	Inner Mongolia, China	40.652	109.844	2762	Q569907	Pao-t’ou|Pao-tow
+Baoding	Hebei, China	38.873	115.462	2740	Q58584	Pao-ting-shih|Pao-ting
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445	নাওয়ি মুম্বাই
+Nagpur	Maharashtra, India	21.146	79.085	2406	Q1513	नागपुर|नागपुरम्|நாக்பூர்|নাগপুর|નાગપુર|ನಾಗಪುರ|നാഗ്‌പൂർ|नागपूर|ਨਾਗਪੁਰ|నాగపూర్|ନାଗପୁର|నాగపూరు|নাগপুৰ|നാഗ് പൂർ|નાગપૂર
+Paris	Île-de-France, France	48.853	2.349	2139	Q90	Paname|Pantruche|Pariz|Parighji
+Aleppo	Syria	36.201	37.161	2098	Q41183	Հալեպ
+La Paz	La Paz Department, Bolivia	-16.5	-68.15	2005	Q1491
+Indore	Madhya Pradesh, India	22.718	75.833	1994	Q66616	ઈંદોર
+Beirut	Lebanon	33.893	35.502	1916	Q3820	بَيْرُوت
+Palembang	South Sumatra, Indonesia	-2.917	104.746	1801	Q8131
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	بھوپال
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Pakhai
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	Paris of the North
+Patna	Bihar, India	25.594	85.136	1684	Q80484
+Ciudad Juárez	Chihuahua, Mexico	31.72	-106.461	1512	Q26590	Paso del Norte
+Nashik	Maharashtra, India	19.997	73.791	1486	Q200235	नाशीक|নাশিক|નાસિક|नासिक|ನಾಸಿಕ್|नाशिक|நாசிக்|నాసిక్|ନାଶିକ|ਨਾਸ਼ਿਕ|নাছিক|നാസിക്
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161	慈溪市|慈溪
+Pekanbaru	Riau, Indonesia	0.517	101.442	1168	Q7786	Pakanbaru|Pakanbahru|Pakanbaroe
+Panjin	Liaoning, China	41.121	122.074	1166	Q75230
+Bengbu	Anhui, China	32.941	117.361	973	Q360069	Pang-pu|Pang-fou-shih|Pang-fou
+Jerusalem	Israel	31.769	35.216	972	Q1218	אֵילִיָּה קַפִּיטוֹלִינָה
+Padang	West Sumatra, Indonesia	-0.949	100.354	943	Q7253
+Baoshan	Yunnan, China	25.116	99.164	936	Q496576	Pao-shan-hsien|Pao-shan
+Naples	Campania, Italy	40.852	14.268	909	Q2634	Parthenope
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	بھوبنیشور
+Bhiwandi	Maharashtra, India	19.3	73.059	874	Q645725	بھیونڈی
+Pasig City	National Capital Region, Philippines	14.587	121.061	853	Q1624	Pasig
+Shangyu	Zhejiang, China	30.016	120.871	840	Q1023800	Pai-kuan|Pai-kuan-chen
+João Pessoa	Paraíba, Brazil	-7.115	-34.863	818	Q167436	Parahyba|Parahiba
+Bhayandar	Maharashtra, India	19.302	72.851	809	Q4901615	بھیئندر
+Panzhihua	Sichuan, China	26.585	101.713	787	Q425415
+Shaoyang	Hunan, China	27.238	111.462	753	Q194531	Paoking-hsien|Pao-ch’ing|Paoking|Pao-ch’ing-hsien-ch’eng|Pao-king-fu
+Paranaque City	National Capital Region, Philippines	14.482	121.017	703	Q17182	Parañaque
+El Paso	Texas, United States	31.759	-106.487	679	Q16562
+Palermo	Sicily, Italy	38.117	13.364	648	Q2656	Palerm|Palerme|Palermu
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144	بھلائی
+Suizhou	Hubei, China	31.711	113.363	619	Q71401	隨州
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	بھاؤ نگر
+Pokhara	Gandaki Pradesh, Nepal	28.267	83.969	600	Q6640	Pakhra
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	Pan-ch’iao|Panchiao
+Nanded	Maharashtra, India	19.16	77.315	551	Q855122	நான்தேட்|नांदेड़|नांदेड|नान्देड|நாந்தேடு|નાંદેડ|নান্দেদ|ನಾಂದೇಡ್|ਨਾਂਦੇੜ|నాందేడ్
+Ryazan'	Ryazan Oblast, Russia	54.627	39.704	539	Q2746	Рязань
+Pasir Gudang	Johor, Malaysia	1.462	103.905	535	Q1018693
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927	Ащтэрхъан
+Beihai	Guangxi, China	21.483	109.115	525	Q210365	Pakhoi
+Bhatpara	West Bengal, India	22.866	88.401	483	Q854914	بھٹ پارا
+Hamah	Hama, Syria	35.132	36.758	461	Q173545	Համա
+Hsinchu	Taiwan	24.804	120.969	454	Q249994	新竹市|新竹
+Patiala	Punjab, India	30.336	76.392	446	Q208162
+Basuo	Hainan, China	19.103	108.666	444	Q174123	Pa-so|Pa-so-chen|Pasuo
+Panama City	Panamá, Panama	8.994	-79.52	408	Q3306
+Bhagalpur	Bihar, India	25.244	86.972	400	Q760714	بھاگل پور
+Palu	Central Sulawesi, Indonesia	-0.908	119.871	390	Q15826	Paloe
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	Paakunamu|Pakham|Paknam
+Las Palmas de Gran Canaria	Canary Islands, Spain	28.102	-15.416	384	Q11974	Palmas de Gran Canaria
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Păcureţ|Păcurari
+Panihati	West Bengal, India	22.691	88.374	379	Q1801463
+Bhawana	Punjab, Pakistan	31.569	72.649	374	Q854934	بھوانہ
+Bhilwara	Rajasthan, India	25.347	74.641	359	Q760146	بھیلواڑا
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	بَندَرِ عَبّاس|بَندَر عَبّاسی
+Pengze	Jiangxi, China	29.899	116.546	350	Q1335508	Pang-tsis Hien
+Safi	Marrakesh-Safi, Morocco	32.299	-9.237	337	Q183405	ⴰⵙⴼⵉ
+Pavlodar	Pavlodar Region, Kazakhstan	52.276	76.969	329	Q486282
+Palangkaraya	Central Kalimantan, Indonesia	-2.208	113.917	318	Q14409	Pahandoet|Palangkaraja|Pahandut
+Baicheng	Jilin, China	45.618	122.833	317	Q92381	Pai-ch’eng-shih|Pai-ch’eng|Pai-ch’eng-tzu|Paichengtze
+Palmira	Valle del Cauca Department, Colombia	3.535	-76.298	313	Q989858
+Parbhani	Maharashtra, India	19.269	76.771	307	Q1920284	Parbaini
+Palmas	Tocantins, Brazil	-10.167	-48.328	306	Q178993
+Port-de-Paix	Nord-Ouest, Haiti	19.94	-72.83	306	Q951602
+Parauapebas	Pará, Brazil	-6.067	-49.902	306	Q1806100
+Saint Paul	Minnesota, United States	44.944	-93.093	303	Q28848
+Xinyi	Jiangsu, China	34.384	118.346	301	Q1344902	新安|新安镇
+San Pablo	Calabarzon, Philippines	14.068	121.326	300	Q76001
+Patan	Bagmati Province, Nepal	27.677	85.314	299	Q6647
+Panipat	Haryana, India	29.387	76.968	296	Q139706
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	Pai-yin|Pai-yin-shih|Pai-yin-ch’ang
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	ऐझॉल|ઐઝવાલ|ಐಝ್ವಾಲ್
+Kaunas	Lithuania	54.902	23.909	289	Q4115712	Palemonas
+Ibaraki	Osaka, Japan	34.816	135.568	288~	Q502403	茨城市
+Satna	Madhya Pradesh, India	24.577	80.827	283	Q58794	सतना|સતના|సత్నా
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022	Pain Court|Pancore
+Parnamirim	Rio Grande do Norte, Brazil	-5.916	-35.263	272	Q986261
+Gyeongsan-si	Gyeongsangbuk-do, South Korea	35.823	128.738	267	Q42059	경산시|경산
+Jersey City	New Jersey, United States	40.728	-74.078	264	Q26339	Paulus's Hook|Paulus Hook
+Pasarkemis	West Java, Indonesia	-6.17	106.53	263	Q2408877
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	Pai-an-ta-la|Pai-yin-t’ai-lai|Pa-lin-ai-hsin|Payintala
+Da Lat	Lam Dong, Vietnam	11.946	108.442	258	Q25281	Ðà Lạt
+Gómez Palacio	Durango, Mexico	25.569	-103.5	257	Q1775128
+Pachuca de Soto	Hidalgo, Mexico	20.117	-98.733	257	Q160750	Pachuca
+Parakou	Borgou, Benin	9.337	2.63	255	Q688324	Paraku
+Isiro	Haut-Uele, Democratic Republic of the Congo	2.774	27.616	255	Q899873	Paulis
+Bharatpur	Rajasthan, India	27.217	77.49	253	Q559834	بھرت پور، راجستھان|بھرت پور
+La Paz	Baja California Sur, Mexico	24.142	-110.313	250	Q214215	Paz
+Palermo	Buenos Aires F.D., Argentina	-34.589	-58.431	249	Q1018128
+Paraná	Entre Rios, Argentina	-31.733	-60.529	247~	Q44213
+Gyeongju	Gyeongsangbuk-do, South Korea	35.843	129.212	245	Q42097	경주시
+Padangsidempuan	North Sumatra, Indonesia	1.38	99.271	244	Q5974	Padangsidimpuan|Padangsidimpoean
+Pathein	Ayeyarwady, Myanmar	16.779	94.732	237	Q870103
+Paarl	Western Cape, South Africa	-33.734	18.975	237	Q1018144
+Pakdasht	Tehran, Iran	35.479	51.683	236	Q720714
+Pallavaram	Tamil Nadu, India	12.968	80.15	234	Q1752584
+Pasir Mas	Kelantan, Malaysia	6.049	102.14	230	Q5158052
+Jose C. Paz	Buenos Aires, Argentina	-34.515	-58.768	230	Q2224587
+Pali	Rajasthan, India	25.773	73.323	230	Q6634626
+Paris 15 Vaugirard	Île-de-France, France	48.841	2.3	230	Q191066	Paris 15e|Paris 15e Arrondissement
+Pangkalpinang	Bangka–Belitung Islands, Indonesia	-2.129	106.114	226	Q8179	Pankal Pinang
+Nadiad	Gujarat, India	22.694	72.862	225	Q219039	নাদিয়াদ|ನಾದಿಯಾದ್|நாடியாத்
+Nagercoil	Tamil Nadu, India	8.179	77.432	225	Q847606	நாகர்கோவில்|നാഗർകോവിൽ|નાગરકોઇલ|नागरकोविल|নাগারকোলি|ನಾಗರ ಕೋಯಿಲ್|నాగర్కోయిల్
+Paramaribo	Suriname	5.866	-55.167	224	Q3001
+Paradise	Nevada, United States	36.097	-115.147	223	Q984542
+Palhoça	Santa Catarina, Brazil	-27.645	-48.668	223	Q973513
+Fuencarral-El Pardo	Madrid, Spain	40.498	-3.731	220	Q656196
+Passo Fundo	Rio Grande do Sul, Brazil	-28.263	-52.407	215	Q525647
+Pasuruan	East Java, Indonesia	-7.645	112.907	213	Q11449	Pasoeroean
+Taito	Tokyo, Japan	35.707	139.779	211	Q232641	台東|台東区
+Nandyal	Andhra Pradesh, India	15.478	78.484	211	Q1772751	નાંદયાલ|নানদিয়াল
+Panchkula	Haryana, India	30.695	76.85	211	Q882172
+Panabo	Davao Region, Philippines	7.308	125.684	211	Q967367
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	P’an-shun
+Bade	Taiwan	24.93	121.284	209	Q74052	Pa-k’uai-ts’o|Pa-k’uai|Pa-k’uai-chuang|Pa-te-shih|Pa-te|Pat-tet-khî|Pat-tek-khu
+Pamplona	Navarre, Spain	42.817	-1.643	208	Q10282	Pampalona
+Worcester	Massachusetts, United States	42.263	-71.802	207	Q49179	Pakachoog
+Pagadian	Zamboanga Peninsula, Philippines	7.826	123.437	206	Q874270
+Nangloi Jat	Delhi, India	28.68	77.068	206	Q375592	নাঙলৈ জাত|नांगलोई जट
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Pan-na-ching-hung|Pan-na-yün-ching-hung
+Itaim Paulista	São Paulo, Brazil	-23.503	-46.386	205	Q10304155
+Padua	Veneto, Italy	45.408	11.886	204	Q617	Padoue|Padova|Padoa
+Huntington Beach	California, United States	33.66	-117.999	202	Q5917	Pacific City|Pacific Beach
+Beiliu	Guangxi, China	22.707	110.349	200	Q814748	Paklow|Paklow-hsien
+Parma	Emilia-Romagna, Italy	44.799	10.326	198	Q2683	Parme
+Bhind	Madhya Pradesh, India	26.567	78.787	198	Q796501	بھینڈ
+Bhiwani	Haryana, India	28.793	76.14	196	Q796669	بھیوانی
+Panvel	Maharashtra, India	18.989	73.11	195	Q297511	Panwel
+Maharagama	Western Province, Sri Lanka	6.848	79.927	195	Q6733191	මහරගම
+Padalarang	West Java, Indonesia	-6.838	107.473	193	Q1576403
+Pak Kret	Nonthaburi, Thailand	13.912	100.498	190	Q3360716	Pak Kred|Pakkret|Pakkred
+Bhusawal	Maharashtra, India	21.044	75.785	187	Q796650	بھساول
+Pabna	Rajshahi Division, Bangladesh	24.006	89.237	187	Q1004048
+Overland Park	Kansas, United States	38.982	-94.671	187	Q500481
+Paris 20 Ménilmontant	Île-de-France, France	48.865	2.398	185	Q2701404	Paris 20e|Paris 20e Arrondissement
+Palopo	South Sulawesi, Indonesia	-2.993	120.197	185	Q14635	Paloppo
+Nala Sopara	Maharashtra, India	19.416	72.801	185	Q12435629	নালা সোপারা|नाला सोपारा|ନାଲା ସୋପାରା|ਨਾਲਾ ਸੋਪਾਰਾ
+Paltan	Dhaka Division, Bangladesh	23.736	90.414	184	Q7128762
+Ivory Park	Gauteng, South Africa	-26.002	28.19	184	Q6099693
+Baishan	Jilin, China	41.939	126.42	184	Q92348	Pa-tao-kou|Pa-tao-chiang
+Paris 18 Buttes-Montmartre	Île-de-France, France	48.892	2.344	183	Q186115	Paris 18e|Paris 18e Arrondissement
+Paris 13 Gobelins	Île-de-France, France	48.832	2.356	181	Q175129	Paris 13e
+Paris 19 Buttes-Chaumont	Île-de-France, France	48.882	2.382	179	Q204622	Paris 19e|Paris 19e Arrondissement
+Marsa Matruh	Matruh, Egypt	31.353	27.237	176	Q393829	Paraetonium
+Pamulang	West Java, Indonesia	-6.343	106.738	175	Q3361928
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167
+Parnaíba	Piauí, Brazil	-2.905	-41.777	170	Q1643864	Parnahiba|Parnahyba
+Chetumal	Quintana Roo, Mexico	18.52	-88.304	169	Q459553	Payo Obispo
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	بھروچ
+Pátrai	West Greece, Greece	38.246	21.735	168	Q133123	Patras|Patrasse|Patrae
+Santana de Parnaíba	São Paulo, Brazil	-23.444	-46.918	164	Q526318	Parnahyba
+Pandi	Central Luzon, Philippines	14.865	120.957	163	Q54600
+Robertsonpet	Karnataka, India	12.956	78.275	162	Q2557879	रॉबर्टसनपेट
+Parepare	South Sulawesi, Indonesia	-4.013	119.626	160	Q14636	Pare-Pare
+Cary	North Carolina, United States	35.792	-78.781	160	Q852665	Pages Tavern|Pages Turnout|Pages Siding
+Paris 16 Passy	Île-de-France, France	48.864	2.277	159	Q194420	Paris 16e|Passy|Paris 16e Arrondissement|Paris 16
+San Miguel del Padrón	Havana, Cuba	23.095	-82.327	159	Q2234391
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565	Paris 17e|Paris 17e Arrondissement|Paris 17
+Palmdale	California, United States	34.579	-118.116	158	Q488940
+Batu Pahat	Johor, Malaysia	1.855	102.933	156	Q2891912
+San Pablo de las Salinas	México, Mexico	19.666	-99.09	156	Q2360105
+Paço do Lumiar	Maranhão, Brazil	-2.532	-44.108	155	Q628172
+Nalgonda	Telangana, India	17.054	79.267	154	Q1949850	ନାଲଗୋଣ୍ଡା|नालगोंडा|নালগোন্ডা|નાલગોંડા|ਨਾਲਗੋਂਡਾ
+Pasadena	Texas, United States	29.691	-95.209	154	Q51695
+Parelheiros	São Paulo, Brazil	-23.828	-46.727	154	Q7136717
+Valle de La Pascua	Guárico, Venezuela	9.216	-66.007	153	Q1308292
+Akhmim	Sohag, Egypt	26.562	31.746	151	Q340572	Panopolis|Panospolis|Paloupolis
+Paranaguá	Paraná, Brazil	-25.516	-48.525	150	Q503852
+Borough Park	New York, United States	40.634	-73.997	149	Q2911280
+Kerch	Crimea, Ukraine	45.357	36.475	149	Q157065	Panticapaeum
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	بھوجپور
+Paterson	New Jersey, United States	40.917	-74.172	148	Q138391
+Bridgeport	Connecticut, United States	41.179	-73.189	148	Q49174	Park City
+Taishan	Guangdong, China	22.251	112.78	145	Q164904	台山|台山市
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Patacs
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440	Pasir Ris|Pācir ris
+San Jose	Mimaropa, Philippines	12.353	121.068	143~	Q107511	Pandurucan
+Pasadena	California, United States	34.148	-118.145	142	Q485176	Pasedena
+Paderborn	North Rhine-Westphalia, Germany	51.719	8.754	142	Q2971
+Palanpur	Gujarat, India	24.171	72.438	142	Q949907
+Ji Paraná	Rondônia, Brazil	-10.885	-61.952	140	Q983815
+Payakumbuh	West Sumatra, Indonesia	-0.216	100.633	140	Q7261	Paja Kombo|PajaKumbuh|Pajakoemboeh
+Paris 11 Popincourt	Île-de-France, France	48.857	2.38	138	Q169293	Paris 11e
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065
+Paris 12 Reuilly	Île-de-France, France	48.841	2.388	138	Q171689	Paris 12e
+Paris 14 Observatoire	Île-de-France, France	48.833	2.326	136	Q187153	Paris 14e|Paris 14e Arrondissement
+Shiqiao	Guangdong, China	22.946	113.358	135	Q7498163	P’an-yu-hsien|Panyu
+Patan	Gujarat, India	23.851	72.13	134	Q579702
+Palakkad	Kerala, India	10.773	76.654	133	Q1006240	Pālghāt
+Palwal	Haryana, India	28.145	77.325	132	Q2086217
+Parung	West Java, Indonesia	-6.421	106.733	129	Q401789	Paroeng
+Pakokku	Magway, Myanmar	21.335	95.084	127	Q1360275	Pagukku|Pakkoku
+Pakpattan	Punjab, Pakistan	30.343	73.389	127	Q1249801
+Sunset Park	New York, United States	40.645	-74.012	126	Q2270906
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590	Paseecharoen
+Bhadreswar	West Bengal, India	22.824	88.338	122	Q2453308	بھادریشور، ہوغلی
+San Pedro de la Paz	Biobio, Chile	-36.839	-73.1	122	Q19344
+Nagaon	Assam, India	26.35	92.667	122	Q11938328	நாகோன்
+Bhadrak	Odisha, India	21.054	86.516	121	Q759556	بھدرک
+West Palm Beach	Florida, United States	26.715	-80.053	121	Q163749
+Toa Payoh New Town	Singapore	1.336	103.85	121	Q2734905
+Satara	Maharashtra, India	17.686	73.993	120	Q581562	सतारा|ಸತಾರ|సతారా|ਸਤਾਰਾ
+Palm Bay	Florida, United States	28.034	-80.589	120	Q816809
+Paulo Afonso	Bahia, Brazil	-9.406	-38.215	119	Q956008
+Nazilli	Aydın, Turkey	37.916	28.322	119	Q637120	Pazarköy
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885	Pahlavī|Pahlevī
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338
+Narasaraopet	Andhra Pradesh, India	16.235	80.049	117	Q2483789	ନାରସାରାଓପେଟ୍|নাসারাওপেট|નારાસારાઓપેટ
+Passos	Minas Gerais, Brazil	-20.719	-46.61	117	Q985579
+Pattaya	Chon Buri, Thailand	12.933	100.883	116	Q170919
+Parla	Madrid, Spain	40.236	-3.768	116	Q824651
+Pardis	Tehran, Iran	35.747	51.812	114	Q2629400
+Pattoki	Punjab, Pakistan	31.02	73.853	114	Q2592708
+Kandy	Central Province, Sri Lanka	7.291	80.634	112	Q203197	මහනුවර
+Nandurbar	Maharashtra, India	21.367	74.241	111	Q2087583	ନାନ୍ଦୁର୍ବାର୍
+Paulínia	São Paulo, Brazil	-22.761	-47.154	111	Q40706
+Baneh	Kurdistan Province, Iran	35.998	45.885	110	Q643430	بَنِ
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663
+Pelabuhanratu	West Java, Indonesia	-6.987	106.551	110	Q1154707	Palaboehanratoe|Palabuhan|Palakoehanratoe|Palabuanratu|Palaboehan|Palabuhanratu
+Phalaborwa	Limpopo, South Africa	-23.943	31.141	109	Q1896233	Palabora
+Pangkalanbuun	Central Kalimantan, Indonesia	-2.683	111.626	109	Q12502708	Pangkalanbun|Pangkalanboeoen|Pangkalan Bun
+Jalpaiguri	West Bengal, India	26.517	88.733	108	Q1949125	Paiguri
+Bandırma	Balıkesir, Turkey	40.352	27.977	108	Q214651	Panormus|Panormos|Panderma
+Pati	Central Java, Indonesia	-6.756	111.038	107	Q4135102
+Paniqui	Central Luzon, Philippines	15.669	120.581	106	Q56457
+Saint-Paul	Reunion	-21.01	55.271	105	Q316887
+Nagaur	Rajasthan, India	27.202	73.734	105	Q2299130	নাগৌর|નાગૌર|नागौर|நாகவுர்
+Hidalgo del Parral	Chihuahua, Mexico	26.93	-105.666	105	Q771214
+Nagda	Madhya Pradesh, India	23.458	75.418	104	Q1026190	नागदा|ନାଗଡ଼ା|நாக்டா|నాగ్దా
+Parsabad	Ardabil Province, Iran	39.648	47.917	103	Q720064
+Nagapattinam	Tamil Nadu, India	10.764	79.843	103	Q695585	நாகப்பட்டினம்|নাগপত্তনম|नागपट्टिनम|ନାଗାପାଟ୍ଟିନମ୍|నాగపట్టినం
+Pasrur	Punjab, Pakistan	32.263	74.663	103	Q3246361	Pasūr
+Pano Aqil	Sindh, Pakistan	27.856	69.111	103	Q7131436	Pano Akil
+Parintins	Amazonas, Brazil	-2.628	-56.736	102	Q926713
+Pavlohrad	Dnipropetrovsk, Ukraine	48.532	35.869	101	Q237206	Pawłohrad
+Ryazanskiy	Moscow, Russia	55.733	37.767	101	Q1963165	Рязанский
+Shahrak-e Pardisan	Qom Province, Iran	34.557	50.802	100	Q5684957
+Saku	Nagano, Japan	36.217	138.483	99	Q495821	佐久市|佐久
+Paoy Paet	Banteay Meanchey, Cambodia	13.658	102.564	99	Q1015146	Paôy Pêt
+Pandharpur	Maharashtra, India	17.679	75.331	99	Q1779418
+Aïn Oussera	Djelfa, Algeria	35.451	2.906	98	Q651497	Paul Cazelles
+Nawada	Bihar, India	24.887	85.544	98	Q1929549	ನಾವಡ|ନାୱାଡ଼ା|నావడ
+Parand	Tehran, Iran	35.472	50.975	97	Q7135454
+Paramagudi	Tamil Nadu, India	9.546	78.591	96	Q2719694	Paramakudi
+Pagoh	Johor, Malaysia	2.15	102.77	95	Q13405062	Paguh
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959
+Bafra	Samsun, Turkey	41.568	35.903	93	Q799805	Paura
+Pamekasan	East Java, Indonesia	-7.157	113.475	92	Q11112
+Bhandara	Maharashtra, India	21.168	79.649	92	Q759212	بھنڈارا
+Launceston	Tasmania, Australia	-41.439	147.135	91	Q339527	Patersonia
+Palmerston North	Manawatu-Wanganui, New Zealand	-40.356	175.611	90	Q212289	Palmy
+Pardubice	Pardubice Region, Czechia	50.041	15.777	89	Q36989	Pardubitz
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Pala *
+Paraiso	Tabasco, Mexico	18.401	-93.214	87	Q2072540
+Novi Pazar	Central Serbia, Serbia	43.137	20.512	86	Q202453	Pazari i Ri
+Panevezys	Lithuania	55.732	24.36	86	Q1719466	Panevezhis|Panevėžio|Panevezhi
+Paradip	Odisha, India	20.316	86.609	86	Q2726083	Pārādwīp|Paradeep
+Najibabad	Uttar Pradesh, India	29.612	78.343	84	Q2543489	নাজিবাবাদ|ନାଜିବାବାଦ୍|நாஜிபாபட்
+Paris 10 Entrepôt	Île-de-France, France	48.871	2.356	84	Q163948	Paris 10e
+Palm Coast	Florida, United States	29.585	-81.208	83	Q610463
+Pau	New Aquitaine, France	43.311	-0.356	83	Q132671
+Pagbilao	Calabarzon, Philippines	13.967	121.698	82	Q103971
+Ashoknagar	Madhya Pradesh, India	24.576	77.731	82	Q589108	Pachhar
+Bartın	Turkey	41.636	32.337	82	Q211805	Parthenium
+Paysandú	Paysandú Department, Uruguay	-32.317	-58.081	82	Q309442
+Palakollu	Andhra Pradesh, India	16.517	81.73	81	Q1945121	Palacole|Palakol
+Parma	Ohio, United States	41.405	-81.723	80	Q862711
+Paco	National Capital Region, Philippines	14.588	120.993	80	Q256494
+Ponorogo	East Java, Indonesia	-7.869	111.462	79	Q11118	Panaraga
+Bhadohi	Uttar Pradesh, India	25.395	82.57	79	Q759217	بھدوہی
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Pao-an-hsien|Pao-an
+Pakse	Champasak Province, Laos	15.12	105.799	78	Q383622	Pakxé
+Paisley	Scotland, United Kingdom	55.832	-4.433	77	Q211870	Pàislig
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Pancsal|Pancsaly|Panciova|Pantschowa|Pancsova
+Nagina	Uttar Pradesh, India	29.444	78.436	77	Q2441847	নাগিনা|ನಾಗೀನಾ|ନାଗିନା|நாகினா
+Palvancha	Telangana, India	17.602	80.705	75	Q772160	Pāloncha
+Kpalimé	Plateaux, Togo	6.9	0.633	75	Q995413	Palimé
+Bhalwal	Punjab, Pakistan	32.266	72.898	75	Q2791141	بھلوال، ضلع سرگودھا
+Narnaul	Haryana, India	28.044	76.108	75	Q2341892	नारनौल|নারনাউল|ନାର୍ନାଉଲ୍|நார்நல்|నార్నౌల్
+Xianshuigu	Tianjin, China	38.985	117.383	74	Q10921783	咸水沽|咸水沽镇
+Bela	Uttar Pradesh, India	25.921	81.996	74	Q1027118	Partapgarh
+Pattukkottai	Tamil Nadu, India	10.424	79.319	73	Q2716570
+Palghar	Maharashtra, India	19.697	72.765	72	Q2724596
+Payyanur	Kerala, India	12.094	75.202	72	Q539909	Payyannūr
+Pawtucket	Rhode Island, United States	41.879	-71.383	72	Q49200
+Parys	Free State, South Africa	-26.903	27.457	71	Q2835080
+Passaic	New Jersey, United States	40.857	-74.128	71	Q170433
+Panjim	Goa, India	15.496	73.826	71	Q214681	Pangim|Panaji
+Pala	Mayo-Kebbi Ouest, Chad	9.365	14.907	71	Q1774419	Palla
+Pabianice	Łódź Voivodeship, Poland	51.664	19.355	71	Q158589	Pabjanice|Pab’yanitsy
+Palani	Tamil Nadu, India	10.45	77.521	70	Q298706	Palni
+Pagar Alam	South Sumatra, Indonesia	-4.025	103.247	70	Q8130	Pageralam
+Pasco	Washington, United States	46.24	-119.101	69~	Q844016
+Palatine	Illinois, United States	42.11	-88.034	69	Q998726
+Shajapur	Madhya Pradesh, India	23.426	76.278	69	Q2349914	நாபா
+Nabha	Punjab, India	30.376	76.153	68	Q1023691	നാഭ|নাভা|નાભા|नाभा|ନାଭା|ਨਾਭਾ
+Banepa	Bagmati Province, Nepal	27.633	85.522	68	Q1760422	Panepa
+Paignton	England, United Kingdom	50.436	-3.568	68	Q776662
+Palo Alto	California, United States	37.442	-122.143	67	Q47265
+Bayonne	New Jersey, United States	40.669	-74.114	66	Q812589	Pamrepau|Pamlicae Farme
+Parkchester	New York, United States	40.839	-73.86	66	Q526848
+Palasa Kasibugga	Andhra Pradesh, India	18.773	84.41	66	Q2734083	Palāsa
+Pankow	State of Berlin, Germany	52.569	13.402	65	Q4707648
+Park Slope	New York, United States	40.67	-73.986	65	Q2607610
+Pampatar	Nueva Esparta, Venezuela	11.001	-63.793	65	Q3041568	Panpatar
+Palitana	Gujarat, India	21.525	71.823	64	Q6730925
+Palaio Faliro	Attica, Greece	37.928	23.701	64	Q1014231	Palaión Fáliron|Paleo Faliro
+Nawalgarh	Rajasthan, India	27.852	75.274	64	Q2233964	নাওয়ালগড়|நாவல்கர்ஹ்
+Paranoá	Federal, Brazil	-15.776	-47.781	64	Q3895255
+Pavlovo	Nizhny Novgorod Oblast, Russia	55.969	43.091	63	Q177839
+Baoqing	Heilongjiang, China	46.325	132.19	63	Q807075	Pao-ch’ing|Pao-ch’ing-chen|Pao-ch’ing-hsien|Paotsing
+Nagari	Andhra Pradesh, India	13.321	79.586	62	Q3869911	ନାଗରୀ
+Narwana	Haryana, India	29.599	76.119	62	Q2452693	ನಾರ್ವಾನಾ|ନାର୍ୱାନା|நார்வேனா|నార్వానా
+Mudu	Jiangsu, China	31.256	120.519	62	Q6112395	木渎|木渎镇
+Bassar	Kara, Togo	9.25	0.782	62	Q810474	Paasɛɛ
+Porirua	Wellington Region, New Zealand	-41.133	174.85	62	Q1015773	Pari-ā-Rua
+Langzhong	Sichuan, China	31.55	105.994	61	Q1200170	Pao-ning-fu|Paoning
+Panruti	Tamil Nadu, India	11.777	79.553	60	Q2229494
+Parkent	Tashkent Region, Uzbekistan	41.294	69.676	60	Q771447
+Pavlovskiy Posad	Moscow Oblast, Russia	55.782	38.65	60	Q177908	Pavlovo-Posad|Pavlovski Posad|Pavloro Pasad|Pavlov-Posad|Pavlovsky Posad
+Pachora	Maharashtra, India	20.667	75.353	60	Q2719146
+Baimajing	Hainan, China	19.712	109.218	60	Q4848510	Pak Ma Kong|Pai-ma-ching|Pak Ma Chow|Pai-ma-ching-shih
+Narasapur	Andhra Pradesh, India	16.434	81.698	59	Q379516	ନାରସାପୁରମ୍|নারাসাপুরাম
+Panna	Madhya Pradesh, India	24.721	80.188	59	Q593695
+Cerro de Pasco	Pasco, Peru	-10.666	-76.253	59	Q674320	Pasqu qullu|Pasqu urqu
+Padangpanjang	West Sumatra, Indonesia	-0.456	100.405	59	Q7256	Padangpandjang|Pandangrandjang
+Paombong	Central Luzon, Philippines	14.831	120.789	58	Q54605	Paonbong
+Patnos	Ağrı, Turkey	39.225	42.857	58	Q509324
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847	بھاٹاپارا
+Palm Harbor	Florida, United States	28.078	-82.764	57	Q1964822
+Paris 09 Opéra	Île-de-France, France	48.872	2.34	57	Q2756450	Paris 9e
+Sattenapalle	Andhra Pradesh, India	16.394	80.152	57	Q3445011	সত্যেনাপল্লী|સતેનાપલ્લી|सत्तेनापल्ली|ಸತ್ತೇನಪಲ್ಲಿ|సత్తెనపల్లి
+Paita	Piura, Peru	-5.089	-81.114	56	Q1026270	Payta
+Papatoetoe	Auckland, New Zealand	-36.968	174.84	56	Q7132514
+Namakkal	Tamil Nadu, India	11.221	78.165	56	Q9923	നാമക്കൽ|নামাক্কাল|નામાકાલ|नामक्कल|ನಾಮಕ್ಕಲ್|ନମକ୍କାଲ୍|ਨਮੱਕਲ|நாமக்கல்|నమక్కల్
+Paramount	California, United States	33.889	-118.16	55	Q927134
+Pátzcuaro	Michoacán, Mexico	19.513	-101.61	55	Q1021051
+Paris 05 Panthéon	Île-de-France, France	48.845	2.347	55	Q238723	Paris 5e|Panthéon
+Pazardzhik	Bulgaria	42.199	24.333	55	Q186576	Pasardshik|Pazardžik|Pazardjik
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	بھیمونی پٹنم
+Pasir Ris New Town	Singapore	1.372	103.948	54	Q4259440	Pasir Ris|Pasir Ris Village
+Pemangkat	West Kalimantan, Indonesia	1.167	108.967	54	Q7161847	Pamangka|Pamangkat
+Pakenham	Victoria, Australia	-38.07	145.474	54	Q2046587
+Palmaner	Andhra Pradesh, India	13.2	78.747	54	Q3429934	Palamaner
+Suzaka	Nagano, Japan	36.65	138.317	54	Q850461	須坂|須坂市
+Bandar-e Torkaman	Golestan, Iran	36.901	54.072	54	Q643394	بَندَرِ تُرکمَن|بَندَرِ شاه
+Parvathipuram	Andhra Pradesh, India	18.784	83.426	54	Q2483828	Pārvatīpuram
+Pensacola	Florida, United States	30.421	-87.217	54	Q486306	Panzacola|Pansacolas
+Watsonville	California, United States	36.91	-121.757	54	Q913543	Pajaro
+Papantla de Olarte	Veracruz, Mexico	20.447	-97.325	54	Q1962777	Papanila|Papantla
+Hvidovre	Capital Region, Denmark	55.643	12.477	54	Q3590079
+Ilo	Moquegua Department, Peru	-17.632	-71.341	53	Q1000341	Pacocha
+Bhongir	Telangana, India	17.515	78.886	53	Q797132	بھونگیر
+Palm Beach Gardens	Florida, United States	26.823	-80.139	53	Q994159
+Pantin	Île-de-France, France	48.894	2.409	53	Q209086
+Pabbi	Khyber Pakhtunkhwa, Pakistan	34.01	71.794	53	Q3045006
+Palapye	Central, Botswana	-22.546	27.125	53	Q170711	Palapaye Road|Palatswe
+Palm Desert	California, United States	33.723	-116.377	52	Q399976	Palm Village
+Orhangazi	Bursa Province, Turkey	40.489	29.309	52	Q1012836	Pazarköy
+Nasirabad	Rajasthan, India	26.305	74.734	52	Q3870501	নাসিরাবাদ|ನಾಸಿರಾಬಾದ್|ନାସିରାବାଦ
+Parsippany	New Jersey, United States	40.858	-74.426	51	Q532344	Parcipany|Parcipponog
+Tadmur	Homs, Syria	34.562	38.284	51	Q5747	Palmyre|Palmyra
+Padang Serai	Kedah, Malaysia	5.513	100.554	51	Q7123236
+Nanjangud	Karnataka, India	12.118	76.684	51	Q2475042	নঞ্জনগুড়|નાનજાંગડ|நஞ்சன்கூடு
+Pèlèngana	Ségou, Mali	13.427	-6.222	51	Q2425903	Palenguéna
+Harrisburg	Pennsylvania, United States	40.274	-76.884	50	Q25280	Paxtang
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	بھابوا
+Fungurume	Lualaba, Democratic Republic of the Congo	-10.618	26.321	50	Q3090897	Paka Milolo|Pakamilolo
+Bhadrachalam	Telangana, India	17.668	80.889	50	Q759204	بھدراچلم
+Alvorada	Rio Grande do Sul, Brazil	-30	-51.076	50		Passo do Feijó
+Anwen	Zhejiang, China	29.06	120.438	50	Q10946863	P’an-an
+Babu	Guangxi, China	24.417	111.517	50	Q28804356	Pa-pu|Pa-pu-chen|Patpo
+Baijiantan	Xinjiang, China	45.693	85.139	50	Q65307847	Pai-chien-t’an
+Baiquan	Heilongjiang, China	47.607	126.082	50	Q11077346	Pai-ch’üan-hsien|Pai-ch’üan|Pai-ch’üan-chen
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	Pai-se|Pai-se-hsien|Pai-se-chen
+Baisha	Guangxi, China	21.717	109.683	50		Pai-sha
+Baisha	Chongqing, China	29.062	106.119	50		Pai-sha
+Baishishan	Jilin, China	43.583	127.567	50	Q28809198	Pai-shih-shan
+Baixi	Sichuan, China	28.7	104.549	50		Pai-shu-ch’i|Pai-hsi-chen|Pai-shu-ch’ang|Pai-ch’i-chen
+Bangkalan	East Java, Indonesia	-7.045	112.735	50		Pangkalan
+Baoshan	Shanghai, China	31.408	121.49	50		Pao-shan|Pao-shan-ch’eng|Pao-shan-hsien
+Baoshan	Heilongjiang, China	46.575	131.393	50	Q28831639	Pao-shan
+Baoying	Jiangsu, China	33.229	119.309	50	Q28804413	Pao-ying-ch’eng|Pao-ying-hsien|Pao-ying
+Bayan	Heilongjiang, China	46.076	127.394	50	Q11059076	Pa-yen-su-su|Pa Jen|Pa-yen-su|Payen|Pa-yen-hsien|Pa-yen-chen
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Pa-yen-hao-t’e-shih|Pa-yin-hao-t’e|Pa-yen-hao-t’e|Pa-yen-hao-t’e-chen
+Bayiji	Jiangsu, China	34.267	117.683	50		Pa-i-chi
+Beibei	Chongqing, China	29.827	106.436	50	Q28804420	Paipei
+Cepu	Central Java, Indonesia	-7.147	111.591	50	Q24989736	Panolan
+Erechim	Rio Grande do Sul, Brazil	-27.635	-52.275	50	Q31997407	Paiol Grande
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Pao-chi-hsien|Pao-chi
+Hpa-An	Kayin State, Myanmar	16.89	97.635	50	Q1209404	Pa-an|Pan
+Kasama	Ibaraki, Japan	36.383	140.267	50	Q49356263	笠間|笠間市
+Muling	Heilongjiang, China	44.916	130.517	50	Q49278706	Pa-mien-t’ung-chen|Pa-mien-t’ung
+Pacajus	Ceará, Brazil	-4.173	-38.461	50	Q22016941
+Pacatuba	Ceará, Brazil	-3.984	-38.62	50	Q22016947
+Padre Hurtado	Santiago Metropolitan, Chile	-33.568	-70.806	50		Padre Huartado
+Padre Las Casas	Araucania, Chile	-38.761	-72.598	50		Padre de las Casas
+Paech’ŏn-ŭp	South Hwanghae, North Korea	37.993	126.301	50		Paekch’ŏn|Pakch’on|Paech’ŏn|Paekch’ŏn-ŭp
+Paek'ak	South Pyongan, North Korea	39.463	125.606	50		Paekhang-ni
+Paharpur	Khyber Pakhtunkhwa, Pakistan	32.105	70.971	50	Q33471004
+Pailou	Chongqing, China	30.796	108.386	50	Q13657181
+Paine	Santiago Metropolitan, Chile	-33.808	-70.741	50	Q23660571
+Paju	Gyeonggi-do, South Korea	37.761	126.773	50
+Palang	Dhaka Division, Bangladesh	23.218	90.351	50	Q21745818
+Palencia	Castille and León, Spain	42.01	-4.524	50	Q56250654	Palentzia
+Palimanan	West Java, Indonesia	-6.708	108.433	50	Q24849670
+Pallabi	Dhaka Division, Bangladesh	23.825	90.37	50
+Pallichal	Kerala, India	8.45	77.026	50
+Palma	Balearic Islands, Spain	39.569	2.65	50
+Palma Soriano	Santiago de Cuba Province, Cuba	20.211	-75.994	50	Q12895071
+Palmares	Pernambuco, Brazil	-8.683	-35.592	50	Q22017010
+Palmas	Paraná, Brazil	-26.484	-51.991	50	Q22037084
+Palo Negro	Aragua, Venezuela	10.174	-67.542	50	Q3133884
+Palwancha	Telangana, India	17.582	80.677	50		Paloncha
+Palín	Escuintla, Guatemala	14.404	-90.697	50	Q25178028
+Pamanukan	West Java, Indonesia	-6.284	107.811	50	Q24849706	Pamanoekan
+Pammal	Tamil Nadu, India	12.975	80.135	50	Q2229622
+Pamplona	Norte de Santander Department, Colombia	7.376	-72.648	50	Q23685652
+Pampán	Trujillo, Venezuela	9.445	-70.476	50	Q11697496
+Panalanoy	Eastern Visayas, Philippines	11.251	125.006	50	Q31461148
+Pandak	Yogyakarta, Indonesia	-7.913	110.294	50	Q24849779
+Pandamaran	Selangor, Malaysia	3.011	101.421	50
+Pandeglang	Banten, Indonesia	-6.308	106.107	50	Q26732595	Pandegelang
+Panguíla	Bengo, Angola	-8.693	13.449	50
+Panipat Taraf Makhdum Zadgan	Haryana, India	29.416	76.988	50
+Panlong	Chongqing, China	29.5	105.371	50		P’an-lung-chen
+Panlongcheng Jingji Kaifaqu	Hubei, China	30.693	114.271	50
+Panshan	Liaoning, China	41.188	122.049	50	Q28804890	P’an-shan-hsien|P’an-shan-chen
+Panshi	Jilin, China	42.937	126.057	50	Q28804892	P’an-shih-chen|P’an-shih-hsien|P’an-shih
+Panzos	Alta Verapaz, Guatemala	15.399	-89.641	50	Q25178067
+Pan’an	Gansu, China	34.755	105.112	50		P’an-an-chen
+Par Naogaon	Rajshahi Division, Bangladesh	24.804	88.949	50	Q21745792
+Paracatu	Minas Gerais, Brazil	-17.222	-46.875	50	Q22037234
+Paragominas	Pará, Brazil	-2.996	-47.355	50	Q22017084
+Paralakhemundi	Odisha, India	18.776	84.095	50		Parala
+Paranavaí	Paraná, Brazil	-23.073	-52.465	50	Q22064114	Paranvaí
+Paraíso do Tocantins	Tocantins, Brazil	-10.176	-48.867	50
+Pare	East Java, Indonesia	-7.768	112.198	50	Q24849999
+Pariaman	West Sumatra, Indonesia	-0.619	100.12	50	Q65299834
+Paris 10e Arrondissement	Île-de-France, France	48.877	2.359	50
+Paris 11e Arrondissement	Île-de-France, France	48.858	2.38	50
+Paris 12e Arrondissement	Île-de-France, France	48.835	2.435	50
+Paris 13e Arrondissement	Île-de-France, France	48.826	2.36	50
+Parit	Perak, Malaysia	4.483	100.917	50
+Parit Sulung	Johor, Malaysia	1.976	102.883	50		Parit Sulong
+Parnas	Leningradskaya Oblast', Russia	60.07	30.349	50	Q4345617
+Parobé	Rio Grande do Sul, Brazil	-29.629	-50.835	50	Q22037348
+Parque Do Carmo	São Paulo, Brazil	-23.576	-46.463	50
+Pará de Minas	Minas Gerais, Brazil	-19.86	-44.608	50	Q22037240
+Pasay	National Capital Region, Philippines	14.537	121.001	50
+Paseh	West Java, Indonesia	-7.068	107.794	50	Q24850051
+Pasir Puteh	Kelantan, Malaysia	5.833	102.4	50		Pasir Putih
+Passau	Bavaria, Germany	48.566	13.431	50	Q120753915
+Pasto	Nariño, Colombia	1.215	-77.278	50	Q23684651
+Paterna	Valencia, Spain	39.503	-0.441	50	Q24020094
+Pateros	National Capital Region, Philippines	14.544	121.067	50
+Pathum Wan	Bangkok, Thailand	13.737	100.523	50
+Patiya	Chittagong, Bangladesh	22.295	91.979	50	Q4346895
+Pato Branco	Paraná, Brazil	-26.229	-52.671	50	Q32217871
+Patos	Paraíba, Brazil	-7.024	-37.28	50	Q32134942
+Patos de Minas	Minas Gerais, Brazil	-18.579	-46.518	50	Q32134957
+Patrocínio	Minas Gerais, Brazil	-18.944	-46.992	50	Q22037434
+Patuakhali	Barisal Division, Bangladesh	22.368	90.346	50
+Patuto	Calabarzon, Philippines	14.117	120.967	50	Q31812775
+Patzún	Chimaltenango, Guatemala	14.682	-91.014	50	Q25178111
+Paudalho	Pernambuco, Brazil	-7.897	-35.18	50
+Paulista	Pernambuco, Brazil	-7.941	-34.873	50	Q32135000
+Pavia	Lombardy, Italy	45.192	9.159	50	Q49280716	Papia|Pavie
+Paya Terubong	Penang, Malaysia	5.373	100.28	50		Pāyā terupōṅ
+Taikkyi	Yangon, Myanmar	17.314	95.963	50		တိုက်ကြီးမြို့
+Yangpu	Shanghai, China	31.262	121.519	50		杨浦
+Yudong	Chongqing, China	29.385	106.519	50	Q11172932	Pa-hsien
+Zhoujiaba	Chongqing, China	30.843	108.366	50	Q10920404	周家坝|周家坝街道
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999	بھائنسہ
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Paet Riu
+Parker	Colorado, United States	39.519	-104.761	50	Q385825
+Narkatiaganj	Bihar, India	27.104	84.462	50	Q539905	ନାର୍କଟିଆଗଞ୍ଜ
+Nageswari	Rangpur Division, Bangladesh	25.968	89.692	49	Q4311542	Paschim Nageswari
+Paghman	Kabul, Afghanistan	34.588	68.951	49	Q2502256	Pagman
+Naugachhia	Bihar, India	25.388	87.099	49	Q2453298	ନାଉଗାଛିଅ|நாகாக்க ஹியா
+Pajok	Eastern Equatoria, South Sudan	3.865	32.482	49	Q7137581	Parajok|Parjok
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371
+Panchagarh	Rangpur Division, Bangladesh	26.333	88.558	49	Q21746051	Pachāgarh|Pachagar
+Nangal	Punjab, India	31.39	76.376	48	Q2311518	নাঙ্গাল|ନାଙ୍ଗଲ୍
+Pacajá	Pará, Brazil	-3.838	-50.638	48
+Pameungpeuk	West Java, Indonesia	-7.018	107.604	48	Q24849712
+Palpala	Jujuy, Argentina	-24.258	-65.214	48	Q55385
+Palmira	Táchira, Venezuela	7.838	-72.228	48	Q2937176
+Parbatipur	Rangpur Division, Bangladesh	25.664	88.931	48	Q4345048	Pārvatīpur
+Paris 07 Palais-Bourbon	Île-de-France, France	48.856	2.321	48	Q259463	Paris 7e|Palais-Bourbon
+Baizi	Chongqing, China	30.094	105.713	48		Pai-tzu
+Paoua	Lim-Pendé, Central African Republic	7.243	16.441	48	Q2428263	Pahua
+Pithoragarh	Uttarakhand, India	29.583	80.209	48	Q2249870	Pathorgarh
+Palm Springs	California, United States	33.83	-116.545	47	Q488004	Palmetto Spring
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393
+Amursk	Khabarovsk, Russia	50.232	136.897	47	Q103493	Padali
+Pallikal	Kerala, India	11.137	75.926	47
+Patancheru	Telangana, India	17.533	78.264	47	Q720824	Patancheroo
+Singkil	Aceh, Indonesia	2.287	97.788	47	Q24818371	Pasar Singkil
+Padra	Gujarat, India	22.24	73.085	47	Q2247454
+Pardés H̱anna Karkur	Haifa, Israel	32.474	34.978	47		Pardes Hanah|Pardes Hannah|Pardess Hanna|Pardes H̱anna
+Panauti	Kavrepalanchok, Bagmati Province, Nepal	27.585	85.521	47	Q2049147
+Nanpara	Uttar Pradesh, India	27.865	81.5	46	Q2307991	नानपारा|ନାନପାରା
+Paderno Dugnano	Lombardy, Italy	45.569	9.165	46	Q30028499
+Baitao	Chongqing, China	29.551	107.487	46		Pai-t’ao-chen
+Pogradec	Korçë County, Albania	40.903	20.652	46	Q73639	Πόγραδετς
+Paternò	Sicily, Italy	37.567	14.903	46	Q478741
+Ranavav	Gujarat, India	21.687	69.745	46	Q2570700	ரனவவ்
+Paotana Hat	Rangpur Division, Bangladesh	25.665	89.503	46
+Paranhos	Porto, Portugal	41.173	-8.599	46	Q1973541	Paranho
+Pakur	Jharkhand, India	24.639	87.842	46	Q2575907	Pākaur
+Nayudupeta	Andhra Pradesh, India	13.907	79.895	46	Q3418143	नायुडुपेटा|ନାଇଦୁପେଟା|நாயுடுபேட்ட|నాయుడుపేట
+Pandhurna	Madhya Pradesh, India	21.596	78.526	45	Q2445471
+Pathardih	Jharkhand, India	23.666	86.432	45	Q2734924
+Paşcani	Iași County, Romania	47.247	26.723	45	Q16898352
+Parang	Autonomous Region in Muslim Mindanao, Philippines	7.37	124.27	45	Q212748
+Pasaje	El Oro, Ecuador	-3.326	-79.807	45	Q3367230
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Pa-yin-t’u-men
+Paraíba do Sul	Rio de Janeiro, Brazil	-22.158	-43.293	44	Q22037250	Parahyba do Sul
+Nandura	Maharashtra, India	20.834	76.459	44	Q546955	নান্দুরা|नांदुरा
+Panambi	Rio Grande do Sul, Brazil	-28.293	-53.502	44	Q22037161
+Paso de los Libres	Corrientes, Argentina	-29.713	-57.088	44	Q1953119
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	Parangimalai|Paranginealai
+Pattani	Thailand	6.868	101.25	44	Q1025966	Pattām|Patani
+Paracambi	Rio de Janeiro, Brazil	-22.608	-43.709	44	Q22037233	Paracamby
+Panachikkad	Kerala, India	9.53	76.541	44
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Patalung
+Pasni	Balochistan, Pakistan	25.263	63.469	43	Q715199	Pansi
+Pallikaranai	Tamil Nadu, India	12.938	80.215	43	Q2716680
+Palenque	Chiapas, Mexico	17.509	-91.981	43	Q1573453
+Baichihe	Shandong, China	36.116	119.533	43		Pai-ch’ih-ho
+Lakhdaria	Bouira, Algeria	36.565	3.593	43	Q2522066	Palestro
+Panipat Taraf Ansar	Haryana, India	29.412	76.955	43
+Passi	Western Visayas, Philippines	11.108	122.642	43	Q1855693
+Panji	East Java, Indonesia	-7.725	114.1	43	Q24849912	Pandji|Pandji-lor
+Parasia	Madhya Pradesh, India	22.191	78.759	43	Q1390016
+Paidha	Northern Region, Uganda	2.417	30.986	43	Q7124680	Payida|Pai-ida
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	Pa-lang|Pai-lang-tsung|Pal-lam|Pai-lang
+Partizansk	Primorye, Russia	43.12	133.123	42	Q178090
+Burlington	Vermont, United States	44.476	-73.212	42	Q31058	Paliten
+Afogados da Ingazeira	Pernambuco, Brazil	-7.751	-37.639	42	Q22026634	Passagem dos Afogados
+Santos Dumont	Minas Gerais, Brazil	-21.457	-43.553	42	Q22065169	Palmyra
+Amagi	Fukuoka, Japan	33.418	130.654	42	Q1208957	甘木|甘木市
+Pallisa	Eastern Region, Uganda	1.145	33.709	42	Q2297538	Palissa
+Paranaíba	Mato Grosso do Sul, Brazil	-19.677	-51.191	42	Q22037281
+Palladam	Tamil Nadu, India	10.992	77.286	42	Q278755
+Pratapgarh	Rajasthan, India	24.032	74.782	42	Q1636939	Partabgarh|Partapgarh
+Nathdwara	Rajasthan, India	24.938	73.824	42	Q2281634	নাথদুওয়ারা|નાથદ્વારા|नाथद्वारा|ನಾಥದ್ವಾರಾ|நாத்டவார|నాధ్ ద్వారా
+Paiçandu	Paraná, Brazil	-23.457	-52.049	42	Q22037045	Paissandu
+Narayanpet	Telangana, India	16.748	77.495	42	Q2575718	नारायणपेट|ନାରାୟଣପେଟ୍|நாராயணன்பேட்டை|నారాయణపేట
+Baihua	Sichuan, China	29.094	104.609	42		Pai-hua-ch’ang|Pai-hua
+Paithan	Maharashtra, India	19.475	75.386	42	Q2445534
+Or Yehuda	Tel Aviv, Israel	32.029	34.853	41	Q950347	אור יהודה
+Paraguaçu Paulista	São Paulo, Brazil	-22.413	-50.576	41	Q22064590	Paraguassú
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285	بھرتھانا
+Patti	Punjab, India	31.281	74.858	41	Q942642
+Balaka	Southern Region, Malawi	-14.979	34.956	41	Q804607	Palaka
+Pánuco	Veracruz, Mexico	22.054	-98.182	41	Q2991100
+Pariaguán	Anzoátegui, Venezuela	8.844	-64.711	41	Q3365067
+Patulul	Suchitepeque, Guatemala	14.423	-91.16	41	Q25178102
+Paris 06 Luxembourg	Île-de-France, France	48.849	2.33	40	Q245546	Paris  6e|Paris 06 Saint Sulpice|Paris 06
+Pat Heung	Yuen Long, Hong Kong	22.446	114.092	40
+Nadapuram Gramapanchayat	Kerala, India	11.685	75.655	40	Q13112854	നാദാപുരം ഗ്രാമ പഞ്ചായത്ത്|நாதாபுரம்|ನಾದಾಪುರಂ ಗ್ರಾಮ ಪಂಚಾಯತಿ|নাদাপুরম
+Pärnu	Pärnumaa, Estonia	58.386	24.497	40	Q102365	Paernu
+Pallipalayam	Tamil Nadu, India	11.365	77.762	40	Q2716992
+Pénjamo	Guanajuato, Mexico	20.431	-101.724	40	Q1962279	Pánjamo
+Sathupalli	Telangana, India	17.25	80.869	40	Q3430148	సత్తుపల్లి
+Tighenif	Mascara, Algeria	35.417	0.33	40	Q7801608	Palikao
+Ofaqim	Southern, Israel	31.314	34.62	40	Q167632	אופקים
+Bhavani	Tamil Nadu, India	11.446	77.682	40	Q1749241	بھوانی، تمل ناڈو
+Baojia	Chongqing, China	29.439	108.313	40	Q10887639	Paochialo|Pao-chia-lou
+Paraíso	Cartago Province, Costa Rica	9.838	-83.867	40	Q1579868
+Araquari	Santa Catarina, Brazil	-26.37	-48.722	40	Q22063982	Parati
+Chhagalnaiya	Chittagong, Bangladesh	23.025	91.511	39	Q4518421	Paschim Chhāgalnāiya
+Amambai	Mato Grosso do Sul, Brazil	-23.104	-55.226	39	Q22067434	Patrimônio União
+Pantubig	Central Luzon, Philippines	14.968	120.955	39	Q31462862
+Pacifica	California, United States	37.614	-122.487	39	Q925925
+Wausau	Wisconsin, United States	44.959	-89.63	39	Q998675	Pah-je-tak-a-ke-ning-a-ning
+Paracuru	Ceará, Brazil	-3.41	-39.031	39	Q22017079
+Paravur	Kerala, India	8.795	76.668	39	Q1939468	Paravar|Paravoor
+Polichni	Central Macedonia, Greece	40.667	22.949	39	Q182327	Πολίχνη
+Rahuri	Maharashtra, India	19.391	74.65	39	Q2544979	ರಹುರಿ|ரஹூரி|రహరి
+Papaya	Central Luzon, Philippines	15.32	120.836	39	Q55551
+Bailin	Chongqing, China	28.736	106.46	39	Q11108267	Pai-lin
+Palia Kalan	Uttar Pradesh, India	28.432	80.581	39	Q2718673	Palia
+Padang Rengas	Perak, Malaysia	4.767	100.85	38	Q7123233
+Panama City	Florida, United States	30.159	-85.66	38	Q852591
+Pathanamthitta	Kerala, India	9.267	76.783	38	Q1025266	Pattanamtitta
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	रॉबर्ट्सगंज
+Sathyamangalam	Tamil Nadu, India	11.505	77.238	38	Q242563	सत्यमंगलम|സത്യമംഗലം|সত্যমঙ্গলাম|સત્યમંગલમ|ಸತ್ಯಮಂಗಲಂ|సత్యమంగళం
+Patía	Cauca Department, Colombia	2.069	-77.053	38	Q23684664
+Park Ridge	Illinois, United States	42.011	-87.841	38	Q576273	Parkridge
+Papakura	Auckland, New Zealand	-37.065	174.942	38	Q1014616
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428	ಸತಾನ
+Parola	Maharashtra, India	20.881	75.119	38	Q2764242
+Pathri	Maharashtra, India	19.259	76.434	38	Q2719439
+Payandé	Tolima Department, Colombia	4.298	-75.097	37		Payanda
+Paracho de Verduzco	Michoacán, Mexico	19.648	-102.048	37	Q2447258	Paracho
+Domaa-Ahenkro	Bono, Ghana	7.274	-2.873	37	Q5298059	Pamu
+Pandan	Western Visayas, Philippines	11.745	122.1	37
+Belalcázar	Cauca Department, Colombia	2.646	-75.973	37	Q23685527	Páez
+Nakodar	Punjab, India	31.126	75.475	37	Q2546657	নাকোদার|ନାକୋଦାର୍|નાકોદર|ನಾಕೋದರ್
+Paungde	Bago Region, Myanmar	18.492	95.506	37	Q31753955	Paung-deh
+Mudong	Chongqing, China	29.573	106.839	37	Q11093072	木洞|木洞镇
+Pattamundai	Odisha, India	20.578	86.561	37	Q2563308	Patamudai|Patāmundai
+Pahrump	Nevada, United States	36.208	-115.984	36	Q985486	Parimpa
+Nargund	Karnataka, India	15.723	75.387	36	Q2340137	ନାର୍ଗୁନ୍ଦ୍|નારગુંદ
+Parappur	Kerala, India	11.012	75.995	36
+Naharlagun	Arunachal Pradesh, India	27.105	93.695	36	Q2576091	नाहरलागुन|নাহারলাগুন|நாகார்லாகுன்|নাহৰলগুন
+Wai	Maharashtra, India	17.953	73.891	36	Q1748687	وئی، مہاراشٹر
+Paphos	Pafos, Cyprus	34.777	32.425	36	Q180918
+Wete	Pemba North, Tanzania	-5.056	39.729	36	Q1023718	ويتي
+Partur	Maharashtra, India	19.599	76.215	36	Q2719414
+Pampanito	Trujillo, Venezuela	9.41	-70.501	36
+Parkland	Washington, United States	47.155	-122.434	36	Q210565
+Kyŏngsŏng	North Hamgyong, North Korea	41.588	129.606	36	Q27247838	경성
+Jagodina	Central Serbia, Serbia	43.977	21.261	36	Q390358	Јагодина
+Bermejo	Tarija Department, Bolivia	-22.732	-64.337	35	Q634479	Panti llaqta
+Paris 08 Élysée	Île-de-France, France	48.876	2.318	35	Q270230	Paris  8e
+Pappinisseri Grama Panchayat	Kerala, India	11.957	75.34	35	Q2475612	Pāppinissheri|Pāppinisseri
+Aq Qala	Golestan, Iran	37.014	54.455	35	Q2572706	Pahlevi Diz|Pahlavī Dezh|Pahlavi-dej
+Panjakent	Sughd, Tajikistan	39.495	67.609	35	Q630805	Panjkent
+Parashurampuri	Uttar Pradesh, India	27.726	79.655	35	Q2016760
+Charqueadas	Rio Grande do Sul, Brazil	-29.955	-51.625	35	Q22046055	Pacencia
+Parnarama	Maranhão, Brazil	-5.682	-43.093	35	Q22017136
+Marijampolė	Marijampolė County, Lithuania	54.558	23.35	35	Q1351046	Pašešupiai
+Padre Bernardo	Goiás, Brazil	-15.165	-48.284	35	Q22037037
+Soma	Fukushima, Japan	37.793	140.929	35	Q696456	相馬
+Bakhtiarpur	Patna, Bihar, India	25.462	85.532	35	Q622834	بختیار پور
+Paz de Ariporo	Casanare Department, Colombia	5.881	-71.892	34
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416	Panfīlov
+Paxtaobod	Andijan Region, Uzbekistan	40.929	72.497	34	Q867159	Pakhtaabad|Pakhtaobod
+Xinmiao	Chongqing, China	29.655	107.05	34	Q11082176	新妙|新妙镇
+Pangururan	North Sumatra, Indonesia	2.608	98.696	34		Pangoeroeran|Panguruan
+Navapur	Maharashtra, India	21.162	73.794	34	Q2722255	নাভাপুর
+Pandaan	East Java, Indonesia	-7.653	112.688	34	Q24849781	Paodakan|Pandakara
+Papenburg	Lower Saxony, Germany	53.078	7.415	34	Q32215530
+Palmeira	Paraná, Brazil	-25.429	-50.006	34	Q22037096
+Parassala	Tamil Nadu, India	8.339	77.154	34		Parasala|Parasuvaikkal
+Nagalapuram	Andhra Pradesh, India	13.388	79.796	34	Q3411663	నాగలాపురం|নাগালাপুৰম|નાગલપુરમ|नागालपुरम|ನಾಗಲಾಪುರ|நாகலாபுரம்
+Itaíba	Pernambuco, Brazil	-8.947	-37.423	34	Q22021081	Páo Ferro|Pau Ferro
+Parras de la Fuente	Coahuila, Mexico	25.442	-102.178	34	Q1861513	Parras
+Narsipatnam	Andhra Pradesh, India	17.667	82.612	34	Q2563464	নার্সীপাটনাম
+Panadura	Western Province, Sri Lanka	6.713	79.903	34	Q7129771	Pandura|Panadure|Pāṇantuṟai
+Palmerston	Northern Territory, Australia	-12.486	130.983	34~	Q17895
+Estreito	Maranhão, Brazil	-6.556	-47.441	33		Paranaidji
+Palmeira das Missões	Rio Grande do Sul, Brazil	-27.899	-53.314	33	Q22037102
+Baocheng	Hainan, China	18.64	109.699	33	Q10887575	Pao-t’ing-hsien|Pao-ch’eng-chen|Pao-t’ing-ying|Pao-t’ing-shih|Pao-ch’eng|Pao-t’ing
+Pápa	Veszprém, Hungary	47.33	17.467	33	Q214945
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919	بھوکر
+Patratu	Jharkhand, India	23.665	85.304	33	Q2465700	Patrotu
+Pagani	Campania, Italy	40.742	14.614	33
+Mason	Ohio, United States	39.36	-84.31	33	Q986779	Palmyra
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Pachim
+Spring Valley	New York, United States	41.113	-74.044	33	Q795401	Pascack
+Yongxing	Chongqing, China	28.99	106.176	33	Q11131214	永兴|永兴镇
+Panguipulli	Los Ríos Region, Chile	-39.644	-72.333	33	Q51076
+Granadero Baigorria	Santa Fe, Argentina	-32.857	-60.718	32	Q5594127	Paganini
+Paraipaba	Ceará, Brazil	-3.439	-39.148	32	Q22017091
+Paris 03 Temple	Île-de-France, France	48.864	2.361	32	Q223140	Paris 3e
+Palotina	Paraná, Brazil	-24.284	-53.84	32	Q22037154
+Pavagada	Karnataka, India	14.1	77.28	32	Q2475098	Pāvugada
+Bhatkal	Karnataka, India	13.985	74.555	32	Q759255	بھٹکل
+Palaiseau	Île-de-France, France	48.718	2.25	32	Q205580	Paliseau
+Nísia Floresta	Rio Grande do Norte, Brazil	-6.091	-35.209	32	Q22016780	Papary|Papari
+Palmeiras de Goiás	Goiás, Brazil	-16.805	-49.926	32	Q22037124	Palmeiras|Palmeira de Goiás
+Sattur	Tamil Nadu, India	9.356	77.925	32	Q2229604	സത്തൂർ|ಸತ್ತೂರ್|సత్తూర్
+Bhera	Punjab, Pakistan	32.482	72.909	32	Q3777358	بھیرہ
+Papendrecht	South Holland, The Netherlands	51.832	4.688	32	Q934511
+Pankshin	Plateau State, Nigeria	9.325	9.435	32	Q49278037
+Parur	Kerala, India	10.148	76.23	32
+Parambu	Ceará, Brazil	-6.211	-40.694	31	Q22017098
+Ajka	Veszprém, Hungary	47.102	17.559	31	Q206872	Padragkút|Padrag
+Naspur	Telangana, India	18.846	79.462	31	Q2563445	નાસપુર
+Pavlovskaya	Krasnodar Krai, Russia	46.139	39.786	31	Q918470	Pawlowskaja
+Pandharkawada	Maharashtra, India	20.021	78.546	31		Pandharkaoda
+Pagaluñgan	Autonomous Region in Muslim Mindanao, Philippines	7.142	124.381	31	Q31457627	Pagaluan
+Parkersburg	West Virginia, United States	39.267	-81.562	31	Q329485
+Narsampet	Telangana, India	17.928	79.892	31	Q6966360	নারসামপেত
+Pasan	Chhattisgarh, India	22.844	82.198	31	Q2720089
+Pamban	Tamil Nadu, India	9.279	79.211	31	Q7129068
+Panarukan	East Java, Indonesia	-7.702	113.918	31	Q24849754	Panaroekan
+Parkville	Maryland, United States	39.377	-76.54	31	Q755039
+Smolyan	Bulgaria	41.574	24.712	31	Q192888	Pashmaklă|Pashmakli|Paschmaklii|Pašmakli|Pasmakly
+Pallappatti	Tamil Nadu, India	10.721	77.88	31	Q1320784	Pallapatti|pallapatti bazaar
+Paraiso	Western Visayas, Philippines	10.885	123.363	30	Q31463205
+Pau dos Ferros	Rio Grande do Norte, Brazil	-6.109	-38.204	30		Pão dos Ferros
+Rehli	Madhya Pradesh, India	23.637	79.063	30	Q2548659	रहली
+Voluntari	Ilfov, Romania	44.49	26.173	30	Q16898376	Parcu Voluntarilor
+Mengla	Yunnan, China	21.462	101.564	30		Pan-na-meng-la
+Pakisaji	East Java, Indonesia	-8.066	112.598	30	Q24849624	Pakisadji l|Pakisadji
+Parramatta	New South Wales, Australia	-33.818	151.003	30	Q21319
+Parkland	Florida, United States	26.31	-80.237	30	Q588338
+Paraparaumu	Wellington Region, New Zealand	-40.917	175.017	30	Q1115332
+Panakkudi	Tamil Nadu, India	8.322	77.577	30		Panaikkudi|Panagudi
+Pasargad	Fars, Iran	30.202	53.18	30
+Paty do Alferes	Rio de Janeiro, Brazil	-22.429	-43.419	30	Q22037400	Paty do Alferas
+Pakridayal	Bihar, India	26.563	85.045	30
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Palánka
+Nagar Karnul	Telangana, India	16.482	78.325	29	Q2355868	নাগরকুর্নুল|નાગરકુર્નૂલ|ನಾಗರ್ಕರ್ನೂಲ್|नागरकर्नूल|నాగర్కర్నూల్ మండలం
+Paung	Mon, Myanmar	16.618	97.459	29	Q7155434
+Bagong Pagasa	National Capital Region, Philippines	14.663	121.033	29	Q31475562	Pag-Asa
+Palakonda	Andhra Pradesh, India	18.604	83.756	29	Q3415029	Pālkonda
+Ner	Maharashtra, India	20.49	77.866	29		Parsopant
+Paratinga	Bahia, Brazil	-12.691	-43.184	29	Q22037299
+Pacasmayo	La Libertad, Peru	-7.401	-79.571	29	Q1279608
+Ponmana	Kerala, India	9.008	76.52	29	Q7131338	Panmana
+Paripiranga	Bahia, Brazil	-10.688	-37.862	29	Q22037341	Patrocinio do Coité
+Bethlehem	West Bank, Palestinian Territory	31.705	35.204	29	Q5776	بَيْت لَحْم
+Pallanza-Intra-Suna	Piedmont, Italy	45.938	8.571	29	Q18446175
+Nahan	Himachal Pradesh, India	30.56	77.294	29	Q781615	নাহান|નાહાન|नाहन|ନାହାନ୍|ਨਾਹਨ|నాహన్
+Santa Cruz das Palmeiras	São Paulo, Brazil	-21.827	-47.249	29	Q22064465	Palmeiras
+Panipat Taraf Rajputan	Haryana, India	29.361	76.943	29
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	ನಾಂಗ್ಸ್ಟೊಯಿನ್|नाँगस्टॉइन
+Partinico	Sicily, Italy	38.047	13.118	29	Q30028624
+Pakwach	Northern Region, Uganda	2.463	31.498	29	Q451589	Pacwach
+Partille	Västra Götaland, Sweden	57.739	12.106	29	Q32304379
+Bignona	Ziguinchor, Senegal	12.81	-16.226	29	Q286563	Pagnona
+Pabellón de Arteaga	Aguascalientes, Mexico	22.148	-102.279	29	Q2605372
+Pattambi	Kerala, India	10.8	76.184	29	Q3370142
+Pandacaqui	Central Luzon, Philippines	15.172	120.655	29	Q31461413	Pandakaki
+Foça	İzmir Province, Turkey	38.67	26.757	29	Q1921294	Palaies Phokes
+Northampton	Massachusetts, United States	42.325	-72.641	29	Q49186	Paradise City
+Pardi	Gujarat, India	20.509	72.946	28	Q1925363
+Pasan	Madhya Pradesh, India	23.165	81.929	28
+Passira	Pernambuco, Brazil	-7.995	-35.581	28	Q22017147	Pacira
+Patigi	Kwara State, Nigeria	8.729	5.756	28	Q7144399	Pategi
+Pallipuram	Kerala, India	9.755	76.357	28	Q13113157	Pallippuram
+Pandua	West Bengal, India	23.075	88.286	28	Q2227534
+Pop	Namangan, Uzbekistan	40.874	71.109	28	Q723164	Pap
+Patran	Punjab, India	29.958	76.049	28	Q2546535	Pattran
+Panagar	Madhya Pradesh, India	23.285	79.995	28	Q2548319
+Paragould	Arkansas, United States	36.058	-90.497	28	Q79386	Parmley
+Rangia	Assam, India	26.449	91.614	28	Q2475022	রঙ্গিয়া
+Nalbari	Assam, India	26.439	91.44	28	Q2573006	ନାଲବରି
+Pallikunnu	Kerala, India	11.89	75.357	28
+Elorza	Apure, Venezuela	7.061	-69.498	28	Q3051658	Paso del Viento
+Paramonga	Lima region, Peru	-10.667	-77.833	28	Q25768004	Parmonga
+Panauti	Kavrepalanchok, Bagmati Province, Nepal	27.584	85.515	28	Q2049147	Panaoti
+Pathirappally	Kerala, India	9.535	76.322	27
+Pachor	Madhya Pradesh, India	23.71	76.734	27
+Pulupandan	Western Visayas, Philippines	10.518	122.803	27	Q195489	Palupandan
+Paris 04 Hôtel-de-Ville	Île-de-France, France	48.86	2.351	27	Q1469337	Paris  4e
+Parit Buntar	Perak, Malaysia	5.127	100.493	27	Q1973063
+Payathonzu	Kayin State, Myanmar	15.318	98.388	27
+Pathardi	Maharashtra, India	19.173	75.174	27	Q368499
+Paso Robles	California, United States	35.627	-120.691	27	Q586528	Paso De Robles|Pasco Robles
+Ayakudi	Tamil Nadu, India	10.45	77.552	27	Q589926	Palaiya Ayakkudi
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	Pandjvin|Panjvin|Panjwīn
+Panglong	Shan State, Myanmar	24.101	98.313	27
+Palmar de Varela	Atlántico, Colombia	10.741	-74.754	27	Q23685604	Palmar|Palma de Varela
+Paciran	East Java, Indonesia	-6.877	112.376	27	Q24849537	Patjiran|Pachiran
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	Pai-ma-kuan
+Payakaraopeta	Andhra Pradesh, India	17.368	82.568	27
+Smederevska Palanka	Central Serbia, Serbia	44.365	20.959	27	Q715716	Palanka Smederevska|Palanka
+Paramus	New Jersey, United States	40.945	-74.075	27	Q1021714	Parames
+Parral	Maule Region, Chile	-36.143	-71.826	27	Q23660285
+Takada	Gifu, Japan	35.3	136.567	27		高田
+Paete	Calabarzon, Philippines	14.365	121.483	27	Q75899
+Kulp	Diyarbakır Province, Turkey	38.498	41.007	27	Q955561	Pasûr
+Pavlovsk	Voronezh Oblast, Russia	50.454	40.124	27	Q177867
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295
+Pallippatti	Tamil Nadu, India	11.94	78.402	26	Q26781021
+Paradise	California, United States	39.76	-121.622	26	Q387183	Paradice|Pari-O-Dice
+Nadbai	Rajasthan, India	27.223	77.196	26	Q2725552	নাদবাই|નાદબાઇ|ನಾಡ್ಬಾಯಿ|ନାଡ଼ବାଇ|నాద్బయీ
+Parabiago	Lombardy, Italy	45.56	8.945	26	Q18491642
+Papeete	Îles du Vent, French Polynesia	-17.535	-149.568	26	Q130800	Papiti|Papiete|Papeiti
+Aplahoue	Kouffo, Benin	6.933	1.683	26	Q21787737	Parahue|Parahoué
+Narasannapeta	Andhra Pradesh, India	18.414	84.045	26	Q3429912	নারসান্যাপেটা|நாரசன்னாபேடா
+Çan	Canakkale, Turkey	40.033	27.052	26	Q272568	Pazarkoy
+Poytug‘	Andijan Region, Uzbekistan	40.898	72.245	26	Q769908	Paytok|Paytug
+Carmen de Patagones	Buenos Aires, Argentina	-40.803	-62.983	26	Q2342211	Patagones
+Paço de Arcos	Lisbon, Portugal	38.696	-9.291	26	Q49360258	Paço d'Arcos
+Or Akiva	Haifa, Israel	32.506	34.921	26	Q1814658	אור עקיבא
+Krasnoarmeysk	Saratov Oblast, Russia	51.023	45.697	26	Q155553	Pantsir
+Paveh	Kermanshah Province, Iran	35.043	46.356	26	Q720608	Pawah|Pāweh
+Pawayan	Uttar Pradesh, India	28.066	80.103	26	Q11940631
+Baima	Chongqing, China	29.396	107.539	26	Q4415297	Pai-ma
+Panayattur Vadakkumbhagam	Kerala, India	8.955	76.618	26		Panayam
+Qilian	Qinghai, China	38.181	100.24	26	Q10892108	Pa-pao
+Pasighat	Arunachal Pradesh, India	28.066	95.327	26	Q1936930
+Pangkalan Brandan	North Sumatra, Indonesia	4.024	98.278	26	Q7130959	Pangkalanberandan
+Parangipettai	Tamil Nadu, India	11.491	79.761	26	Q2542786
+Indapur	Pune Division, Maharashtra, India	18.115	75.029	26	Q1753960	ઈંદાપુર
+The Palm Jumeirah	Dubai, United Arab Emirates	25.116	55.135	26		Palm Jumeirah
+Pangil	Calabarzon, Philippines	14.403	121.465	25	Q75918
+Panjim	Xinjiang, China	44.008	81.425	25
+Nantou	Shenzhen, Guangdong, China	22.536	113.916	25	Q10907342	Pao-an
+Mata Grande	Alagoas, Brazil	-9.117	-37.732	25	Q22018051	Paulo Affonso
+Paonta Sahib	Himachal Pradesh, India	30.437	77.625	25	Q2734471	Paonta
+Moscow	Idaho, United States	46.732	-117	25~	Q499927	Paradise Valley
+Pak Phanang	Nakhon Si Thammarat, Thailand	8.351	100.202	25	Q13025378	Pākpenang
+Paramathi Velur	Tamil Nadu, India	11.192	77.956	25
+Padam	Ladakh, India	33.467	76.885	25	Q1297208	Padum
+Paducah	Kentucky, United States	37.083	-88.6	25	Q984377
+Paris	Texas, United States	33.661	-95.556	25	Q830149
+Payshamba Shahri	Samarqand Region, Uzbekistan	40.011	66.231	25	Q6067717	Payshmba|Payshanba
+Pakala	Andhra Pradesh, India	13.449	79.115	25	Q3430034	Pakal
+Yanjing	Chongqing, China	29.945	106.35	25		盐井|盐井镇
+Navalgund	Karnataka, India	15.559	75.353	25	Q2475087	ନାଭାଲଗଣ୍ଡ|நாவல்குந்து
+Iaçu	Bahia, Brazil	-12.767	-40.212	25	Q22042341	Paraguassú
+Pasinler	Erzurum, Turkey	39.98	41.67	25	Q2744950
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Pathum Rani|Padumdhani
+Pantheeramkavu	Kerala, India	11.231	75.852	25
+Palmetto Bay	Florida, United States	25.622	-80.325	24	Q937586
+Lixi	Chongqing, China	28.531	108.611	24	Q11097310	杨家坝
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	بھوکردن
+Pão de Açúcar	Alagoas, Brazil	-9.748	-37.437	24	Q22017048	Páo de Assucar
+Pasadena	Maryland, United States	39.119	-76.571	24	Q755602
+Nandgaon	Maharashtra, India	20.307	74.655	24	Q1931382	नांदगाव|नांदगाँव
+Paraopeba	Minas Gerais, Brazil	-19.274	-44.404	24
+Pacode	Tamil Nadu, India	8.335	77.214	24
+Pando	Canelones, Uruguay	-34.717	-55.958	24~	Q639340
+Pappakurichchi	Tamil Nadu, India	10.814	78.748	24		Pappankurichi
+Pawgan	Yangon, Myanmar	16.908	96.098	24
+Nabinagar	Bihar, India	24.607	84.126	24	Q2453472	नाबीनगर
+Patarrá	San José, Costa Rica	9.881	-84.036	24	Q3897580
+Umbaúba	Sergipe, Brazil	-11.383	-37.658	24	Q22033891	Papemal
+Batang	Chongqing, China	29.835	106.293	24	Q10892058	Pa-t’ang
+Pazarcık	Kahramanmaraş, Turkey	37.487	37.3	24	Q1004653
+Nasriganj	Bihar, India	25.051	84.328	24	Q6967322	नासरीगंज
+Padiyanallur	Tamil Nadu, India	13.2	80.176	24		Padiahallur
+Palayan City	Central Luzon, Philippines	15.541	121.085	24	Q55598	Palayan
+Natham	Tamil Nadu, India	10.228	78.23	24	Q2554788	നാഥം|নাথাম|ನಾಥಮ್|ନାଥାମ|నాథం
+Painkulam	Tamil Nadu, India	8.26	77.174	24
+Panchla	West Bengal, India	22.537	88.138	24	Q2733443
+Paiporta	Valencia, Spain	39.428	-0.418	24	Q23982306
+La Paz Centro	León Department, Nicaragua	12.34	-86.675	23	Q31810120	Paz Central
+Pattiyurgramam	Kerala, India	9.177	76.501	23		Pathiyoor
+Pawni	Maharashtra, India	20.792	79.636	23	Q2719440	Pauni
+Takahata	Yamagata, Japan	38.002	140.191	23	Q772103	高畠|高畠町
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	Pascal
+Panelas	Pernambuco, Brazil	-8.664	-36.006	23		Panellas
+Pallandri	Azad Kashmir, Pakistan	33.715	73.684	23	Q3305482	Palandri
+Palm City	Florida, United States	27.168	-80.266	23	Q2443698
+Nakur	Uttar Pradesh, India	29.92	77.304	23	Q2234260	நாகூர்|নাকুর|નાકુર|ನಾಕೂರ್
+Palmira	Cienfuegos Province, Cuba	22.242	-80.392	23	Q23793093
+Palwal Rural	Haryana, India	28.146	77.351	23
+Pallikonda	Tamil Nadu, India	12.905	78.943	23	Q282347
+Jacksonville Beach	Florida, United States	30.295	-81.393	23	Q988928	Pablo Beach
+BungoTakada	Oita, Japan	33.557	131.445	23	Q857281	高田
+Papalotla	Tlaxcala, Mexico	19.169	-98.204	23	Q20224679
+Paradise	Newfoundland and Labrador, Canada	47.529	-52.881	23	Q7134185
+Paranatinga	Mato Grosso, Brazil	-14.432	-54.051	23
+Naraingarh	Haryana, India	30.478	77.128	23	Q2734986	नारायणगढ़|নারায়ণগড়|ನಾರಾಯಣ್ಘರ್|నారాయణ్ ఘర్
+Para	Bas-Sassandra, Ivory Coast	5.52	-7.328	23~
+Artashat	Ararat, Armenia	39.955	44.549	23	Q39560	Հայկական Կարթագեն
+São José do Vale do Rio Preto	Rio de Janeiro, Brazil	-22.152	-42.923	23		Paranaúna
+Newberg	Oregon, United States	45.3	-122.973	23	Q932637	Pacific College
+Pariyapuram	Kerala, India	11.017	75.867	23	Q15265447
+Banqiao	Chongqing, China	29.513	105.953	23	Q11105127	Pan-ch’iao
+Mingda	Chongqing, China	30.726	107.657	23	Q11088202	杨家咀
+Patos Fshat	Fier County, Albania	40.643	19.651	23	Q13044035	Patosi Fshat
+Palma di Montechiaro	Sicily, Italy	37.191	13.766	23	Q30028563
+Nagod	Madhya Pradesh, India	24.569	80.588	23	Q2007857	নাগোদ|નાગોદ|ನಾಗೋಡ್|నాగోడ్
+Naraura	Uttar Pradesh, India	28.201	78.387	22	Q2441434	ନାରାଉରା
+Parque das Nações	Lisbon, Portugal	38.769	-9.096	22
+Palafrugell	Catalonia, Spain	41.917	3.163	22	Q23994223
+Pachgaon	Maharashtra, India	16.66	74.227	22
+Palm Springs	Florida, United States	26.636	-80.096	22	Q986304
+Pali	Madhya Pradesh, India	23.365	81.044	22	Q3786790
+Panniyannur	Kerala, India	11.749	75.576	22
+Panghai	Guizhou, China	26.727	108.064	22
+Park Way	Federal, Brazil	-15.909	-47.941	22
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	Pao-la-su-mu
+Santo Antônio	Rio Grande do Norte, Brazil	-6.311	-35.479	22~	Q22016432	Padre Miguelinho
+Palavansathu	Tamil Nadu, India	12.893	79.134	22
+Posto da Mata	Bahia, Brazil	-17.886	-39.859	22		Pasto da Mata
+Pascagoula	Mississippi, United States	30.366	-88.556	22	Q913225
+Namagiripettai	Tamil Nadu, India	11.455	78.268	22	Q2554940	নামগিরিপেটে|नामगिरिपेत्तै|ନାମାଗିରିପେଟ୍ଟାଇ|நாமகிரிப்பேட்டை|നാമഗിരിപേട്ടൈ
+Nawa	Rajasthan, India	27.02	75.002	22	Q3873467	நாவா|নাওয়া|નાવા|नावां
+Palai	Kerala, India	9.713	76.683	22
+Ryazhsk	Ryazan Oblast, Russia	53.706	40.08	22	Q174185	Ряжск
+Bhinga	Uttar Pradesh, India	27.703	81.934	22	Q795811	بھنگا
+Ecoporanga	Espírito Santo, Brazil	-18.373	-40.831	22	Q22044724	Patrimônio do Sêrro|Patrimônio da Serra
+Pakxan	Bolikhamsai, Laos	18.394	103.661	22	Q1020309	Paksane|Paksan
+Park Forest	Illinois, United States	41.491	-87.674	22	Q949596
+Paosha	Gansu, China	33.724	105.676	22	Q11076600
+Palmas de Monte Alto	Bahia, Brazil	-14.267	-43.162	22	Q22037095
+Patur	Maharashtra, India	20.461	76.937	22	Q2544958
+Farkhor	Khatlon Province, Tajikistan	37.492	69.404	22	Q1376803	Parkbar|Parkhar
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Paytok
+Paraguaçu	Minas Gerais, Brazil	-21.547	-45.737	22	Q22037244	Paraguassú
+Pampierstad	Northern Cape, South Africa	-27.783	24.688	22	Q68597	Pampierstat
+Paramirim	Bahia, Brazil	-13.443	-42.239	22	Q22037274
+Pampur	Jammu and Kashmir, India	34.015	74.919	22	Q2558539	Pampore
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191	Pascataquack
+Parelhas	Rio Grande do Norte, Brazil	-6.688	-36.657	21	Q22017126
+Patterson	California, United States	37.472	-121.13	21	Q938238
+Baoluan	Chongqing, China	29.764	107.678	21	Q10901670	Pao-luan
+Paxtakor Shahri	Jizzakh Region, Uzbekistan	40.312	67.957	21	Q769384	Pakhtakor|Paxtakor
+Ibicaraí	Bahia, Brazil	-14.865	-39.587	21	Q22042353	Palestina
+Padmanabhapuram	Tamil Nadu, India	8.245	77.326	21	Q1815867
+Paippad	Kerala, India	9.425	76.585	21
+Patzicía	Chimaltenango, Guatemala	14.632	-90.927	21	Q25178108
+Palma del Río	Andalusia, Spain	37.7	-5.281	21
+Paiján	La Libertad, Peru	-7.733	-79.302	21	Q7124745
+Paka	Terengganu, Malaysia	4.637	103.437	21	Q1923195	Packa
+Patharia	Madhya Pradesh, India	23.899	79.194	21	Q2443517
+Palm River-Clair Mel	Florida, United States	27.924	-82.379	21	Q256119
+Patnagarh	Odisha, India	20.708	83.133	21	Q2038554
+Palakkodu	Tamil Nadu, India	12.307	78.07	21	Q2718151	Palakod
+Naravarikuppam	Tamil Nadu, India	13.191	80.185	21	Q2554960	नारवारिकुप्पम|നാരവാരികുപ്പം
+Pad Idan	Sindh, Pakistan	26.775	68.301	21	Q15618850
+Pájara	Canary Islands, Spain	28.35	-14.108	21	Q24013883
+Kriva Palanka	North Macedonia	42.202	22.334	21	Q578396	Palangha
+Gaofeng	Chongqing, China	30.22	107.408	21		高峰|高峰镇
+Palisades Park	New Jersey, United States	40.848	-73.998	21	Q509764	Palisade Park
+Partizánske	Trenčín Region, Slovakia	48.629	18.385	21	Q754768	Partyzánske
+Palo del Colle	Apulia, Italy	41.056	16.703	21	Q30028572
+Paks	Tolna County, Hungary	46.622	18.856	21	Q740800
+Patuvilayi	Kerala, India	11.866	75.523	21
+Paulistana	Piauí, Brazil	-8.144	-41.15	21
+Pachino	Sicily, Italy	36.715	15.09	20	Q30028491
+Paraisópolis	Minas Gerais, Brazil	-22.554	-45.78	20	Q22037270
+Pataudi	Haryana, India	28.325	76.779	20	Q1025646
+Pariyaram	Kerala, India	12.059	75.325	20
+French Rocks	Karnataka, India	12.501	76.674	20	Q2449488	Pāndavapura
+Paulo Ramos	Maranhão, Brazil	-4.448	-45.241	20	Q22015217
+Parma Heights	Ohio, United States	41.39	-81.76	20	Q998587
+Pattyam	Kerala, India	11.793	75.564	20		Pattiom
+Paravai	Tamil Nadu, India	9.965	78.067	20	Q2624352
+Pace	Florida, United States	30.599	-87.161	20	Q2042845
+Palm Valley	Florida, United States	30.177	-81.388	20	Q2258177
+Pamuru	Andhra Pradesh, India	15.096	79.412	20		Pamur
+Paris 02 Bourse	Île-de-France, France	48.865	2.343	20	Q209549	Paris   2e
+Pacol	Western Visayas, Philippines	10.45	122.817	20	Q31812753
+Paredes	Porto, Portugal	41.205	-8.331	20	Q134893180
+Paikeqi	Xinjiang, China	38.55	77.208	20
+Palmeirândia	Maranhão, Brazil	-2.645	-44.895	20
+Painesville	Ohio, United States	41.724	-81.246	20	Q998689
+Palabana	Lusaka Province, Zambia	-15.446	28.534	20
+Les Pavillons-sous-Bois	Île-de-France, France	48.907	2.506	20	Q498043	Pavillons|Pavillons-sous-Bois
+Rafael Jambeiro	Bahia, Brazil	-12.408	-39.501	20		Paratiji|Paratigi
+Baq'a'	Ha'il Region, Saudi Arabia	27.906	42.389	20		بَقعاء
+Palmital	São Paulo, Brazil	-22.789	-50.218	20	Q22064593
+Gaofeng	Chongqing, China	30.713	108.342	20		高峰|高峰镇
+Payson	Utah, United States	40.044	-111.732	20	Q482941
+Pattan	Jammu and Kashmir, India	34.161	74.556	20	Q2228603
+Pauini	Amazonas, Brazil	-7.714	-66.976	20	Q22053330
+Papillion	Nebraska, United States	41.154	-96.042	20	Q960468
+Nainwa	Rajasthan, India	25.771	75.85	19	Q2544256	নাইনওয়া
+Paranapanema	São Paulo, Brazil	-23.386	-48.724	19	Q22064585
+Panagyurishte	Pazardzhik, Bulgaria	42.495	24.19	19	Q406222	Panagjurišče|Panagiuriste|Panagjurischte|Panaghiourichté|Panaghurichte|Panagjurište|Panagyurishche
+Narwar	Madhya Pradesh, India	25.644	77.913	19	Q2317356	நார்வார்
+Padua	Tolima Department, Colombia	5.134	-75.14	19
+Pacaraima	Roraima, Brazil	4.431	-61.146	19
+Papar	Sabah, Malaysia	5.733	115.933	19	Q1025365
+Engaru	Hokkaido, Japan	44.048	143.545	19		ムカイエンガル
+Pariquera-Açu	São Paulo, Brazil	-24.715	-47.881	19	Q22037342	Pariquera Assú|Pariqueraçu
+Parchim	Mecklenburg-Vorpommern, Germany	53.426	11.849	19
+Papanduva	Santa Catarina, Brazil	-26.37	-50.144	19		Papanduba
+Villa Paula de Sarmiento	San Juan, Argentina	-31.493	-68.538	19	Q3558706	Paula A. de Sarmiento
+Paillaco	Los Ríos Region, Chile	-40.068	-72.879	19
+Parikshitgarh	Uttar Pradesh, India	28.978	77.934	19	Q2717366	Parīchhatgarh
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462	بھور
+Parnamirim	Pernambuco, Brazil	-8.091	-39.578	19	Q22017135
+Nahorkatiya	Assam, India	27.286	95.328	19	Q2733371	নাহৰকটীয়া|নাহরকাটিয়া|नाहरकटिया
+Pancas	Espírito Santo, Brazil	-19.225	-40.851	19	Q22037165
+Pahasu	Uttar Pradesh, India	28.172	78.064	19	Q2718317
+Pastos Bons	Maranhão, Brazil	-6.602	-44.077	19	Q22017149
+Park View	of Columbia, United States	38.932	-77.024	19	Q7138122	Park Morton
+Paranda	Maharashtra, India	18.263	75.463	19
+Kammivapettai	Tamil Nadu, India	11.753	79.746	19		Padirikuppam
+Nanauta	Uttar Pradesh, India	29.712	77.417	19	Q2542644	नानौता|নানুতা|നാനൗത
+Palda	Madhya Pradesh, India	22.68	75.894	19
+Shuanglong	Chongqing, China	31.195	109.881	19		Pa-wu-ho
+Panlong	Chongqing, China	30.635	107.85	19	Q13695548
+Palappallam	Tamil Nadu, India	8.209	77.248	19
+Palaiyampatti	Tamil Nadu, India	9.539	78.098	19
+Palencia	Guatemala	14.667	-90.357	19	Q25178024
+Bhadaur	Punjab, India	30.477	75.33	19	Q757840	بھدور
+Bhoom	Maharashtra, India	18.459	75.659	19	Q796520	بھوم
+Palmi	Calabria, Italy	38.359	15.852	19	Q30028569
+El Pao	Cojedes, Venezuela	9.639	-68.129	19	Q964729	Pao
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Paliyeve|Palieve|Paliieve|Palieve Ozero|Paliyeve Ozero|Paliieve Ozero
+Padampur	Rajasthan, India	29.709	73.625	18	Q2544326
+Pastavy	Vitebsk, Belarus	55.117	26.833	18	Q539012
+Namrup	Assam, India	27.194	95.319	18	Q938816	नामरूप|নামৰূপ
+Gazipaşa	Antalya, Turkey	36.269	32.318	18	Q844779	Pazarlı|Pazarcı
+Parque Industrial Ciudad Mitras	Nuevo León, Mexico	25.789	-100.448	18	Q20234998
+Palestine	Texas, United States	31.762	-95.631	18	Q617602
+Palugal	Tamil Nadu, India	8.354	77.186	18
+Paraibano	Maranhão, Brazil	-6.433	-43.984	18	Q22017087
+Palmer	Massachusetts, United States	42.158	-72.329	18	Q7128206
+Erong	Chongqing, China	28.571	109.288	18	Q11051536	峨溶|峨溶镇
+Palanga	Klaipėda County, Lithuania	55.917	21.069	18	Q2047414	Palangos
+Pasthal	Maharashtra, India	19.82	72.73	18
+Pampa	Texas, United States	35.536	-100.96	18	Q976478
+Palayad	Kerala, India	11.551	75.629	18
+Monroe	Washington, United States	47.855	-121.971	18	Q1055861	Park Place
+Parsian	Hormozgan, Iran	27.208	53.036	18	Q1763105
+Patiriyat	Kerala, India	11.849	75.515	18		Pathiriyad
+Bhattiprolu	Andhra Pradesh, India	16.103	80.781	18	Q3429099	بھٹی پرولو
+Palazzolo sull'Oglio	Lombardy, Italy	45.597	9.887	18	Q30028542	Palazzolo
+Westerly	Rhode Island, United States	41.378	-71.827	18	Q1028023	Pawcatuck Bridge
+Palamós	Catalonia, Spain	41.848	3.129	18	Q23994224
+Pailin	Cambodia	12.849	102.609	18	Q27215834
+Nagamangala	Karnataka, India	12.819	76.755	18	Q2475066	নাগমঙ্গল|નાગમાંગલા|नागमंगला|ನಾಗಮಂಗಲ|நாகமங்களா|నాగమంగళ
+Patdi	Gujarat, India	23.196	71.792	18
+Paraibuna	São Paulo, Brazil	-23.386	-45.662	18	Q22064588	Parahybuna
+Rahimatpur	Maharashtra, India	17.592	74.2	18	Q2573077	रहिमतपुर|रहिमतपूर
+Parets del Vallès	Catalonia, Spain	41.575	2.233	18
+Padmapur	Odisha, India	21	83.067	18	Q2576171
+Yangjiaying	Shanxi, China	39.481	111.693	18		杨家营
+Paipu	Hainan, China	19.64	109.159	18	Q11078038	P’ai-p’u-shih
+Palos Hills	Illinois, United States	41.697	-87.817	18	Q578549
+Papanasam	Tamil Nadu, India	10.927	79.271	18	Q2717803	Pavanasi
+Pangtara	Shan State, Myanmar	20.943	96.663	18	Q865309
+Palo	Eastern Visayas, Philippines	11.158	124.991	18	Q213281
+Palera	Madhya Pradesh, India	25.02	79.228	17	Q2548639
+Panórama	Central Macedonia, Greece	40.588	23.032	17	Q1014278
+Parit Raja	Johor, Malaysia	1.868	103.112	17	Q4567855
+Panoor	Kerala, India	11.759	75.578	17	Q2568336
+Padegan-e Manjil	Gilan Province, Iran	36.742	49.416	17	Q113466853
+Padre Paraíso	Minas Gerais, Brazil	-17.074	-41.484	17	Q22037039
+Paolo VI	Apulia, Italy	40.522	17.274	17	Q18448209
+Bhanpuri	Chhattisgarh, India	21.092	80.932	17	Q720123	بھن پوری
+Palangarai	Tamil Nadu, India	11.198	77.306	17
+Narnaund	Haryana, India	29.22	76.143	17	Q2452748	नारनौंद
+Passagem Franca	Maranhão, Brazil	-6.18	-43.784	17	Q22017144
+Palmarito Tochapan	Puebla, Mexico	18.901	-97.638	17	Q20231194	Palmarito
+Parede	Lisbon, Portugal	38.693	-9.354	17	Q49360007
+Pallasovka	Volgograd Oblast, Russia	50.049	46.886	17	Q177920	Palassovka|Pallassowka
+Paulino Neves	Maranhão, Brazil	-2.719	-42.533	17
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	நாங்போ
+Nayagarh	Odisha, India	20.129	85.096	17	Q586859	நாயகர்ஹ்
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991
+Pamiers	Occitanie, France	43.117	1.611	17	Q209834	Pàmies|Pàmias
+Palaú	Coahuila, Mexico	27.892	-101.423	17~	Q1978638	Palahú
+Palmela	Setúbal, Portugal	38.569	-8.901	17	Q33705689
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961	Ðakovo
+Pak Tin Estate	Sham Shui Po, Hong Kong	22.337	114.167	17
+Pailitas	Cesar Department, Colombia	8.957	-73.624	17	Q23730109
+Pachchal	Tamil Nadu, India	12.511	78.555	17
+Lemont	Illinois, United States	41.674	-88.002	17	Q1589523	Palmyra
+Kwun Tong	Hong Kong	22.312	114.222	17		官塘
+Chelak	Samarqand Region, Uzbekistan	39.92	66.862	17	Q4508384	Payaryk
+Pacho	Cundinamarca, Colombia	5.133	-74.16	17	Q23685518
+Pattamadai	Tamil Nadu, India	8.673	77.584	17	Q2717159
+Pathalgaon	Chhattisgarh, India	22.557	83.464	17	Q2558945	Pathargaon
+Nazareth	Tamil Nadu, India	8.561	77.972	17	Q2725717	நாசரெத்
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Panormus
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	P’ang-pei
+Bharwari	Uttar Pradesh, India	25.561	81.492	16	Q2442005	بھرواری
+Padampur	Odisha, India	20.999	83.063	16	Q26781004
+Nambiyur	Tamil Nadu, India	11.358	77.321	16	Q943727	नम्बियूर|நம்பியூர்|നമ്പിയൂർ
+Pantai Remis	Perak, Malaysia	4.456	100.629	16	Q3196683	Pantei Remis
+Padang Besar	Kedah, Malaysia	6.383	100.3	16
+Palagonia	Sicily, Italy	37.33	14.745	16	Q30028528
+Stara Pazova	Vojvodina, Serbia	44.985	20.161	16	Q584694	Pazua
+Pantelimon	Ilfov, Romania	44.45	26.2	16	Q16898368
+Pujilí	Cotopaxi, Ecuador	-0.958	-78.696	16	Q2117685	Pajili
+Pandaria	Chhattisgarh, India	22.225	81.41	16	Q520157	Pandariya
+Pavlovsk	St. Petersburg, Russia	59.683	30.435	16	Q177888	Paviosk
+Pango Aluquém	Bengo, Angola	-8.713	14.463	16	Q2338202
+Paropo	North Sumatra, Indonesia	2.866	98.521	16
+Patos	Fier County, Albania	40.683	19.619	16	Q18709	Pahtosa|Pahtosi
+Pasaia	Basque Country, Spain	43.325	-1.927	16		Pasajes|Passatge
+Pangkham	Shan State, Myanmar	22.179	99.167	16	Q2049431	Pang Hseng|Panghsang
+Parole	Maryland, United States	38.981	-76.545	16	Q749977
+Pacific Grove	California, United States	36.618	-121.917	16	Q117514
+Panangad	Kerala, India	10.273	76.175	16
+Palmitos	Santa Catarina, Brazil	-27.067	-53.161	16
+Narayankhed mandal	Telangana, India	18.034	77.773	16	Q10962828	নারায়নখেদ|નારાયણખેડ|नारायणखेड़|ನಾರಾಯಣ್ ಖೇಡ್|நாராயன்க்ஹெட்|నారాయణఖేడ్
+Pa Sang	Lamphun, Thailand	18.526	98.939	16	Q28727197
+North Myrtle Beach	South Carolina, United States	33.816	-78.68	16	Q2690579	Palmetto
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Pakenejai
+Passa Quatro	Minas Gerais, Brazil	-22.39	-44.967	16	Q22037369	Passo Quatro
+Pargas	Southwest Finland, Finland	60.3	22.3	15	Q1010550
+Pakan	Sarawak, Malaysia	1.883	111.683	15	Q7125425
+Parvatsar	Rajasthan, India	26.886	74.766	15	Q2718760	Parbatsar
+Paso de Carrasco	Canelones, Uruguay	-34.86	-56.052	15	Q2055651
+Palagiano	Apulia, Italy	40.578	17.038	15	Q30028527
+Payson	Arizona, United States	34.231	-111.325	15	Q985250
+Palaiyam	Tamil Nadu, India	10.726	78.135	15
+Pappinivattom	Kerala, India	10.294	76.158	15
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324	بَندَرِ خَمير
+Washougal	Washington, United States	45.583	-122.353	15	Q986371	Parker's Landing
+Pátapo	Lambayeque, Peru	-6.733	-79.636	15	Q34565852	Patapa|Patape
+Pataskala	Ohio, United States	39.996	-82.674	15	Q1019207
+Villa Hidalgo	Jalisco, Mexico	21.676	-102.588	15	Q20249350	Paso de Sotos
+Pa	Boucle du Mouhoun, Burkina Faso	12.667	-3.95	15
+El Palmar	Quetzaltenango, Guatemala	14.651	-91.578	15	Q25179877	Palmar
+Palmers Green	England, United Kingdom	51.618	-0.11	15	Q2887044
+Parlier	California, United States	36.612	-119.527	15	Q985259
+Paraty	Rio de Janeiro, Brazil	-23.218	-44.713	15	Q22037295
+Paris 01 Louvre	Île-de-France, France	48.859	2.342	15	Q161741	Paris 1er|Paris 01er Louvre|Paris 01
+Naraini	Madhya Pradesh, India	25.19	80.475	15	Q2542976	নারায়নি|ನಾರಾಯಿಣಿ|నారాయణి
+Panth Piplia	Madhya Pradesh, India	24.195	75.006	15
+Paradise	Tunapuna/Piarco, Trinidad and Tobago	10.653	-61.363	15	Q49359968
+Pachperwa	Uttar Pradesh, India	27.512	82.643	15	Q2718275
+Begova	Duhok, Iraq	37.237	43.163	15		بێگۆڤا|بێگوڤا
+Pantai Cenang	Kedah, Malaysia	6.294	99.728	15
+Pandavarmangalam	Tamil Nadu, India	9.153	77.882	15
+Panchgani	Maharashtra, India	17.924	73.801	15	Q463437	Panchagani
+Palanisettipatti	Tamil Nadu, India	10	77.464	15		Palani Chettipatti
+Pelawal	Jharkhand, India	24.016	85.338	15		Palawa
+Panisagar	Tripura, India	24.255	92.149	15
+Patan	Madhya Pradesh, India	23.286	79.69	15	Q26780819
+Pawai	Madhya Pradesh, India	24.266	80.162	14	Q2720731
+Pallikere	Kerala, India	12.406	75.04	14		Pallikkara
+Nazira	Assam, India	26.916	94.736	14	Q2733289	নাজিৰা|नाज़िरा
+Namsai	Arunachal Pradesh, India	27.669	95.864	14	Q2484068	நாம்சாய்|নামসাই|नामसाई|नमसाई|నామ్సాయ్
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	ಸತ್ಯಾಕುಲಂ|సతాన్కులం|സതങ്കുളം
+Satwas	Madhya Pradesh, India	22.536	76.685	14	Q2720094	সতওয়াস|सतवास
+Pakhi Khanauri	Punjab, India	29.843	76.114	14
+Pazhanji	Kerala, India	10.688	76.053	14	Q7156980
+Pedappai	Tamil Nadu, India	12.885	80.022	14		Padappai
+Papampeta	Andhra Pradesh, India	14.686	77.578	14
+Nagrota	Jammu and Kashmir, India	32.801	74.913	14	Q1973853	நாக்ரோட்டா நகரம்
+Patan	Maharashtra, India	17.375	73.901	14	Q3788531
+Pandhana	Madhya Pradesh, India	21.698	76.225	14	Q2720747
+Pratapgarh	Uttar Pradesh, India	25.895	81.942	14	Q26780878	Partapgarh|Partabgarh City
+Patiyali	Uttar Pradesh, India	27.691	78.998	14	Q2718589	Patiāli
+Pulangudi	Tamil Nadu, India	10.727	78.807	13		Palaganangudy
+Bhaderwah	Jammu and Kashmir, India	32.979	75.717	13	Q760372	بھدرواہ
+Nannilam	Tamil Nadu, India	10.879	79.611	13	Q632960	নান্যিলাম
+Nagothana	Maharashtra, India	18.542	73.135	13	Q592673	নাগোথানা|नागोठणे
+Palej	Gujarat, India	21.915	73.079	12
+Navelim	South Goa, Goa, India	15.259	73.966	12	Q512793	নাভেলিম
+Nagireddipalli	Andhra Pradesh, India	14.27	79.101	12	Q15705398	నాగిరెడ్డిపల్లె
+Pavaratti	Kerala, India	10.565	76.062	12
+Parnera	Gujarat, India	20.561	72.948	12	Q2735009
+Pataili	Bihar, India	25.787	85.832	12
+Namchi	Sikkim, India	27.165	88.364	12	Q2483862	നാംചി|নামচি|નામચી|नाम्ची|ನಾಮ್ಚಿ|नामची|நாம்ச்சி|నాంచి
+Papparapatti	Tamil Nadu, India	12.221	78.059	12	Q1749154	Pāppārappatti
+Pansemal	Madhya Pradesh, India	21.66	74.699	12	Q2720790
+Bori	Maharashtra, India	20.912	79.004	12		Patan Bori
+Pachmarhi	Madhya Pradesh, India	22.468	78.433	12	Q1949041
+Paramati	Tamil Nadu, India	11.154	78.021	12		Paramatti
+Pakhar	Rajasthan, India	27.117	76.911	12
+Pallappalaiyam	Tamil Nadu, India	10.995	77.084	12		Pallapalayam
+Parappukkara	Kerala, India	10.401	76.249	12
+Pankhedi	Madhya Pradesh, India	23.347	76.836	12
+Panamaram	Kerala, India	11.74	76.074	12	Q7130006
+Padiyam	Kerala, India	10.453	76.103	12
+Rehti	Madhya Pradesh, India	22.738	77.434	12	Q2720270	रहती
+Panapakkam	Tamil Nadu, India	12.921	79.566	12	Q2716926
+Patrasayer	West Bengal, India	23.197	87.533	12	Q26780824	Patrassyar|Pātrasāer
+Narayanavanam	Andhra Pradesh, India	13.426	79.589	11	Q2349929	நாராயணவனம்|నారాయణవనం
+Pathsala	Assam, India	26.511	91.18	11
+Satrikh	Uttar Pradesh, India	26.86	81.196	11	Q2717886	सतरिख
+Pandatarai	Chhattisgarh, India	22.187	81.328	11	Q7130519
+Paliyad	Gujarat, India	22.258	71.56	11	Q15132884	Paliad
+Pratap Singhwala	Punjab, India	30.928	75.779	11		Partap Singhwala
+Partapur	Rajasthan, India	23.593	74.174	11	Q2228748	Partapor
+Nalagarh	Himachal Pradesh, India	31.042	76.723	11	Q1815875	নালাগড়|નાલાગઢ|नालागढ़|ਨਾਲਾਗੜ੍ਹ|நாளகர்
+Parsadepur	Uttar Pradesh, India	26.074	81.492	11	Q2717677	Parshādepur
+Bhulath Gharbi	Punjab, India	31.543	75.508	11	Q796509	بھولتھ
+patamda	Jharkhand, India	24.3	85.417	11	Q26791665
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916
+Pavuluru	Andhra Pradesh, India	15.853	80.165	11	Q13002108	Pavulur
+Palamedu	Tamil Nadu, India	10.105	78.113	10	Q2718076
+Padaivedu	Tamil Nadu, India	11.44	77.809	10
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	രങ്ക്പോ
+Panposh	Odisha, India	22.248	84.81	10	Q2719244
+Nai Garhi	Madhya Pradesh, India	24.787	81.779	10	Q2552156	নাই গ্রহি
+Peraiyur	Tamil Nadu, India	9.736	77.79	10	Q2716592	Paryur
+Narayangarh	Madhya Pradesh, India	24.271	75.05	10	Q1925454	নারায়ণগড়|नारायणगढ़
+Pakhanjur	Chhattisgarh, India	20.033	80.621	10
+Patan	Chhattisgarh, India	21.033	81.533	10	Q3786789
+Palsud	Madhya Pradesh, India	21.826	74.969	10
+Namli	Madhya Pradesh, India	23.461	75.06	9.8	Q2548631	নামলি|नामली
+Patha Deosar	Jammu and Kashmir, India	33.634	75.072	9.8
+Patti	Uttar Pradesh, India	25.922	82.2	9.7	Q3873181
+Pallathur	Tamil Nadu, India	10.146	78.803	9.6	Q2718112	Pallatur|Pallattūr
+Panrra	Jharkhand, India	23.8	86.723	9.6
+Vaittilingapuram	Tamil Nadu, India	9.475	77.61	9.5		Padikkasu vaithanpatti
+Patra	Jharkhand, India	24.97	87.842	9.5
+Paparhahandi	Chhattisgarh, India	19.333	82.517	9.4		Pāppadāhāndi
+Pappireddipatti	Tamil Nadu, India	11.918	78.369	9.4	Q2716945	Papireddipatti|Pāpireddippatti
+Panamarattuppatti	Tamil Nadu, India	11.562	78.165	9.4		Panaimarathupatti
+Pannaipuram	Tamil Nadu, India	9.866	77.284	9.3
+Panpuli	Tamil Nadu, India	9.021	77.25	9.3
+Pahalgam	Jammu and Kashmir, India	34.016	75.319	9.3	Q2085326	Pahlgām
+Pattanam	Coimbatore, Tamil Nadu, India	10.981	77.054	9.2
+Palidevad	Maharashtra, India	19.001	73.134	9.2
+Paralam	Kerala, India	10.459	76.194	9.2
+Pali	Maharashtra, India	18.538	73.222	9.2	Q3891768
+Pardi Kanade	Gujarat, India	21.094	72.877	9.2
+Paluvai	Kerala, India	10.578	76.055	9.1
+Pali	Uttar Pradesh, India	24.492	78.416	9.1	Q946357
+Parakad	Kerala, India	10.5	76.154	9.1
+Pallipattu	Tamil Nadu, India	13.339	79.445	8.9	Q2715119	Pallipat
+Pattanam	Namakkal, Tamil Nadu, India	11.473	78.211	8.9
+Paratdiha	Jharkhand, India	24.164	86.307	8.9		Paratdih
+Koolimuttam	Kerala, India	10.286	76.136	8.8		Padiyur
+Parwanoo	Himachal Pradesh, India	30.837	76.961	8.8	Q2558662
+Bhigvan	Maharashtra, India	18.301	74.767	8.8	Q24895718	بھیگوان
+Pannaikadu	Tamil Nadu, India	10.279	77.628	8.7	Q2716951
+Parbatipur	West Bengal, India	22.663	88.222	8.7	Q26792210	Parbbatipur
+Palari	Chhattisgarh, India	21.536	82.159	8.6
+Jetpur	Chhotaudepur, Gujarat, India	22.345	73.841	8.4	Q26788214	Pavi Jetpur
+Pareo	Bihar, India	25.558	84.802	8.4
+Parthibanur	Tamil Nadu, India	9.585	78.455	8.2	Q7140268	Pārtibanūr
+Naginimora	Nagaland, India	26.815	94.811	8.1	Q6958843	नागानीमोरा
+Bhatgaon	Raipur, Chhattisgarh, India	21.15	81.7	8.0	Q13403597	بھٹ گاؤں، رائے پور
+Pail	Punjab, India	30.721	76.06	7.9		Payal
+Pardi Sondhpur	Gujarat, India	20.62	72.94	7.8
+Parol	Jammu and Kashmir, India	32.346	75.434	7.8	Q3896351
+Thaikattussery	Kerala, India	10.46	76.244	7.7	Q7709211	Palissery
+Palod	Gujarat, India	21.385	72.958	7.7
+Pavali	Tamil Nadu, India	9.602	77.921	7.6
+Navalur	Tamil Nadu, India	12.845	80.226	7.6	Q5043631	नावलूर|நாவலூர்
+Padri	Bihar, India	26.164	85.912	7.6
+Paiyur	Tamil Nadu, India	12.671	79.302	7.6
+Parichha	Uttar Pradesh, India	25.508	78.76	7.4	Q2718662
+Palakurthy	Telangana, India	18.717	79.381	7.4
+Panchet	Jharkhand, India	23.688	86.757	7.3
+Pandamangalam	Tamil Nadu, India	11.103	77.967	7.3
+Palachaurai	Madhya Pradesh, India	22.2	78.659	7.1
+Pal	Maharashtra, India	21.362	75.901	7.0
+Ghanaur	Punjab, India	30.331	76.612	7.0	Q1656935	ઘનૌર|घनौर|ਘਨੌਰ
+Panaikulam	Tamil Nadu, India	9.376	78.954	7.0
+Nanguneri	Tamil Nadu, India	8.493	77.658	7.0	Q2542321	নাঙ্গুনেরী|नांगुनेरी|நாங்குநேரி
+Padmabil	Assam, India	26.436	89.963	6.9
+Paloor	Tamil Nadu, India	8.243	77.236	6.8
+Padghe	Maharashtra, India	19.367	73.176	6.6		Padgha|Padagha
+Bhagwantnagar	Uttar Pradesh, India	26.224	80.757	6.6	Q760193	بھاگونت نگر
+Narsingi	Medak, Telangana, India	18.045	78.425	6.4	Q13001074	નારસિંગી|नारसिंगी|నార్సింగి (మెదక్ జిల్లా గ్రామం)
+Pallippadai	Tamil Nadu, India	11.41	79.707	6.4
+Patharia	Chhattisgarh, India	22.018	81.835	6.3		Pathariya
+Parasgaon	Chhattisgarh, India	19.862	81.64	6.3
+Parabada	Gujarat, India	23.598	72.949	6.3
+Pathar	Odisha, India	19.642	85.167	6.1
+Patrapur	Andhra Pradesh, India	19.132	84.57	6.1	Q7145216
+Palle	Goa, India	15.467	74.083	6.0	Q1386327	Pale
+Nattarasankottai	Tamil Nadu, India	9.869	78.553	5.9	Q2541245	नाट्टरसंकोट्टई|நாட்டரசன்கோட்டை|നാട്ടറസങ്കോട്ടൈ
+Parlli Part	Assam, India	26.099	91.54	5.8
+Pal Lahara	Odisha, India	21.434	85.192	5.7	Q3825816	Pal-Lahare|Palalahada
+Bhuma	Rajasthan, India	27.783	74.933	5.7	Q4902137	بھوما
+Partabpur	Chhattisgarh, India	23.485	83.21	5.6
+Pali	Chhattisgarh, India	22.378	82.326	5.5
+Pardi Parnera	Gujarat, India	20.571	72.951	5.5
+Patsoi	Manipur, India	24.786	93.88	5.5
+Puttantura	Tamil Nadu, India	8.103	77.419	5.4		Pallanthurai
+Patrodih	Jharkhand, India	24.158	86.317	5.3
+Padoli	Maharashtra, India	20	79.262	5.3
+Bhandardaha	West Bengal, India	22.615	88.192	5.1	Q759149	بھانڈرداہا
+Paluru	Odisha, India	19.467	85.133	5.0		Palurgada

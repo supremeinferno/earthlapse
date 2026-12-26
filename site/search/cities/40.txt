@@ -1,0 +1,738 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Pudong	Shanghai, China	31.24	121.501	5682	Q125378	Pootung
+Surat	Gujarat, India	21.196	72.83	4591	Q4629	सूरत|సూరత్|സൂരത്|ಸೂರತ್|ਸੂਰਤ
+New Taipei City	Taipei, Taiwan	25.062	121.457	4004	Q244898	新北市
+Durban	KwaZulu-Natal, South Africa	-29.858	31.029	3338	Q5468	Port Natal
+Pune	Maharashtra, India	18.52	73.855	3124	Q1538	Poona
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445	ନବି ମୁମ୍ବାଇ|নবি মুম্বই
+Port Harcourt	Rivers State, Nigeria	4.777	7.013	2120	Q217432
+Porto Alegre	Rio Grande do Sul, Brazil	-30.033	-51.23	1488	Q40269	Pôrto de São Francisco dos Casaes
+Bozhou	Anhui, China	33.877	115.77	1409	Q360769	Pochow|Po-hsien
+Najafgarh	Delhi, India	28.609	76.98	1365	Q6959903	नजफगढ़|নজফগড়|நஜாப்கர்
+Port-au-Prince	Ouest, Haiti	18.543	-72.339	1235	Q34261	Pòtoprens
+Nowrangapur	Odisha, India	19.231	82.548	1221	Q2085319	ନବରଙ୍ଗପୁର|নবরঙ্গপুর|નબરંગપુર|नबरंगपुर|ನಬರಾಂಗ್ಪುರ್
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	संभाजीनगर
+Gqeberha	Eastern Cape, South Africa	-33.961	25.615	1050	Q125434	Port Elizabeth
+Pointe-Noire	Republic of the Congo	-4.776	11.864	1032	Q223920
+Ashgabat	Turkmenistan	37.95	58.383	1030	Q23438	Poltoratsk
+Shangyu	Zhejiang, China	30.016	120.871	840	Q1023800	Pokwan
+Port Said	Egypt	31.265	32.302	781	Q134509
+San Luis Potosí	Mexico	22.152	-100.971	723	Q204271
+Pontianak	West Kalimantan, Indonesia	-0.032	109.325	686	Q14168	Pontijanak
+Puducherry	India	11.934	79.83	657	Q639421	Pondichéry|Pondichéri|Pondicherry|Poudhucherry|Ponducherry|Pondy|Pondicherri
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Pokekona
+Portland	Oregon, United States	45.523	-122.676	653	Q6106
+Bikaner	Rajasthan, India	28.018	73.315	644	Q200718	بیکانیر
+Pokhara	Gandaki Pradesh, Nepal	28.267	83.969	600	Q6640	Pokhar|Pokhra
+Shihezi	Xinjiang, China	44.302	86.037	573	Q848680	Шихәнзә
+Porto Velho	Rondônia, Brazil	-8.762	-63.904	549	Q172512
+Poznan	Greater Poland, Poland	52.407	16.93	536	Q268
+Gimhae	Gyeongsangnam-do, South Korea	35.234	128.881	532	Q42082	김해시
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824	ஈரோடு|ईरोड|ಈರೋಡ್|ఈరోడ్
+Liverpool	England, United Kingdom	53.411	-2.978	497	Q24826	Poll a' Ghrùthain
+Pohang	Gyeongsangbuk-do, South Korea	36.029	129.365	492	Q42157
+Port Sudan	Red Sea, Sudan	19.617	37.216	490	Q208718
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207	Port Laoti|Port-Lyautey
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	ᱠᱩᱨᱱᱩᱞ
+Bratislava	Bratislava Region, Slovakia	48.148	17.107	424	Q1780	Pozsony
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Portorico
+Toyama	Japan	36.7	137.217	416	Q204266	とやまし|とやま
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Port Numbay
+Ivanovo	Ivanovo Oblast, Russia	57	40.973	406	Q2630	Иваново
+Kisumu	Kisumu County, Kenya	-0.102	34.762	398	Q214485	Port Florence
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Podgoria
+Rohtak	Haryana, India	28.894	76.589	374	Q1453180	রোহতক|ରୋହତକ|ரோத்தக்
+Takasaki	Gunma, Japan	36.333	139.017	373	Q336438	高崎市|高崎
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	Port Comorão
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Poulpoudeva
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	بیجاپور
+Portoviejo	Manabí, Ecuador	-1.058	-80.451	322	Q990716
+Popayán	Cauca Department, Colombia	2.438	-76.613	318	Q335135
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196	Porkopolis
+Coatzacoalcos	Veracruz, Mexico	18.149	-94.445	311	Q502023	Port of Mexico
+Port-de-Paix	Nord-Ouest, Haiti	19.94	-72.83	306	Q951602	Port Paix|Pòdepè|Pòdpè
+Posadas	Misiones, Argentina	-27.392	-55.924	306	Q44238
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135	高州
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Pordonnium
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Port Woodrow
+Port Moresby	National Capital, Papua New Guinea	-9.477	147.151	284	Q36526	Pot Mosbi
+Poltava	Ukraine	49.589	34.554	280	Q156747	Połtawa
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	রৌরকেল্লা
+Polokwane	Limpopo, South Africa	-23.904	29.469	272	Q131662
+Toledo	Ohio, United States	41.664	-83.555	266~	Q49239	Port Lawrence
+Porto-Novo	Ouémé, Benin	6.496	2.604	264~	Q3799
+Jersey City	New Jersey, United States	40.728	-74.078	264	Q26339	Powles Hook
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Post Miami
+Porto	Portugal	41.148	-8.611	253	Q36433
+Begusarai	Bihar, India	25.419	86.134	252	Q598985	بیگوسرائے
+Puerto Montt	Los Lagos Region, Chile	-41.469	-72.942	246	Q36214	Port Montt
+Klang	Selangor, Malaysia	3.037	101.443	240	Q856003	Port Kelang
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Ивано-Франковск
+Podgorica	Montenegro	42.441	19.263	237	Q23564
+Rewa	Madhya Pradesh, India	24.533	81.292	236	Q1000495	रेवा शहर|ରେୱା|ரேவா|రేవా|রেওয়া
+Kindu	Maniema, Democratic Republic of the Congo	-2.944	25.922	235	Q270225	Port de Kindu|Port-Empain
+Pemba	Cabo Delgado Province, Mozambique	-12.974	40.518	233	Q498048	Porto Amelia
+Geoje	Gyeongsangnam-do, South Korea	34.814	128.706	233	Q42057	거제
+Purwokerto	Central Java, Indonesia	-7.421	109.234	230	Q650908	Poerwakerta|Poerwokerto
+Porlamar	Nueva Esparta, Venezuela	10.958	-63.87	216	Q953449
+Bidar	Karnataka, India	17.908	77.515	216	Q461922	بیدر
+Portsmouth	England, United Kingdom	50.799	-1.091	208	Q72259
+Punggol	Singapore	1.414	103.907	204	Q7260156	Ponggol
+Birjand	South Khorasan Province, Iran	32.866	59.221	197	Q193806	بیرجند
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248	संभल|સંભાલ|ಸಂಭಲ್|సంభల్
+Engels	Saratov Oblast, Russia	51.484	46.105	196	Q198748	Pokrovskaya|Pokrovskaya Sloboda
+Bojnurd	North Khorasan, Iran	37.475	57.329	192	Q317946	بجنورد
+Sambalpur	Odisha, India	21.465	83.976	189	Q876483	સંબલપુર|संबलपुर|సంబల్‌పుర్|संबलपूर|సంబల్పూర్
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	ரேபரேலி
+Newport News	Virginia, United States	36.98	-76.43	186	Q335017	Pointe Hope|Point Hope|Porte Newce
+Poza Rica de Hidalgo	Veracruz, Mexico	20.533	-97.459	185	Q1010503	Poza Rica
+Potsdam	Brandenburg, Germany	52.399	13.066	185	Q1711	Poztupimi
+Cergy-Pontoise	Île-de-France, France	49.039	2.078	183	Q18681428
+Porto Seguro	Bahia, Brazil	-16.45	-39.065	183	Q499922
+Praga Południe	Mazovia, Poland	52.244	21.085	180	Q2107492
+Podolsk	Moscow Oblast, Russia	55.424	37.555	179	Q19520
+Purwakarta	West Java, Indonesia	-6.557	107.443	179	Q1199917	Poerwakarta
+Potchefstroom	North West, South Africa	-26.717	27.1	178	Q605167
+Gijang	Busan, South Korea	35.244	129.214	176	Q50217	기장
+Béjaïa	Algeria	36.756	5.084	176	Q59975	بجاية
+Poços de Caldas	Minas Gerais, Brazil	-21.788	-46.561	172	Q817216	Poço Caldas
+Parnaíba	Piauí, Brazil	-2.905	-41.777	170	Q1643864	Pôrto das Barcas
+Niiza	Saitama, Japan	35.821	139.558	166	Q386691	新座|新座市
+Port Saint Lucie	Florida, United States	27.294	-80.35	165	Q667749
+Ðông Hà	Quang Tri, Vietnam	16.816	107.1	164	Q33343
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Posëlok Nazran’
+Port-Gentil	Ogooué-Maritime, Gabon	-0.719	8.782	164	Q501715
+Pouso Alegre	Minas Gerais, Brazil	-22.23	-45.936	162	Q949798
+Malabo	Bioko Norte, Equatorial Guinea	3.756	8.782	156	Q3818	Port Clarence
+Port Louis	Mauritius	-20.162	57.499	155	Q3929
+Pomona	California, United States	34.055	-117.752	153	Q486868
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	Poorbunder|Port Porbandar
+Poole	England, United Kingdom	50.714	-1.985	152	Q203349
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	بیاوار
+Gimcheon	Gyeongsangbuk-do, South Korea	36.122	128.12	150	Q42078	김천|김 천시|김천시
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	بیراک پور
+Kamsar	Boké Region, Guinea	10.65	-14.617	148	Q1723411	Port-Kakandé|Port-Kamsar
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	بیڑ
+Nouadhibou	Dakhlet Nouadhibou, Mauritania	20.942	-17.038	146	Q184184	Port-Étienne|Port Ettienne
+Rewari	Haryana, India	28.199	76.618	143	Q1949364	रेवाड़ी|রেওয়ারী|રેવાડી|रेवाडी|ରେୱାରି|ரேவாரி|రేవారీ
+Puerto Cortez	Cortés Department, Honduras	15.826	-87.93	142	Q673089	Port Cortez
+Potosí	Potosí Department, Bolivia	-19.584	-65.753	141	Q35045
+Darwin	Northern Territory, Australia	-12.461	130.842	140	Q11568	Port Darwin
+Paris 11 Popincourt	Île-de-France, France	48.857	2.38	138	Q169293	Popincourt
+Ponce	Puerto Rico	18.01	-66.624	137	Q7227588	Porto 4 e Ponce
+Bettiah	Bihar, India	26.802	84.503	132	Q759222	بیتیاہ
+Topeka	Kansas, United States	39.048	-95.678	126	Q41057	Pomme de Terre
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355	Poklo|Poklohsien|Po-ch’eng-chen|Po-lo|Po-lo-hsien
+Port Dickson	Negeri Sembilan, Malaysia	2.525	101.797	119	Q653801
+Santana	Amapá, Brazil	-0.038	-51.175	119	Q1994845	Pôrto de Santana
+Achinsk	Krasnoyarsk Krai, Russia	56.268	90.501	118	Q104232	Ачинск
+Pudukkottai	Tamil Nadu, India	10.381	78.821	118	Q921719	Poodoocottah
+Ilebo	Kasai, Democratic Republic of the Congo	-4.331	20.586	117	Q848403	Port-Francqui
+Pattaya	Chon Buri, Thailand	12.933	100.883	116	Q170919	Port Phattaya
+Porz am Rhein	North Rhine-Westphalia, Germany	50.886	7.058	113	Q458242	Porz
+Petržalka	Bratislava Region, Slovakia	48.123	17.129	112	Q1013328	Pozsonyligetfalu
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476
+Suryapet	Telangana, India	17.141	79.62	112	Q2573090	सूर्यापेट|సూర్యాపేట
+Nabadwip	West Bengal, India	23.407	88.369	111	Q1006330	ନବଦ୍ୱୀପ|নবদ্বীপ
+High Point	North Carolina, United States	35.956	-80.005	110	Q631194
+Sergiyev Posad	Moscow Oblast, Russia	56.312	38.139	109	Q193722
+Kamyanets-Podilskyi	Khmelnytskyi, Ukraine	48.679	26.585	109	Q193965
+Pompano Beach	Florida, United States	26.238	-80.125	108	Q671458	Pompano
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	Ponani
+Inzai	Chiba, Japan	35.835	140.164	105	Q637901	印西|印西市
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	Po-lan-te
+Poá	São Paulo, Brazil	-23.528	-46.345	104	Q446411
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	بیتول، مدھیہ پردیش
+Portmore	Saint Catherine Parish, Jamaica	17.971	-76.887	103	Q644663
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	Porio
+Mokopane	Limpopo, South Africa	-24.194	29.01	101	Q326927	Potgietersrust|Potgietersrus
+Suifenhe	Heilongjiang, China	44.4	131.148	100	Q1024736	Pogranichinaya|Pogranichnaya
+Paoy Paet	Banteay Meanchey, Cambodia	13.658	102.564	99	Q1015146	Poipet
+Ventura	California, United States	34.278	-119.293	97	Q490434	Poinsettia City|Ponsettia City by the Sea
+Pouytenga	Centre-Est, Burkina Faso	12.252	-0.426	96	Q2106874	Pouitenga|Pouitenga-Tanlili
+Portsmouth	Virginia, United States	36.835	-76.298	96	Q342803
+Burdur	Turkey	37.72	30.291	95	Q211811	Polydorion
+Novopolotsk	Vitebsk, Belarus	55.526	28.593	95	Q750424	Polotskiy
+Fall River	Massachusetts, United States	41.701	-71.155	94	Q49194	Pocasset
+Polatlı	Ankara, Turkey	39.577	32.141	93	Q945388	Polath
+Noumea	South Province, New Caledonia	-22.274	166.449	93	Q9733	Port de France
+Porto Amboim	Kwanza Sul, Angola	-10.733	13.768	92	Q1018592	Porto Hmboim|Port Amboim
+Gaoyou	Jiangsu, China	32.789	119.442	91	Q1253949	高邮|高邮市
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780
+Roha	Maharashtra, India	18.437	73.12	90	Q15272986	রোহা|ரோஹா
+Point Pedro	Northern Province, Sri Lanka	9.817	80.233	90	Q2307889
+Polangui	Bicol Region, Philippines	13.292	123.486	89	Q493326
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	સંગરુર|संगरूर|ಸಂಗ್ರೂರ್|సంగ్రూర్
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Poge *
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Posëlok Imeni Kaganovicha
+Puli	Taiwan	23.966	120.97	86	Q706544	Po͘-lí-tìn
+Potiskum	Yobe State, Nigeria	11.714	11.081	86	Q3309364
+Poitiers	New Aquitaine, France	46.583	0.343	86	Q6616	Pouètiérs
+Panevezys	Lithuania	55.732	24.36	86	Q1719466	Poniewież|Poniewesch|Poniewiesh
+Bijnor	Uttar Pradesh, India	29.373	78.136	85	Q796664	بجنور
+Najibabad	Uttar Pradesh, India	29.612	78.343	84	Q2543489	નજીબાબાદ|नज़ीबाबाद|ನಜೀಬಾಬಾದ್|నజిబాబాద్
+Fatsa	Ordu, Turkey	41.029	37.5	82	Q375020	Polemonium
+Azov	Rostov, Russia	47.107	39.415	82	Q102762	Азов|Азак|Азов балһсн
+Huaiyang	Hebei, China	37.761	114.517	82	Q11120671	槐阳
+Paco	National Capital Region, Philippines	14.588	120.993	80	Q256494	Poco
+Polotsk	Vitebsk, Belarus	55.488	28.786	79	Q200797	Potolsk|Polozk|Polatsk|Polack
+Ponorogo	East Java, Indonesia	-7.869	111.462	79	Q11118	Ponogoro
+Valvedditturai	Northern Province, Sri Lanka	9.817	80.167	78	Q2688290	වල්වෙට්ටිතුරෙයි
+Rahat	Southern, Israel	31.395	34.757	78	Q167617	רהת|רהט
+Racine	Wisconsin, United States	42.726	-87.783	78	Q40340	Port Gilbert
+Pok Fu Lam	Southern, Hong Kong	22.269	114.129	77	Q837080	Pokfolum
+Budge Budge	West Bengal, India	22.483	88.182	77	Q858488	بج بج
+Sukagawa	Fukushima, Japan	37.283	140.383	75	Q819664	須賀川市|須賀川
+Bawana	Delhi, India	28.798	77.034	74	Q760346	بیوانا
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	Port de Sihanoukville
+Port Area	National Capital Region, Philippines	14.589	120.967	73	Q21021064	Port District
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Шиху
+Ferkessédougou	Savanes, Ivory Coast	9.593	-5.194	72	Q2855736	Pofire
+Sangareddy	Telangana, India	17.625	78.087	72	Q59061593	సంగారెడ్డి|संगारेड्डी
+Vila Nova de Gaia	Porto, Portugal	41.124	-8.612	71	Q1982979	Portus Cale
+Beypore	Kerala, India	11.172	75.806	71	Q759539	بیپور
+Suratgarh	Rajasthan, India	29.322	73.9	71	Q2566526	ಸೂರತ್ಗಢ್|ਸੂਰਤਗੜ੍ਹ|సూరత్ గడ్|सूरतगढ़
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Ширван
+Dothan	Alabama, United States	31.223	-85.39	69	Q79519	Poplar Head
+Sangamner	Maharashtra, India	19.568	74.212	67	Q2466083	संगमनेर तालुक|ಸಂಗಮ್ನೇರ್|संगमनेर तालुका|સંગમનેર|సంగంనేర్
+Nea Ionia	Attica, Greece	38.036	23.757	67	Q530191	Podharádhes
+Portland	Maine, United States	43.657	-70.259	67	Q49201
+Point Cook	Victoria, Australia	-37.915	144.751	67	Q7207994
+Bellampalli	Telangana, India	19.056	79.493	67	Q759677	بیلمپال
+Aflao	Volta, Ghana	6.12	1.19	67	Q383333	Porura
+Polevskoy	Sverdlovsk Oblast, Russia	56.442	60.188	66	Q182871
+Pampatar	Nueva Esparta, Venezuela	11.001	-63.793	65	Q3041568	Pompatar
+Rechytsa	Homyel’ Voblasc’, Belarus	52.362	30.392	65	Q909612	Рэчыца
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851	సూరి
+Kotlovka	Moscow, Russia	55.659	37.604	64	Q1963145	Posëlok ZIL
+Polomolok	Soccsksargen, Philippines	6.222	125.064	64	Q173944	Polomoloc
+Kangar	Perlis, Malaysia	6.441	100.199	64	Q921155	Polit|Poelit
+Põhja-Tallinn	Harjumaa, Estonia	59.449	24.698	63	Q1632061
+Botou	Hebei, China	38.074	116.567	63	Q894763	Po-t’ou-chen|Po-chen|Potowchen|Po-t’ou
+Renukoot	Uttar Pradesh, India	24.216	83.036	62	Q2566510	रेनुकूत्|ରେଣୁକୁଟ
+Okha	Gujarat, India	22.468	69.07	62	Q2726034	Port Okha
+Porirua	Wellington Region, New Zealand	-41.133	174.85	62	Q1015773
+Aketi	Bas-Uele, Democratic Republic of the Congo	2.739	23.783	61	Q417523	Port Chaltin
+Poonamalle	Tamil Nadu, India	13.049	80.115	61	Q2229614
+Pokrovsk	Donetsk, Ukraine	48.28	37.177	60	Q1000446
+Waterford	Munster, Ireland	52.258	-7.112	60	Q183551	Port Láirge
+Pontiac	Michigan, United States	42.639	-83.291	60	Q847596
+Ponnur	Andhra Pradesh, India	16.071	80.549	60	Q720891
+Port Orange	Florida, United States	29.138	-80.996	60	Q985301
+Springfield	Ohio, United States	39.924	-83.809	60	Q40325	Post Town
+Baimajing	Hainan, China	19.712	109.218	60	Q4848510	Po-mao-chiang
+Port Coquitlam	British Columbia, Canada	49.266	-122.769	58	Q643326	PoCo
+Pul-e Khumri	Baghlan, Afghanistan	35.945	68.715	56	Q477148	Pol-e Khomrī
+Porterville	California, United States	36.065	-119.017	56	Q927173	Porters Trading Post|Porter's Station|Portersville|Porter's Village
+Port Arthur	Texas, United States	29.885	-93.942	55	Q45400
+Pokrovskoye-Streshnëvo	Moscow, Russia	55.808	37.458	55	Q2367649	Pokrovsko-Streshnëvo|Pokrovsk-Streshnëvo
+Pocatello	Idaho, United States	42.871	-112.446	54	Q320729
+Port Charlotte	Florida, United States	26.976	-82.091	54	Q1022776
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	ووکہا
+Safaga	Red Sea, Egypt	26.749	33.939	54	Q986325	Port Safaga
+Los Polvorines	Buenos Aires, Argentina	-34.503	-58.706	53	Q3723035	Polvorines
+Poinciana	Florida, United States	28.14	-81.458	53	Q2269797
+Port Shepstone	KwaZulu-Natal, South Africa	-30.741	30.455	53	Q121395
+Pursat	Cambodia	12.539	103.919	52	Q655547	Porsat|Poŭsăt|Poŭthĭsăt
+Ponticelli	Campania, Italy	40.854	14.33	52	Q2103859
+Port Macquarie	New South Wales, Australia	-31.431	152.909	52	Q606153
+Vidnoye	Moscow Oblast, Russia	55.552	37.709	52	Q133075	Posëlok Vidnoye
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070	Po-ssu-ch’ia-mu|Posgam|Po-ssu-k’an|Pozgham-bazar|Poskam
+Ivanteyevka	Moscow Oblast, Russia	55.971	37.921	51	Q141538	Ивантеевка
+Repalle	Andhra Pradesh, India	16.018	80.83	51	Q2483836	ରେପାଲ୍ଲେ|రేపల్లె|রেপাল্যে|રેપાલે|रेपल्ले|ரேபல்லே
+Kasaoka	Okayama, Japan	34.506	133.504	50	Q863739	笠岡
+Poway	California, United States	32.963	-117.036	50	Q540727
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	Po-se|Poseh|Poseh-hsien
+Beichengqu	Inner Mongolia, China	40.439	113.154	50	Q10902638	丰镇市|丰镇
+Boli	Heilongjiang, China	45.753	130.585	50	Q10901115	P’o-li-chen|P’o-li-hsien|P’o-li
+Boryeong	Chungcheongnam-do, South Korea	36.349	126.598	50	Q27267539	Poryŏng
+Boshan	Shandong, China	36.483	117.833	50	Q28804482	Po-shan
+Bur Fu'ad	Port Said, Egypt	31.244	32.32	50		Port Fuad|Port Fouad
+Chertanovo Yuzhnoye	Moscow, Russia	55.591	37.595	50		Posëlok Mosgazoprovod
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Po-tu-no|Po-tu-na
+Gimpo-si	Gyeonggi-do, South Korea	37.624	126.714	50		김포시|김포
+Ivanovskoye	Moscow, Russia	55.767	37.833	50	Q21639870	Ивановское
+Kilju	North Hamgyong, North Korea	40.964	129.328	50	Q27247720	길주
+Lanxi	Heilongjiang, China	46.258	126.281	50	Q10893722	兰西|兰西镇|兰西县
+Loushanguan	Guizhou, China	28.137	106.822	50	Q10943812	桐梓县|桐梓
+Lüshun	Liaoning, China	38.8	121.267	50	Q35721903	Por Arthur|Port-Artur
+Mentougou	Beijing, China	39.938	116.093	50	Q28794742	门头沟
+Metrogorodok	Moscow, Russia	55.81	37.787	50	Q2626887	Posëlok Metrostroya
+Naviraí	Mato Grosso do Sul, Brazil	-23.065	-54.191	50	Q22038462	Pôrto Luiza
+Nehe	Heilongjiang, China	48.479	124.87	50	Q28804873	Po-erh-to
+Novo Hamburgo	Rio Grande do Sul, Brazil	-29.678	-51.131	50	Q32134298	Potiguara
+Panshi	Jilin, China	42.937	126.057	50	Q28804892	磐石
+Poblacion	National Capital Region, Philippines	14.379	121.025	50
+Podilskyi	Kirovohrad, Ukraine	48.504	32.28	50
+Polanco	Mexico City, Mexico	19.433	-99.199	50	Q785318
+Polewali	West Sulawesi, Indonesia	-3.432	119.344	50	Q26730032
+Pom Prap Sattru Phai	Bangkok, Thailand	13.758	100.513	50		Pom Prap
+Ponferrada	Castille and León, Spain	42.547	-6.596	50	Q24013138	Pomeriada
+Pongch’ŏn-ŭp	South Hwanghae, North Korea	38.124	126.205	50		Pongch’ŏn
+Ponnuru	Andhra Pradesh, India	16.065	80.552	50	Q26780870
+Ponta Grossa	Paraná, Brazil	-25.095	-50.162	50	Q32136415
+Ponta Porã	Mato Grosso do Sul, Brazil	-22.536	-55.726	50	Q22036443
+Ponte Nova	Minas Gerais, Brazil	-20.416	-42.909	50	Q22036479
+Ponte Rasa	São Paulo, Brazil	-23.516	-46.494	50
+Pontevedra	Galicia, Spain	42.431	-8.644	50	Q24014203
+Pori	Satakunta, Finland	61.481	21.785	50	Q17606884
+Port-Vladimir	Murmansk, Russia	69.415	33.115	50
+Portage Park	Illinois, United States	41.958	-87.765	50	Q2746395
+Portel	Pará, Brazil	-1.936	-50.821	50	Q22015736
+Portici	Campania, Italy	40.816	14.337	50	Q30029077
+Porto Feliz	São Paulo, Brazil	-23.215	-47.524	50	Q32136685
+Porto Ferreira	São Paulo, Brazil	-21.854	-47.479	50	Q22064528	Porto Ferreiro
+Porto Nacional	Tocantins, Brazil	-10.708	-48.417	50
+Portsmouth Heights	Virginia, United States	36.821	-76.369	50	Q49362032
+Portuense	Lazio, Italy	41.869	12.441	50
+Porvoo	Uusimaa, Finland	60.392	25.665	50	Q18287302	Porvo
+Potenza	Basilicate, Italy	40.642	15.808	50	Q49295427
+Poyang	Jiangxi, China	28.992	116.668	50	Q14598891	P’o-yang-hsien-ch’eng|P’o-yang-chen|P’o-yang-hsien
+Pozniaky	Kyiv City, Ukraine	50.403	30.624	50		Poznyaky
+Pozuelo de Alarcón	Madrid, Spain	40.433	-3.813	50	Q24012704	Pozuelo
+Pozzo Strada	Piedmont, Italy	45.068	7.625	50	Q3909757
+Pozzuoli	Campania, Italy	40.844	14.095	50	Q30029127	Pouzzoles
+Puerto Plata	Dominican Republic	19.793	-70.688	50	Q23761059	Port Plata
+Purbalingga	Central Java, Indonesia	-7.388	109.364	50	Q24847694	Poerbalingga|Poerbolinggo
+Purwodadi	Central Java, Indonesia	-7.087	110.916	50	Q25235781	Poerwodadi|Poerwadadi
+Puth Kalan	Delhi, India	28.712	77.079	50		Pooth Kalan
+Pôr do Sol	Federal, Brazil	-15.855	-48.124	50
+Takamatsu	Kagawa, Japan	34.333	134.05	50	Q49295343	高松市|高松
+Tangxiang	Chongqing, China	29.702	105.724	50		棠香|棠香街道
+Tekstil’shchiki	Moscow, Russia	55.7	37.743	50		Poselok Tekstil’shchiki
+Yotsuya	Tokyo, Japan	35.69	139.716	50		ヨツヤ
+Pordenone	Friuli Venezia Giulia, Italy	45.957	12.661	50	Q49280736
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115	Poste du Ouachita|Post of Ouachita|Poste d'Ouachita
+Pobé	Plateau, Benin	6.98	2.665	49	Q21788686
+Bail-Hongal	Karnataka, India	15.814	74.859	49	Q636552	بیلہونجال
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769	بیاورا
+Poprad	Prešov Region, Slovakia	49.061	20.298	49	Q26393
+Naugachhia	Bihar, India	25.388	87.099	49	Q2453298	નૌગાચિઆ|ನೌಗಚಿಯ|నౌగాచియా
+Port of Spain	Trinidad and Tobago	10.667	-61.519	49	Q39178	Port-au-Spain|Port-d'Espagne
+Portage	Michigan, United States	42.201	-85.58	48	Q1022946
+Moyale	Marsabit County, Kenya	3.527	39.056	48	Q1009179	Port Harrington
+Werota	Amhara, Ethiopia	11.917	37.7	48	Q3567308	ወረታ
+Poso	Central Sulawesi, Indonesia	-1.396	120.752	47	Q12492354	Posso
+Poções	Bahia, Brazil	-14.53	-40.365	47	Q22036354
+Porur	Tamil Nadu, India	13.036	80.158	47	Q2229484
+Tômbua	Namibe, Angola	-15.804	11.845	47	Q2944558	Porto Alexandre|Port Alexander
+Pogradec	Korçë County, Albania	40.903	20.652	46	Q73639	Pogradets
+Portugalete	Basque Country, Spain	43.321	-3.021	46	Q24016792	Portu
+Pontes e Lacerda	Mato Grosso, Brazil	-15.226	-59.335	46	Q22036494	Pontes de Lacerda|Ponte e Lacerda|Pontes Lacerda
+Pottuvil	Eastern Province, Sri Lanka	6.876	81.827	46
+Porangatu	Goiás, Brazil	-13.441	-49.149	46	Q22036513
+Sarpol-e Zahab	Kermanshah Province, Iran	34.461	45.863	45	Q765582	Pol-e Z̄ohāb|Pol-e Z̄ahāb
+Altoona	Pennsylvania, United States	40.519	-78.395	45	Q444210	POM Wonderful Presents: The Greatest Movie Ever Sold
+Akçaabat	Trabzon, Turkey	41.021	39.571	45	Q424661	Polathane|Polatane
+Potomac	Maryland, United States	39.018	-77.209	45	Q755844
+Port Loko	North West, Sierra Leone	8.766	-12.787	45	Q1635196	Port Loka|Port Lokko
+Pontefract	England, United Kingdom	53.691	-1.313	45	Q1009235
+Ponte de Lima	Viana do Castelo, Portugal	41.767	-8.584	45	Q49288127	Ponte do Lima
+Cabaiguán	Sancti Spíritus Province, Cuba	22.078	-79.496	45	Q23803942	Poblado Cabaiguan
+Morowa	Aichi, Japan	35.1	137.067	44		諸輪
+Polavaram	Andhra Pradesh, India	17.248	81.644	44	Q3420642	Polarvaram
+Pittsfield	Massachusetts, United States	42.45	-73.245	43	Q49184	Pontoosuck|Poontoosuck|Pontoosuc
+Civitanova Marche	The Marches, Italy	43.305	13.721	42	Q30024842	Porto Civitanova
+Poldasht	West Azerbaijan, Iran	39.348	45.071	42	Q2556849	Pol’desht|Pol Dasht|Pol-e Dasht
+Canning	West Bengal, India	22.314	88.665	42	Q4886236	Port Canning
+Porto de Moz	Pará, Brazil	-1.748	-52.238	42	Q22015741
+Požarevac	Central Serbia, Serbia	44.621	21.188	42	Q199942	Požerevac|Pozsarevác
+Bilara	Rajasthan, India	26.181	73.706	42	Q796497	بیلارا
+Manicaragua	Villa Clara Province, Cuba	22.15	-79.979	42	Q2573328	Poblado Manicaragua
+Poti	Samegrelo and Zemo Svaneti, Georgia	42.143	41.674	41	Q185345
+Pocito	San Juan, Argentina	-31.683	-68.583	41	Q21835854
+Itoigawa	Niigata, Japan	37.033	137.85	41	Q857208	糸魚川市|糸魚川
+Khawr Fakkan	Sharjah, United Arab Emirates	25.331	56.342	41	Q764279	Port Khor Fakkan
+Kato	Hyogo, Japan	34.924	135.026	41		加東
+Santa Rita do Sapucaí	Minas Gerais, Brazil	-22.252	-45.703	41	Q22065179	Pôrto Sapucahy
+Pontian Besar	Johor, Malaysia	1.506	103.382	41		Pontian
+Nowgong	Madhya Pradesh, India	25.061	79.441	41	Q2446450	नौगांव
+Pojuca	Bahia, Brazil	-12.431	-38.328	40
+Porsa	Madhya Pradesh, India	26.674	78.371	40	Q2548362
+Boldumsaz	Dasoguz, Turkmenistan	42.128	59.672	40	Q938252	Porsy|Porsu
+Podilsk	Odesa, Ukraine	47.75	29.531	39	Q889588
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016	ಘೋಸಿ
+Revelganj	Bihar, India	25.79	84.636	39	Q2453460	ରେବେଲଗଞ୍ଜ
+Betamcherla	Andhra Pradesh, India	15.451	78.148	39	Q11028678	بیتم چیرلا
+Pomigliano d'Arco	Campania, Italy	40.91	14.383	39	Q30029001
+Polichni	Central Macedonia, Greece	40.667	22.949	39	Q182327	Políkhni
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932	સંગારીયા|संगरिया|ಸಂಗರಿಯಾ|సంగారియా
+Portimão	Faro, Portugal	37.139	-8.538	38	Q49362013
+Sullurpeta	Andhra Pradesh, India	13.7	80.017	38	Q3316919	ਸੂਲਰੂਪੇਟ|సూళ్లూరుపేట
+Rolim de Moura do Guaporé	Rondônia, Brazil	-13.083	-62.277	38	Q22057033	Pôsto Fiscal Rolim de Moura
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	Pol-e Vargān|Pol-e Varqān|Polāvarjān
+Mae Chan	Chiang Rai, Thailand	20.147	99.853	38	Q15310472	Pong Hong
+Pontal	São Paulo, Brazil	-21.023	-48.037	38	Q22064532
+Pokrov	Dnipropetrovsk, Ukraine	47.654	34.115	37	Q639476
+Považská Bystrica	Trenčín Region, Slovakia	49.122	18.422	37	Q319787	Povazske Bystraica
+Porteirinha	Minas Gerais, Brazil	-15.743	-43.028	37	Q22036553
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	ಸಂಡೂರು|సండురు
+Posse	Goiás, Brazil	-14.093	-46.369	37	Q22036581
+Tamra	Northern, Israel	32.853	35.199	37	Q168176	טמרה
+Portage	Indiana, United States	41.576	-87.176	37	Q666957
+Poissy	Île-de-France, France	48.929	2.05	36	Q457
+Porta Westfalica	North Rhine-Westphalia, Germany	52.23	8.916	36	Q451010
+Girau do Ponciano	Alagoas, Brazil	-9.884	-36.829	36	Q22021420	Ponciano
+Port Vila	Shefa, Vanuatu	-17.736	168.314	36	Q37806	Port Fila
+Pontypool	Wales, United Kingdom	51.701	-3.044	36	Q1021164	Pont-y-pŵl
+Porto União	Santa Catarina, Brazil	-26.238	-51.078	36	Q22036576	Porto Unicão|Pôrto do Uniao
+Dúbravka	Bratislava Region, Slovakia	48.189	17.035	36	Q616170	Pozsonyhidegkút
+Ponte Vedra Beach	Florida, United States	30.24	-81.386	35	Q2056505
+La Possession	Reunion	-20.929	55.335	35	Q429770	Possession
+Poço Redondo	Sergipe, Brazil	-9.805	-37.684	35
+Korsakov	Sakhalin Oblast, Russia	46.634	142.783	35	Q155331	Poroantomari
+Podaturpet	Tamil Nadu, India	13.282	79.485	35		Podhaturpet|Pothatturpettai
+Podujeva	Pristina, Kosovo	42.911	21.193	35	Q994245	Podjevë|Podujevo
+Erattupetta	Kerala, India	9.687	76.779	35	Q2475592	ഈരാറ്റുപേട്ട|ঈরাট্টুপেট্টা|ईराट्टुपेट्टा
+Pontault-Combault	Île-de-France, France	48.798	2.607	35	Q717049
+Aznakayevo	Tatarstan Republic, Russia	54.858	53.08	35	Q102755	Азнакаево|Азнакай
+Rio Pardo	Rio Grande do Sul, Brazil	-29.99	-52.378	35	Q22034353	Poacá
+Sankeshwar	Karnataka, India	16.256	74.482	35	Q721843	संकेश्वर|ಸಂಕೇಶ್ವರವು
+Porsgrunn	Telemark, Norway	59.141	9.656	34	Q10637941	Porsgrund
+Police	West Pomerania, Poland	53.552	14.572	34	Q208022	Pölitz
+Sangole	Maharashtra, India	17.439	75.194	34	Q2544948	సంగోలె
+Pórticos de San Antonio	Baja California, Mexico	32.443	-117.034	34	Q394921
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Pohonych|Pogonycz|Pogonicz
+Nawabganj	Bareilly, Uttar Pradesh, India	28.541	79.635	34	Q1748351	নবাবগঞ্জ|ନବାବଗଞ୍ଜ
+Portão	Rio Grande do Sul, Brazil	-29.702	-51.242	34	Q22036535
+Begamganj	Madhya Pradesh, India	23.599	78.341	34	Q760167	بیجامجانج
+Pomerode	Santa Catarina, Brazil	-26.741	-49.177	34	Q22036410
+Narsipatnam	Andhra Pradesh, India	17.667	82.612	34	Q2563464	നർസിപട്ണം
+Pontevedra	Buenos Aires, Argentina	-34.749	-58.702	34	Q2170773
+Remuna	Odisha, India	21.528	86.872	33	Q2428731	रेमुना|ରେମୁଣା|রেমুনা|రేముణా
+Segezha	Karelia, Russia	63.745	34.316	33	Q193922	Posëlok Segezha
+Le Port	Reunion	-20.938	55.294	33		Port des Galets|Port de la Pointe des Galets
+Poconé	Mato Grosso, Brazil	-16.257	-56.623	33	Q22036369
+Guaíra	Paraná, Brazil	-24.082	-54.246	33~	Q2004082	Porto Guaira
+Salaya	Gujarat, India	22.31	69.604	33	Q2734222	સલાયા|सलाया
+Baocheng	Hainan, China	18.64	109.699	33	Q10887575	Po Deng
+Portadown	Northern Ireland, United Kingdom	54.423	-6.444	33	Q768714	Port an Dúnáin
+Sanchore	Rajasthan, India	24.754	71.773	33	Q2566539	ಸಂಚೋರ್|సంచోరే
+Pombal	Paraíba, Brazil	-6.77	-37.802	33	Q22015661
+Valparaiso	Indiana, United States	41.473	-87.061	33~	Q868888	Portersville
+Spring Valley	New York, United States	41.113	-74.044	33	Q795401	Pot Cheese Hollow
+Nautanwa	Uttar Pradesh, India	27.428	83.418	33	Q2725709	नौतनवा
+Antsohimbondrona	Diana, Madagascar	-13.083	48.85	32	Q2857656	Port Saint-Louis
+Ponta de Pedras	Pará, Brazil	-1.39	-48.871	32
+Wenfeng	Chongqing, China	31.405	109.235	31	Q11079796	新店子
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	Port Brega
+Pontypridd	Wales, United Kingdom	51.602	-3.342	31	Q1024900
+Podili	Andhra Pradesh, India	15.606	79.615	31	Q7206808	Podill|Podile
+Šibenik	Šibenik-Knin, Croatia	43.734	15.894	31	Q49280856	Шибеник
+Pompéu	Minas Gerais, Brazil	-19.224	-44.935	31	Q22036414	Pompéo
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009
+Port Alfred	Eastern Cape, South Africa	-33.586	26.883	31	Q1693203
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	بیراسیا
+Posorja	Guayas, Ecuador	-2.709	-80.247	31	Q1496898
+Wattala	Western Province, Sri Lanka	6.989	79.892	31	Q7974929	වත්තල
+Caarapó	Mato Grosso do Sul, Brazil	-22.634	-54.822	31	Q22067420	Porto Priméiro
+Post Falls	Idaho, United States	47.718	-116.952	30	Q737345
+Pontal do Paraná	Paraná, Brazil	-25.674	-48.511	30	Q22064100
+Poughkeepsie	New York, United States	41.7	-73.921	30	Q178093	Pochkeepsie
+Rehli	Madhya Pradesh, India	23.637	79.063	30	Q2548659	রেহলি|રેહલી|ରେହଲି|ரேஹலி
+Pontoise	Île-de-France, France	49.05	2.1	30	Q201352
+Nsanje	Southern Region, Malawi	-16.92	35.262	30	Q1939876	Port Herald
+Pointe-Claire	Quebec, Canada	45.449	-73.817	30	Q142271
+Postmasburg	Northern Cape, South Africa	-28.334	23.065	30	Q2580907
+Byadagi	Karnataka, India	14.673	75.487	30	Q858385	بیاداجی
+Birpara	West Bengal, India	26.704	89.145	30	Q4916936	بیرپارا
+Pulakkod	Kerala, India	11.31	75.95	30		Poolacode
+Shiyeli	Kyzylorda, Kazakhstan	44.171	66.734	30	Q4523710	Шиели|Шиелі
+Highland Park	Illinois, United States	42.182	-87.8	30	Q576671	Port Clinton
+Sovetskaya Gavan'	Khabarovsk, Russia	48.972	140.289	30	Q196374	Port Soviet
+Port Chester	New York, United States	41.002	-73.666	30	Q2037513	Portchester
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	સંકાગિરી|संकगिरि|సంకగిరి
+Puttankulam	Kerala, India	8.814	76.718	29		Poothakkulam
+Port Huron	Michigan, United States	42.971	-82.425	29	Q1000222
+Ponmana	Kerala, India	9.008	76.52	29	Q7131338
+Póvoa de Varzim	Porto, Portugal	41.383	-8.764	29	Q10809831
+Krasnoarmeyskaya	Krasnodar Krai, Russia	45.366	38.212	29	Q1021749	Poltavskaya
+Yara	Granma Province, Cuba	20.274	-76.952	29	Q23785952	Poblado Yara
+Póvoa de Santa Iria	Lisbon, Portugal	38.861	-9.065	29	Q49362876	Póvoa|Póvoa Santa Iria|Povoa de Martinho|Póvoa do Tojal
+Rusera	Bihar, India	25.754	86.026	29	Q2559014	রোসেরা|ରୋସେରା
+Pomasqui	Pichincha, Ecuador	-0.054	-78.454	29	Q7227227
+Porto da Folha	Sergipe, Brazil	-9.917	-37.278	29	Q22015740
+Marghera	Veneto, Italy	45.451	12.224	29	Q1024724	Porto Marghera
+Bemetara	Chhattisgarh, India	21.716	81.534	29	Q4885104	بیمیتارا
+Baikunthpur	Chhattisgarh, India	23.262	82.561	28	Q623920	بیکنٹھ پور، کوریا
+Pokhvistnevo	Samara Oblast, Russia	53.652	52.127	28	Q162079
+Popondetta	Oro Province, Papua New Guinea	-8.765	148.233	28	Q1017376	Popendetta
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156
+Polur	Tamil Nadu, India	12.512	79.124	28	Q745163
+Poykovskiy	Khanty-Mansia, Russia	61.001	71.892	28	Q2007807
+Pô	Centre-Sud, Burkina Faso	11.17	-1.145	28	Q1756613
+Polysayevo	Kuzbass, Russia	54.603	86.276	28	Q182906	Polysayeva
+Pop	Namangan, Uzbekistan	40.874	71.109	28	Q723164
+Melrose	Massachusetts, United States	42.458	-71.066	28	Q54143	Ponde Fielde
+Porto Belo	Santa Catarina, Brazil	-27.158	-48.553	28	Q22036564	Porto Bello
+Mantena	Minas Gerais, Brazil	-18.782	-40.98	28		Povoação Benedito Quintino
+Pombos	Pernambuco, Brazil	-8.141	-35.396	28	Q22015672
+Port Moody	British Columbia, Canada	49.281	-122.825	28	Q776261
+Beldanga	West Bengal, India	23.934	88.26	27	Q2341938	بیل ڈانگا
+Windsor	California, United States	38.547	-122.816	27	Q986852	Poor Man's Flat
+Belmont	California, United States	37.52	-122.276	27	Q816099	Portezuelo de las Pulgas
+Potrerillos	Cortés Department, Honduras	15.23	-87.964	27	Q25271182	Porterillas
+Samba	Jammu and Kashmir, India	32.562	75.12	27	Q2731787	संबा|సంబా
+Piešťany	Trnava Region, Slovakia	48.595	17.826	27	Q321074	Pöstyén
+Santa Helena	Paraná, Brazil	-24.86	-54.333	27		Pôrto Santa Helena
+Bielsk Podlaski	Podlasie, Poland	52.765	23.186	26	Q31915744	Podlaski
+Paradise	California, United States	39.76	-121.622	26	Q387183	Poverty Ridge
+Portishead	England, United Kingdom	51.482	-2.77	26	Q1018157
+Poldokhtar	Lorestan Province, Iran	33.152	47.71	26	Q2004387	Pol Dokhtar|Pol-e Dokhtar
+Douglas	Isle of Man	54.15	-4.483	26	Q18569	Port Douglas
+Reengus	Rajasthan, India	27.364	75.568	26	Q2718839	ରେଙ୍ଗୁସ
+Renigunta	Andhra Pradesh, India	13.651	79.513	26	Q720932	ରେନିଗୁନ୍ତା|ரேணிகுண்டா|రేణిగుంట|रेनिगुंटा|रेणीगुंटा|ਰੇਨੀਗੁੰਟਾ
+Poytug‘	Andijan Region, Uzbekistan	40.898	72.245	26	Q769908
+Ponmundam	Kerala, India	10.954	75.947	26
+Néa Filadélfeia	Attica, Greece	38.035	23.738	26	Q1021592	Podhoníftis
+Poranki	Andhra Pradesh, India	16.478	80.708	26	Q7229945
+Nelidovo	Tver Oblast, Russia	56.228	32.775	25	Q172366	Posëlok Delidovo|Posëlok Nelidovo
+Profesor Salvador Mazza	Salta, Argentina	-22.049	-63.691	25	Q2038147	Pocitos
+Banganapalle	Andhra Pradesh, India	15.318	78.227	25	Q1553292	بیگن پلی
+Pottaneri Nallakavundanpatti	Tamil Nadu, India	11.804	77.857	25
+El Fahs	Zaghouan Governorate, Tunisia	36.374	9.907	25	Q657250	Pont-du-Fahs|Pont du Fas|Port-du-Fachs
+Naubatpur	Bihar, India	25.499	84.961	25	Q6981069	नौबतपुर गाँव
+Piracanjuba	Goiás, Brazil	-17.303	-49.017	25	Q22036197	Pouso Alto
+Coronado	California, United States	32.686	-117.183	25	Q828753	Poppy City
+Ponca City	Oklahoma, United States	36.707	-97.086	25	Q1778752	Ponka|Ponca
+Navalgund	Karnataka, India	15.559	75.353	25	Q2475087	নবলগুন্দ
+Sankt Pölten	Lower Austria, Austria	48.208	15.637	25	Q21865352	Pölten
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	بجبہاڑہ
+Poxoréu	Mato Grosso, Brazil	-15.837	-54.389	25	Q22036624	Poxoréo
+Beohari	Madhya Pradesh, India	24.024	81.378	25	Q2314377	بیوہاری
+Porto Calvo	Alagoas, Brazil	-9.045	-35.398	25	Q22015739
+Osiedle Powstańców Śląskich	Lower Silesia, Poland	51.093	17.021	24		Powstańców Śląskich
+Poukham Un	Fatick, Senegal	14.358	-16.412	24	Q49362180	Poukham|Pourham|Poukham 1|PoukhamUn
+Porto Franco	Maranhão, Brazil	-6.338	-47.399	24	Q22015742
+Pundong	Yogyakarta, Indonesia	-7.952	110.349	24	Q24847672	Poendoeng|Poendong
+Nabinagar	Bihar, India	24.607	84.126	24	Q2453472	নবীনগর
+Boriziny	Sofia, Madagascar	-15.55	47.667	24	Q2911075	Port-Bergé
+Pompei	Campania, Italy	40.746	14.497	24	Q30029002
+Poço Verde	Sergipe, Brazil	-10.708	-38.183	24	Q22036373
+Reoti	Uttar Pradesh, India	25.851	84.378	24	Q2718686	रेवती|ରେଓତି
+Pout	Thies, Senegal	14.771	-17.061	24	Q3400742
+Poggioreale	Campania, Italy	40.865	14.289	24
+Porto de Mós	Faro, Portugal	37.085	-8.684	24		Porto Moz
+Kulgam	Jammu and Kashmir, India	33.645	75.019	24	Q83661	ᱠᱩᱞᱜᱟᱢ
+Pokaran	Rajasthan, India	26.92	71.916	24	Q1779576	Pokhran
+Portlaoise	Leinster, Ireland	53.034	-7.3	23	Q822871	Port Leix|Port Laoighise|Port Laoise
+Podunajské Biskupice	Bratislava Region, Slovakia	48.132	17.21	23	Q683983	Podunaj Biskupice
+Ponedera	Atlántico, Colombia	10.643	-74.754	23	Q23730084	Ponedero
+Ron	Karnataka, India	15.699	75.734	23	Q2624337	রোন|ରୋନ
+Bewar	Uttar Pradesh, India	27.219	79.298	23	Q730492	بیور
+Calimete	Matanzas Province, Cuba	22.534	-80.911	23	Q4999	Poblado Calimete
+Pontinha	Lisbon, Portugal	38.768	-9.199	23	Q2103898
+Santo Antônio de Posse	São Paulo, Brazil	-22.606	-46.919	23	Q22064452	Posse de Ressaca
+Kato Polemidia	Limassol, Cyprus	34.697	32.993	23	Q2423938	Polemidia|Polemidhia
+Ponteareas	Galicia, Spain	42.175	-8.504	23	Q24014026
+Columbus	Mississippi, United States	33.496	-88.427	23	Q985648	Possum Town
+Pooler	Georgia, United States	32.115	-81.247	23	Q2648622
+Polasara	Odisha, India	19.694	84.814	23	Q954271
+Trinidad	Flores Department, Uruguay	-33.517	-56.9	23	Q862508	Porongos
+Nesher	Haifa, Israel	32.766	35.044	23	Q135432	נשר
+Victoria	La Rivière Anglaise, Seychelles	-4.62	55.455	23~	Q3940	Port Victoria
+Posillipo	Campania, Italy	40.813	14.2	23
+Frontera	Tabasco, Mexico	18.535	-92.646	23	Q2448297	Ponta Frontera
+Ponda	Goa, India	15.403	74.015	23	Q2287007
+Pottstown	Pennsylvania, United States	40.245	-75.65	23	Q1185890	Pottsgrove|Pottsylvania
+Potters Bar	England, United Kingdom	51.694	-0.178	23	Q19775
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Porto Edda
+Belur	Karnataka, India	13.166	75.865	22	Q760603	بیلور، کرناٹک
+Porto Grande	Amapá, Brazil	0.713	-51.413	22
+Port Hueneme	California, United States	34.148	-119.195	22	Q983853
+Portalegre	Portugal	39.294	-7.431	22	Q49278076
+Pomezia	Lazio, Italy	41.669	12.501	22
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	Po-hu
+Porto Sant'Elpidio	The Marches, Italy	43.253	13.76	22	Q30029086
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Ивацевичи
+Posto da Mata	Bahia, Brazil	-17.886	-39.859	22
+Lai Chi Van	Saint Francis Xavier, Macao	22.12	113.551	22		Povoação de Lai Chi Van
+Zhouzhuang	Jiangsu, China	31.118	120.844	22	Q61948	周庄|周庄镇
+Polichalur	Tamil Nadu, India	12.989	80.142	22
+Sangod	Rajasthan, India	24.927	76.286	22	Q2718817	સંગોદ|ಸಂಗೋಡ್|సంగోడ్
+Poggibonsi	Tuscany, Italy	43.471	11.148	22	Q30028944
+Surajgarh	Rajasthan, India	28.31	75.733	22	Q1818140	सूरजगढ़
+Porac	Central Luzon, Philippines	15.071	120.542	22	Q55721
+Petatlán	Guerrero, Mexico	17.538	-101.269	22	Q4360151	Potatlan
+Porto Torres	Sardinia, Italy	40.834	8.405	22	Q30029088
+Polkowice	Lower Silesia, Poland	51.504	16.073	22	Q246685	Polkwitz Kreis Glogau
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191
+Shimanovsk	Amur Oblast, Russia	52.003	127.676	21	Q198311	Шимановск
+Bensekrane	Tlemcen, Algeria	35.075	-1.224	21	Q282544	Pont de l’Isser
+Porto Real	Rio de Janeiro, Brazil	-22.42	-44.29	21	Q22036571
+Minas	Camagüey, Cuba	21.488	-77.609	21	Q108679945	Poblado Minas
+Begun	Rajasthan, India	24.983	75	21	Q759147	بیگن
+Polonne	Khmelnytskyi, Ukraine	50.119	27.509	21	Q997351
+Port Alberni	British Columbia, Canada	49.241	-124.803	21	Q1022127
+Chek Chue	Southern, Hong Kong	22.218	114.212	21	Q770689	Port Stanley
+Arroyo Seco	Santa Fe, Argentina	-33.154	-60.512	21	Q974987	Posta de San Martín
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	بیرات
+Belsand	Bihar, India	26.444	85.401	21	Q721485	بیلساند
+Bijawar	Madhya Pradesh, India	24.624	79.49	21	Q797222	بیجاوار
+Bayville	New Jersey, United States	39.909	-74.155	21	Q4875030	Potters Creek
+Târgu Neamţ	Neamț County, Romania	47.2	26.367	20	Q16898449	Pometea|Pomete
+Portsmouth	Ohio, United States	38.732	-82.998	20	Q685335
+Potim	São Paulo, Brazil	-22.843	-45.251	20	Q22064527
+Pontarlier	Bourgogne-Franche-Comté, France	46.903	6.355	20	Q214540
+Pompéia	São Paulo, Brazil	-22.109	-50.172	20	Q22064535
+Surajpur	Chhattisgarh, India	23.213	82.868	20	Q2559270	ಸೂರಜ್ಪುರ್|సూరజ్ పూర్
+Lexington	South Carolina, United States	33.982	-81.236	20	Q731091	Pompeytown
+Porto Real do Colégio	Alagoas, Brazil	-10.186	-36.84	20	Q22036572	Porto Real do Collegio
+Ponta Delgada	Azores, Portugal	37.74	-25.669	20	Q49278070
+Castries	Saint Lucia	13.996	-61.006	20	Q41699	Port Castries
+Pelabuhan Klang	Selangor, Malaysia	3	101.393	20	Q11155122	Port Kalang|Port Kelang|Port Klang|Port Sweetenham|Port Swettenham
+Portslade	England, United Kingdom	50.843	-0.216	20	Q2277250
+Powai	Maharashtra, India	19.116	72.905	20	Q13118508
+Birpur	Bihar, India	26.508	87.012	20	Q858315	بیرپور
+Poulton-le-Fylde	England, United Kingdom	53.833	-2.983	20	Q2321329	Poulton
+Beolgyo	Jeollanam-do, South Korea	34.849	127.341	20	Q27270349	Pŏlgyo
+Kulu	Himachal Pradesh, India	31.958	77.108	20	Q83442	ᱠᱩᱞᱞᱩ
+Karnobat	Burgas, Bulgaria	42.65	26.983	20	Q406227	Poljanovgrad|Polyanovgrad
+Pokok Sena	Kedah, Malaysia	6.171	100.519	20
+Podporozh'ye	Leningradskaya Oblast', Russia	60.91	34.162	20	Q15301	Podporoshje
+Poperinge	Flanders, Belgium	50.854	2.727	20	Q31475234	Poperinghe
+Pontedera	Tuscany, Italy	43.661	10.631	20	Q30029038
+Polonuevo	Atlántico, Colombia	10.777	-74.853	19	Q23685089
+Poggiomarino	Campania, Italy	40.801	14.541	19	Q30028959
+Port Angeles	Washington, United States	48.118	-123.431	19	Q852584
+Ivdel'	Sverdlovsk Oblast, Russia	60.691	60.421	19	Q141578	Ивдель
+Kos	South Aegean, Greece	36.893	27.288	19	Q568212	Póli Kos
+Popasna	Luhansk, Ukraine	48.632	38.371	19	Q2350804
+Point Fortin	Trinidad and Tobago	10.174	-61.684	19	Q786957
+Murray	Kentucky, United States	36.61	-88.315	19	Q984364	Pooltown
+Porto Acre	Acre, Brazil	-9.588	-67.532	19
+Raybag	Karnataka, India	16.492	74.774	19	Q2340181	રેબાગ
+Fairmont	West Virginia, United States	39.485	-80.143	19	Q2001693	Polsleys Mill|Polsleys Mills|Polsleys|Polsley
+Pocinhos	Paraíba, Brazil	-7.077	-36.061	19	Q22015625
+Neftcala	Azerbaijan	39.377	49.247	19	Q2087800	Poselok Tresta
+Panlong	Chongqing, China	30.635	107.85	19	Q13695548	蟠龙|蟠龙镇
+Point Pleasant	New Jersey, United States	40.083	-74.068	19	Q1014591
+Potirendaba	São Paulo, Brazil	-21.043	-49.377	18	Q22064526	Potyrendaba
+Pottanur	Tamil Nadu, India	11.11	77.989	18
+Pastavy	Vitebsk, Belarus	55.117	26.833	18	Q539012	Postawy|Postavy
+Guisa	Granma Province, Cuba	20.256	-76.539	18	Q1935474	Poblado Guisa
+Port Colborne	Ontario, Canada	42.9	-79.233	18	Q424704
+Behat	Uttar Pradesh, India	30.172	77.614	18	Q757842	بیہت
+Palanga	Klaipėda County, Lithuania	55.917	21.069	18	Q2047414	Polanga|Polangen|Polaga
+Pomáz	Pest County, Hungary	47.642	19.028	18	Q842923
+Ischia Porto	Campania, Italy	40.739	13.951	18	Q18436956	Porto d’Ischia
+Pozzallo	Sicily, Italy	36.73	14.847	18	Q30029118
+Polohy	Zaporizhzhia, Ukraine	47.479	36.255	18	Q368856
+Bidestan	Qazvin Province, Iran	36.231	50.124	18	Q2428574	بیدستان
+Vincennes	Indiana, United States	38.677	-87.529	18	Q585857	Poste Ouabache|Post Ouabache|Post Vincennes|Post Saint Vincent|Post Saint Ange
+Povorino	Voronezh Oblast, Russia	51.198	42.246	18	Q179495	Poworino
+Pontalina	Goiás, Brazil	-17.525	-49.447	18	Q22036439
+Porciúncula	Rio de Janeiro, Brazil	-20.963	-42.041	18	Q22036516
+Bilgi	Karnataka, India	16.347	75.618	18	Q796485	بیلاجی
+Portsmouth	Rhode Island, United States	41.602	-71.25	18	Q1787188	Pocasset
+Pozoblanco	Andalusia, Spain	38.379	-4.848	18	Q24011698
+Svobody	Stavropol Kray, Russia	44.026	43.05	18	Q2373384	Posëlok Svobody|Poselok-Seobody
+Palo	Eastern Visayas, Philippines	11.158	124.991	18	Q213281	Polo
+Ivanovka	Chuy Region, Kyrgyzstan	42.888	75.085	18	Q1676038	Ивановка
+Puerto Rico	Misiones, Argentina	-26.809	-55.021	17~	Q2530831	Porto Rico
+Porriño	Galicia, Spain	42.162	-8.62	17	Q23993338
+Portogruaro	Veneto, Italy	45.781	12.841	17	Q30029094
+Rio Pomba	Minas Gerais, Brazil	-21.275	-43.179	17	Q22034357	Pomba
+Pombal	Leiria, Portugal	39.917	-8.628	17	Q49288119
+Polyarnyy	Murmansk, Russia	69.203	33.437	17	Q182935	Polyarnoye|Port Alexandrovsk|Polyarny
+Poptún	Petén, Guatemala	16.331	-89.417	17	Q25178205	Poctún|Poctum
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462
+Pollença	Balearic Islands, Spain	39.877	3.016	17	Q23982870	Pollensa
+Itacarambi	Minas Gerais, Brazil	-15.102	-44.092	17	Q22042648	Pôrto Jacaré
+Poção de Pedras	Maranhão, Brazil	-4.752	-44.944	17	Q22015621	Poção de Pedra|Pocão de Pedro
+Pouso Redondo	Santa Catarina, Brazil	-27.258	-49.934	17		Pousso Redondo
+Pokachi	Khanty-Mansia, Russia	61.72	75.368	17	Q179525
+Porteiras	Ceará, Brazil	-7.535	-39.118	17
+Poio	Galicia, Spain	42.448	-8.686	17	Q12399832
+Ting Kau	Tsuen Wan, Hong Kong	22.37	114.079	17	Q7808116	汀九
+Bicholim	Goa, India	15.593	73.946	17	Q796819	بیچولیم
+Guajará	Amazonas, Brazil	-7.546	-72.584	17		Povoado de Guajará
+Pozo Almonte	Tarapacá, Chile	-20.256	-69.786	17	Q51585
+Požega	Požega-Slavonia, Croatia	45.34	17.685	17	Q273114	Poschegg|Posega|Pozsegavár|Pozsega|Poschega
+Sibanicú	Camagüey, Cuba	21.236	-77.526	17	Q537161	Poblado Sibanicu
+São Paulo do Potengi	Rio Grande do Norte, Brazil	-5.895	-35.763	17	Q22013992	Potengy
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Ачхой-Мартан
+Porathissery	Kerala, India	10.376	76.201	17
+Pontivy	Brittany, France	48.068	-2.966	17	Q55905	Pondivi|Pondi
+Chalmette	Louisiana, United States	29.943	-89.965	17	Q528541	Port Chalmette
+Beri	Haryana, India	28.701	76.577	17	Q2234154	بیری، ججھر
+Poronaysk	Sakhalin Oblast, Russia	49.22	143.091	17	Q183093
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392	بیھڑ
+Porto Empedocle	Sicily, Italy	37.289	13.525	17	Q30029084
+Popovo	Targovishte, Bulgaria	43.35	26.233	17	Q406068	Popkiöj|Popkioy
+Salumbar	Rajasthan, India	24.135	74.044	17	Q2544199	સલુંમ્બર|सलूम्बर|ಸಲ್ಬಾರ್|సలుంబర్
+Toyota	Aomori, Japan	40.748	141.249	16		トヨタ
+Poço Fundo	Minas Gerais, Brazil	-21.781	-45.965	16
+Padampur	Odisha, India	20.999	83.063	16	Q26781004	Podampur
+Shilovo	Ryazan Oblast, Russia	54.32	40.88	16	Q1147452	Шилово
+Brunswick	Georgia, United States	31.15	-81.491	16	Q994144	Port City
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	بیجاپور، چھتیس گڑھ
+Yeni Suraxanı	Baki, Azerbaijan	40.43	50.036	16	Q8052277	Posëlok Imeni Kirova
+Portland	Texas, United States	27.877	-97.324	16	Q980152
+Port-de-Bouc	Provence-Alpes-Côte d'Azur, France	43.407	4.981	16	Q675925	Port-de-Boue
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Pokr Dili
+Pont-à-Celles	Wallonia, Belgium	50.505	4.369	16	Q21764393
+Pokrov	Vladimir Oblast, Russia	55.918	39.172	16	Q181531
+Port Washington	New York, United States	40.826	-73.698	16	Q1399190
+Ivanovo	Brest, Belarus	52.147	25.532	16	Q956207	Иваново
+Pok Hong	Sha Tin, Hong Kong	22.376	114.196	16
+Porthcawl	Wales, United Kingdom	51.479	-3.704	16	Q39480
+Ponders End	England, United Kingdom	51.645	-0.047	16	Q7227719
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569	Posht Qalāt
+Anadyr	Chukotka, Russia	64.734	177.51	16	Q7978	Post Novo-Mariinskiy
+Porto San Giorgio	The Marches, Italy	43.178	13.794	16	Q18496931
+Ponmana	Tamil Nadu, India	8.355	77.328	16
+Phước Hòa	Dong Nai, Vietnam	12.1	107.117	15		Poste de Djamap
+Pont-à-Mousson	Grand Est, France	48.907	6.056	15	Q461413
+Somotillo	Chinandega Department, Nicaragua	13.044	-86.905	15	Q31526959	Poyas
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	ରେଢ଼ାଖୋଲ|রেঢ়াখোল
+Port Hedland	Western Australia, Australia	-20.312	118.611	15	Q550465
+Washougal	Washington, United States	45.583	-122.353	15	Q986371	Point Vancouver
+Popeşti-Leordeni	Ilfov, Romania	44.383	26.167	15	Q16898374	Popeşti-Leurdeni|Popoeştii-Leordeni|Popeştii|Popeştii-Conduratu|Popeşti
+Poděbrady	Central Bohemia, Czechia	50.142	15.119	15	Q683165	Podebrad
+Pointe-à-Pitre	Guadeloupe	16.236	-61.535	15	Q335322
+Erawan	Loei, Thailand	17.302	101.954	15		เอราวัณ
+Pokola	Sangha, Republic of the Congo	1.405	16.318	15	Q60855642
+Pochep	Bryansk Oblast, Russia	52.933	33.447	15	Q183145	Potschep|Pocher
+Kenora	Ontario, Canada	49.767	-94.49	15	Q993714	Portage-aux-Rats
+Polyarnyye Zori	Murmansk, Russia	67.366	32.498	15	Q182918
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883	Pokrovka
+Salon	Uttar Pradesh, India	26.029	81.454	14	Q1925383	सलोन|ಸಲೋನ್|સલોન|సలోన్
+Bilaspur	Himachal Pradesh, India	31.33	76.757	14	Q860424	بیلاسپور، ہماچل پردیش
+Solap	West Bengal, India	22.128	88.159	14	Q26792203	সলপ
+Bikapur	Uttar Pradesh, India	26.595	82.133	13	Q795718	بیکاپور
+Pochampalli	Telangana, India	17.349	78.823	13
+Puluvappatti	Tamil Nadu, India	10.963	76.816	13		Pooluvapatti
+Ponnamaravathi	Tamil Nadu, India	10.28	78.536	13	Q2716549	Ponnamaravathy|Ponnamarāvati
+Ponduru	Andhra Pradesh, India	18.35	83.756	13
+Polaia Kalan	Madhya Pradesh, India	23.212	76.553	12		Polaykalan
+Ponnampatti	Tamil Nadu, India	10.367	78.396	12
+Sankheda	Gujarat, India	22.17	73.578	12	Q2774237	સંખેડા|संखेड़ा|ಸಂಖೇದ|సంఖేడి
+Rehti	Madhya Pradesh, India	22.738	77.434	12	Q2720270	রেহতি
+Potreddipalli	Telangana, India	17.588	78.08	12		Pothreddipalle
+Poomangalam	Kerala, India	10.311	76.193	11
+Pulambadi	Tamil Nadu, India	11.412	78.714	11		Poolambadi
+Puth Khurd	Delhi, India	28.77	77.049	11		Pooth Khurd
+Poyya	Kerala, India	10.21	76.255	10
+Beniganj	Uttar Pradesh, India	27.293	80.444	10	Q2442072	بینی گنج
+Revadanda	Maharashtra, India	18.554	72.926	10	Q7317762	रेवदंडा
+Pulampatti	Tamil Nadu, India	11.657	77.766	9.5		Poolampatti
+Pukkod	Kerala, India	10.624	76.043	9.4		Pookode
+Santokhgarh	Himachal Pradesh, India	31.352	76.318	9.4	Q2558670	संतोषगढ़
+Religara	Jharkhand, India	23.713	85.361	8.2		Pochhari
+Rohru	Himachal Pradesh, India	31.203	77.755	8.2	Q2558692	রোহরু|ரோஹரா
+Reodhar	Rajasthan, India	24.62	72.526	8.1	Q7313864	रेवदर|ரேயோடர்
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900	ᱨᱤᱭᱟᱥᱤ
+Pottor	Kerala, India	10.579	76.203	7.8
+Bajna	Uttar Pradesh, India	27.898	77.678	7.7	Q2426646	بجنا، بھارت
+Belthangady	Karnataka, India	12.988	75.282	7.6	Q757864	بیلتھانجادی
+Belluru	Karnataka, India	12.981	76.733	7.6	Q283210	بیلورو کراس
+Pondarkanali	Jharkhand, India	23.77	86.352	6.6
+Porkolam	Kerala, India	10.677	76.069	6.5
+Sanguem	Goa, India	15.229	74.151	6.4	Q614055	સંગેમ|संगेम|ಸಂಗೀಮ್
+Bighapur	Uttar Pradesh, India	26.347	80.657	6.4	Q796734	بیگھاپور
+Ponnampet	Karnataka, India	12.145	75.945	6.1	Q7227904
+Beliatore	West Bengal, India	23.321	87.221	6.0	Q759158	بیلیاطور
+Poladpur	Maharashtra, India	17.984	73.464	5.9
+Beswan	Uttar Pradesh, India	27.638	77.88	5.9	Q2442016	بیسواں
+Bilaigarh	Chhattisgarh, India	21.638	82.724	5.5	Q12441885	بیلایگڑھ

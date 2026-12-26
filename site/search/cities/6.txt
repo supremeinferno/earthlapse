@@ -1,0 +1,344 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Fan-yü
+Nanjing	Jiangsu, China	32.062	118.778	9315	Q16666	نەنجىڭ شەھىرى
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	Fatshan|Fachan|Fak San
+Nanning	Guangxi, China	22.817	108.317	5977	Q179608	نەننىڭ شەھىرى
+Faisalabad	Punjab, Pakistan	31.416	73.09	3800	Q173985
+Nanchang	Jiangxi, China	28.684	115.853	2358	Q171943	نەنچاڭ شەھىرى
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	மதுரை
+Faridabad	Haryana, India	28.411	77.313	1414	Q200663
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	Fancheng Zhen|Fancheng
+Wuwei	Gansu, China	37.927	102.632	1010	Q249007	武威|武威市
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	Fang-ch’iao
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	Fayyoum|Fayoum|Fayyum|Fayum|Fayoom
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	শিলিগুড়ি
+Mathura	Uttar Pradesh, India	27.503	77.672	331	Q200311	மதுரா
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	ಶಿವಮೊಗ್ಗ|শিমোগা|શિમોગા|शिमोगा|శివమొగ్గ|শিবমোগ্গা
+Lexington-Fayette	Kentucky, United States	38.05	-84.459	314	Q49241	Fayette County
+Fergana	Uzbekistan	40.384	71.784	299	Q486329	Farghona|Farg'ona|Farghāna
+Zaxo	Duhok, Iraq	37.149	42.686	297	Q167800	Զախո
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Ƶovhar-Ġala
+Fanling	North, Hong Kong	22.495	114.139	263	Q2192801	Fan Leng
+El Fasher	Northern Darfur, Sudan	13.628	25.349	253	Q311204
+Hayy Khilda	Amman, Jordan	31.992	35.84	251	Q18648888	خلدا
+Jiyuan	Henan, China	35.089	112.588	242	Q997623	济源市|济源县|济源
+Farrukhabad	Uttar Pradesh, India	27.391	79.579	241	Q4549
+Sivakasi	Tamil Nadu, India	9.45	77.798	235	Q2061870	शिवकाशी|ശിവകാശി|శివకాశి|ଶିବକାଶୀ|শিবাকাসি
+Phan Thiết	Lam Dong, Vietnam	10.929	108.102	229	Q136721539	Fantiet|Fan Thiet|Fanthit
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417	Faḑālah
+Centralniy	St. Petersburg, Russia	59.931	30.361	215	Q14207874	Центральный
+Fayetteville	North Carolina, United States	35.053	-78.878	202	Q331104
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551	खण्डवा
+Gyanpur	Uttar Pradesh, India	25.333	82.466	200	Q1557962	ஞான்பூர்
+Al Fallujah	Anbar, Iraq	33.349	43.786	190	Q191170	Falluja|Fallūjah
+Madanapalle	Andhra Pradesh, India	13.55	78.503	180	Q1017723	மதனப்பள்ளி
+Shivpuri	Madhya Pradesh, India	25.424	77.662	180	Q2036966	শিবপুরি|શિવપુરી|शिवपुरी|ଶିବପୁରି|శివ్ పురి|ಶಿವಪುರಿ
+Silchar	Assam, India	24.827	92.798	179	Q944769	শিলচর|শিলচৰ|शिलचर-नगरम्
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	शिमला|শিমলা|શિમલા|ಶಿಮ್ಲಾ|ଶିମଲା
+Sioux Falls	South Dakota, United States	43.544	-96.728	172	Q131335
+Fatehpur	Uttar Pradesh, India	25.928	80.813	166	Q1525461
+Noda	Chiba, Japan	35.949	139.868	154	Q328619	野田|野田市
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	शिलांग|शिलाङ्ग|শিলং|शिलोंग|ଶିଲଂ|शिलाँग|શિલોંગ|ಶಿಲ್ಲಾಂಗ್
+Facatativá	Cundinamarca, Colombia	4.814	-74.355	142	Q1947594
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	శివాన్
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	扎兰屯|扎兰屯市
+Iranshahr	Sistan and Baluchestan, Iran	27.202	60.685	131	Q643687	Fahrej
+Fargo	North Dakota, United States	46.877	-96.79	119	Q34109
+Faqus	Sharqia, Egypt	30.728	31.797	117	Q951439	Fakous|Fakus
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757	આઝમગઢ|आझमगढ
+Costa Mesa	California, United States	33.641	-117.919	113	Q499196	Fairview
+Al Fashn	Beni Suweif, Egypt	28.823	30.899	113	Q953625	Fashn
+Fairfield	California, United States	38.249	-122.04	113	Q323432
+Faridpur	Dhaka Division, Bangladesh	23.606	89.841	112	Q395397
+Al Fqih Ben Çalah	Beni Mellal-Khenifra, Morocco	32.502	-6.688	111	Q2895854
+Coronel Fabriciano	Minas Gerais, Brazil	-19.519	-42.629	109	Q80004
+Oktyabrsky	Bashkortostan Republic, Russia	54.481	53.471	108	Q176325	Октябрьский
+Baía Farta	Benguela, Angola	-12.604	13.197	108	Q812706	Farta
+Anning	Yunnan, China	24.923	102.485	107	Q6540098	连然|连然镇
+Dakhla	Western Sahara	23.685	-15.958	106	Q345204	Factoria Villa Cisneros
+Wichita Falls	Texas, United States	33.914	-98.493	105	Q128349
+Al Faw	Basra, Iraq	29.974	48.473	105	Q1164081	Fao Terminal|Fao|Fava
+Parsabad	Ardabil Province, Iran	39.648	47.917	103	Q720064	Fārsābād
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206	शिवनी
+Shikohabad	Uttar Pradesh, India	27.108	78.587	100	Q2717915	शिकोहाबाद|শিকোহাবাদ|શિખોહાબાદ|ಶಿಕೊಹಾಬಾದ್|ଶିକୋହାବାଦ
+Chengzihe	Heilongjiang, China	45.336	131.005	98	Q1070059	城子河
+Fasa	Fars, Iran	28.938	53.648	98	Q721034	Fassa
+Fall River	Massachusetts, United States	41.701	-71.155	94	Q49194
+Fuwwah	Kafr el-Sheikh, Egypt	31.204	30.549	93	Q4119537	Fawwah
+Fatehpur	Rajasthan, India	27.995	74.956	93	Q2720811
+Huazhou	Guangdong, China	21.633	110.583	92	Q1374792	Fahsien|Fachow
+Bibir Hat	Chittagong, Bangladesh	22.683	91.791	89	Q4481450	Fatikchhari
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350
+Al Farwaniyah	Kuwait	29.277	47.959	87	Q1195526	Farwaniah|Farwaniyyeh
+Vwawa	Songwe, Tanzania	-9.108	32.935	85	Q2535530
+Fayetteville	Arkansas, United States	36.063	-94.157	83	Q219526
+Fatsa	Ordu, Turkey	41.029	37.5	82	Q375020	Fatza|Fatisa|Fatseh
+Farmington Hills	Michigan, United States	42.485	-83.377	81	Q989919
+Zahle	Bekaa, Lebanon	33.847	35.902	78	Q26569	Զահլե
+Shirpur	Maharashtra, India	21.348	74.88	77	Q7498967	शिरपुर|ಶಿರ್ಪುರ|शिरपूर|শিরপুর|શિરપુર|శిర్పూర్
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	Fazika
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858	மதுபானி
+Fada N'gourma	Est, Burkina Faso	12.062	0.358	73	Q990122	Fada-n-Gurma
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	শিউপুর|ಶಿಯೋಪುರ್
+Faridpur	Uttar Pradesh, India	28.21	79.541	72	Q741724
+Tôlanaro	Anosy, Madagascar	-25.032	46.983	71	Q526568	Faradofay
+Farshut	Qena, Egypt	26.055	32.163	71	Q6050110	Farshuut
+Fatehabad	Haryana, India	29.515	75.456	71	Q1320989	Fatahabad
+Faranah	Guinea	10.04	-10.743	70	Q597843
+Al Fahahil	Al Ahmadi, Kuwait	29.082	48.13	68	Q3495485	Fahāhīl|Fahaheel|Faḩayḩīl|Fahaihīl
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Falmouth Neck
+Silvan	Diyarbakır Province, Turkey	38.137	41.008	66	Q945404	Farqîn
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	خلم
+Sirsi	Karnataka, India	14.621	74.836	63	Q959109	ಶಿರಸಿ|शिरसि|শিরসি
+Sivasagar	Assam, India	26.984	94.638	62	Q1284453	শিৱসাগৰ|শিবসাগর|શિવસાગર|शिवसागर|ಶಿವಸಾಗರ್|ଶିବସାଗର|శివ్సాగర్|ശിവസാഗർ
+Nimbahera	Rajasthan, India	24.622	74.68	62	Q2441995	نمباہیرا
+Faqirwali	Punjab, Pakistan	29.468	73.035	62	Q5434470	Faqīrwāla|Fagīrwāli
+Farnborough	England, United Kingdom	51.294	-0.756	61	Q547071
+Langzhong	Sichuan, China	31.55	105.994	61	Q1200170	阆中
+Canyon Country	California, United States	34.423	-118.472	60	Q5034183	Fair Oaks Ranch
+Fairfield	Connecticut, United States	41.141	-73.264	59	Q754635
+Chornomors’k	Odesa, Ukraine	46.299	30.655	58	Q889530	Іллічівськ
+Sira	Karnataka, India	13.742	76.904	58	Q2625412	শিরা|ಶಿರಾ|శిరా
+Santee	California, United States	32.838	-116.974	58	Q923799	Fanita
+Fana	Koulikoro, Mali	12.779	-6.956	57	Q3066324
+Madhepura	Bihar, India	25.921	86.793	54	Q1929621	மதேபுரா
+Siruguppa	Karnataka, India	15.63	76.892	52	Q2475052	শিরগুপ্পা|ಶಿರಗುಪ್ಪ
+Jūrmala	Latvia	56.968	23.77	52	Q178382	Юрмала
+Sidlaghatta	Karnataka, India	13.389	77.864	51	Q2571862	शिदलाघट्टा|শিডলাঘাটা|ಶಿಡ್ಲಘಟ್ಟ
+Miyako	Iwate, Japan	39.647	141.941	51	Q502981	宮古市|宮古
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863	خلخال
+Fatwa	Bihar, India	25.51	85.305	51	Q1924604	Fatuha
+Dahanu	Maharashtra, India	19.968	72.713	50	Q1190226	દહાણુ
+Antu	Jilin, China	43.102	128.908	50	Q11087959	明月
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	百色镇|百色
+Fangcheng	Henan, China	33.257	113.001	50		Fang-ch’eng-hsien
+Fangchenggang	Guangxi, China	21.769	108.357	50
+Fangcun	Jiangsu, China	34.086	117.474	50		Fang-ts’un
+Fangshan	Beijing, China	39.687	115.997	50	Q28798455	Fang-shan-hsien
+Fanlou	Jiangsu, China	34.481	116.852	50
+Fano	The Marches, Italy	43.841	13.017	50	Q30025624
+Fardis	Tehran, Iran	35.755	50.997	50
+Faro	Portugal	37.019	-7.927	50	Q3344655
+Farroupilha	Rio Grande do Sul, Brazil	-29.225	-51.348	50	Q32001714
+Faruka	Punjab, Pakistan	31.886	72.414	50	Q49350072	Farooka
+Fatehjang	Punjab, Pakistan	33.565	72.643	50		Fatahjang
+Fatih	Istanbul, Turkey	41.023	28.941	50
+Favoriten	Vienna, Austria	48.161	16.382	50	Q1398933
+Fazenda Rio Grande	Paraná, Brazil	-25.657	-49.308	50
+Itapeva	São Paulo, Brazil	-23.982	-48.876	50	Q22042769	Faxina
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	Fa Hi
+Kamisu	Ibaraki, Japan	35.897	140.667	50	Q840595	神栖|神栖市
+Maduravoyal	Tamil Nadu, India	13.068	80.163	50	Q2236279	மதுரவாயல்
+Matsusaka	Mie, Japan	34.579	136.537	50	Q460829	松坂市
+Miyakojima	Okinawa, Japan	24.79	125.311	50		宮古島|宮古島市
+Paranavaí	Paraná, Brazil	-23.073	-52.465	50	Q22064114	Fazenda Ivaí
+Toride	Ibaraki, Japan	35.9	140.083	50	Q11410649	取手|取手市
+Tsentralno-Miskyi	Donetsk Raion, Donetsk, Ukraine	48.062	37.972	50		Центрально-Міський район|Центрально-Міський
+Tsentralno-Miskyi	Horlivskyi Raion, Donetsk, Ukraine	48.302	38.032	50		Центрально-Міський|Центрально-Міський район|Централно-Миский
+Wushan	Gansu, China	34.721	104.886	50		武山
+Pajok	Eastern Equatoria, South Sudan	3.865	32.482	49	Q7137581	Farajok
+Fyli	Attica, Greece	38.102	23.669	48	Q4677068	Φυλή
+Badulla	Uva Province, Sri Lanka	6.98	81.058	48	Q390096	බදුල්ල
+Nadym	Yamalo-Nenets, Russia	65.533	72.517	46	Q5099	Faktoriya Nadym
+Joal	Thies, Senegal	14.173	-16.849	46	Q1340331	Fadiout|Fadiouth
+Faji Kunda	Western, Gambia	13.418	-16.667	46
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	Farooqnagar
+Centar Zupa	Centar Zhupa, North Macedonia	41.478	20.559	45	Q1053477	Центар Жупа
+Khalilabad	Uttar Pradesh, India	26.773	83.072	45	Q2483802	خلیل آباد
+Fayzabad	Badakhshan, Afghanistan	37.117	70.58	44	Q156558	Fayḏẕ Ābāḏ|Fayzobod
+Fatehpur	Punjab, Pakistan	31.178	71.205	44	Q34791338	Fateh Pur
+Fastiv	Kyiv Oblast, Ukraine	50.078	29.92	44	Q161984	Fastow|Fastov
+Faya-Largeau	Borkou, Chad	17.926	19.104	44	Q516769	Faya
+Farah	Afghanistan	32.375	62.116	44	Q593156	Farakh
+Ashburn	Virginia, United States	39.044	-77.487	44	Q724884	Farmville|Farmwell
+Faraskur	Damietta, Egypt	31.33	31.715	43	Q4166604	Fâriskûr
+Khashm al Qirbah	Al Qadarif, Sudan	14.967	35.917	43	Q2345160	خشم القربة
+Farmington	New Mexico, United States	36.728	-108.219	43	Q1012695
+Sivaganga	Tamil Nadu, India	9.847	78.484	43	Q1025396	શિવગંગાઇ|ଶିବଗଙ୍ଗ|शिवगङ्गा|ശിവഗംഗ|শিবগঙ্গা|शिवगंगा|ಶಿವಗಂಗಾ|శివగంగా
+Fairfield	Ohio, United States	39.346	-84.561	43	Q1002506
+Dahegam	Gujarat, India	23.169	72.822	43	Q582485	દહેગામ|दहेगाम
+Famagusta	Ammochostos, Cyprus	35.125	33.941	43	Q193190
+Fareham	England, United Kingdom	50.852	-1.179	42	Q1017943
+State College	Pennsylvania, United States	40.793	-77.86	42	Q1187041	Farm School|Farmer High School
+Shadegan	Khuzestan, Iran	30.649	48.665	42	Q778162	Fallābīyeh|Fallehiyeh|Fallāḩīyeh
+Faenza	Emilia-Romagna, Italy	44.29	11.879	42	Q30025591
+Khawr Fakkan	Sharjah, United Arab Emirates	25.331	56.342	41	Q764279	Fakkān
+Fariman	Razavi Khorasan, Iran	35.707	59.85	40	Q430494	Farīmūn
+Fatick	Senegal	14.332	-16.405	39	Q430470	Fatik
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Fairway Park
+Fate	Jilin, China	44.483	126.5	38
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	Falāvar Jān
+Faratsiho	Vakinankaratra, Madagascar	-19.4	46.95	38	Q1343729
+Falkensee	Brandenburg, Germany	52.563	13.087	37	Q32001017
+Falun	Dalarna, Sweden	60.604	15.626	37	Q26509	Fahlun
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	শিরুর|શિરુર|शिरूर|ಶಿರೂರು|ଶିରୁର
+Farnham	England, United Kingdom	51.214	-0.801	37	Q643160
+Farafangana	Atsimo-Atsinanana, Madagascar	-22.822	47.826	37	Q1006566
+Shikaripura	Karnataka, India	14.27	75.356	36	Q583911	শিকারীপুর|શિકારીપુર|शिकारीपुर|ಶಿಕಾರಿಪುರ|शिकारीपूर|ଶିକାରୀପୁର|శికారిపుర
+Mooresville	North Carolina, United States	35.585	-80.81	36	Q2027955	Fallston
+Shirdi	Maharashtra, India	19.766	74.477	36	Q1949112	শিরডি|शिरडी|ಶಿರ್ಡಿ|शिर्डी|શિરડી|ଶିରିଡ଼ି|শিৰডী
+Falkirk	Scotland, United Kingdom	56.002	-3.785	35	Q623687
+Fayid	Ismailia, Egypt	30.313	32.309	35	Q1383404	Fā’id
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	शियाली
+Shikarpur	Uttar Pradesh, India	28.281	78.014	35	Q3959470	শিকারপুর|शिकारपुर|ଶିକାରପୁର
+Fereydun Kenar	Mazandaran, Iran	36.685	52.519	34	Q2714615	Fāridūn Kinār
+Fatehpur	Bara Banki, Uttar Pradesh, India	27.173	81.211	34	Q1524065
+Fadhigaradle	Somali, Ethiopia	6.176	45.299	34		Fadgaradle|Fadhi Garadle|Fadhigaraadle|Fadigaradle
+Olney	Maryland, United States	39.153	-77.067	34	Q754434	Fair Hill
+Fair Lawn	New Jersey, United States	40.94	-74.132	34	Q607666
+Fairborn	Ohio, United States	39.821	-84.019	33	Q1018317
+Farafenni	North Bank, Gambia	13.567	-15.6	33	Q1200999
+Hoi An	Da Nang City, Vietnam	15.879	108.335	33	Q36160	Faifoh|Faifoo|Faifo
+Farmers Branch	Texas, United States	32.927	-96.896	33	Q980067
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	Fals
+Farrokh Shahr	Chaharmahal and Bakhtiari, Iran	32.272	50.98	32	Q2614253
+Fairbanks	Alaska, United States	64.838	-147.716	32	Q79638
+Ts'khinvali	Shida Kartli, Georgia	42.228	43.969	32	Q79863	Цхинвали|Цхинвал
+Fajardo	Puerto Rico	18.326	-65.652	32	Q33672676	Faxardo|Fayjardo
+Favara	Sicily, Italy	37.318	13.662	32	Q30025658
+Falmouth	England, United Kingdom	50.154	-5.071	32	Q478029
+Morrelgonj	Khulna Division, Bangladesh	22.456	89.856	32	Q4303202	Fakirertākia
+Fandriana	Amoron'i Mania, Madagascar	-20.233	47.383	31	Q1395492
+Famailla	Tucuman, Argentina	-27.055	-65.402	31	Q1395079
+Fair Oaks	California, United States	38.645	-121.272	31	Q1393019	Fairoaks
+Maduranthakam	Tamil Nadu, India	12.512	79.885	31	Q2242785	மதுராந்தகம்
+Făgăraș	Brașov County, Romania	45.85	24.967	31	Q16898141
+Fallbrook	California, United States	33.376	-117.251	31	Q1279784	Fall Brook
+Farsan	Chaharmahal and Bakhtiari, Iran	32.257	50.561	31	Q2325495	Fārsīān|Fārsā|Farsūn
+Madukkarai	Tamil Nadu, India	10.906	76.963	30	Q2236242	மதுக்கரை
+Hufeng	Chongqing, China	29.715	106.111	30	Q13691609	虎峰|虎峰镇
+Fatehpur Sikri	Uttar Pradesh, India	27.094	77.66	30	Q179046
+Faaa	Îles du Vent, French Polynesia	-17.559	-149.604	30	Q1022934
+Fayfa'	Jazan Region, Saudi Arabia	17.281	43.137	30	Q107652304	Faifa
+Hengchun	Taiwan	22.004	120.744	30	Q710268	恆春鎮
+Fălticeni	Suceava, Romania	47.45	26.3	30	Q16898545	Falticsén
+Madhugiri	Karnataka, India	13.66	77.212	29	Q2238951	மதுகிரி
+Khandela	Rajasthan, India	27.605	75.502	29	Q2120436	खण्डेला
+Nasir Abaad	Tehran, Iran	35.61	51.161	29		نصير آباد
+Nasirshahr	Tehran, Iran	35.492	51.138	29	Q2450248	نصیر آباد|نصیر آباد قاجار
+Fazilpur	Punjab, Pakistan	32.176	75.066	28	Q49350100	Fazalpur
+Shiggaon	Karnataka, India	14.991	75.225	28	Q1122693	শিগগাঁও|શિગગાંવ|शिग्गाँव|ಶಿಗ್ಗಾಂವ|ଶିଗଗାଓଁ|శిగ్గావ్
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Октябрьск
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944	શિવહર|शिवहर|ಶಿಯೋಹರ್|শিউহর
+Sheoganj	Rajasthan, India	25.139	73.068	28	Q2228878	शिवगंज
+Faizpur	Maharashtra, India	21.168	75.86	27	Q1523144
+Oktyabr'sk	Samara Oblast, Russia	53.167	48.697	26	Q155818	Октябрьск
+Falconara Marittima	The Marches, Italy	43.626	13.4	26	Q30025608	Falconara Alta
+Farnworth	England, United Kingdom	53.55	-2.4	26	Q1397011
+Silapathar	Assam, India	27.594	94.724	26	Q2229047	ଶିଳାପଥର|শিলাপাথার
+Salem	Virginia, United States	37.293	-80.055	25	Q502230	Fauquier
+El Fahs	Zaghouan Governorate, Tunisia	36.374	9.907	25	Q657250	Fahs
+Ramshir	Khuzestan, Iran	30.893	49.408	25	Q862341	خلف آباد
+Fallingbrook	Ontario, Canada	45.476	-75.484	25
+Farmington	Connecticut, United States	41.72	-72.832	25	Q743287
+Shiraguppi	Maharashtra, India	16.619	74.709	25	Q7498229	ಶಿರಗುಪ್ಪಿ
+Gar	Tibet, China	32.501	80.098	25	Q2279283	森格居委会
+João Dourado	Bahia, Brazil	-11.345	-41.663	25		Fazenda do Canal
+Falna	Rajasthan, India	25.267	73.239	25
+Zikhron Ya‘aqov	Haifa, Israel	32.569	34.954	24	Q198399	זכרון יעקב
+Falkenberg	Halland, Sweden	56.906	12.491	24	Q54766
+Fairfax	Virginia, United States	38.846	-77.306	24	Q501785
+Fânzeres	Porto, Portugal	41.168	-8.53	24	Q1478690
+Fatehganj West	Uttar Pradesh, India	28.466	79.307	24	Q1525479	Fatehganj Pashchimi
+Fairland	Maryland, United States	39.076	-76.958	24	Q753727
+Faribault	Minnesota, United States	44.295	-93.269	24	Q177861	Fairbault
+Shishgarh	Uttar Pradesh, India	28.729	79.315	23	Q2717725	ଶିଶଗଡ଼
+Fabriano	The Marches, Italy	43.339	12.903	23
+Al Mishkhab	Najaf, Iraq	31.804	44.489	23	Q4166184	Faisailiya
+Al Fintas	Al Ahmadi, Kuwait	29.174	48.121	23	Q5450984	Fanţās|Fantass
+Sivagiri	Tenkasi district, Tamil Nadu, India	9.345	77.429	23	Q3533189	ശിവഗിരി|ଶିବଗିରି
+Faversham	England, United Kingdom	51.315	0.889	23	Q1000115
+Fatehnagar	Rajasthan, India	24.815	74.095	23
+Farmington	Minnesota, United States	44.64	-93.144	23	Q1986533
+Madhira	Telangana, India	16.923	80.363	23	Q3317083	மதிரா
+Fasano	Apulia, Italy	40.836	17.36	23	Q30025651
+Farmington	Utah, United States	40.98	-111.887	23	Q483000
+West Springfield	Virginia, United States	38.773	-77.221	22	Q1377064	Fairfax Park
+Fatehabad	Uttar Pradesh, India	27.026	78.303	22	Q1527171
+Farragut	Tennessee, United States	35.885	-84.154	22	Q1397087
+Sokolov	Carlsbad Region, Czechia	50.181	12.64	22	Q727383	Falknov nad Ohří|Faiknov|Falknov
+Farakka	West Bengal, India	24.817	87.9	22	Q26789969
+Farkhor	Khatlon Province, Tajikistan	37.492	69.404	22	Q1376803
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	Farvānābād|Farnābād|Farenābād
+Fairfield Heights	Indiana, United States	39.829	-86.382	21	Q33435799
+Hsipaw	Shan State, Myanmar	22.617	97.3	21	Q2746181	သီပေါမြို့
+Falagueira	Lisbon, Portugal	38.764	-9.228	21
+Fátima do Sul	Mato Grosso do Sul, Brazil	-22.374	-54.514	21
+Failsworth	England, United Kingdom	53.505	-2.166	21	Q2346848
+Fara Department	Boucle du Mouhoun, Burkina Faso	11.529	-2.768	20	Q1016997	Fara
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835	Fatheabad
+Farrashband	Fars, Iran	28.86	52.095	20		Farrāsh|Farāsh|Farāshband
+Farum	Capital Region, Denmark	55.809	12.361	20	Q3554742
+Fairview Park	Yuen Long, Hong Kong	22.467	114.048	20
+Falakata	West Bengal, India	26.52	89.204	20	Q1525281
+Daran	Isfahan, Iran	32.987	50.411	20	Q2407798	Farīdān|Fareydan
+Yur’yev-Pol’skiy	Vladimir Oblast, Russia	56.505	39.679	20	Q198826	Юрьев-Польский
+Khalifan	Erbil, Iraq	36.609	44.405	20		خليفان
+Rio Verde de Mato Grosso	Mato Grosso do Sul, Brazil	-18.918	-54.844	20	Q22034370	Fazenda Rio Verde
+Lichuan Zhen	Gansu, China	34.248	104.319	20	Q13950944	理川镇
+Fazelabad	Golestan, Iran	36.898	54.75	19
+Waina	Gansu, China	33.206	105.05	19		外纳
+Tumwater	Washington, United States	47.007	-122.909	19	Q1507493	Falls River
+Fairwood	Washington, United States	47.448	-122.157	19	Q1515735
+Fanipol	Minsk, Belarus	53.75	27.333	19	Q201439	Fanipaĺ
+Fakfak	Papua, Indonesia	-2.925	132.298	19	Q1393640
+Fairmont	West Virginia, United States	39.485	-80.143	19	Q2001693
+Fairhope	Alabama, United States	30.523	-87.903	19	Q79502
+Cubal do Lumbo	Benguela, Angola	-12.313	14.127	18		Fazenda Maria Judite
+Farias Brito	Ceará, Brazil	-6.928	-39.572	18	Q22020060
+Farmington	Missouri, United States	37.781	-90.422	18	Q968752
+Fatehgarh Churian	Punjab, India	31.864	74.957	18	Q1524046
+Fátima	Bahia, Brazil	-10.6	-38.217	18
+Shirhatti	Karnataka, India	15.234	75.58	18	Q2571876	শিরহট্টি|શિરહાટી|शिरहट्टी|ಶಿರಹಟ್ಟಿ|శిరహట్టి
+Madhuban	Bihar, India	26.439	85.136	18	Q6727440	மதுபன் சட்டமன்றத் தொகுதி
+Fada	Ennedi-Ouest, Chad	17.192	21.581	17	Q985562
+Falköping	Västra Götaland, Sweden	58.173	13.551	17	Q21165	Falkoeping
+Fayetteville	Georgia, United States	33.449	-84.455	17	Q782494
+Fafe	Braga, Portugal	41.451	-8.173	17	Q134984321
+Siralkoppa	Karnataka, India	14.381	75.25	17	Q2738775	शिरालकोप्पा|ಶಿರಾಳಕೊಪ್ಪ
+Fairview Heights	Illinois, United States	38.589	-89.99	17	Q575199	Fairview
+Sivagiri	Erode, Tamil Nadu, India	11.12	77.788	17	Q1930271	ശിവഗിരി|शिवगिरि
+Fartura	São Paulo, Brazil	-23.388	-49.51	17	Q22064764
+Fairhaven	Massachusetts, United States	41.638	-70.904	16	Q2309359
+Fairview Park	Ohio, United States	41.441	-81.864	16	Q1004747	Fairview|Fairview Village
+Faxinal	Paraná, Brazil	-24	-51.319	16	Q22045071
+Fazakerley	England, United Kingdom	53.461	-2.929	16	Q5439142
+Mazkeret Batya	Central, Israel	31.854	34.846	16	Q1914736	מזכרת בתיה
+Madukkur	Tamil Nadu, India	10.481	79.399	16	Q2236038	மதுக்கூர்
+Faches-Thumesnil	Hauts-de-France, France	50.583	3.067	16	Q640115	Faches
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Октябрьское
+Lianhu	Chongqing, China	29.698	108.435	16	Q13715053	连湖|连湖镇
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625	خلد آباد
+Fazhanhe	Yunnan, China	22.334	100.173	15
+Farmingville	New York, United States	40.831	-73.03	15	Q941968
+Ilovays'k	Donetsk, Ukraine	47.925	38.202	15	Q2415345	Іловайськ
+Cetinje	Montenegro	42.391	18.914	15	Q173338	Цетиње
+Cēsis	Cēsis Municipality, Latvia	57.312	25.275	15	Q107582	Цесис
+Farato	Upper River, Gambia	13.4	-14.217	15	Q24844220
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214	আভা
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621
+Fatehgarh	Uttar Pradesh, India	27.364	79.631	15	Q1023671
+Farrukhnagar	Haryana, India	28.447	76.824	14	Q1525392
+Shirwal	Maharashtra, India	18.151	73.978	13	Q2544718	শিরওয়াল|शिरवल|शिरवळ
+Fatehpur	Bihar, India	25.509	85.194	12
+Faridnagar	Uttar Pradesh, India	28.769	77.629	11	Q1523007
+Sinor	Gujarat, India	21.911	73.34	11	Q2773921	શિનોર|शिनोर
+Solim	Goa, India	15.615	73.767	11	Q2734452	शिवोली
+Sirpur	Telangana, India	19.48	79.576	10	Q7530597	শিরপুুর
+Shivrinarayan	Chhattisgarh, India	21.721	82.593	9.7	Q2734545	শিবরিনারায়ন|शिवरी नारायण
+Farakhpur	Haryana, India	30.133	77.243	9.6
+Farah	Uttar Pradesh, India	27.321	77.762	9.2~	Q1522971
+Fateh Pur Beri	Delhi, India	28.458	77.179	8.9
+Fatehabad	Punjab, India	31.381	75.1	8.9
+Shirud	Maharashtra, India	20.735	74.892	8.5	Q7498993	शिरूड़
+Simaluguri	Assam, India	26.919	94.757	8.3	Q7517346	शिमलुगुड़ी|শিমলুগুৰি
+Fateh Nangal	Punjab, India	31.945	75.319	7.7
+Shivrajpur	Gujarat, India	22.423	73.609	6.7	Q2773956	શિવરાજપુર
+Aldona	Goa, India	15.593	73.875	6.6	Q584939	ആൽഡോണ
+Fariha	Uttar Pradesh, India	27.322	78.473	6.4	Q1523018
+Parasgaon	Chhattisgarh, India	19.862	81.64	6.3		Farasgaon
+Fatehpur Chaurasi	Uttar Pradesh, India	26.789	80.265	5.9	Q1524332
+Mattur	Tamil Nadu, India	11.321	79.202	5.6	Q1155053	મત્તૂર|मत्तूरु|ಮತ್ತೂರು|മത്തൂരു|మత్తూరు
+Farward Kahuta	Jammu and Kashmir, India	33.882	74.107	5.6
+Fatikrai	Tripura, India	24.183	92.018	5.4		Fatikroy

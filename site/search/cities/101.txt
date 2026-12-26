@@ -1,0 +1,505 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Yantai	Shandong, China	37.476	121.441	7102	Q210493
+Taiyuan	Shanxi, China	37.869	112.56	5305	Q72778	Yangkü|Yanka|Yang-ch’ü
+Cape Town	Western Cape, South Africa	-33.926	18.423	4773	Q5465	iKapa
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	Yang-chou-shih|Yang-chow-fu|Yangchow|Yang-chou|Yangjo shehiri
+Yangon	Myanmar	16.805	96.156	4478	Q37995
+Izmir	İzmir Province, Turkey	38.413	27.138	2938	Q35997	Yazmir
+Jilin	China	43.847	126.561	1896	Q92277	吉林市|吉林
+Isfahan	Iran	32.652	51.675	1547	Q42053	Yahūdīya
+Konya	Turkey	37.871	32.485	1434	Q79857	Ikoniow
+Zhangjiagang	Jiangsu, China	31.865	120.539	1432	Q197377	Yang-she-chen|Yangshe|Yang-she-ying
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883	晉江
+Lianjiang	Guangdong, China	21.647	110.282	1363	Q1374728	廉江
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Թիֆլիս
+Madinah	Medina Region, Saudi Arabia	24.469	39.614	1300	Q35484	Yathrib
+Yaoundé	Centre, Cameroon	3.867	11.517	1299	Q3808
+Qinzhou	Guangxi, China	21.982	108.651	1296	Q571766	Yamchow|Yamhsien
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	Yang-chiang-hsien|Yang-chiang
+Jepara	Central Java, Indonesia	-6.592	110.671	1258	Q2662601	Yapara
+Ranchi	Jharkhand, India	23.343	85.309	1120	Q174461	റാഞ്ചി
+Yulin	Guangxi, China	22.631	110.147	1057	Q571918	玉林|玉林市
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	Ya Xian|Ya-hsien|Yai-hsien
+Raipur	Chhattisgarh, India	21.233	81.633	1027	Q372773	റായ്‌പൂർ
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	Yaodu Qu
+Ziyang	Sichuan, China	30.121	104.648	906	Q207030	Yanjiang
+Ankang	Shaanxi, China	32.68	109.017	870	Q515846	安康|安康市
+Yangquan	Shanxi, China	37.858	113.563	731	Q72907	Yang-ch’üan|Yang-ch’üan-chan|Yang-ch’üan-shih
+Bauchi	Nigeria	10.31	9.844	694	Q811144	Yakoba|Yakubu
+Cotonou	Littoral, Benin	6.365	2.418	679	Q43595	Appi
+Ya'an	Sichuan, China	29.985	102.999	612	Q427557	Yachow|Ya-an-shih|Ya-chou|Ya-an-hsien
+Yaroslavl	Yaroslavl Oblast, Russia	57.63	39.874	609	Q2423
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Ăренпур
+Aqsu	Xinjiang, China	41.184	80.279	536	Q421648	A-k’o-su-hsien|A-k’o-su|A-k’o-su-hsin-ch’eng|A-k’o-su-chen|Yangi-shahr
+Ebute Ikorodu	Lagos, Nigeria	6.601	3.488	536	Q1658159	Ikorodu
+Aparecida de Goiânia	Goiás, Brazil	-16.823	-49.244	528	Q459711
+Rahim Yar Khan	Punjab, Pakistan	28.42	70.303	517	Q989297
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041	Yar Çallı
+Kurashiki	Okayama, Japan	34.583	133.767	484	Q467487	倉敷市|倉敷
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394
+Yan’an	Shaanxi, China	36.599	109.492	475	Q515388
+Ciudad Apodaca	Nuevo León, Mexico	25.781	-100.189	467	Q1782406	Apodaca
+Ikare	Ondo State, Nigeria	7.526	5.753	465	Q3320803
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	Yàluó Shìdǎ
+Liaozhong	Liaoning, China	41.506	122.724	395	Q142130	A-shih-niu-lu|A-ssu-niu-lu|A-ssu-niu
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Yassy|Yassi
+Iquitos	Loreto, Peru	-3.748	-73.253	378	Q193289	Ikitus
+Yanzhou	Shandong, China	35.553	116.829	376	Q246791
+Yangsan	Gyeongsangnam-do, South Korea	35.342	129.034	358	Q42123
+Yanji	Jilin, China	42.888	129.502	327	Q713362	Yang-chi-t’eng
+Ikeja	Lagos, Nigeria	6.597	3.342	313	Q1024647
+Iksan	Jeollabuk-do, South Korea	35.944	126.954	307	Q42137
+Artux	Xinjiang, China	39.708	76.18	285	Q668353	A-t’u-shih
+Ica	Peru	-14.075	-75.734	282	Q840712	Ika
+Yamoussoukro	Lacs, Ivory Coast	6.821	-5.277	276~	Q3768	Yamoussokro|Yamussukro
+Ranipet	Tamil Nadu, India	12.925	79.333	264	Q1421308	റാണിപേട്ട്
+A Coruña	Galicia, Spain	43.371	-8.396	250	Q8757	A Cruña
+Yamagata	Japan	38.233	140.367	249	Q205526
+Yamato	Kanagawa, Japan	35.473	139.451	242	Q386697
+Yakutsk	Sakha, Russia	62.031	129.723	236	Q6610
+Raichur	Karnataka, India	16.205	77.356	234	Q916838	റായ്ച്ചൂർ
+San Fernando de Apure	Apure, Venezuela	7.89	-67.472	229	Q990764
+Ikire	Osun State, Nigeria	7.37	4.186	222	Q2749233
+Yamuna Nagar	Haryana, India	30.128	77.284	217	Q1807929	Yamunanagar
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	A-pa-ha-na-erh-tso-i-ch’i|A-pa-k’a-pei-tzu-fu|A-pa-ha-na-erh-yu-i-ch’i|A-pa-ha-na-erh-ch’i
+Bobruysk	Mogilev, Belarus	53.147	29.205	206	Q207294	Бобруйск
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Apalache Old Fields
+Yanbu	Medina Region, Saudi Arabia	24.09	38.062	200	Q466027	Yambo
+Yachiyo	Chiba, Japan	35.735	140.124	199	Q328651
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	Yan’an Beilu
+Kaiyuan	Yunnan, China	23.698	103.304	198	Q1359454	A-mi
+Sibu	Sarawak, Malaysia	2.3	111.817	198	Q1048700	詩巫
+Yamaguchi	Japan	34.183	131.467	194	Q207876	Yamaguti
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	A-shan|A-lo-t’ai-hsien|A-lo-t’ai-chen|A-lo-t’ai|A-le-t’ai|A-erh-t’ai
+Yawnghwe	Shan State, Myanmar	20.66	96.934	188	Q652202
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	莱州|莱州市
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	റായ്ബറേലി
+Yangju	Gyeonggi-do, South Korea	37.833	127.062	180	Q42124
+Borshchahivka	Kyiv City, Ukraine	50.432	30.39	180	Q4094861	Борщагівка|Борщаговка
+Meiktila	Mandalay Region, Myanmar	20.878	95.858	177	Q1360351	မိတ္ထီလာမြို့
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388	Yangtzehsien
+Bao Loc	Lam Dong, Vietnam	11.548	107.808	171	Q35620	Ấp Thánh Tâm
+Haldia	West Bengal, India	22.06	88.11	171	Q12460009	ہلدیہ
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	ہشیار پور
+Đồng Xoài	Dong Nai, Vietnam	11.535	106.883	168	Q136433063	Ấp Đồng Xoài
+Hanumangarh	Rajasthan, India	29.582	74.329	156	Q1707848	ஹனுமன்கர்ஹ்
+Yangchun	Guangdong, China	22.167	111.783	154	Q1023923	Yang-ch’un-hsien
+Savannah	Georgia, United States	32.084	-81.1	148~	Q83813	Yamacraw
+Nusantara	East Kalimantan, Indonesia	-0.973	116.709	147	Q110601629	IKN Nusantara
+Acheng	Heilongjiang, China	45.546	126.952	145	Q145263	A-shih-ko|A-ch’eng-chen|A-shih-ho|A-ch’eng-hsien
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Yargündo
+Yaizu	Shizuoka, Japan	34.869	138.32	140	Q696783	Yaidu
+Haldwani	Uttarakhand, India	29.223	79.529	139	Q1707839	ہلدوانی
+Apeldoorn	Gelderland, The Netherlands	52.21	5.969	137	Q101918	Apeldoarn
+Apucarana	Paraná, Brazil	-23.551	-51.461	135	Q1638385
+Ikirun	Osun State, Nigeria	7.913	4.667	134	Q3511297
+Léogâne	Ouest, Haiti	18.511	-72.633	134	Q583445	Yaguana
+Barysaw	Minsk, Belarus	54.228	28.505	134	Q19313	Борисов
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Ya-lu-hsien|Ya-lu
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Бобрики
+Bat Yam	Tel Aviv, Israel	32.018	34.75	129	Q208725	בת ים
+Yavatmal	Maharashtra, India	20.393	78.132	128	Q280709
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	Yarkend|Yarkent|Yarkant|Yarkand Yangi-shahr|Yangi-shahr|Yarkand New City|Yarkand
+Ala'er	Xinjiang, China	40.542	81.266	126	Q625554	A-la-erh
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692	Yatusiro|Yatsushiro
+Apalit	Central Luzon, Philippines	14.953	120.77	121	Q55693
+Ikoma	Nara, Japan	34.683	135.7	121	Q328610	Ikuma
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	Ya-k’o-shih
+Yaritagua	Yaracuy, Venezuela	10.081	-69.124	113	Q1023493
+Apopa	San Salvador Department, El Salvador	13.807	-89.179	112	Q619646
+Encheng	Guangdong, China	22.187	112.304	111	Q1343673	Yan-ping-hsien|Yanping
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567	Бохтар
+Yenangyaung	Magway, Myanmar	20.465	94.871	111	Q1185041	Yaynangyoung
+Dehui	Jilin, China	44.537	125.694	109	Q1022278	Yao-men
+Abu Tij	Asyut, Egypt	27.045	31.318	105	Q3502865	Apothekē
+Male	Kaafu Atoll, Maldives	4.175	73.509	104~	Q9347	މާލެ
+Ikere-Ekiti	Ekiti State, Nigeria	7.497	5.23	103	Q946097	Ikere|Ikerre
+Apatzingán	Michoacán, Mexico	19.089	-102.357	102	Q94758
+Jaffa	Tel Aviv, Israel	32.05	34.752	100	Q180294	Yafah|Yaffa|Yāfō|Yāp̄ô|Yaffo
+Yanjia	Chongqing, China	29.828	106.997	100	Q11089440
+Hualien City	Taiwan	23.977	121.604	99	Q713310	花蓮市
+Siverskodonetsk	Luhansk, Ukraine	48.944	38.488	99	Q160584	Сєвєродонецьк
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	Yasooj|Yasûc
+Azumino	Nagano, Japan	36.288	137.887	94	Q534667	安曇野
+Yakima	Washington, United States	46.602	-120.506	94	Q499203
+Yala	Thailand	6.54	101.281	94	Q1207083
+Yashio	Saitama, Japan	35.823	139.839	93	Q869032
+Körfez	Kocaeli, Turkey	40.767	29.783	91	Q27161	Yaremdji|Yarımca
+Buzuluk	Orenburg Oblast, Russia	52.778	52.259	88	Q42234	Бозаулык
+Qus	Qena, Egypt	25.915	32.763	84	Q1816589	Apollinopolis Parva|Apollonopolis Parva
+Udhampur	Jammu and Kashmir, India	32.924	75.136	84	Q1938135	ઉધમપુર|उधमपुर|उधमपूर|ਉਧਮਪੁਰ|उधमपुरम्|ಉಧಮ್ಪುರ್|ఉధమ్ పూర్
+Yangpyeong	Gyeonggi-do, South Korea	37.49	127.491	83	Q50255	Yanp'yŏng|Yangp'yŏngŭmnae|Yangp'yŏng
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	A-k’o-su-lao-ch’eng|A-k’o-su-chiu-ch’eng|A-k’o-su
+Yacuiba	Tarija Department, Bolivia	-22.016	-63.678	83	Q990743
+Edfu	Aswan, Egypt	24.979	32.877	80	Q239107	Apollonopolis Magna|Apollinopolis Magna
+Ikom	Cross River State, Nigeria	5.967	8.706	79	Q5996091
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Борисоглебск
+Yalta	Crimea, Ukraine	44.502	34.166	77	Q128499
+Yangliuqing	Tianjin, China	39.138	117	76	Q3571554	Yang-liu-ch’ing|Yang-liu-ch’ing-chen
+Yadgir	Karnataka, India	16.77	77.138	74	Q564781
+Appleton	Wisconsin, United States	44.262	-88.415	74	Q94928
+Apple Valley	California, United States	34.501	-117.186	72	Q621372
+Caidian	Hubei, China	30.583	114.033	72	Q1025837	蔡甸|蔡甸区|蔡甸街道
+Yawata	Kyoto, Japan	34.87	135.703	72	Q260923	Yahatashō|Yahata|Yahatanoshō
+Yalova	Turkey	40.655	29.277	71	Q205942	Yaluva
+Yachimata	Chiba, Japan	35.65	140.317	69	Q638296
+Borisoglebsk	Voronezh Oblast, Russia	51.369	42.098	69	Q132698	Борисоглебск|Борисоглебск балһсн
+Aparri	Cagayan Valley, Philippines	18.357	121.641	68	Q43517	Apparri
+Apac	Northern Region, Uganda	1.976	32.539	68	Q2041227
+Ioannina	Epirus, Greece	39.663	20.852	66	Q183199	Yannina|Yanina|Ιωάννινα
+Wufeng	Taiwan	24.064	120.698	66	Q569763	A-chao-wu
+Yanagawa	Fukuoka, Japan	33.167	130.4	64	Q585630
+Yangzhou	Shaanxi, China	33.222	107.543	64	Q11145577	Yang|Yangxian|Yang-hsian|Yansyan’|Yang-hsien|Yang Xian
+Boryspil	Kyiv Oblast, Ukraine	50.351	30.953	64	Q158910	Борисполь|Бориспіль
+Yambol	Bulgaria	42.482	26.5	64	Q186569	Yampolis
+Kogon	Bukhara, Uzbekistan	39.727	64.555	62	Q1658752	Yangi Buxoro
+Yangambi	Tshopo, Democratic Republic of the Congo	0.768	24.44	62	Q1102132
+Yangiyŭl	Tashkent Region, Uzbekistan	41.112	69.047	62	Q384774	Yangiyoʻl
+Apatity	Murmansk, Russia	67.583	33.413	61	Q103661	Apatiitti
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Yanundadasis
+Yazman	Punjab, Pakistan	29.121	71.745	61	Q8050625
+Bor	Nizhny Novgorod Oblast, Russia	56.359	44.073	61	Q105360	Бор
+Zushi	Kanagawa, Japan	35.295	139.578	60	Q230843	ズシ
+Yamethin	Mandalay Region, Myanmar	20.432	96.139	60	Q3571474
+Yagoua	Far North, Cameroon	10.341	15.233	59	Q523657	Yagua
+Murakami	Niigata, Japan	38.233	139.483	58	Q284503	村上市|村上
+Yavné	Central, Israel	31.878	34.74	58	Q167677
+Borovichi	Novgorod Oblast, Russia	58.394	33.919	57	Q132714	Боровичи
+Yanam	Andhra Pradesh, India	16.733	82.214	56	Q277322	Yanaon
+Watsonville	California, United States	36.91	-121.757	54	Q913543	Apple City
+Buguruslan	Orenburg Oblast, Russia	53.655	52.442	54	Q132829	Боғорослан|Богырыслан
+Yartsevo	Smolensk Oblast, Russia	55.065	32.697	53	Q199004	Yartseva
+Dandeli	Karnataka, India	15.267	74.617	52	Q721378	डन्डेलि
+Thi Tran Phuoc Buu	Ho Chi Minh City (HCMC), Vietnam	10.535	107.402	52	Q4428182	Ap Phuoc Buu
+Secondigliano	Campania, Italy	40.9	14.267	52	Q1633376	A Secondigliano andiamo noi
+Apple Valley	Minnesota, United States	44.732	-93.218	51	Q621377
+Hilsa	Bihar, India	25.316	85.282	51	Q2734910	ہلسا
+Hunsur	Karnataka, India	12.304	76.293	51	Q1755397	ஹன்சுர்
+Kingisepp	Leningradskaya Oblast', Russia	59.376	28.614	51	Q15270	Yamburg
+Zhob	Balochistan, Pakistan	31.341	69.449	51	Q2665223	Apozai
+Ahu	Jiangsu, China	34.377	118.603	50		A-hu-chen
+Anwen	Zhejiang, China	29.06	120.438	50	Q10946863	安文|安文镇
+Apartadó	Antioquia, Colombia	7.883	-76.626	50	Q23730197
+Apomu	Osun State, Nigeria	7.352	4.183	50	Q49277183
+Appio Latino	Lazio, Italy	41.871	12.53	50		Appio
+Aprilia	Lazio, Italy	41.595	12.654	50
+Aschaffenburg	Bavaria, Germany	49.977	9.152	50	Q118052365	A-Burg
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		A-la-shan-tso-ch’i|A-la-shan-ch’i
+Bogorodskoye	Moscow, Russia	55.814	37.721	50	Q21636206	Богородское
+Bohodukhivskyi	Donetsk, Ukraine	47.967	37.863	50		Богодухівський район|Богодухівський
+Bohuniya	Zhytomyr Oblast, Ukraine	50.277	28.61	50		Богунія|Богунський район|Богунський|Богуния
+Bosse	Donetsk, Ukraine	47.955	37.8	50		Боссе
+Caotun	Taiwan	23.977	120.688	50		草屯
+Carrara	Tuscany, Italy	44.079	10.098	50	Q30023842	Apuania
+Chơn Thành	Dong Nai, Vietnam	11.428	106.635	50		Ấp Chơn Thành
+Evora	Portugal	38.566	-7.904	50	Q3349362	Yabura/Yabora/Yabra
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031	Ya-hu-lu-p’ao
+Fuyu	Heilongjiang, China	47.795	124.458	50	Q1475676	Yantszyatun’
+Ikeda	Osaka, Japan	34.822	135.43	50	Q49354360
+Ikot Ekpene	Akwa Ibom State, Nigeria	5.182	7.715	50	Q65298155
+Kashiba	Nara, Japan	34.535	135.709	50		香芝|香芝市
+Kurihama	Kanagawa, Japan	35.228	139.702	50		Yawata-Kurihama
+Longtan	Chongqing, China	28.757	108.964	50		龙潭|龙潭镇
+Mianyang	Shaanxi, China	33.157	106.694	50		勉县
+Misato, Saitama	Saitama, Japan	35.844	139.883	50		三郷|三郷市
+Möng Yang	Shan State, Myanmar	21.848	99.677	50		မိုင်းယန်းမြို့
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	A-li-ho|A-li
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	رَأْس ٱلْخَيْمَة
+Sanhui	Chongqing, China	30.082	106.591	50		三汇|三汇镇
+Shiojiri	Nagano, Japan	36.1	137.967	50	Q49367641	塩尻市|塩尻
+Xianju	Zhejiang, China	28.855	120.732	50	Q28795384	仙居
+Xiugu	Jiangxi, China	27.911	116.776	50		金溪县
+Yamato-Takada	Nara, Japan	34.517	135.75	50
+Yamatokoriyama	Nara, Japan	34.607	135.77	50
+Yame	Fukuoka, Japan	33.228	130.649	50
+Yan Besar	Kedah, Malaysia	5.799	100.373	50		Yan
+Yan Nawa	Bangkok, Thailand	13.696	100.542	50		Yan Nava
+Yancheng	Jiangsu, China	33.358	120.157	50	Q49631287
+Yangcheng	Chongqing, China	30	106.256	50
+Yangcun	Tianjin, China	39.364	117.06	50	Q49371222	Yang-ts’un
+Yanggu	Shandong, China	36.111	115.775	50	Q28795548	Yang-ku|Yang-ku-hsien
+Yanghang	Shanghai, China	31.37	121.437	50		Yang-chia-hang
+Yanghe	Shandong, China	36.138	119.914	50
+Yanghe	Ningxia, China	38.279	106.248	50	Q31852306	Yang-ho|Yang-ho-pao
+Yangpu	Shanghai, China	31.262	121.519	50
+Yangshuo	Guangxi, China	24.781	110.49	50	Q14469865	Yangso|Yangso-hsien|Yang-shuo-hsien|Yang-shuo-chen
+Yangtun	Jiangsu, China	34.883	116.883	50
+Yanliang	Shaanxi, China	34.659	109.229	50	Q28795565
+Yanta	Shandong, China	36.241	115.667	50	Q28795569	雁塔
+Yantongshan	Jilin, China	43.292	126.009	50	Q28913827
+Yao	Osaka, Japan	34.617	135.6	50	Q49371264
+Yaoji	Jiangsu, China	34.067	117.817	50		Yao-chi
+Yaowan	Jiangsu, China	34.183	118.067	50		Yao-wan-chen
+Yarmouk	Damascus Governorate, Syria	33.47	36.302	50	Q2918779
+Yaroslavskiy	Moscow, Russia	55.883	37.717	50	Q4278668
+Yasenevo	Moscow, Russia	55.607	37.52	50	Q20968662
+Yashan	Guangxi, China	22.198	109.942	50	Q10882588
+Yasu	Shiga, Japan	35.101	136.018	50
+Yatou	Shandong, China	37.157	122.438	50	Q49279615	Yai-t’ou|Yai-t’ou-chi
+Yautepec	Morelos, Mexico	18.882	-99.067	50	Q20264964
+Yaxing	Hainan, China	19.448	109.263	50	Q14583589	Ya-hsing|Ya-hsing-shih
+Zhudong	Taiwan	24.732	121.091	50	Q713780	竹東
+Zhujing	Shanghai, China	30.901	121.16	50	Q11094342	朱泾|朱泾镇
+Apizaco	Tlaxcala, Mexico	19.413	-98.144	50	Q618693
+Yamaga	Kumamoto, Japan	33.017	130.689	49	Q861214
+Sanmu	Chiba, Japan	35.628	140.418	48	Q873528	山武|山武市
+Apopka	Florida, United States	28.676	-81.512	48	Q619686
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Արտեմեդ, Արտեմիդ, Արտիմեդ
+Vahdat	Republican Subordination, Tajikistan	38.556	69.014	46	Q1018025	Yangi-Bazar
+Apex	North Carolina, United States	35.733	-78.85	46	Q1876560
+Ikwiriri	Pwani, Tanzania	-7.956	38.972	45	Q49354361
+Yanguan	Gansu, China	34.264	105.464	45
+Birecik	Şanlıurfa, Turkey	37.026	37.978	44	Q849497	Apamea
+Yangiyer	Sirdaryo Region, Uzbekistan	40.275	68.823	44	Q1658420	Yangier
+Zhushan	Taiwan	23.756	120.682	44		竹山
+Yatomi	Aichi, Japan	35.105	136.734	43
+Ap Mot	Can Tho City, Vietnam	9.842	105.536	43		Ấp 1
+Partizansk	Primorye, Russia	43.12	133.123	42	Q178090	Yaransu
+Yaguajay	Sancti Spíritus Province, Cuba	22.327	-79.237	42	Q23785919
+Oke Kan	Yangon, Myanmar	16.853	96.066	42		Yae Oke Kan
+Yatta	West Bank, Palestinian Territory	31.446	35.094	41	Q2282208
+Yabrud	Rif-dimashq, Syria	33.969	36.657	41	Q172251	Yabroûd
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	มุกดาหาร
+Apsheronsk	Krasnodar Krai, Russia	44.46	39.73	40	Q15764	Apsheron|Apscheronskij|Apscheranskaja
+Apia	Tuamasaga, Samoa	-13.833	-171.767	40	Q36260
+Bolshoy Kamen	Primorye, Russia	43.111	132.35	40	Q105342	Большой Камень
+Yambio	Western Equatoria, South Sudan	4.571	28.394	40	Q986355	Yambiyo
+Anfu	Chongqing, China	29.359	105.467	40		安北
+Nyaungdon	Ayeyarwady, Myanmar	17.045	95.64	40	Q7070939	Yandun|Yandoon
+Yagry	Arkhangelskaya, Russia	64.594	39.81	40	Q33522807
+Afşin	Kahramanmaraş, Turkey	38.248	36.914	40	Q138429385	Yarpuz|Yarpus
+Boldumsaz	Dasoguz, Turkmenistan	42.128	59.672	40	Q938252	Болдумсаз
+Büzmeýin	Ashgabat, Turkmenistan	38.054	58.197	39	Q304522	Бюзмеин
+Bor	Central Serbia, Serbia	44.075	22.096	39	Q462461	Бор
+Yalvaç	Isparta, Turkey	38.296	31.178	39	Q991472
+Bizen	Okayama, Japan	34.787	134.235	39		備前
+Yasugicho	Shimane, Japan	35.421	133.242	39	Q851114	Yasugi
+Ikongo	Fitovinany Region, Madagascar	-21.883	47.433	39	Q1025754
+Yako	Nord, Burkina Faso	12.959	-2.261	39	Q940973
+Apache Junction	Arizona, United States	33.415	-111.55	38	Q79829
+Jasło	Subcarpathia, Poland	49.745	21.473	38	Q848983	Yaslo
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	فلاورجان
+Yasynuvata	Donetsk, Ukraine	48.127	37.859	38	Q1020077	Yasinovatara|Yasinovataya
+Yawal	Maharashtra, India	21.168	75.698	37	Q596783	Yāval
+Bogorodsk	Nizhny Novgorod Oblast, Russia	56.101	43.51	37	Q105243	Богородск
+Longtan	Chongqing, China	29.446	107.102	37		龙潭|龙潭镇
+Yabelo	Oromiya, Ethiopia	4.883	38.083	36	Q1067172	Yavelo|Yābalo|Yavello
+Yaita	Tochigi, Japan	36.8	139.933	36	Q695926
+Aparecida	São Paulo, Brazil	-22.847	-45.23	36	Q22050412	Apparecida
+Apodi	Rio Grande do Norte, Brazil	-5.664	-37.799	36	Q22026911	Apody
+Yamarugley	Somali, Ethiopia	6.808	46.085	36		Yamaaruglay|Yamarugle|Yamaarugley|Yamaruglay
+Yalutorovsk	Tyumen Oblast, Russia	56.653	66.3	36	Q150346
+Jarosław	Subcarpathia, Poland	50.016	22.678	35	Q721928	Yaroslav
+Dinar	Afyonkarahisar Province, Turkey	38.065	30.166	35	Q1163924	Apamea Cibotus
+Yakami	Tokushima, Japan	34.139	134.502	35
+Xã Long Hải	Ho Chi Minh City (HCMC), Vietnam	10.387	107.239	35	Q2202392	Ap Long Hai
+A Yun Pa	Gia Lai, Vietnam	13.4	108.435	35
+Yau Tong	Kwun Tong, Hong Kong	22.296	114.236	35	Q8050324
+Boyarka	Kyiv Oblast, Ukraine	50.319	30.297	34	Q891175	Боярка
+Ap Long Thanh	An Giang, Vietnam	10.761	105.274	34
+Yanamalakuduru	Andhra Pradesh, India	16.485	80.667	34	Q13007197
+Yawa	Xinjiang, China	37.412	79.514	34
+Ikaruga	Hyogo, Japan	34.835	134.578	33
+Yamanashi	Japan	35.672	138.698	33
+Yablonovskiy	Adygeya Republic, Russia	44.989	38.943	33	Q1676876	Yablonovsky
+Mohnyin	Kachin State, Myanmar	24.778	96.369	33	Q3053133	မိုးညှင်းမြို့
+Yarim	Ibb Governorate, Yemen	14.298	44.378	33	Q568905
+Yanai	Yamaguchi, Japan	33.967	132.117	32	Q819678
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	Appamatuck
+Boryslav	Lviv, Ukraine	49.29	23.429	32	Q157525	Борислав
+Bogdanovich	Sverdlovsk Oblast, Russia	56.777	62.051	32	Q105223	Богданович
+Yamashita	Kochi, Japan	33.566	133.703	32
+Yamoto	Miyagi, Japan	38.427	141.215	32	Q11584136
+Yawatahama	Ehime, Japan	33.457	132.433	32
+Kimovsk	Tula Oblast, Russia	53.973	38.535	32	Q146419	Большая Михайловка
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Yan’tsy
+Valdepeñas	Castille-La Mancha, Spain	38.762	-3.385	31	Q23978603	Yaldepenas
+Yengisar	Xinjiang, China	38.926	76.171	31	Q1023063	Yangi-Gisar|Yang Hissar|Yangihessar|Yangi Hisar|Yangihissar|Yangihissai
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	Yamu
+Yaese	Okinawa, Japan	26.127	127.743	31	Q1206647
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	Yani Kapu
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430	Бошқалъа
+Yanwo	Chongqing, China	30.332	106.074	30	Q13685597
+Borzya	Zabaykalskiy (Transbaikal) Kray, Russia	50.391	116.534	30	Q105372	Борзя
+Iki	Nagasaki, Japan	33.783	129.721	30
+Apóstoles	Misiones, Argentina	-27.914	-55.754	30	Q2859097
+Bogoroditsk	Tula Oblast, Russia	53.772	38.123	30	Q105235	Богородицк
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406	Богословский
+Cát Bà	Hai Phong, Vietnam	20.728	107.048	30	Q32175898	Apowan
+Armavir	Armenia	40.156	44.039	30	Q15771	Արմավիր
+Yantai	Chongqing, China	30.147	107.32	30	Q13699312
+Yunlong	Chongqing, China	30.523	107.642	30	Q10881398	沙垭场
+Yau Ma Tei	Yau Tsim Mong, Hong Kong	22.314	114.169	30		Yau Ma Ti
+Yamaguma	Fukuoka, Japan	33.421	130.614	30
+Lawksawk	Shan State, Myanmar	21.248	96.867	30	Q6503613	Yatsauk
+Shizhi	Chongqing, China	30.053	107.794	29	Q10904673	十直|十直镇
+Yara	Granma Province, Cuba	20.274	-76.952	29	Q23785952
+Yakuplu	Istanbul, Turkey	40.989	28.676	29	Q49371193
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Yane Sandanski
+Yangiqo‘rg‘on	Namangan, Uzbekistan	41.195	71.724	28	Q4537936	Yangikurgan|Yangiqŭrghon
+Rapar	Gujarat, India	23.573	70.647	28	Q2724400	رپر
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	Өлгий
+Hangal	Karnataka, India	14.765	75.125	28	Q1707624	ஹங்கள்
+Yahaba	Iwate, Japan	39.611	141.147	28
+Apaseo el Alto	Guanajuato, Mexico	20.456	-100.621	28	Q2651599	Apaseo
+Yanaul	Bashkortostan Republic, Russia	56.272	54.93	28	Q198973
+Yaguachi Nuevo	Guayas, Ecuador	-2.098	-79.693	28	Q3816731	Yaguachi
+Bogd	Övörhangay, Mongolia	44.67	102.175	28	Q27704177	Богд
+Giannitsá	Central Macedonia, Greece	40.792	22.407	28	Q929022	Yannitsa
+Aparecida do Taboado	Mato Grosso do Sul, Brazil	-20.087	-51.094	28	Q22050414	Aparecida do Tabuado
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	ٹہری
+Horyuji	Nara, Japan	34.612	135.738	28		Ikaruga-chō
+Xiaodu	Chongqing, China	29.962	105.887	27	Q10959550	三汇场
+Yamagata	Gifu, Japan	35.476	136.772	27~	Q773311
+Boysun	Surxondaryo Region, Uzbekistan	38.208	67.207	27	Q609395	Бойсун
+Apan	Hidalgo, Mexico	19.711	-98.451	27	Q2990986
+Tosayamadacho-nakano	Kochi, Japan	33.6	133.683	27		Yamadamachi
+Aplahoue	Kouffo, Benin	6.933	1.683	26	Q21787737
+Yalgo	Centre-Nord, Burkina Faso	12.933	-0.85	26
+Apaseo el Grande	Guanajuato, Mexico	20.546	-100.688	26	Q2651604	Apaseo
+Yabayo	Bas-Sassandra, Ivory Coast	5.939	-6.598	26	Q3571225
+Yanzibu	Jiangsu, China	34.506	117.702	26
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	Yahudiyyah|Yahūdīya|Yahud
+Yarmouth	Massachusetts, United States	41.706	-70.229	25	Q2305730
+Lockport	Illinois, United States	41.589	-88.058	25	Q575596	Yankee Settlement
+Bologoye	Tver Oblast, Russia	57.886	34.053	25	Q105298	Бологое
+Yamazakicho-nakabirose	Hyogo, Japan	35	134.55	25	Q49371209	Yamasaki
+Yahyalı	Kayseri, Turkey	38.102	35.357	25	Q1011961
+Mogaung	Kachin State, Myanmar	25.305	96.935	25	Q3043375	မိုးကောင်းမြို့
+Yokneam Illit	Northern, Israel	32.647	35.092	25	Q167582	יוקנעם עילית
+Yangiobod	Tashkent Region, Uzbekistan	41.119	70.094	25	Q2639854	Yangiabad
+Yaypan	Fergana, Uzbekistan	40.376	70.816	25	Q3608608	Yaipan
+Apiaí	São Paulo, Brazil	-24.509	-48.843	25	Q22064867	Apiahy
+Apolda	Thuringia, Germany	51.026	11.516	25	Q31882289
+Yanjing	Chongqing, China	29.945	106.35	25
+Williamnagar	Meghalaya, India	25.495	90.617	25	Q2484012	উইলিয়ামনগর
+Lixi	Chongqing, China	28.531	108.611	24	Q11097310	Yangjiaba
+Yanfolila	Sikasso, Mali	11.183	-8.15	24	Q3571536
+Yanacancha	Pasco, Peru	-10.666	-76.255	24	Q137708740
+Yanggu	Gangwon-do, South Korea	38.106	127.989	24	Q50253
+Yauri	Cuzco Department, Peru	-14.791	-71.41	24	Q3345555
+Yate	England, United Kingdom	51.541	-2.418	24	Q1025095
+Bogotol	Krasnoyarsk Krai, Russia	56.204	89.533	24	Q105253	Боготол
+Ikedacho	Tokushima, Japan	34.028	133.806	24	Q626473
+Ikeno	Gifu, Japan	35.433	136.583	23
+Yanacancha	Huánuco Department, Peru	-10.241	-76.646	23	Q33522931	Yanacocha
+Yakınca	Malatya, Turkey	38.305	38.238	23	Q3233869
+Artashat	Ararat, Armenia	39.955	44.549	23	Q39560	Արտաշատ
+Mingda	Chongqing, China	30.726	107.657	23	Q11088202	Yangjiazui
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	Yafrin
+Apas	Central Visayas, Philippines	10.341	123.903	23	Q31467619
+Yuli	Xinjiang, China	41.337	86.257	22		Yangi-shar
+Shizunai-furukawacho	Hokkaido, Japan	42.334	142.367	22	Q49367680	静内古川町
+Yarumal	Antioquia, Colombia	6.963	-75.417	22	Q23680898
+Apuí	Amazonas, Brazil	-7.197	-59.891	22
+Ấp Hô Phòng	Ca Mau, Vietnam	9.226	105.419	22	Q13637134
+Yatsuomachi-higashikumisaka	Toyama, Japan	36.567	137.133	22	Q49371307	Yatsuo
+Yabu	Hyogo, Japan	35.403	134.771	22	Q869014
+Ấp Phước Tĩnh	Ho Chi Minh City (HCMC), Vietnam	10.4	107.183	22	Q3527276
+Charentsavan	Kotayk, Armenia	40.403	44.644	22	Q1451780	Չարենցավան
+Yaloké	Ombella-M'Poko, Central African Republic	5.32	17.101	22	Q1123125	Yalouké
+Yasothon	Thailand	15.794	104.145	22	Q1017730	Yasotawn|Yasotorn|Yasodhorn
+Yamaranguila	Intibucá Department, Honduras	14.283	-88.242	22	Q25267201
+Yashiro	Hyogo, Japan	34.917	134.967	22	Q2189377
+Renxian	Chongqing, China	30.661	107.679	21	Q10883892	仁贤|仁贤镇
+Zhangaqorghan	Kyzylorda, Kazakhstan	43.907	67.246	21	Q4741801	Yany-Kurian|Yanykurgan|Yani-Kurgan
+Yarovoye	Altai Krai, Russia	52.927	78.575	21	Q198990	Yarovoy
+Yachiyo	Ibaraki, Japan	36.182	139.891	21
+Burunday	Almaty Region, Kazakhstan	43.356	76.855	21	Q4093446	Боралдай
+Botevgrad	Sofia, Bulgaria	42.908	23.793	21	Q405426	Ботевград
+Yanagawamachi-saiwaicho	Fukushima, Japan	37.85	140.6	21	Q8048219	Yanakawa
+A Estrada	Galicia, Spain	42.689	-8.488	21	Q24013863
+Bobrov	Voronezh Oblast, Russia	51.098	40.03	21	Q105215	Бобров|Бобров балһсн
+Chengjiao	Gansu, China	33.385	104.92	20		Yaozhai
+Darende	Malatya, Turkey	38.546	37.506	20	Q1003964	Yarpus
+Abaré	Bahia, Brazil	-8.72	-39.114	20		Apare
+Yateley	England, United Kingdom	51.343	-0.83	20	Q507125
+Yauco	Puerto Rico	18.035	-66.85	20	Q2798277
+Apam	Central, Ghana	5.285	-0.746	20	Q617438	Appam
+Ranikhet	Uttarakhand, India	29.641	79.432	20	Q1923840	റാണിഖേത്
+Yamata	Saitama, Japan	36.082	139.372	20
+Ikungi	Singida, Tanzania	-5.133	34.767	20	Q13123059
+Jakobstad	Ostrobothnia, Finland	63.675	22.703	20	Q97204511	Yakobstad
+Yajiang	Chongqing, China	29.455	107.374	20	Q13700000	Ya-chiang
+Borodino	Krasnoyarsk Krai, Russia	55.908	94.912	20	Q132724	Бородино
+Mishohirajo	Ehime, Japan	32.964	132.566	20		御荘平城
+Yaransk	Kirov Oblast, Russia	57.305	47.874	20	Q198977
+Igusa	Saitama, Japan	35.967	139.467	19		Ikusa
+Jämsä	Central Finland, Finland	61.864	25.19	19	Q120835057	Yamsya
+Yarm	England, United Kingdom	54.504	-1.358	19	Q2462654
+Yatağan	Muğla, Turkey	37.34	28.143	19	Q49278448
+Yahotyn	Kyiv Oblast, Ukraine	50.275	31.763	19	Q997434	Yagotin
+Yafa	Northern, Israel	32.689	35.278	19		Yafi‘a|Yafi
+Haldaur	Uttar Pradesh, India	29.29	78.284	19	Q1707597	ہلدور
+Apengjiang	Chongqing, China	29.152	108.743	19	Q13679801
+Hudiyuzi	Xinjiang, China	43.926	81.412	19		胡地于孜
+Apatin	Vojvodina, Serbia	45.673	18.978	18	Q372110	Apati|Apathin
+Villa Yapacaní	Santa Cruz Department, Bolivia	-17.4	-63.833	18	Q1506556	Yapacani
+Artik	Shirak, Armenia	40.619	43.972	18	Q1155098	Արդիկ|Արթիկ|Արդիք|Արթիկ տուֆ
+Yasnogorsk	Tula Oblast, Russia	54.481	37.698	18	Q199016
+Kızılcahamam	Ankara, Turkey	40.47	32.651	18	Q1020663	Yabanabat
+Privolzhsk	Ivanovo Oblast, Russia	57.384	41.292	18	Q183208	Yakovlevskoye
+Bohodukhiv	Kharkiv, Ukraine	50.161	35.524	18	Q889930	Богодухов|Богодухів
+Aporá	Bahia, Brazil	-11.66	-38.081	18
+Aprelevka	Moscow Oblast, Russia	55.552	37.08	18	Q103676
+Yae	Hiroshima, Japan	34.683	132.533	18
+Bolotnoye	Novosibirsk Oblast, Russia	55.673	84.395	18	Q105306	Болотное
+Yachi	Yamagata, Japan	38.422	140.308	18		Yazi
+Yangjiaying	Shanxi, China	39.481	111.693	18		Yang-chia-ying
+Ararat	Armenia	39.855	44.695	18	Q39504	Արարատ
+Apicum-Açu	Maranhão, Brazil	-1.528	-45.079	18
+Hopa	Artvin, Turkey	41.39	41.42	18	Q657127	Apsarus
+Yovon	Khatlon Province, Tajikistan	38.314	69.038	17	Q3375469	Yavan
+Boksitogorsk	Leningradskaya Oblast', Russia	59.478	33.85	17	Q15236	Бокситогорск
+Yasnyy	Orenburg Oblast, Russia	51.035	59.872	17	Q199022
+Yabuki	Fukushima, Japan	37.2	140.317	17
+Arsk	Tatarstan Republic, Russia	56.093	49.878	17	Q103985	Apça
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151	Yarkah|Yarka
+Yangirabot	Navoiy Region, Uzbekistan	40.025	65.961	17	Q6169765	Yangirabad|Yangirabod
+Yecapixtla	Morelos, Mexico	18.883	-98.865	17	Q20264967	Yacapitztla
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		A-la-shan-yu-ch’i
+Kukmor	Tatarstan Republic, Russia	56.186	50.894	17	Q1274263	Бол.Кукмор
+Lemont	Illinois, United States	41.674	-88.002	17	Q1589523	Yankee Settlement
+Yajalón	Chiapas, Mexico	17.173	-92.334	17	Q27767602
+Yanqul	Ad Dhahirah, Oman	23.586	56.54	17	Q6390074
+Opa-locka	Florida, United States	25.902	-80.25	17	Q785565	Apalocka
+Aabenraa	South Denmark, Denmark	55.044	9.417	16	Q154897	Apenrade
+Yabase	Tottori, Japan	35.5	133.683	16
+Yaiza	Canary Islands, Spain	28.957	-13.765	16	Q2264368
+Qingyang	Chongqing, China	29.527	107.201	16	Q31854100	安镇坝
+Al Yamun	West Bank, Palestinian Territory	32.486	35.23	16	Q4703350	Yāmūn
+Koge	Tottori, Japan	35.41	134.255	16		Yazu
+Bodaybo	Irkutsk Oblast, Russia	57.853	114.204	16	Q105272	Бодайбо
+Ivanovo	Brest, Belarus	52.147	25.532	16	Q956207	Yanov|Yanuv
+Apostolove	Dnipropetrovsk, Ukraine	47.66	33.72	16	Q475572	Apostolowo|Apostolovo
+Yakumo	Hokkaido, Japan	42.254	140.269	16
+Bohuslav	Kyiv Oblast, Ukraine	49.546	30.874	16	Q1936339	Богуслав
+Yamjal	Telangana, India	17.269	78.577	16
+Kasara	Maharashtra, India	19.645	73.474	16	Q2390873	کسارا
+Ikalamavony	Upper Matsiatra, Madagascar	-21.15	46.583	16	Q3148385
+Ait Yazza	Souss-Massa, Morocco	30.502	-8.799	16		Yazza
+Bortnychi	Kyiv City, Ukraine	50.385	30.695	16	Q4094780	Бортничи|Бортничі
+Fengping	Chongqing, China	30.835	109.505	15	Q10895287	庙坝
+Borovskiy	Tyumen Oblast, Russia	57.041	65.72	15	Q894127	Боровский
+Ấp Bình Châu	Ho Chi Minh City (HCMC), Vietnam	10.55	107.55	15
+Yadagirigutta	Telangana, India	17.589	78.943	15
+Yashkino	Kuzbass, Russia	55.874	85.434	15	Q430857
+Yamada	Iwate, Japan	39.467	141.95	15	Q1023790	Yamatamachi
+Bosanska Krupa	Federation of B&H, Bosnia and Herzegovina	44.883	16.151	15	Q841411	Босанска Крупа
+Bogovinje	North Macedonia	41.922	20.915	15	Q1643334	Боговиње
+Boguchar	Voronezh Oblast, Russia	49.935	40.554	15	Q105264	Богучар
+Bolhrad	Odesa, Ukraine	45.678	28.618	15	Q890122	Болград
+Ikauna	Uttar Pradesh, India	27.531	81.969	14	Q1753938
+Haldibari	West Bengal, India	26.339	88.782	14	Q919568	ہلدی باڑی، انڈیا
+Rani	Rajasthan, India	25.35	73.309	14	Q1936774	റാണി
+Udala	Odisha, India	21.578	86.567	13	Q2228865	ᱩᱫᱚᱲᱟ
+Hansot	Gujarat, India	21.585	72.808	13	Q2777153	ஹன்சாட்
+Yaripur	Jammu and Kashmir, India	33.722	75.018	12		Yari Pora
+Appukkudal	Tamil Nadu, India	11.468	77.577	11		Appakudal
+Yamuna Vihar	Delhi, India	28.699	77.274	10	Q8048117
+Yairipok	Manipur, India	24.678	94.048	9.6	Q2563956
+Iklehra	Madhya Pradesh, India	23.147	76.39	9.0	Q1753642
+Vallalappatti	Tamil Nadu, India	10.058	78.287	8.3		A. Vellalapatti
+Apra	Punjab, India	31.086	75.879	6.3	Q21484418
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036	کسولی، ہماچل پردیش

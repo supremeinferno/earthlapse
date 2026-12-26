@@ -1,0 +1,130 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hefei	Anhui, China	31.864	117.281	9466	Q185684	خېفېي شەھىر
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322	چىڭداۋ شەھىرى
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	আহমেদাবাদ
+Meerut	Uttar Pradesh, India	28.98	77.706	1223	Q200237	मीरत|மீரட்|మీరట్ నగరం|മീററ്റ്|ମୀରଟ|মীরাট|మీరట్
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	韶关|韶关市
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	چىچىخار شەھىرى
+Nha Trang	Khanh Hoa, Vietnam	12.245	109.194	579	Q19491
+Qui Nhon	Gia Lai, Vietnam	13.776	109.224	519	Q36081
+West Jerusalem	Jerusalem, Israel	31.782	35.22	400	Q2213440	מערב ירושלים
+Ahilyanagar	Maharashtra, India	19.095	74.738	367	Q223517	আহমেদনগর
+Mokpo	Jeollanam-do, South Korea	34.813	126.392	268	Q42094	목포
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908	మీర్జాపూర్
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	মর্বি
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	ஆனந்த்
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	掖县
+Malda	West Bengal, India	25.004	88.146	170	Q1525057	ஆங்கிலச் பாசார்
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330	ఎతా|ಎತಾ
+Narasaraopet	Andhra Pradesh, India	16.235	80.049	117	Q2483789	نراساراو پیٹ
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	ಮರ್ಮಗೋವಾ|மர்மகோவா
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	乾州
+Phagwara	Punjab, India	31.225	75.774	100	Q338696	پھگواڑہ
+Ankleshwar	Gujarat, India	21.632	72.99	89	Q588924	ଆଙ୍କ୍ଲେଶ୍ଵର
+Nirmal	Telangana, India	19.097	78.344	88	Q2087729	نرمل
+Zhlobin	Homyel’ Voblasc’, Belarus	52.893	30.024	76	Q837765	Жлобин|Жлобін
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Ізмаїл
+Chikkaballapur	Karnataka, India	13.435	77.728	64	Q1023689	چکبالپور
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	ਮੰਡੀ ਡੱਬਵਾਲੀ
+Narwana	Haryana, India	29.599	76.119	62	Q2452693	نروانا
+Narasapur	Andhra Pradesh, India	16.434	81.698	59	Q379516	نراساپور، مغربی گوداوری ضلع|نراساپور
+Chakradharpur	Jharkhand, India	22.676	85.629	57	Q278913	چکرادہارپور
+Mandapeta	Andhra Pradesh, India	16.863	81.929	56	Q2249065	ਮੰਡਪੇਟਾ
+Phaltan	Maharashtra, India	17.991	74.432	53	Q2341367	پھلتان
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	શોરાપુર|शोरापुर|శోరాపూర్
+Susono	Shizuoka, Japan	35.174	138.907	51	Q847577	裾野|裾野市
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	百城|百城街道
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507	集宁|集宁区
+Konan	Shiga, Japan	34.999	136.097	50		湖南
+Licheng	Guangdong, China	23.295	113.825	50	Q49279111	曾城
+Mingshui	Heilongjiang, China	47.179	125.903	50	Q28804844	明水|明水镇|明水县
+Mizuho	Gifu, Japan	35.394	136.669	50		瑞穂
+Muling	Heilongjiang, China	44.916	130.517	50	Q49278706	穆棱市|穆棱
+Songcheng	Fujian, China	26.882	120.001	50	Q14462303	松城|松城街道
+Phalodi	Rajasthan, India	27.131	72.368	50	Q2718721	پھلودی
+Narkatiaganj	Bihar, India	27.104	84.462	50	Q539905	نرکیٹا گنج
+Vsevolozhsk	Leningradskaya Oblast', Russia	60.015	30.673	48	Q15248
+Marine Parade	Singapore	1.303	103.908	47	Q6764201	மரின் பரேட்
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	خېجىڭ
+Merta	Rajasthan, India	26.649	74.034	46	Q2544240	మీర్ట సిటి
+Izyum	Kharkiv, Ukraine	49.207	37.277	46	Q544003	Ізюм
+Anekal	Karnataka, India	12.711	77.696	44	Q588701	ஆனேகல்
+Ahmadpur	Maharashtra, India	18.706	76.937	44	Q590521	আহমদপুর
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	शोरानूर|शोरणूर
+Dwarka	Gujarat, India	22.239	68.968	39	Q817247	ਦਵਾਰਕਾ
+Phulbani	Odisha, India	20.481	84.231	37	Q2296037	پھول بانی
+Dunhao	Chongqing, China	31.333	108.358	37	Q11079347	敦好|敦好镇
+Nargund	Karnataka, India	15.723	75.387	36	Q2340137	نرگند
+Naharlagun	Arunachal Pradesh, India	27.105	93.695	36	Q2576091	نہرلاگن
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	શોલિંગાનાલુર|शोलिंगनल्लूर|शोलिंगनाल्लूर
+Narsipatnam	Andhra Pradesh, India	17.667	82.612	34	Q2563464	نرسی پٹنم
+Chaksu	Rajasthan, India	26.605	75.948	33	Q861891	چکسو
+Narsinghgarh	Madhya Pradesh, India	23.708	77.093	32	Q584544	نرسنگھ گڑھ، راجگڑھ
+Sholinghur	Tamil Nadu, India	13.118	79.42	31	Q2229686	शोलिंगुर
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936	খয়ের
+Nhamatanda	Sofala, Mozambique	-19.269	34.213	30	Q1390721
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	মৰিগাঁও|মরিগাঁও|मरिगाँव
+Bibai	Hokkaido, Japan	43.325	141.859	29	Q817271	美唄市|美唄
+Migdal Ha‘Emeq	Northern, Israel	32.678	35.242	28	Q168337	מגדל העמק
+Minjur	Tamil Nadu, India	13.28	80.258	28	Q2554830	மீஞ்சூர்
+Nhlazatje	Mpumalanga, South Africa	-26.04	30.793	28
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	ਮੰਡੀ
+Miranpur	Uttar Pradesh, India	29.29	77.949	27	Q2544316	मीरांपुर
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	پێنجوێن
+Narasannapeta	Andhra Pradesh, India	18.414	84.045	26	Q3429912	نرسناپیٹا
+Wah Fu	Southern, Hong Kong	22.255	114.136	26	Q15043769	华富邨
+Mirganj	Bihar, India	26.373	84.335	26	Q1924859	मीरगंज
+Phulera	Rajasthan, India	26.874	75.242	26	Q2718672	پھولیرا
+Khategaon	Madhya Pradesh, India	22.596	76.913	25	Q939294	ఖటేగావ్
+Marayur	Kerala, India	10.276	77.162	25	Q6755124	ಮರಯೂರ್|मरायूर
+Vsetín	Zlín, Czechia	49.339	17.996	25	Q513417
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627	শফিপুর
+Phillaur	Punjab, India	31.019	75.791	25	Q2719352	پھلور
+Nha Bích	Dong Nai, Vietnam	11.491	106.691	24
+Mariani	Assam, India	26.657	94.315	24	Q2330626	মৰিয়নি|मरियानी
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	מע’ר|מג'אר
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	מעלות תרשיחא
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	پھول پور، الہ آباد
+Khirkiya	Madhya Pradesh, India	22.167	76.861	23	Q2233697	खिरकिया|খিড়কিয়া
+Etmadpur	Uttar Pradesh, India	27.235	78.198	23	Q1524692	எத்மத்ப்பூர்
+Namacurra	Zambezia Province, Mozambique	-17.492	37.029	23	Q10335418	Nhamacurra
+Sholavandan	Tamil Nadu, India	10.022	77.961	23	Q2543146	शोलावंदान
+Khairagarh	Chhattisgarh, India	21.419	80.979	23	Q3195939	খয়রাগড়
+Naraura	Uttar Pradesh, India	28.201	78.387	22	Q2441434	نرورا
+Mariahu	Uttar Pradesh, India	25.604	82.604	22	Q676662	મરિયાહુ|ಮರಿಯು|மரியாஹு|మరియహు
+Marakkanam	Tamil Nadu, India	12.192	79.942	22	Q2554778	மரக்காணம்|മരക്കാനം
+Nhamundá	Amazonas, Brazil	-2.186	-56.713	21	Q22016776
+Miyata	Fukuoka, Japan	33.708	130.653	20	Q943887	宮田|宮田町
+Narwar	Madhya Pradesh, India	25.644	77.913	19	Q2317356	نرور
+Ashibetsu	Hokkaido, Japan	43.51	142.186	19	Q725311	芦別市|芦別
+Khilchipur	Madhya Pradesh, India	24.039	76.578	19	Q2230387	খিলচিপুর|ખિલચીપુર|खिलचीपुर|ಖಿಲ್ಚಿಪುರ
+Phalauda	Uttar Pradesh, India	29.188	77.83	19	Q2718698	پھلودا
+Nharêa	Bíe, Angola	-11.475	16.965	18		N’Harreia|Nhareia
+Narauli	Uttar Pradesh, India	28.485	78.715	18	Q2542897	نرولی
+Nhà Bè	Ho Chi Minh City (HCMC), Vietnam	10.697	106.74	17
+Anaimalai	Tamil Nadu, India	10.583	76.934	17	Q584411	ஆனைமலை
+Ahor	Rajasthan, India	25.369	72.78	17	Q4696287	আহোর|આહોર|आहोर|ಆಹೋರ್
+Phaphund	Uttar Pradesh, India	26.599	79.464	17	Q2718260	پھپھوند
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	शोपियां
+Iziaslav	Khmelnytskyi, Ukraine	50.12	26.825	16	Q841029	Ізяслав
+Matsuzaki	Tottori, Japan	35.467	133.9	16		松崎
+Žytkavičy	Homyel’ Voblasc’, Belarus	52.217	27.856	16	Q955564	Жыткавычы|Жыткавічы
+Elumalai	Tamil Nadu, India	9.865	77.699	16	Q1525119	எழுமலை
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388	ఖటీమ|खटीमा
+Maale Iron	Northern, Israel	32.554	35.184	15		מעלה עירון
+Majd el Kurum	Northern, Israel	32.921	35.254	15		מג’ד אל-כרום
+Davorlim	Goa, India	15.272	73.992	15	Q1192143	दवर्ली
+Mirganj	Uttar Pradesh, India	28.54	79.208	15	Q1748364	मीरगंज
+Phek	Manipur, India	25.667	94.5	15	Q2726376	پھینک
+Naraini	Madhya Pradesh, India	25.19	80.475	15	Q2542976	نرینی
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214	આહવા|आहवा
+Meethari Marwar	Rajasthan, India	27.576	74.687	15	Q11021587	मीठड़ी मारवाड़
+Ahiri	Maharashtra, India	19.414	80.004	15	Q3606967	আহেরি
+Moth	Uttar Pradesh, India	25.726	78.95	14	Q2228666	মঠ
+Marandahalli	Tamil Nadu, India	12.388	78.003	12	Q2540915	മരന്ദഹള്ളി
+Phulpur	Azamgarh, Uttar Pradesh, India	26.078	82.876	8.9	Q1925389	پھول پور، اعظم گڑھ
+Ahmadpur	West Bengal, India	23.83	87.687	8.9	Q584907	আহমদপুর
+Bamora	Madhya Pradesh, India	24.055	78.089	8.5	Q636529	ਮੰਡੀ ਬਾਮੋਰਾ
+Mandrem	Goa, India	15.653	73.723	8.3	Q6748193	ਮੰਡਰੇਮ
+Moranhat	Assam, India	27.187	94.916	7.1	Q2733400	মৰাণহাট
+Narharpur	Chhattisgarh, India	20.449	81.62	6.5	Q15261015	نرہارپور، بہار

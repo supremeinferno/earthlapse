@@ -1,0 +1,1065 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Dongguan	Guangdong, China	23.018	113.749	9645	Q59218	Tung-kuan|Tungkun|Dongwen shehiri
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	बंगलौर|बंगळूर
+Tehran	Iran	35.694	51.422	7153	Q3616	Teheran
+Singapore	Asia	1.29	103.85	5639	Q334	Temasek
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	貴陽
+New Territories	Hong Kong	22.424	114.111	3984	Q596660
+Jaipur	Rajasthan, India	26.92	75.788	3046	Q66485	جے پور
+Yunfu	Guangdong, China	22.928	112.038	2613	Q59233	Tung-an
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	لكهنو
+Nantong	Jiangsu, China	32.03	120.875	2273	Q57947	Tungchow|T’ung-chou|Tunchow
+Santo Domingo	Nacional, Dominican Republic	18.472	-69.892	2202	Q34820
+Abu Dhabi	United Arab Emirates	24.451	54.397	1807	Q1519	جزيرة أبوظبي وجزر داخلية اخرى
+Chengtangcun	Shandong, China	35.084	117.191	1756	Q1207076	T’eng|T’eng-hsien|Teng Xian|Tengzhou|Tengzhou Shi
+Minsk	Minsk City, Belarus	53.9	27.567	1742~	Q2280	Минск
+Taizhou	Jiangsu, China	32.491	119.908	1607	Q57931	Teyju shehiri
+Stockholm	Sweden	59.329	18.069	1515	Q1754	Tukholma
+Daejeon	South Korea	36.35	127.385	1441	Q20921	Tētyan
+Tabriz	East Azerbaijan, Iran	38.08	46.292	1425	Q80053	Tebriz|Tewrêz
+Yichang	Hubei, China	30.714	111.285	1350	Q71266	Tung-hu|宜昌市|宜昌
+Douala	Littoral, Cameroon	4.048	9.704	1338	Q132830	Doula
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	襄阳|襄阳市|襄阳府
+Da Nang	Da Nang City, Vietnam	16.068	108.221	1276	Q25282	Turan
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	Dombivli
+Liaocheng	Shandong, China	36.451	116.002	1230	Q373564	Tungchangfu|Tung-ch’ang
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	ഔറംഗാബാദ്
+Rostov-on-Don	Rostov, Russia	47.22	39.708	1130	Q908
+Touba	Diourbel Region, Senegal	14.862	-15.875	1121	Q657072	Tuubaa
+Bandar Lampung	Lampung, Indonesia	-5.429	105.261	1088	Q8156	Telukbetung
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878	जबलपुर|জবলপুর|જબલપુર|ജബൽ‌പൂർ|जबलपुरम्|జబల్పూర్|জব্বলপুর|ಜಬ್ಬಲ್ಪುರ|ଜବଲପୁର|ਜਬਲਪੁਰ
+Kirkuk	Iraq	35.468	44.392	1031	Q173310	Քիրքուք
+Xinyi	Guangdong, China	22.373	110.947	1015	Q1023896	Dongzhen|Tung-chen-chen|Tung-chen-hsü|Tung-chen
+Pingdingshan	Henan, China	33.731	113.316	979	Q404116	Tekshi choqqiliq tagh shehiri
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Днепр|Дніпропетровськ|Дніпро|Дніпрослав
+Wuchuan	Guangdong, China	21.457	110.766	907	Q690255	吴川
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Doneck|Donieck|Donbas-siti|Donbas City
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	Temple City of India
+Teresina	Piauí, Brazil	-5.089	-42.802	871	Q165341	Terezina
+Tegucigalpa	Francisco Morazán Department, Honduras	14.082	-87.207	851	Q3238	Tegucigucigalpa
+Turin	Piedmont, Italy	45.07	7.687	847	Q495
+Dodoma	Tanzania	-6.172	35.739	765	Q3866
+Deyang	Sichuan, China	31.13	104.382	735	Q425996	Te-yang|Tehyang|Te-yang-hsien|Tehyang-hsien
+Santo Domingo Este	Santo Domingo Province, Dominican Republic	18.485	-69.848	700	Q2713354
+Tunis	Tunis Governorate, Tunisia	36.819	10.166	693	Q3572	Tunes
+Washington	of Columbia, United States	38.895	-77.036	690~	Q61	Territory of Columbia
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	黄石|黄石市
+Dezhou	Shandong, China	37.447	116.367	680	Q162880	Tehchow|Techow|Te-chou-shih|Te-chou|Te-hsien|Te|Teh-hsien|Tehetsouen
+Tabuk	Tabuk Region, Saudi Arabia	28.4	36.572	667	Q244232	Tebuk
+Cheonan	Chungcheongnam-do, South Korea	36.806	127.152	659	Q42146	Tenan
+Dongcun	Shandong, China	36.777	121.16	658	Q1337641	Tung-ts’un-chi|Tung-ts’un
+Puducherry	India	11.934	79.83	657	Q639421	Territoire de Pondichéry
+Jambi City	Jambi, Indonesia	-1.6	103.617	635	Q7578	Telanaipura
+Tuxtla	Chiapas, Mexico	16.754	-93.116	604	Q207429
+Sangli	Maharashtra, India	16.854	74.564	601	Q429215	Turmeric city
+Dortmund	North Rhine-Westphalia, Germany	51.515	7.466	588	Q1295
+Dongsheng	Inner Mongolia, China	39.816	109.978	574	Q1241464	Tung-sheng-hsien|Tung-sheng|东胜|东胜区
+South Boston	Massachusetts, United States	42.333	-71.049	571	Q1759693	Dorchester Heights
+Cuautitlán Izcalli	México, Mexico	19.644	-99.216	555	Q1321216	Tepujaco
+Zahedan	Sistan and Baluchestan, Iran	29.496	60.863	552	Q140561	Dowzdāb
+San Miguel de Tucumán	Tucuman, Argentina	-26.816	-65.211	549	Q44255
+Tucson	Arizona, United States	32.222	-110.926	543	Q18575	Tulquson|Tugson|Tuison|Tuqulson|Teuson|Tuozon|Tuguison|Tuczon|Tuquisson
+Tanggu	Tianjin, China	39.021	117.647	535	Q1210368	Tung-ku
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	தேராதூன்
+Thembisa	Gauteng, South Africa	-25.996	28.227	512	Q1580709	Tembisa
+Atlanta	Georgia, United States	33.749	-84.388	511	Q23556	Terminus
+Tuen Mun	Hong Kong	22.392	113.972	508	Q1758751	Tuenmen
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	Tulu Nadu
+Jeju City	Jeju-do, South Korea	33.51	126.522	489	Q42142	제주시|제주
+Donghe	Inner Mongolia, China	40.566	110.02	484	Q1201657
+Tula	Tula Oblast, Russia	54.196	37.618	483	Q2770
+Mykolayiv	Mykolaiv, Ukraine	46.976	31.993	470	Q41572	Миколаїв
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Tung-liao|Dongliao|遼源
+Huangshan	Anhui, China	29.711	118.312	461	Q180470	T’un-ch’i-chen|T’un-ch’i-shih|T’un-hsi|Tunqi|T’un-ch’i|Tunki|Tunxi|Tunxi Qu
+Tieling	Liaoning, China	42.293	123.841	460	Q75268	T’e-ling
+Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas, Ecuador	-0.254	-79.176	459	Q1015654
+Basuo	Hainan, China	19.103	108.666	444	Q174123	Tung-fang|Dongfang Shi|Dongfang
+Tel Aviv	Israel	32.081	34.781	433	Q33935	Tell Afif|Tell Abīb
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502
+Tétouan	Tanger-Tetouan-Al Hoceima, Morocco	35.578	-5.368	416	Q185157	Tetuán
+Tulsa	Oklahoma, United States	36.154	-95.993	413	Q44989
+Kampung Kangkar Teberau	Johor, Malaysia	1.532	103.755	412	Q24939584	Teberau|Tebrau
+Thoothukudi	Tamil Nadu, India	8.767	78.134	411	Q41562	Tuticorin
+Ballari	Karnataka, India	15.142	76.924	410	Q429063	ବଲ୍ଲାରୀ|बल्लारी
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	古江巴格
+Antakya	Hatay, Turkey	36.207	36.157	399	Q80561	Teopolis
+Wichita	Kansas, United States	37.692	-97.338	396	Q49266	Doodah|Doo-Dah
+Wellington	Wellington Region, New Zealand	-41.287	174.776	382	Q23661	Te Whanga-nui-a-Tara
+Uşak	Turkey	38.674	29.406	369	Q189134	Temenothyrae
+Dniprovskyi	Kyiv City, Ukraine	50.454	30.601	358	Q606937	Дніпровський район|Днипровский
+Tete	Mozambique	-16.156	33.587	357	Q388242
+Tarsus	Mersin, Turkey	36.918	34.893	351	Q134287	Tersus
+Dumai	Riau, Indonesia	1.667	101.443	349	Q7782	Doemai
+Doha	Baladiyat ad Dawhah, Qatar	25.285	51.531	345	Q3861
+Turmero	Aragua, Venezuela	10.229	-67.474	345	Q997084
+Temara	Rabat-Salé-Kénitra, Morocco	33.929	-6.907	342	Q1635606
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	Dohuk
+Tungi	Dhaka Division, Bangladesh	23.892	90.402	338	Q1756617
+Tepic	Nayarit, Mexico	21.507	-104.893	333	Q207972
+Tongshan	Jiangsu, China	34.18	117.157	330	Q1197650	T’ung-shan
+Tumkur	Karnataka, India	13.341	77.102	307	Q911310	Tumakūru|Tumakooru
+Stockton	California, United States	37.958	-121.291	306	Q49240	Tuleburg
+Tegal	Central Java, Indonesia	-6.869	109.14	297	Q11027
+Rufisque	Dakar, Senegal	14.715	-17.273	295	Q1019424	Tëngéej
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413	தேவாஸ்
+Dengzhou	Henan, China	32.683	112.089	285	Q13916333	Teng|Teng-hsien
+Santa Teresa del Tuy	Miranda, Venezuela	10.233	-66.665	279	Q1390081
+Tsu	Mie, Japan	34.733	136.517	275	Q203027	Tu
+Turpan	Xinjiang, China	42.948	89.179	273	Q192564	T’u-lu-fan|T’u-lu-fan-hsien|T’u-lu-fan-chen|Tufan|Turfan|T’urfang|Tulupan Xian|Tulupan
+Ljubljana	Slovenia	46.051	14.505	272	Q437
+Donghai	Guangdong, China	22.946	115.642	265	Q10870671
+Dourados	Mato Grosso do Sul, Brazil	-22.221	-54.806	264	Q651874
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	T’ung-liao-hsien|T’ung-liao-shih|Tungliaochen|T’ung-liao
+El Fasher	Northern Darfur, Sudan	13.628	25.349	253	Q311204	Tendelti
+Los Teques	Miranda, Venezuela	10.35	-67.043	252	Q695631
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404	Temesvár|Temišvar|Temişoara|Temesvarinum|Temeschburg|Temeschwar|Temeswar
+Tehuacán	Puebla, Mexico	18.464	-97.397	249	Q842261
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539	Tenth of Ramadan City
+Tsukuba	Ibaraki, Japan	36.083	140.117	242	Q273863	つくば市|つくば
+Temuco	Araucania, Chile	-38.736	-72.597	238	Q82128
+Nizhnekamsk	Tatarstan Republic, Russia	55.638	51.815	234	Q172657	Tübən Kama
+Teluk Intan	Perak, Malaysia	4.022	101.021	233	Q1317145	Teluk Anson|Telok Anson
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Turkmenabad|Turkmanobod|Tuerkmenabat
+Turkistan	Kazakhstan	43.295	68.257	227	Q848638	Turkestan
+Kamyanske	Dnipropetrovsk, Ukraine	48.517	34.606	227	Q156719	Дніпродзержинськ
+Ternopil	Ukraine	49.554	25.591	225	Q156743
+Tongchuanshi	Shaanxi, China	35.075	109.085	224	Q514608	T’ung-ch’uan-shih|T’ung-ch’uan
+Tuluá	Valle del Cauca Department, Colombia	4.085	-76.195	222	Q1002577
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462	Tehivaḷai-Kalkicai
+Tunduma	Songwe, Tanzania	-9.3	32.767	219	Q7852915
+Terrassa	Catalonia, Spain	41.567	2.017	219	Q13939
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Turgul Mures
+Santa Cruz de Tenerife	Canary Islands, Spain	28.468	-16.255	211	Q14328	Tenerife
+Ternate	North Maluku, Indonesia	0.791	127.384	211	Q19151
+Dosquebradas	Risaralda Department, Colombia	4.837	-75.669	207	Q1093584	Dos Quebradas
+Turku	Southwest Finland, Finland	60.451	22.269	207	Q38511
+Kon Tum	Quang Ngai, Vietnam	14.355	108.008	206	Q36493
+Trieste	Friuli Venezia Giulia, Italy	45.65	13.777	204	Q546	Tergeste
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Tunapy
+Duyun	Guizhou, China	26.267	107.517	199	Q1207027	Tu-yün-hsien|Tu-yün|Tu-yün-shih|Tu-yün-ch’eng
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053	Template:Vandalism
+Tébessa	Algeria	35.404	8.124	194	Q984575
+Angren	Tashkent Region, Uzbekistan	41.017	70.144	191	Q542966	Turn|Turk
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	Tulta|T’u-lo-t’a
+Santa Bárbara d'Oeste	São Paulo, Brazil	-22.754	-47.414	189	Q983747
+Dunhuang	Gansu, China	40.167	94.683	186	Q319114	Tunghwang|Tun-huang|Tun-huang-hsien|Tunhwang
+Tirmiz	Surxondaryo Region, Uzbekistan	37.224	67.278	183	Q491879	Termez
+Toliara	Atsimo-Andrefana, Madagascar	-23.35	43.667	179	Q824043	Tullear|Tulear
+Teresópolis	Rio de Janeiro, Brazil	-22.417	-42.978	177	Q622836
+Tempe	Arizona, United States	33.415	-111.909	176	Q51685
+Teluknaga	West Java, Indonesia	-6.099	106.638	175	Q1924778
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	Teymaū|Teutay|T’eu-t’ai
+Tunja	Boyacá, Colombia	5.545	-73.358	173	Q236744
+Keng Tung	Shan State, Myanmar	21.631	99.927	172	Q1027111
+Temirtau	Karaganda, Kazakhstan	50.052	72.955	171	Q1001104
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	જૌનપુર|जौनपुर|जौनपुरम्|जौनपूर
+Đồng Xoài	Dong Nai, Vietnam	11.535	106.883	168	Q136433063	Don Luan|Dong Xoa|Dong Xoi
+Miass	Chelyabinsk, Russia	55.046	60.108	168	Q105455	Миасс|Мияс
+Tuguegarao	Cagayan Valley, Philippines	17.616	121.723	167	Q2200	Tuguegaro
+Ocumare del Tuy	Miranda, Venezuela	10.118	-66.775	166	Q1972757
+Thenali	Andhra Pradesh, India	16.243	80.64	165	Q1929712	Tenali|তেনালি|તેનાલી|तेनाली|ତେନାଲି|ਤੇਨਾਲੀ
+Ðông Hà	Quang Tri, Vietnam	16.816	107.1	164	Q33343	Dong Na|Đông Hà
+Tuxtepec	Oaxaca, Mexico	18.088	-96.125	159	Q1963359
+Tuy Hoa	Dak Lak, Vietnam	13.095	109.321	156	Q35747
+Tema	Greater Accra, Ghana	5.67	-0.017	156	Q726143	Temma
+San Martin Texmelucan	Puebla, Mexico	19.284	-98.439	156	Q1962265	Texmelucan
+Telford	England, United Kingdom	52.677	-2.449	156	Q576938
+Tetuán de las Victorias	Madrid, Spain	40.46	-3.697	155	Q1773540	Tetuan
+Lyubertsy	Moscow Oblast, Russia	55.677	37.893	155	Q141358	Ljuberzy
+Banda	Uttar Pradesh, India	25.478	80.335	152	Q2575623	ಬಂಡ|బండ
+Jaranwala	Punjab, Pakistan	31.333	73.419	150	Q1251242	ਜੜ੍ਹਾਂਵਾਲਾ
+Kızıltepe	Mardin, Turkey	37.188	40.577	150	Q693929	Tell Ermen
+Dunhua	Jilin, China	43.37	128.229	149	Q713307	Tun-hua|Tunhwa|Tun-hua-chen|Tung Hua|Tun-hua-hsien
+Kamsar	Boké Region, Guinea	10.65	-14.617	148	Q1723411	Dougouifissa|Dougoufissa|Dougofissa|Dougouiffissa
+Teixeira de Freitas	Bahia, Brazil	-17.535	-39.742	145	Q282335
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Tu-na-ten-tonk
+Teshi Old Town	Greater Accra, Ghana	5.584	-0.107	144	Q1062602	Teshie
+Touggourt	Algeria	33.111	6.07	143	Q852515	Tuggurt
+Teófilo Otoni	Minas Gerais, Brazil	-17.858	-41.505	143	Q1637552
+Tuzla	Federation of B&H, Bosnia and Herzegovina	44.538	18.667	142	Q174684	Donja Tuzla
+Jahrom	Fars, Iran	28.5	53.56	142	Q1020637	Do
+Tours	Centre-Val de Loire, France	47.395	0.704	142	Q288	Teurgn
+Tobruk	Al Butnan, Libya	32.09	23.954	141	Q182092	Ţubruq
+Torbat-e Heydariyeh	Razavi Khorasan, Iran	35.274	59.219	140	Q765528	Turbet-i-Haidari|Turbat-i-Haidari
+Valsad	Gujarat, India	20.61	72.934	140	Q302654	बलसर
+Al Hindiyah	Karbala, Iraq	32.542	44.225	140	Q2617657	Tuwairji|Ţuwayrīj|Tuwairīj
+Tumxuk	Xinjiang, China	39.87	79.061	136	Q989606	Tumushuke
+Tay Ninh	Vietnam	11.31	106.098	135	Q130391	Tei Nin
+Bankura	West Bengal, India	23.232	87.072	134	Q1949030	బంకురా
+Dong Hoi	Quang Tri, Vietnam	17.469	106.622	134	Q1877
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	தோல்பூர்
+Dimitrovgrad	Ulyanovsk, Russia	54.214	49.618	132	Q135285	Митреень ош
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403	Turshīz
+Lashio	Shan State, Myanmar	22.936	97.75	131	Q1209397	လားရှိုးမြို့
+Shuangcheng	Heilongjiang, China	45.38	126.307	131	Q1000142	双城
+Dongyang	Zhejiang, China	29.268	120.225	130	Q1023774	Tung-yang-hsien-ch’eng|Tung-yang-hsien|Tung-yang
+Dongxing	Guangxi, China	21.55	107.967	130	Q1241481	Tung-hsing|Tung-hsing-chen|Tunghing|Tung-hsing-shih|Tung-hsing-ko-tsu-tzu-chih-hsien
+Tokat	Tokat Province, Turkey	40.314	36.554	130	Q183651	Tukat
+Tengyue	Yunnan, China	24.995	98.513	127	Q1355705	T’eng-ch’ung-hsien|Tengchong
+Bayawan	Central Visayas, Philippines	9.365	122.804	127	Q812113	Tulong
+Tsuruoka	Yamagata, Japan	38.722	139.822	125	Q734416	Turuoka
+Dokri	Sindh, Pakistan	27.374	68.097	125	Q3249928
+Santa Tecla	La Libertad Department, El Salvador	13.677	-89.283	125	Q723246
+Leeuwarden	Friesland, The Netherlands	53.203	5.81	124	Q25390	Ljouwert
+Telde	Canary Islands, Spain	27.992	-15.419	123	Q55845
+Toba Tek Singh	Punjab, Pakistan	30.971	72.483	123	Q2659599
+Dos Hermanas	Andalusia, Spain	37.283	-5.921	123	Q489205
+Wuda	Inner Mongolia, China	39.499	106.712	123	Q1341562	乌达|乌达区
+Tekirdağ	Turkey	40.978	27.511	122	Q182009	Tekfur Dağı|Tekfur Dagh|Tekfurdağ
+Dorud	Lorestan Province, Iran	33.492	49.062	122	Q238375	Dow Rūd|Dorood Garan
+Dolisie	Niari, Republic of the Congo	-4.198	12.667	121	Q246554	Dolosie|Dolizi
+Tuz Khurmatu	Salah ad Din, Iraq	34.888	44.633	121	Q1023334	Tuz|Tuz Khurmatli|Tuz Kermatli|Ţūzkhūrmātū|Tuz Xurmatu
+Guelma	Algeria	36.462	7.426	120	Q609871	ڤالمة
+Dordrecht	South Holland, The Netherlands	51.81	4.674	119	Q26421	Dordt|Dort|Doardt
+Dohad	Gujarat, India	22.833	74.26	119	Q1262380
+Dąbrowa Górnicza	Silesia, Poland	50.334	19.205	117	Q108672	Dombrowa
+Tubarão	Santa Catarina, Brazil	-28.467	-49.007	117	Q1815730
+Beaumont	Texas, United States	30.086	-94.102	115	Q128282	Tevis Bluff
+Tucuruí	Pará, Brazil	-3.766	-49.679	115	Q374432
+Downey	California, United States	33.94	-118.133	114	Q488946
+Lower Hutt	Wellington Region, New Zealand	-41.217	174.917	114	Q1015681	Te Awakairangi
+Tung Chung	Islands, Hong Kong	22.288	113.942	114	Q2914815	东涌
+Doncaster	England, United Kingdom	53.523	-1.131	114	Q58900
+Duma	Rif-dimashq, Syria	33.572	36.403	112	Q403446	Douma
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	ಬಂಗಾವ್
+Terrebonne	Quebec, Canada	45.7	-73.647	112	Q139190
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Tuskaloosa|Tuskalloosa
+Terni	Umbria, Italy	42.563	12.643	111	Q8621
+Turhal	Tokat Province, Turkey	40.388	36.081	111	Q1012907
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	ڤابس
+Temecula	California, United States	33.494	-117.148	110	Q838785
+Hailun	Heilongjiang, China	47.447	126.925	110	Q1278514	T’ung-ken|T’ung-ken-ho|Tung-kei
+Dehui	Jilin, China	44.537	125.694	109	Q1022278	Te-hui-chen|Te-hui
+Douliu	Taiwan	23.709	120.543	108	Q669566	Douliou|Téu-liuk-sṳ
+Tieli	Heilongjiang, China	46.975	128.048	108	Q1344820	Teli
+Dera Murad Jamali	Balochistan, Pakistan	28.547	68.223	107	Q2580077	Temple Dera
+Ba Đồn	Quang Tri, Vietnam	17.754	106.424	106	Q2200829
+Longjiang	Heilongjiang, China	47.336	123.196	106	Q1810698	T’u-erh-ch’ih-ha
+Mingachevir	Mingacevir City, Azerbaijan	40.764	47.062	106	Q230932	Мингечаур
+Texcoco de Mora	México, Mexico	19.514	-98.882	105	Q1141799	Tezcoco|Texcoco
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Микитинська Січ|Микитин Ріг|Микопіль
+Bundi	Rajasthan, India	25.439	75.637	105	Q862612	ਬੂੰਦੀ|बूँदी
+Tuyen Quang	Vietnam	21.824	105.214	105	Q33389	Tuyen Kang|Tuyen Kwang
+Salaqi	Inner Mongolia, China	40.541	110.511	104	Q14203457	Tumd Youqi|T’u-mo-t’e-yu-ch’i|Tumoteyou Qi
+Teziutlan	Puebla, Mexico	19.817	-97.36	104	Q7708625
+Turgutlu	Manisa, Turkey	38.495	27.7	103	Q17396881
+Tepexpan	México, Mexico	19.614	-98.937	103	Q783395	Tepexnan
+Tulancingo	Hidalgo, Mexico	20.081	-98.368	102	Q1962590
+Tsuyama	Okayama, Japan	35.052	133.999	102	Q841125	Tuyama
+Torbat-e Jam	Razavi Khorasan, Iran	35.244	60.623	100	Q765715	Turbat-i-Shaikh Jam
+Barakaldo	Basque Country, Spain	43.296	-2.988	100	Q487801	Done Bikendi
+Śródmieście	Mazovia, Poland	52.229	21.016	100	Q7095	Downtown
+Tucupita	Delta Amacuro, Venezuela	9.063	-62.052	100	Q179007
+Tucuruvi	São Paulo, Brazil	-23.475	-46.606	100	Q3309828
+Xinle	Hebei, China	38.349	114.685	99	Q1027327	Dongchangshou|Tung-ch’ang-shou
+Balangir	Odisha, India	20.704	83.49	98	Q632816	ବଲାଙ୍ଗୀର|বলাঙ্গির|बलांगिर|బలాంగిర్
+Dorchester	Massachusetts, United States	42.297	-71.075	98	Q1024037
+Temixco	Morelos, Mexico	18.846	-99.224	98	Q602729	Temisco
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	Tellicherri|Tellichery
+Tumbes	Peru	-3.556	-80.443	97	Q827640	Tumbez|Tumpis
+Dogonbadan	Kohgiluyeh and Boyer-Ahmad, Iran	30.359	50.798	97	Q719982	Dow Gonbadān|Do Gonbadān
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411	ज़िरकपुर|ਜ਼ੀਰਕਪੁਰ
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	Doonysio
+Michurinsk	Tambov Oblast, Russia	52.908	40.482	93	Q159124	Мичуринск
+Doddaballapura	Karnataka, India	13.295	77.538	93	Q1264006	Dod Ballāpur
+Ballarpur	Maharashtra, India	19.847	79.346	92	Q633427	বল্লারপুর|બલ્લારપુર|बल्लारपुर|बल्लारपूर
+Tepatitlán de Morelos	Jalisco, Mexico	20.817	-102.763	92	Q20249102	Tepatitlan
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Turkmenbashi|Türkmenbashy|Türkmenbaşı|Turkmanboshi|Tuerkmenbasy
+Tartu	Estonia	58.381	26.725	91	Q13972	Tērbata
+Palmerston North	Manawatu-Wanganui, New Zealand	-40.356	175.611	90	Q212289	Te Papa-i-oea
+Tual	Maluku, Indonesia	-5.629	132.752	90	Q18975
+Tuggeranong	Australian Capital Territory, Australia	-35.416	149.07	89	Q279146
+Gengqing	Sichuan, China	31.817	98.581	89	Q1641960	Tenko|Te-hua|Teko Kengching|Te-ko-hsien|Tehko|Te-ko|Te-ke
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658	தேவபந்து
+Tulcán	Carchi, Ecuador	0.812	-77.717	86	Q752113	Tulchan
+Tecomán	Colima, Mexico	18.916	-103.877	86	Q1619095
+Dengzhou	Shandong, China	37.808	120.759	85	Q14763425	Teng-chou|Tengchowfu|Tengchow|Teng-Chow-Fu
+Túxpam de Rodríguez Cano	Veracruz, Mexico	20.958	-97.408	85	Q6154758	Túxpam|Tuxpan de Rodríguez Cano
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	தோராஜி
+Timbuktu	Tombouctou, Mali	16.773	-3.007	84	Q9427	Tumutu
+Techiman	Bono East, Ghana	7.591	-1.939	84	Q964069	Tekyiman|Tekyiman-Brong
+Londonderry	Northern Ireland, United Kingdom	54.998	-7.309	84	Q163584	Doire|Doire Choluim Chille
+Cukai	Terengganu, Malaysia	4.25	103.417	82	Q2546441	Telor Mokuan
+Dondo	Sofala, Mozambique	-19.609	34.743	82	Q1241126
+Doğubayazıt	Ağrı, Turkey	39.547	44.084	81	Q849535	Doğubayazıd|Doğu Beyazidi|Doğubayazidi|Doğubeyazıt
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568	தோல்கா சிட்டி
+Tustin	California, United States	33.746	-117.826	81	Q917513
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	Tung-fang-hung-kung-she
+Dushan	Guizhou, China	25.833	107.533	80	Q1200404	Tu-shan-hsien|Tuhshan|Tu-shan-ch’eng|Tu-shan
+Dosso	Dosso Region, Niger	13.049	3.194	79	Q985620
+Tumen	Jilin, China	42.966	129.842	79	Q713323	T’u-men-shih|T’u-men-chan
+Tupi	Soccsksargen, Philippines	6.334	124.953	79	Q174055
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Մեծ Ղարաքիլիսա|Մեծ Կարաքիլիսա
+Donggongon	Sabah, Malaysia	5.907	116.101	78	Q989415
+Balrampur	Uttar Pradesh, India	27.429	82.185	77	Q612328	बलरामपुर|બલરામપુર|ਬਲਰਾਮਪੁਰ|বলরামপুর|बलरामपूर|ಬಲರಾಂಪುರ್|బల్రాంపూర్
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552	Τσερατσίνιον
+Mineralnye Vody	Stavropol Kray, Russia	44.21	43.135	76	Q158936	Минеральные Воды|Минвод|Минеральные Воды балһсн
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367	Dogwood
+Doral	Florida, United States	25.82	-80.355	76	Q1784180
+Turbat	Balochistan, Pakistan	26.001	63.048	76	Q2977093
+Tezpur	Assam, India	26.633	92.8	76	Q1021162	তেজপুৰ|तेजपूर|তেজপুর|ତେଜପୁର|तेजपुर|తేజ్ పూర్|તેઝપુર|तेझपूर|ਤੇਜ਼ਪੁਰ
+Döbling	Vienna, Austria	48.25	16.333	75	Q1692038	Doebling
+Tura	Meghalaya, India	25.514	90.202	75	Q2317186
+Tamiyah	Faiyum, Egypt	29.476	30.961	73	Q5599915	Tumyah
+Minusinsk	Krasnoyarsk Krai, Russia	53.701	91.708	73	Q158990	Минусинск
+Taliparamba	Kerala, India	12.042	75.359	72	Q2568358	Tullipurmbu
+Turlock	California, United States	37.495	-120.847	72	Q1011205
+Temple	Texas, United States	31.098	-97.343	72	Q427075
+Don Torcuato	Buenos Aires, Argentina	-34.495	-58.627	71	Q2743879
+Anlu	Hubei, China	31.258	113.678	71	Q557934	Teian|Tean-fu|Teianfu|Te-an
+Tenri	Nara, Japan	34.583	135.833	71	Q502196
+Doba	Logone Oriental, Chad	8.664	16.853	71	Q985618
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749	Tenkāsi|तेन्काशी|તેનકાસી|तेनकाशी|ତେଙ୍କାସି
+Tournai	Wallonia, Belgium	50.607	3.389	70	Q173219	Doornyk|Doornik
+Dobrich	Bulgaria	43.565	27.831	69	Q168668	Dobritsch|Dobrič|Dobritch
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	Tushandzy|Tushantze|Tu-shan-tzu|Tushandzö|T’u-shang-tzu
+Royal Tunbridge Wells	England, United Kingdom	51.133	0.263	69	Q665489	Tunbridge Wells|Turnbridge Wells
+Tuymazy	Bashkortostan Republic, Russia	54.606	53.712	69	Q196705	Tuimazy|Tuimasa|Tuymaza
+Dothan	Alabama, United States	31.223	-85.39	69	Q79519	Dothen
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Teodozja
+Dolgoprudnyy	Moscow Oblast, Russia	55.95	37.502	68	Q135394	Dolgoprodnyy|Dolgoprudyy|Dolgoprudny
+Dorogomilovo	Moscow, Russia	55.742	37.547	68	Q2358875
+Dongfeng	Jilin, China	42.674	125.529	68	Q5295871	Tung-p’ing-hsien|Tung-feng|Tung-feng-hsien|Tung-feng-chen
+Santo Domingo Tehuantepec	Oaxaca, Mexico	16.325	-95.241	68	Q629479	Tehuantepec
+Ji’an	Jilin, China	41.128	126.195	68	Q1016720	T’ung-kou-ch’eng|T’ung-kou
+Tejen	Ahal, Turkmenistan	37.383	60.505	67	Q1983850	Tedzhen|Tedjen
+Dolores Hidalgo	Guanajuato, Mexico	21.156	-100.933	67	Q17487868
+Tepi	South West Ethiopia Peoples' Region, Ethiopia	7.2	35.45	67	Q1067163
+La Mohammedia	Tunis Governorate, Tunisia	36.674	10.156	67	Q3099965	Ṭunbudha
+Tendo	Yamagata, Japan	38.354	140.37	65	Q385779
+East Orange	New Jersey, United States	40.767	-74.205	65	Q988515	Doddtown
+Tecate	Baja California, Mexico	32.566	-116.632	65	Q1020773
+Tuapse	Krasnodar Krai, Russia	44.101	39.083	64	Q196702	Tuapsse
+Tohana	Haryana, India	29.713	75.904	64	Q527194	তোহানা
+Kelaa Kebira	Sousse Governorate, Tunisia	35.873	10.537	63	Q2718742	Tell el Kebir
+Tetovo	North Macedonia	42.01	20.971	63	Q157024	Tetova
+Lushnje	Fier County, Albania	40.942	19.705	63	Q212680	Ljushna Cod a Gomares|Ljušnje
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366
+Buynaksk	Dagestan, Russia	42.818	47.127	63	Q132931	Temir-Khan-Shura|Temir Khan Choura
+Krasnoturinsk	Sverdlovsk Oblast, Russia	59.767	60.209	63	Q155767	Tur’inskiy
+Tulare	California, United States	36.208	-119.347	62	Q616562
+Tenkodogo	Centre-Est, Burkina Faso	11.784	-0.372	62	Q621925
+Tempelhof	State of Berlin, Germany	52.467	13.4	62	Q363830
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Tevadahahtodague
+Terre Haute	Indiana, United States	39.467	-87.414	61	Q492478
+Fethiye	Muğla, Turkey	36.64	29.128	60	Q207998	Telmessus
+Wuzhen	Zhejiang, China	30.745	120.485	60	Q1371343	T’ung-hsiang
+Mikhaylovsk	Stavropol Kray, Russia	45.131	42.027	59	Q159112	Михайловск
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Ternovo|Tŭrnovo
+Hezuo	Gansu, China	34.986	102.909	59	Q1364651	Te-wu-lu|Te-wu-lu-shih
+Haizhou	Jiangsu, China	34.582	119.129	59	Q1197727	Tung-hai|Tung-hai-ch’eng|Tung-hai-hsien
+Mikhaylovka	Volgograd Oblast, Russia	50.062	43.233	59	Q159081	Михайловка|Михайловка балһсн
+Tessaoua	Maradi Region, Niger	13.757	7.987	59	Q960488
+Dublin	California, United States	37.702	-121.936	58	Q837109	Dougherty's Station
+Dörtyol	Hatay, Turkey	36.839	36.23	57	Q988324	Doertyol
+Dongola	Northern State, Sudan	19.182	30.477	56	Q821321	Donkola|Donqola
+Toumodi	Lacs, Ivory Coast	6.558	-5.018	56	Q3532934	Tumodi
+At Tall	Rif-dimashq, Syria	33.61	36.311	56	Q2650067	Tell
+Luau	Moxico, Angola	-10.707	22.225	55	Q1872804	Texeira-de Susa|Teixeira de Sousa|Teixera de Sousa
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	Tu-erh-po-t’e-meng-ku-tsu-tzu-chih-hsien|Tu-erh-po-t’e|Tu-erh-po-t’e-ch’i|杜尔伯特|杜尔伯特蒙古族自治县
+Jelgava	Latvia	56.65	23.713	55	Q179830	Митава
+Domodedovo	Moscow Oblast, Russia	55.442	37.754	54	Q135410
+Santiago Teyahualco	México, Mexico	19.659	-99.125	54	Q7420360	Teyahualco
+Menemen	İzmir Province, Turkey	38.608	27.069	53	Q2152404	Temnos
+Tuni	Andhra Pradesh, India	17.359	82.546	53	Q2576041
+Tukh	Qalyubia, Egypt	30.355	31.201	53	Q23934694
+Tengréla	Savanes, Ivory Coast	10.481	-6.407	52	Q3518087
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	Teverya|Tubaria|Tevaryā
+Devakottai	Tamil Nadu, India	9.947	78.823	52	Q1260517	தேவகோட்டை
+Đố Sơn	Hai Phong, Vietnam	20.714	106.789	51	Q1068284
+Tŭytepa	Tashkent Region, Uzbekistan	41.032	69.363	51	Q891949
+Tulun	Irkutsk Oblast, Russia	54.568	100.577	51	Q196709
+Martin	Žilina Region, Slovakia	49.067	18.924	51	Q27001	Turčiansky Svätý Martin|Turócszentmárton
+Tadmur	Homs, Syria	34.562	38.284	51	Q5747	Tedmor
+Tundla	Uttar Pradesh, India	27.215	78.237	51	Q2717192
+Teplice	Ústí nad Labem Region, Czechia	50.64	13.825	51	Q146342
+Donetsk	Rostov, Russia	48.337	39.952	51~	Q105433
+Tuyserkan	Hamadan Province, Iran	34.551	48.444	50	Q765739	Tūysarkān|Tūīsarkān
+Tubod	Northern Mindanao, Philippines	8.056	123.79	50	Q274439	Tubud
+Torbalı	İzmir Province, Turkey	38.182	27.335	50	Q1011344	Tepeköy
+Dogondoutchi	Dosso Region, Niger	13.64	4.026	50	Q657290	Dogonduchi
+Bachuan	Chongqing, China	29.849	106.05	50		T’ung-liang-hsien|T’ung-liang
+Chenghua	Guangdong, China	23.461	116.77	50	Q28804547	Tenghai-hsien|Tenghai
+Damiao	Jiangsu, China	34.264	117.364	50		T’ung-shan
+Degan	Chongqing, China	29.278	106.232	50	Q11071679	Te-kan-pa
+Deqing	Zhejiang, China	30.545	119.96	50	Q28798381	Tehtsing|Te-ch’ing|Te-ch’ing-hsien-ch’eng|Te-ch’ing-hsien
+Dobo	Maluku, Indonesia	-5.761	134.234	50
+Doilungdêqên	Tibet, China	29.655	90.992	50		Dongga
+Dom Eliseu	Pará, Brazil	-4.285	-47.505	50
+Dompu	West Nusa Tenggara, Indonesia	-8.537	118.463	50		Dompoe|Dompo
+Don Carlos	Northern Mindanao, Philippines	7.68	125.005	50
+Donaustadt	Vienna, Austria	48.233	16.46	50
+Dondo	Cambambe, Cuanza Norte, Angola	-9.685	14.428	50
+Dondo	Lucala, Cuanza Norte, Angola	-9.05	15.317	50
+Dongdu	Shandong, China	35.85	117.7	50	Q28798400	Tung-tu
+Donghae City	Gangwon-do, South Korea	37.544	129.107	50		Donghae
+Donghe	Sichuan, China	32.233	106.301	50
+Dongkan	Jiangsu, China	34	119.831	50	Q28798414	Tung-k’an-chen|Tung-k’an
+Dongling	Liaoning, China	41.814	123.576	50	Q28809391	Tung-ling
+Dongning	Heilongjiang, China	44.084	131.118	50	Q10869992	Tung-ning|Tung-ning-hsien|Tung-ning-chen
+Dongtai	Jiangsu, China	32.852	120.309	50	Q10869755	Tung-t’ai|Tung-t’ai-hsien|Tung-t’ai-chen
+Dongxi	Chongqing, China	28.761	106.661	50	Q10870753	Tung-hsi
+Dongxia	Shandong, China	36.749	118.583	50
+Dongying	Shandong, China	37.463	118.492	50	Q14748782	Tung-ying
+Donostia / San Sebastian	Basque Country, Spain	43.313	-1.975	50	Q24013530	Donostia|Donosti|Donostia San Sebasián
+Dormagen	North Rhine-Westphalia, Germany	51.097	6.832	50	Q31971392
+Dornbirn	Vorarlberg, Austria	47.414	9.742	50	Q21879823
+Dorsten	North Rhine-Westphalia, Germany	51.662	6.965	50	Q31971823
+Douane	Nabeul Governorate, Tunisia	36.448	10.756	50	Q49348452
+Douar Hicher	Manouba, Tunisia	36.827	10.09	50
+Dougnane	Thies, Senegal	14.959	-16.87	50	Q134568765	Douniane
+Downtown DC	of Columbia, United States	38.894	-77.02	50
+Downtown Vancouver	British Columbia, Canada	49.283	-123.119	50
+Downtown Winnipeg	Manitoba, Canada	49.892	-97.149	50
+Drobeta-Turnu Severin	Mehedinți County, Romania	44.627	22.653	50	Q16898403	Turnul Severin|Turnu Severin
+Ducheng	Guangdong, China	23.242	111.528	50	Q14454194	Tu-ch’eng-hsü|Dosing|Tu-ch’eng
+Dunhou	Jiangxi, China	27.05	114.9	50		Tun-hou
+Duoba	Qinghai, China	36.658	101.534	50	Q31853774	Dowa
+Duzhou	Chongqing, China	29.878	107.078	50		Tu-chou
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	Dorbiljin
+GJong Ngac	Hanoi, Vietnam	21.081	105.774	50		Đông Ngạc
+Hulan	Heilongjiang, China	45.893	126.578	50	Q28809530	呼兰
+Iguatu	Ceará, Brazil	-6.359	-39.299	50	Q32061521	Telha
+Itay al Barud	Beheira, Egypt	30.887	30.667	50		Tell el Barud
+Jinfeng	Jiangxi, China	28.238	116.601	50		Tung-hsiang-hsien|Dongxiang|Tung-hsiang|Tungsiang|Tungsianghsien
+Jing’an	Guangdong, China	22.211	113.292	50	Q49279041	Doumen
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	Teng-mai-hsien
+Jiujiang	Jiangxi, China	29.705	116.002	50	Q28794481	Te-hua
+Kaitong	Jilin, China	44.809	123.081	50	Q49279067	T’ung-yü
+La Dorada	Caldas Department, Colombia	5.448	-74.663	50	Q23688383	Dorada
+Las Tunas	Las Tunas Province, Cuba	20.961	-76.952	50		Tunas
+Liaolan	Shandong, China	36.674	119.875	50		蓼兰
+Liping	Guizhou, China	26.231	109.131	50		Te-feng
+Los Dos Caminos	Miranda, Venezuela	10.494	-66.829	50	Q5411186	Dos Caminos
+Loushanguan	Guizhou, China	28.137	106.822	50	Q10943812	Tungtze-hsien|Tungtze|T’ung-tzu-hsien|T’ung-tzu|T’ung-tzu-ch’eng
+Mishan	Heilongjiang, China	45.55	131.883	50	Q28804847	Tung-an
+Mykilska Borshchahivka	Kyiv City, Ukraine	50.426	30.374	50		Микільська Борщагівка|Микильская Борщаговка
+Mykytivskyi	Donetsk, Ukraine	48.314	38.004	50		Микитівка|Микитівський район|Микитівський
+Olbia	Sardinia, Italy	40.923	9.498	50	Q49280705	Terranòa
+San Francisco Tesistán	Jalisco, Mexico	20.797	-103.477	50	Q16628333	Tesistán
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50		Tung Chung Hang
+Songyang	Henan, China	34.455	113.032	50	Q49279393	Teng-feng-hsien|Teng-feng
+Tebingtinggi	North Sumatra, Indonesia	3.329	99.162	50	Q12520242
+Tefé	Amazonas, Brazil	-3.368	-64.721	50	Q22051330	Teffé
+Teghra	Bihar, India	25.49	85.94	50	Q26780089
+Tekstil’shchiki	Moscow, Russia	55.7	37.743	50
+Tekstylnyk	Donetsk, Ukraine	47.946	37.698	50
+Telêmaco Borba	Paraná, Brazil	-24.324	-50.616	50	Q22033420
+Tema New Town	Greater Accra, Ghana	5.654	0.026	50	Q134554590
+Temerluh	Pahang, Malaysia	3.451	102.418	50	Q33505896	Temerloh
+Tempe Junction	Arizona, United States	33.414	-111.943	50	Q49368928
+Tennala	Kerala, India	10.993	75.935	50
+Teoloyucan	México, Mexico	19.745	-99.183	50	Q20287303
+Tepeji del Río de Ocampo	Hidalgo, Mexico	19.905	-99.342	50	Q9086012	Tepeji del Río|Tepexi del Río|Tepeji|Tepeji de Ocampo
+Teramo	Abruzzo, Italy	42.661	13.699	50	Q49280797
+Terbanggi Besar	Lampung, Indonesia	-4.879	105.218	50	Q12520955
+Thi Tran GJong Trieu	Quảng Ninh, Vietnam	21.082	106.514	50		Đông Triều
+Tomigusuku	Okinawa, Japan	26.186	127.682	50	Q49369193	Temigusuku
+Tongchuan	Sichuan, China	31.094	105.087	50	Q49279446	Tunchuan|Tungchwan-fu|T’ung-ch’uan|Tungchwan
+Tonghua	Jilin, China	41.72	125.926	50	Q28805057	T’ung-hua-shih|T’ung-hua-hsien|T’ung-hua|Tunghwa
+Tongling	Anhui, China	30.95	117.783	50	Q14341998	T’ung-ling-hsien|T’ung-ling
+Tongren	Guizhou, China	27.717	109.185	50	Q28795246	T’ung-jen|T’ung-jen-hsien|T’ung-yen
+Tongren	Qinghai, China	35.515	102.016	50		Tunzhen’|T’ung-jen|T’ung-jen-hsien
+Tongzhou	Beijing, China	39.904	116.662	50	Q28795252	T’ung-chen|T’ung-chou-shih|T’ung-chou-ch’ü|T’ung-hsien|T’ung|T’ung-hsien-chen|T’ung-chou|Tunsyan’
+Tsuruga	Fukui, Japan	35.653	136.063	50	Q49369529	Turuga
+Tuanbao	Hubei, China	30.337	109.135	50	Q10925643
+Tuban	East Java, Indonesia	-6.898	112.065	50	Q26740854
+Tukuyu	Mbeya, Tanzania	-9.25	33.65	50	Q995249
+Tulangan Utara	East Java, Indonesia	-7.474	112.65	50	Q24828186	Tulangan
+Tulcea	Tulcea County, Romania	45.179	28.805	50	Q16898605	Tulcsa
+Tultepec	México, Mexico	19.685	-99.128	50	Q1818778
+Tulungagung	East Java, Indonesia	-8.066	111.903	50
+Tumaco	Nariño, Colombia	1.791	-78.793	50	Q23730827
+Tunasan	Calabarzon, Philippines	14.379	121.052	50
+Tungipara	Dhaka Division, Bangladesh	22.9	89.903	50	Q4460476
+Tupã	São Paulo, Brazil	-21.935	-50.514	50	Q22064396
+Turbaco	Bolívar, Colombia	10.329	-75.411	50	Q23681457
+Turbo	Antioquia, Colombia	8.093	-76.728	50	Q23681461
+Tutóia	Maranhão, Brazil	-2.762	-42.274	50	Q22014815	Tutoya
+Tübingen	Baden-Wurttemberg, Germany	48.523	9.052	50	Q32751737	Tuebingen
+Tương Mai	Hanoi, Vietnam	20.989	105.855	50
+Từ Sơn	Bac Ninh, Vietnam	21.1	105.967	50
+Villa Bruzual	Portuguesa, Venezuela	9.332	-69.12	50	Q430981	Turén
+Yebaishou	Liaoning, China	41.398	119.641	50	Q49371348	Teh-pai-shou
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644	ज़हीराबाद
+Zitong	Chongqing, China	30.178	105.83	50		T’ung-nan|Tunnan|T’ung-nan-hsien
+Zurich	Switzerland	47.367	8.55	50		Turitg
+Đống Đa	Hanoi, Vietnam	21.013	105.825	50
+Ţurayf	Northern Borders Region, Saudi Arabia	31.672	38.663	50
+Doetinchem	Gelderland, The Netherlands	51.965	6.289	50	Q16068685
+Tsukubamirai	Ibaraki, Japan	35.984	140.009	50	Q877254	つくばみらい|つくばみらい市
+Downers Grove	Illinois, United States	41.809	-88.011	50	Q1007011
+Tump	Balochistan, Pakistan	26.101	62.366	49
+Dongcheng	Hainan, China	19.709	109.456	49	Q10870276
+Teluk Panglima Garang	Selangor, Malaysia	2.908	101.469	49	Q7697911	Telok Panglima Garang
+Dollard-Des Ormeaux	Quebec, Canada	45.495	-73.824	49	Q141998
+Fujiyoshida	Yamanashi, Japan	35.44	138.796	49		Фудзиесида
+Tucano	Bahia, Brazil	-10.958	-38.791	49	Q22033804
+Jaisingpur	Maharashtra, India	16.776	74.554	49	Q547588	جے سنگ پور
+Dome	Greater Accra, Ghana	5.65	-0.236	48	Q1236987	Dom
+Doropo	Zanzan, Ivory Coast	9.81	-3.346	48	Q3037133
+Tevragh Zeina	Nouakchott West, Mauritania	18.099	-15.988	48
+Tunduru	Ruvuma, Tanzania	-11.067	37.35	48	Q1514015
+Donggang	Taiwan	22.465	120.449	48		Tung-chiang-chieh|Tung-kong|Tung-chiang|Tung-kang
+Diamantina	Minas Gerais, Brazil	-18.247	-43.603	48		Tejuco
+Texas City	Texas, United States	29.384	-94.903	48	Q912475
+Ballia	Bihar, India	25.421	86.314	48	Q4851664	బల్లియా శాసనసభ నియోజకవర్గం
+Upper Hutt	Wellington Region, New Zealand	-41.138	175.05	47	Q166002	Te Awa Kairangi ki Uta
+Tire	İzmir Province, Turkey	38.089	27.735	47	Q630533	Teıra
+Kongtan	Sichuan, China	29.144	104.675	47		孔滩
+At Tall al Kabir	Sharqia, Egypt	30.543	31.785	47	Q3983043	Tell el- Kebîr|Tel el Kebir
+Dondaicha	Maharashtra, India	21.324	74.568	47	Q1264572
+São Domingos de Rana	Lisbon, Portugal	38.702	-9.341	47	Q33502987	Domingos De Rana
+Douai	Hauts-de-France, France	50.371	3.079	47	Q193826
+Dori	Sahel, Burkina Faso	14.033	-0.033	47	Q999493
+Douéra	Algiers, Algeria	36.67	2.944	46	Q1649106
+Myrnohrad	Donetsk, Ukraine	48.31	37.265	46	Q45872	Мирноград
+Banka	Bihar, India	24.881	86.923	46	Q1609246	బంకా
+Dendermonde	Flanders, Belgium	51.029	4.101	46	Q31565231	Termonde
+Dohar	Dhaka Division, Bangladesh	23.593	90.143	46	Q4167336	Dohāi
+Devinuwara	Southern Province, Sri Lanka	5.928	80.589	45		Dondra
+Tuckahoe	Virginia, United States	37.59	-77.556	45	Q1374900
+Dois Vizinhos	Paraná, Brazil	-25.734	-53.057	45	Q22044626
+Tumsar	Maharashtra, India	21.383	79.733	45	Q338371
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	बंगारपेट|ಬಂಗಾರಪೇಟೆ|బంగార పేట్
+Dowleswaram	Andhra Pradesh, India	16.948	81.78	45
+Shuitu	Chongqing, China	29.782	106.497	45	Q11129709	T’u-t’o-chen|T’u-t’o
+Chieti	Abruzzo, Italy	42.348	14.165	44		Teate
+Seabra	Bahia, Brazil	-12.417	-41.77	44	Q22032768	Doutor Seabra
+Tulkarm	West Bank, Palestinian Territory	32.312	35.027	44	Q985531	Tūl Kerem
+Turnhout	Flanders, Belgium	51.323	4.945	44	Q31565056
+Tutayev	Yaroslavl Oblast, Russia	57.873	39.53	44	Q196724	Tutamev
+Teupasenti	El Paraíso Department, Honduras	14.217	-86.7	43	Q25269287
+Las Tejerías	Aragua, Venezuela	10.254	-67.173	43	Q3218244	Tejerias
+Turda	Cluj County, Romania	46.567	23.783	43	Q16898198
+Dodola	Oromiya, Ethiopia	6.983	39.183	43	Q3033674	Dodolla|Dodolo
+Tushan	Jiangsu, China	34.221	117.837	43		T’u-shan-chen
+Parasia	Madhya Pradesh, India	22.191	78.759	43	Q1390016	Dongar Parāsia
+Tucupido	Guárico, Venezuela	9.273	-65.772	43
+Tuusula	Uusimaa, Finland	60.404	25.026	43	Q837165	Tusby
+Tikrit	Salah ad Din, Iraq	34.616	43.679	42	Q165444	Tekrit
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	જૌરા|जौरा
+Tuntum	Maranhão, Brazil	-5.258	-44.649	42	Q22014804	Tumtum
+Tullus	Southern Darfur, Sudan	11.09	24.53	42	Q124636157	Tulus
+Teboulba	Monastir Governorate, Tunisia	35.64	10.967	42	Q2400416	Tebulba
+Dover	England, United Kingdom	51.126	1.313	42	Q179224
+Shakhtinsk	Karaganda, Kazakhstan	49.707	72.593	42	Q1019377	Tentek
+Dolo	Tigray, Ethiopia	13.499	39.637	41
+Dogbo	Kouffo, Benin	6.799	1.781	41
+Tecuci	Galați County, Romania	45.85	27.434	41	Q16898264	Tekucs
+Tebesbest	Touggourt, Algeria	33.117	6.083	41	Q601174
+Tuxiang	Chongqing, China	30.713	109.156	41	Q10918039	T’u-hsiang|T’u-hsiang-pa
+Tumba	Stockholm, Sweden	59.199	17.833	41	Q83715
+Turaif	Northern Borders Region, Saudi Arabia	31.673	38.664	41	Q27255
+Thottada	Kerala, India	11.839	75.421	41	Q2720741	তোট্টদ|തോട്ടട|தோட்டடா
+Cheorwon	Gangwon-do, South Korea	38.209	127.218	41		Tetsugen|Tetugen
+Río Blanco	Veracruz, Mexico	18.83	-97.156	41	Q27768051	Tenango de Río Blanco
+Mirny	Sakha, Russia	62.535	113.961	40	Q105477	Мирный|Мирнэй|Мииринэй
+Bantwal	Karnataka, India	12.89	75.035	40	Q633136	બંતવાલ|बंटवाल|ಬಂಟ್ವಾಳ|బంట్వాల్
+Dohazari	Chittagong, Bangladesh	22.164	92.073	40	Q5288548
+Dongyang	Chongqing, China	29.833	106.451	40	Q10871085
+Tucumã	Pará, Brazil	-6.747	-51.161	40
+Teaneck	New Jersey, United States	40.898	-74.016	40	Q991387
+Túquerres	Nariño, Colombia	1.086	-77.619	40	Q23681456
+Ţubarjal	Al Jawf Region, Saudi Arabia	30.5	38.216	40	Q7672929
+Bandar Tun Hussein Onn	Selangor, Malaysia	3.055	101.759	40		Tun Hussein Onn
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722	બંસી
+Boa Esperança	Minas Gerais, Brazil	-21.09	-45.566	40	Q22048427	Dores da Boa Esperanca
+Dimona	Southern, Israel	31.071	35.033	40	Q152396	Domona
+Myrhorod	Poltava, Ukraine	49.965	33.609	40	Q161961	Миргород
+Téra	Tillabéri Region, Niger	14.008	0.753	39	Q891781
+Dover	Delaware, United States	39.158	-75.524	39	Q33518
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405	বলাশিনর|బలసినూర్
+Tetu	Nyeri County, Kenya	-0.434	36.917	39		Teto
+Teotônio Vilela	Alagoas, Brazil	-9.91	-36.356	39
+Zaïo	Oriental, Morocco	34.943	-2.733	39	Q144416	Tumiat Zaio|Tumiat
+Tulsipur	Lumbini Province, Nepal	28.133	82.298	39	Q1766076
+Doctor Juan Eulogio Estigarribia	Caaguazú Department, Paraguay	-25.372	-55.705	39
+Tuvagudi	Tamil Nadu, India	10.747	78.821	39
+Millerovo	Rostov, Russia	48.925	40.4	39	Q158872	Миллерово|Миллерово балһсн
+Tallbisah	Homs, Syria	34.841	36.731	38	Q3458895	Tell Bîsse|Telbise|Tel Bisi|Tell Bīse|Telbeiseh
+Furmanov	Ivanovo Oblast, Russia	57.254	41.111	38	Q197393	Фурманов
+Tunuyan	Mendoza, Argentina	-33.581	-69.015	38	Q2290708
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Tur Sinai
+Tepotzotlán	México, Mexico	19.714	-99.223	38	Q1905161	Tepozotlan
+Gisborne	New Zealand	-38.653	178.004	38	Q233467	Te Tai-rāwhiti
+Tumeremo	Bolívar, Venezuela	7.299	-61.505	38	Q3542009
+Tayma'	Tabuk Region, Saudi Arabia	27.622	38.539	38	Q27365	Teima|Tejma
+Jekulo	Central Java, Indonesia	-6.806	110.926	38	Q24920459	Tenggeles
+Zira	Punjab, India	30.969	74.991	37	Q2201222	ज़ीरा|ਜ਼ੀਰਾ
+Turiaçu	Maranhão, Brazil	-1.663	-45.372	37	Q22014809	Tury-Assú|Turiassú
+Dorcheh Piaz	Isfahan, Iran	32.615	51.556	37	Q2614242	Dorcheh Peyāz
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087
+Domaa-Ahenkro	Bono, Ghana	7.274	-2.873	37	Q5298059	Dormaa-Ahenkro
+Texarkana	Texas, United States	33.425	-94.048	37	Q844020	Texarcana
+Bandipura	Jammu and Kashmir, India	34.417	74.643	37	Q625761	బందిపోరే
+Don Benito	Extremadura, Spain	38.956	-5.862	37	Q24008796
+Douentza	Mopti, Mali	15.006	-2.952	37	Q2358526	Douenza
+Tursunzoda	Republican Subordination, Tajikistan	38.513	68.232	37	Q648709	Tursunzade
+Dom Pedrito	Rio Grande do Sul, Brazil	-30.983	-54.673	37	Q22044637
+Tamra	Northern, Israel	32.853	35.199	37	Q168176	Temarah
+Beloit	Wisconsin, United States	42.508	-89.032	37	Q816137	Turtle Creek
+Tuensang	Nagaland, India	26.267	94.824	37	Q2726329
+Temryuk	Krasnodar Krai, Russia	45.269	37.398	37	Q15759	Temrjuk
+Temblador	Monagas, Venezuela	9.005	-62.645	36	Q3517441
+Temple City	California, United States	34.107	-118.058	36	Q864144
+M’Daourouch	Souk Ahras, Algeria	36.078	7.82	36		Dourouche
+Teruel	Aragon, Spain	40.346	-1.106	36	Q55868696	Terol
+Gadsden	Alabama, United States	34.014	-86.006	36	Q79389	Double Springs
+Teykovo	Ivanovo Oblast, Russia	56.859	40.54	36	Q196643	Teikowo
+Jhabua	Madhya Pradesh, India	22.768	74.591	36	Q1922267	జబుఆ
+Tupelo	Mississippi, United States	34.258	-88.705	36	Q667727
+Tuljapur	Maharashtra, India	18.008	76.07	36	Q2724627
+Domingos Martins	Espírito Santo, Brazil	-20.363	-40.659	35	Q22044633
+Kohtla-Järve	Ida-Virumaa, Estonia	59.399	27.273	35	Q201391	Türpsal
+Tunceli	Turkey	39.099	39.544	35	Q202195	Tuncəli
+Tuttlingen	Baden-Wurttemberg, Germany	47.985	8.818	35	Q32751629
+Targovishte	Bulgaria	43.251	26.572	35	Q185114	Tŭrgovište|Tŭrgovishte
+Dupnitsa	Kyustendil, Bulgaria	42.265	23.117	35	Q405279	Doupnitza
+Tudela	Navarre, Spain	42.062	-1.605	35	Q23991293
+Teresa	Calabarzon, Philippines	14.561	121.219	35	Q106848
+Tadif	Aleppo, Syria	36.348	37.531	35	Q7694134	Teft
+Tecpán Guatemala	Chimaltenango, Guatemala	14.762	-90.992	35	Q25174696	Tecpam|Tecpán
+Tucacas	Falcón, Venezuela	10.79	-68.326	34	Q2094682
+Ferreñafe	Lambayeque, Peru	-6.639	-79.789	34	Q2143690	Terreñafe
+Tsuma	Miyazaki, Japan	32.1	131.4	34	Q49369528	Tuma
+Douz	Kebili Governorate, Tunisia	33.466	9.02	34	Q1009268
+Đông Phú	Da Nang City, Vietnam	15.674	108.22	34	Q2193420
+Pomerode	Santa Catarina, Brazil	-26.741	-49.177	34	Q22036410	Testo
+Tudiyalur	Tamil Nadu, India	11.082	76.945	34		Tudiyallur
+Northbrook	Illinois, United States	42.128	-87.829	34	Q570986	Techny
+Dowlatabad	Isfahan, Iran	32.8	51.696	34	Q2616779
+Zaidpur	Uttar Pradesh, India	26.831	81.329	33	Q2543268	ज़ैदपुर
+Nartkala	Kabardino-Balkariya Republic, Russia	43.554	43.855	33	Q165682	Doshukino|Dokshukino
+Dobryanka	Perm Krai, Russia	58.465	56.413	33	Q135386	Dobryansk
+Tumbi	Tabora, Tanzania	-5.067	32.733	33	Q49369552
+Douglasville	Georgia, United States	33.752	-84.748	33	Q2856147
+Teutônia	Rio Grande do Sul, Brazil	-29.448	-51.806	33	Q22033453
+Şarkîkaraağaç	Isparta, Turkey	38.079	31.366	33	Q388528	Doğukaraağaç
+Gillette	Wyoming, United States	44.291	-105.502	33	Q919040	Donkey Town
+Tenosique	Tabasco, Mexico	17.473	-91.424	33	Q2656511
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Tëwilgha|Tewilga
+Westlake	Ohio, United States	41.455	-81.918	32	Q140006	Dover Center|Dover Centre
+Dagzê	Tibet, China	29.673	91.345	32		Te-ch'in-tsung|Te-ch'ing-hsien|Te-ch'ing-tsung
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448	Turalyur|Turaiyūr
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	ज़मानिया
+Donskoy	Tula Oblast, Russia	53.968	38.332	32	Q135427
+Kimovsk	Tula Oblast, Russia	53.973	38.535	32	Q146419	Михайловка
+Turilândia	Maranhão, Brazil	-2.22	-45.306	32
+Dade	Chongqing, China	31.213	108.34	32		Tudiya
+Wudalike	Xinjiang, China	38.362	77.13	32		乌达力克
+Tandalti	White Nile, Sudan	13.017	31.867	31	Q115022	Tendelti
+Termoli	Molise, Italy	42	14.994	31	Q18510078
+Terracina	Lazio, Italy	41.292	13.244	31	Q30031065
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215
+Tud	Luxor, Egypt	25.583	32.533	31	Q287731
+Dorohoi	Botoșani County, Romania	47.95	26.4	31	Q16898132	Dorokhoy|Dorohoj
+Dois Irmãos	Rio Grande do Sul, Brazil	-29.58	-51.085	31
+Tongjing	Chongqing, China	29.857	106.845	31	Q13676957	T’ung-ching-chen
+Oadar Temsia	Souss-Massa, Morocco	30.365	-9.41	31		Temsia
+Dolores	Buenos Aires, Argentina	-36.315	-57.675	30	Q2024388
+Texarkana	Arkansas, United States	33.442	-94.038	30	Q79438	Texarcana
+Télimélé	Kindia, Guinea	10.9	-13.033	30	Q7862201
+To‘rqao‘rg‘on	Namangan, Uzbekistan	41	71.512	30	Q722993	Turakurgan|Tŭragŭrghon
+Teknaf	Chittagong, Bangladesh	20.858	92.298	30	Q4453841	Teknaaf
+Tulu Bolo	Oromiya, Ethiopia	8.667	38.217	30	Q4465171
+Nyêmo	Tibet, China	29.437	90.148	30		尼木
+Tebourba	Manouba, Tunisia	36.829	9.839	30	Q3099155
+Tequisquiapan	Querétaro, Mexico	20.523	-99.892	30	Q1636457	Tequisquiapam
+Tallkalakh	Homs, Syria	34.668	36.26	30	Q24341	Tell Kalakh|Telkalakh
+Tu Bông	Khanh Hoa, Vietnam	12.767	109.3	30
+Karakoçan	Elazığ, Turkey	38.952	40.027	30	Q990305	Tepe|Tepeköy
+Devarkonda	Telangana, India	16.692	78.921	30	Q1254798	தேவரகொண்டா
+Tongxi	Chongqing, China	30	106.13	30	Q13684915	T’ung-hsi
+Tuomuwusitang	Xinjiang, China	38.363	77.232	30
+Turek	Greater Poland, Poland	52.015	18.501	30	Q924132
+Zunheboto	Nagaland, India	25.967	94.517	29	Q2484053	ज़ुन्हेबोटो
+Tewksbury	Massachusetts, United States	42.611	-71.234	29	Q1021588
+Tela	Atlántida Department, Honduras	15.774	-87.467	29	Q25269252
+Timaru	Canterbury, New Zealand	-44.397	171.254	29	Q1016574	Te Tihi-o-Maru
+Ténès	Chlef, Algeria	36.511	1.308	29	Q860307	Tenez
+Tequila	Jalisco, Mexico	20.882	-103.836	29	Q847764
+Dongwenquan	Chongqing, China	29.456	106.858	29		Dongquan
+Chŏngju-si	P'yŏngan-bukto, North Korea	39.693	125.214	29	Q27245981	Teisyū|Teishū
+Touba	Woroba, Ivory Coast	8.283	-7.683	29	Q2308752	Tuba
+Ferdows	South Khorasan Province, Iran	34.019	58.172	29	Q720397	Tūn
+Turrialba	Cartago Province, Costa Rica	9.904	-83.684	29	Q2625953	Turialba
+Devadurga	Karnataka, India	16.423	76.936	29	Q2558263	தேவதுர்கா
+Turnu Măgurele	Teleorman County, Romania	43.747	24.868	29	Q16898577	Turnul-Măgurele
+Tecamachalco	Puebla, Mexico	18.884	-97.733	29	Q20232220
+Tekkali	Andhra Pradesh, India	18.606	84.235	29	Q58871127
+Tula de Allende	Hidalgo, Mexico	20.056	-99.344	29	Q2002665
+San Felipe	Guanajuato, Mexico	21.479	-101.216	28	Q2651377	Doctor Hernandez Alvarez
+Terme	Samsun, Turkey	41.209	36.974	28	Q669752
+Turubah	Ha'il Region, Saudi Arabia	28.258	42.925	28
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	Tungsong
+Dobropillia	Donetsk, Ukraine	48.467	37.086	28	Q2415973	Dobropol’ye|Dobropillya
+Talamba	Punjab, Pakistan	30.527	72.241	28	Q33504956	Tulamba Town
+Tupanatinga	Pernambuco, Brazil	-8.753	-37.34	28	Q22014805
+Devanahalli	Karnataka, India	13.247	77.712	28	Q2087756	தேவனஹள்ளி
+Tultitlán de Mariano Escobedo	México, Mexico	19.647	-99.169	28	Q740477	Tultitlá de Mariano Escobedo|Tultitlán
+Mirnyy	Arkhangelskaya, Russia	62.764	40.339	28	Q105465	Мирный
+Terneuzen	Zeeland, The Netherlands	51.336	3.828	28	Q2207185
+Dodge City	Kansas, United States	37.753	-100.017	28	Q647127
+Termas de Rio Hondo	Santiago del Estero, Argentina	-27.494	-64.86	28	Q169334	Termas del Río Hondo
+Dogomet	Faranah, Guinea	10.589	-11.178	28
+Dorstfeld	North Rhine-Westphalia, Germany	51.501	7.411	28
+Theniet el Had	Tissemsilt, Algeria	35.871	2.028	28	Q3054256	Teniet-el-Ha|Teniet el Haad|Teniet el Had
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	ତେହରି
+Tucker	Georgia, United States	33.855	-84.217	28	Q2051179
+Tuxpan	Jalisco, Mexico	19.556	-103.376	28	Q1281616
+Tepeaca	Puebla, Mexico	18.967	-97.9	27	Q20232353
+West Chicago	Illinois, United States	41.885	-88.204	27	Q580487	Turner
+Teyateyaneng	Berea, Lesotho	-29.147	27.749	27	Q844423
+Doboj	Srpska, Bosnia and Herzegovina	44.732	18.087	27	Q169247
+Tualatin	Oregon, United States	45.384	-122.764	27	Q1762839	Tualtin|Tualitin
+La Tebaida	Quindío Department, Colombia	4.452	-75.787	27	Q25370014	Tebaida
+Ternivka	Dnipropetrovsk, Ukraine	48.527	36.071	27	Q574421
+Thuwal	Mecca Region, Saudi Arabia	22.283	39.112	27	Q4120103	Tūwal
+Douglas	Munster, Ireland	51.874	-8.435	27~	Q2669536
+Dushi	Chongqing, China	29.15	106.533	27	Q11098971	Tu-shih-ch’ang
+Baloda Bazar	Chhattisgarh, India	21.657	82.161	27	Q625680	बलौदा बाज़ार|બલોડા બજાર|ಬಲೋಡಾ ಬಜಾರ್|बलौदा बाजार|బలోడా బజార్
+Teapa	Tabasco, Mexico	17.556	-92.948	27	Q4407951
+Terdal	Karnataka, India	16.494	75.047	26	Q2552503	তের্ডাল|तेरदाल|ତେରଦାଲ
+Dougabougou	Ségou, Mali	13.82	-6.121	26	Q2099108	Douabougou
+Tougan	Boucle du Mouhoun, Burkina Faso	13.072	-3.069	26	Q558346	Tugan
+Telerghma	Mila, Algeria	36.117	6.354	26	Q3517295	Telergma
+Tekkalakote	Karnataka, India	15.534	76.877	26	Q429171	Tekkalakota|তেক্কালকোটা|ତେକ୍କାଲାକୋଟ
+Douglas	Isle of Man	54.15	-4.483	26	Q18569	Doolish
+Temse	Flanders, Belgium	51.128	4.214	26	Q31549581	Temsche
+Telabastagan	Central Luzon, Philippines	15.119	120.608	26	Q31549292
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	جے نگر مجل پور
+Dole	Bourgogne-Franche-Comté, France	47.092	5.49	26	Q205586
+Terlizzi	Apulia, Italy	41.129	16.545	26	Q30031058
+Teluk Dalam	North Sumatra, Indonesia	0.573	97.803	26		Telokdalem|Teloekdalem|Telok Dalam|Teloekdalam|Telukdalem|Telukdalam
+Tecax	Yucatán, Mexico	20.205	-89.285	26	Q1880859	Tekax|Tekax de Álvaro Obregón
+Český Těšín	Moravian-Silesian Region, Czechia	49.746	18.626	26	Q278877	Tesin
+Temple Terrace	Florida, United States	28.035	-82.389	26	Q2152032
+Tall Rif‘at	Aleppo, Syria	36.472	37.095	26	Q7697511	Tell Arfad|Tell Rifat|Tell Refaat|Tell Rifaâte
+Tejupilco de Hidalgo	México, Mexico	18.906	-100.153	26	Q3300342	Teiupilco|Tejupilco
+Tupaciguara	Minas Gerais, Brazil	-18.592	-48.705	25	Q22065017	Tupacyguara
+Dongen	North Brabant, The Netherlands	51.627	4.939	25	Q9829
+At Tafilah	Tafielah, Jordan	30.838	35.604	25	Q2550996	Tufailah
+Doraha	Punjab, India	30.8	76.024	25	Q1193432
+Dolynska	Kirovohrad, Ukraine	48.117	32.777	25	Q591822
+Banganapalle	Andhra Pradesh, India	15.318	78.227	25	Q1553292	बंगानपल्ली
+Douar Dahmani	Bizerte Governorate, Tunisia	37.096	9.807	25		Douar Demoine
+Tebedu	Sarawak, Malaysia	1.027	110.363	25	Q7447739	Tepedu
+Donghol-Sigon	Labé Region, Guinea	11.8	-12.217	25	Q5295920
+Teluk Nibung	North Sumatra, Indonesia	3.001	99.816	25	Q10319365	Teloekniboeng
+Dombe Grande	Benguela, Angola	-12.952	13.102	25		Dombe
+North Tustin	California, United States	33.764	-117.794	25	Q2295817	Tustin Foothills
+Tel Sheva‘	Southern, Israel	31.249	34.86	25	Q2298534	Tel as-Sabi
+Uniondale	New York, United States	40.7	-73.593	25	Q985341	Turtle Hook
+Tuwaite	Xinjiang, China	37.345	79.768	25
+Teck Whye	Singapore	1.38	103.752	25
+Tapejara	Rio Grande do Sul, Brazil	-28.068	-52.014	25	Q22033262	Teixeira
+Dois Córregos	São Paulo, Brazil	-22.366	-48.38	25	Q22064779	Dous Corregos
+Tarch’a Sodo	South West Ethiopia Peoples' Region, Ethiopia	7.151	37.172	24	Q127625265	Tercha
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	தேன்கனிக்கோட்டை
+Tegina	Niger State, Nigeria	10.071	6.191	24	Q33505807
+Tucaní	Mérida, Venezuela	8.97	-71.273	24
+Tosya	Kastamonu, Turkey	41.015	34.04	24	Q255479	Docea
+My Lai	Quang Ngai, Vietnam	15.188	108.889	24	Q10823351	Tucong
+Mỹ Khê	Quang Ngai, Vietnam	15.15	108.9	24		Tu Cung
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853
+Döbeln	Saxony, Germany	51.122	13.11	24	Q32472444	Doeberln|Doebeln
+Kernersville	North Carolina, United States	36.12	-80.074	24	Q2028144	Dobsons Crossroads|Dobson
+Teocaltiche	Jalisco, Mexico	21.434	-102.574	24	Q1921334
+Dokolo	Northern Region, Uganda	1.898	33.178	24	Q5288769
+Balod	Chhattisgarh, India	20.731	81.206	24	Q921009	ಬಲೋದ್|బలోద్
+Daruba	North Maluku, Indonesia	2.05	128.294	24		Doroeba|Doruba
+Teloloapan	Guerrero, Mexico	18.369	-99.87	24	Q3311849
+Dioïla	Koulikoro, Mali	12.487	-6.803	24	Q3028853	Doïla
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	Tel Kaif
+Tuneri	Kerala, India	11.697	75.635	23
+Douako	Kankan Region, Guinea	9.733	-10.183	23	Q5299542
+Teotihuacán de Arista	México, Mexico	19.69	-98.861	23	Q2466650
+Terrytown	Louisiana, United States	29.91	-90.033	23	Q2189960
+Bandar Tun Razak	Pahang, Malaysia	2.903	102.888	23		Tun Razak
+Turabah	Mecca Region, Saudi Arabia	21.214	41.633	23	Q7856500	Turaba|Turbah
+Tecumseh	Ontario, Canada	42.316	-82.884	23	Q3089334
+Dolton	Illinois, United States	41.639	-87.607	23	Q1236465
+Tearce	North Macedonia	42.076	21.052	23	Q653186
+Zafarwal	Punjab, Pakistan	32.345	74.9	23	Q16319283	ਜ਼ਫਰਵਾਲ
+Dom Pedro	Maranhão, Brazil	-5.038	-44.437	23	Q22024884
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	Teir Shiha
+Lintan Chengguanzhen	Gansu, China	34.689	103.352	23	Q10929357	临潭城关镇|临潭|临潭县
+Todabhim	Rajasthan, India	26.917	76.817	23	Q2719210	தோடாபீம்
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	Te-wu-lu|Te-wu-lu-shih
+Dooru Verinag	Jammu and Kashmir, India	33.559	75.232	23
+Termini Imerese	Sicily, Italy	37.982	13.697	23	Q30031059
+Tuban	Bali, Indonesia	-8.743	115.172	23
+Balarampur	West Bengal, India	23.097	86.223	23	Q3633212	বলরামপুর|बलरामपुर
+Dokuchayevsk	Donetsk, Ukraine	47.752	37.678	23	Q2416554	Dokuchaievsk
+Tenno	Akita, Japan	39.9	139.967	23	Q7700527
+Tog Wajaale	Woqooyi Galbeed, Somalia	9.6	43.335	23	Q7813022	Tug Wajale Post|Tug Wajale
+Tequixquiac	México, Mexico	19.909	-99.145	23	Q844166	Tequisquiac
+Tulsipur	Uttar Pradesh, India	27.534	82.417	22	Q2543331
+Tejar	San José, Costa Rica	9.743	-84.232	22	Q23735108
+Ras el Ma	Fes-Meknes, Morocco	33.974	-5.096	22		Domaine de Ras el Ma
+Gulu	Chongqing, China	31.33	109.44	22		古路|古路镇
+Tupiza	Potosí Department, Bolivia	-21.443	-65.719	22	Q1014481	Turpiza|Tupisa
+Teodoro Sampaio	São Paulo, Brazil	-22.532	-52.167	22
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Turgen-sumun
+Kathhara	Jharkhand, India	23.764	85.885	22		Tenu Dam-Cum-Kathhara
+Tékane	Trarza, Mauritania	16.602	-15.349	22	Q153407
+Dongta	Ningxia, China	38.081	106.344	22	Q609421
+Tubmanburg	Bomi County, Liberia	6.871	-10.821	22	Q1024906
+Tenango de Arista	México, Mexico	19.104	-99.591	22	Q20188922	Tenango del Valle|Tenango
+Tuxpan	Nayarit, Mexico	21.942	-105.299	22
+Dum Duma	Assam, India	27.569	95.557	22	Q1387064	Doom-Dooma
+Tepecik	Istanbul, Turkey	41.029	28.55	22	Q6079693
+Canton	Massachusetts, United States	42.158	-71.145	22	Q2429670	Dorchester Village
+Tsukumiura	Oita, Japan	33.075	131.869	22	Q840580	Tukumi
+Balachaur	Punjab, India	31.061	76.302	22	Q632824	बलाचौर|ਬਲਾਚੌਰ|బలచూర్
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751
+Donaueschingen	Baden-Wurttemberg, Germany	47.955	8.497	22	Q31970697
+Waynesboro	Virginia, United States	38.068	-78.889	21	Q501779	Teesville
+Kampung Teluk Kumbar	Penang, Malaysia	5.289	100.247	21		Telok Kumbar|Teluk Kumbar
+Green Valley	Arizona, United States	31.854	-110.994	21	Q1544683	Tecota
+Terrier Rouge	Nord-Est, Haiti	19.636	-71.955	21		Tèrye Wouj
+Tekari	Bihar, India	24.943	84.843	21	Q2733597	তেকারি
+Telsiai	Lithuania	55.981	22.247	21	Q2222616	Telshay|Telshi|Telšai|Telsze|Telsche|Telshyay|Telšių
+Terek	Kabardino-Balkariya Republic, Russia	43.483	44.138	21	Q196649
+Teofilândia	Bahia, Brazil	-11.483	-38.997	21
+Telhara	Maharashtra, India	21.027	76.839	21	Q2544731	तेल्हारा|তেলহারা|તેલહારા
+Teliamura	Tripura, India	23.842	91.63	21
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	தேவ்கத் பாரிய
+Tabursuq	Béja Governorate, Tunisia	36.457	9.248	21	Q1890362	Teboursouk|Teboursouq
+Shigu	Yunnan, China	26.869	99.956	21		Dongarong
+Banga	Punjab, India	31.189	75.995	21	Q3634124	बंगा
+Douar Toulal	Fes-Meknes, Morocco	33.885	-5.597	21
+Dombóvár	Tolna County, Hungary	46.377	18.137	21	Q633789
+Heqing	Hainan, China	19.528	109.633	21	Q10921559	和庆|和庆镇
+Heqian	Chongqing, China	31.415	108.47	21	Q10921683	和谦|和谦镇
+Tervuren	Flanders, Belgium	50.824	4.514	21	Q31550469	Tervueren
+Bayville	New Jersey, United States	39.909	-74.155	21	Q4875030	Dover Chapel
+Târgu Neamţ	Neamț County, Romania	47.2	26.367	20	Q16898449	Ţuţeni
+Terrazas del Valle	Baja California, Mexico	32.487	-116.827	20	Q1106071
+Tufanganj	West Bengal, India	26.317	89.665	20	Q2560618
+Dolyna	Ivano-Frankivsk, Ukraine	48.972	23.966	20	Q157472	Dolina
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Terter|Мир-Башир
+Tewkesbury	England, United Kingdom	51.992	-2.16	20	Q1000717
+Tubbergen	Overijssel, The Netherlands	52.407	6.785	20	Q27825709
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783	Dos Nogales
+Tegelen	Limburg, The Netherlands	51.344	6.136	20	Q1019522
+Tuqiang	Heilongjiang, China	52.9	122.767	20
+Ternate	Calabarzon, Philippines	14.29	120.717	20	Q63124
+Tukwila	Washington, United States	47.474	-122.261	20	Q1510339
+Tupanciretã	Rio Grande do Sul, Brazil	-29.081	-53.836	20	Q22033825	Tupaceretan|Tupaciretã|Tuparecetan
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Dorp
+Turmalina	Minas Gerais, Brazil	-17.286	-42.73	20	Q22033829
+Telavi	Kakheti, Georgia	41.92	45.47	20	Q209009	Telav|Telev|Telawi
+Doka	Al Qadarif, Sudan	13.517	35.767	20	Q49348246
+Teltow	Brandenburg, Germany	52.397	13.276	20
+Tunis	Sohag, Egypt	26.612	31.687	19		Tūnus
+Teminabuan	Southwest Papua, Indonesia	-1.442	132.014	19	Q2578893	Teminaboean
+Pljevlja	Montenegro	43.357	19.358	19	Q211343	Ljevlja
+Terrace	British Columbia, Canada	54.516	-128.603	19	Q1021037
+Teguise	Canary Islands, Spain	29.06	-13.564	19	Q4397801
+Tuen Mun San Hui	Tuen Mun, Hong Kong	22.399	113.976	19		Tunmen Xinxu
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Tezebezar|Tezebazar
+Telgte	North Rhine-Westphalia, Germany	51.98	7.783	19	Q33505873
+Kampung Teluk Air Tawar	Penang, Malaysia	5.483	100.383	19		Teluk Air Tawar|Teluk Ayer Tawar
+Doukouya	Goh-Djiboua, Ivory Coast	6.426	-5.559	19	Q3038088
+Devadanapatti	Tamil Nadu, India	10.147	77.644	19	Q1260462	தேவதானப்பட்டி
+Tumwater	Washington, United States	47.007	-122.909	19	Q1507493
+Tutong	Brunei	4.803	114.649	19	Q2299301
+Anna	Voronezh Oblast, Russia	51.49	40.422	19	Q559317	Tulinovo
+Tullahoma	Tennessee, United States	35.362	-86.209	19	Q3292530
+Dorval	Quebec, Canada	45.447	-73.753	19	Q141963
+Terra Santa	Pará, Brazil	-2.104	-56.487	19	Q22014577
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Tergen
+Dongobesh	Manyara, Tanzania	-4.067	35.383	19	Q13122853	Dongabesh
+Tuohula	Xinjiang, China	37.242	79.693	19
+Dongjia	Chongqing, China	30.224	107.706	19	Q31855956
+Lezhë	Lezhë County, Albania	41.784	19.644	19	Q169160	Lješ
+Gulu	Chongqing, China	29.839	106.743	19		古路|古路镇
+Dourbali	Chari-Baguirmi, Chad	11.806	15.867	19	Q9210387
+Tutume	Central, Botswana	-20.494	27.035	19	Q170698
+Turinsk	Sverdlovsk Oblast, Russia	58.046	63.696	19	Q196711
+Douar Tindja	Bizerte Governorate, Tunisia	37.167	9.75	19	Q34800806
+Kolkhozobod	Khatlon Province, Tajikistan	37.588	68.659	18	Q1935682	Tugalan|Tugolan
+Turar Ryskulov	Turkistan, Kazakhstan	42.533	70.35	18	Q4736474	Turar Rysqulov
+Donauwörth	Bavaria, Germany	48.718	10.779	18	Q49277407	Donauwerth|Donauwoerth
+Dover	New Jersey, United States	40.884	-74.562	18	Q1088760
+Do’stlik Shahri	Jizzakh Region, Uzbekistan	40.529	68.032	18	Q892038	Do’stlik
+Oskarshamn	Kalmar, Sweden	57.265	16.448	18	Q654268	Döderhultsvik
+Tulum	Quintana Roo, Mexico	20.212	-87.463	18	Q277408
+Tezu	Arunachal Pradesh, India	27.913	96.129	18	Q13221	Teju|Teju Bāsha|তেজু|તેઝુ|तेज़ू|तेझु|ତେଜୁ|ਤੇਜੂ|தேசு|తేజు
+Artik	Shirak, Armenia	40.619	43.972	18	Q1155098	Մեծ Արթիկ
+Tettnang	Baden-Wurttemberg, Germany	47.669	9.591	18	Q33506187
+Terra Roxa	Paraná, Brazil	-24.157	-54.097	18
+Tepa	Ashanti, Ghana	7.006	-2.166	18	Q2404089	Teppa
+Tubize	Wallonia, Belgium	50.691	4.201	18	Q31562355	Tubeke
+Amvrosiyivka	Donetsk, Ukraine	47.791	38.479	18	Q1996358	Donezko-Amwrossijewka|Donetsko-Amvrosiyevka|Donetsko Amerskevka
+Dongchuan	Qinghai, China	37.368	101.836	18	Q31853819
+Dumjor	West Bengal, India	22.62	88.246	18	Q677375	Domjur
+Teloi Kanan	Kedah, Malaysia	5.717	100.658	18
+Dobrush	Homyel’ Voblasc’, Belarus	52.415	31.314	18	Q955474
+Lenoir	North Carolina, United States	35.914	-81.539	18	Q2028342	Tuckers Barn
+Fushë-Krujë	Durrës County, Albania	41.478	19.718	18	Q597122	Teke Fuscia Crujs
+Dormentes	Pernambuco, Brazil	-8.447	-40.771	18
+Tekwane	Mpumalanga, South Africa	-25.478	31.146	18
+Teo	Galicia, Spain	42.795	-8.548	18	Q20545902
+Domodossola	Piedmont, Italy	46.117	8.293	18	Q30025464
+Tunapuna	Tunapuna/Piarco, Trinidad and Tobago	10.652	-61.389	18	Q2522343
+Dorking	England, United Kingdom	51.232	-0.334	18	Q540333
+Dniprorudne	Zaporizhzhia, Ukraine	47.39	35.001	18	Q760599	Дніпроград|Дніпрорудне|Днепрорудное
+Don Antonio	Hidalgo, Mexico	19.874	-98.935	18	Q5864549
+Dolný Kubín	Žilina Region, Slovakia	49.21	19.303	18	Q589309	Dolní Kubín
+Terenos	Mato Grosso do Sul, Brazil	-20.442	-54.86	18	Q22033433	Terrenos|Terreno
+Templin	Brandenburg, Germany	53.119	13.502	18	Q32750763
+Devgarh	Rajasthan, India	25.525	73.908	18	Q1007981	தேவ்கர்ஹ்
+Tebela	South Ethiopia Regional State, Ethiopia	6.706	37.77	18	Q108239161
+Banki	Odisha, India	20.379	85.53	18	Q2563333	બંકી|ಬಂಕಿ|బంకి
+Tuantian	Yunnan, China	24.711	98.653	17
+Tembedgha	Hodh Ech Chargi, Mauritania	16.241	-8.173	17	Q986057
+Wilton	New York, United States	43.18	-73.744	17	Q3710319	Doe's Corners
+Tui	Galicia, Spain	42.047	-8.644	17	Q23991307	Tuy
+Ahmedbeyli	Saatlı, Azerbaijan	39.881	48.392	17	Q8083751	Tel’mankend|Telmankənd
+Tekkeköy	Samsun, Turkey	41.212	36.46	17	Q49278309	Tekke|Tekkekoey
+Tuchang	Chongqing, China	29.925	106.491	17	Q10927683	Tuzhuchang
+Terra Boa	Paraná, Brazil	-23.768	-52.444	17	Q22033437
+Dolores	Soriano, Uruguay	-33.53	-58.217	17	Q546964
+Tena	Napo, Ecuador	-0.996	-77.813	17	Q994312
+Tejuçuoca	Ceará, Brazil	-3.989	-39.581	17		Tejessuoca
+Terzigno	Campania, Italy	40.804	14.493	17	Q30031087
+Tirebolu	Giresun, Turkey	41.007	38.814	17	Q996077	Tereboli
+Gubadag	Dasoguz, Turkmenistan	42.079	59.95	17	Q4243466	Tel’mansk
+Teonthar	Madhya Pradesh, India	24.982	81.642	17	Q2546511	তেওনথার|தேன்தார்
+Tapauá	Amazonas, Brazil	-5.628	-63.183	17		do Tapauá Bôca
+Terrell	Texas, United States	32.736	-96.275	17	Q979784	Terrel
+Tulle	New Aquitaine, France	45.266	1.772	17
+Tezoyuca	México, Mexico	19.59	-98.908	17	Q61234008
+Teboulbou	Gabès Governorate, Tunisia	33.846	10.114	17		Tebulbu
+Terra Rica	Paraná, Brazil	-22.726	-52.62	17	Q22033443
+Tupungato	Mendoza, Argentina	-33.369	-69.148	17		Tupungata
+Dorchester	England, United Kingdom	50.717	-2.433	17	Q503331
+Boa Vista do Tupim	Bahia, Brazil	-12.662	-40.607	17		Tupim
+Dour	Wallonia, Belgium	50.396	3.778	17	Q21768698
+Menzelinsk	Tatarstan Republic, Russia	55.728	53.102	17	Q158830	Минзәлә
+Tuchkovo	Moscow Oblast, Russia	55.601	36.468	17	Q905428
+Dongjiang	Gansu, China	33.379	104.951	17	Q10870577
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108	Tuendawie
+Atalaya	Ucayali, Peru	-10.731	-73.759	17	Q3322627	Teniente Mejíe
+Türkmengala	Mary, Turkmenistan	37.425	62.338	17	Q7862481	Turkmen-Kala|Tuerkmengala
+Domont	Île-de-France, France	49.028	2.326	17	Q1166602
+Kampung Teluk Kemang	Negeri Sembilan, Malaysia	2.461	101.86	17		Telok Kemang
+Douglas	Arizona, United States	31.345	-109.545	17~	Q79878
+Douarnenez	Brittany, France	48.095	-4.329	17	Q49348454	Douamenez
+Tessenderlo	Flanders, Belgium	51.065	5.089	17	Q21763441
+Donna	Texas, United States	26.17	-98.052	17	Q976983
+Turgutreis	Muğla, Turkey	37.017	27.267	16	Q1767162
+Toukountouna	Atakora, Benin	10.503	1.374	16	Q31891880	Tukuntuma
+Teolocholco	Tlaxcala, Mexico	19.243	-98.191	16	Q20224883	Teolochalco
+Teopisca	Chiapas, Mexico	16.541	-92.473	16	Q27767826	Teopisea
+Tukums	Tukums Municipality, Latvia	56.968	23.156	16	Q636935	Tukkum|Tukum|Tukumas
+Tepatlaxco de Hidalgo	Puebla, Mexico	19.081	-97.973	16	Q20263082	Tepetlaxco|Tepatlaxco
+Tevaram	Tamil Nadu, India	9.897	77.281	16	Q2229158
+Vatra Dornei	Suceava, Romania	47.35	25.367	16	Q16898548	Dorna Vatra|Dornavátra|Dornawatra
+Tullinge	Stockholm, Sweden	59.2	17.9	16	Q3622685
+Boothapandi	Tamil Nadu, India	8.266	77.446	16	Q858648	बूतपांडी|ബൂതപാണ്ടി
+Telfs	Tyrol, Austria	47.307	11.068	16	Q21879884
+Tecámac de Felipe Villanueva	México, Mexico	19.713	-98.968	16	Q20286689
+Tupi Paulista	São Paulo, Brazil	-21.381	-51.571	16	Q22064395
+Domchanch	Jharkhand, India	24.475	85.692	16
+Ljungby	Kronoberg, Sweden	56.833	13.941	16	Q744491
+Santa Juliana	Minas Gerais, Brazil	-19.309	-47.525	16	Q22065199	Dôres de Santa Juliana
+Talladega	Alabama, United States	33.436	-86.106	16	Q79975	Telladega|Tulladega|Teledega
+Yamjal	Telangana, India	17.269	78.577	16		Turkayamjal
+Terra Preta	São Paulo, Brazil	-22.633	-47.05	16
+Tullamore	Leinster, Ireland	53.274	-7.489	16	Q321091	Tulach Mhór
+Tubas	West Bank, Palestinian Territory	32.321	35.37	16	Q275919
+Santa María Tulantongo	México, Mexico	19.532	-98.878	16	Q99485704	Tulantongo|Tulantengo
+Tosham	Haryana, India	28.87	75.916	16	Q2557953	তোশাম|தோஷம் (நகரம்)
+Teodoro Schmidt	Araucania, Chile	-38.994	-73.089	16
+Dom Feliciano	Rio Grande do Sul, Brazil	-30.704	-52.108	15
+Tergnier	Hauts-de-France, France	49.656	3.301	15	Q378973
+Donskoye	Stavropol Kray, Russia	45.453	41.972	15	Q1242136
+Santiago Tuxtla	Veracruz, Mexico	18.466	-95.301	15	Q20272984	Tuxtla Colorada
+Tung Tau Estate	Wong Tai Sin, Hong Kong	22.332	114.193	15
+Phước Hòa	Dong Nai, Vietnam	12.1	107.117	15		Don Djamap
+Turaru	Ceará, Brazil	-3.6	-39.433	15
+Bay Village	Ohio, United States	41.485	-81.922	15	Q812092	Dover Bay|Dover Station|Dover Bay Park Station|Dover Village
+Donghui	Yunnan, China	22.441	99.8	15
+Dornakal	Telangana, India	17.445	80.149	15	Q26789867
+Teolândia	Bahia, Brazil	-13.602	-39.492	15
+Tuzantla	Michoacán, Mexico	19.203	-100.567	15	Q24013570
+Bandar Tenggara	Johor, Malaysia	1.87	103.616	15	Q4854430	Tenggara
+Dure	Xinjiang, China	46.512	88.534	15	Q11099280	Tu-je
+Tepeapulco	Hidalgo, Mexico	19.786	-98.553	15	Q513016
+Tepalcatepec	Michoacán, Mexico	19.187	-102.847	15	Q427595
+Wanmu	Chongqing, China	28.633	108.5	15	Q10865085	Tunshang
+McKinleyville	California, United States	40.947	-124.101	15	Q1915277	Dows
+Tetla	Tlaxcala, Mexico	19.442	-98.103	15	Q20224871
+Sarykemer	Zhambyl, Kazakhstan	43.009	71.51	15	Q4408883	Михайловка
+Dologon	Northern Mindanao, Philippines	7.841	125.044	15	Q31569516
+Técpan de Galeana	Guerrero, Mexico	17.223	-100.63	15	Q4453847	Tecpan|Tecpan de Galena
+Domalanoan	Ilocos, Philippines	16.003	120.212	15	Q31569750	Domalandan
+Doma	Nasarawa State, Nigeria	8.393	8.355	15	Q49277404
+Tucumã	Chaves, Pará, Brazil	-0.155	-50.062	15	Q22014773
+Tulchyn	Vinnytsia, Ukraine	48.674	28.868	15	Q997568	Tulczyn|Tulcsin
+Thottiyam	Tamil Nadu, India	10.99	78.334	15	Q2229634	തോട്ടിയം
+Dongargaon	Chhattisgarh, India	20.972	80.851	15	Q1387439
+Tengampudur	Tamil Nadu, India	8.116	77.458	15
+Tendu Kheda	Madhya Pradesh, India	23.396	79.539	14	Q384228	Tendukhera Sailwara|Tendukhera|Tendūkheda|তেন্দু খেদা|तेंदूखेड़ा
+Dewa	Uttar Pradesh, India	27.036	81.167	14	Q1253622	தேவா
+Telo	Jharkhand, India	23.818	86.121	14
+Turuvekere	Karnataka, India	13.164	76.666	14	Q2738731
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	బంస్డా
+Tenambakkam	Tamil Nadu, India	12.81	79.734	14
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	ज़िरो
+Tikadi	Maharashtra, India	21.258	79.226	14		Tekadi
+Tekanpur	Madhya Pradesh, India	25.994	78.283	14	Q2552125	তেকানপুর
+Baloda	Chhattisgarh, India	22.139	82.482	14	Q622838	बलौदा
+Doboka	Assam, India	26.116	92.864	13
+Dhemaji	Assam, India	27.483	94.583	13	Q1264822	தேமாஜி
+Temanur	Tamil Nadu, India	8.333	77.252	13
+Dostpur	Uttar Pradesh, India	26.275	82.471	13	Q1387112
+Teegalpahad	Telangana, India	18.859	79.489	13
+Dommasandra	Karnataka, India	12.878	77.753	13
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504	જૌહાર
+Devipattinam	Tamil Nadu, India	9.478	78.896	12	Q2679071	தேவிபட்டினம்
+Jobner	Rajasthan, India	26.973	75.388	11	Q2442024	জবনের
+Tundhul	Jharkhand, India	23.325	85.245	11		Tundiul
+Dohrighat	Uttar Pradesh, India	26.272	83.509	11	Q1257816
+Tekkumbagam	Kerala, India	10.123	76.417	11
+Kallupatti	Tamil Nadu, India	9.717	77.867	11	Q2229715	தே. கல்லுப்பட்டி
+Baldev	Uttar Pradesh, India	27.407	77.822	11	Q637824	बल्देव
+Telwa	Bihar, India	26.088	86.517	10
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	dolatabad
+Devikapuram	Tamil Nadu, India	12.498	79.253	9.8	Q5267053	தேவிகாபுரம்
+Dola	Madhya Pradesh, India	23.221	82.133	9.3
+Donkamokam	Assam, India	25.933	92.707	9.1
+Baldeogarh	Madhya Pradesh, India	24.756	79.067	9.1	Q637094	बल्देवगढ़
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	தேடியபடா தாலுகா
+Teok	Assam, India	26.832	94.417	8.8
+Dommaranandyala	Andhra Pradesh, India	14.864	78.364	8.3
+Tarabha	Odisha, India	20.733	83.674	8.3	Q132295	तेराह भैया
+Doiwala	Uttarakhand, India	30.177	78.117	8.2	Q1258676
+Tundra	Chhattisgarh, India	21.677	82.609	8.2
+Dhola	Gujarat, India	21.881	71.773	8.2	Q2355879	தோலா
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	বলপত্তনম
+Dondi	Chhattisgarh, India	20.488	81.087	8.0		Doundi
+Tuli	Nagaland, India	26.664	94.642	7.9
+Doha	Haryana, India	27.678	76.936	7.6
+Terur	Tamil Nadu, India	8.173	77.465	7.6
+Dera Baba Nanak	Punjab, India	32.037	75.028	7.5	Q1190222	தேரா பாபா நானக்
+Tumgaon	Chhattisgarh, India	21.191	82.123	7.4
+Dornapal	Chhattisgarh, India	18.155	81.509	7.2
+Tilodih	Jharkhand, India	24.212	86.247	7.0		Telodih
+Donimalai Township	Karnataka, India	15.06	76.592	6.7
+Tumbe	Karnataka, India	12.868	74.988	6.2
+Tenkanidiyur	Karnataka, India	13.369	74.71	6.2		Tenkanidyoor
+Dehu	Maharashtra, India	18.719	73.766	6.1	Q1192430	தேகு
+Terku Kallikulam	Tamil Nadu, India	8.353	77.664	6.0
+Bangomunda	Odisha, India	20.343	82.911	5.8	Q4855523	बंगोमुंडा
+Tukhmir Pur	Delhi, India	28.719	77.26	5.7
+Tundla	Haryana, India	30.38	76.857	5.7
+Tegheria	Assam, India	26.129	92.219	5.6
+Dokmoka	Assam, India	26.21	93.052	5.5
+Toramangalam	Tamil Nadu, India	11.693	77.903	5.3		Doramangalam
+Desur	Tamil Nadu, India	12.437	79.481	5.3	Q1190753	தேசூர்
+Termi	Jharkhand, India	23.77	86.062	5.1

@@ -1,0 +1,292 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	ممبئی|ممبئي
+Baotou	Inner Mongolia, China	40.652	109.844	2762	Q569907	包頭
+Port Harcourt	Rivers State, Nigeria	4.777	7.013	2120	Q217432	Ugwu Ọcha
+Aleppo	Syria	36.201	37.161	2098	Q41183	حلب
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	வடோதரா
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	East Phoenix
+Tripoli	Libya	32.887	13.187	1303	Q3579	Ea
+Kalyan	Maharashtra, India	19.244	73.136	1262	Q366754	కళ్యాన్
+Virar	Maharashtra, India	19.456	72.811	1222	Q2487341	વિરાર|विरार|ਵਿਰਾਰ|விரார்
+Vijayawada	Andhra Pradesh, India	16.507	80.647	1143	Q200017	விசயவாடா|విజయవాడ|विजयवाडा|ਵਿਜਯਵਾਡਾ|વિજયવાડા|ଵିଜଯଵାଡା|ವಿಜಯವಾಡ|വിജയവാഡ|विजयवाड़ा|ਵਿਜੈਵਾੜਾ|விஜயவாடா
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	贵港市|贵港
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	விசாகப்பட்டினம்|విశాఖపట్నం|વિશાખાપટનમ|विशाखापत्तनम|ವಿಶಾಖಪಟ್ಟಣಂ|വിശാഖപട്ടണം|विशाखापट्टणम|विशाखपट्टणम्|ವಿಶಾಖಪಟ್ಟಣ|ਵਿਸ਼ਾਖਾਪਟਨਮ
+Nha Trang	Khanh Hoa, Vietnam	12.245	109.194	579	Q19491	芽莊市
+East London	Eastern Cape, South Africa	-33.015	27.912	479	Q209537
+East Jerusalem	West Bank, Palestinian Territory	31.783	35.234	428	Q212938
+Jhansi	Uttar Pradesh, India	25.459	78.58	413	Q242995	ഝാൻസി|ఝాన్సీ|ঝাঁসি|ઝાંસી|झाँसी|ಝಾನ್ಸಿ|झांसी|ଝାନ୍ସୀ|ਝਾਂਸੀ
+Heliopolis	Cairo, Egypt	30.109	31.379	387	Q2739389	مصر الجديدة
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018	East Godavari
+Misratah	Libya	32.375	15.093	356	Q131323	مصراتة
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	विजापूर|विजयपुर जिला|ವಿಜಯಪುರ ಜಿಲ್ಲೆ
+Bharatpur	Rajasthan, India	27.217	77.49	253	Q559834	ᱵᱷᱚᱨᱚᱛᱯᱩᱨ
+Musaffah	Abu Dhabi, United Arab Emirates	24.359	54.483	243	Q12243475	مصفح
+Halwan	Cairo, Egypt	29.841	31.301	230	Q771345	حلوان
+Vizianagaram	Andhra Pradesh, India	18.117	83.411	229	Q3619248	விஜயநகரம்|విజయనగరం|વિજયનગર|विजयनगरम|विजयनगरम्|ವಿಜಯನಗರಂ
+Tongchuanshi	Shaanxi, China	35.075	109.085	224	Q514608	銅川
+Ugep	Cross River State, Nigeria	5.809	8.081	200	Q3084715
+Bhind	Madhya Pradesh, India	26.567	78.787	198	Q796501	ᱵᱷᱤᱸᱰ
+Ahmadpur East	Punjab, Pakistan	29.143	71.258	197	Q1250201
+East Flatbush	New York, United States	40.654	-73.93	178	Q5328357
+East New York	New York, United States	40.667	-73.882	173	Q3294366
+East Helsinki	Uusimaa, Finland	60.21	25.083	171	Q3784748
+Zhicheng	Hubei, China	30.296	111.505	159	Q2009842	枝城|枝城镇
+York	England, United Kingdom	53.958	-1.083	156	Q42462	Eabhraig
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471	વિદિશા|विदिशा|വിദിഷ|ವಿದಿಶಾ|விதிஷா|విదిశ
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	ᱵᱷᱩᱡᱽ
+Krishnanagar	West Bengal, India	23.406	88.491	146	Q1006338	কৃষ্ণনগর|कृष्णानगर|कृष्णनगर|కృష్ణానగర్
+Asaka	Saitama, Japan	35.805	139.602	141	Q646834	朝霞市|朝霞
+Wugang	Hunan, China	26.728	110.632	132	Q1344873	Ugan
+Guelmim	Guelmim-Oued Noun, Morocco	28.987	-10.057	129	Q842806	ڭلميم
+East Los Angeles	California, United States	34.024	-118.172	126	Q690991
+Shahr-e Sadra	Fars, Iran	29.8	52.502	122	Q4521363	صدرا شیراز
+Bhadrak	Odisha, India	21.054	86.516	121	Q759556	ᱵᱷᱚᱫᱽᱨᱚᱠ
+East Harlem	New York, United States	40.795	-73.942	116	Q1069687
+Fujimino	Saitama, Japan	35.902	139.525	114	Q873590	ふじみ野
+Kandy	Central Province, Sri Lanka	7.291	80.634	112	Q203197	கண்டி
+Encheng	Guangdong, China	22.187	112.304	111	Q1343673	思城
+Antioch	California, United States	38.005	-121.806	111	Q495357	East Antioch
+Eastbourne	England, United Kingdom	50.769	0.285	102	Q208262
+Erdenet	Orhon, Mongolia	49.033	104.083	98	Q230628	Эрдэнэт|Эрдэнэт хот
+Jharsuguda	Odisha, India	21.855	84.007	98	Q2088489	ଝାରସୁଗୁଡ଼ା|झारसुगुडा|ઝારસુગડા|ঝারসুগুড়া|ఝార్సుగూడా
+Villupuram	Tamil Nadu, India	11.94	79.492	97	Q1325683	விழுப்புரம்|വിഴുപ്പുരം|વિલુપ્પુરમ|विलुप्पुरम|ವಿಲ್ಲುಪುರಂ|విల్లుపురం
+Miaoli	Taiwan	24.564	120.824	86	Q701651	MLI
+East Norwalk	Connecticut, United States	41.106	-73.398	85	Q5329059
+Ughelli	Delta, Nigeria	5.49	6.004	80	Q3509166
+Visnagar	Gujarat, India	23.699	72.552	77	Q2452712	વિસનગર|विसनगर|ವಿಸ್ನಾಗರ್|விஸ்நகர்|విస్నాగర్
+Badagara	Kerala, India	11.598	75.581	76	Q2283340	वटकरा|വടകര|ವಟಕರ|வடகரா|வடகரை
+East Kilbride	Scotland, United Kingdom	55.764	-4.177	75	Q654226	East Kilbridge
+Virudunagar	Tamil Nadu, India	9.585	77.958	73	Q937745	വിരുദുനഗർ|વિરુઢુનગર|विरुदुनगर|ವಿರುದ್ಧನಗರ್|विरुधु नगर|விருதுநகர்|విరుద్ నగర్
+Krishnagiri	Tamil Nadu, India	12.519	78.214	71	Q1020681	कृष्णगिरी|कृष्णगिरि|કૃષ્ણાગિરિ|ಕೃಷ್ಣಗಿರಿ|കൃഷ്ണഗിരി|কৃষ্ণগিরি
+Kalamassery	Kerala, India	10.061	76.326	71	Q2475675	കളമശ്ശേരി|களமசேரி|ಕಳಮಸ್ಸೇರಿ
+Uwajima	Ehime, Japan	33.224	132.56	71	Q845857	Uwazima
+Kopeysk	Chelyabinsk, Russia	55.117	61.618	71	Q155148	Ugolnye Kopi
+Union City	New Jersey, United States	40.78	-74.024	69	Q588834	East Cost Cities
+Eau Claire	Wisconsin, United States	44.811	-91.498	68	Q122563	Eauclaire
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013	ഝാലാവാർ|झालावाड़|ঝালাওয়াড়|ઝાલાવાડ|झालावाड
+Trang	Thailand	7.556	99.611	67	Q1014322	ตรัง
+Eagan	Minnesota, United States	44.804	-93.167	66	Q936730
+Kherson	Ukraine	46.637	32.615	66	Q156732	Херсон|Херсонскую
+East Orange	New Jersey, United States	40.767	-74.205	65	Q988515
+Uga	Anambra, Nigeria	5.936	7.079	64	Q7877563
+Bishnupur	West Bengal, India	23.074	87.32	64	Q533087	विष्णुपुर|விஷ்ணுபூர்
+Wik’ro	Tigray, Ethiopia	13.795	39.603	64	Q978759	Ugoro
+New Halfa	Kassala, Sudan	15.33	35.599	64	Q4495188	حلفا الجديدة
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	கண்ணூர்|कण्णुर|കണ്ണൂർ|ಕಣ್ಣಾನೂರು|कण्णूर|કણ્ણૂર|কণ্ণুর
+East Village	New York, United States	40.729	-73.987	63	Q1043326
+Vinukonda	Andhra Pradesh, India	16.053	79.74	63	Q2566502	வினுகொண்டா|వినుకొండ|વિનુકોન્ડા|विनकोंडा|ವಿನುಕೊಂಡ
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654	വിരുദാചലം|વિરૃધાચલમ|ವಿರುದ್ಧಾಚಲಂ|विरुधाचलम|விருத்தாச்சலம்|విరుధాచలం
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	வடக்கு லக்கீம்பூர்
+Jian’ou	Fujian, China	27.041	118.319	59	Q1374860	芝城
+Eastvale	California, United States	33.964	-117.564	59	Q3046621
+Jhargram	West Bengal, India	22.454	86.995	58	Q2287060	ঝাড়গ্রাম|झाड़ग्राम|झारग्राम
+Halabja	Iraq	35.178	45.986	57	Q605544	حلبجة
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821	கண்டுகுர்
+Viramgam	Gujarat, India	23.126	72.05	56	Q2451172	વિરમગામ|विरमगाम|ವಿರಾಮ್ಗಮ್|விரம்கம்|విరాంగం
+Eqbaliyeh	Qazvin Province, Iran	36.231	49.925	55	Q2421098
+Eastleigh	England, United Kingdom	50.967	-1.35	54	Q731069
+Vikarabad	Telangana, India	17.338	77.904	53	Q568778	వికారాబాద్|વિકારાબાદ|विकाराबाद|ವಿಕಾರಾಬಾದ್|விகாரபட்
+East Hartford	Connecticut, United States	41.782	-72.612	51	Q754618
+Lakewood	Ohio, United States	41.482	-81.798	51	Q570990	East Rockport
+Caohe	Hubei, China	30.23	115.433	50	Q10396799	漕河|漕河镇
+East Chattanooga	Tennessee, United States	35.065	-85.249	50	Q49349426
+East Hampton	Virginia, United States	37.037	-76.332	50	Q49349434
+East Hastings	British Columbia, Canada	49.272	-123.062	50
+East Independence	Missouri, United States	39.096	-94.355	50	Q49349439
+East Pensacola Heights	Florida, United States	30.429	-87.18	50	Q49349455
+Hyuga	Miyazaki, Japan	32.423	131.641	50		日向
+Melati	Yogyakarta, Indonesia	-7.733	110.367	50	Q24878165	Mlati
+Melilla	Spain	35.294	-2.938	50	Q23984135	M'lila
+Mlolongo	Machakos County, Kenya	-1.396	36.94	50
+Saga	Japan	33.233	130.3	50	Q49295328	さがし|さが
+Suiling	Heilongjiang, China	47.235	127.108	50	Q13992688	绥棱|绥棱镇|绥棱县
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.515	79.328	50		विरुधाचलम|விருத்தாச்சலம்
+East Honolulu	Hawaii, United States	21.289	-157.717	50	Q4243048
+Gangakhed	Maharashtra, India	18.97	76.749	50	Q1657013	கண்கக்ஹெட்
+Downers Grove	Illinois, United States	41.809	-88.011	50	Q1007011	East Grove
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525	工卡
+East Brunswick	New Jersey, United States	40.428	-74.416	48	Q1086351
+East Lansing	Michigan, United States	42.737	-84.484	48	Q871265
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016	ಝಾಜ್ಜರ್
+Vite	Maharashtra, India	17.273	74.538	48	Q7936679	विटा
+Jielong	Chongqing, China	29.249	106.777	48	Q11078145	接龙|接龙镇
+Sadasivpet	Telangana, India	17.619	77.953	48	Q2229196	صداسوپیٹ
+Mladá Boleslav	Central Bohemia, Czechia	50.411	14.903	48	Q191805	Mlada Boleslaz
+Euclid	Ohio, United States	41.593	-81.527	48	Q983758	East Euclid
+East Providence	Rhode Island, United States	41.814	-71.37	47	Q54268
+Vikramasingapuram	Tamil Nadu, India	8.715	77.39	47	Q2541292	विक्रमसिंहपुरम|விக்கிரமசிங்கபுரம்|വിക്രമാസിംഗപുരം
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	Хеҗиң
+La Goulette	Tunis Governorate, Tunisia	36.819	10.306	46	Q798445	حلق الوادي
+Eqlid	Fars, Iran	30.899	52.697	44	Q720415
+Attleboro	Massachusetts, United States	41.945	-71.286	44	Q1775244	East Attleborough
+East Boston	Massachusetts, United States	42.375	-71.039	43	Q1277756
+East Concord	New Hampshire, United States	43.242	-71.538	43	Q34736464
+Henrietta	New York, United States	43.059	-77.612	43	Q3098591	East Henrietta
+Yinggen	Hainan, China	19.038	109.84	42	Q8053707	营根|营根镇
+Irbit	Sverdlovsk Oblast, Russia	57.669	63.071	42	Q143079	Эрбет
+Jhajha	Bihar, India	24.771	86.379	41	Q2287048	झाझा|ঝাঝা
+Kallakkurichchi	Tamil Nadu, India	11.74	78.959	40	Q2308206	கள்ளக்குறிச்சி
+Mlowo	Songwe, Tanzania	-9	32.983	40	Q6885757
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842	வியாரா
+Baojia	Chongqing, China	29.439	108.313	40	Q10887639	保家|保家镇
+Aweil	Northern Bahr al Ghazal, South Sudan	8.762	27.392	39	Q791685	Uwayl
+East Meadow	New York, United States	40.714	-73.559	38	Q2026633
+Uglich	Yaroslavl Oblast, Russia	57.523	38.323	38	Q196786	Uglitsch
+Jhalrapatan	Rajasthan, India	24.542	76.172	38	Q925884	ঝালরাপাতান|ઝાલ્રાપાટણ|झालरापाटन
+Kalutara	Western Province, Sri Lanka	6.583	79.959	37	Q1295530	களுத்துறை
+Eqbaliyeh	Tehran, Iran	35.302	51.536	37	Q26902685
+Sugai	Kyoto, Japan	34.755	135.797	36		菅井
+Krishnarajasagara	Karnataka, India	12.44	76.383	36	Q2235615	কৃষ্ণরাজসাগর|कृष्णराजसागर
+Jhabua	Madhya Pradesh, India	22.768	74.591	36	Q1922267	ঝাবুওয়া|ઝાબુઆ|झाबुआ|ಝಾಬು
+East Florence	Alabama, United States	34.81	-87.649	36	Q31574527
+East Point	Georgia, United States	33.68	-84.439	35	Q2933940
+Uwa	Ehime, Japan	33.365	132.513	35	Q7903770
+Vijapur	Gujarat, India	23.562	72.748	35	Q2234286	ವಿಜಯಪುರ|વિજાપુર|विजपुर|வியப்பூர்
+Mlimba	Morogoro, Tanzania	-8.8	35.817	35	Q6885728
+Vijayapura	Bangalore Rural, Karnataka, India	13.297	77.802	35	Q2449175	विजयपुरा|ವಿಜಯಪುರ|விஜயப்பூர்
+Kathu	Phuket, Thailand	7.918	98.333	35	Q15629541	ตำบลกะทู้
+Villianur	Puducherry, India	11.914	79.756	34	Q6163058	विल्लियानूर|வில்லியனூர்
+Mlonggo	Central Java, Indonesia	-6.533	110.7	34	Q3937058
+Seaside	California, United States	36.611	-121.852	33	Q986900	East Monterey
+Eastpointe	Michigan, United States	42.468	-82.955	33	Q1022748	East Detroit
+Midvale	Utah, United States	40.611	-111.9	33	Q482518	East Jordan
+Almora	Uttarakhand, India	29.597	79.659	32	Q588817	അൽമോറ
+Kalyandurg	Andhra Pradesh, India	14.545	77.106	32	Q2738467	కళ్యాణదుర్గం
+Masyaf	Hama, Syria	35.065	36.341	32	Q825818	مصياف
+Kakching	Manipur, India	24.498	93.981	32	Q2466061	கஃச்சிங்
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	ઝામનિયા
+Garfield	New Jersey, United States	40.881	-74.113	32	Q1086053	East Passaic
+Uekimachi-mono	Kumamoto, Japan	32.9	130.689	32	Q857843	植木町舞尾
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	ঝঞ্ঝারপুর
+East Lake	Florida, United States	28.111	-82.695	31	Q965206
+Kalakkad	Tamil Nadu, India	8.514	77.549	31	Q2283418	களக்காடு
+Sidfa	Asyut, Egypt	26.966	31.38	30		صدفا
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406	Ugol’nyy
+Eagle Foothills	Idaho, United States	43.74	-116.388	30
+East Hill-Meridian	Washington, United States	47.411	-122.174	30	Q1515580
+East Palo Alto	California, United States	37.469	-122.141	30	Q988697
+Vadakkuvalliyur	Tamil Nadu, India	8.383	77.612	29	Q2716330	வடக்கு வள்ளியூர்
+Mława	Mazovia, Poland	53.113	20.384	29	Q983868	Mlava
+Mlandizi	Pwani, Tanzania	-6.7	38.733	29	Q35731227
+East Haven	Connecticut, United States	41.276	-72.868	29	Q755413	Easthaven
+Avinashi	Tamil Nadu, India	11.193	77.269	29	Q278847	অভিনাসী
+Kelaniya	Western Province, Sri Lanka	6.955	79.922	29	Q3522428	களனி
+Eagle Pass	Texas, United States	28.709	-100.5	29	Q982486
+Jhalod	Gujarat, India	23.101	74.155	29	Q3808247	ঝালোদ|ઝાલોદ|झालोद
+East Chicago	Indiana, United States	41.639	-87.455	29	Q599694
+Shaker Heights	Ohio, United States	41.474	-81.537	28	Q1065497	East View
+Sadri	Rajasthan, India	25.186	73.453	27	Q2551307	صدری
+Eagle Mountain	Utah, United States	40.314	-112.007	27	Q483165
+East Saint Louis	Illinois, United States	38.624	-90.151	27	Q577891	East St. Louis
+Easton	Pennsylvania, United States	40.688	-75.221	27	Q1056542
+East Grinstead	England, United Kingdom	51.124	-0.006	27	Q1277887
+Ogwashi-Uku	Delta, Nigeria	6.178	6.525	26	Q7080311	Ugwashi-Uku
+Krishnarajapet	Karnataka, India	12.666	76.488	26	Q2238940	કૃષ્ણારાજપત|कृष्णराजपेट|ಕೃಷ್ಣರಾಜ ಪೇಟೆ|కృష్ణరాజపేట్|কৃষ্ণরাজপেট
+Kandla	Gujarat, India	23.033	70.217	26	Q581480	കണ്ട് ല|କଣ୍ଡଲା
+Sarubetsu	Hokkaido, Japan	42.872	143.338	26		さるべつ
+Vayalar Grama Panchayat	Kerala, India	9.712	76.339	25	Q3529962	வயலாறு|वयलार|വയലാര് ഗ്രാമ പഞ്ചായത്ത്|வயலார்
+East Amherst	New York, United States	43.018	-78.697	25	Q3458971
+Eagle River	Alaska, United States	61.321	-149.568	25	Q5325228
+Kalamnuri	Maharashtra, India	19.674	77.311	25	Q2442616	कळमनुरी
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Uwinsa
+Williamnagar	Meghalaya, India	25.495	90.617	25	Q2484012	વિલયમનગર|विलियमनगर|ವಿಲ್ಲಿಯಂನಗರ್|विल्यमनगर|வில்லியம் நகர்|విలియమ్నగర్
+Ugrakheri	Haryana, India	29.378	77.009	24
+Eaubonne	Île-de-France, France	48.997	2.282	24	Q240771
+East Gwillimbury	Ontario, Canada	44.101	-79.438	24	Q483424
+Sadalgi	Karnataka, India	16.559	74.532	24	Q385985	صدالگا
+Eagle	Idaho, United States	43.695	-116.354	24	Q1516870
+Easton	Massachusetts, United States	42.025	-71.129	23	Q2418423
+Halfaya	Hama, Syria	35.26	36.606	23	Q1704164	حلفايا
+Massawa	Northern Red Sea, Eritrea	15.608	39.475	23	Q275635	مصوع
+East Peoria	Illinois, United States	40.666	-89.58	23	Q506116
+Copiague	New York, United States	40.681	-73.4	23	Q3452286	East Amityville
+East Naples	Florida, United States	26.138	-81.766	23	Q3046528
+East Lake-Orient Park	Florida, United States	27.983	-82.379	23	Q2098201
+East Patchogue	New York, United States	40.767	-72.996	22	Q3459226
+Retford	England, United Kingdom	53.322	-0.943	22	Q2462685	East Retford
+Bhinga	Uttar Pradesh, India	27.703	81.934	22	Q795811	ᱵᱷᱤᱱᱜᱟ
+Kantabanjhi	Odisha, India	20.467	82.92	22	Q1723964	କଣ୍ଟାବାଞ୍ଝି
+East Moline	Illinois, United States	41.501	-90.444	21	Q578055
+Halhul	West Bank, Palestinian Territory	31.58	35.102	21	Q2574933	حلحول
+East Ridge	Tennessee, United States	35.014	-85.252	21	Q2360439	East Side
+East Millcreek	Utah, United States	40.7	-111.81	21	Q2782610
+Easley	South Carolina, United States	34.83	-82.602	21	Q1904594
+Ea Drăng	Dak Lak, Vietnam	13.204	108.21	21
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	विराटनगर
+Jhalu	Uttar Pradesh, India	29.336	78.226	20	Q2441614	झालू
+Elmwood Park	New Jersey, United States	40.904	-74.118	20	Q576499	East Paterson
+East Northport	New York, United States	40.877	-73.325	20	Q3459309
+Eastmont	Washington, United States	47.897	-122.182	20	Q5816770
+Thambon Na Mueang	Prachin Buri, Thailand	14.056	101.372	20		ตำบลหน้าเมือง
+Seddouk	Béjaïa, Algeria	36.547	4.686	20	Q2223541	صدوق
+Earl Shilton	England, United Kingdom	52.577	-1.315	20	Q1612134
+Kalmeshwar	Maharashtra, India	21.232	78.92	20	Q2317479	कळमेश्वर
+Herceg Novi	Montenegro	42.453	18.538	20	Q193103	Херцег Нови
+Visavadar	Gujarat, India	21.34	70.75	20	Q2452720	વિસાવદર|विसावदर|ವಿಸಾವದರ್|விசவடார்|విశవార్
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	ವೀರ್
+East Dereham	England, United Kingdom	52.683	0.933	19	Q302893
+Biswanath Chariali	Assam, India	26.726	93.147	19	Q859133	विश्वनाथ चारिआलि|విశ్వనాథ్ చారియాలి
+Madison	Connecticut, United States	41.28	-72.598	19	Q598553	East Guilford
+East Massapequa	New York, United States	40.673	-73.437	19	Q519420
+Avon	Connecticut, United States	41.81	-72.831	19	Q791265	East Avon
+Équeurdreville-Hainneville	Normandy, France	49.649	-1.653	19	Q1071742	Equeurdreville
+Lam Tin	Kwun Tong, Hong Kong	22.309	114.236	19	Q6480708	藍田
+Eastwood	England, United Kingdom	53	-1.3	19	Q2736112
+East Molesey	England, United Kingdom	51.399	-0.349	19	Q36207513
+Eastlake	Ohio, United States	41.654	-81.45	18	Q525588
+Chalong	Phuket, Thailand	7.845	98.339	18		ตำบลฉลอง
+Jhalda	West Bengal, India	23.365	85.976	18	Q971904	ঝালদা|झालदा
+Vadamadurai	Tamil Nadu, India	10.441	78.098	18	Q682755	வடமதுரை|വടമധുരൈ
+Rockland	Massachusetts, United States	42.131	-70.916	18	Q2536847	East Abington
+V.S.K.Valasai (Dindigul-Dist.)	Tamil Nadu, India	10.315	78.151	18	Q490708	वि.एस.के.वलसै - डिंडीगुल जिले|வி.எஸ்.கே.வலசை - திண்டுக்கல் மாவட்டம்
+Kannod	Madhya Pradesh, India	22.668	76.743	18	Q2447720	கண்ணோட்
+Wallingford	Connecticut, United States	41.457	-72.823	18	Q755745	East River
+Vittal	Karnataka, India	12.763	75.099	18	Q7937138	ವಿಟ್ಲ
+North Guwahati	Assam, India	26.197	91.72	18	Q2733384	வடக்கு கவுகாத்தி
+Calangute	Goa, India	15.544	73.755	17	Q861976	कळंगूट
+East Hemet	California, United States	33.74	-116.939	17	Q976954
+East Cleveland	Ohio, United States	41.533	-81.579	17	Q998878
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	East Poplar Bluff
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	વિરાજપેટ|विराजपेट|ವಿರಾಜಪೇಟೆ|விராசுப்பேட்டை|విరాజపేట
+Holden	Massachusetts, United States	42.352	-71.863	17	Q2559867	Eagleville
+East Setauket	New York, United States	40.939	-73.103	17	Q49349466
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		额济纳旗
+Katsuura	Chiba, Japan	35.146	140.315	17	Q696418	勝浦市|勝浦
+Mulanje	Southern Region, Malawi	-16.032	35.5	17	Q1865092	Mlanje|Mlanje Boma|Mlange
+Easton	Maryland, United States	38.774	-76.076	17	Q754306
+Easthampton	Massachusetts, United States	42.267	-72.669	17	Q1988974
+Cañon City	Colorado, United States	38.441	-105.242	16	Q1003240	East Canon
+Kankauli	Maharashtra, India	16.266	73.712	16	Q2549200	कणकवली
+Mazkeret Batya	Central, Israel	31.854	34.846	16	Q1914736	‘Eqrōn
+Ugie	Eastern Cape, South Africa	-31.198	28.234	16	Q3643053
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	ವಿಜಯಪುರ|વિજાપુર
+Ea Pốc	Dak Lak, Vietnam	12.778	108.071	16
+Floral Park	New York, United States	40.724	-73.705	16	Q991627	East Hinsdale
+Abhayapuri	Assam, India	26.323	90.685	16	Q490701	অভয়াপুৰী|অভয়াপুরী|अभयापुरी
+Hueytown	Alabama, United States	33.451	-86.997	16	Q79257	Earnest
+Mlalo	Tanga, Tanzania	-4.933	38.933	16	Q29578870
+Earlsfield	England, United Kingdom	51.444	-0.185	16	Q3046435
+East Riverdale	Maryland, United States	38.958	-76.911	16	Q754784
+Harrison	New Jersey, United States	40.746	-74.156	15	Q336330	East Neward
+Ea T’ling	Lam Dong, Vietnam	12.589	107.896	15
+Vilattikulam	Tamil Nadu, India	9.132	78.166	15	Q2715973	વિલાથીકુલમ|ವಿಲತಿಕುಲಮ್|விளாத்திகுளம்|విలాతికులం|വിഷത്തികുളം
+Mlangali	Njombe, Tanzania	-9.783	34.517	15	Q6885673
+East Rancho Dominguez	California, United States	33.898	-118.195	15	Q1277813	East Compton
+East Brainerd	Tennessee, United States	34.996	-85.15	15	Q2054223
+East Longmeadow	Massachusetts, United States	42.065	-72.513	15	Q2302480	East Long Meadow
+Masirah	Southeastern Governorate, Oman	20.651	58.873	15		مصيرة
+Abhanpur	Chhattisgarh, India	21.053	81.741	14	Q4667322	अभनपुर
+Vikasnagar	Uttarakhand, India	30.469	77.773	13	Q2552200	विकासनगर
+Vikravandi	Tamil Nadu, India	12.037	79.546	12	Q2540928	विक्रवांडी|விக்கிரவாண்டி|విక్రవండి|വിക്രവണ്ടി
+Viralimalai	Tamil Nadu, India	10.602	78.547	11	Q7933620	विरालिमलई|விராலி மலை|വിരാലിമല
+Krishnarayapuram	Tamil Nadu, India	10.956	78.283	11	Q2236764	कृष्णरायपुरम|കൃഷ്ണനപുരം
+Virpur	Gujarat, India	23.189	73.48	10	Q2773235	વિરપુર
+Alwa Tirunagari	Tamil Nadu, India	8.606	77.94	9.3	Q582634	അൽവാർത്തിരുനാഗിരി
+Candolim	Goa, India	15.518	73.763	9.2	Q858424	கண்டோலிம்
+Kantilo	Odisha, India	20.362	85.192	9.2	Q2549190	कण्टिलो|କଣ୍ଟିଲୋ
+V. Pudur	Tamil Nadu, India	9.292	78.138	8.9	Q2231050	വി. പുഡൂർ
+Kannavam	Kerala, India	11.845	75.663	8.9	Q6364007	കണ്ണവം
+Abiramam	Tamil Nadu, India	9.442	78.44	8.1	Q490715	അഭിരാമം
+Kandanur	Tamil Nadu, India	10.104	78.825	7.7	Q2441073	கண்டனூர்
+Vijayapuri	Tamil Nadu, India	11.245	77.501	7.2	Q369303	વિજયપુરી|ਵਿਜੇਪੁਰੀ|விஜயபுரி|വിജയപുരി
+Ugu	Uttar Pradesh, India	26.797	80.321	6.5	Q2231173

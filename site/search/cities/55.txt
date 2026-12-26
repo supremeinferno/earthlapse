@@ -1,0 +1,1004 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mexico City	Mexico	19.428	-99.128	12294	Q1489	Ciudad de México|Ciudad de Méjico
+Seoul	South Korea	37.566	126.978	10349	Q8684	Sŏul
+New York City	New York, United States	40.714	-74.006	8804	Q60	City of New York
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	Cijnanz
+Hanoi	Vietnam	21.024	105.841	8054	Q1858	河內市
+Suzhou	Jiangsu, China	31.304	120.595	6716	Q42622	سۇجۇ شەھىرى|Soochow
+Santiago	Santiago Metropolitan, Chile	-33.457	-70.648	4837	Q2887	CiudadSantiago
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	Ciu San
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	Ciudad De los Angelos
+Surabaya	East Java, Indonesia	-7.249	112.751	3018	Q11462	Soerabaya|Soerabaja|Sourabaya
+Buenos Aires	Buenos Aires F.D., Argentina	-34.613	-58.377	2891~	Q1486	Ciudad Autónoma de Buenos Aires
+Belo Horizonte	Minas Gerais, Brazil	-19.921	-43.938	2722	Q42800	Cidade de Minas
+Salvador	Bahia, Brazil	-12.976	-38.491	2712	Q36947	Cidade do São Salvador da Bahia de Todos os Santos
+Chicago	Illinois, United States	41.85	-87.65	2664	Q1297	Cikago
+Santo Domingo	Nacional, Dominican Republic	18.472	-69.892	2202	Q34820	Ciudad Trujillo
+Córdoba	Argentina	-31.406	-64.189	2107	Q44210	Ciudad de Córdoba
+La Paz	La Paz Department, Bolivia	-16.5	-68.15	2005	Q1491	Ciudad La Paz
+Davao City	Davao Region, Philippines	7.073	125.613	1849	Q1473	Ciudad ti Davao
+Santa Cruz de la Sierra	Santa Cruz Department, Bolivia	-17.786	-63.181	1831	Q170688	Ciudad de Santa Cruz de la Sierra|Ciudad Santa Cruz
+Soweto	Gauteng, South Africa	-26.268	27.858	1695	Q217426
+Manila	National Capital Region, Philippines	14.604	120.982	1600	Q1461	City of Manila
+Santiago de Querétaro	Querétaro, Mexico	20.588	-100.388	1594	Q173121	Ciudad Queretaro
+León de los Aldama	Guanajuato, Mexico	21.122	-101.683	1580	Q189128	Ciudad de León
+Ciudad Juárez	Chihuahua, Mexico	31.72	-106.461	1512	Q26590
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161
+South Tangerang	Banten, Indonesia	-6.289	106.718	1430	Q10128
+Luoyang	Henan, China	34.673	112.437	1391	Q187136	河南府
+Taguig	National Capital Region, Philippines	14.524	121.079	1308	Q1643	City of Taguig
+Montevideo	Montevideo Department, Uruguay	-34.903	-56.188	1271	Q1335	Ciudad de Montevideo
+Mérida	Yucatán, Mexico	20.967	-89.623	1201~	Q165204	Ciudad de Mérida
+Matola	Maputo Province, Mozambique	-25.962	32.459	1199	Q109949	Cidade da Matola
+Sofia	Sofia-Capital, Bulgaria	42.698	23.324	1153~	Q472	Sofija|Sofya
+Ciudad Nezahualcoyotl	México, Mexico	19.401	-99.015	1077	Q210307	Ciudad Netzahualcóyotl|Ciudad Neza
+Sokoto	Nigeria	13.063	5.243	1040	Q336350	Socoto
+Brussels	Brussels Capital, Belgium	50.85	4.349	1019	Q239	City of Brussels
+Zamboanga	Zamboanga Peninsula, Philippines	6.91	122.074	1019	Q1629	Ciudad ti Zamboanga
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847
+Guatemala City	Guatemala	14.641	-90.513	995	Q1555	Ciudad Guatemala|Ciudad de Guatemala
+Ciudad Guayana	Bolívar, Venezuela	8.351	-62.641	978	Q507080	Ciudad Guiana
+Jerusalem	Israel	31.769	35.216	972	Q1218	ساليم|City of David
+Cebu City	Central Visayas, Philippines	10.317	123.891	965	Q1467	City of Cebu
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Solov'ianenkove|Solov'yanenkove
+Cancún	Quintana Roo, Mexico	21.174	-86.847	889	Q8969	Ciudad Cancún
+Soshanguve	Gauteng, South Africa	-25.473	28.099	872	Q7563836
+Cochabamba	Bolivia	-17.382	-66.16	841	Q183124	Ciudad Cochabamba
+João Pessoa	Paraíba, Brazil	-7.115	-34.863	818	Q167436	Cidade Felipéa
+Niigata	Japan	37.923	139.041	798	Q179691	にいがたし|にいがた
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	City of Lord Anantha
+Sorocaba	São Paulo, Brazil	-23.502	-47.458	762	Q188901
+Bağcılar	Istanbul, Turkey	41.039	28.857	740	Q746516	Çıfıtburgaz|Çiftburgaz
+Aguascalientes	Mexico	21.883	-102.284	722	Q200805	Ciudad de Aguascalientes
+Guadalupe	Nuevo León, Mexico	25.677	-100.259	674	Q938835	Ciudad Guadalupe
+Soacha	Cundinamarca, Colombia	4.579	-74.217	655	Q1011151
+Macau	Macao	22.201	113.546	649	Q14773	Cidade de Macau|Cidade do Santo Nome de Deus de Macau
+Gold Coast	Queensland, Australia	-28	153.431	641	Q140075	City of Gold Coast
+Las Piñas	National Capital Region, Philippines	14.451	120.983	616	Q8854	City of Las Piñas
+Sangli	Maharashtra, India	16.854	74.564	601	Q429215	سانگلی
+Cimahi	West Java, Indonesia	-6.872	107.543	582	Q10394
+South Boston	Massachusetts, United States	42.333	-71.049	571	Q1759693
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	City of Spices
+Sahiwal	Punjab, Pakistan	30.666	73.102	538	Q523778	ساہِيوال|ساہیوال|ساهيوال
+Surakarta	Central Java, Indonesia	-7.556	110.832	527	Q4803	Soerakarta|Solo
+Salta	Argentina	-24.806	-65.42	521	Q36307	Ciudad de Salta
+Victoria de Durango	Durango, Mexico	24.02	-104.658	519	Q112813	Ciudad de Durango
+Arak	Markazi, Iran	34.095	49.698	504	Q212628	Solţānābād|ساوه
+Ciudad López Mateos	México, Mexico	19.544	-99.234	489	Q1963483
+Kansas City	Missouri, United States	39.1	-94.579	475	Q41819	City of Kansas
+Murcia	Spain	37.987	-1.13	472	Q12225	Ciutat de Múrcia
+Cilegon	Banten, Indonesia	-6.014	106.054	470	Q10124
+Ciudad Apodaca	Nuevo León, Mexico	25.781	-100.189	467	Q1782406
+Ciudad General Escobedo	Nuevo León, Mexico	25.797	-100.318	455	Q778941
+Bacolod City	Western Visayas, Philippines	10.667	122.95	455	Q5217	Ciudad ti Bacolod
+Cusco	Cuzco Department, Peru	-13.532	-71.967	428	Q5582862	Ciudad del Cuzco
+Rajpur Sonarpur	West Bengal, India	22.438	88.432	424	Q261988	Sonarpur|Sonarpur Rajpur
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Ciudad de Puerto Rico
+Ciudad Bolívar	Bolívar, Venezuela	8.124	-63.547	413	Q26906
+Minneapolis	Minnesota, United States	44.98	-93.264	411	Q36091	City of Minneapolis
+Panama City	Panamá, Panama	8.994	-79.52	408	Q3306	Ciudad de Panamá
+Santa Fe	Argentina	-31.649	-60.709	391	Q44244	Ciudad de Santa Fe
+Mazatlán	Sinaloa, Mexico	23.222	-106.419	382	Q40194	Ciudad Mazatlán
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Socola|Socol
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	Soghomban|Cirampāṉ
+Sukabumi	West Java, Indonesia	-6.918	106.927	366	Q10397	Soekaboemi
+Cibinong	West Java, Indonesia	-6.482	106.854	363	Q401296
+Corrientes	Argentina	-27.468	-58.834	346	Q44211	Ciudad de Corrientes
+Cirebon	West Java, Indonesia	-6.706	108.557	345	Q10395
+Cabanatuan City	Central Luzon, Philippines	15.486	120.966	344	Q55595	Ciudad ti Cabanatuan
+Soledad	Atlántico, Colombia	10.918	-74.765	343	Q767071
+Kaesong	North Korea	37.971	126.554	338	Q109079	Songdo
+Ciudad Victoria	Tamaulipas, Mexico	23.741	-99.144	332	Q331661
+Soledad de Graciano Sánchez	San Luis Potosí, Mexico	22.189	-100.938	332	Q1962080	Soledad de Díez Gutiérrez|Soledad Díaz Gutiérrez|Soledad Díez Gutiérrez
+Soyapango	San Salvador Department, El Salvador	13.71	-89.14	330	Q956031	Soyopango
+Ciudad Obregón	Sonora, Mexico	27.486	-109.941	329	Q681340
+Sochi	Krasnodar Krai, Russia	43.597	39.725	328	Q39420	Sotschi
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Solun
+Iligan City	Soccsksargen, Philippines	8.25	124.4	312	Q285488	City of Iligan
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196
+Ciudad Benito Juárez	Nuevo León, Mexico	25.647	-100.091	308	Q1827219
+Firozabad	Uttar Pradesh, India	27.151	78.398	306	Q1452991	फ़िरोज़ाबाद
+Santa Catarina	Nuevo León, Mexico	25.673	-100.458	304~	Q1798241	Ciudad Santa Catarina
+Saint Paul	Minnesota, United States	44.944	-93.093	303	Q28848	City of Saint Paul
+Ciudad del Este	Alto Paraná Department, Paraguay	-25.504	-54.651	302	Q192235	Ciudad Presidente Stroessner
+Solwezi	North-Western, Zambia	-12.169	26.389	301	Q871209
+South Dublin	Leinster, Ireland	53.29	-6.342	301	Q822865
+Biñan	Calabarzon, Philippines	14.343	121.081	300	Q75961	Ciudad nin Biñan
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Sölƶa-Ġala|Sölƶ-Ġala|Sölž-Ghala
+Southend-on-Sea	England, United Kingdom	51.538	0.714	295	Q203995	Southend
+Resistencia	Chaco, Argentina	-27.464	-58.987	291	Q44206	Ciudad de Resistencia
+Cileungsi	West Java, Indonesia	-6.395	106.959	290	Q401434
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	Sonepat|Sonepat Punjab
+Songea	Ruvuma, Tanzania	-10.683	35.65	286	Q794813
+Valparaíso	Chile	-33.036	-71.63	282	Q33986	Ciudad de Valparaíso
+Villa Nicolás Romero	México, Mexico	19.626	-99.316	282	Q1962087	Ciudad Nicolás Romero
+Wollongong	New South Wales, Australia	-34.424	150.893	280	Q187861	City of Greater Wollongong
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022	City of Saint Louis
+Poltava	Ukraine	49.589	34.554	280	Q156747	Лтава
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994	廣義市
+Sincelejo	Sucre Department, Colombia	9.305	-75.391	278	Q1043513	Cincelejo
+Saugor	Madhya Pradesh, India	23.839	78.739	275	Q1006355	ساگر، مدھیہ پردیش
+Baguio	Cordillera, Philippines	16.416	120.593	273	Q1822	Ciudad ti Baguio
+Southampton	England, United Kingdom	50.904	-1.404	270~	Q79848
+Sohag	Egypt	26.557	31.695	267	Q388108	Souhag
+Cité Soleil	Ouest, Haiti	18.58	-72.338	265	Q1016929	Cité Simone Duvalier|Cité Simone
+Marawi City	Autonomous Region in Muslim Mindanao, Philippines	8.003	124.284	260	Q592338	City of Dansalan
+Tacloban	Eastern Visayas, Philippines	11.243	125.005	259	Q40626	Ciudad ti Tacloban
+Cilacap	Central Java, Indonesia	-7.726	109.009	257	Q10612
+Pachuca de Soto	Hidalgo, Mexico	20.117	-98.733	257	Q160750
+Sari	Mazandaran, Iran	36.563	53.06	255	Q168843	ساری
+Santiago del Estero	Argentina	-27.8	-64.263	252	Q44253	Ciudad de Santiago del Estero
+Sétif	Algeria	36.191	5.414	252	Q244004	سطيف
+Soka	Saitama, Japan	35.836	139.8	250	Q734442
+City of Westminster	England, United Kingdom	51.498	-0.136	248	Q189960
+Puerto Montt	Los Lagos Region, Chile	-41.469	-72.942	246	Q36214	Ciudad de Puerto Montt
+Tri-Cities	Washington, United States	46.245	-119.196	244	Q1810131
+Farrukhabad	Uttar Pradesh, India	27.391	79.579	241	Q4549	फ़र्रूख़ाबाद
+Ciudad Ojeda	Zulia, Venezuela	10.202	-71.315	240	Q953490
+Nacala	Nampula, Mozambique	-14.563	40.685	240	Q990080	Cidade de Nacala
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	Ciudad ti Ormoc
+Temuco	Araucania, Chile	-38.736	-72.597	238	Q82128	Ciudad Temuco
+Tŏkch’ŏn	South Pyongan, North Korea	39.753	126.258	237	Q715931	덕천
+Sahiwal	Sargodha, Punjab, Pakistan	31.974	72.331	236	Q7399661	Sōhiwāl
+Chesapeake	Virginia, United States	36.819	-76.275	235	Q49222	South Norfolk
+Neuquén	Argentina	-38.951	-68.059	231	Q44239	Ciudad de Neuquén
+Sơn Tây	Hanoi, Vietnam	21.141	105.507	231	Q1365138	Sontai
+Ciudad Lineal	Madrid, Spain	40.445	-3.651	228	Q1763694
+Nassau	New Providence, Bahamas	25.058	-77.343	228	Q2467	City of Nassau
+Sosnowiec	Silesia, Poland	50.287	19.104	227	Q105060	Sosnovice|Sossnowitz|Sosnowez
+Ca Mau	Vietnam	9.177	105.152	226	Q25262	Song Kualon
+Somerset West	Western Cape, South Africa	-34.084	18.821	225	Q1290313	Somerset-Wes
+Sucre	Chuquisaca Department, Bolivia	-19.033	-65.263	225~	Q2907	Ciudad Sucre
+Concepción	Biobio, Chile	-36.827	-73.05	224~	Q1880	Ciudad de Concepcion
+Formosa	Argentina	-26.185	-58.173	222	Q44214	Ciudad de Formosa
+Sousse	Sousse Governorate, Tunisia	35.825	10.637	222	Q180717	Souse|Soussa
+Soyo	Zaire, Angola	-6.135	12.369	222	Q1015108	Soio
+Soc Trang	Can Tho City, Vietnam	9.6	105.972	221	Q33418	Sok Trang
+Olongapo	Central Luzon, Philippines	14.829	120.283	221	Q56759	Ciudad ti Olongapo
+Saveh	Markazi, Iran	35.021	50.357	221	Q765518	ساوه
+Sorong	Southwest Papua, Indonesia	-0.88	131.261	220	Q26837
+Sobral	Ceará, Brazil	-3.686	-40.35	217	Q1815899	Sobrat
+Ciudad Acuña	Coahuila, Mexico	29.323	-100.952	216	Q179841
+San Cristóbal de las Casas	Chiapas, Mexico	16.73	-92.638	216	Q524894	Ciudad Las Casas|Ciudad de las Casas
+Salt Lake City	Utah, United States	40.761	-111.891	216	Q23337	Solt Lejk Siti
+Citeureup	West Java, Indonesia	-6.486	106.882	215	Q401513	Citeurep
+Çiğli	İzmir Province, Turkey	38.496	27.07	214	Q1908058
+Lipa City	Calabarzon, Philippines	13.941	121.163	212	Q1725	Ciudad ti Lipa
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	Soon Duc
+Oruro	Bolivia	-17.972	-67.093	209	Q35246	Ciudad Oruro
+Toledo	Central Visayas, Philippines	10.377	123.639	207~	Q316527	Ciudad ti Toledo
+Sodo	South Ethiopia Regional State, Ethiopia	6.86	37.762	204	Q673275
+Nossa Senhora do Socorro	Sergipe, Brazil	-10.855	-37.126	204	Q1800687	Soccorro
+Cypress	Texas, United States	29.969	-95.697	201	Q36379
+Lang Son	Lang Son Province, Vietnam	21.853	106.761	200	Q33383
+Sumedang	West Java, Indonesia	-6.859	107.916	200	Q15073336	Soemadang|Soemedang
+Arish	North Sinai, Egypt	31.132	33.798	199	Q238452	City of Cut Noses
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	سانجى|سانجى شەھىرى
+Ciudad Madero	Tamaulipas, Mexico	22.247	-97.837	197	Q985365
+Ciudad Lázaro Cárdenas	Michoacán, Mexico	17.963	-102.199	196	Q1785340
+Bago City	Western Visayas, Philippines	10.533	122.833	193	Q628297	City of Bago
+Ciudad del Carmen	Campeche, Mexico	18.646	-91.83	191	Q991435
+Sorsogon	Bicol Region, Philippines	12.974	123.993	188	Q174096
+Chilpancingo	Guerrero, Mexico	17.552	-99.501	187	Q207935	Ciudad Bravos
+Nala Sopara	Maharashtra, India	19.416	72.801	185	Q12435629	Sopāra
+Cidade Dutra	São Paulo, Brazil	-23.726	-46.702	182	Q18465913
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278	Civil Station
+La Rioja	Argentina	-29.413	-66.856	179	Q44236	Ciudad de La Rioja
+Ciudad Camilo Cienfuegos	Havana, Cuba	23.161	-82.328	178	Q1566695
+Naga	Bicol Region, Philippines	13.619	123.181	175	Q2207	Ciudad nin Naga
+Cianjur	West Java, Indonesia	-6.822	107.139	175	Q10367
+Quillacollo	Cochabamba, Bolivia	-17.392	-66.278	172	Q1002090	Ciudad Quillacollo|Ciudad de quillacollo
+San Luis	Argentina	-33.291	-66.325	170	Q44243	Ciudad de San Luis
+Chetumal	Quintana Roo, Mexico	18.52	-88.304	169	Q459553	Ciudad Chetumal
+Cuauhtémoc	Chihuahua, Mexico	28.406	-106.867	168	Q147955	Ciudad Cuauhtémoc
+Niiza	Saitama, Japan	35.821	139.558	166	Q386691	にいざ
+Bocoio	Benguela, Angola	-12.47	14.137	165	Q287756	Sousa Lara|Sousa de Lara
+Solingen	North Rhine-Westphalia, Germany	51.173	7.085	164	Q2942
+Corona	California, United States	33.875	-117.566	164	Q494707	Circle City|South Riverside
+Coquimbo	Coquimbo Region, Chile	-29.953	-71.339	161	Q3871	Ciudad de Coquimbo
+Salamanca	Guanajuato, Mexico	20.57	-101.198	161	Q1801321	Ciudad Salamanca
+Sukrah	Ariana Governorate, Tunisia	36.877	10.247	160	Q678697	Soukra
+Tarija	Tarija Department, Bolivia	-21.535	-64.73	159	Q35004	Ciudad Tarija
+Samarra'	Salah ad Din, Iraq	34.196	43.886	159	Q170047	سامراء
+Río Cuarto	Cordoba, Argentina	-33.13	-64.353	157	Q983451	Ciudad de Río Cuarto
+Ereğli	Konya, Turkey	37.513	34.047	156	Q996056	Cybistra
+Malabo	Bioko Norte, Equatorial Guinea	3.756	8.782	156	Q3818	Ciudad de Malabo
+Settat	Casablanca-Settat, Morocco	33.001	-7.617	155	Q818019	سطات
+Souk Ahras	Algeria	36.286	7.951	153	Q402992	Soukaras
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	फ़ैज़ाबाद|ਫ਼ੈਜ਼ਾਬਾਦ
+Songnim-ni	North Hwanghae, North Korea	38.763	125.641	152	Q505930	Songnim|Songnimni
+Ciudad Delicias	Chihuahua, Mexico	28.19	-105.47	148	Q1962715
+Xinji	Hebei, China	37.926	115.219	146	Q8044604	辛集
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Somogy
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	South Salina
+Tuzla	Federation of B&H, Bosnia and Herzegovina	44.538	18.667	142	Q174684	Soli
+Potosí	Potosí Department, Bolivia	-19.584	-65.753	141	Q35045	Ciudad Potosi
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	ساره|سار|سارة
+Praia	Cabo Verde	14.932	-23.513	138	Q3751	Cidade da Praia
+Cidade Lider	São Paulo, Brazil	-23.562	-46.491	137	Q18466046
+Tyre	South Governorate, Lebanon	33.273	35.194	135	Q82070	Soûr
+Cizre	Şırnak, Turkey	37.33	42.185	134	Q821363
+Valdivia	Los Ríos Region, Chile	-39.814	-73.246	133	Q160687	Ciudad de Valdivía
+Talisay	Central Visayas, Philippines	10.245	123.849	133	Q316500	Ciudad ti Talisay
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403	Soultanabad
+Soubré	Bas-Sassandra, Ivory Coast	5.784	-6.594	131	Q1587131
+Sonargaon	Dhaka Division, Bangladesh	23.65	90.617	130	Q3350313
+Sầm Sơn	Thanh Hóa Province, Vietnam	19.733	105.9	130	Q4358513
+Idlib	Syria	35.931	36.634	129	Q504657	Իդլիբ
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	So-ch’e|So-ch’e-chen|So-ch’e-hsien|So-ch’e-shih
+Södermalm	Stockholm, Sweden	59.313	18.076	127	Q740149	Sofia gamla stan|Söder|Soedermalm
+Cikampek	West Java, Indonesia	-6.42	107.456	127	Q841625
+Bayawan	Central Visayas, Philippines	9.365	122.804	127	Q812113	City of Bayawan
+Solihull	England, United Kingdom	52.414	-1.781	127	Q397343
+Los Ángeles	Biobio, Chile	-37.47	-72.354	125	Q16910	Ciudad de Los Anjeles
+Ottawa South	Ontario, Canada	45.392	-75.687	125	Q3357747
+Santa Tecla	La Libertad Department, El Salvador	13.677	-89.283	125	Q723246	Ciudad de Nueva San Salvador
+Sorriso	Mato Grosso, Brazil	-12.545	-55.711	125	Q2012374
+Niihama	Ehime, Japan	33.96	133.305	123	Q386628	にいはま
+Sokodé	Centrale, Togo	8.983	1.133	118	Q845097
+Ciudad de Villa de Álvarez	Colima, Mexico	19.267	-103.738	118	Q1853445
+Himamaylan	Western Visayas, Philippines	10.099	122.871	117	Q1423846	City of Himamaylan
+Soreang	West Java, Indonesia	-7.033	107.518	117	Q212419
+Tayabas	Calabarzon, Philippines	14.026	121.593	115	Q104113	City of Tayabas
+Mendoza	Argentina	-32.889	-68.846	115	Q44237	Ciudad de Mendoza
+Salto	Salto Department, Uruguay	-31.388	-57.96	114	Q335506	Ciudad del Salto
+Songyuan	Jilin, China	45.129	124.828	114	Q92364
+Rochester	Minnesota, United States	44.022	-92.47	112	Q486479	City of Rochester
+Ciudad Guzmán	Jalisco, Mexico	19.704	-103.464	112	Q1094355
+Kilis	Turkey	36.716	37.115	112	Q206881	Ciliza
+Chiquimula	Guatemala	14.801	-89.546	112	Q261613	Ciudad Prócer
+Cileunyi	West Java, Indonesia	-6.939	107.753	111	Q24989929
+Sogamoso	Boyacá, Colombia	5.714	-72.934	111	Q989996
+Bayugan	Caraga, Philippines	8.756	125.767	110	Q1694	City of Bayugan
+Ciamis	West Java, Indonesia	-7.326	108.353	110	Q422577
+San Juan	Argentina	-31.537	-68.526	109	Q44241	Ciudad de San Juan
+Pangkalanbuun	Central Kalimantan, Indonesia	-2.683	111.626	109	Q12502708	Soekaboemi
+La Cité-Limoilou	Quebec, Canada	46.829	-71.226	108	Q3114194
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270
+Cikarang	West Java, Indonesia	-6.261	107.153	106	Q5119913
+Sơn La	Sơn La Province, Vietnam	21.326	103.919	106	Q33415	Son Lu
+Soibugh	Jammu and Kashmir, India	34.077	74.706	104	Q26791999	Soyībug
+Santa Rosa	La Pampa, Argentina	-36.616	-64.29	103	Q44215	Ciudad de Santa Rosa
+Ciutat Vella	Catalonia, Spain	41.38	2.173	102	Q941385
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	So-li
+Sungai Penuh	Jambi, Indonesia	-2.056	101.391	102	Q7592	Soengaipenoeh
+Zonguldak	Zonguldak Province, Turkey	41.451	31.793	102	Q187895	Songuldak
+Worcester	England, United Kingdom	52.189	-2.22	102	Q1646181	City of Worcester
+South Bend	Indiana, United States	41.683	-86.25	102	Q486877	Southold
+Solikamsk	Perm Krai, Russia	59.667	56.743	101	Q196384	Sol’ Kamskaya
+Sungailiat	Bangka–Belitung Islands, Indonesia	-1.854	106.122	101	Q5261380	Soengailiat|Soengei Liat
+Masjed Soleyman	Khuzestan, Iran	31.936	49.304	100	Q643172
+Erie	Pennsylvania, United States	42.129	-80.085	99	Q234061	City of Erie
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Sokniai
+Soligorsk	Minsk, Belarus	52.79	27.536	96	Q201393
+South Gate	California, United States	33.955	-118.212	96	Q838772
+Sardarshahar	Rajasthan, India	28.441	74.491	96	Q2718805	ساردارشاہار
+Sanand	Gujarat, India	22.992	72.382	96	Q2228906	ساناند
+Ciudad Río Bravo	Tamaulipas, Mexico	25.985	-98.09	96	Q1963086
+Cipolletti	Rio Negro, Argentina	-38.934	-67.99	96	Q1014306	Cipoletti|Cipolleti
+Quincy	Massachusetts, United States	42.253	-71.002	94	Q49143	City Presidents
+Southport	England, United Kingdom	53.646	-3.01	92	Q868647
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350	ਫ਼ਰੀਦਕੋਟ
+Citrus Heights	California, United States	38.707	-121.281	87	Q658402
+Bloomington	Minnesota, United States	44.841	-93.298	86	Q490737	City of Bloomington
+Duluth	Minnesota, United States	46.783	-92.107	86	Q485708	City of Duluth
+Ciudad Mante	Tamaulipas, Mexico	22.743	-98.972	85	Q736594
+Sumenep	East Java, Indonesia	-7.012	113.86	85	Q11773508	Soemenap|Soemanep|Soemenep
+Trinidad	Beni Department, Bolivia	-14.832	-64.903	84	Q34986	Ciudad Trinidad
+Cicero	Illinois, United States	41.846	-87.754	84	Q578221
+South Shields	England, United Kingdom	54.999	-1.432	84	Q279000
+Johns Creek	Georgia, United States	34.029	-84.199	83	Q1191460	City of Johns Creek
+David	Chiriquí Province, Panama	8.427	-82.431	83	Q279009	Ciudad de David
+Kaspiysk	Dagestan, Russia	42.882	47.639	82	Q145507	Sotsgorod
+Paysandú	Paysandú Department, Uruguay	-32.317	-58.081	82	Q309442	Ciudad de Paysandú
+Sokcho	Gangwon-do, South Korea	38.207	128.592	81	Q42109	Sogcho
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	平原
+Somerville	Massachusetts, United States	42.388	-71.1	80	Q49199
+Lerdo	Durango, Mexico	25.536	-103.525	80	Q1961329	Ciudad Lerdo
+Cyberjaya	Selangor, Malaysia	2.923	101.657	79	Q1147163
+Brooklyn Park	Minnesota, United States	45.094	-93.356	79	Q864128	City of Brooklyn Park
+Southall	England, United Kingdom	51.509	-0.371	78	Q83434
+Colón	Panama	9.36	-79.9	78	Q12825018	Ciudad de Colón
+Songling	Jiangsu, China	31.193	120.718	78	Q3024147
+Surman	Az Zawiyah, Libya	32.757	12.572	77	Q2075535	Sormán
+Saint Joseph	Missouri, United States	39.769	-94.847	77~	Q745120	South Saint Joseph
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	फजिल्का|ଫଜିଲକା|ਫ਼ਾਜ਼ਿਲਕਾ|ఫజిల్కా
+Plymouth	Minnesota, United States	45.011	-93.456	76	Q936753	City of Plymouth
+East Kilbride	Scotland, United Kingdom	55.764	-4.177	75	Q654226	Cille Bhrìghde an Ear
+Albany	Georgia, United States	31.579	-84.156	75	Q285599	City of Opportunity
+Seosan	Chungcheongnam-do, South Korea	36.782	126.452	74	Q42105	Sŏsan
+South Lawndale	Illinois, United States	41.844	-87.713	74	Q3492258
+Solok	West Sumatra, Indonesia	-0.801	100.657	73	Q7266
+General Roca	Rio Negro, Argentina	-39.033	-67.583	73	Q52506	Ciudad de General Roca
+Shostka	Sumy, Ukraine	51.864	33.473	73	Q1000454	Sosztka
+Southfield	Michigan, United States	42.473	-83.222	73	Q988159
+Sobradinho	Federal, Brazil	-15.647	-47.793	72	Q2572868
+Guanajuato	Mexico	21.019	-101.259	72	Q61306	Ciudad Guanajuato
+Larnaca	Larnaka, Cyprus	34.922	33.628	72	Q171882	Citium
+Solana	Cagayan Valley, Philippines	17.653	121.691	71	Q49348
+Sopur	Jammu and Kashmir, India	34.287	74.472	71	Q2321929	Sopor|Sopore
+Gemlik	Bursa Province, Turkey	40.431	29.16	71	Q753752	Cius
+Sougueur	Tiaret, Algeria	35.186	1.496	71	Q1483423
+Fatehabad	Haryana, India	29.515	75.456	71	Q1320989	ਫ਼ਤਿਹਾਬਾਦ
+Södertälje	Stockholm, Sweden	59.196	17.625	71	Q26518	Soedertaelje
+Darab	Fars, Iran	28.752	54.541	70	Q719977	City of Darius
+Frontera	Coahuila, Mexico	26.928	-101.452	69	Q1997138	Ciudad Frontera
+Pittsburg	California, United States	38.028	-121.885	69	Q281248	City of New York of the Pacific
+Soja	Okayama, Japan	34.675	133.751	69	Q873536	Sōzya
+Sosnovyy Bor	Leningradskaya Oblast', Russia	59.9	29.086	69	Q15335	Sosnovy Bor
+Maple Grove	Minnesota, United States	45.072	-93.456	68	Q983741	City of Maple Grove
+Framingham	Massachusetts, United States	42.279	-71.416	68	Q988568	South Framingham
+Söke	Aydın, Turkey	37.748	27.406	68	Q1012854	Sokia|Soeke
+Woodbury	Minnesota, United States	44.924	-92.959	68	Q862672	City of Woodbury
+Santo Domingo Tehuantepec	Oaxaca, Mexico	16.325	-95.241	68	Q629479	Ciudad Santo Domingo Tehuantepec
+Songjianghe	Jilin, China	42.186	127.479	68	Q11104677
+City of Isabela	Autonomous Region in Muslim Mindanao, Philippines	6.704	121.971	67	Q1710
+South San Francisco	California, United States	37.655	-122.408	67	Q927122
+Dolores Hidalgo	Guanajuato, Mexico	21.156	-100.933	67	Q17487868	Ciudad de Dolores Hidalgo
+South Jordan	Utah, United States	40.562	-111.93	67	Q52467
+Eagan	Minnesota, United States	44.804	-93.167	66	Q936730	City of Eagan
+Saint Cloud	Minnesota, United States	45.561	-94.162	66	Q736834	City of Saint Cloud
+Saint Charles	Missouri, United States	38.784	-90.481	66	Q773432	City of Saint Charles
+Sokhumi	Abkhazia, Georgia	43.007	40.989	65	Q40811
+Belize City	Belize	17.5	-88.198	65	Q108223	Ciudad de Belice
+Broomfield	Colorado, United States	39.921	-105.087	65	Q492819	City of Broomfield
+Santa Cruz	California, United States	36.974	-122.031	64~	Q159232	City of the Holy Cross
+Eden Prairie	Minnesota, United States	44.855	-93.471	63	Q985558	City of Eden Prairie
+Limón	Limón Province, Costa Rica	9.991	-83.036	63	Q30620	Ciudad de Limón
+Los Andes	Valparaiso, Chile	-32.834	-70.598	63	Q16903	Ciudad Los Andes
+Sorgun	Yozgat, Turkey	39.81	35.186	63	Q1004526
+Sumbawa Besar	West Nusa Tenggara, Indonesia	-8.493	117.42	63	Q6271142	Soembawa|Soembawa-besar
+Sopron	Győr-Moson-Sopron, Hungary	47.685	16.59	62	Q168648
+Coon Rapids	Minnesota, United States	45.12	-93.288	62	Q984534	City of Coon Rapids
+Chistopol'	Tatarstan Republic, Russia	55.366	50.644	62	Q198102	Çistay
+Blaine	Minnesota, United States	45.161	-93.235	62	Q881140	City of Blaine
+Songkhla	Thailand	7.199	100.595	62	Q795595	Songkla
+Burnsville	Minnesota, United States	44.768	-93.278	61	Q736586	City of Burnsville
+Soroti	Eastern Region, Uganda	1.715	33.611	61	Q2141024
+Lakeville	Minnesota, United States	44.65	-93.243	61	Q983776	City of Lakeville
+Ciudad Hidalgo	Michoacán, Mexico	19.69	-100.555	61	Q1962248
+Sonsonate	Sonsonate Department, El Salvador	13.717	-89.723	59	Q1014248	Ciudad de Sonsonate
+Suwayda	Syria	32.709	36.57	59	Q311099	Soueïda
+Solnechnogorsk	Moscow Oblast, Russia	56.175	36.971	59	Q196386	Solnechangorski
+Suozhen	Shandong, China	36.954	118.105	59	Q633692	So-chen
+Arzew	Oran, Algeria	35.85	-0.318	58	Q2084446	سان لو
+Palm Harbor	Florida, United States	28.078	-82.764	57	Q1964822	Southerland
+South Whittier	California, United States	33.95	-118.039	57	Q531275
+Sokol	Moscow, Russia	55.8	37.517	57	Q376831
+Samarlakota	Andhra Pradesh, India	17.057	82.176	57	Q2563400	ساملکوٹ
+Sattenapalle	Andhra Pradesh, India	16.394	80.152	57	Q3445011	ساتتیناپالی
+Melo	Cerro Largo, Uruguay	-32.368	-54.164	56	Q738250	Ciudad de Melo
+South Croydon	England, United Kingdom	51.362	-0.094	55	Q7566929
+Eqbaliyeh	Qazvin Province, Iran	36.231	49.925	55	Q2421098	Solţānābād|Solţānābād-e Eqbālīyeh
+Cypress Hills	New York, United States	40.677	-73.891	55	Q2617203
+Sabinas	Coahuila, Mexico	27.856	-101.117	55	Q2010445	Ciudad Sabinas
+Sagara	Karnataka, India	14.165	75.029	55	Q1648262	ساگرا، کرناٹکا
+Chania	Crete, Greece	35.511	24.029	54	Q182299	Cydonia
+Ciudad de Huajuapan de León	Oaxaca, Mexico	17.808	-97.78	53	Q1005759	Ciudad de Huajuapam de León
+Southaven	Mississippi, United States	34.989	-90.013	53	Q768007
+Saint Peters	Missouri, United States	38.8	-90.627	53	Q963597	City of Saint Peters
+Peabody	Massachusetts, United States	42.528	-70.929	53	Q54136	South Danvers
+South Hill	Washington, United States	47.141	-122.27	52~	Q1503540
+Ciudad Piar	Bolívar, Venezuela	7.452	-63.32	52	Q2974861
+Minnetonka	Minnesota, United States	44.913	-93.503	52	Q923384	City of Minnetonka
+South Shore	Illinois, United States	41.762	-87.578	51	Q3492273
+City of Milford (balance)	Connecticut, United States	41.224	-73.062	51	Q31811295
+Apple Valley	Minnesota, United States	44.732	-93.218	51	Q621377	City of Apple Valley
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	Cibuguiera|Cibuquiera
+Saluru	Andhra Pradesh, India	18.517	83.205	50	Q2563482	سالور
+Edina	Minnesota, United States	44.89	-93.35	50	Q957763	City of Edina
+As Sahil	Asyut, Egypt	27.063	31.344	50		ساحل سليم
+Ayvalık	Balıkesir, Turkey	39.319	26.693	50	Q49277220	Cisthene
+Batac City	Ilocos, Philippines	18.055	120.565	50		City of Batac|Ciudad ti Batac
+Butuan	Caraga, Philippines	8.949	125.544	50		City of Butuan
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494	ساڭجو شەھىرى
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Ciudad ti Cavite
+Centro	Canary Islands, Spain	28.127	-15.431	50		city center
+Changam-ch’on	South Hamgyong, North Korea	40.606	128.782	50		Songjin
+Ciampea	West Java, Indonesia	-6.555	106.701	50	Q24989478
+Cianorte	Paraná, Brazil	-23.663	-52.605	50	Q22046104
+Cicurug	West Java, Indonesia	-6.781	106.782	50	Q24992793
+Cidade Ademar	São Paulo, Brazil	-23.674	-46.657	50
+Cidade Ocidental	Goiás, Brazil	-16.11	-47.933	50
+Cidade Tiradentes	São Paulo, Brazil	-23.585	-46.401	50
+Ciego de Ávila	Ciego de Ávila Province, Cuba	21.842	-78.76	50	Q31872908
+Cienfuegos	Cienfuegos Province, Cuba	22.147	-80.448	50	Q31872920
+Cikupa	West Java, Indonesia	-6.236	106.508	50	Q25068841
+Cimitarra	Santander Department, Colombia	6.314	-73.95	50	Q23730076
+Cinisello Balsamo	Lombardy, Italy	45.558	9.215	50	Q30024766	Cinisello
+Ciputat	West Java, Indonesia	-6.237	106.696	50	Q24982547
+Ciranjang-hilir	West Java, Indonesia	-6.82	107.257	50	Q25033630
+Circoiscrizione I	Piedmont, Italy	45.066	7.687	50		Circoiscrizione 1
+Circoiscrizione II	Piedmont, Italy	45.05	7.641	50		Circoiscrizione 2
+Circoiscrizione III	Piedmont, Italy	45.063	7.631	50		Circoiscrizione 3
+Circoiscrizione IV	Piedmont, Italy	45.081	7.632	50		Circoiscrizione 4
+Circoiscrizione V	Piedmont, Italy	45.101	7.655	50		Circoiscrizione 5
+Circoiscrizione VI	Piedmont, Italy	45.102	7.7	50		Circoiscrizione 6
+Circoiscrizione VII	Piedmont, Italy	45.078	7.697	50		Circoiscrizione 7
+Circoiscrizione VIII	Piedmont, Italy	45.038	7.672	50		Circoiscrizione 8
+Ciro	Central Ethiopia Regional State, Ethiopia	7.833	38.233	50
+City of Muntinlupa	Calabarzon, Philippines	14.39	121.047	50	Q17176
+City of Port Phillip	Victoria, Australia	-37.834	144.938	50
+Ciudad Bolivia	Barinas, Venezuela	8.353	-70.571	50	Q2974855
+Ciudad Choluteca	Choluteca Department, Honduras	13.306	-87.179	50	Q33663822
+Ciudad Real	Castille-La Mancha, Spain	38.986	-3.929	50	Q56241563	Cidade Real
+Ciudad Sandino	Managua Department, Nicaragua	12.159	-86.344	50	Q137660346
+Ciudad Satelite	Arequipa, Peru	-16.431	-71.529	50	Q131412522
+Ciudad Valles	San Luis Potosí, Mexico	21.996	-99.011	50	Q1002537	Ciudad de Valles
+Ciudad de Las Heras	Mendoza, Argentina	-32.851	-68.836	50
+Ciénaga	Magdalena Department, Colombia	11.007	-74.248	50	Q23695460
+Daokou	Henan, China	35.569	114.516	50	Q49278777	道口
+Jendouba	Jendouba Governorate, Tunisia	36.501	8.78	50		Souq el Arba|Souk el Arba
+Juigalpa	Chontales Department, Nicaragua	12.106	-85.365	50	Q126877414	Ciudad de Juigalpa
+Katsushika	Tokyo, Japan	35.733	139.85	50		葛飾区|葛飾
+Khanzhonkivskyi	Donetsk, Ukraine	48.095	38.042	50		Sovyetskyi rayon|Sovyetskyi
+La Carlota	Western Visayas, Philippines	10.424	122.921	50	Q1789908	City of La Carlota
+Melilla	Spain	35.294	-2.938	50	Q23984135	Ciudad de Melilla|Ciudad Autónoma de Melilla
+Nallur	Tiruppur, Tamil Nadu, India	11.1	77.391	50		South Nallur
+Palma	Balearic Islands, Spain	39.569	2.65	50		Ciutat de Mallorca
+Pingzhuang	Inner Mongolia, China	42.037	119.289	50	Q11060964	元宝山区
+Qipan	Jiangsu, China	34.245	118.221	50		棋盘村
+Sahand	East Azerbaijan, Iran	37.951	46.11	50		سهند
+Sankt Gallen	Saint Gallen, Switzerland	47.424	9.375	50		Son Gagl|Sogn Gagl
+Sek’ot’a	Amhara, Ethiopia	12.631	39.035	50		Socata|Socota|Sokota|Soketa
+Shomolu	Lagos, Nigeria	6.539	3.374	50		Somolu
+Sobradinho II	Federal, Brazil	-15.634	-47.835	50
+Socopó	Barinas, Venezuela	8.231	-70.822	50	Q986288
+Sodegaura	Chiba, Japan	35.414	140.021	50
+Sokaraja	Central Java, Indonesia	-7.458	109.288	50	Q24830396	Soekaradja
+Sokol’niki	Moscow, Russia	55.802	37.672	50
+Sollentuna	Stockholm, Sweden	59.428	17.951	50	Q14544612
+Solna	Stockholm, Sweden	59.36	18.001	50	Q28476747
+Solntsevo	Moscow, Russia	55.637	37.381	50	Q4427888
+Soma	Manisa, Turkey	39.186	27.609	50	Q16052713
+Somaroboro	Mpumalanga, South Africa	-25.346	28.834	50
+Song Cau	Dak Lak, Vietnam	13.456	109.223	50	Q32244964	Song Ka|Song Ko|Songkau
+Songcheng	Fujian, China	26.882	120.001	50	Q14462303
+Songjiang	Shanghai, China	31.034	121.223	50	Q28795167
+Songlingcun	Hebei, China	40.294	118.271	50	Q28809878
+Songlou	Jiangsu, China	34.572	116.602	50
+Songnan	Shanghai, China	31.35	121.482	50
+Songyang	Henan, China	34.455	113.032	50	Q49279393
+Sosnovka	St. Petersburg, Russia	60.017	30.35	50	Q4429641	Sosnovo
+Sotsmisto	Donetsk, Ukraine	48.737	37.591	50		Sotsgorod
+Souk El Arbaa	Rabat-Salé-Kénitra, Morocco	34.685	-6.003	50
+Souq Sebt Oulad Nemma	Beni Mellal-Khenifra, Morocco	32.297	-6.703	50		Souk es Sebt|Souk Sebt des Oulad Nemâa
+Sousa	Paraíba, Brazil	-6.759	-38.228	50	Q22014263	Souza
+South Fulton	Georgia, United States	33.593	-84.673	50
+South Ozone Park	New York, United States	40.67	-73.819	50	Q58987
+South Peabody	Massachusetts, United States	42.51	-70.949	50	Q49368150
+South Suffolk	Virginia, United States	36.717	-76.59	50	Q49368156
+South Surrey	British Columbia, Canada	49.05	-122.792	50
+South Vineland	New Jersey, United States	39.446	-75.029	50	Q49368160
+Subang	West Java, Indonesia	-6.57	107.757	50		Soebang
+Sumber	West Java, Indonesia	-6.76	108.483	50	Q24830426	Soember
+Sunamganj	Sylhet Division, Bangladesh	25.069	91.402	50		Sonamganj
+Surigao	Caraga, Philippines	9.789	125.495	50		Ciudad ti Surigao
+Sóc Sơn	Hanoi, Vietnam	21.258	105.849	50
+Sơn Trà	Da Nang City, Vietnam	16.061	108.233	50
+Tagbilaran City	Central Visayas, Philippines	9.656	123.852	50	Q1826	City of Tagbilaran
+Thành phố Sông Công	Thai Nguyen, Vietnam	21.477	105.841	50		Sông Công
+Valle de Santiago	Guanajuato, Mexico	20.391	-101.191	50	Q1962136	Ciudad Valle de Santiago
+Yanggu	Shandong, China	36.111	115.775	50	Q28795548	阳谷
+Apizaco	Tlaxcala, Mexico	19.413	-98.144	50	Q618693	Ciudad de Apizaco
+Sorokyne	Luhansk, Ukraine	48.293	39.733	49	Q158053	Sorokino|Sorokin
+Cypress	California, United States	33.817	-118.037	49	Q685224
+Port of Spain	Trinidad and Tobago	10.667	-61.519	49	Q39178	City of Port-of-Spain
+Soloma	Huehuetenango, Guatemala	15.658	-91.43	49	Q25174627
+South Benfleet	England, United Kingdom	51.553	0.56	49	Q2347600
+Kolokani	Koulikoro, Mali	13.574	-8.033	49	Q642276	Kɔlɔkanin
+Vigan	Ilocos, Philippines	17.575	120.387	49	Q235004	Ciudad Fernandina
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475
+Uttar Char Fasson	Khulna Division, Bangladesh	22.226	90.713	48	Q21747725	South Char Fashion
+Sonaguera	Colón Department, Honduras	15.633	-86.333	48
+Soest	North Rhine-Westphalia, Germany	51.576	8.106	48
+Sungai Raya	West Kalimantan, Indonesia	0.7	108.9	48	Q24830461	Soengairaja|Soengai Raya
+Civitavecchia	Lazio, Italy	42.093	11.797	48	Q49282102
+Nagykanizsa	Zala County, Hungary	46.453	16.991	47	Q14424	Somogyszentmiklós
+Sowme'eh Sara	Gilan Province, Iran	37.301	49.315	47		Somee Sara
+Kilmarnock	Scotland, United Kingdom	55.612	-4.496	47	Q576562	Cill Mheàrnag|Cille Mheàrnaig
+Draper	Utah, United States	40.525	-111.864	47	Q482888	South Willow Creek
+Mrirt	Beni Mellal-Khenifra, Morocco	33.164	-5.567	47		Souk Jemaa de Mrirt
+Ciechanów	Mazovia, Poland	52.881	20.62	46	Q745051
+Penco	Biobio, Chile	-36.741	-72.995	46	Q23660148	Ciudad de Penco
+City of Sammamish	Washington, United States	47.604	-122.038	46	Q49347857
+Sololá	Guatemala	14.771	-91.183	45	Q25174626
+Soccavo	Campania, Italy	40.846	14.193	45	Q377059
+Saint Louis Park	Minnesota, United States	44.948	-93.348	45	Q988741	City of Saint Louis Park
+Soliman	Nabeul Governorate, Tunisia	36.696	10.492	45	Q726858
+Soest	Utrecht, The Netherlands	52.173	5.292	45	Q33490428
+Songhwa	South Hwanghae, North Korea	38.36	125.137	44
+Sonqor	Kermanshah Province, Iran	34.782	47.599	44	Q3964916
+Souq Larb’a al Gharb	Rabat-Salé-Kénitra, Morocco	34.687	-6.003	44	Q27511993	Souk-el-Arba-du-Gharb
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44		Sovetabad
+Sour el Ghozlane	Bouira, Algeria	36.148	3.691	44	Q312000
+Cyangugu	Western Province, Rwanda	-2.485	28.907	44	Q782857	Ciangugu
+Mercedes	Soriano, Uruguay	-33.252	-58.03	44	Q844914	Ciudad de Mercedes
+Southington	Connecticut, United States	41.596	-72.878	44	Q421913
+Sovetsk	Kaliningrad Oblast, Russia	55.084	21.879	43	Q5647
+Jerez de García Salinas	Zacatecas, Mexico	22.65	-102.99	43	Q2225397	Ciudad García Salinas|Ciudad García
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340
+Bothell	Washington, United States	47.762	-122.205	43	Q303046	Sothell
+Jefferson City	Missouri, United States	38.577	-92.174	43	Q28180	City of Jefferson
+Seodong	Jeju-do, South Korea	33.484	126.493	43		Sŏ-dong
+Saran	Karaganda, Kazakhstan	49.802	72.832	43	Q1703483	Sorang
+Cintalapa de Figueroa	Chiapas, Mexico	16.684	-93.718	42	Q2005039	Cintalapa
+Soavinandriana	Itasy, Madagascar	-19.167	46.733	42	Q3117789
+Civitanova Marche	The Marches, Italy	43.305	13.721	42	Q30024842
+Sokol	Vologda Oblast, Russia	59.462	40.121	42	Q196378
+Moorhead	Minnesota, United States	46.874	-96.77	42	Q983754	City of Moorhead
+Sorel-Tracy	Quebec, Canada	46.042	-73.114	42		Sorel
+Câmpina	Prahova, Romania	45.126	25.735	42	Q16898471	Cîmpina
+Socorro	São Paulo, Brazil	-22.591	-46.529	41	Q22064423	Soccorro
+Zelenokumsk	Stavropol Kray, Russia	44.41	43.88	41	Q139794	Sovetekoye|Sovetskoye
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286	Soundatti
+Mankato	Minnesota, United States	44.159	-94.009	41	Q913243	City of Mankato
+South Valley	New Mexico, United States	35.01	-106.678	41	Q611587
+Ciudad Constitución	Baja California Sur, Mexico	25.032	-111.663	41	Q599087
+Swords	Leinster, Ireland	53.46	-6.218	41	Q987745	Sord
+Souma	Blida, Algeria	36.518	2.905	41	Q1649886
+Maplewood	Minnesota, United States	44.953	-92.995	41	Q990856	City of Maplewood
+Savanur	Karnataka, India	14.973	75.337	41	Q1026882	ساوانور
+Tarawa	Gilbert Islands, Kiribati	1.328	172.977	40		South Tarawa
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766
+Santa Rosalía de Camargo	Chihuahua, Mexico	27.679	-105.172	40	Q2528602	Ciudad Camargo
+Soe	East Nusa Tenggara, Indonesia	-9.861	124.284	40	Q1801267
+Cifuentes	Villa Clara Province, Cuba	22.649	-80.049	40	Q23798478
+Cihuatlán	Jalisco, Mexico	19.237	-104.565	40	Q2972384
+Shakopee	Minnesota, United States	44.798	-93.527	40	Q729470	City of Shakopee
+Villamontes	Tarija Department, Bolivia	-21.262	-63.469	40	Q1014504	Ciudad de Villa Montes
+Samalkha	Haryana, India	29.236	77.013	40	Q2557930	سامالکھا
+Meridian	Mississippi, United States	32.364	-88.704	40	Q118152	Sowashee Station
+Uzumlu	Erzincan, Turkey	39.709	39.7	40	Q49277344	Cimin
+Soanierana Ivongo	Analanjirofo, Madagascar	-16.917	49.583	39	Q2387366	Soanierana|Soahierana
+Soria	Castille and León, Spain	41.764	-2.469	39	Q56121478
+Żary	Lubusz, Poland	51.642	15.137	39	Q148849	Soraw|Sorau in Nieder Lausitz
+Minas	Lavalleja, Uruguay	-34.376	-55.238	39	Q868205	Ciudad de Minas
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932	سانجاریا
+Ciampino	Lazio, Italy	41.801	12.602	38	Q30024727
+Sochaczew	Mazovia, Poland	52.229	20.238	38	Q250485
+Maibara	Shiga, Japan	35.317	136.283	38	Q824020	米原市|米原
+Songwŏn	Chagang, North Korea	40.377	125.879	38
+Songwŏn-ŭp	Chagang, North Korea	40.373	126.308	38
+Sonepur	Bihar, India	25.696	85.167	38
+Milton	Georgia, United States	34.132	-84.301	38	Q3260721	City of Milton
+Sarangpur	Madhya Pradesh, India	23.567	76.473	37	Q2548329	سارانجپور
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	ساندورو
+Katsuragi	Nara, Japan	34.486	135.697	37	Q659672	葛城|葛城市
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841	葛城|葛城镇
+Tsz Wan Shan	Wong Tai Sin, Hong Kong	22.352	114.2	37		Ciyunshan
+Jungpyong	North Chungcheong, South Korea	36.785	127.582	37	Q50324	Sochū
+Salvatierra	Guanajuato, Mexico	20.216	-100.882	37	Q2447267	Ciudad Salvatierra
+Cibitoke	Burundi	-2.887	29.125	37	Q746329
+Golbahar	Razavi Khorasan, Iran	36.57	59.19	37	Q29396461	سایبان گلی
+South Miami Heights	Florida, United States	25.598	-80.381	37	Q2421897
+Sohna	Haryana, India	28.247	77.065	37	Q2557903
+Florida	Uruguay	-34.1	-56.215	36	Q842472	Ciudad de la Florida
+Jalilabad	Azerbaijan	39.21	48.492	36	Q1020627	Cəlilabad
+Solano	Cagayan Valley, Philippines	16.519	121.181	36	Q51494
+Richfield	Minnesota, United States	44.883	-93.283	36	Q988916	City of Richfield
+Sokolohirsk	Luhansk, Ukraine	48.628	38.524	36	Q1844446
+Canada de Gomez	Santa Fe, Argentina	-32.82	-61.395	36	Q971555	Ciudad Evita|Ciudad de Gómez
+Cottage Grove	Minnesota, United States	44.828	-92.944	36	Q268916	City of Cottage Grove
+San Jose de Mayo	San José Department, Uruguay	-34.339	-56.713	36	Q983435	Ciudad de San José
+Sosa	Chiba, Japan	35.715	140.553	36
+Ciudad Mendoza	Veracruz, Mexico	18.806	-97.179	36	Q4448359
+Cieszyn	Silesia, Poland	49.751	18.632	36	Q321197
+Roseville	Minnesota, United States	45.006	-93.157	36	Q983979	City of Roseville
+‘Afak	Al-Qadisiyah, Iraq	32.064	45.247	36	Q1029650	Sok el Afej
+Sumberpucung	East Java, Indonesia	-8.159	112.483	35	Q24830433	Soemberpoetjoeng
+Ciudad Melchor Múzquiz	Coahuila, Mexico	27.879	-101.516	35	Q20251740
+Sopot	Pomerania, Poland	54.442	18.56	35	Q92689
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	Cīkāl
+Cieza	Murcia, Spain	38.24	-1.42	35	Q23986947
+Soma	Fukushima, Japan	37.793	140.929	35	Q696456
+Inver Grove Heights	Minnesota, United States	44.848	-93.043	35	Q985268	City of Inver Grove Heights
+Ungheni	Moldova	47.21	27.8	34	Q858713	Унгень|Унгены
+Hirara	Okinawa, Japan	24.804	125.302	34	Q714329	平良|平良市
+Soyagaon	Maharashtra, India	20.552	74.507	34
+Sangole	Maharashtra, India	17.439	75.194	34	Q2544948	سانگولے
+Saqultah	Sohag, Egypt	26.658	31.671	34	Q4166068	ساقلتة
+Somanda	Simiyu, Tanzania	-3.367	33.95	34	Q49368003
+Ocotal	Nueva Segovia Department, Nicaragua	13.632	-86.474	34	Q31809994	Ciudad de Ocotal
+Nagua	María Trinidad Sánchez, Dominican Republic	19.383	-69.847	34	Q23764659	Ciudad de Nagua
+Sonsón	Antioquia, Colombia	5.711	-75.311	34	Q23681896
+West Fargo	North Dakota, United States	46.875	-96.9	34	Q1001721	South West Fargo
+Cibolo	Texas, United States	29.562	-98.227	33	Q980190
+Ciudad Vieja	Sacatepéquez, Guatemala	14.524	-90.763	33	Q25179523
+Soo	Kagoshima, Japan	31.646	130.991	33
+Çeşme	İzmir Province, Turkey	38.326	26.306	33	Q217720	Cıssus
+Salaya	Gujarat, India	22.31	69.604	33	Q2734222	سالیا، بھارت
+Socorro	Texas, United States	31.655	-106.303	33	Q979579
+Ciudad Sabinas Hidalgo	Nuevo León, Mexico	26.502	-100.181	33	Q2391830
+Sanchore	Rajasthan, India	24.754	71.773	33	Q2566539	سانچوری
+Gdyel	Oran, Algeria	35.781	-0.426	33		سان كلو
+Cícero Dantas	Bahia, Brazil	-10.6	-38.383	33	Q22046106
+Soro	Odisha, India	21.279	86.688	33	Q3965109
+Saoner	Maharashtra, India	21.385	78.922	32	Q2544743	ساؤنیر
+Somma Vesuviana	Campania, Italy	40.873	14.439	32	Q30030791	Somma
+Mixia	Xinjiang, China	38.454	77.249	32		米夏
+Saybag	Xinjiang, China	37.15	79.658	32		سايباغ
+Andover	Minnesota, United States	45.233	-93.291	32	Q492833	City of Andover
+Colonia del Sacramento	Colonia, Uruguay	-34.463	-57.84	32	Q56064	Ciudad de la Colonia del Sacramento
+Ciudad Fernández	San Luis Potosí, Mexico	21.94	-100.012	32	Q20258263
+Barbacha	Béjaïa, Algeria	36.567	4.967	32	Q2214633	Souk et Tléta
+Of	Trabzon, Turkey	40.941	40.259	32	Q988069	Solaklı
+Sattur	Tamil Nadu, India	9.356	77.925	32	Q2229604	ساتتور
+Saswad	Maharashtra, India	18.344	74.031	32	Q2544796	ساسواڑ
+Cicero	New York, United States	43.176	-76.119	32	Q31219
+Sosnovoborsk	Krasnoyarsk Krai, Russia	56.122	93.338	32	Q196402
+Ceylanpınar	Şanlıurfa, Turkey	36.847	40.05	31	Q917838	Cylanpinar
+Songo	Uíge, Angola	-7.352	14.846	31
+Río Bueno	Los Ríos Region, Chile	-40.335	-72.956	31	Q56126	Ciudad de Río Bueno
+Souk et Tnine Jorf el Mellah	Rabat-Salé-Kénitra, Morocco	34.492	-5.508	31		Souk et Tnine Djorf el Mellah
+Siliana	Siliana Governorate, Tunisia	36.085	9.371	31	Q27216	Souk el Kremis
+Songbai	Hubei, China	31.757	110.673	31
+Songo	Tete, Mozambique	-15.596	32.765	31	Q10373307
+Soissons	Hauts-de-France, France	49.382	3.324	31	Q167152
+Pingkai	Chongqing, China	28.426	108.996	31	Q11060681	平凯|平凯镇
+South Kingstown	Rhode Island, United States	41.447	-71.525	31	Q163507
+Ithaca	New York, United States	42.441	-76.497	31	Q217346	Sodom
+Brooklyn Center	Minnesota, United States	45.076	-93.333	31	Q929519	City of Brooklyn Center
+Sorochinsk	Orenburg Oblast, Russia	52.429	53.15	31	Q196392
+Suran	Hama, Syria	35.292	36.748	31	Q7645373	Souran|Soûrâne
+Sotteville-lès-Rouen	Normandy, France	49.41	1.09	31	Q317082	Sottville-les-Rouen|Sotteville
+Puruándiro	Michoacán, Mexico	20.089	-101.516	31	Q20297997	Ciudad Puruandiro
+Mizque	Cochabamba, Bolivia	-17.941	-65.34	30	Q1896917	Ciudad Mizque|Ciudad de Mizque|Ciudad de Mizqu
+Savage	Minnesota, United States	44.779	-93.336	30	Q2045683	City of Savage
+Parramatta	New South Wales, Australia	-33.818	151.003	30	Q21319	City of Parramatta
+Fatehpur Sikri	Uttar Pradesh, India	27.094	77.66	30	Q179046	फ़तेहपुर सीकरी|ਫ਼ਤਿਹਪੁਰ ਸੀਕਰੀ
+Kudrovo	Leningradskaya Oblast', Russia	59.903	30.511	30		Sovkhoz Kudrovo
+Socorro	Santander Department, Colombia	6.468	-73.26	30	Q23681862
+Soledade	Rio Grande do Sul, Brazil	-28.818	-52.51	30	Q22032956
+Sombrio	Santa Catarina, Brazil	-29.114	-49.617	30	Q22032964
+Shurash	Sulaymaniyah, Iraq	35.516	44.843	30		Şoriş
+Southlake	Texas, United States	32.941	-97.134	30	Q973729	South Lake
+Soledad	Anzoátegui, Venezuela	8.162	-63.565	30
+Sovetskaya Gavan'	Khabarovsk, Russia	48.972	140.289	30	Q196374	Sovietskaya Harbour|Soviet Harbor
+South Gate	Maryland, United States	39.129	-76.626	30	Q754528
+LaGrange	Georgia, United States	33.039	-85.031	30	Q593529	City of LaGrange
+Ciro Redondo	Ciego de Ávila Province, Cuba	22.019	-78.704	30	Q1020273
+Sola	Rogaland, Norway	58.889	5.653	30	Q4566829	Sole
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	سانکاجیری
+Singojuruh	East Java, Indonesia	-8.317	114.233	29	Q24838712	Soekasari
+South Horizons	Southern, Hong Kong	22.244	114.148	29
+Sosnogorsk	Komi, Russia	63.597	53.892	29	Q196415
+Southgate	Michigan, United States	42.214	-83.194	29	Q119706
+Seonghwan	Chungcheongnam-do, South Korea	36.916	127.131	29	Q27267410	Sŏnghwan-ni|Songhwan
+South Horizons (Estate)	Southern, Hong Kong	22.244	114.146	29
+Ciutadella	Balearic Islands, Spain	40.001	3.841	29	Q24002121	Ciudadela
+Unecha	Bryansk Oblast, Russia	52.843	32.688	29	Q196827	Унеча
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	Cité de Boumerdes
+Longxing	Chongqing, China	30.192	106.059	29	Q13684851	女儿碑
+Soron	Uttar Pradesh, India	27.891	78.746	29	Q2717515
+Socorro Mission Number 1 Colonia	Texas, United States	31.636	-106.291	29	Q31523909
+Fray Bernardino de Sahagún	Hidalgo, Mexico	19.773	-98.582	29	Q4448363	Ciudad Fray Bernardino Sahagún|Ciudad Bernardino de Sahagún|Ciudad Sahagún
+Bearsden	Scotland, United Kingdom	55.915	-4.333	28	Q1908426	Cille Phàdraig Ùr
+San Felipe	Guanajuato, Mexico	21.479	-101.216	28	Q2651377	Ciudad Gonzales|Ciudad Doctor Hernández Alvarez
+Sonamukhi	West Bengal, India	23.305	87.413	28	Q2560660
+Garfield Heights	Ohio, United States	41.417	-81.606	28	Q1007032	South Newburgh
+Oakdale	Minnesota, United States	44.963	-92.965	28	Q986185	City of Oakdale
+Ajalpan	Puebla, Mexico	18.379	-97.259	28	Q2651855	Ciudad de Ajalpan
+Sønderborg	South Denmark, Denmark	54.909	9.789	28	Q21179	Sonderburg|Soenderborg
+Fridley	Minnesota, United States	45.086	-93.263	28	Q985235	City of Fridley
+Roslindale	Massachusetts, United States	42.291	-71.124	28	Q2167514	South Street Crossing
+Sofifi	North Maluku, Indonesia	0.737	127.559	28	Q65300020
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577	ساوسار
+Soroca	Moldova	48.157	28.285	27	Q853785	Soroki|Soroka|Soroky
+Sol'-Iletsk	Orenburg Oblast, Russia	51.162	54.992	27	Q196387
+Cisterna di Latina	Lazio, Italy	41.591	12.828	27	Q30024802	Cisterna
+Sŏnbong	Rason, North Korea	42.351	130.383	27	Q1149302
+Unggi	Rason, North Korea	42.342	130.411	27		Sonbong-guyok
+Quesada	Alajuela Province, Costa Rica	10.327	-84.432	27	Q787675	Ciudad Quesada
+Circasia	Quindío Department, Colombia	4.619	-75.636	27	Q23694835	Circacia
+Winona	Minnesota, United States	44.05	-91.639	27	Q773527	City of Winona
+Cyato	Western Province, Rwanda	-2.387	29.193	27
+Sinkassé	Savanes, Togo	11.104	0.009	27		Cinkassé
+Samba	Jammu and Kashmir, India	32.562	75.12	27	Q2731787	سانبہ
+Rocha	Rocha Department, Uruguay	-34.48	-54.331	27	Q1017387	Ciudad de Rocha
+Merrimack	New Hampshire, United States	42.865	-71.493	27	Q2266624	Souhegan East
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	Songarh
+Sooretama	Espírito Santo, Brazil	-19.197	-40.098	27
+Shoreview	Minnesota, United States	45.079	-93.147	26	Q989471	City of Shoreview
+Câmpia Turzii	Cluj County, Romania	46.55	23.883	26	Q16898191	Cîmpia Turzii
+Cinco Saltos	Rio Negro, Argentina	-38.822	-68.063	26	Q2933923
+La Unión	Los Ríos Region, Chile	-40.293	-73.082	26~	Q14469	Ciudad La Union
+Sintra	Lisbon, Portugal	38.476	-9.388	26	Q33716124	Cintra
+South Pasadena	California, United States	34.116	-118.15	26	Q852581
+South Laurel	Maryland, United States	39.07	-76.85	26	Q754862
+Ciudad de Allende	Nuevo León, Mexico	25.281	-100.019	26	Q20134540
+Maracanã	Pará, Brazil	-0.771	-47.452	26	Q22017893	Cintra
+Sofiivska Borschahivka	Kyiv Oblast, Ukraine	50.409	30.359	26		Sofiyivska Borshchahivka
+Ramsey	Minnesota, United States	45.261	-93.45	26~	Q1992875	City of Ramsey
+Sokoni	Zanzibar Central/South, Tanzania	-6.433	39.55	26	Q49367991
+Machachi	Pichincha, Ecuador	-0.513	-78.571	26	Q6723341	Ciudad de Machachi
+Owatonna	Minnesota, United States	44.084	-93.226	26	Q853577	City of Owatonna
+Melouza	M'Sila, Algeria	35.98	4.187	26	Q23802689	Souk el Tleta
+Soure	Pará, Brazil	-0.717	-48.523	26	Q22014262
+South Portland	Maine, United States	43.641	-70.241	26	Q1000166
+Subaykhan	Deir ez-Zor, Syria	34.853	40.6	26	Q12219781	Soubeïkhâne
+Soko	East Java, Indonesia	-7.483	112.427	25	Q24838979
+Ixtepec	Oaxaca, Mexico	16.561	-95.104	25	Q528875	Ciudad Ixtepec
+Chanhassen	Minnesota, United States	44.862	-93.531	25	Q1992901	City of Chanhassen
+Prior Lake	Minnesota, United States	44.713	-93.423	25	Q993458	City of Prior Lake
+White Bear Lake	Minnesota, United States	45.085	-93.01	25	Q1986513	City of White Bear Lake
+Chaska	Minnesota, United States	44.789	-93.602	25	Q280102	City of Chaska
+Ciudad Altamirano	Guerrero, Mexico	18.357	-100.67	25	Q2000092
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550
+Soledad	California, United States	36.425	-121.326	25	Q985256
+Citong	Taiwan	23.758	120.5	25		Cihtong
+Souza Gare	Littoral, Cameroon	4.234	9.616	25		Souza
+Piritiba	Bahia, Brazil	-11.73	-40.555	25	Q22036295	Cinco Vargens
+Wakefield	Massachusetts, United States	42.506	-71.073	25	Q2426909	South Reading
+Soignies	Wallonia, Belgium	50.579	4.071	25	Q21764852
+Coronado	California, United States	32.686	-117.183	25	Q828753	South Island
+South Salt Lake	Utah, United States	40.719	-111.888	25	Q482869
+Solenzo	Boucle du Mouhoun, Burkina Faso	12.181	-4.078	25	Q2102129	Solenso
+Austin	Minnesota, United States	43.667	-92.975	25	Q780944	City of Austin
+Zottegem	Flanders, Belgium	50.87	3.811	24	Q31596711	Sottegem
+South Windsor	Connecticut, United States	41.824	-72.621	24	Q662477
+Sotouboua	Centrale, Togo	8.563	0.984	24	Q1120978	Sotubɔɔ
+South Plainfield	New Jersey, United States	40.579	-74.412	24	Q770262
+South Riding	Virginia, United States	38.921	-77.504	24	Q661736
+Citrus Park	Florida, United States	28.078	-82.57	24	Q2464107
+Songgang	Guangdong, China	22.779	113.845	24	Q11104401
+Okoa	Centre, Cameroon	3.983	11.6	24	Q7549734	So|Soa
+Someshvara	Karnataka, India	12.804	74.865	24
+Fairfax	Virginia, United States	38.846	-77.306	24	Q501785	City of Fairfax
+My Lai	Quang Ngai, Vietnam	15.188	108.889	24	Q10823351	Somlang
+Elk River	Minnesota, United States	45.304	-93.567	24	Q985516	City of Elk River
+Svay Rieng	Cambodia	11.088	105.799	24	Q10861438	Soai Rieng|Soei Rieng
+Sonneberg	Thuringia, Germany	50.359	11.175	24	Q121789801
+Champlin	Minnesota, United States	45.189	-93.397	24	Q987126	City of Champlin
+South Portland Gardens	Maine, United States	43.639	-70.315	24	Q33491564
+Kelkit	Gümüşhane Province, Turkey	40.127	39.434	24	Q1003919	Çiftlik
+Bainbridge Island	Washington, United States	47.626	-122.521	24	Q803903	City of Bainbridge Island
+Ciudad Serdán	Puebla, Mexico	18.989	-97.446	24	Q2277969
+Sora	Lazio, Italy	41.718	13.614	24	Q30030807
+Chinoz	Tashkent Region, Uzbekistan	40.936	68.761	24	Q770553	Cinaz
+Sovetskiy	Khanty-Mansia, Russia	61.361	63.584	24	Q196377
+Faribault	Minnesota, United States	44.295	-93.269	24	Q177861	City of Faribault
+Songwa	Shinyanga, Tanzania	-3.517	33.517	24	Q49368022
+Rosemount	Minnesota, United States	44.739	-93.126	23	Q1986505	City of Rosemount
+Sobue	Aichi, Japan	35.25	136.717	23	Q11588541
+Ciudad Bolívar	Antioquia, Colombia	5.854	-76.025	23	Q23730841
+Soygaon	Maharashtra, India	20.596	75.618	23	Q7553482	Soegaon
+Sobradinho	Bahia, Brazil	-9.472	-40.802	23
+South Old Bridge	New Jersey, United States	40.408	-74.354	23	Q22083156
+Windham	Connecticut, United States	41.7	-72.157	23	Q1898521	South East Quarter
+Solon	Ohio, United States	41.39	-81.441	23	Q978968
+Cizhu	Chongqing, China	29.985	106.74	23	Q13677442
+Trikarpur South	Kerala, India	12.116	75.185	23		South Thrikkaripur
+Crystal	Minnesota, United States	45.033	-93.36	23	Q948360	City of Crystal
+Sambhar	Rajasthan, India	26.908	75.191	23	Q1925370	سانبھر جھیل ٹاؤن
+Undurkhaan	Hentiy, Mongolia	47.319	110.656	23	Q297632	Ундурхаан
+Farmington	Minnesota, United States	44.64	-93.144	23	Q1986533	City of Farmington
+Hastings	Minnesota, United States	44.743	-92.852	23	Q994793	City of Hastings
+Somerset East	Eastern Cape, South Africa	-32.722	25.588	23	Q1021900	Somerset-Oos
+Città di Castello	Umbria, Italy	43.466	12.238	22	Q30024808	Citti Di Castello
+South Ockendon	England, United Kingdom	51.508	0.283	22	Q747456	South Ockedon
+Sofo-Birnin-Gwari	Kaduna State, Nigeria	11.015	6.78	22	Q33490441
+South Elgin	Illinois, United States	41.994	-88.292	22	Q2579218
+New Brighton	Minnesota, United States	45.066	-93.202	22	Q1986542	City of New Brighton
+Lebu	Biobio, Chile	-37.608	-73.654	22	Q14488	Ciudad de Lebu
+South Bradenton	Florida, United States	27.463	-82.582	22	Q2463902
+Novaya Usman'	Voronezh Oblast, Russia	51.644	39.411	22	Q2003465	Sobakino
+Someshwar	Karnataka, India	13.491	75.066	22	Q607071	Somaishwar
+Ciempozuelos	Madrid, Spain	40.159	-3.621	22	Q24012756
+Somerset	New Jersey, United States	40.498	-74.488	22	Q1084176
+South Holland	Illinois, United States	41.601	-87.607	22~	Q404614
+Heredia	Heredia Province, Costa Rica	9.999	-84.116	22	Q30616	Ciudad de Heredia
+Soltau	Lower Saxony, Germany	52.985	9.84	22	Q33491041
+Sokolov	Carlsbad Region, Czechia	50.181	12.64	22	Q727383
+Sangod	Rajasthan, India	24.927	76.286	22	Q2718817	سانجود
+Farakka	West Bengal, India	24.817	87.9	22	Q26789969	फ़रक्का
+Sondershausen	Thuringia, Germany	51.37	10.87	22	Q32744154
+South Euclid	Ohio, United States	41.523	-81.518	22	Q1909193
+Sakri	Maharashtra, India	20.991	74.315	22	Q13121881	ساکری
+Dum Duma	Assam, India	27.569	95.557	22	Q1387064	Sookerating
+South Lake Tahoe	California, United States	38.933	-119.984	22	Q983602
+Sombrerete	Zacatecas, Mexico	23.631	-103.641	22	Q2599043
+Massapequa	New York, United States	40.681	-73.474	22	Q954079	South Oyster Bay
+Canton	Massachusetts, United States	42.158	-71.145	22	Q2429670	South Canton
+Kilkenny	Leinster, Ireland	52.654	-7.252	22	Q109092	Cill Chainnigh
+Guayama	Puerto Rico	17.984	-66.114	22	Q1870997	City of Witches
+Suai	Cova Lima, Timor Leste	-9.313	125.256	22	Q582712	Soeai
+Cikcilli	Antalya, Turkey	36.554	32.03	21	Q1898781
+Rimavská Sobota	Banská Bystrica Region, Slovakia	48.383	20.022	21	Q829812	Sobota Rimavská
+Shimoda	Shizuoka, Japan	34.677	138.945	21	Q653402	下田市|下田
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	ಛೋಟಿಲ
+Çine	Aydın, Turkey	37.613	28.059	21	Q272856
+Sonthofen	Bavaria, Germany	47.518	10.283	21	Q131674010
+Golden Valley	Minnesota, United States	45.01	-93.349	21	Q868848	City of Golden Valley
+South Milwaukee	Wisconsin, United States	42.911	-87.861	21	Q1023550
+Bedford	New Hampshire, United States	42.946	-71.516	21	Q2310735	Souhegan East
+Działdowo	Warmia-Masuria, Poland	53.24	20.17	21	Q983720	Soldau
+Lino Lakes	Minnesota, United States	45.16	-93.089	21	Q1992863	City of Lino Lakes
+New Hope	Minnesota, United States	45.038	-93.387	21	Q987154	City of New Hope
+Soanindrariny	Vakinankaratra, Madagascar	-19.9	47.233	21	Q3487301
+Solin	Split-Dalmatia, Croatia	43.543	16.493	21	Q642828
+Chelenko	Oromiya, Ethiopia	9.397	41.561	21	Q89931553	Ciallanco|Ciallanko
+South El Monte	California, United States	34.052	-118.047	21	Q983845
+Sömmerda	Thuringia, Germany	51.159	11.115	21	Q32750241	Soemmerda
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	Sonapur|Sonpur
+Sortavala	Karelia, Russia	61.712	30.71	21	Q196397	Sorravala
+Katalem va Sadat Shahr	Mazandaran, Iran	36.889	50.696	21		سادات محله|سادات محله سخت سر|سادات شهر
+Jenzan	Gyeongsangbuk-do, South Korea	36.241	128.298	21	Q16172711	Sŏnsan
+Savda	Maharashtra, India	21.151	75.889	21	Q3238579	ساوڈا
+South San Jose Hills	California, United States	34.013	-117.905	21	Q1757529
+Sobinka	Vladimir Oblast, Russia	55.99	40.021	20	Q196359
+Tilili	Amhara, Ethiopia	10.85	37.017	20		Cima
+Northfield	Minnesota, United States	44.458	-93.162	20	Q996544	City of Northfield
+Sokal	Lviv, Ukraine	50.475	24.281	20	Q1000927
+Somoto	Madriz Department, Nicaragua	13.484	-86.582	20	Q31843513
+Canas	Guanacaste Province, Costa Rica	10.431	-85.098	20	Q1706524	Ciudad Cañas
+Celbridge	Leinster, Ireland	53.342	-6.544	20	Q629881	Cill Droichid
+Cirencester	England, United Kingdom	51.719	-1.971	20	Q852772	Cicester
+South Saint Paul	Minnesota, United States	44.893	-93.035	20	Q1003641	City of South Saint Paul
+Sook Kalan	Punjab, Pakistan	32.597	74.147	20	Q19898433
+Ciudad Miguel Alemán	Tamaulipas, Mexico	26.398	-99.029	20	Q5124159	Ciudad Alemán|Ciudad Miguel Alamán
+Socastee	South Carolina, United States	33.684	-78.998	20	Q2691345
+Qaryat Suluq	Banghazi, Libya	31.668	20.252	20	Q36060	Solùgh|Soluch
+Southbury	Connecticut, United States	41.481	-73.213	20	Q917350
+Cinkansé	Centre-Est, Burkina Faso	11.119	0.01	20
+General Mosconi	Salta, Argentina	-22.596	-63.811	20	Q2132246	Ciro Echesortu
+Sonari	Assam, India	27.025	95.016	20	Q2737021
+Plattsburgh	New York, United States	44.699	-73.453	20	Q998669	Son-Halonek
+Campulung Moldovenesc	Suceava, Romania	47.533	25.567	20	Q16898543	Cîmpulung Moldovenesc
+Columbia Heights	Minnesota, United States	45.041	-93.263	20	Q1978865	City of Columbia Heights
+Samrala	Punjab, India	30.836	76.193	20	Q2545261	سامرالا
+Willmar	Minnesota, United States	45.122	-95.043	20	Q1986492	City of Willmar
+Forest Lake	Minnesota, United States	45.279	-92.985	20	Q1978857	City of Forest Lake
+Chignahuapan	Puebla, Mexico	19.839	-98.032	20	Q22826817	Ciudad de Chignahuapan
+San Juan Zitlaltepec	México, Mexico	19.81	-99.147	20	Q2183319	Citlaltepetl
+West Saint Paul	Minnesota, United States	44.916	-93.102	20	Q2036838	City of West Saint Paul
+Sojitra	Gujarat, India	22.539	72.72	19	Q7555023
+Sobradinho	São Felipe, Bahia, Brazil	-12.833	-39.1	19	Q22032938
+Sironko	Eastern Region, Uganda	1.231	34.248	19	Q2252605	Solokho|Soloko
+Sondrio	Lombardy, Italy	46.169	9.871	19	Q49280781	Sonders
+Lumphat	Ratanakiri, Cambodia	13.491	106.98	19	Q27221179	លំផាត់
+José Cardel	Veracruz, Mexico	19.368	-96.37	19		Ciudad Cardel
+Sokółka	Podlasie, Poland	53.407	23.502	19	Q818403	Sokola|Sokulka
+Sung Wong Toi	Kowloon City, Hong Kong	22.325	114.191	19		Song Huang Tai
+Southbridge	Massachusetts, United States	42.075	-72.033	19	Q1114083
+Ennis	Texas, United States	32.329	-96.625	19	Q982629	Sonoma
+So Uk	Sham Shui Po, Hong Kong	22.341	114.157	19
+Stillwater	Minnesota, United States	45.056	-92.806	19	Q862658	City of Stillwater
+Somandepalle	Andhra Pradesh, India	14.008	77.608	19
+South Elmsall	England, United Kingdom	53.597	-1.28	19	Q953645
+Solsumba	Gujarat, India	20.157	72.789	19
+South Burlington	Vermont, United States	44.467	-73.171	19	Q26065
+Sompeta	Andhra Pradesh, India	18.944	84.584	19	Q58871035
+So Uk Estate	Sham Shui Po, Hong Kong	22.342	114.157	19
+Samraong	Ŏtâr Méanchey, Cambodia	14.182	103.518	19	Q604429	Somrong
+Sorgues	Provence-Alpes-Côte d'Azur, France	44.01	4.874	19
+Ciyun	Chongqing, China	29.075	106.206	19	Q11073965
+Chigiri	Amur Oblast, Russia	50.336	127.512	19		Sovkhoz Chigiri
+Janub as Surrah	Al Farwaniyah, Kuwait	29.269	47.978	18	Q27347142	South Surra
+Savli	Gujarat, India	22.562	73.223	18	Q7428379	ساولی
+Saint Andrews	Scotland, United Kingdom	56.339	-2.799	18	Q207736	Cill Rìmhinn
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	ಛೋಟಿ ಸದ್ರಿ
+Solonópole	Ceará, Brazil	-5.733	-39.008	18		Solonópolis
+Ottawa	Illinois, United States	41.346	-88.843	18	Q576209	South Ottawa
+Maasin	Eastern Visayas, Philippines	10.133	124.841	18	Q1025387	City of Maasin
+McAlester	Oklahoma, United States	34.933	-95.77	18	Q1994656	South McAlester
+Autun	Bourgogne-Franche-Comté, France	46.951	4.299	18	Q190827	Ciutat dAutun
+Cinco Ranch	Texas, United States	29.739	-95.758	18	Q974536
+Sokołów Podlaski	Mazovia, Poland	52.407	22.253	18	Q1613105	Sokołów
+Somerset	Massachusetts, United States	41.77	-71.129	18	Q2305776
+Souzas	São Paulo, Brazil	-22.879	-46.964	18
+Lop	Xinjiang, China	37.079	80.182	18	Q929803	洛浦|洛浦镇
+Sulechów	Lubusz, Poland	52.084	15.625	18	Q457865	Cylichów
+Fatehgarh Churian	Punjab, India	31.864	74.957	18	Q1524046	फ़तेहगढ़ चूड़ियाँ|ਫ਼ਤਹਿਗੜ੍ਹ ਚੂੜੀਆਂ
+Son Rapinya	Balearic Islands, Spain	39.589	2.619	18		Son Rapiña
+Sovetsk	Kirov Oblast, Russia	57.589	48.955	18	Q196369
+Hannibal	Missouri, United States	39.708	-91.358	18	Q961975	South Hannibal
+Oswego	New York, United States	43.455	-76.51	18	Q1017583	Sowego
+Takoma Park	Maryland, United States	38.978	-77.007	18	Q754271	City of Azaleas
+Albert Lea	Minnesota, United States	43.648	-93.368	18	Q913476	City of Albert Lea
+South Hadley	Massachusetts, United States	42.258	-72.575	18	Q2423149
+Ciénaga de Oro	Córdoba, Colombia	8.874	-75.62	18	Q23695464
+Hopkins	Minnesota, United States	44.925	-93.463	18	Q1992894	City of Hopkins
+South Houston	Texas, United States	29.663	-95.235	18	Q980545
+Ciudad de Huitzuco	Guerrero, Mexico	18.306	-99.334	17	Q4448365	Ciudad Huitzuco
+Ciriè	Piedmont, Italy	45.235	7.601	17	Q30024782
+Soisy-sous-Montmorency	Île-de-France, France	48.988	2.302	17	Q839549	Soisy
+Anoka	Minnesota, United States	45.198	-93.387	17	Q567530	City of Anoka
+South Orange	New Jersey, United States	40.749	-74.261	17	Q656185
+Sonobe	Saga, Japan	33.424	130.499	17
+Cipó	Bahia, Brazil	-11.1	-38.514	17	Q22046130
+Ciudad Guadalupe Victoria	Baja California, Mexico	32.289	-115.103	17
+Cidreira	Rio Grande do Sul, Brazil	-30.181	-50.206	17	Q22046112
+Souto Soares	Bahia, Brazil	-12.089	-41.638	17
+Solânea	Paraíba, Brazil	-6.755	-35.664	17	Q22014240
+Banlung	Ratanakiri, Cambodia	13.739	106.987	17	Q1350362	Soung Long
+South Ogden	Utah, United States	41.192	-111.971	17	Q482606
+Puerto Aysén	Aysén, Chile	-45.403	-72.692	17	Q1909281	Ciudad de Aysén
+Sartell	Minnesota, United States	45.622	-94.207	17	Q1911131	City of Sartell
+Solothurn	Switzerland	47.208	7.537	17		Soleure|Soletta|Soloturn
+Barrington	Rhode Island, United States	41.741	-71.309	17	Q641871	Sowams
+Anáhuac	Nuevo León, Mexico	27.241	-100.133	17	Q20199402	Ciudad Anáhuac
+Salumbar	Rajasthan, India	24.135	74.044	17	Q2544199	سالومبر
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Solum|Sollum
+Sonkach	Madhya Pradesh, India	22.972	76.347	17	Q733265	Sonkatch
+Snuol	Kratie, Cambodia	12.072	106.421	16		Sooul
+Red Wing	Minnesota, United States	44.562	-92.534	16	Q862727	City of Red Wing
+Midar	Oriental, Morocco	34.94	-3.533	16	Q2152433	Soko Arbaa Laazib Midar
+Saint Michael	Minnesota, United States	45.21	-93.665	16~	Q2038082	City of Saint Michael
+South River	New Jersey, United States	40.446	-74.386	16	Q1025811
+Laconia	New Hampshire, United States	43.528	-71.47	16	Q993431	City of the Lakes
+Hibbing	Minnesota, United States	47.427	-92.938	16	Q828736	City of Hibbing
+Sawer	Madhya Pradesh, India	22.974	75.827	16	Q2571707	ساویر
+Madison	New Jersey, United States	40.76	-74.417	16	Q938359	South Hanover
+Kilwinning	Scotland, United Kingdom	55.653	-4.707	16	Q1013827	Cill Fhinnean
+Ham Lake	Minnesota, United States	45.25	-93.25	16	Q987113	City of Ham Lake
+Issoire	Auvergne-Rhône-Alpes, France	45.544	3.249	16	Q133824	Soire
+Sodhri	Punjab, Pakistan	32.462	74.182	16	Q7553268	Sohdra Town|Sodlira|Sodhra
+Ciudad de Armería	Colima, Mexico	18.937	-103.965	16	Q5124173
+Southchase	Florida, United States	28.393	-81.383	16	Q2428888
+Sonpet	Maharashtra, India	19.026	76.474	16		Sonepett|Sonepet
+Soba	Kaduna State, Nigeria	10.981	8.057	16	Q33490015
+Libres	Puebla, Mexico	19.466	-97.687	16	Q20262455	Ciudad de Libres
+South Hayling	England, United Kingdom	50.788	-0.977	15	Q41491293
+Madera	Chihuahua, Mexico	29.193	-108.143	15	Q2447269	Ciudad Madera
+Sonzacate	Sonsonate Department, El Salvador	13.734	-89.715	15	Q2287976
+City One	Sha Tin, Hong Kong	22.387	114.203	15
+Somotillo	Chinandega Department, Nicaragua	13.044	-86.905	15	Q31526959
+Sayla	Gujarat, India	22.549	71.483	15	Q2775259	سائلا تعلقہ
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271	City of the Dalles
+Solhan	Bingöl, Turkey	38.965	41.054	15	Q990328
+Sofrino	Moscow Oblast, Russia	56.15	37.933	15	Q915653
+Soumagne	Wallonia, Belgium	50.614	5.747	15	Q21763297
+South Yuba City	California, United States	39.117	-121.639	15	Q281789
+City Garden	Eastern, Hong Kong	22.29	114.193	15
+Soma	Lower River, Gambia	13.433	-15.533	15	Q1318028
+Punata	Cochabamba, Bolivia	-17.542	-65.835	15	Q1026219	Ciudad Punata
+Soalala	Boeny, Madagascar	-16.1	45.317	15	Q2480172
+Ciénega de Flores	Nuevo León, Mexico	25.954	-100.166	15	Q3308035	Ciénaga de Flores
+Southwest Waterfront	of Columbia, United States	38.879	-77.018	15
+Solec Kujawski	Kujawsko-Pomorskie, Poland	53.084	18.226	15	Q161912
+Sorada	Odisha, India	19.761	84.43	15	Q2545590
+Chirpan	Stara Zagora, Bulgaria	42.2	25.333	15	Q407340	Čirpan
+Soledade	Paraíba, Brazil	-7.057	-36.363	15	Q22014241
+Sooke	British Columbia, Canada	48.375	-123.728	15	Q993727
+Somerton	Arizona, United States	32.596	-114.71	15	Q79475
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Sofiyivka
+Cisnădie	Sibiu County, Romania	45.717	24.15	15	Q16898526
+Cieplice Śląskie Zdrój	Lower Silesia, Poland	50.865	15.684	15	Q993942
+Sarangarh	Chhattisgarh, India	21.586	83.079	15	Q2317301	سارانگڑھ
+Fatehgarh	Uttar Pradesh, India	27.364	79.631	15	Q1023671	फ़तेहगढ़|ਫ਼ਤਹਿਗੜ੍ਹ
+Somampalaiyam	Tamil Nadu, India	11.048	76.897	15		Somayampalayam
+Soyatkalan	Madhya Pradesh, India	24.189	76.178	15	Q2719445
+Sakoli	Maharashtra, India	21.087	79.991	15	Q7403046	ساکولی
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	ساتھان کولام
+Soalkuchi	Assam, India	26.168	91.571	14	Q249311
+Solap	West Bengal, India	22.128	88.159	14	Q26792203
+Sasni	Uttar Pradesh, India	27.703	78.083	13	Q2717855	ساسنی
+Sambra	Karnataka, India	15.87	74.611	13	Q7409088	سامبرا
+South Kannanur	Tamil Nadu, India	10.919	78.74	13
+Kodikkulam	Tamil Nadu, India	9.649	77.586	13		South Kodikulam
+Sonegaon	Wardha, Maharashtra, India	20.629	78.692	13	Q26780008
+Siat	Rajasthan, India	25.888	73.738	12		Sojat Road
+Sankheda	Gujarat, India	22.17	73.578	12	Q2774237	سانخیدا
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299	سالانہ
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123
+Sadat	Uttar Pradesh, India	25.671	83.303	11	Q1925358	سادات، اتر پردیش
+Solim	Goa, India	15.615	73.767	11	Q2734452
+Surappattu	Tamil Nadu, India	13.143	80.192	10		Soorapattu
+Sogam	Jammu and Kashmir, India	34.501	74.382	10
+Sonegaon	Nagpur Division, Maharashtra, India	21.137	78.997	9.4
+Sohana	Punjab, India	30.689	76.707	9.3	Q7554662
+Sohagi	Madhya Pradesh, India	24.982	81.696	9.0	Q26780000
+Sanchi Town	Madhya Pradesh, India	23.486	77.738	8.4	Q16899727	سانچی ٹاؤن
+Sorala	Odisha, India	19.131	84.751	8.3
+Sorbhog	Assam, India	26.486	90.886	7.6	Q584306
+Sardarpur	Madhya Pradesh, India	22.666	74.977	7.3	Q2546396	ساردارپور
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	Somvārpet
+Sohela	Odisha, India	21.302	83.398	6.9
+Sanoor	Karnataka, India	13.175	74.992	6.9	Q7418891	سانور
+Soanpeta	Telangana, India	18.97	78.356	6.8
+Sanguem	Goa, India	15.229	74.151	6.4	Q614055	سانجویم
+Saligao	Goa, India	15.554	73.79	6.3	Q2734462	سالیگاؤں
+Digaru Gaon	Assam, India	26.156	91.987	5.8		Sonapur Gaon

@@ -1,0 +1,442 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hefei	Anhui, China	31.864	117.281	9466	Q185684	合肥|合肥市
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	惠州市|惠州
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926	Pta
+Hyderabad	Sindh, Pakistan	25.397	68.377	1921	Q1640079
+Putian	Fujian, China	25.439	119.01	1539	Q68579	Hinghwafu|Hinghwa
+Changde	Hunan, China	29.032	111.698	1457	Q416544	常德|常德市
+Zhangjiagang	Jiangsu, China	31.865	120.539	1432	Q197377	张家港市|张家港
+Gwangju	South Korea	35.155	126.916	1401	Q41283	광주광역시|광주시|광주
+Hiroshima	Japan	34.4	132.45	1201	Q34664	Hirosima
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	সোলাপুর|ସୋଲାପୁର
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	സേലം|सेलम|సేలం|સેલમ|ସେଲମ୍
+Ankang	Shaanxi, China	32.68	109.017	870	Q515846	Hingan|Hinganfu
+Homs	Syria	34.724	36.726	775	Q131301	Ḩimş
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026	بریلی
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Hingshanchen|Hinshanchen
+Seville	Andalusia, Spain	37.383	-5.973	687	Q8717	Hispalis
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	池州|池州市
+Hamhung	South Hamgyong, North Korea	39.918	127.536	559	Q109356	Hienhing
+Himeji	Hyogo, Japan	34.817	134.7	530	Q209801	Himezi|Himedi|Hime
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	张掖|张掖市
+Higashiosaka	Osaka, Japan	34.667	135.583	494	Q243863	Higashi-ōsaka
+Al Hillah	Babil, Iraq	32.464	44.42	456	Q243846	Hilla|Hillah
+Xochimilco	Mexico City, Mexico	19.255	-99.104	442	Q643026
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	张家界|张家界市
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Xoten
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	ਸੇਰੇਮਬਾਨ
+Gwangmyeong	Gyeonggi-do, South Korea	37.477	126.866	358	Q42066	광명|광명시
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210	برہماپور، اڑیسہ|برہماپور
+Xingyi	Guizhou, China	25.096	104.906	323	Q1359367	Hing-yi|Hingyinhsien|Hingi|Hingyin|Hing-i-hsien
+Al Diwaniyah	Al-Qadisiyah, Iraq	31.993	44.926	319	Q694939	Hiska
+Hisar	Haryana, India	29.154	75.723	307	Q1772825	Hissār
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	بردھامن
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343	بہار شریف
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Hisnumansur
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	സോണിപത്|সোনিপথ|ସୋନିପତ
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	રૌરકેલા
+Dessie	Amhara, Ethiopia	11.133	39.633	270	Q755752	ደሴ
+Hiratsuka	Kanagawa, Japan	35.328	139.337	258	Q502199	Hiratuka
+Borujerd	Lorestan Province, Iran	33.897	48.752	252	Q605454	بروجرد
+Berbera	Woqooyi Galbeed, Somalia	10.44	45.014	242	Q191718	بربرة
+Bahawalnagar	Punjab, Pakistan	29.998	73.253	242	Q1249932	بہاولپور
+Hialeah	Florida, United States	25.858	-80.278	237	Q49276
+Yongkang	Taiwan	23.024	120.256	234	Q706511	永康|永康區
+Halwan	Cairo, Egypt	29.841	31.301	230	Q771345	Hilwan
+Nadiad	Gujarat, India	22.694	72.862	225	Q219039	નડીઆદ|नडियाद|నడియాడ్|नडियाद(बोरसद )
+Puerto Vallarta	Jalisco, Mexico	20.617	-105.23	224	Q853258	Pto Vallarta
+Burhanpur	Madhya Pradesh, India	21.309	76.23	211	Q593193	برہانپور
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502	সেকেন্দ্রাবাদ
+Richmond Hill	Ontario, Canada	43.871	-79.437	202	Q52998
+Higashihiroshima	Hiroshima, Japan	34.409	132.737	197	Q653372
+Hetauda	Bagmati Province, Nepal	27.428	85.032	196	Q11285	Hithaura|Hitura
+Hyesan	Yanggang-do, North Korea	41.402	128.178	193	Q489829
+Hino	Tokyo, Japan	35.673	139.4	190	Q236197
+Zamora de Hidalgo	Michoacán, Mexico	19.984	-102.286	186	Q145865
+Poza Rica de Hidalgo	Veracruz, Mexico	20.533	-97.459	185	Q1010503
+Bahraigh	Uttar Pradesh, India	27.574	81.595	182	Q638621	بہرائچ
+Baharampur	West Bengal, India	24.105	88.252	181	Q633530	بہرام پور
+Hitachi	Ibaraki, Japan	36.6	140.65	175	Q633922	Hidachi
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471	بہادرگڑھ
+Hirosaki	Aomori, Japan	40.593	140.472	169	Q194087
+Đồng Xoài	Dong Nai, Vietnam	11.535	106.883	168	Q136433063
+Bhadravathi	Karnataka, India	13.848	75.705	164	Q2284099	بہادراواتھی
+Robertsonpet	Karnataka, India	12.956	78.275	162	Q2557879	রবার্টসনপেট|ରବର୍ଟସନ ପେଟ
+Chatuchak	Bangkok, Thailand	13.829	100.559	161	Q1936390	จตุจักร
+Bordj Bou Arreridj	Algeria	36.074	4.761	159	Q544733	برج بوعريريج
+Gwangyang	Jeollanam-do, South Korea	34.941	127.696	154	Q42067	광양
+Higashimurayama	Tokyo, Japan	35.755	139.469	152	Q240489	Higashi-Murayama|Higashi-Murayama-shi
+Hindupur	Andhra Pradesh, India	13.828	77.491	152	Q760056
+Serilingampalle	Telangana, India	17.493	78.302	151	Q2228801	सेरिलिंगमपल्ली
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Hird
+Giá Rai	Ca Mau, Vietnam	9.234	105.458	145	Q137599955	Xom Gia Rai
+Al Hindiyah	Karbala, Iraq	32.542	44.225	140	Q2617657	Hindīya
+Bizerte	Bizerte Governorate, Tunisia	37.274	9.874	138	Q189546	Hippou Aksa|Hippo Diarrhytus
+Hinthada	Ayeyarwady, Myanmar	17.649	95.457	135	Q1185131	Hintada
+High Wycombe	England, United Kingdom	51.629	-0.749	133	Q64116
+Narita	Chiba, Japan	35.783	140.317	133	Q273798	成田市|成田
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576
+Salvaleón de Higüey	La Altagracia Province, Dominican Republic	18.615	-68.708	124	Q1020261	Higüey
+Bordj el Kiffan	Algiers, Algeria	36.749	3.192	123	Q1184993	برج الكيفان
+Dam Dam	West Bengal, India	22.633	88.423	123	Q649955	ڈم ڈم
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Шэрджэс къалэ
+Berkane	Oriental, Morocco	34.92	-2.32	119	Q820813	بركان
+Himamaylan	Western Visayas, Philippines	10.099	122.871	117	Q1423846
+Barnala	Punjab, India	30.375	75.549	116	Q711996	برنالہ
+Hikone	Shiga, Japan	35.25	136.25	114	Q386635
+Youkaichi	Shiga, Japan	35.116	136.198	113	Q1042410	Higashiōmi
+Beau Bassin-Rose Hill	Plaines Wilhems, Mauritius	-20.233	57.466	111	Q813337
+Borazjan	Bushehr, Iran	29.27	51.219	111	Q720683	برازجان
+High Point	North Carolina, United States	35.956	-80.005	110	Q631194
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	সেহোরে
+Hindaun	Rajasthan, India	26.734	77.035	105	Q1709662
+Baraki	Algiers, Algeria	36.667	3.096	105	Q2736044	براقي
+Hidalgo del Parral	Chihuahua, Mexico	26.93	-105.666	105	Q771214
+Izmaylovo	Moscow, Russia	55.797	37.782	104	Q4198639	Измайлово
+Weldiya	Amhara, Ethiopia	11.828	39.592	104	Q2429241	ወልደያ
+Sangla Hill	Punjab, Pakistan	31.717	73.383	104	Q99735485
+Hildesheim	Lower Saxony, Germany	52.151	9.951	103	Q3185
+Hillsboro	Oregon, United States	45.523	-122.99	102	Q81824
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206	সেওনি|ସେଓନି
+Hinganghat	Maharashtra, India	20.549	78.84	102	Q762823
+Airoli	Maharashtra, India	19.151	72.996	100	Q4698841	ऐरोली|ஐரோலி
+Manbij	Aleppo, Syria	36.528	37.955	99	Q1146939	Hierapolis
+Burao	Togdheer, Somalia	9.522	45.534	99	Q948448	برعو
+Xingcheng	Liaoning, China	40.617	120.717	99	Q1375638	Hingcheng
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404	સેલ્વાસ
+Barika	Batna, Algeria	35.389	5.366	98	Q648253	بريكة
+Highlands Ranch	Colorado, United States	39.554	-104.969	97	Q750935
+Khost	Khowst, Afghanistan	33.34	69.92	96	Q386682	Xost
+Baraut	Uttar Pradesh, India	29.102	77.263	94	Q708505	بروت
+Hingoli	Maharashtra, India	19.715	77.142	85	Q1708167
+Barauni	Begusarai, Bihar, India	25.475	85.968	85	Q4858518	برونی
+Higashiyamato	Tokyo, Japan	35.763	139.446	84	Q390788
+Hilversum	North Holland, The Netherlands	52.223	5.176	84	Q9934	Hilvertsheim|Hilfertsom
+Gwangju	Gyeonggi-do, South Korea	37.41	127.257	82~	Q42069	광주|광주시
+Barka'	Al Batinah South, Oman	23.679	57.886	82	Q808238	بركاء
+Himatnagar	Gujarat, India	23.599	72.966	81	Q1708155
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	برگرہ
+Hihya	Sharqia, Egypt	30.671	31.588	75	Q4165655
+Rabkavi	Karnataka, India	16.476	75.111	74	Q2475119	রবকবি বনহট্টি|रबकवी बनहट्टी|ರಬಕವಿ ಬನಹಟ್ಟಿ|ରବକବି ବାନାତ୍ତି
+Sopur	Jammu and Kashmir, India	34.287	74.472	71	Q2321929	ସୋପୋର
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Измаил
+Bhawanipatna	Odisha, India	19.907	83.167	69	Q759348	بہاوانیپاتنا
+Xo‘jayli Shahri	Karakalpakstan, Uzbekistan	42.409	59.445	68	Q1400173
+Ödemiş	İzmir Province, Turkey	38.228	27.97	67	Q293927	Hypaepa
+Hita	Oita, Japan	33.321	130.941	65	Q386968
+Baheri	Uttar Pradesh, India	28.774	79.497	64	Q625710	بہیری
+Jitra	Kedah, Malaysia	6.268	100.422	63	Q4129994	จีตรา
+Bari	Rajasthan, India	26.647	77.616	63~	Q707848	بڑی
+Korosten	Zhytomyr Oblast, Ukraine	50.951	28.639	61	Q158904	Изъкоръстѣнь
+Nuzvid	Andhra Pradesh, India	16.789	80.846	59	Q2734090	নুজভিদ|નુઝવિદ|ನುಜ್ವಿಡ್|ନୁଜଭିଦ|ਨੁਜ਼ਵਿਦ|நுஸ்விட்
+Albu Kamal	Deir ez-Zor, Syria	34.452	40.919	58	Q152828	Hindané
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	بروجن
+Barbil	Kendujhar, Odisha, India	22.112	85.387	57	Q708828	بربل
+Sendhwa	Madhya Pradesh, India	21.686	75.096	56	Q2624000	सेंधवा|সেন্দুওয়া|ସେନ୍ଧୱା|સેન્થવા
+Hiriyur	Karnataka, India	13.945	76.617	56	Q1708067
+Paramount	California, United States	33.889	-118.16	55	Q927134	Hynes
+Hidaka	Saitama, Japan	35.917	139.362	55	Q905721
+Narail	Khulna Division, Bangladesh	23.155	89.495	55	Q3294802	নড়াইল
+Highland	California, United States	34.128	-117.209	55	Q693577
+Sagara	Karnataka, India	14.165	75.029	55	Q1648262	સગારા
+Himimachi	Toyama, Japan	36.856	136.988	55	Q646886
+Okaya	Nagano, Japan	36.057	138.045	54	Q838672	Hirano
+Sau Mau Ping	Kwun Tong, Hong Kong	22.32	114.235	54	Q835485	秀茂坪
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	Ptolemais
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	برج البحري
+Hilsa	Bihar, India	25.316	85.282	51	Q2734910
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863	Hirābād
+Hinckley	England, United Kingdom	52.539	-1.376	51	Q1020362
+Hyères	Provence-Alpes-Côte d'Azur, France	43.12	6.129	50	Q192574
+Tateyama	Chiba, Japan	34.983	139.867	50	Q646755	館山|館山市
+Aihara	Kanagawa, Japan	35.6	139.317	50		相原
+Al Minshah	Sohag, Egypt	26.477	31.804	50	Q23955470	Ptolemaîs Hernnon
+Anlong	Guizhou, China	25.1	105.517	50		Hingi
+Baharkah	Erbil, Iraq	36.316	44.035	50		بركه
+Birkat as Sab‘	Monufia, Egypt	30.629	31.082	50		بركة السبح
+El Puerto de Santa María	Andalusia, Spain	36.594	-6.233	50	Q24011935	Pto. de Sta. María
+Gaojing	Shanghai, China	31.322	121.475	50		高境
+Hietzing	Vienna, Austria	48.186	16.297	50	Q1228247
+Higashi-Matsuyama	Saitama, Japan	36.033	139.417	50		Higashimatsuyama
+Higashikurume	Tokyo, Japan	35.752	139.512	50
+High Peak	England, United Kingdom	53.368	-1.845	50
+Hikari	Yamaguchi, Japan	33.955	131.95	50
+Hilden	North Rhine-Westphalia, Germany	51.168	6.931	50
+Hirakata	Osaka, Japan	34.814	135.649	50	Q49353827
+Hirnytskyi	Donetsk, Ukraine	48.021	37.969	50
+Hitachi-Naka	Ibaraki, Japan	36.397	140.535	50	Q49353845	hitachinaka|hitachinaka-shi
+Huicheng	Guangdong, China	23.038	116.29	50	Q11073352	惠城
+Hyesan-dong	Yanggang-do, North Korea	41.395	128.187	50	Q27248085	Hyesandong
+Hyosha	North Kivu, Democratic Republic of the Congo	0.698	29.519	50
+Hyuga	Miyazaki, Japan	32.423	131.641	50
+Kaitong	Jilin, China	44.809	123.081	50	Q49279067	开通
+Lishu	Jilin, China	43.307	124.334	50	Q28809662	梨树
+Neue Neustadt	Saxony-Anhalt, Germany	52.15	11.633	50	Q1979660	Hieronymusstadt
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50		新东涌坑
+Santa Cruz Xoxocotlán	Oaxaca, Mexico	17.03	-96.735	50	Q20296763	Xoxocotlan
+Sathon	Bangkok, Thailand	13.709	100.526	50		เขตสาทร
+Taixing	Jiangsu, China	32.167	120.014	50	Q49279412	泰兴|泰兴镇|泰兴市
+Takaishi	Osaka, Japan	34.517	135.433	50	Q49368730	高石
+Tangping	Guangdong, China	22.032	111.935	50	Q10931003	塘平
+Tokorozawa	Saitama, Japan	35.799	139.469	50	Q165857	所沢市|所沢
+Xingren	Guizhou, China	25.433	105.233	50		Hingyenhsien|Hingjen-hsien|Hingjen
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	张家口市宣化区
+Yinzhu	Shandong, China	35.879	119.975	50	Q14721165	隐珠
+Yongbei	Yunnan, China	26.646	100.781	50		永北
+Yucheng	Shandong, China	34.929	116.465	50	Q28795638	Hitaihsien
+Zhangjiachuan	Gansu, China	34.988	106.209	50	Q11066856	张家川|张家川回族自治县
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649	张家口市|张家口
+Wilson	North Carolina, United States	35.721	-77.916	50	Q595348	Hickory Grove
+Narkatiaganj	Bihar, India	27.104	84.462	50	Q539905	நற்காட்டியகஞ்
+Hitachi-ota	Ibaraki, Japan	36.551	140.528	49	Q838663
+Bhinmal	Rajasthan, India	24.999	72.271	48	Q797437	بہینمال
+Higashine	Yamagata, Japan	38.439	140.401	48	Q49353744
+Umeki	Kagoshima, Japan	31.667	130.383	47		Hioki
+Amursk	Khabarovsk, Russia	50.232	136.897	47	Q103493	Амурск
+Selu	Maharashtra, India	19.455	76.441	47	Q2718737	सेलू
+Burla	Odisha, India	21.51	83.873	47	Q1937513	برلا، بھارت
+Seohara	Uttar Pradesh, India	29.209	78.588	47	Q2717525	ସେଓହାରା
+Himora	Gash-Barka, Eritrea	14.304	36.606	46
+Nawanshahr	Punjab, India	31.125	76.116	46	Q2301731	ନୱାନଶାହର
+Izyum	Kharkiv, Ukraine	49.207	37.277	46	Q544003	Изюм
+Burj al 'Arab al Jadidah	Alexandria, Egypt	30.885	29.577	46		برج العرب الجديدة
+Hinatuan	Caraga, Philippines	8.372	126.334	44	Q155576
+Rtishchevo	Saratov Oblast, Russia	52.26	43.787	44	Q193371	Ртищево|Ртищево балһсн
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44
+Himi	Toyama, Japan	36.847	136.984	44	Q646886
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	সেন্ট থমাস মাউন্ট|सेंट थॉमस माउंट
+Hyvinge	Uusimaa, Finland	60.633	24.867	44	Q55526460	Hyvinkää
+Hilo	Hawaii, United States	19.73	-155.091	43	Q216258	Hido
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	সোজাত|ସୋଜାତ
+Izberbash	Dagestan, Russia	42.567	47.875	42	Q141666	Избербаш|Изберг
+Hicksville	New York, United States	40.768	-73.525	42	Q3452166
+Hiré	Goh-Djiboua, Ivory Coast	6.189	-5.295	41	Q3136437
+Higuerote	Miranda, Venezuela	10.483	-66.101	41	Q519026
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286	ସୌନ୍ଦତ୍ତି-ୟେଲ୍ଲାମ୍ମା
+La Puente	California, United States	34.02	-117.95	41	Q475724	Hillgrove
+Bhadra	Rajasthan, India	29.103	75.171	41	Q777668	بہادرا
+Hilton Head Island	South Carolina, United States	32.194	-80.738	41	Q1001134	Hilton's Head Island
+Hickory	North Carolina, United States	35.733	-81.341	40	Q2028564
+Bhalki	Karnataka, India	18.043	77.206	40	Q760166	بہالکی
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766	সোলান|സോളൻ|ସୋଲନ
+Hinigaran	Western Visayas, Philippines	10.271	122.851	40
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550	بہاچاو
+Sedam	Karnataka, India	17.179	77.29	39	Q2552553	सेडम|সেড়ম|ସେଦାମ|સેડમ|సేడం
+Hitachiomiya	Ibaraki, Japan	36.564	140.403	39
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016	घोसी|ઘોસી|ఘోసి
+Higashimatsushima	Miyagi, Japan	38.409	141.179	39	Q511872
+Izobil'nyy	Stavropol Kray, Russia	45.367	41.709	39	Q141697	Изобильный
+Kaseda-shirakame	Kagoshima, Japan	31.417	130.317	39	Q1156670	加世田白亀
+Khao Saming	Trat, Thailand	12.354	102.434	39		เขาสมิง
+Sagauli	Bihar, India	26.764	84.743	39	Q7399079	सगौली
+Rajula	Gujarat, India	21.039	71.443	38	Q2734999	ரஜூலா
+Hillsborough	New Jersey, United States	40.506	-74.674	38
+Hitoyoshi	Kumamoto, Japan	32.217	130.75	38	Q49353848	Hitoyosi
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	ରବର୍ଟସଗଞ୍ଜ|রবার্টসগঞ্জ
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	सेंडुरु
+Harasta	Rif-dimashq, Syria	33.559	36.365	37	Q2013262	Ḩiristā
+Hilton Head	South Carolina, United States	32.216	-80.753	37	Q42533627	Hiltonhead
+Sohna	Haryana, India	28.247	77.065	37	Q2557903	ସୋହନା|সোহনা
+Cái Đôi Vàm	Ca Mau, Vietnam	8.857	104.812	36		Xóm Cái Đôi Vàm
+Bramhapuri	Maharashtra, India	20.611	79.861	36	Q2546796	برہمہ پوری، بھارت
+Hyde	England, United Kingdom	53.451	-2.079	36	Q2080165
+Saddat al Hindiyah	Babil, Iraq	32.716	44.279	36	Q4404528	Hindīya
+Hınıs	Erzurum, Turkey	39.358	41.693	35	Q49277572
+Hillerød	Capital Region, Denmark	55.928	12.301	35	Q27425
+Hitchin	England, United Kingdom	51.949	-0.285	35	Q19798
+Hirara	Okinawa, Japan	24.804	125.302	34	Q714329
+Katsuren-haebaru	Okinawa, Japan	26.333	127.874	34	Q49356313	Hiebaru
+Ferdowsiyeh	Tehran, Iran	35.601	51.065	34		برات آباد
+Navapur	Maharashtra, India	21.162	73.794	34	Q2722255	ନୱାପୁର
+Hikiso	Nara, Japan	34.544	135.738	34
+Bahjoi	Uttar Pradesh, India	28.395	78.627	34	Q632831	بہجوئی
+Hilliard	Ohio, United States	40.033	-83.158	34	Q630874
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	Hylakandi
+Higashinozoe	Hyogo, Japan	34.718	134.882	34
+Hinesville	Georgia, United States	31.847	-81.596	33	Q1994691
+Vahidiyeh	Tehran, Iran	35.607	51.035	33	Q4358559	وحيديه
+Vahidiyeh	Tehran, Iran	35.714	51.471	33		وحيديه|وحيديه غربی
+Hisua	Bihar, India	24.834	85.417	33	Q2317259
+Zhoujia	Chongqing, China	30.419	107.538	33	Q10920269	周嘉|周嘉镇
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Xoshut
+Soro	Odisha, India	21.279	86.688	33	Q3965109	ସୋର|সোরো
+Thívai	Central Greece, Greece	38.325	23.319	32	Q5760	Θηβαι|Θήβα
+Xóm Mỹ Xuân	Ho Chi Minh City (HCMC), Vietnam	10.617	107.067	32	Q3211921
+Hizume	Iwate, Japan	39.55	141.167	32
+Barbacha	Béjaïa, Algeria	36.567	4.967	32	Q2214633	برباشة
+Hit	Anbar, Iraq	33.637	42.828	32	Q2422345
+Hyde Park	Massachusetts, United States	42.256	-71.124	32	Q988077
+Bhera	Punjab, Pakistan	32.482	72.909	32	Q3777358	ڀيرا
+Hirado	Nagasaki, Japan	33.369	129.552	31	Q328601	Hirato
+Hirakawa	Aomori, Japan	40.587	140.571	31	Q695930
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215	Hilton's Point
+Hirakud	Odisha, India	21.525	83.873	30	Q1620116
+Rajauli	Bihar, India	24.645	85.5	30	Q12448673	रजौली प्रखण्ड (नवादा)
+Seoni Malwa	Madhya Pradesh, India	22.45	77.466	30	Q2545959	সেওনি মালওয়া|ସେଓନି ମାଲୱା
+Ptolemaida	West Macedonia, Greece	40.515	21.679	30	Q573182	Ptolemak|Ptolemaḯs
+Barnet	England, United Kingdom	51.65	-0.2	30	Q2884709	High Barnet
+Burj Islam	Latakia, Syria	35.674	35.803	30	Q4998886	برج إسلام
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949	بہونجاون
+Highland Park	Illinois, United States	42.182	-87.8	30	Q576671
+Kirovsk	Murmansk, Russia	67.615	33.673	30	Q153609	Hiipina
+Sagwara	Rajasthan, India	23.68	74.02	29	Q2718968	ಸಗ್ವಾರ|సగ్వార్
+Hendijan	Khuzestan, Iran	30.236	49.712	29	Q888705	Hindīān|Hindijan
+Tanuma	Tochigi, Japan	36.367	139.583	29	Q199838	田沼町
+Soron	Uttar Pradesh, India	27.891	78.746	29	Q2717515	ସୋରୋନ
+Sue	Fukuoka, Japan	33.591	130.504	29		須恵|須恵町
+Hiji	Oita, Japan	33.371	131.53	29	Q1184795	Hizi|Higi|Hinode
+Aioi	Hyogo, Japan	34.804	134.468	28	Q406318	相生市|相生
+Sonamukhi	West Bengal, India	23.305	87.413	28	Q2560660	সোনামুখী|ସୋନାମୁଖି
+Higashikagawa	Kagawa, Japan	34.21	134.337	28
+Bardaskan	Razavi Khorasan, Iran	35.262	57.971	28	Q4576750	بردسکن|برداسکن
+Hiratacho	Shimane, Japan	35.433	132.817	28	Q49353831	Hirata
+Safita	Tartus, Syria	34.821	36.118	28	Q1002557	برج صافيتا
+Nuwara Eliya	Central Province, Sri Lanka	6.971	80.783	28	Q1340579	நுவரெலியா
+Hıdırbey	Hatay, Turkey	36.208	36.128	27	Q6479485
+Hiragi	Kagawa, Japan	34.271	134.131	27
+Highbury	England, United Kingdom	51.55	-0.1	27	Q124394
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	ସୋଙ୍ଗଧ
+Dibba Al-Hisn	Fujairah, United Arab Emirates	25.62	56.273	26	Q6742405	Ḩişn Dibā
+Liwá	Al Batinah North, Oman	24.531	56.563	26	Q49344078	Ḩillat al Ḩisn
+Baigong Jiedao	Chongqing, China	30.295	108.034	26		忠州|忠州镇
+Tono	Iwate, Japan	39.317	141.533	26	Q646766	遠野市|遠野
+Sagara	Shizuoka, Japan	34.685	138.205	26	Q7399037	相良|相良町
+Toyo	Tokyo, Japan	35.67	139.815	26		Hiraichō
+Heemstede	North Holland, The Netherlands	52.35	4.623	26	Q9928	Hiemstee
+Bhander	Madhya Pradesh, India	25.736	78.746	25	Q759166	بہینڈیر
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	بردسیر
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	સઇહા|सइहा
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	সোহাগপুর
+Hindley	England, United Kingdom	53.533	-2.583	25	Q3785707
+Ghoti Budrukh	Maharashtra, India	19.716	73.628	25	Q1706839	घोटी बुद्रुक
+Hinjilicut	Odisha, India	19.482	84.745	25	Q1708660	Hinjili|Hinjilikatu
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Pthumthani
+Ridgeland	Mississippi, United States	32.428	-90.132	24	Q892431	Highland Colony
+Hitokawame	Aomori, Japan	40.636	141.445	24
+Hirna	Oromiya, Ethiopia	9.217	41.1	24	Q5769883
+Trotwood	Ohio, United States	39.797	-84.311	24	Q1977635	Higgins Station
+Baldwin	New York, United States	40.656	-73.609	24	Q607108	Hick's Neck
+Hisor	Republican Subordination, Tajikistan	38.525	68.551	24	Q655771
+My Lai	Quang Ngai, Vietnam	15.188	108.889	24	Q10823351	Xomlang
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Hios
+Hialeah Gardens	Florida, United States	25.865	-80.325	24	Q595281
+Ikeno	Gifu, Japan	35.433	136.583	23		池野
+Hinakallu	Karnataka, India	12.33	76.602	23		Hinkal
+Seondha	Madhya Pradesh, India	26.154	78.781	23	Q2546462	सेवढ़ा|সেওন্দা|સેંધા
+Windham	Connecticut, United States	41.7	-72.157	23	Q1898521	Hither-Place
+Highland	Indiana, United States	41.554	-87.452	23	Q932018
+Baravat	Kerman, Iran	29.066	58.405	23	Q2420909	بروات
+Furukawa	Gifu, Japan	36.233	137.183	23	Q11411172	Hida-shi
+Hida	Gifu, Japan	36.245	137.173	23	Q847319
+Burj al ‘Arab	Alexandria, Egypt	30.903	29.553	22		برج العرب
+Hingorja	Sindh, Pakistan	27.211	68.416	22	Q49353818
+El Hermel	Baalbek-Hermel Governorate, Lebanon	34.394	36.385	22	Q26117	Hirmil
+Hillside	New Jersey, United States	40.701	-74.23	22	Q1089749
+Bhanvad	Gujarat, India	21.931	69.781	22	Q720917	بہانواد
+Someshwar	Karnataka, India	13.491	75.066	22	Q607071	সোমেশ্বর
+Hidrolândia	Goiás, Brazil	-16.962	-49.228	22	Q22042332	Hydrolandia
+Higashigo	Saga, Japan	33.191	130.138	22
+Habhab	Diyala, Iraq	33.784	44.507	21	Q5750762	Hibhib
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292	সেরছিপ|સેરછિપ|सेरछिप
+Hino	Shiga, Japan	35	136.25	21	Q1208020
+Xoxocotla	Morelos, Mexico	18.686	-99.246	21	Q6169338
+Bhanpura	Madhya Pradesh, India	24.513	75.747	21	Q674268	بہانپورا
+Hiddenhausen	North Rhine-Westphalia, Germany	52.167	8.617	21	Q1617312
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	ସୋନପୁର
+Xonacatlán	México, Mexico	19.405	-99.53	21	Q20293994	Xonacaxtlán
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	ריינה
+Ariel	Judea and Samaria Area, Israel	32.106	35.184	21	Q169310	אריאל
+Hythe	England, United Kingdom	50.86	-1.402	21	Q5962455
+Barhalganj	Uttar Pradesh, India	26.282	83.506	21	Q709260	برہل گنج
+Haramachi	Ehime, Japan	33.77	132.79	20		Hiraimachi
+French Rocks	Karnataka, India	12.501	76.674	20	Q2449488	Hirod
+Xo‘jaobod	Andijan Region, Uzbekistan	40.669	72.56	20	Q653461
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	ذید
+Hidrolândia	Ceará, Brazil	-4.408	-40.404	20	Q22020851
+Hirokawa	Fukuoka, Japan	33.243	130.552	20
+Sonari	Assam, India	27.025	95.016	20	Q2737021	সোণাৰি|সোণারি
+Sendamangalam	Tamil Nadu, India	11.281	78.234	20	Q2716115	सेंतमंगलम
+Mishohirajo	Ehime, Japan	32.964	132.566	20		Hirazyō|Hirajō
+Selma	Alabama, United States	32.407	-87.021	20	Q79941	High Soapstone Bluff
+Hirekerur	Karnataka, India	14.455	75.395	19	Q1706912
+Xochitepec	Morelos, Mexico	18.782	-99.231	19	Q20264959	Xochiltepec
+Bur Dubai	Dubai, United Arab Emirates	25.26	55.299	19	Q140673	بر دبي
+Hinche	Centre, Haiti	19.141	-72.012	19	Q26226866
+Khao Yoi	Phetchaburi, Thailand	13.24	99.824	19	Q13025313	เขาย้อย
+Hyattsville	Maryland, United States	38.956	-76.946	19	Q754367
+Hillegom	South Holland, The Netherlands	52.291	4.583	18	Q932116
+Izluchinsk	Khanty-Mansia, Russia	60.979	76.924	18	Q1674278	Излучинск
+Amvrosiyivka	Donetsk, Ukraine	47.791	38.479	18	Q1996358	Амвросіївка|Амвросиевка
+Highland	Utah, United States	40.425	-111.794	18	Q483297
+Ptuj	Urban Municipality of Ptuj, Slovenia	46.42	15.87	18	Q15906
+Hinsdale	Illinois, United States	41.801	-87.937	18	Q939529
+Al Hilaliyya	Al Jazirah, Sudan	14.94	33.234	17	Q31872977	Hilaliya
+Longshe	Chongqing, China	29.531	108.211	17	Q11181104	张家坝
+Hilvan	Şanlıurfa, Turkey	37.587	38.955	17	Q990319
+Iwai	Tokyo, Japan	35.75	139.233	17		Hinode
+Hincesti	Moldova	46.831	28.59	17	Q1141853
+High Blantyre	Scotland, United Kingdom	55.784	-4.1	17	Q96580575
+Hille	North Rhine-Westphalia, Germany	52.333	8.75	17	Q32058468
+Shintomi	Miyazaki, Japan	32.063	131.487	17	Q1206753	新富
+Hitoto	Ishikawa, Japan	36.986	136.903	17
+Hidalgo	Nuevo León, Mexico	25.972	-100.452	17~	Q3311595
+Hillcrest Heights	Maryland, United States	38.833	-76.959	16	Q753976
+Hilchenbach	North Rhine-Westphalia, Germany	50.997	8.111	16	Q32058312
+Bhainsdehi	Madhya Pradesh, India	21.645	77.63	16	Q759139	بہاینسدیہی
+Bahula	West Bengal, India	23.652	87.165	16	Q627065	بہولا
+Nuh	Haryana, India	28.103	77.001	16	Q629396	નુહ|নুহ|ನುಹ್
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	بہیکانجاون
+Hibbing	Minnesota, United States	47.427	-92.938	16	Q828736	Hibbins
+Brak	Wadi ash Shati', Libya	27.55	14.271	16	Q1196877	براك|براك الشاطئ
+Iziaslav	Khmelnytskyi, Ukraine	50.12	26.825	16	Q841029	Изяслав
+Highland Village	Texas, United States	33.092	-97.047	16	Q250908	Highland Vlg
+Siloam Springs	Arkansas, United States	36.188	-94.54	16	Q80016	Hico
+Hindoria	Madhya Pradesh, India	23.903	79.569	16	Q1706686
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Hin Dilijan
+Sayo	Hyogo, Japan	35.003	134.359	16	Q1184480	佐用|佐用町
+Hybla Valley	Virginia, United States	38.748	-77.083	16	Q1374782
+Bari Sadri	Rajasthan, India	24.413	74.473	16	Q712396	بڑی صدری
+Highland Springs	Virginia, United States	37.546	-77.328	16	Q1374652
+Talladega	Alabama, United States	33.436	-86.106	16	Q79975	Highland City
+Boulder City	Nevada, United States	35.979	-114.832	16	Q858801	Hidam
+Hayange	Grand Est, France	49.329	6.063	16	Q21872	Hyange
+Hanover	Pennsylvania, United States	39.801	-76.983	15~	Q1182166	Hickory-Town
+Hizan	Bitlis, Turkey	38.225	42.418	15	Q475253
+Khao Wong	Kalasin, Thailand	16.7	104.09	15		เขาวง
+Highview	Kentucky, United States	38.143	-85.624	15	Q2192263
+Sorada	Odisha, India	19.761	84.43	15	Q2545590	ସୋରଡ଼ା|সোরডা
+Ono	Iwate, Japan	40.285	141.629	15	Q8081653	Hirono
+Baraki	Logar, Afghanistan	33.939	68.922	15	Q4858275	برکی
+Barţalah	Nineveh, Iraq	36.354	43.381	15		برطلة
+Dương Đông	An Giang, Vietnam	10.217	103.959	15	Q3277075	Xom Duong Dong
+Ikauna	Uttar Pradesh, India	27.531	81.969	14	Q1753938	ઈકાઉના
+Simaria	Madhya Pradesh, India	24.795	81.152	14	Q2720724	सेमरिया|সেমারিয়া
+Rabupura	Uttar Pradesh, India	28.252	77.603	14	Q2551301	रबूपुरा
+Hindalgi	Karnataka, India	15.875	74.472	14	Q1706424
+Barjora	West Bengal, India	23.428	87.29	12	Q712475	برجورا
+Ghogha	Gujarat, India	21.688	72.276	12	Q1707463	ઘોઘા|घोघा
+Naduvattam	Tamil Nadu, India	11.481	76.544	12	Q2554761	नडुवट्टम
+Hinjawadi	Maharashtra, India	18.593	73.73	11
+Baragaon	Varanasi, Uttar Pradesh, India	25.429	82.817	11	Q625916	بڑا گاؤں، وارانسی
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723	সোরাব
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123	সোনামুড়া
+Barkhera	Uttar Pradesh, India	28.452	79.807	11	Q712381	برکھیڑا
+Bahsuma	Uttar Pradesh, India	29.201	77.972	11	Q287783	بہسما
+Saitual	Mamit, Mizoram, India	23.972	92.575	11	Q2726255	सइतुआल
+Bahua	Uttar Pradesh, India	25.839	80.623	10	Q625684	بہووا
+Arambol	Goa, India	15.687	73.704	10	Q4784002	ਐਰਮਬੋਲ
+Barsana	Uttar Pradesh, India	27.648	77.376	9.8	Q712494	برسانا
+Nurpur	Himachal Pradesh, India	32.301	75.885	9.8	Q2391202	নুরপুর
+Hiranagar	Jammu and Kashmir, India	32.455	75.272	9.4	Q1707549
+Nuvem	Goa, India	15.317	73.939	9.3	Q7070625	नुवें
+Baragaon	Jhansi, Uttar Pradesh, India	25.476	78.712	8.7	Q627748	بڑاگاؤں، جھانسی
+Hirdepur	Madhya Pradesh, India	23.827	79.424	8.1
+Ghorawal	Uttar Pradesh, India	24.755	82.78	7.5	Q1707134	घोरावल
+Numaligarh	Assam, India	26.622	93.722	7.4	Q7069044	नुमालीगढ़|नुमालीगढ|நுமலிகர்
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	সোমবারপেট
+Hiramandalam	Andhra Pradesh, India	18.671	83.951	6.6	Q3422508
+Hirapur	Madhya Pradesh, India	21.842	80.24	6.3
+Hirapur	Maharashtra, India	21.555	79.786	6.1	Q1707583
+Sairang	Mizoram, India	23.81	92.652	6.0	Q2726267	सइरांग
+Hirmi	Chhattisgarh, India	21.539	81.94	5.1

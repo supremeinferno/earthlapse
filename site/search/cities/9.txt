@@ -1,0 +1,340 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	અમદાવાદ|अमदाबाद
+Ordos	Inner Mongolia, China	39.609	109.782	2154	Q570937	Erdos
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323	揭陽
+Erbil	Iraq	36.191	44.009	1613	Q132754
+Amritsar	Punjab, India	31.622	74.875	1159	Q48403	अमृतसर|அமிர்தசரஸ்|অমৃতসর|અમૃતસર|ಅಮೃತಸರ|അമൃത്‌സർ|ଅମୃତସର|అమృత్‌సర్
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Erevan|Erivan|Erewan|Ereun
+Longyan	Fujian, China	25.075	117.018	1025	Q68862	龍岩
+Meizhou	Guangdong, China	24.289	116.118	992	Q59184	梅州|梅州市
+Pingxiang	Jiangxi, China	27.617	113.854	894	Q362865	萍鄉
+Homs	Syria	34.724	36.726	775	Q131301	حمص
+Erzurum	Turkey	39.909	41.277	768	Q122803	Erzéroum|Erzerum|Erserum|Erzirum|Erzîrom
+Ipoh	Perak, Malaysia	4.584	101.083	760	Q271619	อีโปห์
+Warangal	Telangana, India	18	79.583	705	Q25563103	వరంగల్ జిల్లా|वरंगल|वरङ्गल-नगरम्|ವರಂಗಲ್|వరంగల్ నగరం
+Amravati	Maharashtra, India	20.933	77.75	647	Q269899	अमरावती|ಅಮ್ರಾವತಿ|അമരാവതി|ଅମରାବତୀ|ਅਮਰਾਵਤੀ|அமராவதி|అమరావతి|অমরাবতী|અમરાવતી
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	Ernakulam
+Al Mansurah	Dakahlia, Egypt	31.036	31.381	622	Q223587	منصورة
+Iskandar Puteri	Johor, Malaysia	1.393	103.623	576	Q4650216	依斯干达公主城
+Bloemfontein	Free State, South Africa	-29.121	26.214	557	Q37701	EBloemfontein
+Ebute Ikorodu	Lagos, Nigeria	6.601	3.488	536	Q1658159	Ebute-Egga
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	منگلور
+Ambattur	Tamil Nadu, India	13.098	80.162	466	Q456737	অম্বাত্তুর|अम्बत्तूर|அம்பத்தூர்
+Hamah	Hama, Syria	35.132	36.758	461	Q173545	حماة|حماه
+Al-Hasakah	Syria	36.502	40.748	422	Q311321	حەسیچە
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	อลอร์สตาร์
+Mingora	Khyber Pakhtunkhwa, Pakistan	34.779	72.363	361	Q31356	منگورا
+Asahikawa	Hokkaido, Japan	43.771	142.365	334	Q200740	旭川|旭川市
+Hisar	Haryana, India	29.154	75.723	307	Q1772825	حصار
+Rosetta	Beheira, Egypt	31.4	30.417	302	Q243699	Er-Rashid
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	વર્ધમાન
+Hulan Ergi	Heilongjiang, China	47.204	123.633	265	Q34761
+Kitchener	Ontario, Canada	43.425	-80.511	257	Q200166	Ebytown
+Ambarnath	Maharashtra, India	19.2	73.167	253	Q584008	அம்பர்நாத்
+Katihar	Bihar, India	25.539	87.57	241	Q172903	ಕತಿಹರ್
+Erfurt	Thuringia, Germany	50.977	11.035	219	Q1729
+Abha	'Asir Region, Saudi Arabia	18.216	42.505	211	Q190948	Ebha
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	保谷市
+Moundou	Logone Occidental, Chad	8.574	16.077	196	Q333074	مندو
+Ambala	Haryana, India	30.361	76.798	195	Q456624	அம்பாலா|अम्बाला
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	مچھلی پٹنم
+Amroha	Uttar Pradesh, India	28.903	78.47	176	Q584515	अमरोहा|અમરોહા|ಅಮ್ರೋಹ|அம்ரோஹா|అమ్రోహ
+Gadag-Betageri	Karnataka, India	15.417	75.617	173	Q522115	கதக் - பெட்டகேரி
+Anbu	Guangdong, China	23.449	116.681	163	Q11063515	庵埠
+Ereğli	Konya, Turkey	37.513	34.047	156	Q996056
+Ar Ramtha	Irbid, Jordan	32.559	36.008	156	Q31594	Er Remtha
+Birendranagar	Karnali Pradesh, Nepal	28.597	81.617	155	Q865146	वीरेन्द्रनगर नगरपालिका
+Erzincan	Turkey	39.739	39.49	151	Q136217	Ersingan|Erzindjan|Ersingjan|Erzingan|Erzinjan|Ersindjan
+Manama	Bahrain	26.228	50.586	147	Q3882	منامہ|منامه
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	مندسور
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Ērakleion
+Ebina	Kanagawa, Japan	35.381	139.397	137	Q734390
+Kisarazu	Chiba, Japan	35.383	139.933	136	Q335427	キサラヅ
+Ebetsu	Hokkaido, Japan	43.108	141.551	134	Q496681
+Erebuni	Yerevan, Armenia	40.133	44.53	130	Q733610
+Rafah	Gaza Strip, Palestinian Territory	31.297	34.244	126	Q172343	Er Rafa
+Ampang	Kuala Lumpur, Malaysia	3.15	101.767	126	Q4748042	அம்பாங்
+Munuf	Monufia, Egypt	30.466	30.932	126	Q951268	منوف
+Ambikapur	Chhattisgarh, India	23.119	83.195	121	Q2088480	অম্বিকাপুর|अम्बिकापुर|ଅମ୍ବିକାପୁର|அம்பிகாபூர்
+Amreli	Gujarat, India	21.6	71.212	118	Q589163	અમરેલી|अमरेली|ಅಮ್ರೇಲಿ|ਅਮਰੇਲੀ|அம்ரேலி|ଅମରେଲୀ|అమ్రేలి
+Manfalut	Asyut, Egypt	27.313	30.97	118	Q556095	منفلوط
+Rouen	Normandy, France	49.443	1.099	116	Q30974	Erruan
+Wardha	Maharashtra, India	20.739	78.598	114	Q1772819	વર્ધા|वर्धा|வர்தா
+Amaravati	Andhra Pradesh, India	16.514	80.516	103	Q19881964	അമരാവതി|அமராவதி|అమరావతి|অমরাবতী|અમરાવતી (આંધ્ર પ્રદેશ)|अमरावती|ಅಮರಾವತಿ (ರಾಜಧಾನಿ)|ਅਮਰਾਵਤੀ (ਰਾਜਧਾਨੀ )
+Erlangen	Bavaria, Germany	49.591	11.008	103	Q3126
+Ebolowa	South, Cameroon	2.9	11.15	101	Q910616	Ebolova
+Errachidia	Drâa-Tafilalet, Morocco	31.931	-4.427	101	Q1980885
+Ermelo	Mpumalanga, South Africa	-26.533	29.983	100	Q1027521
+Manbij	Aleppo, Syria	36.528	37.955	99	Q1146939	منبج
+Erie	Pennsylvania, United States	42.129	-80.085	99	Q234061
+Erdenet	Orhon, Mongolia	49.033	104.083	98	Q230628
+Amalner	Maharashtra, India	21.04	75.059	97	Q589095	અમલનેર|ಅಮಲ್ನೇರ್|अमळनेर|ଅମଳନେର|അമൽനെർ|अमलनेर|அமலனேர்|అమల్నేర్
+Manjeri	Kerala, India	11.12	76.12	97	Q2568380	منجیری
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715	منستير
+Erciş	Van, Turkey	39.026	43.36	92	Q695365
+Mancherial	Telangana, India	18.871	79.429	90	Q720842	منچریال
+Kadiri	Andhra Pradesh, India	14.112	78.16	89	Q2351757	கத்திரி
+Ereğli	Zonguldak Province, Turkey	41.283	31.418	89	Q302511	Erekli|Ergeli
+Anjar	Gujarat, India	23.113	70.027	87	Q1945434	অানজার|ଅଞ୍ଜାର୍|அஞ்சார்
+Nakatsu	Oita, Japan	33.598	131.188	85	Q861221	中津市
+Mansa	Punjab, India	29.988	75.402	83	Q2573916	منسا
+Yirga ‘Alem	Sidama Region, Ethiopia	6.75	38.417	82	Q2189137	ይርጋለም
+Manmad	Maharashtra, India	20.253	74.438	80	Q2317441	منماڑ
+Nakatsugawa	Gifu, Japan	35.483	137.5	79	Q844052	中津川市|中津川
+Katwa	West Bengal, India	23.646	88.133	78	Q2138465	கத்வா|కత్వ
+Mmabatho	North West, South Africa	-25.85	25.633	77	Q358762
+Ramla	Central, Israel	31.926	34.864	76	Q221447	Er Ramle
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	ଅମ୍ବେଜୋଗାଇ|அம்மஜோகை
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	حصيبة
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	Ergun Zuoqi
+Érd	Pest County, Hungary	47.395	18.914	72	Q193050
+Rock Hill	South Carolina, United States	34.925	-81.025	72	Q960774	Ebenezer Depot
+Uxbridge	England, United Kingdom	51.549	-0.482	70	Q3552816
+Bhawanipatna	Odisha, India	19.907	83.167	69	Q759348	ભવાનીપટના|भवानीपटना|ಭವಾನಿಪಟ್ನ|భవానిపట్న
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Uh-kos-is-co
+Mandamarri	Telangana, India	18.965	79.475	66	Q2483821	منڈامری
+Ahlat	Bitlis, Turkey	38.749	42.48	65	Q400362	Erkizan
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	منڈی دبوالی
+Erzsébetváros	Budapest, Hungary	47.502	19.072	62	Q284541
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901	കത്വ|கதுவா
+Mandideep	Madhya Pradesh, India	23.082	77.533	60	Q2446436	منڈی دیپ
+Gannan	Heilongjiang, China	47.92	123.5	59	Q562234	Erh-chan
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435	منزل بورقيبة
+Er Roseires	Blue Nile, Sudan	11.866	34.387	59	Q3055933
+Évreux	Normandy, France	49.024	1.151	58	Q171800	Eburovici
+Katras	Jharkhand, India	23.798	86.298	57	Q2120741	कतरास
+Chino	Nagano, Japan	35.994	138.154	56	Q838660	茅野市|茅野
+Anjangaon	Maharashtra, India	21.165	77.309	56	Q583982	অঞ্জনগাঁও|ଅଞ୍ଜନଗାଓଁ|அஞ்சான்கான்
+Zibihu	Yunnan, China	26.114	99.953	56	Q1200766	Eryuan|Erh-yuan
+Mongo	Guéra, Chad	12.185	18.688	54	Q540895	منقو
+Amalapuram	Andhra Pradesh, India	16.579	82.006	53	Q588625	അമലാപുരം|అమలాపురం|અમલાપુરમ|अमलापुरम|ಅಮಲಾಪುರಮ್|ਅਮਲਾਪੁਰਮ|அமலபுரம்
+Ar Rastan	Homs, Syria	34.927	36.732	53	Q1867822	Er Rastan
+Ergani	Diyarbakır Province, Turkey	38.269	39.754	53	Q945363
+Noshiro	Akita, Japan	40.208	140.027	52	Q819587	能代町|能代
+Erbaa	Tokat Province, Turkey	40.669	36.568	52	Q650569
+Mannarkkad	Kerala, India	10.992	76.464	51	Q6750774	منارکاڑ
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	额敏|额敏镇
+Ercolano	Campania, Italy	40.808	14.35	50	Q30025556
+Erdaojiang	Jilin, China	41.776	126.032	50	Q28809401	Erh-tao-chiang|Erh-tao-kou
+Erechim	Rio Grande do Sul, Brazil	-27.635	-52.275	50	Q31997407	Erexim|Erequim
+Erftstadt	North Rhine-Westphalia, Germany	50.815	6.794	50	Q31997466
+Ermelino Matarazzo	São Paulo, Brazil	-23.495	-46.474	50
+Evora	Portugal	38.566	-7.904	50	Q3349362	Ébora|Erbora
+Izumiotsu	Osaka, Japan	34.5	135.4	50	Q49354665	Ebisuchō
+Liuzhi	Guizhou, China	26.234	105.426	50		六枝
+Mangalagiri	Andhra Pradesh, India	16.431	80.568	50	Q2349939	منگلاگیری
+Minya al Qamh	Sharqia, Egypt	30.516	31.346	50		منيا القمح
+Minyat an Naşr	Dakahlia, Egypt	31.126	31.643	50	Q950786	منية النصر
+Nisshin	Aichi, Japan	35.137	137.052	50		日進|日進市
+Runan	Henan, China	33	114.346	50	Q49279320	汝南
+Shirakawa	Fukushima, Japan	37.12	140.262	50		白河
+Talavera de la Reina	Castille-La Mancha, Spain	39.963	-4.831	50	Q23979439	Ebura
+Majalgaon	Maharashtra, India	19.155	76.21	49	Q2546703	منجلے گاؤں
+Baizi	Chongqing, China	30.094	105.713	48		白梓|白梓镇
+Warud	Maharashtra, India	21.471	78.27	48	Q2546677	वरुड|ವರುದ್|வருட்|వరుద్
+Erkrath	North Rhine-Westphalia, Germany	51.222	6.908	48
+Ambah	Madhya Pradesh, India	26.704	78.227	47	Q583837	अम्बाह|அம்பஹ்
+Erdemli	Mersin, Turkey	36.605	34.308	47	Q988315
+Warora	Maharashtra, India	20.229	79.003	47	Q584146	वरोरा|वरोडा|વરોરા|వరోరా
+Manvi	Karnataka, India	15.991	77.05	46	Q2451070	منوی
+Aksu	Pavlodar Region, Kazakhstan	52.04	76.927	45	Q622780	Ermak|Ермак
+Erkelenz	North Rhine-Westphalia, Germany	51.079	6.315	45
+Ar Rahmaniyah	Beheira, Egypt	31.105	30.641	44		Er-Rahmânîyeh|Er-Raḥmânîya
+Rafaḩ	North Sinai, Egypt	31.282	34.239	44	Q2457100	Er Rafa
+Hammam-Lif	Ben Arous Governorate, Tunisia	36.729	10.342	44	Q1573684	حمام الأنف
+Varangaon	Maharashtra, India	21.018	75.91	44	Q7915443	वरणगाँव
+Ampara	Eastern Province, Sri Lanka	7.298	81.682	44	Q696444	அம்பாறை
+Erlin	Taiwan	23.901	120.369	44		Erh-lin|Erhlin
+Varkala	Kerala, India	8.733	76.717	43	Q1012951	वर्कला|वर्कले|வர்க்கலை|வர்களா|వర్కాల|ವರ್ಕಲಾ
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	Ergun Youqi|Ergun|Ergun Shi
+Bhawani Mandi	Madhya Pradesh, India	24.416	75.836	42	Q2442605	भवानीमंडी
+Eberswalde	Brandenburg, Germany	52.835	13.82	42	Q31981901
+Bronkhorstspruit	Gauteng, South Africa	-25.81	28.742	41	Q927671	Erasmus
+Maner	Bihar, India	25.646	84.873	40	Q2317827	منےر
+Bhavani	Tamil Nadu, India	11.446	77.682	40	Q1749241	ഭവാനി|ಭವಾನಿ|ભવાની|भवानी
+Ermesinde	Porto, Portugal	41.217	-8.553	39	Q134985456	Ermezinde
+Errenteria	Basque Country, Spain	43.312	-1.902	39	Q23992941
+Nové Zámky	Nitra Region, Slovakia	47.985	18.162	37	Q31926901	Érsekújvár
+Kathivakkam	Tamil Nadu, India	13.217	80.317	37	Q658886	कतिवाक्कम|கத்திவாக்கம்|കതിവാക്കം
+Ar Rahad	North Kordofan, Sudan	12.717	30.65	37	Q657012	Er Rahad
+Mungeli	Chhattisgarh, India	22.066	81.685	36	Q2452734	منگیلی
+Mim	Ahafo, Ghana	6.904	-2.561	36		Mmem
+Ambasamudram	Tamil Nadu, India	8.711	77.452	36	Q590143	அம்பாசமுத்திரம்|अम्बासमुद्रम
+Vijapur	Gujarat, India	23.562	72.748	35	Q2234286	వీజాపూర్
+Erattupetta	Kerala, India	9.687	76.779	35	Q2475592	Eratupeta
+Eruwa	Oyo State, Nigeria	7.539	3.425	35	Q25248120
+Eramala	Kerala, India	11.686	75.591	35
+Yawa	Xinjiang, China	37.412	79.514	34		雅瓦
+Ceerigaabo	Sanaag, Somalia	10.616	47.368	34	Q1017183	Erigavo|Erigabo
+Iramallur	Kerala, India	10.062	76.572	34		Eramalloor
+Erding	Bavaria, Germany	48.306	11.907	34	Q31997337
+Shiroishi	Miyagi, Japan	38.003	140.618	33	Q823489	白石
+Ebbw Vale	Wales, United Kingdom	51.777	-3.208	33	Q2297559
+Erraguntla	Andhra Pradesh, India	14.639	78.54	33	Q720903
+Manwath	Maharashtra, India	19.301	76.497	32	Q2546880	منوتھ
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	حەرير
+Ahwiaa	Kwabre, Ashanti, Ghana	6.761	-1.594	32		Ebwia
+Manouba	Tunisia	36.81	10.096	32	Q27159	منوبة
+Bhatkal	Karnataka, India	13.985	74.555	32	Q759255	భక్తల్
+Arfoud	Drâa-Tafilalet, Morocco	31.435	-4.233	32	Q648987	Erfoud
+Ambad	Maharashtra, India	19.613	75.789	32	Q583887	अम्बड|அம்பட்
+Mankachar	Meghalaya, India	25.533	89.864	31	Q720860	منکاچار
+Erandol	Maharashtra, India	20.922	75.326	31	Q1523435
+Mangrulpir	Maharashtra, India	20.314	77.342	31	Q2546668	منگول پیر
+Dahmani	Kef Governorate, Tunisia	35.944	8.828	31		Ebba Ksour
+Dera	Oromiya, Ethiopia	8.4	38.85	31		Era
+Manawar	Madhya Pradesh, India	22.236	75.089	30	Q2446481	مناور
+Mansa	Gujarat, India	23.426	72.657	30	Q720211	منسا
+Yverdon-les-Bains	Vaud, Switzerland	46.779	6.641	30		Eburodunum
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333	கதாடா
+Mandali	Diyala, Iraq	33.748	45.555	30	Q1382440	مندلي
+Abalak	Tahoua Region, Niger	15.451	6.279	30	Q305203	Ebaka
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	منڈی، ہماچل پردیش
+Ermont	Île-de-France, France	48.99	2.258	28	Q239123
+Ibnat	Amhara, Ethiopia	12.133	38.05	27		Ebnāt|Ebbenat
+Ar Rudayyif	Gafsa, Tunisia	34.383	8.155	27	Q2734177	Erdaief
+Manihari	Bihar, India	25.339	87.62	27	Q2453339	منیہری
+Manasa	Madhya Pradesh, India	24.478	75.141	27	Q5265542	منسا، مدھیہ پردیش
+Erzin	Hatay, Turkey	36.953	36.198	26	Q1012929
+Anjad	Madhya Pradesh, India	22.042	75.055	26	Q585729	அஞ்சாத்
+Eboli	Campania, Italy	40.617	15.057	26	Q30025525
+Mangaldai	Assam, India	26.442	92.03	26	Q2308247	منگلدوئی
+Hammam Bou Hadjar	Aïn Témouchent, Algeria	35.379	-0.968	26	Q887319	حمام أبو حجر|حمام بوحجر|حمام بو حجار
+Erannoli	Kerala, India	11.769	75.518	26
+Nakatsukuma	Saga, Japan	33.324	130.442	26	Q119157278	中津隈
+Mmopone	Kweneng, Botswana	-24.567	25.874	25		Mmopane Lands
+Amarpur	Bihar, India	25.04	86.902	25	Q1609229	অমরপুর|अमरपुर प्रखण्ड|ଅମରପୁର|அமர்பூர்
+Machhlishahr	Uttar Pradesh, India	25.686	82.411	25	Q2233483	مچھلی شہر
+Erlun	Taiwan	23.77	120.413	25		Erh-lin|Erh-lun
+Mundargi	Karnataka, India	15.207	75.884	25	Q2558174	مندرگی
+Gagarin Shahri	Jizzakh Region, Uzbekistan	40.665	68.168	25	Q769370	Erjar
+Uherské Hradiště	Zlín, Czechia	49.07	17.46	25	Q502993
+Ar Ram wa Dahiyat al Barid	West Bank, Palestinian Territory	31.849	35.234	25	Q31886636	Er Rām
+Ebebiyin	Kié-Ntem, Equatorial Guinea	2.152	11.33	25	Q911358	Ebibeying|Ebibeyin
+Hakui	Ishikawa, Japan	36.883	136.783	25	Q822585	羽咋
+Ébano	San Luis Potosí, Mexico	22.218	-98.377	24
+Erandio	Basque Country, Spain	43.304	-2.974	24	Q12253254
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	વીપીન
+Yershov	Saratov Oblast, Russia	51.356	48.273	24	Q135754	Ершов|Ершов балһсн
+Báishí Zhèn	Chongqing, China	30.317	107.882	23	Q13701853	白石|白石镇
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Ergiri|Ergheni
+Monoharpur	West Bengal, India	22.108	88.079	23	Q1125517	منوہر پور
+Mandawa	Rajasthan, India	28.055	75.148	23	Q1710558	منڈاوا
+Eravur Town	Eastern Province, Sri Lanka	7.778	81.604	23	Q3533116	Eraur|Eravur
+Ardahan	Turkey	41.109	42.702	23	Q202188	Erdêxan
+Alcalá la Real	Andalusia, Spain	37.461	-3.923	23	Q24013293	Ebora
+Erdek	Balıkesir, Turkey	40.4	27.793	23	Q177298
+Munsha'at Abu 'Umar	Sharqia, Egypt	30.907	32.023	23		منشأة أبو عمر
+Bhawanigarh	Punjab, India	30.267	76.039	22	Q760176	ભવાનીગઢ|भवानीगढ़|ਭਵਾਨੀਗੜ੍ਹ
+Menzel Jemil	Bizerte Governorate, Tunisia	37.236	9.914	22	Q3098585	منزل جميل
+Hamidiyeh	Khuzestan, Iran	31.483	48.433	22	Q888408	حمیدیه
+Mandalgarh	Rajasthan, India	25.194	75.072	22	Q2442085	منڈل گڑھ
+Erie	Colorado, United States	40.05	-105.05	21	Q1003798
+Baoluan	Chongqing, China	29.764	107.678	21	Q10901670	包鸾|包鸾镇
+Mandawar	Uttar Pradesh, India	29.487	78.127	21	Q2441875	منڈاور
+Ebara	Tokyo, Japan	35.613	139.703	21
+Uxbridge	Ontario, Canada	44.1	-79.116	21	Q22401644
+Kataragama	Uva Province, Sri Lanka	6.413	81.335	21	Q302558	கதிர்காமம்
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	Er Reina
+Nytva	Perm Krai, Russia	57.938	55.341	21	Q175541	Нытва
+Maniar	Uttar Pradesh, India	25.985	84.172	20	Q2551277	منیار
+Mundra	Gujarat, India	22.839	69.722	20	Q2234250	مندرہ
+Ervália	Minas Gerais, Brazil	-20.84	-42.657	20		Erval
+Hambantota	Southern Province, Sri Lanka	6.124	81.118	20	Q1025283	அம்பாந்தோட்டை
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687	Erīha
+Jhinjhana	Uttar Pradesh, India	29.521	77.225	20	Q2441593	झिंझाना
+Vadakku Viravanallur	Tamil Nadu, India	8.698	77.519	20	Q2541311	वीरवनल्लूर|வீரவநல்லூர்|വീരവനല്ലൂർ
+Herceg Novi	Montenegro	42.453	18.538	20	Q193103	Ercegnovi
+Amarpatan	Madhya Pradesh, India	24.314	80.977	19	Q589830	অমরপাতান|અમરપાટણ|अमरपाटन|ಅಮರ್ಪಟ್ಟಣ್|அமர்பட்டான்|అమర్పటాన్
+Hamirpur	Himachal Pradesh, India	31.684	76.525	19	Q2575701	حمیرپور، ہماچل پردیش
+Alamo	Texas, United States	26.184	-98.123	19	Q981989	Ebenezer
+Manshiyat al Qanatir	Giza, Egypt	30.185	31.106	19		منشية القناطر
+Menzel Abderhaman	Bizerte Governorate, Tunisia	37.237	9.863	19	Q3042186	منزل عبد الرحمان
+Manchar	Maharashtra, India	19.004	73.943	19	Q1320215	منچار
+Erlanger	Kentucky, United States	39.017	-84.601	19	Q1998355
+Amod	Gujarat, India	21.993	72.87	19	Q2724262	ಅಮೋದ್|அமோட்|అమోద్
+Ebilassokro	Comoé, Ivory Coast	6.379	-3.347	19	Q3046829	Ebilassékrou|Ebillasokro
+Erémankono	Goh-Djiboua, Ivory Coast	5.928	-5.023	18
+Erong	Chongqing, China	28.571	109.288	18	Q11051536
+Baiguan	Gansu, China	33.966	104.914	18		白关
+Baihe	Gansu, China	33.87	104.852	18		白河
+Eruvadi	Tamil Nadu, India	8.444	77.604	18
+Mendefera	Debub, Eritrea	14.887	38.815	18	Q1019356	مندفرا|منديفيرا
+Ebino	Miyazaki, Japan	32.048	130.844	18
+Pangtara	Shan State, Myanmar	20.943	96.663	18	Q865309	ပင်းတယမြို့
+Amet	Rajasthan, India	25.306	73.926	17	Q583756	ಅಮೇತ್|அமெட்|అమేట్
+Erlang	Chongqing, China	30.363	105.992	17	Q31856040
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	വീരാജ്പേട്ട
+Amroli	Gujarat, India	21.251	72.839	17	Q2722516	અમરોલી|अमरोली|அம்ரோலி
+Eravattur	Kerala, India	11.58	75.738	17
+Ermenek	Karaman, Turkey	36.64	32.892	17	Q130207	Ermenak
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431	منجھن پور
+Eruvatti	Kerala, India	11.806	75.53	17
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		额肯呼都格|额肯呼都格镇
+Amta	West Bengal, India	22.583	88.01	17	Q25247439	ਅਮਤਾ
+Ersheng	Chongqing, China	29.466	106.771	16
+Erba	Lombardy, Italy	45.809	9.226	16	Q30025547
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	Erh-lien-hao-t’e|Ereen|Erlyan’|Erh-lien|Erh-lien-hao-t’e-shih|Erlianhaote Shi
+Ambassa	Tripura, India	23.936	91.854	16	Q582186	अम्बासा|ଅମ୍ବସ୍ସା|அம்பாசா
+Uherský Brod	Zlín, Czechia	49.025	17.647	16	Q664895
+Ermua	Basque Country, Spain	43.187	-2.503	16	Q24016805
+Ar Radisiyah Qibli	Red Sea, Egypt	24.907	32.886	16		Er Ridisīya Qibli
+Erwitte	North Rhine-Westphalia, Germany	51.613	8.338	16	Q31998810
+Pangkham	Shan State, Myanmar	22.179	99.167	16	Q2049431	ပန်ခမ်းမြို့
+Ebersbach an der Fils	Baden-Wurttemberg, Germany	48.716	9.524	16	Q31981733	Ebersbachander Fils|Ebersbach
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569	منوجان
+Erandique	Lempira Department, Honduras	14.238	-88.464	16	Q25275922
+Manjil	Gilan Province, Iran	36.744	49.401	16	Q720942	منجیل
+Eberbach	Baden-Wurttemberg, Germany	49.467	8.99	16	Q31981554
+Erskine	Scotland, United Kingdom	55.901	-4.45	16	Q1010175
+Kalugumalai	Tamil Nadu, India	9.149	77.706	15	Q2443878	கழுகுமலை
+Éragny	Île-de-France, France	49.017	2.1	15
+Kawaminami	Miyazaki, Japan	32.183	131.517	15	Q964194	川南
+Guochuan	Gansu, China	34.684	105.81	15		郭川
+Mardakan	Baki, Azerbaijan	40.492	50.143	15	Q1026043	Mǝrdǝkan
+Erawan	Loei, Thailand	17.302	101.954	15
+Ar Rayayinah	Jabal al Gharbi, Libya	32.027	12.356	15		Er-Riaina
+Ebaye	Kwajalein Atoll, Marshall Islands	8.775	167.739	15	Q27577775
+Amloh	Punjab, India	30.608	76.232	15	Q582278	अमलोह|அமலோஹ்|અમલો|ਅਮਲੋਹ
+Ammapettai	Thanjavur, Tamil Nadu, India	10.795	79.32	15	Q653744	அம்மாப்பேட்டை|अम्मापेट्टई|അമ്മാപെട്ടായ്
+Ambahta	Uttar Pradesh, India	29.857	77.336	14	Q585809	अम्बेहटा|அம்பேதா
+Amarwara	Madhya Pradesh, India	22.298	79.169	14	Q585696	અમરવરા|अमरवाड़ा|ಅಮರ್ವಾರ|அமர்வாரா|అమర్వార|অমরওয়ারা
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	झिरो
+Amanganj	Madhya Pradesh, India	24.427	80.036	14	Q583720	अमानगंज
+Amethi	Uttar Pradesh, India	26.157	81.805	14	Q588636	अमेठी|અમેઠી|ಅಮೇಥಿ|അമേഠി|ਅਮੇਠੀ|அமேதி|అమేథీ
+Birbhaddar	Uttarakhand, India	30.071	78.282	13	Q2552151	वीरभद्र
+Mundi	Madhya Pradesh, India	22.067	76.493	13	Q2552231	منڈی، مدھیہ پردیش
+Vinchia	Gujarat, India	22.21	71.38	12	Q2773382	વીંછીયા (તા. વીંછીયા)
+Mandleshwar	Madhya Pradesh, India	22.176	75.66	12	Q2326728	منڈلیشور
+Erumaippatti	Tamil Nadu, India	11.147	78.29	12	Q1525142	Erumaipatti
+Amarpur	Tripura, India	23.526	91.659	12	Q589674	অমরপুর|ଅମରପୁର|અમરપુર|अमरपुर|ಅಮರ್ಪುರ|அமர்பூர்|అమర్ పుర్
+Veeraganur	Tamil Nadu, India	11.477	78.735	12	Q2541177	वीरागनूर|வீரகனூர்
+Vartej	Gujarat, India	21.739	72.066	11	Q2738371	વરતેજ|वरतेज
+Anjugramam	Tamil Nadu, India	8.154	77.578	11	Q582661	அஞ்சுகிராமம்
+Anjur	Kerala, India	10.592	76.154	11	Q4765929	അഞ്ഞൂർ|அஞ்சூர்
+Manor	Maharashtra, India	19.724	72.91	10	Q3844824	منور، بھارت
+Eraniel	Tamil Nadu, India	8.206	77.317	10	Q1525157
+Amanpur	Uttar Pradesh, India	27.712	78.738	10	Q582840	अमाँपुर|அமண்பூர்
+Erumapalaiyam	Tamil Nadu, India	11.632	78.17	10
+Chiranellur	Kerala, India	10.632	76.141	10		Eranellur
+Hampi	Karnataka, India	15.335	76.46	10	Q48727106	அம்பி
+Ambagarh Chowki	Chhattisgarh, India	20.776	80.746	9.9	Q590056	अम्बागढ़ चौकी|அம்பாகர் சௌக்கி
+Anjuna	Goa, India	15.58	73.745	9.6	Q4765908	அஞ்சுனா
+Eral	Tamil Nadu, India	8.626	78.023	9.5	Q1525095
+Mandasa	Andhra Pradesh, India	18.868	84.463	9.3	Q3428070	منداسا
+Manjeshwar	Kerala, India	12.713	74.889	8.9	Q720793	منجیشورم
+V. Pudur	Tamil Nadu, India	9.292	78.138	8.9	Q2231050	वी पुदूर
+Eriyodu	Tamil Nadu, India	10.517	78.063	8.9	Q1525151	Eriyodi|Eriodu
+Eranapuram	Tamil Nadu, India	11.558	77.989	8.9
+Amingaon	Assam, India	26.185	91.679	8.9	Q4746415	అమింగావ్|அமிங்கோன்
+Munirabad	Karnataka, India	15.309	76.338	8.7	Q2738447	منیرآباد
+Ammapettai	Erode, Tamil Nadu, India	11.62	77.743	8.6	Q581779	अम्मापेट्टई|അമ്മാപേട്ടൈ
+Amguri	Assam, India	26.815	94.526	8.5	Q585858	அம்குறி
+Amarkantak	Madhya Pradesh, India	22.675	81.759	8.4	Q588826	অমরকণ্টক|अमरकंटक|അമർകാണ്ടക്|ଅମରକଣ୍ଟକ|அமர்கந்தாக்|అమర్ కంటక్
+Manali	Himachal Pradesh, India	32.257	77.175	8.1	Q83443	منالی، ہماچل پردیش
+Erei	Odisha, India	21.087	86.527	7.9
+Mansar	Maharashtra, India	21.396	79.263	6.9	Q1320187	منسر، بھارت
+Mandwala	Rajasthan, India	25.426	72.519	6.7	Q6748269	منڈوالا
+Ammapattinam	Tamil Nadu, India	10.015	79.231	6.7	Q4747173	അമ്മപട്ടിണം|அம்மாபட்டினம்.
+Varca	Goa, India	15.232	73.943	5.4	Q2558931	વર્કા

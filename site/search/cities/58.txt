@@ -1,0 +1,492 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	Juddah|Jedda
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	चेन्नई|চেন্নাই|ચેન્નઈ|चेन्नै|ଚେନ୍ନାଇ|ਚੇਨਈ|ਚੇਨੱਈ
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	يىنچۈئەن شەھىرى
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	Juxey shehiri
+Tashkent	Uzbekistan	41.265	69.216	1978	Q269	Тошканд
+Ciudad Juárez	Chihuahua, Mexico	31.72	-106.461	1512	Q26590	Juarez
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	قَصَبِهِ كَرَج
+Yichang	Hubei, China	30.714	111.285	1350	Q71266	يىچاڭ شەھىرى
+Jepara	Central Java, Indonesia	-6.592	110.671	1258	Q2662601
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Кузон
+Samara	Samara Oblast, Russia	53.208	50.136	1163	Q894	Куйбышев
+Rui’an	Zhejiang, China	27.776	120.659	1125	Q713357	Jui-an-hsien|Jui-an-hsien-ch’eng|Jui-an
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878	Jubbulpore
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	प्रयागराज|প্ৰয়াগৰাজ|প্রয়াগরাজ|ପ୍ରୟାଗରାଜ|ప్రయాగ్రాజ్
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019	சோத்பூர்
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	சோலாப்பூர்
+Jerusalem	Israel	31.769	35.216	972	Q1218
+Chengde	Hebei, China	40.952	117.959	920	Q58675	Je-ho|Jehoi|Jehol
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	சேலம்
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Jusowka|Juzivka|Jusow
+Zhoushan	Zhejiang, China	29.989	122.205	883	Q58324	定海区|定海
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	Jullundur|Jullundur City
+Naucalpan de Juárez	México, Mexico	19.479	-99.24	834	Q219574
+Tyumen	Tyumen Oblast, Russia	57.152	65.527	768	Q5815	Тюмень
+Tolyatti	Samara Oblast, Russia	53.53	49.346	703	Q1341	Тольятти|Тольятти ош
+Dushanbe	Tajikistan	38.536	68.779	679	Q9365	Jushambe
+Acapulco de Juárez	Guerrero, Mexico	16.849	-99.909	659	Q81398
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	Jenchu|Jeon Ju
+Tomsk	Tomsk Oblast, Russia	56.5	84.982	574	Q976	Томск|Томскай
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Juneautown
+Vilnius	Lithuania	54.689	25.28	542	Q216	Вильнюс
+Juiz de Fora	Minas Gerais, Brazil	-21.764	-43.35	541	Q193019
+Jebel Ali	Dubai, United Arab Emirates	25.003	55.108	541	Q665502
+Zhoukou	Henan, China	33.615	114.65	505	Q198061	Juko shehiri
+Kota Kinabalu	Sabah, Malaysia	5.975	116.072	500	Q137271	Jesselton
+Jeju City	Jeju-do, South Korea	33.51	126.522	489	Q42142	Jeju
+Juba	Central Equatoria, South Sudan	4.852	31.582	450	Q1947
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Justinianopolis
+Kursk	Kursk Oblast, Russia	51.727	36.185	449	Q3159	Курск
+Sunch’ŏn	South Pyongan, North Korea	39.432	125.933	437	Q715946	Junsen
+Tel Aviv	Israel	32.081	34.781	433	Q33935	תֵּל־אָבִיב–יָפוֹ
+Vinnytsya	Vinnytsia, Ukraine	49.232	28.469	430	Q157144	Винница
+East Jerusalem	West Bank, Palestinian Territory	31.783	35.234	428	Q212938	Jerusalem East
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	亚罗士打
+West Jerusalem	Jerusalem, Israel	31.782	35.22	400	Q2213440	Jerusalem West
+Vitebsk	Belarus	55.19	30.205	359	Q102217	Витебск
+Benito Juarez	Mexico City, Mexico	19.398	-99.158	355	Q2356998
+Serekunda	Banjul, Gambia	13.438	-16.678	340	Q217568	Jeswang
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Julia
+Junagadh	Gujarat, India	21.52	70.46	319	Q11864	Junaghur|Junagad
+Riverside	California, United States	33.953	-117.396	317	Q49243	Jurupa
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	قَلعِه هَسَن
+Kurgan	Kurgan Oblast, Russia	55.449	65.343	309	Q13379	Курган
+Ciudad Benito Juárez	Nuevo León, Mexico	25.647	-100.091	308	Q1827219	Juárez
+Juazeiro do Norte	Ceará, Brazil	-7.213	-39.315	306	Q817227
+Jember	East Java, Indonesia	-8.172	113.7	299	Q11080
+Bialystok	Podlasie, Poland	53.133	23.164	296	Q761	Bjelostock
+Tambov	Tambov Oblast, Russia	52.736	41.441	294	Q3544	Томбу
+Morioka	Iwate, Japan	39.7	141.15	291	Q200077	モリオカ|モリオカシ
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	சோனிபத்
+Henderson	Nevada, United States	36.04	-114.982	286	Q49267	Jericho Heights
+Suncheon	Jeollanam-do, South Korea	34.95	127.488	276	Q42112	Junten
+Jalalabad	Nangarhar, Afghanistan	34.426	70.452	272	Q183303	Jelalabad
+Djelfa	Algeria	34.673	3.263	266	Q2794758	Jelfa
+Jersey City	New Jersey, United States	40.728	-74.078	264	Q26339
+Jurong Town	Singapore	1.334	103.723	263	Q14439130	Jurong|Jurong New Town|Jurong Village
+San Salvador de Jujuy	Jujuy, Argentina	-24.193	-65.293	258	Q44217
+Juazeiro	Bahia, Brazil	-9.412	-40.499	256	Q753044
+Jurong West	Singapore	1.35	103.723	254	Q6315392
+Juliaca	Puno, Peru	-15.5	-70.133	246	Q696074
+Jessore	Khulna Division, Bangladesh	23.17	89.214	244	Q1688300
+Vyhurivshchyna-Troyeshchyna	Kyiv City, Ukraine	50.511	30.603	240	Q62226	Вигурівщина-Троєщина|Вигуровщина-Троещина|Виґурівщина-Троєщина
+Jubail	Eastern Province, Saudi Arabia	27.017	49.623	237	Q27430	Jubayl|Jubayl ‘Aynayw|Jubayl al Baḩri
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Jelizawietgrad
+Jamaica	New York, United States	40.691	-73.806	217~	Q1320403	Jemaicae|Jemecah|Jemaico|Jemaica
+Kŭlob	Khatlon Province, Tajikistan	37.915	69.785	215	Q132043	Куляб|Кӯлоб
+Jerez de la Frontera	Andalusia, Spain	36.686	-6.136	213	Q12303	Jerez
+Kostanay	Kazakhstan	53.214	63.625	210	Q488990	Кустанай
+Proddatur	Andhra Pradesh, India	14.75	78.548	178	Q2349966	ప్రొద్దుటూరు|প্রোডাতুর|પ્રોડ્ડટુર|प्रोड्डतूर|ಪ್ರೊಡತೂರ್|प्रॉडडदूर|ପ୍ରୋଡ୍ଡୁଟୁରୁ|ਪ੍ਰੋਦਡਾਤੁਰ|ப்ரோட்தட்டுற
+Chicoloapan de Juárez	México, Mexico	19.417	-98.902	173	Q20295608
+Jomvu	Mombasa County, Kenya	-3.986	39.608	163	Q15229711	Jumvu
+San Juan de los Morros	Guárico, Venezuela	9.912	-67.354	161	Q999117
+Diourbel	Diourbel Region, Senegal	14.648	-16.244	158	Q910973	Jurbel
+Juja	Kiambu County, Kenya	-1.101	37.013	156	Q13123165
+Kırşehir	Turkey	39.146	34.164	151	Q208005	Justinianopolis
+Joliet	Illinois, United States	41.525	-88.083	148	Q40345	Juliet
+Kuntsevo	Moscow, Russia	55.742	37.402	147	Q155102	Кунцево
+Jutiapa	Guatemala	14.285	-89.888	146	Q1023364	Juliapa
+Kamalshahr	Alborz Province, Iran	35.862	50.874	142	Q2430914	قَرَنطينِۀ كَمال آباد
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Jekundo
+Jeongeup	Jeollabuk-do, South Korea	35.6	126.917	140	Q42141
+San Juan del Río	Querétaro, Mexico	20.389	-99.996	139	Q1815099
+San Juan Sacatepéquez	Guatemala	14.719	-90.644	137	Q127622
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517	قَلعِۀ مَريوان
+Kutaisi	Imereti, Georgia	42.268	42.695	135	Q172415	Кутаиси
+San Juan	National Capital Region, Philippines	14.6	121.033	134~	Q749283
+Cizre	Şırnak, Turkey	37.33	42.185	134	Q821363	Jesıret ibn Omar
+Shangzhi	Heilongjiang, China	45.206	128.002	131	Q1015925	尚志|尚志市
+Yevlakh	Yevlax City, Azerbaijan	40.618	47.15	127	Q175459	Jewlach
+Jetpur	Rajkot, Gujarat, India	21.755	70.623	118	Q968713
+Yelets	Lipetsk Oblast, Russia	52.614	38.509	116	Q102346	Jelez
+Yuyao	Zhejiang, China	30.05	121.149	114	Q1011201	Ju-kao
+Tobolsk	Tyumen Oblast, Russia	58.198	68.255	114	Q168782	Тобольск
+Mengmao	Yunnan, China	24.001	97.865	113	Q1355911	Jui-li
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567	Курган Тюбе
+Qingnian	Shandong, China	36.841	115.711	110	Q1207099	青年
+Santo Antônio de Jesus	Bahia, Brazil	-12.969	-39.261	110	Q1764163
+San Juan	Argentina	-31.537	-68.526	109	Q44241
+San Justo	Buenos Aires, Argentina	-34.681	-58.564	105	Q2466841
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Jezan
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Jez-Kazgan|Jezgazgan
+Jehanabad	Bihar, India	25.214	84.987	103	Q1948999
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	Куча
+Al Jumayl	An Nuqat al Khams, Libya	32.853	12.061	102	Q3495154
+Juan Díaz	Panamá, Panama	9.041	-79.441	101	Q5949184
+Jaramana	Rif-dimashq, Syria	33.486	36.346	100	Q195531	Jéramâna|Jurmānā
+Renqiu	Hebei, China	38.709	116.101	99	Q425804	Jen-ch’iu-hsien|Jen-ch’iu|Jen-ch’iu-ch’eng-kuan|Jenkiu|Jenkiuhsien
+Ceyhan	Adana, Turkey	37.025	35.818	96	Q185346	Jehan
+Gafsa	Tunisia	34.425	8.784	95	Q466006	Justiniania
+Djougou	Donga, Benin	9.709	1.666	95	Q868198	Jugu
+Kuznetsk	Penza Oblast, Russia	53.117	46.6	90	Q155947	Кузнецк|Кузнецк балһсн
+Nyaunglebin	Bago Region, Myanmar	17.954	96.722	90	Q11794247	ညောင်လေးပင်
+Wangqing	Jilin, China	43.311	129.763	89	Q699138	汪清
+Heroica Ciudad de Juchitán de Zaragoza	Oaxaca, Mexico	16.434	-95.022	88	Q1710837	Juchitan|Juchitán de Zaragoza
+Jhumri Telaiya	Jharkhand, India	24.435	85.53	88	Q2355907	Jumri Tilaiyā
+Yeysk	Krasnodar Krai, Russia	46.693	38.279	88	Q135616	Jeisk
+Junín	Buenos Aires, Argentina	-34.594	-60.946	88~	Q1020277
+Ama	Aichi, Japan	35.183	136.8	86	Q451661	あま
+Jeypore	Odisha, India	18.856	82.572	85	Q2352168	Jeyepore|Jeypur
+Ciudad Mante	Tamaulipas, Mexico	22.743	-98.972	85	Q736594	Juárez
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Куман
+Remedios de Escalada de San Martín	Buenos Aires, Argentina	-34.726	-58.397	81	Q2291654	R. de Escalada
+Yessentuki	Stavropol Kray, Russia	44.048	42.856	81	Q135787	Jessentuki
+Vyborg	Leningradskaya Oblast', Russia	60.708	28.753	79	Q14657	Виипури
+Hakkari	Turkey	37.574	43.741	78	Q206895	Julamerk
+Jelenia Góra	Lower Silesia, Poland	50.9	15.729	77	Q147934
+Aş Şuwayrah	Wasit, Iraq	32.926	44.776	77	Q4164616	Jumeiseh|Juweimiseh
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Jenakijeve
+Kumanovo	North Macedonia	42.133	21.716	75	Q54452	Куманово
+Bela	Uttar Pradesh, India	25.921	81.996	74	Q1027118	પ્રતાપગઢ|प्रतापगढ़|प्रतापगढ|ప్రతాప్ఘర్
+Jurong East	Singapore	1.329	103.74	73	Q1714023
+Chopda	Maharashtra, India	21.246	75.299	73	Q1192614	চোপদা|சோப்டா
+Tokmok	Chuy Region, Kyrgyzstan	42.842	75.301	71	Q854333	Токмок|Токмак
+Sopur	Jammu and Kashmir, India	34.287	74.472	71	Q2321929	சோப்பூர்
+Ito	Shizuoka, Japan	34.967	139.083	69	Q721163	伊東市|伊東
+Jidd Ḩafş	Manama, Bahrain	26.219	50.548	67	Q248302	Judd Ḩafş
+Kungur	Perm Krai, Russia	57.414	56.972	66	Q155974	Кунгур
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	Jebeleh|Jebelli|Jeble|Jebele
+Chengalpattu	Tamil Nadu, India	12.692	79.977	66	Q888769	चेंगलपट्टू|চেঙ্গলপট্টু|ચેનગલપટ્ટુ|ଚେଙ୍ଗାଲପଟ୍ଟୁ|चेङ्गलपट्टु
+Kumertau	Bashkortostan Republic, Russia	52.765	55.788	65	Q155968	Кумертау|Кумертау балһсн
+Yendi	Northern, Ghana	9.443	-0.01	65	Q639066	Jendi
+Jupiter	Florida, United States	26.934	-80.094	63	Q986329
+Hurlingham	Buenos Aires, Argentina	-34.59	-58.629	60	Q2713588	28 de Septiembre
+Juan-les-Pins	Provence-Alpes-Côte d'Azur, France	43.569	7.113	60	Q1026520	Juan
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	ชัยภูมิ
+Juye	Shandong, China	35.387	116.072	58	Q1198228
+Jahangira	Khyber Pakhtunkhwa, Pakistan	33.964	72.221	57	Q4159993	Jehangira
+Sendhwa	Madhya Pradesh, India	21.686	75.096	56	Q2624000	சேந்தவா
+Chumphon	Thailand	10.496	99.18	56	Q637500	Jumbor|Jumbhorn
+Djemmal	Monastir Governorate, Tunisia	35.622	10.757	55	Q2545445	Jemmal
+Jelgava	Latvia	56.65	23.713	55	Q179830	Jelgawa
+Kupchino	St. Petersburg, Russia	59.859	30.388	54	Q4247651	Купчино
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Торез|Топез
+Zabid	Al Hudaydah, Yemen	14.195	43.315	53	Q138986	زبيد
+Jette	Brussels Capital, Belgium	50.873	4.334	52	Q241918
+Jūrmala	Latvia	56.968	23.77	52	Q178382
+Vidnoye	Moscow Oblast, Russia	55.552	37.709	52	Q133075	Видное
+Tŭytepa	Tashkent Region, Uzbekistan	41.032	69.363	51	Q891949	Тойтепа
+Qulsary	Atyrau Oblisi, Kazakhstan	46.953	54.02	51	Q1268163	Кульсары
+Jesús Menéndez	Las Tunas Province, Cuba	21.162	-76.478	51	Q1332144
+Amakusa	Kumamoto, Japan	32.459	130.193	50	Q452634	あまくさしやくしょ
+Changyuan	Chongqing, China	29.405	105.588	50		Jung-ch’ang|Jung-ch’ang-hsien
+Chengyang	Shandong, China	35.579	118.833	50	Q28804551	Juxian
+Danjiangkou	Hubei, China	32.543	111.509	50	Q28799760	Junxian Danjiang|Junxian
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375	伊犁哈萨克自治州|伊宁|伊宁市
+Jaru	Rondônia, Brazil	-10.439	-62.466	50	Q22056930	Juru
+Javanrud	Kermanshah Province, Iran	34.807	46.491	50		Jūānrū
+Jega	Kebbi, Nigeria	12.223	4.38	50	Q49277622
+Jelutong	Penang, Malaysia	5.39	100.319	50
+Jena	Thuringia, Germany	50.929	11.59	50	Q32063050
+Jendouba	Jendouba Governorate, Tunisia	36.501	8.78	50		Jundūbah
+Jequié	Bahia, Brazil	-13.859	-40.085	50	Q32130281
+Jesus Maria	Lima region, Peru	-12.07	-77.045	50
+Jounieh	Mount Lebanon, Lebanon	33.981	35.618	50	Q21568020	Jūniyah
+Juegang	Jiangsu, China	32.317	121.186	50	Q7232694	Ju-tung
+Juhaynah	Sohag, Egypt	26.674	31.497	50	Q23949850
+Juigalpa	Chontales Department, Nicaragua	12.106	-85.365	50	Q126877414
+Jundiaí	São Paulo, Brazil	-23.186	-46.884	50	Q32130416	Jundiahy
+Junlian	Sichuan, China	28.171	104.512	50
+Juruti	Pará, Brazil	-2.152	-56.092	50	Q22021563	Jurity Novo|Juruty Novo
+Jérémie	Grand'Anse, Haiti	18.65	-74.117	50	Q26226038	Jeremi
+Kuz’minki	Moscow, Russia	55.7	37.8	50	Q4245413	Кузьминки
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	鄂伦春自治旗
+Pori	Satakunta, Finland	61.481	21.785	50	Q17606884	Björneborg
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	Julfa
+Runan	Henan, China	33	114.346	50	Q49279320	Ju-nan|Juning|Ju-nan-hsien
+Shizilu	Shandong, China	35.171	118.829	50	Q49367674	Junan
+Smolyanskyi	Donetsk, Ukraine	48.014	37.736	50		Куйбишевський район|Куйбишевський
+Taibai	Chongqing, China	30.825	108.358	50	Q10941676	太白|太白街道
+Vidradnyi	Kyiv City, Ukraine	50.432	30.422	50		Видрадний
+Vilkhivskyi	Luhansk, Ukraine	48.543	39.282	50		Вилхивский
+Vynohradar	Kyiv City, Ukraine	50.514	30.425	50		Виноградар
+Wulingyuan	Hunan, China	29.349	110.544	50		Jundiping
+Yan Nawa	Bangkok, Thailand	13.696	100.542	50		ยานนาวา
+Yatou	Shandong, China	37.157	122.438	50	Q49279615	Jung-ch’eng-hsien|Jung-ch’eng
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294	建始|建始县
+Yongchuan	Chongqing, China	29.354	105.894	50	Q28795620	Jungchunghsien
+Yuanshang	Shandong, China	36.768	120.346	50		院上
+Torzhok	Tver Oblast, Russia	57.044	34.962	49	Q196678	Торжок
+Nyaung-U	Mandalay Region, Myanmar	21.201	94.908	49	Q864548	ညောင်ဦးမြို့
+Kuybyshev	Novosibirsk Oblast, Russia	55.448	78.319	48	Q155955	Куйбышев
+Jalandhar Cantonment	Punjab, India	31.294	75.62	48		Jullundur Cantonment
+Kurganinsk	Krasnodar Krai, Russia	44.884	40.589	48	Q16982	Курганинск|Курганинск балһсн
+Jerada	Oriental, Morocco	34.31	-2.16	48	Q2287316
+Jeffersonville	Indiana, United States	38.278	-85.737	47	Q977206
+Vitina	Gjilan, Kosovo	42.321	21.358	47	Q1021775	Витина
+Al Jubayhah	Amman, Jordan	32.011	35.898	47	Q3505791	Jubeiha
+Mrirt	Beni Mellal-Khenifra, Morocco	33.164	-5.567	47		Jemâ de Mrirt|Jemaa del Mrirt|Jemaa de Mrirt
+Kurchatov	Kursk Oblast, Russia	51.654	35.687	47	Q72380	Курчатов
+Quva	Fergana, Uzbekistan	40.522	72.073	46	Q867152	Кува
+Cherthala	Kerala, India	9.684	76.336	46	Q888665	चेर्तला|চের্তলা|ചേർത്തല|चेर्थला|சேர்த்தலை|ચેર્થાલા|చేర్తల
+Yefremov	Tula Oblast, Russia	53.138	38.119	45	Q135809	Jefremow
+Jedeïda	Manouba, Tunisia	36.831	9.924	45	Q3032873
+Hoeryŏng	North Hamgyong, North Korea	42.441	129.746	44	Q48888	회령
+Nyaung	Yangon, Myanmar	16.835	96.088	44		ညောင်
+Jilib	Middle Juba, Somalia	0.488	42.785	44	Q1509787	Jeelib
+Juexi	Sichuan, China	28.924	104.262	44
+Gonabad	Razavi Khorasan, Iran	34.353	58.684	43	Q721046	Jūymand
+Okino	Kumamoto, Japan	32.87	130.792	43		オキノ
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Jetygara
+Jerez de García Salinas	Zacatecas, Mexico	22.65	-102.99	43	Q2225397	Jerez
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	சோஜத்
+Jesús María	Aguascalientes, Mexico	21.961	-102.343	43	Q1150239
+Vyshneve	Kyiv Oblast, Ukraine	50.388	30.368	43	Q997440	Вишневое|Вишневе
+Hammam Sousse	Sousse Governorate, Tunisia	35.861	10.603	43	Q545273	Justiniapolis
+Jefferson City	Missouri, United States	38.577	-92.174	43	Q28180	Jefferson
+Juventino Rosas	Guanajuato, Mexico	20.643	-100.995	42	Q20207490
+Pratapgarh	Rajasthan, India	24.032	74.782	42	Q1636939	પ્રતાપગઢ|প্রতাপগড়|ପ୍ରତାପଗଡ଼|प्रतापगढ़|ಪ್ರತಾಪ್ಗಡ್|ప్రతాప్గఢ్
+Varash	Rivne Oblast, Ukraine	51.34	25.855	42	Q997541	Кузнецовськ|Кузнецовск
+Juína	Mato Grosso, Brazil	-11.42	-58.755	41
+Yabrud	Rif-dimashq, Syria	33.969	36.657	41	Q172251	Jebrud|Jebru
+Djenné	Mopti, Mali	13.906	-4.553	40	Q213507	Jene
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766	சோளன்
+Tosno	Leningradskaya Oblast', Russia	59.54	30.878	40	Q15337	Тосно
+Juwana	Central Java, Indonesia	-6.715	111.151	40	Q24920716	Juana
+Nyaungdon	Ayeyarwady, Myanmar	17.045	95.64	40	Q7070939	ညောင်တုန်းမြို့
+Xicotepec de Juárez	Puebla, Mexico	20.276	-97.961	40	Q20232831	Juárez Xicotepec
+Yesan	Chungcheongnam-do, South Korea	36.678	126.843	39	Q50307	Jesan
+Sedam	Karnataka, India	17.179	77.29	39	Q2552553	சேடம்
+Vichuga	Ivanovo Oblast, Russia	57.215	41.926	39	Q133102	Вичуга
+Doctor Juan Eulogio Estigarribia	Caaguazú Department, Paraguay	-25.372	-55.705	39		Juan Eulogio Estigarribia
+Renyi	Chongqing, China	29.507	105.478	39	Q10883717	Jen-i-ch’ang
+Taibao	Taiwan	23.459	120.332	39		太保|太保市
+Cheyyar	Tamil Nadu, India	12.661	79.543	38	Q5094634	চেয়ার|ચેયાર|चेय्यार
+Juanjuí	San Martín Department, Peru	-7.177	-76.728	38	Q2671983
+Parola	Maharashtra, India	20.881	75.119	38	Q2764242	ப்ரோலா
+Jeremoabo	Bahia, Brazil	-10.076	-38.347	38	Q22063017
+Kulebaki	Nizhny Novgorod Oblast, Russia	55.413	42.532	38	Q155963	Кулебаки
+Jekulo	Central Java, Indonesia	-6.806	110.926	38	Q24920459
+Muang Phonsavan	Xiangkhoang, Laos	19.449	103.192	38	Q1011711	ໂພນສະຫວັນ
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Jelilyuezi
+Jungpyong	North Chungcheong, South Korea	36.785	127.582	37	Q50324	Jeungpyeong
+Köneürgenç	Dasoguz, Turkmenistan	42.326	59.153	37	Q48472	Куня-Ургенч
+Jesi	The Marches, Italy	43.521	13.244	37	Q30026428
+Sunan	Pyongyang, North Korea	39.203	125.693	37	Q196307	Junan
+Juan Jose Castelli	Chaco, Argentina	-25.947	-60.62	37	Q568624
+Zhetysay	Turkistan, Kazakhstan	40.776	68.328	36	Q2378055	Jetisoy
+Jesus Maria	Cordoba, Argentina	-30.982	-64.094	36	Q48288
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414	โพธาราม
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	قَلعِۀ دِهِ بارِز
+Bramhapuri	Maharashtra, India	20.611	79.861	36	Q2546796	ப்ரம்ஹபுரி
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	சோளிங்கநல்லூர்
+Kaminoyama	Yamagata, Japan	38.154	140.274	36	Q49355966	上山市|上山
+Yakami	Tokushima, Japan	34.139	134.502	35		矢上
+Juara	Mato Grosso, Brazil	-11.255	-57.52	35
+Vidin	Bulgaria	43.992	22.882	35	Q178531	Видин
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	Jenin
+Kushva	Sverdlovsk Oblast, Russia	58.287	59.748	34	Q156284	Кушва
+Jülich	North Rhine-Westphalia, Germany	50.921	6.363	34		Juelich
+Zuwarah	An Nuqat al Khams, Libya	32.931	12.082	34	Q231167	زوارة
+Nagua	María Trinidad Sánchez, Dominican Republic	19.383	-69.847	34	Q23764659	Julia Molina
+Azzaba	Skikda, Algeria	36.739	7.105	34	Q23823384	Jemmapes
+Juticalpa	Olancho Department, Honduras	14.664	-86.222	34	Q25277171
+Jerantut	Pahang, Malaysia	3.936	102.363	34	Q2637687
+Jetafe	Central Visayas, Philippines	10.147	124.154	33	Q405005	Jetape
+Vyshhorod	Kyiv Oblast, Ukraine	50.583	30.486	33	Q1004257	Вишгород
+Ronglong	Chongqing, China	29.436	105.449	33	Q13692930	Jung-lung-ch’ang
+Jukui	Chongqing, China	30.636	107.596	33	Q13694723
+Juybar	Mazandaran, Iran	36.641	52.912	33	Q945447
+Pivdenne	Odesa, Ukraine	46.625	31.102	33	Q586710	Jużne
+Soro	Odisha, India	21.279	86.688	33	Q3965109	சோரா
+Jeffreys Bay	Eastern Cape, South Africa	-34.045	24.921	32	Q585092	Jeffreys baai|Jeffreysbaai
+Jujuvadi	Tamil Nadu, India	12.768	77.792	32
+Farrokh Shahr	Chaharmahal and Bakhtiari, Iran	32.272	50.98	32	Q2614253	قَتَرُخ|قَهفِرُخ|قَهُفرُخ
+Jayrud	Rif-dimashq, Syria	33.807	36.739	32	Q6167965	Jerūd
+Kudymkar	Perm Krai, Russia	59.015	54.653	32	Q155936	Кудымкар
+Juneau	Alaska, United States	58.302	-134.42	32	Q29445
+Naugatuck	Connecticut, United States	41.486	-73.051	32	Q753957	Judds Meadow
+Chemmumiahpet	Andhra Pradesh, India	14.463	78.812	31	Q886385	चेम्मुमियापेट
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	Jūy Zar
+Toretsk	Donetsk, Ukraine	48.395	37.848	31	Q2416525	Торецьк|Торецк
+Jubayt	Red Sea, Sudan	18.953	36.834	31	Q6301728
+Sholinghur	Tamil Nadu, India	13.118	79.42	31	Q2229686	சோளிங்கர்
+Juatuba	Minas Gerais, Brazil	-19.952	-44.343	31	Q22039990
+Diéma	Kayes, Mali	14.54	-9.192	31	Q924368	Jema
+Topki	Kuzbass, Russia	55.277	85.614	31	Q196675	Топки
+Joaçaba	Santa Catarina, Brazil	-27.178	-51.505	30	Q22039914	Juaçaba
+Kudrovo	Leningradskaya Oblast', Russia	59.903	30.511	30		Кудрово
+Kushchyovskaya	Krasnodar Krai, Russia	46.56	39.632	30	Q1006076	Кущёвская
+Tokmak	Zaporizhzhia, Ukraine	47.256	35.708	30	Q760235	Токмак
+Chendamangalam	Kerala, India	10.163	76.235	29	Q886578	ചേന്ദമംഗലം|சேந்தமங்கலம்|চেন্দমঙ্গলম|ચેન્દમંગલમ|चेन्दमंगलम|चेन्नामंगलम|చేందమంగళం
+Jewar	Uttar Pradesh, India	28.122	77.557	29	Q2281629
+West Falls Church	Virginia, United States	38.865	-77.188	29		Jefferson CDP|Jefferson Census Designated Place|Jefferson
+Damavand	Tehran, Iran	35.718	52.07	29	Q745055	قَصَبِهِ دَماوَند
+Chŏngju-si	P'yŏngan-bukto, North Korea	39.693	125.214	29	Q27245981	Jeongju|Jeongjueup|Jeongjusi
+Evans	Georgia, United States	33.534	-82.131	29	Q2437337	Jenkins Station
+Chodavaram	Andhra Pradesh, India	17.829	82.935	29	Q5103763	চোদাভরম|சோடவரம்
+Kuvandyk	Orenburg Oblast, Russia	51.485	57.358	29	Q155912	Кувандык|Куандык
+Ruidian	Yunnan, China	25.532	98.409	29		Jui-tien
+Tomilino	Moscow Oblast, Russia	55.656	37.947	28	Q1025836	Томилино
+Juan Griego	Nueva Esparta, Venezuela	11.082	-63.965	28	Q3131511
+Vinkovci	Vukovar-Srijem, Croatia	45.288	18.805	28	Q49370215	Винковци
+West Chicago	Illinois, United States	41.885	-88.204	27	Q580487	Junction
+Juquitiba	São Paulo, Brazil	-23.932	-47.068	27	Q22040040	Jucuitiba
+Kupyansk	Kharkiv, Ukraine	49.71	37.616	27	Q889555	Купьянск|Куп’янськ|Купянск|Купенко|Купчінка|Купчинка|Купецкій|Купецький|Купенск|Купенськ
+Capitán Bermúdez	Santa Fe, Argentina	-32.823	-60.719	27	Q1620664	Juan Ortíz
+Jarash	Jerash, Jordan	32.281	35.899	27	Q31565	Jerasa
+Chengam	Tamil Nadu, India	12.309	78.791	27	Q888598	চেঙ্গাম|ચેનગમ
+Jeffersontown	Kentucky, United States	38.194	-85.564	27	Q2018277	Jefferson Town|Jefferson
+Phulera	Rajasthan, India	26.874	75.242	26	Q2718672	ப்ஹுலேரா
+Vileyka	Minsk, Belarus	54.491	26.911	26	Q181632	Вилейка
+Junnar	Maharashtra, India	19.208	73.875	26	Q2445461	Junara
+Kubinka	Moscow Oblast, Russia	55.58	36.704	26	Q155902	Кубинка|Кубинка балһсн
+Chhota Udepur	Gujarat, India	22.304	74.016	26	Q612721	சோட்டா உதய்பூர்
+Kushikino	Kagoshima, Japan	31.717	130.267	26	Q857624	串木野市
+Jevargi	Karnataka, India	17.014	76.773	26	Q581554
+Jumilla	Murcia, Spain	38.479	-1.325	26	Q24012547	Jumella
+Vynohradiv	Zakarpattia, Ukraine	48.141	23.036	25	Q752334	Виноградів|Виноградов
+Vilyuchinsk	Kamchatka, Russia	52.932	158.406	25	Q133093	Вилючинск
+Chengannur	Kerala, India	9.316	76.615	25	Q888384	চেঙ্গান্নুর|ચેન્ગાન્નુર|चेंगान्नूर|चेंगान्नुर
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	சோஹாக்பூர்
+Maplewood	New Jersey, United States	40.731	-74.273	25	Q32525	Jefferson
+Qiryat HaYovel	Jerusalem, Israel	31.767	35.167	25	Q2778158	Jubilee Town
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	Jerablus
+Jucás	Ceará, Brazil	-6.525	-39.528	25	Q22021496
+Jenjarum	Selangor, Malaysia	2.872	101.495	25	Q2561713	Jenjarom
+Tel Sheva‘	Southern, Israel	31.249	34.86	25	Q2298534	תֵּל שֶׁבַע
+Junction City	Kansas, United States	39.029	-96.831	25	Q1781699	Junction
+Jumet	Wallonia, Belgium	50.442	4.437	25	Q843315
+Ocara	Ceará, Brazil	-4.491	-38.597	24	Q22016823	Jurema
+Jiagao	Chongqing, China	30.889	109.176	24	Q13707225	甲高|甲高镇
+Bjelovar	Bjelovar-Bilogora, Croatia	45.898	16.851	24	Q5707
+Junqueiro	Alagoas, Brazil	-9.925	-36.476	24	Q22021522
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	قَلئِه دير
+Chettipalayam	Tamil Nadu, India	10.912	77.037	24	Q2443984	चेट्टीपालयम
+Jequitinhonha	Minas Gerais, Brazil	-16.434	-41.003	24	Q22039881
+Abdanan	Ilam Province, Iran	32.993	47.42	24	Q862554	قَلعِۀ آب دانان|قَلعِۀ آبداران
+Yershov	Saratov Oblast, Russia	51.356	48.273	24	Q135754	Jerschow
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Jeni Saghra|Jeni Zagra
+Prantij	Gujarat, India	23.436	72.845	24	Q2724388	প্রান্তিজ|પ્રાંતિજ|प्रांतिज|ಪ್ರಾಂತಿಜ್|ପ୍ରାନ୍ତିଜ|ப்ரன்டிஜ்|ప్రాంతిజ్
+Juan José Ríos	Sinaloa, Mexico	25.757	-108.824	24	Q13986486
+Judibana	Falcón, Venezuela	11.759	-70.184	23	Q3187962	Judivana
+Jesús del Monte	México, Mexico	19.375	-99.294	23	Q20149010
+Seondha	Madhya Pradesh, India	26.154	78.781	23	Q2546462	சேயோன்த
+Björlanda	Västra Götaland, Sweden	57.767	11.833	23	Q2285935	Bjoerlanda
+Jurm	Badakhshan, Afghanistan	36.865	70.834	23	Q10308323	Jurn
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	ப்ஹுல்புர்
+Lennox	California, United States	33.938	-118.353	23	Q1551721	Jefferson
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	Jefren
+Jamai	Madhya Pradesh, India	22.196	78.592	23	Q2446421	Jumiārdev
+Sholavandan	Tamil Nadu, India	10.022	77.961	23	Q2543146	சோழவந்தான்
+Jüchen	North Rhine-Westphalia, Germany	51.1	6.5	23
+Vikhorevka	Irkutsk Oblast, Russia	56.121	101.178	22	Q133099	Вихоревка
+Quba	Azerbaijan	41.361	48.513	22	Q647982	Куба
+Al Jumum	Mecca Region, Saudi Arabia	21.62	39.697	22	Q12185747	Jumum
+Ludlow	Massachusetts, United States	42.16	-72.476	22	Q2302452	Jenckesville|Jenksville
+Qingnian	Chongqing, China	28.865	106.838	22		青年镇|青年
+Staraya Kupavna	Moscow Oblast, Russia	55.808	38.181	22	Q196476	Купавна
+Yokoshiba	Chiba, Japan	35.65	140.483	22	Q5120369	横芝|横芝町
+Mira Loma	California, United States	33.993	-117.516	22	Q1928372	Jurupa Valley
+Toguchin	Novosibirsk Oblast, Russia	55.238	84.403	22	Q196660	Тогучин
+Gembloux	Wallonia, Belgium	50.561	4.699	22	Q31589725	Jembloux
+Yasothon	Thailand	15.794	104.145	22	Q1017730	ยโสธร
+Juma Shahri	Samarqand Region, Uzbekistan	39.716	66.664	22	Q892020	Juma
+Renxian	Chongqing, China	30.661	107.679	21	Q10883892	Jen-hsien
+Jebba	Kwara State, Nigeria	9.12	4.824	21	Q3509021
+Judian	Yunnan, China	27.306	99.649	21
+Hoeyang	Kangwŏn-do, North Korea	38.71	127.598	21	Q27245615	Junyo|회양
+Jēkabpils	Jēkabpils Municipality, Latvia	56.499	25.857	21	Q191120	Jėkabpilis
+Kurchaloy	Chechnya, Russia	43.205	46.088	21	Q1794350	Курчалой|Курчала|Курчалойн-Эвла|Курчлой-Эвл|Куршлой|Курчалой-Гӏала
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Jubayl|Jebaïl|Jubayl Bīblus|Jebeil
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	சோனிப்பூர்
+Jenks	Oklahoma, United States	36.023	-95.968	21	Q2237107
+An Nasiriyah	Al Jafarah, Libya	32.633	12.874	21		Jurdānī
+Jenzan	Gyeongsangbuk-do, South Korea	36.241	128.298	21	Q16172711
+Jumunjin	Gangwon-do, South Korea	37.891	128.826	21
+Toktogul	Jalal-Abad Region, Kyrgyzstan	41.874	72.942	21	Q1647779	Токтогул
+Junqueirópolis	São Paulo, Brazil	-21.515	-51.434	20	Q22064682
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	Judaydah|Judeida
+Alor Gajah	Melaka, Malaysia	2.38	102.209	20	Q2251607	亚罗牙也
+Ukmerge	Vilnius, Lithuania	55.25	24.75	20	Q213127	Вилькомир
+Jijoca de Jericoacoara	Ceará, Brazil	-2.895	-40.449	20		Jericoacoara
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Jusaly
+Judita	Irbid, Jordan	32.408	35.708	20	Q12205073	Judeitta|Jedeita|Judeita|Judaytā
+Kusa	Chelyabinsk, Russia	55.345	59.44	20	Q156261	Куса
+Sonari	Assam, India	27.025	95.016	20	Q2737021	சோனாரி
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687
+Slovyansk	Donetsk, Ukraine	48.85	37.597	20	Q33581	Тор
+Sendamangalam	Tamil Nadu, India	11.281	78.234	20	Q2716115	சேந்தமங்கலம்
+Junagarh	Chhattisgarh, India	19.86	82.934	20	Q1937526
+Orange	Texas, United States	30.093	-93.737	19	Q982388	Jefferson
+Yelizavetinskaya	Krasnodar Krai, Russia	45.046	38.795	19	Q4174801	Jelisawetinskaja
+Kurovskoye	Moscow Oblast, Russia	55.582	38.92	19	Q156066	Куровское|Куровское балһсн
+Vynnyky	Lviv, Ukraine	49.817	24.144	19	Q997412	Винники
+Jessore Cantonment	Khulna Division, Bangladesh	23.184	89.176	19
+Juan de Acosta	Atlántico, Colombia	10.829	-75.033	19	Q23688176
+Julana	Haryana, India	29.124	76.405	19	Q3811046
+Juan Aldama	Chihuahua, Mexico	28.838	-105.912	19	Q2450385
+Jussara	Goiás, Brazil	-15.865	-50.868	18
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	சோடி சட்ரி
+Júlio de Castilhos	Rio Grande do Sul, Brazil	-29.227	-53.682	18	Q22040010	Julio do Castilhos
+Kurakhove	Donetsk, Ukraine	47.985	37.281	18	Q1023513	Курахове|Курахово
+Vinica	North Macedonia	41.881	22.511	18	Q928405	Виница
+Krasnovishersk	Perm Krai, Russia	60.407	57.083	18	Q155560	Вижаиха
+Visaginas	Utena, Lithuania	55.597	26.44	18		Висагинас
+Jadcherla	Telangana, India	16.774	78.137	18	Q3416192	Jedcherla
+Kurtamysh	Kurgan Oblast, Russia	54.91	64.432	18	Q156209	Куртамыш
+Visoko	Federation of B&H, Bosnia and Herzegovina	43.989	18.178	18	Q193229	Високо
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	قَرِه اِينی
+Jucurutu	Rio Grande do Norte, Brazil	-6.034	-37.02	18	Q22021499
+Kampung Jeli	Kelantan, Malaysia	5.7	101.833	18		Jeli
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861	Jusenbulag
+Viljandi	Viljandimaa, Estonia	58.363	25.592	17	Q44840	Вильянди
+Juquiá	São Paulo, Brazil	-24.321	-47.635	17	Q22064681
+Jenipapo dos Vieiras	Maranhão, Brazil	-5.371	-45.636	17
+Kudepsta	Krasnodar Krai, Russia	43.495	39.893	17	Q4244415	Кудепста
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431	ᱢᱚᱱᱡᱷᱚᱱᱯᱩᱨ
+Kukmor	Tatarstan Republic, Russia	56.186	50.894	17	Q1274263	Кукмор|Кукмара
+Jędrzejów	Świętokrzyskie, Poland	50.639	20.305	17	Q249259
+Laurel	Virginia, United States	37.643	-77.509	17	Q1376144	Jenningsville School
+Jenison	Michigan, United States	42.907	-85.792	17	Q1019664
+Jutou	Gansu, China	34.821	105.034	16
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	சோபியான்
+Jussara	Bahia, Brazil	-11.044	-41.971	16		Juçara
+Kupino	Novosibirsk Oblast, Russia	54.367	77.307	16	Q155990	Купино
+Chennimalai	Tamil Nadu, India	11.164	77.604	16	Q888377	चेन्निमलई
+Qusar	Azerbaijan	41.428	48.43	16	Q145715	Кусары
+Juchitepec de Mariano Rivapalacio	México, Mexico	19.102	-98.881	16	Q20285035	Juchitepec|Juchitepec de Mariano Riva Palacio
+Jisr ez Zarqa	Haifa, Israel	32.537	34.913	16		גִ'סְּר א-זַּרְקָא
+Benito Juarez	Buenos Aires, Argentina	-37.672	-59.807	16		Juárez
+Hernando	Mississippi, United States	34.824	-89.994	16	Q2273128	Jefferson
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	ชัยนาท
+San Juan de Dios	San José, Costa Rica	9.878	-84.084	15	Q3947445	Juan de Dios
+Santiago Tuxtla	Veracruz, Mexico	18.466	-95.301	15	Q20272984	Juan de la Luz Enríquez
+Kamigori	Hyogo, Japan	34.875	134.362	15	Q1155179	上郡|上郡町
+Winder	Georgia, United States	33.993	-83.72	15	Q2443384	Jug Tavern|Jug Tavern Crossroads
+Juan Aldama	Zacatecas, Mexico	24.291	-103.393	15	Q6298792
+Julianadorp	North Holland, The Netherlands	52.89	4.74	15	Q476442
+Kulunda	Altai Krai, Russia	52.565	78.939	15	Q913181	Кулунда
+Jelcz Laskowice	Lower Silesia, Poland	51.021	17.316	15	Q1025302
+Julau	Sarawak, Malaysia	2.017	111.917	15	Q6305615
+Jupi	Pernambuco, Brazil	-8.712	-36.415	15		Jupy
+Junín	Peru	-11.159	-75.993	15	Q2640092
+Seaford	New York, United States	40.666	-73.488	15	Q3451999	Jerusalem South
+Jugial	Punjab, India	32.368	75.678	15
+R.S. Pora	Jammu and Kashmir, India	32.606	74.733	15
+Juruá	Amazonas, Brazil	-3.481	-66.069	15
+Jebel	Balkan, Turkmenistan	39.631	54.238	15	Q106610461
+Sakaki	Nagano, Japan	36.467	138.183	15		坂城|坂城町
+Jetalsar	Gujarat, India	21.709	70.577	15	Q26788212
+Rajasingamangalam	Tamil Nadu, India	9.636	78.846	15		R. S. Mangalam
+Jejuri	Maharashtra, India	18.277	74.16	15	Q1755879
+Shahkot	Punjab, India	31.082	75.337	14	Q2545272	Jullundur
+Pansemal	Madhya Pradesh, India	21.66	74.699	12	Q2720790	ಪ್ಯಾನ್ಸೆಮಲ್
+Cherrapunjee	Meghalaya, India	25.301	91.696	12	Q211030	चेरापूँजी|চেরাপুঞ্জি|ચેરાપુંજી|चेरापूंजी|चेरापूञ्जी|சோரா|चेरापुंजी|ଚେରାପୁଞ୍ଜୀ|ਚੇਰਾਪੂੰਜੀ
+Chechat	Rajasthan, India	24.767	75.883	12	Q885611	चेचट|চেচাত
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123	சோனாமுரா
+Cheyyur	Tamil Nadu, India	12.349	80.003	11	Q5308120	चेय्यर|চেইয়ুর|ચેયુર
+Jiraun Kasba	Madhya Pradesh, India	25.121	78.656	9.4		Jeron Khalsa
+Chelakkara	Kerala, India	10.693	76.344	8.9	Q5089799	ചേലക്കര ഗ്രാമപഞ്ചായത്ത്|चेलक्करा|சேலக்கரை
+Katpur	Gujarat, India	21.059	71.795	8.7	Q2564861	Jegri
+Jetpur	Chhotaudepur, Gujarat, India	22.345	73.841	8.4	Q26788214
+Lansdowne	Uttarakhand, India	29.842	78.68	8.2	Q2233977	लैंसडाउन
+Jena	Jharkhand, India	23.676	86.018	8.1
+Puduppatti	Namakkal, Tamil Nadu, India	11.496	78.271	7.5		R. Pudupatti
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	சோமவாரப்பேட்டை
+Cholapuram	Tenkasi district, Tamil Nadu, India	9.352	77.568	6.6	Q1190702	சோழபுரம்|ചോളപുരം
+Chelur	Karnataka, India	13.708	78.099	5.9	Q5090267	चेलूर
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	প্ৰাচীন গোৱা|प्राचीनगोवा
+Jua	Goa, India	15.531	73.95	5.5	Q26788231

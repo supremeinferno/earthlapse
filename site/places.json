@@ -2,6 +2,7 @@
  "app": false,
  "globe": "./globe/globe.js",
  "search": "./search/worker.js",
+ "cities": "./search/cities.js",
  "video": "./video/video.js",
  "places": [
   {

@@ -1,0 +1,196 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Delhi	India	28.652	77.231	11035	Q1353	தில்லி
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	شەنتۇ شەھىرى
+Bazhong	Sichuan, China	31.869	106.744	2713	Q178945	巴中
+Tirunelveli	Tamil Nadu, India	8.727	77.684	1436	Q213248	திருநெல்வேலி|తిరునెల్వేలి|તિરુનેલવેલી|तिरुनलवेली|തിരുനെൽ‌വേലി|तिरूनेलवेली|ತಿರುನೆಲ್ವೆಲಿ|तिरुनेल्वेली|তিরুনেলবেলি|तिरुनेलवेली
+Yixing	Jiangsu, China	31.361	119.82	1286	Q1015788	宜兴市
+Jiaxing	Zhejiang, China	30.752	120.75	1180	Q58178	جياشىڭ شەھىرى
+Tiruchirappalli	Tamil Nadu, India	10.816	78.697	1023	Q207754	திருச்சிராப்பள்ளி|तिरुचिरापल्ली|തിരുച്ചിറപ്പള്ളി|ತಿರುಚ್ಚಿರಾಪ್ಪಳ್ಳಿ|तिरुचिरापळ्ळि|তিরুচিরাপল্লী|ਤਿਰੁਚਿਰਪੱਲੀ|तिरुच्चिराप्पल्ली
+Tiruppur	Tamil Nadu, India	11.115	77.355	963	Q836527	திருப்பூர்|ತಿರುಪ್ಪೂರು|തിരുപ്പൂർ|तिरुपुर|तिरूपुर|तिरुपूर|তিরুপুর|તિરૂપુર|తిరుపూర్|तिरुप्पूर
+Benxi	Liaoning, China	41.289	123.765	865	Q75091	本溪市|本溪
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	तिरुवनन्तपुरम|തിരുവനന്തപുരം|तिरुवनन्तपुरम्|திருவனந்தபுரம்|তিরুবনন্তপুরম|तिरुअनन्तपुरम्|તિરુવનંતપુરમ્|ತಿರುವನಂತಪುರಮ್|तिरुवनंतपुरम|తిరువనంతపురం|তিৰুৱনন্তপুৰম
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	鹤岗|鹤岗市
+Honcho	Chiba, Japan	35.701	139.986	645	Q271417	本町
+Djibouti	Africa	11.589	43.145	627	Q3604	جيبوتي
+Makhachkala	Dagestan, Russia	42.978	47.5	596	Q5168	МахIачхъала|МахІачхъала|Махачкала
+Itabashi	Tokyo, Japan	35.749	139.715	584	Q232635	イタバシ|イタバシク
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	బొకారో
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	جيامۇسى شەھىرى
+Magnitogorsk	Chelyabinsk, Russia	53.398	59.007	413	Q95449	Магнитогорск
+Desna	Kyiv City, Ukraine	50.522	30.682	368	Q1577772	Деснянський Район|Деснянский район
+Mahilioŭ	Mogilev, Belarus	53.909	30.34	353	Q154835	Магілёў
+Makiyivka	Donetsk, Ukraine	48.048	37.926	339	Q157134	Макіївка|Макеевка
+Geita	Tanzania	-2.873	32.233	318	Q4622385	جيتا
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	திருச்சூர்
+Tirupati	Andhra Pradesh, India	13.636	79.42	295	Q1436816	తిరుపతి|तिरुपति|ತಿರುಪತಿ|तिरुपती|ତିରୁପତି|तिरुपतिः|திருப்பதி|తిరుమల|തിരുപ്പതി|তিরুপতি|તિરૂપતિ|ਤਿਰੂਪਤੀ
+Dindigul	Tamil Nadu, India	10.369	77.98	293	Q853945	திண்டுக்கல்
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Dgheyay Kaq'
+Tsu	Mie, Japan	34.733	136.517	275	Q203027	つし
+Marg‘ilon	Fergana, Uzbekistan	40.472	71.725	254	Q261076	Маргилан|Марғилон
+Tiruvottiyur	Tamil Nadu, India	13.158	80.302	249	Q265743	তিরুবোত্রিয়ুর|तिरुवोट्टियूर|திருவொற்றியூர்
+Mar’ino	Moscow, Russia	55.65	37.717	243	Q1958176	Марьино
+Mariupol	Donetsk, Ukraine	47.095	37.541	230	Q37133	Мариуполь|Маріуполь
+Jacobabad	Sindh, Pakistan	28.282	68.438	219	Q1017696	جيڪب آباد|جيکب اباد
+Durrës	Durrës County, Albania	41.324	19.455	196	Q83285	Δυρράχιο
+Desnyanskyi	Chernihiv Oblast, Ukraine	51.506	31.317	180	Q4159218	Деснянський район|Деснянський
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	شملہ
+Mary	Turkmenistan	37.594	61.83	167	Q5713	Мары
+Dibrugarh	Assam, India	27.48	94.908	145	Q1266637	திப்ருகார்|திப்ருகர்
+Tiruvannamalai	Tamil Nadu, India	12.227	79.075	145	Q162830	திருவண்ணாமலை|തിരുവണ്ണാമലൈ|तिरुवनमलाई|তিরুবন্নামলৈ|તિરુવન્નામલાઈ|तिरुवन्नमलई|ತಿರುವಣ್ಣಾಮಲೈ|తిరువణ్ణామలై
+Jieshou	Anhui, China	33.263	115.361	142	Q1018527	界首|界首市
+Maykop	Adygeya Republic, Russia	44.608	40.102	142	Q3752	Майкоп
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	திமாப்பூர்
+Jijel	Algeria	36.821	5.764	132	Q402726	جيجل
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689	Манас
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692	本町
+Tinsukia	Assam, India	27.489	95.36	116	Q2249428	തിൻസൂകിയ|तिनसुकिया|তিনিচুকীয়া|তিনসুকিয়া|તિન્સુકીયા|ತೀನ್ಸುಖಿಯಾ|தின்சுகியா|తిన్సుకై
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604	தில்லி கண்டோன்மென்ட்
+Didao	Heilongjiang, China	45.347	130.837	110	Q1210448	东兴
+Iwatsuki	Saitama, Japan	35.965	139.696	109	Q3156410	イワツキ
+Trincomalee	Eastern Province, Sri Lanka	8.578	81.229	108	Q323873	திருக்கோணமலை
+Tadpatri	Andhra Pradesh, India	14.908	78.01	108	Q2336339	தட்பற்றி
+Derbent	Dagestan, Russia	42.066	48.288	106	Q131416	Дербенд|Дербент|Дербент балһсн
+Mazyr	Homyel’ Voblasc’, Belarus	52.042	29.216	105	Q386487	Мазыр
+Paoy Paet	Banteay Meanchey, Cambodia	13.658	102.564	99	Q1015146	ប៉ោយប៉ែត
+Tiruchengode	Tamil Nadu, India	11.38	77.894	95	Q2229506	திருச்செங்கோடு|तिरुचेंगोड|তিরুচেনগোড়ে|ತಿರುಚೆಂಗೋಡ್|તિરુચેન્ગોડે|తిరుచెంగోడ్|തിരുചെങ്കോഡ്
+Jinja	Eastern Region, Uganda	0.439	33.203	93	Q501709	جينجا
+Magadan	Magadan Oblast, Russia	59.563	150.802	93	Q7968	Магадан|Магадаан
+Maladzyechna	Minsk, Belarus	54.317	26.854	87	Q201203	Маладзечна
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	イワミザワ
+Cyberjaya	Selangor, Malaysia	2.923	101.657	79	Q1147163	ไซเบอร์จายา
+Tikamgarh	Madhya Pradesh, India	24.743	78.831	79	Q2287213	তিকমগড়|திகம்கர்ஹ்
+Denov	Surxondaryo Region, Uzbekistan	38.267	67.899	78	Q1189758	Денов
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Dwinsk
+Srivilliputhur	Tamil Nadu, India	9.513	77.634	75	Q2562483	திருவில்லிபுத்தூர்
+Tindivanam	Tamil Nadu, India	12.234	79.656	73	Q2465629	திண்டிவனம்|તિંડીવણમ|तिंडिवनम|ತಿಂಡಿವಣಮ್|తిండివనం
+Changtu	Liaoning, China	42.779	124.095	71	Q11087566	昌图|昌图县
+Bapatla	Andhra Pradesh, India	15.904	80.467	71	Q633274	बपतला
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	Майтағ
+Xiaoshi	Liaoning, China	41.297	124.121	69	Q8044300	本溪县|本溪
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	బొంగైగావ్
+Tirupattur	Tamil Nadu, India	12.492	78.568	64	Q1109865	तिरुपत्तुर|திருப்பத்தூர்|తిరుపత్తూరు|തിരുപ്പത്തൂർ
+Berat	Berat County, Albania	40.706	19.952	62	Q170244	Μπεράτ
+Tiptur	Karnataka, India	13.256	76.478	61	Q2475078	তিপটুর|तिपटूर|ತಿಪಟೂರು|తిప్తూరు
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	جيفعتايم
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	شمالی لیکھمپور
+Thiruvarur	Tamil Nadu, India	10.773	79.637	59	Q1025399	तिरुवारूर|तिरुवरुर|तिरुवारूरु|திருவாரூர்|তিরুবারূর|ತಿರುವರೂರು|తిరువూరు
+Tiruvalla	Kerala, India	9.382	76.575	57	Q2336443	തിരുവല്ല|তিরুবল্ল|તિરુવલ્લા|तिरुवल्ला|ತಿರುವಲ್ಲ|திருவல்லா|తిరువల్లాయ్
+Tilhar	Uttar Pradesh, India	27.963	79.738	57	Q2551283	तिलहर|তিলহার|તિલહાર|తిహార్
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	బొబ్బిలి
+Tirurangadi	Kerala, India	11.043	75.923	57	Q3595478	തിരൂരങ്ങാടി|तिरूंगाड़ी|திரூரங்காடி|ತಿರೂರಂಗಾಡಿ
+Tiruvallur	Tamil Nadu, India	13.144	79.909	56	Q608181	তিরুভারুর|तिरुवल्लुर|திருவள்ளூர்|తిరువళ్ళూరు|તિરુવલ્લુર|तिरुवळ्ळूरु|ತಿರುವಲ್ಲೂರು
+Tirur	Kerala, India	10.914	75.921	56	Q2722267	তিরুর|തിരൂർ|திரூர்|તિરુર|तिरूर|ತಿರೂರ್|తిరూర్
+Yanam	Andhra Pradesh, India	16.733	82.214	56	Q277322	ینام
+Tiruttangal	Tamil Nadu, India	9.483	77.833	55	Q2715599	तिरुतंगल|திருத்தங்கல்|തിരുതാങ്കൽ
+Deolali	Nashik Division, Maharashtra, India	19.944	73.834	54	Q958334	தியோலாலி
+Tirupparangunram	Tamil Nadu, India	9.882	78.073	50	Q1936913	तिरुप्परनकुंड्रम|திருப்பரங்குன்றம்|തിരുപ്പാരൻകുന്ദ്രം
+Bachuan	Chongqing, China	29.849	106.05	50		巴川|巴川街道
+Changli	Hebei, China	39.706	119.16	50	Q28804520	昌黎
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	宜黄县
+Fujin	Heilongjiang, China	47.247	132.03	50	Q28809418	富锦
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113	古南|古南镇
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589	射阳
+Huixing	Chongqing, China	29.684	106.615	50	Q10925450	黄葛坪
+Tekstylnyk	Donetsk, Ukraine	47.946	37.698	50		Маленький В'єтнам
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544	兴国
+Xishan	Hunan, China	27.667	113.5	50	Q49279577	醴陵|醴陵市
+Teluk Panglima Garang	Selangor, Malaysia	2.908	101.469	49	Q7697911	直落邦里玛嘉朗
+Megion	Khanty-Mansia, Russia	61.034	76.107	49	Q158405	Майон
+Gosen	Niigata, Japan	37.733	139.167	48	Q858364	五泉
+Numata	Gunma, Japan	36.633	139.05	47	Q666317	沼田市|沼田
+Pardés H̱anna Karkur	Haifa, Israel	32.474	34.978	47		פַּרְדֵּס חַנָּה-כַּרְכּוּר
+Marhanets	Dnipropetrovsk, Ukraine	47.631	34.624	45	Q610813	Марганец|Марганець
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417	তিরুতণি|तिरुत्तणि|ತಿರುತ್ತಣಿ|திருத்தணி|తిరుత్తణి|തിരുട്ടണി
+Magdanly	Lebap, Turkmenistan	37.807	66.057	45	Q1023619	Магданлы
+Malgobek	Ingushetiya Republic, Russia	43.511	44.591	43	Q157955	Малгобек|Малхабек|Малгобәк|Малгобек балһсн
+Mariinsk	Kuzbass, Russia	56.21	87.732	43	Q49771	Мариинск
+Diglipur	Andaman and Nicobar, India	13.267	93	43	Q5276296	திக்லிபூர்
+Chunggang	Chagang, North Korea	41.777	126.874	41		중강
+Maştağa	Baki, Azerbaijan	40.53	50.006	40	Q4026905	Маштага
+Dwarka	Gujarat, India	22.239	68.968	39	Q817247
+Sinjar	Nineveh, Iraq	36.321	41.877	38	Q955690	شەنگال
+Thiruninravur	Tamil Nadu, India	13.114	80.027	37	Q2716203	তিরুনিন্দ্রবুর|திருநின்றவூர்|తిరునిన్ఱవూరు
+Dwarsloop	Limpopo, South Africa	-24.795	31.103	35
+Marijampolė	Marijampolė County, Lithuania	54.558	23.35	35	Q1351046	Мариямполе
+Namhkam	Shan State, Myanmar	23.833	97.68	33	Q1079874	နမ့်ခမ်းမြို့
+Manghit	Karakalpakstan, Uzbekistan	42.116	60.06	33	Q3544447	Манғит|Мангит
+Marks	Saratov Oblast, Russia	51.71	46.746	33	Q158357	Маркс|Маркс балһсн
+Maloyaroslavets	Kaluga Oblast, Russia	55.015	36.472	33	Q158005	Малоярославец
+Shaqlawah	Erbil, Iraq	36.404	44.326	33	Q2231235	شەقڵاوە
+Mazeikiai	Telsiai, Lithuania	56.317	22.333	32	Q203675	Мажейкяй
+Desnogorsk	Smolensk Oblast, Russia	54.151	33.282	32	Q135161	Десногорск
+Jayrud	Rif-dimashq, Syria	33.807	36.739	32	Q6167965	جيرود
+Tiruchchendur	Tamil Nadu, India	8.497	78.119	32	Q1792360	திருச்செந்தூர்|तिरुचेंदूर|ತಿರುಚೆಂದುರ್
+Mangistau	Mangystau, Kazakhstan	43.691	51.322	31		Мангышлак|Маңғыстау|Мангистау
+Shamsabad	Agra, Uttar Pradesh, India	27.017	78.124	31	Q1748608	شمس آباد، آگرہ
+Tirukkoyilur	Tamil Nadu, India	11.966	79.203	30	Q1113675	তিরুকৈলুর|તિરુકોઇલુર|तिरुक्कोइलूर|ತಿರುಕೊಯಿಲೂರ್|திருக்கோவிலூர்|తిరుక్కోవలూరు|തിരുകൊയിലൂർ
+Chmistâr	Baalbek-Hermel Governorate, Lebanon	33.965	36.017	30	Q5103255	شمسطار
+Masany	Chernihiv Oblast, Ukraine	51.533	31.231	30		Масани
+Honcho	Hokkaido, Japan	41.894	140.694	29	Q1354276	本町
+Houqiao	Yunnan, China	25.324	98.278	28		猴桥
+Ninomiya	Kanagawa, Japan	35.301	139.256	28	Q1354853	二宮
+Paris 04 Hôtel-de-Ville	Île-de-France, France	48.86	2.351	27	Q1469337	4e Arrondissement|4ème Arr|4ème arrondissement
+Dedovsk	Moscow Oblast, Russia	55.869	37.122	27	Q134786	Дедовск|Дедовскай|Дедовск балһсн
+Marneuli	Kvemo Kartli, Georgia	41.488	44.798	26	Q24683473	Марнеули
+Zavodoukovsk	Tyumen Oblast, Russia	56.503	66.547	26	Q136471	Деревня Уковская
+Shamsabad	Ferrukhabad, Uttar Pradesh, India	27.537	79.438	25	Q2231184	شمس آباد، فروخ آباد
+Malyn	Zhytomyr Oblast, Ukraine	50.768	29.242	25	Q148997	Малин
+Sriperumbudur	Tamil Nadu, India	12.968	79.942	25	Q2547993	திருப்பெரும்புதூர்
+Tijara	Rajasthan, India	27.934	76.855	25	Q2719176	తిజారా|তিজারা|તિજારા|तिजारा
+Tiruppuvanam	Tamil Nadu, India	9.826	78.258	25	Q3535783	तिरुप्पुवनम|திருப்புவனம்|തിരുപുപം
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	బొక్రాదన్
+Thiruthuraipoondi	Tamil Nadu, India	10.528	79.633	24	Q2716554	तिरुतुरैपूंडी|திருத்துறைப்பூண்டி
+Debaltseve	Donetsk, Ukraine	48.336	38.403	24	Q2371760	Дебальцево|Дебальцеве
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	தியூ
+Tisaiyanvilai	Tamil Nadu, India	8.337	77.868	24	Q2716415	तिसैयनविलई|திசையன்விளை
+Medvedevo	Mariy-El Republic, Russia	56.634	47.803	23	Q1024687	Маскасола
+Thi Tran Tien Yen	Quảng Ninh, Vietnam	21.331	107.405	22		T”ienan
+Tsurugi-asahimachi	Ishikawa, Japan	36.45	136.633	22	Q49369531	鶴来朝日町
+Dongta	Ningxia, China	38.081	106.344	22	Q609421	东塔|东塔镇
+Dindori	Madhya Pradesh, India	22.941	81.08	21	Q2483998	தின்தோரி
+Jumunjin	Gangwon-do, South Korea	37.891	128.826	21		주문진
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Tǝrtǝr
+Mar’ina Gorka	Minsk, Belarus	53.509	28.147	20	Q201173	Марьина Горка|Мар’іна Горка
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942	شەنبەبازار
+Massy	Jalal-Abad Region, Kyrgyzstan	41.06	72.633	20	Q2223358	Массы
+Chunghwa	Pyongyang, North Korea	38.864	125.8	19	Q27245552	중화
+Baytokay	Xinjiang, China	43.682	81.789	19		巴依托海
+Marupe	Latvia	56.905	24.051	19	Q987175	Марупе
+Manturovo	Kostroma Oblast, Russia	58.326	44.759	19	Q158114	Мантурово
+Maqanshy	Abai Region, Kazakhstan	46.782	82.023	19		Маканчи|Мақаншы
+Tiruvankod	Tamil Nadu, India	8.245	77.301	19	Q576435	तिरुवितामकोड|திருவிதாங்கோடு
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19		ครบุรี
+Malakhovka	Moscow Oblast, Russia	55.648	38.025	18	Q1886651	Малаховка
+Debar	North Macedonia	41.523	20.522	18	Q689820	Дебар
+Tirumala	Andhra Pradesh, India	13.683	79.35	18	Q3424247	तिरुमला|ਤਿਰੁਮਾਲਾ|திருமலை|తిరుమల|তিৰুমালা
+Markova	Irkutsk Oblast, Russia	52.207	104.218	18	Q4282080	Марково|Маркова
+Makinsk	Aqmola, Kazakhstan	52.633	70.419	18	Q1019392	Макинск
+Jatara	Madhya Pradesh, India	25.01	79.049	17	Q2314429	જતારા|जतारा|ಜತರಾ|జతారా
+Delcevo	Delchevo, North Macedonia	41.967	22.769	17	Q157738	Делчево
+Erlang	Chongqing, China	30.363	105.992	17	Q31856040	二郎|二郎镇
+Derhachi	Kharkiv, Ukraine	50.108	36.121	17	Q1106109	Дергачи|Дергачі
+Jattial	Punjab, Pakistan	33.875	72.44	17		جتیال
+Floresti	Moldova	47.892	28.293	17	Q2072887	Флорешты
+Maardu	Harjumaa, Estonia	59.465	24.982	17	Q206555	Маарду
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	二连浩特市|二连浩特
+Thiruvaiyaru	Tamil Nadu, India	10.884	79.104	16	Q2229514	तिरुवैयारु|തിരുവൈയാറ്|திருவையாறு|తిరువయ్యూరు
+Srivaikuntam	Tamil Nadu, India	8.629	77.913	16	Q2715777	तिरुवैकुण्डम|திருவைகுண்டம்|തിരുവിക്കുണ്ണ്
+Mayma	Altai, Russia	52.003	85.897	15	Q1335832	Майма
+Thirthahalli	Karnataka, India	13.688	75.245	15	Q2350142	ತೀರ್ಥಹಳ್ಳಿ
+Magtymguly	Balkan, Turkmenistan	38.436	56.284	15	Q4139824	Махтумкули
+Degtyarsk	Sverdlovsk Oblast, Russia	56.704	60.088	15	Q105425	Дегтярск|Дегтярка
+Mardakan	Baki, Azerbaijan	40.492	50.143	15	Q1026043	Мардакян
+Ichhawar	Madhya Pradesh, India	23.028	77.017	15	Q1753922	یچھاوار
+Thiruvidaimaruthur	Tamil Nadu, India	10.999	79.452	15	Q2715676	তিরুভিদাইমারুদুর|तिरुविडैमरुदूर|ತಿರುವಿದೈಮರುದುರ್|திருவிடைமருதூர்|తిరువిదైమరుదూరు|തിരുവിഡിമാരുദൂർ
+Thirukattupalli	Tamil Nadu, India	10.844	78.956	13	Q2715717	તિરુકાટ્ટુપલ્લી|तिरुकाट्टुपल्ली|திருக்காட்டுப்பள்ளி|തിരുക്കാട്ടുപാല്ലി
+Trimbak	Maharashtra, India	19.933	73.529	12	Q2719283	திரிம்பகம்
+Dispur	Assam, India	26.136	91.801	11	Q271911	திஸ்பூர்
+Kallupatti	Tamil Nadu, India	9.717	77.867	11	Q2229715	തികല്ലുപട്ടി
+Tindwari	Uttar Pradesh, India	25.617	80.527	10	Q2717482	तिन्दवारी
+Tirumakudalu Narasipura	Karnataka, India	12.212	76.902	10.0	Q2248455	তিরুমকুণ্ডল নরসীপুর|તિરૂમાકુડાલુ નરસીપુરા|तिरुमकूडल नरसीपुर|திருமகுடாலு நரசிபுரா|తిరుమకుండలు నరసిపుర
+Tirodi	Madhya Pradesh, India	21.685	79.719	8.9	Q1121279	তিরোদি|तिरोड़ी
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	బొండిలా
+Tira Sujanpur	Himachal Pradesh, India	31.834	76.505	7.9	Q592107	তিরা সুজনপুর
+Titabor Town	Jorhat, Assam, India	26.601	94.204	7.8	Q2737015	তিতাবৰ|তিতাবড়|तिताबड़
+Dwaraka Tirumala	Andhra Pradesh, India	16.954	81.256	5.5

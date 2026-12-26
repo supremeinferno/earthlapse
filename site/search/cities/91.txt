@@ -1,0 +1,636 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Seoul	South Korea	37.566	126.978	10349	Q8684	Wang-ching
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	大連
+Yantai	Shandong, China	37.476	121.441	7102	Q210493	烟台市
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	Waiyeung|Waichowfu|Waichow
+Yunfu	Guangdong, China	22.928	112.038	2613	Q59233	Wanfow
+Nanchong	Sichuan, China	30.795	106.085	1859	Q426996	南充|南充市
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	江門
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	Warszawa|Warszaw|Wawa
+Agra	Uttar Pradesh, India	27.183	78.017	1430	Q42941	آگرہ
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	دھنباد
+Yulin	Guangxi, China	22.631	110.147	1057	Q571918	Watlam|Watlam-hsien
+Gwalior	Madhya Pradesh, India	26.23	78.173	1054	Q158467	ग्वालियर|ഗ്വാളിയാർ|ગ્વાલિયર|ಗ್ವಾಲಿಯರ್|ग्वाल्हेर|గ్వాలియర్
+Jacksonville	Florida, United States	30.332	-81.656	1010	Q16568	Wakka Pilatka
+Zhenjiang	Jiangsu, China	32.211	119.455	951	Q57958	镇江
+Kitakyushu	Fukuoka, Japan	33.852	130.85	941	Q188806	北九州市|北九州
+Warri	Delta, Nigeria	5.517	5.75	910	Q574593
+Oran	Algeria	35.699	-0.636	803	Q131818	Wahrān
+Warangal	Telangana, India	18	79.583	705	Q25563103
+Dharavi	Maharashtra, India	19.05	72.867	700	Q649632	دھراوی
+Washington	of Columbia, United States	38.895	-77.036	690~	Q61
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Wastok|Wahstoronòn:ke
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	Wawyachtenok
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	استان کرمانشاه
+Islamabad	Pakistan	33.721	73.043	602	Q1362	اسلام آباد
+Wanning	Hainan, China	18.799	110.384	546	Q997593	Wan-ning-hsien|Wan-hsien|Wan-ch’eng-chen|Wancheng|Wan
+Van	Turkey	38.495	43.383	525	Q83061	Wan
+Asansol	West Bengal, India	23.683	86.983	504	Q202139	آسنسول
+Raleigh	North Carolina, United States	35.772	-78.639	482	Q41087	Wake Court House
+Xichang	Sichuan, China	27.896	102.263	482	Q224603	西昌|西昌市
+Huancayo	Junin, Peru	-12.069	-75.21	456	Q468782	Wankayu
+Mbandaka	Équateur, Democratic Republic of the Congo	0.049	18.26	455	Q211070	Wangata
+Wafangdian	Liaoning, China	39.618	122.008	454	Q616048	Wa-fang-tien|Wa-fang-tien-chen|Wa-fan-tien
+Warder	Somali, Ethiopia	6.974	45.341	450	Q635334	Wardair|Wadere
+Eslamshahr	Tehran, Iran	35.552	51.235	450	Q862519	اسلامشهر
+Wandsbek	Hamburg, Germany	53.583	10.083	411	Q1833
+Dhule	Maharashtra, India	20.901	74.777	376	Q773603	دھولیہ
+Huanggang	Hubei, China	30.451	114.87	367	Q71355	Wangchau|Wangchou
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	دَهُکْ
+Safi	Marrakesh-Safi, Morocco	32.299	-9.237	337	Q183405	آسفي
+Wad Medani	Al Jazirah, Sudan	14.401	33.52	333	Q852528	Wad Madani
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	ಷಹಜಹಾನ್ಪುರ್
+Tsuen Wan	Hong Kong	22.371	114.113	319	Q1758914
+Varna	Bulgaria	43.219	27.91	319	Q6506	Warna
+Winejok	Northern Bahr al Ghazal, South Sudan	9.012	27.571	300	Q1515546	Wanyjok
+Greater Noida	Uttar Pradesh, India	28.496	77.536	294	Q2711899	ग्रेटर नोएडा|ಗ್ರೇಟರ್ ನೋಯಿಡಾ|ગ્રેટર નોઇડા|గ్రేటర్ నోయిడా|ਗ੍ਰੇਟਰ ਨੋਇਡਾ
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	آئیزول
+Tin Shui Wai	Yuen Long, Hong Kong	22.457	114.002	286	Q3135371
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Wang-yeh-miao|Wangyemiao|Wangin Süm
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	एल बी नगर
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268
+Alappuzha	Kerala, India	9.49	76.326	241	Q585026	એલેપ્પી
+Amol	Mazandaran, Iran	36.47	52.351	238	Q331078	آمل
+Yakutsk	Sakha, Russia	62.031	129.723	236	Q6610	Якутск
+Fremont	California, United States	37.548	-121.989	232	Q49220	Warm Springs
+Abadan	Khuzestan, Iran	30.339	48.304	231	Q63049	آبادان
+Oviedo	Asturias, Spain	43.36	-5.845	220	Q14317
+Eluru	Andhra Pradesh, India	16.713	81.104	218	Q1003496	एलूरू|एलुरु|এলুরু|ଏଲୁରୁ|ಏಲುರು|ஏலூரு|એલુર|ఏలూరు
+Yamuna Nagar	Haryana, India	30.128	77.284	217	Q1807929	যমুনানগর|યમુના નગર|यमुनानगर|ಯಮುನಾ ನಗರ|यमुना नगर|யமுனா நகர்|యమునా నగర్
+Wangsa Maju	Kuala Lumpur, Malaysia	3.201	101.74	216	Q7967900	Wangsa
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	阿巴哈纳尔旗
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	آنند، گجرات|آنند
+Gyanpur	Uttar Pradesh, India	25.333	82.466	200	Q1557962	గ్యాన్పూర్
+Nyingchi	Tibet, China	29.649	94.355	200	Q1012465	林芝
+Rawang	Selangor, Malaysia	3.321	101.577	199	Q2072124	Wan Nao
+Huánuco	Huánuco Department, Peru	-9.929	-76.24	197	Q504394	Wanuku
+Holon	Tel Aviv, Israel	32.012	34.778	192	Q192213	חולון
+Overland Park	Kansas, United States	38.982	-94.671	187	Q500481
+Palopo	South Sulawesi, Indonesia	-2.993	120.197	185	Q14635	Wara
+Wadi as Sir	Amman, Jordan	31.954	35.818	181	Q1020997	Wadi Sir|Wadi es Sīr|Wadi Al Seer|Wādī as Sayr|Wadi Esseir
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278	Wadhwān Civil Station|Wadhwān|Wadhwan Camp|Wadhwan City
+Warrington	England, United Kingdom	53.393	-2.58	172	Q215733
+Walsall	England, United Kingdom	52.585	-1.984	172	Q504530	Wallsall
+Ouargla	Algeria	31.949	5.325	170	Q852469	Warqla
+Jaffna	Northern Province, Sri Lanka	9.668	80.007	169	Q215277	யாழ்ப்பாணம்
+Wan Chai	Hong Kong	22.281	114.173	167	Q281527	Wanchai
+Vapi	Gujarat, India	20.372	72.905	164	Q2087696	Wāpi
+Ogaki	Gifu, Japan	35.35	136.617	162	Q384926	大垣市|大垣
+Wazirabad	Punjab, Pakistan	32.443	74.12	153	Q1026613
+Washington Heights	New York, United States	40.85	-73.935	153	Q1370292
+Watampone	South Sulawesi, Indonesia	-4.539	120.328	149	Q984451
+Ayacucho	Peru	-13.164	-74.223	140	Q504215	Wamanqa
+Valsad	Gujarat, India	20.61	72.934	140	Q302654	Walsād
+Ebina	Kanagawa, Japan	35.381	139.397	137	Q734390	海老名|海老名市
+Warren	Michigan, United States	42.49	-83.013	134	Q499401
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	دھول پور
+Waco	Texas, United States	31.549	-97.147	132	Q128244
+Zama	Kanagawa, Japan	35.488	139.391	132	Q145333	座間|座間市
+Yavatmal	Maharashtra, India	20.393	78.132	128	Q280709	যাবৎমল|யாவாட்மால்|యావత్మల్
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	Якән
+Wałbrzych	Lower Silesia, Poland	50.771	16.284	127	Q110732	Waldenburg
+Wau	Western Bahr al Ghazal, South Sudan	7.701	27.99	127	Q276534
+Watford	England, United Kingdom	51.655	-0.396	126	Q2598
+Ouahigouya	Nord, Burkina Faso	13.577	-2.418	125	Q569904	Waiguya
+Dharmavaram	Andhra Pradesh, India	14.414	77.72	122	Q1948238	دھرماورم، اننتپور
+Offenbach	Hesse, Germany	50.101	8.766	119	Q3042
+Huaraz	Ancash, Peru	-9.526	-77.529	119	Q793809	Waras
+Aizu-Wakamatsu	Fukushima, Japan	37.491	139.945	118	Q237699
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	এলাহাঙ্কা
+Ambur	Tamil Nadu, India	12.792	78.716	115	Q584854	آمبور
+Offa	Kwara State, Nigeria	8.149	4.721	114	Q2015456
+Wardha	Maharashtra, India	20.739	78.598	114	Q1772819
+Wakefield	England, United Kingdom	53.683	-1.498	110	Q216638
+Walthamstow	England, United Kingdom	51.591	-0.021	109	Q2321784
+Waterbury	Connecticut, United States	41.558	-73.052	109	Q49178
+Warisan	Dubai, United Arab Emirates	25.167	55.407	109	Q4117484	Warsan
+Móng Cái	Quảng Ninh, Vietnam	21.525	107.966	109	Q33204	Wangchieh
+Douliu	Taiwan	23.709	120.543	108	Q669566	斗六|斗六市
+Nantou	Taiwan	23.916	120.664	106	Q715171	南投|南投市
+Waterloo	Ontario, Canada	43.467	-80.516	105	Q639408
+Salaqi	Inner Mongolia, China	40.541	110.511	104	Q14203457	土默特右旗
+Oued Zem	Beni Mellal-Khenifra, Morocco	32.863	-6.574	104	Q1724990	Wadi Zam
+Weldiya	Amhara, Ethiopia	11.828	39.592	104	Q2429241	Waldia|Waldeyā
+Dhamtari	Chhattisgarh, India	20.707	81.549	102	Q1264075	دھمتری
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	গ্যাংটক|ಗ್ಯಾಂಗಟಕ್
+Dorchester	Massachusetts, United States	42.297	-71.075	98	Q1024037	Washington Village
+Amalner	Maharashtra, India	21.04	75.059	97	Q589095	آمل نیر
+Owendo	Estuaire, Gabon	0.291	9.505	95	Q2613788	Ovendo
+Kanuma	Tochigi, Japan	36.55	139.733	95	Q390792	鹿沼市|鹿沼
+Dhar	Madhya Pradesh, India	22.594	75.298	94	Q617987	دھار
+Obu	Aichi, Japan	35.018	136.949	93	Q384809	Ōfu
+Eslamabad-e Gharb	Kermanshah Province, Iran	34.109	46.53	91	Q720689	اسلام آباد غرب
+Wajir	Wajir County, Kenya	1.747	40.057	90	Q730791
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	షహదోల్
+Wangqing	Jilin, China	43.311	129.763	89	Q699138	Wang-ch’ing|Wang-ch’ing-chen|Wang-ch’ing-hsien
+Waukegan	Illinois, United States	42.364	-87.845	88	Q578289
+Nashua	New Hampshire, United States	42.765	-71.468	88	Q48274	Watanic
+Wakiso	Central Region, Uganda	0.404	32.459	88	Q1649358
+Kitanagoya	Aichi, Japan	35.247	136.878	86	Q597594	北名古屋
+O'Fallon	Missouri, United States	38.811	-90.7	85	Q959924
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	دھوراجی
+Wanju	Jeollabuk-do, South Korea	35.845	127.148	84	Q50312
+Fayetteville	Arkansas, United States	36.063	-94.157	83	Q219526	Washington Courthouse
+Warwick	Rhode Island, United States	41.7	-71.416	82~	Q49195
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Walliso|Walso
+Washim	Maharashtra, India	20.111	77.133	78	Q2299018
+Wa	Upper West, Ghana	10.061	-2.502	78	Q250733
+Ouarzazate	Drâa-Tafilalet, Morocco	30.919	-6.893	78	Q505208	Warzāzāt
+Welk'it'e	Central Ethiopia Regional State, Ethiopia	8.283	37.783	78	Q1110026	Walkite|Walkitti
+Wawer	Mazovia, Poland	52.197	21.178	77	Q7089
+Ovalle	Coquimbo Region, Chile	-30.601	-71.199	77	Q51060
+Dhulian	West Bengal, India	24.681	87.954	77	Q1265617	دھولیان
+Waterford	Michigan, United States	42.693	-83.412	76	Q2365407
+Yadgir	Karnataka, India	16.77	77.138	74	Q564781	यादगीर|যাদগিরি|यादगिरि|ಯಾದಗಿರಿ|யாதகிரி|યાદગીર|యాదగిరి
+Wattenscheid	North Rhine-Westphalia, Germany	51.481	7.143	74	Q492224
+Walvis Bay	Erongo Region, Namibia	-22.957	14.505	74	Q220843	Walfisch-Bucht-Niederland|Walfischbucht|Walvisbaai
+Warner Robins	Georgia, United States	32.616	-83.627	73	Q2003323
+Waukesha	Wisconsin, United States	43.012	-88.231	72	Q94919
+Wilmington	Delaware, United States	39.746	-75.547	71	Q174224	Walmington
+Martil	Tanger-Tetouan-Al Hoceima, Morocco	35.617	-5.275	70	Q2626632	Wād Martīn
+Xiaoshi	Liaoning, China	41.297	124.121	69	Q8044300	小市|小市镇
+Walnut Creek	California, United States	37.906	-122.065	69	Q493261
+Dharmapuri	Tamil Nadu, India	12.128	78.158	69	Q9894	دھرم پوری
+Waterloo	Iowa, United States	42.493	-92.343	68	Q496381
+Waldorf	Maryland, United States	38.625	-76.939	68	Q755056
+Dhenkanal	Odisha, India	20.657	85.597	67	Q1931717	دھینکنال، بھارت
+Washington	England, United Kingdom	54.9	-1.517	67~	Q1018448
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379	חוד השרון
+Oued Lill	Manouba, Tunisia	36.834	10.041	66	Q3100315	Wādī al Layl
+Dar Kulayb	Southern Governorate, Bahrain	26.069	50.504	65	Q5221908	دَار كُلَيْب
+Aran Bidgol	Isfahan, Iran	34.058	51.483	65	Q2431335	آران|آران بيد گل|آران و بيدگل
+Ouezzane	Tanger-Tetouan-Al Hoceima, Morocco	34.796	-5.578	65	Q602426	Wazzan
+Waterlooville	England, United Kingdom	50.881	-1.03	64	Q937631
+Dhubri	Assam, India	26.019	89.986	63	Q1266586	دھوبری
+Waltham	Massachusetts, United States	42.376	-71.236	63	Q49190
+Huaral	Lima region, Peru	-11.495	-77.208	62	Q723677	Waral
+Lake Elsinore	California, United States	33.668	-117.327	62	Q948102	Wamoma
+Shahada	Maharashtra, India	21.545	74.471	61	Q1383573	ஷஹாதா
+Wanparti	Telangana, India	16.367	78.069	61	Q2563513	Wanaparthy|Wanaparthi
+Arambagh	West Bengal, India	22.883	87.783	61	Q582917	آرام باغ
+Abyek	Qazvin Province, Iran	36.04	50.531	60	Q783176	آبيک|آبيِكِ پائين
+Waterford	Munster, Ireland	52.258	-7.112	60	Q183551
+Hwasun	Jeollanam-do, South Korea	35.061	126.987	60	Q50345	Wajun
+Esfarayen	North Khorasan, Iran	37.076	57.51	59	Q42284	اسفراین
+Wendo	Sidama Region, Ethiopia	6.6	38.417	59	Q2832862	Wando
+Abadeh	Fars, Iran	31.161	52.651	59	Q192928	آباده
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341
+Wallasey	England, United Kingdom	53.423	-3.065	59	Q780923
+Invercargill	Southland, New Zealand	-46.4	168.35	58	Q31805	Waihopai
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	آيلة
+Arcot	Tamil Nadu, India	12.906	79.319	56	Q589185	آرکاٹ، ویلور
+Asadabad	Hamadan Province, Iran	34.782	48.12	56	Q888926	اسد آباد
+Islampur	Uttar Dinajpur, West Bengal, India	26.265	88.19	56	Q1753900	اسلام پور، شمالی دیناج پور
+Yanam	Andhra Pradesh, India	16.733	82.214	56	Q277322	യാനം|యానాం జిల్లా|यानम
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Wasiliwka
+Anderson	Indiana, United States	40.105	-85.68	55	Q491461	Wa-piminskink
+Dhuri	Punjab, India	30.368	75.868	55	Q1259563	دھوری
+Waterloo	Western Area, Sierra Leone	8.339	-13.071	55	Q623241
+Ghatal	West Bengal, India	22.662	87.734	55	Q1707341	گھاٹال
+Huacho	Lima region, Peru	-11.117	-77.606	55	Q1002052	Wachu llaqta
+Lakewood	New Jersey, United States	40.098	-74.218	54	Q14705694	Washington Furnace
+Watsonville	California, United States	36.91	-121.757	54	Q913543
+Goalpara	Assam, India	26.177	90.626	53	Q579832	ग्वालपाड़ा जिला
+Wakefield	New York, United States	40.898	-73.852	52	Q7961034
+Tachilek	Shan State, Myanmar	20.448	99.881	52	Q1018494	Wān Ta-hki-lēk
+Ness Ziona	Central, Israel	31.929	34.799	50	Q168162	Wādi Hunein|Wadi Hunayn|Wady Hanin
+Abadeh	Fars, Iran	28.832	53.173	50		آباده
+Abyek	Markazi, Iran	36.067	50.55	50		آبيِك
+Al Wasitah	Faiyum, Egypt	29.338	31.206	50	Q4105094	Wasta
+Baixi	Sichuan, China	28.7	104.549	50		柏溪|柏溪镇
+Bela Bela	Limpopo, South Africa	-24.883	28.283	50	Q32041226	Warmbad|Warmbaths
+Dashi	Chongqing, China	30.094	106.222	50		大石|大石镇
+Dashiqiao	Liaoning, China	40.637	122.503	50	Q28809346	大石桥|大石桥市
+Donghe	Sichuan, China	32.233	106.301	50		Wangcang|Wang-ts’ang-pa|Wang-ts’ang|Wangsangpa|Wang-ts’ang-hsien|Wangcang Xian
+Hepingjie	Jilin, China	42.06	126.916	50	Q13873524	Wan-kou|Wangou|Wangou Zhen
+Huaicheng	Guangdong, China	23.92	112.176	50	Q11072456	Waitsap-hsien|Waitsap
+Kurihama	Kanagawa, Japan	35.228	139.702	50		くりはま
+Licheng	Jiangsu, China	31.428	119.484	50	Q49279113	溧阳市
+Model Town	Punjab, Pakistan	31.481	74.326	50		Walton
+Mong Kok	Yau Tsim Mong, Hong Kong	22.319	114.171	50	Q1207691	Wangjiao
+Nagaoka	Niigata, Japan	37.45	138.85	50		長岡市|長岡
+Nanjin	Chongqing, China	29.985	106.265	50	Q49279225	南津|南津街道
+Offenburg	Baden-Wurttemberg, Germany	48.474	7.945	50	Q32205491
+Shiraoka	Saitama, Japan	36.018	139.66	50	Q49367658	シラオカ
+Shizuoka	Japan	34.983	138.383	50	Q49295336	シズオカ|シズオカシ
+Tangxiang	Chongqing, China	29.702	105.724	50		大足县
+Vaasa	Ostrobothnia, Finland	63.096	21.616	50	Q97205754	Wasa
+Vadhana	Bangkok, Thailand	13.73	100.585	50		Watthana
+Wabu	Gyeonggi-do, South Korea	37.59	127.22	50	Q27293490
+Wacheng Neighborhood	Henan, China	33.783	114.517	50	Q10943927
+Wadgaon Kolhati	Maharashtra, India	19.843	75.236	50
+Wah Cantt	Punjab, Pakistan	33.771	72.751	50		Wah Cantonment|Wah
+Waiblingen	Baden-Wurttemberg, Germany	48.832	9.316	50	Q32752602
+Wakayama	Japan	34.233	135.167	50	Q49295350
+Wako	Saitama, Japan	35.789	139.623	50	Q49370392
+Wamena	Highland Papua, Indonesia	-4.096	138.948	50
+Wanchaq	Cuzco Department, Peru	-13.525	-71.965	50	Q131399765
+Wang Thonglang	Bangkok, Thailand	13.785	100.612	50
+Wanggou	Jiangsu, China	34.671	116.492	50
+Wangji	Jiangsu, China	33.983	117.75	50		Wang-chi
+Wangkui	Heilongjiang, China	46.832	126.477	50	Q11092399	Wang-k’uei-hsien|Wang-k’uei-chen|Wang-k’uei
+Wanguru	Kirinyaga County, Kenya	-0.684	37.357	50
+Wansheng	Chongqing, China	28.963	106.928	50	Q10865130	Wan-sheng-chen|Wan-shou-ch’ang
+Wanxian	Chongqing, China	30.816	108.374	50	Q9378711	Wan|Wan-hsien-shih|Wan-Hsien|Wanshien
+Wanzhou	Chongqing, China	30.765	108.396	50
+Warabi	Saitama, Japan	35.822	139.685	50	Q673010
+Wari	Maharashtra, India	21.153	79.008	50
+Wat Tha Phra	Bangkok, Thailand	13.735	100.476	50
+Waterfront Communities-The Island	Ontario, Canada	43.634	-79.377	50
+Wayaobu	Shaanxi, China	37.136	109.66	50		Wayaopu|Wa-yao-pao|Wang-yao-pao
+Wayne	New Jersey, United States	40.925	-74.277	50	Q49370544
+Wonosari	Yogyakarta, Indonesia	-7.966	110.604	50		Wanasari
+Wonosobo	Central Java, Indonesia	-7.359	109.903	50		Wanasaba
+Währing	Vienna, Austria	48.226	16.345	50		Waehring
+Xujiang	Jiangxi, China	26.839	116.32	50	Q11087165	广昌县
+Yinzhu	Shandong, China	35.879	119.975	50	Q14721165	Wang-ko-chuang|Wanggezhuang
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649	Wan-ch’üan-hsien|Wan-ch’üan
+Dhampur	Uttar Pradesh, India	29.309	78.511	50	Q1259747	دھام پور
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	ஏலோ
+Huancavelica	Peru	-12.787	-74.973	50	Q1000333	Wankawillka
+Ouangolodougou	Savanes, Ivory Coast	9.968	-5.149	49	Q3302129	Wangolodugu|Wangolodougou
+Whanganui	Manawatu-Wanganui, New Zealand	-39.933	175.05	49	Q1015672	Wanganui
+Bloomfield	New Jersey, United States	40.807	-74.185	49	Q648622	Watsaping|Wassessing|Wardsesson|Watsessing
+Suwa	Nagano, Japan	36.038	138.113	49	Q846338	諏訪市|諏訪
+Asadabad	Kunar, Afghanistan	34.873	71.147	48	Q685808	اسد آباد
+Wakasugi	Fukuoka, Japan	33.609	130.526	48
+Wangfen	Shandong, China	36.55	118.383	48
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Էջմիածին
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	آیبک|آی بک
+Warud	Maharashtra, India	21.471	78.27	48	Q2546677
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496
+Wauwatosa	Wisconsin, United States	43.049	-88.008	48	Q1006865
+Azadshahr	Golestan, Iran	37.086	55.172	48	Q2630350	آزاد شهر
+Walajapet	Tamil Nadu, India	12.925	79.366	47	Q2716022	Walaja
+Watsa	Haut-Uele, Democratic Republic of the Congo	3.037	29.536	47	Q3566727
+Kafr al Battikh	Damietta, Egypt	31.404	31.738	47	Q6839370	Watermelon Village
+Warora	Maharashtra, India	20.229	79.003	47	Q584146
+Wankyi	Bono, Ghana	7.739	-2.104	46	Q2236059
+Waalwijk	North Brabant, The Netherlands	51.682	5.071	46	Q9879
+Potomac	Maryland, United States	39.018	-77.209	45	Q755844	Offutts Cross Road|Offutt's Crossroads
+Astaneh-ye Ashrafiyeh	Gilan Province, Iran	37.263	49.943	45	Q643176	آستانه اشرفیه
+Azarshahr	East Azerbaijan, Iran	37.759	45.978	45	Q793611	آذرشهر
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	ஏல்லாண்டு
+Pinamalayan	Mimaropa, Philippines	13.046	121.462	44	Q107578	Wawa
+Freeport	New York, United States	40.658	-73.583	43~	Q1323073	Washburn's Neck
+Lugoj	Timiș County, Romania	45.689	21.903	43	Q16898584	Walachisch-Lugosch
+Warin Chamrap	Ubon Ratchathani, Thailand	15.193	104.863	43	Q13025393	Warim Chamrap|Warin
+Fond du Lac	Wisconsin, United States	43.775	-88.439	43	Q985584	Wanikamiu
+Sicklerville	New Jersey, United States	39.717	-74.969	43	Q7507650	Waretown
+Wattrelos	Hauts-de-France, France	50.701	3.218	43	Q274290
+Arvi	Maharashtra, India	20.996	78.229	43	Q1935271	آروی، وردھا
+Wallsend	England, United Kingdom	54.991	-1.534	43	Q1248150
+Wakema	Ayeyarwady, Myanmar	16.603	95.183	43	Q7961116	Wagay-ma|Wankinna|Wagèma|Wancuma
+Plainfield	Illinois, United States	41.627	-88.204	43	Q1012017	Walkers Grove
+Mentakab	Pahang, Malaysia	3.485	102.348	42	Q2944710	文德甲
+Jajpur	Odisha, India	20.849	86.337	42	Q2008623	ଯାଜପୁର|যাজপুর
+Zainsk	Tatarstan Republic, Russia	55.319	52.069	42	Q136576	Зәй шәһәре
+Wangyuan	Ningxia, China	38.384	106.272	42
+Diamond Harbour	West Bengal, India	22.193	88.19	42	Q1264213	டையமண்ட் துறைமுகம்
+Westfield	Massachusetts, United States	42.125	-72.75	42	Q1055854	Warronoco
+Istalif	Kabul, Afghanistan	34.833	69.078	41	Q1674831	استالف|استالیف
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Շամխոր
+Madinat Wadi an Natrun	Beheira, Egypt	30.377	30.35	41		Wādī an Naṭrūn City
+Dhupguri	West Bengal, India	26.589	89.007	41	Q1259697	دھوپ گوری
+Washuk	Balochistan, Pakistan	27.727	64.81	41	Q4105564
+Eisenach	Thuringia, Germany	50.981	10.315	41	Q31987608	Wartburgstadt
+Dharmanagar	Tripura, India	24.367	92.167	41	Q1258127	دھرمانگر
+Ghatampur	Uttar Pradesh, India	26.153	80.168	40	Q1707190	گھتم پور
+Warren	Ohio, United States	41.238	-80.818	40	Q862733
+Nanshu	Shandong, China	37.02	120.337	40	Q10907279	南墅|南墅镇
+Ofaqim	Southern, Israel	31.314	34.62	40	Q167632	Ofakim|Ofiqim
+Hwange	Matabeleland North, Zimbabwe	-18.364	26.499	40	Q1202229	Wange|Wankie
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016	گھوسی
+Wausau	Wisconsin, United States	44.959	-89.63	39	Q998675	Wassa
+Astara	Gilan Province, Iran	38.431	48.87	39~	Q645855	آستارا
+Warendorf	North Rhine-Westphalia, Germany	51.951	7.988	39
+Oviedo	Florida, United States	28.67	-81.208	39	Q1813449
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Ofira
+Wonopringgo	Central Java, Indonesia	-6.983	109.617	38		Wanapringga
+Waipahu	Hawaii, United States	21.387	-158.009	38	Q637246
+Wake Forest	North Carolina, United States	35.98	-78.51	38	Q2022236
+Wadi	Karnataka, India	17.052	76.99	38	Q2247593
+Ellenabad	Haryana, India	29.453	74.661	38	Q1524663	এল্লানাবাদ|ਏਲਨਾਬਾਦ
+Wanadongri	Maharashtra, India	21.094	78.973	38
+Považská Bystrica	Trenčín Region, Slovakia	49.122	18.422	37	Q319787	Waagbistritz
+Attingal	Kerala, India	8.696	76.815	37	Q534444	آٹنگل
+Hanyuan	Gansu, China	34.011	105.292	37	Q31853606	西和|西和县
+Warwick	England, United Kingdom	52.283	-1.583	37~	Q549761
+Ashta	Maharashtra, India	16.949	74.409	37	Q588688	آشٹا، مہاراشٹر
+Wayao	Jiangsu, China	34.383	118.233	37
+Vasylkiv	Kyiv Oblast, Ukraine	50.18	30.312	37	Q997421	Wasylków|Wassilkow
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	ಗ್ರಹಮುಕ್ತೇಶ್ವರ್|గ్రహముక్తేశ్వర్
+Biyang	Anhui, China	29.929	117.946	37		碧阳镇
+Dunhao	Chongqing, China	31.333	108.358	37	Q11079347	鹿呜
+Yawal	Maharashtra, India	21.168	75.698	37	Q596783	યાવલ|यावल|ಯಾವಲ್|யாவால்|యావల్
+Alto Hama	Huambo, Angola	-12.233	15.55	37		Wama
+Washinomiya	Saitama, Japan	36.099	139.66	37
+Estahban	Fars, Iran	29.127	54.042	36	Q888711	استهبان
+Varaždin	Croatia	46.304	16.338	36	Q1059359	Warasdin|Waraschdin
+Commack	New York, United States	40.843	-73.293	36	Q3459193	Wanecommack
+Wai	Maharashtra, India	17.953	73.891	36	Q1748687
+Guayaramerín	Beni Department, Bolivia	-10.826	-65.358	36	Q1026253	Wayaramirin
+Waingapu	East Nusa Tenggara, Indonesia	-9.657	120.264	36	Q26730975	Waingapoe
+Waregem	Flanders, Belgium	50.889	3.428	36	Q31578256	Waereghem
+Valuyki	Belgorod Oblast, Russia	50.197	38.117	36	Q132957	Waluiki
+Mount Pleasant	of Columbia, United States	38.931	-77.041	36	Q1950651	Walbridge
+Islampur	Bihar, India	25.141	85.206	36	Q1747221	اسلامپور، نالندا
+Hot Springs	Arkansas, United States	34.504	-93.055	36	Q79924	Warm Springs
+Walkden	England, United Kingdom	53.517	-2.4	36	Q4017800
+Wangon	Central Java, Indonesia	-7.516	109.054	36	Q24826632
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	ইগাটপুরি|ઇગતપુરી|इगतपुरी|ഇഗത്പുരി|ಇಗತ್ಪುರಿ
+Ofunato	Iwate, Japan	39.072	141.717	35	Q384934
+Wageningen	Gelderland, The Netherlands	51.97	5.667	35	Q1305
+Dharangaon	Maharashtra, India	21.012	75.274	35	Q1264596	دھرن گاؤں
+Warisaliganj	Bihar, India	25.017	85.64	35	Q2560534	Wāris Arīganj|Wāris Alīganj
+Usilampatti	Tamil Nadu, India	9.969	77.786	35	Q2541109	اسیلامپتی
+Atmakuru	Andhra Pradesh, India	15.881	78.587	35	Q11028771	آتماکور
+Pappinisseri Grama Panchayat	Kerala, India	11.957	75.34	35	Q2475612	ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਪਪੀਨੀਸੇਰੀ
+Aq Qala	Golestan, Iran	37.014	54.455	35	Q2572706	آق قلا
+Wavre	Wallonia, Belgium	50.717	4.601	34	Q21760204	Waver
+Wakkanai	Hokkaido, Japan	45.409	141.674	34	Q267894
+Dharmabad	Maharashtra, India	18.891	77.849	34	Q1266630	دھرم آباد
+Vagholi	Maharashtra, India	18.582	73.983	33		Wagholi
+Watari	Miyagi, Japan	38.035	140.851	33	Q49370509
+Waxahachie	Texas, United States	32.387	-96.848	33	Q645475
+Warrnambool	Victoria, Australia	-38.382	142.488	33	Q705867
+Minamisatsuma	Kagoshima, Japan	31.39	130.283	33		南さつま
+Dikhil	Djibouti	11.105	42.37	33	Q620625	دخيل
+Garhakota	Madhya Pradesh, India	23.779	79.143	33	Q1655893	গ্রহিকোটা
+Oildale	California, United States	35.42	-119.02	33	Q2016874	Waits
+Ghugus	Maharashtra, India	19.938	79.112	33	Q1706933	گھگھس
+Örnsköldsvik	Västernorrland, Sweden	63.291	18.715	32	Q28327	Övik
+Wenquan	Inner Mongolia, China	47.176	119.948	32	Q717743	阿尔山市
+Walla Walla	Washington, United States	46.065	-118.343	32	Q222338
+Of	Trabzon, Turkey	40.941	40.259	32	Q988069
+Watertown	Massachusetts, United States	42.371	-71.183	32	Q54172
+Glastonbury	Connecticut, United States	41.712	-72.608	32	Q753943	Watertuyn
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640	Wandiwāsh
+Eloor	Kerala, India	10.067	76.283	31	Q1525338	ഏലൂർ|এলুর|एलूर|ಏಲೂರ್
+Wanghong	Ningxia, China	38.212	106.225	31
+Wayne	Pennsylvania, United States	40.044	-75.388	31	Q3891562
+Cholargós	Attica, Greece	38	23.8	31	Q1247513	Χολαργός
+Dharmadam	Kerala, India	11.775	75.465	31	Q1265354	دھرمڈم
+Dharamsala	Himachal Pradesh, India	32.22	76.32	31	Q186182	دھرم شالہ
+Chak Five Hundred Seventy-five	Punjab, Pakistan	31.545	73.829	31	Q7968864	Wārburton
+Wattala	Western Province, Sri Lanka	6.989	79.892	31	Q7974929
+Yanwo	Chongqing, China	30.332	106.074	30	Q13685597	Wanguchang
+Walnut	California, United States	34.02	-117.865	30	Q850979
+Waltrop	North Rhine-Westphalia, Germany	51.621	7.402	30
+Ati	Batha, Chad	13.214	18.339	30	Q755791	آتيا
+Wangaratta	Victoria, Australia	-36.358	146.321	30	Q1024728
+Blenheim	Marlborough, New Zealand	-41.516	173.953	30	Q883831	Waiharakeke
+Waterloo	Wallonia, Belgium	50.715	4.399	30	Q31579578
+Waegwan	Gyeongsangbuk-do, South Korea	35.993	128.398	30	Q27266966	Waikan|Wakan
+Walwadi	Maharashtra, India	20.921	74.761	30
+Dhari	Gujarat, India	21.329	71.026	29	Q2761749	دھری
+Tewksbury	Massachusetts, United States	42.611	-71.234	29	Q1021588	Wamesit
+Franklin Square	New York, United States	40.707	-73.676	29	Q3452120	Washington Square
+Wongsorejo	East Java, Indonesia	-7.991	114.401	29	Q24826730	Wangsoredjo|Wangsaredja
+Islamnagar	Uttar Pradesh, India	28.329	78.725	29	Q2725852	اسلام نگر، بدایوں
+Maki	Niigata, Japan	37.75	138.883	29	Q6739465	真木
+O'Fallon	Illinois, United States	38.592	-89.911	29	Q577960
+Wadayama	Hyogo, Japan	35.317	134.867	29
+Oyabe	Toyama, Japan	36.667	136.85	29	Q734366	小矢部
+Wangu	Chongqing, China	29.682	105.936	29	Q10864899	Wan-ku-ch’ang|Wan-ku-chen
+Sanqu	Chongqing, China	29.642	105.622	29	Q10867135	Wangjiaba
+Warstein	North Rhine-Westphalia, Germany	51.445	8.349	29
+Nanya	Chongqing, China	31.084	108.087	28	Q10909299	南雅|南雅镇
+Wacha	South West Ethiopia Peoples' Region, Ethiopia	7.151	35.817	28	Q127429313
+Dhanaura	Uttar Pradesh, India	28.959	78.256	28	Q1258768	دھنورا
+Seguin	Texas, United States	29.569	-97.965	28	Q975549	Walnut Springs
+Watamu	Kilifi County, Kenya	-3.353	40.021	28	Q745944
+Wara Seoni	Madhya Pradesh, India	21.762	80.043	27	Q2449438	Wārāseoni
+Andipatti	Tamil Nadu, India	9.998	77.621	27	Q591467	آنڈی پٹی
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	এলেমাঞ্চিলি|एलमंचीली|ਏਲਮਚੀਲੀ
+Overath	North Rhine-Westphalia, Germany	50.933	7.284	27	Q32213241
+Wamba	Nasarawa State, Nigeria	8.942	8.603	27	Q49278415
+Assandh	Haryana, India	29.521	76.606	27	Q583672	اساندہ
+Wangen	Baden-Wurttemberg, Germany	47.69	9.832	27	Q32752729
+Auburn	New York, United States	42.932	-76.566	27	Q225519	Was-co
+Watertown	New York, United States	43.975	-75.911	27	Q1378026
+Tha Muang	Kanchanaburi, Thailand	13.961	99.641	27	Q28735554	Wang Kanai|Wang Khanai
+Al Wajh	Tabuk Region, Saudi Arabia	26.231	36.465	27	Q27251	Wajj
+Waka	South West Ethiopia Peoples' Region, Ethiopia	7.067	37.167	26
+Al Wakrah	Qatar	25.172	51.603	26	Q7961210	Wakra|Wakrah|Waqra
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	دێريك
+Wasco	California, United States	35.594	-119.341	26	Q985255
+Wah Fu	Southern, Hong Kong	22.255	114.136	26	Q15043769
+Wanaraja	West Java, Indonesia	-7.175	107.981	26	Q24826622	Wanaradja
+Taman OUG	Kuala Lumpur, Malaysia	3.073	101.676	26		Overseas Union Garden
+Wałcz	West Pomerania, Poland	53.278	16.471	26	Q935744
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Óverbász
+Wadgaon	Kolhapur, Maharashtra, India	16.836	74.313	26
+Wągrowiec	Greater Poland, Poland	52.808	17.2	26	Q645022
+Wassenaar	South Holland, The Netherlands	52.146	4.403	25	Q505601
+Waddinxveen	South Holland, The Netherlands	52.045	4.651	25	Q826048
+Watermael-Boitsfort	Brussels Capital, Belgium	50.802	4.414	25	Q272262	Watermaal-Bosvoorde|Watermaal-Boschvoorde
+Ashkhaneh	North Khorasan, Iran	37.562	56.921	25	Q2630658	آشخانه
+Siwah	Matruh, Egypt	29.203	25.52	25	Q2008735	Wāḥat Sīwah
+Daliyat al Karmel	Haifa, Israel	32.694	35.047	25	Q1026821	دَالِيَةُ ٱلْكَرْمِل‎|دَالِيَةِ ٱلْكَرْمِل‎
+Wakefield	Massachusetts, United States	42.506	-71.073	25	Q2426909
+Shahe	Chongqing, China	30.828	108.35	25		Wan-hsien|Wan
+Ghoti Budrukh	Maharashtra, India	19.716	73.628	25	Q1706839	گھوٹی بدرک
+Chenjiaba	Chongqing, China	30.808	108.408	25		Wanzhou Qu
+Waldkraiburg	Bavaria, Germany	48.209	12.399	25	Q33513140
+Walker	Michigan, United States	43.001	-85.768	25	Q537120
+Wajima	Ishikawa, Japan	37.405	136.899	25	Q823896	Wazima
+Etajima	Hiroshima, Japan	34.239	132.48	25		江田島
+Watauga	Texas, United States	32.858	-97.255	25	Q982228
+Walsrode	Lower Saxony, Germany	52.861	9.593	24	Q33513395
+Jiagao	Chongqing, China	30.889	109.176	24	Q13707225	Wanjiazui
+Waterdown	Ontario, Canada	43.333	-79.883	24	Q7973947
+Warburg	North Rhine-Westphalia, Germany	51.49	9.146	24	Q33513598
+Washington	Utah, United States	37.131	-113.508	24~	Q482386
+Wangwu	Hainan, China	19.656	109.291	24	Q14584074	Wang-wu-shih
+Wofo	Chongqing, China	29.908	105.787	24	Q10910151	卧佛|卧佛镇
+Wallenhorst	Lower Saxony, Germany	52.35	8.017	24	Q32752662
+Dharampur	Gujarat, India	20.537	73.174	24	Q2465676	دھرم پور
+Aluva	Kerala, India	10.108	76.352	24		آلوا
+Waal	Somali, Ethiopia	6.887	46.215	24		Wal
+Abdanan	Ilam Province, Iran	32.993	47.42	24	Q862554	آبدانان
+Waverly	Michigan, United States	42.739	-84.621	24	Q387045
+Watertown	Wisconsin, United States	43.195	-88.729	24	Q1207479
+Barstow	California, United States	34.899	-117.023	24	Q499174	Waterman|Waterman Junction
+Scotch Plains	New Jersey, United States	40.655	-74.39	24	Q262609	Wahackick
+Koło	Greater Poland, Poland	52.2	18.639	23	Q52853	Warthbrücken
+Overijse	Flanders, Belgium	50.774	4.535	23	Q31824128	Overyssche|Overijase|Overijsche
+Wangpu	Gansu, China	35.057	105.436	23
+Waw	Bago Region, Myanmar	17.477	96.678	23
+Vicksburg	Mississippi, United States	32.353	-90.878	23	Q493787	Walnut Hills
+Asifabad	Telangana, India	19.359	79.284	23	Q589709	آصف آباد، بھارت
+Hura	Southern, Israel	31.301	34.936	23	Q1638374	חורה
+Waltham Abbey	England, United Kingdom	51.687	-0.004	23	Q2462706
+Walton-on-Thames	England, United Kingdom	51.387	-0.413	23	Q2003600	Walton
+Valašské Meziříčí	Zlín, Czechia	49.472	17.971	23	Q375651	Walachison Mesiritsch
+Wasco	Illinois, United States	41.938	-88.405	23	Q7971365
+Waisai	Southwest Papua, Indonesia	-0.238	130.507	23		Waigeo
+Wahiawa-Whitmore	Hawaii, United States	21.506	-158.034	22
+Okuchi-shinohara	Kagoshima, Japan	32.068	130.624	22	Q49371929	大口篠原
+Waldshut-Tiengen	Baden-Wurttemberg, Germany	47.623	8.217	22	Q32752640
+Wanshun	Chongqing, China	30.04	106.972	22	Q10865205
+Adra	West Bengal, India	23.497	86.684	22	Q490892	آدرا، پرولیا
+Wangyin	Gansu, China	34.834	105.762	22
+Watertown	South Dakota, United States	44.899	-97.115	22	Q1065503
+Warnes	Santa Cruz Department, Bolivia	-17.516	-63.168	22	Q973385
+Wanlaweyn	Lower Shabeelle, Somalia	2.619	44.894	22	Q1444410	Wanla Weyne|Wanle Weyne|Wanla Uen|Wangleweyn
+Walin	Gandaki Pradesh, Nepal	27.984	83.759	22	Q1835785	Walling
+Wadsworth	Ohio, United States	41.026	-81.73	22	Q2233911
+Dayang	Gansu, China	34.99	106.072	22		大阳
+Aghajari	Khuzestan, Iran	30.701	49.831	22	Q889045	آغاجاری
+Aoulef	Adrar, Algeria	26.967	1.083	22	Q131625631	آولف
+Waynesboro	Virginia, United States	38.068	-78.889	21	Q501779
+Waren	Mecklenburg-Vorpommern, Germany	53.52	12.681	21
+Ghatanji	Maharashtra, India	20.142	78.313	21	Q1707151	گھٹن جی
+Omamacho-omama	Gunma, Japan	36.432	139.275	21	Q7089522	大間々町大間々
+Hoeyang	Kangwŏn-do, North Korea	38.71	127.598	21	Q27245615	Waiyō
+Wallington	England, United Kingdom	51.364	-0.154	21	Q2509310
+Wanqiao Zhen	Yunnan, China	25.789	100.123	21
+Watté	Bas-Sassandra, Ivory Coast	4.935	-6.778	21
+Wasaga Beach	Ontario, Canada	44.517	-80.016	21	Q3047234	Wasaga
+Wade Hampton	South Carolina, United States	34.904	-82.333	21	Q2031852
+Were Ilu	Amhara, Ethiopia	10.59	39.438	21	Q3567301	Wara Hāylu|Ware Ilu|Warra Hailu|Warayelu
+Wainuiomata	Wellington Region, New Zealand	-41.267	174.95	20	Q7960201
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835	دھرور، بیڑ
+Waluj Buzurg	Maharashtra, India	19.796	75.226	20		Waluj|Waluj Bk.
+Waghäusel	Baden-Wurttemberg, Germany	49.25	8.513	20	Q32752598
+Waldkirch	Baden-Wurttemberg, Germany	48.096	7.964	20	Q33513115
+Cumberland	Maryland, United States	39.653	-78.763	20	Q754868	Washington Town
+Dhaurahra	Uttar Pradesh, India	27.998	81.09	20	Q1258440	دھوریہا
+Wachtberg	North Rhine-Westphalia, Germany	50.633	7.1	20	Q49292450
+Warrensburg	Missouri, United States	38.763	-93.736	20	Q959761
+Dhanaula	Punjab, India	30.282	75.573	20	Q1265949	دھنولا
+Wandlitz	Brandenburg, Germany	52.742	13.458	20	Q32752710
+Dhaunkal	Punjab, Pakistan	32.406	74.137	20	Q5269450	دھونکل
+Waikiki	Hawaii, United States	21.285	-157.836	20	Q254861	Waititi Be|Waititi|Waiks
+Warragul	Victoria, Australia	-38.159	145.931	20	Q942732
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Wang Mai Kuan
+Ghatkesar	Telangana, India	17.451	78.684	20	Q1707290	گھٹکیسر
+Waldbröl	North Rhine-Westphalia, Germany	50.876	7.617	20	Q33513068	Waldbroel
+Sint-Katelijne-Waver	Flanders, Belgium	51.067	4.535	19	Q31521084	Wavre-Sainte-Catherine
+Aistala	West Bengal, India	23.18	88.58	19	Q585675	آئسٹالا
+Waina	Gansu, China	33.206	105.05	19
+Wazirganj	Uttar Pradesh, India	28.211	79.057	19	Q2542626
+Wasquehal	Hauts-de-France, France	50.67	3.134	19	Q681563
+Waterford	Connecticut, United States	41.342	-72.136	19	Q1898623
+Wadowice	Lesser Poland, Poland	49.883	19.493	19	Q212856
+Broadview Heights	Ohio, United States	41.314	-81.685	19	Q1911269	Walling Corners
+Ashkezar	Yazd Province, Iran	31.997	54.209	19	Q643730	آشكَكزار
+Waukee	Iowa, United States	41.612	-93.885	19	Q1914068	Wankes
+Iijima	Fukui, Japan	36.09	136.36	19		飯島
+Ab Pakhsh	Bushehr, Iran	29.359	51.074	19	Q2634509	آب پخش
+Wantagh	New York, United States	40.684	-73.51	19	Q3451844
+Warah	Sindh, Pakistan	27.448	67.797	19	Q33522186
+Huanta	Ayacucho, Peru	-12.933	-74.25	19	Q2158344	Wanta
+Art Khwajah	Takhar, Afghanistan	37.086	69.48	19	Q21765117	آرت خواجه
+Valday	Novgorod Oblast, Russia	57.977	33.252	19	Q132947	Waldai
+Wadgassen	Saarland, Germany	49.267	6.783	18	Q49292462
+Osku	East Azerbaijan, Iran	37.915	46.123	18	Q719770	اسکو
+Ovar	Aveiro, Portugal	40.859	-8.625	18	Q49359643
+Along	Arunachal Pradesh, India	28.17	94.801	18	Q519770	آلؤ
+Fort Gloster	West Bengal, India	22.504	88.183	18	Q26789993	গ্লস্টার দুর্গ
+Wallingford Center	Connecticut, United States	41.45	-72.819	18	Q12221269
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Ófutak|Ófuttak
+Warrenton	Northern Cape, South Africa	-28.114	24.848	18	Q1832033
+Arukutti	Kerala, India	9.867	76.35	18	Q2449457	ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਅਰੂਕੁੱਟੀ
+Wangyao	Gansu, China	34.885	105.542	18
+Chortiatis	Central Macedonia, Greece	40.61	23.1	18	Q1076595	Χορτιάτης|Χορτιάτη
+Wao	Autonomous Region in Muslim Mindanao, Philippines	7.683	124.667	18
+Wahiawa	Hawaii, United States	21.503	-158.025	18	Q2016119
+Willimantic	Connecticut, United States	41.711	-72.208	18	Q754078	Waramantick|Walumantticuk|Wallamantuck
+Wallingford	Connecticut, United States	41.457	-72.823	18	Q755745
+Wakimachi	Tokushima, Japan	34.067	134.15	18	Q7961140	Waki
+Ovrin	Tehran, Iran	35.548	51.128	18	Q7114206
+Ware	England, United Kingdom	51.811	-0.029	18	Q19792
+Walcourt	Wallonia, Belgium	50.254	4.438	18	Q21760163
+Jatara	Madhya Pradesh, India	25.01	79.049	17	Q2314429	যাতরা
+Warminster	England, United Kingdom	51.204	-2.179	17	Q732745
+Walton-on-the-Naze	England, United Kingdom	51.848	1.267	17	Q1818988
+Wamba	Haut-Uele, Democratic Republic of the Congo	2.148	27.995	17	Q7966913
+Jianshan	Chongqing, China	31.434	108.895	17	Q11038173	枇杷大店
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Wat Pa
+Wanshui	Guizhou, China	26.735	107.987	17
+Sashiogi	Saitama, Japan	35.914	139.58	17		指扇
+Wayne	Michigan, United States	42.281	-83.386	17	Q125225
+Wakaf Baharu	Kelantan, Malaysia	6.117	102.2	17	Q7960758	Wakaf Bharu
+Wath upon Dearne	England, United Kingdom	53.503	-1.346	17	Q2342671	Wath|Wath-on-Dearne
+Wang Tau Hom	Kowloon City, Hong Kong	22.34	114.187	17	Q11122342
+Tanakpur	Uttarakhand, India	29.074	80.111	17	Q2317343	ટનકપુર|टनकपुर|ਟਨਕਪੁਰ
+Wang Tau Hom Estate	Wong Tai Sin, Hong Kong	22.34	114.187	17
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Waşxoyn-Marta
+Wadi 'Utbah	Murzuq, Libya	26.095	13.557	17
+Washington	Illinois, United States	40.704	-89.407	17~	Q575163
+Wassenberg	North Rhine-Westphalia, Germany	51.1	6.155	17	Q33513990
+Minamichita	Aichi, Japan	34.676	137.005	17		南知多町
+Asind	Rajasthan, India	25.734	74.333	17	Q589902	اسیند
+Vaghodia INA	Gujarat, India	22.305	73.4	17	Q1935461	Waghoria
+Wadern	Saarland, Germany	49.541	6.888	16	Q19964948
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Wallachisch-Bokschan
+Wang Nam Yen	Sa Kaeo, Thailand	13.505	102.181	16	Q13025388
+Anandpur	Punjab, India	31.239	76.503	16	Q589664	آنندپور صاحب
+Waterville	Maine, United States	44.552	-69.632	16	Q997170
+Wardenburg	Lower Saxony, Germany	53.059	8.197	16
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Wala Shahrak
+Walnut Park	California, United States	33.968	-118.225	16	Q925462
+Overland	Missouri, United States	38.701	-90.362	16	Q962314
+Pangkham	Shan State, Myanmar	22.179	99.167	16	Q2049431	Wān Long
+Wang Noi	Phra Nakhon Si Ayutthaya, Thailand	14.227	100.716	16
+Minamiminowa	Nagano, Japan	35.873	137.975	16		南箕輪村
+Wakuya	Miyagi, Japan	38.545	141.135	16	Q1155902
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		Waritchaphum
+Wang Saphung	Loei, Thailand	17.301	101.769	16	Q15265045	Wangsabhung
+Elumalai	Tamil Nadu, India	9.865	77.699	16	Q1525119	एलूमलई
+Wadi Halfa	Northern State, Sudan	21.796	31.371	16	Q740865
+Asmar	Kunar, Afghanistan	35.033	71.358	16	Q21765090	اسمار|آسمار
+Vadakancheri	Kerala, India	10.66	76.247	16		Wadakkanchery
+Colonia Wanda	Misiones, Argentina	-25.973	-54.563	16	Q3115808	Wanda
+Huanuni	Oruro, Bolivia	-18.289	-66.836	15	Q1632857	Wanuni
+Perry	Georgia, United States	32.458	-83.732	15	Q668422	Wattsville
+Wangjia	Chongqing, China	29.767	106.698	15
+Warwick	Queensland, Australia	-28.219	152.034	15~	Q2118067
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271	Wascopum
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Ovrucs
+Wailuku	Hawaii, United States	20.891	-156.506	15	Q2087831
+Veys	Khuzestan, Iran	31.486	48.875	15	Q888856	Wais
+Warren Township	New Jersey, United States	40.608	-74.518	15	Q367280
+Washougal	Washington, United States	45.583	-122.353	15	Q986371	Washoughally Camp
+Wanmu	Chongqing, China	28.633	108.5	15	Q10865085
+Markaz-e Woluswali-ye Achin	Nangarhar, Afghanistan	34.126	70.708	15	Q21815785	آچين
+Usehat	Uttar Pradesh, India	27.798	79.238	15	Q2717176	اسیہت
+Tamaru	Mie, Japan	34.483	136.633	15		Watarai
+Wallan	Victoria, Australia	-37.416	144.979	15	Q2400081
+Cieplice Śląskie Zdrój	Lower Silesia, Poland	50.865	15.684	15	Q993942	Warmbrunn
+Wangoi	Manipur, India	24.675	93.9	15
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	ஏல்புர்கா
+Walajabad	Tamil Nadu, India	12.79	79.824	15	Q2541273	Wallajahbad
+Wadgaon	Pune Division, Maharashtra, India	18.739	73.639	15	Q2719142
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	Wānsda
+Ghiror	Uttar Pradesh, India	27.189	78.793	14	Q1708635	گھرور
+Iglas	Uttar Pradesh, India	27.711	77.94	14	Q1755803	ইগ্লাস|इगलास|ಇಗ್ಲಾಸ್|ఇగ్లాస్
+Asangaon	Maharashtra, India	19.439	73.306	13	Q4803517	اسان گاؤں ریلوے اسٹیشن
+Worthi	Maharashtra, India	21.24	79.644	13		Warthi
+Vaghapur	Maharashtra, India	20.395	78.111	13		Waghapur
+Awantipur	Jammu and Kashmir, India	33.92	75.015	13	Q584971	Wantipur|Wantipōr
+Ilampillai	Tamil Nadu, India	11.607	78.007	12	Q1753768	एलमपिल्लै
+Shahapur	Maharashtra, India	19.452	73.326	12	Q589527	ஷஹாபுர்|షహపూర్
+Anandnagar	Uttar Pradesh, India	27.101	83.272	11	Q581106	آنند نگر
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	آندروت
+Yamuna Vihar	Delhi, India	28.699	77.274	10	Q8048117	যমুনা বিহার|यमुना विहार
+Wajegaon	Maharashtra, India	19.144	77.346	9.8
+Yairipok	Manipur, India	24.678	94.048	9.6	Q2563956	याइरिपोक
+Gharghoda	Chhattisgarh, India	22.174	83.352	9.5	Q1706460	گھر گھوڑا
+Walni	Maharashtra, India	21.323	79.087	9.4		Walani
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035	এলান্দুর|ஏலன்டூர்
+Amingaon	Assam, India	26.185	91.679	8.9	Q4746415	آمن گاؤں
+Wail	Jammu and Kashmir, India	34.271	74.804	8.3
+Wangjing	Manipur, India	24.589	94.064	8.1	Q1320773
+Ghumarwin	Himachal Pradesh, India	31.442	76.715	7.9	Q1707166	گھماروین
+Waghoda	Maharashtra, India	21.373	78.935	7.6
+Ghorawal	Uttar Pradesh, India	24.755	82.78	7.5	Q1707134	گھوراول
+Watargam	Jammu and Kashmir, India	34.319	74.374	7.0		Watra Gam
+Elayirampannai	Tamil Nadu, India	9.27	77.825	6.8	Q1525566	एलायिरमपन्नई
+Wadhai	Gujarat, India	20.77	73.501	6.7	Q2771789	Waghāi
+Asarganj	Bihar, India	25.15	86.686	6.3	Q589912	اسرگنج
+Wardhamna	Maharashtra, India	21.127	78.95	6.1		Waddhamana
+Wadrupnagar	Chhattisgarh, India	23.766	83.206	6.0		Wadrupragar|Wadrafnagar
+Ovari Paravarnattam	Tamil Nadu, India	8.277	77.891	5.7		Overi

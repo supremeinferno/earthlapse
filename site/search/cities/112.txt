@@ -1,0 +1,285 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	بمبئی
+Baghdad	Iraq	33.341	44.401	7216	Q1530	بەغداد
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	ஐதராபாத்து
+Singapore	Asia	1.29	103.85	5639	Q334	新加坡
+Pyongyang	North Korea	39.034	125.754	3222	Q18808	Phyeng-yang|Phyong-yang
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445	ನವೀ ಮುಂಬಯಿ|நவி மும்பை|नवी मुंबई|നവി മുംബൈ|નવી મુંબઈ|नवमुम्बई|ਨਵੀਂ ਮੁੰਬਈ|నవి ముంబై
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	Phoenix City
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Phenix
+Philadelphia	Pennsylvania, United States	39.952	-75.164	1574	Q1345	Philadelphie|Philly
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850	Phnum Pénh|Phnom Pen
+Basrah	Basra, Iraq	30.509	47.78	1327	Q48195	بصرة
+Da Nang	Da Nang City, Vietnam	16.068	108.221	1276	Q25282	岘港
+Nowrangapur	Odisha, India	19.231	82.548	1221	Q2085319	నవరంగపూర్
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	सोलापूर|సోలాపూర్|સોલાપૂર|सोलापुर
+Jerusalem	Israel	31.769	35.216	972	Q1218	ورشليم
+Homs	Syria	34.724	36.726	775	Q131301	Հոմս
+Warangal	Telangana, India	18	79.583	705	Q25563103	ورنگل
+Bắc Giang	Bac Ninh, Vietnam	21.273	106.195	450	Q36736	Phu Lang Thuong|Phu Long Thuong|Phu Lang Thong
+Gumi	Gyeongsangbuk-do, South Korea	36.114	128.336	405	Q42073	구미|구미시
+Ichinomiya	Aichi, Japan	35.3	136.8	380	Q270810	一宮市|一宮
+Thu Dau Mot	Ho Chi Minh City (HCMC), Vietnam	10.98	106.652	373	Q2186928	Phú Cường
+Jizhou	Hebei, China	37.551	115.569	362	Q166771	冀州
+Arkhangelsk	Arkhangelskaya, Russia	64.546	40.552	350	Q1851	Архангельск
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Philippopoli|Philippopolis|Philippopel
+New Delhi	Delhi, India	28.621	77.215	318	Q987	નવી દિલ્હી|ਨਵੀਂ ਦਿੱਲੀ|ನವ ದೆಹಲಿ|नवी दिल्ली
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	સોનિપત|सोनीपत|सोनेपत|ਸੋਨੀਪਤ|సోనీపత్
+Phú Mỹ	Ho Chi Minh City (HCMC), Vietnam	10.633	107.067	287	Q2332949
+Gunpo	Gyeonggi-do, South Korea	37.367	126.947	286	Q42075	군포
+Xinyuan	Xinjiang, China	43.426	83.25	283	Q575600	新源县|新源
+Gunsan	Jeollabuk-do, South Korea	35.979	126.711	265	Q42074	군산시
+Rivne	Rivne Oblast, Ukraine	50.62	26.237	244	Q156739	Рівне
+Rewa	Madhya Pradesh, India	24.533	81.292	236	Q1000495	રીવા|रीवा
+Phan Thiết	Lam Dong, Vietnam	10.929	108.102	229	Q136721539	Phan Tiet|潘切
+Varamin	Tehran, Iran	35.324	51.646	226	Q518985	ورامين
+Phan Rang-Tháp Chàm	Khanh Hoa, Vietnam	11.564	108.989	208	Q19013	Phan Ranh|Phan Rang
+Armavir	Krasnodar Krai, Russia	44.998	41.115	200~	Q15767	Армавир|Армавир балһсн
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892
+Guri-si	Gyeonggi-do, South Korea	37.599	127.139	195	Q42071	구리시|구리
+Cẩm Phả	Quảng Ninh, Vietnam	21.01	107.273	190	Q1031051
+Phusro	Jharkhand, India	23.756	86.005	186	Q2561233
+Skikda	Algeria	36.876	6.909	183	Q2292517	Phillippville|Philippeville
+Phúc Yên	Phu Tho, Vietnam	21.237	105.705	180	Q7188288
+Ouargla	Algeria	31.949	5.325	170	Q852469	ورقلة
+Trà Vinh	Vinh Long, Vietnam	9.947	106.342	160	Q36136	Phú Vinh
+Phu Ly	Ninh Binh, Vietnam	20.545	105.912	137	Q35659	Phu-li
+Ala'er	Xinjiang, China	40.542	81.266	126	Q625554	Арал
+Giresun	Turkey	40.917	38.387	126	Q201095	Pharnacia
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590
+Battambang	Cambodia	13.103	103.198	119	Q748336	Phratabong
+Pattaya	Chon Buri, Thailand	12.933	100.883	116	Q170919	Phattaya|Phatthaya
+Phool Nagar	Punjab, Pakistan	31.202	73.949	115	Q7187342
+Wardha	Maharashtra, India	20.739	78.598	114	Q1772819	وردھا
+Nabadwip	West Bengal, India	23.407	88.369	111	Q1006330	நவதீப்|नवद्वीप|నవద్వీప్
+Arzamas	Nizhny Novgorod Oblast, Russia	55.396	43.838	109	Q103789	Арзамас
+Phalaborwa	Limpopo, South Africa	-23.943	31.141	109	Q1896233
+Warisan	Dubai, United Arab Emirates	25.167	55.407	109	Q4117484	ورسان
+Artyom	Primorye, Russia	43.358	132.191	102	Q103993	Артем
+Phagwara	Punjab, India	31.225	75.774	100	Q338696
+Xinle	Hebei, China	38.349	114.685	99	Q1027327	新乐
+Bam	Kerman, Iran	29.106	58.357	99	Q106636	بم
+Paoy Paet	Banteay Meanchey, Cambodia	13.658	102.564	99	Q1015146	Phumĭ Paôy Pêt|Phum Paôy Pêt
+Nawada	Bihar, India	24.887	85.544	98	Q1929549	नवादा|നവാഡ|नवदा|நவாடா|નવાદા
+Puli	Taiwan	23.966	120.97	86	Q706544	Phû-lî-tsṳ́n
+Phuthaditjhaba	Free State, South Africa	-28.524	28.816	84	Q1437581	Phutaditjhaba
+Fatsa	Ordu, Turkey	41.029	37.5	82	Q375020	Phadısana
+Bakhmut	Donetsk, Ukraine	48.594	37.999	80	Q706857	Артемовск|Артемівськ
+Phuket	Thailand	7.891	98.398	79	Q844430
+Nawabganj	Bara Banki, Uttar Pradesh, India	26.931	81.198	79	Q608154	नवाबगंज
+Ouarzazate	Drâa-Tafilalet, Morocco	30.919	-6.893	78	Q505208	ورززات
+Pharr	Texas, United States	26.195	-98.184	77	Q982364
+Kampong Chhnang	Cambodia	12.25	104.667	75	Q1048147	Phumĭ Kâmpông Chhnăng
+Chalandri	Attica, Greece	38.024	23.801	74	Q992265	Phlya
+Sopur	Jammu and Kashmir, India	34.287	74.472	71	Q2321929	सोपोर
+Ilidža	Federation of B&H, Bosnia and Herzegovina	43.831	18.307	71	Q247962	Илиџа
+Akşehir	Konya, Turkey	38.358	31.416	64	Q169974	Philomelium|Philomelion
+Nawalgarh	Rajasthan, India	27.852	75.274	64	Q2233964	नवलगढ|ನವಲ್ಗಢ್|નવલગઢ|నవాల్ గడ్
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Philtsanuloke|Phisanulauk
+Phalia	Punjab, Pakistan	32.431	73.579	62	Q3696336
+Nagari	Andhra Pradesh, India	13.321	79.586	62	Q3869911	நகரி
+Rzhev	Tver Oblast, Russia	56.263	34.329	62	Q191465	Ржев
+Kinokawa	Wakayama, Japan	34.27	135.41	61	Q697002	紀の川|紀の川市
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	ورنداون
+Arsen'yev	Primorye, Russia	44.157	133.273	59	Q103850	Арсеньев
+Naksalbari	West Bengal, India	26.683	88.22	57	Q2572438	নকশালবাড়ি|નકસલવાડી|नक्सलबाड़ी|നക്സൽബാരി|நக்சல்பாரி|నక్సల్బరి
+Phaltan	Maharashtra, India	17.991	74.432	53	Q2341367
+Ta Khmau	Kandal, Cambodia	11.483	104.95	52	Q1948407	កណ្តាល
+Thi Tran Phuoc Buu	Ho Chi Minh City (HCMC), Vietnam	10.535	107.402	52	Q4428182	Phuoc Buu
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Phra Nakhon Si Ax Ayutthaya
+Merzifon	Amasya, Turkey	40.873	35.463	51	Q958135	Phazemon
+Phetchabun	Thailand	16.419	101.161	51	Q1211346
+Baharkah	Erbil, Iraq	36.316	44.035	50		بەحركە
+El‘ad	Central, Israel	32.051	34.957	50		אלעד
+Huaicheng	Guangdong, China	23.92	112.176	50	Q11072456	怀城|怀城镇
+Juegang	Jiangsu, China	32.317	121.186	50	Q7232694	掘港|掘港镇
+Kizugawa	Kyoto, Japan	34.737	135.84	50		木津川
+Phaya Thai	Bangkok, Thailand	13.78	100.543	50
+Phong Thanh	Ca Mau, Vietnam	9.324	105.346	50
+Phong Điền	Can Tho City, Vietnam	9.998	105.667	50		Phong GJien
+Phong Điền	Thừa Thiên Huế Province, Vietnam	16.583	107.364	50		Phong GJien
+Phra Nakhon	Bangkok, Thailand	13.765	100.499	50
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	Phra Phutthabet
+Phu Quoc	Thành Phố Phú Quốc, An Giang, Vietnam	10.224	103.972	50
+Phu Tho	Vietnam	21.4	105.222	50		Pho Tho|Phu To
+Phuc Loi	Hanoi, Vietnam	21.045	105.929	50
+Phulwari Sharif	Bihar, India	25.578	85.072	50
+Phú Quốc	Thành Phố Phú Quốc, An Giang, Vietnam	10.287	104.01	50
+Phổ Yên	Thai Nguyen, Vietnam	21.42	105.89	50
+Prakanong	Bangkok, Thailand	13.702	100.602	50		Phrakhnong|Phra Khanong|Phrakanhong
+Preaek Prasab	Kratie, Cambodia	12.354	106.036	50		Phumĭ Prêk Prâsâp|Phumĭ Prêk Prâsáb
+Pyeongtaek-si	Gyeonggi-do, South Korea	36.995	127.089	50		Phyeng-thaik
+Shubarsu	Turkistan, Kazakhstan	42.486	69.409	50		Шұбарсу
+Từ Sơn	Bac Ninh, Vietnam	21.1	105.967	50		Phủ Từ Sơn
+Vilkhivskyi	Luhansk, Ukraine	48.543	39.282	50		Артемівський|Артемівський район
+Ô Môn	Can Tho City, Vietnam	10.11	105.623	50		Phong Phú
+Đức Phổ	Quang Ngai, Vietnam	14.814	108.959	50		Pho Duc
+Phalodi	Rajasthan, India	27.131	72.368	50	Q2718721
+Naugachhia	Bihar, India	25.388	87.099	49	Q2453298	नवगछिया
+Puryŏng-ŭp	North Hamgyong, North Korea	42.062	129.705	49	Q27247325	구읍노동자구|구읍로동자구
+Phú Khương	Tay Ninh, Vietnam	11.283	106.133	48	Q32224301
+Warud	Maharashtra, India	21.471	78.27	48	Q2546677	وروڑ
+Degeh Bur	Somali, Ethiopia	8.221	43.557	47	Q1182807	ደገሃቡር
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Phet Buri
+Warora	Maharashtra, India	20.229	79.003	47	Q584146	ورورا
+Nawanshahr	Punjab, India	31.125	76.116	46	Q2301731	ਨਵਾਂਸ਼ਹਿਰ|नवांशहर-नगरम्|नवान शहर|नवांशहर|నవాన్‌షహర్|நவான்சகர்
+Shinden	Saitama, Japan	36	139.625	45		新田
+Phumĭ Yoŭl Toŭng	Takeo, Cambodia	11.282	104.738	44
+Phumĭ Véal Srê	Takeo, Cambodia	10.981	104.778	44	Q27215867
+Bavet	Svay Rieng, Cambodia	11.063	106.136	44	Q1385809	Phumĭ Bavĕt (1)|Phum Bavĕt
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Phatalung|Phathalung
+Varkala	Kerala, India	8.733	76.717	43	Q1012951	ورکلا|ورکالا
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	સોજત|సోజట్
+Selebi-Phikwe	Selibe Phikwe, Botswana	-21.979	27.843	42	Q141263	Phikwe
+Arkalyk	Kostanay, Kazakhstan	50.25	66.904	42	Q698941	Арқалық|Аркалык
+Ghatampur	Uttar Pradesh, India	26.153	80.168	40	Q1707190	ঘটমপুর|ఘటంపూర్
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766	સોલન|सोलन|सोलान|ਸੋਲਨ|సోలన్
+GJan Phuong	Hanoi, Vietnam	21.089	105.662	40		Phuong Tri
+Phú Thương	Hanoi, Vietnam	21.087	105.807	39
+Phrae	Thailand	18.146	100.141	39	Q1207145	Phrea
+Phultala	Khulna Division, Bangladesh	22.717	89.512	38	Q4384996
+Phenix City	Alabama, United States	32.471	-85.001	38	Q79252
+Muang Phonsavan	Xiangkhoang, Laos	19.449	103.192	38	Q1011711	Phong Savan|Phone Savan|Phônsavan
+Phulbani	Odisha, India	20.481	84.231	37	Q2296037	Phulbam|Phulabāni
+Tsz Wan Shan	Wong Tai Sin, Hong Kong	22.352	114.2	37		慈云山
+Nakodar	Punjab, India	31.126	75.475	37	Q2546657	ਨਕੋਦਰ|नकोदर|நகோடார்|నకోదర్
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Ильялы|Йыланлы
+Sohna	Haryana, India	28.247	77.065	37	Q2557903	सोहना
+Hövsan	Baki, Azerbaijan	40.374	50.085	36	Q3294097	Հովսան
+Arys	Turkistan, Kazakhstan	42.43	68.809	36	Q718108	Арысь|Арыс
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414
+Phichit	Thailand	16.442	100.349	36	Q1365823
+A Yun Pa	Gia Lai, Vietnam	13.4	108.435	35		Phú Bổn
+Safidon	Haryana, India	29.406	76.67	35	Q2557947	সফিদোন|ಸಫಿಡಾನ್|సఫీడన్
+Kunwi	Gyeongsangbuk-do, South Korea	36.235	128.573	34	Q27278254	군위|군위군
+Navapur	Maharashtra, India	21.162	73.794	34	Q2722255	नवापुर|નવાપુર|ನವಪುರ್|नवापूर|நவாப்பூர்|నవాపూర్
+Xintian	Chongqing, China	30.699	108.402	34	Q11083396	新田|新田镇
+Nawabganj	Bareilly, Uttar Pradesh, India	28.541	79.635	34	Q1748351	નવાબગંજ|नवाबगंज|ನವಾಬ್ಗಂಜ್|நவபிகஞ்|నవాబ్ గంజ్
+Kandoeng	Takeo, Cambodia	11.292	104.841	34		Phumĭ Kăndœ̆ng Toch
+Marmaris	Muğla, Turkey	36.855	28.274	34	Q209908	Physcus
+Artyomovskiy	Sverdlovsk Oblast, Russia	57.354	61.871	34	Q104030	Артемовский
+Aral	Kyzylorda, Kazakhstan	46.802	61.663	33	Q165450	Аральск|Арал|Аральское Море
+Thi Tran Pho Lu	Lao Cai, Vietnam	22.319	104.187	33		Phu-Lu|Phố Lu
+Soro	Odisha, India	21.279	86.688	33	Q3965109	सोरो
+Saoner	Maharashtra, India	21.385	78.922	32	Q2544743	સોનેર|సోనేర్
+Fenggao	Chongqing, China	29.427	105.675	32		峰高|峰高镇
+Zhakou	Guangxi, China	21.707	109.475	31		闸口社区
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	구성|구성시|구성읍
+Görele	Giresun, Turkey	41.031	39.003	30	Q1921314	Philocalia
+Mugala	Xinjiang, China	36.855	81.664	30		木尕拉|木尕拉镇
+Cát Bà	Hai Phong, Vietnam	20.728	107.048	30	Q32175898	Pho Cac Ba|Pho Cat Ba
+Kurye	Jeollanam-do, South Korea	35.209	127.464	30	Q27278265	구례|구례군
+Suong	Tboung Khmum, Cambodia	11.912	105.658	30	Q7641860	Phumĭ Suŏng
+Armavir	Armenia	40.156	44.039	30	Q15771	Հոկտեմբերյան
+Nagar Karnul	Telangana, India	16.482	78.325	29	Q2355868	நகர்குர்நூல்
+Arvayheer	Övörhangay, Mongolia	46.264	102.775	29	Q123694513	Арвайхээр
+Nakrekal	Telangana, India	17.163	79.428	29	Q3418811	नक्रेकल|నకిరేకల్
+Soron	Uttar Pradesh, India	27.891	78.746	29	Q2717515	सोरों
+Foça	İzmir Province, Turkey	38.67	26.757	29	Q1921294	Phocaea|Phogia
+Sonamukhi	West Bengal, India	23.305	87.413	28	Q2560660	सोनामुखी
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Аргун|Аргун балһсн
+Phuntsholing	Chukha, Bhutan	26.852	89.388	28	Q856162	Phuntsoling|Phunchholing
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	नवे तेहरी
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	સોનગઢ|सोनगढ़|సోన్ ఘడ్
+Reengus	Rajasthan, India	27.364	75.568	26	Q2718839	रींगस|রীনগুস
+Phulera	Rajasthan, India	26.874	75.242	26	Q2718672	Phalera
+Hmaw Bi	Mon, Myanmar	16.636	97.615	26		Hmawbi|Hmawbiywathit
+Artvin	Turkey	41.182	41.822	26	Q193445	Артвин
+Phú Quý	Lam Dong, Vietnam	10.517	108.933	25
+Phumĭ Véal Tônsay	Kampong Speu Province, Cambodia	11.696	104.581	25		Phumĭ Véal Tŭnsay
+Phước An	Dak Lak, Vietnam	12.713	108.301	25
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	સોહાગપુર|सोहागपुर|సోహాగ్ పూర్
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627	સફિપુર|ಸಫೀಪುರ್|సఫిపూర్
+Phillaur	Punjab, India	31.019	75.791	25	Q2719352
+Phomolong	Free State, South Africa	-28.013	27.082	25
+Navalgund	Karnataka, India	15.559	75.353	25	Q2475087	ನವಲಗುಂದ|నవలగుంద్|નવલગુન્દ|नवलगुंद
+Armyansk	Crimea, Ukraine	46.109	33.692	24	Q688716	Армянск|Армянськ
+Kertih	Terengganu, Malaysia	4.514	103.448	24	Q2460772	局茶
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Phumĭ Thbeng Meanchey|Phom Thbeng Meanchey|Phnom Thbeng Meanchey|Phnom Thbeng Neanchey|Phnom Tbeng Meanchey|Phnum Tbêng Méanchey
+Aranđelovac	Central Serbia, Serbia	44.307	20.56	24	Q583161	Аранђеловац
+Svay Rieng	Cambodia	11.088	105.799	24	Q10861438	Phumĭ Svay Riĕng
+Natham	Tamil Nadu, India	10.228	78.23	24	Q2554788	નથમ
+Soygaon	Maharashtra, India	20.596	75.618	23	Q7553482	सोयगाव|સોયેગાંવ|सोयगाँव
+Nakur	Uttar Pradesh, India	29.92	77.304	23	Q2234260	नकुड़|ନକୁର୍|నకూర్
+Van Buren	Arkansas, United States	35.437	-94.348	23	Q79696	Phillips Landing
+Il'skiy	Krasnodar Krai, Russia	44.842	38.567	23	Q1111355	Ильский
+Dar	Tboung Khmum, Cambodia	11.789	106.093	23		Phum Dar
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234
+Nagod	Madhya Pradesh, India	24.569	80.588	23	Q2007857	நகோட்
+Someshwar	Karnataka, India	13.491	75.066	22	Q607071	सोमेश्वर
+Ấp Phước Tĩnh	Ho Chi Minh City (HCMC), Vietnam	10.4	107.183	22	Q3527276	Phuoc Tinh
+Nawa	Rajasthan, India	27.02	75.002	22	Q3873467	నవ|ನವಾ
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	Phanatikhom
+Phumĭ Tnaôt	Kampong Thom, Cambodia	12.947	104.569	22
+Diễn Thành	Nghe An Province, Vietnam	18.977	105.6	22		Phu Dien Chau|Phu Dien
+Ha Tsuen	Yuen Long, Hong Kong	22.447	113.992	21		廈村市
+Phayao	Thailand	19.192	99.879	21	Q1207122
+Sanford	Maine, United States	43.439	-70.774	21	Q2018200	Phillipstown
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	सोनपुर
+Thi Tran GJat GJo	Ho Chi Minh City (HCMC), Vietnam	10.491	107.27	20		Phuoc Tho
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	Phimun|Phimun Mangsahan|Phi Moun|Phibun Mangdshan|Phinum Mangsahan|Phibun
+Fengle	Chongqing, China	31.19	108.415	20	Q10876862	丰乐|丰乐街道
+Sonari	Assam, India	27.025	95.016	20	Q2737021	सोनारी|సోనారీ
+Ghatkesar	Telangana, India	17.451	78.684	20	Q1707290	ఘటకేసర్
+San Tin	Yuen Long, Hong Kong	22.502	114.069	20		新田
+Sojitra	Gujarat, India	22.539	72.72	19	Q7555023	સોજિત્રા|सोजित्रा
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739
+Sompeta	Andhra Pradesh, India	18.944	84.584	19	Q58871035	సోంపేట|सोम्पेटा
+Nanauta	Uttar Pradesh, India	29.712	77.417	19	Q2542644	Phuta Shahr
+Phan Thong	Chon Buri, Thailand	13.47	101.093	19	Q28736016
+Varnamkhvast	Isfahan, Iran	32.356	51.379	19	Q80812	ورنامخواست
+Samraong	Ŏtâr Méanchey, Cambodia	14.182	103.518	19	Q604429	Phumi Sâmroŭng|Phumĭ Sâmrông|Phumĭ Sâmraông
+Ciyun	Chongqing, China	29.075	106.206	19	Q11073965	慈云|慈云镇
+Phalauda	Uttar Pradesh, India	29.188	77.83	19	Q2718698
+Thoen	Lampang, Thailand	17.613	99.216	18		เถิน
+Ardon	North Ossetia–Alania, Russia	43.179	44.295	18	Q46736	Ардон|Ардон балһсн
+Xintian	Chongqing, China	29.196	108.27	18	Q11083382	新田|新田乡
+Arix	Xinjiang, China	36.755	81.608	18		Ариш
+Thi Tran Ba Che	Quảng Ninh, Vietnam	21.272	107.284	18		Phố Ba Chè
+Phirangipuram	Andhra Pradesh, India	16.291	80.262	17	Q3430158
+Arsk	Tatarstan Republic, Russia	56.093	49.878	17	Q103985	Арск|Арча
+Phu Khiao	Chaiyaphum, Thailand	16.377	102.129	17	Q28732567	Pho Khieo|Phu Khieo|Phak Pang
+Mémót	Tboung Khmum, Cambodia	11.829	106.182	17	Q2221903	Phumĭ Mémót|Phumĭ Mémŭt
+Nawabganj	Gonda, Uttar Pradesh, India	26.864	82.141	17	Q1748552	नवाबगंज|நவாப்கஞ்ச்
+Banlung	Ratanakiri, Cambodia	13.739	106.987	17	Q1350362	Phumĭ Bŭng Lŭng
+Vada	Maharashtra, India	19.653	73.148	17	Q4007184	وڑا، تھانہ
+Phaphund	Uttar Pradesh, India	26.599	79.464	17	Q2718260
+Ilanskiy	Krasnoyarsk Krai, Russia	56.235	96.067	17	Q83621	Иланский
+Phoenixville	Pennsylvania, United States	40.13	-75.515	17	Q1181862	Phenixville
+San Tin	Sha Tin, Hong Kong	22.372	114.184	17		新田
+Phum Ânlŭng Vĭl	Battambang, Cambodia	13.083	103.235	16	Q4766146	Phumĭ Ânlŭng Vĭl|Phumĭ Ânlóng Vĭl
+Snuol	Kratie, Cambodia	12.072	106.421	16		Phumĭ Snuŏl
+Ilinden	North Macedonia	41.993	21.581	16	Q3044844	Илинден
+Yeang	Siem Reap, Cambodia	13.55	103.609	16		Phum Yéang
+Phumĭ Âmpĭl Leu	Kampong Cham, Cambodia	12.009	105.434	16
+Phu Kradueng	Loei, Thailand	16.884	101.885	16	Q28727059	Phu Kradung
+Phanom Sarakham	Chachoengsao, Thailand	13.749	101.349	16	Q28735477
+Ângk Tasaôm	Takeo, Cambodia	11.013	104.673	16		Phumĭ Ângk Tasaôm
+Phú Đô	Hanoi, Vietnam	21.017	105.767	16		Phu GJo
+Arzgir	Stavropol Kray, Russia	45.374	44.22	16	Q704844	Арзгир
+Gaogu	Chongqing, China	29.396	108.066	16	Q13714827	高谷|高谷镇|高谷桥
+Ilovays'k	Donetsk, Ukraine	47.925	38.202	15	Q2415345	Иловайск
+Phước Hòa	Dong Nai, Vietnam	12.1	107.117	15
+Pèkon	Shan State, Myanmar	19.868	97.007	15		Phekhon
+Aramil	Sverdlovsk Oblast, Russia	56.698	60.837	15	Q103694	Арамиль
+Phon Charoen	Nong Khai, Thailand	18.033	103.167	15	Q28729532
+Arslanbab	Jalal-Abad Region, Kyrgyzstan	41.338	72.929	15	Q965900	Арсланбап|Арстанбоп|Арстанбоб|Арсланбоп
+Phek	Manipur, India	25.667	94.5	15	Q2726376
+Sorada	Odisha, India	19.761	84.43	15	Q2545590	सोरडा
+Phu Loc	Can Tho City, Vietnam	9.428	105.741	15
+Wadgaon	Pune Division, Maharashtra, India	18.739	73.639	15	Q2719142	وڑگاؤں ماول
+Ghiror	Uttar Pradesh, India	27.189	78.793	14	Q1708635	घिरोर
+Serula	Goa, India	15.548	73.843	13	Q282424	सोकोर्रो
+Phup Kalan	Madhya Pradesh, India	26.645	78.874	13
+Navelim	South Goa, Goa, India	15.259	73.966	12	Q512793	નવેલીમ|നവേലിം|நவேலிம்
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723	સોરાબા|सोरब|సోరబ
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123	सोनामूड़ा|సోనముర|સોનામુરા
+Anandnagar	Uttar Pradesh, India	27.101	83.272	11	Q581106	Pharenda
+Orathanadu	Tamil Nadu, India	10.623	79.255	10	Q2228527	وراتھانادو
+Sohana	Punjab, India	30.689	76.707	9.3	Q7554662	ਸੋਹਾਣਾ
+Phulpur	Azamgarh, Uttar Pradesh, India	26.078	82.876	8.9	Q1925389
+Navalur	Tamil Nadu, India	12.845	80.226	7.6	Q5043631	നവലൂരം
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	સોમવારપેટ|सोमवारपेट|సోమవారపెటే
+Verna	Goa, India	15.355	73.925	6.6	Q6273207	ورنا، گوا
+Fariha	Uttar Pradesh, India	27.322	78.473	6.4	Q1523018	Pharihā
+Phulwartanr	Jharkhand, India	23.773	86.232	5.9

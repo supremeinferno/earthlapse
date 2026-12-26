@@ -1,0 +1,409 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Johannesburg	Gauteng, South Africa	-26.202	28.044	9418	Q34647	IJohannesburg
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	हैदराबाद|ஹைதராபாத்|ഹൈദരാബാദ്|હૈદરાબાદ|ਹੈਦਰਾਬਾਦ
+Quezon City	National Capital Region, Philippines	14.649	121.051	3084	Q1475
+Izmir	İzmir Province, Turkey	38.413	27.138	2938	Q35997
+Quito	Pichincha, Ecuador	-0.23	-78.525	2782	Q2900
+Queens	New York, United States	40.681	-73.837	2317	Q18424
+Shaoxing	Zhejiang, China	30.002	120.579	2300	Q42666	紹興
+Hyderabad	Sindh, Pakistan	25.397	68.377	1921	Q1640079	ਹੈਦਰਾਬਾਦ
+Iztapalapa	Mexico City, Mexico	19.355	-99.062	1835	Q741771	Iztaoalaoa
+Santiago de Querétaro	Querétaro, Mexico	20.588	-100.388	1594	Q173121	Querétaro City
+Philadelphia	Pennsylvania, United States	39.952	-75.164	1574	Q1345	Quequenakee
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458
+Quanzhou	Fujian, China	24.914	118.586	1469	Q68695	泉州|泉州市
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	吉隆坡
+Qujing	Yunnan, China	25.483	103.783	1408	Q496405
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	ᱡᱟᱢᱥᱮᱫᱽᱯᱩᱨ
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	ଡୋମ୍ବିବଲି
+Barranquilla	Atlántico, Colombia	10.969	-74.781	1206	Q62823	Quilla
+Chiba	Japan	35.6	140.117	980	Q170616	ちばし|ちば
+Quzhou	Zhejiang, China	28.959	118.869	903	Q58235	Quxian
+Qom	Qom Province, Iran	34.64	50.876	900	Q170573	Qum
+Cochabamba	Bolivia	-17.382	-66.16	841	Q183124	Quchapampa
+Anqing	Anhui, China	30.514	117.047	804	Q360374	安庆市|安庆|安慶
+Anshun	Guizhou, China	26.25	105.933	765	Q486149	安順
+Denver	Colorado, United States	39.739	-104.985	729	Q16554	Queen City of the Plains
+Kikolo	Luanda, Angola	-8.781	13.334	728	Q18469021	Quicolo
+Macau	Macao	22.201	113.546	649	Q14773	Aomen
+Izhevsk	Udmurtiya Republic, Russia	56.852	53.199	648	Q5426
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	ᱡᱟᱢᱱᱚᱜᱚᱨ
+Cuautitlán Izcalli	México, Mexico	19.644	-99.216	555	Q1321216	Izcalli
+Quebec	Canada	46.812	-71.215	532	Q2145
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	ଡେରାଡୁନ
+Qui Nhon	Gia Lai, Vietnam	13.776	109.224	519	Q36081	Qui Nhan|Quinn Yan|Quinton|Quy Nhơn
+Rahim Yar Khan	Punjab, Pakistan	28.42	70.303	517	Q989297	رحیم یار خان|رحيم يار خان
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Qeshqer|Qeshqer Shehiri
+Jincheng	Shanxi, China	35.502	112.833	477	Q72990	晉城
+Udaipur	Rajasthan, India	24.586	73.713	451	Q200340	ਉਦੈਪੁਰ|उदयपुरम्|उदयपुर|ఉదయపూర్|উদয়পুর|ઉદયપુર|उदयपूर|ഉദയ്‌പൂർ|ಉದಯಪುರ|ଉଦୟପୁର|ఉదయ్పూర్
+Cusco	Cuzco Department, Peru	-13.532	-71.967	428	Q5582862	Qusqu
+Sumgayit	Sumqayit, Azerbaijan	40.59	49.669	427	Q179833	Сумгаит
+Quan Muoi	Ho Chi Minh City (HCMC), Vietnam	10.768	106.666	399	Q1319891	Quận 10
+Sejong	Sejong-si, South Korea	36.592	127.292	395	Q20929	세종
+Kollam	Kerala, India	8.881	76.585	367	Q321475	Quilon
+Ijebu Ode	Ogun State, Nigeria	6.819	3.917	360	Q1023726
+Quelimane	Zambezia Province, Mozambique	-17.879	36.888	350	Q318306
+Hada'iq al Qubbah	Cairo, Egypt	30.088	31.284	340	Q4115211	Qubba Garden City|Qubba Gardens|Qubbah Gardens
+Quan Muoi Mot	Ho Chi Minh City (HCMC), Vietnam	10.764	106.644	333	Q1319960	Quận 11
+Ixtapaluca	México, Mexico	19.313	-98.884	322	Q1130484	Iztapaluca
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196	Queen City|Queen City of the West
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	沙里院市|沙里院
+Hisar	Haryana, India	29.154	75.723	307	Q1772825	ہسار
+Surgut	Khanty-Mansia, Russia	61.258	73.418	300	Q183002	Сургут
+Aomori	Japan	40.817	140.733	298	Q146790
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994
+Quan Sau	Ho Chi Minh City (HCMC), Vietnam	10.747	106.649	271	Q1319931	Quận 6
+Quilmes	Buenos Aires, Argentina	-34.721	-58.255	262	Q828782
+Qo‘qon	Fergana, Uzbekistan	40.529	70.942	260	Q489890	Qŭqon
+Sumy	Ukraine	50.917	34.799	256	Q156752	Суми|Сумы
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Qumul
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	उदगमंदलम|উদগমণ্ডলম|उदगमंडलम
+Ca Mau	Vietnam	9.177	105.152	226	Q25262	Quang Long|Quan Long
+Quthbullapur	Telangana, India	17.501	78.458	226	Q2562718	Qutubullapur
+Quan Ba	Ho Chi Minh City (HCMC), Vietnam	10.775	106.686	220	Q1926820	Quận 3
+Quevedo	Los Ríos, Ecuador	-1.029	-79.463	214	Q773225
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	锡林浩特|锡林浩特市
+Quilicura	Santiago Metropolitan, Chile	-33.368	-70.714	210	Q51612
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	Izlīten
+Quan Bon	Ho Chi Minh City (HCMC), Vietnam	10.767	106.706	199	Q5283252	Quận 4
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Izmid
+Hepu	Guangxi, China	21.659	109.2	193	Q1268277	廉州|廉州镇
+Quan Nam	Ho Chi Minh City (HCMC), Vietnam	10.756	106.667	188	Q2227258	Quận 5|Q5
+Izumi	Osaka, Japan	34.483	135.433	185	Q696412
+Quarto Oggiaro	Lombardy, Italy	45.513	9.143	182	Q944963
+Quetzaltenango	Guatemala	14.845	-91.523	181	Q334577	Quezaltenango|Quexaltenango
+Edirne	Turkey	41.677	26.556	180	Q43387	Ədirnə
+Bet Shemesh	Jerusalem, Israel	31.731	34.993	177	Q152449	בית שמש
+Karaman	Turkey	37.181	33.215	175	Q262579	Qereman
+Myeik	Tanintharyi Region, Myanmar	12.44	98.6	173	Q1018163	မြိတ်မြို့
+Izumo	Shimane, Japan	35.367	132.767	173	Q825166
+Quillacollo	Cochabamba, Bolivia	-17.392	-66.278	172	Q1002090
+Isparta	Turkey	37.764	30.552	172	Q171031	İzparta|Izbarta
+Ouargla	Algeria	31.949	5.325	170	Q852469	Quargla
+Ijero-Ekiti	Ekiti State, Nigeria	7.815	5.067	168	Q5995177	Ijero
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	Qunḏūz
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Qɵqək
+Hanumangarh	Rajasthan, India	29.582	74.329	156	Q1707848	హనుమాన్ ఘర్|হনুমানগড়|હનુમાનગઢ|हनुमानगढ़|ಹನುಮಾನ್ ಘರ್|हनुमानगढ|ਹਨੂੰਮਾਨਗੜ੍ਹ
+Hassan	Karnataka, India	13.007	76.096	155	Q47264	हसन|હસન|హసన్
+Dunhua	Jilin, China	43.37	128.229	149	Q713307	Ao-tung-ch’eng
+Saint-Quentin-en-Yvelines	Île-de-France, France	48.772	2.019	147	Q1120022
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Quinque Ecclesiae
+Myingyan	Mandalay Region, Myanmar	21.46	95.388	142	Q974965	မြင်းခြံမြို့
+Qeładizê	Sulaymaniyah, Iraq	36.183	45.13	141	Q2625858
+Shahreza	Isfahan, Iran	32.009	51.864	135	Q765571	Qumisheh
+Al Qurnah	Basra, Iraq	31.015	47.434	134	Q2574863	Qurnah
+New Haven	Connecticut, United States	41.308	-72.928	130	Q49145	Quinnipiac|Queenapick|Quinopiocke|Quinnypiock|Quinnepyooghq|Quillipiack
+Quilpué	Valparaiso, Chile	-33.048	-71.442	130	Q56110
+Quibdó	Chocó, Colombia	5.692	-76.658	129	Q816420
+Kastamonu	Turkey	41.378	33.775	126	Q155915	Qestamonu
+Karabük	Karabük Province, Turkey	41.205	32.628	125	Q189697	Qerebuk
+Ağrı	Turkey	39.715	43.04	124	Q199575	Qerekose
+Plaridel	Central Luzon, Philippines	14.887	120.857	121	Q54760	Quingua|Quinqua
+Kwekwe	Midlands Province, Zimbabwe	-18.928	29.815	120	Q399083	Que Que
+Izeh	Khuzestan, Iran	31.83	49.868	119	Q430308
+Bắc Quang	Tuyen Quang, Vietnam	22.483	104.867	119	Q2719004
+Queenstown	Eastern Cape, South Africa	-31.898	26.875	119	Q610600
+Quezon	Northern Mindanao, Philippines	7.73	125.099	115	Q357342
+Taonan	Jilin, China	45.333	122.785	113	Q1004248	光明
+Quchan	Razavi Khorasan, Iran	37.106	58.51	112	Q765793	Qūčān
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567	Qurghān Tyube|Qŭrghonteppa
+Ijebu-Igbo	Ogun State, Nigeria	6.972	3.999	109	Q3320832
+Mishima	Shizuoka, Japan	35.117	138.917	108	Q653478	三島市|三島
+Ba Đồn	Quang Tri, Vietnam	17.754	106.424	106	Q2200829	Quảng Trach
+Sơn La	Sơn La Province, Vietnam	21.326	103.919	106	Q33415	山羅市
+Tuyen Quang	Vietnam	21.824	105.214	105	Q33389
+Izmaylovo	Moscow, Russia	55.797	37.782	104	Q4198639
+Udgir	Maharashtra, India	18.393	77.118	104	Q934153	উদগির|ઉદગીર|उदगीर|ಉದ್ಗೀರ್|ఉద్గిర్
+Queluz	Lisbon, Portugal	38.757	-9.255	103	Q1003060
+Qurayyat	Al Jawf Region, Saudi Arabia	31.332	37.343	103	Q97290671
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	吉首市|吉首
+Queenstown Estate	Singapore	1.294	103.802	101	Q9079137	Queenstown New Town
+Jaffa	Tel Aviv, Israel	32.05	34.752	100	Q180294	יפו
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Суботица
+Qubo Saeed Khan	Sindh, Pakistan	27.874	67.709	99	Q25653129
+Fasa	Fars, Iran	28.938	53.648	98	Q721034	فسا
+Erdenet	Orhon, Mongolia	49.033	104.083	98	Q230628	ᠡᠷᠳᠡᠨᠢᠲᠦ
+Kars	Kars Province, Turkey	40.598	43.085	97	Q127063	Qers
+Quvasoy	Fergana, Uzbekistan	40.297	71.98	97	Q650660	Quwasoy
+Quincy	Massachusetts, United States	42.253	-71.002	94	Q49143
+Myitkyina	Kachin State, Myanmar	25.383	97.396	91	Q1062370	မြစ်ကြီးနားမြို့
+Chauk	Magway, Myanmar	20.899	94.818	91	Q2746921	ချောက်မြို့
+Qorveh	Kurdistan Province, Iran	35.166	47.806	88	Q765594	Qurve|Qurveh
+Hansi	Haryana, India	29.102	75.963	87	Q1707791	হনসি|హన్సి
+Qufu	Shandong, China	35.597	116.991	85	Q210287
+Gia Nghia	Lam Dong, Vietnam	12.004	107.691	85	Q1822996	Quang Duc
+Qus	Qena, Egypt	25.915	32.763	84	Q1816589
+Chita	Aichi, Japan	35.003	136.864	84	Q495826	ちたし
+Udhampur	Jammu and Kashmir, India	32.924	75.136	84	Q1938135	উদামপুর
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461	‘Izbat Shalqān
+Qŭnghirot	Karakalpakstan, Uzbekistan	43.043	58.839	80	Q1657994
+Quatre Bornes	Plaines Wilhems, Mauritius	-20.264	57.479	77	Q1341194
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Quşaybah
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	花园
+New Britain	Connecticut, United States	41.661	-72.78	73	Q49172	Quebek
+Suva Reka	Prizren, Kosovo	42.359	20.825	72	Q59086	Сува Река
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Сунжа|Сунженская
+Anlu	Hubei, China	31.258	113.678	71	Q557934	安陆
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Izmaił
+Rhondda	Wales, United Kingdom	51.659	-3.449	70	Q1859627	Y Rhondda
+Quillota	Valparaiso, Chile	-32.883	-71.249	68	Q56108
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Quack
+I`zaz	Aleppo, Syria	36.587	37.047	66	Q277674
+Quwaysina	Monufia, Egypt	30.565	31.158	66	Q7273033	Quweisna
+Korba	Nabeul Governorate, Tunisia	36.579	10.859	66	Q1343921	Qurbah
+Sokhumi	Abkhazia, Georgia	43.007	40.989	65	Q40811	Сухуми|Сухум
+Ouezzane	Tanger-Tetouan-Al Hoceima, Morocco	34.796	-5.578	65	Q602426	Quazzane
+Quimper	Brittany, France	47.996	-4.098	64	Q342
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Quraiyat|Qurayāt|Quryāt
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241	Qulaybīyah
+Ras Tanura	Eastern Province, Saudi Arabia	26.707	50.067	62	Q27222	رحيمة
+Udumalaippettai	Tamil Nadu, India	10.588	77.248	61	Q2548014	উদামালাইপেত্তাই|ಉದುಮಲ್ಪೇಟೈ
+White Plains	New York, United States	41.034	-73.763	58	Q462177	Quaropas
+Myaungmya	Ayeyarwady, Myanmar	16.599	94.921	58	Q3056690	မြောင်းမြမြို့
+Hasanpur	Uttar Pradesh, India	28.722	78.284	57	Q12460079	હસનપુર|हसनपुर|ಹಸನ್ಪುರ|ஹஸன்பூர்|హసన్ పూర్
+Zibihu	Yunnan, China	26.114	99.953	56	Q1200766	玉湖
+Barry	Wales, United Kingdom	51.4	-3.284	55	Q809009	Y Barri
+Deglur	Maharashtra, India	18.548	77.577	54	Q1192446	ડેગલુર
+Okaya	Nagano, Japan	36.057	138.045	54	Q838672	岡谷
+Colcapirhua	Cochabamba, Bolivia	-17.386	-66.238	53	Q1107673	Qullqapirwa
+Izumi	Kagoshima, Japan	32.083	130.367	52	Q15734
+Queens Village	New York, United States	40.727	-73.742	52	Q62145
+Ijebu-Jesa	Osun State, Nigeria	7.683	4.818	52	Q3509424	Ijebu-Ijesha|Ijebu-Ijesa|Ijebu-Jesha
+Miura	Kanagawa, Japan	35.14	139.619	51	Q823886	三浦|三浦市
+Quíbor	Lara, Venezuela	9.929	-69.62	51	Q1021748
+Qulsary	Atyrau Oblisi, Kazakhstan	46.953	54.02	51	Q1268163
+Hunsur	Karnataka, India	12.304	76.293	51	Q1755397	హన్సుర్
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791
+'Izbat 'Ali as Sayyid	Beheira, Egypt	31.157	30.148	50		‘Izbat ‘Alī
+Aoxi	Jiangxi, China	27.426	115.836	50
+Coari	Amazonas, Brazil	-4.085	-63.141	50	Q22056215	Quarí
+GJien Ban	Da Nang City, Vietnam	15.889	108.254	50		Quang Nam
+Higashikurume	Tokyo, Japan	35.752	139.512	50		東久留米
+Ijok	Selangor, Malaysia	3.317	101.4	50
+Ijuí	Rio Grande do Sul, Brazil	-28.388	-53.915	50	Q22042408	Ijuhy
+Iztacalco	Mexico City, Mexico	19.395	-99.098	50	Q20237037
+Izumiotsu	Osaka, Japan	34.5	135.4	50	Q49354665
+Izumisano	Osaka, Japan	34.417	135.317	50		Izumi-Sano
+Jinsha	Jiangsu, China	32.09	121.074	50	Q49279051	金沙|金沙镇
+Kima Kieza	Luanda, Angola	-8.834	13.295	50		Quima Quieza
+Koyilandy	Kerala, India	11.438	75.693	50		Quilāndi|Quilandy
+Laojunmiao	Gansu, China	39.833	97.733	50	Q13924650	老君庙|老君庙镇
+Maba	Guangdong, China	24.684	113.598	50	Q14331791	Qujiang
+Manaung	Rakhine, Myanmar	18.855	93.729	50	Q15244479	မာန်အောင်မြို့
+Miaohang	Shanghai, China	31.325	121.44	50		庙行
+Paju	Gyeonggi-do, South Korea	37.761	126.773	50		파주
+Quan GJuc Thinh	Vietnam	10.31	105.739	50		Quận Đức Thịnh
+Quartu Sant'Elena	Sardinia, Italy	39.229	9.25	50	Q30029233	Quarto Sant'Elena
+Queimados	Rio de Janeiro, Brazil	-22.716	-43.555	50	Q32137212
+Quissecula	Kwanza Sul, Angola	-11.392	15.092	50
+Quixadá	Ceará, Brazil	-4.971	-39.015	50	Q22015938
+Quixeramobim	Ceará, Brazil	-5.199	-39.293	50	Q22015939
+Santander de Quilichao	Cauca Department, Colombia	3.01	-76.485	50	Q23683079	Quilichao
+Xinye	Henan, China	32.529	112.365	50	Q11133194	汉城
+Yunshan	Shandong, China	36.824	120.226	50		云山
+Zhicheng	Zhejiang, China	31.008	119.909	50	Q14232581	雉城|雉城镇
+Haiyang	Anhui, China	29.786	118.177	49	Q31853611	休宁
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092	Qeshlāq
+Izunokuni	Shizuoka, Japan	35.039	138.951	49	Q863758
+Quimistán	Santa Bárbara Department, Honduras	15.348	-88.405	48	Q25268620
+Queimadas	Paraíba, Brazil	-7.358	-35.898	48		Queimada
+Ouenza	Tébessa, Algeria	35.953	8.129	47	Q2215410	Quenza
+Quva	Fergana, Uzbekistan	40.522	72.073	46	Q867152	Quwa
+Izyum	Kharkiv, Ukraine	49.207	37.277	46	Q544003	Izium|Izjum
+Centar Zupa	Centar Zhupa, North Macedonia	41.478	20.559	45	Q1053477	Qendra Zhupa
+Myawaddy	Kayin State, Myanmar	16.689	98.509	45	Q615821	မြဝတီ
+Hagi	Yamaguchi, Japan	34.4	131.417	45	Q378225	萩市
+Quinte West	Ontario, Canada	44.107	-77.57	44	Q3276918
+Izúcar de Matamoros	Puebla, Mexico	18.602	-98.462	43	Q2686100	Izúcar
+Moline	Illinois, United States	41.507	-90.515	43	Q579736	Quad Cities
+Awaji	Hyogo, Japan	34.478	134.931	43		淡路
+Burlington	Vermont, United States	44.476	-73.212	42	Q31058	Queen City
+Qushi	Yunnan, China	25.217	98.6	42
+Myanaung	Ayeyarwady, Myanmar	18.287	95.32	42	Q6946728	မြန်အောင်မြို့
+Izberbash	Dagestan, Russia	42.567	47.875	42	Q141666	Izerbash|Izbarbash
+Rosa Zarate	Esmeraldas, Ecuador	0.328	-79.474	42	Q971410	Quinindé
+Quxu	Tibet, China	29.355	90.732	42	Q8044897	Qushui
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	Quşayr|Qusir|Qusair
+Quincy	Illinois, United States	39.936	-91.41	41	Q575750
+Imzouren	Tanger-Tetouan-Al Hoceima, Morocco	35.146	-3.851	40		Izourene
+Izobil'nyy	Stavropol Kray, Russia	45.367	41.709	39	Q141697	Izobil’noye|Izobil’no-Tishchenskiy|Izobilnyi
+Rock Island	Illinois, United States	41.509	-90.579	39	Q577878	Quad Cities
+Aourir	Souss-Massa, Morocco	30.492	-9.636	39	Q2858006
+‘Izbat al Burj	Dakahlia, Egypt	31.508	31.841	38	Q1010823
+Aghdam	Ağdam, Azerbaijan	39.991	46.927	38	Q540844	Ակն|Ակնա
+Ksour Essaf	Mahdia Governorate, Tunisia	35.418	10.995	38	Q3141573	Quşūr as Sāf
+Quarto	Campania, Italy	40.878	14.144	38	Q30029229
+Baksan	Kabardino-Balkariya Republic, Russia	43.684	43.535	38	Q104538	Бэхъсэн
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539	Quemoyhsien|Quemoy
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	ডোঙ্গরগড়
+Chieri	Piedmont, Italy	45.011	7.821	37	Q30024683	Quiers
+Sukhoy Log	Sverdlovsk Oblast, Russia	56.908	62.034	36	Q196528	Сухой Лог
+Quán Hàu	Quang Tri, Vietnam	17.404	106.641	36	Q2248986
+Izki	Ad Dakhiliyah, Oman	22.933	57.767	36	Q2709635
+Quneitra	Syria	33.126	35.825	36	Q576368	Qunayţurah|Qunayţirah
+Mrauk U	Rakhine, Myanmar	20.59	93.191	36	Q1951490	မြောက်‌ဦးမြို့
+Gadsden	Alabama, United States	34.014	-86.006	36	Q79389	Queen City of the Coosa
+Korem	Tigray, Ethiopia	12.506	39.523	36	Q3198925	Quaram|Quoram|Quorem|Quoram Vecchia
+Quimbaya	Quindío Department, Colombia	4.624	-75.763	35	Q23684304
+Aosta	Aosta Valley, Italy	45.738	7.317	35	Q49295396	Aoste
+Ieper	Flanders, Belgium	50.851	2.886	35	Q31824036	Ypres|Ypern
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	Qeydār|Qeydār Peyghāmbar
+Queen Creek	Arizona, United States	33.249	-111.634	35	Q985299
+Paxtaobod	Andijan Region, Uzbekistan	40.929	72.497	34	Q867159	Qŭqonqishloq
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	Aoji-dong|Aoji|Aojiri
+Đông Phú	Da Nang City, Vietnam	15.674	108.22	34	Q2193420	Quế Sơn
+Quinchía	Risaralda Department, Colombia	5.339	-75.73	34	Q23684310
+Quthing	Lesotho	-30.4	27.7	34	Q1003318
+IJsselstein	Utrecht, The Netherlands	52.02	5.043	34	Q10045	IJselstein
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	હૈલાકાંડી|हैलाकंडी
+Áno Liósia	Attica, Greece	38.083	23.7	34	Q2088514	Άνω Λιόσια
+El Aouinet	Tébessa, Algeria	35.867	7.887	33	Q921801	Aouïnet-ed-Dieb|Aouinet-el-Dieb
+Udaipur	Tripura, India	23.533	91.483	33	Q2248438	উদয়পুর|ઉદયપુર|उदयपुर|उदयपूर|ଉଦୟପୁର|ఉదయ్పూర్|উদয়পুৰ|ಉದೈಪುರ್
+Farrokh Shahr	Chaharmahal and Bakhtiari, Iran	32.272	50.98	32	Q2614253	Qehfarukh
+Quitilipi	Chaco, Argentina	-26.871	-60.215	32	Q1656947
+Qutur	Gharbia, Egypt	30.972	30.956	32	Q23938961
+IJmuiden	North Holland, The Netherlands	52.46	4.61	32	Q282461	IJmond
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	焉耆|焉耆镇
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	Quayatein|Quraytayn
+Arroyomolinos	Madrid, Spain	40.27	-3.919	31	Q24012779	Aorroyomolinos
+Gumdag	Balkan, Turkmenistan	39.202	54.587	31	Q2661229	Qumdogʻ shahri
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215	Quochecho
+Quedas do Iguaçu	Paraná, Brazil	-25.453	-52.905	31
+Izu	Shizuoka, Japan	34.972	138.946	31	Q696840
+Suzak	Jalal-Abad Region, Kyrgyzstan	40.898	72.905	31	Q4445602	Сузак
+Post Falls	Idaho, United States	47.718	-116.952	30	Q737345	Q'emiln
+Udaipur	Jhunjhunu, Rajasthan, India	27.723	75.472	30	Q2718797	ઉદયપુરવતિ|उदयपुरवाटी|ಉದಯಪುರ್  ವಾಟಿ|ఉదయ్ పూర్|উদয়পুরবতি
+Ypenburg	South Holland, The Netherlands	52.041	4.37	30	Q1233724
+Anhua	Gansu, China	33.505	105.048	30	Q10946424	安化|安化镇
+Sosnogorsk	Komi, Russia	63.597	53.892	29	Q196415	Izhma
+Quelele	Bissau, Guinea-Bissau	11.867	-15.633	29
+Quezaltepeque	La Libertad Department, El Salvador	13.831	-89.272	29	Q1154058	Quezaltepque
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	హసదుర్గ
+Queensbury	New York, United States	43.377	-73.613	28
+Quijingue	Bahia, Brazil	-10.752	-39.209	28	Q22036877
+Quesada	Alajuela Province, Costa Rica	10.327	-84.432	27	Q787675
+Grombalia	Nabeul Governorate, Tunisia	36.599	10.5	27	Q1344058	Quranbāliyah|Quaranbaliyah|Qurunbāliyah
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	उखरुल|उख्रुल|উখরুল|ઉખરુલ|ఉఖ్రుల్
+Quibala	Kwanza Sul, Angola	-10.734	14.98	27	Q602772
+Quảng Phú	Dak Lak, Vietnam	12.82	108.077	27
+Le Grand-Quevilly	Normandy, France	49.401	1.046	27	Q655572	Quevilly le Grand
+Flint	Wales, United Kingdom	53.245	-3.132	26	Q1428848	Y Fflint
+Izegem	Flanders, Belgium	50.914	3.214	26	Q31811524
+Basi	Ajitgarh, Punjab, India	30.588	76.845	26	Q1191548	ডেরা বাস্সি|ડેરા બસ્સી|डेराबस्सी|ਡੇਰਾ ਬਸੀ
+Quinze-Vingts	Île-de-France, France	48.847	2.374	26
+Sham Tseng	Tsuen Wan, Hong Kong	22.367	114.05	26	Q1305649	深井
+Rhyl	Wales, United Kingdom	53.319	-3.492	26	Q2020203	Y Rhyl
+Qo‘rg‘ontepa	Andijan Region, Uzbekistan	40.732	72.762	26	Q609368	Qŭrghontepa
+Quinta Do Conde	Setúbal, Portugal	38.565	-9.043	26	Q61087982
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	יהוד
+Quart de Poblet	Valencia, Spain	39.481	-0.439	25	Q23987137
+Queimadas	Bahia, Brazil	-10.978	-39.626	25	Q22036848
+Querecotillo	Piura, Peru	-4.838	-80.646	25	Q27194519
+Quillabamba	Cuzco Department, Peru	-12.863	-72.693	25	Q2534936
+Ijuin	Kagoshima, Japan	31.617	130.4	25	Q5995263	Izyūin
+Kamaruddinnagar	Delhi, India	28.677	77.054	25		Quammruddin Nagar
+Qeshm	Hormozgan, Iran	26.949	56.269	25	Q888344
+Quang Minh	Hanoi, Vietnam	21.189	105.773	25
+Vincentown	New Jersey, United States	39.934	-74.748	25	Q7932185	Quakertown|Quakytown
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751	Quseir
+Quarteira	Faro, Portugal	37.069	-8.101	24	Q49363030
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	ডেনকানিকোট্টাই
+Hastinapur	Uttar Pradesh, India	29.16	78.008	24	Q459714	హస్తినాపురం|হস্তিনাপুর|હસ્તિનાપુર|हस्तिनापुर|ಹಸ್ತಿನಾಪುರ|ഹസ്തിനാപുരം|ହସ୍ତିନାପୁର|ਹਸਤਨਾਪੁਰ|ہستناپور|হস্তিনাপুৰ
+Qifţ	Qena, Egypt	25.998	32.818	24	Q935454	Quft|Quouft
+Quatro Barras	Paraná, Brazil	-25.366	-49.077	24	Q22036817
+Qualiano	Campania, Italy	40.919	14.154	24	Q30029219
+Quedlinburg	Saxony-Anhalt, Germany	51.788	11.15	23	Q32242476
+Quissamã	Rio de Janeiro, Brazil	-22.107	-41.472	23		Quiçamã
+Monte Alegre	Rio Grande do Norte, Brazil	-6.068	-35.332	23		Quirambu
+Quipungo	Huíla, Angola	-14.819	14.535	23
+Akre	Nineveh, Iraq	36.76	43.894	23	Q421302	Aora
+Quattromiglia	Calabria, Italy	39.345	16.238	23	Q3927397
+`Izra	Karak, Jordan	31.159	35.693	23	Q27123168
+Sühbaatar	Selenge Province, Mongolia	50.231	106.208	23~	Q46319	Сухэ-Батор
+Le Petit-Quevilly	Normandy, France	49.413	1.062	23	Q268362	Quevilly le Petit
+Quaraí	Rio Grande do Sul, Brazil	-30.387	-56.451	23	Q22036797	Quarahy
+Quba	Azerbaijan	41.361	48.513	22	Q647982
+Quirinópolis	Goiás, Brazil	-18.448	-50.452	22	Q22036918
+Quixeré	Ceará, Brazil	-5.074	-37.989	22	Q22015942
+İznik	Bursa Province, Turkey	40.429	29.721	22	Q217125
+Quintero	Valparaiso, Chile	-32.786	-71.532	22
+Quellón	Los Lagos Region, Chile	-43.118	-73.617	22	Q22618759
+Aoulef	Adrar, Algeria	26.967	1.083	22	Q131625631
+Jinlong	Chongqing, China	29.514	106.061	22	Q13686439	金龙|金龙镇
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751	ডোডা
+Suvorov	Tula Oblast, Russia	54.122	36.497	21	Q196501	Суворов|Суворовский
+Surovikino	Volgograd Oblast, Russia	48.61	42.857	21	Q196520	Суровикино|Суровикино балһсн
+Kercha	Oromiya, Ethiopia	5.78	38.409	20		Qericha
+Karaçoban	Erzurum, Turkey	39.344	42.099	20	Q1004621	Qereçan
+Quickborn	Schleswig-Holstein, Germany	53.728	9.911	20
+Sukhodilsk	Luhansk, Ukraine	48.351	39.726	20	Q2354470	Суходільськ|Суходольск
+Bet She'an	Northern, Israel	32.497	35.496	20	Q152368	בית שאן
+Quiterianópolis	Ceará, Brazil	-5.844	-40.702	20
+Queensdale	Eastern Cape, South Africa	-31.871	26.979	20	Q32004551
+Sultonobod	Andijan Region, Uzbekistan	40.765	72.976	20		Султанабад|Султонобод
+Ypsilanti	Michigan, United States	42.241	-83.613	20	Q1021681
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367
+Forest Park	Georgia, United States	33.622	-84.369	19	Q3261685	Quick Station
+Izalco	Sonsonate Department, El Salvador	13.745	-89.673	19	Q682226
+Shaoyun	Chongqing, China	29.985	105.984	19	Q11036061	少云|少云镇
+Aoulouz	Souss-Massa, Morocco	30.673	-8.181	19	Q2858000
+Yafa	Northern, Israel	32.689	35.278	19		יפא|יפיע
+Quispamsis	New Brunswick, Canada	45.421	-65.951	19	Q964313
+Guadix	Andalusia, Spain	37.299	-3.139	19	Q24011366	Quadix
+Weiwu'eryuqiwen	Xinjiang, China	43.756	81.861	19		玉其温|玉其温乡
+Myenigon	Yangon, Myanmar	16.806	96.135	19		မြေနီကုန်းလမ်းဆုံ
+Quaregnon	Wallonia, Belgium	50.441	3.865	18	Q31481282
+Quezon	Central Luzon, Philippines	15.551	120.815	18	Q55569
+Quitandinha	Paraná, Brazil	-25.872	-49.498	18
+Quankou	Qinghai, China	37.352	101.739	18
+Oytograk	Xinjiang, China	36.833	81.933	18	Q10942482	Ao-i-t’o-ko-la-k’o|Aoyituo Gelake|Aoyituo Gelake Xiang|Aoyituogelake
+Udaipura	Madhya Pradesh, India	23.074	78.511	18	Q2546414	ಉದಯಪುರ|উদয়পুরা|ઉદયપુરા|उदयपुरा|ఉదయపుర
+Farias Brito	Ceará, Brazil	-6.928	-39.572	18	Q22020060	Quixará
+'Abasan al Kabirah	Gaza Strip, Palestinian Territory	31.319	34.34	18	Q3303148	عبسان الكبيرة
+Keta	Volta, Ghana	5.918	0.988	18	Q1471408	Quittah
+Izazi	Iringa, Tanzania	-7.2	35.733	18	Q6101781
+Izluchinsk	Khanty-Mansia, Russia	60.979	76.924	18	Q1674278
+Dumjor	West Bengal, India	22.62	88.246	18	Q677375	ডোমজুড়
+Querência	Mato Grosso, Brazil	-12.597	-52.2	18
+Kurayyimah	Irbid, Jordan	32.276	35.599	18	Q27122897	Quraymah
+Qo’shko’pir	Xorazm Region, Uzbekistan	41.533	60.347	18	Q650339	Qŭshkŭpir
+Quipapá	Pernambuco, Brazil	-8.828	-36.012	18	Q22015917
+Quisqueya	San Pedro de Macorís, Dominican Republic	18.555	-69.408	18
+Rahimatpur	Maharashtra, India	17.592	74.2	18	Q2573077	رحمت پور
+Quillón	Ñuble, Chile	-36.746	-72.475	17	Q20022186
+Aoi	Tokyo, Japan	35.774	139.817	17	Q11661084
+Suvorovskaya	Stavropol Kray, Russia	44.19	42.66	17	Q2370099	Суворовская
+Quelfes	Faro, Portugal	37.06	-7.822	17	Q141384861
+Tsuiki	Fukuoka, Japan	33.673	131.038	17	Q7850022	築城
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151	יִרְכָּא
+Sudak	Crimea, Ukraine	44.849	34.975	17	Q7830	Судак
+Coaraci	Bahia, Brazil	-14.641	-39.551	17	Q22046180	Quaraci
+Ijoko	Ogun State, Nigeria	6.742	3.262	17	Q5995200
+Jasidih	Jharkhand, India	24.514	86.646	16	Q2558207	ᱡᱟᱥᱤᱰᱤᱦ
+Yunshan	Gansu, China	34.761	105.793	16		云山
+Surkhakhi	Ingushetiya Republic, Russia	43.188	44.902	16	Q2073382	Сурхахи
+Izamal	Yucatán, Mexico	20.933	-89.019	16	Q1020762
+Iziaslav	Khmelnytskyi, Ukraine	50.12	26.825	16	Q841029
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	Quţayfah|Quteife|Quteifeh|Quteifa
+Sukhinichi	Kaluga Oblast, Russia	54.1	35.343	16	Q196526	Сухиничи
+Qusar	Azerbaijan	41.428	48.43	16	Q145715
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ఉదల్గురి
+Quixelô	Ceará, Brazil	-6.254	-39.202	16
+Majd el Kurum	Northern, Israel	32.921	35.254	15		בית כרם
+Suzun	Novosibirsk Oblast, Russia	53.785	82.316	15	Q916728	Сузун
+Suluktu	Batken, Kyrgyzstan	39.937	69.568	15	Q2357921	Сулюкта
+Qarqin	Jowzjan, Afghanistan	37.419	66.044	15	Q5199398	Quarkin
+Quepem	Goa, India	15.213	74.077	15	Q2561452
+Dongargaon	Chhattisgarh, India	20.972	80.851	15	Q1387439	ডোঙ্গরগাঁও
+Udala	Odisha, India	21.578	86.567	13	Q2228865	उदला|উদালা|ଉଦଳା|ઉદાલા
+Quimoh	Jammu and Kashmir, India	33.722	75.086	13
+Hansot	Gujarat, India	21.585	72.808	13	Q2777153	ಹನ್ಸೋತ್
+Hosakote	Karnataka, India	14.276	77.168	12	Q8045728	Y.N. Hosakote
+Hasanpur	Haryana, India	27.969	77.495	12	Q1708869	हसनपुर
+Hanur	Karnataka, India	12.087	77.302	11	Q5651394	हनूर|ಹನೂರು
+Udpura	Rajasthan, India	24.734	75.975	10	Q2718780	উদপুরা
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	ডেডীয়াপাড়া তালুক|ડેડીયાપાડા તાલુકો
+Outabgarh	Delhi, India	28.801	76.962	7.6		Qutab Garh
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	ડેલહાઉઝી
+Dera Baba Nanak	Punjab, India	32.037	75.028	7.5	Q1190222	ডেরা বাবা নানক|डेरा बाबा नानक|ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ
+Queula	Goa, India	15.39	73.986	6.9	Q2734444	Quela

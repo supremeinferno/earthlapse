@@ -1,0 +1,1124 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	中国上海
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156
+Mexico City	Mexico	19.428	-99.128	12294	Q1489	México Distrito Federal|Mexico D.F.|Mexico DF
+Dhaka	Dhaka Division, Bangladesh	23.71	90.407	10356	Q1354	Mujib City
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	Mukden
+Melbourne	Victoria, Australia	-37.814	144.963	5436	Q3141
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	汕头市|汕头
+Anshan	Liaoning, China	41.124	122.99	3325	Q74957	鞍山|鞍山市
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445
+Mogadishu	Banaadir, Somalia	2.037	45.344	2587	Q2449	Muqdisho|Muqdishow|Muqdishu
+Medan	North Sumatra, Indonesia	3.583	98.667	2486	Q5972
+Mashhad	Razavi Khorasan, Iran	36.298	59.606	2307	Q121157	Meşhed
+Multan	Punjab, Pakistan	30.197	71.478	2170	Q185453
+Mosul	Nineveh, Iraq	36.335	43.119	1683	Q83317	Mûsil
+Manila	National Capital Region, Philippines	14.604	120.982	1600	Q1461	Menila
+Makkah	Mecca Region, Saudi Arabia	21.427	39.826	1579	Q5806	Mekka|Mecca
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Нур-Султан
+Munich	Bavaria, Germany	48.137	11.575	1505	Q1726	München|Muenchen
+Manhattan	New York, United States	40.783	-73.966	1488	Q11299	Menathans
+Milan	Lombardy, Italy	45.464	9.19	1371	Q490	Mediolanum
+Meerut	Uttar Pradesh, India	28.98	77.706	1223	Q200237	Merath
+Karbala	Iraq	32.616	44.025	1219	Q199909	Meshed Hussain|Meshed Hussein
+Mérida	Yucatán, Mexico	20.967	-89.623	1201~	Q165204
+Meishan	Sichuan, China	30.044	103.837	1108	Q427097	Mei-chou|Meichow|Meyshan’|Mei-shan-hsien
+Mwanza	Tanzania	-2.517	32.9	1105	Q110218	Muansa|Muanza
+Mexicali	Baja California, Mexico	32.628	-115.454	1033	Q199440
+Marrakesh	Marrakesh-Safi, Morocco	31.634	-8	996	Q101625	Merrakex
+Meizhou	Guangdong, China	24.289	116.118	992	Q59184	Mei|Meixian|Mei-hsien|Mei-ch’eng-chen
+Xiaogan	Hubei, China	30.927	113.922	908	Q71339	孝感市|孝感
+Wuchuan	Guangdong, China	21.457	110.766	907	Q690255	Mei-mao|Muiluk|Mei-lu-shih|Meilu
+Pingxiang	Jiangxi, China	27.617	113.854	894	Q362865	萍乡|萍乡市
+Thanh Hóa	Thanh Hóa Province, Vietnam	19.8	105.767	850	Q36175	清化市
+Muscat	Oman	23.584	58.408	797	Q3826
+Malatya	Turkey	38.35	38.317	750	Q165995	Melitene|Meletî|Meletiye
+Muzaffarabad	Azad Kashmir, Pakistan	34.37	73.471	725	Q461307	Musaffarābād
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	Murādābād
+Liaoyang	Liaoning, China	41.272	123.173	688	Q75203	辽阳市
+E’zhou	Huanggang Shi, Hubei, China	30.396	114.887	669	Q71305
+Mudanjiang	Heilongjiang, China	44.548	129.626	666	Q217646	Mutankiang|Mu-tan-chiang-shih|Mu-tan-chiang
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Mushauwomuk
+Memphis	Tennessee, United States	35.15	-90.049	633	Q16563	Menfis
+Mukalla	Muhafazat Hadramaout, Yemen	14.542	49.124	595	Q310772
+Al Maḩallah al Kubrá	Gharbia, Egypt	30.971	31.167	593	Q312723	Mehalla el Kobra
+Meknes	Fes-Meknes, Morocco	33.894	-5.547	568	Q178663	Mekinez
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	Methville
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Meliki|Melleoki|Meneawkee|Melwarik|Meolaki|Mee-lee-waug-ee
+Wenchang	Hainan, China	19.552	110.803	561	Q997767	Mencheong|Mencheonghsien
+Nasiriyah	Dhi Qar, Iraq	31.058	46.257	558	Q38811	Muntifik|Muntafik
+Kota Kuala Muda	Kedah, Malaysia	5.588	100.371	545	Q6433806
+Mersin	Turkey	36.812	34.639	538	Q134291	Mersyna|Merson
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	Médinat el-Fayoum|Medinat Fayum
+Tuen Mun	Hong Kong	22.392	113.972	508	Q1758751
+Mukim Pulai	Johor, Malaysia	1.533	103.667	506	Q61085248
+Najaf	Iraq	32.026	44.346	483	Q168193	Meshed ’Ali
+Murcia	Spain	37.987	-1.13	472	Q12225
+Mesa	Arizona, United States	33.422	-111.823	472	Q49261
+Morogoro	Tanzania	-6.821	37.661	471	Q243319	Murogoro
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	കർനൂൽ
+Manado	North Sulawesi, Indonesia	1.482	124.849	459	Q15847	Menado
+Mek'ele	Tigray, Ethiopia	13.497	39.475	458	Q332319
+Muratpaşa	Antalya, Turkey	36.892	30.765	450	Q1503514
+Elazığ	Turkey	38.674	39.223	443	Q174060	Mezreh
+Buon Ma Thuot	Dak Lak, Vietnam	12.667	108.038	434	Q33469	Me Thuot
+Zagazig	Sharqia, Egypt	30.588	31.502	430	Q140304	Ez Zaqāzīq
+Thoothukudi	Tamil Nadu, India	8.767	78.134	411	Q41562	થૂથુકુડી
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Хотән
+Gifu	Japan	35.423	136.76	403	Q45798	ぎふし
+Quan Muoi	Ho Chi Minh City (HCMC), Vietnam	10.768	106.666	399	Q1319891
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	Mueang Samut Prakan
+Khamis Mushait	'Asir Region, Saudi Arabia	18.3	42.733	388	Q759381
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703	Mereş
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Munteni
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196
+Muzaffarnagar	Uttar Pradesh, India	29.471	77.703	350	Q2768828
+Wad Medani	Al Jazirah, Sudan	14.401	33.52	333	Q852528	Medani
+Quan Muoi Mot	Ho Chi Minh City (HCMC), Vietnam	10.764	106.644	333	Q1319960
+Nukus	Karakalpakstan, Uzbekistan	42.459	59.606	332	Q489898	Нукус
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	Muhammerah
+Mathura	Uttar Pradesh, India	27.503	77.672	331	Q200311	Muttra
+Muar	Johor, Malaysia	2.044	102.569	315	Q1832744
+Münster	North Rhine-Westphalia, Germany	51.962	7.626	308~	Q2742	Muenster|Munistri
+Mérida	Venezuela	8.579	-71.169	300	Q23551
+Mulugu	Telangana, India	18.191	79.943	298	Q99605786
+Murmansk	Russia	68.968	33.099	295	Q1763	Muurmanni
+Al Mubarraz	Eastern Province, Saudi Arabia	25.408	49.59	291	Q794958
+Meads	Kentucky, United States	38.413	-82.709	289	Q6803464
+Meguro	Tokyo, Japan	35.632	139.702	288	Q233903
+Merkezefendi	Denizli, Turkey	37.805	29.042	280	Q16895027
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	Mehrbin
+Bab Ezzouar	Algiers, Algeria	36.726	3.183	276	Q59579
+Tsu	Mie, Japan	34.733	136.517	275	Q203027	津市
+Petah Tikva	Central, Israel	32.089	34.887	270	Q190828	Mulebbis
+Merlo	Buenos Aires, Argentina	-34.665	-58.727	269	Q1017594
+Toledo	Ohio, United States	41.664	-83.555	266~	Q49239	Upper Toledo
+Sivas	Turkey	39.748	37.016	264	Q107401	Megalopolis
+Mönchengladbach	North Rhine-Westphalia, Germany	51.185	6.442	262	Q2758	Muenchen-Gladbach
+Nonthaburi	Thailand	13.861	100.515	254	Q768864	Mueang Nonthaburi
+Muridke	Punjab, Pakistan	31.803	74.258	254	Q2978509
+Menongue	Cubango, Angola	-14.659	17.691	251	Q818731	Menonge
+Musaffah	Abu Dhabi, United Arab Emirates	24.359	54.483	243	Q12243475
+Chigasaki	Kanagawa, Japan	35.336	139.404	243	Q633911	茅ヶ崎市|茅ヶ崎
+Muzaffargarh	Punjab, Pakistan	30.073	71.194	236	Q301627
+Merca	Lower Shabeelle, Somalia	1.716	44.772	230	Q657428	Merka
+Sabya	Jazan Region, Saudi Arabia	17.149	42.625	228	Q1020805	صبيا
+Meycauayan	Central Luzon, Philippines	14.737	120.961	228	Q2187	Meycawayan
+Upper West Side	New York, United States	40.787	-73.975	227	Q429687
+Pangkalpinang	Bangka–Belitung Islands, Indonesia	-2.129	106.114	226	Q8179	Merawang
+Mubi	Adamawa, Nigeria	10.269	13.267	226	Q1951627
+Mutare	Manicaland, Zimbabwe	-18.971	32.671	225	Q399322
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581	Murwāra
+Messina	Sicily, Italy	38.194	15.553	220	Q13666	Messine|Messana
+Chon Buri	Thailand	13.362	100.983	219	Q138589	Muang Jol Buri|Muang Xonburi|Mueang Chon Buri
+Munger	Bihar, India	25.375	86.475	213	Q36796
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Muresh
+Bukit Mertajam	Penang, Malaysia	5.363	100.467	212	Q2158697
+Beni Mellal	Beni Mellal-Khenifra, Morocco	32.337	-6.35	210	Q817279
+Fayetteville	North Carolina, United States	35.053	-78.878	202	Q331104	Upper Campbellton
+Az Zawiyah	Libya	32.757	12.728	200	Q221503	Ez Zauia
+Mushin	Lagos, Nigeria	6.528	3.354	199	Q3139881
+Duyun	Guizhou, China	26.267	107.517	199	Q1207027	都勻
+Laayoune	Western Sahara	27.142	-13.188	196	Q47837	Ejbei Uad el Aabd
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892	Muang Nakhon Khuan Khan|Muang Nakawn Khoan Khan|Muang Nagorn Khoean Khan|Muang Nakhon Khaun Khan
+Ciudad Lázaro Cárdenas	Michoacán, Mexico	17.963	-102.199	196	Q1785340	Melchor Ocampo del Balsas
+Mocuba	Zambezia Province, Mozambique	-16.837	36.986	196	Q520687	Mukuba
+Ezhou	Huanggang Shi, Hubei, China	30.4	114.833	194	Q122504
+Mukono	Central Region, Uganda	0.353	32.755	191	Q179198
+Mehsana	Gujarat, India	23.599	72.385	191	Q1922283	Meusāna
+Ait Melloul	Souss-Massa, Morocco	30.342	-9.504	188	Q2384142
+Paris 20 Ménilmontant	Île-de-France, France	48.865	2.398	185	Q2701404	Ménilmontant
+Meiktila	Mandalay Region, Myanmar	20.878	95.858	177	Q1360351
+Uppsala	Sweden	59.859	17.639	177	Q25286	Upsala
+Al Muharraq	Muharraq, Bahrain	26.257	50.612	177	Q270500	Muharrak|Muhurraq|Muharraq Town
+Marsa Matruh	Matruh, Egypt	31.353	27.237	176	Q393829	Mersa Matrouh|Mersa Matruh
+Myeik	Tanintharyi Region, Myanmar	12.44	98.6	173	Q1018163	Mergui
+Mülheim	North Rhine-Westphalia, Germany	51.432	6.88	173	Q2899	Muelheim|Muelheim an der Ruhr
+Klaipėda	Klaipėda County, Lithuania	55.707	21.139	172	Q776965	Memel
+Mufulira	Copperbelt, Zambia	-12.55	28.241	169	Q636209
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Mureşel|Murăşel
+Mahabad	West Azerbaijan, Iran	36.763	45.722	168	Q335518	Mehābād|مَه آباد
+Mary	Turkmenistan	37.594	61.83	167	Q5713	Merv
+Murfreesboro	Tennessee, United States	35.846	-86.39	165	Q501766	Murfreysburo
+Musoma	Mara, Tanzania	-1.5	33.8	164	Q847315	Musome|Muzoma
+Mostaganem	Algeria	35.931	0.089	163	Q849524	Mustaghanim
+Mejicanos	San Salvador Department, El Salvador	13.724	-89.188	160	Q723411	Mexicanos
+Khoroshëvo-Mnevniki	Moscow, Russia	55.784	37.471	159	Q630277	Хорошёво|Хорошёво-Мнёвники
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422	ᱥᱚᱦᱚᱨᱥᱟ
+Lampang	Thailand	18.292	99.493	156	Q1012610	Muang Nagorn Lambang|Muang Nakon Lampang|Muang Lampang|Muang Lakhon Lampang|Mueang Lampang
+Al Miqdadiyah	Diyala, Iraq	33.979	44.937	156	Q2353893	Muqdadiyah
+Kawanishi	Hyogo, Japan	34.817	135.417	155	Q609350	川西市|川西
+Musanze	Northern Province, Rwanda	-1.5	29.635	153	Q246145
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537
+Erzincan	Turkey	39.739	39.49	151	Q136217	Ezirgan
+Musashino	Tokyo, Japan	35.706	139.559	150	Q210661
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349
+Mestre	Veneto, Italy	45.492	12.245	148	Q541405
+Manama	Bahrain	26.228	50.586	147	Q3882	Menama
+Medea	Algeria	36.264	2.754	145	Q1982137
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Meced Sabolc|Mecsekszabolcs|Mecsekalja|Mecek Sabolc
+Mesquite	Texas, United States	32.767	-96.599	145	Q51696
+Valsad	Gujarat, India	20.61	72.934	140	Q302654	ভ্যালসাদ
+Metairie	Louisiana, United States	29.984	-90.153	138	Q126661
+Ejigbo	Osun State, Nigeria	7.903	4.314	138	Q5350128
+Praia	Cabo Verde	14.932	-23.513	138	Q3751	Município da Praia
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Megalokastro|Megalokastron
+Tyre	South Governorate, Lebanon	33.273	35.194	135	Q82070	صور
+Miandoab	West Azerbaijan, Iran	36.967	46.11	134	Q605033	Meyāndoāb
+Madinat Hamad	Northern, Bahrain	26.115	50.507	134	Q2088687	مَدِينَة حَمَد
+Manokwari	West Papua, Indonesia	-0.863	134.064	132	Q848672	Menoekwari
+Dimitrovgrad	Ulyanovsk, Russia	54.214	49.618	132	Q135285	Melekes|Melekess
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Mueang Surat Thani
+Udon Thani	Thailand	17.416	102.786	131	Q816331	Mueang Udon Thani
+Bayan Lepas	Penang, Malaysia	5.3	100.261	130	Q4874282	Mukim 12
+Mardin	Turkey	37.313	40.744	130	Q188022	Mêrdîn
+Pingxiang	Guangxi, China	22.097	106.757	130	Q1027734	萍乡
+Győr	Győr-Moson-Sopron, Hungary	47.683	17.635	129	Q134494	Ménfőcsanak
+Moanda	Bas-Congo, Democratic Republic of the Congo	-5.928	12.371	129	Q1024669	Muanda
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Muang Jieng Hmai|Muang Chieng Mai|Mueang Chiang Mai
+Mustafabad	Delhi, India	28.72	77.268	127	Q1320178
+Murom	Vladimir Oblast, Russia	55.569	42.024	127	Q162677
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Muang Nakawn Rachasima
+Savannakhet	Savannakhet Province, Laos	16.57	104.762	126	Q750443	Muang Savannaket|Muang Kaysone Phomvihane
+Munuf	Monufia, Egypt	30.466	30.932	126	Q951268	Menuf|Menouf|Menoufis
+Metz	Grand Est, France	49.119	6.173	124	Q22690	Mettis
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	Muang Ubon|Muang Ubun|Muang Ubol|Muang Ubon Ratcha-Thani|Mueang Ubon Ratchathani
+Mubende	Central Region, Uganda	0.558	31.395	122	Q3528929	Mubendi
+Ejido	Mérida, Venezuela	8.547	-71.241	121	Q641706
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	ಅದಿಲಾಬಾದ್|ਅਦਿਲਾਬਾਦ
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	Uppal|Upal
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	Mueang Nakhon Pathom
+Pyin Oo Lwin	Mandalay Region, Myanmar	22.035	96.457	117	Q1360318	Memyo|Meimyu
+Merauke	South Papua, Indonesia	-8.5	140.406	117	Q388245
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676
+Ezeiza	Buenos Aires, Argentina	-34.854	-58.525	115	Q1385982
+Mendoza	Argentina	-32.889	-68.846	115	Q44237
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Muang Khon Kaen|Muang Kaun Gean|Muang Khaunkaen|Mueang Khon Kaen
+Tando Muhammad Khan	Sindh, Pakistan	25.124	68.537	114	Q3695618
+Costa Mesa	California, United States	33.641	-117.919	113	Q499196
+Upata	Bolívar, Venezuela	8.016	-62.406	113	Q940082
+Mengmao	Yunnan, China	24.001	97.865	113	Q1355911	Meng-mao-chen
+Ashoknagar Kalyangarh	West Bengal, India	22.864	88.637	111	Q583568	অশোকনগর কল্যাণগড়|अशोकनगर कल्याणगढ़
+Mongu	Western Province, Zambia	-15.248	23.127	111	Q644799	Mungu
+Mulhouse	Grand Est, France	47.752	7.329	111	Q79815	Mülhausen
+Murrieta	California, United States	33.554	-117.214	110	Q838787	Murietta|Murrietta
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	Mughal Sarāi
+Habikino	Osaka, Japan	34.553	135.591	109	Q694308	羽曳野市|羽曳野
+Muriaé	Minas Gerais, Brazil	-21.131	-42.366	108	Q1637446	Murriae|Murihe|Muriahé
+Dera Murad Jamali	Balochistan, Pakistan	28.547	68.223	107	Q2580077
+Mianeh	East Azerbaijan, Iran	37.421	47.715	106	Q720392	Meyāneh
+Mingachevir	Mingacevir City, Azerbaijan	40.764	47.062	106	Q230932	Mengechaur
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	Mermugao
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	Muang Nagorn Sridharmaraj|Muang Nakawn Sri Tamarat|Mueang Nakhon Si Thammarat
+Al-Musayab	Babil, Iraq	32.779	44.29	102	Q4120374	Musaīyib|Musayyib|Museyib
+Medina Estates	Greater Accra, Ghana	5.666	-0.163	101	Q1316141
+Mezhdurechensk	Kuzbass, Russia	53.69	88.062	101	Q158751
+Rosarito	Baja California, Mexico	32.36	-117.046	101	Q1020753	Ejido Mazatlan El Rosarito
+Ginowan	Okinawa, Japan	26.263	127.761	100	Q592065	ぎのわん
+Chanthaburi	Thailand	12.61	102.104	100	Q1015899	Mueang Chanthaburi
+Manbij	Aleppo, Syria	36.528	37.955	99	Q1146939	Membidj|Mennbidj|Membij|Menbij|Menbidj|Memdidge
+Meihekou	Jilin, China	42.529	125.679	99	Q971498	Mei-ho-k’ou-chen|Mei-ho-k’ou|Mei-ho-kow
+Acharnes	Attica, Greece	38.083	23.733	99	Q4670000	Menídhion|Meníoi|Menídhi|Menidi
+Messaad	Djelfa, Algeria	34.154	3.503	97	Q609487	Messad
+Maribor	Urban Municipality of Maribor, Slovenia	46.556	15.646	96	Q1010	Mestna občina Maribor
+Muroran	Hokkaido, Japan	42.317	140.988	96	Q496667
+Vaniyambadi	Tamil Nadu, India	12.682	78.62	95	Q282212	వనియంబాడి
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959	वैजनाथ
+Yala	Thailand	6.54	101.281	94	Q1207083	Muang Yala|Mueang Yala
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	Muang Ratburi|Muang Rajburi|Mueang Ratchaburi
+Muğla	Turkey	37.218	28.366	92	Q216912	Mughlah|Menteshe|Mentese|Mughla
+Muan	Jeollanam-do, South Korea	34.99	126.479	92	Q50241	Muap
+Cuamba	Niassa Province, Mozambique	-14.803	36.537	92	Q1142811	Mukwamba|Mucuamba
+Meshgin Shahr	Ardabil Province, Iran	38.399	47.682	91	Q720048	Meshkīn Shahr
+Thakhek	Khammouane Province, Laos	17.41	104.831	91	Q1018701	Muang Thakek|Muang Khammouan
+Meridian	Idaho, United States	43.612	-116.392	91	Q1085274
+Muradnagar	Uttar Pradesh, India	28.781	77.499	89	Q2450981	Muravnagar
+Mulongo	Haut-Lomami, Democratic Republic of the Congo	-7.835	26.999	89	Q12736006	Mulombo
+Mudon	Mon, Myanmar	16.256	97.725	89	Q6931858
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Medinat Al Thawra
+Yeysk	Krasnodar Krai, Russia	46.693	38.279	88	Q135616	Ейск
+Nenjiang	Heilongjiang, China	49.174	125.22	87	Q6991629	Mergen
+Menifee	California, United States	33.728	-117.146	87	Q3476276
+Menglang	Yunnan, China	22.562	99.91	87	Q1200512	Meng-lang-pa-chen|Meng-lang-pa
+Ryugasaki	Ibaraki, Japan	35.9	140.183	86	Q844138	龍ケ崎市|龍ケ崎
+Mukachevo	Zakarpattia, Ukraine	48.442	22.718	86	Q146456	Munkačevo|Mukacheve|Munkács|Mukaczewo
+Redwood City	California, United States	37.485	-122.236	85	Q505549	Menzesville|Mezesville
+Mehestan	Alborz Province, Iran	35.989	50.745	85	Q1026053
+Melbourne	Florida, United States	28.084	-80.608	85	Q949779
+Chita	Aichi, Japan	35.003	136.864	84	Q495826	知多|知多市
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461	Muhammed ‘Ali Barrage|‘Ezbet Shalaqân
+Sabratah	Az Zawiyah, Libya	32.793	12.488	83	Q192918	صبراتة
+Muş	Turkey	38.732	41.485	83	Q118995
+Merced	California, United States	37.302	-120.483	82	Q499189
+Madaba	Jordan	31.716	35.794	82	Q1683958	Medeba|Meidevā
+Matay	Minya, Egypt	28.419	30.779	82	Q3498842	Muttay
+Nakhon Sawan	Thailand	15.705	100.137	82	Q1012434	Muang Nakawn Sawan|Muang Nakhon Savan|Muang Nagorn Sawarn|Muang Nakhon Sawan|Mueang Nakhon Sawan
+Ashoknagar	Madhya Pradesh, India	24.576	77.731	82	Q589108	অশোকনগর|अशोकनगर|अशोकनगर जिल्ला|ଅଶୋକନଗର|अशोकनगरम्|અશોકનગર જિલ્લો|ಅಶೋಕ್ನಗರ ಜಿಲ್ಲೆ|అశోక్ నగర్ జిల్లా
+Mweka	Kasai, Democratic Republic of the Congo	-4.852	21.559	81	Q2977263	Mueka
+Meru	Meru County, Kenya	0.046	37.656	80	Q934149
+Medford	Oregon, United States	42.327	-122.876	80	Q836663
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	Muang Chieng Rai|Muang Jieng Rai|Muang Chiang Rai|Mueang Chiang Rai
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Mets Karakilisa
+Mungyeong	Gyeongsangbuk-do, South Korea	36.595	128.199	77	Q42095	Munkyong-Mining Region|Mun'gyōng-gun
+Melong	Littoral, Cameroon	5.122	9.961	77	Q3305268
+Upland	California, United States	34.098	-117.648	76	Q747466
+Midyat	Mardin, Turkey	37.419	41.339	76	Q743601	Medeat
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Muang Sakon Nakawn|Muang Sakon Lakon|Muang Sakol Nakorn|Muang Sakon Nakon|Mueang Sakon Nakhon
+Nevşehir	Nevşehir Province, Turkey	38.625	34.712	76	Q206879	Muşkara
+Mek'i	Oromiya, Ethiopia	8.15	38.817	75	Q3304823
+Bethlehem	Pennsylvania, United States	40.626	-75.37	75	Q164380	Menagachsink
+Medenine	Medenine Governorate, Tunisia	33.355	10.505	71	Q846653
+Upington	Northern Cape, South Africa	-28.448	21.256	71	Q575780
+Sur	Southeastern Governorate, Oman	22.567	59.529	71	Q737270	صور|صور، عمان
+Ejura	Ashanti, Ghana	7.386	-1.356	71	Q1322026
+Muncie	Indiana, United States	40.193	-85.386	70	Q932981	Muncey Town|Munseetown|Munsey
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Mehmedabad
+Mengcheng Chengguanzhen	Anhui, China	33.266	116.566	70	Q5091344	Meng-ch’eng-hsien|Mengcheng
+Moquegua	Moquegua Department, Peru	-17.197	-70.936	70	Q1000346	Mukiwa|Muqiwa
+Mangrol	Gujarat, India	21.123	70.115	70	Q2577440	Mūngrol
+Mobarakeh	Isfahan, Iran	32.346	51.502	69	Q81440	Mubārakeh
+Mettupalayam	Coimbatore, Tamil Nadu, India	11.3	76.935	69	Q198131	Mettupālaiyam
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370	वसमत
+Munnar	Kerala, India	10.088	77.062	68	Q1025124
+Mustamäe	Harjumaa, Estonia	59.405	24.681	68	Q1632467
+Xo‘jayli Shahri	Karakalpakstan, Uzbekistan	42.409	59.445	68	Q1400173	Ходжейли
+City of Isabela	Autonomous Region in Muslim Mindanao, Philippines	6.704	121.971	67	Q1710	Municipality of Isabela
+I`zaz	Aleppo, Syria	36.587	37.047	66	Q277674	E'zaz|Ezzaz
+Mengyin	Shandong, China	35.707	117.926	66	Q1198263	Meng-yin-hsien
+Middletown	New Jersey, United States	40.394	-74.117	65	Q105339619	Municipio de Middletown
+Meleuz	Bashkortostan Republic, Russia	52.965	55.933	65	Q158798
+Mecheria	Naama, Algeria	33.545	-0.281	65	Q2606114	Mechria
+West Bloomfield Township	Michigan, United States	42.569	-83.384	65	Q1851708	Municipio de West Bloomfield
+Meulaboh	Aceh, Indonesia	4.144	96.127	65	Q1026402
+Talavera	Central Luzon, Philippines	15.588	120.919	65	Q55592	Municipality of Talavera
+Chacao	Miranda, Venezuela	10.496	-66.854	65	Q374734	Municipio Chacao
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	Muang Kanchana Buri
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Muang Nong Khay|Muang Nawng Kai|Mueang Nong Khai
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Muang Samudh Sagorn|Muang Samut Sakhon|Muang Samut Sakawn|Mueang Samut Sakhon|Mueang Sakhon Buri|Mueang Tha Chin
+Mercedes	Buenos Aires, Argentina	-34.651	-59.431	63	Q1027041
+Medicine Hat	Alberta, Canada	50.039	-110.677	63	Q368241
+Mahdasht	Tehran, Iran	35.728	50.813	63	Q2430889	مَرد آباد
+Mustafakemalpaşa	Bursa Province, Turkey	40.038	28.409	63	Q719537
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Muang Phitsanulok|Muang Pitsanulok
+Mizan Teferi	South West Ethiopia Peoples' Region, Ethiopia	6.999	35.589	62	Q3317332	Mesan
+Mudu	Jiangsu, China	31.256	120.519	62	Q6112395	Mu-tu-chen|Mu-tu
+Songkhla	Thailand	7.199	100.595	62	Q795595	Muang Sawng Kla|Muang Songkla
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654	ভ্রিন্দাকালাম
+Mushie	Mai-Ndombe, Democratic Republic of the Congo	-3.017	16.922	61	Q1102126
+Wanparti	Telangana, India	16.367	78.069	61	Q2563513	వనపర్తి|वनपर्ति|ਵਨਪ੍ਰਤੀ
+Upper Gilgil	Nyandarua County, Kenya	-0.212	36.272	61	Q3499651
+Chełm	Lublin, Poland	51.143	23.472	60	Q234184	Холм
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	Methala|Muchiri|Muziris|Muchiripattinam|Muyirikkodu
+Melbourne CBD	Victoria, Australia	-37.815	144.967	60	Q6811747	Melbourne central business district|Melbourne City Centre
+Meriden	Connecticut, United States	41.538	-72.807	60	Q54220
+Békéscsaba	Bekes County, Hungary	46.683	21.1	60	Q178878	Mezőmegyer
+Metu	Oromiya, Ethiopia	8.3	35.583	60	Q3175104	Mettu
+Mielec	Subcarpathia, Poland	50.287	21.424	60	Q658861	Melets
+Esfarayen	North Khorasan, Iran	37.076	57.51	59	Q42284	Meyanābād
+Meïganga	Adamaoua, Cameroon	6.517	14.3	59	Q2629052	Meiganda
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	Meuangkamphayng|Muang Kum Pang Pet|Muang Kam Phaeng Phet|Muang Kam Bheng Bhej
+Upleta	Gujarat, India	21.74	70.283	59	Q2734950
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Muang Chaiyapum|Muang Jaiyabhum
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	Muang Utaradit|Muang Utaradith
+Murakami	Niigata, Japan	38.233	139.483	58	Q284503
+Sanford	Florida, United States	28.801	-81.273	58	Q786770	Mellonville
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Muang Lobh Buri|Muang Xop Buri|Muang Lopburi|Mueang Lop Buri
+El Hatillo	Miranda, Venezuela	10.424	-66.826	58	Q975765	Municipio El Hatillo
+Medford	Massachusetts, United States	42.418	-71.106	57	Q54145
+Mulbagal	Karnataka, India	13.164	78.393	57	Q2558254
+Xam Nua	Houaphan, Laos	20.416	104.045	57	Q14842846	Muang Sam|Muang Xam Nua
+Muko	Kyoto, Japan	34.965	135.704	57	Q850640
+Malard	Tehran, Iran	35.666	50.977	57	Q2538472	Melārd|مَلار
+Mettur	Tamil Nadu, India	11.788	77.801	57	Q2725572
+Mutsu	Aomori, Japan	41.289	141.217	56	Q641992
+Melo	Cerro Largo, Uruguay	-32.368	-54.164	56	Q738250
+Chumphon	Thailand	10.496	99.18	56	Q637500	Muang Jum Bhorn|Muang Choum Pon|Muang Champawn|Muang Chumporn|Muang Chum Pon|Mueang Chumphon
+Abington	Pennsylvania, United States	40.121	-75.118	55	Q123653859	Municipio de Abington
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Muang Kalasin|Muang Kansin|Muang Kalasim|Muang Kalassim|Mueang Kalasin
+Luang Prabang	Luang Prabang Province, Laos	19.893	102.153	55	Q190165	Muang Louangphabang
+Al Mayadin	Deir ez-Zor, Syria	35.02	40.452	55	Q310895	Meyedine|Meyādīn|Meyadine
+Meikle Earnock	Scotland, United Kingdom	55.75	-4.033	54	Q6810058
+Meaux	Île-de-France, France	48.96	2.879	54	Q207620
+Lakewood	New Jersey, United States	40.098	-74.218	54	Q14705694	Municipio de Lakewood
+Mongo	Guéra, Chad	12.185	18.688	54	Q540895	Mūnqū
+Mercedes	Bicol Region, Philippines	14.109	123.011	54	Q356734	Meredes
+Menemen	İzmir Province, Turkey	38.608	27.069	53	Q2152404
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Muang Supan|Muang Subharn|Muang Suphan|Mueang Suphan Buri
+Mubarakpur	Uttar Pradesh, India	26.089	83.291	53	Q12447218
+Metrotown	British Columbia, Canada	49.225	-123	52	Q14874689
+Mudhol	Karnataka, India	16.334	75.283	52	Q1514203
+Methuen	Massachusetts, United States	42.726	-71.191	52	Q54179
+Meybod	Yazd Province, Iran	32.25	54.017	52	Q664115
+Mahdia	Mahdia Governorate, Tunisia	35.505	11.062	52	Q466054	Mehdia
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Mueang Maha Sarakham
+Tŭytepa	Tashkent Region, Uzbekistan	41.032	69.363	51	Q891949	Нурафшон
+Musina	Limpopo, South Africa	-22.349	30.041	51	Q1025661
+Merzifon	Amasya, Turkey	40.873	35.463	51	Q958135
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	Muang Phetchabun|Muang Petchboun|Muang Phecha Bun|Muang Bheia Burn
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	ભભુઆ|भभुआ
+Mui Ne	Lam Dong, Vietnam	10.933	108.283	50	Q1317125
+Mellit	Northern Darfur, Sudan	14.133	25.55	50	Q12245024
+Moyobamba	San Martín Department, Peru	-6.034	-76.974	50	Q285672	Muyupampa
+'Izbat 'Ali as Sayyid	Beheira, Egypt	31.157	30.148	50		‘Ezbet ‘Ali
+Al Burj	Kafr el-Sheikh, Egypt	31.582	30.981	50		‘Ezbet el-Burg
+Al Madinah	Basra, Iraq	30.963	47.27	50		Medineh
+Bensalem	Pennsylvania, United States	40.105	-74.951	50	Q135991828	Municipio de Bensalem
+Charleville-Mézières	Grand Est, France	49.769	4.725	50	Q2960786	Mézières
+Chonglong	Sichuan, China	29.781	104.852	50	Q49278756	重龙
+City of Muntinlupa	Calabarzon, Philippines	14.39	121.047	50	Q17176	Muntinlupa City|Muntinlupa
+Ezhva	Komi, Russia	61.813	50.728	50	Q3926683
+Ezza-Ohu	Ebonyi State, Nigeria	6.441	8.084	50	Q33435676
+Güngören Merter	Istanbul, Turkey	41.007	28.888	50	Q49005835	Merter
+Huoqiu Chengguanzhen	Anhui, China	32.355	116.294	50	Q10929548	霍邱城关镇
+Jinshi	Hunan, China	29.605	111.87	50	Q28794463	津市|津市市
+Jiujiang	Jiangxi, China	29.705	116.002	50	Q28794481	九江|九江市
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713	Mueang Kabin Buri
+Keur Médoune	Diourbel Region, Senegal	14.758	-15.904	50		Méri M’Backé|Méri Mbaké|Méril
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	Mueang Klaeng
+Kunitachi	Tokyo, Japan	35.683	139.438	50	Q330007	国立
+La Piedad de Cabadas	Michoacán, Mexico	20.341	-102.023	50	Q1799019	Municipio La Piedad
+Lat Krabang	Bangkok, Thailand	13.722	100.785	50		ลาดกระบัง
+Lat Phrao	Bangkok, Thailand	13.803	100.607	50		ลาดพร้าว
+Mateare	Managua Department, Nicaragua	12.235	-86.428	50	Q131334237	Meteare
+Mechelen	Flanders, Belgium	51.026	4.478	50	Q21765751	Mecheln
+Medellín	Antioquia, Colombia	6.245	-75.572	50	Q23686302
+Mediaş	Sibiu County, Romania	46.167	24.35	50	Q16898519	Medgyes|Medivisch
+Meerbusch	North Rhine-Westphalia, Germany	51.253	6.688	50
+Meidling	Vienna, Austria	48.167	16.333	50	Q1917668
+Melati	Yogyakarta, Indonesia	-7.733	110.367	50	Q24878165
+Melilla	Spain	35.294	-2.938	50	Q23984135
+Melipilla	Santiago Metropolitan, Chile	-33.689	-71.215	50	Q22493780	Mellipilla
+Mendaha	Jambi, Indonesia	-1.016	103.593	50	Q24879558
+Menden	North Rhine-Westphalia, Germany	51.443	7.778	50	Q32130688
+Mendip	England, United Kingdom	51.237	-2.627	50
+Mene Grande	Zulia, Venezuela	9.846	-70.927	50	Q6010214
+Menghuan	Yunnan, China	24.435	98.584	50
+Mengzi	Yunnan, China	23.368	103.382	50
+Mentougou	Beijing, China	39.938	116.093	50	Q28794742	Men-t’ou-kou-ho-t’an|Men-t’ou-kou
+Mercier–Hochelaga-Maisonneuve	Quebec, Canada	45.572	-73.546	50
+Merelani	Arusha, Tanzania	-3.562	36.979	50	Q35728053	Meralani
+Merter Keresteciler	Istanbul, Turkey	41.013	28.886	50	Q49005924
+Mertoyudan	Central Java, Indonesia	-7.52	110.226	50	Q24872658	Mertajoedan|Mertojudan|Mertojoedan
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		Mushkīnābād|Meshgīnābād|Meshkīnābād
+Metairie Terrace	Louisiana, United States	29.979	-90.164	50	Q35728355
+Metpalle	Telangana, India	18.847	78.626	50		Metpalli
+Metro	Lampung, Indonesia	-5.113	105.307	50	Q26761539	Metra
+Metrogorodok	Moscow, Russia	55.81	37.787	50	Q2626887
+Miyang	Yunnan, China	24.404	103.443	50	Q11067843	弥勒|弥勒县
+Mohammadpur	Rajshahi Division, Bangladesh	24.898	88.528	50		Muhammadpur
+Mu-se	Shan State, Myanmar	23.997	97.901	50
+Muadamiyat al-Sham	Rif-dimashq, Syria	33.465	36.202	50		Mu‘az̧z̧amīyat ash Shīḩ|Mu‘aḑḑamīyat ash Shaykh|Mu‘aḑḑamīyah|Mu‘aḑḑamīyat ash Shīḩ|Mu‘aḑḑamīyat ash Shām|Muadamia
+Muhanga	Southern Province, Rwanda	-2.023	29.707	50		Muhange
+Mujiayingzi	Inner Mongolia, China	42.117	118.783	50	Q28835425
+Mukandpur	Delhi, India	28.739	77.183	50		Mukand Pur
+Mulenvos	Luanda, Angola	-8.867	13.334	50
+Muling	Heilongjiang, China	44.916	130.517	50	Q49278706	Mu-leng-hsien|Mu-leng|Muleng Shi
+Munakata	Fukuoka, Japan	33.796	130.559	50
+Muncar	East Java, Indonesia	-8.433	114.333	50	Q24855160	Muntjar
+Mundka	Delhi, India	28.68	77.03	50
+Muntilan	Central Java, Indonesia	-7.581	110.293	50	Q25106710
+Muricay	Zamboanga Peninsula, Philippines	7.827	123.478	50	Q31812511
+Musashimurayama	Tokyo, Japan	35.742	139.426	50
+Mutengene	South-West, Cameroon	4.091	9.314	50	Q10334043
+Muñoz	Central Luzon, Philippines	15.716	120.903	50	Q55597
+Méagui	Bas-Sassandra, Ivory Coast	5.412	-6.56	50
+Mérida	Extremadura, Spain	38.918	-6.343	50~	Q31918813
+Mérignac	New Aquitaine, France	44.842	-0.645	50	Q35736574	Merignae|Meirinhac
+Narutocho-mitsuishi	Tokushima, Japan	34.199	134.609	50	Q11675461	Muya
+Ninghai	Shandong, China	37.384	121.609	50	Q10946056	Muping
+Osijek	County of Osijek-Baranja, Croatia	45.551	18.694	50	Q49280711	Mursia
+Paju	Gyeonggi-do, South Korea	37.761	126.773	50		Munemi|Munaemi
+Paya Terubong	Penang, Malaysia	5.373	100.28	50		Mukim 13
+Prachantakham	Prachin Buri, Thailand	14.064	101.516	50		Mueang Prachantakham
+Sabbashahr	Tehran, Iran	35.58	51.114	50		صباشهر
+Saitama	Japan	35.908	139.657	50	Q49295329	さいたま
+Shuangfengqiao	Chongqing, China	29.719	106.627	50		渝北区
+Suwaylih	Balqa, Jordan	32.022	35.844	50		صويلح
+São João de Meriti	Rio de Janeiro, Brazil	-22.804	-43.372	50	Q32152514	Merity|Meriti
+Taman Melawati	Selangor, Malaysia	3.211	101.748	50		Melawati
+Toufen	Taiwan	24.688	120.909	50	Q713758	頭份
+Uptown	Illinois, United States	41.966	-87.653	50	Q2746755
+Yarmouk	Damascus Governorate, Syria	33.47	36.302	50	Q2918779	Mukhayam Yarmouk|Mukhayyam al Yarmūk|مخيم اليرموك
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Muang Chachurngsao|Muong Chaxungsao|Muang Shajeungdhrao|Muang Shajeungtrao|Mueang Chachoengsao
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525	Medu Kongkar-dsong|Metrokongkar|Medrogungkhar|Metu Kongkar Dzong|Medugonkar|Medu Kongkar Dzong|Meda Kongkar Dzong
+Mumbwa	Central Province, Zambia	-14.983	27.062	49	Q1952600
+Mut	Mersin, Turkey	36.644	33.439	49	Q49277928
+Murray	Utah, United States	40.667	-111.888	49	Q482822
+Copacabana	Antioquia, Colombia	6.346	-75.509	49	Q23694976	Municipio de Copacabana
+Megion	Khanty-Mansia, Russia	61.034	76.107	49	Q158405
+East Brunswick	New Jersey, United States	40.428	-74.416	48	Q1086351	Municipio de East Brunswick
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Mezőzombor
+Tovar	Mérida, Venezuela	8.33	-71.753	48	Q2882735	Municipio Tovar
+Babolsar	Mazandaran, Iran	36.699	52.65	48	Q643187	Meshed-i-Sar
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Muang Takoua Pa|Muang Takuk Pa|Muang Taukopah|Muang Takuapa
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Ejmiatsin
+Merouana	Batna, Algeria	35.631	5.912	48	Q3174992
+Azna	Lorestan Province, Iran	33.456	49.456	47	Q604576	Eznā
+Upper Hutt	Wellington Region, New Zealand	-41.138	175.05	47	Q166002
+Upper Bicutan	National Capital Region, Philippines	14.5	121.051	47
+Pran Buri	Prachuap Khiri Khan, Thailand	12.385	99.902	47	Q28731267	Muang Pran|Meuangpran|Muang Pran Kao|Mueang Pran|Mueang Pran Buri
+Sowme'eh Sara	Gilan Province, Iran	37.301	49.315	47		صومعه سرا
+Mentor	Ohio, United States	41.666	-81.34	47	Q543780
+Medak	Telangana, India	18.045	78.261	47	Q2330577
+Surin	Thailand	14.882	103.494	47	Q1207067	Muang Sourin|Muang Surin|Mueang Surin
+Mrirt	Beni Mellal-Khenifra, Morocco	33.164	-5.567	47		Ej Jemâ de Mrirt
+Muara Teweh	Central Kalimantan, Indonesia	-0.947	114.896	47	Q19729450	Muaratewa|Muarateweh|Muaratawe|Muaratewe
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Muang Petchaboun|Muang Bheja Buri|Muang Pecha Buri|Mueang Phetchaburi
+Maku	Bushehr, Iran	27.849	52.423	47		مَكُن
+Medianeira	Paraná, Brazil	-25.295	-54.094	47	Q22037952
+Melle	Lower Saxony, Germany	52.202	8.338	46	Q32129962
+Baitao	Chongqing, China	29.551	107.487	46		白涛|白涛镇
+Merta	Rajasthan, India	26.649	74.034	46	Q2544240
+Antigua Guatemala	Sacatepéquez, Guatemala	14.556	-90.733	46	Q25181942	Muy Noble y Muy Leal Ciudad de Santiago de los Caballeros
+Mei Foo	Sham Shui Po, Hong Kong	22.337	114.139	46		Meifoo
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	Upper Nazareth
+Mustafabad	Punjab, Pakistan	30.892	73.499	46	Q35735958
+Mumias	Kakamega County, Kenya	0.335	34.488	45	Q1020110
+Centar Zupa	Centar Zhupa, North Macedonia	41.478	20.559	45	Q1053477	Merkez Jupa
+Meddappakkam	Tamil Nadu, India	12.917	80.194	45		Medavakkam
+Mehkar	Maharashtra, India	20.151	76.568	45	Q2673732
+Moatize	Tete, Mozambique	-16.115	33.729	45	Q1289776	Muatize
+Visharam	Tamil Nadu, India	12.918	79.278	45		Melvisharam
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Muang Sisaket|Muang Srisaket|Mueang Si Sa Ket
+Meudon	Île-de-France, France	48.814	2.235	45	Q234735
+Mae Sot	Tak, Thailand	16.717	98.567	45	Q1015445	Mesort|Mehsord|Mesod|Mēsoht
+Lukavac	Federation of B&H, Bosnia and Herzegovina	44.542	18.526	45	Q1017976	Muslimanski Lukavac
+Memari	West Bengal, India	23.176	88.097	44	Q2563886
+Merksem	Flanders, Belgium	51.246	4.449	44	Q2543761	Merxem
+Karacabey	Bursa Province, Turkey	40.213	28.361	44	Q130539	Muhalich
+Memmingen	Bavaria, Germany	47.984	10.185	44	Q138823489
+Malemba	Lualaba, Democratic Republic of the Congo	-10.378	24.545	44		Mulemba
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44		Хонобод
+Mutubas	Kafr el-Sheikh, Egypt	31.294	30.522	44		Muṭûbis
+Merthyr Tydfil	Wales, United Kingdom	51.748	-3.378	44	Q752762	Merthyr Tudful|Mertyr Tydfil
+Melmadai	Tamil Nadu, India	9.926	78.15	44
+Muyuka	South-West, Cameroon	4.29	9.41	44	Q23667291
+Mexico	Central Luzon, Philippines	15.065	120.72	44~
+Pattani	Thailand	6.868	101.25	44	Q1025966	Muang Patani|Muang Tara
+Mercedes	Soriano, Uruguay	-33.252	-58.03	44	Q844914
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Muang Patalung|Mueang Phatthalung
+Medgidia	Constanța County, Romania	44.25	28.283	43	Q16898206	Medjidia
+Murang’a	Kenya	-0.721	37.153	43	Q974323
+Munsan	Gyeonggi-do, South Korea	37.859	126.785	43	Q27275713
+Lamphun	Thailand	18.581	99.007	43	Q1211214	Muang Lampun|Muang Lamphun|Muang Lam Poun|Mueang Lamphun
+Möng La	Shan State, Myanmar	21.671	100.013	43	Q1695650	Meng La
+Lai Chau	Lai Châu Province, Vietnam	22.396	103.458	43		Muang Lay
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124	Mechkastroy
+Arlington	Massachusetts, United States	42.415	-71.156	43	Q2090461	Menotomy
+Mucuri	Bahia, Brazil	-18.086	-39.551	42	Q22038324	Mucury
+Mer'awi	Amhara, Ethiopia	11.417	37.167	42	Q20982437
+Mentakab	Pahang, Malaysia	3.485	102.348	42	Q2944710	Mentekab
+Luobei	Heilongjiang, China	47.576	130.813	42	Q1404716	萝北县|萝北
+Vaijapur	Maharashtra, India	19.927	74.728	41	Q2451016	વૈજાપુર|वैजापुर|वैजापूर|வைஜபூர்
+Merano	Trentino-Alto Adige, Italy	46.668	11.16	41	Q30027458	Meran
+Muaná	Pará, Brazil	-1.528	-49.217	41	Q22018394
+Meftah	Blida, Algeria	36.62	3.222	41	Q2215400
+Méhana	Tillabéri Region, Niger	14.394	1.134	41	Q542647	Mehanna|Méana
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Mukdaharn|Muang Muk Da Han|Muk|Mukdatarn|Muang Ban Muk Dahan|Mueng Mukdahan|Mueang Mukdahan
+Al Mijlad	West Kordofan, Sudan	11.033	27.733	40	Q14624862	Muglad
+Mutang	Hainan, China	19.808	109.345	40	Q11093058
+Murtizapur	Maharashtra, India	20.733	77.367	40	Q2445448	Murtazāpur|Murtajāpur
+Bantwal	Karnataka, India	12.89	75.035	40	Q633136	வந்தவாழ்
+Melur	Tamil Nadu, India	10.032	78.339	40	Q2554919
+Mingshan	Chongqing, China	29.878	107.699	40		名山
+Meridian	Mississippi, United States	32.364	-88.704	40	Q118152
+Puyallup	Washington, United States	47.185	-122.293	40	Q179336	Meekersville
+Metlili Chaamba	Ghardaia, Algeria	32.267	3.633	40	Q3307398	Metlili-les Chaamba|Metlili|Mettlili Chaamba
+Murshidabad	West Bengal, India	24.184	88.272	40	Q1017175
+Mettmann	North Rhine-Westphalia, Germany	51.25	6.975	40
+Mehendiganj	Barisal Division, Bangladesh	22.823	90.529	39	Q4292166	Mehdigunj
+Mörön	Khövsgöl Province, Mongolia	49.634	100.162	39	Q572951	Mu-lin|Mu-lin-fu-lieh|Muren|Murenfure|Muringoru|Murun-kuren|Murun
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	కౌలా కాంగ్సర్
+Mentiri	Brunei-Muara, Brunei	4.971	115.021	39	Q2365615
+Mukondapalli	Tamil Nadu, India	12.751	77.802	39
+Muravlenko	Yamalo-Nenets, Russia	63.79	74.523	39	Q159501
+El Meghaïer	El Mghair, Algeria	33.951	5.922	39		Meraïeur
+Möng Yawng	Shan State, Myanmar	21.179	100.358	39	Q6899442	Meng-yang
+Metlaoui	Gafsa, Tunisia	34.321	8.402	39	Q983673	Metlaoni
+Cleethorpes	England, United Kingdom	53.56	-0.032	39	Q587765	Meggies
+Esperanza	Sonora, Mexico	27.58	-109.931	39	Q27940770	Ejido de Esperanza
+Melun	Île-de-France, France	48.546	2.654	39	Q41139
+Menzel Temime	Nabeul Governorate, Tunisia	36.782	10.988	39	Q764435	Mennzel Temine|Menzel Jemime|Menzel Temine|Menzel-Temimi|Menzel Termine
+Gainesville	Georgia, United States	34.298	-83.824	39	Q651051	Mules Crossing|Mule Camp Springs|Mules Junction
+Melchor Ocampo	México, Mexico	19.71	-99.143	39	Q20146883
+Phrae	Thailand	18.146	100.141	39	Q1207145	Muang Pre|Muang Phrae|Muang Bhre|Mueang Phrae
+Muskogee	Oklahoma, United States	35.748	-95.37	38	Q524233	Muskogy|Muscogee
+Muskegon	Michigan, United States	43.234	-86.248	38	Q952097
+Sinjar	Nineveh, Iraq	36.321	41.877	38	Q955690	Սինջար
+Murata	Miyagi, Japan	38.119	140.724	38
+Mühlhausen	Thuringia, Germany	51.209	10.453	38	Q32664001	Muehlhausen
+Madinat `Isa	Southern Governorate, Bahrain	26.174	50.548	38	Q1017673	Medinat Isa|مَدِينَة عِيسَى
+Songwŏn-ŭp	Chagang, North Korea	40.373	126.308	38		Meibun|Meibun-dŏ
+Columbia Heights	of Columbia, United States	38.926	-77.029	38	Q5149710	Meridian Hill|Meridian Hill Heights
+‘Izbat al Burj	Dakahlia, Egypt	31.508	31.841	38	Q1010823	‘Ezbet el-Burg
+Muang Phonsavan	Xiangkhoang, Laos	19.449	103.192	38	Q1011711
+Pandan	Western Visayas, Philippines	11.745	122.1	37		Municipality of Pandan
+Mei Foo Sun Chuen	Sham Shui Po, Hong Kong	22.336	114.14	37
+Sukhothai	Thailand	17.008	99.823	37	Q986737	Muang Soukotai|Muang Sukotai
+Melito di Napoli	Campania, Italy	40.919	14.231	37	Q30027434
+Muizenberg	Western Cape, South Africa	-34.097	18.48	37	Q116448
+Mudong	Chongqing, China	29.573	106.839	37	Q11093072	Mu-tung-chen|Mu-tung|Mu-tung-ch’ang
+Kantharalak	Si Sa Ket, Thailand	14.641	104.65	37	Q11980393	Muang Uthumpa|Muong Utumpar|Muang Uthumpau|Mueang Uthumphon Phisai
+Médina Gounas	Kolda, Senegal	13.136	-13.756	37		Médina Gonassé
+Upplands Väsby	Stockholm, Sweden	59.518	17.911	37	Q54343	Uplands Väsby|Upplands Vaesby
+Mendez-Nuñez	Calabarzon, Philippines	14.129	120.906	37	Q62784	Mendez
+Haomen	Qinghai, China	37.376	101.622	37	Q11149193	Men-yüan-hui-tsu-tzu-chih-hsien
+Mungeli	Chhattisgarh, India	22.066	81.685	36	Q2452734
+Mechanicsville	Virginia, United States	37.609	-77.373	36	Q1375703
+Mersa	Amhara, Ethiopia	11.667	39.65	36	Q25247389
+Menomonee Falls	Wisconsin, United States	43.179	-88.117	36	Q1787576	Menomonee
+Humbe	Cunene, Angola	-16.686	14.903	36		Mutano
+Mulia	Central Papua, Indonesia	-3.715	137.985	36
+Phichit	Thailand	16.442	100.349	36	Q1365823	Muang Phichit|Muang Pitchit|Muang Bhichit|Muang Phijit
+Det Udom	Ubon Ratchathani, Thailand	14.906	105.078	36	Q15310409	Muang Det|Mueang Det Udom
+Medchal	Telangana, India	17.63	78.481	36	Q3430279
+Mahemdavad	Gujarat, India	22.824	72.756	35	Q2233469	Mehmadābād
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359	Mueang Tha Bo
+Loei	Thailand	17.491	101.727	35	Q598784	Muang Loei|Muang Loi|Muang Leoi|Muang Lai|Muang Loeui|Mueang Loei
+Merrillville	Indiana, United States	41.483	-87.333	35	Q549140
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Meklong|Me Klawng|Me-klohng|Meh Klong|Muang Samut Sang Khran|Muang Samut Songgram|Muang Samudh Songgram|Mueang Samut Songkhram
+Ciudad Melchor Múzquiz	Coahuila, Mexico	27.879	-101.516	35	Q20251740	Muzguiz|Muzquiz|Melchor Múzquiz
+Ez Zahra	Ben Arous Governorate, Tunisia	36.746	10.308	35
+Upper Arlington	Ohio, United States	39.995	-83.062	35	Q1924921	Upper Arlngtn
+Merseburg	Saxony-Anhalt, Germany	51.355	11.989	35	Q32132011
+Amnat Charoen	Thailand	15.859	104.629	35	Q473674	Mueang Amnat Charoen
+Merritt Island	Florida, United States	28.359	-80.69	35	Q991010
+San Dimas	California, United States	34.107	-117.807	35	Q923845	Mud Springs
+San Jose de Metan	Salta, Argentina	-25.497	-64.971	35		Metán
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Muang Nakhon Phanom|Mueang Nakhon Phanom
+Miercurea-Ciuc	Harghita County, Romania	46.35	25.8	34	Q16898293	Mercurea Ciuc
+Nurlat	Tatarstan Republic, Russia	54.429	50.806	34	Q175533	Нурлат
+Paz de Ariporo	Casanare Department, Colombia	5.881	-71.892	34		Municipio Paz de Ariporo
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Muang Kamatdhasai|Muang Kmuthasai|Muang Kamuta Sai|Muang Kamutthasai|Muang Kamouttasai|Muang Gamutra Sai|Mueang Nong Bua Lamphu
+Mechraa Bel Ksiri	Rabat-Salé-Kénitra, Morocco	34.574	-5.956	34	Q27515214	Mechra al Ksiri|Mechra-bel-Kairi|Mechrá Belqsiri
+Mehidpur	Madhya Pradesh, India	23.489	75.658	34	Q2311223
+Mahriz	Yazd Province, Iran	31.584	54.443	34	Q888964	Mehrīz
+Mugnano di Napoli	Campania, Italy	40.909	14.21	34	Q30028105
+Muddebihal	Karnataka, India	16.338	76.132	34	Q2340069
+Meppen	Lower Saxony, Germany	52.691	7.291	34	Q32131232
+Chester	Pennsylvania, United States	39.848	-75.358	34	Q368045	Uplandt
+Mussende	Kwanza Sul, Angola	-10.514	16.02	34		Munende
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	Mercāra|Merkara
+Mulleriyawa	Western Province, Sri Lanka	6.933	79.93	34	Q25637744
+Mukah	Sarawak, Malaysia	2.894	112.091	33	Q2219702	Muka
+Menlo Park	California, United States	37.454	-122.182	33	Q74195
+Al Mithnab	Al-Qassim Region, Saudi Arabia	25.86	44.222	33	Q31875194	Mudhnib
+Muhammadabad	Ghazipur, Uttar Pradesh, India	25.619	83.756	33
+Manitowoc	Wisconsin, United States	44.089	-87.658	33	Q536759	Munedowk
+Zintan	Jabal al Gharbi, Libya	31.932	12.253	33	Q61102	Ez-Zintán
+Mutuáli	Nampula, Mozambique	-14.871	37.004	33	Q6451321
+Vitória do Mearim	Maranhão, Brazil	-3.462	-44.871	33	Q22011432	Mearim
+Musabani	Jharkhand, India	22.511	86.457	33	Q2738423	Mushābani
+Kholmsk	Sakhalin Oblast, Russia	47.046	142.049	33	Q197609	Холмск
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Muang Prachin Buri|Mueang Prachin Buri
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Хошут
+Muttayyapuram	Tamil Nadu, India	8.75	78.131	32
+Mazeikiai	Telsiai, Lithuania	56.317	22.333	32	Q203675	Murawlewo|Muravjovo
+Gajendragarh	Karnataka, India	15.736	75.97	32	Q1525274	கஜேந்திரகாட்
+Nurota	Navoiy Region, Uzbekistan	40.561	65.689	32	Q609414	Нурота
+Meschede	North Rhine-Westphalia, Germany	51.35	8.283	32	Q32132432
+Meerpet	Telangana, India	17.321	78.53	32
+Medicilândia	Pará, Brazil	-3.446	-52.889	32
+Menen	Flanders, Belgium	50.797	3.122	32	Q31824091	Menin|Meenen
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		宕昌城关镇|宕昌|宕昌县
+Megarine	Touggourt, Algeria	33.192	6.087	32	Q2384877	Meggarine
+Mundelein	Illinois, United States	42.263	-88.004	32	Q1812582
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640	வந்தவாசி
+Mehdia daira de meghila	Tiaret, Algeria	35.431	1.757	31	Q3277676	Mehdia
+Mehdya	Rabat-Salé-Kénitra, Morocco	34.256	-6.673	31		Mehdia-Plage|Mehediya|Mehdaia|Mehedia|Media|Mendiya-Plage|Mehdia|Mehdiya|Mehediyah|Mehedyia
+Krabi	Thailand	8.073	98.911	31	Q1000353	Muang Krabi|Mueang Krabi
+Merzig	Saarland, Germany	49.443	6.639	31
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	Muang Yering|Muang Yaring
+Adirampattinam	Tamil Nadu, India	10.341	79.379	31	Q490694	अदिरामपट्टिनम|അദിരാമ്പട്ടിനാം
+Suran	Hama, Syria	35.292	36.748	31	Q7645373	صوران
+Meppel	Drenthe, The Netherlands	52.696	6.194	31	Q33461897
+Mednogorsk	Orenburg Oblast, Russia	51.406	57.588	31	Q158424
+Mercedes	Corrientes, Argentina	-29.184	-58.075	31	Q1783539
+Moodubidire	Karnataka, India	13.067	74.995	31	Q1949058	Mudabidri|Mūdbidri
+Khorugh	Gorno-Badakhshan, Tajikistan	37.49	71.553	30	Q467501	Хорог|Хоруғ
+Murzuk	Murzuq, Libya	25.916	13.918	30	Q526822	Murzuch
+Mehar	Sindh, Pakistan	27.18	67.821	30	Q6809222
+Muvattupuzha	Kerala, India	9.98	76.574	30	Q2341743
+Madukkarai	Tamil Nadu, India	10.906	76.963	30	Q2236242	Mudukarai
+Mengla	Yunnan, China	21.462	101.564	30		Muong La
+Musiri	Tamil Nadu, India	10.953	78.444	30	Q2554808
+Mugala	Xinjiang, China	36.855	81.664	30		Mughalla
+Muborak	Qashqadaryo, Uzbekistan	39.255	65.153	30	Q599533	Mubarek
+Meskiana	Oum el Bouaghi, Algeria	35.631	7.666	30	Q3306857
+Multai	Madhya Pradesh, India	21.775	78.258	30	Q2446460
+Metamorfosi	Attica, Greece	38.066	23.764	30	Q2290700
+Upper Dir	Khyber Pakhtunkhwa, Pakistan	35.207	71.877	30	Q654483
+Mukerian	Punjab, India	31.954	75.617	30	Q2442516
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Ховд
+Mandali	Diyala, Iraq	33.748	45.555	30	Q1382440	Mendali|Mendéli
+Minad	Kerala, India	8.85	76.695	30		Meenad
+Meijiang	Chongqing, China	28.264	109.027	30	Q11114983
+Muvattupula	Kerala, India	9.985	76.577	30	Q26782362	Muvatupuzha|Muvatupusha
+Adoor	Kerala, India	9.156	76.732	30	Q490941	ଅଦୂର|ಅದೂರು
+Menton	Provence-Alpes-Côte d'Azur, France	43.776	7.504	30	Q180083
+Mekla	Tizi Ouzou, Algeria	36.682	4.264	30	Q1649145
+Muritiba	Bahia, Brazil	-12.626	-38.99	29		Murityba
+Upper Alton	Illinois, United States	38.911	-90.151	29	Q16902379
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		Muang Kumpawapi|Muang Kumpu Kwapi
+Mehoni	Afar, Ethiopia	12.799	39.644	29
+Mudalgi	Karnataka, India	16.337	74.968	29
+Muikamachi	Niigata, Japan	37.067	138.883	29	Q6933114	Muika|六日町
+Mendi	Oromiya, Ethiopia	9.8	35.1	29	Q3305771
+Mugumu	Mara, Tanzania	-1.85	34.7	29	Q25349031
+Mullaittivu	Northern Province, Sri Lanka	9.268	80.815	29	Q507144	Mullaitivu
+Mollendo	Arequipa, Peru	-17.023	-72.015	29	Q2351948	Mullintu
+Meyzieu	Auvergne-Rhône-Alpes, France	45.766	5.003	29	Q637853
+Murliganj	Bihar, India	25.897	86.996	29	Q2560591
+Mukher	Maharashtra, India	18.706	77.368	29	Q2725579	Mukhed
+Addanki	Andhra Pradesh, India	15.811	79.973	29	Q65665421	అద్దంకి
+Mühlheim am Main	Hesse, Germany	50.117	8.833	29		Mühlheim|Muehlheim am Main
+Hiji	Oita, Japan	33.371	131.53	29	Q1184795	日出|日出町
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	Mueang Sa Kaeo
+Meissen	Saxony, Germany	51.162	13.474	28	Q32638348
+Mehlville	Missouri, United States	38.508	-90.323	28	Q956121
+Olindina	Bahia, Brazil	-11.367	-38.333	28	Q22038620	Mucambo
+Buri Ram	Buriram, Thailand	14.994	103.104	28	Q1026460	Muang Buriram|Mueang Buri Ram|Muang Pae
+Metepec	México, Mexico	19.252	-99.605	28	Q1798671	Municipio de Metepec
+Melrose	Massachusetts, United States	42.458	-71.066	28	Q54143
+Muswell Hill	England, United Kingdom	51.591	-0.142	28	Q1432670
+Sfizef	Sidi Bel Abbès, Algeria	35.235	-0.244	28	Q3481104	Mercier-Lacombe
+Melgaço	Pará, Brazil	-1.804	-50.712	28
+Muchun	Sughd, Tajikistan	39.881	69.182	28	Q6933362	Muzhyun|Mudshum|Mudzhum|Mujum
+Melton Mowbray	England, United Kingdom	52.766	-0.887	28	Q1018423
+Mahna	Punjab, India	30.228	74.994	28		Mehna
+Mi'eso	Oromiya, Ethiopia	9.235	40.756	28	Q3312796	Meheso
+Menuma	Saitama, Japan	36.222	139.382	28	Q6817684
+Phuntsholing	Chukha, Bhutan	26.852	89.388	28	Q856162	ཕུན་ཚོགས་གླིང་
+Mutum	Minas Gerais, Brazil	-19.8	-41.438	28	Q22038395
+Mertule Maryam	Amhara, Ethiopia	10.833	38.267	28		Mertule Mariam|Mertale Mariam|Merto Lemariam
+Mu'aydhir Rawdat Rashid	Baladiyat ar Rayyan, Qatar	25.262	51.397	28		Mu‘aydhir|Mu‘aydhir Abū ad Dawm
+Mékhé	Thies, Senegal	15.11	-16.622	28	Q2981190	Mecké|Mekké|Méké|Meckhé
+Mulchén	Biobio, Chile	-37.719	-72.241	28	Q23660134
+Mechernich	North Rhine-Westphalia, Germany	50.593	6.652	28
+Ezhupunna	Kerala, India	9.821	76.3	28
+Maevatanana	Betsiboka, Madagascar	-16.95	46.833	27	Q1328830	Mevatanana
+Malekan	East Azerbaijan, Iran	37.143	46.103	27	Q1295841	مَلِك كَندی
+Malkara	Tekirdağ, Turkey	40.891	26.902	27	Q937499	Megalohora
+Glen Cove	New York, United States	40.862	-73.634	27	Q1006668	Musquito Cove
+Muhorro	Western Region, Uganda	0.915	30.751	27
+Mueda	Cabo Delgado Province, Mozambique	-11.663	39.551	27	Q1807961
+Ibnat	Amhara, Ethiopia	12.133	38.05	27		Mercato
+Mundo Novo	Bahia, Brazil	-11.859	-40.472	27	Q22038343
+Muñiz	Buenos Aires, Argentina	-34.556	-58.707	27	Q9293647
+Mut	New Valley, Egypt	25.487	28.979	27	Q14215956
+Mühlacker	Baden-Wurttemberg, Germany	48.948	8.837	27	Q32663199	Muehlacker
+Merrimack	New Hampshire, United States	42.865	-71.493	27	Q2266624	Merrimac
+Muntok	Bangka–Belitung Islands, Indonesia	-2.067	105.162	27	Q28519583	Mentok
+Mukai-awagasaki	Ishikawa, Japan	36.632	136.637	27
+Mevaseret Zion	Jerusalem, Israel	31.802	35.151	27	Q1025294	Mevasseret Ẕiyyon|Mevasseret Tsiyyon
+Mutukula	Kagera, Tanzania	-1.001	31.415	27
+Mesagne	Apulia, Italy	40.559	17.808	26	Q30027480
+Mercerville-Hamilton Square	New Jersey, United States	40.231	-74.672	26	Q1089240
+Yong’an	Chongqing, China	30.353	107.513	26		Meijiachang|梅家场
+Montigny-lès-Metz	Grand Est, France	49.096	6.153	26	Q22752	Metz-lès-Montigny
+Metallostroy	St. Petersburg, Russia	59.801	30.548	26	Q1267630
+Murugampalaiyam	Tamil Nadu, India	11.081	77.324	26
+Medina	Ohio, United States	41.138	-81.864	26	Q527887	Mecca
+Bay Shore	New York, United States	40.725	-73.245	26	Q384692	Mechanicville
+Moutsamoudou	Anjouan, Comoros	-12.167	44.399	26	Q691016	Mutsamudu
+Mendi	Southern Highlands Province, Papua New Guinea	-6.148	143.656	26	Q1017120
+Felana	Oromiya, Ethiopia	9.465	42.184	26		Melka Rafa
+Mungaoli	Madhya Pradesh, India	24.408	78.096	26	Q2446412
+Muttanampalaiyam	Tamil Nadu, India	11.085	77.397	26
+Mehsi	Bihar, India	26.356	85.093	26	Q6809876
+Melgar	Tolima Department, Colombia	4.205	-74.641	26	Q23686372
+Murici	Alagoas, Brazil	-9.307	-35.943	26	Q22016678
+Mégrine	Tunis Governorate, Tunisia	36.769	10.236	26	Q3142546
+Muhamma	Kerala, India	9.609	76.361	26
+Mulamthuruthy	Kerala, India	9.9	76.387	26
+Severobaykal'sk	Buryatiya Republic, Russia	55.638	109.327	26	Q193662	Хойто Байгал
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	Musoori|Mussooree|مَسوٗری، وۄتٕراکھَنٛڈ
+Melouza	M'Sila, Algeria	35.98	4.187	26	Q23802689	Melouda
+Mechcheri	Tamil Nadu, India	11.834	77.944	26		Mecheri
+Mufumbwe	North-Western, Zambia	-13.137	25.007	26
+Khajuraho Group of Monuments	Madhya Pradesh, India	24.848	79.934	26	Q167298	கஜுராஹோ நினைவுச்சின்னங்களின் தொகுதி
+Metemma	Amhara, Ethiopia	12.955	36.155	26	Q1246740	Metema|Metema Yohanis
+Meadow Woods	Florida, United States	28.386	-81.366	26	Q2106597
+Meckenheim	North Rhine-Westphalia, Germany	50.624	7.029	26	Q32127820
+Subaykhan	Deir ez-Zor, Syria	34.853	40.6	26	Q12219781	صبيخان
+Mehdawal	Uttar Pradesh, India	26.976	83.11	25	Q2544297	Mehndāwal
+Mul	Maharashtra, India	20.07	79.678	25	Q2768880
+Melrose Park	Illinois, United States	41.901	-87.857	25	Q1020714
+King Khalid Military City	Eastern Province, Saudi Arabia	27.905	45.553	25	Q993737	Medinat Al Malek Khaled Al Askariyah
+Surif City	West Bank, Palestinian Territory	31.651	35.064	25	Q2898863	صوريف
+Murree	Punjab, Pakistan	33.908	73.39	25	Q1020224
+Mugalivakkam	Tamil Nadu, India	13.021	80.165	25	Q6932073
+Hannoversch Münden	Lower Saxony, Germany	51.415	9.65	25	Q165380	Münden|Muenden
+Springfield	Delaware County, Pennsylvania, United States	39.928	-75.336	25	Q1185930	Municipio de Springfield
+Pirenópolis	Goiás, Brazil	-15.851	-48.961	25	Q22036286	Meia Ponte
+Mercer Island	Washington, United States	47.571	-122.222	25	Q954095
+Muang Xay	Oudômxai, Laos	20.692	101.984	25	Q1026957	Muong Sai|Muang Xai
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Mezhdurech’ye|Meƶdureçe
+Vang Vieng	Vientiane, Laos	18.924	102.448	25	Q1012615	Muang Vangviang
+Mundargi	Karnataka, India	15.207	75.884	25	Q2558174
+Mehal Meda	Amhara, Ethiopia	10.312	39.659	25
+Whitehall Township	Pennsylvania, United States	40.667	-75.5	25	Q1896067	Municipio de Whitehall
+Muthutala	Kerala, India	10.835	76.16	25
+Kabrai	Uttar Pradesh, India	25.403	80	25	Q2441646	कबरई
+Muskego	Wisconsin, United States	42.906	-88.139	25	Q595769
+Muktagacha	Mymensingh Division, Bangladesh	24.765	90.257	25	Q4306811	Muktagachha
+Nan	Thailand	18.784	100.779	25	Q1014345	Muang Nan|Mueang Nan
+Ezhudesam	Tamil Nadu, India	8.265	77.142	25
+Ranong	Ranong province, Thailand	9.966	98.635	25	Q1012440	Muang Ra Nohng|Muang Ranawng|Muang Ranong
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Muang Prathum Thani|Muang Prathum Tani|Muang Pradhum Dhani|Mueang Pathum Thani
+Hobaramachi	Fukushima, Japan	37.817	140.55	25	Q5874645	保原町
+Mediouna	Casablanca-Settat, Morocco	33.452	-7.52	25	Q49286649
+Meenambakkam	Tamil Nadu, India	12.985	80.175	24	Q1916794
+Velenje	Urban Municipality of Velenje, Slovenia	46.357	15.113	24	Q15928	Mestna občina Velenje
+Muret	Occitanie, France	43.46	1.325	24	Q207593
+Tak	Thailand	16.87	99.129	24	Q118901	Muang Tak|Muang Raheng
+Muhammadabad	Mau, Uttar Pradesh, India	26.034	83.381	24	Q2542966
+Medford	New York, United States	40.818	-73	24	Q2573670
+Medjez el Bab	Béja Governorate, Tunisia	36.65	9.612	24	Q1153895	Membressa|Membrossa
+Morrumbala	Zambezia Province, Mozambique	-17.327	35.584	24		Murrumbala
+Morinda	Punjab, India	30.79	76.499	24	Q1748062	Mūrinda
+Muscatine	Iowa, United States	41.424	-91.043	24	Q955896
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	വൈപ്പിൻ|வைப்பீன் தீவு
+Muluppilagadu	Kerala, India	11.798	75.451	24	Q2568413	Muzhappilangad|Mulappilangal|Mulappilangād
+Lensk	Sakha, Russia	60.724	114.934	24	Q157493	Mukhtuya
+Musselburgh	Scotland, United Kingdom	55.942	-3.05	24	Q37718
+Namsa	Jeollabuk-do, South Korea	35.933	127.05	24		Mukho|Mukp’o
+Balik Pulau	Penang, Malaysia	5.349	100.239	24	Q4850899	Mukim 5
+Mudkhed	Maharashtra, India	19.157	77.503	24	Q2546606
+Muang Sing	Loungnamtha, Laos	21.192	101.148	24	Q1018697	Muong-ting|Muong Sing|Muong Seng|Muong Sen
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	Mughar
+Mosta	Malta	35.909	14.426	23	Q20924999	Musta
+Megara	Attica, Greece	37.995	23.343	23	Q184864	Mégare
+Metahara	Oromiya, Ethiopia	8.9	39.917	23	Q3307328	Metehara
+An Nubariyah	Beheira, Egypt	30.669	30.074	23		Medînet el-Nûbârîya
+Keene	New Hampshire, United States	42.934	-72.278	23	Q767364	Upper Ashuelot
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	വൈക്കം|வைக்கம்
+Muggiò	Lombardy, Italy	45.589	9.228	23	Q30028102
+Feira Grande	Alagoas, Brazil	-9.9	-36.678	23		Mucambo
+Mudanya	Bursa Province, Turkey	40.375	28.884	23	Q856171	Mudania
+Mu’er	Chongqing, China	29.806	106.644	23	Q31853074	Mu-erh
+Mequon	Wisconsin, United States	43.216	-88.03	23	Q1019382
+Massawa	Northern Red Sea, Eritrea	15.608	39.475	23	Q275635	Mesewa
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	Me`ona `Ironit
+Munster	Indiana, United States	41.564	-87.513	23~	Q973519
+Mendeleyevsk	Tatarstan Republic, Russia	55.897	52.311	23	Q158816
+Melíssia	Attica, Greece	38.05	23.833	23	Q2338797
+Mudgal	Karnataka, India	16.012	76.442	23	Q2451106
+Medeiros Neto	Bahia, Brazil	-17.374	-40.221	23	Q22037951
+An Muileann gCearr	Leinster, Ireland	53.525	-7.338	23	Q55308	Mullingar
+Meda	Lombardy, Italy	45.661	9.153	23	Q30027395
+Pedro Meoqui	Chihuahua, Mexico	28.268	-105.481	23	Q1921059	Meoqui
+Medvedevo	Mariy-El Republic, Russia	56.634	47.803	23	Q1024687
+Munsha'at Abu 'Umar	Sharqia, Egypt	30.907	32.023	23		Munshāh Abū 'Umar
+Meng’a	Yunnan, China	22.199	100.417	23
+Murayama	Yamagata, Japan	38.47	140.414	23	Q858008
+Mutxamel	Valencia, Spain	38.416	-0.445	23	Q23982547	Muchamiel
+Guilford	Connecticut, United States	41.289	-72.682	22	Q753857	Menunkatucket
+Mejorada del Campo	Madrid, Spain	40.393	-3.482	22	Q24012726
+Saiku	Mie, Japan	34.533	136.633	22	Q3135853	Meiwa
+Muritiba	Conceição do Almeida, Bahia, Brazil	-12.917	-39.25	22	Q22038377
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		Mu Ban Jasmine Kamala
+Mutuípe	Bahia, Brazil	-13.229	-39.505	22	Q22038394
+Menzel Jemil	Bizerte Governorate, Tunisia	37.236	9.914	22	Q3098585	Menzel Djemil|Menjel Djemil|Mennzel Djemil
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	Muang Utai Tani|Muang Uthai Thani|Muang Udhai Dhani|Mueang Uthai Thani
+Adra	West Bengal, India	23.497	86.684	22	Q490892	अद्रा
+De Meern	Utrecht, The Netherlands	52.082	5.036	22	Q3020221	Meern
+Metzingen	Baden-Wurttemberg, Germany	48.537	9.283	22	Q32133198
+Mena	Oromiya, Ethiopia	6.417	39.85	22	Q113656987	Meslo
+Merrick	New York, United States	40.663	-73.552	22	Q2892204	Meric|Merikohe
+Marakkanam	Tamil Nadu, India	12.192	79.942	22	Q2554778	Merkānam
+Mersing	Johor, Malaysia	2.431	103.841	22	Q1344433
+Meinerzhagen	North Rhine-Westphalia, Germany	51.107	7.648	22
+Pakxan	Bolikhamsai, Laos	18.394	103.661	22	Q1020309	Muang Pakxan
+Menderes	İzmir Province, Turkey	38.25	27.134	22	Q2996335
+Nang Rong	Buriram, Thailand	14.638	102.791	22	Q6664179	Muong Nang Rong|Mueang Nang Rong
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	Mueang Phanat Nikhom
+Muzambinho	Minas Gerais, Brazil	-21.376	-46.526	22	Q22038423
+Mulavukad	Kerala, India	10.014	76.263	22	Q963667
+Musan-ŭp	North Hamgyong, North Korea	42.226	129.208	22	Q27247907	Musan
+Muthupet	Tamil Nadu, India	10.395	79.494	22	Q2554800	Mutupet|Muttapet|Muttupet
+Munderi	Kerala, India	11.93	75.445	22
+Mungo	Huambo, Angola	-11.833	16.236	22
+Yasothon	Thailand	15.794	104.145	22	Q1017730	Muang Yasothaun|Muang Yasothon|Muang Iott-so Ton|Mueang Yasothon
+Trat	Thailand	12.244	102.515	22	Q1025964	Muang Krat
+Meiningen	Thuringia, Germany	50.568	10.415	22
+Medina del Campo	Castille and León, Spain	41.312	-4.914	22	Q24017026
+Bloomfield	Connecticut, United States	41.826	-72.73	22	Q542675	Messenger's Farms
+Kampung Teluk Kumbar	Penang, Malaysia	5.289	100.247	21		Mukim 11
+Mehgaon	Madhya Pradesh, India	26.495	78.616	21	Q736251
+Nakhon Nayok	Thailand	14.205	101.213	21	Q595853	Muang Nakhon Nayok|Muang Nakawn Nayok|Muang Nagorn Nayok|Mueang Nakhon Nayok|Mueang Lablae
+Muara Bungo	Jambi, Indonesia	-1.49	102.115	21	Q26756291	Muarabungo
+Mukilteo	Washington, United States	47.945	-122.305	21	Q1507307	Muckiltoe|Muckilteo|Muckiltoo|Muckleteo
+Merefa	Kharkiv, Ukraine	49.821	36.057	21	Q1019408	Meref
+Phayao	Thailand	19.192	99.879	21	Q1207122	Muang Prayao|Muang Phayao|Muang Prao|Mueang Chang Wat Pha Yao|Mueang Phayao
+Muxaluando	Bengo, Angola	-8.123	14.288	21		Muxuluando|Muxaluau|Muchaluau|Muchaluando|Muchalnau
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598	Ez Zuetína
+Mahdishahr	Semnan, Iran	35.711	53.354	21	Q888688	Mehdīshahr
+Adampur	Punjab, India	31.432	75.715	21	Q490783	अदम्पुर्
+Khot'kovo	Moscow Oblast, Russia	56.257	37.995	21	Q197620	Хотьково
+Akhnoor	Jammu and Kashmir, India	32.895	74.735	21	Q590115	अखनूर|ਅਖਨੂਰ
+Muthukulam	Kerala, India	9.217	76.459	21
+Métouia	Gabès Governorate, Tunisia	33.959	9.996	21	Q3127824	Methouïa
+Murphy	Texas, United States	33.015	-96.613	21	Q973908
+Vasind	Maharashtra, India	19.408	73.263	21	Q7916821	वसिंद
+Mehdiabad	Abşeron, Azerbaijan	40.497	49.852	20	Q4541886	Mekhdiabad
+Mường Lay	GJien Bien Province, Vietnam	22	103.133	20	Q6650220
+Mundra	Gujarat, India	22.839	69.722	20	Q2234250
+Mělník	Central Bohemia, Czechia	50.35	14.474	20	Q320939
+Meylan	Auvergne-Rhône-Alpes, France	45.21	5.778	20	Q632175
+Muriti	Mara, Tanzania	-1.983	32.917	20	Q35735774
+Žďár nad Sázavou	Vysocina, Czechia	49.563	15.939	20	Q394453	Město Žďar|Město Žďár a Zámek Žďár
+Danao	Bohol, Central Visayas, Philippines	9.554	123.756	20	Q31561035	Munisipalidad sa Danao
+Aranyaprathet	Sa Kaeo, Thailand	13.693	102.501	20	Q4784166	Muang Aran Pratet|Muang Aran Pradhet|Muang Aranyapraphet
+Mustang	Oklahoma, United States	35.384	-97.724	20	Q2525875
+Mers el Kebir	Oran, Algeria	35.728	-0.708	20	Q31085	Mers el Kabir
+Medina	Minas Gerais, Brazil	-16.223	-41.477	20	Q22037953
+Murrysville	Pennsylvania, United States	40.428	-79.698	20	Q1183898
+Mezcales	Nayarit, Mexico	20.73	-105.283	20	Q61261136
+Sing Buri	Thailand	14.888	100.405	20	Q1210752	Mueang Sing Buri
+Khosta	Krasnodar Krai, Russia	43.515	39.868	20	Q4500275	Хоста
+Muheza	Tanga, Tanzania	-5.167	38.783	20	Q35735501	Mubeza
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	Muang Pimour|Muang Phi Moun
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Muang Sawan Kalok|Muang Sawarngalok|Muang Savankulok|Muang Sawankalauk|Mueang Wang Mai Khon|Mueang Sawankhalok
+Meyrin	Geneva, Switzerland	46.234	6.08	20	Q22500194
+Muramatsu	Niigata, Japan	37.693	139.171	20	Q4307831
+Mulakumud	Tamil Nadu, India	8.268	77.286	20		Mulagumudu
+Murrupula	Nampula, Mozambique	-15.457	38.677	20	Q10333342
+Tunis	Sohag, Egypt	26.612	31.687	19		Mu‘ayfin
+Methukummal	Tamil Nadu, India	8.307	77.152	19
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	वैर
+Melksham	England, United Kingdom	51.373	-2.14	19	Q1235894
+Ezhome	Kerala, India	12.03	75.282	19
+Engaru	Hokkaido, Japan	44.048	143.545	19		Mukaiengaru
+Upper Saint Clair	Pennsylvania, United States	40.336	-80.083	19	Q1182315	Upper St. Clair|Upper Sainte Clair
+Manshiyat al Qanatir	Giza, Egypt	30.185	31.106	19		‘Ezbet el-Manâshi
+Mene de Mauroa	Falcón, Venezuela	10.681	-71.036	19	Q985996	Mene Mauroa|Mene de Maurua
+Mezőtúr	Jász-Nagykun-Szolnok, Hungary	47	20.633	19	Q855052
+Metapán	Santa Ana Department, El Salvador	14.333	-89.45	19	Q2537220
+Menzel Abderhaman	Bizerte Governorate, Tunisia	37.237	9.863	19	Q3042186	Mennzel-Abd-er-Ralmane|Mennzel Abd er Rahmane|Menzel Abd-er-Raman|Menzel Abd er Rahmane|Menzel Abderrahman
+Maple Shade	New Jersey, United States	39.953	-74.992	19	Q3017730	Municipio de Maple Shade
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	Muang Kuwi|Muang Kui|Muang Kui Kao|Muang Gui Gao|Meng Kui|Menangkuwi
+Mukamira	Western Province, Rwanda	-1.611	29.497	19	Q95081695	Mukamura
+Melville	New York, United States	40.793	-73.415	19	Q3101080
+Mengman	Yunnan, China	22.322	100.888	19
+Murray	Kentucky, United States	36.61	-88.315	19	Q984364
+Mulgund	Karnataka, India	15.281	75.521	19	Q2552545
+Al Khawr	Al Khor, Qatar	25.684	51.506	19	Q311717	Municipio de Jor
+Mundgod	Karnataka, India	14.971	75.037	19	Q2282297
+Relau	Penang, Malaysia	5.331	100.283	19		Mukim 10
+Bad Münder am Deister	Lower Saxony, Germany	52.196	9.464	19	Q33423202	Münder am Deister
+Murbad	Maharashtra, India	19.254	73.39	19	Q2546816
+Międzyrzecz	Lubusz, Poland	52.445	15.578	19	Q639241	Mesdirtz|Meseritz
+Merlimau	Melaka, Malaysia	2.145	102.425	19	Q12697724
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19		Mueang Khon
+Mugina	Southern Province, Rwanda	-2.106	29.942	19	Q21127641
+Mennzel Bou Zelfa	Nabeul Governorate, Tunisia	36.683	10.584	19	Q2724043	Menzel Bou Zelfa|Menzel Bouzelfa
+Mead Valley	California, United States	33.833	-117.296	19	Q6008143
+Meise	Flanders, Belgium	50.939	4.327	18	Q31824090	Meysse
+Mukandgarh	Rajasthan, India	27.952	75.224	18	Q2442041	Mukundgarh
+Thoen	Lampang, Thailand	17.613	99.216	18		Muang Teun|Muang Tern|Muang Tharn|Muang Thoen
+Méchouar-Kasba	Marrakesh-Safi, Morocco	31.601	-7.987	18
+Moram	Maharashtra, India	17.788	76.471	18	Q2546781	Murum
+Borikhan	Bolikhamsai, Laos	18.563	103.727	18	Q4945129	Muang Borikane|Muang Borikan|Muong Borikan|Muong Borikane
+Mouyondzi	Bouenza, Republic of the Congo	-3.994	13.927	18	Q3326889	Muyonzi
+Meadowbrook	Virginia, United States	37.449	-77.474	18	Q6008158
+Farmington	Missouri, United States	37.781	-90.422	18	Q968752	Murphys Settlement
+Muniz Freire	Espírito Santo, Brazil	-20.464	-41.413	18	Q22038355
+Artik	Shirak, Armenia	40.619	43.972	18	Q1155098	Mets Artik
+Matelândia	Paraná, Brazil	-25.24	-53.982	18	Q22040930	Metelândia
+Müllheim	Baden-Wurttemberg, Germany	47.808	7.63	18	Q33465242
+Mucajaí	Roraima, Brazil	2.44	-60.911	18
+Mendes	Rio de Janeiro, Brazil	-22.527	-43.733	18	Q22038038
+Memuro-minami	Hokkaido, Japan	42.907	143.036	18	Q1210480	Memuroshigai|Memuro
+Melzo	Lombardy, Italy	45.498	9.42	18	Q30027446
+Tirumala	Andhra Pradesh, India	13.683	79.35	18	Q3424247	Upper Tirupati
+Musa Banda/Musa khan kallay	Khyber Pakhtunkhwa, Pakistan	34.034	72.482	18		Musa Banda
+Ptuj	Urban Municipality of Ptuj, Slovenia	46.42	15.87	18	Q15906	Mestna občina Ptuj
+Tsuha	Okinawa, Japan	26.658	128.094	18		津波
+Murudeshwara	Karnataka, India	14.094	74.484	18	Q2992986	Murdeshwar
+Gretna	Louisiana, United States	29.915	-90.054	18	Q748191	Mechancisk Village|Mechanickkham|Mechanicks Village|Mechanikham
+Çerkeş	Çankırı, Turkey	40.812	32.894	18	Q2248795	Mecidiye
+Mendefera	Debub, Eritrea	14.887	38.815	18	Q1019356
+Munster	Lower Saxony, Germany	52.985	10.09	18~	Q32164050
+Mezőkövesd	Borsod-Abaúj-Zemplén, Hungary	47.817	20.583	18	Q933638
+Mühldorf	Bavaria, Germany	48.247	12.522	18	Q49277933	Muehldorf
+Iati	Pernambuco, Brazil	-9.046	-36.846	18		Mucambos|Mutamba
+Muroto-misakicho	Kochi, Japan	33.287	134.168	18	Q21654937	Muroto
+Maharda	Hama, Syria	35.248	36.572	18		Muhardeh|Muḩradah
+Menasha	Wisconsin, United States	44.202	-88.447	18	Q1570626	Menassa
+Lat Yao	Nakhon Sawan, Thailand	15.751	99.789	18	Q28735869	ลาดยาว
+Mesquite	Nevada, United States	36.806	-114.067	17	Q991218
+Kholmskiy	Krasnodar Krai, Russia	44.847	38.385	17	Q1968861	Холмская|Холмский
+Mundwa	Rajasthan, India	27.063	73.823	17	Q2544352
+Murcia	Western Visayas, Philippines	10.605	123.042	17~	Q195459
+Bukit Gemuroh	Penang, Malaysia	5.298	100.211	17		Mukim 9
+Mers El Kheir	Rabat-Salé-Kénitra, Morocco	33.863	-6.93	17
+Ezzouhour	Sousse Governorate, Tunisia	35.79	10.583	17
+Mehtar Lam	Laghman, Afghanistan	34.671	70.209	17	Q1982155	Metarlam|Mekhtarlam|Mextar Lam|مختار لام
+Ejea de los Caballeros	Aragon, Spain	42.126	-1.137	17	Q24019979	Ejea
+Meerane	Saxony, Germany	50.847	12.465	17	Q32128248
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176	Mēramat|Mēramās
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Muang Hlom Sak|Muang Lom Sak
+Mulki	Karnataka, India	13.091	74.794	17	Q2558126
+Pudur	Erode, Tamil Nadu, India	11.436	77.676	17		Mettunasuvanpalayam
+Korsholm	Ostrobothnia, Finland	63.114	21.682	17	Q4410925	Mustasaari
+Mendarda	Gujarat, India	21.321	70.441	17	Q2768932
+Międzyrzec Podlaski	Lublin, Poland	51.986	22.782	17	Q34267	Mezhirech’ye
+Phu Khiao	Chaiyaphum, Thailand	16.377	102.129	17	Q28732567	Mueang Phu Khiao
+Meppadam	Kerala, India	9.324	76.493	17
+Mémót	Tboung Khmum, Cambodia	11.829	106.182	17	Q2221903	Mémŭt
+Mentana	Lazio, Italy	42.035	12.644	17	Q30027454
+Medvedovskaya	Krasnodar Krai, Russia	45.452	39.025	17	Q2817215	Medvyedovskaya|Medvedevskaya
+Mula	Murcia, Spain	38.041	-1.49	17	Q23982576
+Mihona	Madhya Pradesh, India	26.284	78.98	17	Q2548623	Mehona
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		Ejin Qi|Eji’na Qi
+Muttenz	Basel-Landschaft, Switzerland	47.523	7.645	17	Q22640384
+Merta Road	Rajasthan, India	26.723	73.918	17
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Mueang Ra-ngae
+Menzelinsk	Tatarstan Republic, Russia	55.728	53.102	17	Q158830
+Springfield	New Jersey, United States	40.699	-74.326	17	Q1086154	Municipio de Springfield
+Sawang Daen Din	Sakon Nakhon, Thailand	17.475	103.458	17	Q28726658	Mueang Sawang Daen Din
+Concord	Massachusetts, United States	42.46	-71.349	17	Q523240	Musketequid
+Kamakshyanagar	Odisha, India	20.934	85.545	17	Q2480576	Murhi
+Mocha	Ta‘izz, Yemen	13.318	43.25	17	Q339258	Mukha
+Moussadou	Nzérékoré Region, Guinea	8.767	-8.617	17		Mussadugu
+Mungaa	Singida, Tanzania	-4.967	34.883	17	Q13124334
+Media Luna	Granma Province, Cuba	20.142	-77.436	17	Q12894284
+Melegnano	Lombardy, Italy	45.358	9.324	17	Q30027422
+Merelbeke	Flanders, Belgium	50.994	3.746	17	Q31824092	Meirelbeke
+Mulanje	Southern Region, Malawi	-16.032	35.5	17	Q1865092
+Mercedes	Texas, United States	26.15	-97.914	17	Q979362
+Muhe	Gansu, China	35.023	106.135	17
+Medvezh'yegorsk	Karelia, Russia	62.914	34.459	17	Q158411	Medvezhogorsk|Medweshegorsk|Medvezhegorsk|Medvezhya Gora|Medvesh’va Gora
+Malahide	Leinster, Ireland	53.451	-6.154	17	Q987748	Mullach Íde
+Mucur	Kırşehir, Turkey	39.061	34.383	17	Q1051730
+Mullanpur	Punjab, India	30.855	75.661	16
+Menomonie	Wisconsin, United States	44.876	-91.919	16	Q1003724	Menomonee|Menomonee Mills
+Laconia	New Hampshire, United States	43.528	-71.47	16	Q993431	Meredith Bridge
+Arhavi	Artvin, Turkey	41.351	41.305	16	Q653312	Musazade
+Mungia	Basque Country, Spain	43.355	-2.845	16	Q24016795	Munguía
+Mullanwala	Punjab, India	31.062	74.823	16
+Mujia	Yunnan, China	22.991	99.635	16
+Thenia	Boumerdes, Algeria	36.725	3.557	16	Q2225013	Ménerville
+Krasnogvardeyskoye	Stavropol Kray, Russia	45.845	41.517	16	Q3462820	Medvezh’ye|Medweshe
+Medina	Guanajuato, Mexico	21.15	-101.623	16	Q20208919
+Zhongba	Gansu, China	34.035	105.033	16		中坝
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	Muang Lang Suan|Muang Hlang Suan|Mueang Lang Suan
+Muswellbrook	New South Wales, Australia	-32.261	150.89	16	Q1008383	Musclebrook
+Vicente Guerrero	Durango, Mexico	23.733	-103.982	16	Q10390252	Muleros|Mulero
+Merke	Zhambyl, Kazakhstan	42.872	73.196	16	Q1921811
+Vaso	Gujarat, India	22.661	72.755	16	Q2772372	વસો (તા. વસો)
+Messica	Manica, Mozambique	-18.992	33.082	16
+Melenki	Vladimir Oblast, Russia	55.336	41.627	16	Q158788
+Pearl River	New York, United States	41.059	-74.022	16	Q3273288	Muddy Creek
+Mezgor'e	Bashkortostan Republic, Russia	54.05	57.817	16
+Mennanyam	Kerala, India	11.558	75.76	16		Menhaniam
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		Muang Ouarit Poum|Muang Waritchaphum|Muang Uarit Pom
+Thandla	Madhya Pradesh, India	23.01	74.577	16	Q530401	થંડલા
+Mukingo	Northern Province, Rwanda	-1.539	29.556	16
+Ezine	Canakkale, Turkey	39.786	26.341	16	Q1017752
+Ban Kèngkok	Savannakhet Province, Laos	16.444	105.198	16		Muang Champhon
+Manjil	Gilan Province, Iran	36.744	49.401	16	Q720942	Menjīl
+Chokkanathapuram	Tamil Nadu, India	9.992	77.357	16		Melachokkanathapuram
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Muang Makong Xai|Muang Makong Se|Muang Pa Khon Thai|Muang Nakhon Chai|Muang Nakawn Chai|Muang Nakhaun Chai
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	Muang Chainat|Muang Jai Nadh|Muang Xai Nat|Mueang Chai Nat
+Messias	Alagoas, Brazil	-9.383	-35.842	15	Q22018178
+Mechelen-aan-de-Maas	Flanders, Belgium	50.966	5.691	15	Q2090373	Mechelen-aan-Maas
+Bang Racham	Sing Buri, Thailand	14.892	100.317	15	Q16363550	Mueang Sing
+Much	North Rhine-Westphalia, Germany	50.904	7.403	15	Q32162362
+Mijdrecht	Utrecht, The Netherlands	52.207	4.862	15	Q666498	Müdrecht
+Mulanur	Tamil Nadu, India	10.794	77.712	15	Q2541013
+Muhoroni	Kisumu County, Kenya	-0.158	35.196	15	Q580476
+Merrifield	Virginia, United States	38.874	-77.227	15	Q408162
+Puebla	Baja California, Mexico	32.566	-115.354	15~	Q20219196	Ejido Puebla
+Meruoca	Ceará, Brazil	-3.542	-40.455	15
+Mexborough	England, United Kingdom	53.494	-1.292	15	Q284348
+Mermoz Boabab	Dakar, Senegal	14.706	-17.476	15	Q35728123
+Muadzam Shah	Pahang, Malaysia	3.063	103.089	15
+Muang Không	Champasak Province, Laos	14.118	105.855	15	Q27435573	Muong Khong
+Sur Bahir	West Bank, Palestinian Territory	31.737	35.233	15		صور باهر
+Vagator	Goa, India	15.598	73.745	15	Q3553247	ਵੈਗਾਟਰ ਬੀਚ
+Mukkudal	Tamil Nadu, India	8.743	77.522	15
+Mehnagar	Uttar Pradesh, India	25.879	83.116	15	Q1122593
+Mudukulathur	Tamil Nadu, India	9.342	78.514	15	Q944801	Mudukulattur
+Meethari Marwar	Rajasthan, India	27.576	74.687	15	Q11021587
+Mukasi Pidariyur	Tamil Nadu, India	11.196	77.603	14
+Meppayyur	Kerala, India	11.539	75.735	14
+Muttur	Tamil Nadu, India	11.046	77.736	13		Muthur
+Meghnagar	Madhya Pradesh, India	22.907	74.542	13
+Mundi	Madhya Pradesh, India	22.067	76.493	13	Q2552231
+Muri	West Bengal, India	23.371	85.862	13	Q1382206
+Murud	Maharashtra, India	18.328	72.962	13	Q1924853	Murad
+Medankarwadi	Maharashtra, India	18.748	73.869	13
+Mursan	Uttar Pradesh, India	27.578	77.941	12	Q2725627
+Mundali	Uttar Pradesh, India	28.87	77.827	12
+Kambainallur	Tamil Nadu, India	12.207	78.317	12	Q2441082	കബിനല്ലൂർ
+Mullassheri	Kerala, India	10.533	76.086	12		Mullassery
+Mubarakpur Dobas	Delhi, India	28.71	77.039	12
+Adalaj	Gujarat, India	23.165	72.581	12	Q2350169	ಅದಲಜ್|ଅଦଳାଜ୍
+Mehsari	Bihar, India	25.733	85.85	12
+Uppala	Kerala, India	12.684	74.901	12	Q316209
+Mangalam	Sivaganga, Tamil Nadu, India	9.765	78.64	11	Q2625490	Mungalum
+Meghraj	Gujarat, India	23.498	73.514	11	Q2673443
+Uppidamangalam	Tamil Nadu, India	10.903	78.158	11
+Kavaratti	Lakshadweep, India	10.567	72.642	11	Q271287	କବରତ୍ତୀ
+Murgud	Maharashtra, India	16.396	74.191	11	Q2445568
+Mulaikkaraippatti	Tamil Nadu, India	8.545	77.768	11		Mulaikaraipatti
+Mehmood Pora	Jammu and Kashmir, India	33.687	74.995	11
+Medpalli	Telangana, India	17.406	78.604	11		Medipalle
+Mudki	Punjab, India	30.78	74.881	10	Q6907135
+Muragacha	West Bengal, India	23.536	88.394	10	Q26782349	Muragachha
+Muttukavundanpudur	Tamil Nadu, India	11.05	77.115	10		Muthugoundam Pudur
+Ganj Muradabad	Uttar Pradesh, India	26.957	80.184	10.0	Q268045	Murādābad Patti
+Muddanur	Andhra Pradesh, India	14.687	78.393	9.8	Q6931599
+Mhasla	Maharashtra, India	18.133	73.112	9.7	Q2546690	مھاسلا
+Mudgere	Karnataka, India	13.134	75.642	9.7	Q2552562	Mudigere
+Mettupalayam	Tiruchirappalli, Tamil Nadu, India	11.168	78.449	9.6	Q1321125
+Mehatpur Basdehra	Himachal Pradesh, India	31.407	76.342	9.2
+Mettuppalaiyam	Tamil Nadu, India	11.45	77.568	9.1
+Tiruppundurutti	Tamil Nadu, India	10.862	79.081	9.1		Melathiruppanthuruthi
+Mustafabad	Haryana, India	30.202	77.149	9.0	Q3868703
+Munnuru	Karnataka, India	12.862	75.019	8.9
+Muttargi	Telangana, India	17.541	78.227	8.8		Muthangi
+Medziphema	Nagaland, India	25.758	93.865	8.7
+Munirabad	Karnataka, India	15.309	76.338	8.7	Q2738447
+Mel Seval	Tamil Nadu, India	8.672	77.615	8.4		Melacheval
+Perur	Tamil Nadu, India	10.975	76.913	8.3	Q2716122	Melai Citamparam
+Parthibanur	Tamil Nadu, India	9.585	78.455	8.2	Q7140268	Melaparthibanur
+Mehmand	Chhattisgarh, India	22.037	82.196	8.2
+Mudashedde	Karnataka, India	12.934	74.892	8.2
+Milattur	Tamil Nadu, India	10.858	79.239	8.1		Melattur
+Musafirkhana	Uttar Pradesh, India	26.378	81.796	8.1	Q2542407	Musāfir-Khāna
+Muzhucode	Tamil Nadu, India	8.362	77.228	8.0
+Uppinangadi	Karnataka, India	12.836	75.246	7.8	Q7899091
+Meru	Jharkhand, India	24.01	85.467	7.8
+Uppiliyapuram	Tamil Nadu, India	11.264	78.514	7.7	Q2715639	Uppiliapuram
+Mundathikod	Kerala, India	10.645	76.195	7.7
+Daulatpur	West Bengal, India	25.326	88.33	7.6	Q26791187	Muhanundp
+Navalur	Tamil Nadu, India	12.845	80.226	7.6	Q5043631	Muthukadu
+Murmari	Maharashtra, India	21.073	79.828	7.6
+Mutge	Karnataka, India	15.866	74.592	7.6		Mutga
+Murda	Goa, India	15.48	73.854	7.5
+Uppalavadi	Tamil Nadu, India	11.765	79.776	7.3
+Mulaguntapadu	Andhra Pradesh, India	15.264	80.02	7.1
+Upar Hali	Assam, India	26.103	91.509	7.1
+Mera	Jharkhand, India	23.756	86.794	7.1
+Mel Pattambakkam	Tamil Nadu, India	11.788	79.628	6.9
+Murakambattu	Andhra Pradesh, India	13.246	79.119	6.8
+Wadhai	Gujarat, India	20.77	73.501	6.7	Q2771789	વઘઇ|वघइ|वघई
+Muraidih	Jharkhand, India	23.81	86.239	6.4
+Mulanpur	Punjab, India	30.8	76.744	6.2		Mullanpur Garib Dass
+Mukhiguda	Odisha, India	19.44	82.851	6.2
+Meghahatuburu	Jharkhand, India	22.072	85.269	6.0	Q1929592
+Mehatpur	Punjab, India	31.049	75.476	5.8
+Melpedu	Tamil Nadu, India	13.156	80.041	5.7
+Muduperar	Karnataka, India	12.973	74.938	5.7
+Mahragaon	Madhya Pradesh, India	22.606	77.756	5.6		Meharagaon
+Muriaro	Bihar, India	25.821	85.903	5.5
+Mulur	Karnataka, India	12.94	74.928	5.4
+Mubarikpur	Punjab, India	30.615	76.856	5.2
+Mettamalai	Tamil Nadu, India	9.396	77.895	5.2
+Sikhera	Uttar Pradesh, India	28.862	77.571	5.0		Mukarramatpur
+Mudabettu	Karnataka, India	13.268	74.748	5.0

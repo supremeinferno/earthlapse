@@ -2,6 +2,7 @@
 
 import http.client
 import html
+import importlib.util
 import inspect
 import io
 import json
@@ -313,6 +314,42 @@ def test_the_websites_search_is_there_and_agrees_with_the_program():
     assert re.search(r"cp -R .*\bsite/search\b.* website/", workflow)
 
 
+def test_the_website_suggests_cities_from_a_list_of_its_own():
+    """Made by site/cities.py. The page finds a city in it with functions of its own, which have to agree with that script."""
+    spec = importlib.util.spec_from_file_location("site_cities", SITE / "cities.py")
+    maker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(maker)
+    data = json.loads((SITE / "places.json").read_text("utf-8"))
+    script, folder = SITE / data["cities"], (SITE / data["cities"]).parent / "cities"
+    files = {int(path.stem): path.read_text("utf-8").splitlines() for path in folder.glob("*.txt")}
+    assert files.keys() == set(range(maker.PARTS)) and f"PARTS = {maker.PARTS}," in script.read_text("utf-8")
+
+    found = {}
+    for part, (credit, *lines) in files.items():
+        assert credit == maker.CREDIT
+        for line in lines:
+            name, region, lat, lon, people, wiki, others = (line.split("\t") + ["", ""])[:7]
+            assert name and region and abs(float(lat)) <= 90 and abs(float(lon)) <= 180 and float(people.rstrip("~")) >= 5, line
+            assert re.fullmatch(r"(Q[1-9]\d*)?", wiki), line
+            assert all(maker.part_of(maker.fold(other)) == part for other in others.split("|") if other), line
+            for called in (name, *others.split("|")):
+                found.setdefault((part, maker.fold(called)), []).append((name, region))
+    asked = {"Patiala": "Punjab, India", "पटियाला": "Punjab, India", "ਪਟਿਆਲਾ": "Punjab, India", "Navi Mumbai": "Maharashtra, India", "São Paulo": "Brazil", "Manali": "Himachal Pradesh, India"}
+    for called, region in asked.items():
+        folded = maker.fold(called)
+        assert region in [where for _, where in found[maker.part_of(folded), folded]], called
+
+    if node := shutil.which("node"):
+        names = [*asked, "Łódź", "Straße", "İzmir", "Đà Nẵng", "Xi’an", "St. John's", "Þingeyri", "क़ाज़ी", "ഗുഡ്\u200cഗാവ്", "東京", "Ærø", "Nāblus", " New  Delhi "]
+        code = f"import {{ fold, partOf }} from {json.dumps(script.resolve().as_uri())}; console.log(JSON.stringify({json.dumps(names)}.map((name) => [fold(name), partOf(fold(name))])))"
+        told = subprocess.run([node, "--input-type=module", "-e", code], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        assert json.loads(told) == [[maker.fold(name), maker.part_of(maker.fold(name))] for name in names]
+
+    # Their licence asks for the credit: it is at the foot of the page with the search as well.
+    assert "geonames.org" in (SITE / "pages.py").read_text("utf-8")
+    assert "geonames.org" in (about := (SITE / "pages" / "about.html").read_text("utf-8")) and "licenses/by/4.0" in about
+
+
 def test_the_websites_videos_keep_the_programs_timing():
     data = json.loads((SITE / "places.json").read_text("utf-8"))
     code = (SITE / data["video"]).read_text("utf-8")
@@ -337,7 +374,9 @@ def website(tmp_path_factory):
 def test_the_website_starts_with_the_page_of_earthlapse_web(website):
     pattern, first = ((folder / "index.html").read_text("utf-8") for folder in (web.PAGE, website))
     main, others = re.compile(r"<main>.+</main>", re.S), re.compile(r'(?<=id="all" hidden>).+?(?=</p>)')
-    assert others.sub("", main.search(first)[0]) == others.sub("", main.search(pattern)[0]).replace('id="hello" hidden', 'id="hello"')
+    cities = ', cities: <a href="https://www.geonames.org">GeoNames</a>'  # only the website suggests any
+    assert cities in first and cities not in pattern
+    assert others.sub("", main.search(first)[0]).replace(cities, "") == others.sub("", main.search(pattern)[0]).replace('id="hello" hidden', 'id="hello"')
     data = json.loads((SITE / "places.json").read_text("utf-8"))["places"]
     assert f"</span>{len(data)} places that changed" in first and f'src="./{data[0]["thumb"]}"' in first
     assert '<body data-view="home">' in first and "data-view" not in pattern and "popover" not in pattern

@@ -1,0 +1,184 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Gvangjcouh
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	大连市
+Kunming	Yunnan, China	25.039	102.718	5951	Q182852	Gvwnhmingz
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	Gveiyangz
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	இலக்னோ
+Xining	Qinghai, China	36.626	101.757	2468	Q69060	西寧
+Indore	Madhya Pradesh, India	22.718	75.833	1994	Q66616	इंदूर|ಇಂದೋರ್|ఇండోర్|इंदौर
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	Gveilinz
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	ধানবাদ|ଧାନବାଦ
+Amritsar	Punjab, India	31.622	74.875	1159	Q48403	اَمرِتسَر
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	Gveigangj
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	इलाहाबाद
+Chengde	Hebei, China	40.952	117.959	920	Q58675	承德市|承德
+Wuzhou	Guangxi, China	23.481	111.288	762	Q571652	梧州|梧州市
+Dharavi	Maharashtra, India	19.05	72.867	700	Q649632	धारावी|ധാരാവി
+Al Ahmadi	Kuwait	29.077	48.084	637	Q980396	اَلأَحْمَدِي
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Чкалов
+Yuanping	Shanxi, China	38.715	112.757	526	Q1331388	原平|原平市
+Oakland	California, United States	37.804	-122.271	419	Q17042
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	اَردِبيل
+Vladimir	Vladimir Oblast, Russia	56.139	40.4	357	Q2684	Wladimir
+Doha	Baladiyat ad Dawhah, Qatar	25.285	51.531	345	Q3861	اَلدَّوْحَة
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Wladikawkas
+Imphal	Manipur, India	24.808	93.944	277	Q208097	इंफाल|ಇಂಫಾಲ|ఇంఫాల్|ഇംഫാൽ
+Neihu	Taiwan	25.081	121.588	275	Q271094	內湖|內湖區
+Oaxaca	Mexico	17.06	-96.725	255	Q131429
+Gorgan	Golestan, Iran	36.843	54.444	245	Q188155	اَستِر آباد
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462	දෙහිවල-ගල්කිස්ස
+Oakville	Ontario, Canada	43.45	-79.683	214	Q288736
+Lengshuijiang	Hunan, China	27.688	111.429	198	Q1344661	冷水江|冷水江市
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	Կամիշլի
+Al Muharraq	Muharraq, Bahrain	26.257	50.612	177	Q270500	اَلْمُحَرَّق
+Malda	West Bengal, India	25.004	88.146	170	Q1525057	इंग्लिश बाजार|ઇંગ્લીશ બાઝાર|ಇಂಗ್ಲಿಷ್ ಬಝಾರ್|इंग्लिश बझार|ఇంగ్లీష్ బజార్
+Ogaki	Gifu, Japan	35.35	136.617	162	Q384926	Oaki
+As Salimiyah	Hawalli, Kuwait	29.334	48.076	148	Q3505782	اَلسَّالِمِيَّة
+Manama	Bahrain	26.228	50.586	147	Q3882	اَلْمَنَامَة
+Pyatigorsk	Stavropol Kray, Russia	44.05	43.05	143	Q41970	Пятигорск
+Tay Ninh	Vietnam	11.31	106.098	135	Q130391	西寧市
+Thousand Oaks	California, United States	34.171	-118.838	129	Q208447
+Osaki	Miyagi, Japan	38.589	140.973	129	Q385892	大崎|大崎市
+Włocławek	Kujawsko-Pomorskie, Poland	52.648	19.068	120	Q106681
+Zhaoyuan	Shandong, China	37.365	120.41	120	Q197524	罗峰
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	اپل کلاں
+Ar Rifa'	Southern Governorate, Bahrain	26.13	50.555	115	Q1771398	اَلرِّفَاع
+Otaru	Hokkaido, Japan	43.189	141.002	115	Q242108	小樽市|小樽
+Nagahama	Shiga, Japan	35.383	136.267	114	Q844130	長浜市|長浜
+Talkha	Dakahlia, Egypt	31.054	31.378	113	Q952118	طلخا
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135	ধারাশিব|धाराशिव
+Onojo	Fukuoka, Japan	33.536	130.479	102	Q385762	大野城|大野城市
+Dhamtari	Chhattisgarh, India	20.707	81.549	102	Q1264075	धमतरी जिला|ধামতরি|ધામતરી|ಧಾಮತಾರೈ|धमतरी|ଧମତରୀ|ਧਮਤਰੀ ਜ਼ਿਲ੍ਹਾ
+Behshahr	Mazandaran, Iran	36.692	53.553	95	Q814594	اَشرَف
+Dhar	Madhya Pradesh, India	22.594	75.298	94	Q617987	ধার|ਧਾਰ|ధార్|ધાર|धार|ಧಾರ್
+Takayama	Gifu, Japan	36.133	137.25	88	Q622594	たかやま
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776	ଟଣ୍ଡା
+Al Farwaniyah	Kuwait	29.277	47.959	87	Q1195526	اَلْفَرْوَانِيَّة
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Կարաքլիս
+Liangxiang	Beijing, China	39.736	116.133	77	Q4392206	良乡
+Dharapuram	Tamil Nadu, India	10.738	77.532	72	Q325951	ধারাপুরম|ધારાપુરમ|धारापुरम|ಧಾರಾಪುರಮ್|ധാരാപുരം|ਧਾਰਾਪੂਰਮ
+Al Fahahil	Al Ahmadi, Kuwait	29.082	48.13	68	Q3495485	اَلْفُحَيْحِيل
+Dambulla	Central Province, Sri Lanka	7.86	80.652	67	Q377343	දඹුල්ල
+Oas	Bicol Region, Philippines	13.259	123.496	65	Q493246
+Ilkal	Karnataka, India	15.959	76.114	60	Q2282329	ইলকাল|इल्कल|ಇಲಕಲ
+Abyek	Qazvin Province, Iran	36.04	50.531	60	Q783176	اَبيِك سُفلَ
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	اَلْكُوَيْت
+Upleta	Gujarat, India	21.74	70.283	59	Q2734950	اپلیتا
+Ar Rumaythiyah	Hawalli, Kuwait	29.312	48.074	58	Q4116014	اَلرُّمَيْثِيَّة
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	اَمروجان
+Oak Lawn	Illinois, United States	41.711	-87.758	57	Q1007947	Oaklawn
+Oak Park	Illinois, United States	41.885	-87.784	52	Q331397
+Ar Riqqah	Al Ahmadi, Kuwait	29.146	48.095	52	Q3495496	اَلرِّقَّة
+Tiu Keng Leng	Kwun Tong, Hong Kong	22.299	114.251	52	Q7810377	調景嶺
+Al Mansurah	Baladiyat ad Dawhah, Qatar	25.268	51.532	50		اَلْمَنْصُورَة
+Bishan	Chongqing, China	29.595	106.225	50		璧城|璧城街道
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494	沧州市|沧州
+Lengshuitan	Hunan, China	26.411	111.596	50	Q28794562	冷水滩
+Nanfeng	Guangdong, China	23.727	111.797	50	Q10906555	南丰|南丰镇
+Nantai	Liaoning, China	40.924	122.804	50	Q10907126	南台|南台镇
+Oami	Chiba, Japan	35.517	140.317	50	Q5119716
+Paech’ŏn-ŭp	South Hwanghae, North Korea	37.993	126.301	50		배천읍
+Paek'ak	South Pyongan, North Korea	39.463	125.606	50		백학
+Qincheng	Jiangxi, China	27.213	116.53	50		南丰县
+Siu Lek Yuen	Sha Tin, Hong Kong	22.382	114.213	50		小瀝源
+Takamatsu	Kagawa, Japan	34.333	134.05	50	Q49295343	たかまつし|たかまつ
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274	广德
+Thung Khru	Bangkok, Thailand	13.628	100.51	50		ทุ่งครุ
+Zhonggulou	Chongqing, China	30.825	108.384	50	Q13657480	钟鼓楼|钟鼓楼街道
+Dhampur	Uttar Pradesh, India	29.309	78.511	50	Q1259747	ધામપુર|धामपुर|ధామ్ పూర్|ধামপুর
+Oamishirasato	Chiba, Japan	35.512	140.353	48
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Կայնեպոլիս, Կայնոպոլիս
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301	গন্দরওয়ারা
+Nantong	Chongqing, China	28.944	106.882	47	Q10908173	南桐|南桐镇
+Oakland Park	Florida, United States	26.172	-80.132	44	Q985183
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	ইলান্দু|ఇల్లందు
+Poldasht	West Azerbaijan, Iran	39.348	45.071	42	Q2556849	اَرَپلَر
+Kitaibaraki	Ibaraki, Japan	36.787	140.749	42		北茨城市|北茨城
+Pärnu	Pärnumaa, Estonia	58.386	24.497	40	Q102365	Пярну
+Oakley	California, United States	37.997	-121.712	40	Q950912
+Xilinji	Heilongjiang, China	52.991	123.235	39		西林吉
+Al Manqaf	Al Ahmadi, Kuwait	29.096	48.133	39	Q4116005	اَلْمَنْقَف
+Nishiwaki	Hyogo, Japan	34.984	134.974	39	Q869020	西脇
+Oqtosh	Samarqand Region, Uzbekistan	39.921	65.925	38	Q510617
+Indi	Karnataka, India	17.177	75.953	38	Q1629848	इंदी|ಇಂಡಿ|ఇండి
+Volodymyr	Volyn, Ukraine	50.85	24.321	38	Q33544	Włodzimierz|Wladimir-Wolynsk|Włodzimierzec|Włodzimierz Wołyński
+Buston	Sughd, Tajikistan	40.234	69.695	37	Q2997217	Чкалов
+Lakshmeshwar	Karnataka, India	15.127	75.469	37	Q2237516	இலட்சுமேசுவரம்
+Włochy	Mazovia, Poland	52.179	20.946	36	Q1671187
+Oakville	Missouri, United States	38.47	-90.305	36	Q959807
+Ganaur	Haryana, India	29.13	77.018	36	Q1657099	ગનૌર|गन्नौर|ಗನೌರ್|ਗਨੌਰ|గనౌర్
+Dharangaon	Maharashtra, India	21.012	75.274	35	Q1264596	ধারানগাঁও
+Funaishikawa	Ibaraki, Japan	36.467	140.567	35	Q49350668	舟石川
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359	ท่าบ่อ
+Oak Creek	Wisconsin, United States	42.886	-87.863	35	Q1003711
+Oakton	Virginia, United States	38.881	-77.301	34	Q1376287
+Oak Hill	Virginia, United States	38.926	-77.402	34	Q7073541
+Ono	Fukui, Japan	35.981	136.487	34	Q385684	大野
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Կապան
+Dhamnod	Madhya Pradesh, India	22.209	75.471	32	Q1259705	ধাম্নোদ|धामनोद
+Hit	Anbar, Iraq	33.637	42.828	32	Q2422345	هيت
+Dharmadam	Kerala, India	11.775	75.465	31	Q1265354	ધારમાડોમ
+Oadar Temsia	Souss-Massa, Morocco	30.365	-9.41	31
+Dharuhera	Haryana, India	28.206	76.797	30	Q1258723	ধারুহেরা|धारुहेड़ा
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333	গন্ধদা
+Oak Park	Michigan, United States	42.459	-83.183	30	Q1027163
+Ajab Shir	East Azerbaijan, Iran	37.478	45.894	30	Q2718461	اَجَبشَهر
+Dhanera	Gujarat, India	24.51	72.023	30	Q1266017	ধানেরা|ધાનેરા|धानेरा
+Dhari	Gujarat, India	21.329	71.026	29	Q2761749	ধারি|ધારી|धारी|ਧਾਰੀ
+Oak Ridge	Tennessee, United States	36.01	-84.27	29	Q48809
+Ogawamachi	Saitama, Japan	36.053	139.266	29	Q935037	小川町
+Gunupur	Odisha, India	19.08	83.809	29	Q1707762	ગનુપુર
+Ochira	Kerala, India	9.135	76.512	28		Oachira
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	ทุ่งสง
+Oakdale	Minnesota, United States	44.963	-92.965	28	Q986185
+Oak Forest	Illinois, United States	41.603	-87.744	28	Q578535
+Luotian	Chongqing, China	30.516	108.559	28	Q13658792	罗田|罗田镇
+Abarkuh	Yazd Province, Iran	31.129	53.282	28	Q919547	اَبَرقوه|اَبَرغُّ|اَبَركو
+Tha Muang	Kanchanaburi, Thailand	13.961	99.641	27	Q28735554	ท่าม่วง
+Saikai	Nagasaki, Japan	32.984	129.681	26		西海
+Ono-hara	Hiroshima, Japan	34.283	132.267	26	Q49371944	大野原
+Linxi	Inner Mongolia, China	43.517	118.033	26	Q119442580	西林|西林镇
+Tha Kham	Surat Thani, Thailand	9.111	99.232	26	Q6900620	ท่าข้าม
+Indapur	Pune Division, Maharashtra, India	18.115	75.029	26	Q1753960	ఇందాపూర్|इंदापुर|ಇಂದಪುರ|इंदापूर
+Batu Berendam	Melaka, Malaysia	2.249	102.246	25	Q2621054	峇株安南
+Zdolbuniv	Rivne Oblast, Ukraine	50.522	26.248	25	Q148979	Здолбунів|Здолбунов
+Al Jahra'	Al Jahra Governorate, Kuwait	29.337	47.658	24	Q1077024	اَلْجَهْرَاء
+Oadby	England, United Kingdom	52.606	-1.084	24	Q425778
+Lalgudi	Tamil Nadu, India	10.874	78.819	24	Q2242627	இலால்குடி
+Nanfeng	Hainan, China	19.41	109.55	24	Q10906554	南丰|南丰镇
+Al Fintas	Al Ahmadi, Kuwait	29.174	48.121	23	Q5450984	اَلْفِنْطَاس
+Oak Harbor	Washington, United States	48.293	-122.643	23	Q990977	Oakharbor
+Oak Ridge	Florida, United States	28.471	-81.425	23	Q968312
+Dawan	Chongqing, China	30.02	106.82	22		大湾
+Tha Mai	Chanthaburi, Thailand	12.622	102.005	22	Q15980679	ท่าใหม่
+Oakdale	California, United States	37.767	-120.847	22	Q984607
+Kurchaloy	Chechnya, Russia	43.205	46.088	21	Q1794350	Чкалово
+Dhariwal	Punjab, India	31.956	75.324	21	Q3860181	ধারিওয়াল|धारीवाल|ਧਾਰੀਵਾਲ
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835	ধারুর|धारूर
+Oakleaf Plantation	Florida, United States	30.171	-81.835	20	Q9051473
+Iiyama	Nagano, Japan	36.85	138.367	20	Q851097	飯山
+Dhanaula	Punjab, India	30.282	75.573	20	Q1265949	ধানাউলা
+Gannavaram	Andhra Pradesh, India	16.541	80.802	19	Q5521417	గన్నవరం|ગનાવરમ|गन्नवरं (कृष्णा)
+Jiangluo	Gansu, China	33.901	105.822	19	Q11134675	江洛|江洛镇
+Ashkezar	Yazd Province, Iran	31.997	54.209	19	Q643730	اَشكَذَر|اَسكيزار
+Tha Ruea	Phra Nakhon Si Ayutthaya, Thailand	14.567	100.726	19	Q15980706	ท่าเรือ
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565	Կամո
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	गैरतगंज
+Al Mahbulah	Al Ahmadi, Kuwait	29.145	48.13	18	Q4116012	اَلْمَهْبُولَة
+Pyatykhatky	Dnipropetrovsk, Ukraine	48.408	33.709	18	Q640661	Пятихатки
+Xiaochuan	Gansu, China	33.681	105.562	18	Q10958861	小川|小川镇
+Oak Bay	British Columbia, Canada	48.45	-123.303	18	Q7073424
+Lugu	Taiwan	23.746	120.752	18	Q35720934	鹿谷
+Ad Dasmah	Al Asimah, Kuwait	29.365	48.001	18	Q4703721	اَلدَّسْمَة
+Tai Mei Tuk	Tai Po, Hong Kong	22.474	114.235	18		大美督
+Xiaba	Chongqing, China	29.117	106.51	17	Q10931910	夏坝|夏坝镇
+Indergarh	Uttar Pradesh, India	26.935	79.671	17	Q1753651	इंदरगढ़
+Oak Grove	Oregon, United States	45.417	-122.64	17	Q2683072
+Oarai	Ibaraki, Japan	36.314	140.584	16	Q1349185
+Ogawa	Tochigi, Japan	36.75	140.133	15	Q11460547	小川|小川町
+Ono	Iwate, Japan	40.285	141.629	15	Q8081653	大野村
+Iluppur	Tamil Nadu, India	10.513	78.624	14	Q1753729	इलुप्पूर|இலுப்பூர்|ഇലുപ്പൂർ
+Dhana	Madhya Pradesh, India	23.747	78.862	11	Q1259557	ধানা
+Dharchula	Uttarakhand, India	29.847	80.52	7.3	Q684523	ധാർചുള|धारचूला (देहात)|ધારચુલા|ಧಾರ್ಚುಲಾ
+Dhali	Tamil Nadu, India	10.51	77.188	6.5	Q2554844	ધાલી|ധാലി
+Apra	Punjab, India	31.086	75.879	6.3	Q21484418	اپرا، پنجاب

@@ -1,0 +1,431 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Tianjin	China	39.142	117.177	13866	Q11736	تيەنجىن شەھىرى
+Delhi	India	28.652	77.231	11035	Q1353	ఢిల్లీ
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340
+Zibo	Shandong, China	36.791	118.063	4704	Q198370	Zhangdian
+Zhongshan	Guangdong, China	22.523	113.379	3842	Q59223
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	লক্ষ্ণৌ|ଲକ୍ଷ୍ନୌ|లక్నో|ಲಕ್ನೋ|லக்னோ
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095
+Almaty	Kazakhstan	43.252	76.912	1977	Q35493	Верный
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161	浒山|浒山街道
+Zhangjiagang	Jiangsu, China	31.865	120.539	1432	Q197377
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	樊城|樊城镇
+Zigong	Sichuan, China	29.342	104.777	1262	Q29015	自貢
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Казань|Казан|Казань ош
+Hiroshima	Japan	34.4	132.45	1201	Q34664	ひろしまし|ひろしま
+Zhongwei	Ningxia, China	37.511	105.191	1175	Q197922
+Anyang	Henan, China	36.096	114.383	1147	Q324293	Zhangde
+Rostov-on-Don	Rostov, Russia	47.22	39.708	1130	Q908	Тындагы Ростов
+Zhuzhou	Hunan, China	27.833	113.15	1130	Q198266
+Krasnoyarsk	Krasnoyarsk Krai, Russia	56.037	92.931	1091	Q919	Красноярск|Краснояр
+Zhu Cheng City	Shandong, China	35.995	119.403	1000	Q198184
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Катеринослав
+Zhenjiang	Jiangsu, China	32.211	119.455	951	Q57958
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Калок|Калгород
+Krasnodar	Krasnodar Krai, Russia	45.045	38.982	900	Q3646	Краснодар
+Zhoushan	Zhejiang, China	29.989	122.205	883	Q58324
+Zhabei	Shanghai, China	31.259	121.46	840	Q197124
+Shangyu	Zhejiang, China	30.016	120.871	840	Q1023800	上虞市|上虞县|上虞区|上虞
+Bouaké	Vallée du Bandama, Ivory Coast	7.694	-5.03	832	Q271000	Bwake
+Zhaotong	Yunnan, China	27.317	103.717	788	Q197519
+Zhuanghe	Liaoning, China	39.701	122.991	742	Q198159
+Zhumadian	Henan, China	32.984	114.026	722	Q198240
+Kryvyy Rih	Dnipropetrovsk, Ukraine	47.906	33.394	604	Q157137	Кривий Ріг|Кривой Рог
+Zhangzhou	Fujian, China	24.513	117.656	590	Q68814
+Zhangye	Gansu, China	38.934	100.452	507	Q197402
+Zhoukou	Henan, China	33.615	114.65	505	Q198061
+Zhucheng	Shandong, China	35.995	119.397	499	Q198184
+Karaganda	Kazakhstan	49.802	73.102	498	Q484706	Караганда
+Oita	Japan	33.233	131.6	478	Q199609	オオイタ|オオイタシ
+Kaliningrad	Kaliningrad Oblast, Russia	54.706	20.511	475	Q1829	Калининград
+Mykolayiv	Mykolaiv, Ukraine	46.976	31.993	470	Q41572	Верноленинск
+Yongji	Shanxi, China	34.866	110.44	452	Q950944	Zhaoyi
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379
+Zhongxiang	Hubei, China	31.166	112.583	439	Q197919
+Machida	Tokyo, Japan	35.54	139.451	431	Q210628	町田市|町田
+Tver	Tver Oblast, Russia	56.858	35.901	420	Q2288	Калинин
+Zhijiang	Hubei, China	30.421	111.753	408	Q197789
+Otsu	Shiga, Japan	35	135.867	345	Q202907	オオツ|オオツシ
+Kaluga	Kaluga Oblast, Russia	54.531	36.27	341	Q2837	Калуга
+Krasnogvargeisky	St. Petersburg, Russia	59.973	30.476	337	Q1142579	Красногвардейский
+Toshima	Tokyo, Japan	35.761	139.745	302	Q236680	豊島
+Kaunas	Lithuania	54.902	23.909	289	Q4115712	Каунас
+Satna	Madhya Pradesh, India	24.577	80.827	283	Q58794	சத்னா
+Qarshi	Qashqadaryo, Uzbekistan	38.861	65.789	278	Q644008	Карши
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Zhitomir
+Mariupol	Donetsk, Ukraine	47.095	37.541	230	Q37133	Zhdanov
+Kamyanske	Dnipropetrovsk, Ukraine	48.517	34.606	227	Q156719	Каменское|Кам'янське
+Chang-hua	Taiwan	24.073	120.563	227	Q195215	Zhanghua
+Kremenchuk	Poltava, Ukraine	49.063	33.405	225	Q156724	Кременчуг|Кременчук|Кремінчук
+Velikiy Novgorod	Novgorod Oblast, Russia	58.521	31.271	223	Q2235	Великий Новгород
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Кропивницкий|Кропивницький
+Vykhino-Zhulebino	Moscow, Russia	55.702	37.812	216	Q533860
+Zhubei	Taiwan	24.838	121.008	213	Q29624
+Konibodom	Sughd, Tajikistan	40.294	70.431	211	Q1015752	Канибадам
+Yanbu	Medina Region, Saudi Arabia	24.09	38.062	200	Q466027	ينبع
+Rzeszów	Subcarpathia, Poland	50.041	21.999	198	Q598	Zheshev|Zheshuv
+Kamensk-Uralsky	Sverdlovsk Oblast, Russia	56.406	61.933	182	Q105444	Каменск-Уральский|Каменск
+Petropavlovsk-Kamchatsky	Kamchatka, Russia	53.064	158.628	181	Q7951	Камчаткатааҕы Петропавловскай
+Tiaret	Algeria	35.371	1.317	179	Q565568	تيارت
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388
+Zhicheng	Hubei, China	30.296	111.505	159	Q2009842
+Zhaodong	Heilongjiang, China	46.052	125.955	154	Q197495
+Kragujevac	Central Serbia, Serbia	44.017	20.917	147	Q167394	Крагујевац
+Chhatarpur	Madhya Pradesh, India	24.918	79.589	142	Q1071519	ಚತಾರ್ಪುರ್|சத்தர்பூர்|చత్తార్ పూర్
+Zheleznodorozhnyy	Moscow Oblast, Russia	55.744	38.017	142	Q136023	Zheleznodorozhny
+Lakhimpur	Uttar Pradesh, India	27.948	80.779	140	Q8584167	ଲକ୍ଷ୍ମୀପୁର
+Korolyov	Moscow Oblast, Russia	55.914	37.826	140	Q155309	Калининград
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015
+Kamyshin	Volgograd Oblast, Russia	50.089	45.413	129	Q144170	Камышин|Камышин балһсн
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Zhezhoro-Cherkessk
+Presnenskiy	Moscow, Russia	55.759	37.558	122	Q2320761	Красная Пресня
+Veshnyaki	Moscow, Russia	55.724	37.82	122	Q1019199	Вешняки
+Zhaoyuan	Shandong, China	37.365	120.41	120	Q197524	Zhaocheng
+Zhaozhou	Heilongjiang, China	45.706	125.266	114	Q13942909
+Zhuji	Zhejiang, China	29.719	120.242	111	Q198222
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604	ఢిల్లీ కంటోన్మెంట్
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664	Bghailah
+Kamyanets-Podilskyi	Khmelnytskyi, Ukraine	48.679	26.585	109	Q193965	Каменец-Подольский|Кам’янець-Подільський
+Jalai Nur	Inner Mongolia, China	49.45	117.7	108	Q11075879	Zhalai Nuo’er
+Lahad Datu	Sabah, Malaysia	5.023	118.329	106	Q1018501	லகாட் டத்து
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	పొన్నాని
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Zhezkazgan
+Tizi Ouzou	Algeria	36.712	4.046	104	Q277201	تيزي وزو
+Zhanaozen	Mangystau, Kazakhstan	43.341	52.862	104	Q1000852	Zhangaözen
+Velikiye Luki	Pskov Oblast, Russia	56.341	30.544	103	Q101825	Великие Луки
+Kansk	Krasnoyarsk Krai, Russia	56.202	95.718	102	Q144345	Канск
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	লক্ষ্মীসরাই|ಲಕ್ಷಿಸರಾಯ್|లక్షిశరై
+Renqiu	Hebei, China	38.709	116.101	99	Q425804	Zhen’tsyu
+Serov	Sverdlovsk Oblast, Russia	59.597	60.586	98	Q189295	Кабаковск
+Zheleznogorsk	Kursk Oblast, Russia	52.342	35.359	98	Q72536
+Zhukovsky	Moscow Oblast, Russia	55.595	38.12	97	Q136435	Zhukovskogo|Zhukovskiy
+Novoural'sk	Sverdlovsk Oblast, Russia	57.255	60.091	94	Q175393	Верх-Нейвинский
+Zheleznogorsk	Krasnoyarsk Krai, Russia	56.251	93.531	94	Q135869	Красноярск-26
+Krasnogorsk	Moscow Oblast, Russia	55.819	37.33	93	Q155569	Красногорск|Красногорск балһсн
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Красноводск
+Kattaqo’rg’on Shahri	Samarqand Region, Uzbekistan	39.905	66.266	91	Q422197	Каттакурган|Каттақўрғон
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780	పొల్లాచి
+Hongseong	Chungcheongnam-do, South Korea	36.602	126.661	89	Q50343	홍성
+Karakol	Issyk-Kul, Kyrgyzstan	42.49	78.392	84	Q194452	Каракол
+Kraljevo	Central Serbia, Serbia	43.726	20.689	83	Q206317	Краљево|Карановац
+Kaspiysk	Dagestan, Russia	42.882	47.639	82	Q145507	Каспийск
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Калинвар|Калингород
+Qŭnghirot	Karakalpakstan, Uzbekistan	43.043	58.839	80	Q1657994	Zheleznodorozhny
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Zhikatse
+Kropotkin	Krasnodar Krai, Russia	45.437	40.57	80	Q16973	Кропоткин|Кропоткин балһсн
+Khrustalnyi	Luhansk, Ukraine	48.142	38.924	80	Q612773	Красний Луч|Красный луч
+Bwizibwera	Western Region, Uganda	-0.592	30.629	79	Q5003690
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073
+Zhlobin	Homyel’ Voblasc’, Belarus	52.893	30.024	76	Q837765
+Kamensk-Shakhtinsky	Rostov, Russia	48.318	40.259	76	Q144017	Каменск-Шахтинский|Каменск
+Kruševac	Central Serbia, Serbia	43.58	21.334	75	Q201442	Крушевац
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Кадиевка
+Zhoucheng	Shandong, China	35.912	116.312	72	Q28844584
+Odate	Akita, Japan	40.272	140.558	69	Q329996	オオダテ
+Koson	Qashqadaryo, Uzbekistan	39.038	65.585	69	Q722982	Касан
+Tissemsilt	Algeria	35.607	1.811	66	Q770447	تيسمسيلت
+Kalush	Ivano-Frankivsk, Ukraine	49.024	24.372	65	Q146453	Калуш
+Buckley	Wales, United Kingdom	53.167	-3.083	64	Q2019227	Bwcle
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905	Zhodino|Zhodzina
+Krasnoturinsk	Sverdlovsk Oblast, Russia	59.767	60.209	63	Q155767	Краснотурьинск
+Kogon	Bukhara, Uzbekistan	39.727	64.555	62	Q1658752	Каган
+Lakshmipur	Chittagong, Bangladesh	22.944	90.83	62	Q4253378	লক্ষ্মীপুর জেলা
+Výronas	Attica, Greece	37.961	23.753	61	Q683555	Βύρων|Βύρωνας
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	גבעתים|גבעתיים
+Pokrovsk	Donetsk, Ukraine	48.28	37.177	60	Q1000446	Красноармійськ|Красноармейск
+Zhujiajiao	Shanghai, China	31.108	121.057	60	Q198220
+Ponnur	Andhra Pradesh, India	16.071	80.549	60	Q720891	పొన్నూరు
+Pachora	Maharashtra, India	20.667	75.353	60	Q2719146	પચૌરા|ಪಚೊರಾ|ପଚୋରା|பச்சோரா|పచోర
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Велико Търново
+Verkhnyaya Pyshma	Sverdlovsk Oblast, Russia	56.97	60.582	59	Q133037	Верхняя Пышма
+Veles	North Macedonia	41.717	21.772	58	Q157050	Велес
+Krymsk	Krasnodar Krai, Russia	44.926	37.99	58	Q16978	Крымск|Крымск балһсн
+Zhigulevsk	Samara Oblast, Russia	53.403	49.511	57	Q136310
+Laharpur	Uttar Pradesh, India	27.708	80.903	56	Q2236872	லகர்பூர்
+Krasnokamensk	Zabaykalskiy (Transbaikal) Kray, Russia	50.093	118.032	54	Q155624	Краснокаменск
+Laxmangarh	Rajasthan, India	27.823	75.028	53	Q2237414	लक्ष्मणगढ़|ଲକ୍ଷ୍ମଣଗଡ଼|లక్ష్మణ్ ఘర్|લક્ષ્મણગઢ|ಲಕ್ಷ್ಮಣಘರ್
+Krasnokamsk	Perm Krai, Russia	58.079	55.756	53	Q155632	Краснокамск
+Oi	Saitama, Japan	35.851	139.52	51	Q3594022	オオイ
+Zhob	Balochistan, Pakistan	31.341	69.449	51	Q2665223
+Ageo	Saitama, Japan	35.971	139.614	50	Q49343997	上尾市|上尾下|上尾
+Biryulëvo Zapadnoye	Moscow, Russia	55.587	37.646	50	Q4239618	Красный Строитель
+Duoba	Qinghai, China	36.658	101.534	50	Q31853774	多巴|多巴镇
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	虢镇
+Gusong	Sichuan, China	28.313	105.238	50	Q10913251	Zhongcheng
+Hengshan	Heilongjiang, China	45.208	130.898	50	Q10942322	恒山区|恒山
+Hongch’ŏn	Gangwon-do, South Korea	37.692	127.886	50	Q27283701	홍천|홍천군
+Hongwŏn	South Hamgyong, North Korea	40.025	127.956	50	Q27248046	홍원
+Kalininskiy	St. Petersburg, Russia	59.997	30.39	50		Калининский
+Kalynivskyi	Donetsk, Ukraine	48.007	37.854	50		Калінінський район|Калінінський|Калинівський район|Калинівський|Калинівка|Калийнивский
+Kamiennaja Horka	Minsk City, Belarus	53.922	27.429	50		Каменная Горка
+Kindrativskyi	Donetsk, Ukraine	48.303	38.055	50		Калінінський район|Калінінський
+Krasnaya Glinka	Orenburg Oblast, Russia	53.738	52.939	50		Красная Глинка
+Mingshui	Shandong, China	36.717	117.5	50	Q14612367	Zhangqiu
+Shuangliao	Jilin, China	43.511	123.501	50	Q13863021	Zhengjiatun
+Ueno-ebisumachi	Mie, Japan	34.759	136.131	50	Q49369637	上野恵美須町
+Ulan-Ude	Buryatiya Republic, Russia	51.826	107.6	50	Q6816	Верхнеудинск
+Verhunskyi	Luhansk, Ukraine	48.586	39.372	50		Вергунський район|Вергунський|Zhovtnevyi rayon|Zhovtnevyi
+Xigang	Ningxia, China	38.553	106.348	50	Q10879735	贺兰县
+Xinghua	Jiangsu, China	32.939	119.834	50	Q28795471	Zhaoyang
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	Zhangjiakou Shi Xuanhua Qu
+Zhangfeng	Yunnan, China	24.191	97.802	50
+Zhangji	Jiangsu, China	34.138	117.376	50
+Zhangjiachuan	Gansu, China	34.988	106.209	50	Q11066856	Zhangchuan
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649
+Zhangzhai	Jiangsu, China	34.617	116.95	50
+Zhangzhuang	Jiangsu, China	34.519	117.006	50
+Zhaobaoshan	Zhejiang, China	29.97	121.688	50	Q49279671	Zhenhai|Zhenhai Qu
+Zhaodun	Jiangsu, China	34.303	117.857	50
+Zhaogezhuang	Hebei, China	39.765	118.412	50	Q12011200
+Zhaoyuan	Heilongjiang, China	45.52	125.076	50	Q28805238
+Zhaozhuang	Jiangsu, China	34.739	116.456	50
+Zhawa	Xinjiang, China	37.214	79.629	50
+Zhefang	Yunnan, China	24.267	98.283	50
+Zhengding	Hebei, China	38.145	114.566	50
+Zhenlai	Jilin, China	45.85	123.198	50	Q28805241
+Zhenping	Henan, China	33.035	112.228	50
+Zhenxi	Chongqing, China	29.899	107.465	50	Q13659583
+Zhicheng	Zhejiang, China	31.008	119.909	50	Q14232581
+Zhongduo	Chongqing, China	28.847	108.764	50
+Zhonggulou	Chongqing, China	30.825	108.384	50	Q13657480
+Zhonghe	Chongqing, China	28.45	108.989	50
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702
+Zhongxin	Yunnan, China	26.617	101.272	50
+Zhongxing	Jiangsu, China	33.704	118.679	50	Q49371675
+Zhoucun	Shandong, China	36.817	117.817	50	Q28795738
+Zhoujiaba	Chongqing, China	30.843	108.366	50	Q10920404
+Zhudong	Taiwan	24.732	121.091	50	Q713780
+Zhujing	Shanghai, China	30.901	121.16	50	Q11094342
+Zhulebino	Moscow, Russia	55.7	37.85	50	Q4181590	Zhelyabino
+Zhutuo	Chongqing, China	29.018	105.849	50	Q11094336
+Zhuyi	Chongqing, China	31.025	109.386	50
+Zhuzhai	Jiangsu, China	34.761	116.814	50
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769	चतरा|ચત્રા|चत्रा|చత్రా
+Kanash	Chuvash Republic, Russia	55.51	47.491	50	Q144234	Канаш
+Zaranj	Nimroz, Afghanistan	30.96	61.86	50	Q475802	Zhazang
+Sorokyne	Luhansk, Ukraine	48.293	39.733	49	Q158053	Краснодон
+Qayroqqum	Sughd, Tajikistan	40.266	69.796	49	Q615274	Кайроккум
+Verkhnyaya Salda	Sverdlovsk Oblast, Russia	58.045	60.551	49	Q133045	Верхняя Салда
+Kuybyshev	Novosibirsk Oblast, Russia	55.448	78.319	48	Q155955	Каен
+Kara-Balta	Chuy Region, Kyrgyzstan	42.814	73.848	48	Q2015760	Кара-Балта
+Kazanlak	Stara Zagora, Bulgaria	42.617	25.4	48	Q192926	Казанлък
+Tindouf	Algeria	27.671	-8.147	46	Q328510	تيندوف
+Kanevskaya	Krasnodar Krai, Russia	46.095	38.977	45	Q1002706	Каневская
+Kamen'-na-Obi	Altai Krai, Russia	53.789	81.332	45	Q144057	Камень-на-Оби|Камень
+Véroia	Central Macedonia, Greece	40.524	22.202	44	Q201722	Βέροια
+Krasnyy Sulin	Rostov, Russia	47.892	40.072	44	Q155829	Красный Сулин
+Zhushan	Taiwan	23.756	120.682	44
+Kachkanar	Sverdlovsk Oblast, Russia	58.7	59.484	44	Q145583	Качканар
+Zhonghe	Chongqing, China	31.177	108.132	43
+Zhigou	Shandong, China	35.917	119.217	43
+Svitlovodsk	Kirovohrad, Ukraine	49.063	33.246	43	Q1011435	Кремгес
+Krasnoufimsk	Sverdlovsk Oblast, Russia	56.614	57.769	43	Q155785	Красноуфимск
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Zhetiqara|Zhetikara|Zhitiqara
+Zhengji	Jiangsu, China	34.437	117.039	43
+Kronstadt	St. Petersburg, Russia	59.992	29.776	43	Q155863	Кронштадт
+Zhuhai	Chongqing, China	29.369	105.883	42
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Капчагай|Капшагай
+Zhovti Vody	Dnipropetrovsk, Ukraine	48.345	33.497	42	Q639054	Zhovta Rika
+Karlovac	Croatia	45.492	15.55	42	Q3617	Карловац
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	Красноармейское
+Kashira	Moscow Oblast, Russia	54.848	38.182	40	Q145638	Кашира
+Zhaojia	Chongqing, China	31.081	108.412	40
+Zhuyuan	Chongqing, China	31.302	109.258	39	Q13706980
+Kavadarci	North Macedonia	41.433	22.012	39	Q158088	Кавадарци
+Kandalaksha	Murmansk, Russia	67.151	32.413	38	Q144264	Кандалакша
+Zhancheng	Jiangsu, China	34.175	117.763	38
+Karatau	Zhambyl, Kazakhstan	43.18	70.459	38	Q1850973	Каратау
+Sathyamangalam	Tamil Nadu, India	11.505	77.238	38	Q242563	சத்திமங்கலம்|சத்தியமங்கலம்
+Zhonghe	Yunnan, China	25.056	98.4	38
+Tynda	Amur Oblast, Russia	55.149	124.737	37	Q196729	Тында
+Lakshmeshwar	Karnataka, India	15.127	75.469	37	Q2237516	লক্ষ্মীশ্বর|લક્ષ્મેશ્વર|लक्ष्मेश्वर|ಲಕ್ಷ್ಮೇಶ್ವರ|ଲକ୍ଷମେଶ୍ଵର|లక్ష్మేశ్వర
+Zhiping	Chongqing, China	29.258	106.359	37
+Kalinkovichi	Homyel’ Voblasc’, Belarus	52.132	29.326	37	Q937344	Калинковичи|Калинкавичы
+Zhetysay	Turkistan, Kazakhstan	40.776	68.328	36	Q2378055	Zhetisay
+Kakhovka	Kherson, Ukraine	46.816	33.479	36	Q995152	Каховка
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922	Zhangaqazaly
+Zhutang	Yunnan, China	22.715	99.807	36
+Kasimov	Ryazan Oblast, Russia	54.944	41.403	35	Q145457	Касимов|Касимов балһсн
+Ozu	Kumamoto, Japan	32.88	130.872	35	Q1156406	オオヅ
+Pappinisseri Grama Panchayat	Kerala, India	11.957	75.34	35	Q2475612	ಪಪ್ಪಿನಿಸ್ಸೇರಿ ಗ್ರಾಮ ಪಂಚಾಯತಿ|पप्पिनिस्सेरी ग्राम पंचायत
+Oizumi-gakuencho	Tokyo, Japan	35.765	139.589	35		オオイズミガクエンチョウ
+Karabulak	Ingushetiya Republic, Russia	43.305	44.899	35	Q144969	Карабулак|Караболак|Карабулак балһсн
+Zhmerynka	Vinnytsia, Ukraine	49.035	28.114	34	Q956117
+Cahul	Moldova	45.905	28.195	34	Q503469	Кахул|Кагул
+Uonuma	Niigata, Japan	37.245	138.962	34	Q850352	魚沼|魚沼市
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416
+Zhelou	Guizhou, China	24.967	105.817	34
+Zhuxi	Chongqing, China	29.536	105.667	34		Zhaojia Yuanzi
+Kramatorsk	Donetsk, Ukraine	48.731	37.568	34	Q33613	Краматорск|Краматорськ|Краматорска
+Krasnoznamensk	Moscow Oblast, Russia	55.595	37.052	34	Q155615	Краснознаменск|Краснознаменск балһсн
+Zhangatas	Zhambyl, Kazakhstan	43.563	69.732	33	Q1046268	Zhanatas
+Kaka	Ahal, Turkmenistan	37.348	59.614	33	Q782190	Кака|Каахка
+Verkhniy Ufaley	Chelyabinsk, Russia	56.055	60.226	33	Q133033	Верхний Уфалей
+Kamenka	Penza Oblast, Russia	53.181	44.049	33	Q143839	Каменка|Каменка балһсн
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Карасу
+Ventspils	Latvia	57.395	21.561	33		Вентспил
+Velikiy Ustyug	Vologda Oblast, Russia	60.762	46.314	33	Q111048	Великий Устюг
+Zhoujia	Chongqing, China	30.419	107.538	33	Q10920269
+Ja Ela	Western Province, Sri Lanka	7.074	79.892	32	Q6109487	ජා-ඇල
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	زمانیہ
+Znamensk	Astrakhan Oblast, Russia	48.584	45.734	32	Q141290	Капустин Яр
+el hed	Béjaïa, Algeria	36.65	4.774	32	Q23782972	تيميزارت إلماثن
+Bhera	Punjab, Pakistan	32.482	72.909	32	Q3777358	Bwera
+Zhonghe	Hainan, China	19.743	109.345	32	Q10872665
+Zhakou	Guangxi, China	21.707	109.475	31
+Zhong’ao	Chongqing, China	29.765	105.666	31	Q10875586
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	పొన్నేరి
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	Красноперекопск|Красноперекопськ|Красно-Перекопск
+Karlovo	Plovdiv, Bulgaria	42.633	24.8	30	Q316841	Карлово
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406	Карпинск
+Velika Gorica	Zagreb County, Croatia	45.712	16.076	30	Q33511516	Велика Горица
+Tokmak	Zaporizhzhia, Ukraine	47.256	35.708	30	Q760235	Великий Токмак
+Lakheri	Rajasthan, India	25.672	76.177	30	Q2234659	லகேரி நகரம்
+Giv‘at Shmuel	Tel Aviv, Israel	32.078	34.849	29	Q152641	גבעת שמואל
+Krasnoarmeyskaya	Krasnodar Krai, Russia	45.366	38.212	29	Q1021749	Красноармейская
+Karasuk	Novosibirsk Oblast, Russia	53.74	78.044	29	Q145012	Карасук
+Kurunegala	North Western Province, Sri Lanka	7.484	80.368	29	Q776887	කුරුණෑගල නගරය
+Kartaly	Chelyabinsk, Russia	53.06	60.641	29	Q145426	Карталы
+Zhifeng	Chongqing, China	29.654	105.784	28	Q11090236
+Zheleznogorsk-Ilimskiy	Irkutsk Oblast, Russia	56.577	104.13	28	Q135968
+Zheshan	Shandong, China	36.149	118.951	28
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Кандыагаш|Кандыагач
+Kamyshlov	Sverdlovsk Oblast, Russia	56.847	62.712	28	Q144209	Камышлов|Камышлы
+Zhengxing	Chongqing, China	29.457	106.129	28	Q11123325
+Kalach-na-Donu	Volgograd Oblast, Russia	48.691	43.526	28	Q102435	Калач-на-Дону|Калач-на-Дону балһсн
+Kayyerkan	Krasnoyarsk Krai, Russia	69.379	87.744	27	Q1020918	Кайеркан
+Krasnoural'sk	Sverdlovsk Oblast, Russia	58.364	60.041	27	Q155774	Красноуральск
+Zhongshan	Gansu, China	34.938	105.877	27
+Latehar	Jharkhand, India	23.744	84.5	27	Q8787204	ಲಥೇರ್
+Kara-Kul’	Jalal-Abad Region, Kyrgyzstan	41.628	72.67	27	Q1554994	Кара-Куль
+Kara Suu	Osh Region, Kyrgyzstan	40.705	72.867	27	Q1023290	Кара-Суу
+Baigong Jiedao	Chongqing, China	30.295	108.034	26		Zhong Xian|Zhongzhou|Zhongzhou Zhen
+Zhuyang	Chongqing, China	29.064	105.945	26	Q11094243
+Tirmitine	Tizi Ouzou, Algeria	36.654	3.981	26	Q3529393	تيرمتين
+Kaltan	Kuzbass, Russia	53.528	87.276	26	Q143722	Калтан
+Krasnoarmeysk	Saratov Oblast, Russia	51.023	45.697	26	Q155553	Красноармейск|Красноармейск балһсн
+Krasnoarmeysk	Moscow Oblast, Russia	56.1	38.133	26	Q155541	Красноармейск|Красноармейск балһсн
+Zhongxing New Village	Taiwan	23.959	120.685	26	Q197930
+Zelino	Zhelino, North Macedonia	41.98	21.064	25	Q2740572	Zhelinë
+Yushkovo	Moscow Oblast, Russia	55.557	36.972	25		Калининец
+Dimtu	South Ethiopia Regional State, Ethiopia	6.93	38.125	25	Q100928375	ዲምቱ
+Zhoubai	Chongqing, China	29.529	108.823	25	Q13679694
+Ar'ara	Haifa, Israel	32.496	35.093	25	Q2915935	עַרְעָרָה
+Zheleznovodsk	Stavropol Kray, Russia	44.143	43.005	25	Q135829	Zheleznovodak|Zhelyednovodsk
+Oyanomachi-noboritate	Kumamoto, Japan	32.596	130.434	25		オオヤノマチノボリタテ
+Laitan	Chongqing, China	30.176	106.486	24	Q11151858	上涞滩
+Krolevets	Sumy, Ukraine	51.552	33.38	24	Q2235501	Кролевец|Кролевець
+Kalachinsk	Omsk Oblast, Russia	55.052	74.579	24	Q143614	Калачинск|Калачлы
+Zhuojiacun	Our Lady of Carmo, Macao	22.161	113.556	24	Q113131921
+Zhanhe	Yunnan, China	26.859	100.914	24
+Veinticinco de Mayo	Buenos Aires, Argentina	-35.432	-60.172	24	Q2109979	25 de Mayo
+Kaniv	Cherkasy, Ukraine	49.752	31.47	24	Q925340	Канев|Канів
+Kabanovo	Moscow Oblast, Russia	55.748	38.935	23	Q17333543	Кабаново
+Kozyatyn	Vinnytsia, Ukraine	49.716	28.839	23	Q369383	Казатин
+Uenohara	Yamanashi, Japan	35.617	139.117	23	Q49369638	上野原市|上野原
+Vel’sk	Arkhangelskaya, Russia	61.069	42.099	23	Q132972	Вельск
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437	Кази-Магомед
+Krychaw	Mogilev, Belarus	53.719	31.714	23	Q954914	Кричев|Крычаў
+Zhuxi	Chongqing, China	31.124	108.291	23	Q13702986
+Pulü	Chongqing, China	29.818	106.159	23	Q13691812	蒲吕|蒲吕镇|蒲吕场
+Kirovgrad	Sverdlovsk Oblast, Russia	57.431	60.062	23	Q153549	Калата
+Kant	Chuy Region, Kyrgyzstan	42.891	74.851	23	Q1026291	Кант
+Kaminoma	Aichi, Japan	34.808	136.864	22		上野間
+Karakul’	Bukhara, Uzbekistan	39.533	63.833	22	Q609840	Каракуль
+Vereshchagino	Perm Krai, Russia	58.078	54.656	22	Q132977	Верещагино
+Okuchi-shinohara	Kagoshima, Japan	32.068	130.624	22	Q49371929	オオクチシノハラ
+Zhongchao	Guizhou, China	26.137	109.22	22	Q10875844
+Timimoun	Algeria	29.264	0.236	22	Q131696790	تيميمون
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183	Калбатау
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	చత్రపూర్
+Zhouzhuang	Jiangsu, China	31.118	120.844	22	Q61948
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	Zhugqu|Zhouqu|Zhouqu Xian
+Oizumimachi	Tokyo, Japan	35.765	139.602	22		オオイズミマチ
+Căuşeni	Moldova	46.637	29.411	22	Q657744	Каушаны
+Berestyn	Kharkiv, Ukraine	49.378	35.445	21	Q1104739	Красноград
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	চতিলা
+Zhangaqorghan	Kyzylorda, Kazakhstan	43.907	67.246	21	Q4741801	Zhanakorgan
+Chhata	Uttar Pradesh, India	27.724	77.508	21	Q888816	சதா
+‘Ar‘ara BaNegev	Southern, Israel	31.16	35.023	21		עַרְעָרָה בַּנֶּגֶב
+Kremenets	Ternopil, Ukraine	50.099	25.728	21	Q849116	Кременець|Кременец
+Zhuantang	Chongqing, China	28.896	106.668	21
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	లవంగ్త్లై
+Kriva Palanka	North Macedonia	42.202	22.334	21	Q578396	Крива Паланка
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Казах
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Jbayl|Jbaïl|Jbeil
+Zhongshan	Chongqing, China	28.855	106.336	21
+Kalach	Voronezh Oblast, Russia	50.425	41.016	20	Q143557	Калач
+Zhuoshui	Chongqing, China	29.303	108.77	20	Q31852116
+Velingrad	Pazardzhik, Bulgaria	42.028	23.992	20	Q405114	Велинград
+Karachayevsk	Karachayevo-Cherkesiya Republic, Russia	43.772	41.914	20	Q145073	Карачаевск
+Ohara	Chiba, Japan	35.248	140.393	20	Q8081483	オオハラ
+Tyrnyauz	Kabardino-Balkariya Republic, Russia	43.383	42.918	20	Q196732	Тырныауз|Тырныавыз|Тырныауз балһсн
+Lyman	Donetsk, Ukraine	48.99	37.808	20	Q2234641	Красный Лиман|Красний Лиман
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Zhusaly
+Paris 02 Bourse	Île-de-France, France	48.865	2.343	20	Q209549	2e Arrondissement|2ème Arr
+Karachev	Bryansk Oblast, Russia	53.123	34.985	20	Q145115	Карачев
+Karnobat	Burgas, Bulgaria	42.65	26.983	20	Q406227	Карнобатски проход|Карнобат
+Zhukovka	Bryansk Oblast, Russia	53.534	33.731	20	Q136411
+Zhongzhai	Gansu, China	33.191	104.42	20
+Katav-Ivanovsk	Chelyabinsk, Russia	54.753	58.201	19	Q145552	Катав-Ивановск
+Velika Kladuša	Federation of B&H, Bosnia and Herzegovina	45.185	15.806	19	Q994287	Велика Кладуша
+Karabulak	Zhetysu Region, Kazakhstan	44.909	78.49	19	Q2121436	Карабулак
+Krasyliv	Khmelnytskyi, Ukraine	49.654	26.972	19	Q1020096	Красилів|Красилов
+Zhendong	Chongqing, China	31.185	108.395	19	Q13702240
+Kalininsk	Saratov Oblast, Russia	51.498	44.477	19	Q143697	Калининск|Калининск балһсн
+Kalynivka	Vinnytsia, Ukraine	49.461	28.515	18	Q1020122	Калинівка|Калиновка
+Krasnovishersk	Perm Krai, Russia	60.407	57.083	18	Q155560	Красновишерск
+Kreminna	Luhansk, Ukraine	49.048	38.216	18	Q2350295	Кременная|Кремінна
+Kasli	Chelyabinsk, Russia	55.888	60.755	18	Q145476	Касли
+Zhirnovsk	Volgograd Oblast, Russia	50.979	44.779	18	Q136361	Zhirnovoye|Zhirnoye
+Liulin	Gansu, China	34.59	103.504	18		Zhuoni|Zhuoni Xian
+Papanasam	Tamil Nadu, India	10.927	79.271	18	Q2717803	પપાનાસામ
+Kantyshevo	Ingushetiya Republic, Russia	43.228	44.633	17	Q1010935	Кантышево
+LAKHNADON	Madhya Pradesh, India	22.6	79.601	17	Q2234278	லக்ஹநாடொன்
+Kretinga	Klaipėda County, Lithuania	55.889	21.244	17	Q1788115	Кретинга
+Longshe	Chongqing, China	29.531	108.211	17	Q11181104	Zhangjiaba
+Kalodzishchy	Minsk, Belarus	53.944	27.782	17	Q4228181	Калодзішчы
+Katerynivka	Luhansk, Ukraine	48.556	39.183	17		Катеринівка
+Kavalerovo	Primorye, Russia	44.272	135.051	17	Q1737281	Кавалерово
+Krasnoobsk	Novosibirsk Oblast, Russia	54.92	82.991	17	Q1669077	Краснообск
+Zhouxi	Guizhou, China	26.483	107.917	17
+Zhuzilin	Guangdong, China	22.538	114.015	17
+Zhaoxing	Guizhou, China	25.911	109.176	17
+Yanqul	Ad Dhahirah, Oman	23.586	56.54	17	Q6390074	ينقل
+Kashin	Tver Oblast, Russia	57.359	37.608	17	Q145621	Кашин
+Zhongling	Chongqing, China	28.297	108.958	17	Q13713315
+Zhushan	Chongqing, China	30.733	108.274	16	Q11109310
+Kumano	Mie, Japan	33.904	136.122	16	Q819672	熊野|熊野市
+Kamyzyak	Astrakhan Oblast, Russia	46.105	48.078	16	Q144123	Камызяк
+Krasnogvardeyskoye	Stavropol Kray, Russia	45.845	41.517	16	Q3462820	Красногвардейское
+Zhongba	Gansu, China	34.035	105.033	16
+Zherdevka	Tambov Oblast, Russia	51.854	41.455	16	Q136223
+Jisr ez Zarqa	Haifa, Israel	32.537	34.913	16		ג’סר א זרקא
+Žytkavičy	Homyel’ Voblasc’, Belarus	52.217	27.856	16	Q955564	Zhitkovichi|Zhytkavichy
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953	Калъчлии
+Venëv	Tula Oblast, Russia	54.351	38.263	16	Q132974	Венёв
+Lakhipur	Goalpara, Assam, India	26.03	90.306	16	Q3826225	লক্ষীপুৰ
+Karabash	Chelyabinsk, Russia	55.49	60.209	16	Q144844	Карабаш
+Kataysk	Kurgan Oblast, Russia	56.289	62.581	16	Q145567	Катайск
+Kara-Kulja	Osh Region, Kyrgyzstan	40.632	73.592	16	Q3541451	Кара-Кульджа
+Karabanovo	Vladimir Oblast, Russia	56.311	38.703	16	Q133819	Карабаново
+Baberu	Uttar Pradesh, India	25.547	80.704	16	Q590070	பபெறு
+Beylagan	Beyləqan, Azerbaijan	39.776	47.619	16	Q642164	Zhdanov|Zhdanovsk
+Verkhnodniprovsk	Dnipropetrovsk, Ukraine	48.656	34.326	15	Q639428	Верхнеднепровск|Верхньодніпровськ
+Zhen’an	Chongqing, China	31.152	108.317	15	Q13702941
+Magtymguly	Balkan, Turkmenistan	38.436	56.284	15	Q4139824	Кара-Кала
+Kamenjane	Bogovinje, North Macedonia	41.946	20.929	15	Q3039686	Камењане
+Tipasa	Tipaza, Algeria	36.59	2.449	15	Q1328271	تيبازة
+Bange	Fukushima, Japan	37.564	139.822	15		坂下
+Pachperwa	Uttar Pradesh, India	27.512	82.643	15	Q2718275	पचपेड़वा
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Красноармійське
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118	லக்ஹதர் ஸ்டேட்|లక్తార్ స్టేట్
+Lakhipur	Cachar, Assam, India	24.793	93.009	13	Q12450962	লক্ষীপুৰ|লক্ষীপুর
+Bachhrawan	Uttar Pradesh, India	26.471	81.116	13	Q582783	பச்சரவன்
+Papparapatti	Tamil Nadu, India	12.221	78.059	12	Q1749154	പപ്പരപ്പട്ടി
+Pachmarhi	Madhya Pradesh, India	22.468	78.433	12	Q1949041	पचमढ़ी|ಪಚ್ಮರ್ಹಿ|पचमढी|ਪਚਮੜੀ|பச்மரி|పచ్మర్హి
+Titron	Uttar Pradesh, India	29.668	77.324	12	Q2717487	تترون
+Lakshettipet	Telangana, India	18.867	79.217	11	Q6706382	లక్షేట్టిపేట|లక్సెట్టిపేట
+Dhilwan	Punjab, India	31.514	75.346	8.4	Q1258759	ਢਿੱਲਵਾਂ

@@ -1,0 +1,592 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	شېنجېن شەھىرى
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	Thành phố Hồ Chí Minh
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	شېنياڭ شەھىرى
+New York City	New York, United States	40.714	-74.006	8804	Q60	The Big Apple
+Hanoi	Vietnam	21.024	105.841	8054	Q1858	Thăng Long
+Wuzhong	Ningxia, China	37.987	106.201	7203	Q604517	吴忠|吴忠镇
+Bangkok	Thailand	13.754	100.501	5104	Q1861	The City of Angels
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	乌鲁木齐|乌鲁木齐市
+Durban	KwaZulu-Natal, South Africa	-29.858	31.029	3338	Q5468	Thekong
+Jaipur	Rajasthan, India	26.92	75.788	3046	Q66485	जयपुर|जयपूर|জয়পুর|જયપુર|ଜୟପୁର|ജയ്‌പൂർ|जयपुरम्|জয়পুৰ
+Taichung	Taiwan	24.147	120.684	2850	Q245023	Thòi-chûng-sṳ
+Chicago	Illinois, United States	41.85	-87.65	2664	Q1297	The Windy City
+Tainan	Taiwan	22.993	120.205	1857	Q140631	Thòi-nàm-sṳ
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	Thana
+Mosul	Nineveh, Iraq	36.335	43.119	1683	Q83317	Մոսուլ
+Can Tho	Can Tho City, Vietnam	10.037	105.788	1507	Q216075
+Daejeon	South Korea	36.35	127.385	1441	Q20921	Thāi-tyen
+The Bronx	New York, United States	40.85	-73.866	1385	Q18426
+Huế	Thừa Thiên Huế Province, Vietnam	16.462	107.595	1380	Q36167	Thành phố Huế
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	جمشیدپور
+Da Nang	Da Nang City, Vietnam	16.068	108.221	1276	Q25282	Thành Thái Phien
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	جموں
+Teresina	Piauí, Brazil	-5.089	-42.802	871	Q165341	Theresina|Therezina
+Thanh Hóa	Thanh Hóa Province, Vietnam	19.8	105.767	850	Q36175	Than” Hoa
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715
+Erzurum	Turkey	39.909	41.277	768	Q122803	Theodosiopolis
+Denver	Colorado, United States	39.739	-104.985	729	Q16554	The Spanish Diggings|The Mexican Diggings
+Cheonan	Chungcheongnam-do, South Korea	36.806	127.152	659	Q42146	Thyen-ān
+Huangpu	Shanghai, China	31.238	121.478	656	Q660185	黄浦
+Portland	Oregon, United States	45.523	-122.676	653	Q6106	The City of Roses
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	The D
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	جمنگر
+Dortmund	North Rhine-Westphalia, Germany	51.515	7.466	588	Q1295	Throtmenni
+Jammu	Jammu and Kashmir, India	32.735	74.862	576	Q255455	جموں
+Dresden	Saxony, Germany	51.051	13.738	565	Q1731
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	The Duke City
+Binh Thanh	Ho Chi Minh City (HCMC), Vietnam	10.811	106.706	552	Q2552692
+Van	Turkey	38.495	43.383	525	Q83061	Thospia
+Thủ Đức	Ho Chi Minh City (HCMC), Vietnam	10.849	106.772	525	Q1884726	Thu GJuc
+Thembisa	Gauteng, South Africa	-25.996	28.227	512	Q1580709
+The Hague	South Holland, The Netherlands	52.077	4.299	474	Q36600
+Lishui	Zhejiang, China	28.46	119.91	451	Q58294	处州府
+Bắc Giang	Bac Ninh, Vietnam	21.273	106.195	450	Q36736	Thuong
+Nam GJinh	Ninh Binh, Vietnam	20.434	106.177	448	Q33682	Thành Phố Nam Định
+Fujisawa	Kanagawa, Japan	35.349	139.477	440	Q386661	藤沢市|藤沢
+Buon Ma Thuot	Dak Lak, Vietnam	12.667	108.038	434	Q33469
+Thai Nguyen	Vietnam	21.594	105.848	420	Q26581	Thành Phố Thái Nguyên
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	The City of Saint John
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	Thai
+Toyama	Japan	36.7	137.217	416	Q204266	富山市|富山
+Thoothukudi	Tamil Nadu, India	8.767	78.134	411	Q41562
+Thu Dau Mot	Ho Chi Minh City (HCMC), Vietnam	10.98	106.652	373	Q2186928
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	The Big Easy
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	The Big Pineapple
+Darnytsya	Kyiv City, Ukraine	50.416	30.695	343	Q1970473	Дарниця|Дарницький район
+Hoa Lư	Ninh Binh, Vietnam	20.258	105.98	319	Q131417547	Thành Phố Ninh Bình
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Thessaloníkē|Thessalonique
+Thiès	Senegal	14.789	-16.926	318	Q600693
+Thrissur	Kerala, India	10.517	76.217	316	Q163798
+Pittsburgh	Pennsylvania, United States	40.441	-79.996	304	Q1342	The Manor of Pittsburgh
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994	Thành phố Quảng Ngãi
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	Three Castles
+Mỹ Tho	Dong Thap, Vietnam	10.36	106.36	271	Q33425
+Ha Long	Quảng Ninh, Vietnam	20.95	107.073	270	Q36077	Thành Phố Hạ Long
+Durg	Chhattisgarh, India	21.191	81.276	269	Q956602	Drug
+Ha Tinh	Hà Tĩnh Province, Vietnam	18.343	105.906	266	Q33996	Thành Sen
+Thika	Nairobi County, Kenya	-1.033	37.069	251	Q589616
+A Coruña	Galicia, Spain	43.371	-8.396	250	Q8757	The Groyne
+Thuqbah	Eastern Province, Saudi Arabia	26.26	50.205	249	Q601130	Thuqba
+Yamagata	Japan	38.233	140.367	249	Q205526	やまがたし|やまがた
+Hải Dương	Hai Phong, Vietnam	20.941	106.333	241	Q36354	Thành Phố Hải Dương
+Phan Thiết	Lam Dong, Vietnam	10.929	108.102	229	Q136721539
+Trondheim	Trøndelag, Norway	63.43	10.395	217	Q25804	Drontheim
+Phan Rang-Tháp Chàm	Khanh Hoa, Vietnam	11.564	108.989	208	Q19013
+Daşoguz	Turkmenistan	41.836	59.967	201	Q487672	Дашогуз
+Lang Son	Lang Son Province, Vietnam	21.853	106.761	200	Q33383	Thành Phố Lạng Sơn
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	昌吉市|昌吉
+Torun	Kujawsko-Pomorskie, Poland	53.014	18.598	197	Q47554	Thorn
+Durrës	Durrës County, Albania	41.324	19.455	196	Q83285	Drac|Drach
+Tébessa	Algeria	35.404	8.124	194	Q984575	Theveste
+Yamaguchi	Japan	34.183	131.467	194	Q207876	やまぐちし|やまぐち
+Newport News	Virginia, United States	36.98	-76.43	186	Q335017	The New Port of the Newces
+Izumi	Osaka, Japan	34.483	135.433	185	Q696412	和泉
+Teresópolis	Rio de Janeiro, Brazil	-22.417	-42.978	177	Q622836	Therezopolis
+Kamakura	Kanagawa, Japan	35.311	139.547	173	Q200267	鎌倉市|鎌倉
+Jind	Haryana, India	29.316	76.315	168	Q1807935	জিন্দ|જિંદ|ಜಿಂಡ್|ஜிந்து|జింద్
+Thenali	Andhra Pradesh, India	16.243	80.64	165	Q1929712
+Ðông Hà	Quang Tri, Vietnam	16.816	107.1	164	Q33343	Thi Xã Ðòng Hà
+Mytishchi	Moscow Oblast, Russia	55.911	37.73	161	Q23185	Мытищи|Мытищи балһсн
+Trà Vinh	Vinh Long, Vietnam	9.947	106.342	160	Q36136	Thanh pho Tra Vinh
+Jaigaon	West Bengal, India	26.848	89.376	159	Q1026903	জয়গাঁও|जयगाँव
+Bac Lieu	Ca Mau, Vietnam	9.294	105.728	156	Q36142	Thành Phố Bạc Liêu
+Tuy Hoa	Dak Lak, Vietnam	13.095	109.321	156	Q35747	Thuy Hoa|Thành phố Tuy Hòa
+Thanesar	Haryana, India	29.973	76.832	155	Q2088448
+Rockford	Illinois, United States	42.271	-89.094	148	Q233892	The Forest City
+Cam Ranh	Khanh Hoa, Vietnam	11.921	109.159	147	Q136680042	Thôn Cam Ranh
+Guelph	Ontario, Canada	43.546	-80.256	144	Q504114	The Royal City
+Teófilo Otoni	Minas Gerais, Brazil	-17.858	-41.505	143	Q1637552	Theophilo Ottoni
+Mbanza-Ngungu	Bas-Congo, Democratic Republic of the Congo	-5.258	14.858	143	Q857577	Thysville|Thystad
+Maykop	Adygeya Republic, Russia	44.608	40.102	142	Q3752	Мыекъуапэ
+Ponce	Puerto Rico	18.01	-66.624	137	Q7227588	The Pearl of the 54 uth
+Phu Ly	Ninh Binh, Vietnam	20.545	105.912	137	Q35659	Thành Phố Phủ Lý
+Thandwe	Rakhine, Myanmar	18.465	94.366	133	Q2357749
+Thornton	Colorado, United States	39.868	-104.972	133	Q579761
+Surat Thani	Thailand	9.14	99.333	132	Q840951
+Udon Thani	Thailand	17.416	102.786	131	Q816331
+Thousand Oaks	California, United States	34.171	-118.838	129	Q208447
+Concord	California, United States	37.978	-122.031	129	Q490441	Drunken Indian
+Saint Peters	England, United Kingdom	51.367	1.417	125	Q7595373	Thanet
+Thaton	Mon, Myanmar	16.919	97.37	124	Q1209391	Thadôn|Tha-tun
+Madhyapur Thimi	Bagmati Province, Nepal	27.681	85.388	120	Q1457909
+Thornhill	Ontario, Canada	43.815	-79.424	115	Q3525848
+Costa Mesa	California, United States	33.641	-117.919	113	Q499196	Thurin
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Druid City
+Thunder Bay	Ontario, Canada	48.382	-89.25	109	Q34116
+Waterbury	Connecticut, United States	41.558	-73.052	109	Q49178	The Brass City
+Thohoyandou	Limpopo, South Africa	-22.946	30.485	107	Q1025654
+Sơn La	Sơn La Province, Vietnam	21.326	103.919	106	Q33415	Thành Phố Sơn La
+Drammen	Buskerud, Norway	59.744	10.204	106	Q26525
+Jamalpur	Bihar, India	25.313	86.489	105	Q2734136	جمالپور، منگر
+Hòa Bình	Phu Tho, Vietnam	20.817	105.338	105	Q130324	Thành Phố Hòa Bình
+Tuyen Quang	Vietnam	21.824	105.214	105	Q33389	Thành Phố Tuyên Quang
+Buxar	Bihar, India	25.575	83.98	103	Q861160	বক্সার|बक्सर|બક્સર|ಬಕ್ಸಾರ್|ବକ୍ସାର୍|ਬਕਸਰ|బక్సార్
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424
+South Bend	Indiana, United States	41.683	-86.25	102	Q486877	The Bend
+Thakurgaon	Rangpur Division, Bangladesh	26.031	88.47	100	Q4466847	Thakus Gaon|Thākurgaom
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	The own
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Theresiopel
+Thimphu	Bhutan	27.466	89.642	99	Q9270	Thimbu|Thimpu|Thimpago
+Bridgetown	Saint Michael, Barbados	13.107	-59.62	99	Q36168	The Bridge Town
+Thayetmyo	Magway, Myanmar	19.321	95.183	98	Q3139162	Thyatmyo|Thayetmo
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	Thalassery
+Ventura	California, United States	34.278	-119.293	97	Q490434	The Palm City
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411	জিরাকপুর
+Fall River	Massachusetts, United States	41.701	-71.155	94	Q49194	The Border City
+The Woodlands	Texas, United States	30.158	-95.489	94	Q982421
+Galle	Southern Province, Sri Lanka	6.046	80.21	93	Q319366	ගාල්ල
+Thakhek	Khammouane Province, Laos	17.41	104.831	91	Q1018701	Thakhet|Thakhok|Tha Khaek
+Trenton	New Jersey, United States	40.217	-74.743	90	Q25330	The Falls
+Lankaran	Lənkəran, Azerbaijan	38.754	48.851	89	Q228811	Lǝnkǝran
+Thul	Sindh, Pakistan	28.24	68.775	89	Q7798734
+Norwalk	Connecticut, United States	41.118	-73.408	88	Q54217	The Bridge|The Great Bridge
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Thawrah
+Jamui	Bihar, India	24.926	86.225	87	Q385987	جموئی
+Hamakita	Shizuoka, Japan	34.8	137.783	87	Q853203	浜北市
+Puli	Taiwan	23.966	120.97	86	Q706544	埔里鎮
+Helong	Jilin, China	42.54	128.997	86	Q699125	和龙|和龙市|和龙镇
+Jeypore	Odisha, India	18.856	82.572	85	Q2352168	ଜୟପୁର|জয়পুর|जयपुर
+Akhisar	Manisa, Turkey	38.919	27.84	85	Q209905	Thyatira
+Danbury	Connecticut, United States	41.395	-73.454	85	Q49198	The Hatchery
+Darhan	Darhan Uul, Mongolia	49.487	105.923	84	Q235571	Дархан
+Langarud	Gilan Province, Iran	37.195	50.153	79	Q721125	لنگرود
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Даугавпилс
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Thatchoengchum
+Ulu Tiram	Johor, Malaysia	1.6	103.817	75	Q1905342	乌鲁地南
+Bismarck	North Dakota, United States	46.808	-100.784	75	Q37066	The Crossing
+Jaora	Madhya Pradesh, India	23.638	75.127	75	Q1287117	ஜயரா
+Drohobych	Lviv, Ukraine	49.352	23.511	74	Q158821	Drohobycz|Drohobytsch|Drogobycz|Дрогобыч|Дрогобич|Drogobych|Drohobics
+Bawana	Delhi, India	28.798	77.034	74	Q760346	बवाना
+Cao Bang	Cao Bằng Province, Vietnam	22.666	106.258	74	Q1034096	Thành Phố Cao Bằng
+Dachnoye	St. Petersburg, Russia	59.842	30.256	73	Q3020311	Дачное
+Thaba Nchu	Free State, South Africa	-29.209	26.839	73	Q1256430	Thabantsjoe
+Suva Reka	Prizren, Kosovo	42.359	20.825	72	Q59086	Theranda
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749
+Thanlyin	Yangon, Myanmar	16.769	96.245	69	Q2734515
+Jamkhandi	Karnataka, India	16.505	75.291	69	Q2018128	جمخندی
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Theodosia
+Jaisalmer	Rajasthan, India	26.918	70.904	68	Q242898	জয়সলমের|ജയ്സാൽമീർ
+Portland	Maine, United States	43.657	-70.259	67	Q49201	The Neck
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Дачі Ірпінь
+Thành Phố Uông Bí	Quảng Ninh, Vietnam	21.034	106.77	64	Q7897883
+Jatani	Odisha, India	20.16	85.707	64	Q2352196	ଜଟଣୀ|जटनी|जटणी
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Tha Chin
+Jitra	Kedah, Malaysia	6.268	100.422	63	Q4129994	ஜித்ரா
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	The crown of Kerala|The city of Looms and Lores
+Drummondville	Quebec, Canada	45.883	-72.482	59	Q141940
+Thiruvarur	Tamil Nadu, India	10.773	79.637	59	Q1025399
+Glogovac	Pristina, Kosovo	42.628	20.894	59	Q1008042	Drenas|Drenasi
+Reston	Virginia, United States	38.969	-77.341	58	Q1375280	Thornton's Station|Thornton Station
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Tha Hin
+Tiruvalla	Kerala, India	9.382	76.575	57	Q2336443	Thiruvalla
+Thanbyuzayat	Mon, Myanmar	15.969	97.727	57	Q5954345	Thanbyuzat|Thanbyuxayat
+New Brunswick	New Jersey, United States	40.486	-74.452	57~	Q138338	The River
+Lunglei	Mizoram, India	22.892	92.742	57	Q2182763	لنگلئی
+Jamrud	Khyber Pakhtunkhwa, Pakistan	34.002	71.38	57	Q142571	جمرود
+Hà Giang	Tuyen Quang, Vietnam	22.823	104.984	56	Q36519	Thành Phố Hà Giang
+Tiruttangal	Tamil Nadu, India	9.483	77.833	55	Q2715599	Thiruthangal
+Djemmal	Monastir Governorate, Tunisia	35.622	10.757	55	Q2545445	جمال
+Drean	El Tarf, Algeria	36.685	7.751	55	Q1924629
+Tharyarwady	Bago Region, Myanmar	17.654	95.788	54	Q7710820	Thayawadi|Tharrawaddy
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Thaphi Liang
+Thái Bình	Hưng Yên Province, Vietnam	20.45	106.34	53	Q36497	Thai Bin|Thành Phố Thái Bình
+Thongwa	Yangon, Myanmar	16.76	96.525	52	Q16901597	Thon-Khwa
+Thi Tran Phuoc Buu	Ho Chi Minh City (HCMC), Vietnam	10.535	107.402	52	Q4428182
+Tachilek	Shan State, Myanmar	20.448	99.881	52	Q1018494	Tha Chi Lek|Tha Chaleak
+The Villages	Florida, United States	28.934	-81.96	51	Q279537
+The Hammocks	Florida, United States	25.671	-80.445	51	Q2428996
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	The Quiet Virgin
+Çarşamba	Samsun, Turkey	41.199	36.722	50	Q272649	Themiscyra
+Tirupparangunram	Tamil Nadu, India	9.882	78.073	50	Q1936913	Thirupparankundram|Thiruparangundram|Thiruparankundram
+Alahabad	Punjab, Pakistan	30.877	74.055	50		Thing Mor
+Allinagaram	Tamil Nadu, India	10.027	77.478	50		Theni Allinagaram
+Chenghua	Guangdong, China	23.461	116.77	50	Q28804547	澄华
+Chơn Thành	Dong Nai, Vietnam	11.428	106.635	50		Thanh Ghon
+Darnytskyi Masyv	Kyiv City, Ukraine	50.443	30.628	50		Дарницький масив
+Din Daeng	Bangkok, Thailand	13.79	100.57	50		ดินแดง
+Drancy	Île-de-France, France	48.926	2.445	50
+Drobeta-Turnu Severin	Mehedinți County, Romania	44.627	22.653	50	Q16898403	Drubeta
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	Thang Kwian
+Ma On Shan	Sha Tin, Hong Kong	22.406	114.241	50		马鞍山|马鞍山村
+Maba	Guangdong, China	24.684	113.598	50	Q14331791	马坝
+Mabai	Yunnan, China	23.013	104.451	50	Q14281188	马白
+Phu Tho	Vietnam	21.4	105.222	50		Thị Xã Phú Thọ
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50		Tha Prachumchon
+Tandoni	Tamil Nadu, India	10.926	78.094	50		Thanthoni
+Tennala	Kerala, India	10.993	75.935	50		Thennala
+Tha Maka	Kanchanaburi, Thailand	13.9	99.767	50	Q12005687
+Tha Raeng	Bangkok, Thailand	13.868	100.645	50
+Thanh Khê	Da Nang City, Vietnam	16.071	108.191	50
+Thanh Liet	Hanoi, Vietnam	20.967	105.817	50
+Thanh Pho Ba Ria	Ho Chi Minh City (HCMC), Vietnam	10.496	107.168	50
+Thanh Xuân	Hanoi, Vietnam	20.995	105.8	50
+Thanhlyin	Yangon, Myanmar	16.782	96.247	50
+Thawi Watthana	Bangkok, Thailand	13.783	100.378	50
+The Trails of Frisco	Texas, United States	33.161	-96.872	50
+Thi Tran GJai Tu	Thai Nguyen, Vietnam	21.634	105.638	50		Thị Trấn Đại Từ
+Thi Tran GJong Trieu	Quảng Ninh, Vietnam	21.082	106.514	50		Thị Trấn Đông Triều
+Thi Tran Mao Khe	Quảng Ninh, Vietnam	21.059	106.593	50
+Thi Tran Thuan Chau	Sơn La Province, Vietnam	21.438	103.69	50		Thuan Chau
+Thiès Nones	Thies, Senegal	14.783	-16.967	50	Q49369015
+Thodupuzha	Kerala, India	9.894	76.722	50	Q2568281
+Thomazeau	Ouest, Haiti	18.653	-72.094	50	Q26225319
+Thon Buri	Bangkok, Thailand	13.725	100.485	50		Thonhuri
+Thuan An	Ho Chi Minh City (HCMC), Vietnam	10.924	106.714	50
+Thuan Thanh	Bac Ninh, Vietnam	21.046	106.079	50
+Thung Khru	Bangkok, Thailand	13.628	100.51	50
+Thuong Cat	Hanoi, Vietnam	21.093	105.732	50
+Thành phố Sông Công	Thai Nguyen, Vietnam	21.477	105.841	50
+Thái Hòa	Nghe An Province, Vietnam	18.92	104.974	50
+Thốt Nốt	Can Tho City, Vietnam	10.272	105.534	50		Tho Not
+Thới Lai	Can Tho City, Vietnam	10.065	105.559	50
+Tirumangalam	Tamil Nadu, India	9.823	77.984	50		Thirumangalam
+Tripunittura	Kerala, India	9.943	76.333	50		Thrippunithura
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.515	79.328	50		Thirumudhukundram
+Wako	Saitama, Japan	35.789	139.623	50	Q49370392	和光
+Yamaga	Kumamoto, Japan	33.017	130.689	49	Q861214	やまが
+Thi Tran Ngai Giao	Ho Chi Minh City (HCMC), Vietnam	10.647	107.246	49	Q3224765
+Jaisingpur	Maharashtra, India	16.776	74.554	49	Q547588	जयसिंहपुर|জয়সিংপুর
+Tomioka	Gunma, Japan	36.254	138.898	48	Q873835	富岡|富岡市
+Chesterfield	Missouri, United States	38.663	-90.577	48	Q959443	Drews Station
+Tire	İzmir Province, Turkey	38.089	27.735	47	Q630533	Theda|Thireh
+Thi Tran GJam Ha	Quảng Ninh, Vietnam	21.353	107.597	47		Thị Trấn Đầm Hà
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	The Town at the Mouth of Elk
+Hattiesburg	Mississippi, United States	31.327	-89.29	47	Q384464	The Hub
+Draper	Utah, United States	40.525	-111.864	47	Q482888
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	和静|和静县
+Jammalamadugu	Andhra Pradesh, India	14.847	78.383	46	Q2010440	جملمدگو
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080
+Dracena	São Paulo, Brazil	-21.483	-51.533	46	Q22064776
+Drachten	Friesland, The Netherlands	53.113	6.099	45	Q60444
+Drama	East Macedonia and Thrace, Greece	41.153	24.147	45	Q212841
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417
+Thi Tran Sao Vang	Thanh Hóa Province, Vietnam	19.889	105.462	45
+Thionville	Grand Est, France	49.36	6.16	44	Q22640
+Thatta	Sindh, Pakistan	24.747	67.924	44	Q27212
+Jintur	Maharashtra, India	19.612	76.687	44	Q2444446	জিন্তুর|जिंतुर|ಜಿಂತೂರ್|जिंतूर|ஜிந்துர்|జింతుర్
+Blacksburg	Virginia, United States	37.23	-80.414	44	Q285816	Draper's Meadows|Draper Meadows|Draper's Meadow
+Drogheda	Leinster, Ireland	53.719	-6.348	44	Q207223	Droichead Átha
+Myski	Kuzbass, Russia	53.716	87.797	44	Q105503	Мыски
+Coatbridge	Scotland, United Kingdom	55.862	-4.025	44	Q1018723	Drochaid a Chòta
+Thun	Bern, Switzerland	46.751	7.622	44		Thoune
+Jambusar	Gujarat, India	22.052	72.801	43	Q2013301	جمبسر
+Tuusula	Uusimaa, Finland	60.404	25.026	43	Q837165	Thusby
+Tha Yang	Phetchaburi, Thailand	12.958	99.906	43	Q15212080
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475	جمجمال
+Thangadh	Gujarat, India	22.574	71.199	43	Q2231030	Thān
+Thin Gan Kyun Gyi	Yangon, Myanmar	16.957	96.155	42		Thingangyun
+The Colony	Texas, United States	33.089	-96.886	42	Q975816
+Dreieich	Hesse, Germany	50.02	8.696	42
+Trikonavattam	Kerala, India	8.89	76.666	42		Thrikkovilvattom
+Draa el Mizan	Tizi Ouzou, Algeria	36.536	3.833	41	Q4119323	Dra el Mizan|Dra el Mizane
+Thottada	Kerala, India	11.839	75.421	41	Q2720741
+Annapolis	Maryland, United States	38.979	-76.492	41	Q28271	The Paris of America|The Athens of America
+Boyampalaiyam	Tamil Nadu, India	11.149	77.354	41		Thottipalayam
+Bakhri	Bihar, India	25.599	86.261	40	Q4849387	బక్రి శాసనసభ నియోజకవర్గం
+Thakurdwara	Uttar Pradesh, India	29.192	78.861	40	Q2716924
+Amherst	Massachusetts, United States	42.367	-72.519	40	Q49164	Third Precinct
+Tirkadavur	Kerala, India	8.924	76.591	39		Thrikkadavoor
+Wichian Buri	Phetchabun, Thailand	15.658	101.106	39	Q13025390	Tha Rong
+Tuvagudi	Tamil Nadu, India	10.747	78.821	39		Thuvakudi
+The Acreage	Florida, United States	26.794	-80.267	39	Q7712274
+Taibao	Taiwan	23.459	120.332	39		Thai-pó-sṳ
+Draguignan	Provence-Alpes-Côte d'Azur, France	43.537	6.465	39	Q194141	Draguinhan
+Dalnegorsk	Primorye, Russia	44.557	135.621	38	Q7054	Дальнегорск
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Thur
+Thới Bình	Ca Mau, Vietnam	9.356	105.099	38	Q7799955	Thot Binh
+Mühlhausen	Thuringia, Germany	51.209	10.453	38	Q32664001	Thomas-Müntzer-Stadt-Mühlhausen
+Thanatpin	Bago Region, Myanmar	17.291	96.575	38	Q7710164
+Nyahururu	Laikipia, Kenya	0.038	36.363	38	Q948344	Thompsons Falls|Thomson’s Falls|Thorason’s Falls
+Talattala	Kerala, India	8.874	76.672	38		Thazhuthala
+Zira	Punjab, India	30.969	74.991	37	Q2201222	জিরা|ಜಿರಾ|ஜிரா
+Jaito	Punjab, India	30.451	74.892	37	Q2008018	জয়তু
+Thiruninravur	Tamil Nadu, India	13.114	80.027	37	Q2716203
+Beloit	Wisconsin, United States	42.508	-89.032	37	Q816137	The Turtle
+Dadamtu	Xinjiang, China	43.98	81.314	37	Q14138460	Дадамту
+Dashtobod	Jizzakh Region, Uzbekistan	40.127	68.494	36	Q3560309	Даштобод|Даштабад
+Phichit	Thailand	16.442	100.349	36	Q1365823	Tha Luang
+Lingasugur	Karnataka, India	16.159	76.522	35	Q46641	لنگاسوگور
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359
+Dragash	Prizren, Kosovo	42.026	20.653	35	Q59074	Dragaš|Драгаш
+Cumberland	Rhode Island, United States	41.967	-71.433	35	Q1143667	The Gore
+Jamadoba	Jharkhand, India	23.717	86.4	35	Q2008058	جمدوبا
+Theunissen	Free State, South Africa	-28.411	26.701	35	Q2842892
+Thabazimbi	Limpopo, South Africa	-24.592	27.412	35	Q3643767
+Jamkhed	Maharashtra, India	18.735	75.313	34	Q510832	جمکحد
+Orangevale	California, United States	38.679	-121.226	34	Q2028231	The Vale
+Jayamkondacholapuram	Tamil Nadu, India	11.213	79.364	34	Q769532	জয়ঙ্কোণ্ডম|जयनकोंडम
+Tudiyalur	Tamil Nadu, India	11.082	76.945	34		Thudiyalur
+Azzaba	Skikda, Algeria	36.739	7.105	34	Q23823384	جماب
+Thana Bhawan	Uttar Pradesh, India	29.586	77.418	33	Q2231193
+Thi Tran Lam Son	Thanh Hóa Province, Vietnam	19.905	105.406	33
+Pullman	Washington, United States	46.731	-117.18	33	Q983540	Three Forks
+Thi Tran Pho Lu	Lao Cai, Vietnam	22.319	104.187	33
+Erraguntla	Andhra Pradesh, India	14.639	78.54	33	Q720903	یرراگنتلا
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	The Cockade City
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.148	78.599	32
+Thívai	Central Greece, Greece	38.325	23.319	32	Q5760	Thēbai|Thíva|Theben|Thebes|Thebae
+Drozhzhino	Moscow Oblast, Russia	55.524	37.589	32		Дрожжино
+Tiruchchendur	Tamil Nadu, India	8.497	78.119	32	Q1792360	Thiruchendur
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448
+Thenhippalam	Kerala, India	11.132	75.882	32
+Yamoto	Miyagi, Japan	38.427	141.215	32	Q11584136	ヤモト
+Thamesmead	England, United Kingdom	51.504	0.12	32	Q146774
+Tienen	Flanders, Belgium	50.807	4.938	32	Q31555441	Thienen
+Thonon-les-Bains	Auvergne-Rhône-Alpes, France	46.37	6.48	32	Q206165	Thonon
+Tirumuruganpundi	Tamil Nadu, India	11.165	77.308	32		Thirumuruganpoondi
+Thanneermukkom	Kerala, India	9.663	76.381	32	Q7710607
+Jam	Bushehr, Iran	27.83	52.325	31	Q862336	جم
+Thornton-Cleveleys	England, United Kingdom	53.874	-3.022	31	Q7796498
+Dreux	Centre-Val de Loire, France	48.736	1.366	31	Q142410
+Parkersburg	West Virginia, United States	39.267	-81.562	31	Q329485	The Point
+Port Alfred	Eastern Cape, South Africa	-33.586	26.883	31	Q1693203	The Kowie
+Ithaca	New York, United States	42.441	-76.497	31	Q217346	The Flats
+Kallamchavadi	Tamil Nadu, India	12.953	80.131	31		Thiruneermalai
+Chicago Heights	Illinois, United States	41.506	-87.636	30	Q578277	Thorn Grove
+Tharamangalam	Tamil Nadu, India	11.694	77.97	30	Q2716067
+Cam Lo	Quang Tri, Vietnam	16.808	106.994	30		Thôn Cam Lộ
+Gloucester	Massachusetts, United States	42.614	-70.663	30	Q49156	The Harbor
+Thiais	Île-de-France, France	48.765	2.396	30	Q316452
+Bang Phae	Ratchaburi, Thailand	13.692	99.93	30	Q28574210	Tha Rap
+Silistra	Bulgaria	44.117	27.261	29	Q182428	Dristra
+Jamtara	Jharkhand, India	23.963	86.803	29	Q2594860	جمتارا
+Draa Ben Khedda	Tizi Ouzou, Algeria	36.734	3.962	29	Q5306152	Draa Ben Kredda|Draa Ben Kheda|Dra Ben Khedda
+Talakkolattur	Kerala, India	11.354	75.758	29		Thalakkulathur
+Thal	Khyber Pakhtunkhwa, Pakistan	35.478	72.244	29	Q33509540
+Draveil	Île-de-France, France	48.685	2.414	29	Q242524
+Jewar	Uttar Pradesh, India	28.122	77.557	29	Q2281629	ಜೀವರ್
+Dracut	Massachusetts, United States	42.67	-71.302	29	Q782882	Drakut
+Frankfort	Kentucky, United States	38.201	-84.873	28	Q28603	The Big Bend
+Dalnerechensk	Primorye, Russia	45.931	133.739	28	Q134760	Дальнереченск
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303
+Driefontein	Mpumalanga, South Africa	-26.965	30.436	28	Q31912197
+Dronten	Flevoland, The Netherlands	52.525	5.718	28	Q33433617
+Drexel Hill	Pennsylvania, United States	39.947	-75.292	28	Q1132763
+Enterprise	Alabama, United States	31.315	-85.855	28	Q79260	Drake Eye
+Tharad	Gujarat, India	24.396	71.626	28	Q2557742
+Paragould	Arkansas, United States	36.058	-90.497	28	Q79386	The Crossing
+Dagestanskiye Ogni	Dagestan, Russia	42.116	48.192	28	Q125172	Дагестанские Огни
+Trittala	Kerala, India	10.803	76.129	28		Thrithala
+Drexel Heights	Arizona, United States	32.141	-111.028	28	Q1258838
+Theniet el Had	Tissemsilt, Algeria	35.871	2.028	28	Q3054256
+Thomasville	North Carolina, United States	35.883	-80.082	27	Q631186	Thomas Village
+Tikkotti	Kerala, India	11.483	75.617	27		Thikkody
+Gingee	Tamil Nadu, India	12.253	79.417	27	Q1524976	जिंजी|ಜಿಂಜೀ|జింఘీ
+Bagepalli	Karnataka, India	13.783	77.797	27	Q633164	બૅગાપલ્લી
+Thuwal	Mecca Region, Saudi Arabia	22.283	39.112	27	Q4120103
+Easton	Pennsylvania, United States	40.688	-75.221	27	Q1056542	The Easton Tract|The Forks of the Delaware|Thomas Penns Lottery Lot
+Gladstone	Missouri, United States	39.204	-94.555	27	Q968179	Thomas Heights
+Driyorejo	East Java, Indonesia	-7.366	112.622	27	Q25265377	Drioredja|Driaredja|Drijoredjo|Drioredjo|Driorejo
+Tha Muang	Kanchanaburi, Thailand	13.961	99.641	27	Q28735554
+Danvers	Massachusetts, United States	42.575	-70.93	26	Q1066487	The Plains
+Dardoq	Andijan Region, Uzbekistan	40.816	72.832	26		Дардак
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	জয়নগৰ মজিলপুৰ|জয়নগর মজিলপুর|જયનગર મજિલપુર|जयनगर मजिलपुर|ଜୟନଗର ମଜିଲପୁର|జయానగర్ మజిల్పూర్
+Thodiyoor	Kerala, India	9.078	76.578	26
+Jamul	Chhattisgarh, India	21.25	81.4	26	Q3806843	جمل، ڈرگ
+Tha Kham	Surat Thani, Thailand	9.111	99.232	26	Q6900620
+Thetford-Mines	Quebec, Canada	46.094	-71.305	26	Q141995
+Jevargi	Karnataka, India	17.014	76.773	26	Q581554	ಜೀವರ್ಗಿ
+Bang Pakong	Chachoengsao, Thailand	13.543	100.993	26	Q28735471	Tha Sa-an
+The Palm Jumeirah	Dubai, United Arab Emirates	25.116	55.135	26
+Thatcham	England, United Kingdom	51.404	-1.26	25	Q1026304
+Karuva	Kerala, India	8.95	76.599	25		Thrikkaruva
+Thamaga	Kweneng, Botswana	-24.67	25.54	25	Q38902
+Erlun	Taiwan	23.77	120.413	25		二崙
+Thazhecode	Kerala, India	11.323	75.976	25
+Bridgeton	New Jersey, United States	39.427	-75.234	25	Q913887	The Bridge
+Wakefield	Massachusetts, United States	42.506	-71.073	25	Q2426909	The Common
+Dalandzadgad	Ömnögovĭ, Mongolia	43.571	104.425	25	Q822808	Даланзадгад
+Thetford	England, United Kingdom	52.417	0.75	25	Q237250
+Thirunavaya	Kerala, India	10.875	75.985	25
+Tattankuttai	Tamil Nadu, India	11.435	77.724	25		Thathankuttai
+Tiruppuvanam	Tamil Nadu, India	9.826	78.258	25	Q3535783	Thirupuvanam
+Thiruthuraipoondi	Tamil Nadu, India	10.528	79.633	24	Q2716554
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Thbeng Meanchey
+Thi Tran Na Duong	Lang Son Province, Vietnam	21.703	106.956	24
+Pasadena	Maryland, United States	39.119	-76.571	24	Q755602	The Dena
+Thi Tran Van Du	Thanh Hóa Province, Vietnam	20.152	105.731	24
+Davlekanovo	Bashkortostan Republic, Russia	54.218	55.031	24	Q134740	Давлеканово|Давлеканово балһсн
+Droitwich	England, United Kingdom	52.267	-2.15	24	Q1260116
+Padiyanallur	Tamil Nadu, India	13.2	80.176	24		Theerthagiriyampattu
+Tisaiyanvilai	Tamil Nadu, India	8.337	77.868	24	Q2716415	Thisayanvilai
+Droylsden	England, United Kingdom	53.48	-2.145	24	Q305076	Droylesden
+Dalyoni Bolo	Sughd, Tajikistan	39.749	68.996	24	Q5211799	Далёни Боло
+Todaraisingh	Rajasthan, India	26.024	75.482	24	Q2719131	తొడరైసింగ్
+Tuneri	Kerala, India	11.697	75.635	23		Thuneri
+thi xa Quang Tri	Quang Tri, Vietnam	16.751	107.183	23
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594
+Thiruvankulam	Kerala, India	9.947	76.367	23
+Tiruverumbur	Tamil Nadu, India	10.794	78.769	23		Thiruverumbur
+Windham	Connecticut, United States	41.7	-72.157	23	Q1898521	The Center
+Dankov	Lipetsk Oblast, Russia	53.25	39.144	23	Q134776	Данков|Данков балһсн
+Danghara	Khatlon Province, Tajikistan	38.096	69.34	23	Q3815320	Дангара|Данғара
+The Crossings	Florida, United States	25.671	-80.401	23	Q2429105
+Droichead Nua	Leinster, Ireland	53.182	-6.797	23	Q958397
+Jaitaran	Rajasthan, India	26.204	73.937	23	Q2007146	জয়তারান
+Jamai	Madhya Pradesh, India	22.196	78.592	23	Q2446421	جمی، بھارت
+Tha Mai	Chanthaburi, Thailand	12.622	102.005	22	Q15980679
+Triparappu	Tamil Nadu, India	8.395	77.266	22		Thirparappu
+Thornaby-on-Tees	England, United Kingdom	54.533	-1.3	22	Q652078	Thornaby
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		Thai Kamala Village
+Gulebage	Xinjiang, China	38.413	77.23	22		古勒巴格村|古勒巴格
+Thi Tran Tien Yen	Quảng Ninh, Vietnam	21.331	107.405	22
+Jainagar	Bihar, India	26.59	86.138	22	Q744260	जयनगर|জয়নগর
+El Jem	Mahdia Governorate, Tunisia	35.3	10.717	22	Q291012	Thysdrus
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191	The Bank
+Tammampatti	Tamil Nadu, India	11.441	78.489	22		Thammampatti
+Havza	Samsun, Turkey	40.971	35.662	22	Q2671132	Thermae Phazemonitarum
+Thiene	Veneto, Italy	45.709	11.48	21	Q30031103
+Dronfield	England, United Kingdom	53.302	-1.475	21	Q2499345
+Hsipaw	Shan State, Myanmar	22.617	97.3	21	Q2746181	Thibaw
+Thaikkattussery	Kerala, India	9.771	76.344	21	Q7709210	Thycattusserry
+Drăgăşani	Vâlcea County, Romania	44.65	24.267	21	Q16898629
+Thi Tran Nuoc Hai	Cao Bằng Province, Vietnam	22.737	106.152	20
+Tsuruda	Kagoshima, Japan	31.95	130.483	20		鶴田
+Thi Tran GJat GJo	Ho Chi Minh City (HCMC), Vietnam	10.491	107.27	20		Thị Trấn Đất Đỏ
+Thiadiaye	Thies, Senegal	14.42	-16.703	20	Q3523969
+Thi Tran That Khe	Lang Son Province, Vietnam	22.255	106.474	20		That Ke|Thất Khê
+Dagomys	Krasnodar Krai, Russia	43.67	39.669	20	Q990176	Дагомыс
+Thambon Na Mueang	Prachin Buri, Thailand	14.056	101.372	20
+Wujian	Chongqing, China	29.182	105.834	20	Q10882318	五间|五间镇
+Tabarka	Jendouba Governorate, Tunisia	36.954	8.758	20	Q986213	Thabraca
+Tirumeshi	Tamil Nadu, India	13.053	80.06	20		Thirumazhisai
+Laqiyya	Southern, Israel	31.319	34.859	19	Q925908	לקיה
+Discovery Bay	Islands, Hong Kong	22.3	114.017	19	Q2161278	DB
+Tiruppalai	Tamil Nadu, India	9.978	78.133	19		Thiruppalai
+Tielt	Flanders, Belgium	50.999	3.327	19	Q31555423	Thielt
+The Peak	Central and Western, Hong Kong	22.262	114.156	19
+Tha Ruea	Phra Nakhon Si Ayutthaya, Thailand	14.567	100.726	19	Q15980706	Tha Rha|Tha Rua
+Torur	Telangana, India	17.584	79.659	19		Thorrur
+Tiruvattar	Tamil Nadu, India	8.331	77.267	19		Thiruvattar
+Torhout	Flanders, Belgium	51.066	3.101	19	Q31559193	Thourout|Thouront
+Augusta	Maine, United States	44.311	-69.779	19	Q28206	The Fort
+Tadikombu	Tamil Nadu, India	10.439	77.955	19		Thadikombu
+Thorold	Ontario, Canada	43.117	-79.2	19	Q448120
+Thomasville	Georgia, United States	30.837	-83.979	19	Q1192860
+Tiruvankod	Tamil Nadu, India	8.245	77.301	19	Q576435	Thiruvithamcode
+Tyagadurgam	Tamil Nadu, India	11.741	79.077	19		Thiagadurgam
+Driebergen-Rijsenburg	Utrecht, The Netherlands	52.053	5.281	19	Q1258901
+Hoang Cau	Hanoi, Vietnam	21.017	105.833	18		Thanh Nhan
+Driekoppies	Mpumalanga, South Africa	-25.698	31.564	18
+Tondi	Tamil Nadu, India	9.742	79.018	18	Q608219	Thondi
+Thoen	Lampang, Thailand	17.613	99.216	18
+Thakurganj	Bihar, India	26.427	88.131	18	Q720796
+Thasra	Gujarat, India	22.798	73.212	18	Q2759268
+Drunen	North Brabant, The Netherlands	51.686	5.133	18	Q2873137
+Thala	Kasserine Governorate, Tunisia	35.572	8.67	18	Q1975233
+Thara	Gujarat, India	23.973	71.819	18	Q2760242
+Thi Tran Trung Khanh	Cao Bằng Province, Vietnam	22.835	106.525	18
+Nima	Gansu, China	34.001	102.071	18		尼玛|尼玛镇
+Willimantic	Connecticut, United States	41.711	-72.208	18	Q754078	Thread City
+Tharu Shah	Sindh, Pakistan	26.942	68.118	18	Q33506478
+Thi Tran Ba Che	Quảng Ninh, Vietnam	21.272	107.284	18
+Jatara	Madhya Pradesh, India	25.01	79.049	17	Q2314429	ஜடாரா
+Tillmans Corner	Alabama, United States	30.589	-88.182	17	Q1268829	Three Notches
+Thorne	England, United Kingdom	53.611	-0.963	17	Q643716
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	The Bluff
+Okolona	Kentucky, United States	38.141	-85.688	17	Q2535784	The Ponds Area
+Dongjiang	Gansu, China	33.379	104.951	17	Q10870577	东江|东江镇
+Danilov	Yaroslavl Oblast, Russia	58.191	40.171	17	Q134770	Данилов
+Druzhba	Xorazm Region, Uzbekistan	41.222	61.307	17	Q3661389	Drujba
+Liangping	Chongqing, China	31.121	109.969	17	Q10871360	两坪|两坪乡
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Theẋa-Marta
+Bawal	Haryana, India	28.072	76.583	17	Q759164	બવાલ|ಬವಲ್
+Thaba-Tseka	Lesotho	-29.522	28.608	17	Q777028
+Thorapadi	Tamil Nadu, India	12.892	79.124	17
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763
+Proletar	Sughd, Tajikistan	40.167	69.502	16	Q4122081	Dragomirovo
+Thimiri	Tamil Nadu, India	12.828	79.308	16
+Thenia	Boumerdes, Algeria	36.725	3.557	16	Q2225013	Theniet Béni Aicha
+Thiruvaiyaru	Tamil Nadu, India	10.884	79.104	16	Q2229514
+Driouch	Oriental, Morocco	34.977	-3.379	16	Q1259122
+Drochia	Moldova	48.037	27.812	16	Q2006112	Drokiya Sat|Drokiya|Дрокия
+Tevaram	Tamil Nadu, India	9.897	77.281	16	Q2229158	Thevaram
+Thi Tran Viet Quang	Tuyen Quang, Vietnam	22.415	104.807	16
+Thulamahashi	Limpopo, South Africa	-24.725	31.199	16	Q32028934
+Taqah	Dhofar, Oman	17.048	54.391	16	Q1023534	Thaka
+Thubelihle	Mpumalanga, South Africa	-26.216	29.292	16
+Srivaikuntam	Tamil Nadu, India	8.629	77.913	16	Q2715777	Thiruvaikuntam
+Rutland	Vermont, United States	43.611	-72.973	16	Q25893	The Marble City
+Thandla	Madhya Pradesh, India	23.01	74.577	16	Q530401
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789	தபோலி
+Thap Khlo	Phichit, Thailand	16.16	100.597	16	Q28735724
+Winder	Georgia, United States	33.993	-83.72	15	Q2443384	The Jug
+Tindal	Tamil Nadu, India	11.317	77.674	15		Thindal
+Thirthahalli	Karnataka, India	13.688	75.245	15	Q2350142
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271
+Drensteinfurt	North Rhine-Westphalia, Germany	51.795	7.738	15
+Thekkumkara	Kerala, India	10.282	76.213	15
+Rio Linda	California, United States	38.691	-121.449	15	Q2154437	Dry Creek
+Phu Loc	Can Tho City, Vietnam	9.428	105.741	15		Thạnh Tr
+Tirunageswaram	Tamil Nadu, India	10.965	79.429	15		Thirunageswaram
+Three Lakes	Florida, United States	25.642	-80.398	15	Q1840900
+Thilogne	Matam, Senegal	15.924	-13.658	15	Q3524626
+Batavia	New York, United States	42.998	-78.188	15	Q1380988	The Bend
+Thottiyam	Tamil Nadu, India	10.99	78.334	15	Q2229634
+Wangoi	Manipur, India	24.675	93.9	15		Thongkhong Laxmi Bazar
+Thiruvidaimaruthur	Tamil Nadu, India	10.999	79.452	15	Q2715676	Thiruvidaimarudur
+Thazhakara	Kerala, India	9.25	76.567	15
+Tengampudur	Tamil Nadu, India	8.116	77.458	15		Thengampudur
+Tanakkangulam	Tamil Nadu, India	9.888	78.04	14		Thanakkankulam
+Bakewar	Uttar Pradesh, India	26.662	79.176	14	Q622609	बकेवर
+Thurayur	Kerala, India	11.528	75.671	14
+Tikkanbankad	Tamil Nadu, India	8.222	77.273	14		Thikkanamcode
+Tenambakkam	Tamil Nadu, India	12.81	79.734	14		Thenambakkam
+Takkolam	Tamil Nadu, India	13.016	79.733	14		Thakkolam
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	ஜிரோ|জিরো|ଜିରୋ|জিৰ’|జిరో
+Tirupporur	Tamil Nadu, India	12.726	80.19	14		Thiruporur
+Tingalachi	Tamil Nadu, India	8.201	77.304	14		Thingalnagar
+Timmapur	Telangana, India	19.048	78.641	13		Thimmapur
+Tirumullaivasal	Tamil Nadu, India	11.24	79.837	13	Q26778800	Thirumalavasal
+Thathaiyangarpet	Tamil Nadu, India	11.124	78.449	13	Q2715573
+Thirukattupalli	Tamil Nadu, India	10.844	78.956	13	Q2715717
+Drug Mulla	Jammu and Kashmir, India	34.485	74.287	13
+Thirumittacode-II	Kerala, India	10.732	76.161	13
+Talainayar Agraharam	Tamil Nadu, India	10.561	79.772	13		Thalanayar
+Thummalamenta	Andhra Pradesh, India	15.028	78.023	12
+Tamaraikkulam	Tamil Nadu, India	10.109	77.555	12		Thamaraikulam
+Tharike	Punjab, India	30.867	75.782	12
+Tirumalaiyampalaiyam	Tamil Nadu, India	10.879	76.93	12		Thirumalayampalayam
+Tamarakutamkudiyiruppu	Tamil Nadu, India	8.101	77.494	12		Thenthamaraikulam
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878	یرکود
+Jiran	Madhya Pradesh, India	24.309	74.891	12	Q2552146	জিরন
+Thondamuthur	Tamil Nadu, India	10.991	76.842	11	Q2715755
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	জি. উদয়গিরি|ஜி உதயகிரி
+Tirumalarajanpatnam	Puducherry, India	10.872	79.83	11		Thirumalairayanpattinam
+Tirupananthal	Tamil Nadu, India	11.092	79.453	11		Thiruppanandal
+Thongju	Manipur, India	24.758	93.937	11
+Tekkumbagam	Kerala, India	10.123	76.417	11		Thekkumbhagom
+Yamuna Vihar	Delhi, India	28.699	77.274	10	Q8048117	جمنا وہار
+Bakani	Rajasthan, India	24.286	76.237	9.8	Q638714	बकानी
+Thanniyam	Kerala, India	10.417	76.133	9.7	Q7710613
+Tarlapalli	Telangana, India	18.834	79.491	9.7		Thallapalle
+Tiruvennanallur	Tamil Nadu, India	11.859	79.366	9.6		Thiruvennainallur
+Tirukurangudi	Tamil Nadu, India	8.436	77.566	9.3		Thirukarungudi
+Tiruvalam	Tamil Nadu, India	12.982	79.266	9.2		Thiruvalam
+Tazhakudi	Tamil Nadu, India	8.235	77.453	9.0		Thazhakudy
+Tiruppalaikudi	Tamil Nadu, India	9.546	78.917	8.8		Thiruppalaikudi
+Thevur	Tamil Nadu, India	11.524	77.754	8.5
+Than-Khamharia	Chhattisgarh, India	21.8	81.338	8.4
+Tiruvengadam	Tamil Nadu, India	9.259	77.675	8.3		Thiruvenkadam
+Tidavur	Tamil Nadu, India	11.494	78.697	8.2		Thedavur
+Thaikattussery	Kerala, India	10.46	76.244	7.7	Q7709211	Thycattusserry
+Jamwa Ramgarh	Rajasthan, India	27.02	76.011	7.7	Q6148345	جموا رامگاڑھ
+Terur	Tamil Nadu, India	8.173	77.465	7.6		Therur
+Tholur	Kerala, India	10.572	76.129	7.5
+Tokuru	Karnataka, India	12.964	74.838	7.4		Thokur-62
+Jiribam	Manipur, India	24.804	93.121	7.3	Q1478078	জিরিবাম|જિરીબમ|जिरिबाम|ಜಿರಿಬಾಮ್|ஜிரிபாம்|జిరిబం
+Thenzawl	Mizoram, India	23.317	92.75	7.3	Q2726305
+Talera	Rajasthan, India	25.316	75.733	7.2		Thālera
+Ayyanur Teppakkuttai	Tamil Nadu, India	11.596	77.984	7.0		Thappakuttai
+Tayikkad	Kerala, India	10.592	76.061	6.6		Thaikkad
+Dhanal	Maharashtra, India	21.151	79.542	6.3		Thana
+Tseminyu	Nagaland, India	25.925	94.216	6.3		Themoketsa
+Tadikarakonam	Tamil Nadu, India	8.33	77.415	6.2		Thadikarankonam
+Tumbe	Karnataka, India	12.868	74.988	6.2		Thumbe
+Talakkudi	Tamil Nadu, India	10.874	78.718	5.7		Thalakudi
+Tolur	Tamil Nadu, India	13.131	79.958	5.7		Thozhur
+Thekashu Pt.-II	Assam, India	25.982	90.788	5.6
+Thanna Mandi	Jammu and Kashmir, India	33.542	74.381	5.5	Q720851	Thanamandi
+Tharial	Punjab, India	32.354	75.607	5.1

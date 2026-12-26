@@ -1,0 +1,804 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	احمد آباد
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	Gedda
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271
+Dubai	United Arab Emirates	25.077	55.309	3790	Q612	دبي|دبی|دبئی
+Guayaquil	Guayas, Ecuador	-2.196	-79.886	2724	Q43509
+Gujranwala	Punjab, Pakistan	32.156	74.187	2511	Q243322	گوجرانوالہ
+Suzhou	Anhui, China	33.636	116.979	1648	Q360643	宿州市
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633
+Guadalajara	Jalisco, Mexico	20.677	-103.347	1386	Q9022
+Guankou	Hunan, China	28.159	113.627	1380	Q10893880
+Handan	Hebei, China	36.61	114.488	1358	Q58570	邯郸市|邯郸
+Heze	Shandong, China	35.239	115.474	1347	Q332753	菏澤
+Guarulhos	São Paulo, Brazil	-23.463	-46.533	1345	Q184409
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	دومبیولی
+Changzhi	Changzhi Shi, Shanxi, China	36.184	113.105	1215	Q72945	長治
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	Guicheng|Guixian
+Gwalior	Madhya Pradesh, India	26.23	78.173	1054	Q158467	গোয়ালিয়র|گوالیار
+Guatemala City	Guatemala	14.641	-90.513	995	Q1555	Guatemala la Nueva|Guate
+Ciudad Guayana	Bolívar, Venezuela	8.351	-62.641	978	Q507080	Guayana City
+Guli	Zhejiang, China	28.882	120.033	964	Q1285102
+Guwahati	Assam, India	26.184	91.746	962	Q199605	گوہاٹی|ଗୌହାଟୀ
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	尧都区
+Gurugram	Haryana, India	28.46	77.026	887	Q238508	Gurgaon
+Guang’an	Sichuan, China	30.474	106.637	858	Q427367
+Vientiane	Vientiane Prefecture, Laos	17.967	102.6	841~	Q9326	ວຽງຈັນ
+Dodoma	Tanzania	-6.172	35.739	765	Q3866	دودوما
+Deyang	Sichuan, China	31.13	104.382	735	Q425996	德阳市
+General Santos	Soccsksargen, Philippines	6.113	125.172	722	Q594275	GenSan
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	ഗോരഖ്പൂർ|গোরক্ষপুর|گورکھپور|ଗୋରଖପୁର ଲୋକ ସଭା ନିର୍ବାଚନ ମଣ୍ଡଳୀ|گورَکھ پوٗر
+Guadalupe	Nuevo León, Mexico	25.677	-100.259	674	Q938835
+Guntur	Andhra Pradesh, India	16.3	80.457	670	Q3120966
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	Guichi
+Tuxtla	Chiapas, Mexico	16.754	-93.116	604	Q207429	Gutierrez
+Genoa	Liguria, Italy	44.405	8.944	580	Q1449	Genova|Genès|Genua
+Herat	Afghanistan	34.348	62.2	574	Q45313	Gerat
+Gujrat	Punjab, Pakistan	32.574	74.075	574	Q929062
+Wanning	Hainan, China	18.799	110.384	546	Q997593	万宁市
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	Gulburga|Gulbarga
+Pasir Gudang	Johor, Malaysia	1.462	103.905	535	Q1018693
+Beihai	Guangxi, China	21.483	109.115	525	Q210365	北海|北海市
+Durgapur	West Bengal, India	23.516	87.308	519	Q5088	دوراغاپور
+Guangyuan	Sichuan, China	32.442	105.823	516	Q426237
+Tuen Mun	Hong Kong	22.392	113.972	508	Q1758751	屯門
+Pohang	Gyeongsangbuk-do, South Korea	36.029	129.365	492	Q42157	Geijitsu
+Ciudad General Escobedo	Nuevo León, Mexico	25.797	-100.318	455	Q778941	General Escobedo
+Wenshan City	Yunnan, China	23.363	104.25	450	Q1201048	文山
+Davangere	Karnataka, India	14.467	75.927	435	Q519486	دوانگیر
+Guyuan	Ningxia, China	36.007	106.281	412	Q604625
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Gujiangbage
+Gumi	Gyeongsangbuk-do, South Korea	36.114	128.336	405	Q42073
+Gauriganj	Uttar Pradesh, India	26.208	81.693	390	Q15207942	ଗୌରୀଗଞ୍ଜ|গৌড়িগঞ্জ|گوری گنج، بھارت
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703	Germanicea Marqasi|Gurgum
+Ahilyanagar	Maharashtra, India	19.095	74.738	367	Q223517	احمد نگر|احمدنگر
+Al Qadarif	Sudan	14.035	35.383	364	Q311199	Gedaref
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	Gumrun
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	دووهۆک
+Wŏnju	Gangwon-do, South Korea	37.351	127.945	333	Q42131	Genshū
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Gendzakh
+Guédiawaye	Dakar, Senegal	14.774	-17.402	330	Q1557691
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374	Genzan Hu|Genzan|Gensan
+Geita	Tanzania	-2.873	32.233	318	Q4622385
+Gundupalaiyam	Puducherry, India	11.941	79.803	300	Q277708
+Guarujá	São Paulo, Brazil	-23.993	-46.256	295	Q271374
+Atyrau	Atyrau Oblisi, Kazakhstan	47.105	51.884	291	Q486913	Gurev|Guriev|Gur’yev
+Gunpo	Gyeonggi-do, South Korea	37.367	126.947	286	Q42075
+Artux	Xinjiang, China	39.708	76.18	285	Q668353	Guangminglu
+Geelong	Victoria, Australia	-38.147	144.361	283	Q231765
+Gebze	Kocaeli, Turkey	40.803	29.431	281	Q206116	Guebze
+Poltava	Ukraine	49.589	34.554	280	Q156747	Полтава|Польтова
+Guantánamo	Guantánamo Province, Cuba	20.144	-75.209	273	Q185156	Guatanamo
+Gelsenkirchen	North Rhine-Westphalia, Germany	51.505	7.097	270	Q2765
+Gent	Flanders, Belgium	51.05	3.717	265	Q1296
+Gunsan	Jeollabuk-do, South Korea	35.979	126.711	265	Q42074	Gunzan
+Germiston	Gauteng, South Africa	-26.215	28.164	256	Q993721
+Porto	Portugal	41.148	-8.611	253	Q36433	Oporto
+Guarenas	Miranda, Venezuela	10.47	-66.619	249	Q996478
+Gorgan	Golestan, Iran	36.843	54.444	245	Q188155	Gūrgān|گورگان
+Laohekou	Hubei, China	32.386	111.668	241	Q1359204	Guanghua
+Podgorica	Montenegro	42.441	19.263	237	Q23564	Подгорица
+Georgetown	Demerara-Mahaica, Guyana	6.804	-58.155	235	Q10717
+Geoje	Gyeongsangnam-do, South Korea	34.814	128.706	233	Q42057
+Guatire	Miranda, Venezuela	10.474	-66.542	228	Q1026987
+Gusau	Zamfara State, Nigeria	12.17	6.664	227	Q600405
+Wuxue	Hubei, China	29.851	115.552	221	Q1367949	Guangji
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Ó-péterváradja
+Gojra	Punjab, Pakistan	31.149	72.683	214	Q1250076	گوجرا|گوجرہ|گوجره
+Osmaniye	Turkey	37.074	36.248	203	Q181379	Gebelibereket
+Geneva	Switzerland	46.202	6.146	202	Q71	Genève|Genf|Genevra
+Guacara	Carabobo, Venezuela	10.226	-67.877	199	Q1552562
+Gemena	Sud-Ubangi, Democratic Republic of the Congo	3.257	19.772	197	Q1006116
+Ahmadpur East	Punjab, Pakistan	29.143	71.258	197	Q1250201	احمدپور|احمدپور شرقي|احمد پور شرقیہ
+Guri-si	Gyeonggi-do, South Korea	37.599	127.139	195	Q42071	Guri
+Ezhou	Huanggang Shi, Hubei, China	30.4	114.833	194	Q122504	O-ch’eng-hsien|O-ch’eng
+Guarapuava	Paraná, Brazil	-25.39	-51.465	190	Q326354
+George	Western Cape, South Africa	-33.963	22.462	189	Q370456
+Getafe	Madrid, Spain	40.306	-3.733	188	Q8802
+Guna	Madhya Pradesh, India	24.647	77.311	181	Q2038816
+Podolsk	Moscow Oblast, Russia	55.424	37.555	179	Q19520	Подольск
+Gulu	Northern Region, Uganda	2.775	32.299	177	Q581379
+Guadalupe	Zacatecas, Mexico	22.747	-102.519	170	Q1961298
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Ō-Arad
+Gurúè	Zambezia Province, Mozambique	-15.467	36.978	169	Q1027188
+Horta-Guinardó	Catalonia, Spain	41.418	2.168	168	Q1771488
+Port-Gentil	Ogooué-Maritime, Gabon	-0.719	8.782	164	Q501715
+Aydin	Turkey	37.845	27.84	163	Q170457	Güsel Hissar|Güzel Hissar|Güzelhisar
+Geneina	Western Darfur, Sudan	13.453	22.447	163	Q311309
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Чөчәк
+Mogi Guaçu	São Paulo, Brazil	-22.368	-46.946	160	Q956172
+Alexandria	Virginia, United States	38.805	-77.047	159~	Q88	Guicatic Run
+George Town	Penang, Malaysia	5.411	100.335	158~	Q61092
+Tuy Hoa	Dak Lak, Vietnam	13.095	109.321	156	Q35747	綏和市
+Beining	Liaoning, China	41.596	121.793	152	Q814966	Guangning
+Gonbad-e Kavus	Golestan, Iran	37.25	55.167	152	Q1975291	Gunbad-i-Kāwūs|Gunbad-i-Kāwās|Gunbad-i-Qābūs
+Sarrià-Sant Gervasi	Catalonia, Spain	41.401	2.139	148	Q1765582
+Acheng	Heilongjiang, China	45.546	126.952	145	Q145263	阿城|阿城市
+Guelph	Ontario, Canada	43.546	-80.256	144	Q504114
+Godhra	Gujarat, India	22.775	73.615	144	Q1708114	ଗୋଧ୍ରା|گودھرا|গোধ্রা
+Jahrom	Fars, Iran	28.5	53.56	142	Q1020637	دو
+Gunungsitoli	North Sumatra, Indonesia	1.289	97.614	137	Q5967	Gunongsitoli
+Guarapari	Espírito Santo, Brazil	-20.672	-40.502	136	Q267439
+Gejiu	Yunnan, China	23.361	103.154	136	Q1016730
+Tasek Glugor	Penang, Malaysia	5.48	100.498	136	Q7687128	Gelugor|Gelugor, Seberang Perai
+Gonda	Uttar Pradesh, India	27.132	81.953	134	Q2428556	গোন্ডা|گونڈہ، اترپردیش
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857	গোনদিয়া|গোন্দিয়া|ଗୋଣ୍ଡିଆ|گوندیا
+Sapucaia do Sul	Rio Grande do Sul, Brazil	-29.818	-51.146	132	Q370680	Güianuba
+Guelmim	Guelmim-Oued Noun, Morocco	28.987	-10.057	129	Q842806
+Opole	Opole Voivodeship, Poland	50.671	17.926	128	Q92212	Oppein|Oppeln
+Guntakal	Andhra Pradesh, India	15.171	77.362	126	Q586397	Guntakai
+Guará	Federal, Brazil	-15.81	-47.972	126	Q3778442
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	O-mu-hsien
+Dorud	Lorestan Province, Iran	33.492	49.062	122	Q238375	دورود
+Ikoma	Nara, Japan	34.683	135.7	121	Q328610	生駒|生駒市
+Guelma	Algeria	36.462	7.426	120	Q609871
+Dubai Marina	Dubai, United Arab Emirates	25.085	55.146	120	Q1135647	دبی مارینا
+Gereida	Southern Darfur, Sudan	11.275	25.14	120	Q15615482
+Guiguinto	Central Luzon, Philippines	14.833	120.883	118	Q54589
+Gudivada	Andhra Pradesh, India	16.435	80.996	118	Q2350125
+Guaymas	Sonora, Mexico	27.92	-110.899	117	Q985521
+Peoria	Illinois, United States	40.694	-89.589	115	Q233129	Opq
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Gumry|Gumri
+Guadalajara de Buga	Valle del Cauca Department, Colombia	3.901	-76.298	114	Q934753
+Guanabacoa	Havana, Cuba	23.125	-82.301	113	Q2723864
+Taonan	Jilin, China	45.333	122.785	113	Q1004248	Guangming
+Guanare	Portuguesa, Venezuela	9.039	-69.734	112	Q733005
+Gondal	Gujarat, India	21.961	70.803	112	Q1536978	گوندل|গোন্ডাল|ଗୋଣ୍ଡଲ
+Ciudad Guzmán	Jalisco, Mexico	19.704	-103.464	112	Q1094355
+Duma	Rif-dimashq, Syria	33.572	36.403	112	Q403446	دوما
+Geylang	Singapore	1.32	103.887	110	Q525295
+Butterworth	Penang, Malaysia	5.399	100.364	108	Q1018159	北海槟城|北海
+Qurayyat	Al Jawf Region, Saudi Arabia	31.332	37.343	103	Q97290671	Gurayat
+Kani	Gifu, Japan	35.404	137.056	102	Q853805	可児|可児市
+Iida	Nagano, Japan	35.52	137.821	102	Q841129	飯田市|飯田
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	গেংটক
+Suifenhe	Heilongjiang, China	44.4	131.148	100	Q1024736	綏芬河
+Guercif	Fes-Meknes, Morocco	34.226	-3.354	99	Q2330467
+Zárate	Buenos Aires, Argentina	-34.096	-59.024	99	Q246956	General J.F. Uriburu|General Uriburu|General José F. Uriburu
+General Trias	Calabarzon, Philippines	14.387	120.882	96	Q62723
+Gudiyatham	Tamil Nadu, India	12.946	78.874	94	Q1707438	Gudiyetram|Gudiyattam|Gudiyetranallur
+Gambat	Sindh, Pakistan	27.352	68.522	94	Q5519605	Gumbad
+Gesundbrunnen	State of Berlin, Germany	52.55	13.391	94	Q644350
+Cuamba	Niassa Province, Mozambique	-14.803	36.537	92	Q1142811	Guamba
+Guliston	Sirdaryo Region, Uzbekistan	40.495	68.775	90	Q609649	Gulistan
+Gengqing	Sichuan, China	31.817	98.581	89	Q1641960
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776	ಟಂಡಾ
+Gubkin	Belgorod Oblast, Russia	51.284	37.535	87	Q134679
+Germantown	Maryland, United States	39.173	-77.272	86	Q755901
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	دوسہ
+El Bayadh	Algeria	33.683	1.019	86	Q648784	Géryville
+Gununo	South Ethiopia Regional State, Ethiopia	6.925	37.653	85	Q108166787
+San Martin	Mendoza, Argentina	-33.083	-68.473	83	Q1806934	General San Martín
+Guider	North, Cameroon	9.933	13.947	82	Q2708439	Guidder
+Güigüe	Carabobo, Venezuela	10.083	-67.778	81	Q1000143	Gueiguee
+Polotsk	Vitebsk, Belarus	55.488	28.786	79	Q200797	Полоцк|Полацк
+Gueckedou	Nzérékoré Region, Guinea	8.567	-10.134	79	Q740687	Guékédou
+Gokak	Karnataka, India	16.169	74.824	79	Q1708149	গোকাক|ଗୋକାକ|گوکاک
+Gualeguaychú	Entre Rios, Argentina	-33.008	-58.518	79	Q52585
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Guyon
+Gurdaspur	Punjab, India	32.039	75.403	78	Q1707629	گورداسپور
+Dhrangadhra	Gujarat, India	22.992	71.468	76	Q1265559	ધ્રાંગધ્રા|ध्रांगधरा|ಧ್ರಾನ್ಗಧ್ರ
+Gävle	Gävleborg, Sweden	60.675	17.142	75	Q25748	Gefle
+Gudur	Andhra Pradesh, India	14.151	79.852	75	Q1708134	گوڈور
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	Guixi Shi
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	O-erh-ku-na-ch’i|O-erh-ku-na-tso-ch’i|O-tso-ch’i
+Gresik	East Java, Indonesia	-7.154	112.656	74	Q11077	Gersik|Geresik
+General Roca	Rio Negro, Argentina	-39.033	-67.583	73	Q52506
+Georgiyevsk	Stavropol Kray, Russia	44.149	43.47	73	Q105413	Georgiewsk|Georgievsk|Georgijewsk
+Guamúchil	Sinaloa, Mexico	25.459	-108.077	72	Q1552698
+Taliparamba	Kerala, India	12.042	75.359	72	Q2568358	টলিপরম্ব
+Guanajuato	Mexico	21.019	-101.259	72	Q61306
+Guildford	England, United Kingdom	51.235	-0.574	72	Q213465
+Gulfport	Mississippi, United States	30.367	-89.093	72	Q490587
+Guasave	Sinaloa, Mexico	25.568	-108.469	71	Q588515	Guasava
+Guiping	Guangxi, China	23.395	110.074	71	Q963782
+Gemlik	Bursa Province, Turkey	40.431	29.16	71	Q753752
+Doba	Logone Oriental, Chad	8.664	16.853	71	Q985618	دوبا
+Gwadar	Balochistan, Pakistan	25.122	62.325	71	Q580533	گوادر
+Gujar Khan	Punjab, Pakistan	33.254	73.304	69	Q3049021	گوجر خان
+Guiglo	Montagnes, Ivory Coast	6.544	-7.494	68	Q1553776	Guglo
+Gopalganj	Bihar, India	26.467	84.44	67	Q720133	গোপালগঞ্জ|ଗୋପାଳଗଞ୍ଜ|گوپال گنج
+Kashima-shi	Ibaraki, Japan	35.965	140.645	67	Q467471	鹿島市|鹿島
+General Pico	La Pampa, Argentina	-35.659	-63.758	67	Q58349
+Gukovo	Rostov, Russia	48.051	39.93	66	Q134699	Gukowo|Gukova
+Polevskoy	Sverdlovsk Oblast, Russia	56.442	60.188	66	Q182871	Полевской
+Gohana	Haryana, India	29.138	76.702	66	Q12424844	গোহানা|ଗୋହାନା|گوہانا
+Gushikawa	Okinawa, Japan	26.359	127.867	65	Q1044035	Gusikawa|Geshichā|Gushichaa
+Guasdualito	Apure, Venezuela	7.242	-70.732	65	Q1552906	Guasdalito
+Gelang Patah	Johor, Malaysia	1.448	103.587	64	Q5530362
+Gimbi	Oromiya, Ethiopia	9.17	35.835	64	Q987235	Gembi
+Georgetown	Texas, United States	30.633	-97.677	64	Q990898
+Gus'-Khrustal'nyy	Vladimir Oblast, Russia	55.612	40.65	63	Q134735	Gus’-Khrustal’ny|Gus-Khrustalnyi
+Benslimane	Casablanca-Settat, Morocco	33.616	-7.122	62	Q1970952	O Ben Slimane
+Gubat	Bicol Region, Philippines	12.921	124.123	61	Q174201
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	Gevataym
+Pokrovsk	Donetsk, Ukraine	48.28	37.177	60	Q1000446	Покровськ|Покровск
+Békéscsaba	Bekes County, Hungary	46.683	21.1	60	Q178878	Gerla
+Nag Hammâdi	Qena, Egypt	26.049	32.241	60	Q270754	Gebel el Hagif
+Gobichettipalayam	Tamil Nadu, India	11.455	77.442	60	Q254244	ଗୋବିଚେତ୍ତିପାଲୟମ|گوبیچیٹیپلیام|গোবিচেত্তিপালায়াম
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128	ഇറ്റാനഗർ
+Camacupa	Bíe, Angola	-12.017	17.483	59	Q10313689	General Machado|General Machado Villa|General Mathado
+Gola Gokarannath	Uttar Pradesh, India	28.078	80.471	59	Q12424722	گولا گوکرناتھ
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618	গোহদ
+Golpayegan	Isfahan, Iran	33.454	50.288	59	Q720421	Gulpāīgān
+Guerara	Ghardaia, Algeria	32.792	4.499	59	Q3049902	Guerrera|Guerrara
+Garoowe	Nugaal, Somalia	8.402	48.483	57	Q822679	Geroweh
+Paris 09 Opéra	Île-de-France, France	48.872	2.34	57	Q2756450	Opéra
+Gölcük	Kocaeli, Turkey	40.715	29.818	56	Q27162	Geulzuk
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622	Georgiu-Dezh
+Gelan	Chongqing, China	30.036	107.116	56	Q13682023
+Pokrovskoye-Streshnëvo	Moscow, Russia	55.808	37.458	55	Q2367649	Покровское-Стрешнёво
+Opava	Moravian-Silesian Region, Czechia	49.939	17.903	55	Q156080	Opawa
+Nanzhou	Hunan, China	29.364	112.407	54	Q10908422	南县
+Dumraon	Bihar, India	25.553	84.151	54	Q1524667	دومراون
+Goalpara	Assam, India	26.177	90.626	53	Q579832	গোৱালপাৰা|গোয়ালপাড়া|ଗୋଲପଡ଼ା|گوالپارا
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	دونجارگڑھ
+Gulariya	Lumbini Province, Nepal	28.206	81.345	53	Q1765809	Gularia
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	Genāveh
+DeSoto	Texas, United States	32.59	-96.857	52	Q981771	Opportunity
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070	Поскам
+Gumla	Jharkhand, India	23.043	84.544	51	Q1708042	گوملا
+Tundla	Uttar Pradesh, India	27.215	78.237	51	Q2717192	टूण्डला
+Gurlan	Xorazm Region, Uzbekistan	41.841	60.393	51	Q3779859	Gurlen|Gurlek
+Donetsk	Rostov, Russia	48.337	39.952	51~	Q105433	Gundorovka|Gundurovka|Gunderovskaya|Gundorovskaya
+Gelendzhik	Krasnodar Krai, Russia	44.58	38.066	51	Q15775	Gelyendzhik|Gelenzhik|Gelenjir|Gelendshik|Gelendjik
+Abovyan	Kotayk, Armenia	40.272	44.633	51	Q31493	Էյլառ|Էյլար
+Bargny Guèdj	Dakar, Senegal	14.687	-17.228	50		Guedj
+Bashan	Jiangxi, China	27.768	116.05	50		崇仁县
+Dazeshan	Shandong, China	36.989	119.922	50		大泽山
+Dazhong	Jiangsu, China	33.2	120.458	50	Q10933398	大中|大中镇
+Delegación Cuajimalpa de Morelos	Mexico City, Mexico	19.369	-99.291	50	Q20136808	Guajimalpa
+El Geneina Fort	Western Darfur, Sudan	13.475	22.457	50		Geneina Fort
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	O-min-ho-shih|O-min-hsien|O-min
+Estância Velha	Rio Grande do Sul, Brazil	-29.648	-51.174	50	Q22044929	Genuino Sampaio
+Gebiley	Woqooyi Galbeed, Somalia	9.7	43.624	50		Gebileh|Gebile|Gebilex
+Gedangan	East Java, Indonesia	-7.391	112.727	50	Q24966669
+Gela	Sicily, Italy	37.074	14.24	50	Q30026029
+Genk	Flanders, Belgium	50.965	5.501	50	Q21769011	Genck
+Genteng	East Java, Indonesia	-8.367	114.15	50	Q24959350
+Gera	Thuringia, Germany	50.88	12.082	50	Q32029631
+Getxo	Basque Country, Spain	43.357	-3.011	50	Q24001224
+Gouda	South Holland, The Netherlands	52.017	4.708	50	Q33439340	Guda
+Guadalajara	Castille-La Mancha, Spain	40.629	-3.162	50	Q12833394
+Guaianases	São Paulo, Brazil	-23.543	-46.411	50		Guaianeses|Guaianazes
+Guanambi	Bahia, Brazil	-14.223	-42.781	50	Q22042216	Guanamby
+Guangshui	Hubei, China	31.62	113.998	50	Q11062290
+Guanhu	Jiangsu, China	34.425	117.995	50
+Guanshan	Jiangsu, China	33.798	117.866	50
+Guanyin	Sichuan, China	29.099	104.394	50
+Guanzhuang	Shandong, China	36.263	119.194	50
+Guapimirim	Rio de Janeiro, Brazil	-22.537	-42.982	50	Q22042230	Guapy-mirim
+Guarabira	Paraíba, Brazil	-6.855	-35.49	50	Q22020802
+Guaratinguetá	São Paulo, Brazil	-22.816	-45.193	50	Q32124689
+Guaxupé	Minas Gerais, Brazil	-21.305	-46.713	50	Q22042318
+Guaynabo	Puerto Rico	18.357	-66.111	50	Q49283717
+Guaíba	Rio Grande do Sul, Brazil	-30.114	-51.325	50	Q22067646
+Gucheng	Shandong, China	36.953	118.762	50
+Gucheng Chengguanzhen	Hubei, China	32.266	111.635	50	Q10929532
+Gucun	Shanghai, China	31.349	121.393	50
+Guidonia Montecelio	Lazio, Italy	41.994	12.722	50	Q30026322
+Guildford	British Columbia, Canada	49.192	-122.8	50
+Guiren	Jiangsu, China	33.67	118.189	50	Q28798547
+Guixi	Chongqing, China	30.334	107.345	50
+Gulin	Sichuan, China	28.042	105.81	50
+Gulshan	Dhaka Division, Bangladesh	23.79	90.41	50
+Gummersbach	North Rhine-Westphalia, Germany	51.026	7.565	50
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Guo Zhen
+Gurupi	Tocantins, Brazil	-11.729	-49.069	50	Q22042326
+Gushu	Anhui, China	31.561	118.481	50	Q10943184
+Gusong	Sichuan, China	28.313	105.238	50	Q10913251
+Gustavo Adolfo Madero	Mexico City, Mexico	19.494	-99.111	50	Q20144006	Guadalupe Hidalgo|Gustavo A. Madero
+Guyong	Central Luzon, Philippines	14.836	120.978	50	Q31811398
+Güines	Mayabeque, Cuba	22.838	-82.027	50	Q23795410	Gueines
+Güira de Melena	Artemisa, Cuba	22.797	-82.507	50	Q23795419	Gueira de Melena
+Güngören Merter	Istanbul, Turkey	41.007	28.888	50	Q49005835	Guengoeren Merter
+Gütersloh	North Rhine-Westphalia, Germany	51.907	8.379	50	Q11042201	Guetersloh
+Hualpén	Biobio, Chile	-36.789	-73.102	50	Q81530175	Gualpencillo
+Huilong	Jiangsu, China	31.811	121.655	50	Q11133079	汇龙|汇龙镇|启动|启动市
+Kuala Nerus	Terengganu, Malaysia	5.373	103.021	50		Guala Nilusi
+Lapu-Lapu City	Central Visayas, Philippines	10.31	123.949	50		Opon
+Marechal Cândido Rondon	Paraná, Brazil	-24.556	-54.057	50	Q22040784	General Rondon
+Nehe	Heilongjiang, China	48.479	124.87	50	Q28804873	讷河
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	O-lun-ch’un-tzu-chih-ch’i|O-lun-ch’un-tsu-tzu-chih-ch’i
+Pacajus	Ceará, Brazil	-4.173	-38.461	50	Q22016941	Guarany|Guarani
+Podilskyi	Kirovohrad, Ukraine	48.504	32.28	50		Подільськ|Подільський район|Подильськ
+Port-Vladimir	Murmansk, Russia	69.415	33.115	50		Порт-Владимир
+Pozniaky	Kyiv City, Ukraine	50.403	30.624	50		Позняки
+Soma	Manisa, Turkey	39.186	27.609	50	Q16052713	Germe
+Tamana	Kumamoto, Japan	32.947	130.574	50	Q49368770	タマナ
+Tanashicho	Tokyo, Japan	35.729	139.538	50	Q11577150	たなしちょう
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274	Guangde
+Thawi Watthana	Bangkok, Thailand	13.783	100.378	50		ทวีวัฒนา
+Tomigusuku	Okinawa, Japan	26.186	127.682	50	Q49369193	Gusuku
+Xujiang	Jiangxi, China	26.839	116.32	50	Q11087165	Guangchang Xian
+Yüksekova	Hakkâri, Turkey	37.574	44.287	50	Q49278479	Gever
+Zhenlai	Jilin, China	45.85	123.198	50	Q28805241	镇赉
+Ô Môn	Can Tho City, Vietnam	10.11	105.623	50
+Gudalur	Nilgiris, Tamil Nadu, India	11.521	76.481	50	Q2407283
+Guangshun	Chongqing, China	29.375	105.527	49	Q11062593
+Libertador General San Martin	Jujuy, Argentina	-23.813	-64.794	49	Q600706	General San Martin
+Puryŏng-ŭp	North Hamgyong, North Korea	42.062	129.705	49	Q27247325	Gueup-rodongjagu|Gueup-nodongjagu
+Gupi	Jiangsu, China	34.114	117.883	49		Gubei|Gupei
+Gooty	Andhra Pradesh, India	15.118	77.638	49	Q950921	گوتی|Gutti|গোটি
+Huntington	West Virginia, United States	38.419	-82.445	49	Q241808	Guyandotte|Guyandot
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	গোদ্দা
+Guemar	El Oued, Algeria	33.485	6.797	48	Q3118881
+Genet	Oromiya, Ethiopia	9.067	38.5	48	Q3139315	Gennet
+Gumia	Jharkhand, India	23.797	85.825	48	Q1707401	گومیا
+Gudalur	Theni, Tamil Nadu, India	9.678	77.25	47	Q1708408
+Gulaothi	Uttar Pradesh, India	28.589	77.793	47	Q1707543
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	Gung-Khara|Gun-khara|Gün Hara|Guun Hara
+Guajará Mirim	Rondônia, Brazil	-10.784	-65.336	47	Q22056905
+Timbaúba	Pernambuco, Brazil	-7.505	-35.318	46	Q22014596	Gurjão
+Hokuto	Hokkaido, Japan	41.816	140.635	46	Q842301	北斗|北斗市
+Guaramirim	Santa Catarina, Brazil	-26.473	-49.003	46	Q22042245
+Komotini	East Macedonia and Thrace, Greece	41.118	25.406	46	Q208403	Gümülcine|Gumuljína
+Gudong	Yunnan, China	25.342	98.483	46
+Soliman	Nabeul Governorate, Tunisia	36.696	10.492	45	Q726858	Gumis
+Shinden	Saitama, Japan	36	139.625	45		シンデン
+Guxian	Shandong, China	36.734	120.226	45
+Guduvancheri	Tamil Nadu, India	12.845	80.061	44	Q5382099
+Georgetown	Ontario, Canada	43.65	-79.916	44	Q3103735
+Ahmadpur	Maharashtra, India	18.706	76.937	44	Q590521	احمدپور
+Gobardanga	West Bengal, India	22.877	88.755	44	Q1707370	গোবরডাঙা|گوبردانگا
+Okubo-naka	Osaka, Japan	34.404	135.341	44		Ō-kubo
+Gebog	Central Java, Indonesia	-6.735	110.844	44	Q24966647
+Jilib	Middle Juba, Somalia	0.488	42.785	44	Q1509787	Gelib
+Gereshk	Helmand, Afghanistan	31.821	64.57	44	Q3735459	Gerešk
+Gonabad	Razavi Khorasan, Iran	34.353	58.684	43	Q721046	Gūnābād
+General Pacheco	Buenos Aires, Argentina	-34.453	-58.643	43	Q5532089
+Guandu	Chongqing, China	30.956	109.847	43
+Gumel	Jigawa State, Nigeria	12.627	9.388	43	Q1023716
+Göyçay	Azerbaijan	40.651	47.742	42	Q1822209	Geoktschai|Gekchai|Geokchay|Geokchai
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	O-erh-ku-na-yu-ch’i|O-yu-ch’i
+Guangtong	Yunnan, China	25.169	101.749	42
+Idar	Gujarat, India	23.841	73.001	42	Q1755548	ઇડર|इडर|ಇಡಾರ್|ఇడార్
+Gennevilliers	Île-de-France, France	48.933	2.3	42	Q221968	Genneville|Gennevillers
+Guaraciaba do Norte	Ceará, Brazil	-4.167	-40.748	42	Q22020803
+Gutao	Shanxi, China	37.203	112.178	42	Q49278919
+Golaghat	Assam, India	26.512	93.96	42	Q1708160	গোলাঘাট
+Gujo	Gifu, Japan	35.737	136.959	42	Q857243
+Guaduas	Cundinamarca, Colombia	5.067	-74.595	42	Q23690901
+Požarevac	Central Serbia, Serbia	44.621	21.188	42	Q199942	Пожаревац
+Guye	Hebei, China	39.741	118.451	41	Q10913082
+Geidam	Yobe State, Nigeria	12.894	11.926	41	Q49277489
+Gebre Guracha	Oromiya, Ethiopia	9.8	38.4	41	Q3100037
+Poti	Samegrelo and Zemo Svaneti, Georgia	42.143	41.674	41	Q185345	Поти
+Germering	Bavaria, Germany	48.134	11.377	41	Q32030061
+Gerona	Central Luzon, Philippines	15.607	120.598	41	Q56439
+Quincy	Illinois, United States	39.936	-91.41	41	Q575750	Gem City
+Guimarães	Braga, Portugal	41.444	-8.296	41	Q49283743	Guimarãis
+Yabrud	Rif-dimashq, Syria	33.969	36.657	41	Q172251	Gebru
+Gursahaiganj	Uttar Pradesh, India	27.115	79.732	40	Q1707142
+Gourcy	Nord, Burkina Faso	13.208	-2.359	40	Q1540219	Gursi
+Guarda	Portugal	40.538	-7.266	40	Q49277509
+Zugdidi	Samegrelo and Zemo Svaneti, Georgia	42.508	41.868	40	Q185336	Зугдиди
+Geiro	Morogoro, Tanzania	-6.15	36.867	40	Q49351106
+Güiria	Sucre, Venezuela	10.577	-62.298	40	Q3124576	Gueiria
+Guáimaro	Camagüey, Cuba	21.054	-77.349	39	Q23796041	Guasimaro|Guaymaro
+Guaíra	São Paulo, Brazil	-20.318	-48.311	39~	Q22064748	Guahyra|Guayra
+Germantown	Tennessee, United States	35.087	-89.81	39	Q588898
+Okawa	Fukuoka, Japan	33.206	130.375	39	Q385248	大川市|大川
+Podilsk	Odesa, Ukraine	47.75	29.531	39	Q889588	Подільськ|Подольск
+Gümüşhane	Gümüşhane Province, Turkey	40.46	39.472	39	Q214303	Gumushkhane|Gümüşane|Guemueshane
+Dwarka	Gujarat, India	22.239	68.968	39	Q817247	دوارکا
+Gummi	Zamfara State, Nigeria	12.145	5.118	39	Q49277512	Gunmi
+Geraldton	Western Australia, Australia	-28.779	114.615	39	Q605267
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Ophira
+Xihu	Chongqing, China	29.1	106.395	38		西湖
+Condado	Sancti Spíritus Province, Cuba	21.876	-79.84	38	Q23798614	General Machado
+General Güemes	Salta, Argentina	-24.674	-65.047	38		Güemes|General Martín M. de Güemes|General Martín Miguel de Güemes|General Gueemes
+Las Guacamayas	Michoacán, Mexico	18.019	-102.21	38	Q17072520	Guacamayas
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	গৌরীবিদনুর
+Guayacanes	San Pedro de Macorís, Dominican Republic	18.425	-69.458	38
+Jeremoabo	Bahia, Brazil	-10.076	-38.347	38	Q22063017	Geremoabo
+Guariba	São Paulo, Brazil	-21.36	-48.228	37	Q22042286
+Pokrov	Dnipropetrovsk, Ukraine	47.654	34.115	37	Q639476	Покров
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Gulja
+Guanarito	Portuguesa, Venezuela	8.696	-69.208	37
+Guojia	Gansu, China	34.973	105.558	37
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Gurbansoltan|Gurbansoltan Eje adyndaky
+Ichchapuram	Andhra Pradesh, India	19.114	84.687	36	Q952228	ਇੱਛਾਪੂਰਮ
+O Cho Dua	Hanoi, Vietnam	21.021	105.825	36
+Guayaramerín	Beni Department, Bolivia	-10.826	-65.358	36	Q1026253
+Görükle	Bursa Province, Turkey	40.231	28.84	36	Q5626673	Gürükle
+Minamiboso	Chiba, Japan	35.031	139.927	36		南房総
+Longhe	Chongqing, China	29.84	107.985	36		Guanyinsi
+Tupelo	Mississippi, United States	34.258	-88.705	36	Q667727	Gum Pond
+General Alvear	Mendoza, Argentina	-34.977	-67.696	36	Q2284679
+Kangle	Chongqing, China	31.113	109.43	36	Q11063564	Guojiagou
+Dinar	Afyonkarahisar Province, Turkey	38.065	30.166	35	Q1163924	Geyiklar
+Dubrajpur	West Bengal, India	23.79	87.376	35	Q656516	دوبراج پور
+Gero	Gifu, Japan	35.8	137.233	35	Q819639
+Gul'kevichi	Krasnodar Krai, Russia	45.354	40.695	35	Q16969
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	Geydār Palnamnār
+Geel	Flanders, Belgium	51.166	4.989	35	Q31589706
+Guxi	Chongqing, China	30.33	105.872	35	Q10913468
+Gerash	Fars, Iran	27.67	54.136	34	Q720672
+Kunwi	Gyeongsangbuk-do, South Korea	36.235	128.573	34	Q27278254	Guni
+Gelemso	Oromiya, Ethiopia	8.817	40.517	34	Q3100278
+Yanamalakuduru	Andhra Pradesh, India	16.485	80.667	34	Q13007197	यनमलकुदुरु (कृष्णा)|యనమలకుదురు
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Погонич
+Guaratuba	Paraná, Brazil	-25.883	-48.575	34	Q22042270
+Chester	Pennsylvania, United States	39.848	-75.358	34	Q368045	Oplandt
+Geldern	North Rhine-Westphalia, Germany	51.519	6.324	34		Guelders
+Guledagudda	Karnataka, India	16.05	75.79	34	Q1706521	Guledgarh|Guledgud|Guledgudd|Guledgudda
+Guskhara	West Bengal, India	23.493	87.735	34	Q1706592	Gushkara|Guskara|گوسکارا
+General Mariano Alvarez	Calabarzon, Philippines	14.293	121.003	34	Q62638
+Gurupá	Pará, Brazil	-1.405	-51.64	34	Q22020839
+Dowlatabad	Isfahan, Iran	32.8	51.696	34	Q2616779	دولت آباد
+Gevrai	Maharashtra, India	19.264	75.75	34	Q1654133	Georai|গেওরায়|ગેવ્રાઈ|गेवराई
+Gökdepe	Ahal, Turkmenistan	38.159	57.961	33	Q1873660	Geok-Tepe
+Guaíra	Paraná, Brazil	-24.082	-54.246	33~	Q2004082	Guahyra
+Beidou	Taiwan	23.873	120.524	33	Q718417	北斗
+Vahidiyeh	Tehran, Iran	35.714	51.471	33		دوشا
+Gerisek	Johor, Malaysia	2.21	102.71	33		Gereck Kampong|Gerisik
+Gualeguay	Entre Rios, Argentina	-33.141	-59.313	33	Q52602
+General Tinio	Central Luzon, Philippines	15.351	121.048	33
+Guofu	Chongqing, China	28.85	106.601	33	Q28798553
+Eunos	Singapore	1.323	103.898	33		Geylang East|Geylang Timur
+Geleen	Limburg, The Netherlands	50.974	5.829	33	Q73570
+Gdyel	Oran, Algeria	35.781	-0.426	33		Gudhiel
+Gudermes	Chechnya, Russia	43.351	46.101	33	Q134693	Gums|Gümse|Gümsex
+Jiulongshan	Chongqing, China	31.194	108.251	33	Q10879655	Guangfosi
+Gevelsberg	North Rhine-Westphalia, Germany	51.32	7.339	33	Q32030744
+Georgetown	Kentucky, United States	38.21	-84.559	32	Q877247
+Guimba	Central Luzon, Philippines	15.661	120.768	32	Q55552
+Guanhães	Minas Gerais, Brazil	-18.775	-42.932	32	Q22042225
+Laramie	Wyoming, United States	41.311	-105.591	32	Q327515	Gem City
+Guyancourt	Île-de-France, France	48.773	2.074	32	Q237303
+Of	Trabzon, Turkey	40.941	40.259	32	Q988069	Ophius
+Guolemude	Qinghai, China	36.429	94.825	32
+General Jose de San Martin	Chaco, Argentina	-26.536	-59.341	32	Q2330916	General San Martín
+Katagami	Akita, Japan	39.879	139.998	32	Q646780	潟上
+Hayama	Kanagawa, Japan	35.277	139.577	32	Q49005837	ハヤマ
+Gomoh	Jharkhand, India	23.874	86.152	31	Q1707276	গোমো
+Guojia	Chongqing, China	31.295	108.481	31	Q13702637
+Gedera	Central, Israel	31.815	34.78	31	Q921505
+Guarantã do Norte	Mato Grosso, Brazil	-9.951	-54.908	31
+General Salipada K. Pendatun	Autonomous Region in Muslim Mindanao, Philippines	6.826	124.722	31		General S.K Pendatun
+Georgsmarienhütte	Lower Saxony, Germany	52.203	8.045	31	Q32503521	Georgsmarienhuette
+Guararema	São Paulo, Brazil	-23.415	-46.035	31	Q22064741
+Güstrow	Mecklenburg-Vorpommern, Germany	53.797	12.173	31		Guestrow
+Kula	Manisa, Turkey	38.547	28.65	31	Q64831	Opsicium
+Gurnee	Illinois, United States	42.37	-87.902	31	Q277066
+Guararapes	São Paulo, Brazil	-21.261	-50.643	31	Q22064742
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	Guseongeup|Guseongsi|Guseong|Guiseong
+Gumdag	Balkan, Turkmenistan	39.202	54.587	31	Q2661229
+Gerik	Perak, Malaysia	5.417	101.133	31	Q5550859
+Jubayt	Red Sea, Sudan	18.953	36.834	31	Q6301728	Gebeit
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972	دولے گاؤں راجا
+Geraardsbergen	Flanders, Belgium	50.773	3.882	31	Q31590351	Geeraardsbergen
+Aglipay	Cagayan Valley, Philippines	16.489	121.645	31		Guinalbin|Guinalvin
+Xiagezhuang	Shandong, China	36.693	120.435	31		夏格庄
+Guder	Oromiya, Ethiopia	8.971	37.761	31
+Playas	Guayas, Ecuador	-2.632	-80.388	31	Q3123278	General Villamil
+Guamo	Tolima Department, Colombia	4.031	-74.97	31	Q23689956
+Görele	Giresun, Turkey	41.031	39.003	30	Q1921314	Gürele
+Kashima	Saga, Japan	33.106	130.091	30	Q684494	鹿島市|鹿島
+El Rosario	Comayagua Department, Honduras	14.579	-87.727	30		Opoteca
+Dibba Al-Fujairah	Fujairah, United Arab Emirates	25.592	56.262	30	Q3696182	دبا الفجيرة
+Gerakas	Attica, Greece	38.023	23.858	30	Q2472801
+Gemas	Negeri Sembilan, Malaysia	2.583	102.612	30	Q3523772
+Fălticeni	Suceava, Romania	47.45	26.3	30	Q16898545	Oprişeni
+Opelika	Alabama, United States	32.645	-85.378	30	Q80073	Opillaka
+Geesthacht	Schleswig-Holstein, Germany	53.437	10.373	29	Q32027120
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Ópalánka
+Obama	Fukui, Japan	35.496	135.746	29	Q41773	小浜|小浜市
+Gürpınar	Istanbul, Turkey	40.992	28.603	29	Q6688967	Guerpinar
+George Town	Cayman Islands	19.287	-81.374	29	Q172996
+Guaçuí	Espírito Santo, Brazil	-20.776	-41.679	29	Q22042191
+Gorai	Maharashtra, India	19.25	72.783	29	Q4932603	گورائی
+Krasnoarmeyskaya	Krasnodar Krai, Russia	45.366	38.212	29	Q1021749	Полтавская
+Germi	Ardabil Province, Iran	39.022	48.08	29	Q2570951
+Gunupur	Odisha, India	19.08	83.809	29	Q1707762
+Guanzhuang	Chongqing, China	28.508	109.011	29	Q10948384
+Gusev	Kaliningrad Oblast, Russia	54.592	22.2	29	Q5663	Gusayev|Gumbinen|Gumbinnen
+Geislingen an der Steige	Baden-Wurttemberg, Germany	48.624	9.827	29	Q32028203	Geislingen
+Gerede	Bolu, Turkey	40.801	32.197	29	Q290634
+Geilenkirchen	North Rhine-Westphalia, Germany	50.967	6.118	28	Q32027776
+Gutin	Oromiya, Ethiopia	9.566	36.636	28
+Pokhvistnevo	Samara Oblast, Russia	53.652	52.127	28	Q162079	Похвистнево|Похвиçнĕ
+Chatan	Okinawa, Japan	26.309	127.77	28		北谷
+Gundlupet	Karnataka, India	11.81	76.69	28	Q1708600	Gundalpet
+Poykovskiy	Khanty-Mansia, Russia	61.001	71.892	28	Q2007807	Пойковский
+Polysayevo	Kuzbass, Russia	54.603	86.276	28	Q182906	Полысаево
+Pop	Namangan, Uzbekistan	40.874	71.109	28	Q723164	Поп
+Guasipati	Bolívar, Venezuela	7.477	-61.897	28	Q3118818
+Geldrop	North Brabant, The Netherlands	51.422	5.56	28	Q2636411
+Sterling	Virginia, United States	39.006	-77.429	28	Q994379	Guilford Station
+Guangcun	Hainan, China	19.642	109.355	28
+Gasuba	South Ethiopia Regional State, Ethiopia	6.717	37.567	28	Q108293179	Gesuba
+Chongkan	Chongqing, China	30.156	105.612	28	Q11053218	Guanghui
+Guerou	Assaba, Mauritania	17.078	-12.039	28
+Winchester	Virginia, United States	39.186	-78.163	27	Q492355	Opequon
+Gulabpura	Rajasthan, India	25.904	74.66	27	Q1709684
+Jarash	Jerash, Jordan	32.281	35.899	27	Q31565	Gerasa
+Genda	Dhaka Division, Bangladesh	23.828	90.263	27
+Guabo	El Oro, Ecuador	-3.244	-79.829	27	Q5351356
+Gubakha	Perm Krai, Russia	58.839	57.553	27	Q134670
+Superior	Wisconsin, United States	46.721	-92.104	27	Q984577	Gete-oodenaang
+Gurbete	Amhara, Ethiopia	11.356	36.954	26
+Dhrol	Gujarat, India	22.567	70.418	26	Q927778	ধ্রোল|ધ્રોળ|ध्रोल|ಧ್ರೋಲ್
+Iwŏn-ŭp	South Hamgyong, North Korea	40.323	128.655	26	Q27248114	Gunsen
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	Guir Zérik
+Guaiúba	Ceará, Brazil	-4.04	-38.637	26	Q22020772	Guayuba
+Gediz	Kütahya, Turkey	38.994	29.391	26	Q49277488	Gedis
+Guépaouo	Goh-Djiboua, Ivory Coast	6.473	-5.706	26		Guépao|Guépahouo
+Guadalupe	San José, Costa Rica	9.948	-84.057	26	Q3778059
+Gokarna	Karnataka, India	14.55	74.317	26	Q1025271	ഗോകർണ്ണം|গোকর্ণ|گوکرنا، کرناٹک
+Güroymak	Bitlis, Turkey	38.576	42.016	26	Q1023310	Gueroymak
+Gueznaia	Tanger-Tetouan-Al Hoceima, Morocco	35.702	-5.89	26
+Geldermalsen	Gelderland, The Netherlands	51.881	5.289	26	Q2216836
+Guaraí	Tocantins, Brazil	-8.834	-48.51	26
+Kelishad va Sudarjan	Isfahan, Iran	32.551	51.528	26	Q2614223	Gulshād
+Metemma	Amhara, Ethiopia	12.955	36.155	26	Q1246740	Genda Wuha
+Limonar	Matanzas Province, Cuba	22.95	-81.411	25	Q23794472	Guamacaro
+Chinahsen	Somali, Ethiopia	9.506	42.609	25		Genesenei
+Guadalupe	La Libertad, Peru	-7.25	-79.483	25	Q2117510
+Guamal	Magdalena Department, Colombia	9.143	-74.224	25	Q23689935
+Guaporé	Rio Grande do Sul, Brazil	-28.846	-51.89	25	Q22042235
+Guanajay	Artemisa, Cuba	22.926	-82.687	25	Q23796086
+Gursarai	Uttar Pradesh, India	25.617	79.181	25	Q1707577
+Gelibolu	Canakkale, Turkey	40.408	26.672	25	Q216907	Guélibolou
+Gauripur	Assam, India	26.083	89.961	25	Q279871	ഗൗരിപുർ ജില്ല|গৌৰীপুৰ
+Gur'yevsk	Kuzbass, Russia	54.284	85.948	25	Q134717	Gurevsk
+Guandu	Chongqing, China	30.081	106.429	25
+Guastatoya	El Progreso, Guatemala	14.854	-90.07	25	Q25187196	Gusfatoya
+Al Qubbah	Darnah, Libya	32.757	22.241	25	Q2552984	Gubba
+Gorantla	Andhra Pradesh, India	13.984	77.772	25	Q3415057	گورنٹلا
+Guama	Yaracuy, Venezuela	10.266	-68.82	25	Q9000978
+Guidiguis	Far North, Cameroon	10.134	14.707	25	Q12687157
+Guabiruba	Santa Catarina, Brazil	-27.086	-48.968	25
+Gürsu	Bursa Province, Turkey	40.219	29.195	25	Q49277543	Guersu
+G‘uzor	Qashqadaryo, Uzbekistan	38.621	66.252	24	Q2631365	Gusar|Guzar
+Hualqui	Biobio, Chile	-36.973	-72.936	24		Gualqui
+General Emilio Aguinaldo	Calabarzon, Philippines	14.184	120.796	24	Q62719
+Gotvand	Khuzestan, Iran	32.246	48.813	24	Q2639110	Gūtwand
+Gusinoozyorsk	Buryatiya Republic, Russia	51.283	106.5	24	Q134732	Gusnooversk|Gusinoozerak|Gusinoozërsk
+Mórfou	Nicosia, Cyprus	35.199	32.993	24	Q830638	Güzelyurt|Güzelköy
+Gedeb	Somali, Ethiopia	9.572	43.181	24
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Χίος|Χώρα
+Guanba	Chongqing, China	28.802	106.806	24	Q10893886
+Dalsingh Sarai	Bihar, India	25.668	85.836	24	Q1192126	டல்சிங்சாரை
+Guidan Roumdji	Maradi Region, Niger	13.658	6.696	24	Q568628	Guidam Roumji|Guidan Roumji
+Juan José Ríos	Sinaloa, Mexico	25.757	-108.824	24	Q13986486	General Juan José Ríos
+Guibéroua	Goh-Djiboua, Ivory Coast	6.239	-6.171	23	Q3119338	Guiberou|Guibéhorouo|Guibiéouroua
+Geretsried	Bavaria, Germany	47.858	11.481	23	Q32029808
+Guelendeng	Mayo-Kebbi Est, Chad	10.918	15.55	23	Q3118866	Gélengdeng|Guélengdeng
+Gedo	Oromiya, Ethiopia	9.017	37.45	23~	Q24030213
+Opit	Northern Region, Uganda	2.611	32.476	23
+Guanlong	Guangdong, China	22.588	113.944	23
+Opladen	North Rhine-Westphalia, Germany	51.069	7.004	23	Q315138
+Guihulñgan	Central Visayas, Philippines	10.119	123.273	23	Q195197	Guilhulngan|Gulhulngan
+Gunjur	Western, Gambia	13.202	-16.734	23	Q687816
+Opoczno	Łódź Voivodeship, Poland	51.376	20.278	23	Q994271
+Guilford	Connecticut, United States	41.289	-72.682	22	Q753857
+Gumaca	Calabarzon, Philippines	13.921	122.1	22
+Genç	Bingöl, Turkey	38.748	40.553	22	Q203630
+General Villegas	Buenos Aires, Argentina	-35.033	-63.015	22	Q2442236
+Gulu	Chongqing, China	31.33	109.44	22
+Gualaco	Olancho Department, Honduras	15.025	-86.071	22	Q25276327
+Gulebage	Xinjiang, China	38.413	77.23	22
+Guaranda	Bolívar, Ecuador	-1.591	-78.999	22	Q264464
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183	Georgiyevka|Georgievskaya|Georgīevka
+Guiset East	Ilocos, Philippines	16.067	120.683	22	Q31811379	Guiset Sur|Guiset Este|Guiset
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	舟曲城关镇|舟曲|舟曲县
+Kollivayal	Tamil Nadu, India	11.5	76.482	22		O' Valley
+Gelnhausen	Hesse, Germany	50.202	9.187	22
+Geneva	Illinois, United States	41.888	-88.305	22~	Q576152
+Guapiaçu	São Paulo, Brazil	-20.795	-49.22	22	Q22064747	Guapiassú
+Gembloux	Wallonia, Belgium	50.561	4.699	22	Q31589725	Gembloers
+Guben	Brandenburg, Germany	51.95	14.706	22	Q32047892
+Guayama	Puerto Rico	17.984	-66.114	22	Q1870997
+Opfikon	Zurich, Switzerland	47.432	8.576	22	Q22446828
+General Juan Madariaga	Buenos Aires, Argentina	-37.002	-57.136	21	Q5531985	General Madariaga|General J. Madariaga
+Guruvayur	Kerala, India	10.594	76.041	21	Q720084	Guruvayoor|Gurupavanapuri
+Guocun	Chongqing, China	30.566	108.169	21	Q13658925
+Muxaluando	Bengo, Angola	-8.123	14.288	21		General Freire
+Guiseley	England, United Kingdom	53.876	-1.712	21	Q2342139
+Gunnaur	Uttar Pradesh, India	28.24	78.44	21	Q1708842
+Germersheim	Rheinland-Pfalz, Germany	49.214	8.367	21	Q32030076	Gemersheim
+Guidonia	Lazio, Italy	41.992	12.719	21	Q18454681
+Geertruidenberg	North Brabant, The Netherlands	51.702	4.857	21	Q10639634
+Tai Wo Hau	Kwai Tsing, Hong Kong	22.367	114.123	21		大窝口村
+Gormi	Madhya Pradesh, India	26.6	78.512	21	Q590674	গোরমি
+Dura	West Bank, Palestinian Territory	31.508	35.029	21	Q2435966	دورا
+Polonne	Khmelnytskyi, Ukraine	50.119	27.509	21	Q997351	Полонне|Полонное
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Ǧubayl
+Gustavsberg	Stockholm, Sweden	59.327	18.39	21	Q1011837	Gustarsberg
+Suntu	Oromiya, Ethiopia	8.1	36.95	21	Q3100565	Gennet|Guennet
+Gevgelija	North Macedonia	41.143	22.501	21	Q157061	Gevgeli|Gevgelia|Gevegeli
+Gerrards Cross	England, United Kingdom	51.586	-0.555	21	Q1854684
+Gurmitkal	Karnataka, India	16.868	77.391	21	Q1706530	Gurmatkol|Gurmatkal
+Geseke	North Rhine-Westphalia, Germany	51.641	8.511	21	Q32030588	Gesecke
+Genzano di Roma	Lazio, Italy	41.707	12.689	21	Q30026041	Genzano
+Guía de Isora	Canary Islands, Spain	28.212	-16.779	21	Q24014655	Guia de Izara|Guía
+Ushtobe	Zhetysu Region, Kazakhstan	45.253	77.983	20	Q254928	Үштөбе
+Gubkinskiy	Yamalo-Nenets, Russia	64.434	76.503	20	Q134686
+Guinguinéo	Kaolack, Senegal	14.27	-15.945	20	Q3100518
+Gersthofen	Bavaria, Germany	48.424	10.873	20	Q32030442
+Geyve	Sakarya, Turkey	40.508	30.293	20	Q2248743	Geiveh
+Guézon	Montagnes, Ivory Coast	6.567	-7.702	20
+Guézon	Montagnes, Ivory Coast	6.742	-7.117	20
+Govardhan	Uttar Pradesh, India	27.497	77.463	20	Q1707255	گووردھن|গোবৰ্ধন
+Golwayn	Somali, Ethiopia	6.507	45.835	20		Guluwin
+Germantown	Wisconsin, United States	43.229	-88.11	20	Q2672768
+Tai Wai	Sha Tin, Hong Kong	22.373	114.179	20	Q844025	大圍
+Gembu	Taraba State, Nigeria	6.726	11.257	20	Q5530585
+General Mosconi	Salta, Argentina	-22.596	-63.811	20	Q2132246	General Enrique Mosconi
+Minamishibetsucho	Hokkaido, Japan	44.154	142.373	20		ミナミシベツチョウ
+Günzburg	Bavaria, Germany	48.456	10.277	20	Q32518590	Guenzburg
+Gua Musang	Kelantan, Malaysia	4.884	101.969	20	Q3096534
+Guacarí	Valle del Cauca Department, Colombia	3.764	-76.332	20	Q23690863
+Podporozh'ye	Leningradskaya Oblast', Russia	60.91	34.162	20	Q15301	Подпорожье
+Engenheiro Coelho	São Paulo, Brazil	-22.491	-47.212	20		Guaiquica
+Gulou	Chongqing, China	30.176	106.172	19	Q10913397
+Goundam	Tombouctou, Mali	16.415	-3.671	19	Q976923	Gundamu
+Tuen Mun San Hui	Tuen Mun, Hong Kong	22.399	113.976	19		屯門新墟
+Cran-Gevrier	Auvergne-Rhône-Alpes, France	45.9	6.1	19	Q642409	Gévrier
+Gualan	Zacapa, Guatemala	15.12	-89.357	19	Q25180102
+Popasna	Luhansk, Ukraine	48.632	38.371	19	Q2350804	Попасная|Попасна
+Gomishan	Golestan, Iran	37.072	54.077	19	Q2159878	Gumshān|Gumish Tepe
+Gujan-Mestras	New Aquitaine, France	44.636	-1.068	19	Q623481	Gujan-et-Mestras|Gujan|Gujan e Mestràs
+Guaranésia	Minas Gerais, Brazil	-21.299	-46.803	19	Q22042247	Guarnesia
+Pidhorodnye	Dnipropetrovsk, Ukraine	48.574	35.097	19	Q639442	Подгородное
+Guápiles	Limón Province, Costa Rica	10.217	-83.785	19	Q89129532
+General Belgrano	Buenos Aires, Argentina	-35.768	-58.494	19
+Gerlingen	Baden-Wurttemberg, Germany	48.8	9.063	19	Q32029986
+Guaratinga	Bahia, Brazil	-16.582	-39.781	19	Q22042268
+Conceição	Paraíba, Brazil	-7.562	-38.509	19		Guaçoce
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Чәрчән
+Gummidipundi	Tamil Nadu, India	13.408	80.109	19	Q12423923	Gummudipūndi|Gumidipoondi|Gummudipoondi
+Guazacapán	Santa Rosa Department, Guatemala	14.074	-90.417	19	Q25180120
+Dzüünharaa	Selenge Province, Mongolia	48.852	106.458	19	Q1028289	Зуунэхараа
+Gürgentepe	Ordu, Turkey	40.79	37.601	19	Q1948325	Guergentepe
+Guadix	Andalusia, Spain	37.299	-3.139	19	Q24011366
+Varto	Muş, Turkey	39.174	41.454	19	Q1004578	Gümgüm
+Gulu	Chongqing, China	29.839	106.743	19
+Guará	São Paulo, Brazil	-20.428	-47.824	19	Q22064745
+Pastavy	Vitebsk, Belarus	55.117	26.833	18	Q539012	Поставы
+Gubbi	Karnataka, India	13.312	76.941	18	Q559413
+Guisa	Granma Province, Cuba	20.256	-76.539	18	Q1935474
+General Mamerto Natividad	Central Luzon, Philippines	15.602	121.052	18	Q55549	General Natividad
+Guchang	Chongqing, China	29.487	105.589	18	Q10913348
+Galaat el Andeless	Ariana Governorate, Tunisia	37.063	10.118	18	Q3051293	Guelaat el Andeless|Guelaat-el-Andless
+Afipskiy	Krasnodar Krai, Russia	44.9	38.843	18	Q383315	Georgiafipskaya|Georgiye-Afipskaya
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	ગેરાતગંજ
+Gaurela	Chhattisgarh, India	22.754	81.901	18	Q1656742	গৌরেলা|گوریلا (قصبہ)
+Gämi	Ahal, Turkmenistan	37.907	58.47	18	Q5625912	Geami
+Polohy	Zaporizhzhia, Ukraine	47.479	36.255	18	Q368856	Пологи
+Dudelange	Esch-sur-Alzette, Luxembourg	49.481	6.088	18	Q16014	Gemeng Diddeleng
+Povorino	Voronezh Oblast, Russia	51.198	42.246	18	Q179495	Поворино|Поворино балһсн
+Guangpu	Chongqing, China	29.336	106.145	18	Q11062280
+Guéssabo	Sassandra-Marahoue, Ivory Coast	6.737	-6.955	18	Q3119222	Guésabo
+Goulmima	Drâa-Tafilalet, Morocco	31.692	-4.953	18		Guelmina
+Zuhres	Donetsk, Ukraine	48.014	38.266	18	Q669778	Зугрэс|Зугрес
+Los Toldos	Buenos Aires, Argentina	-35	-61.039	18	Q521056	General Viamonte
+Güimar	Canary Islands, Spain	28.311	-16.413	18	Q24014654
+Svobody	Stavropol Kray, Russia	44.026	43.05	18	Q2373384	Посёлок Свободи
+Goris	Syunik, Armenia	39.511	46.342	18	Q319735	Geryusy
+Porriño	Galicia, Spain	42.162	-8.62	17	Q23993338	O Porriño
+Gelligaer	Wales, United Kingdom	51.664	-3.256	17	Q3401140
+Polyarnyy	Murmansk, Russia	69.203	33.437	17	Q182935	Полярный
+Germasogeia	Limassol, Cyprus	34.721	33.084	17
+Hokmali	Abşeron, Azerbaijan	40.431	49.737	17	Q4120925	Gekmaly|Geokmaly
+Guru Har Sahai	Punjab, India	30.709	74.404	17	Q1706501
+Gualaceo	Azuay, Ecuador	-2.894	-78.779	17	Q13191114
+Gubadag	Dasoguz, Turkmenistan	42.079	59.95	17	Q4243466
+Gescher	North Rhine-Westphalia, Germany	51.954	7.005	17	Q32030555
+Pokachi	Khanty-Mansia, Russia	61.72	75.368	17	Q179525	Покачи
+Guapiara	São Paulo, Brazil	-24.185	-48.533	17	Q22064746	Guapiuru
+Nikshahr	Sistan and Baluchestan, Iran	26.226	60.214	17	Q2422655	Geh
+Ermenek	Karaman, Turkey	36.64	32.892	17	Q130207	Germanicopolis
+Guisborough	England, United Kingdom	54.535	-1.056	17	Q952490
+Dzuunmod	Central Aimak, Mongolia	47.707	106.953	17	Q917690	Зуунмод
+Zuunmod	Central Aimak, Mongolia	47.707	106.953	17	Q27728453	Зуунмод
+Guajará	Amazonas, Brazil	-7.546	-72.584	17
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		O-chi-na-ch’i
+Gemerek	Sivas, Turkey	39.183	36.072	17	Q1023130
+Požega	Požega-Slavonia, Croatia	45.34	17.685	17	Q273114	Пожега
+Linnei	Taiwan	23.762	120.619	17	Q709970	林內
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		O-k’en-hu-tu-ko
+Kwun Tong	Hong Kong	22.312	114.222	17		Guantang
+Isogo	Kanagawa, Japan	35.408	139.619	17	Q11587957	磯子
+Poronaysk	Sakhalin Oblast, Russia	49.22	143.091	17	Q183093	Поронайск
+Gennep	Limburg, The Netherlands	51.698	5.974	17	Q22933626
+Gubin	Lubusz, Poland	51.95	14.728	17	Q312061
+Getúlio Vargas	Rio Grande do Sul, Brazil	-27.89	-52.227	17
+Opelousas	Louisiana, United States	30.534	-92.082	17	Q1154039
+Popovo	Targovishte, Bulgaria	43.35	26.233	17	Q406068	Попово
+Opa-locka	Florida, United States	25.902	-80.25	17	Q785565	Opalocka
+Coaraci	Bahia, Brazil	-14.641	-39.551	17	Q22046180	Guaraci
+Guane	Pinar del Río, Cuba	22.204	-84.088	17	Q23796097
+Guérande	Pays de la Loire, France	47.328	-2.429	17	Q501971
+Guadalupe Victoria	Durango, Mexico	24.447	-104.123	17	Q5124149
+Gunzenhausen	Bavaria, Germany	49.117	10.76	16	Q117728068
+Snuol	Kratie, Cambodia	12.072	106.421	16		ស្នួល
+Fort Thomas	Kentucky, United States	39.075	-84.447	16	Q1998331	Guyville
+Gokavaram	Andhra Pradesh, India	17.258	81.85	16	Q5578050	گوکاورم
+Guardamar del Segura	Valencia, Spain	38.09	-0.656	16	Q23986391	Guardamar|Guardamar de la Safor|Guardamar de la Segura
+Oroville	California, United States	39.514	-121.558	16	Q850972	Ophir City|Ophir
+Gernika-Lumo	Basque Country, Spain	43.317	-2.683	16	Q24016799	Guernica|Gernika|Guernica y Luno
+Stara Pazova	Vojvodina, Serbia	44.985	20.161	16	Q584694	Ópázova
+Aguadilla	Puerto Rico	18.427	-67.154	16	Q31870753	Guadiya|Guadilla
+Gemert	North Brabant, The Netherlands	51.556	5.69	16	Q970701
+Belén Gualcho	Ocotepeque Department, Honduras	14.483	-88.8	16	Q25279798	Gualcho
+Vicente Guerrero	Durango, Mexico	23.733	-103.982	16	Q10390252	General Vicente Guerrero
+Gurun	Kedah, Malaysia	5.817	100.474	16	Q33441934
+Gentilly	Île-de-France, France	48.813	2.342	16	Q640102
+Guadalupe	Huila Department, Colombia	2.025	-75.756	16	Q23690889
+Gentbrugge	Flanders, Belgium	51.037	3.765	16
+Pokrov	Vladimir Oblast, Russia	55.918	39.172	16	Q181531	Покров
+Guéret	New Aquitaine, France	46.172	1.872	16	Q188511
+Azhatebage	Xinjiang, China	38.659	77.466	16		阿扎特巴格
+Jisr ez Zarqa	Haifa, Israel	32.537	34.913	16		Gesher Zarka
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953	General Nikolaevo
+General Pinedo	Chaco, Argentina	-27.325	-61.281	16	Q611504
+Gura Humorului	Suceava, Romania	47.55	25.9	16	Q16898560	Gura Homorului|Gura-Humourlui|Gurahumora
+Gulgam	Jammu and Kashmir, India	34.55	74.217	16
+Zhen’an	Chongqing, China	31.152	108.317	15	Q13702941	镇安|镇安镇
+Guamaré	Rio Grande do Norte, Brazil	-5.107	-36.32	15
+Guochuan	Gansu, China	34.684	105.81	15
+Al Qawasim	Jabal al Gharbi, Libya	32.184	13.06	15		Guásem|Guassem
+General Acha	La Pampa, Argentina	-37.378	-64.604	15	Q58350
+Pochep	Bryansk Oblast, Russia	52.933	33.447	15	Q183145	Почеп
+Polyarnyye Zori	Murmansk, Russia	67.366	32.498	15	Q182918	Полярные Зори
+Guéyo	Bas-Sassandra, Ivory Coast	5.688	-6.071	15	Q3122483	Guéhio|Guelhio
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883	Покровка
+Guareí	São Paulo, Brazil	-23.373	-48.184	15	Q22064740	Guarehy
+Batavia	New York, United States	42.998	-78.188	15	Q1380988	Ge-ne-un-dah-sa-is-ka
+Cacongo	Cabinda, Angola	-5.239	12.144	15		Guilherme Capelo
+Guayos	Sancti Spíritus Province, Cuba	22.049	-79.461	15	Q5614403
+Gurh	Madhya Pradesh, India	24.503	81.5	15	Q1706610	গোরহ
+Goshaingaon	Assam, India	26.439	89.963	14	Q1707386	গোঁসাইগাঁও
+Gopamau	Uttar Pradesh, India	27.535	80.285	14	Q734556	گوپامئو
+Guntur	Telangana, India	17.996	79.644	13
+Goshainganj	Uttar Pradesh, India	26.571	82.381	13	Q1707229	گوشین گنج
+Dudhi	Uttar Pradesh, India	24.214	83.241	13	Q1387427	دودھی
+Dudhani	Maharashtra, India	17.358	76.367	13	Q1387098	دودھانی
+Dostpur	Uttar Pradesh, India	26.275	82.471	13	Q1387112	دوست پور
+Gua	Jharkhand, India	22.214	85.388	13	Q2738419
+Gudur	Karnataka, India	15.939	75.914	12
+Gobindapur	West Bengal, India	22.593	88.091	12	Q26792207	গোবিন্দপুর
+Tirurageswaram	Tamil Nadu, India	13.009	80.147	12		Gerugambakkam
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794	டல்மாவ்
+Gobindpur	Dhanbad, Jharkhand, India	23.836	86.519	11	Q1706442	গোবিন্দপুর|گوبندپور، جھاڑکھنڈ
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	इडुक्की
+Guntupalle	Andhra Pradesh, India	16.568	80.548	11	Q5619488	Guntupalli
+Dohrighat	Uttar Pradesh, India	26.272	83.509	11	Q1257816	دوہری گھاٹ
+Gerimari Chapori	Assam, India	26.428	92.025	11
+Gola Bazar	Uttar Pradesh, India	26.345	83.353	11	Q1925043	گولا بازار، اترپردیش
+Daurala	Uttar Pradesh, India	29.113	77.705	11	Q1190900	دورالا
+Gudlavalleru	Andhra Pradesh, India	16.35	81.05	11	Q3418920	گڈلاویلیرو
+Gutlong Gaon	Assam, India	26.653	92.816	11
+Tankara	Gujarat, India	22.656	70.749	10	Q7683522	ટંકારા|टंकारा
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	دولت آباد
+Gosainganj	Uttar Pradesh, India	26.768	81.108	9.5	Q1707530	گوسین گنج، لکھنؤ
+Gudibanda	Karnataka, India	13.671	77.704	9.4	Q1706818	Gudibande|گڈی بنڈا
+Ahmadpur	West Bengal, India	23.83	87.687	8.9	Q584907	احمد پور، بیربھوم
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510	গোগুন্ডা
+Gawan	Uttar Pradesh, India	28.42	78.352	8.7	Q1654847	گوان
+Gundardehi	Chhattisgarh, India	20.946	81.289	8.6		Gunderdehi
+Doiwala	Uttarakhand, India	30.177	78.117	8.2	Q1258676	دوئی والا
+Golakganj	Assam, India	26.102	89.823	8.2	Q1707247	গোলকগঞ্জ
+Gogapur	Madhya Pradesh, India	23.557	75.517	7.6	Q1706788	গোগাপুর
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	டல்ஹவுசி
+Geedam	Chhattisgarh, India	18.974	81.399	7.4	Q1656961
+Gohand	Uttar Pradesh, India	25.699	79.546	7.3	Q1707176	گوہند
+Uppalavadi	Tamil Nadu, India	11.765	79.776	7.3		Gunduuppalavadi
+Gopalpur	Odisha, India	19.259	84.905	7.2	Q1747725	ଗୋପାଳପୁର ବେଳାଭୂମି|গোপালপুর|گوپالپور، اوڈیشہ
+Goregaon	Maharashtra, India	18.155	73.291	7.2	Q3773513	گورے گاؤں، رائے گڑ ضلع
+Guirim	Goa, India	15.576	73.807	7.1	Q1708211
+Gudari	Odisha, India	19.348	83.781	6.9	Q1320157
+Gopalpur	West Bengal, India	22.618	88.751	6.9	Q26792200	গোপালপুর
+Gunghasa	Jharkhand, India	23.862	86.178	6.8
+S. Rayavaram	Andhra Pradesh, India	17.455	82.806	6.6	Q10971266	యస్. రాయవరం
+Guhala	Rajasthan, India	27.691	75.636	6.3
+Gorur	Karnataka, India	12.823	76.065	6.2	Q10762502	گورور، حسن
+Gudur	Telangana, India	17.492	78.823	5.6	Q12995868
+Golkhera	Madhya Pradesh, India	22.438	75.66	5.4		Gujarkheda
+Gunpuram	Telangana, India	18.611	78.194	5.2

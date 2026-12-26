@@ -1,0 +1,469 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	பெங்களூர்
+Rio de Janeiro	Brazil	-22.906	-43.182	6748	Q8678	Rio
+Riyadh	Riyadh Region, Saudi Arabia	24.688	46.722	4206	Q3692	Riad|Riyad
+Rome	Lazio, Italy	41.892	12.511	2319	Q220	Rim
+Aleppo	Syria	36.201	37.161	2098	Q41183	ܚܠܒ
+Ludhiana	Punjab, India	30.912	75.854	1619	Q200123	ਲੁਧਿਆਣਾ|लुधियाना|ലുധിയാന|লুধিয়ানা|લુધિયાણા|ಲುಧಿಯಾನಾ|ଲୁଧିଆନା|లుధియానా|லுதியாணா
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	桂林市|桂林
+Hiroshima	Japan	34.4	132.45	1201	Q34664	ヒロシマ|ヒロシマシ
+Laiwu	Shandong, China	36.193	117.657	990	Q373234	萊蕪
+Chandigarh	India	30.736	76.788	971	Q43433	ਚੰਡੀਗੜ੍ਹ
+Petaling Jaya	Selangor, Malaysia	3.107	101.607	808	Q864965	பெடாலிங் ஜெயா
+Zarqa	Jordan	32.073	36.088	793	Q148062	زرقاء
+Riga	Latvia	56.946	24.106	743	Q1773	Rija|Ryga
+Ribeirão Preto	São Paulo, Brazil	-21.177	-47.81	699	Q188892
+Rizhao	Shandong, China	35.414	119.529	662	Q373101
+Suining	Sichuan, China	30.508	105.573	657	Q426644	遂寧
+Portland	Oregon, United States	45.523	-122.676	653	Q6106	Rip City|River City
+Kryvyy Rih	Dnipropetrovsk, Ukraine	47.906	33.394	604	Q157137
+Orumiyeh	West Azerbaijan, Iran	37.553	45.076	577	Q179665	Rizāiyeh
+Ryazan'	Ryazan Oblast, Russia	54.627	39.704	539	Q2746	Riazan
+Belagavi	Karnataka, India	15.852	74.504	490	Q270176	பெல்காம்
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394	يزد
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Rıha|Riha‎
+Rio Branco	Acre, Brazil	-9.975	-67.81	419	Q171612
+Ballari	Karnataka, India	15.142	76.924	410	Q429063	பெல்லாரி
+Tanga	Tanzania	-5.069	39.099	393	Q152902	تنجا
+Yangsan	Gyeongsangnam-do, South Korea	35.342	129.034	358	Q42123	Ryōzan|Ryōsan
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210	பெர்ஹாம்பூர்
+Ribeirão das Neves	Minas Gerais, Brazil	-19.767	-44.087	347	Q737689
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	சீமக்கா
+Riverside	California, United States	33.953	-117.396	317	Q49243
+Iksan	Jeollabuk-do, South Korea	35.944	126.954	307	Q42137	Riri
+Riobamba	Chimborazo Province, Ecuador	-1.665	-78.659	264	Q478675
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	قاراماي شەھىرى
+Rishon LeTsiyyon	Central, Israel	31.971	34.789	259	Q201051	Rishon le Ziyon|Rishon le Siyon|Richon le Sion|Rishon Letsiyon|Rishon Lsiyon|Rishon Le Zion|Rishon LeZion|Rishon LeZiyyon
+São José de Ribamar	Maranhão, Brazil	-2.556	-44.06	259	Q1006367	Ribamar
+Richards Bay	KwaZulu-Natal, South Africa	-28.783	32.038	253	Q1471757	Richardsbaai
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	قۇمۇل شەھىرى|قۇمۇل
+Rivne	Rivne Oblast, Ukraine	50.62	26.237	244	Q156739
+Rio Verde	Goiás, Brazil	-17.798	-50.928	241	Q942064
+Richmond	Virginia, United States	37.554	-77.46	227	Q43421
+Quthbullapur	Telangana, India	17.501	78.458	226	Q2562718	قطب اللہ پور
+Arakawa	Tokyo, Japan	35.738	139.78	217	Q232624	荒川|荒川区
+Rybinsk	Yaroslavl Oblast, Russia	58.046	38.838	217	Q193413
+Richmond	British Columbia, Canada	49.17	-123.137	210	Q236837
+Qa'em Shahr	Mazandaran, Iran	36.467	52.868	205	Q720937	قائم شهر
+Punggol	Singapore	1.414	103.907	204	Q7260156	பொங்கோல்
+Richmond Hill	Ontario, Canada	43.871	-79.437	202	Q52998
+Rio Grande	Rio Grande do Sul, Brazil	-32.035	-52.099	199~	Q869571
+Joetsu	Niigata, Japan	37.148	138.236	189	Q582289	上越|上越市
+Riohacha	La Guajira Department, Colombia	11.544	-72.907	188	Q826566	Riochacha|Rio de la Hacha
+Pinar del Río	Cuba	22.416	-83.697	187	Q244139
+Poza Rica de Hidalgo	Veracruz, Mexico	20.533	-97.459	185	Q1010503
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	قامشلو|قامشلۆ
+La Rioja	Argentina	-29.413	-66.856	179	Q44236
+San Luis Río Colorado	Sonora, Mexico	32.456	-114.77	177	Q995380
+Sitapur	Uttar Pradesh, India	27.562	80.683	164	Q922701	சீதாப்பூர்
+Río Cuarto	Cordoba, Argentina	-33.13	-64.353	157	Q983451
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	ಪೋರಬಂದರ್
+Rimini	Emilia-Romagna, Italy	44.058	12.565	149	Q13369
+Trois-Rivières	Quebec, Canada	46.345	-72.548	144	Q44012
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440
+Rybnik	Silesia, Poland	50.097	18.542	143	Q107094
+Comodoro Rivadavia	Chubut, Argentina	-45.863	-67.494	141	Q221921
+San Juan del Río	Querétaro, Mexico	20.389	-99.996	139	Q1815099
+Stamford	Connecticut, United States	41.053	-73.539	129	Q49169	Rippowams
+Rionegro	Antioquia, Colombia	6.155	-75.374	128	Q1774644
+Rafah	Gaza Strip, Palestinian Territory	31.297	34.244	126	Q172343	Rifah
+Guelma	Algeria	36.462	7.426	120	Q609871	قالمة
+Rize	Rize Province, Turkey	41.021	40.522	120	Q201101	Rizə
+Longjing	Jilin, China	42.771	129.423	117	Q713327	Ryūseison
+Rishra	West Bengal, India	22.724	88.346	117	Q2453443
+Ar Rifa'	Southern Governorate, Bahrain	26.13	50.555	115	Q1771398	Riffa
+Wuzhishan	Hainan, China	18.782	109.501	112	Q1001424	冲山|冲山镇
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	ಪೋರ್ಟ್ ಬ್ಲೇರ್
+Yeoju	Gyeonggi-do, South Korea	37.296	127.634	112	Q50257	Rishū|驪州市
+Zefta	Gharbia, Egypt	30.714	31.244	112	Q2392142	زفتى
+Richardson	Texas, United States	32.948	-96.73	111	Q128375
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	قابس
+Richmond	California, United States	37.936	-122.348	110	Q495377
+Rijeka	Primorje-Gorski Kotar, Croatia	45.327	14.442	108	Q1647
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	പൊന്നാനി|ಪೊನ್ನನಿ|பொன்னானி
+Rialto	California, United States	34.106	-117.37	103	Q289661
+Ryazanskiy	Moscow, Russia	55.733	37.767	101	Q1963165
+Riberalta	Beni Department, Bolivia	-11.01	-66.053	99	Q941357
+Richmond Hill	New York, United States	40.7	-73.831	99	Q59006
+Río Gallegos	Santa Cruz, Argentina	-51.625	-69.252	96	Q44242
+Ciudad Río Bravo	Tamaulipas, Mexico	25.985	-98.09	96	Q1963086	Río Bravo
+Chirala	Andhra Pradesh, India	15.824	80.352	93	Q1193800	चीराला|சீராளா|చీరాల
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780	പൊള്ളാച്ചി|பொள்ளாச்சி|ಪೊಲ್ಲಾಚಿ
+Thul	Sindh, Pakistan	28.24	68.775	89	Q7798734	ٺل
+Mobara	Chiba, Japan	35.426	140.296	88	Q502486	茂原市|茂原|もばら
+Rio Rancho	New Mexico, United States	35.233	-106.664	88	Q33555
+Ryugasaki	Ibaraki, Japan	35.9	140.183	86	Q844138
+Rivera	Rivera Department, Uruguay	-30.905	-55.551	85	Q646498
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568	ढोलका
+Gamagori	Aichi, Japan	34.833	137.233	80	Q694930	蒲郡市|蒲郡
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Rikaze
+Tanuku	Andhra Pradesh, India	16.754	81.681	78	Q2566481	تنوکو
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Rykovo
+Evanston	Illinois, United States	42.041	-87.69	76	Q462799	Ridgeville
+Richard-Toll	Saint-Louis, Senegal	16.462	-15.701	73	Q1153061
+Tindivanam	Tamil Nadu, India	12.234	79.656	73	Q2465629	تندیوانم
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	قاراسۇ
+Riverview	Florida, United States	27.866	-82.326	71	Q1828539
+Martil	Tanger-Tetouan-Al Hoceima, Morocco	35.617	-5.275	70	Q2626632	Río Martín|Rio Martine
+Bellampalli	Telangana, India	19.056	79.493	67	Q759677	பெல்லம்பள்ளி
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	قاراقاش|قاراقاش بازىرى
+Rishikesh	Uttarakhand, India	30.108	78.293	66	Q502141	Rikhikesh
+Rechytsa	Homyel’ Voblasc’, Belarus	52.362	30.392	65	Q909612	Ryechitsa
+Brighouse-City Centre	British Columbia, Canada	49.167	-123.133	63	Q4967335	Richmond-Brighouse
+Yazman	Punjab, Pakistan	29.121	71.745	61	Q8050625	يزمان
+Ponnur	Andhra Pradesh, India	16.071	80.549	60	Q720891	பொன்னூர்
+Zarand	Kerman, Iran	30.813	56.564	59	Q147736	زرند
+Lunglei	Mizoram, India	22.892	92.742	57	Q2182763	লুংলেই|લુન્ગલેઇ|लुंग्लेइ|ଲୁଙ୍ଗ୍ଲେଇ|लुङ्गलै|லுங்லேய்|लुंगलेई|ಲುಂಗ್ಲೈ
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	பொப்பிலி
+Charkhi Dadri	Haryana, India	28.592	76.272	56	Q888946	चरखी दादरी|ଚର୍ଖୀ ଦାଦ୍ରି|ਚਰਖੀ ਦਾਦਰੀ|சர்க்கி தாத்திரி|చర్ఖీ దాద్రి
+Zarrin Shahr	Isfahan, Iran	32.391	51.377	56	Q765759	Rīz|Rīz-e Lanjān|زرّین شهر
+Rîbniţa	Transnistria, Moldova	47.768	29.01	55	Q216363	Rybnitsa|Rybniza
+Petlad	Gujarat, India	22.477	72.8	55	Q2734226	ಪೆಟ್ಲಾಡ್|పెట్లాడ్
+Rybatskoye	Leningradskaya Oblast', Russia	59.839	30.499	55	Q2536740	Rybazkoje
+Pokrovskoye-Streshnëvo	Moscow, Russia	55.808	37.458	55	Q2367649	Bsatsevo
+Richland	Washington, United States	46.286	-119.284	54	Q693638
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	ஒகா
+Río Tercero	Cordoba, Argentina	-32.177	-64.113	53	Q994351
+Novena	Singapore	1.317	103.844	53	Q2404134	诺维娜
+Rioverde	San Luis Potosí, Mexico	21.931	-99.995	53	Q1925390
+Rio Grande	Tierra del Fuego, Argentina	-53.788	-67.71	53~	Q1005221
+Ridder	East Kazakhstan, Kazakhstan	50.345	83.516	53	Q986100
+Jūrmala	Latvia	56.968	23.77	52	Q178382	Rigas Yurmala|Riga Beach|Rizhskoye Vzmor'ye|Rigas Iurmala|Rīgas Jormalas Pilsēta|Rīgas Jūrmala
+Izumi	Kagoshima, Japan	32.083	130.367	52	Q15734	出水
+Caçador	Santa Catarina, Brazil	-26.775	-51.015	50	Q22049016	Rio Caçador
+Choshi	Chiba, Japan	35.733	140.833	50		銚子市|銚子
+Hanting	Shandong, China	36.771	119.211	50	Q28798583	寒亭|寒亭区
+Ichihara	Chiba, Japan	35.517	140.083	50	Q49354328	市原市
+Imaichi	Tochigi, Japan	36.717	139.683	50	Q11376960	今市市
+Jelutong	Penang, Malaysia	5.39	100.319	50		Ri luo dong
+Lüshun	Liaoning, China	38.8	121.267	50	Q35721903	Riojun|Ryojun
+Mdiq	Tanger-Tetouan-Al Hoceima, Morocco	35.683	-5.329	50		Rincón del Medik|Rincón de Medik|Rincon de El Medik|Rincón el Madik|Ricon el Medik
+Pendang	Kedah, Malaysia	5.995	100.479	50		பெண்டாங்
+Riacho Fundo II	Federal, Brazil	-15.898	-48.047	50
+Ribeira do Pombal	Bahia, Brazil	-10.834	-38.536	50	Q22034291
+Ribeirão Pires	São Paulo, Brazil	-23.711	-46.413	50
+Ridgewood	New York, United States	40.7	-73.906	50	Q7332840
+Rio Bonito	Rio de Janeiro, Brazil	-22.709	-42.61	50	Q22034324
+Rio Claro	São Paulo, Brazil	-22.411	-47.561	50	Q32144091
+Rio Largo	Alagoas, Brazil	-9.478	-35.853	50	Q22016085
+Rio Pequeno	São Paulo, Brazil	-23.571	-46.759	50
+Rio das Ostras	Rio de Janeiro, Brazil	-22.527	-41.945	50	Q32144623
+Rio de Mouro	Lisbon, Portugal	38.766	-9.328	50	Q49363786
+Rio do Sul	Santa Catarina, Brazil	-27.214	-49.643	50	Q22034342	Rio Sul
+Ritto	Shiga, Japan	35.027	136	50	Q857310
+Rivas-Vaciamadrid	Madrid, Spain	40.326	-3.511	50	Q23991386
+River East	Manitoba, Canada	49.936	-97.067	50
+River Heights	Manitoba, Canada	49.867	-97.16	50
+Rivière-des-Prairies–Pointe-aux-Trembles	Quebec, Canada	45.641	-73.585	50
+Rukban	Mafraq, Jordan	33.314	38.703	50		Rikban
+Râmnicu Vâlcea	Vâlcea County, Romania	45.1	24.367	50	Q16898625	Rîmnicu Vîlcea
+Sabbashahr	Tehran, Iran	35.58	51.114	50		قاسم آباد
+São José do Rio Preto	São Paulo, Brazil	-20.82	-49.379	50	Q32152442	Rio Preto
+Tagajo-shi	Miyagi, Japan	38.3	141	50	Q653355	多賀城
+Xihu	Taiwan	23.957	120.479	50	Q715864	溪湖
+Rio Tinto	Porto, Portugal	41.179	-8.56	50	Q33848291
+Sardhana	Uttar Pradesh, India	29.146	77.614	50	Q2307984	சர்தானா
+Zaranj	Nimroz, Afghanistan	30.96	61.86	50	Q475802	زرنج
+Ryogoku	Chiba, Japan	35.717	140.367	50
+Perintalmanna	Kerala, India	10.977	76.225	50	Q720812	பெரிந்தல்மன்னா|പെരിന്തൽമണ്ണ|ಪೆರಿಂತಲ್ಮಣ್ಣ|பெரிந்தல்மண்ணா
+Perambalur	Tamil Nadu, India	11.233	78.883	50	Q1025402	பெரம்பலூர்|ಪೆರಂಬದೂರ್|పెరంబలూర్
+Ogawa	Aichi, Japan	34.967	136.967	50		緒川
+Peddapuram	Andhra Pradesh, India	17.077	82.138	49	Q25562337	పెద్దాపురం|பெத்தாபுரம்
+Rivoli	Piedmont, Italy	45.071	7.515	49	Q30029415
+Vsevolozhsk	Leningradskaya Oblast', Russia	60.015	30.673	48	Q15248	Всеволожск
+Rijswijk	South Holland, The Netherlands	52.036	4.325	47	Q506745
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393	ಪದ್ರುನಾ|પદરૌના|పద్రున|पदारौना
+Agrinio	West Greece, Greece	38.621	21.408	47	Q396807	Βραχώρι
+Padra	Gujarat, India	22.24	73.085	47	Q2247454	పద్ర
+Tindouf	Algeria	27.671	-8.147	46	Q328510	تندوف
+Ridderkerk	South Holland, The Netherlands	51.873	4.603	45	Q222220
+Zduńska Wola	Łódź Voivodeship, Poland	51.599	18.94	45	Q169237
+Rafaḩ	North Sinai, Egypt	31.282	34.239	44	Q2457100	Rifah
+Rio Grande da Serra	São Paulo, Brazil	-23.744	-46.398	44	Q22034346
+Rizhuang	Shandong, China	36.951	120.383	44
+Polavaram	Andhra Pradesh, India	17.248	81.644	44	Q3420642	ಪೋಲಾವರಮ್
+Ryuo	Yamanashi, Japan	35.65	138.5	43	Q7385659
+Periyakulam	Tamil Nadu, India	10.123	77.544	43	Q2543104	பெரியகுளம்|ಪೆರಿಯಾಕುಲಂ|పెరియకులం
+Balykchy	Issyk-Kul, Kyrgyzstan	42.46	76.187	43	Q805876	Rybach’ye|Rybach’e
+Qa'en	South Khorasan Province, Iran	33.727	59.184	42	Q720028	قاین|قائن
+Rimouski	Quebec, Canada	48.449	-68.524	42	Q1336
+Gori	Shida Kartli, Georgia	41.985	44.113	42	Q19583	გორი
+Riverton	Utah, United States	40.522	-111.939	42	Q129965
+Paithan	Maharashtra, India	19.475	75.386	42	Q2445534	ಪೈಥಾನ್|పైథాన్
+Shelton	Connecticut, United States	41.316	-73.093	41	Q594109	Ripton
+Peddapalli	Telangana, India	18.614	79.374	41	Q7159046	పెద్దపల్లె|பெத்தபள்ளி
+Unzen	Nagasaki, Japan	32.771	130.248	41		雲仙
+Rio Real	Bahia, Brazil	-11.485	-37.933	41	Q22034365
+Meftah	Blida, Algeria	36.62	3.222	41	Q2215400	Rivet
+Ipiaú	Bahia, Brazil	-14.134	-39.739	41	Q32129666	Rio Novo
+Río Blanco	Veracruz, Mexico	18.83	-97.156	41	Q27768051
+Riacho Fundo	Federal, Brazil	-15.884	-48.016	40
+Clovis	New Mexico, United States	34.405	-103.205	39	Q985559	Riley Station|Riley Switch
+Roi Et	Thailand	16.057	103.653	39	Q1017738	Rio Et
+Rio Negrinho	Santa Catarina, Brazil	-26.254	-49.518	39	Q22063812
+Pehowa	Haryana, India	29.979	76.582	39	Q2451134	പെഹോവ|ಪೆಹೊವಾ|పెహోవా
+Rieti	Lazio, Italy	42.405	12.857	39	Q49280748
+Rincón de la Victoria	Andalusia, Spain	36.717	-4.276	39	Q24012577
+Ripollet	Catalonia, Spain	41.497	2.157	38	Q23993047
+Rio Brilhante	Mato Grosso do Sul, Brazil	-21.802	-54.546	38	Q22034329
+Pen	Maharashtra, India	18.737	73.096	38	Q1382194	ಪೆನ್|పెన్
+Tonekabon	Mazandaran, Iran	36.816	50.874	38	Q765561	تنکابن
+Sarangpur	Madhya Pradesh, India	23.567	76.473	37	Q2548329	சரனக்பூர்
+Bentota	Southern Province, Sri Lanka	6.426	79.996	37	Q4890663	பெந்தோட்டை
+Lunavada	Gujarat, India	23.128	73.61	37	Q2240915	লুনাভেদা|લુણાવાડા|लुणावाडा|ಲುನಾವಾಡಾ|ଲୁଣାୱାଡ଼ା|లునావాడా
+Tamra	Northern, Israel	32.853	35.199	37	Q168176	תמרה
+Betong	Sarawak, Malaysia	1.4	111.517	36	Q4898172	பெடோங்
+Qaha	Qalyubia, Egypt	30.28	31.205	36	Q7265828	قها
+Richfield	Minnesota, United States	44.883	-93.283	36	Q988916
+Risalpur Cantonment	Khyber Pakhtunkhwa, Pakistan	34.06	71.993	36	Q1740709	Risālpur
+Rifu	Miyagi, Japan	38.331	140.977	36	Q1202986	Ritu
+Shirdi	Maharashtra, India	19.766	74.477	36	Q1949112	சீரடி
+Richmond West	Florida, United States	25.61	-80.43	36	Q652338
+Richmond	Indiana, United States	39.829	-84.89	36	Q548664
+Rio Claro	Mayaro, Trinidad and Tobago	10.306	-61.176	36	Q514272
+Riacho de Santana	Bahia, Brazil	-13.609	-42.939	36	Q22034274	Riacho de Sant'Anna
+Podaturpet	Tamil Nadu, India	13.282	79.485	35		பொதட்டூர்பேட்டை
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	சீர்காழி
+Rivadavia	Mendoza, Argentina	-33.191	-68.462	35	Q3117988
+Rishton	Fergana, Uzbekistan	40.357	71.285	35	Q250276	Rishtan
+Rio Pardo	Rio Grande do Sul, Brazil	-29.99	-52.378	35	Q22034353
+Queen Creek	Arizona, United States	33.249	-111.634	35	Q985299	Rittenhouse
+Lianhua	Gansu, China	35.062	105.791	34		莲花
+Rio Negro	Paraná, Brazil	-26.106	-49.797	34~	Q22064069
+Hirara	Okinawa, Japan	24.804	125.302	34	Q714329	ひらら
+Dzierżoniów	Lower Silesia, Poland	50.728	16.651	34	Q778251	Rychbach
+Risod	Maharashtra, India	19.977	76.788	34	Q2545016
+Rio Preto da Eva	Amazonas, Brazil	-2.698	-59.702	34	Q22061705
+Pomerode	Santa Catarina, Brazil	-26.741	-49.177	34	Q22036410	Rio do Testo
+Riviera Beach	Florida, United States	26.775	-80.058	34	Q994772	Riviera
+Richmond	Kentucky, United States	37.748	-84.295	34	Q757390
+Ribeirão	Pernambuco, Brazil	-8.514	-35.378	34	Q22016072
+Riachão do Jacuípe	Bahia, Brazil	-11.807	-39.386	33	Q22034272	Riachão do Jacuhype
+Chanderi	Madhya Pradesh, India	24.713	78.138	33	Q860192	ਚੰਦੇਰੀ
+Río Grande	Zacatecas, Mexico	23.827	-103.034	33~	Q6115183
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754	قائم گنج
+Riccione	Emilia-Romagna, Italy	43.999	12.657	33	Q30029349
+Rio Branco do Sul	Paraná, Brazil	-25.19	-49.314	33	Q22034328
+North Ridgeville	Ohio, United States	41.389	-82.019	32	Q1018262	Ridgeville|Ridgeville Centre
+Richmond	KwaZulu-Natal, South Africa	-29.872	30.272	32	Q32007556
+Zarqan	Fars, Iran	29.772	52.719	32	Q888646	زرقان
+Ts'khinvali	Shida Kartli, Georgia	42.228	43.969	32	Q79863	ცხინვალი
+Yeşilli	Mardin, Turkey	37.338	40.817	32	Q1004602	Rişmil
+Qutur	Gharbia, Egypt	30.972	30.956	32	Q23938961	قطور
+Pekan	Pahang, Malaysia	3.484	103.4	32	Q3235637	பெக்கான்
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	قاراشەھەر
+Sidi Bin Zinah	An Nuqat al Khams, Libya	32.887	11.987	32		Riqdālīn
+Río Bueno	Los Ríos Region, Chile	-40.335	-72.956	31	Q56126
+Lumding Railway Colony	Assam, India	25.749	93.17	31	Q2244284	लुमडिंग|ଲୁମଡିଙ୍ଗ|లుమ్డింగ్
+Rio das Pedras	São Paulo, Brazil	-22.843	-47.606	31	Q22034335
+Chitapur	Karnataka, India	17.124	77.082	31	Q1192111	சீதாப்பூர்
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	பொன்னேரி|ಪೊನ್ನೇರಿ|പൊന്നേരി
+Vrilissia	Attica, Greece	38.034	23.83	31	Q1405893	Βριλήσσια
+Pedana	Andhra Pradesh, India	16.256	81.144	31	Q2563472	పెడన
+Caarapó	Mato Grosso do Sul, Brazil	-22.634	-54.822	31	Q22067420	Rio Primeiro
+Honghu	Chongqing, China	30	106.952	30	Q11147165	洪湖|洪湖镇
+Ribáuè	Nampula, Mozambique	-14.945	38.324	30
+Rietberg	North Rhine-Westphalia, Germany	51.809	8.428	30	Q32258141
+Rivas	Rivas Department, Nicaragua	11.44	-85.827	30	Q31489519
+Yantai	Chongqing, China	30.147	107.32	30	Q13699312	砚台|砚台镇
+Behror	Rajasthan, India	27.888	76.281	30	Q760169	பெக்ரோர்
+Qahderijan	Isfahan, Iran	32.577	51.454	29	Q2614246	قهدریجان
+Riesa	Saxony, Germany	51.308	13.292	29	Q32257910
+Kelaniya	Western Province, Sri Lanka	6.955	79.922	29	Q3522428	කැලණිය
+Ridgecrest	California, United States	35.622	-117.671	29	Q862704
+Riihimäki	Kanta-Häme, Finland	60.738	24.777	29	Q125925625	Riihimaeki
+Bemetara	Chhattisgarh, India	21.716	81.534	29	Q4885104	பெமேதரா
+Zhifeng	Chongqing, China	29.654	105.784	28	Q11090236	智凤|智凤镇
+Rich	Drâa-Tafilalet, Morocco	32.256	-4.502	28
+Rio Pardo de Minas	Minas Gerais, Brazil	-15.61	-42.54	28	Q22034354
+Polur	Tamil Nadu, India	12.512	79.124	28	Q745163	ಪೋಲೂರ್
+Perumbavoor	Kerala, India	10.107	76.474	28	Q2737591	പെരുമ്പാവൂർ|பெரும்பாவூர்|పెరుంబవూర్|ಪೆರುಂಬವೂರ್
+Rillieux-la-Pape	Auvergne-Rhône-Alpes, France	45.817	4.9	28	Q386122
+Rincón de Romos	Aguascalientes, Mexico	22.229	-102.322	28	Q2720335
+Rijssen	Overijssel, The Netherlands	52.307	6.518	28	Q494359
+Ribeira	Galicia, Spain	42.738	-8.441	28	Q23992991
+Santa Rita de Cássia	Bahia, Brazil	-11.009	-44.519	27		Rio Prêto
+Santa Uxía de Ribeira	Galicia, Spain	42.554	-8.991	27		Riveira
+Qa'emiyeh	Fars, Iran	29.852	51.588	27	Q2617059	قائمیه
+Río de Teapa	Tabasco, Mexico	17.775	-92.902	26	Q20264615
+Rēzekne	Latvia	56.51	27.34	26	Q180379	Ryezhitsa
+Rizal	Central Luzon, Philippines	15.712	121.106	26	Q55570	Rizel
+Reengus	Rajasthan, India	27.364	75.568	26	Q2718839	Ringus|Rīngas
+Al Fulah	Southern Kordofan, Sudan	11.733	28.358	26	Q290849	Rijl Al Fula|Rigl el Fula
+Periyanayakkanpalaiyam	Tamil Nadu, India	11.153	76.952	26	Q2716607	பெரியநாயக்கன்பாளையம்|പെരിയനായ്ക്കൻപാളയം
+Cheepurupalli	Andhra Pradesh, India	18.311	83.568	26	Q3416910	చీపురుపల్లి|சீபுருபள்ளி
+Río Guayabal de Yateras	Guantánamo Province, Cuba	20.367	-75.017	26	Q20592832
+Shanghuang	Chongqing, China	31.32	109.484	26	Q10868191	上磺|上磺崆|上磺镇
+Ridgewood	New Jersey, United States	40.979	-74.117	26	Q1677925
+Rinteln	Lower Saxony, Germany	52.186	9.079	26	Q32259037
+Riyad al Khabra'	Al-Qassim Region, Saudi Arabia	26.067	43.553	26
+Rickmansworth	England, United Kingdom	51.639	-0.477	25	Q9611
+Ris-Orangis	Île-de-France, France	48.651	2.414	25	Q274237	Ris
+Rioja	San Martín Department, Peru	-6.057	-77.167	25	Q3344069
+Rumah	Riyadh Region, Saudi Arabia	25.564	47.164	25		Rimāh
+Padam	Ladakh, India	33.467	76.885	25	Q1297208	पदम
+Riverside	Ohio, United States	39.78	-84.124	25	Q428366	River Side
+Perundurai	Tamil Nadu, India	11.276	77.588	25	Q329934	ಪೆರುಂದುರೈ|பெருந்துறை|పెరుందురై|പെരുന്തുരൈ
+Charkhari	Uttar Pradesh, India	25.403	79.749	25	Q886602	চরখারি|चरखारी|ಚರಕರಿ|சர்காரி|చర్కారి
+Rahad al Bardi	Southern Darfur, Sudan	11.3	23.883	25	Q42341572	Rihēd Al Birdi
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	பெரோஸிபுர் ஜஹீர்கா
+Wajima	Ishikawa, Japan	37.405	136.899	25	Q823896	輪島崎町|輪島市|輪島
+Rio Tinto	Paraíba, Brazil	-6.803	-35.081	25	Q22016088
+Zdolbuniv	Rivne Oblast, Ukraine	50.522	26.248	25	Q148979	Zdolbunovo|Zdołbunów|Zdolbunov|Zdolbunuv
+Wenceslau Guimarães	Bahia, Brazil	-13.686	-39.478	24		Rio das Almas
+Ridgeland	Mississippi, United States	32.428	-90.132	24	Q892431
+Renfrew	Scotland, United Kingdom	55.872	-4.393	24	Q615693	Rinn Friù
+Riverbank	California, United States	37.736	-120.935	24	Q1011120
+Ryde	England, United Kingdom	50.73	-1.162	24	Q776556
+Luhe	Gansu, China	34.009	105.34	24		卢河
+Río Cauto	Granma Province, Cuba	20.56	-76.917	24	Q12896254
+Penugonda	Andhra Pradesh, India	16.654	81.746	24	Q7165343	பெனுகொண்டா
+Qadian	Punjab, India	31.822	75.377	24	Q1026436	قادیان دار الامان|قادیان|قادیاں|قادیان دارالامان
+Pokaran	Rajasthan, India	26.92	71.916	24	Q1779576	പൊഖ്റാൻ|ಪೋಖ್ರಾನ್|பொக்ரான்
+Kax	Xinjiang, China	43.641	81.87	24	Q10923311	قاش
+Manglai	Xinjiang, China	37.275	79.678	23		芒来
+Capinzal	Santa Catarina, Brazil	-27.344	-51.612	23	Q22047297	Rio Capinzal
+Ribas do Rio Pardo	Mato Grosso do Sul, Brazil	-20.443	-53.759	23	Q22034279
+Riedstadt	Hesse, Germany	49.834	8.496	23
+Ringsted	Zealand, Denmark	55.443	11.79	23	Q283658
+Rivera	Huila Department, Colombia	2.777	-75.256	23	Q23684493
+Río Chico	Miranda, Venezuela	10.319	-65.978	23
+Ponda	Goa, India	15.403	74.015	23	Q2287007	ಪೋಂಡ
+Riley Park	British Columbia, Canada	49.243	-123.093	23
+Riachão das Neves	Bahia, Brazil	-11.746	-44.91	22	Q22034269
+Río Segundo	Cordoba, Argentina	-31.65	-63.912	22	Q1937588
+Peravurani	Tamil Nadu, India	10.29	79.202	22	Q2716752	ಪೆರವುರಾನಿ|పెరవురాని
+Ryazhsk	Ryazan Oblast, Russia	53.706	40.08	22	Q174185
+Ribarroja del Turia	Valencia, Spain	39.546	-0.571	22	Q23979643	Ribarroja|Riba-roja de Túria
+Rydułtowy	Silesia, Poland	50.059	18.417	22	Q948281
+Chandrakona	West Bengal, India	22.733	87.517	22	Q859119	ਚੰਦਰਕੋਨਾ
+Guapiaçu	São Paulo, Brazil	-20.795	-49.22	22	Q22064747	Ribeirão Claro
+Rixensart	Wallonia, Belgium	50.712	4.525	22	Q31490281
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191	Rivertown
+Chamba	Himachal Pradesh, India	32.555	76.126	22	Q1949346	ਚੰਬਾ
+Riacho das Almas	Pernambuco, Brazil	-8.134	-35.856	21
+Richmond	England, United Kingdom	51.462	-0.306	21	Q2500974
+Rimavská Sobota	Banská Bystrica Region, Slovakia	48.383	20.022	21	Q829812	Rima-Szombat|Rimaszombat
+Padmanabhapuram	Tamil Nadu, India	8.245	77.326	21	Q1815867	पद्मनाभपुरम
+Ripley	England, United Kingdom	53.033	-1.4	21	Q936514
+Ribeirão da Ilha	Santa Catarina, Brazil	-27.699	-48.532	21	Q3430131
+Begun	Rajasthan, India	24.983	75	21	Q759147	பெகுன்
+Pleasantville	New Jersey, United States	39.39	-74.524	21	Q1084372	Risleytown
+Qarah	Rif-dimashq, Syria	34.156	36.743	21	Q3412425	قارة
+Riverview	New Brunswick, Canada	46.055	-64.816	21	Q2532991
+Belsand	Bihar, India	26.444	85.401	21	Q721485	பெல்சந்து
+Chengjiao	Gansu, China	33.385	104.92	20		姚寨
+Reçani	Drâa-Tafilalet, Morocco	31.283	-4.266	20	Q2154823	Risani|Rissani
+Risca	Wales, United Kingdom	51.608	-3.101	20	Q1814569
+Baud	Odisha, India	20.838	84.326	20	Q303761	பௌத்
+Rio Formoso	Pernambuco, Brazil	-8.669	-35.163	20	Q22061293
+Riachão	Maranhão, Brazil	-7.362	-46.617	20	Q22016036	Riachaq
+Žďár nad Sázavou	Vysocina, Czechia	49.563	15.939	20	Q394453	Žďár
+Penukonda	Andhra Pradesh, India	14.083	77.595	20	Q2572975	ಪೆನುಕೊಂಡ|பெனுகொண்டா|పెనుకొండ
+Río Grande	Puerto Plata, Dominican Republic	19.667	-70.767	20~	Q7386283
+Millburn	New Jersey, United States	40.725	-74.304	20	Q14705747	Riverhead
+Riom	Auvergne-Rhône-Alpes, France	45.894	3.113	20	Q207575	Riam
+Monroe	Michigan, United States	41.916	-83.398	20	Q995533	River Raisin Settlement
+Batang Berjuntai	Selangor, Malaysia	3.383	101.417	20	Q2998743	பெஸ்தாரி ஜெயா
+Bsharri	North Lebanon, Lebanon	34.251	36.011	20	Q181167	Bsherri|Bcharreh|Bcharrī|Bcharré
+Riehen	Basel-City, Switzerland	47.579	7.647	20	Q22381613
+Sawar	Rajasthan, India	25.756	75.223	20	Q2544188	சர்வார்
+Belonia	Tripura, India	23.252	91.454	20	Q757844	பெலோனியா
+Richmond	Tasman, New Zealand	-41.333	173.183	20	Q1208462
+Charthaval	Uttar Pradesh, India	29.547	77.594	20	Q766888	चरथावल
+Umirim	Ceará, Brazil	-3.677	-39.35	20	Q22014876	Riacho da Sela|Riacho da Sella|Riachuelo
+Rio Verde de Mato Grosso	Mato Grosso do Sul, Brazil	-18.918	-54.844	20	Q22034370
+Spanish Lake	Missouri, United States	38.788	-90.216	20	Q956099	Rich Valley
+Rezvanshahr	Gilan Province, Iran	37.549	49.137	20	Q2630688	Rizwand|Rizvand
+Pennadam	Tamil Nadu, India	11.404	79.242	19	Q2716691	பெண்ணாடம்|പെണ്ണാടം
+Richha	Uttar Pradesh, India	28.695	79.523	19	Q2718149
+El Malah	Aïn Témouchent, Algeria	35.391	-1.092	19	Q1649298	Rio Salado
+Riversdale	Western Cape, South Africa	-34.093	21.257	19	Q2120963	Riversdal
+Rinkeby	Stockholm, Sweden	59.387	17.928	19
+Rio Bananal	Espírito Santo, Brazil	-19.265	-40.333	19	Q22034323
+Rybnoye	Ryazan Oblast, Russia	54.725	39.513	19	Q193419	Rybnoje|Rybnoe
+Rijokri	Delhi, India	28.514	77.115	19
+Rioblanco	Tolima Department, Colombia	3.53	-75.645	19	Q23684469
+Rio Rico	Arizona, United States	31.471	-110.976	19	Q1019215
+Riosucio	Caldas Department, Colombia	5.421	-75.703	19	Q23684480
+Ribeirão Branco	São Paulo, Brazil	-24.221	-48.766	19	Q22064496
+Rivière-du-Loup	Quebec, Canada	47.827	-69.542	19	Q142024
+Qatana	Rif-dimashq, Syria	33.438	36.079	19	Q1280049	قطنا
+Mirangaba	Bahia, Brazil	-10.954	-40.576	18		Riachuello|Riachuelo
+Padampur	Rajasthan, India	29.709	73.625	18	Q2544326	পদ্মপুর|પદમપુર|पदमपुर|పదంపూర్
+Governador Edison Lobão	Maranhão, Brazil	-5.745	-47.364	18		Riberaozinho
+Riachão do Dantas	Sergipe, Brazil	-11.069	-37.725	18	Q22034270
+Ribat Al Khayr	Fes-Meknes, Morocco	33.815	-4.407	18		Ribat al Kheir|Ribat el Kheir
+Rikuzen-Takata	Iwate, Japan	39.02	141.654	18
+Rio Maria	Pará, Brazil	-7.311	-50.048	18
+Jaguaretama	Ceará, Brazil	-5.613	-38.767	18		Riacho do Sangue
+Rio Claro	Rio de Janeiro, Brazil	-22.723	-44.136	18	Q22034331
+Ribera	Sicily, Italy	37.498	13.267	18	Q30029343
+Padmapur	Odisha, India	21	83.067	18	Q2576171	पद्मपुर|পদ্মাপুর|ପଦ୍ମପୁର|ಪದ್ಮಾಪುರ|પદ્મપુર|పద్మాపుర
+Pennagaram	Tamil Nadu, India	12.134	77.895	17	Q2716664	ಪೆನ್ನಾಗರಂ|பெண்ணாகரம்|పెన్నాగ్రం|പെന്നാഗരം
+Rio Pomba	Minas Gerais, Brazil	-21.275	-43.179	17	Q22034357
+Riva del Garda	Trentino-Alto Adige, Italy	45.886	10.841	17	Q30029393	Riva sul Garda|Riva
+Říčany	Central Bohemia, Czechia	49.992	14.654	17	Q386988
+Ribeirópolis	Sergipe, Brazil	-10.539	-37.417	17	Q22034308
+Río Blanco	Matagalpa Department, Nicaragua	12.934	-85.224	17	Q21053581
+Ryl'sk	Kursk Oblast, Russia	51.571	34.683	17	Q193425
+Zeramedine	Monastir Governorate, Tunisia	35.575	10.735	17		زرمدين
+Vári	Attica, Greece	37.833	23.803	17	Q2277252	Βάρη
+Rijau	Niger State, Nigeria	11.104	5.256	17	Q49278107
+Rypin	Kujawsko-Pomorskie, Poland	53.066	19.409	17	Q325244	Ripin
+Lukut	Negeri Sembilan, Malaysia	2.57	101.833	16	Q6702605	லுக்குட்
+Ripon	England, United Kingdom	54.136	-1.528	16	Q661529
+Ryotsu-minato	Niigata, Japan	38.078	138.439	16	Q11362657	Ryotu|Ryōzu|Ryōtsu
+Rijen	North Brabant, The Netherlands	51.591	4.919	16	Q2516342
+Rio Colorado	Rio Negro, Argentina	-38.991	-64.096	16	Q1410272
+Yeni Suraxanı	Baki, Azerbaijan	40.43	50.036	16	Q8052277	Rəsulzadə
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	قطيفة
+Ryton	England, United Kingdom	52.617	-2.35	16	Q3877309
+Rye	New York, United States	40.981	-73.684	16	Q1379757
+Riverdale	Georgia, United States	33.573	-84.413	16	Q3260888
+Balneário Rincão	Santa Catarina, Brazil	-28.832	-49.237	16		Rincão
+River Atuwara	Ogun State, Nigeria	6.682	3.143	16
+Riemst	Flanders, Belgium	50.81	5.601	16	Q21764528	Riempst
+Wilkinsburg	Pennsylvania, United States	40.442	-79.882	16	Q1184857	Rippeysville
+Riegelsberg	Saarland, Germany	49.3	6.933	16	Q32257730
+Rio do Antônio	Bahia, Brazil	-14.411	-42.076	15
+Bay Village	Ohio, United States	41.485	-81.922	15	Q812092	River Bank
+Rio Azul	Paraná, Brazil	-25.733	-50.796	15
+Ribnitz-Damgarten	Mecklenburg-Vorpommern, Germany	54.242	12.457	15
+Teolândia	Bahia, Brazil	-13.602	-39.492	15		Rio Prêto
+Ribeira de Frades	Coimbra, Portugal	40.205	-8.479	15	Q135840263
+River Falls	Wisconsin, United States	44.861	-92.624	15	Q1569304
+Râșnov	Brașov County, Romania	45.583	25.45	15	Q16898146	Rîşnov
+Petlawad	Madhya Pradesh, India	23.011	74.798	15	Q2720761	ಪೆಟ್ಲಾವಾಡ್|பெட்லவாட்|పెట్లవాడ్
+Ripon	California, United States	37.742	-121.124	15	Q986098
+Rio Linda	California, United States	38.691	-121.449	15	Q2154437
+Adelphi	Maryland, United States	39.003	-76.972	15	Q755153	Riggs Mill Village
+Ar Rayayinah	Jabal al Gharbi, Libya	32.027	12.356	15		Riaina
+Saraikela	Jharkhand, India	22.7	85.931	14	Q2575928	சராய்கேலா
+Chirgaon	Uttar Pradesh, India	25.572	78.814	14	Q932111	চীরগাঁও|சீர்கான்
+Pendra	Chhattisgarh, India	22.775	81.96	14	Q2558897	ಪೆಂಡ್ರಾ|பென்றா|పెంద్ర
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	زرو
+Pennathur	Tiruvannamalai, Tamil Nadu, India	12.247	79.226	14	Q2716197	பெண்ணாத்தூர்|പെണ്ണത്തൂർ
+Ponnamaravathi	Tamil Nadu, India	10.28	78.536	13	Q2716549	பொன்னமராவதி|പൊന്നോമരവതി
+Charari Sharief	Jammu and Kashmir, India	33.863	74.765	12	Q886556	चरार-ए-शरीफ़|சராரி செரீப்
+Lakshettipet	Telangana, India	18.867	79.217	11	Q6706382	ਲੁਸੇੱਤੀਪੇਟ
+Periyapatti	Tiruppur, Tamil Nadu, India	10.758	77.271	11	Q2716679	பெரியப்பட்டி
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916	ಪದ್ಹಾರಿ|పద్దారి
+Bethamangala	Karnataka, India	13.008	78.328	10	Q4897679	பெத்தமங்கலா
+Chichli	Madhya Pradesh, India	22.834	78.826	10	Q1104216	चीचली
+Qazigund	Jammu and Kashmir, India	33.638	75.143	9.9	Q63066	قاضی گنڈ
+Periyapattinam	Tamil Nadu, India	9.273	78.902	9.7	Q7168972	பெரியபட்டினம்|പെരിയപട്ടണം
+Rakhabh Dev	Rajasthan, India	24.076	73.693	9.2		Rishabhdeo
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	பொம்டிலா
+Dhola	Gujarat, India	21.881	71.773	8.2	Q2355879	ढोला
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900	Riasi
+Periyanegamam	Tamil Nadu, India	10.743	77.103	7.9	Q2716525	പെരിയ നെഗമം|பெரிய நெகமம்
+Belthangady	Karnataka, India	12.988	75.282	7.6	Q757864	பெள்தங்கடி
+Perumanallur	Tamil Nadu, India	11.205	77.359	7.4	Q4740168	பெருமாநல்லூர்
+Sardarpur	Madhya Pradesh, India	22.666	74.977	7.3	Q2546396	சர்தார்பூர்
+Risama	Maharashtra, India	21.365	80.371	6.9
+Pedda bhogili	Andhra Pradesh, India	18.661	83.378	6.7	Q16310426	పెదభోగిల
+Shravanabelagola	Karnataka, India	12.857	76.489	6.5	Q1026193	சரவணபெலகுளா
+Ponnampet	Karnataka, India	12.145	75.945	6.1	Q7227904	பொன்னம்பேட்டை
+Peranamallur	Tamil Nadu, India	12.571	79.433	5.8	Q638124	பெரணமல்லூர்
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166	ಪೆರ್ನೆಮ್

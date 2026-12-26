@@ -1,0 +1,1066 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Xi'an	Shaanxi, China	34.258	108.929	12953	Q5826	شىئەن شەھىرى
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	बम्बई
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Dki Jakarta
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	বাঙ্গালোর
+Taipei	Taiwan	25.053	121.526	7872~	Q1867	T’ai-pei|Taipeh|T’ai-pei Shih|T’ai-pei-hsien|Taibei Shi|Taibei Shih
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	Ta-lien|Ta-lien-shih
+Shijiazhuang	Hebei, China	38.041	114.479	5758	Q58401	شىجياجۇاڭ شەھىرى
+Taiyuan	Shanxi, China	37.869	112.56	5305	Q72778	T’ai-yüan-shih
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	Tamizhagam|Tamulinadu
+New Taipei City	Taipei, Taiwan	25.062	121.457	4004	Q244898
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	呼和浩特市|呼和浩特
+Tangshan	Hebei, China	39.644	118.183	3372	Q58422	T’ang-shan-chen|T’ang-shan-shih
+Datong	Shanxi, China	40.094	113.291	3106	Q72877	Ta-t’ung|Ta-t’ung-shih|Ta-t’ung-hsien|Ta-ku|Ta-jen|Ta-jen-hsien
+Jaipur	Rajasthan, India	26.92	75.788	3046	Q66485	ਜੈਪੁਰ
+Taichung	Taiwan	24.147	120.684	2850	Q245023	Taizhong Shi|Tâi-tiong-chhī
+Daegu	South Korea	35.871	128.601	2366	Q20927	Taikandō|Taikyū|Taiku|Taegu
+Tashkent	Uzbekistan	41.265	69.216	1978	Q269	Tashkend
+Tangerang	Banten, Indonesia	-6.178	106.63	1928	Q10127	Tangarang
+Tainan	Taiwan	22.993	120.205	1857	Q140631	T’ai-nan|Tâi-lâm-chhī|Tai-wan-foo
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	Tanna
+Tai’an	Shandong, China	36.185	117.12	1735	Q217681	T’ai-an-shih|T’ai-an-hsien
+Ludhiana	Punjab, India	30.912	75.854	1619	Q200123	لدھیانہ
+Taizhou	Jiangsu, China	32.491	119.908	1607	Q57931	T’ai-hsien-ch’eng|T’ai|Taichow|T’ai-chou-shih|T’ai-hsien|T’ai-chou
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848	Taching
+Dazhou	Sichuan, China	31.211	107.463	1589	Q427488	Ta|Ta-hsien
+Auckland	New Zealand	-36.849	174.763	1547	Q37100	Tāmaki-makau-rau
+Taizhou	Zhejiang, China	28.663	121.433	1486	Q58273
+Adelaide	South Australia, Australia	-34.929	138.599	1469	Q5112	Tarndarnya|Tarndanya
+Daejeon	South Korea	36.35	127.385	1441	Q20921	Taiden|Taejŏn
+South Tangerang	Banten, Indonesia	-6.289	106.718	1430	Q10128	Tangerang Selatan
+Tabriz	East Azerbaijan, Iran	38.08	46.292	1425	Q80053
+Antananarivo	Analamanga, Madagascar	-18.914	47.536	1350	Q3915	Tananarive|Tana
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	Tatanagar|جَمشید پوٗر
+Taguig	National Capital Region, Philippines	14.524	121.079	1308	Q1643
+Tripoli	Libya	32.887	13.187	1303	Q3579	Ţarābulus|Ţarābulus al Gharb|Taràbles|Tarabulus el Gharb
+Luohe	Henan, China	33.574	114.033	1295	Q404599	T’a-ho|T’a-ho-chai
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	ବାରଣାସୀ|বারাণসী
+Bandar Lampung	Lampung, Indonesia	-5.429	105.261	1088	Q8156	Tanjungkarang|Tanjungkarang-Telukbetung
+Tangier	Tanger-Tetouan-Al Hoceima, Morocco	35.767	-5.8	1035	Q126148	Tanger|Tangeri
+Lviv	Ukraine	49.838	24.023	986	Q36036	L'vov
+Zhenjiang	Jiangsu, China	32.211	119.455	951	Q57958	Tantuhsien|Tan-t’a|Tan-t’u
+Taiz	Ta‘izz, Yemen	13.58	44.021	941	Q466216
+Nay Pyi Taw	Myanmar	19.745	96.13	925	Q37400
+Daye	Hubei, China	30.083	114.95	871	Q1179105	Ta-yeh-hsien|Ta-yeh|Ta-ye-li|Ta-yeh-ch’eng
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	جَلَندَر
+Taicang	Jiangsu, China	31.448	121.094	831	Q61985	T’ai-ts’ang-ch’eng|T’ai-ts’ang|T’ai-ts’ang-hsien
+Dandong	Liaoning, China	40.129	124.395	816	Q75110	Tan-tung-shih|Tan-tung
+Tasikmalaya	West Java, Indonesia	-7.327	108.221	771	Q10399	Tasikmalaja
+Ta'if	Mecca Region, Saudi Arabia	21.27	40.416	689	Q182640	Tayif
+Tabuk	Tabuk Region, Saudi Arabia	28.4	36.572	667	Q244232	Tabouk
+Lingyuan	Liaoning, China	41.24	119.401	646	Q1333417	T'a-kou
+Jhang Sadr	Punjab, Pakistan	31.27	72.317	607	Q6190853	جھنگ صدر
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	ڄام نگر
+Itabashi	Tokyo, Japan	35.749	139.715	584	Q232635	いたばし|tabashi City
+Tanta	Gharbia, Egypt	30.788	31.002	577	Q271771
+Shihezi	Xinjiang, China	44.302	86.037	573	Q848680	شىخەنزە شەھرى|شىخەنزە شەھىرى|شىخەنزە
+Tanggu	Tianjin, China	39.021	117.647	535	Q1210368	T’ang-ku
+Taoyuan	Taiwan	24.994	121.297	476	Q715975
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Ta-ko-tan|T’a-k’a-ta
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274
+Tamale	Northern, Ghana	9.401	-0.839	464	Q217040
+Tartus	Syria	34.889	35.887	458	Q174916	Tartoûs|Tartouss
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	Ta-yung-hsien|Ta-yung
+Wong Tai Sin	Hong Kong	22.35	114.183	425	Q8032027
+Tando Allahyar	Sindh, Pakistan	25.46	68.717	422	Q1250417	Tando Alahyar
+Tampa	Florida, United States	27.948	-82.458	415	Q49255
+Jhansi	Uttar Pradesh, India	25.459	78.58	413	Q242995	جھانسی
+Jixi	Heilongjiang, China	45.293	130.962	404	Q28979	鷄西
+Tarlac City	Central Luzon, Philippines	15.48	120.598	402	Q5285	Tarlac
+Tallinn	Harjumaa, Estonia	59.437	24.754	394	Q1770	Tallin|Tallina|Talinas
+Tanga	Tanzania	-5.069	39.099	393	Q152902
+Takoradi	Western, Ghana	4.898	-1.76	389	Q243293	Takoradze
+Tanzhou	Guangdong, China	22.255	113.467	382	Q10928810
+Nizhny Tagil	Sverdlovsk Oblast, Russia	57.919	59.965	381	Q98967
+Takasaki	Gunma, Japan	36.333	139.017	373	Q336438
+Tawau	Sabah, Malaysia	4.245	117.891	373	Q995163	Tawao
+Taraz	Zhambyl, Kazakhstan	42.898	71.373	358	Q486545
+Takatsuki	Osaka, Japan	34.848	135.617	354	Q335423	Takatuki
+Tapachula de Córdova y Ordóñez	Chiapas, Mexico	14.911	-92.265	354	Q988225	Tapachula
+Tarsus	Mersin, Turkey	36.918	34.893	351	Q134287	Tarsos|Tarsous
+Corrientes	Argentina	-27.468	-58.834	346	Q44211	Taragui
+Toamasina	Atsinanana, Madagascar	-18.149	49.402	345	Q178067	Tamatave
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979	Taihecun
+Taubaté	São Paulo, Brazil	-23.026	-45.555	322	Q170540
+Baicheng	Jilin, China	45.618	122.833	317	Q92381	T’ao-an|T’ao-yen|T’ao-an-hsien
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	തൃശ്ശൂർ|तृश्शूर|तृशुर
+Tampico	Tamaulipas, Mexico	22.285	-97.878	309	Q273014
+Tabora	Tanzania	-5.016	32.827	309	Q643112
+Barasat	West Bengal, India	22.722	88.482	298	Q685315	બારાસત|বারাসত|बारासत|बारासात|బారాసత్
+Bally	West Bengal, India	22.649	88.341	297	Q601897	বালি|बाली
+Tambov	Tambov Oblast, Russia	52.736	41.441	294	Q3544
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	Tanjor|Tanjāvūr|Tanjore
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Tan
+Gunpo	Gyeonggi-do, South Korea	37.367	126.947	286	Q42075	Tang-ni
+Tacna	Peru	-18.015	-70.254	286	Q272795	Taqna
+Sfax	Sfax Governorate, Tunisia	34.741	10.76	281	Q46325	Taparura
+Taganrog	Rostov, Russia	47.236	38.905	279	Q170513
+Xingning	Guangdong, China	24.148	115.723	274	Q1023920	兴宁|兴宁市
+Tai Po	Hong Kong	22.45	114.169	274	Q1758870	Tai-wo-shi|Taipo NT
+Jalalabad	Nangarhar, Afghanistan	34.426	70.452	272	Q183303	Tarun City
+Bagerhat	Khulna Division, Bangladesh	22.657	89.791	266	Q13058909	বাগেরহাট
+Tampines Estate	Singapore	1.358	103.94	265	Q5110386	Tampines
+Tampere	Pirkanmaa, Finland	61.499	23.787	261	Q11896301	Tammerfors
+Tampines New Town	Singapore	1.349	103.95	260	Q5110386	Tampines
+Tacloban	Eastern Visayas, Philippines	11.243	125.005	259	Q40626	Taclaban
+Nada	Hainan, China	19.521	109.579	257	Q1015132	Tan-hsien
+Tarakan	North Kalimantan, Indonesia	3.313	117.592	255	Q14501
+Trabzon	Turkey	41.005	39.727	244	Q45301	Tarabazandah
+Dali	Yunnan, China	25.585	100.212	235	Q855228	Talifu|Ta-ho|Ta-li
+Sơn Tây	Hanoi, Vietnam	21.141	105.507	231	Q1365138
+Tripoli	North Lebanon, Lebanon	34.434	35.844	229~	Q168954	Ţarābulus
+Takarazuka	Hyogo, Japan	34.799	135.357	226	Q823967
+Ternopil	Ukraine	49.554	25.591	225	Q156743	Tarnopol
+Heihe	Heilongjiang, China	50.244	127.49	224	Q349983	Ta-hei-ho
+Tacoma	Washington, United States	47.253	-122.444	223	Q199797
+Taiping	Perak, Malaysia	4.85	100.733	218	Q1011190	Taipeng
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Târgul-Mureş
+Taito	Tokyo, Japan	35.707	139.779	211	Q232641
+Lijiang	Yunnan, China	26.869	100.221	211	Q205914	Ta-yen-chen
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	Ta-liang|Ta-liang-chen
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	Tanashi|Tanashi-machi
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Tallahassa|Talajasy
+Daşoguz	Turkmenistan	41.836	59.967	201	Q487672	Tashauz
+Talhar	Sindh, Pakistan	24.885	68.814	200	Q7491871
+Taranto	Apulia, Italy	40.464	17.247	199	Q13498	Tarent|Tarente|Tarde
+Talca	Maule Region, Chile	-35.423	-71.65	197	Q4469
+Janakpur	Madhesh, Nepal	26.729	85.926	195	Q378649	जनकपुर उपमहानगरपालिका
+Taguatinga	Federal, Brazil	-15.833	-48.055	193	Q734609
+Tanjungbalai	North Sumatra, Indonesia	2.967	99.8	191	Q5987	Tandjoengbalai|Tandjungbalai
+Danshui	Taipei, Taiwan	25.172	121.443	189	Q570509	Tan-shui-chen|Tan-shui|Tamsui
+Bahraigh	Uttar Pradesh, India	27.574	81.595	182	Q638621	বাহরাইচ|ବାହ୍ରାଇଚ୍
+Tangail	Dhaka Division, Bangladesh	24.25	89.917	180	Q2306321
+Tân Châu	An Giang, Vietnam	10.798	105.239	175	Q399864
+Tambaram	Tamil Nadu, India	12.925	80.127	175	Q2229754
+Tando Adam	Sindh, Pakistan	25.768	68.662	174	Q1249952
+Badlapur	Maharashtra, India	19.155	73.266	174	Q588612	বাদলাপুর
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471	বাহাদুরগড়|ବାହାଦୁର୍‌ଗଡ଼
+Sampit	Central Kalimantan, Indonesia	-2.531	112.95	167	Q3470926	Tanah Hevea
+Tam Ky	Da Nang City, Vietnam	15.574	108.474	165	Q1949449	Tanky
+Taza	Fes-Meknes, Morocco	34.21	-4.01	162	Q574469
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Tachen|Tancheng|T’a-erh-pa-ha|T’a-ch’eng-chen|Tarbagatai|T’a-ch’eng-hsien|Tachzn|T’a-erh-pa-ha-t’ai|Tahcheng
+Tauranga	Bay of Plenty, New Zealand	-37.686	176.167	161	Q207756
+Szeged	Csongrád, Hungary	46.253	20.148	161	Q81581	Tápé
+Taunggyi	Shan State, Myanmar	20.789	97.038	160	Q1075566	Taunggi Mong
+Tahoua	Tahoua Region, Niger	14.889	5.269	159	Q877122
+Tarija	Tarija Department, Bolivia	-21.535	-64.73	159	Q35004	Tarixa
+Jaigaon	West Bengal, India	26.848	89.376	159	Q1026903	ਜੈਗਾਂਓ
+Batala	Punjab, India	31.809	75.203	159	Q709254	ବାତାଲା
+Zemun	Central Serbia, Serbia	44.846	20.401	156	Q189419	Taurunum
+Balurghat	West Bengal, India	25.221	88.777	153	Q633291	બાલુરઘાટ|बालुरघाट|বালুরঘাট|బాలూర్ఘాట్
+Dingzhou	Hebei, China	38.515	114.987	153	Q645183	T’ang-hsien
+Banda	Uttar Pradesh, India	25.478	80.335	152	Q2575623	বান্দা|बांदा|બાંદા
+Malatia-Sebastia	Yerevan, Armenia	40.174	44.446	150	Q1822985	Մալաթիա-Սեբաստիա վարչական շրջան|Մալաթիա-Սեբաստիա
+Talcahuano	Biobio, Chile	-36.725	-73.117	150	Q41997
+Sabha	Libya	27.038	14.428	149	Q208389	شعبية سبها
+Tambacounda	Senegal	13.771	-13.667	149	Q977305
+Tama	Tokyo, Japan	35.644	139.468	148	Q213263
+Taishan	Guangdong, China	22.251	112.78	145	Q164904	Taicheng|Taicheng Jiedao
+Balasore	Odisha, India	21.493	86.933	144	Q641098	বালেশ্বর|બાલેશ્વર|बालेश्वर|ಬಾಲಸೊರ್|ବାଲେଶ୍ଵର|బాలాసోర్|বালেশ্বৰ
+Teshi Old Town	Greater Accra, Ghana	5.584	-0.107	144	Q1062602	Tassi
+Tarragona	Catalonia, Spain	41.119	1.245	142	Q15088
+Sekondi-Takoradi	Western, Ghana	4.927	-1.758	139	Q243293
+Táriba	Táchira, Venezuela	7.821	-72.223	138	Q167974
+Dawei	Tanintharyi Region, Myanmar	14.082	98.192	137	Q1018167	Tavoy|Tawè
+Tasek Glugor	Penang, Malaysia	5.48	100.498	136	Q7687128	Tasek Gelugor|Tasek Gelugur
+Tay Ninh	Vietnam	11.31	106.098	135	Q130391	Tai nin
+Tahta	Sohag, Egypt	26.769	31.502	134	Q951369
+Bankura	West Bengal, India	23.232	87.072	134	Q1949030	বাঁকুড়া|બાંકુડા|बाँकुड़ा|बांकुरा
+Talisay	Central Visayas, Philippines	10.245	123.849	133	Q316500
+Dunedin	Otago, New Zealand	-45.874	170.504	133	Q133073	Taieri
+Ajdabiya	Al Wahat, Libya	30.755	20.226	132	Q202991	شعبية إجدابيا
+Tatuí	São Paulo, Brazil	-23.356	-47.857	129	Q1795613	Tatuhy
+Danshui	Guangdong, China	22.798	114.467	127	Q614902	Tamshuihü|Tan-shui|Tanshuihu|Tamshui
+Debre Tabor	Amhara, Ethiopia	11.85	38.017	125	Q163619
+Targówek	Mazovia, Poland	52.292	21.048	124	Q1247360
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	Ta-chiao-ho|Tachiaho|Takiaoho
+Tabuk	Cordillera, Philippines	17.415	121.442	123	Q35925
+Nabatiye et Tahta	Nabatieh, Lebanon	33.379	35.484	120	Q26134
+Barshi	Maharashtra, India	18.235	75.693	119	Q708645	बार्शी|বার্শি|ಬಾರ್ಶಿ|బార్షి
+Bắc Quang	Tuyen Quang, Vietnam	22.483	104.867	119	Q2719004	Tân Quang
+Baran	Rajasthan, India	25.1	76.517	118	Q1816726	বারান|बाराँ
+Tarnów	Lesser Poland, Poland	50.014	20.987	118	Q106281	Tarnov
+Tacurong	Soccsksargen, Philippines	6.692	124.676	117	Q173575	Takurong|Takrong|Tacorong
+Baripada	Odisha, India	21.935	86.729	117	Q712356	ବାରିପଦା|બારીપાડા|বারিপদা|बारिपदा|ಬಾರಿಪಡ|बारीपाडा|బారిపడా
+Taldykorgan	Zhetysu Region, Kazakhstan	45.016	78.374	117	Q491102	Taldi Kurgan|Taldy-Kurgan|Taltö-Kurgan|Taldyqorghan|Taldıqorğan
+Barnala	Punjab, India	30.375	75.549	116	Q711996	বার্নালা
+Taganskiy	Moscow, Russia	55.733	37.667	116	Q942798	Taganka
+Tandil	Buenos Aires, Argentina	-37.329	-59.137	116	Q1000336
+Taunsa	Punjab, Pakistan	30.704	70.651	116	Q3243471
+Tayabas	Calabarzon, Philippines	14.026	121.593	115	Q104113
+Basti	Uttar Pradesh, India	26.788	82.716	115	Q2574579	বাস্তি
+Tangará da Serra	Mato Grosso, Brazil	-14.619	-57.486	115	Q1806373
+Tando Muhammad Khan	Sindh, Pakistan	25.124	68.537	114	Q3695618	Tando Mohammad Khan
+Taourirt	Oriental, Morocco	34.407	-2.897	113	Q2329701
+Talkha	Dakahlia, Egypt	31.054	31.378	113	Q952118	Talha
+Taonan	Jilin, China	45.333	122.785	113	Q1004248	T’ao-nan-hsien|T’ao-nan-fu|T’ao-nan-chen|Tao’an
+Tadepalligudem	Andhra Pradesh, India	16.815	81.527	113	Q2235626	Tādepallegūdem|તળેપલ્લીગુદેમ
+Bagaha	Pashchim Champaran, Bihar, India	27.099	84.09	113	Q590593	বাগাহা|ବାଗାହା
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	বাগলকোট|बागलकोट|బాగల్‌కోట్|बागलकोटेमण्डलम्|ಬಾಗಲಕೋಟೆ
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	બાંગાંવ|బాంగూన్
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	Tacapae|Tacape
+Talisay	Western Visayas, Philippines	10.738	122.967	109	Q1027120
+Iwatsuki	Saitama, Japan	35.965	139.696	109	Q3156410	いわつき
+Bansberia	West Bengal, India	22.954	88.401	108	Q622607	বাঁশবেড়িয়া|बांसबेरिया
+Tadpatri	Andhra Pradesh, India	14.908	78.01	108	Q2336339	Tadipatri
+Douliu	Taiwan	23.709	120.543	108	Q669566	Táu-la̍k-chhī
+Taquara	Rio de Janeiro, Brazil	-22.926	-43.38	107	Q3981016
+Taungoo	Bago Region, Myanmar	18.943	96.434	107	Q1193412	Taung-ngu
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	شعبية سرت
+Derbent	Dagestan, Russia	42.066	48.288	106	Q131416	Дәрбәнт
+Tanza	National Capital Region, Philippines	14.675	120.939	106	Q7684100
+Taitung	Taiwan	22.76	121.145	103	Q713381	T’ai-tung-chen|T’ai-tung-hsien|T’ai-tung Shih|Taidong|T’ai-tung
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308	बांसवाड़ा|बांसवाडा|বাঁশওয়াড়া|ਬਾਂਸਵਾੜਾ
+Kangding	Sichuan, China	30.002	101.957	100	Q1013814	Ta-chien-lu|Tarchendo|Tatsienlu|Tatsientu|Tachienlu
+Tajura'	Tripoli, Libya	32.882	13.351	100	Q2271093	Tagiura
+Shikohabad	Uttar Pradesh, India	27.108	78.587	100	Q2717915	شکوہ آباد
+Talara	Piura, Peru	-4.577	-81.272	99	Q723584
+Tatuapé	São Paulo, Brazil	-23.537	-46.567	99	Q9300168
+Balangir	Odisha, India	20.704	83.49	98	Q632816	बालनगिर
+Jharsuguda	Odisha, India	21.855	84.007	98	Q2088489	جھرسگڈا
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	Talasseri
+Barmer	Rajasthan, India	25.746	71.392	96	Q808365	બાડમેર|बारमेर|বাড়মের|बाड़मेर|ಬಾರ್ಮರ್
+Limpio	Central Department, Paraguay	-25.166	-57.486	96	Q47058	Tapua
+Daxi	Taiwan	24.884	121.29	94	Q706455	Ta-ch’i-chen|Ta-ch’i|Ta-ch’i-chieh|Ta-hsi|Ta-hsi-chen|Ta-k’o-k’an
+Tartu	Estonia	58.381	26.725	91	Q13972	Tartto
+Imizu	Toyama, Japan	36.768	137.126	91	Q851411	いみずちょう
+Point Pedro	Northern Province, Sri Lanka	9.817	80.233	90	Q2307889	පේදුරු තුඩුව
+Tân Bình	Ho Chi Minh City (HCMC), Vietnam	10.803	106.66	89	Q2200028
+Wangqing	Jilin, China	43.311	129.763	89	Q699138	Ta-wang-kou|Ta-tu-ch’uan
+Takayama	Gifu, Japan	36.133	137.25	88	Q622594
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Ţabaqah|Tabqa
+Jhumri Telaiya	Jharkhand, India	24.435	85.53	88	Q2355907	جھمری تلئیا
+Tagaytay	Calabarzon, Philippines	14.095	120.934	88	Q63154
+Taroudant	Souss-Massa, Morocco	30.47	-8.877	88	Q762727	Tarudant
+Jharia	Jharkhand, India	23.741	86.415	87	Q12429699	جھریا
+Tajrish	Tehran, Iran	35.804	51.426	86	Q1019120
+Al Marj	Libya	32.493	20.829	85	Q427646	شعبية المرج
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	いわみざわ
+Tanjay	Central Visayas, Philippines	9.516	123.158	85	Q1020705
+Balaghat	Madhya Pradesh, India	21.816	80.188	84	Q640943	બાલાઘાટ|बालाघाट|বালঘাট|ಬಾಲಾಘಾಟ್|ବାଲାଘାଟ|బాలాఘాట్
+Techiman	Bono East, Ghana	7.591	-1.939	84	Q964069	Takyiman
+Tamworth	England, United Kingdom	52.634	-1.696	82	Q704864
+Le Tampon	Reunion	-21.277	55.518	82	Q13648	Tampon
+Tamanghasset	Tamanrasset, Algeria	22.785	5.523	82	Q205792	Tamahrasset
+Tatebayashi	Gunma, Japan	36.25	139.533	81	Q858016
+Tallaght	Leinster, Ireland	53.286	-6.373	81	Q990099	Tamhlacht
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	બારગઢ|ಬಾರ್ಘರ್
+Tan-Tan	Guelmim-Oued Noun, Morocco	28.438	-11.103	80	Q936316
+Tangjiazhuang	Hebei, China	39.743	118.451	79	Q6514710	T’ang-chia-chuang-tzu|Tangkiachwang|T’ang-chia-chuang
+Talagang	Chakwal, Punjab, Pakistan	32.928	72.416	79	Q3246249
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617	বাসোদা
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Մարտունաշեն|Մարտունական
+Tanuku	Andhra Pradesh, India	16.754	81.681	78	Q2566481	தணுக்கு|తణుకు
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	बारामुला|बारामुल्ला|બારામુલ્લા|ବାରମୁଳା|ਬਾਰਾਮੁੱਲਾ|బారాముల్లా
+Fenghua	Zhejiang, China	29.656	121.406	77	Q713372	Ta-ch’iao
+Takefu	Fukui, Japan	35.904	136.167	76	Q1361136	Takebo|Takebu|Takehu
+Xinying	Taiwan	23.307	120.311	75	Q701497	T’ai-nan-hsien|T’ai-nan
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Taousán Lófos
+Balotra	Rajasthan, India	25.832	72.24	74	Q638695	বালোত্রা|बालोतरा
+Bawana	Delhi, India	28.798	77.034	74	Q760346	বাওয়ানা
+Tatvan	Bitlis, Turkey	38.492	42.283	73	Q1012862
+Taman Senai	Johor, Malaysia	1.601	103.642	73	Q1059565
+Tamiyah	Faiyum, Egypt	29.476	30.961	73	Q5599915	Tāmīya
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	Talat Kathum Baen
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	شىخۇ
+Tala	Monufia, Egypt	30.68	30.944	73	Q7678737	Talla
+Taliparamba	Kerala, India	12.042	75.359	72	Q2568358	Talipparamba|தளிப்பறம்பா|തളിപ്പറമ്പ്|தளிப்பரம்பா
+Tando Jam	Sindh, Pakistan	25.428	68.529	72	Q7682470
+Takestan	Qazvin Province, Iran	36.071	49.696	71	Q655078	Tākistān
+Tôlanaro	Anosy, Madagascar	-25.032	46.983	71	Q526568	Taolanaro
+Tanabe	Wakayama, Japan	33.733	135.367	71	Q304266
+Bapatla	Andhra Pradesh, India	15.904	80.467	71	Q633274	बापतला|ବାପତଳା|బాపట్ల
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838	বাদভেল|बादवेल|ಬಾದ್ವೇಲ್
+Jiangyan	Jiangsu, China	32.506	120.143	70	Q75511	T’ai-hsien|Taixian|姜堰市|姜堰|姜堰镇
+Taungdwingyi	Magway, Myanmar	20.006	95.545	70	Q3516145
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521	বাসবকল্যাণ|ബാസവകല്യാൺ
+Tantou	Fujian, China	26.03	119.597	69	Q7683859
+Ad Dilinjat	Beheira, Egypt	30.828	30.536	69	Q7174045	Ţayyibat al Ism
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370	বাসমথ|બાસમઠ|బాస్మత్
+Tanauan	Calabarzon, Philippines	14.086	121.15	68	Q1730
+Tangzhai	Anhui, China	34.433	116.591	68	Q28826952	Tang-chai
+Tanjung Selor	North Kalimantan, Indonesia	2.837	117.365	68	Q10855339	Tandjungselor|Tandjoengseloe|Tandjoengselor|Tandjoeng Seilor|Tanjongselor|Tanjungselor
+Dongfeng	Jilin, China	42.674	125.529	68	Q5295871	Ta-tu-ch’uan
+Tamano	Okayama, Japan	34.517	133.946	68	Q850335
+Jaisalmer	Rajasthan, India	26.918	70.904	68	Q242898	जैसलमेर|ਜੈਸਲਮੇਰ
+Wenling	Zhejiang, China	28.375	121.384	67	Q524250	Taipinghsien|T’ai-p’ing
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	बाँगाइगांव
+Tataouine	Tunisia	32.93	10.452	67	Q817149	Taţāwīn|Tatahouïne
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013	جھالاواڑ
+Tarn Taran	Punjab, India	31.452	74.928	67	Q2341728
+Taihe	Chongqing, China	30.099	106.049	67	Q31852670
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379	הוד השרון
+Tanjong Malim	Perak, Malaysia	3.681	101.52	66	Q3537158	Tanjung Malim
+Johor Jaya	Johor, Malaysia	1.539	103.809	66	Q7680631	Taman Johor Jaya
+Tatabánya	Komárom-Esztergom, Hungary	47.592	18.381	66	Q187821
+Dashitou	Jilin, China	43.307	128.511	66	Q10937080	Tashitou|Ta-shih-t’ou-ho-tzu|Ta-shih-t’ou
+Tandur	Telangana, India	17.248	77.577	65	Q720922
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	Tāshqurghān|Tashkurgan|Tāshkurghān|Tāshqorghān
+Tamarac	Florida, United States	26.213	-80.25	65	Q921201
+Taunton	England, United Kingdom	51.015	-3.103	65	Q845619
+Talavera	Central Luzon, Philippines	15.588	120.919	65	Q55592
+Taman Senawang Indah	Negeri Sembilan, Malaysia	2.691	101.989	64	Q7450085
+Taloqan	Takhar, Afghanistan	36.736	69.535	64	Q477238	Tāleqān|Talikhan|Tālīqān|Talkan|Talugan|Tāluqān|Talikan|Taikhan|Talogan
+Tadepalle	Andhra Pradesh, India	16.483	80.6	64	Q3425864
+Baheri	Uttar Pradesh, India	28.774	79.497	64	Q625710	বাহেরি|બાહેરી|ಬಾಹೆರಿ
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Tanchin|Tachin|Taachin
+Bari	Rajasthan, India	26.647	77.616	63~	Q707848	ಬಾರಿ|બારી|బారి|बारी|বারি
+Tiquipaya	Cochabamba, Bolivia	-17.338	-66.216	63	Q1020288	Taquipaya
+Taylor	Michigan, United States	42.241	-83.27	62	Q988136
+Barh	Bihar, India	25.483	85.709	61	Q709313	বাঢ়|બાર|बाढ़ जिला|ବାଢ
+Wanparti	Telangana, India	16.367	78.069	61	Q2563513	বান্দাপার্থী
+Tarnowskie Góry	Silesia, Poland	50.445	18.861	61	Q329833
+Bardoli	Gujarat, India	21.123	73.112	61	Q712003	बारडोली|বারদোলি|બારડોલી
+Tartagal	Salta, Argentina	-22.517	-63.806	61	Q106115
+Tacuarembó	Tacuarembó Department, Uruguay	-31.719	-55.979	61	Q833016
+Ciudad Hidalgo	Michoacán, Mexico	19.69	-100.555	61	Q1962248	Taximaroa
+Taylorsville	Utah, United States	40.668	-111.939	61	Q52475
+Tanay	Calabarzon, Philippines	14.497	121.285	60	Q106839
+Balagtas	Central Luzon, Philippines	14.817	120.867	60	Q54553	Tabang
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Tărnowo|Tărnovo
+Talnakh	Krasnoyarsk Krai, Russia	69.487	88.397	59	Q1010995
+Täby	Stockholm, Sweden	59.444	18.069	58	Q493066
+Tabaco	Bicol Region, Philippines	13.359	123.734	58	Q1706
+Jhargram	West Bengal, India	22.454	86.995	58	Q2287060	جھرگرام
+Hamada	Shimane, Japan	34.883	132.083	57	Q432055	浜田市|浜田
+Fountain Valley	California, United States	33.709	-117.954	57	Q838769	Talbert
+Barbil	Kendujhar, Odisha, India	22.112	85.387	57	Q708828	বারবিল
+Taunton	Massachusetts, United States	41.9	-71.09	57	Q127506
+Talegaon Dabhade	Maharashtra, India	18.735	73.676	56	Q2719127	Talegaon-Dabhada|तळेगाव
+Tarneit	Victoria, Australia	-37.836	144.66	56	Q7686407
+Bankra	West Bengal, India	22.603	88.278	56	Q637079	বাঁকড়া|बाँकड़ा|ਬਾਂਕੜਾ
+Mutsu	Aomori, Japan	41.289	141.217	56	Q641992	Tanabu
+At Tall	Rif-dimashq, Syria	33.61	36.311	56	Q2650067	Tall
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	T’ai-k’ang-hsien|T’ai-k’ang-chen|Taykan|Taikang|Taikang Zhen
+Tamiami	Florida, United States	25.759	-80.398	55	Q2155610
+Pazardzhik	Bulgaria	42.199	24.333	55	Q186576	Tatar Bazardžik|Tatar Pazardjik|Tatar-Bazardzhik|Tatar Pazardžik|Tatar Pazardzhik
+Baramati	Maharashtra, India	18.152	74.578	54	Q712015	बारामती|বারামতি|બારામતી|ಬಾರಮತಿ|బారామతి
+Baruipur	West Bengal, India	22.365	88.433	53	Q708616	বারুইপুর|बारुईपुर
+Thái Bình	Hưng Yên Province, Vietnam	20.45	106.34	53	Q36497	Taibinh
+Tarhuna	Al Marqab, Libya	32.435	13.633	52	Q1642670
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	जनगाँव|जनगांव|ଜନଗାଁ|ਜਨਗਾਂਵ|జనగాం
+Tavşanlı	Kütahya, Turkey	39.542	29.499	52	Q1948357	Taushanli
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	Tabarīya|Tabariyeh|Ṭabariyyah
+Tarbes	Occitanie, France	43.234	0.071	52	Q184023	Tarba|Tarbe
+Ta Khmau	Kandal, Cambodia	11.483	104.95	52	Q1948407	Takhman|Takhmau
+Kasba Tadla	Beni Mellal-Khenifra, Morocco	32.598	-6.268	52	Q1734833	Tadla
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Talat
+Tachilek	Shan State, Myanmar	20.448	99.881	52	Q1018494	Tachileik
+Takab	West Azerbaijan, Iran	36.401	47.113	52	Q766617	Takan Tepe
+Tarma	Junin, Peru	-11.419	-75.69	51	Q1759366
+Tadmur	Homs, Syria	34.562	38.284	51	Q5747	Tadmor
+Tarif Kalba	Fujairah, United Arab Emirates	25.07	56.331	51	Q7686023
+Tarnobrzeg	Subcarpathia, Poland	50.573	21.679	50	Q28516
+Tafo	Ashanti, Ghana	6.732	-1.614	50	Q7674984
+Taxco de Alarcón	Guerrero, Mexico	18.557	-99.605	50	Q990095	Taxco|Tasco
+Tateyama	Chiba, Japan	34.983	139.867	50	Q646755
+Aoxi	Jiangxi, China	27.426	115.836	50		鳌溪|鳌溪镇
+Baiquan	Heilongjiang, China	47.607	126.082	50	Q11077346	Ta-p’ao-tzu
+Ban Tha Kham	Bangkok, Thailand	13.637	100.441	50		Ta Kam
+Bandar Tasik Puteri	Selangor, Malaysia	3.285	101.474	50		Tasik Puteri
+Bang Khae	Bangkok, Thailand	13.693	100.408	50		Tambon Bang Khae
+Barueri	São Paulo, Brazil	-23.511	-46.876	50	Q31859731	Tamboré
+Bashan	Jiangxi, China	27.768	116.05	50		巴山|巴山镇
+Bercham	Perak, Malaysia	4.641	101.139	50		Taman Bercham Aman
+Boryeong	Chungcheongnam-do, South Korea	36.349	126.598	50	Q27267539	Taisen|Taech’ŏn-ni|Taisen-ri|Taech’ŏn
+Chaeryŏng-ni	South Pyongan, North Korea	38.736	125.231	50		재령리
+Chaeryŏng-ŭp	South Hwanghae, North Korea	38.399	125.616	50	Q27245812	재령읍
+Chenghua	Guangdong, China	23.461	116.77	50	Q28804547	澄海
+Dachang	Shanghai, China	31.309	121.415	50		Ta-ch’ang-chen|Ta-ch’ang
+Dacheng	Hainan, China	19.509	109.393	50	Q10935485	Ta-ch’eng
+Dalai	Jilin, China	45.5	124.3	50	Q10938070	Talaicheng|Ta-lai-chen|Ta-an|Ta-lai|Ta-lai-hsien
+Damiao	Jiangsu, China	34.264	117.364	50		Ta-miao
+Dancheng	Henan, China	33.644	115.182	50	Q11081988	Tan-ch’eng|Tan-ch’eng-chi
+Danjiangkou	Hubei, China	32.543	111.509	50	Q28799760	Tan-chiang|Tan-chiang-k’ou
+Daokou	Henan, China	35.569	114.516	50	Q49278777	Taokow|Tao-k’ou-chen|Tao-k’ou
+Daotian	Shandong, China	36.834	118.898	50		Tao-t’ien
+Dashiqiao	Liaoning, China	40.637	122.503	50	Q28809346	Ta-shih-ch’iao-chen|Ta-shih-ch’iao|Tashihkiao
+Datong	Anhui, China	32.621	117.063	50	Q28831804	Ta-t’ung
+Datun	Jiangsu, China	34.809	116.902	50		Ta-t’un
+Dawukou	Ningxia, China	39.042	106.396	50	Q28798357	Ta-wu-k’ou|Ta-wei-k’ou
+Daxing	Beijing, China	39.74	116.327	50	Q28798359	Ta-hsing|Ta-hsing-hsien
+Dazhong	Jiangsu, China	33.2	120.458	50	Q10933398	Ta-chung-chen|Ta-feng|Ta-chung-chi
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	Дөрбилҗин
+Fangshan	Beijing, China	39.687	115.997	50	Q28798455	Ta-fang-shan
+Gushu	Anhui, China	31.561	118.481	50	Q10943184	Tang-t’u|Taiping-fu|Tang-t’u-hsien|Tai Ping
+Gusong	Sichuan, China	28.313	105.238	50	Q10913251	古宋|古宋镇
+Hämeenlinna	Kanta-Häme, Finland	60.996	24.464	50	Q31088252	Tavastehus
+Iwaki	Fukushima, Japan	37.05	140.883	50	Q49354590	いわき市|いわき
+Kuchai Lama	Kuala Lumpur, Malaysia	3.085	101.691	50		Taman Kuchai
+Linghai	Liaoning, China	41.165	121.367	50	Q28809657	Ta-ling-ho-chen|Ta-ling-ho-tien-tzu|Ta-ling-ho-tien|Ta-ling-ho
+Longgang	Chongqing, China	29.697	105.714	50	Q11181170	Ta-tsu|Ta-tsu-hsien
+Lushar	Qinghai, China	36.484	101.563	50	Q31853162	T’a-erh-ssu
+Magugpo Poblacion	Davao Region, Philippines	7.447	125.805	50	Q725168	Tagum
+Malabon	National Capital Region, Philippines	14.673	120.94	50		Tanong
+Merelani	Arusha, Tanzania	-3.562	36.979	50	Q35728053	Tanzanite Mine and Deposit
+Olbia	Sardinia, Italy	40.923	9.498	50	Q49280705	Tarranóa
+Pingyi	Shandong, China	35.501	117.631	50	Q28794890	Ta-p’ing-i
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457	Ta-t’ung-hsien|Ta-t’ung
+Sassari	Sardinia, Italy	40.726	8.556	50		Tattari|Tàthari|Tatari
+Tabatinga	Amazonas, Brazil	-4.231	-69.939	50	Q1750030
+Taboão da Serra	São Paulo, Brazil	-23.626	-46.792	50	Q32152835	Tabuão da Serra
+Tacarigua	Carabobo, Venezuela	10.086	-67.92	50	Q32026586
+Tachikawa	Tokyo, Japan	35.709	139.419	50
+Tagajo-shi	Miyagi, Japan	38.3	141	50	Q653355	Tagajō|Tagajō-mura|Tagajō-machi
+Tagawa	Fukuoka, Japan	33.633	130.8	50	Q49368691	Takawa
+Tagbilaran City	Central Visayas, Philippines	9.656	123.852	50	Q1826	Tagbilaran
+Tahara	Aichi, Japan	34.668	137.267	50	Q49368696	Tawara
+Tahe	Heilongjiang, China	52.321	124.698	50	Q10930882	T’a-ho
+Taibai	Chongqing, China	30.825	108.358	50	Q10941676
+Taifu	Sichuan, China	28.982	105.637	50
+Taikkyi	Yangon, Myanmar	17.314	95.963	50
+Tailai	Heilongjiang, China	46.39	123.408	50	Q11145142	T’ai-lai-hsien|T’ai-lai-chen
+Tailândia	Pará, Brazil	-2.947	-48.953	50
+Taitou	Shandong, China	37.027	118.634	50
+Taixing	Jiangsu, China	32.167	120.014	50	Q49279412	T’ai-hsing-chen|T’ai-hsing|T’ai-hsing-ch’eng|Taihing|T’ai-hsing-hsien|Taishing
+Taj Pul	Delhi, India	28.495	77.306	50
+Tajimi	Gifu, Japan	35.317	137.133	50	Q49368724	Tajima|Tajumi|Tazimi|Tadimi
+Takaishi	Osaka, Japan	34.517	135.433	50	Q49368730	Takashi-kita
+Takamatsu	Kagawa, Japan	34.333	134.05	50	Q49295343	Takamatu
+Takaoka	Toyama, Japan	36.75	137.017	50	Q49368733
+Takasago	Hyogo, Japan	34.763	134.792	50	Q869037
+Takeo	Cambodia	10.991	104.785	50	Q27214639	Takêv
+Takizawa	Iwate, Japan	39.803	141.135	50
+Talagang	Punjab, Pakistan	33.073	71.932	50
+Talagante	Santiago Metropolitan, Chile	-33.664	-70.927	50	Q31947280
+Talat Yai	Phuket, Thailand	7.885	98.4	50
+Talatona	Luanda, Angola	-8.918	13.186	50
+Talavera de la Reina	Castille-La Mancha, Spain	39.963	-4.831	50	Q23979439	Talavera del Tajo
+Taling Chan	Bangkok, Thailand	13.777	100.457	50		Tahng Jan
+Taliwang	West Nusa Tenggara, Indonesia	-8.745	116.853	50		Talavang
+Tallang-dong	Jeju-do, South Korea	33.49	126.475	50
+Taman Melati	Kuala Lumpur, Malaysia	3.221	101.723	50
+Taman Melawati	Selangor, Malaysia	3.211	101.748	50		Taman Malawati
+Taman Petaling	Kuala Lumpur, Malaysia	3.199	101.65	50
+Tamana	Kumamoto, Japan	32.947	130.574	50	Q49368770
+Tamba	Hyogo, Japan	35.175	135.031	50
+Tamoios	Rio de Janeiro, Brazil	-22.717	-42.031	50
+Tan An	Tay Ninh, Vietnam	10.536	106.414	50	Q32255474	Tan Am
+Tanabe	Kyoto, Japan	34.822	135.766	50	Q49368778
+Tanashicho	Tokyo, Japan	35.729	139.538	50	Q11577150	Tanashi
+Tanba	Hyogo, Japan	35.16	135.039	50
+Tando Bago	Sindh, Pakistan	24.789	68.965	50	Q7682466
+Tandoni	Tamil Nadu, India	10.926	78.094	50
+Tanfang	Shandong, China	36.7	118.671	50
+Tanghe	Henan, China	32.685	112.832	50	Q13911133	T’ang-ho-hsien|T’ang-ho
+Tangping	Guangdong, China	22.032	111.935	50	Q10931003	T’ang-p’ing-hsü
+Tangwu	Shandong, China	36.447	118.86	50		T’ang-wu-chieh
+Tangxiang	Chongqing, China	29.702	105.724	50
+Tangzhang	Jiangsu, China	34.148	117.254	50
+Tanjung Pandan	Bangka–Belitung Islands, Indonesia	-2.734	107.635	50	Q3056359	Tandjungpandan|Tanjong Pandan|Tandjoengpandan|Tandjong-pandan|Tanjungpandan
+Tanjung Pinang	Riau Islands, Indonesia	0.917	104.458	50	Q26761486	Tandjoengpinang|Tandjungpinang|Tanjungpinang
+Tanjungagung	South Sumatra, Indonesia	-3.937	103.805	50	Q24829112	Tandjungagung|Tandjoengagoeng|Tandjoengagoeag
+Tantou	Guangdong, China	22.751	113.835	50
+Taoluo	Shandong, China	35.274	119.37	50		Taolou|T’ao-lo|Taolekow|T’ao-lo-chen
+Taoyuan	Jiangsu, China	33.853	117.77	50		Tao-yüen
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274
+Taozhuang	Shandong, China	34.85	117.333	50		T’ao-chuang
+Taquara	Rio Grande do Sul, Brazil	-29.651	-50.781	50	Q22033293
+Taquaritinga	São Paulo, Brazil	-21.406	-48.505	50	Q22064410
+Targoviste	Dâmbovița County, Romania	44.925	25.457	50	Q16898233
+Tarime	Mara, Tanzania	-1.35	34.367	50	Q49368826
+Tarub	Central Java, Indonesia	-6.933	109.167	50	Q24829179
+Tarut	Eastern Province, Saudi Arabia	26.573	50.04	50	Q6139119
+Tashan	Jiangsu, China	34.336	117.567	50
+Tatsuno	Hyogo, Japan	34.832	134.543	50
+Tauá	Ceará, Brazil	-6.003	-40.293	50		Tauhá
+Taytay	Calabarzon, Philippines	14.559	121.133	50
+Tân Uyên	Ho Chi Minh City (HCMC), Vietnam	11.084	106.788	50
+Târgu Jiu	Gorj County, Romania	45.05	23.283	50	Q16898275	Târgul-Jiu
+Tây Hồ	Hanoi, Vietnam	21.069	105.811	50
+T’aet’an-ŭp	South Hwanghae, North Korea	38.088	125.298	50		T’aet’an|Taetan-eup
+Wangji	Jiangsu, China	33.983	117.75	50		Ta-wang-chi
+Wangkui	Heilongjiang, China	46.832	126.477	50	Q11092399	Ta-wu-ching-tzu
+Xifeng	Liaoning, China	42.737	124.722	50	Q28805148	T’ao-lu
+Xinzhou	Hainan, China	19.714	109.311	50	Q11082391	Tan-hsien|Tan|Tam-chau|Taan|Tamchow|Tamchiu|Tanchow
+Yamato-Takada	Nara, Japan	34.517	135.75	50		Takadachō
+Yuanlin	Taiwan	23.957	120.576	50	Q713331	T’ai-chung-hsien|T’ai-chung
+Zhangzhai	Jiangsu, China	34.617	116.95	50		Ta-chang-chai
+Tabas	Yazd Province, Iran	33.596	56.924	50	Q767820
+Tarkwa	Western, Ghana	5.304	-1.99	50	Q995439	Tarquah|Takwa
+Baduria	West Bengal, India	22.744	88.787	50	Q585014	বাদুড়িয়া|बादूड़िया
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769	બાયોરા
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371	Tambon Pak Chong
+T’aebaek	Gangwon-do, South Korea	37.176	128.989	49	Q42150
+Tanjung Balai	Riau Islands, Indonesia	1	103.422	49	Q4271751	Tandjungbalai|Tandjung|Tandjoengbalai
+Barpeta	Assam, India	26.323	91.006	49	Q4128071	बारपेटा|बार्पॆट|ବାର୍‌ପେଟା|ಬಾರ್ಪೇಟ|બારપેટા|బార్పేట
+Takahama	Aichi, Japan	34.917	136.983	49	Q49368725
+Talinding	Banjul, Gambia	13.426	-16.673	49
+Tamluk	West Bengal, India	22.301	87.926	49	Q118278
+Jasdan	Gujarat, India	22.037	71.208	48	Q1714838	જસદણ|जसदण|ਜਸਦਨ|జస్దన్
+Tafi Viejo	Tucuman, Argentina	-26.733	-65.261	48	Q2092448	Tafí
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016	جھجر
+Da’an	Chongqing, China	29.383	106.015	48		Ta-an
+Dalu	Chongqing, China	29.73	106.218	48	Q10938101	Ta-lu
+Tevragh Zeina	Nouakchott West, Mauritania	18.099	-15.988	48		Tafragh Zaynah
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Takuapah|Taukopa|Taukopah|Takuwapa|Takola
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Մայրաքաղաք, Նորաքաղաք, Նոր Քաղաք, Քաղաքամայր, Քաղաքուդաշտ
+Tanalur	Kerala, India	10.952	75.91	48
+Takeo	Saga, Japan	33.19	130.021	48~	Q877220
+Damxung	Tibet, China	30.478	91.106	48	Q5212956	Tang-hsiung
+Queimadas	Paraíba, Brazil	-7.358	-35.898	48		Tataguaçu
+Walajapet	Tamil Nadu, India	12.925	79.366	47	Q2716022	বালাযাপেট
+Takashima	Shiga, Japan	35.413	136.016	47	Q845794
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	Taybah|Taiyba|Taiyibi|Taibe|Tayibeh|Taiyibah|Ṭaiyibe|Ṭayibe|Taiyiba|Taibeh|Tayiba
+Tây Mỗ	Hanoi, Vietnam	21.002	105.746	46
+Banka	Bihar, India	24.881	86.923	46	Q1609246	বাঁকা|बाँका|बांका|ବାଙ୍କା
+Tangba	Chongqing, China	30.017	105.797	45	Q10930999	T’ang-pa
+Hashtpar	Gilan Province, Iran	37.797	48.905	45	Q2427450	Tālesh
+Takikawa	Hokkaido, Japan	43.553	141.906	45	Q49368744	Takigawa
+Taman Permas Jaya	Johor, Malaysia	1.511	103.82	45
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	બાંગરપેટ
+Tanda	Rampur, Uttar Pradesh, India	28.976	78.942	45	Q1925445
+Damyang	Jeollanam-do, South Korea	35.319	126.984	45		Tanyō|Tanyang|Tamyang
+Dahuangshan	Jiangsu, China	34.293	117.344	45		Ta-huang-shan
+Bandikui	Rajasthan, India	27.051	76.573	45	Q629203	বান্দিকুই|बांदीकुई
+Balapur	Maharashtra, India	20.666	76.774	45	Q2315612	బాలాపూర్|বালাপুর|બાલાપુર|बालापुर|ಬಾಲಪುರ್|बाळापुर
+Thatta	Sindh, Pakistan	24.747	67.924	44	Q27212	Tatta
+Panambi	Rio Grande do Sul, Brazil	-28.293	-53.502	44	Q22037161	Tabapira
+Tamworth	New South Wales, Australia	-31.09	150.929	44	Q1434796
+Tamu	Sagaing Region, Myanmar	24.217	94.312	44		Tammu|Tana
+Taketoyo	Aichi, Japan	34.85	136.917	44	Q1203232
+Barwala	Haryana, India	29.367	75.908	43	Q4865947	ਬਾਰਵਾਲਾ
+Pedra Branca	Ceará, Brazil	-5.454	-39.717	43	Q22015249	Tabuleiro da Peruca
+Varkala	Kerala, India	8.733	76.717	43	Q1012951	বারকল
+Tarauacá	Acre, Brazil	-8.161	-70.766	43	Q22051308
+Bairgania	Bihar, India	26.741	85.273	43	Q622827	বাইরগনিয়া
+Farmington	New Mexico, United States	36.728	-108.219	43	Q1012695	Tqo Tah
+Taifa	Greater Accra, Ghana	5.658	-0.252	43	Q134559443
+Talence	New Aquitaine, France	44.808	-0.589	43	Q192481	Talença
+Jaspur	Uttarakhand, India	29.279	78.828	43	Q2450948	जसपुर|ஜஸ்பூர்
+Itarema	Ceará, Brazil	-2.92	-39.915	42		Tanque do Meio
+Talghar	Almaty Region, Kazakhstan	43.302	77.238	42	Q2302162	Talgar
+Tadjenanet	Mila, Algeria	36.121	5.987	42	Q2215457
+Baghpat	Uttar Pradesh, India	28.945	77.219	42	Q624402	बागपत|বাঘপাত|બાગપત|ಬಾಗ್ಪಾಟ್|ਬਾਗਪਤ|బాగ్ పట్
+Tiancheng	Chongqing, China	30.868	108.37	42	Q10939275	Tangfangchang
+Teboulba	Monastir Governorate, Tunisia	35.64	10.967	42	Q2400416	Ţabulbah
+Taman Greenwood	Selangor, Malaysia	3.232	101.705	42	Q2775696
+Tatkon	Sagaing Region, Myanmar	24.679	95.074	42
+Tazoult-Lambese	Batna, Algeria	35.482	6.261	42	Q1309744	Tazoult
+Istalif	Kabul, Afghanistan	34.833	69.078	41	Q1674831	Takht-e Istālif
+Tagbina	Caraga, Philippines	8.452	126.171	41	Q155633
+Taounate	Fes-Meknes, Morocco	34.537	-4.64	41	Q2548730	Taounat|Tawnat
+Talcher	Odisha, India	20.949	85.234	41	Q2352219	Talchar
+Lordegan	Chaharmahal and Bakhtiari, Iran	31.513	50.827	41	Q888694	لُرد جَن
+Tarawa	Gilbert Islands, Kiribati	1.328	172.977	40
+Talas	Talas Region, Kyrgyzstan	42.523	72.242	40	Q643955
+Taki	West Bengal, India	22.589	88.933	40	Q3980318
+Ţubarjal	Al Jawf Region, Saudi Arabia	30.5	38.216	40	Q7672929	Ţabarjal
+Tatsunocho-tominaga	Hyogo, Japan	34.864	134.552	40	Q49368849
+Taman Sri Sinar	Kuala Lumpur, Malaysia	3.187	101.651	40
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722	বানসি|बांसी
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842	বায়রা
+Taal	Calabarzon, Philippines	13.88	120.923	40	Q59814
+Liji	Jiangsu, China	33.767	117.783	40		Ta-li-chi
+Tamba-Sasayama	Hyogo, Japan	35.073	135.218	40
+Tanjung Benoa	Bali, Indonesia	-8.755	115.218	40		Tanjungbenoa
+Tarutung	North Sumatra, Indonesia	2.015	98.965	40	Q18715197	Taroeloeng|Taroetoeng
+Tavda	Sverdlovsk Oblast, Russia	58.042	65.272	39	Q196537
+Tay Tuu	Hanoi, Vietnam	21.073	105.73	39
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405	બાલાસિનોર|बालासिनोर|ಬಾಲಸಿನೋರ್|ਬਾਲਾਸਿਨੋਰ
+Talipapa	National Capital Region, Philippines	14.686	121.027	39
+Talata Mafara	Zamfara State, Nigeria	12.568	6.062	39	Q49278285
+Tambopata	Madre de Dios, Peru	-12.672	-69.355	39	Q33505054
+Taibao	Taiwan	23.459	120.332	39		T’ai-pao-li|Ta-pao|T’ai-pao-chuang|T’ai-pao
+Bayana	Rajasthan, India	26.908	77.29	39	Q760257	বায়ানা|बायना
+Tallbisah	Homs, Syria	34.841	36.731	38	Q3458895	Talbiseh|Tall Bissah|Tall Bīsih|Talbīsah
+Tank	Khyber Pakhtunkhwa, Pakistan	32.217	70.383	38	Q49278355
+Tandlianwala	Punjab, Pakistan	31.034	73.133	38	Q3695292
+Thanatpin	Bago Region, Myanmar	17.291	96.575	38	Q7710164	Tanatpin
+Tasgaon	Maharashtra, India	17.037	74.602	38	Q2544755
+Tarikere	Karnataka, India	13.71	75.814	38	Q2552592
+Tayshet	Irkutsk Oblast, Russia	55.933	97.99	38	Q196594	Tashieta|Taishet
+Tayma'	Tabuk Region, Saudi Arabia	27.622	38.539	38	Q27365	Taima|Taimah
+Talattala	Kerala, India	8.874	76.672	38
+Taybad	Razavi Khorasan, Iran	34.74	60.776	38	Q217067	Tāyebāt|Ţayyebāt|Taīabad|Tayebad
+Jhalrapatan	Rajasthan, India	24.542	76.172	38	Q925884	جھالرا پٹن
+Taman Tun Dr Ismail	Kuala Lumpur, Malaysia	3.145	101.626	38
+Bangarmau	Uttar Pradesh, India	26.891	80.211	37	Q607333	बाँगरमऊ
+Jaito	Punjab, India	30.451	74.892	37	Q2008018	જૈતુ|जैतो|ਜੈਤੋ
+Tozeur	Tozeur Governorate, Tunisia	33.92	8.134	37	Q504661	Tawzar
+Tanjung	South Kalimantan, Indonesia	-2.171	115.408	37		Tanjong|Tandjoeng|Tandjung
+Bandipura	Jammu and Kashmir, India	34.417	74.643	37	Q625761	बांडीपूर
+Tange	Gansu, China	34.628	104.841	37	Q13900706
+Tokar	Red Sea, Sudan	18.425	37.729	37	Q1010754	Ţawkar
+Bahadurganj	Bihar, India	26.262	87.824	37	Q622603	বাহাদুরগঞ্জ
+Tamra	Northern, Israel	32.853	35.199	37	Q168176
+Talas	Kayseri, Turkey	38.691	35.554	37	Q836846
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	ಬಾದ್ನಗರ|బాద్ నగర్
+Tamamura	Gunma, Japan	36.3	139.117	36	Q49368769
+Dachang	Chongqing, China	31.269	109.802	36	Q10935610	Ta-ch’ang|Ta-ch’ang-chen
+Shikaripura	Karnataka, India	14.27	75.356	36	Q583911	شکارپور، شموگا
+Tanda	Zanzan, Ivory Coast	7.803	-3.168	36	Q23097255	Tan N’Da
+Talakkad	Kerala, India	10.885	75.931	36	Q7678823	Tallakad
+Tagudin	Ilocos, Philippines	16.936	120.444	36	Q12895
+Tambolaka	East Nusa Tenggara, Indonesia	-9.428	119.238	36	Q7681048
+Tangi	Khyber Pakhtunkhwa, Pakistan	34.301	71.652	36	Q10378074
+Tala	Jalisco, Mexico	20.653	-103.701	35	Q3175338
+Tai Koo	Eastern, Hong Kong	22.284	114.216	35
+Tahuna	North Sulawesi, Indonesia	3.611	125.486	35		Taruna|Tahoena|Tahana
+Taastrup	Capital Region, Denmark	55.65	12.302	35	Q20999	Tåstrup
+Tamura	Fukushima, Japan	37.431	140.603	35	Q734400
+Tangkak	Johor, Malaysia	2.267	102.545	35	Q1187522	Tangkah
+Kathu	Phuket, Thailand	7.918	98.333	35	Q15629541	Tambon Kathu
+Taikoo Shing	Eastern, Hong Kong	22.286	114.219	35
+Targovishte	Bulgaria	43.251	26.572	35	Q185114	Tărgowischte
+Tadif	Aleppo, Syria	36.348	37.531	35	Q7694134	Tâder|Tâdef
+Taoyuan	Yunnan, China	26.228	100.56	35
+Shikarpur	Uttar Pradesh, India	28.281	78.014	35	Q3959470	شکارپور، بلندشہر
+Salgótarján	Nógrád, Hungary	48.099	19.803	35	Q189769	Tarján
+Tage'erqi	Xinjiang, China	38.545	77.257	35		塔尕尔其
+Hirara	Okinawa, Japan	24.804	125.302	34	Q714329	Taira
+Gojo	Nara, Japan	34.35	135.7	34	Q49351611	五條市|五條
+Tábor	South Bohemian Region, Czechia	49.414	14.658	34	Q193721
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	Tangsan
+Rolleston	Canterbury, New Zealand	-43.583	172.383	34	Q1099966	Tauwharekākaho
+Tabount	Drâa-Tafilalet, Morocco	30.903	-6.916	34
+Tai Kok Tsui	Yau Tsim Mong, Hong Kong	22.321	114.163	34		Ta-chiao Tsui|Tai Kok Tsu
+Basudevpur	Odisha, India	21.12	86.729	34	Q712632	ବାସୁଦେବପୁର|বাসুদেবপুর|बासुदेवपुर
+Tabanan	Bali, Indonesia	-8.541	115.125	34	Q25301274
+Tangyan	Shan State, Myanmar	22.494	98.393	34
+Ikaruga	Hyogo, Japan	34.835	134.578	33		Taishi
+Taiobeiras	Minas Gerais, Brazil	-15.808	-42.233	33	Q22065034	Tayobeiras
+Pápa	Veszprém, Hungary	47.33	17.467	33	Q214945	Tapolcafő
+Jukui	Chongqing, China	30.636	107.596	33	Q13694723	黄土坎
+Tanggulangin	East Java, Indonesia	-7.5	112.7	33	Q24829091	Tanggoelangin|Tangoelangin
+Tanguá	Rio de Janeiro, Brazil	-22.73	-42.714	33	Q22033249
+Tangjin	Chungcheongnam-do, South Korea	36.894	126.63	33	Q42089
+Taranagar	Rajasthan, India	28.669	75.032	33	Q2248494
+Tamalous	Skikda, Algeria	36.838	6.64	33	Q1650231
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Tavylga|T’a-mo-chia|Ta-wei-kou|T’a-wei-ka|Tawilga|Tawilgha|Tavilgha
+Mawu	Chongqing, China	29.593	107.313	32		马武|马武镇
+Dagzê	Tibet, China	29.673	91.345	32		Ta-tzu
+Tawaramoto	Nara, Japan	34.554	135.793	32	Q1203159	Taharamoto
+Taman Pelangi	Johor, Malaysia	2.428	102.68	32
+Tanai	Kachin State, Myanmar	26.359	96.72	32
+Tatau	Sarawak, Malaysia	2.883	112.85	32	Q1101555
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		Tang-tsch’ang-tschön|Tang-ch’ang|Tang-ch’ang-chen|Tang-ch’ang-pao|Tanchang
+Taolin	Shandong, China	35.8	119.534	32
+Talikota	Karnataka, India	16.473	76.311	32	Q1026891	Talikoti
+Takahashi	Okayama, Japan	34.783	133.617	32	Q851675	Takahasi
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640	বান্দাবাসী
+Thanneermukkom	Kerala, India	9.663	76.381	32	Q7710607	തണ്ണീർമുക്കം
+Tandalti	White Nile, Sudan	13.017	31.867	31	Q115022
+Ţafas	Daraa, Syria	32.737	36.067	31	Q4120104
+Bagru	Rajasthan, India	26.811	75.547	31	Q625695	বাগ্রু
+Taman Seremban Jaya	Negeri Sembilan, Malaysia	2.683	101.97	31	Q12710949
+San al Hajar al Qibliyah	Sharqia, Egypt	30.975	31.872	31	Q210598	Tanis
+Badami	Karnataka, India	15.915	75.677	31	Q590751	ബാദാമി|बादामी|ಬಾದಾಮಿ|বাদামি
+Tsugaru	Aomori, Japan	40.804	140.403	31	Q372517	つがる|つがる市
+Tabuleiro do Norte	Ceará, Brazil	-5.247	-38.131	31		Taboleiro de Areia|Taboleira|Taboleiro d'Area|Tabuleiro
+Tud	Luxor, Egypt	25.583	32.533	31	Q287731	Ţawd
+Tamesna	Rabat-Salé-Kénitra, Morocco	33.818	-6.917	31	Q3514805
+Tantoyuca	Veracruz, Mexico	21.351	-98.226	31	Q1962159
+Takehara	Hiroshima, Japan	34.338	132.917	31	Q200500	Takekara
+Tarakeswar	West Bengal, India	22.886	88.014	30	Q2453287
+Tagoloan	Northern Mindanao, Philippines	8.54	124.754	30	Q1026274
+Tahla	Fes-Meknes, Morocco	34.05	-4.422	30	Q27512271	Tahala
+Motomiya	Fukushima, Japan	37.514	140.401	30	Q867106	本宮|本宮市
+Tharamangalam	Tamil Nadu, India	11.694	77.97	30	Q2716067	Tāramangalam
+Taunusstein	Hesse, Germany	50.15	8.152	30
+Tambo Grande	Piura, Peru	-4.927	-80.345	30	Q7681046
+Taiping	Yunnan, China	24.661	97.853	30
+Byadagi	Karnataka, India	14.673	75.487	30	Q858385	બાયદગી
+Taman Scientex	Johor, Malaysia	1.512	103.917	30
+Taman Universiti	Johor, Malaysia	1.533	103.615	30	Q7680667
+Talaja	Gujarat, India	21.353	72.035	30	Q766933	તળાજા|तळाजा
+Tebourba	Manouba, Tunisia	36.829	9.839	30	Q3099155	Ţaburbah
+Baddi	Himachal Pradesh, India	30.958	76.791	30	Q462577	বাদ্দি
+Tallkalakh	Homs, Syria	34.668	36.26	30	Q24341	Talkalakh|Tall Kalakh
+Tangub	Northern Mindanao, Philippines	8.062	123.748	30		Tangob
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	Ta-ch’ang-shan-tao
+Fălticeni	Suceava, Romania	47.45	26.3	30	Q16898545	Tâmpeşti
+Tabou	Bas-Sassandra, Ivory Coast	4.423	-7.353	29	Q24910870	Tabu
+Talakkolattur	Kerala, India	11.354	75.758	29
+Tarsadi	Gujarat, India	21.47	72.952	29
+Tambunan	Sabah, Malaysia	5.717	116.4	29
+Tayyibat al Imam	Hama, Syria	35.266	36.712	29	Q7689761	Ţaybat al Imām ‘Alī|Ţaybat al Imām|Taïbet el Imâm
+Hoshakuji	Tochigi, Japan	36.633	139.983	29		Takanezawa
+Mapun	Mimaropa, Philippines	6.975	118.514	29	Q155241	Tana’ Mapun
+Wutan	Chongqing, China	29.257	106.063	29	Q10297141	吴滩|吴滩镇
+Basni	Rajasthan, India	27.172	73.645	29	Q712619	বাস্নি বেলিমা|बासनी बेलिमा
+Tabira	Pernambuco, Brazil	-7.591	-37.539	29	Q22014327
+Tanah Merah	Kelantan, Malaysia	5.8	102.15	29	Q7311160	Tanah Merak
+Tame	Arauca Department, Colombia	6.461	-71.736	29	Q23682084
+Tandag	Caraga, Philippines	9.078	126.199	29	Q155674
+Yakuplu	Istanbul, Turkey	40.989	28.676	29	Q49371193	Tarakatya
+Yoshioka	Miyagi, Japan	38.441	140.876	29		Taiwa
+Tanuma	Tochigi, Japan	36.367	139.583	29	Q199838
+Târnăveni	Mureș County, Romania	46.332	24.297	29	Q16898421
+Toshbuloq	Namangan, Uzbekistan	40.916	71.578	29	Q18756770	Tashbulak
+Tainai	Niigata, Japan	38.065	139.406	29	Q877266
+Banswada	Telangana, India	18.377	77.88	28	Q3428196	বাঁশবাদা|બાંસવાડા|बांसवाड़ा|బాన్సువాడ
+Tampin	Negeri Sembilan, Malaysia	2.47	102.23	28	Q2206951
+Talamba	Punjab, Pakistan	30.527	72.241	28	Q33504956
+Tapah Road	Perak, Malaysia	4.167	101.2	28	Q7684410	Tapah Lu
+Bamor	Madhya Pradesh, India	24.893	78.151	28	Q622611	বামোর|बानमोर
+Jaswantnagar	Uttar Pradesh, India	26.883	78.903	28	Q2441652	जसवंतनगर
+Takahagi	Ibaraki, Japan	36.717	140.717	28	Q520428
+Tanout	Zinder Region, Niger	14.971	8.888	28	Q448966
+Tarui	Gifu, Japan	35.367	136.533	27	Q1345531
+Tamansourt	Marrakesh-Safi, Morocco	31.755	-8.11	27
+Taverny	Île-de-France, France	49.025	2.217	27	Q275589
+Tanguiéta	Atakora, Benin	10.621	1.267	27	Q21788861	Tangoueita|Tangueita
+Bagepalli	Karnataka, India	13.783	77.797	27	Q633164	বাগেপল্লী|बागेपल्ली|ಬಾಗೇಪಲ್ಲಿ|బాగేపల్లి
+Taupo	Waikato Region, New Zealand	-38.683	176.083	27	Q2397257
+Tara	Omsk Oblast, Russia	56.896	74.369	27	Q196607
+Tawakule	Xinjiang, China	37.759	80.217	27
+Takada	Gifu, Japan	35.3	136.567	27		Takata
+Taungup	Rakhine, Myanmar	18.856	94.241	27	Q7688764	Taung-gup|Taunggôk
+Görogly	Dasoguz, Turkmenistan	41.65	59.916	27	Q2977840	Takhta|Tagta
+Baloda Bazar	Chhattisgarh, India	21.657	82.161	27	Q625680	বালোদা বাজার
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	બારવાહા
+Tayu	Central Java, Indonesia	-6.54	111.052	26	Q24829236	Tajoe|Tajoe-wetan|Taju
+Taloda	Maharashtra, India	21.561	74.212	26	Q2570716	Talode|તળોદા|तळोदा|தளோடே
+Kuoyiqi	Xinjiang, China	37.355	79.721	26		阔依其
+Tamboril	Ceará, Brazil	-4.832	-40.321	26	Q22014408	Tambari
+Tekkalakote	Karnataka, India	15.534	76.877	26	Q429171	Takkalakote
+Temse	Flanders, Belgium	51.128	4.214	26	Q31549581	Tamse|Tamise|Tamsch
+Sungai Udang	Melaka, Malaysia	2.269	102.143	26	Q2253266	双溪乌浪
+Taman OUG	Kuala Lumpur, Malaysia	3.073	101.676	26
+Tirawari	Haryana, India	29.801	76.928	26		Taraori
+Santa Isabel do Rio Negro	Amazonas, Brazil	-0.414	-65.019	26	Q22053601	Tapuracuara|Tapurucuara|Tapuruquá|Tapuruquára
+Tacámbaro de Codallos	Michoacán, Mexico	19.236	-101.458	26	Q20285962	Tacambaro|Tacámbaro de Collados
+Tall Rif‘at	Aleppo, Syria	36.472	37.095	26	Q7697511	Tal Refaat
+Taquaritinga do Norte	Pernambuco, Brazil	-7.903	-36.044	26	Q22014507	Taquaretinga
+Talikkulam	Kerala, India	10.44	76.095	26
+Bannur	Karnataka, India	12.333	76.862	25	Q622613	বান্নুর
+At Tafilah	Tafielah, Jordan	30.838	35.604	25	Q2550996	Tafileh|Tafīla|Tafile
+Nantou	Shenzhen, Guangdong, China	22.536	113.916	25	Q10907342	Ta-hsin-chieh
+Babra	Gujarat, India	21.846	71.305	25	Q8239185	বাবরা|બાબરા|बाबरा|ಬಾಬ್ರಾ
+Tanabi	São Paulo, Brazil	-20.626	-49.649	25	Q22064414	Tanaby
+Bagha Purana	Punjab, India	30.688	75.098	25	Q625714	বাঘা পুরানা|बाघा पुराना|ਬਾਘਾ ਪੁਰਾਣਾ
+Taquari	Rio Grande do Sul, Brazil	-29.8	-51.864	25	Q22033334	Taquary
+Tatarsk	Novosibirsk Oblast, Russia	55.221	75.982	25	Q196622
+Tanjungtiram	North Sumatra, Indonesia	4.061	98.37	25	Q24818428	Tandjungtiram|Tandjoengtiram
+Taman Desa	Kuala Lumpur, Malaysia	3.106	101.687	25
+Talisay	Calabarzon, Philippines	14.092	121.022	25	Q59825
+Tarana	Madhya Pradesh, India	23.334	76.043	25	Q2248410
+Tacaratu	Pernambuco, Brazil	-9.105	-38.149	25
+Dalandzadgad	Ömnögovĭ, Mongolia	43.571	104.425	25	Q822808	Ta-lan-ken-kuo-lo|Ta-leng-keng Miao
+Takum	Benue State, Nigeria	7.267	9.983	25	Q33504928
+Talwara	Punjab, India	31.938	75.887	25	Q2465707
+Tattankuttai	Tamil Nadu, India	11.435	77.724	25
+Tarpon Springs	Florida, United States	28.146	-82.757	25	Q647103	Tarpon Spgs
+Tandai	Guadalcanal Province, Solomon Islands	-9.447	159.945	25
+Taluker Char Doani	Khulna Division, Bangladesh	22.14	89.941	25
+Tamazunchale	San Luis Potosí, Mexico	21.26	-98.789	25	Q2471832
+Tapejara	Rio Grande do Sul, Brazil	-28.068	-52.014	25	Q22033262
+Itabaiana	Paraíba, Brazil	-7.329	-35.333	24	Q22021070	Tabaiana
+Taiping	Chongqing, China	30.262	107.293	24		T’ai-p’ing-chen
+Taquarituba	São Paulo, Brazil	-23.533	-49.244	24	Q22064409	Taquary
+Tayga	Kuzbass, Russia	56.065	85.622	24	Q196592	Taiga
+Tarch’a Sodo	South West Ethiopia Peoples' Region, Ethiopia	7.151	37.172	24	Q127625265
+Gampola	Central Province, Sri Lanka	7.164	80.57	24	Q8264065	ගම්පොල
+Tai’an	Chongqing, China	30.066	105.809	24		T’ai-an-ch’ang
+Tak	Thailand	16.87	99.129	24	Q118901	Tark
+Takelsa	Nabeul Governorate, Tunisia	36.783	10.633	24	Q2557364	Tāklisah
+Davlekanovo	Bashkortostan Republic, Russia	54.218	55.031	24	Q134740	Дәүләкән
+Bajpur	Uttarakhand, India	29.153	79.108	24	Q637878	बाजपुर|ବାଜପୁର|ਬਾਜਪੁਰ
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853	ดอกคำใต้
+Tansen	Lumbini Province, Nepal	27.867	83.546	24	Q1499762	Tānsing
+Balod	Chhattisgarh, India	20.731	81.206	24	Q921009	বালোদ|બાલોદ|बालोद
+Tadotsu	Kagawa, Japan	34.275	133.75	24	Q49368683
+Tash-Kumyr	Jalal-Abad Region, Kyrgyzstan	41.346	72.217	24	Q2283488	Tash-Kömür|Tashkumör
+Tacoronte	Canary Islands, Spain	28.477	-16.41	24	Q23979426
+Tamandaré	Pernambuco, Brazil	-8.756	-35.1	24	Q22014390
+Tabay	Mérida, Venezuela	8.632	-71.078	24	Q1998750	Tabai
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	Tall Kaif|Tall Kayf
+Jhinjhak	Uttar Pradesh, India	26.561	79.734	23	Q269511	جھن جھک
+Takahata	Yamagata, Japan	38.002	140.191	23	Q772103
+Tamboril	Santiago Province, Dominican Republic	19.485	-70.611	23	Q23760505
+Tam Giang	Ca Mau, Vietnam	8.8	105.183	23	Q7680456
+Tapa	Punjab, India	30.298	75.369	23
+Turabah	Mecca Region, Saudi Arabia	21.214	41.633	23	Q7856500	Taraba
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	বাইকম
+Tatsuno-kita	Nara, Japan	34.597	135.693	23
+Tata	Komárom-Esztergom, Hungary	47.653	18.318	23	Q329768
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	Tarangambādi
+Taesal-li	Chungcheongnam-do, South Korea	36.971	126.454	23	Q27267165	Taisan-ri|Taesan-ni|Taesan
+Masis	Ararat, Armenia	40.066	44.437	23	Q2001643	Takhanshalu|Մասիս
+Kampung Tanjung Minyak	Melaka, Malaysia	2.267	102.2	23		Tanjong Minyak|Tanjung Minyak
+BungoTakada	Oita, Japan	33.557	131.445	23	Q857281	Takata
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	Tarchiha|Tarshihah
+Lintan Chengguanzhen	Gansu, China	34.689	103.352	23	Q10929357	Taochow Old City|Taochow
+Tashtagol	Kuzbass, Russia	52.768	87.888	23	Q196629	Tashtapol|Tashtogol
+Takabo	Tokushima, Japan	34.128	134.534	23		Takafusa|Takabusa
+Takinomiya	Kagawa, Japan	34.246	133.923	23
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	شعبية يفرن
+Kone Ta La Paung	Yangon, Myanmar	17.008	96.15	23		Talabaung
+Jaitaran	Rajasthan, India	26.204	73.937	23	Q2007146	જૈતરણ|जैतारण|ஜைதாரன்
+Taoru	Haryana, India	28.212	76.95	23	Q2557937
+Sliema	Malta	35.912	14.502	23	Q20922948	Tas-Sliema
+Tha Mai	Chanthaburi, Thailand	12.622	102.005	22	Q15980679	Talat Amphoe Tha Mai
+Tanjung Sepat	Selangor, Malaysia	2.658	101.563	22	Q7683441	Tanjong Sepat
+Tabligbo	Maritime, Togo	6.583	1.5	22	Q2528080	Tablizhbo
+Tafiré	Vallée du Bandama, Ivory Coast	9.069	-5.164	22	Q920720	Taffire-Soba
+Taveta	Taita Taveta, Kenya	-3.399	37.683	22	Q2096406
+Taphan Hin	Phichit, Thailand	16.221	100.42	22	Q15980698
+Tazah Khurmatu	Kirkuk, Iraq	35.302	44.326	22	Q7690384	Taza Khurmath|Tazah Khormatu|Taza Khormatu|Tāza Khurmātū|Taze Xurmatû|Tāzat Khūrmātū
+Dagana	Saint-Louis, Senegal	16.477	-15.6	22~	Q608073	Tagana
+Tauramena	Casanare Department, Colombia	5.018	-72.747	22	Q23730198
+South Lake Tahoe	California, United States	38.933	-119.984	22	Q983602	Tahoe Valley|Tallac Village
+Balachaur	Punjab, India	31.061	76.302	22	Q632824	বালাচৌর|બાલાચૌર|ಬಾಲಚೌರ್
+Taylors	South Carolina, United States	34.92	-82.296	22	Q1669602
+Takaba	Mandera County, Kenya	3.355	40.223	22
+Tammampatti	Tamil Nadu, India	11.441	78.489	22
+Tanki Leendert	Aruba	12.539	-70.02	22		Tanki Lender
+Bansdih	Uttar Pradesh, India	25.884	84.218	21	Q637106	বাঁশদি|બાંસ્દી|बांदिह्
+Tambaú	São Paulo, Brazil	-21.705	-47.274	21	Q22033235	Tambahú
+Taperoá	Bahia, Brazil	-13.538	-39.099	21	Q22033278	Taperuá
+Taurage	Tauragė County, Lithuania	55.252	22.29	21	Q193787	Taurogen|Taurogi|Tauroggen
+Tanushimarumachi-toyoki	Fukuoka, Japan	33.35	130.683	21	Q49368806	Tanushimaru
+Talala	Gujarat, India	21.055	70.529	21
+Tabursuq	Béja Governorate, Tunisia	36.457	9.248	21	Q1890362
+Shuren	Chongqing, China	29.987	107.739	21	Q11110433	Ta-pai-shu
+Taïbet	Touggourt, Algeria	33.085	6.389	21	Q3513962
+Ţorqabeh	Razavi Khorasan, Iran	36.31	59.373	21	Q2420673	Targhobeh
+Tadmaït	Tizi Ouzou, Algeria	36.744	3.9	21	Q3513734
+Tambuwal	Sokoto, Nigeria	12.406	4.646	21	Q49278292	Tambawal|Tambawel
+Badnawar	Madhya Pradesh, India	23.022	75.233	21	Q584989	বাদনাওয়ার|ಬಾದ್ನಾವರ್
+Banga	Punjab, India	31.189	75.995	21	Q3634124	বাঙা
+Yongning	Yunnan, China	27.833	100.667	21		Ta-lan
+Barapali	Odisha, India	21.19	83.587	21	Q712508	বারাপালি
+Tai Wo Hau	Kwai Tsing, Hong Kong	22.367	114.123	21
+Piqua	Ohio, United States	40.145	-84.242	21	Q998596	Tawixtwi
+Lockport	New York, United States	43.171	-78.69	21	Q1077109	Ta-ga-ote
+Talwandi Sabo	Punjab, India	29.984	75.082	21		Talwandi
+Takanosu	Akita, Japan	40.223	140.366	21	Q2389168
+Daguan	Chongqing, China	29.255	106.977	21		Ta-kuan
+Xincheng	Gansu, China	34.674	103.587	21		Taochow|T’ao-chou|Taochzhou
+Târgu Neamţ	Neamț County, Romania	47.2	26.367	20	Q16898449	Târgul Neamţ
+Taloc	Western Visayas, Philippines	10.575	122.895	20	Q31544366	Taluc
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790
+Tanhaçu	Bahia, Brazil	-14.021	-41.248	20	Q22033253
+Jhalu	Uttar Pradesh, India	29.336	78.226	20	Q2441614	جھالو
+Tata	Souss-Massa, Morocco	29.744	-7.973	20	Q1780997	Tatta
+Basi	Fatehgarh Sahib, Punjab, India	30.689	76.401	20	Q708589	বাস্সি পাথনা
+Takanabe	Miyazaki, Japan	32.133	131.5	20	Q1206737
+Thiadiaye	Thies, Senegal	14.42	-16.703	20	Q3523969	Tatadem
+Târgu Secuiesc	Covasna County, Romania	46	26.133	20	Q16898224	Târgu-Săcuesc|Târgul Săcuesc|Tarcu Sacuesc
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Taphus|Tap Hus|Taphuus|Tappus|Tap House|Taphys|Taphuis
+Tandahimba	Mtwara, Tanzania	-10.75	39.633	20	Q49368782
+Takhatpur	Chhattisgarh, India	22.129	81.87	20	Q2734491
+Tai Wai	Sha Tin, Hong Kong	22.373	114.179	20	Q844025
+Bali	Rajasthan, India	25.197	73.291	20~	Q632862	বালি|बाली|બાલી|ಬಾಲಿ|బాలి
+Tabarka	Jendouba Governorate, Tunisia	36.954	8.758	20	Q986213	Tabarqa|Tabarca|Ţabarqah
+Talitay	Autonomous Region in Muslim Mindanao, Philippines	7.033	124.7	20	Q31544058	Talita
+Jhinjhana	Uttar Pradesh, India	29.521	77.225	20	Q2441593	جھنجھانہ
+Tamuning-Tumon-Harmon Village	Tamuning, Guam	13.488	144.781	20	Q933714
+Tai’an	Chongqing, China	30.796	108.659	20
+Tadjoura	Tadjourah, Djibouti	11.788	42.882	20	Q820972	Tagiura|Tadjura|Tājūrah
+Teminabuan	Southwest Papua, Indonesia	-1.442	132.014	19	Q2578893	Taminaboean
+Jansath	Uttar Pradesh, India	29.325	77.85	19	Q2441565	জনসাথ|જનસથ|ಜನ್ಸಾಥ್|జన్సాథ్
+Taquarana	Alagoas, Brazil	-9.645	-36.497	19	Q22014503
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Taza-Bazar|Täzebazar
+Tamenglong	Manipur, India	25.016	93.485	19	Q633446
+Tajerouine	Kef Governorate, Tunisia	35.892	8.553	19	Q3175916	Tadjrouïne|Tadjerouine
+Marechal Thaumaturgo	Acre, Brazil	-8.941	-72.792	19	Q22051326	Taumaturgo
+Helin	Chongqing, China	30.581	107.681	19	Q10921577	马家场
+Kajiya	Hyogo, Japan	35.067	134.917	19		Taka
+Taşova	Amasya, Turkey	40.76	36.322	19	Q225506
+Agidel	Bashkortostan Republic, Russia	55.909	53.934	19	Q102737	Takmalachuk
+Ipil	Zamboanga Peninsula, Philippines	7.784	122.586	19	Q131850	Tayun
+Tarumizu	Kagoshima, Japan	31.483	130.7	19	Q847591	Tarumi
+Tatsuno	Nagano, Japan	35.984	137.997	19	Q1347504
+Tal'menka	Altai Krai, Russia	53.821	83.571	19	Q201979	Tal’menskoye
+Dashun	Chongqing, China	29.57	107.045	19		Ta-shun
+Tadikombu	Tamil Nadu, India	10.439	77.955	19
+Nakhl-e Taqi	Bushehr, Iran	27.498	52.587	19	Q2632780	Tagi
+Tamazula de Gordiano	Jalisco, Mexico	19.68	-103.251	19	Q3174463
+Banaur	Punjab, India	30.554	76.719	19	Q629171	বানয়ৌর
+Takenotsuka	Tokyo, Japan	35.794	139.796	19
+Tak Long Estate	Kowloon City, Hong Kong	22.33	114.203	19
+Talitsa	Sverdlovsk Oblast, Russia	57.011	63.733	19	Q196603
+Toshloq	Fergana, Uzbekistan	40.477	71.768	19	Q4453032	Tashlak
+Tarko-Sale	Yamalo-Nenets, Russia	64.916	77.775	19	Q196611	Tarka-Sale|Tarsale
+Taftan	Balochistan, Pakistan	28.947	61.587	19	Q12812038
+Janub as Surrah	Al Farwaniyah, Kuwait	29.269	47.978	18	Q27347142	جَنُوب اَلسُّرَّة
+Taft	Yazd Province, Iran	31.744	54.203	18	Q30901
+Taió	Santa Catarina, Brazil	-27.116	-49.998	18		Tayo
+Talod	Gujarat, India	23.351	72.95	18	Q2570216
+Taku	Saga, Japan	33.277	130.109	18
+Thala	Kasserine Governorate, Tunisia	35.572	8.67	18	Q1975233	Tālah
+Tavernes de la Valldigna	Valencia, Spain	39.072	-0.266	18	Q23979414	Tabernas|Tabernes de Valldigna
+Tarifa	Andalusia, Spain	36.014	-5.607	18	Q31925095
+Tamallalt	Marrakesh-Safi, Morocco	31.819	-7.514	18		Tamelet el Djedid|Tamelelt|Tamelelt el Jedid|Tamelet ej Jdid|Tamelit ej Jedid|Tamelelte el Djedid|Tamelelt Jdida
+Jhalda	West Bengal, India	23.365	85.976	18	Q971904	جھالدا
+Tarakea	Kilimanjaro, Tanzania	-3.001	37.564	18
+Taiping	Chongqing, China	29.904	106.039	18
+Taufkirchen	Bavaria, Germany	48.049	11.617	18
+Tartarugalzinho	Amapá, Brazil	1.506	-50.912	18
+Takoma Park	Maryland, United States	38.978	-77.007	18	Q754271	Takoma
+Tai Shui Hang	Sha Tin, Hong Kong	22.406	114.224	18
+São Miguel do Tapuio	Piauí, Brazil	-5.504	-41.323	18	Q22013986	Tapuio
+Istiqlol	Sughd, Tajikistan	40.57	69.642	18	Q2391218	Taboshary|Taboshar
+Tapolca	Veszprém, Hungary	46.882	17.441	18	Q288413	Tapolcza|Tapolezai
+Tai Mei Tuk	Tai Po, Hong Kong	22.474	114.235	18		Tai Po Hoi Bun
+Tebela	South Ethiopia Regional State, Ethiopia	6.706	37.77	18	Q108239161	Tabala
+Tajpur	Uttar Pradesh, India	29.162	78.485	18	Q26780062
+Banki	Odisha, India	20.379	85.53	18	Q2563333	ବାଙ୍କୀ|বাঙ্কী|बांकी
+Tallmadge	Ohio, United States	41.101	-81.442	18	Q1018302	Talmadge Center
+Banapur	Odisha, India	19.779	85.17	17	Q632773	ବାଣପୁର|বানাপুর|बाणपुर
+Taşköprü	Kastamonu, Turkey	41.51	34.214	17	Q3906644	Taskoeprue
+Tadigadapa	Andhra Pradesh, India	16.471	80.697	17
+Tanji	Western, Gambia	13.35	-16.789	17	Q1188686	Tanjen|Tanje
+Bagdogra	West Bengal, India	26.699	88.312	17	Q4841529	बागडोगरा|বাগডোগরা
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176	Tambon Mae Ramat
+Takhatgarh	Rajasthan, India	25.322	73.005	17	Q2720802
+Talwandi Bhai	Punjab, India	30.856	74.93	17	Q2545086
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	Takbar
+Balugaon	Odisha, India	20.178	85.113	17	Q632799	বালুগাঁও|बालुगाँव|ବାଲୁଗାଁ
+Tangla	Assam, India	26.657	91.914	17	Q2733004
+Tanque Novo	Bahia, Brazil	-13.546	-42.491	17
+Taleigao	Goa, India	15.469	73.833	17	Q7679155
+Tirebolu	Giresun, Turkey	41.007	38.814	17	Q996077	Tarablus
+Tangfang	Chongqing, China	31.393	109.309	17
+Takanini	Auckland, New Zealand	-37.039	174.928	17	Q7677177	Takaanini
+Takatsukadai	Nara, Japan	34.583	135.726	17
+Tapauá	Amazonas, Brazil	-5.628	-63.183	17
+Taxkowrük	Xinjiang, China	43.893	81.306	17		Tashikeruike|Taxkowruek
+Tadó	Chocó, Colombia	5.264	-76.562	17	Q23682029
+Tapiramutá	Bahia, Brazil	-11.847	-40.791	17	Q22033285
+Teboulbou	Gabès Governorate, Tunisia	33.846	10.114	17		Ţabulbū
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		Ta-lan-k’o-pu|Ta-lan-k’u-pu
+Tassin-la-Demi-Lune	Auvergne-Rhône-Alpes, France	45.755	4.788	17	Q1647506	Tassin-la-Lûne|Tassin|Tassin la Demi Lena
+Tanakpur	Uttarakhand, India	29.074	80.111	17	Q2317343
+Tanque Verde	Arizona, United States	32.252	-110.737	17	Q1862070
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Tanyong Mas|Tanyong Mat
+Bawal	Haryana, India	28.072	76.583	17	Q759164	বাওয়াল|बावल|బావల్
+Makhan Nagar	Madhya Pradesh, India	22.703	77.935	17	Q765367	বাবাই|बाबई|ಬಾಬಾಯಿ|బాబాయ్
+Taylor	Texas, United States	30.571	-97.409	17	Q981995
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392	বাইহার
+Jhusi	Uttar Pradesh, India	25.437	81.906	17	Q2308530	جھوسی
+Easton	Maryland, United States	38.774	-76.076	17	Q754306	Talbot Court House|Talbot Town|Talbot Courthouse
+Baliguda	Odisha, India	20.2	83.909	17	Q4850890	बालिगुड़ा|ବାଲିଗୁଡ଼ା
+Tahlequah	Oklahoma, United States	35.915	-94.97	17	Q736809
+Tadaoka-higashi	Osaka, Japan	34.487	135.399	17		Tadaoka
+Tanauan	Eastern Visayas, Philippines	11.109	125.016	17	Q213431
+Tàrrega	Catalonia, Spain	41.647	1.14	17	Q23992106
+Guadalupe Victoria	Durango, Mexico	24.447	-104.123	17	Q5124149	Tapona
+Tafresh	Markazi, Iran	34.693	50.016	16	Q614236
+Tasbuget	Kyzylorda, Kazakhstan	44.77	65.555	16	Q4452304	Tasböget
+Kampung Tanjung Karang	Selangor, Malaysia	3.424	101.185	16	Q33450789	Tanjong Karang
+Taree	New South Wales, Australia	-31.911	152.454	16	Q1543632
+Tapejara	Paraná, Brazil	-23.733	-52.873	16	Q22033261
+Jasidih	Jharkhand, India	24.514	86.646	16	Q2558207	जसीडीह|জসিডি
+Tamuín	San Luis Potosí, Mexico	22.006	-98.78	16	Q2655761
+Bahula	West Bengal, India	23.652	87.165	16	Q627065	ବାହୁଳା
+Tarqui	Huila Department, Colombia	2.112	-75.824	16	Q23682139	Tanqui
+Tevaram	Tamil Nadu, India	9.897	77.281	16	Q2229158	Tawarum
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Դիլիջան|Դիլի|Դիլինան
+Taqah	Dhofar, Oman	17.048	54.391	16	Q1023534	Taqa|Taga|Takah
+Tadley	England, United Kingdom	51.35	-1.129	16	Q773052
+Bari Sadri	Rajasthan, India	24.413	74.473	16	Q712396	বারি সাদ্রি|બારી સાદ્રી|ಬಾರಿ ಸದ್ರಿ|బారిసద్రి
+Talladega	Alabama, United States	33.436	-86.106	16	Q79975	Talladegee|Talladigger|Taladega|Talatekah
+Bagar	Rajasthan, India	28.188	75.5	16	Q622610	বাগ্গার
+Tarancón	Castille-La Mancha, Spain	40.009	-3.007	16	Q24011487
+Baberu	Uttar Pradesh, India	25.547	80.704	16	Q590070	বাবেরু|બાબેરુ|ಬಾಬೆರು
+Talacogon	Caraga, Philippines	8.456	125.784	16
+Tachiarai	Fukuoka, Japan	33.4	130.617	16
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Talung
+Fengling	Chongqing, China	31.319	109.555	16		Tanjia Citang
+Taranagar	Tripura, India	23.969	91.371	15
+Tavares	Florida, United States	28.804	-81.726	15	Q2152335
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132	बाह|બાહ|బా
+Tagas	Bicol Region, Philippines	13.167	123.717	15	Q31542010
+Bantva	Gujarat, India	21.488	70.076	15	Q625718	બાંટવા (તા. માણાવદર)|बांटवा
+Tapurah	Mato Grosso, Brazil	-12.737	-56.514	15
+Tanjia	Chongqing, China	31.456	108.499	15		T’an-chia-pa
+Charam	Kohgiluyeh and Boyer-Ahmad, Iran	30.756	50.745	15	Q888941	Tal Gerd|Tal Gerd Chorām|Tall Gerd-e Charām|Tal Gard
+Taşucu	Mersin, Turkey	36.321	33.882	15	Q287715
+Tavira	Faro, Portugal	37.127	-7.649	15	Q49291381
+Pupri	Bihar, India	26.471	85.703	15	Q2453330	জনকপুর রোড|जनकपुर रोड
+Tangancícuaro de Arista	Michoacán, Mexico	19.887	-102.207	15	Q20286295	Tangancicuaro|Tangacícuaro
+Tamaru	Mie, Japan	34.483	136.633	15		Tamaki
+Tamarana	Paraná, Brazil	-23.723	-51.097	15
+Larkhall	Scotland, United Kingdom	55.733	-3.967	15	Q1012019	Taigh na h-Uiseig
+Ifatsy	Fitovinany Region, Madagascar	-22.4	47.75	15	Q3148087	Lfatsy
+Takasaka	Saitama, Japan	36	139.4	15
+Tal	Madhya Pradesh, India	23.72	75.385	15	Q26780065
+Tanakkangulam	Tamil Nadu, India	9.888	78.04	14
+Taloje	Maharashtra, India	19.086	73.098	14		Talode Panchnad
+Bansgaon	Uttar Pradesh, India	26.55	83.345	14	Q625687	বাঁশগাঁও|બાંસગાંવ|बाँसगाँव
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	বাঁশদা
+Takkolam	Tamil Nadu, India	13.016	79.733	14
+Barhi	Madhya Pradesh, India	23.903	80.815	14	Q709090	বাড়ি
+Basugaon	Assam, India	26.467	90.42	14	Q712428	বাসুগাঁও|बासूगाँव
+Talbehat	Uttar Pradesh, India	25.044	78.434	14	Q2717509	Tālbahat
+Tekanpur	Madhya Pradesh, India	25.994	78.283	14	Q2552125	Takenpur
+Baloda	Chhattisgarh, India	22.139	82.482	14	Q622838	বালোদা
+Thathaiyangarpet	Tamil Nadu, India	11.124	78.449	13	Q2715573	Tāttayyangārpettai
+Balichak	West Bengal, India	22.365	87.553	13	Q627043	বালিচক|बालिचक
+Tati	Jharkhand, India	23.377	85.438	13
+Bandora	Goa, India	15.408	73.981	13	Q720252	বান্দোরা
+Talainayar Agraharam	Tamil Nadu, India	10.561	79.772	13
+Tamaraikkulam	Tamil Nadu, India	10.109	77.555	12
+Barghat	Madhya Pradesh, India	22.031	79.733	12	Q613463	বারঘাট
+Balimila	Odisha, India	18.252	82.107	12	Q622840	বালিমেলা|बालिमेला|ବାଲିମେଳା|బాలిమేళా
+Benaulim	Goa, India	15.264	73.928	12	Q2564851	बाणावली
+Tamarakutamkudiyiruppu	Tamil Nadu, India	8.101	77.494	12
+Charari Sharief	Jammu and Kashmir, India	33.863	74.765	12	Q886556	Tasrār Sharīf
+Talaiyur	Tamil Nadu, India	11.01	76.849	12
+Takalghat	Maharashtra, India	20.915	78.947	11
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	Tang Shyo|Tawang Shyo|T’a-wan|Tawang|তওয়াং
+Bagli	Madhya Pradesh, India	22.641	76.349	11	Q2719910	బాగ్లి|বাগলি|બાગલી|बागली
+Takli	Maharashtra, India	20.471	75.024	11		Takali Pr. Chalisgaon
+Talgram	Uttar Pradesh, India	27.048	79.648	11	Q2717357
+Talen	Madhya Pradesh, India	23.569	76.728	11	Q2720317
+Buxwaha	Madhya Pradesh, India	24.251	79.286	10	Q857776	বাক্সওয়াহা
+Tankara	Gujarat, India	22.656	70.749	10	Q7683522
+Tangdhar	Jammu and Kashmir, India	34.398	73.86	9.9
+Jasrana	Uttar Pradesh, India	27.236	78.652	9.9	Q774370	જસરાણા|जसराना|ಜಸ್ರಾನ್|ஜஸ்ரானா|జస్రాన
+Barsana	Uttar Pradesh, India	27.648	77.376	9.8	Q712494	বারসানা
+Bakani	Rajasthan, India	24.286	76.237	9.8	Q638714	বাকানি
+Tarlapalli	Telangana, India	18.834	79.491	9.7
+Talpadi	Karnataka, India	12.766	74.889	9.5		Talapady
+Tapukrah	Rajasthan, India	28.111	76.833	9.5		Tapookra
+Bagh	Madhya Pradesh, India	22.359	74.791	9.3	Q1924964	বাগ|बाग
+Baldeogarh	Madhya Pradesh, India	24.756	79.067	9.1	Q637094	বালদেওগড়
+Tazhakudi	Tamil Nadu, India	8.235	77.453	9.0
+Baba Bakala	Punjab, India	31.555	75.264	8.9	Q4074110	बाबा बकाला|ਬਾਬਾ ਬਕਾਲਾ|బాబా బకాలా
+Tarapur Pt VI	Assam, India	24.852	92.767	8.8
+Bageshwar	Uttarakhand, India	29.837	79.772	8.7	Q638649	বাগেস্বর|बागेश्वर|ବାଗେଶ୍ୱର|ਬਾਗੇਸਵਰ|బాగేస్వర్
+Bagnan	West Bengal, India	22.933	88.139	8.5	Q26792212	বাগনান
+Bamora	Madhya Pradesh, India	24.055	78.089	8.5	Q636529	বামোরা
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	বমডিলা
+Tarabha	Odisha, India	20.733	83.674	8.3	Q132295	Tarbha
+Balapur	Telangana, India	17.31	78.5	8.3	Q4850068	బాలాపూర్|बालापुर
+Tajpura	Tamil Nadu, India	12.893	79.319	8.1
+Jasrasar	Rajasthan, India	27.707	73.813	8.0	Q83774241	जसरासर
+Tanr Balidih	Jharkhand, India	23.669	86.05	8.0
+Talkhapur Dumra	Bihar, India	26.561	85.507	8.0
+Bamboo Flat	Andaman and Nicobar, India	11.7	92.717	8.0	Q721314	बम्बूफ्लैट
+Banavara	Karnataka, India	13.41	76.163	7.8	Q4853983	बाणावर|ಬಾಣಾವರ
+Barkot	Uttarakhand, India	30.809	78.206	7.7	Q2552248	બારકોટ
+Tangapur	Telangana, India	16.396	78.627	7.7
+Tarichar Kalan	Madhya Pradesh, India	25.412	78.89	7.7
+Bajna	Uttar Pradesh, India	27.898	77.678	7.7	Q2426646	बाजना
+Tarapur	Maharashtra, India	19.865	72.684	7.5	Q993332	Tarapore
+Tarapur	Bihar, India	25.091	86.662	7.5
+Jakhal Mandi	Haryana, India	29.796	75.824	7.4	Q2016886	جخل مندی
+Talipadi	Karnataka, India	13.066	74.854	7.2
+Talera	Rajasthan, India	25.316	75.733	7.2
+Babugarh	Uttar Pradesh, India	28.724	77.847	7.2	Q584725	बाबूगढ़
+Taipi Duidam	Arunachal Pradesh, India	27.291	96.044	7.2
+Tarapur VII	Assam, India	24.813	92.782	7.0
+Bambolim	Goa, India	15.464	73.853	6.9	Q627037	বামবোলিম|बम्बोलिम
+Badhni Kalan	Punjab, India	30.681	75.291	6.8	Q585375	বাধনি কলন
+Banda	Maharashtra, India	15.812	73.861	6.6	Q4854281	बांदा
+Takhlibilar Pathar	Assam, India	26.5	90.935	6.6
+Tayikkad	Kerala, India	10.592	76.061	6.6
+Dhali	Tamil Nadu, India	10.51	77.188	6.5	Q2554844	தளி
+Tadikarakonam	Tamil Nadu, India	8.33	77.415	6.2
+Tada Khandrika	Andhra Pradesh, India	13.589	80.034	6.1
+Tar	Bihar, India	25.396	84.343	6.1
+Talni	Maharashtra, India	19.882	76.473	5.7		तळणी
+Talakkudi	Tamil Nadu, India	10.874	78.718	5.7
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	ಬಾಮ್ ಜೀಸಸ್ ಬೆಸಿಲಿಕಾ ಮತ್ತಿತರ ಚರ್ಚ್‌ಗಳು
+Tasti Tea Garden	West Bengal, India	26.648	89.147	5.6
+Tamgaon	Maharashtra, India	16.648	74.299	5.2
+Talwara	Jammu and Kashmir, India	33.105	74.793	5.1
+Jaswantpura	Rajasthan, India	24.804	72.46	5.1	Q15229430	जसवन्तपुरा
+Taping	Jharkhand, India	23.837	85.495	5.1

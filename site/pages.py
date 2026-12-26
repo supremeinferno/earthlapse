@@ -92,6 +92,11 @@ def invite(html: str, places: list[dict], up: str) -> str:
     return swap(html, r'<a href="\./places/">See places that changed</a>', f'<a href="./places/"><span class="stack">{few}</span>{len(places)} places that changed</a>')
 
 
+def credit(html: str) -> str:
+    """The cities that the website's search suggests are GeoNames'."""
+    return swap(html, r'OpenStreetMap contributors</a>\.</span>', 'OpenStreetMap contributors</a>, cities: <a href="https://www.geonames.org">GeoNames</a>.</span>')
+
+
 def gallery(places: list[dict]) -> str:
     cards = []
     for place in places:
@@ -108,7 +113,7 @@ def gallery(places: list[dict]) -> str:
 
 
 def main(website: Path) -> None:
-    index = (website / "index.html").read_text("utf-8")
+    index = credit((website / "index.html").read_text("utf-8"))
     home = re.search(r'<meta property="og:url" content="([^"]*)">', index)[1]
     places = json.loads((website / "places.json").read_text("utf-8"))["places"]
     for name in ("site.css", "site.js", "sample.webp", "icon.png"):

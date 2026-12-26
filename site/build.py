@@ -137,7 +137,7 @@ def main(wanted: list[str]) -> None:
         for name, _, short, _, _, _, first, story, called in PLACES
         if name in made
     ]
-    website = {"app": False, "globe": "./globe/globe.js", "search": "./search/worker.js", "video": "./video/video.js", "places": places}
+    website = {"app": False, "globe": "./globe/globe.js", "search": "./search/worker.js", "cities": "./search/cities.js", "video": "./video/video.js", "places": places}
     index.write_text(json.dumps(website, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 

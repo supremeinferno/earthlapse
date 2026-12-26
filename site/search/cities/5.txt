@@ -1,0 +1,726 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chongqing	China	29.56	106.558	22000	Q11725	Yü-chou
+Yantai	Shandong, China	37.476	121.441	7102	Q210493	Yen-t’ai|Yen-t’ai-shih
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	郑州
+Nanning	Guangxi, China	22.817	108.317	5977	Q179608	Yung-ning|Yung-ning-hsien
+Kunming	Yunnan, China	25.039	102.718	5951	Q182852	Yün-nan|Yünnanfu
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	کابل
+Addis Ababa	Ethiopia	9.025	38.747	3860	Q3624	Ādīs Ābeba|Addis Abeba|Addis Abbaba
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903	Ad Dār al Bayḑā’|ad-Dār al-bayḍāʾ
+Kanpur	Uttar Pradesh, India	26.465	80.35	2823	Q66568	کانپور
+Wenzhou	Zhejiang, China	27.999	120.667	2650	Q42635	Yung-chia|Yungkai|Yungkia-hsien|Yung-chia-hsien|Yungkia
+Yunfu	Guangdong, China	22.928	112.038	2613	Q59233	Yün-fou-hsien|Yün-fou|Yün-ch’eng-chen|Yün-ch’eng
+Kunshan	Jiangsu, China	31.378	120.954	2092	Q42773	Yushan Zhen
+Jilin	China	43.847	126.561	1896	Q92277	Yung-chi|Yungki|Yung-chi-shih|Yung-chi-hsien
+Adana	Turkey	36.986	35.325	1817	Q38545	Adhanah
+Yekaterinburg	Sverdlovsk Oblast, Russia	56.857	60.615	1495	Q887
+Adelaide	South Australia, Australia	-34.929	138.599	1469	Q5112
+Jinhua	Zhejiang, China	29.107	119.644	1464	Q58210	金华|金华市
+N'Djamena	Chad	12.107	15.044	1360	Q3659	فور لامي
+Antalya	Turkey	36.908	30.696	1335	Q6487	Adalia|Attalia
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	Yeungkong-hsien|Yeungkong
+Dammam	Eastern Province, Saudi Arabia	26.434	50.103	1253	Q160320	Ad Dammām
+Chelyabinsk	Russia	55.161	61.429	1202	Q906	Силәбе
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Yervandavan
+Aden	Yemen	12.78	45.039	1080	Q131694	‘Adan
+Yulin	Guangxi, China	22.631	110.147	1057	Q571918	Yü-lin-hsien|Yü-lin-chen
+Yichun	Jiangxi, China	27.833	114.4	1046	Q363326	Yüanchow|Yuen-chow-fu|Yüan-chou
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	Yehsien
+Yongzhou	Hunan, China	26.424	111.613	1021	Q266014	Yung-chow-fu|Yungchow|Yung-chou
+Yueyang	Hunan, China	29.375	113.095	991	Q151958
+Jerusalem	Israel	31.769	35.216	972	Q1218	Yerushalayim
+Guli	Zhejiang, China	28.882	120.033	964	Q1285102	Yung-k’ang|Yung-k’ang-hsien
+Hubballi	Karnataka, India	15.348	75.134	944	Q33412	ہوبلی
+Baoshan	Yunnan, China	25.116	99.164	936	Q496576	Yungchang|Yungchang-fu
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Yuzovo|Yuzovka|Yuziv|Yuzov|Yuzove
+Krasnodar	Krasnodar Krai, Russia	45.045	38.982	900	Q3646	Yekaterinodar
+Adachi	Tokyo, Japan	35.763	139.808	695	Q213464
+Ta'if	Mecca Region, Saudi Arabia	21.27	40.416	689	Q182640	Aţ Ţā’if
+Yuncheng	Shanxi, China	35.023	110.993	680	Q73073	Yun’chen|Yün-ch’eng-chen
+Athens	Attica, Greece	37.984	23.728	664	Q1524	Athínai|Atene|Athen|Athénes|Athinia|Athína|Athenai
+Ulyanovsk	Russia	54.328	48.387	627	Q5627	Синбирск
+Ya'an	Sichuan, China	29.985	102.999	612	Q427557	Yucheng Qu
+Huaihua	Hunan, China	27.563	110.004	553	Q416922	Yü-shu-wan-chen|Yushuwan
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	کالیکٹ
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927	Әәдрхн балһсн
+Yuanping	Shanxi, China	38.715	112.757	526	Q1331388
+Hengshui	Hebei, China	37.739	115.683	522	Q58724	衡水市|衡水
+Atlanta	Georgia, United States	33.749	-84.388	511	Q23556
+Ciudad López Mateos	México, Mexico	19.544	-99.234	489	Q1963483	Atizapán de Zaragoza|Atizapan|Adolfo López Mateos
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394	Yezd
+Yan’an	Shaanxi, China	36.599	109.492	475	Q515388	Yen-an-shih|Yen-an-hsien|Yen-an|Yen-an-fu
+Nanping	Fujian, China	26.645	118.174	468	Q68534	Yenping|Yenping-fu
+Longshan	Jilin, China	42.885	125.137	465	Q92311	龙山
+Heyuan	Guangdong, China	23.733	114.683	464	Q59205	Yuancheng
+Adama	Oromiya, Ethiopia	8.55	39.267	457	Q351427
+Yongji	Shanxi, China	34.866	110.44	452	Q950944	Yung-chi-hsien|Yung-chi
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	Yung-ting-chen|Yung-ting
+Mawlamyine	Mon, Myanmar	16.491	97.628	439	Q685941	မော်လမြိုင်
+Ado-Ekiti	Ekiti State, Nigeria	7.623	5.221	435	Q359955	Ado
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	Adurbadagan
+Sejong	Sejong-si, South Korea	36.592	127.292	395	Q20929	Yeongi
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018	کاکیناڑا
+Yanzhou	Shandong, China	35.553	116.829	376	Q246791	Yen-chou|Yenchow|Yenchow-fu|Yenzhou
+Yenagoa	Bayelsa State, Nigeria	4.927	6.268	365	Q648749	Yenegoa
+Yunusobod	Tashkent, Uzbekistan	41.371	69.279	352	Q8061403	Yunusabad
+Doha	Baladiyat ad Dawhah, Qatar	25.285	51.531	345	Q3861	Ad Dawḩah|Ad Doha|Ad Dawḩa|Ad Dowhah
+Pizhou	Jiangsu, China	34.311	117.95	343	Q1342853	Yunhe|Yün-ho-ch’e-chan|Yün-ho|Yün-ho-chen
+Simferopol	Crimea, Ukraine	44.957	34.111	336	Q19566	Симферополь
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Yelizavetpol’
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374	Yuensan|Yuenchan
+Yanji	Jilin, China	42.888	129.502	327	Q713362	Yen-chi-shih|Yen-chi
+Al Diwaniyah	Al-Qadisiyah, Iraq	31.993	44.926	319	Q694939	Ad Diwaniyah
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Adiaman|Adityman
+Atyrau	Atyrau Oblisi, Kazakhstan	47.105	51.884	291	Q486913	Aterau
+Adapazarı	Sakarya, Turkey	40.781	30.403	287	Q175323	Ada Bazar
+Dengzhou	Henan, China	32.683	112.089	285	Q13916333	花洲
+Artux	Xinjiang, China	39.708	76.18	285	Q668353	Atush|Atux|Atushi
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	റൂർക്കേല
+Yeosu	Jeollanam-do, South Korea	34.761	127.662	269	Q42125
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449	Ioshkar Ola
+El Daein	Eastern Darfur, Sudan	11.462	26.126	265	Q288196	Ad Du'ayn
+Jurong Town	Singapore	1.334	103.723	263	Q14439130	Yùláng
+Yei	Central Equatoria, South Sudan	4.094	30.676	261	Q1561403	Yēy
+Thuqbah	Eastern Province, Saudi Arabia	26.26	50.205	249	Q601130	Ath Thuqbah
+Trabzon	Turkey	41.005	39.727	244	Q45301	Atrabazandah
+Katihar	Bihar, India	25.539	87.57	241	Q172903	کاٹیہار
+Balıkesir	Turkey	39.649	27.886	238	Q199723	Adrianouthērai
+Athlone	Western Cape, South Africa	-33.967	18.502	237	Q4815602
+Yakutsk	Sakha, Russia	62.031	129.723	236	Q6610	Yerkutsk
+Yongkang	Taiwan	23.024	120.256	234	Q706511	Yung-k’ang-ts’un|Yung-k’ang|Yún-không-khî
+Atani	Anambra, Nigeria	6.013	6.748	230	Q4812785
+Huanren	Liaoning, China	41.265	125.367	230	Q1331781	Yuan Jen
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	ہوسور
+Atsugi	Kanagawa, Japan	35.443	139.369	224	Q389711	Atsuki|Atugi
+Kanchipuram	Tamil Nadu, India	12.835	79.7	222	Q212332	کانچی پورم
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Yelisavetgrad
+Hosapete	Karnataka, India	15.27	76.387	206	Q33414	ہوسپیت
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Yün-ching-hung-chen|Yün-ching-hung
+Atsiaman	Greater Accra, Ghana	5.698	-0.328	203	Q24698122
+Yanbu	Medina Region, Saudi Arabia	24.09	38.062	200	Q466027	Yenbo|Yenbo‘ al Bahar
+Yuen Long	Hong Kong	22.445	114.026	200	Q847174	Yuan-lang-hsü|Yuanlang|Yuanlang Xu
+Yuen Long San Hui	Yuen Long, Hong Kong	22.433	114.033	200	Q3849453	Yüan-lang-hsin-hsü|Yuen Long Town|Yuen Long Market|Yuanlang Xinxu|Yuanlang
+Yuzhno-Sakhalinsk	Sakhalin Oblast, Russia	46.954	142.736	199	Q7859
+Danshui	Taipei, Taiwan	25.172	121.443	189	Q570509	淡水
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	Yeh|Ye Xian|Yehsien
+Ad-Damazin	Blue Nile, Sudan	11.789	34.359	186	Q311307
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906
+Banha	Qalyubia, Egypt	30.46	31.184	182	Q336966	Athribis
+Chattanooga	Tennessee, United States	35.046	-85.31	181	Q186702	Atala'nuwa'|A'tla'nuwa
+Edirne	Turkey	41.677	26.556	180	Q43387	Adrianoupolis|Adrianopel|Adrinople|Adrianople|Adrianopoli
+Phúc Yên	Phu Tho, Vietnam	21.237	105.705	180	Q7188288
+Qianjiang	Hubei, China	30.421	112.892	179	Q71489	Yuanlin Jiedao
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772	ہوگلی-چنچرا
+Tando Adam	Sindh, Pakistan	25.768	68.662	174	Q1249952
+Khan Yunis	Gaza Strip, Palestinian Territory	31.34	34.306	173	Q309348	Yunus|Yunas
+Yuen Long Kau Hui	Yuen Long, Hong Kong	22.448	114.032	170	Q8060290	Yuanlang Jiuxu
+Oxford	England, United Kingdom	51.752	-1.256	162	Q34217	Àth nan Damh
+Atibaia	São Paulo, Brazil	-23.117	-46.55	159	Q1637405
+Admiralteisky	St. Petersburg, Russia	59.923	30.3	158	Q1267144
+Yangchun	Guangdong, China	22.167	111.783	154	Q1023923	Yeungchun
+Sykhiv	Lviv, Ukraine	49.794	24.063	151	Q4421225	Сихів|Сихов
+Erzincan	Turkey	39.739	39.49	151	Q136217	Yerznka
+As Salimiyah	Hawalli, Kuwait	29.334	48.076	148	Q3505782	Ad Dumna|Ad Dumnah
+Attock City	Punjab, Pakistan	33.767	72.36	142	Q3248233	Attock
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Yü-shu-hsien
+Haldwani	Uttarakhand, India	29.223	79.529	139	Q1707839	ഹൽദ്വാനി
+Habra	West Bengal, India	22.842	88.656	139	Q1708439	ہبرا
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	فور آرشامبو
+Paris 12 Reuilly	Île-de-France, France	48.841	2.388	138	Q171689	12e Arrondissement|12ème Arr|12ème arrondissement
+Kanchrapara	West Bengal, India	22.96	88.428	137	Q2088474	کانچراپاڑہ
+Ajdabiya	Al Wahat, Libya	30.755	20.226	132	Q202991	Adjadabia
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403	کاشمر
+Yavatmal	Maharashtra, India	20.393	78.132	128	Q280709	Yeotmāl
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	Yeken
+Yevlakh	Yevlax City, Azerbaijan	40.618	47.15	127	Q175459
+Athens	Georgia, United States	33.961	-83.378	127	Q203263
+Danshui	Guangdong, China	22.798	114.467	127	Q614902	淡水
+Kanhangad	Kerala, India	12.308	75.106	126	Q720627	کانہاگڑ
+Ajloun	Jordan	32.333	35.753	126	Q1141858	Adjlun
+Yushu	Jilin, China	44.828	126.541	125	Q1022251	Yü-shu-chen|Yü-shu-hsien
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	Yukarı Alevışık
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Yezhovo-Cherkessk
+Adigrat	Tigray, Ethiopia	14.277	39.462	122	Q357101
+Vĩnh Yên	Phu Tho, Vietnam	21.309	105.605	119	Q36088	Yen
+Hung Yen	Hưng Yên Province, Vietnam	20.646	106.051	119	Q36485
+Adilabad	Telangana, India	19.672	78.536	119	Q494281
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	ہوشانجاباد
+Achinsk	Krasnoyarsk Krai, Russia	56.268	90.501	118	Q104232	Atschinsk
+Longjing	Jilin, China	42.771	129.423	117	Q713327	Yen-chi-hsien
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231
+Yelets	Lipetsk Oblast, Russia	52.614	38.509	116	Q102346
+Yuyao	Zhejiang, China	30.05	121.149	114	Q1011201
+Atbara	River Nile, Sudan	17.702	33.986	112	Q753906
+Yeoju	Gyeonggi-do, South Korea	37.296	127.634	112	Q50257
+Yenangyaung	Magway, Myanmar	20.465	94.871	111	Q1185041	Yenangyoung
+Douliu	Taiwan	23.709	120.543	108	Q669566	Yün-lin-hsien|Yün-lin
+Yevpatoriya	Crimea, Ukraine	45.201	33.367	107	Q33345	Yevpatoria
+Dakhla	Western Sahara	23.685	-15.958	106	Q345204	Ad Dakhla
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	Adams
+Kot Addu	Punjab, Pakistan	30.469	70.967	104	Q1260951
+Al-Damir	River Nile, Sudan	17.599	33.972	104	Q311312	Ad-Damir
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	Yü-ch’i-hsien|Yü-ch’i|Yü-hsi|Yüki-hsien
+Kashipur	Uttarakhand, India	29.214	78.957	103	Q1026180	کاشی پور، اتراکھنڈ
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	Yëngisheher
+Shchukino	Moscow, Russia	55.8	37.45	102	Q598088	Щукино
+Yên Bái	Lao Cai, Vietnam	21.723	104.911	101	Q26019	Yen Bay
+Jaffa	Tel Aviv, Israel	32.05	34.752	100	Q180294	Iopē
+Yanjia	Chongqing, China	29.828	106.997	100	Q11089440	Yen-chia
+Kasganj	Uttar Pradesh, India	27.809	78.646	99	Q2019118	کاسگنج
+Daraa	Syria	32.619	36.102	98	Q238217	Adraa
+Yeyuan	Shandong, China	36.417	118.5	98	Q10895545	Yeh-yüan
+Dijkot	Punjab, Pakistan	31.217	72.996	97	Q5276491	ਡਜਕੋਟ
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	Yesūj
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	Yemmiganur
+Zheleznogorsk	Krasnoyarsk Krai, Russia	56.251	93.531	94	Q135869	Atomgrad
+Fuwwah	Kafr el-Sheikh, Egypt	31.204	30.549	93	Q4119537	فوة
+Tartu	Estonia	58.381	26.725	91	Q13972	Yurev|Yur'yev
+Yulinshi	Shaanxi, China	38.292	109.738	91	Q515712	Yü-lin-hsien|Yulinfu
+Kavali	Andhra Pradesh, India	14.916	79.994	90	Q2138686	کاولی
+Contai	West Bengal, India	21.78	87.749	89	Q1192104	کانٹائی
+Fulad Shahr	Isfahan, Iran	32.487	51.397	88	Q80816	فولاد شهر
+Yozgat	Turkey	39.82	34.804	88	Q210292	Yuzgat
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	At Tabqah|Ath Thawrah|Aţ Ţabaqah
+Yeysk	Krasnodar Krai, Russia	46.693	38.279	88	Q135616	Yeisk
+Nenjiang	Heilongjiang, China	49.174	125.22	87	Q6991629	嫩江|嫩江县
+Ad Douiem	White Nile, Sudan	14.001	32.312	87	Q2501279	Ad Duwēm|Ad Diwem|Ad Duwaym
+Ad Dawadimi	Riyadh Region, Saudi Arabia	24.508	44.392	87	Q97290974	Ad Duwādamī|Ad Dawādamī
+Karaikal	Puducherry, India	10.917	79.833	87	Q277258	کارائکال
+Kamptee	Maharashtra, India	21.216	79.197	87	Q2283184	کامٹی
+Hansi	Haryana, India	29.102	75.963	87	Q1707791	ಹ್ಯಾನ್ಸಿ
+Atlixco	Puebla, Mexico	18.908	-98.436	87	Q757401
+Volos	Thessaly, Greece	39.369	22.948	86	Q200036	Iolcus
+Novi Pazar	Central Serbia, Serbia	43.137	20.512	86	Q202453	Yeni Pazar
+Adwa	Tigray, Ethiopia	14.163	38.899	86	Q380096	Adua|Adowa|Adaba|Aduwā
+Yegor'yevsk	Moscow Oblast, Russia	55.38	39.041	85	Q135572	Yegorevsk
+Vwawa	Songwe, Tanzania	-9.108	32.935	85	Q2535530	فوافا
+Yeongju	Gyeongsangbuk-do, South Korea	36.822	128.631	85	Q42126
+Karauli	Rajasthan, India	26.498	77.028	83	Q378646	کارولی
+Atlantis	Western Cape, South Africa	-33.567	18.483	83	Q3493630
+Atambua	East Nusa Tenggara, Indonesia	-9.106	124.892	82	Q753347	Atamboewa|Atamboea
+Huaiyang	Hebei, China	37.761	114.517	82	Q11120671	Yüan-shih|Yüan-shih-ch’eng-kuan|Yüan-shih-hsien|Yuanshi
+Kadi	Gujarat, India	23.299	72.334	81	Q2726621	کادی، بھارت
+Athi River	Machakos County, Kenya	-1.456	36.978	81	Q4813647
+Yessentuki	Stavropol Kray, Russia	44.048	42.856	81	Q135787	Yessentaki
+Atakpame	Plateaux, Togo	7.533	1.133	81	Q126124
+Kamareddy	Telangana, India	18.32	78.342	80	Q2564921	کاماریڈی
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Yenakiyevo|Yenakiieve|Yenakijeve
+Adzopé	Lagunes, Ivory Coast	6.107	-3.862	76	Q1270691
+Yurihonjo	Akita, Japan	39.389	140.058	76	Q602903
+Iowa City	Iowa, United States	41.661	-91.53	74	Q487977
+Yelabuga	Tatarstan Republic, Russia	55.762	52.044	73	Q135650
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Сипсо-ГӀала
+Yukuhashi	Fukuoka, Japan	33.729	130.983	71	Q851668	Yukihashi
+Kalamassery	Kerala, India	10.061	76.326	71	Q2475675	کالاماسیری
+Yongfeng	Hunan, China	27.455	112.169	71	Q11130939	Yungfengsze|Yung-feng-shih|Yung-feng|Yung-feng-chen
+Adler	Krasnodar Krai, Russia	43.429	39.924	70	Q176878
+Ad Dilinjat	Beheira, Egypt	30.828	30.536	69	Q7174045
+Kayamkulam	Kerala, India	9.182	76.501	69	Q672672	کایم کولم
+Adrar	Algeria	27.874	-0.294	68	Q251181
+Attili	Andhra Pradesh, India	16.7	81.6	68	Q4818468
+Karanja Lad	Maharashtra, India	20.483	77.489	68	Q2317517	کارنجا لاڈ
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277	Yukarı Cuma
+Yuba City	California, United States	39.14	-121.617	67	Q169948
+Qionghu	Hunan, China	28.841	112.355	66	Q14267854	Yüan-chiang-hsien|Yüankiang|Yuen Kong|Yüankiang-hsien|Yüan-chiang|Yuanjiang Shi
+Atascocita	Texas, United States	29.999	-95.177	66	Q982138
+Ioannina	Epirus, Greece	39.663	20.852	66	Q183199	Ioäa
+Yendi	Northern, Ghana	9.443	-0.01	65	Q639066
+Attur	Salem, Tamil Nadu, India	11.594	78.601	62	Q282637	Atur-Salem
+Yongning	Guangxi, China	22.761	108.484	62	Q7259786	Yung-ning|Yung-ning-hsien
+Ad Dir'iyah	Riyadh Region, Saudi Arabia	24.752	46.539	62	Q277505
+Sibay	Bashkortostan Republic, Russia	52.718	58.667	62	Q194438	Сибай
+Dabra	Madhya Pradesh, India	25.886	78.332	61	Q1190879	डबरा
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Iotékha
+Zushi	Kanagawa, Japan	35.295	139.578	60	Q230843	ずし
+Dilling	Southern Kordofan, Sudan	12.05	29.65	59	Q5210211	Ad Dalanj
+Owensboro	Kentucky, United States	37.774	-87.113	59	Q494295	Yellow Banks
+Jidong	Heilongjiang, China	45.256	131.116	59	Q142125	鸡东
+Kaghaznagar	Telangana, India	19.332	79.466	58	Q2290801	کاغذنگر
+Kamyaran	Kurdistan Province, Iran	34.795	46.937	57	Q720616	کامیاران
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186	ہوسکوتی
+Obera	Misiones, Argentina	-27.487	-55.12	57	Q55377	Yerbal Viejo
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	ಡಬಾಯಿ
+Zibihu	Yunnan, China	26.114	99.953	56	Q1200766	Yü-hu-chen|Yuhu
+At Tall	Rif-dimashq, Syria	33.61	36.311	56	Q2650067
+Kavanur	Tamil Nadu, India	12.996	80.075	55	Q6379109	کاوانور
+Kandi	West Bengal, India	23.959	88.04	55	Q1464395	کانڈی، مرشدآباد
+Jelgava	Latvia	56.65	23.713	55	Q179830	Yelgava
+Kasaragod	Kerala, India	12.498	74.99	54	Q317217	کاسرگوڈ
+Kanakapura	Karnataka, India	12.547	77.42	54	Q2019137	کاناکاپورا
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606	کالنا، بھارت
+Yucaipa	California, United States	34.034	-117.043	53	Q598567
+Adilcevaz	Bitlis, Turkey	38.799	42.732	53	Q357251	Adeljivaz
+Nyagan	Khanty-Mansia, Russia	62.141	65.394	52	Q175576	Yurty Nyagin
+Ad Darwa	Casablanca-Settat, Morocco	33.375	-7.536	52	Q3023962
+Jūrmala	Latvia	56.968	23.77	52	Q178382	Yurmala|Yuomala
+Kaliyaganj	West Bengal, India	25.634	88.327	52	Q2330594	کالیہ گنج
+Hunsur	Karnataka, India	12.304	76.293	51	Q1755397	ہونسور
+Yerba Buena	Tucuman, Argentina	-26.813	-65.295	51	Q1719036
+Adenta	Greater Accra, Ghana	5.714	-0.154	51	Q4682309
+Yuki	Ibaraki, Japan	36.3	139.883	51	Q847569
+Forbesganj	Bihar, India	26.303	87.266	50	Q721265	فوربسگنج
+Yeovil	England, United Kingdom	50.942	-2.632	50	Q550110
+Ad-Dawahy	Port Said, Egypt	31.244	32.277	50
+Adelaide Hills	South Australia, Australia	-34.911	138.707	50	Q21924190
+Adiwerna	Central Java, Indonesia	-6.938	109.132	50	Q25017837	Adiwerno
+Anlong	Guizhou, China	25.1	105.517	50		Yü-i|Yuyi
+Ataşehir	Istanbul, Turkey	40.983	29.117	50	Q49344749
+Az Za'ayin	Al Daayen, Qatar	25.577	51.483	50		Aḑ Ḑa‘āyin
+Azcapotzalco	Mexico City, Mexico	19.487	-99.186	50	Q20236918	Atzcapotzalco|Atzapotzalco
+Az̧ Z̧ulayl	Zarqa, Jordan	32.121	36.28	50		Aḑ Ḑulayl|Aḑ Ḑalīl
+Bhetia	Jharkhand, India	22.793	86.141	50		Adityapur
+Bonan	Yunnan, China	25.463	99.528	50		Yung-p’ing-hsien|Yung-p’ing
+Changyuan	Chongqing, China	29.405	105.588	50		Yung-ch’ang
+Dengbu	Jiangxi, China	28.208	116.817	50	Q14547545	Yujiangxian
+Ducheng	Guangdong, China	23.242	111.528	50	Q14454194	Yunan
+Fangcheng	Henan, China	33.257	113.001	50		Yü-chou|Yüchow
+Jing’an	Shanghai, China	31.22	121.416	50		静安
+Jinhua	Yunnan, China	26.538	99.917	50		金华
+Junlian	Sichuan, China	28.171	104.512	50		Yün-lien-hsien|Yün-lien
+Kageleke	Xinjiang, China	37.301	79.601	50		Yecheng
+Kahnuj	Kerman, Iran	27.94	57.7	50		کهنوج
+Laojunmiao	Gansu, China	39.833	97.733	50	Q13924650	Yü-men-shih|Yü-men-yu-k’uang-ch’ü
+Linping	Zhejiang, China	30.422	120.297	50	Q10877062	Yü-hang Hsien|Yuhang
+Longshan	Yunnan, China	24.601	98.704	50		龙山
+Mianyang	Shaanxi, China	33.157	106.694	50		勉阳|勉阳镇
+Navegantes	Benguela, Angola	-12.59	13.391	50		Administração Municipal dos Navegantes
+Pingzhuang	Inner Mongolia, China	42.037	119.289	50	Q11060964	Yuanbaoshan Qu
+San Mateo Atenco	México, Mexico	19.264	-99.529	50	Q20146559	Atenco
+Shanwang	Shandong, China	36.545	118.711	50		山旺
+Shuangfengqiao	Chongqing, China	29.719	106.627	50		Yubei Qu
+Shuifu	Yunnan, China	28.632	104.408	50	Q2598093	向家坝
+Tongling	Anhui, China	30.95	117.783	50	Q14341998	Yüan-hsien-ch’eng
+Umm Al Quwain City	Umm Al Quwain, United Arab Emirates	25.565	55.555	50	Q49278591	Yumul al Quwain
+Wulingyuan	Hunan, China	29.349	110.544	50		Yujiazui
+Xiangcheng	Yunnan, China	25.467	100.562	50		Yunnansen|Yunnanhsien|Yün-nan
+Xiuyan	Liaoning, China	40.293	123.274	50	Q28805165	Yu-yen
+Xuyong	Sichuan, China	28.17	105.435	50		Yung-ning|Yungninghsien
+Yan Besar	Kedah, Malaysia	5.799	100.373	50		Yen
+Yancheng	Jiangsu, China	33.358	120.157	50	Q49631287	Yen-ch’eng-chen|Yen-ch’eng|Yen-ch’eng-hsien
+Yanghe	Ningxia, China	38.279	106.248	50	Q31852306	Yung-ning|Yung-ning-hsien
+Yanliang	Shaanxi, China	34.659	109.229	50	Q28795565	Yen-liang-chen|Yen-liang
+Yantongshan	Jilin, China	43.292	126.009	50	Q28913827	Yen-t’ung-shan
+Yebaishou	Liaoning, China	41.398	119.641	50	Q49371348	Yeh-pai-shu|Yeh-pai-shou|Yeh-po-shou|Yeh-pai-shou-chen
+Yecheon	Gyeongsangbuk-do, South Korea	36.657	128.455	50		Yech’ŏn
+Yen Hoa	Hanoi, Vietnam	21.022	105.791	50
+Yeongam	Jeollanam-do, South Korea	34.801	126.697	50
+Yeonggwang	Jeollanam-do, South Korea	35.278	126.512	50	Q27264586
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294
+Yongbei	Yunnan, China	26.646	100.781	50		Yungpeh|Yung-sheng|Yung-sheng-hsien|Yung-sheng-chen|Yung-shen|Yung-pei|Yungpeh-hsien
+Yongchuan	Chongqing, China	29.354	105.894	50	Q28795620	Yung-ch’uan|Yungchwan|Yungchwan-hsien|Yung-ch’uan-hsien
+Youhao	Heilongjiang, China	47.853	128.836	50	Q28805213	Yu-hao
+Youxi	Chongqing, China	29.209	106.144	50	Q11142671	Yu-hsi
+Yuanlin	Taiwan	23.957	120.576	50	Q713331	Yüan-lin
+Yuanshang	Shandong, China	36.768	120.346	50
+Yucheng	Shandong, China	34.929	116.465	50	Q28795638	Yü-t’ai|Yü-t’ai-hsien
+Yuci	Shanxi, China	37.68	112.732	50	Q28795640	Yü-tz’u-hsien|Yü-tz’u|Yü-tz’u-shih|Yützehsien
+Yudong	Chongqing, China	29.385	106.519	50	Q11172932	Yü-tung-chen|Yü-tung-ch’i|Yü-tung-hsi
+Yuepu	Shanghai, China	31.427	121.421	50		Yüeh-p’u-chen|Yüeh-p’u
+Yuktae-dong	South Hamgyong, North Korea	40.025	128.16	50	Q27247137	Yuktaedong-ni|Yuktaetong-ni|Yuktae-nodongjagu
+Yumbo	Valle del Cauca Department, Colombia	3.582	-76.491	50	Q23730068
+Yunjin	Sichuan, China	29.082	105.643	50		Yün-chin-ch’ang|Yün-chin|云锦
+Yunlong	Jiangsu, China	34.253	117.252	50
+Yunmen	Chongqing, China	30.083	106.324	50		Yun’mön’chzhen’|Yun’myn’chzhen’|Yün-men-chen
+Yunmeng Chengguanzhen	Hubei, China	31.063	113.765	50	Q49279648	Yün-meng-hsien|云梦城关镇|Yunmeng
+Yunnanyi	Yunnan, China	25.424	100.689	50		Yün-nan-i
+Yunshan	Shandong, China	36.824	120.226	50
+Yunyang	Henan, China	33.447	112.714	50	Q10881339
+Yutan	Hunan, China	28.258	112.56	50	Q49279651
+Yuxia	Shaanxi, China	34.062	108.629	50	Q10886480	Yü-hsia-li|Yü-hsia
+Yuzhou	Henan, China	34.155	113.468	50	Q49279625	Yü|Yuxian|Yuchow|Yü-hsien
+Yuzivskyi	Donetsk, Ukraine	48	37.8	50
+Yên Vinh	Nghe An Province, Vietnam	18.667	105.667	50	Q49371602
+Yüksekova	Hakkâri, Turkey	37.574	44.287	50	Q49278479	Yüsekova|Yueksekova
+Zhongduo	Chongqing, China	28.847	108.764	50		Yuyangchow|Yu-yang-hsien|Yu-yang|酉阳土家族苗族自治县
+Yongxin	Chongqing, China	28.967	106.533	50	Q11132145	Yung-hsin
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	Yevale|Yewle
+Yên Nghĩa	Hanoi, Vietnam	20.954	105.735	50
+Kapadvanj	Gujarat, India	23.023	73.071	49	Q2341421	کاپادوانج
+Jinjiang	Jiangxi, China	28.401	116.9	49		Yü-chiang|Yü-chiang-hsien|Yukiang|Yü-chiang-hsien-ch’eng
+Athani	Karnataka, India	16.726	75.064	48	Q583995	Athni
+Yuexi	Chongqing, China	30.911	108.159	48	Q11050659
+Kibre Mengist	Oromiya, Ethiopia	5.883	38.983	48	Q3196325	Adola
+Yumbe	Northern Region, Uganda	3.465	31.247	48	Q2488907
+Atrauli	Uttar Pradesh, India	28.03	78.286	48	Q585063
+Yŏch’im-dong	Chagang, North Korea	40.362	126.659	47		Yeochimdong
+Atalaia	Alagoas, Brazil	-9.502	-36.023	47	Q22061251
+Shchuchinsk	Aqmola, Kazakhstan	52.936	70.189	47	Q2030552	Щучинск
+At Tall al Kabir	Sharqia, Egypt	30.543	31.785	47	Q3983043	At Tell al Kebīr
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	At Taiyiba
+Yuqunweng	Xinjiang, China	43.874	81.621	47	Q11073571
+Atarra	Uttar Pradesh, India	25.286	80.572	46	Q585869
+At Taj	Al Kufrah, Libya	24.205	23.286	46	Q5352218
+Yefremov	Tula Oblast, Russia	53.138	38.119	45	Q135809
+Yanguan	Gansu, China	34.264	105.464	45		Yen-kuan-tschön|Yen-kuan-chen|Yenkwan|Yen-kuan
+Aksu	Pavlodar Region, Kazakhstan	52.04	76.927	45	Q622780	Yermak
+Sugito	Saitama, Japan	36.031	139.726	44	Q1345351	スギト
+Youting	Chongqing, China	29.431	105.738	44	Q13675239	Yu-t’ing-p’u
+Yuzawa	Akita, Japan	39.167	140.5	44	Q633272
+Kalpi	Uttar Pradesh, India	26.117	79.733	44	Q2281643	کالپی
+Attleboro	Massachusetts, United States	41.945	-71.286	44	Q1775244
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	Yellandlapād|Yellandrapad
+Yeongdong	North Chungcheong, South Korea	36.175	127.776	44	Q27264569
+Kandhla	Uttar Pradesh, India	29.321	77.271	43	Q2309869	کاندھلہ
+Katol	Maharashtra, India	21.274	78.586	43	Q2445558	کاٹول
+Adeje	Canary Islands, Spain	28.123	-16.726	43	Q24014665
+Adet	Amhara, Ethiopia	11.267	37.483	43	Q2824323	Addiet Canna|Addiet
+Kalimpong	West Bengal, India	27.035	88.631	43	Q500877	کالیمپونج
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	拉布达林|拉布大林
+Yurimaguas	Loreto, Peru	-5.902	-76.122	42	Q117625	Yurimahuas
+Yatta	West Bank, Palestinian Territory	31.446	35.094	41	Q2282208	Yuta
+Turaif	Northern Borders Region, Saudi Arabia	31.673	38.664	41	Q27255	Aţ Ţurayf
+Edremit	Balıkesir, Turkey	39.596	27.024	41	Q1021818	Adramyttium|Adramyti
+Athiyannur	Kerala, India	8.393	77.064	41
+Yelizovo	Kamchatka, Russia	53.189	158.383	41	Q135657
+Méhana	Tillabéri Region, Niger	14.394	1.134	41	Q542647	At-Mamoum|At-Mamou|At Mamu|At Mamoun
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	کائل پٹنم
+Kallakkurichchi	Tamil Nadu, India	11.74	78.959	40	Q2308206	کالاکوریچی
+Ettumanur	Kerala, India	9.669	76.559	40		Athirampuzha
+Yuntai	Chongqing, China	30.139	107.205	40	Q10881150
+Yesan	Chungcheongnam-do, South Korea	36.678	126.843	39	Q50307
+Atlantic City	New Jersey, United States	39.364	-74.423	39	Q139564
+Yuzhnoural'sk	Chelyabinsk, Russia	54.448	61.264	39	Q198820
+Yew Tee	Singapore	1.397	103.747	39	Q2285411
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Сирмијум
+At Tarif	New Valley, Egypt	25.738	32.637	39	Q286169
+Katpadi	Tamil Nadu, India	12.97	79.146	39	Q2445403	کاٹپاڈی
+Pivdennoukrainsk	Mykolaiv, Ukraine	47.829	31.175	39	Q1013568	Yuzhnoukrainsk
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Aţ Ţūr
+Yolöten	Mary, Turkmenistan	37.299	62.36	38	Q2985985	Iolotan’
+Aventura	Florida, United States	25.956	-80.139	38	Q790541	Adventura
+Kahrizak	Tehran, Iran	35.517	51.361	38	Q2450850	کهريزک
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539	金城
+Yeadon	England, United Kingdom	53.864	-1.687	37	Q2281068
+Attingal	Kerala, India	8.696	76.815	37	Q534444	Attungal
+Ataq	Shabwah, Yemen	14.538	46.832	37	Q1276081	Attak|Attaq
+Dar el Beïda	Algiers, Algeria	36.713	3.212	37	Q59419	ad-Dār al-bayḍāʾ|ad-Dār al-Bayḍāʼ
+Addison	Illinois, United States	41.932	-87.989	37	Q353080
+Adjumani	Northern Region, Uganda	3.378	31.791	37	Q3499673
+Yuanyang	Chongqing, China	29.666	106.557	37	Q11174515	Yüan-yang-ch’iao
+Hojai	Assam, India	26.003	92.856	37	Q640538	ہوجائی
+Xianlong	Chongqing, China	29.151	105.784	37	Q10884377	仙龙|仙龙镇
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Atomodar
+Adis Zemen	Amhara, Ethiopia	12.117	37.783	36	Q2472273	Addis Zaman|Addis Zemen
+Yabelo	Oromiya, Ethiopia	4.883	38.083	36	Q1067172	Yeabelo|Yebelo
+Issaquah	Washington, United States	47.53	-122.033	36	Q40251	12Saquah
+Fuman	Gilan Province, Iran	37.224	49.312	36	Q2151629	فومن
+Adamantina	São Paulo, Brazil	-21.685	-51.072	36	Q22357990
+Ad Dilam	Riyadh Region, Saudi Arabia	23.991	47.162	35	Q108777536
+Yongjing	Taiwan	23.921	120.546	35		Yung-ching-chuang|Yung-ching-ts’un|Yung-ching
+Yerköy	Yozgat, Turkey	39.638	34.467	35	Q49278464	Yerkoey
+Atmakuru	Andhra Pradesh, India	15.881	78.587	35	Q11028771
+Yecla	Murcia, Spain	38.614	-1.115	35	Q24012532
+Yepocapa	Chimaltenango, Guatemala	14.502	-90.954	35	Q25173824
+Cumberland	Rhode Island, United States	41.967	-71.433	35	Q1143667	Attleboro Gore
+Atbasar	Aqmola, Kazakhstan	51.809	68.358	35	Q612144	Atbasa
+Yeonil	Gyeongsangbuk-do, South Korea	36.004	129.319	35	Q27264619
+Trëkhgornyy	Chelyabinsk, Russia	54.817	58.448	34	Q196686	Yuryuzan’
+Adrano	Sicily, Italy	37.664	14.833	34	Q366574	Adernó
+Ye	Mon, Myanmar	15.246	97.855	34	Q2528063
+Atami	Shizuoka, Japan	35.088	139.053	34	Q653364
+Yanamalakuduru	Andhra Pradesh, India	16.485	80.667	34	Q13007197	Yenamalakuduru
+Kadur	Karnataka, India	13.553	76.012	34	Q2340166	کادور
+Kalka	Himachal Pradesh, India	30.84	76.941	34	Q1026888	کالکا
+Kagal	Maharashtra, India	16.577	74.315	34	Q2442675	کاگل
+Shuangjiang	Chongqing, China	30.218	105.745	34	Q10912169	向家坝
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	סִכְנִין
+Artyomovskiy	Sverdlovsk Oblast, Russia	57.354	61.871	34	Q104030	Yegorshino|Yegorshinskiye Kopi|Yegorshina
+Santiago Atitlán	Sololá, Guatemala	14.638	-91.229	33	Q25174888	Atitlán
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934	Atamyrat
+Adelanto	California, United States	34.583	-117.409	33	Q354110
+Yarim	Ibb Governorate, Yemen	14.298	44.378	33	Q568905	Yerim
+Bhadasar	Rajasthan, India	28.315	74.29	33	Q26791706	Ādarsh Bās
+Esik	Almaty Region, Kazakhstan	43.355	77.452	33	Q1688290	Yesik
+Reggane	Adrar, Algeria	26.716	0.171	33	Q582905	رقان
+Marks	Saratov Oblast, Russia	51.71	46.746	33	Q158357	Yekaterinenshtadt
+Yufu	Oita, Japan	33.196	131.378	33
+Pivdenne	Odesa, Ukraine	46.625	31.102	33	Q586710	Yuzhne
+Atebubu	Bono East, Ghana	7.755	-0.981	33	Q4812980	Attebubu
+Erraguntla	Andhra Pradesh, India	14.639	78.54	33	Q720903	Yerraguntla
+Yongxing	Chongqing, China	28.99	106.176	33	Q11131214	Yung-hsing
+Yubileyny	Moscow Oblast, Russia	55.933	37.833	33	Q198759
+Tirat Karmel	Haifa, Israel	32.76	34.969	32	Q168215	At Tira
+Kakching	Manipur, India	24.498	93.981	32	Q2466061	کاکچینج
+Yeşilli	Mardin, Turkey	37.338	40.817	32	Q1004602
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		Yen-ch’ang-chen
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Yen-ch’i-hui-tsu-tzu-chih-ch’ü|Yen-ch’i-chen|Yenki|Yen-ch’i|Yen-ch’i-hui-tsu-tzu-chih-hsien|Yen-ch’i-hsien
+Youri Kourtéré	Tillabéri Region, Niger	13.334	2.248	32	Q2543792	Yuri
+Kalpatta	Kerala, India	11.609	76.083	32	Q911025	کالپیٹا
+Athis-Mons	Île-de-France, France	48.705	2.391	31	Q244289	Athis
+Atar	Adrar, Mauritania	20.519	-13.046	31	Q735645
+Yengisar	Xinjiang, China	38.926	76.171	31	Q1023063	Yengi Hissar
+Adirampattinam	Tamil Nadu, India	10.341	79.379	31	Q490694	Adirāmpatnam|Attirampattinam|Atirāmpattinam
+Yurigaoka	Fukuoka, Japan	33.847	130.63	31
+Yushan	Chongqing, China	29.533	108.425	31	Q13714765	Yü-shan-chen
+Yugorsk	Khanty-Mansia, Russia	61.312	63.331	31	Q198776
+Tud	Luxor, Egypt	25.583	32.533	31	Q287731	Iôd|Aṭ-Ṭūd
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714	کایج
+Synelnykove	Dnipropetrovsk, Ukraine	48.324	35.526	31	Q640798	Синельниково|Синельникове
+Yujia	Chongqing, China	30.811	107.954	30	Q10886545
+Yegyi	Bono East, Ghana	8.225	-0.649	30	Q2599988	Yeji
+Mugala	Xinjiang, China	36.855	81.664	30		Yutian Xian
+Yebao	Gansu, China	34.937	105.647	30
+Atamaría	Murcia, Spain	37.6	-0.807	30	Q31912792
+Holenarasipura	Karnataka, India	12.786	76.243	30	Q1708089	ہولے نرسی پور
+Ati	Batha, Chad	13.214	18.339	30	Q755791
+Yemanzhelinsk	Chelyabinsk, Russia	54.755	61.321	30	Q135665	Yemanzhelinka
+Atascadero	California, United States	35.489	-120.671	30	Q653827
+Atronie	Bono, Ghana	7.153	-2.405	30	Q109400161	Atroni
+Yunlong	Chongqing, China	30.523	107.642	30	Q10881398
+Adoor	Kerala, India	9.156	76.732	30	Q490941	Adūr
+Silistra	Bulgaria	44.117	27.261	29	Q182428	Силистра
+Atimonan	Calabarzon, Philippines	14.003	121.921	29
+Yehud-Monosson	Tel Aviv, Israel	32.028	34.88	29	Q1948533
+Atwater	California, United States	37.348	-120.609	29	Q595806
+Yerres	Île-de-France, France	48.718	2.493	29
+Sirdaryo	Sirdaryo Region, Uzbekistan	40.844	68.662	29	Q500666	Сирдарё
+Yenişehir	Bursa Province, Turkey	40.264	29.653	29	Q1994764
+Alangulam	Tamil Nadu, India	8.864	77.499	29	Q584054	Ātangulam
+Addanki	Andhra Pradesh, India	15.811	79.973	29	Q65665421
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	ہوسادورجا
+Yio Chu Kang	Singapore	1.391	103.851	28		Iôⁿ-chhù-káng
+Kalavad	Gujarat, India	22.208	70.383	28	Q2251785	کالاواد
+Adrogué	Buenos Aires, Argentina	-34.8	-58.384	28	Q749623
+Atholi	Kerala, India	11.389	75.76	28
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	ہوووینا ہاداجالی
+Sisak	Sisak-Moslavina, Croatia	45.466	16.377	28	Q49280775	Сисак
+Giannitsá	Central Macedonia, Greece	40.792	22.407	28	Q929022	Yenitsá
+El Dabaa	Matruh, Egypt	31.028	28.445	28		Aḑ Ḑab‘ah
+Tirah	Central, Israel	32.234	34.95	28	Q167594	At Tira
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680	Adh Dhahiriya|Aḑ Ḑāhirīyah
+Yunji	Chongqing, China	29.919	107.34	28	Q31856031	云集|云集镇
+Atkarsk	Saratov Oblast, Russia	51.881	45.006	28	Q104143	Atarsk
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363	ہڈگاؤں
+Kattumannarkoil	Tamil Nadu, India	11.276	79.558	27	Q2138458	کاتومنارکویل تعقلہ
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	Yellamanchili|Yellamanchilli
+Adichanallur	Kerala, India	8.88	76.716	27		Adichanalloor
+Atfih	Giza, Egypt	29.407	31.253	27	Q754592
+Atotonilco el Alto	Jalisco, Mexico	20.551	-102.508	27	Q20241260	Atotonilco
+Ath	Wallonia, Belgium	50.629	3.778	27	Q31469957
+Jonava	Kaunas, Lithuania	55.08	24.275	26	Q743218	Ionava
+Ad Dujayl	Salah ad Din, Iraq	33.847	44.234	26	Q988430
+Yuanyang	Gansu, China	34.788	104.775	26	Q11174519
+Erzin	Hatay, Turkey	36.953	36.198	26	Q1012929	Yeşilkent
+At'aye	Amhara, Ethiopia	10.35	39.936	26		Ātaya
+Didim	Aydın, Turkey	37.385	27.256	26	Q958144	Yenihisar
+Siyazan	Siyǝzǝn, Azerbaijan	41.078	49.116	26	Q1017683	Сиазань
+Yukon	Oklahoma, United States	35.507	-97.763	26~	Q2073642
+Yehud	Central, Israel	32.032	34.888	26	Q1000887
+'Atarut	West Bank, Palestinian Territory	31.867	35.217	26	Q94800	‘Atārōt
+Ad-Dindar	Sennar, Sudan	13.334	34.093	26
+Adampur	Haryana, India	29.28	75.468	26
+At Tafilah	Tafielah, Jordan	30.838	35.604	25	Q2550996	Aṭ Ṭafīla
+Idaga Hamus	Tigray, Ethiopia	14.187	39.564	25	Q3147774	Adagamus
+Kadakkavoor	Kerala, India	8.679	76.767	25	Q26812620	کاداکاوور
+Yushkovo	Moscow Oblast, Russia	55.557	36.972	25
+Yuriria	Guanajuato, Mexico	20.211	-101.132	25	Q20210961
+Phumĭ Véal Tônsay	Kampong Speu Province, Cambodia	11.696	104.581	25		Yeal Ansai
+Athens	Ohio, United States	39.329	-82.101	25	Q755420
+Athens	Alabama, United States	34.802	-86.972	25	Q79439
+Gagarin Shahri	Jizzakh Region, Uzbekistan	40.665	68.168	25	Q769370	Yerzhar
+Attendorn	North Rhine-Westphalia, Germany	51.126	7.903	25
+Yengitam	Xinjiang, China	43.746	81.657	25	Q14139087
+Adiaké	Comoé, Ivory Coast	5.286	-3.304	25	Q2824381
+New Yekepa	Nimba, Liberia	7.579	-8.538	25	Q3179587	Yekepa
+Yanjing	Chongqing, China	29.945	106.35	25		Yen-ching
+Yedashe	Bago Region, Myanmar	19.156	96.346	24	Q8051062
+Adra	Andalusia, Spain	36.748	-3.021	24	Q576408
+Ajim	Medenine Governorate, Tunisia	33.726	10.757	24	Q979167	Adjim
+Adjarra	Ouémé, Benin	6.534	2.668	24	Q2476120
+Gusinoozyorsk	Buryatiya Republic, Russia	51.283	106.5	24	Q134732	Yelanovskiy
+Yusuf as-Siddiq	Faiyum, Egypt	29.385	30.557	24
+Yen Phu	Hanoi, Vietnam	21.033	105.833	24
+Yufengshan	Chongqing, China	29.72	106.723	24	Q13676736
+Yurécuaro	Michoacán, Mexico	20.34	-102.282	24	Q20294754
+Yershov	Saratov Oblast, Russia	51.356	48.273	24	Q135754
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Yeni Zagra|Yeni Sagra
+Yugawara	Kanagawa, Japan	35.15	139.067	23	Q532346
+Yesagyo	Magway, Myanmar	21.632	95.246	23	Q8052787	Yezagyo
+Ah Lel	Yangon, Myanmar	16.922	96.063	23		အလယ်
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437	Adshikabul|Adzha-Kabul|Adzhikabul
+Akdağmadeni	Yozgat, Turkey	39.66	35.884	23	Q1859513	Adağmadenı
+Edineţ	Raionul Edineţ, Moldova	48.173	27.301	23	Q1150271	Yedintsy-Tyrg
+Athlone	Leinster, Ireland	53.423	-7.937	23	Q369911
+Dokuchayevsk	Donetsk, Ukraine	47.752	37.678	23	Q2416554	Yelenovskiy Kar’yer|Yelenovskiye Kar’yery
+Atlacomulco de Fabela	México, Mexico	19.8	-99.874	23	Q8208384	Atlacomulco
+Kasrawad	Madhya Pradesh, India	22.127	75.611	23	Q2313249	کاسراواد
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	Yefren
+Yuli	Xinjiang, China	41.337	86.257	22		Yü-li-hsien
+Kailashahar	Tripura, India	24.332	92.004	22	Q2576072	کائلاشہر
+Yongjia	Chongqing, China	29.572	106.001	22	Q11131387	Yung-chia
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		กะตะบีช
+Sandyford	Leinster, Ireland	53.275	-6.225	22	Q2566728	Áth an Ghainimh
+Adanattutekkumuri Kizhakku	Kerala, India	9.079	76.514	22		Adinad
+Attimarappatti	Tamil Nadu, India	8.74	78.105	22		Athimarapatti
+Adra	West Bengal, India	23.497	86.684	22	Q490892
+Atherton	England, United Kingdom	53.524	-2.494	22	Q755504
+Ad Dana	Idlib, Syria	36.213	36.77	22	Q4702330
+Adjaouèrè	Plateau, Benin	7.002	2.606	22
+Adré	Ouadaï, Chad	13.466	22.199	22	Q2570307
+Adebaye	Tigray, Ethiopia	14.202	36.76	22
+Yucca Valley	California, United States	34.114	-116.432	22	Q862684
+Ad Darbasiyah	Al-Hasakah, Syria	37.073	40.652	21	Q2419911
+Atoyac de Álvarez	Guerrero, Mexico	17.207	-100.433	21	Q2279115	Atoyac
+Aţ Ţaraf	Eastern Province, Saudi Arabia	25.362	49.728	21	Q20381582
+Kinston	North Carolina, United States	35.263	-77.582	21	Q2048581	Atkins Bank
+Sugita	Kanagawa, Japan	35.376	139.617	21		スギタ
+Adampur	Punjab, India	31.432	75.715	21	Q490783
+Adis 'Alem	Oromiya, Ethiopia	9.033	38.4	21	Q353038	Addis-Ālam|Addis Alem
+Alaplı	Zonguldak Province, Turkey	41.181	31.385	21	Q49277155	Yukarıdoğncılar|Yukarıdoğancılar
+Hungund	Karnataka, India	16.062	76.059	21	Q46643	ہوناجوندا
+Kapasan	Rajasthan, India	24.889	74.317	21	Q2308523	کاپاسان
+Yongning	Yunnan, China	27.833	100.667	21		Yung-ning
+Pleasantville	New Jersey, United States	39.39	-74.524	21	Q1084372	Adamstown
+Adrian	Michigan, United States	41.898	-84.037	21	Q372304
+Attibele	Karnataka, India	12.778	77.773	21	Q4657925
+Ye-u	Sagaing Region, Myanmar	22.767	95.428	20
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	Yellāpur
+Yende Millimou	Faranah, Guinea	8.887	-10.172	20		Yende
+Yellowknife	Northwest Territories, Canada	62.454	-114.372	20	Q2061
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Adh Dhaid|Adh Dhēd
+Hadim	Konya, Turkey	36.988	32.457	20	Q349498	Yukarı Hadım
+Adis K'idame	Amhara, Ethiopia	11.083	36.883	20		Addis Kidam
+Yessentukskaya	Stavropol Kray, Russia	44.026	42.875	20	Q1249948
+Yeniseysk	Krasnoyarsk Krai, Russia	58.451	92.172	20	Q135686	Yeniseisk|Yeniseyevo
+Yur’yev-Pol’skiy	Vladimir Oblast, Russia	56.505	39.679	20	Q198826	Yurev Polski
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Yelenendorf
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687	Yerīhō
+Kattanam	Kerala, India	9.176	76.563	20	Q6378302	کاٹانام
+Muramatsu	Niigata, Japan	37.693	139.171	20	Q4307831	村松|村松町
+Yonabaru	Okinawa, Japan	26.204	127.753	20		Yunabaru
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Yelenovka
+Yuzhnyy	Altai Krai, Russia	53.254	83.694	20	Q1669677
+Adwick le Street	England, United Kingdom	53.571	-1.185	19	Q3605914
+Kakdwip	West Bengal, India	21.879	88.191	19	Q6349333	کاکدویپ
+Yelizavetinskaya	Krasnodar Krai, Russia	45.046	38.795	19	Q4174801
+Taşova	Amasya, Turkey	40.76	36.322	19	Q225506	Yemişenbükü
+Engaru	Hokkaido, Japan	44.048	143.545	19		Yengaru
+Kadikkad	Kerala, India	10.671	75.98	19	Q6345509	کادیکاڈ
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	ہوناوار
+Weiwu'eryuqiwen	Xinjiang, China	43.756	81.861	19		Yuqiwen|Yuqiwen Xiang
+Art Khwajah	Takhar, Afghanistan	37.086	69.48	19	Q21765117	Āt Khwāja|Āt Khvājeh
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Yuzefgrod|Yuzefhrad
+Osku	East Azerbaijan, Iran	37.915	46.123	18	Q719770	Yuzki
+Kakori	Uttar Pradesh, India	26.868	80.786	18	Q2450968	کاکوری
+Quankou	Qinghai, China	37.352	101.739	18		泉口
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Yeksgol’m
+Bishan	Chongqing, China	30.771	107.457	18	Q13695040	Yejiawan
+Yegorlykskaya	Rostov, Russia	46.566	40.657	18	Q1000831	Yegorlkskaya
+Honnāli	Karnataka, India	14.24	75.645	18	Q386529	ہونالی
+Handia	Uttar Pradesh, India	25.364	82.187	18	Q1707590	ಹ್ಯಾಂಡಿಕ್ಯಾ
+Adiyanuthu	Tamil Nadu, India	10.331	77.981	18
+Mendefera	Debub, Eritrea	14.887	38.815	18	Q1019356	Addi Ugri|‘Adī Wegrī|Ādī Ugrī
+Kannod	Madhya Pradesh, India	22.668	76.743	18	Q2447720	کاننود
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243
+Atima	Santa Bárbara Department, Honduras	14.933	-88.49	18	Q25283011
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861	Yusun-bulak
+Ad Dasmah	Al Asimah, Kuwait	29.365	48.001	18	Q4703721	Ad Dasmā’
+Kanke	Jharkhand, India	23.435	85.321	18	Q660473	کانکے
+Karukh	Herat, Afghanistan	34.481	62.586	17	Q6373621	کاروخ
+Atuntaqui	Imbabura, Ecuador	0.328	-78.219	17	Q4741622
+Tonj	Warrap, South Sudan	7.274	28.677	17	Q1371016	At Tonj
+Germasogeia	Limassol, Cyprus	34.721	33.084	17		Yermasoyia|Yermasoya
+Athagad	Odisha, India	20.52	85.63	17	Q583798	Athgarh|Āthagarh
+Ada	Oklahoma, United States	34.775	-96.678	17	Q345921
+Fomboni	Mohéli, Comoros	-12.288	43.743	17	Q1002823	فومبوني
+Adam	Ad Dakhiliyah, Oman	22.379	57.527	17	Q2823918
+Adustina	Bahia, Brazil	-10.533	-38.1	17
+San Salvador Atenco	México, Mexico	19.552	-98.919	17	Q1835597	Atenco
+Iwai	Tokyo, Japan	35.75	139.233	17		Yuwai
+Katerynivka	Luhansk, Ukraine	48.556	39.183	17		Yubileynoye|Yuvileyne|Yuvileine
+Kalghatgi	Karnataka, India	15.183	74.971	17	Q2452207	کالاگھاتاجی
+Yecapixtla	Morelos, Mexico	18.883	-98.865	17	Q20264967	Yecapixilac
+Kamakshyanagar	Odisha, India	20.934	85.545	17	Q2480576	کاماکشیانگر
+Jędrzejów	Świętokrzyskie, Poland	50.639	20.305	17	Q249259	Yendzheyev
+Adelfia	Apulia, Italy	41.003	16.872	17	Q30021966
+Atalaya	Ucayali, Peru	-10.731	-73.759	17	Q3322627
+Yujing	Taiwan	23.125	120.461	17	Q49371521	Yü-ching-ts’un|Yü-ching-chuang|Yü-ching
+Yuxi	Chongqing, China	30.324	105.777	16	Q13689270	Yü-hsi
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	Yu-lin-ta-pa-su|Yeh-lieh-ta-pa-sha
+Yemva	Komi, Russia	62.588	50.863	16	Q135675
+Kargil	Ladakh, India	34.558	76.126	16	Q2088176	کارگل
+Atsabe	Ermera, Timor Leste	-8.925	125.398	16	Q757768
+Yeung Uk Tsuen	Tsuen Wan, Hong Kong	22.45	114.017	16		Yeung Uk
+Yunshan	Gansu, China	34.761	105.793	16		Yün-shan-chen
+Yeang	Siem Reap, Cambodia	13.55	103.609	16
+Krasnogvardeyskoye	Stavropol Kray, Russia	45.845	41.517	16	Q3462820	Yevdokimovskoye
+Yeni Suraxanı	Baki, Azerbaijan	40.43	50.036	16	Q8052277	Yeni-Surakhany
+Yulong	Chongqing, China	29.546	105.81	16	Q13674612
+Matsuzaki	Tottori, Japan	35.467	133.9	16		Yurihama
+Kalabagh	Punjab, Pakistan	32.962	71.546	16	Q1542553	کالا باغ
+River Atuwara	Ogun State, Nigeria	6.682	3.143	16		Atuwara
+Atalaia do Norte	Amazonas, Brazil	-4.367	-70.192	16
+Taqah	Dhofar, Oman	17.048	54.391	16	Q1023534	At Tāqa
+Adams Morgan	of Columbia, United States	38.922	-77.042	16	Q2057409
+Holalkere	Karnataka, India	14.043	76.185	16	Q1122103	ہولالکیری
+Yerkhera	Maharashtra, India	21.216	79.185	16
+Yamjal	Telangana, India	17.269	78.577	16		Yemjal
+Yumare	Yaracuy, Venezuela	10.597	-68.673	16
+Yutz	Grand Est, France	49.356	6.193	16	Q21983
+Sim	Chelyabinsk, Russia	54.993	57.698	16	Q194623	Сим
+Yùmén	Gansu, China	40.291	97.045	16
+Boulder City	Nevada, United States	35.979	-114.832	16	Q858801	Adaven
+Addison	Texas, United States	32.962	-96.829	16	Q353089
+Ado-Odo	Ogun State, Nigeria	6.595	2.942	15	Q33420392	Ado|Addo
+Atarfe	Andalusia, Spain	37.225	-3.687	15	Q24011412
+Yulong	Gansu, China	33.51	105.181	15
+Iona	Florida, United States	26.52	-81.964	15	Q1672045
+Yeşilova	Adana, Turkey	38.156	36.258	15	Q8001472	Yeşiloba
+Adliswil	Zurich, Switzerland	47.31	8.525	15	Q22361097
+Athiémé	Mono, Benin	6.581	1.67	15		Attieme|Atieme
+Yelan'	Volgograd Oblast, Russia	50.949	43.737	15	Q1686625
+Adjud	Vrancea, Romania	46.099	27.181	15	Q16898651	Ad Judul
+Tetla	Tlaxcala, Mexico	19.442	-98.103	15	Q20224871	Atipa
+Ad Dindar	Sennar, Sudan	13.2	34.167	15	Q31868891
+Shchuchyn	Grodnenskaya, Belarus	53.601	24.747	15	Q431779	Щучин
+Markaz-e Woluswali-ye Achin	Nangarhar, Afghanistan	34.126	70.708	15	Q21815785	کهی
+Adelphi	Maryland, United States	39.003	-76.972	15	Q755153
+Kocaali	Sakarya, Turkey	41.053	30.853	15	Q94593	Yukarı Kocaali
+Yellareddi	Telangana, India	18.194	78.018	15
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	Yelburga
+Kamuthi	Tamil Nadu, India	9.407	78.373	15	Q2443802	کاموتھی
+Kamalapuram	Andhra Pradesh, India	14.598	78.669	15	Q2673715	کامالاپورام
+Huliyar	Karnataka, India	13.584	76.542	14	Q5935710	ہولیار
+Adigaratti	Tamil Nadu, India	11.334	76.697	14
+Attayampatti	Tamil Nadu, India	11.533	78.054	14	Q585898	Āttayyāmpatti
+Kadaura	Uttar Pradesh, India	25.985	79.838	14	Q2441694	کاڈورا
+Kadavallur Grama Panchayat	Kerala, India	10.717	76.07	13	Q13564448	کاداوالور
+Kankon	Goa, India	15.027	74.046	12		Advota
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	Athmalik
+Atmakur	Telangana, India	16.338	77.809	12		Ātamkūr
+Adalaj	Gujarat, India	23.165	72.581	12	Q2350169
+Athner	Madhya Pradesh, India	21.624	77.915	12
+Attur	Kanniyakumari, Tamil Nadu, India	8.322	77.256	12		Athur
+Yelur	Karnataka, India	15.782	74.518	12		Yellur
+Atraulia	Uttar Pradesh, India	26.333	82.947	12	Q526685	Atrauliya
+Aduthurai	Tamil Nadu, India	11.015	79.481	12	Q2444048
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878
+Atru	Rajasthan, India	24.877	76.661	11
+Kattuputhur	Tamil Nadu, India	10.994	78.219	11	Q2138603	کاٹوپوتھور
+Attippattu	Tamil Nadu, India	13.263	80.291	11		Athipattu
+Yenugonda	Telangana, India	16.757	78.036	11
+Yenumalapalle	Andhra Pradesh, India	14.144	77.817	10
+Attanur	Tamil Nadu, India	11.501	78.136	9.8
+Elivala	Karnataka, India	12.358	76.541	9.8		Yelwal
+Kaikaram	Andhra Pradesh, India	16.811	81.366	9.5	Q6347766	کائیکارام
+Kangra	Himachal Pradesh, India	32.091	76.263	9.5	Q662868	کانگرا
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035
+Adaikkakuzhi	Tamil Nadu, India	8.308	77.141	8.9
+Attani	Tamil Nadu, India	11.522	77.512	8.4
+Attippatti	Tamil Nadu, India	9.494	78.127	8.4		Athipatti
+Yerrabalem	Andhra Pradesh, India	13.705	80.019	7.8
+Mangvadi	Maharashtra, India	18.431	73.86	7.7		Yewalewadi
+Ateli Mandi	Haryana, India	28.101	76.26	7.6	Q590003	Ateli
+Kangpokpi	Manipur, India	25.153	93.972	7.5	Q6362853	کانجپوکپی
+Yechagam	Jammu and Kashmir, India	33.987	74.752	7.5
+Kandanvilai	Tamil Nadu, India	8.207	77.328	7.4		Athivilai
+Adbhar	Chhattisgarh, India	21.953	83.025	7.3
+Adyar	Karnataka, India	12.87	74.923	7.0
+Adri	Gujarat, India	20.966	70.289	7.0
+Kadakola	Karnataka, India	12.192	76.666	6.4	Q6344981	کاداکولا
+Hosanagara	Karnataka, India	13.914	75.065	5.8	Q1706414	ہوساناجارا
+Adatt	Kerala, India	10.544	76.142	5.7		Adat
+Adduru	Karnataka, India	12.92	74.957	5.4		Addur
+Kanadukattan	Tamil Nadu, India	10.172	78.779	5.3	Q981017	کاناڈوکاتھن
+Kasipet	Telangana, India	19.027	79.438	5.1	Q2893051	کاسی پیٹ

@@ -1,0 +1,607 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	Numbai
+New York City	New York, United States	40.714	-74.006	8804	Q60	Nueva York|Neu Jorck|New Yorke|New Yorc|New Orange|New Yorku|Neu Amsterdam
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	New York Van Java
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	چنئی
+New Taipei City	Taipei, Taiwan	25.062	121.457	4004	Q244898	New Taipei
+New Territories	Hong Kong	22.424	114.111	3984	Q596660	New Territory Hong Kong
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	潮汕
+Navi Mumbai	Maharashtra, India	19.037	73.016	2600	Q61445	New Bombay
+Nantong	Jiangsu, China	32.03	120.875	2273	Q57947	Nentung shehiri
+La Paz	La Paz Department, Bolivia	-16.5	-68.15	2005	Q1491	Nuestra Señora de La Paz
+Nanyang	Henan, China	33.005	112.547	1812	Q404763	Nenyang shehiri
+Bayan Nur	Inner Mongolia, China	40.741	107.386	1760	Q571126
+Patna	Bihar, India	25.594	85.136	1684	Q80484	New Patna
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Nur-Sultan
+Asunción	Paraguay	-25.286	-57.647	1482	Q2933	Nuestra Señora Santa María de la Asunción
+Tirunelveli	Tamil Nadu, India	8.727	77.684	1436	Q213248	Nellai
+San Diego	California, United States	32.716	-117.165	1404	Q16552	New San Diego
+Huế	Thừa Thiên Huế Province, Vietnam	16.462	107.595	1380	Q36167	順化市|順化
+Neijiang	Sichuan, China	29.584	105.062	1251	Q426756	Neikianghsien|Neikiang|Nei-chiang|Nei-chiang-shih|Nei-chiang-hsien
+Ciudad Nezahualcoyotl	México, Mexico	19.401	-99.015	1077	Q210307	Netzahualcóyotl|Nezahualcóyotl|Neza
+Jingzhou	Hubei, China	30.35	112.19	1052	Q71247	荆州市
+Changwon	Gyeongsangnam-do, South Korea	35.228	128.681	1026	Q243327	창원시
+Guatemala City	Guatemala	14.641	-90.513	995	Q1555	Nueva Guatemala de la Asunción|Nueva Guatemala|New Guatemala
+Chandigarh	India	30.736	76.788	971	Q43433	چندی گڑھ
+Nay Pyi Taw	Myanmar	19.745	96.13	925	Q37400	Ne Pyi Daw
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	म्हैसूर
+Naples	Campania, Italy	40.852	14.268	909	Q2634	Neapel|Neapelj
+San Francisco	California, United States	37.775	-122.419	828	Q62	New Albion
+Chunian	Punjab, Pakistan	30.966	73.979	634	Q3695904	چنيان
+Villa Nueva	Guatemala	14.525	-90.585	618	Q1018584
+Yingkou	Liaoning, China	40.665	122.232	591	Q75150	Newchwang
+New Kingston	Saint Andrew Parish, Jamaica	18.007	-76.783	584	Q34692
+Iskandar Puteri	Johor, Malaysia	1.393	103.623	576	Q4650216	Nusajaya
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	New Albuquerque
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434
+Aqsu	Xinjiang, China	41.184	80.279	536	Q421648	New Aksu
+Sacramento	California, United States	38.582	-121.494	525	Q18013	New Helvetia
+Nuremberg	Bavaria, Germany	49.454	11.078	516	Q2090	Nürnberg|Nuremburg|Nurenberg|Nurenburg|Nuernberg
+Newcastle	New South Wales, Australia	-32.93	151.78	508	Q57278
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	ম্যাঙ্গালোর
+Zhucheng	Shandong, China	35.995	119.397	499	Q198184	密州
+Port Sudan	Red Sea, Sudan	19.617	37.216	490	Q208718	New Sawâkin
+Najaf	Iraq	32.026	44.346	483	Q168193	Neshed Ali|Nedjef
+Nanping	Fujian, China	26.645	118.174	468	Q68534	Nenping shehiri
+Nuevo Laredo	Tamaulipas, Mexico	27.476	-99.516	416	Q328846
+Newcastle	KwaZulu-Natal, South Africa	-27.758	29.932	405	Q1027294
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	Nueva Orleans|Neu Orleans|Neuva Orleans
+Neiva	Huila Department, Colombia	2.93	-75.28	357	Q638260
+Ribeirão das Neves	Minas Gerais, Brazil	-19.767	-44.087	347	Q737689	Nevez|Neves
+Nukus	Karakalpakstan, Uzbekistan	42.459	59.606	332	Q489898
+Chandrapur	Maharashtra, India	19.951	79.295	328	Q861194	چندرپور
+Chiniot	Punjab, Pakistan	31.721	72.978	318	Q1017651	چنیوٹ|چنيوټ
+New Delhi	Delhi, India	28.621	77.215	318	Q987	New Dilli
+New Cairo	Cairo, Egypt	30.03	31.47	313	Q12191144
+Newcastle upon Tyne	England, United Kingdom	54.973	-1.614	300	Q1425428	Newcastle-on-Tyne
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	New Okhla Industrial Development Authority
+Sinuiju	P'yŏngan-bukto, North Korea	40.101	124.398	288	Q156243	New Eui-chu
+Newark	New Jersey, United States	40.736	-74.172	282	Q25395	New Worke
+Volta Redonda	Rio de Janeiro, Brazil	-22.523	-44.104	280	Q276176	V Redonda
+Neihu	Taiwan	25.081	121.588	275	Q271094	Nei-hu|Nui-fù-khî
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Житомир
+Buffalo	New York, United States	42.886	-78.878	258	Q40435	Ne-o-thro-ra
+Ñuñoa	Santiago Metropolitan, Chile	-33.447	-70.583	256	Q201076
+Baruta	Miranda, Venezuela	10.434	-66.876	244	Q3071358	Nuestra Señora del Rosario de Baruta
+Najafabad	Isfahan, Iran	32.635	51.365	235	Q721198	Nejafābād
+Neuquén	Argentina	-38.951	-68.059	231	Q44239	Nequen
+Yishun New Town	Singapore	1.433	103.831	229	Q8053844	Nee Soon
+Netanya	Central, Israel	32.333	34.859	228	Q192225
+Baton Rouge	Louisiana, United States	30.443	-91.187	227	Q28218	New Richmond
+Neyshabur	Razavi Khorasan, Iran	36.213	58.796	221	Q131350
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Neoplanta|Neusatz
+Nazarabad	Alborz Province, Iran	35.954	50.606	213	Q2570924	نَظَرابادِ بُزُرگ
+New Belgrade	Central Serbia, Serbia	44.806	20.424	210	Q252098
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Newtown
+Akron	Ohio, United States	41.081	-81.519	198	Q163132	New Portage
+Nnewi	Anambra, Nigeria	6.02	6.917	194	Q2750772	Newi
+Nova Friburgo	Rio de Janeiro, Brazil	-22.282	-42.531	190	Q468563	Nueva Friburgo
+Numazu	Shizuoka, Japan	35.1	138.867	189	Q241037	Numadu
+Newport News	Virginia, United States	36.98	-76.43	186	Q335017	Newports News|New Port Newce|Newportes Newes|New Porte Newce|Newport Ness|Newportes Newce
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	আদোনি|आदोनी|ଆଦୋନି|ਆਦੂਨੀ|ఆదోని
+Chandannagar	West Bengal, India	22.862	88.368	181	Q695591	چندن نگر
+Nepean	Ontario, Canada	45.336	-75.722	180	Q1639083
+Neyveli	Tamil Nadu, India	11.609	79.499	179	Q2326755	Neiveli
+Rancho Cucamonga	California, United States	34.106	-117.593	175	Q495365	Nuestra Senora del Pilar de Cucamonga
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	چندواڑا
+Nepalgunj	Lumbini Province, Nepal	28.05	81.617	166	Q1025462	Nepālganj
+Neukölln	State of Berlin, Germany	52.477	13.431	165	Q169492	Neukoelln
+Newport	Wales, United Kingdom	51.588	-2.998	162	Q101254
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	چۆچەك
+Newton	British Columbia, Canada	49.133	-122.85	159	Q7020399
+Nek'emte	Oromiya, Ethiopia	9.083	36.55	156	Q376295	Nekempt|Nekempti|Nekempte|Nekemt
+Neuss	North Rhine-Westphalia, Germany	51.198	6.685	152	Q2948
+Amsterdam Nieuw-West	North Holland, The Netherlands	52.356	4.806	152	Q478593	New West
+Piedras Negras	Coahuila, Mexico	28.7	-100.524	150	Q1856408
+Paterson	New Jersey, United States	40.917	-74.172	148	Q138391	New Manchester
+Bridgeport	Connecticut, United States	41.179	-73.189	148	Q49174	Newfield
+Nusantara	East Kalimantan, Indonesia	-0.973	116.709	147	Q110601629
+Nouadhibou	Dakhlet Nouadhibou, Mauritania	20.942	-17.038	146	Q184184	Nuadibu
+Beni	North Kivu, Democratic Republic of the Congo	0.491	29.473	141	Q817269	New Beni
+Negombo	Western Province, Sri Lanka	7.208	79.836	137	Q668616
+Van Nuys	California, United States	34.187	-118.449	136	Q769446
+Nevinnomyssk	Stavropol Kray, Russia	44.633	41.944	134	Q165806	Nevinnonyssk|Newinnomyssk|Newinnomyssaja|Nevinomysk|Newinnomysskaja|Nevinnomyskaya
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	ኮምቦልቻ
+Nablus	West Bank, Palestinian Territory	32.221	35.254	130	Q214178	Neapolis
+New Haven	Connecticut, United States	41.308	-72.928	130	Q49145
+Newcastle under Lyme	England, United Kingdom	53	-2.233	128	Q868642
+Neftekamsk	Bashkortostan Republic, Russia	56.089	54.264	127	Q172601
+Sultan Kudarat	Autonomous Region in Muslim Mindanao, Philippines	7.229	124.258	125	Q212791	Nuling
+Santa Tecla	La Libertad Department, El Salvador	13.677	-89.283	125	Q723246	Nueva San Salvador
+New Mirpur City	Azad Kashmir, Pakistan	33.148	73.752	124	Q2579925
+Hartford	Connecticut, United States	41.764	-72.685	121	Q33486	Newtown
+Kitami	Hokkaido, Japan	43.803	143.891	119	Q265555	Nupukeushi-mura
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	ఆదిలాబాద్|ఆదిలాబాదు|আদিলাবাদ|આદિલાબાદ|आदिलाबाद|ଆଦିଲାବାଦ
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	ᱦᱚᱥᱟᱸᱜᱟᱵᱟᱫᱽ
+Harlem	New York, United States	40.808	-73.945	116	Q189074	New Harlem
+Wilmington	North Carolina, United States	34.236	-77.946	116	Q659400	New Town|New Carthage|New Liverpool
+Sri Jayewardenepura Kotte	Western Province, Sri Lanka	6.883	79.907	116	Q41963	New Capital Territory
+Beaumont	Texas, United States	30.086	-94.102	115	Q128282	Neches River Settlement
+Elmhurst	New York, United States	40.736	-73.878	113	Q2180242	Newtown|Neutuyn
+Chanduasi	Uttar Pradesh, India	28.452	78.783	113	Q858672	چنڈوسی
+Nefteyugansk	Khanty-Mansia, Russia	61.1	72.603	113	Q172616
+Cambridge	Massachusetts, United States	42.375	-71.106	110	Q49111	Newtowne|New Towne|Newtown|New Town
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604	New Cantonment
+Mbombela	Mpumalanga, South Africa	-25.475	30.969	110	Q170313	Nelspruit
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664
+An Nuhud	West Kordofan, Sudan	12.7	28.433	108	Q287343
+Jalai Nur	Inner Mongolia, China	49.45	117.7	108	Q11075879	扎赉诺尔
+Nagapattinam	Tamil Nadu, India	10.764	79.843	103	Q695585	Negapattinam|Negapainttam City|Negapatam
+Piatra Neamt	Neamț County, Romania	46.917	26.333	103	Q187945
+Dhamtari	Chhattisgarh, India	20.707	81.549	102	Q1264075	దంతారి
+Albany	New York, United States	42.653	-73.756	101	Q24861	New Orange
+New Bedford	Massachusetts, United States	41.635	-70.927	101	Q49147
+Újpest	Budapest, Hungary	47.569	19.085	101	Q330195	Neu-Pest
+Negara	Bali, Indonesia	-8.357	114.617	100	Q2657710
+Alamar	Havana, Cuba	23.158	-82.278	100	Q4705825	Nueva Villa Real
+Arsi Negele	Oromiya, Ethiopia	7.355	38.675	98	Q704915	Negele Arsi
+Dorchester	Massachusetts, United States	42.297	-71.075	98	Q1024037	Neponsitt
+Shimada	Shizuoka, Japan	34.817	138.183	96	Q605256	島田市|島田
+Nemby	Central Department, Paraguay	-25.395	-57.536	95	Q123643626
+Noumea	South Province, New Caledonia	-22.274	166.449	93	Q9733	Numea
+Negage	Uíge, Angola	-7.759	15.272	93	Q748830
+Macon	Georgia, United States	32.841	-83.632	91	Q219656	Newtown
+Newmarket	Ontario, Canada	44.05	-79.466	91	Q52999
+New Plymouth	Taranaki Region, New Zealand	-39.067	174.083	90	Q212984
+Nampa	Idaho, United States	43.541	-116.563	90	Q622633	New Jerusalem
+Nikaia	Attica, Greece	37.967	23.65	89	Q985462	Néa Kokkiniá|Neokokinis
+Nusaybin	Mardin, Turkey	37.07	41.215	89	Q1553052	Nuseybin
+Newton	Massachusetts, United States	42.337	-71.209	89	Q49196	New Towne
+Nuneaton	England, United Kingdom	52.523	-1.465	89	Q175632
+Chosica	Lima region, Peru	-11.943	-76.709	89	Q5767299	Nueva Chosica
+Neyyattinkara	Kerala, India	8.399	77.086	88	Q2569280	Neyattinkara
+Balkanabat	Balkan, Turkmenistan	39.511	54.367	88	Q199762	Neftedag|Nebitdag|Nebit-Dag
+Nenjiang	Heilongjiang, China	49.174	125.22	87	Q6991629	Nen-ch’eng-hsien|Nen-chiang-chen|Nünkianghsien|Nun-ch’ien|Nunkiang|Nen-ch’eng|Nen-chiang|Nun Cheng|Nun-ch’iang|Nenkiang
+Newport Beach	California, United States	33.619	-117.929	87	Q268873
+Near North Side	Illinois, United States	41.9	-87.635	86	Q986328
+Ílion	Attica, Greece	38.033	23.7	85	Q556471	Nea Liosia
+Nowy Sącz	Lesser Poland, Poland	49.622	20.697	84	Q802	Neu Sandez|Neu-Sandec
+Nizip	Gaziantep, Turkey	37.01	37.794	82	Q1012831	Nezip
+New Rochelle	New York, United States	40.911	-73.782	80	Q744948	Nueva Rochelle
+Netrakona	Mymensingh Division, Bangladesh	24.884	90.729	79	Q4317947
+New Westminster	British Columbia, Canada	49.207	-122.911	79	Q876122	New West
+Neelankarai	Tamil Nadu, India	12.95	80.259	77	Q12435937
+Nahavand	Hamadan Province, Iran	34.191	48.374	76	Q720045	Nehāvend
+Nevşehir	Nevşehir Province, Turkey	38.625	34.712	76	Q206879	Nevshehr|Nevşəhər
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Nea Coclutsa
+Changnyeong	Gyeongsangnam-do, South Korea	35.541	128.495	75	Q50328	창녕읍|창녕|창녕군
+Necochea	Buenos Aires, Argentina	-38.554	-58.74	74	Q1022275
+Negele	Oromiya, Ethiopia	5.317	39.583	73	Q2714363	Neghelle|Negelie|Neghelli|Negelle|Negelli
+Néa Smýrni	Attica, Greece	37.945	23.714	73	Q546634	Néa Smírni
+New Britain	Connecticut, United States	41.661	-72.78	73	Q49172
+Centreville	Virginia, United States	38.84	-77.429	71	Q1374678	Newgate|New Gate
+Missoula	Montana, United States	46.872	-113.994	71	Q189602	Nemissoolatakoo
+New Braunfels	Texas, United States	29.703	-98.124	71	Q574612
+Nungua	Greater Accra, Ghana	5.601	-0.077	70	Q493990	Nungwa|Nungoa
+Pittsburg	California, United States	38.028	-121.885	69	Q281248	New York of the Pacific
+Sheki	Shaki City, Azerbaijan	41.192	47.171	68	Q234783	Nuxa|Nucha|Nukha
+Nea Ionia	Attica, Greece	38.036	23.757	67	Q530191
+Nizhyn	Chernihiv Oblast, Ukraine	51.048	31.888	67	Q952457	Neshin|Nezhin
+Neryungri	Sakha, Russia	56.658	124.725	66	Q172470	Neryungra|Neryugran|Neryungar
+Chegutu	Mashonaland West, Zimbabwe	-18.13	30.141	66	Q1068972	New Hartley
+Nurabad	Lorestan Province, Iran	34.073	47.972	66	Q720657
+Santa Cruz	California, United States	36.974	-122.031	64~	Q159232	Newport of California|Newport of the Pacific
+Chinnachowk	Andhra Pradesh, India	14.475	78.835	64	Q721289	چناچوک
+Montebello	California, United States	34.009	-118.105	64	Q664503	Newmark
+Newtownabbey	Northern Ireland, United Kingdom	54.66	-5.909	64	Q918947
+Alpharetta	Georgia, United States	34.075	-84.294	64	Q1003649	New Prospect Campground
+New Halfa	Kassala, Sudan	15.33	35.599	64	Q4495188
+Kuşadası	Aydın, Turkey	37.86	27.257	63	Q211952	Nea Ephesus
+Neuilly-sur-Seine	Île-de-France, France	48.885	2.27	61	Q48958	Neuilly
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Nundadasis
+Neka	Mazandaran, Iran	36.651	53.299	61	Q531943
+Nedumangad	Kerala, India	8.603	77.001	60	Q932690
+Néma	Hodh Ech Chargi, Mauritania	16.617	-7.256	60	Q752257
+Nerkunram	Tamil Nadu, India	13.062	80.209	60	Q2541166
+Nuzvid	Andhra Pradesh, India	16.789	80.846	59	Q2734090
+Yavné	Central, Israel	31.878	34.74	58	Q167677	New Yavne
+Villa Hayes	Presidente Hayes, Paraguay	-25.093	-57.527	57	Q135953	Nueva Burdeos|New Bordeaux
+Zhigulevsk	Samara Oblast, Russia	53.403	49.511	57	Q136310	Жигулёвск
+Nurabad	Fars, Iran	30.114	51.522	57	Q719764
+New Brunswick	New Jersey, United States	40.486	-74.452	57~	Q138338	Nuevo Brunswick
+Neu-Hohenschönhausen	State of Berlin, Germany	52.567	13.513	57	Q569866	Neu-Hohenschoenhausen
+Fier	Fier County, Albania	40.725	19.558	56	Q190897	Fjeri
+Smyrna	Georgia, United States	33.884	-84.514	56	Q958676	Neal Dow
+Piscataway	New Jersey, United States	40.499	-74.399	56	Q1428659	New Market
+Netivot	Southern, Israel	31.423	34.589	56	Q167649
+Nuevo Casas Grandes	Chihuahua, Mexico	30.416	-107.912	56	Q1858936	Nueva Casas Grandes|Nueva Casa Grande
+Nelson	Nelson Region, New Zealand	-41.271	173.284	54	Q206687
+Kavala	East Macedonia and Thrace, Greece	40.94	24.407	54	Q187352	Neapolis
+Chenaran	Razavi Khorasan, Iran	36.645	59.121	54	Q2570968	چناران
+Ilo	Moquegua Department, Peru	-17.632	-71.341	53	Q1000341	New Ilo
+Perth Amboy	New Jersey, United States	40.507	-74.265	53	Q985592	New Perth|New Point
+Changanassery	Kerala, India	9.442	76.536	51	Q889300	چنگاناچیری
+Tŭytepa	Tashkent Region, Uzbekistan	41.032	69.363	51	Q891949	Nurafshon
+Ness Ziona	Central, Israel	31.929	34.799	50	Q168162	Neys-Siyona|Ness Siona|Nēs Tsīyōnā|Nes Tsiyonah|Nes Siyona|Nēs Zīyōnā|Nes Ẕiyyona|Nes Ziona
+Wiener Neustadt	Lower Austria, Austria	47.805	16.232	50	Q131612	Német-Újhely
+Barriera di Lanzo	Piedmont, Italy	45.11	7.651	50		Nuova Barriera di Lanzo
+Dunhou	Jiangxi, China	27.05	114.9	50		敦厚|敦厚镇
+El Negrito	Yoro Department, Honduras	15.317	-87.7	50	Q25280958	Negrito
+Flatlands	New York, United States	40.621	-73.935	50	Q5457933	Neue Amserfoort
+Hpakan	Kachin State, Myanmar	25.614	96.315	50		ဖားကန့်
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		New Kharkiv
+Mingcun	Shandong, China	36.754	119.641	50		明村
+Nehe	Heilongjiang, China	48.479	124.87	50	Q28804873	Nê-ho|Nekhe
+Neili	Taiwan	24.973	121.261	50		Nei-li
+Nerupperichchal	Tamil Nadu, India	11.161	77.374	50		Neripperichal
+Neu-Ulm	Bavaria, Germany	48.393	10.011	50	Q32178835
+Neubrandenburg	Mecklenburg-Vorpommern, Germany	53.557	13.261	50
+Neubrück	North Rhine-Westphalia, Germany	51.134	6.639	50	Q389803	Neubrueck
+Neue Neustadt	Saxony-Anhalt, Germany	52.15	11.633	50	Q1979660
+Neumünster	Schleswig-Holstein, Germany	54.074	9.985	50		Neumuenster
+Neustadt an der Weinstraße	Rheinland-Pfalz, Germany	49.35	8.139	50	Q33158910	Neustadt an der Haardt|Neustadt
+Neuwied	Rheinland-Pfalz, Germany	50.434	7.471	50	Q32185007	Neuweid
+New South Memphis	Tennessee, United States	35.087	-90.057	50	Q49005943
+Neyagawa	Osaka, Japan	34.766	135.628	50	Q49357726
+Nimach	Rajasthan, India	24.459	74.866	50		Neemuch
+Nueva Guinea	South Caribbean Coast, Nicaragua	11.688	-84.456	50	Q31812672
+Nuevitas	Camagüey, Cuba	21.544	-77.265	50	Q23792936
+Numan	Adamawa, Nigeria	9.464	12.031	50	Q49277962
+Nunukan	North Kalimantan, Indonesia	4.138	117.651	50
+Nutana Sector	Saskatchewan, Canada	52.1	-106.637	50
+Núi Thành	Da Nang City, Vietnam	15.432	108.659	50
+Onomichi	Hiroshima, Japan	34.417	133.2	50	Q24887789	尾道市|尾道
+Qingfu	Sichuan, China	28.437	104.516	50		庆符
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50		New Tung Chung Hang
+Tukuyu	Mbeya, Tanzania	-9.25	33.65	50	Q995249	Neu-Langenberg|Neu-Langenburg|New Langenberg
+Wilmington	California, United States	33.78	-118.263	50	Q8022724	Newtown|New San Pedro
+Nettuno	Lazio, Italy	41.458	12.664	50	Q30028181
+Niksar	Tokat Province, Turkey	40.592	36.952	50	Q513980	Neocaesarea
+Neunkirchen	Saarland, Germany	49.344	7.18	50
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610	Nerkin Akhta
+An Nabk	Rif-dimashq, Syria	34.024	36.728	49	Q2317068	Nébeck|Nebek|Nebk
+Nushki	Balochistan, Pakistan	29.552	66.023	49	Q2977118
+Nihtaur	Uttar Pradesh, India	29.324	78.387	48	Q2542663	Nehtaur
+Newark	Ohio, United States	40.058	-82.401	48	Q986689	New Ark
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472	దంకా
+Nysa	Opole Voivodeship, Poland	50.474	17.334	47	Q815721	Neisze
+Numata	Gunma, Japan	36.633	139.05	47	Q666317
+Wejherowo	Pomerania, Poland	54.606	18.236	47	Q672949	Neustadt
+Nellikkuppam	Tamil Nadu, India	11.776	79.67	47	Q2541207	Nellikuppami|Nellikuppam
+Neath	Wales, United Kingdom	51.663	-3.804	46	Q2003342
+Neyriz	Fars, Iran	29.199	54.328	46	Q888715
+Nurmijärvi	Uusimaa, Finland	60.464	24.807	45	Q123134884	Nurmijaervi
+Newark	California, United States	37.53	-122.04	45	Q850812
+Hackensack	New Jersey, United States	40.886	-74.043	45	Q138458	New Barbadoes
+Salisbury	England, United Kingdom	51.069	-1.796	45	Q160642	New Sarum
+Neustadt am Rübenberge	Lower Saxony, Germany	52.505	9.459	45	Q7014	Neustadt|Neustadt am Rbge|Neustadt am Ruebenberge
+Tondalam	Tamil Nadu, India	11.501	76.35	45		Nelliyalam
+Dalli Rajhara	Chhattisgarh, India	20.586	81.075	44	Q1190684	दल्ली राजहरा
+Youting	Chongqing, China	29.431	105.738	44	Q13675239	邮亭|邮亭镇
+Nefas Mewch’a	Amhara, Ethiopia	11.733	38.467	44	Q10891328	Nefas Mucha|Nefas Mocià|Nefas Moicha|Ne Fas Macha
+Nevers	Bourgogne-Franche-Comté, France	46.99	3.159	44	Q166997
+Taketoyo	Aichi, Japan	34.85	136.917	44	Q1203232	武豊町
+Newark on Trent	England, United Kingdom	53.067	-0.817	43	Q49940	Newark upon Trent
+Lugoj	Timiș County, Romania	45.689	21.903	43	Q16898584	Német-Lugos
+Kuiya	Xinjiang, China	37.296	79.636	43		奎牙
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Житикара
+Salem	Massachusetts, United States	42.52	-70.896	43	Q54140	Nehumkeke
+Nettetal	North Rhine-Westphalia, Germany	51.317	6.283	42
+Nueve de Julio	Buenos Aires, Argentina	-35.444	-60.885	42	Q579199
+Nebbi	Northern Region, Uganda	2.478	31.089	41	Q2174978	Nebi
+Newburn	England, United Kingdom	54.988	-1.744	41	Q3875620
+Valentín Alsina	Buenos Aires, Argentina	-34.671	-58.409	41	Q2129610	V. Alsina
+Crystal Lake	Illinois, United States	42.241	-88.316	40	Q577478	Nunda
+Pyu	Bago Region, Myanmar	18.481	96.437	40	Q7263956	ဖြူးမြို့
+Nowa Sól	Lubusz, Poland	51.803	15.717	40	Q157190	Neusalz
+Nürtingen	Baden-Wurttemberg, Germany	48.626	9.342	40
+Mapusa	Goa, India	15.592	73.809	40	Q2087705	म्हापुसा|म्हापसा
+New Berlin	Wisconsin, United States	42.976	-88.108	40	Q1005623
+Lancaster	Ohio, United States	39.714	-82.599	40	Q986005	New Lancaster
+Nuevo San Carlos	Retalhuleu, Guatemala	14.593	-91.694	40	Q25180365
+Neumarkt in der Oberpfalz	Bavaria, Germany	49.28	11.463	40	Q32183294	Neumarkt
+Nejo	Oromiya, Ethiopia	9.5	35.5	39	Q3337871	Neggio|Neju|Nego|Nedjo
+New Badah	Sindh, Pakistan	27.342	68.032	39	Q33466336
+Sanawad	Madhya Pradesh, India	22.174	76.07	39	Q2465668	शनाबाद
+Szczecinek	West Pomerania, Poland	53.708	16.699	38	Q848999	Neustettiu
+Hobbs	New Mexico, United States	32.703	-103.136	38	Q1010782	New Hobbs
+Nueva Rosita	Coahuila, Mexico	27.937	-101.217	38	Q2014880
+Newala Kisimani	Mtwara, Tanzania	-10.95	39.283	38	Q49357678
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537	Оҳaнгарон
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247	Newai
+Neufchâtel-Est–Lebourgneuf	Quebec, Canada	46.854	-71.342	38
+Newnan	Georgia, United States	33.381	-84.8	37	Q988123	Newman
+Nelamangala	Karnataka, India	13.1	77.394	37	Q2340194
+Ashta	Maharashtra, India	16.949	74.409	37	Q588688	আশ্তা
+Calumet City	Illinois, United States	41.616	-87.529	37	Q577862	New Hammond
+Nové Zámky	Nitra Region, Slovakia	47.985	18.162	37	Q31926901	Neuhaus|Neuhaeusel
+Chetouane	Tlemcen, Algeria	34.921	-1.295	37	Q2962883	Négrier
+New Albany	Indiana, United States	38.286	-85.824	37	Q1762878
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371
+Newton Abbot	England, United Kingdom	50.529	-3.612	36	Q660484
+Chunar	Uttar Pradesh, India	25.128	82.882	36	Q1192683	چنار، اتر پردیش
+Neem ka Thana	Rajasthan, India	27.74	75.787	36	Q2544374
+An Nusayrat	Gaza Strip, Palestinian Territory	31.449	34.392	36	Q2918829	Nuṣeirā|Nuseirat|Nuşayrāt
+Menomonee Falls	Wisconsin, United States	43.179	-88.117	36	Q1787576	Nehsville
+Neduva	Kerala, India	11.057	75.867	36
+Leavenworth	Kansas, United States	39.311	-94.922	36	Q1762867	New Town
+Paphos	Pafos, Cyprus	34.777	32.425	36	Q180918	Néa Páfos|Nea Paphos
+Nuoro	Sardinia, Italy	40.32	9.326	36	Q49280702	Nùgoro
+Nesttun	Vestland, Norway	60.318	5.353	36	Q6516948
+Neu-Isenburg	Hesse, Germany	50.048	8.694	35		Neulsenburg
+Nusle	Prague, Czechia	50.065	14.44	35	Q1969345
+New Amsterdam	East Berbice-Corentyne, Guyana	6.249	-57.516	35	Q923811
+Notsé	Plateaux, Togo	6.95	1.167	35	Q3173182	Nuatya|Nuatia|Nuatja
+Torrington	Connecticut, United States	41.801	-73.121	35	Q755151	New Orleans Village
+Newala	Mtwara, Tanzania	-10.933	39.3	35
+Spišská Nová Ves	Košice Region, Slovakia	48.945	20.562	35	Q462840	Neudorf
+Neuilly-sur-Marne	Île-de-France, France	48.854	2.549	34	Q220906	Neuilly
+Nurlat	Tatarstan Republic, Russia	54.429	50.806	34	Q175533
+Nema Kunku	Western, Gambia	13.25	-15.883	34	Q24844511
+Kaoma	Western Province, Zambia	-14.783	24.8	34	Q1728285	Nunkoya
+Neefkuceliye	Somali, Ethiopia	6.555	45.39	34		Nefkuceliye|Neefkuceshe|Nefkuelioye
+Newark	Delaware, United States	39.684	-75.75	34	Q506586	New Worke
+New City	New York, United States	41.148	-73.989	34	Q3053698	New Hempstead
+Neuchâtel	Switzerland	46.992	6.931	33	Q69345	Neuenburg
+Newbury	England, United Kingdom	51.401	-1.325	33	Q655874
+Windsor	Colorado, United States	40.477	-104.901	33	Q1012003	New Liberty|New Windsor
+Nepanagar	Madhya Pradesh, India	21.454	76.393	33	Q2446357	Nepa Nagar
+Edapal	Kerala, India	10.783	76.008	33	Q5335694	ಎಡಪ್ಪಾಳ್
+Shimada	Kumamoto, Japan	32.757	130.79	33		島田
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584	దండుక
+Nueva Italia de Ruiz	Michoacán, Mexico	19.025	-102.093	32	Q7068638	Nueva Italia
+Nuevo Imperial	Lima region, Peru	-13.075	-76.317	32	Q34561235
+Nurota	Navoiy Region, Uzbekistan	40.561	65.689	32	Q609414	Nurata
+Neuruppin	Brandenburg, Germany	52.928	12.803	32	Q32183911
+Nea Ionia	Thessaly, Greece	39.379	22.928	32	Q2418603
+Bandar Nabawan	Sabah, Malaysia	5.039	116.427	32		Nebawan
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	Nezala
+Centereach	New York, United States	40.858	-73.1	32	Q3459299	New Village
+Windsor	England, United Kingdom	51.483	-0.6	32	Q464955	New Windsor
+Nemuro	Hokkaido, Japan	43.324	145.575	31	Q49357515
+Myrtle Beach	South Carolina, United States	33.689	-78.887	31	Q839805	New Town
+Parkersburg	West Virginia, United States	39.267	-81.562	31	Q329485	Neals Station|Neals Landing
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215	Newichwannock
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972	దల్గావాన్ రాజా
+Nungwi	Zanzibar North, Tanzania	-5.727	39.299	31	Q49358490
+New Iberia	Louisiana, United States	30.004	-91.819	31	Q991355	Nueva Iberia|New Town|Nuevo Iberia
+Newington	Connecticut, United States	41.698	-72.724	31	Q753915
+Nerópolis	Goiás, Brazil	-16.406	-49.219	30	Q22038495
+New Tafo	Ashanti, Ghana	6.719	-1.612	30	Q7674984
+New Bern	North Carolina, United States	35.108	-77.044	30	Q1002490	Newbern
+Chalkidóna	Central Macedonia, Greece	40.732	22.6	30	Q3394779	Néa Khalkidhón
+Săcele	Brașov County, Romania	45.617	25.711	30	Q16898142	Négyfalu
+Nedumbassery	Kerala, India	10.156	76.402	30	Q6986357
+Nuozhadu	Yunnan, China	22.578	100.269	30
+Seýdi	Lebap, Turkmenistan	39.482	62.914	30	Q2660326	Neftezavodsk
+Adoor	Kerala, India	9.156	76.732	30	Q490941	আদূর|আদূৰ
+Nedumpana	Kerala, India	8.908	76.693	29
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Német-Palánka
+Nueva Imperial	Araucania, Chile	-38.745	-72.95	29	Q23660620
+Newtownards	Northern Ireland, United Kingdom	54.592	-5.691	29	Q2192709
+Nelson	England, United Kingdom	53.833	-2.2	29	Q1857774
+Ner	Maharashtra, India	20.49	77.866	29
+New Bani Sewif City	Beni Suweif, Egypt	29.036	31.118	29
+Bibai	Hokkaido, Japan	43.325	141.859	29	Q817271	Numakai
+Needham	Massachusetts, United States	42.283	-71.233	29	Q1664345
+Longxing	Chongqing, China	30.192	106.059	29	Q13684851	Nü’erbei
+Nasir Abaad	Tehran, Iran	35.61	51.161	29		نَصيرابادِ بَدِر
+Addanki	Andhra Pradesh, India	15.811	79.973	29	Q65665421	आद्दंकी
+Bearsden	Scotland, United Kingdom	55.915	-4.333	28	Q1908426	New Kilpatrick
+Neuburg an der Donau	Bavaria, Germany	48.732	11.187	28		Neuburg|Neuburg-Donau
+Newburgh	New York, United States	41.503	-74.01	28	Q1044808
+Elmira	New York, United States	42.09	-76.808	28	Q934135	Newtown|New Town
+Newton Mearns	Scotland, United Kingdom	55.773	-4.333	28	Q1018543
+Nuevo México	Jalisco, Mexico	20.756	-103.443	28	Q2022378
+Neukirchen-Vluyn	North Rhine-Westphalia, Germany	51.447	6.552	28
+Terneuzen	Zeeland, The Netherlands	51.336	3.828	28	Q2207185	Neuzen
+Newry	Northern Ireland, United Kingdom	54.178	-6.337	28	Q269980
+Nedroma	Tlemcen, Algeria	35.014	-1.748	28	Q2670516
+Neftekumsk	Stavropol Kray, Russia	44.756	44.992	28	Q172608
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	New Tehri
+Itako	Ibaraki, Japan	35.933	140.55	28	Q840598	潮来市|潮来
+Nutley	New Jersey, United States	40.822	-74.16	28	Q1088133
+Nuwara Eliya	Central Province, Sri Lanka	6.971	80.783	28	Q1340579	Nuwari Eliya
+Jiasi	Chongqing, China	29.116	106.447	27	Q13683568	贾嗣|贾嗣镇
+New London	Connecticut, United States	41.356	-72.1	27	Q49146
+Nové Město	Prague, Czechia	50.078	14.421	27	Q753219	New Town
+Nur	Mazandaran, Iran	36.572	52.015	27	Q1553458
+Qa'emiyeh	Fars, Iran	29.852	51.588	27	Q2617059	چنار شاهیجان
+MacPherson	Singapore	1.327	103.884	27		麦波申
+Mut	New Valley, Egypt	25.487	28.979	27	Q14215956	Nû
+Neckarsulm	Baden-Wurttemberg, Germany	49.189	9.225	26	Q32175736
+Newton Aycliffe	England, United Kingdom	54.618	-1.572	26	Q339608
+Ishqoshim	Gorno-Badakhshan, Tajikistan	36.725	71.613	26	Q913494	Nuda|Nud
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Neu-Werbass
+Nev'yansk	Sverdlovsk Oblast, Russia	57.492	60.214	26	Q165844
+Neapoli	Central Macedonia, Greece	40.653	22.942	26	Q1633145
+New Lenox	Illinois, United States	41.512	-87.966	26	Q2668887
+Neenah	Wisconsin, United States	44.186	-88.463	26	Q1570604
+Néa Filadélfeia	Attica, Greece	38.035	23.738	26	Q1021592	Néa Filadhélfia
+Khajuraho Group of Monuments	Madhya Pradesh, India	24.848	79.934	26	Q167298	खजुराहो|ಖಜುರಾಹೊ|ಖಜುರಾಹೊ ಸ್ಮಾರಕಗಳು|ఖజురహో వద్ద నిర్మాణ సమూహాలు|खजुराहो स्मारकों का समूह|ഖജുരാഹോ ക്ഷേത്രസമുച്ചയങ്ങൾ
+Nui Sap	An Giang, Vietnam	10.265	105.267	26
+New Milton	England, United Kingdom	50.756	-1.666	26	Q1235919
+Nubl	Aleppo, Syria	36.379	36.993	26	Q7067856
+The Palm Jumeirah	Dubai, United Arab Emirates	25.116	55.135	26		نخلة الجميرة
+Neietsu	Gangwon-do, South Korea	37.184	128.468	25	Q27264604
+Nerekhta	Kostroma Oblast, Russia	57.458	40.572	25	Q172448
+Nelidovo	Tver Oblast, Russia	56.228	32.775	25	Q172366	Nelidowo
+Netphen	North Rhine-Westphalia, Germany	50.917	8.1	25	Q32177846
+Chandauli	Uttar Pradesh, India	25.258	83.268	25	Q2733368	چندولی
+Nepomuceno	Minas Gerais, Brazil	-21.233	-45.235	25	Q22038494
+Newport	England, United Kingdom	50.701	-1.291	25	Q985594
+Nurar	Khyber Pakhtunkhwa, Pakistan	32.904	70.534	25	Q7070062
+New Yekepa	Nimba, Liberia	7.579	-8.538	25	Q3179587
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Neu-Gottorp
+Newton-le-Willows	England, United Kingdom	53.45	-2.6	25	Q750000
+Oleshky	Kherson, Ukraine	46.626	32.724	25	Q207105	Цюрупинск|Цюрупинськ
+Aldan	Sakha, Russia	58.612	125.4	24	Q103273	Nezametnyy
+New Smyrna Beach	Florida, United States	29.026	-80.927	24	Q375375	New Smyrna
+South Plainfield	New Jersey, United States	40.579	-74.412	24	Q770262	New Brooklyn
+Newport	Rhode Island, United States	41.49	-71.313	24	Q54264	New Port
+Nueva Loja	Sucumbíos, Ecuador	0.086	-76.895	24	Q683938
+Zikhron Ya‘aqov	Haifa, Israel	32.569	34.954	24	Q198399	זִכְרוֹן יַעֲקֹב
+Mhaswad	Maharashtra, India	17.634	74.788	24	Q2445514	म्हसवड
+Nechí	Antioquia, Colombia	8.094	-74.776	24	Q23730183
+Dalsingh Sarai	Bihar, India	25.668	85.836	24	Q1192126	दलसिंहसराय|ದಲ್ಸಿಂಗಸಾರೈ|దల్ సింగ్ సరై
+New Lynn	Auckland, New Zealand	-36.907	174.687	24	Q15262068
+Natham	Tamil Nadu, India	10.228	78.23	24	Q2554788	Nuttam
+Havlíčkův Brod	Vysocina, Czechia	49.607	15.579	23	Q954596	Německý Brod
+Prudnik	Opole Voivodeship, Poland	50.321	17.575	23	Q986984	Neustadt in Oberschlesien|Neustadt
+Nebaj	Quiché, Guatemala	15.406	-91.147	23	Q109408857
+Nuenen	North Brabant, The Netherlands	51.47	5.553	23	Q153516
+Neusäß	Bavaria, Germany	48.392	10.833	23		Neusaess
+Nesher	Haifa, Israel	32.766	35.044	23	Q135432
+Newberg	Oregon, United States	45.3	-122.973	23	Q932637
+Ogre	Latvia	56.816	24.614	23	Q731915	Огре
+Nefta	Tozeur Governorate, Tunisia	33.873	7.878	23	Q1026298	Netta
+Droichead Nua	Leinster, Ireland	53.182	-6.797	23	Q958397	Newbridge
+Nuku'alofa	Tongatapu, Tonga	-21.137	-175.201	22	Q38834	Nuku‘aloia|Nukalofa
+New Castle	Pennsylvania, United States	41.004	-80.347	22	Q1144835
+New Brighton	Minnesota, United States	45.066	-93.202	22	Q1986542
+Neustrelitz	Mecklenburg-Vorpommern, Germany	53.36	13.073	22
+Adra	West Bengal, India	23.497	86.684	22	Q490892	आद्रा|আদ্রা|ଆଦ୍ରା|ਆਦ੍ਰਾ
+Moses Lake	Washington, United States	47.13	-119.278	22	Q1065526	Neppel
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444	ضبا
+Chandrakona	West Bengal, India	22.733	87.517	22	Q859119	چندراکونا
+Nerja	Andalusia, Spain	36.753	-3.874	22	Q24012582
+Núcleo Bandeirante	Federal, Brazil	-15.871	-47.969	22	Q3880035	Núcleo dos Bandeirantes
+Bandar Baru Salak Tinggi	Selangor, Malaysia	2.812	101.736	22		New Salak Tinggi City
+Asika	Odisha, India	19.611	84.66	21	Q588678	আশিকা
+New Hope	Minnesota, United States	45.038	-93.387	21	Q987154
+Adampur	Punjab, India	31.432	75.715	21	Q490783	ਆਦਮਪੁਰ|आदमपुर|আদমপুর|ಆದಂಪುರ್
+New Jeshwang	Banjul, Gambia	13.447	-16.665	21
+Liberal	Kansas, United States	37.043	-100.921	21	Q1003630	Neutral City
+New Corella	Davao Region, Philippines	7.587	125.824	21	Q314452
+Gotse Delchev	Blagoevgrad, Bulgaria	41.567	23.733	21	Q457141	Nevrekop|Nevrokop|Newrokop|Nevrâkop
+Nellimarla	Andhra Pradesh, India	18.156	83.447	20	Q2563493
+Neira	Caldas Department, Colombia	5.166	-75.52	20	Q23685290
+Târgu Neamţ	Neamț County, Romania	47.2	26.367	20	Q16898449	Neamtzu|Nemetvásár
+Pittsburg	Kansas, United States	37.411	-94.705	20	Q1913953	New Pittsburgh|New Pittsburg
+Newmarket	England, United Kingdom	52.245	0.404	20	Q1382713
+Thi Tran Nuoc Hai	Cao Bằng Province, Vietnam	22.737	106.152	20		Nước Hai
+Haldensleben I	Saxony-Anhalt, Germany	52.289	11.41	20	Q32050962	Neuhaldensleben
+Ramona	California, United States	33.042	-116.868	20	Q1928388	Nuevo
+Nueva Gerona	Isla de la Juventud, Cuba	21.888	-82.807	20	Q833946
+Newquay	England, United Kingdom	50.416	-5.073	20	Q943517
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	ზესტაფონი|ზესთაფონი
+Najafshahr	Kerman, Iran	29.386	55.718	20		Nejafābād
+Neu Wulmstorf	Lower Saxony, Germany	53.466	9.792	20	Q25622055
+Khowai	Tripura, India	24.08	91.6	20	Q643369	ಖೌಯಿ
+New Caney	Texas, United States	30.155	-95.211	20	Q7006363
+Lyndhurst	New Jersey, United States	40.812	-74.124	20	Q139150638	New Barbadoes
+Cuemba	Bíe, Angola	-12.15	18.083	20	Q931987	Neves Ferreira
+Nu‘ayjah	Baladiyat ad Dawhah, Qatar	25.246	51.532	20	Q7067764	Nu‘auah|Nu‘aija
+Newburg	Kentucky, United States	38.16	-85.66	20	Q2377992
+Nueva Bolivia	Mérida, Venezuela	9.14	-71.091	20
+İskilip	Çorum, Turkey	40.735	34.474	20	Q344093	Neapolis|Neoclaudiopolis
+New Canaan	Connecticut, United States	41.147	-73.495	20	Q754951
+Neftegorsk	Samara Oblast, Russia	52.801	51.166	20	Q172575
+Negotino	North Macedonia	41.485	22.091	20	Q164954	Negotin Vardarski|Negotina
+Nunspeet	Gelderland, The Netherlands	52.379	5.786	19	Q16070330
+Newton	Kansas, United States	38.047	-97.345	19	Q1003636
+Tumwater	Washington, United States	47.007	-122.909	19	Q1507493	New Market
+Nesterovskaya	Ingushetiya Republic, Russia	43.239	45.05	19	Q1978438	Nesterowskaja
+Shoreham-by-Sea	England, United Kingdom	50.834	-0.274	19	Q770599	New Shoreham
+Nakhl-e Taqi	Bushehr, Iran	27.498	52.587	19	Q2632780	نخل تقی
+Nunungan	Northern Mindanao, Philippines	7.824	123.965	19	Q274299
+Neuilly-Plaisance	Île-de-France, France	48.863	2.506	19	Q685597
+Neiba	Baoruco Province, Dominican Republic	18.49	-71.419	19	Q23764772	Neyba
+Westminster	Maryland, United States	39.575	-76.996	19	Q755018	New London Town
+New Glasgow	Nova Scotia, Canada	45.583	-62.649	19	Q286048
+Neftcala	Azerbaijan	39.377	49.247	19	Q2087800	Nephte Chala|Neftechala
+Néa Erythraía	Attica, Greece	38.093	23.822	19	Q956620	Néa Erithraía
+Morristown	New Jersey, United States	40.797	-74.482	19	Q962499	New Hanover
+Peacehaven	England, United Kingdom	50.793	-0.007	19	Q1935259	New Anzac-on-Sea
+Nuofu	Yunnan, China	22.22	99.7	19
+Goroka	Eastern Highlands Province, Papua New Guinea	-6.085	145.387	19	Q498192	New Garoka
+Neral	Maharashtra, India	19.025	73.317	18	Q2247572
+Noto	Sicily, Italy	36.892	15.07	18	Q30028246	Netum
+Nezlobnaya	Stavropol Kray, Russia	44.118	43.403	18	Q3335224
+Nehbandan	South Khorasan Province, Iran	31.542	60.036	18	Q2429202	Neh
+Neufahrn bei Freising	Bavaria, Germany	48.316	11.663	18		Neufahrn
+Norak	Khatlon Province, Tajikistan	38.389	69.323	18	Q1018201	Nurek
+Nea Makri	Attica, Greece	38.087	23.976	18	Q2292363
+Namminikara	Kerala, India	10.432	76.254	18		Nenmenikkara
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Neu-Futak|Neufuttak|Neu-Futok
+Newburyport	Massachusetts, United States	42.813	-70.877	18	Q54134
+New Mills	England, United Kingdom	53.366	-2	18	Q2569086
+Zhirnovsk	Volgograd Oblast, Russia	50.979	44.779	18	Q136361	Жирновск
+V.S.K.Valasai (Dindigul-Dist.)	Tamil Nadu, India	10.315	78.151	18	Q490708	V.S.K.Valasai
+Nevel'	Pskov Oblast, Russia	56.02	29.928	18	Q165773	Newel
+Tinton Falls	New Jersey, United States	40.304	-74.1	18	Q1085364	New Shrewsbury
+Wallingford	Connecticut, United States	41.457	-72.823	18	Q755745	New Haven Village
+New Castle	Indiana, United States	39.929	-85.37	18	Q985283
+Negotin	Central Serbia, Serbia	44.226	22.531	18	Q649168
+Negotino	Vrapchishte, North Macedonia	41.878	20.884	18~	Q3136745
+New Philadelphia	Ohio, United States	40.49	-81.446	17	Q1000241
+Nueva Granada	Magdalena Department, Colombia	9.802	-74.393	17	Q23732243
+Nümbrecht	North Rhine-Westphalia, Germany	50.904	7.541	17	Q49287559	Nuembrecht
+Sudbury	Massachusetts, United States	42.383	-71.416	17	Q591591	New Plantation by Concord
+Nehram	Nakhchivan, Azerbaijan	39.116	45.462	17	Q4620212	Negram|Nehrəm
+Nederland	Texas, United States	29.974	-93.992	17	Q615136
+Pallasovka	Volgograd Oblast, Russia	50.049	46.886	17	Q177920	Ney-Galka
+Nerviano	Lombardy, Italy	45.553	8.979	17	Q30028175
+Nevel'sk	Sakhalin Oblast, Russia	46.68	141.856	17	Q165790
+New Milford	New Jersey, United States	40.935	-74.019	17	Q1088720
+Neópolis	Sergipe, Brazil	-10.32	-36.579	16	Q22038493
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Német-Bogschán|Német-Bogsán|Német-Boksán
+Neratovice	Central Bohemia, Czechia	50.259	14.518	16	Q239597	Nerarovice|Neratowitz
+Nuh	Haryana, India	28.103	77.001	16	Q629396
+Orestiáda	East Macedonia and Thrace, Greece	41.503	26.53	16	Q992228	Néa Orestiás
+Bellmore	New York, United States	40.669	-73.527	16	Q17399831	New Bridge
+Neelagiri	Tamil Nadu, India	10.759	79.093	16
+Neuenhagen	Brandenburg, Germany	52.53	13.689	16	Q32180114
+Nallavila	Tamil Nadu, India	8.205	77.344	16		Nullivilai
+Neerpelt	Flanders, Belgium	51.228	5.443	16	Q16481661
+West Columbia	South Carolina, United States	33.993	-81.074	16	Q2374047	New Brookland
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Цоцин-Юрт|Цоцин-Эвл|Цоци-Юрт
+Neustadt in Holstein	Schleswig-Holstein, Germany	54.107	10.815	16	Q499861
+Nesvizh	Minsk, Belarus	53.222	26.677	16	Q201230	Nes’vezh
+New Port Richey	Florida, United States	28.244	-82.719	16	Q986178
+Žytkavičy	Homyel’ Voblasc’, Belarus	52.217	27.856	16	Q955564	Житковичи
+New Haven	Indiana, United States	41.071	-85.014	16	Q748020	Newhaven
+Neb Sarai	Delhi, India	28.508	77.201	16
+Nova Pazova	Vojvodina, Serbia	44.944	20.219	15	Q917500	Neu-Pasua
+Bad Neustadt an der Saale	Bavaria, Germany	50.322	10.207	15	Q14664774	Neustadt|Neustadt an der Saale
+Nerchinsk	Zabaykalskiy (Transbaikal) Kray, Russia	51.98	116.587	15	Q146043
+Newport	Kentucky, United States	39.091	-84.496	15	Q1762809
+Neston	Wiltshire, England, United Kingdom	51.412	-2.201	15	Q24658722
+Houshan	Chongqing, China	30.826	108.029	15	Q10917896	后山|后山镇
+Neu-Anspach	Hesse, Germany	50.317	8.5	15
+Roxas	Mimaropa, Philippines	10.322	119.345	15	Q111689	New Barbacan
+New Territory	Texas, United States	29.594	-95.681	15	Q979806
+Newton	Iowa, United States	41.7	-93.048	15	Q1657507
+Newport Pagnell	England, United Kingdom	52.087	-0.722	15	Q1020231
+Neston	Cheshire West and Chester, England, United Kingdom	53.283	-3.05	15	Q925760
+Tulchyn	Vinnytsia, Ukraine	48.674	28.868	15	Q997568	Nesztervár|Nestervar|Nesterwar
+New Bongaigaon Railway Colony	Assam, India	26.477	90.536	15
+Nurmahal	Punjab, India	31.097	75.594	15	Q10938567
+Alapakam	Tamil Nadu, India	12.894	80.111	14		Nedungundram
+Chinchani	Maharashtra, India	19.875	72.685	14	Q1104169	چنچانی
+Majholi	Madhya Pradesh, India	23.501	79.924	13	Q2552260	मझौली
+Neyyur	Tamil Nadu, India	8.198	77.304	13		Neyyoor
+Nedumpura	Kerala, India	10.733	76.264	12
+Neykkarappatti	Salem, Tamil Nadu, India	11.623	78.106	12
+Chandwa Block	Jharkhand, India	23.676	84.74	12	Q5071515	چندوا (کمیونٹی ڈیولپمنٹ بلاک)
+Neykkarappatti	Dindigul, Tamil Nadu, India	10.449	77.463	12		Neikkarapatti
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794	ದಲ್ಮ್ಮಾವ್
+McLeod Ganj	Himachal Pradesh, India	32.24	76.325	11	Q3072050	ಮ್ಯಾಕ್ ಲಿಯೋಡ್ ಗಂಜ್
+Nemili	Tamil Nadu, India	12.978	79.617	11
+Eraniel	Tamil Nadu, India	8.206	77.317	10	Q1525157	എറാനിയേൽ
+Chikhli Kalan	Madhya Pradesh, India	22.215	78.743	9.8		Neuton Chikhli Kalan
+Nurpur	Himachal Pradesh, India	32.301	75.885	9.8	Q2391202
+Mhasla	Maharashtra, India	18.133	73.112	9.7	Q2546690	म्हसला|म्हसळा|મ્હાસ્લા
+Eral	Tamil Nadu, India	8.626	78.023	9.5	Q1525095	എറൽ
+Nohan	Punjab, India	31.034	76.571	9.4		Nehon
+Nurpur Kalan	Punjab, India	31.167	76.483	9.4	Q26780987
+Needamangalam	Tamil Nadu, India	10.774	79.419	9.3	Q2540773
+Nuvem	Goa, India	15.317	73.939	9.3	Q7070625
+V. Pudur	Tamil Nadu, India	9.292	78.138	8.9	Q2231050
+Nilambur	Tamil Nadu, India	11.059	77.084	8.4		Neelambur
+Puduppatti	Virudhunagar, Tamil Nadu, India	9.617	77.638	8.3		V.Pudupatti
+Nuapatna	Odisha, India	20.446	85.469	8.1
+Numaligarh	Assam, India	26.622	93.722	7.4	Q7069044
+Chinchinim	Goa, India	15.214	73.976	7.4	Q1105849	چنچنم
+Nurpur	Bihar, India	25.424	86.044	7.2
+Neykuppai	Tamil Nadu, India	10.221	78.536	7.2
+Neemrana	Rajasthan, India	27.992	76.385	7.1	Q12063672
+Nerinjippettai	Tamil Nadu, India	11.654	77.759	6.8		Nerinjipettai
+Khaur	Jammu and Kashmir, India	32.603	74.809	6.7	Q743744	खौर
+Nua	Rajasthan, India	28.044	75.272	6.0
+Nelluvayi	Kerala, India	10.681	76.182	6.0		Nelluwaya
+Nuahata	Odisha, India	20.836	85.234	5.9
+Melpedu	Tamil Nadu, India	13.156	80.041	5.7		Nemilicheri
+Dusi	Tamil Nadu, India	12.776	79.679	5.6	Q2541621	दूसी
+Niramargar	Karnataka, India	12.886	74.915	5.5		Neermarga
+Nerul	Goa, India	15.51	73.781	5.0

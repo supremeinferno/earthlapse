@@ -1,0 +1,978 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	廣州
+Kinshasa	Democratic Republic of the Congo	-4.328	15.314	16000	Q3838	Kinsasa
+Istanbul	Turkey	41.014	28.95	15702	Q406	Stambul|Stamboul
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	Kiangtu
+Incheon	South Korea	37.456	126.705	3015	Q20934	인천광역시|인천|인천시
+Kyiv	Kyiv City, Ukraine	50.455	30.524	2952	Q1899	Kijów|Kiev|Kijev|Kíjó
+Luanda	Angola	-8.837	13.234	2776	Q3897	St Paul de Loanda
+Chicago	Illinois, United States	41.85	-87.65	2664	Q1297	Kikako
+Ganzhou	Jiangxi, China	25.847	114.933	1977	Q363166	赣州|赣州市
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323	Kityang|Kiehyang|Kityang-hsien
+Jilin	China	43.847	126.561	1896	Q92277	Kirin|Kilin
+Jiading	Shanghai, China	31.386	121.245	1886	Q6191420	Kiating Ku|Kiating
+Jiangyin	Jiangsu, China	31.911	120.263	1780	Q1015823	Kiangyin|Kiang Ying
+Kisangani	Tshopo, Democratic Republic of the Congo	0.515	25.191	1602	Q146723	Stanleyville|Stanleystad
+Jinzhou	Jinzhou Shi, Liaoning, China	41.108	121.142	1524	Q28996	Kinchou|Kintschou
+Stockholm	Sweden	59.329	18.069	1515	Q1754	Stockholbma
+Jinhua	Zhejiang, China	29.107	119.644	1464	Q58210	Kinhwa-hsien|Kinhwa|Kinhwafu
+Kyoto	Japan	35.021	135.754	1464	Q34600	Kioto
+Barranquilla	Atlántico, Colombia	10.969	-74.781	1206	Q62823	Killa
+Kigali	Rwanda	-1.95	30.059	1133	Q3859	Kigale
+Sendai	Miyagi, Japan	38.267	140.867	1097	Q46747	せんだいし|せんだい
+Jingzhou	Hubei, China	30.35	112.19	1052	Q71247	Kiangling-hsien|Kingchowfu|Kingling|Kiangling|Kingchow
+Kirkuk	Iraq	35.468	44.392	1031	Q173310
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	Kiukianghsien
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Stalingrad
+Kitakyushu	Fukuoka, Japan	33.852	130.85	941	Q188806
+Kingston	Jamaica	17.997	-76.794	938	Q34692
+Nay Pyi Taw	Myanmar	19.745	96.13	925	Q37400	Kyetpyay|Kyatpyay
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	سیلم، تامل ناڈو|سیلم
+Sialkot	Punjab, Pakistan	32.493	74.531	912	Q643883	سیالکوٹ
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Stalino|Stalin
+Kikolo	Luanda, Angola	-8.781	13.334	728	Q18469021
+Tolyatti	Samara Oblast, Russia	53.53	49.346	703	Q1341	Stawropol
+Dushanbe	Tajikistan	38.536	68.779	679	Q9365	Stalinabad
+Kitwe	Copperbelt, Zambia	-12.802	28.213	666	Q239580
+Leshan	Sichuan, China	29.562	103.764	663	Q426868	Kiating|Kiatingfu
+Helsinki	Uusimaa, Finland	60.17	24.935	659	Q1757	Stadi
+Portland	Oregon, United States	45.523	-122.676	653	Q6106	Stumptown
+Lingyuan	Liaoning, China	41.24	119.401	646	Q1333417	Kienchang
+Chisinau	Chișinău Municipality, Moldova	47.009	28.859	636	Q21197	Kischinew|Kishinef|Kishiniv|Kishinëv|Kiscinev|Kişinev
+Jingmen	Hubei, China	31.034	112.205	633	Q71323	King-men-chow|King mönn|Kingmen-hsien|Kingmen
+Siping	Jilin, China	43.161	124.378	628	Q92297	四平市|四平街|四平
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Kirmaşan
+Jiaozhou	Shandong, China	36.284	120.003	619	Q289051	Kiaochow|Kiaohsien
+Stuttgart	Baden-Wurttemberg, Germany	48.782	9.177	613	Q1022
+New Kingston	Saint Andrew Parish, Jamaica	18.007	-76.783	584	Q34692
+Kerman	Iran	30.283	57.079	578	Q171714	Kirman
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Kilbourntown
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	Kiamusze|Kiamusas
+Koto	Kumamoto, Japan	32.779	130.745	544	Q215175	ことう
+Novokuznetsk	Kuzbass, Russia	53.758	87.136	540	Q93910	Stalinsk
+Ji’an	Jiangxi, China	27.117	114.979	539	Q363262	Kian-hsien|Kian|Kianfu
+Gimhae	Gyeongsangnam-do, South Korea	35.234	128.881	532	Q42082	Kinkai|Kimhae
+Qui Nhon	Gia Lai, Vietnam	13.776	109.224	519	Q36081	Kin-hon|Ki N’on
+Atlanta	Georgia, United States	33.749	-84.388	511	Q23556	Standing Peachtree
+Kikwit	Kwilu, Democratic Republic of the Congo	-5.041	18.816	509	Q261887	Kitwit
+Kirov	Kirov Oblast, Russia	58.598	49.658	507	Q5384	Kirow
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	K̩əxk̩ər
+Kota Kinabalu	Sabah, Malaysia	5.975	116.072	500	Q137271	Kinabalu
+Taoyuan	Taiwan	24.994	121.297	476	Q715975	桃園區
+Jingdezhen	Jiangxi, China	29.295	117.208	474	Q34405	Kingtehchen|Kingtehchin|Kingtechen|Kingteh
+Staten Island	New York, United States	40.562	-74.14	469	Q18432
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274	St. James
+Kira	Central Region, Uganda	0.4	32.633	463	Q966819
+Stavropol	Stavropol Kray, Russia	45.034	41.964	434	Q5206
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	Kiuchüan-hsien|Kiuchüan|Kiuchoan
+Gumi	Gyeongsangbuk-do, South Korea	36.114	128.336	405	Q42073	Kibi
+Kisumu	Kisumu County, Kenya	-0.102	34.762	398	Q214485	Kisumo
+Szczecin	West Pomerania, Poland	53.429	14.553	396	Q393	Stettin
+Keelung	Taiwan	25.131	121.741	362	Q249996	Kî-lùng-sṳ
+Jizhou	Hebei, China	37.551	115.569	362	Q166771	Kichownan|Kihsien
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Қызылорда
+Kita	Tokyo, Japan	35.753	139.733	332	Q235130
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Kirovabad|Kirowabad
+Kikuyu	Kiambu County, Kenya	-1.246	36.663	324	Q1026079
+Varna	Bulgaria	43.219	27.91	319	Q6506	Stalin
+Constanţa	Constanța County, Romania	44.181	28.634	318	Q79808	Kyustendja
+Kingston upon Hull	England, United Kingdom	53.745	-0.335	314	Q128147
+Iksan	Jeollabuk-do, South Korea	35.944	126.954	307	Q42137	익산시
+Stockton	California, United States	37.958	-121.291	306	Q49240
+Saint Paul	Minnesota, United States	44.944	-93.093	303	Q28848	St. Paul
+Katowice	Silesia, Poland	50.26	19.022	287	Q588	Stalinograd|Stalinogród|Stalinogorod
+Bukhara	Uzbekistan	39.77	64.431	280	Q5764	Staraya Bukhara
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022
+Strasbourg	Grand Est, France	48.584	7.746	275	Q6602	Strasburg|Strassburg|Strassbourg|Straszburg|Strasburgu|Strasbôrg
+Gijón	Asturias, Spain	43.536	-5.662	272	Q12273	Kixoi
+Durg	Chhattisgarh, India	21.191	81.276	269	Q956602	ᱫᱩᱨᱜᱽ
+Sterlitamak	Bashkortostan Republic, Russia	53.638	55.953	267	Q196489
+Gyeongsan-si	Gyeongsangbuk-do, South Korea	35.823	128.738	267	Q42059	Kyŏngsan-si
+Ha Tinh	Hà Tĩnh Province, Vietnam	18.343	105.906	266	Q33996	河靜市
+Kibaha	Pwani, Tanzania	-6.767	38.917	265	Q195492
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Kiskakon
+Stoke-on-Trent	England, United Kingdom	53.004	-2.185	258	Q134902	Stoke-upon-Trent
+St. Petersburg	Florida, United States	27.771	-82.679	257~	Q49236
+Kitchener	Ontario, Canada	43.425	-80.511	257	Q200166
+Kiel	Schleswig-Holstein, Germany	54.321	10.135	253	Q1707
+Gyeongju	Gyeongsangbuk-do, South Korea	35.843	129.212	245	Q42097	Kyeng-chu|Kyeng-ju|Kyong-choo|Kyonju|Kyŏngju
+Farrukhabad	Uttar Pradesh, India	27.391	79.579	241	Q4549	ਫੱਰੁਖਾਬਾਦ|ஃபரூக்காபாத்
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Stanislavyv|Stanislav|Stanislavov|Stanisław|Stanisławów
+Kismayo	Lower Juba, Somalia	-0.358	42.545	235	Q270787	Kismaayo|Kismaanyo|Kismānyó|Kisimayu|Kisimayo|Kismayu
+Kindu	Maniema, Democratic Republic of the Congo	-2.944	25.922	235	Q270225
+Kigoma	Tanzania	-4.877	29.627	232	Q244509
+Jiayuguan	Gansu, China	39.811	98.286	232	Q532560	Kia-yu-kuan|Kiayukwan
+Stary Oskol	Belgorod Oblast, Russia	51.303	37.846	227	Q196486	Staryy Oskol
+Serampore	West Bengal, India	22.753	88.342	226	Q1815367	سیرام پور
+Jiexiu	Shanxi, China	37.024	111.912	222	Q1362530	Kiehsiu|Kiehsuihsien
+Singrauli	Madhya Pradesh, India	24.2	82.675	220	Q255780	سینجراولی
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Kirowograd|Kirowohrad|Kirovo|Kirovograd
+Kishiwada	Osaka, Japan	34.467	135.367	206	Q740456	Kisiwada
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Kiulungkiang|Kianghung|Kiulunkiang|Kinlungkiang
+Osmaniye	Turkey	37.074	36.248	203	Q181379	Kinikan
+Sirjan	Kerman, Iran	29.451	55.681	200	Q605224	سیرجان
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	Kistna
+Kielce	Świętokrzyskie, Poland	50.87	20.628	192	Q102317
+Hamilton	Waikato Region, New Zealand	-37.783	175.283	192~	Q200028	Kirikiriroa
+Santa Bárbara d'Oeste	São Paulo, Brazil	-22.754	-47.414	189	Q983747	Sta. Bárbara do Oeste
+Kirikkale	Turkey	39.845	33.506	187	Q206891
+St Helens	England, United Kingdom	53.45	-2.733	183	Q153647
+Kyaukpyu	Rakhine, Myanmar	19.428	93.551	180	Q2362035	Kyaukpyn
+Silchar	Assam, India	24.827	92.798	179	Q944769	سیلچار
+Almere Stad	Flevoland, The Netherlands	52.37	5.214	176	Q2511595
+Gijang	Busan, South Korea	35.244	129.214	176	Q50217	Kichang|Kichō|Kijang
+Saint-Etienne	Auvergne-Rhône-Alpes, France	45.434	4.39	176	Q42716	St Étienne
+East New York	New York, United States	40.667	-73.882	173	Q3294366	Starrett City
+Quillacollo	Cochabamba, Bolivia	-17.392	-66.278	172	Q1002090	Killaqullu
+Kipushi	Haut-Katanga, Democratic Republic of the Congo	-11.761	27.251	170	Q1081284
+Sitapur	Uttar Pradesh, India	27.562	80.683	164	Q922701	سیتاپور
+Kitale	Trans Nzoia, Kenya	1.016	35.006	162	Q523000
+KwaDukuza	KwaZulu-Natal, South Africa	-29.328	31.29	161	Q10676708	Stanger Station|Stanger
+Kindia	Guinea	10.057	-12.866	161	Q997057	Kindla
+Szeged	Csongrád, Hungary	46.253	20.148	161	Q81581	Kiskundorozsma
+Ang Mo Kio New Town	Singapore	1.38	103.84	159	Q4761845
+Orai	Uttar Pradesh, India	25.99	79.453	158	Q640646	ওরাই|ઓરાઇ|ಓರಾಯಿ|ओराई|ଓରାଇ
+Yizhou	Guangxi, China	24.5	108.667	156	Q7267874	Kingyuan
+Kishangarh	Ajmer, Rajasthan, India	26.59	74.854	155	Q927794
+Songnim-ni	North Hwanghae, North Korea	38.763	125.641	152	Q505930	Kyŏmip’o
+Strogino	Moscow, Russia	55.818	37.412	152	Q2625675
+Stavanger	Rogaland, Norway	58.97	5.733	152	Q25416	Stavenger
+Kırşehir	Turkey	39.146	34.164	151	Q208005	Kirshahr|Kirshehr|Kırşəhər
+Serilingampalle	Telangana, India	17.493	78.302	151	Q2228801	سیریلنگگام پالی
+Kỳ Anh	Hà Tĩnh Province, Vietnam	18.062	106.298	150	Q141267107
+Kızıltepe	Mardin, Turkey	37.188	40.577	150	Q693929	Kyzyltepe
+Gimcheon	Gyeongsangbuk-do, South Korea	36.122	128.12	150	Q42078	Kimch'ŏn-si
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349	Kyzyl-Yar
+Kiambu	Kiambu County, Kenya	-1.171	36.836	148	Q3242959
+Bridgeport	Connecticut, United States	41.179	-73.189	148	Q49174	Stratfield
+Khemisset	Rabat-Salé-Kénitra, Morocco	33.824	-6.066	144	Q1046653	Kimisset
+Kimberley	Northern Cape, South Africa	-28.732	24.762	142	Q125905
+Kisaran	North Sumatra, Indonesia	2.985	99.616	142	Q6416420
+Killeen	Texas, United States	31.117	-97.728	141	Q128228	Killean
+Stockport	England, United Kingdom	53.41	-2.158	139	Q18655
+Kerdasa	Giza, Egypt	30.031	31.111	138	Q4165253	Kirdâsa|Kirdāsah
+Jieshi	Guangdong, China	22.81	115.831	137	Q6192219	Kitchioh
+Hampton	Virginia, United States	37.03	-76.345	137	Q342043	Kiccowtan|Kichotan
+St. Catharines	Ontario, Canada	43.171	-79.243	137	Q126805
+Kisarazu	Chiba, Japan	35.383	139.933	136	Q335427	Kizarazu|Kisaradu
+Isahaya	Nagasaki, Japan	32.841	130.043	136	Q596469	諫早
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	سیوان
+Kislovodsk	Stavropol Kray, Russia	43.913	42.721	133	Q153676	Kisslowodsk
+Kyauktan	Yangon, Myanmar	16.637	96.325	133	Q6450796
+Kingston	Ontario, Canada	44.23	-76.481	132~	Q202973
+Sterling Heights	Michigan, United States	42.58	-83.03	132	Q927243
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Stalinogorsk Vtoroy|Stalinogorsk|Stalinogorsk Severnyy|Stalinogorsk Pervyy|Stalinogorsk Yuzhnyy
+Stamford	Connecticut, United States	41.053	-73.539	129	Q49169
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Kiangmai
+Khasavyurt	Dagestan, Russia	43.249	46.586	127	Q147756	Staro Khasav-Yurt
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576	King Amphoe Ban Hua Hin|King Amphoe Hua Hin|หัวหิน-ปราณบุรี
+Giresun	Turkey	40.917	38.387	126	Q201095	Kiresun
+Bordj el Kiffan	Algiers, Algeria	36.749	3.192	123	Q1184993
+Kirishima	Kagoshima, Japan	31.741	130.763	123	Q858352
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692	ホンマチ
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	Kiaoho
+Stara Zagora	Bulgaria	42.432	25.643	122	Q170415	Stara Sagora
+North Stamford	Connecticut, United States	41.138	-73.543	121	Q7056821
+Kitami	Hokkaido, Japan	43.803	143.891	119	Q265555
+Fujairah	United Arab Emirates	25.116	56.341	119	Q4045	फुजैराह
+Bremerhaven	Bremen, Germany	53.554	8.576	119	Q2706	Stadtgemeinde Bremerhaven
+Kiến An	Hai Phong, Vietnam	20.805	106.626	118	Q6405290
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Kizil Khoto|Kizil
+Kissidougou	Faranah, Guinea	9.185	-10.1	116	Q1358885	Kissidugu
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Kyumayri|Kyumri
+Quezon	Northern Mindanao, Philippines	7.73	125.099	115	Q357342	Kiokong
+Kisii	Kisii County, Kenya	-0.682	34.767	112	Q1007719
+Kilis	Turkey	36.716	37.115	112	Q206881
+St. John's	Newfoundland and Labrador, Canada	47.565	-52.709	111	Q2082
+Firozpur	Punjab, India	30.926	74.613	110	Q652098	ஃபிரோஸ்பூர்
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	سیہور
+Jianchang	Jiangxi, China	27.558	116.64	109	Q521512	Kienchangfu|Kienchang
+Kiryu	Gunma, Japan	36.4	139.333	109	Q634022	Kiriu
+College Station	Texas, United States	30.628	-96.334	108	Q695511
+Elista	Kalmykiya Republic, Russia	46.308	44.255	107	Q3977	Stepnoy|Stepnoi
+Kishanganj	Bihar, India	26.102	87.955	106	Q6416545
+Kiselëvsk	Kuzbass, Russia	53.99	86.662	104	Q153663	Kizelovsk|Kiselyovsk
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206	سیونی، مدھیہ پردیش
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	Kishow
+Kot Radha Kishan	Punjab, Pakistan	31.171	74.101	102	Q3321421
+Standerton	Mpumalanga, South Africa	-26.934	29.242	101	Q742514	Standerston
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	Star City|Star City of the SouMagic City
+Saint-Laurent	Quebec, Canada	45.5	-73.666	99	Q2117999	St Laurent
+Słupsk	Pomerania, Poland	54.464	17.029	99	Q105048	Stolpe
+Xinshi	Hubei, China	31.047	113.141	98	Q11082530	Kingshanhsien|Kingshan
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404	سیلواسا
+Zhukovsky	Moscow Oblast, Russia	55.595	38.12	97	Q136435	Stakhanovo
+Beshariq	Fergana, Uzbekistan	40.436	70.61	97	Q891824	Kirowo|Kirovo
+Stellenbosch	Western Cape, South Africa	-33.935	18.867	96	Q5460	Stellenbos
+Lee's Summit	Missouri, United States	38.911	-94.382	95	Q959502	Strother
+Stilfontein	North West, South Africa	-26.845	26.768	93	Q2327720
+Qonce	Eastern Cape, South Africa	-32.881	27.394	93	Q1016100	King William’s Town
+Kitakami	Iwate, Japan	39.283	141.117	93	Q695917
+Kineshma	Ivanovo Oblast, Russia	57.437	42.128	93	Q153380	Kineschma|Kineshima
+Kilosa	Morogoro, Tanzania	-6.833	36.983	92	Q6408133	Kilossa
+Stevenage	England, United Kingdom	51.902	-0.203	92	Q19795
+Kishorganj	Dhaka Division, Bangladesh	24.439	90.783	91	Q2875992	Kishoreganj|Kishoreganj Municipality|Kisharganj
+Kirovo-Chepetsk	Kirov Oblast, Russia	58.551	50.031	90	Q153565
+Wangqing	Jilin, China	43.311	129.763	89	Q699138	王清镇|王清县
+Fukuroi	Shizuoka, Japan	34.75	137.917	88	Q821337	袋井市|袋井
+Qiongshan	Hainan, China	20.009	110.354	88	Q1022262	Kiungshan|Kiungshan-hsien|Kiung chow fu|Kiungchow
+Kirkland	Washington, United States	47.681	-122.209	87	Q936768
+Gotemba	Shizuoka, Japan	35.319	138.943	87	Q735175	Kyū-gotemba
+Kitanagoya	Aichi, Japan	35.247	136.878	86	Q597594
+Qufu	Shandong, China	35.597	116.991	85	Q210287	Kinfowhsien
+St Albans	England, United Kingdom	51.75	-0.333	85	Q6226
+Trinidad	Beni Department, Bolivia	-14.832	-64.903	84	Q34986	Kimsantin llaqta
+Jinxiang	Zhejiang, China	27.433	120.606	84	Q14051435	Kinchenwei|Kinsiang
+Kimitsu	Chiba, Japan	35.35	139.87	83	Q637928
+Stockton-on-Tees	England, United Kingdom	54.568	-1.319	80	Q989418
+Kidapawan	Soccsksargen, Philippines	7.008	125.089	80	Q583137
+Kimpese	Bas-Congo, Democratic Republic of the Congo	-5.561	14.432	80	Q2589060	Kimpesse
+Kaambooni	Lower Juba, Somalia	-1.638	41.587	79	Q1719488	Kiyambooni|Kiamboni
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Kirovakan
+Racine	Wisconsin, United States	42.726	-87.783	78	Q40340	Kipikawi
+Hammond	Indiana, United States	41.583	-87.5	78	Q856860	State Line
+Saint Joseph	Missouri, United States	39.769	-94.847	77~	Q745120	St. Joseph
+Luxembourg	Europe	49.61	6.133	77	Q1842	Stad Lëtzebuerg|Stadt Luxemburg
+Stoney Creek	Ontario, Canada	43.217	-79.766	76	Q1451232
+Khadki	Maharashtra, India	18.564	73.852	76	Q2234392	Kirkee
+Kita	Kayes, Mali	13.039	-9.488	76	Q578014
+Kilifi	Kilifi County, Kenya	-3.63	39.85	74	Q1009199
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Stakhanov|Stachanow|Stahanov
+Saint George	Utah, United States	37.104	-113.584	73~	Q52472	St. George
+Steglitz	State of Berlin, Germany	52.456	13.332	72	Q700211
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406
+Kyosai	Gyeongsangnam-do, South Korea	34.85	128.589	72	Q42057
+Larnaca	Larnaka, Cyprus	34.922	33.628	72	Q171882	Kition|Kitium|Kittim
+Shahrixon	Andijan Region, Uzbekistan	40.713	72.057	71	Q1659154	Stalino
+Stargard	West Pomerania, Poland	53.337	15.05	71	Q106268	Starogrod
+Gemlik	Bursa Province, Turkey	40.431	29.16	71	Q753752	Kios|Kiye
+Jiangyan	Jiangsu, China	32.506	120.143	70	Q75511	Kiangyen
+Stafford	England, United Kingdom	52.805	-2.116	70	Q826782
+Kissimmee	Florida, United States	28.305	-81.417	69	Q583894
+Stamford Hill	England, United Kingdom	51.569	-0.073	68	Q2716505
+Stróvolos	Nicosia, Cyprus	35.149	33.334	68	Q668370	Strovilo|Strovolo
+Sitamarhi	Bihar, India	26.594	85.491	68	Q2360633	سیتامڑھی
+Kiyosu	Aichi, Japan	35.217	136.833	67	Q502407
+Stalowa Wola	Subcarpathia, Poland	50.583	22.053	66	Q751140
+Kitamoto	Saitama, Japan	36.033	139.538	66	Q857285
+Saint Cloud	Minnesota, United States	45.561	-94.162	66	Q736834	St. Cloud
+Embu	Embu County, Kenya	-0.54	37.457	65	Q186362	Kirimari
+Gitega	Burundi	-3.427	29.925	65	Q167551	Kitega
+Sirsi	Karnataka, India	14.621	74.836	63	Q959109	سیرسی
+Mustafakemalpaşa	Bursa Province, Turkey	40.038	28.409	63	Q719537	Kırmasti
+Qiryat Ata	Haifa, Israel	32.811	35.113	63	Q152602	Kiryat Ata
+Sivasagar	Assam, India	26.984	94.638	62	Q1284453	سیواساگر
+Kiffa	Assaba, Mauritania	16.621	-11.402	62	Q492778	Kîfa|Kīfah
+Siddhapur	Gujarat, India	23.918	72.372	62	Q2572203	سیدہپور
+Kispest	Budapest, Hungary	47.452	19.14	61	Q831737
+Stryi	Lviv, Ukraine	49.261	23.848	61	Q158923	Stry|Stryy|Stryj
+Kesennuma	Miyagi, Japan	38.901	141.577	61	Q235746	Kissennuma
+Stupino	Moscow Oblast, Russia	54.897	38.068	61	Q196498
+Kırıkhan	Hatay, Turkey	36.499	36.358	61	Q1012940
+Stodůlky	Prague, Czechia	50.05	14.317	61	Q2219104
+Kinokawa	Wakayama, Japan	34.27	135.41	61	Q697002
+Kiratpur	Uttar Pradesh, India	29.507	78.206	60	Q779417
+Stroud	England, United Kingdom	51.75	-2.2	60	Q281749
+Saint Clair Shores	Michigan, United States	42.497	-82.889	60	Q1022954	St. Clair Shores
+Jian’ou	Fujian, China	27.041	118.319	59	Q1374860	Kienning|Kienowhsien|Kienow|Kienningfu
+Petroúpolis	Attica, Greece	38.042	23.685	59	Q1997297	Kipoúpolis
+Kitahiroshima	Hokkaido, Japan	42.976	141.567	59	Q817278
+Kırklareli	Turkey	41.735	27.225	58	Q206903	Kirk-Kilissa|Kirk Kilise|Kirk Kilisse
+Kisela Voda	Grad Skopje, North Macedonia	41.949	21.503	58	Q20933978
+Streatham	England, United Kingdom	51.429	-0.132	58	Q146667
+Hardenberg	Overijssel, The Netherlands	52.576	6.619	58	Q10013	Stad-Hardenberg
+St. Albert	Alberta, Canada	53.633	-113.635	58	Q939127
+Kidderminster	England, United Kingdom	52.388	-2.25	57	Q844062
+Stourbridge	England, United Kingdom	52.456	-2.143	57	Q661707
+Sendhwa	Madhya Pradesh, India	21.686	75.096	56	Q2624000	سیندہوا
+Kirishi	Leningradskaya Oblast', Russia	59.474	32.04	56	Q7938
+Kimilili	Bungoma County, Kenya	0.788	34.716	56	Q939267
+Asenovgrad	Plovdiv, Bulgaria	42.017	24.867	55	Q191871	Stanimaka
+Sihor	Gujarat, India	21.711	71.962	55	Q2572958	سیہور
+Sidhi	Madhya Pradesh, India	24.404	81.88	54	Q2483850	سیدھی
+Starachowice	Świętokrzyskie, Poland	51.037	21.071	54	Q751094
+Kintampo	Bono East, Ghana	8.056	-1.731	54	Q1742284
+Kingsport	Tennessee, United States	36.548	-82.562	53	Q241814	Kings Port
+Siruguppa	Karnataka, India	15.63	76.892	52	Q2475052	سیراجوپپا
+Sironj	Madhya Pradesh, India	24.103	77.691	52	Q720147	سیرونج
+Kyaiklat	Ayeyarwady, Myanmar	16.445	95.724	52	Q6450659
+Kimry	Tver Oblast, Russia	56.875	37.36	52	Q146435
+Qiryat Motsqin	Haifa, Israel	32.837	35.078	51	Q152567	Kiryat Motzkin
+Stratford	Connecticut, United States	41.185	-73.133	51	Q755140
+Sidlaghatta	Karnataka, India	13.389	77.864	51	Q2571862	سیدلاگھاتتا
+Staines-upon-Thames	England, United Kingdom	51.431	-0.506	51	Q285323	Staines
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481
+Kingisepp	Leningradskaya Oblast', Russia	59.376	28.614	51	Q15270
+Kizlyar	Dagestan, Russia	43.847	46.71	51	Q145810	Kisljar|Kizilyar
+Kyaukse	Mandalay Region, Myanmar	21.606	96.135	50	Q2246703
+Bindura	Mashonaland Central, Zimbabwe	-17.302	31.331	50	Q863727	Kimberley Reefs
+Kirkcaldy	Scotland, United Kingdom	56.117	-3.16	50	Q691685
+Dunaújváros	Fejér, Hungary	46.965	18.94	50	Q187812	Stalinvaros
+Ayvalık	Balıkesir, Turkey	39.319	26.693	50	Q49277220	Kydoniai
+Bandar Kinrara	Selangor, Malaysia	3.049	101.642	50		Kinrara
+Bangkok Yai	Bangkok, Thailand	13.723	100.476	50		King Amphoe Bang Kok Yai
+Bukit Bintang	Kuala Lumpur, Malaysia	3.147	101.71	50		Starhill|Star Hill
+Castrop-Rauxel	North Rhine-Westphalia, Germany	51.557	7.312	50	Q31929153	Stadt Castrop-Rauxel
+Chikuma	Nagano, Japan	36.527	138.089	50		千曲|千曲市
+Dengbu	Jiangxi, China	28.208	116.817	50	Q14547545	邓埠
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113	Kikiang|Kikianghsien
+Hedong	Guangdong, China	23.92	115.78	50		河东|河东镇
+Hruzkyi	Donetsk, Ukraine	48.065	37.936	50		Kirovskyi|Kirovskyi rayon
+Icheon-si	Gyeonggi-do, South Korea	37.279	127.442	50	Q27283855	이천시|이천
+Jiangkou	Fujian, China	25.487	119.198	50	Q11134032	Kiang-k’ou|Kiangkow
+Jiang’an	Sichuan, China	28.733	105.068	50		Kiangan|Kiangan-hsien
+Jijiang	Chongqing, China	29.29	106.25	50	Q49279031	Kiangtsing-hsien|Kiangtsin
+Jinhua	Yunnan, China	26.538	99.917	50		Kienchwan-hsien|Kienchwanchow
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	Kimkang
+Jinsha	Jiangsu, China	32.09	121.074	50	Q49279051	Kinsha
+Jinzhou	Dalian Shi, Liaoning, China	39.1	121.717	50	Q28794470	Kin|Kinhsien|Kinchow|Kinshu|Kinsyu
+Jiujiang	Jiangxi, China	29.705	116.002	50	Q28794481	Kiukiang-hsien|Kiukiang
+Kharakvasla	Maharashtra, India	18.44	73.775	50	Q26787499	Kirkee Cantonment
+Kibaigwa	Dodoma, Tanzania	-6.081	36.647	50
+Kilamba	Luanda, Angola	-8.849	13.275	50
+Kilju	North Hamgyong, North Korea	40.964	129.328	50	Q27247720	Kil-dschu|Kisshū|Kichishū|Kilchu-ŭp|Kilchu
+Kima Kieza	Luanda, Angola	-8.834	13.295	50
+Kindrativskyi	Donetsk, Ukraine	48.303	38.055	50
+King Faisal Military City	Eastern Province, Saudi Arabia	28.45	45.967	50
+Kings Bridge	New York, United States	40.879	-73.905	50
+Kirari Sulemannagar	Delhi, India	28.697	77.065	50
+Kirumba	North Kivu, Democratic Republic of the Congo	-1.091	29.293	50
+Kiserian	Kajiado County, Kenya	-1.427	36.687	50		Kisserian|Kiseryan
+Kisi	Oyo State, Nigeria	9.083	3.852	50	Q49277724	Kishi
+Kisilevsk	Kuzbass, Russia	53.996	86.648	50
+Kitengela	Kajiado County, Kenya	-1.476	36.961	50
+Kitgum	Northern Region, Uganda	3.278	32.887	50	Q49277727
+Kituku	Tanganyika, Democratic Republic of the Congo	-7.582	30.206	50
+Kiyose	Tokyo, Japan	35.78	139.53	50	Q329754
+Kizugawa	Kyoto, Japan	34.737	135.84	50
+Kiến Hưng	Hanoi, Vietnam	20.958	105.79	50
+Kyengera	Central Region, Uganda	0.295	32.502	50	Q6450907
+Kyimyindine	Yangon, Myanmar	16.809	96.124	50
+Kyivskyi	Donetsk, Ukraine	48.046	37.776	50
+Kyivskyi	Poltava, Ukraine	49.609	34.529	50
+Kyotanabe	Kyoto, Japan	34.804	135.767	50
+Kyotango	Kyoto, Japan	35.606	135.044	50
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709	Kiunglaihsien|Kiungchow
+Liping	Guizhou, China	26.231	109.131	50		Kinpinghsien
+Na Di	Prachin Buri, Thailand	14.116	101.782	50		King Amphoe Na Di
+Nong Khaem	Bangkok, Thailand	13.706	100.349	50		King Amphoe Nang Khaem
+Nong Prue	Kanchanaburi, Thailand	14.608	99.458	50		King Amphoe Nong Prue
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	King Phra Phutthabat|King Amphoe Phra Phutthabat
+Pingzhuang	Inner Mongolia, China	42.037	119.289	50	Q11060964	平庄|平庄镇
+Pir Jo Goth	Sindh, Pakistan	27.592	68.618	50	Q33474354	Kingri
+Qingfu	Sichuan, China	28.437	104.516	50		Kingfu-hsien
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	Kishui-hsien
+Qishan	Anhui, China	29.844	117.719	50		Kimenhsien|Kimen
+Rutchenkivskyi	Donetsk, Ukraine	47.976	37.697	50		Kirovskyi|Kirovskyi Rayon|Kirovskyi District|Kirov District
+Saint-Hyacinthe	Quebec, Canada	45.631	-72.957	50	Q22382377	St Hyacinthe
+Saint-Malo	Brittany, France	48.647	-2.009	50	Q49272231	St-Malo
+Sankt Augustin	North Rhine-Westphalia, Germany	50.775	7.197	50	Q32278238	St. Augustin
+Sankt Gallen	Saint Gallen, Switzerland	47.424	9.375	50		St. Gallen
+Sattahip	Chon Buri, Thailand	12.666	100.902	50	Q13025387	King Amphoe Sattahip
+Slatina	Olt, Romania	44.433	24.367	50	Q16898452	Striharet
+St. Boniface	Manitoba, Canada	49.861	-97.062	50
+St. Vital	Manitoba, Canada	49.831	-97.099	50
+Stare misto	Crimea, Ukraine	44.947	34.109	50
+Stolberg	North Rhine-Westphalia, Germany	50.774	6.226	50
+Stonecrest	Georgia, United States	33.708	-84.135	50	Q28456847
+Stralsund	Mecklenburg-Vorpommern, Germany	54.309	13.082	50	Q32749642
+Tachikawa	Tokyo, Japan	35.709	139.419	50		立川
+Tongren	Guizhou, China	27.717	109.185	50	Q28795246	Kiangkowhsien
+Wuxi	Hunan, China	26.584	111.859	50	Q11149479	Kiyang|Kiyang-hsien
+Xiugu	Jiangxi, China	27.911	116.776	50		Kinki|Kinkihsien
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	宣化
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294	Kien-shih|Kienshih-hsien
+Youhao	Heilongjiang, China	47.853	128.836	50	Q28805213	友好|友好街道|友好区
+Zhongxin	Yunnan, China	26.617	101.272	50		Kiuyaping
+Zhujing	Shanghai, China	30.901	121.16	50	Q11094342	Kinshan
+Zwickau	Saxony, Germany	50.727	12.488	50	Q33729394	Stadt Zwickau
+Ŏrang	North Hamgyong, North Korea	41.448	129.656	50		어랑
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		Kyŏnghŭng Ŭp|Kyŏnghŭng
+Chalakudy	Kerala, India	10.301	76.338	50	Q861830	Kizhake Chālakudi
+Kikuchi	Kumamoto, Japan	32.983	130.817	49	Q911709
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371	King Amphoe Pak Chong
+Stillwater	Oklahoma, United States	36.116	-97.058	49	Q852714
+Gupi	Jiangsu, China	34.114	117.883	49		Kiupichow
+Kyaikto	Mon, Myanmar	17.309	97.011	49	Q6450666
+Gyzylarbat	Balkan, Turkmenistan	38.977	56.278	49	Q1015618	Kizyl-Arvat|Kyzyl-Arvat|Kizil-Arvat
+Kikugawa	Shizuoka, Japan	34.703	138.12	48
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Kiszombor
+Shtip	North Macedonia	41.746	22.196	48	Q147243	Stiplia
+Kyaikkami	Mon, Myanmar	16.077	97.564	48	Q3200882
+Kibuye	Western Province, Rwanda	-2.06	29.348	48	Q617032
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472	ᱫᱩᱢᱠᱟᱹ
+Kibre Mengist	Oromiya, Ethiopia	5.883	38.983	48	Q3196325
+Kifisia	Attica, Greece	38.074	23.811	47	Q769709	Kifissia
+Starogard Gdański	Pomerania, Poland	53.964	18.526	47	Q503146	Starogard
+Qiryat Bialik	Haifa, Israel	32.828	35.086	47	Q152374	Kiryat Bialik
+Kyela	Mbeya, Tanzania	-9.583	33.85	47	Q35706403
+Kilmarnock	Scotland, United Kingdom	55.612	-4.496	47	Q576562
+Kyustendil	Bulgaria	42.283	22.692	47	Q189305	Kiousténdil
+Stepnogorsk	Aqmola, Kazakhstan	52.351	71.882	47	Q2030615	Stepnogor
+Seohara	Uttar Pradesh, India	29.209	78.588	47	Q2717525	سیوہارا
+Kipamba	Haut-Lomami, Democratic Republic of the Congo	-8.206	26.42	46		Kikondja
+Staryy Malgobek	Ingushetiya Republic, Russia	43.544	44.596	46	Q4441092
+Kitakata	Fukushima, Japan	37.65	139.867	46	Q496506
+Kibungo	Eastern Province, Rwanda	-2.16	30.543	46	Q992776	Kibungu
+King's Lynn	England, United Kingdom	52.752	0.395	46	Q157341
+Stavroupoli	Central Macedonia, Greece	40.669	22.938	46	Q1637062
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	Kiryat-Natsrat
+Hansestadt Stade	Lower Saxony, Germany	53.594	9.473	46	Q32747857	Stade
+Kirkby	England, United Kingdom	53.481	-2.892	46	Q2469070
+Kireçocağı	Adana, Turkey	37.05	35.233	45	Q6415062
+Saint Louis Park	Minnesota, United States	44.948	-93.348	45	Q988741	St. Louis Park
+Kiryat Ono	Tel Aviv, Israel	32.061	34.856	45
+Kimje	Jeollabuk-do, South Korea	35.802	126.889	45	Q42077	Kintei
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Kyrylun
+Strezhevoy	Tomsk Oblast, Russia	60.733	77.589	45	Q180082	Strazhevoy|Strezhevsy
+Strongsville	Ohio, United States	41.315	-81.836	45	Q986314	Strongville|Strangsville Centre
+Kirtipur	Bagmati Province, Nepal	27.679	85.276	45	Q1517030
+Straubing	Bavaria, Germany	48.881	12.574	45	Q49278248
+Otofuke	Hokkaido, Japan	42.992	143.2	44	Q1210613	音更
+Ust'-Labinsk	Krasnodar Krai, Russia	45.214	39.688	44	Q196975	Stanitsa Ust’-Labinskaya
+Kinoi	Machakos County, Kenya	-1.656	37.375	44
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Kirdžali|Kirdjalü|Kirdžalü|Kyakyrdzhali|Kircaali|Kirjali
+Sihora	Madhya Pradesh, India	23.487	80.104	44	Q2546438	سیہورا
+Gaojia	Chongqing, China	30.02	107.86	44	Q13697599	Kiokiachen
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	St. Thomas Mount-cum-Pallavaram|St. Thomas Mount|سینٹ تھامس ماؤنٹ
+Okino	Kumamoto, Japan	32.87	130.792	43		Kikuyō
+Sainthia	West Bengal, India	23.948	87.68	43	Q740450	سینتھیا
+Simdega	Jharkhand, India	22.615	84.502	43	Q2483929	سیمدیجا
+Kyaukpadaung	Mandalay Region, Myanmar	20.842	95.127	43	Q6450772	Kyaukpandaung
+Sivaganga	Tamil Nadu, India	9.847	78.484	43	Q1025396	سیواجانجا
+Kyauktan	Sagaing Region, Myanmar	24.278	95.895	43
+Su-ngai Kolok	Narathiwat, Thailand	6.03	101.966	43	Q1770801	King Amphoe Su-ngai Kolok
+Lytham St Annes	England, United Kingdom	53.743	-2.997	43	Q1757473	St Annes
+Pu’an	Sichuan, China	32.037	105.467	43		Kienchow Peh|Kienko-hsien|Kienko
+Kyathampalle	Telangana, India	19.668	78.529	42	Q2233371
+State College	Pennsylvania, United States	40.793	-77.86	42	Q1187041
+Qiryat Yam	Haifa, Israel	32.85	35.07	42	Q152387	Kiryat Yam
+Stretford	England, United Kingdom	53.45	-2.317	42	Q374458
+Kikinda	Vojvodina, Serbia	45.83	20.465	42	Q309355
+Kirkkonummi	Uusimaa, Finland	60.124	24.439	42	Q18682015	Kyrkslätt
+Kitaibaraki	Ibaraki, Japan	36.787	140.749	42		Kitaibaragi
+Kyshtym	Chelyabinsk, Russia	55.716	60.551	42	Q156320
+Sehwan	Sindh, Pakistan	26.425	67.861	41	Q3308397	سیہون شریف
+Strawberry Hill	British Columbia, Canada	49.133	-122.883	41
+Stittsville	Ontario, Canada	45.25	-75.916	41	Q4442642
+Kitob	Qashqadaryo, Uzbekistan	39.122	66.886	41	Q722938	Kitab
+Hondomachi-hondo	Kumamoto, Japan	32.46	130.167	41	Q27920233	ホンドマチホンド
+Kingswood	England, United Kingdom	51.453	-2.508	41	Q1247835
+Streamwood	Illinois, United States	42.026	-88.178	41	Q1446379
+Kirambo	Western Province, Rwanda	-2.316	29.142	40
+Kirchheim unter Teck	Baden-Wurttemberg, Germany	48.647	9.454	40	Q14866	Kirchheim
+Kidal	Mali	18.443	1.409	40	Q650100
+Kyaukme	Shan State, Myanmar	22.539	97.034	40	Q6450764
+Kish	Hormozgan, Iran	26.558	54.019	40	Q10321288
+Kehl	Baden-Wurttemberg, Germany	48.573	7.815	40	Q32064482	Stadt Kehl
+Neumarkt in der Oberpfalz	Bavaria, Germany	49.28	11.463	40	Q32183294	Stadt Neumarkt in der Oberpfalz
+Sedam	Karnataka, India	17.179	77.29	39	Q2552553	سیڑم
+Kirov	Kaluga Oblast, Russia	54.069	34.299	39	Q153490
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Strema Mitrovica
+St. Thomas	Ontario, Canada	42.774	-81.18	39	Q2078072
+Stanton	California, United States	33.803	-117.993	39	Q983849
+Ilmenau	Thuringia, Germany	50.683	10.919	39	Q32062217	Stadt Ilmenau
+Rock Island	Illinois, United States	41.509	-90.579	39	Q577878	Stephenson
+Kilakarai	Tamil Nadu, India	9.232	78.785	38	Q2135478	Kilakari
+Khlong Yai	Trat, Thailand	11.777	102.887	38	Q6401844	King Khlong Yai|King Amphoe Khlong Yai
+Stirling	Scotland, United Kingdom	56.119	-3.937	38	Q182923
+Steyr	Upper Austria, Austria	48.043	14.421	38	Q21863301	Steyer
+Stendal	Saxony-Anhalt, Germany	52.606	11.861	38	Q49278247
+Staré Strašnice	Prague, Czechia	50.076	14.51	38		Strasnice
+St Albans	Victoria, Australia	-37.745	144.8	38	Q474528
+Kidatu	Morogoro, Tanzania	-7.699	36.957	38	Q939295
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539	Kinmen
+Struga	North Macedonia	41.178	20.679	37	Q156858
+Phulbani	Odisha, India	20.481	84.231	37	Q2296037	ଫୁଲବାଣୀ|ফুলবাণী|ફુલબની
+Sderot	Southern, Israel	31.525	34.597	37	Q123196
+Sindgi	Karnataka, India	16.919	76.234	37	Q46566	سیندحاجی
+Rukungiri	Western Region, Uganda	-0.841	29.942	37	Q6700211	Kinyasano
+Luoqi	Chongqing, China	29.722	106.932	37	Q11146131	洛碛|洛碛镇
+Pylaia	Central Macedonia, Greece	40.599	22.986	37	Q1637671	Stréfa
+Stouffville	Ontario, Canada	43.967	-79.25	37	Q7620544
+Clifton Park	New York, United States	42.866	-73.771	37	Q3709610	Stevens Corners
+Stratford	England, United Kingdom	51.533	0	37	Q676136
+Moorpark	California, United States	34.286	-118.882	36	Q983829	Star of the Valley
+Kidodi	Morogoro, Tanzania	-7.604	37.004	36	Q35695751
+Crailsheim	Baden-Wurttemberg, Germany	49.134	10.072	36	Q31940717	Stadt Crailsheim
+Kyle	Texas, United States	29.989	-97.877	36	Q277669
+Kyŏngsŏng	North Hamgyong, North Korea	41.588	129.606	36	Q27247838
+Ban Phai	Khon Kaen, Thailand	16.06	102.731	36		King Amphoe Ban Phai
+Stutterheim	Eastern Cape, South Africa	-32.571	27.424	36	Q1021884
+Saint Cloud	Florida, United States	28.249	-81.281	35	Q928701	St. Cloud
+Shtime	Ferizaj, Kosovo	42.433	21.04	35	Q994737	Štimlje|Štimlja
+Marijampolė	Marijampolė County, Lithuania	54.558	23.35	35	Q1351046	Starapolė
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	سیرکازہی
+San Pedro Alcántara	Andalusia, Spain	36.488	-4.991	35	Q992775	St. Peter of Alcántara
+Kichha	Uttarakhand, India	28.912	79.52	35	Q2237143
+Stow	Ohio, United States	41.16	-81.44	35	Q1007079
+Dupnitsa	Kyustendil, Bulgaria	42.265	23.117	35	Q405279	Stanke Dimitrov|Stanke Dimitrovo
+Steinfurt	North Rhine-Westphalia, Germany	52.15	7.337	35
+Kinel'	Samara Oblast, Russia	53.227	50.626	34	Q146468
+Staraya Russa	Novgorod Oblast, Russia	57.996	31.36	34	Q196479	Staraja Russa
+Starokostyantyniv	Khmelnytskyi, Ukraine	49.755	27.212	34	Q997429	Starokonstantynów|Starokostiantyniv
+Aykel	Amhara, Ethiopia	12.55	37.067	34	Q4831256	Kilga
+Strumica	North Macedonia	41.438	22.643	34	Q48814	Stroumitsa|Stromnitsa|Strumitza|Stromnitza|Stromitza|Strumitsa
+Schwedt (Oder)	Brandenburg, Germany	53.06	14.282	34	Q32292546	Stadt Schwedt/Oder
+Sainte-Geneviève-des-Bois	Île-de-France, France	48.647	2.32	34		Ste-Geneviève-des-Bois
+Kizilyurt	Dagestan, Russia	43.203	46.866	33	Q145799	Kizyl-Yurt
+St. Charles	Maryland, United States	38.607	-76.925	33	Q755927
+Dietzenbach	Hesse, Germany	50.01	8.778	33		Stadt Dietzenbach
+Kirando	Rukwa, Tanzania	-7.417	30.6	33	Q35696481
+Primorsko-Akhtarsk	Krasnodar Krai, Russia	46.048	38.179	33	Q184095	Stantsiya Primorsko-Akhtarskaya
+St. Charles	Illinois, United States	41.914	-88.309	33	Q578481
+Kiryas Joel	New York, United States	41.342	-74.168	33	Q913420
+Stains	Île-de-France, France	48.95	2.383	33	Q258878
+Kuroda	Aichi, Japan	35.35	136.783	33	Q35705520	Kisogawa
+Lewiston	Idaho, United States	46.417	-117.018	33	Q505539	Stqhweyiyep
+Stuhr	Lower Saxony, Germany	53.033	8.75	33	Q49290828
+Walla Walla	Washington, United States	46.065	-118.343	32	Q222338	Steptoeville|Steptoe City
+Weil am Rhein	Baden-Wurttemberg, Germany	47.593	7.621	32	Q61909	Stadt Weil am Rhein
+Ts'khinvali	Shida Kartli, Georgia	42.228	43.969	32	Q79863	Stalinir|Staliniri|Stavinir
+Ferokh	Kerala, India	11.18	75.841	32	Q1525568	ഫറോക്ക്
+Kyzyl-Kyya	Batken, Kyrgyzstan	40.257	72.128	32	Q2347569	Kizöl-Kiva|Kizyl-Kiya|Kyzyl-Kiya
+Kimovsk	Tula Oblast, Russia	53.973	38.535	32	Q146419
+Emmerich	North Rhine-Westphalia, Germany	51.839	6.248	32	Q31995210	Stadt Emmerich
+Kiskunfélegyháza	Bács-Kiskun, Hungary	46.712	19.845	32	Q478038
+Kyauktaga	Mon, Myanmar	17.495	96.978	32		Kyautaga
+Kita-Akita	Akita, Japan	40.2	140.394	32
+Stratford	Ontario, Canada	43.367	-80.95	31	Q740756
+Osterholz-Scharmbeck	Lower Saxony, Germany	53.227	8.792	31	Q32210376	Stadt Osterholz-Scharmbeck
+Stanley	England, United Kingdom	54.868	-1.698	31	Q924360
+Kicevo	Kichevo, North Macedonia	41.513	20.959	31	Q158079	Kırçova
+Kucove	Berat County, Albania	40.8	19.917	31	Q18774	Stalin
+Parkersburg	West Virginia, United States	39.267	-81.562	31	Q329485	Stokelyville
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	Kijō
+Lake Stevens	Washington, United States	48.015	-122.064	31	Q1507935	Stevens Lake
+Saint Neots	England, United Kingdom	52.217	-0.267	31	Q1018225	St Neots
+North Tonawanda	New York, United States	43.039	-78.864	31	Q1378018	Kiohnawén:'en
+Kizhuvalam-Koonthalloor	Kerala, India	8.663	76.81	31
+Statesboro	Georgia, United States	32.449	-81.783	31	Q988919
+Kirzhach	Vladimir Oblast, Russia	56.153	38.855	31	Q153434	Kirshatsch
+Stratford-upon-Avon	England, United Kingdom	52.192	-1.707	30	Q189288	Stratford on Avon
+Starominskaya	Krasnodar Krai, Russia	46.531	39.052	30	Q1011327	Starominskaja
+Andernach	Rheinland-Pfalz, Germany	50.431	7.404	30	Q31880667	Stadt Andernach
+Voluntari	Ilfov, Romania	44.49	26.173	30	Q16898376	Stefăneştii Noi
+Tönisvorst	North Rhine-Westphalia, Germany	51.321	6.494	30	Q33509462	Stadt Tönisvorst
+Bad Nauheim	Hesse, Germany	50.365	8.739	30		Stadt Bad Nauheim
+Kibiti	Pwani, Tanzania	-7.722	38.937	30	Q35695687
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Steklen|Staklen
+Taunusstein	Hesse, Germany	50.15	8.152	30		Stadt Taunusstein
+Kifri	Diyala, Iraq	34.69	44.961	30	Q2626532	Kiffrī
+Ahrensburg	Schleswig-Holstein, Germany	53.677	10.237	30		Stadt Ahrensburg
+Fatehpur Sikri	Uttar Pradesh, India	27.094	77.66	30	Q179046	ஃபத்தேப்பூர் சிக்ரி
+Kisesa	Mwanza, Tanzania	-2.55	33.033	30		Kissessa|Kisesi|Kisessa
+Kurye	Jeollanam-do, South Korea	35.209	127.464	30	Q27278265	Kyūrei
+Springe	Lower Saxony, Germany	52.208	9.554	30	Q33492147	Stadt Springe
+Kisesa	Simiyu, Tanzania	-3.083	34.15	30	Q35696650
+Einbeck	Lower Saxony, Germany	51.82	9.87	30	Q31987379	Stadt Einbeck
+Naumburg	Saxony-Anhalt, Germany	51.15	11.81	30	Q32174717	Stadt Naumburg
+Kimokawa	Hyogo, Japan	34.88	135.367	30
+Kidarakulam	Kerala, India	8.567	76.991	30
+Kirovsk	Murmansk, Russia	67.615	33.673	30	Q153609	Kirowsk
+Princeton	New Jersey, United States	40.349	-74.659	30	Q138518	Stony Brook
+Stanford-le-Hope	England, United Kingdom	51.523	0.434	30	Q2574529	Stanford
+Geesthacht	Schleswig-Holstein, Germany	53.437	10.373	29	Q32027120	Stadt Geesthacht
+Kidsgrove	England, United Kingdom	53.087	-2.238	29	Q612117
+Escárcega	Campeche, Mexico	18.609	-90.745	29	Q2312727	Kilómetro 45
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Stara Palanka
+Haan	North Rhine-Westphalia, Germany	51.194	7.013	29		Stadt Haan
+Kyegegwa	Western Region, Uganda	0.502	31.041	29
+Kiskunhalas	Bács-Kiskun, Hungary	46.434	19.485	29	Q329775	Kiskunhalos
+Oelde	North Rhine-Westphalia, Germany	51.829	8.147	29		Stadt Oelde
+Renwal	Rajasthan, India	27.158	75.358	29		Kishangarh Renwal
+Wetter	North Rhine-Westphalia, Germany	51.387	7.393	29	Q33515366	Stadt Wetter (Ruhr)
+Kitui	Kitui County, Kenya	-1.367	38.011	29	Q3056770
+Granite City	Illinois, United States	38.701	-90.149	29	Q176907	Kinder
+Kingman	Arizona, United States	35.189	-114.053	29	Q79733
+Uvarovo	Tambov Oblast, Russia	51.982	42.262	29	Q196757	Уварово
+Kibondo	Kigoma, Tanzania	-3.586	30.72	29	Q11051645
+Geislingen an der Steige	Baden-Wurttemberg, Germany	48.624	9.827	29	Q32028203	Stadt Geislingen an der Steige
+Kyenjojo	Western Region, Uganda	0.633	30.621	29	Q5368395	Kyanjojo|Kyonjojo
+Warstein	North Rhine-Westphalia, Germany	51.445	8.349	29		Stadt Warstein
+Honcho	Hokkaido, Japan	41.894	140.694	29	Q1354276	ホンチョウ
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	King Amphoe Sa Kaeo
+Kinwat	Maharashtra, India	19.626	78.199	28	Q2237173	Kinvat
+Aiud	Alba County, Romania	46.31	23.721	28	Q16897929	Strassburg
+Kiến An	An Giang, Vietnam	10.567	105.367	28
+Schwandorf in Bayern	Bavaria, Germany	49.325	12.11	28	Q32290942	Stadt Schwandorf
+Plettenberg	North Rhine-Westphalia, Germany	51.209	7.873	28		Stadt Plettenberg
+Ban Chang	Rayong, Thailand	12.725	101.055	28		King Amphoe Ban Chang
+Stockbridge	Georgia, United States	33.544	-84.234	28	Q3260995
+Kelkheim	Hesse, Germany	50.137	8.45	28		Stadt Kelkheim (Taunus)
+Neukirchen-Vluyn	North Rhine-Westphalia, Germany	51.447	6.552	28		Stadt Neukirchen-Vluyn
+Lennestadt	North Rhine-Westphalia, Germany	51.117	8.067	28	Q32093182	Stadt Lennestadt
+North Kingstown	Rhode Island, United States	41.55	-71.466	28	Q2000741	King's Towne
+Kitsuki	Oita, Japan	33.42	131.618	28	Q850359
+Kintinian	Kankan Region, Guinea	11.6	-9.383	28	Q6414384	Kintiniou
+Qiryat Mal'akhi	Southern, Israel	31.729	34.746	28	Q501543	Kiryat-Malakhi|Kiryat Malachi
+Bad Neuenahr-Ahrweiler	Rheinland-Pfalz, Germany	50.543	7.111	28	Q31897664	Stadt Bad Neuenahr-Ahrweiler
+Sterling	Virginia, United States	39.006	-77.429	28	Q994379
+Nong Phai	Phetchabun, Thailand	15.99	101.062	28	Q20680206	King Amphoe Nong Phai
+Kirkwood	Missouri, United States	38.583	-90.407	28	Q963572
+Qibray	Tashkent Region, Uzbekistan	41.39	69.465	28	Q3926489	Kibrai|Kibray
+Heiligenhaus	North Rhine-Westphalia, Germany	51.327	6.971	28		Stadt Heiligenhaus
+Kulmbach	Bavaria, Germany	50.101	11.45	28	Q117035312	Stadt Kulmbach
+Selm	North Rhine-Westphalia, Germany	51.697	7.468	28	Q32298755	Stadt Selm
+Kirkby in Ashfield	England, United Kingdom	53.1	-1.244	28	Q738869
+Mae Sai	Chiang Rai, Thailand	20.434	99.876	28	Q15273763	King Amphoe Mae Sai
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758	Kirovskoye
+Kyaka II Refugee Camp	Western Region, Uganda	0.367	31.108	27
+Quibala	Kwanza Sul, Angola	-10.734	14.98	27	Q602772	Kibala
+Stoughton	Massachusetts, United States	42.125	-71.102	27	Q2536859
+Stabat	North Sumatra, Indonesia	3.733	98.45	27	Q20465354
+Stalybridge	England, United Kingdom	53.484	-2.059	27	Q1398653
+Kyrenia	Keryneia, Cyprus	35.336	33.317	27	Q206760
+Strausberg	Brandenburg, Germany	52.579	13.887	27	Q92822733
+Stantsiya Novyy Afon	Abkhazia, Georgia	43.081	40.838	27	Q42194	Stantsiya Akhali-Afoni
+Stevens Point	Wisconsin, United States	44.524	-89.575	27	Q991209	Stephens Point
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	Kīr Zérik|Kīr Dhayrīk
+Kinana	Sennar, Sudan	14.036	33.171	26	Q35696450
+Kingsville	Texas, United States	27.516	-97.856	26	Q970495
+Statesville	North Carolina, United States	35.783	-80.887	26	Q553956
+Hennigsdorf	Brandenburg, Germany	52.636	13.204	26	Q32056741	Stadt Hennigsdorf
+Phulera	Rajasthan, India	26.874	75.242	26	Q2718672	ફુલેરા|फुलेरा|ಫುಲೆರಾ|ଫୁଲେରା|ফুলেরা
+Delitzsch	Saxony, Germany	51.525	12.343	26	Q31949594	Stadt Delitzsch
+Nordenham	Lower Saxony, Germany	53.501	8.49	26	Q32192106	Stadt Nordenham
+Qo‘rg‘ontepa	Andijan Region, Uzbekistan	40.732	72.762	26	Q609368	Kyzyl-Tepa
+Huolu	Chongqing, China	29.394	107.873	26	Q13699888	火炉|火炉镇
+Chhota Udepur	Gujarat, India	22.304	74.016	26	Q612721	છોટાઉદેપુર|छोटा उदयपुर|ఛోటా ఉదయపూర్
+Bečej	Vojvodina, Serbia	45.616	20.033	26	Q477142	Stari Bečej
+Staveley	England, United Kingdom	53.267	-1.35	26	Q2569174
+Imsil	Jeollabuk-do, South Korea	35.613	127.279	26	Q50319	임실|임실군
+Kirimbi	Western Province, Rwanda	-2.265	29.196	26
+Rinteln	Lower Saxony, Germany	52.186	9.079	26	Q32259037	Stadt Rinteln
+Lebanon	Pennsylvania, United States	40.341	-76.411	26~	Q1016139	Steitztown
+Helmstedt	Lower Saxony, Germany	52.228	11.01	26	Q32056406	Stadt Helmstedt
+Kireyevsk	Tula Oblast, Russia	53.93	37.921	26	Q153392	Kireyevka
+Utena	Lithuania	55.498	25.605	25	Q189157	Утена
+Starkville	Mississippi, United States	33.45	-88.82	25	Q770470
+King Khalid Military City	Eastern Province, Saudi Arabia	27.905	45.553	25	Q993737
+Kithor	Uttar Pradesh, India	28.867	77.939	25	Q2234640	Kithaur
+Kinzan	Chungcheongnam-do, South Korea	36.103	127.489	25	Q50216	Kinsan
+Hannoversch Münden	Lower Saxony, Germany	51.415	9.65	25	Q165380	Stadt Hann. Münden
+Qiryat HaYovel	Jerusalem, Israel	31.767	35.167	25	Q2778158	Kiryat-Hayovel
+Stung Treng	Cambodia	13.526	105.968	25	Q10859501	Stung Teeng|Stœ̆ng Trêng
+Kinoshita	Nagano, Japan	35.901	137.988	25
+Burg bei Magdeburg	Saxony-Anhalt, Germany	52.272	11.855	25	Q525632	Stadt Burg bei Magdeburg
+Apolda	Thuringia, Germany	51.026	11.516	25	Q31882289	Stadt Apolda
+Bintuni	West Papua, Indonesia	-2.11	133.525	25	Q4192395	Steekool|Steenkool
+Kut Chap	Udon Thani, Thailand	17.426	102.567	25	Q28727267	King Amphoe Kut Chap
+Kirovsk	Leningradskaya Oblast', Russia	59.88	30.995	25	Q15273
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Kimalapamba
+Sankt Pölten	Lower Austria, Austria	48.208	15.637	25	Q21865352	St. Pölten
+Kingstown	Saint George Parish, Saint Vincent and the Grenadines	13.155	-61.227	25	Q41474
+Kim Liên	Nghe An Province, Vietnam	18.883	105.317	24	Q1320497
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Kiryat Shemoneh|Kiryat Shmona
+Staunton	Virginia, United States	38.15	-79.073	24	Q502250
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Kimpong Pranak
+St Austell	England, United Kingdom	50.343	-4.774	24	Q772614
+Sitarganj	Uttarakhand, India	28.929	79.704	24	Q2720109	سیتارجانج
+Sakai	Ibaraki, Japan	36.1	139.8	24	Q1203337	境町
+Schleswig	Schleswig-Holstein, Germany	54.52	9.568	24	Q32285799	Stadt Schleswig
+Hisor	Republican Subordination, Tajikistan	38.525	68.551	24	Q655771	Staryy Gissar
+Kyonpyaw	Ayeyarwady, Myanmar	17.301	95.198	24	Q6452057	Kyunpyaw|Kyônbyaw
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Stalinissi
+Starnberg	Bavaria, Germany	48.002	11.344	24		Starenberg
+Sonneberg	Thuringia, Germany	50.359	11.175	24	Q121789801	Stadt Sonneberg
+Strathroy	Ontario, Canada	42.955	-81.622	24
+Kyangwali Refugee Camp	Western Region, Uganda	1.188	30.783	24
+Kitahama	Shiga, Japan	35.167	135.917	24	Q35696765
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853	King Amphoe Dok Kham Tai
+Döbeln	Saxony, Germany	51.122	13.11	24	Q32472444	Stadt Döbeln
+Ulundurpet	Tamil Nadu, India	11.691	79.287	24	Q17075549	Kīranūr
+Steenbergen	North Brabant, The Netherlands	51.584	4.319	24	Q14389109
+Kyeintali	Rakhine, Myanmar	18.006	94.49	24	Q13061735
+Al Kiswah	Rif-dimashq, Syria	33.358	36.242	24	Q2915767	Kiswe|Kiswah|Kisoué|Kisswa|Kisweh|Kissoue
+Kiomboi	Singida, Tanzania	-4.267	34.367	24	Q11929863
+Ban Bueng	Chon Buri, Thailand	13.312	101.113	24	Q13025368	King Amphoe Ban Bueng
+Kingston	New York, United States	41.927	-73.997	23~	Q868660
+Kilindoni	Pwani, Tanzania	-7.914	39.662	23	Q3366013
+Staßfurt	Saxony-Anhalt, Germany	51.852	11.585	23	Q32748856	Stadt Staßfurt
+Kiên Hải	An Giang, Vietnam	9.973	104.847	23
+Seondha	Madhya Pradesh, India	26.154	78.781	23	Q2546462	سیوندہا
+Quedlinburg	Saxony-Anhalt, Germany	51.788	11.15	23	Q32242476	Stadt Quedlinburg
+Annaberg-Buchholz	Saxony, Germany	50.58	13.006	23	Q31881415	Stadt Annaberg-Buchholz
+Stadthagen	Lower Saxony, Germany	52.323	9.203	23	Q32747958
+Belovodskoye	Chuy Region, Kyrgyzstan	42.829	74.108	23	Q816163	Stalinskoye
+Mombetsu	Hokkaido, Japan	44.352	143.352	23	Q692745	紋別
+Bad Harzburg	Lower Saxony, Germany	51.883	10.562	23	Q31897184	Stadt Bad Harzburg
+Kilkis	Central Macedonia, Greece	40.993	22.874	23	Q214347
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927	سیدپور، غازیپور
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	ফুলপুর|ଫୁଲପୁର
+Forst	Brandenburg, Germany	51.735	14.64	23	Q32010766	Stadt Forst (Lausitz)
+Kingori	Arusha, Tanzania	-3.283	36.983	23	Q6410831
+Kyabé	Moyen-Chari, Chad	9.451	18.945	23	Q3200878	Kiyabé|Kiyabi
+Takabo	Tokushima, Japan	34.128	134.534	23		Kitajima
+Kirovgrad	Sverdlovsk Oblast, Russia	57.431	60.062	23	Q153549
+Kėdainiai	Kaunas, Lithuania	55.288	23.973	23	Q735138	Kiejdany
+Qir Moav	Ma’an, Jordan	31.182	35.7	23	Q27125240	Kir Moab
+Reichenbach/Vogtland	Saxony, Germany	50.623	12.303	23	Q32251794	Stadt Reichenbach/Vogtland
+Karakul’	Bukhara, Uzbekistan	39.533	63.833	22	Q609840	Stantslya-Karakul
+Kiboga	Central Region, Uganda	0.916	31.774	22	Q1810614
+Neustrelitz	Mecklenburg-Vorpommern, Germany	53.36	13.073	22		Stadt Neustrelitz
+Setti Fatma	Marrakesh-Safi, Morocco	31.225	-7.678	22	Q7616121	Sti Fadma
+Strakonice	South Bohemian Region, Czechia	49.261	13.902	22	Q750224
+Kilapavoor	Tamil Nadu, India	8.909	77.431	22
+Ludlow	Massachusetts, United States	42.16	-72.476	22	Q2302452	Stony Hill
+Kihancha	Migori County, Kenya	-1.193	34.62	22	Q5243392	Kinancha
+Kigonsera	Ruvuma, Tanzania	-10.8	35.05	22	Q6405967
+Kingsville	Ontario, Canada	42.1	-82.733	22
+Staraya Kupavna	Moscow Oblast, Russia	55.808	38.181	22	Q196476
+Siwana	Rajasthan, India	25.652	72.422	22	Q7532533	سیوانا
+Kizhuparamba	Kerala, India	11.253	76.024	22
+Kigumba	Western Region, Uganda	1.808	32.005	22	Q6405975	Kigomba
+Bhuvanagiri	Tamil Nadu, India	11.442	79.648	22	Q1320456	Kīl Bhuvanagiri
+Mira Loma	California, United States	33.993	-117.516	22	Q1928372	Stalder
+Taphan Hin	Phichit, Thailand	16.221	100.42	22	Q15980698	King Amphoe Taphan Hin
+Khanu Woralaksaburi	Kamphaeng Phet, Thailand	16.062	99.861	22	Q28572792	King Amphoe Khanu Woralaksaburi
+Kizel	Perm Krai, Russia	59.047	57.648	22	Q145735
+Kırkağaç	Manisa, Turkey	39.106	27.669	22	Q1948452
+South Lake Tahoe	California, United States	38.933	-119.984	22	Q983602	Stateline
+Luckenwalde	Brandenburg, Germany	52.09	13.168	22		Stadt Luckenwalde
+Kilkenny	Leinster, Ireland	52.654	-7.252	22	Q109092
+Meiningen	Thuringia, Germany	50.568	10.415	22		Stadt Meiningen
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191	Strawberry Bank|Strabery Banke|Strawbery Banke|Strawberry Banck|Strawberry Bancke
+Kilwa Masoko	Lindi, Tanzania	-8.925	39.513	22	Q1021534
+Glauchau	Saxony, Germany	50.82	12.545	21	Q32033473	Stadt Glauchau
+Stoneham	Massachusetts, United States	42.48	-71.1	21	Q2901023
+Stadtallendorf	Hesse, Germany	50.823	9.013	21
+Kitzingen	Bavaria, Germany	49.74	10.151	21	Q117771516
+Kiwira	Mbeya, Tanzania	-9.173	33.542	21	Q13123586
+Kinston	North Carolina, United States	35.263	-77.582	21	Q2048581
+Kiziba	Central Region, Uganda	0.514	32.351	21
+Saint-Mandé	Île-de-France, France	48.839	2.416	21		st mande
+Oýrat	Dasoguz, Turkmenistan	41.946	59.909	21		Kyzyl-Oktyabr’
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292	سیرچہپ
+Stowmarket	England, United Kingdom	52.189	0.998	21	Q2454255
+Kiraoli	Uttar Pradesh, India	27.138	77.785	21	Q747765
+Dugulubgey	Kabardino-Balkariya Republic, Russia	43.663	43.537	21	Q5318620	Kyzburun Tretiy
+Marthandam	Tamil Nadu, India	8.308	77.221	21	Q6774641	Killiyoor
+Sarauli	Uttar Pradesh, India	28.494	79.092	21	Q567954	سیرولی
+Saint-Genis-Laval	Auvergne-Rhône-Alpes, France	45.695	4.793	21	Q910089	St. Genis Laval
+Kihei	Hawaii, United States	20.765	-156.446	21	Q1026771
+Kisai	Saitama, Japan	36.1	139.583	21	Q996453
+Jiangkou	Chongqing, China	29.24	107.879	21		Kiangkowchen
+Chek Chue	Southern, Hong Kong	22.218	114.212	21	Q770689	Stanley Village
+Stadtlohn	North Rhine-Westphalia, Germany	51.994	6.919	21	Q33492576
+Stamford	England, United Kingdom	52.65	-0.483	21	Q1000662
+Stourport-on-Severn	England, United Kingdom	52.34	-2.28	21	Q2299073	Stourport
+Ćuprija	Central Serbia, Serbia	43.928	21.37	21	Q336475	Ћуприја
+Kishtwar	Jammu and Kashmir, India	33.313	75.767	21	Q3815660	Kishtwer
+Kirkland	Quebec, Canada	45.45	-73.866	20	Q142117
+Kirguli	Fergana, Uzbekistan	40.436	71.767	20	Q4221197	Kirgili
+Kihihi	Western Region, Uganda	-0.75	29.7	20	Q6406018	Kihi|Kihiihi
+Killannur	Kerala, India	10.599	76.218	20
+Stoke	Nelson Region, New Zealand	-41.317	173.233	20	Q7618426
+Strzelce Opolskie	Opole Voivodeship, Poland	50.511	18.301	20	Q510827	Strehlitz|Strzelce
+Stebnyk	Lviv, Ukraine	49.301	23.552	20	Q110668	Stebniki|Stebnik
+Kaimori	Madhya Pradesh, India	23.385	79.744	20	Q2234399	Kymore
+Stephenville	Texas, United States	32.221	-98.202	20	Q981525
+Kingswinford	England, United Kingdom	52.498	-2.169	20	Q6413749
+Kiratu	Arusha, Tanzania	-3.333	35.667	20	Q35696494
+Stadskanaal	Groningen, The Netherlands	52.989	6.95	20	Q485699
+Stenløse	Capital Region, Denmark	55.768	12.197	20	Q9345649
+King of Prussia	Pennsylvania, United States	40.089	-75.396	20	Q1186442
+Siahkal	Gilan Province, Iran	37.153	49.871	20	Q2280675	سیاهکل
+Steinhagen	North Rhine-Westphalia, Germany	52	8.4	20	Q49290662
+Ranot	Songkhla, Thailand	7.778	100.321	20	Q28599020	King Amphoe Cha Thing Phra
+Şile	Istanbul, Turkey	41.179	29.611	20	Q49278584	Kilia
+Kivsharivka	Kharkiv, Ukraine	49.63	37.678	20	Q4225908	Kiwszariwka
+Sam Roi Yot	Prachuap Khiri Khan, Thailand	12.271	99.872	20	Q28731258	King Amphoe Sam Roi Yot
+Kirkintilloch	Scotland, United Kingdom	55.939	-4.153	20	Q2422689
+Kiliya	Odesa, Ukraine	45.444	29.264	20	Q889966	Kilia
+Kibakwe	Dodoma, Tanzania	-6.717	36.367	20	Q6403941
+Kujang-ŭp	P'yŏngan-bukto, North Korea	39.867	126.03	20	Q16256237	Kyujō-dō
+Kyauktaw	Rakhine, Myanmar	20.845	92.975	19	Q13642427
+Ban Dung	Udon Thani, Thailand	17.699	103.26	19		King Amphoe Ban Dung
+Kinoni	Western Region, Uganda	-0.701	30.494	19
+Orange	Texas, United States	30.093	-93.737	19	Q982388	Strongs Bluff
+Kaimur	Madhya Pradesh, India	24.054	80.614	19		Kymore
+Nam Som	Udon Thani, Thailand	17.77	102.189	19	Q28727294	King Amphoe Nam Som
+Clayton	North Carolina, United States	35.651	-78.456	19	Q1099274	Stallings Station
+Straseni	Moldova	47.142	28.608	19	Q2006102
+Qiryat Tiv‘on	Haifa, Israel	32.712	35.125	19	Q1743479	Kiryat Tivon
+Siwani	Haryana, India	28.909	75.615	19	Q1115964	سیوانی
+Uva	Udmurtiya Republic, Russia	56.991	52.185	19	Q2503912	Ува
+Kyurdarmir	Kurdamir, Azerbaijan	40.343	48.156	19	Q1851063	Kyurdamir|Kiordamir
+Kihangara	Mwanza, Tanzania	-2.583	33.35	19	Q35696144
+Kirandul	Chhattisgarh, India	18.636	81.258	19	Q720820
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	King Amphoe Kui Buri
+Lauchhammer	Brandenburg, Germany	51.488	13.766	19	Q32089107	Stadt Lauchhammer
+Stillwater	Minnesota, United States	45.056	-92.806	19	Q862658
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632	Kizukuri
+Si Mahosot	Prachin Buri, Thailand	13.888	101.405	19		King Amphoe Khok Pip
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565	Kyavar
+Bang Krathum	Phitsanulok, Thailand	16.578	100.3	19	Q28732635	King Bang Kathum|King Amphoe Bang Krathum
+Kimbe	West New Britain Province, Papua New Guinea	-5.551	150.138	19	Q59718
+Staroshcherbinovskaya	Krasnodar Krai, Russia	46.63	38.664	19	Q541541	Staro Schtscherbinowskaja|Staro-Scherbinowskaja|Starosherbinovskaya
+Kim	Gujarat, India	21.401	72.927	19	Q65062740
+Stroitel	Belgorod Oblast, Russia	50.788	36.478	19	Q59831
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19		King Amphoe Chae
+Aue	Saxony, Germany	50.59	12.707	19	Q31886858	Stadt Aue
+Starodub	Bryansk Oblast, Russia	52.585	32.763	19	Q196483
+Stafford	Texas, United States	29.616	-95.558	18	Q982395
+Kyakhta	Buryatiya Republic, Russia	50.35	106.451	18	Q156337
+Kitagata	Gifu, Japan	35.433	136.683	18
+Saint Andrews	Scotland, United Kingdom	56.339	-2.799	18	Q207736	St Andrews
+Fern Creek	Kentucky, United States	38.16	-85.588	18	Q1976316	Stringtown on the Pike
+Kinel’-Cherkassy	Samara Oblast, Russia	53.467	51.494	18	Q1004270	Kinel’-Cherkasy
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	છોટી સાદ્રી|छोटी सादड़ी|ਛੋਟੀ ਸਦਰੀ
+Kisinga	Western Region, Uganda	0.077	29.868	18
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Kyakisalmi
+Crimmitschau	Saxony, Germany	50.816	12.39	18	Q20070	Stadt Crimmitschau
+Shimoigusa	Tokyo, Japan	35.721	139.622	18		下井草
+Kinross	Mpumalanga, South Africa	-26.417	29.087	18	Q3644429
+Steubenville	Ohio, United States	40.37	-80.634	18	Q986432	Stubenville
+Studenicani	Studenichani, North Macedonia	41.922	21.535	18	Q3044227
+Kisvárda	Szabolcs-Szatmár-Bereg, Hungary	48.217	22.083	18	Q674311
+Kierspe	North Rhine-Westphalia, Germany	51.134	7.591	18	Q32064937
+Kikube	Western Region, Uganda	1.356	31.222	18
+Keta	Volta, Ghana	5.918	0.988	18	Q1471408	Kitta
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Stari Futog
+Dumont	New Jersey, United States	40.941	-73.997	18	Q1087474	Strahlenburg
+Stony Plain	Alberta, Canada	53.533	-114.002	18	Q1744021
+Kirsanov	Tambov Oblast, Russia	52.651	42.735	18	Q153655	Kirsanow
+Kızılcahamam	Ankara, Turkey	40.47	32.651	18	Q1020663	Kızıcahamam
+Kishaba	Okinawa, Japan	26.303	127.794	18		Kitanakagusuku
+St. Marys	Georgia, United States	30.731	-81.546	18	Q921619
+Kireka	Central Region, Uganda	0.347	32.649	18	Q6415051
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	King Amphoe Hang Dong
+Hannibal	Missouri, United States	39.708	-91.358	18	Q961975	Stavelys Landing|Staveley's Landing
+Salaspils	Salaspils Municipality, Latvia	56.86	24.365	18	Q732986	Kirchholm
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	سیه چشمه
+Kostrzyn nad Odrą	Lubusz, Poland	52.587	14.65	18	Q156837	Kistrzyn
+Kiyawa	Jigawa State, Nigeria	11.784	9.607	18	Q6418966
+Kisoro	Western Region, Uganda	-1.285	29.685	18	Q525954	Kisolo
+Killarney	New Providence, Bahamas	25.05	-77.417	18
+‘Eyn-e Do	Khuzestan, Iran	31.346	48.601	18		سید کریم
+Stowbtsy	Minsk, Belarus	53.48	26.735	18	Q201421	Stolpze|Stołpce|Stolptse|Stolbtsy|Stolptsy|Stoŭbcy
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638	King Chon Daen|King Amphoe Chon Daen
+Stevenson Ranch	California, United States	34.39	-118.574	18	Q577997
+Kirksville	Missouri, United States	40.195	-92.583	18	Q966460
+Saint Matthews	Kentucky, United States	38.253	-85.656	17	Q1144389	St. Matthews
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176	King Amphoe Mae Ramat
+Stabroek	Flanders, Belgium	51.332	4.371	17	Q21763334	Stabroeck
+Killingly	Connecticut, United States	41.839	-71.869	17	Q31811640
+Kings Park	New York, United States	40.886	-73.257	17	Q3460406
+Sonobe	Saga, Japan	33.424	130.499	17		Kiyama
+Gongtan	Chongqing, China	28.908	108.349	17	Q11181964	Kiangtan
+Massapequa Park	New York, United States	40.68	-73.455	17	Q3451927	Stadt Wurtemberg
+Kibara	Mara, Tanzania	-2.15	33.45	17	Q35695676	Kibarra
+Serinhisar	Denizli, Turkey	37.581	29.266	17	Q1014103	Kızılhisar
+Steenwijk	Overijssel, The Netherlands	52.788	6.121	17	Q81175	Stienwyk
+Ciudad Guadalupe Victoria	Baja California, Mexico	32.289	-115.103	17		Kilómetro Cuarenta y Tres
+Kiruna	Norrbotten, Sweden	67.856	20.225	17	Q83232	Kiiruna
+Kaset Sombun	Chaiyaphum, Thailand	16.281	101.954	17	Q28732564	King Amphoe Kaset Sombun
+Stekene	Flanders, Belgium	51.21	4.037	17	Q21763382
+Stockach	Baden-Wurttemberg, Germany	47.851	9.009	17	Q32749424
+Nanaku	Aomori, Japan	40.401	141.273	17		七区
+Bo Phloi	Kanchanaburi, Thailand	14.325	99.515	17	Q28735553	King Bo Phloi|King Bau Phloi
+Shimobuchi	Nara, Japan	34.386	135.787	17		下渕
+Qasr Khiyar	Tripoli, Libya	32.697	13.846	17		Kiar
+Venezuela	Ciego de Ávila Province, Cuba	21.738	-78.793	17~	Q108691848	Stewart
+Kanungu	Western Region, Uganda	-0.958	29.79	17	Q2470025	Kinkizi
+Kiryandongo Refugee Camp	Western Region, Uganda	1.94	32.166	17
+Stockelsdorf	Schleswig-Holstein, Germany	53.892	10.647	17	Q49290733
+Kiminini	Trans Nzoia, Kenya	0.893	34.925	17	Q10881277
+Stockerau	Lower Austria, Austria	48.383	16.217	17	Q21879668
+Seka	Bueng Kan, Thailand	17.929	103.955	16	Q28722399	King Amphoe Seka
+Kingsland	Georgia, United States	30.8	-81.69	16	Q2398546
+Kiphire	Nagaland, India	25.868	94.786	16
+Stuart	Florida, United States	27.198	-80.253	16	Q988744
+Kindi	Centre-Ouest, Burkina Faso	12.439	-2.033	16
+Saint Michael	Minnesota, United States	45.21	-93.665	16~	Q2038082	St. Michael
+Kirchhain	Hesse, Germany	50.827	8.928	16
+Kishapu	Shinyanga, Tanzania	-3.617	33.867	16	Q35696655
+Kirchlengern	North Rhine-Westphalia, Germany	52.2	8.633	16	Q1743319
+Streetsboro	Ohio, United States	41.239	-81.346	16	Q959409
+Kyarusozi	Western Region, Uganda	0.784	30.531	16
+Wang Nam Yen	Sa Kaeo, Thailand	13.505	102.181	16	Q13025388	King Amphoe Wang Nam Yen
+Bykhov	Mogilev, Belarus	53.521	30.231	16	Q954948	Star Bykhov|Staryy Bykhov
+Stepney	England, United Kingdom	51.517	-0.043	16	Q123627
+Kitama	Mtwara, Tanzania	-10.717	39.733	16	Q35696793
+Stara Pazova	Vojvodina, Serbia	44.985	20.161	16	Q584694
+Stadt Winterthur (Kreis 1)	Zurich, Switzerland	47.495	8.72	16	Q2326384
+Bačka Topola	Vojvodina, Serbia	45.815	19.632	16	Q597513	Kisbelgrád
+Staszów	Świętokrzyskie, Poland	50.563	21.166	16	Q324892	Stashev
+Yeni Suraxanı	Baki, Azerbaijan	40.43	50.036	16	Q8052277	Kirov Adına|Kirova
+Katir	Balochistan, Pakistan	30.342	66.922	16		Kili Katir
+Strzegom	Lower Silesia, Poland	50.963	16.35	16	Q246288	Striegau|Strzygłow
+Kilwinning	Scotland, United Kingdom	55.653	-4.707	16	Q1013827
+Phu Kradueng	Loei, Thailand	16.884	101.885	16	Q28727059	King Amphoe Phu Kradueng
+Zherdevka	Tambov Oblast, Russia	51.854	41.455	16	Q136223	Staraya Zherdevka
+Kyazanga	Central Region, Uganda	-0.383	31.35	16	Q6450860
+Kippax	England, United Kingdom	53.767	-1.371	16	Q2562575
+Starobilsk	Luhansk, Ukraine	49.279	38.907	16	Q987345	Starobel’sk|Staraya Belaya
+Saint-Égrève	Auvergne-Rhône-Alpes, France	45.233	5.682	16	Q49366562	St. Egreve
+Sisauli	Uttar Pradesh, India	29.414	77.469	16	Q2717503	سیسولی
+Steinbach	Manitoba, Canada	49.526	-96.685	16	Q1026567
+Kyamahungu	Western Region, Uganda	-0.451	30.113	16		Kyamuhunga
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953	Kılıçlı
+Staphorst	Overijssel, The Netherlands	52.645	6.211	16	Q27825699
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		King Waritchaphum|King Amphoe Barijabhum|King Amphoe Waritchaphum
+Kinarut	Sabah, Malaysia	5.823	116.047	16	Q989407
+Steffisburg	Bern, Switzerland	46.778	7.632	16	Q22389412
+Střížkov	Prague, Czechia	50.127	14.494	16	Q3499380
+Stjørdalshalsen	Trøndelag, Norway	63.468	10.926	16	Q2619068
+Stará Ľubovňa	Prešov Region, Slovakia	49.299	20.686	16	Q605521
+Thap Khlo	Phichit, Thailand	16.16	100.597	16	Q28735724	King Amphoe Thap Khlo
+Kirundo	Burundi	-2.584	30.096	16	Q2640808	Kirundu
+Strunino	Vladimir Oblast, Russia	56.373	38.583	15	Q196497
+Bilicenii Vechi	Sîngerei, Moldova	47.656	28.047	15	Q2448288	Staryye Bilicheny
+Stapleford	England, United Kingdom	52.917	-1.267	15	Q2730163
+Staffanstorp	Skåne, Sweden	55.643	13.206	15	Q1003201
+Storrs	Connecticut, United States	41.808	-72.25	15	Q166302
+Straelen	North Rhine-Westphalia, Germany	51.442	6.266	15	Q33496679
+Stallings	North Carolina, United States	35.091	-80.686	15	Q387568
+River Falls	Wisconsin, United States	44.861	-92.624	15	Q1569304	Kinnickinnic
+Kilattingal	Kerala, India	8.693	76.793	15
+Khao Wong	Kalasin, Thailand	16.7	104.09	15		King Amphoe Khao Wong
+Ripon	California, United States	37.742	-121.124	15	Q986098	Stanislaus City|Stanislaus
+Chom Bueng	Ratchaburi, Thailand	13.62	99.592	15	Q28574152	King Chom Bung|King Amphoe Chom Bueng
+Erawan	Loei, Thailand	17.302	101.954	15		King Amphoe Erawan
+Kizhariyur	Kerala, India	11.498	75.681	15
+Kiskőrös	Bács-Kiskun, Hungary	46.621	19.285	15	Q646850
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883
+Sterling	Illinois, United States	41.789	-89.696	15	Q578314
+Kinna	Västra Götaland, Sweden	57.507	12.695	15	Q667818
+Siddapur Taluk	Karnataka, India	14.343	74.894	15	Q2571834	سیداپورا تعلق
+Kyelang	Himachal Pradesh, India	32.572	77.024	14	Q932399	Kyeang|Kyelong
+Sitamau	Madhya Pradesh, India	24.015	75.353	14	Q1815885	سیتاماو
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452	Kirākat
+Pennathur	Tiruvannamalai, Tamil Nadu, India	12.247	79.226	14	Q2716197	Kilpennathur
+Killai	Tamil Nadu, India	11.449	79.767	14
+Kirodimalnagar	Chhattisgarh, India	21.927	83.332	13
+Sirmaur	Madhya Pradesh, India	24.836	81.364	12	Q1928918	سیرماور
+Keeranur	Pudukkottai, Tamil Nadu, India	10.57	78.787	12	Q2125840	Kīranūr
+Orchha	Madhya Pradesh, India	25.352	78.64	12	Q201631	ઓરછા|ओरछा|ਓਰਛਾ|ಓರ್ಛಾ|ஓர்ச்சா
+Sinor	Gujarat, India	21.911	73.34	11	Q2773921	سینور
+Solim	Goa, India	15.615	73.767	11	Q2734452	سیولم
+Kizhakkumbagam	Kerala, India	10.132	76.445	11
+Chhachhrauli	Haryana, India	30.245	77.36	11	Q885359	छछरौली
+Kishangarh	Alwar, Rajasthan, India	27.819	76.73	10	Q2238961
+Orathanadu	Tamil Nadu, India	10.623	79.255	10	Q2228527	ওরাত্তানারু|ઓરેથનાડુ|ओरतनाडु|ಓರ್ಥನಾಡು|ఓర్తనాడు
+Kirippatti	Tamil Nadu, India	11.536	78.49	10
+Sirpur	Telangana, India	19.48	79.576	10	Q7530597	سیرپور
+Kishni	Uttar Pradesh, India	27.025	79.262	9.9	Q2236984
+Kikana	Kerala, India	12.383	75.056	9.7
+Kiri Buru	Odisha, India	22.083	85.35	9.7	Q2240983	Kiriburu
+Vatakemuri	Kerala, India	10.418	76.154	9.6		Kizhakkummuri
+Kilkunda	Tamil Nadu, India	11.263	76.654	8.9
+Kinattukkadavu	Tamil Nadu, India	10.822	77.02	8.7		Kinathukadavu
+Kilvelur	Tamil Nadu, India	10.767	79.742	8.3	Q2236200	Kīl Vālur
+Seethanagaram	Andhra Pradesh, India	17.177	81.692	7.8	Q3420857	سیتانگرم منڈل
+Sironcha	Maharashtra, India	18.848	79.964	7.4	Q7530566	سیرونچا
+Kismatpur	Telangana, India	17.334	78.392	7.3
+Kilpuduppakkam	Tamil Nadu, India	12.68	79.545	6.9
+Kiadgira	Telangana, India	17.253	77.433	6.7
+Oran	Uttar Pradesh, India	25.369	80.742	6.5~	Q1748417	ओरन
+Keeranur	Dindigul, Tamil Nadu, India	10.594	77.503	6.5	Q2125585	Kīranūr
+Kilampadi	Tamil Nadu, India	11.204	77.843	6.4
+Kila Ambur	Tamil Nadu, India	8.761	77.401	6.2
+Kirnapur	Madhya Pradesh, India	21.626	80.331	6.1
+Kishanpur	Uttar Pradesh, India	25.642	81.023	6.1	Q12419686
+Kadaiyam	Tamil Nadu, India	8.82	77.373	5.4	Q6345266	Kīl
+Kiyamgei	Manipur, India	24.745	93.938	5.3
+Kilvayattanankuppam	Tamil Nadu, India	12.955	78.987	5.3		Kilvaithinankuppam
+Kizhuppillikkara	Kerala, India	10.397	76.141	5.3

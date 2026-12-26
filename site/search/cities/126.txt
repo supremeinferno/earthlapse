@@ -1,0 +1,177 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Delhi	India	28.652	77.231	11035	Q1353	پرانی دہلی
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	چینائی
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	厦门|厦门市
+Accra	Greater Accra, Ghana	5.556	-0.197	1963	Q3761	Nkran
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	शारजाह
+Jerusalem	Israel	31.769	35.216	972	Q1218	מוריה|מוֹרִיָּה
+Kitwe	Copperbelt, Zambia	-12.802	28.213	666	Q239580	Nkana-Kitwe
+Ajmer	Rajasthan, India	26.452	74.639	542	Q200049	ଆଜମେର|আজমীর
+Matsuyama	Ehime, Japan	33.839	132.766	511	Q200022	松山|松山市
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	ശാന്തകൻ
+Avadi	Tamil Nadu, India	13.115	80.11	346	Q584494	আবাড়ি
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	शाहजहाँपुर|শাহজাহানপুর|શાહજહાંપુર|शाहजहानपूर
+Parbhani	Maharashtra, India	19.269	76.771	307	Q1920284	پربھنی
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551	ખંડવા|खंडवा
+Proddatur	Andhra Pradesh, India	14.75	78.548	178	Q2349966	پروداٹور
+Nkongsamba	Littoral, Cameroon	4.955	9.94	162	Q999070	Nkongsomba
+Dinapore	Bihar, India	25.637	85.048	153	Q1022305	ದನಾಪುರ|దనాపూర్
+Santipur	West Bengal, India	23.247	88.433	150	Q2035284	শান্তিপুর|शांतिपुर|ଶାନ୍ତିପୁର
+Abohar	Punjab, India	30.145	74.196	145	Q490878	আবোহার
+Qianjiang	Chongqing, China	29.533	108.775	144	Q713946	城西|城西街道
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	மண்டோசோர்
+Mandya	Karnataka, India	12.522	76.897	137	Q1006277	മണ്ഡ്യ
+Puruliya	West Bengal, India	23.331	86.363	123	Q307442	پرولیا
+Chikmagalur	Karnataka, India	13.322	75.774	121	Q980917	چیکماگلور
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757	आज़मगढ़|আজমগড়|आजमगढ जिल्ला|ଆଜମ୍‌ଗଡ଼|आजमगढ-नगरम्|आजमगढ़
+Pardis	Tehran, Iran	35.747	51.812	114	Q2629400	پردیس
+Nkpor	Anambra, Nigeria	6.15	6.83	104	Q7042639
+Nkayi	Bouenza, Republic of the Congo	-4.184	13.286	103	Q2088506
+Chilakaluripet	Andhra Pradesh, India	16.09	80.167	101	Q1105252	چیلاکلوریپت
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	ఖంబట్|ખંભાત|खंभात|ಖಂಬತ್
+Shamli	Uttar Pradesh, India	29.45	77.31	98	Q2450994	શામલી|शामली|ଶାମଳି
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959	پرلی، مہاراشٹر
+Khamgaon	Maharashtra, India	20.707	76.568	95	Q2138775	ఖంగావ్
+Chirala	Andhra Pradesh, India	15.824	80.352	93	Q1193800	چیرالا
+Modiin Ilit	Jerusalem, Israel	31.932	35.044	90	Q168140	מודיעין עילית
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	শাহদোল|શાહડોલ|ଶାହଡ଼ୋଲ|शाहडोल
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Վանաձոր
+Chintamani	Karnataka, India	13.401	78.052	76	Q5766625	چینتامانی
+Bela	Uttar Pradesh, India	25.921	81.996	74	Q1027118	پرتاپ گڑھ، اتر پردیش
+Shahabad	Hardoi, Uttar Pradesh, India	27.643	79.94	74	Q1748735	शाहाबाद|ଶାହାବାଦ
+Shajapur	Madhya Pradesh, India	23.426	76.278	69	Q2349914	শাজাপুর|શાજાપુર|शाजापुर|ಶಾಜಾಪುರ್|ଶାଜାପୁର
+Malkapur	Buldhana, Maharashtra, India	20.886	76.199	68	Q2631025	ମଳକାପୁର
+Chengalpattu	Tamil Nadu, India	12.692	79.977	66	Q888769	چینجالپاتتو
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905	Жодзiна|Жодино
+Ntoum	Estuaire, Gabon	0.391	9.761	62	Q218714	Nkan
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	ମଣ୍ଡି ଡବ୍ବାଲି
+Korogwe	Tanga, Tanzania	-5.15	38.483	62	Q1027843	Nkologwe
+Shahada	Maharashtra, India	21.545	74.471	61	Q1383573	শাহাদে|ଶାହାଦା
+Mandideep	Madhya Pradesh, India	23.082	77.533	60	Q2446436	ମଣ୍ଡିଦୀପ|மண்டிதீப்
+Naksalbari	West Bengal, India	26.683	88.22	57	Q2572438	nksl باڑی
+Abu Road	Rajasthan, India	24.48	72.782	56	Q490659	આબુ રોડ|आबू रोड|আবু সড়ক
+Chiplun	Maharashtra, India	17.533	73.509	55	Q1117869	چیپلون
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197	ମଣ୍ଡଳା
+Shahpur	Karnataka, India	16.696	76.842	53	Q3958999	शाहपुर|ଶାହପୁର
+Shahabad	Karnataka, India	17.131	76.944	53	Q2738743	ଶାହାବାଦ|শাহাবাদ|शाहाबाद
+Kariya	Hyogo, Japan	34.751	134.387	52	Q424813	仮屋
+Nkowakowa	Limpopo, South Africa	-23.888	30.287	51	Q2565925
+Mannarkkad	Kerala, India	10.992	76.464	51	Q6750774	മണ്ണാർക്കാട്|மண்ணார்க்காடு
+Fenyi	Jiangxi, China	27.811	114.668	50	Q10896811	分宜|分宜镇|分宜县
+Gucun	Shanghai, China	31.349	121.393	50		顾村
+Jixian	Heilongjiang, China	46.726	131.133	50	Q28809419	集贤
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		מודיעין מכבים רעות|מודיעין|מוֹדִיעִין-מַכַּבִּים-רֵעוּת
+Nkwerre	Imo State, Nigeria	5.759	7.104	50	Q49277957
+Phaya Thai	Bangkok, Thailand	13.78	100.543	50		พญาไท
+Tsuruga	Fukui, Japan	35.653	136.063	50	Q49369529	敦賀市|敦賀
+Utsunomiya	Tochigi, Japan	36.567	139.883	50	Q49295349	うつのみやし|うつのみや
+Verhunskyi	Luhansk, Ukraine	48.586	39.372	50		Жовтневий район|Жовтневий
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Վաղարշապատ|Վարդգես, Վարդգեսավան|Վալերոկտիստա|Վաղարշափաթ
+Nkawkaw	Eastern, Ghana	6.546	-0.763	48
+Cherthala	Kerala, India	9.684	76.336	46	Q888665	چیرتالا
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	शादनगर
+Khalilabad	Uttar Pradesh, India	26.773	83.072	45	Q2483802	खलीलाबाद|খলিলাবাদ|ખલિલાબાદ|ಖಲೀಲಾಬಾದ್|ఖలిలాబాద్
+Chidawa	Rajasthan, India	28.239	75.64	44	Q1190810	چیراوا
+Periyakulam	Tamil Nadu, India	10.123	77.544	43	Q2543104	پریاکولام
+Shahbad	Haryana, India	30.168	76.87	43	Q2557974	শাহবাদ|शाहबाद मारकंडा|ଶାହବାଦ
+Pratapgarh	Rajasthan, India	24.032	74.782	42	Q1636939	پراتاپگڑھ
+Zhovti Vody	Dnipropetrovsk, Ukraine	48.345	33.497	42	Q639054	Жовті Води|Жовта Ріка
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	खंभाळिया
+Manapparai	Tamil Nadu, India	10.608	78.426	41	Q2554965	மணப்பாறை
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842	Vvara
+Pehowa	Haryana, India	29.979	76.582	39	Q2451134	پہووا
+Paravur	Kerala, India	8.795	76.668	39	Q1939468	پراوور، کولم
+Chikodi	Karnataka, India	16.429	74.586	38	Q1105246	چیکودی
+Malavalli	Karnataka, India	12.386	77.06	38	Q2451117	ಮಳವಳ್ಳಿ
+Shahbazpur	Bihar, India	26.305	87.289	38	Q10984940	शाहबाजपुर
+Cheyyar	Tamil Nadu, India	12.661	79.543	38	Q5094634	چیییار
+Parola	Maharashtra, India	20.881	75.119	38	Q2764242	پرولا، مہاراشٹر
+Purna	Maharashtra, India	19.182	77.026	36	Q2545550	پرنا
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401	खूँटी
+Nilanga	Maharashtra, India	18.117	76.753	36	Q2546766	نلنگا
+Partur	Maharashtra, India	19.599	76.215	36	Q2719414	پرتوڑ
+Nkoranza	Bono East, Ghana	7.571	-1.709	35	Q1994359	Nkoransa
+Manali	Tamil Nadu, India	13.167	80.267	35	Q986582	மணலி|മണാലി
+Shahabad	Rampur, Uttar Pradesh, India	28.567	79.01	35	Q3958993	ଶାହାବାଦ|शाहाबाद
+Shahpura	Jaipur, Rajasthan, India	27.391	75.96	34	Q3823232	शाहपुरा|ଶାହାପୁରା
+Shamshabad	Telangana, India	17.252	78.418	33	Q7487753	शमशाबाद
+Manuguru	Telangana, India	17.93	80.827	33	Q2483781	मणुगूरु|మణుగూరు
+Nkhotakota	Central Region, Malawi	-12.927	34.296	32	Q1022510
+Uekimachi-mono	Kumamoto, Japan	32.9	130.689	32	Q857843	ウエキマチモウノ
+Chemmumiahpet	Andhra Pradesh, India	14.463	78.812	31	Q886385	چیمومیاہ پیٹ
+Chitapur	Karnataka, India	17.124	77.082	31	Q1192111	چیتاپور
+Shamsabad	Agra, Uttar Pradesh, India	27.017	78.124	31	Q1748608	શમસાબાદ|शमशाबाद गाँव|ଶାମସାବାଦ
+Pihani	Uttar Pradesh, India	27.62	80.203	30	Q2718692	پہانی
+Cherpulassery	Kerala, India	10.877	76.309	30	Q5092251	چیرپلاسیری
+Shahbazpur Town	Chittagong, Bangladesh	24.053	91.172	30	Q7461493	শাহ্‌বাজপুর টাউন
+Chendamangalam	Kerala, India	10.163	76.235	29	Q886578	چیندا منگلم
+Shahpura	Bhilwara, Rajasthan, India	25.621	74.925	29	Q3959004	শাহপুরা|ଶାହାପୁରା|शाहपुरा
+Leighton Hill	Wan Chai, Hong Kong	22.276	114.184	29	Q6519759	禮頓山
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	ମଣ୍ଡି|मण्डी|মণ্ডী
+Nalbari	Assam, India	26.439	91.44	28	Q2573006	نلباری
+Nkoteng	Centre, Cameroon	4.517	12.033	28	Q7042632
+Chengam	Tamil Nadu, India	12.309	78.791	27	Q888598	چینجام
+Nkambe	North-West, Cameroon	6.633	10.667	27	Q2445980
+Shahganj	Uttar Pradesh, India	26.05	82.684	27	Q2717661	शाहगंज|শাহগঞ্জ|શાહગંજ|ଶାହଗଞ୍ଜ
+Cheepurupalli	Andhra Pradesh, India	18.311	83.568	26	Q3416910	چیپوروپلی
+Nalhati	West Bengal, India	24.297	87.829	26	Q6960882	نلہاتی
+Shamsabad	Ferrukhabad, Uttar Pradesh, India	27.537	79.438	25	Q2231184	ଶାମସାବାଦ|शमसाबाद
+Dasuya	Punjab, India	31.817	75.653	25	Q1190082	ਦਸੂਹਾ|दसूआ
+Chengannur	Kerala, India	9.316	76.615	25	Q888384	چینگانور
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	আবু পর্বত|आबू राज
+Shamgarh	Madhya Pradesh, India	24.188	75.639	25	Q2546410	শামগড়|शामगढ़|ଶାମଗଡ଼
+Chikkanayakana Halli	Karnataka, India	13.416	76.621	24	Q1105843	چیکانایاکانا ہالی
+Prantij	Gujarat, India	23.436	72.845	24	Q2724388	پرانتیج
+Mandawa	Rajasthan, India	28.055	75.148	23	Q1710558	மண்டாவா
+Purwa	Uttar Pradesh, India	26.458	80.774	22	Q2718104	پروا
+Dasnapur	Telangana, India	19.654	78.512	22	Q1193652	दसनापुर|ਦਸਨਾਪੁਰ|దస్నాపూర్ (అదిలాబాదు)
+Peravurani	Tamil Nadu, India	10.29	79.202	22	Q2716752	پراوورانی
+Khosrowshahr	East Azerbaijan, Iran	37.95	46.053	22	Q2407931	خسرو شهر
+Sakri	Maharashtra, India	20.991	74.315	22	Q13121881	শাক্রী
+Mandalgarh	Rajasthan, India	25.194	75.072	22	Q2442085	মণ্ডলগড়|ମଣ୍ଡଳଗଡ଼
+Mandawar	Uttar Pradesh, India	29.487	78.127	21	Q2441875	मण्डावर
+Chincholi	Karnataka, India	17.465	77.419	21	Q1104235	چینچولی
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Жосалы
+Shahpur	Burhanpur, Madhya Pradesh, India	21.237	76.226	20	Q3959001	शाहपूर
+Sardulgarh	Punjab, India	29.692	75.236	19	Q2546476	શાર્દૂલગઢ
+Shahpur	Uttar Pradesh, India	29.35	77.552	19	Q3959003	शाहपुर
+Chicholi	Bhandara, Maharashtra, India	21.469	79.702	19	Q1104151	چیچولی
+Pahasu	Uttar Pradesh, India	28.172	78.064	19	Q2718317	پہاسو
+Mandapam	Tamil Nadu, India	9.276	79.124	18	Q2540938	மண்டபம்|മണ്ഡപം
+Naldurg	Maharashtra, India	17.817	76.282	18	Q2572967	نل درگ
+Bishan	Chongqing, China	30.771	107.457	18	Q13695040	叶家湾
+Ajara	Maharashtra, India	16.116	74.211	17	Q584021	আজরা|आजरा
+Duayaw-Nkwanta	Ahafo, Ghana	7.175	-2.1	17	Q5310449	Nkwanta
+Shahgarh	Madhya Pradesh, India	24.314	79.118	16	Q2720736	শাহগড়|શાહગઢ|शाहगढ़
+Nkhata Bay	Northern Region, Malawi	-11.607	34.291	16	Q1370650	Nkata Bay|Nkata
+Shahi	Uttar Pradesh, India	28.55	79.318	16	Q3958997	शाही
+Khusropur	Bihar, India	25.482	85.385	16	Q26159875	خسرو پور، کپور تھلہ
+Houhai	Guangdong, China	22.512	113.925	15		后海
+Shahkot	Punjab, India	31.082	75.337	14	Q2545272	শাহকোট|શાહકોટ|शाहकोट
+Cheruthuruthi	Kerala, India	10.746	76.274	14	Q5092634	چیروتھوروتھی
+Shahpura	Madhya Pradesh, India	23.137	79.664	14	Q3959005	শাহপুরা|शाहपुरा
+Shahpur	Sagar, Madhya Pradesh, India	23.894	79.051	13	Q3959002	शाहपुर
+Khallikot	Odisha, India	19.609	85.086	13	Q2119974	ଖଲ୍ଲିକୋଟ|खल्लीकोट
+Dankaur	Uttar Pradesh, India	28.351	77.555	13	Q1190816	दनकौर
+Shahpur	Gujarat, India	22.156	70.771	13	Q2773838	શાપર (વેરાવળ)
+Mandleshwar	Madhya Pradesh, India	22.176	75.66	12	Q2326728	মণ্ডলেশ্বর|மண்டலேஷ்வர்
+Cherrapunjee	Meghalaya, India	25.301	91.696	12	Q211030	چیراپونجی
+Shahapur	Maharashtra, India	19.452	73.326	12	Q589527	শাহাপুর|શાહપુર
+Cheyyur	Tamil Nadu, India	12.349	80.003	11	Q5308120	چیییور
+Manavalakurichi	Tamil Nadu, India	8.148	77.306	11	Q2541643	मणवालकुरिची|மணவாளக்குறிச்சி
+Ajjampur	Karnataka, India	13.728	76.007	11	Q4699851	आज्जमपुरा
+Parsadepur	Uttar Pradesh, India	26.074	81.492	11	Q2717677	پرسادپور
+Naliya	Gujarat, India	23.261	68.827	11	Q6960925	نلیہ
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916	پڑدھری
+Pahalgam	Jammu and Kashmir, India	34.016	75.319	9.3	Q2085326	پہلگام
+Manappakkam	Tamil Nadu, India	13.011	80.169	8.9	Q2541763	மணப்பாக்கம்
+Manalurpet	Tamil Nadu, India	12.008	79.092	8.5	Q2540962	மணலூர்ப்பேட்டை|മണലൂർപേട്ട
+Bamora	Madhya Pradesh, India	24.055	78.089	8.5	Q636529	मण्डी बामोरा
+Chail	Uttar Pradesh, India	25.427	81.632	8.4	Q3665740	چیل، اترپردیش
+Priol	Goa, India	15.417	73.983	8.2	Q7245354	پرایول
+Manali	Himachal Pradesh, India	32.257	77.175	8.1	Q83443	மணாலி
+Chicalim	Goa, India	15.398	73.842	7.8	Q1105928	چیکالم
+Chikhli	Gujarat, India	20.758	73.063	7.5	Q1945471	چیخلی
+Parichha	Uttar Pradesh, India	25.508	78.76	7.4	Q2718662	پریچھا
+Chelur	Karnataka, India	13.708	78.099	5.9	Q5090267	چیلور
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166	پرنیم

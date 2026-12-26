@@ -1,0 +1,421 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Karachi	Sindh, Pakistan	24.861	67.01	11624	Q8660	ڪراچي
+Jinan	Shandong, China	36.668	116.997	8353	Q170247
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	Jidda|Jiddah
+Pune	Maharashtra, India	18.52	73.855	3124	Q1538	पुणे|ಪುಣೆ|புணே|पुणे शहर|પુના|পুণে|ପୁଣେ|পুনে
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323
+Jilin	China	43.847	126.561	1896	Q92277
+Jiading	Shanghai, China	31.386	121.245	1886	Q6191420
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132
+Jiangyin	Jiangsu, China	31.911	120.263	1780	Q1015823
+Jinzhou	Jinzhou Shi, Liaoning, China	41.108	121.142	1524	Q28996
+Jinhua	Zhejiang, China	29.107	119.644	1464	Q58210
+Tirunelveli	Tamil Nadu, India	8.727	77.684	1436	Q213248	ترونلویلی
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	Jiangcheng
+Xuchang	Henan, China	34.032	113.863	1266	Q404529	Jiangguanchi
+Jining	Shandong, China	35.405	116.581	1241	Q372791
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	غازی آباد، بھارت
+Jiaxing	Zhejiang, China	30.752	120.75	1180	Q58178
+Zhuzhou	Hunan, China	27.833	113.15	1130	Q198266	Jianning
+Zoucheng	Shandong, China	35.401	116.966	1117	Q227034	Zouxian
+Jingzhou	Hubei, China	30.35	112.19	1052	Q71247	Jiangling
+Tiruchirappalli	Tamil Nadu, India	10.816	78.697	1023	Q207754	تروچراپلی|ترچراپالی
+Quzhou	Zhejiang, China	28.959	118.869	903	Q58235	衢州|衢州市
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	புவனேசுவரம்|புவனேசுவர்
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Jijihaer
+Jiaozuo	Henan, China	35.239	113.239	865	Q404429
+Jiaojiang	Zhejiang, China	28.698	121.473	826	Q513077
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	تریوینڈرم
+Puducherry	India	11.934	79.83	657	Q639421	പുതുച്ചേരി നഗരം|புதுச்சேரி|पुडुचेरी शहर|ਪੁਡੂਚੇਰੀ
+Jingmen	Hubei, China	31.034	112.205	633	Q71323
+Djibouti	Africa	11.589	43.145	627	Q3604	Jibouti|Jibuti
+Jiaozhou	Shandong, China	36.284	120.003	619	Q289051	Jiaoxian|Jiaocheng
+Zhangzhou	Fujian, China	24.513	117.656	590	Q68814	Jyangju shehiri
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003
+Ji’an	Jiangxi, China	27.117	114.979	539	Q363262
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059	Jiaji|Jiaji Zhen
+Guangyuan	Sichuan, China	32.442	105.823	516	Q426237	Jialing
+Jijiga	Somali, Ethiopia	9.35	42.8	483	Q755763	Jigjigga|Jigjiga
+Jincheng	Shanxi, China	35.502	112.833	477	Q72990
+Jingdezhen	Jiangxi, China	29.295	117.208	474	Q34405
+Ningde	Fujian, China	26.662	119.523	429	Q68919	Jiaocheng
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432
+Tver	Tver Oblast, Russia	56.858	35.901	420	Q2288	Тверь
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342	Jiulongcheng
+Guyuan	Ningxia, China	36.007	106.281	412	Q604625	固原|固原市
+Jixi	Heilongjiang, China	45.293	130.962	404	Q28979
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	สมุทรปราการ
+Keelung	Taiwan	25.131	121.741	362	Q249996	Jilongshi|Jilongshih|Jilong
+Jizhou	Hebei, China	37.551	115.569	362	Q166771
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Кзыл-Орда
+Punasa	Madhya Pradesh, India	22.235	76.393	350	Q26780895	पुनासा|புனசா
+Qazvin	Qazvin Province, Iran	36.269	50.004	334	Q181578	قزوين|قزوین
+New Delhi	Delhi, India	28.621	77.215	318	Q987	புது தில்லி
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	ترشور
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144	Jinju
+Tirupati	Andhra Pradesh, India	13.636	79.42	295	Q1436816	تروپتی
+Morioka	Iwate, Japan	39.7	141.15	291	Q200077	もりおかし|もりおか
+Purnia	Bihar, India	25.779	87.474	282	Q1771762	पुर्णिया|ପୁର୍ନିଆ
+Deir ez-Zor	Syria	35.336	40.141	272	Q239097
+Chiayi City	Taiwan	23.479	120.449	263	Q249995	Jiayi Shih|Jiayi Shi
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Jitomir
+Jimma	Oromiya, Ethiopia	7.673	36.834	251	Q385341	Jīma
+Jimeta	Adamawa, Nigeria	9.279	12.458	248	Q1689268
+Jiyuan	Henan, China	35.089	112.588	242	Q997623
+Kajang	Selangor, Malaysia	2.994	101.789	236	Q1946482	Jiāyǐng
+Jiayuguan	Gansu, China	39.811	98.286	232	Q532560
+Bnei Brak	Tel Aviv, Israel	32.081	34.834	230	Q152467	Bné Beraq
+Jinchang	Gansu, China	38.501	102.194	229	Q532776	Jinchuanzhen|Jinchuan
+Jiexiu	Shanxi, China	37.024	111.912	222	Q1362530
+Chon Buri	Thailand	13.362	100.983	219	Q138589	Jīlburi|ชลบุรี
+Jiutepec	Morelos, Mexico	18.881	-99.178	215	Q984646
+Bukit Mertajam	Penang, Malaysia	5.363	100.467	212	Q2158697	புக்கிட் மெர்தாஜாம்
+Burhanpur	Madhya Pradesh, India	21.309	76.23	211	Q593193	புர்ஹான்பூர்
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Jinghong
+Puri	Odisha, India	19.798	85.825	201	Q207799	पुरी|പുരി|ପୁରୀ|পুৰী|পুরী|ಪುರಿ|ਪੁਰੀ
+Bulandshahr	Uttar Pradesh, India	28.404	77.858	199	Q861248	புலந்தசகர்
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924
+Kofu	Yamanashi, Japan	35.667	138.567	190	Q201932	甲府市|甲府
+Toyokawa	Aichi, Japan	34.817	137.4	185	Q389495	豊川市|豊川
+Tirmiz	Surxondaryo Region, Uzbekistan	37.224	67.278	183	Q491879	ترمز
+Jizzax	Jizzakh Region, Uzbekistan	40.134	67.83	179	Q572380	Jizzakh|Jizak
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907
+Jind	Haryana, India	29.316	76.315	168	Q1807935
+Orai	Uttar Pradesh, India	25.99	79.453	158	Q640646	ஒராய்|ఒరాయ్
+Yichun	Heilongjiang, China	47.721	128.875	156	Q349976	伊春|伊春市
+Girga	Sohag, Egypt	26.337	31.893	151	Q749187	Jirja
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	புஜ்
+Jyväskylä	Central Finland, Finland	62.241	25.721	149	Q134620	Jyvaeskylae
+Tiruvannamalai	Tamil Nadu, India	12.227	79.075	145	Q162830	ترونامالائی
+Jieshou	Anhui, China	33.263	115.361	142	Q1018527
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Jyekundo
+Ji Paraná	Rondônia, Brazil	-10.885	-61.952	140	Q983815
+Torbat-e Heydariyeh	Razavi Khorasan, Iran	35.274	59.219	140	Q765528	تربت حیدریه
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065	புக்கித்து பஞ்சாங்
+Jieshi	Guangdong, China	22.81	115.831	137	Q6192219
+Jiagedaqi	Inner Mongolia, China	50.417	124.117	137	Q1283517
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403	ترشیز
+Jijel	Algeria	36.821	5.764	132	Q402726
+Jiroft	Kerman, Iran	28.678	57.741	130	Q720007
+Jiazi	Guangdong, China	22.879	116.073	130	Q6191985
+Darjeeling	West Bengal, India	27.033	88.267	124	Q169997	Rdorje gling
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635
+Az Zubayr	Basra, Iraq	30.392	47.702	123	Q227509	Zobier
+Puruliya	West Bengal, India	23.331	86.363	123	Q307442	পুরুলিয়া|પુરુલિયા|पुरुलिया|ಪುರುಲಿಯಾ|ପୁରୁଲିଆ|ਪੁਰੂਲੀਆ|புருலியா
+Zomba	Southern Region, Malawi	-15.386	35.319	118	Q219117
+Pudukkottai	Tamil Nadu, India	10.381	78.821	118	Q921719	புதுக்கோட்டை|ପୁଡୁକ୍କୋଟ୍ଟାଇ|পুডুকোট্টাই|પુડુકોટાઈ|ಪುದುಕೊಟ್ಟೈ|पुदुक्कोट्टै
+Hofu	Yamaguchi, Japan	34.05	131.567	117	Q502209	防府
+Zoetermeer	South Holland, The Netherlands	52.057	4.493	116	Q26432
+Dchira El Jihadia	Souss-Massa, Morocco	30.373	-9.548	110	Q3020034
+Jianchang	Jiangxi, China	27.558	116.64	109	Q521512
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660
+Ghazipur	Uttar Pradesh, India	25.583	83.585	103	Q1006321	غازی پور
+Jishou	Hunan, China	28.319	109.733	102	Q10879925
+Zonguldak	Zonguldak Province, Turkey	41.451	31.793	102	Q187895	Zoungouldagh|Zonguldaq|Zonquldak
+Kallang	Singapore	1.333	103.867	101	Q4216846	Jiālěng
+Torbat-e Jam	Razavi Khorasan, Iran	35.244	60.623	100	Q765715	تربت جام
+Ginowan	Okinawa, Japan	26.263	127.761	100	Q592065	Jinōn
+Xinshi	Hubei, China	31.047	113.141	98	Q11082530	Jingshan
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411	زیرک پور
+Tiruchengode	Tamil Nadu, India	11.38	77.894	95	Q2229506	تروچینگوڑے
+Mainpuri	Uttar Pradesh, India	27.229	79.029	95	Q2287173	ᱢᱮᱭᱱᱯᱩᱨᱤ
+Jinja	Eastern Region, Uganda	0.439	33.203	93	Q501709	Jinga
+Jinxiang	Zhejiang, China	27.433	120.606	84	Q14051435
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	Jiangdu Shi
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Jih-k’o-tse|Jih-k’e-tze|Jih-k’a-tse
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	Jieng Rai
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	ᱢᱮᱫᱤᱱᱤᱱᱚᱜᱚᱨ
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Jiujie
+Shulan	Jilin, China	44.411	126.948	77	Q1205127	舒兰
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	สกลนคร
+Turbat	Balochistan, Pakistan	26.001	63.048	76	Q2977093	تربت
+Shangmei	Hunan, China	27.743	111.296	75	Q10867524	上梅
+Cheektowaga	New York, United States	42.903	-78.755	75	Q3461383	Jiik-do-waah-geh
+Xianshuigu	Tianjin, China	38.985	117.383	74	Q10921783	Jinnan|Jinnan Qu
+Pusad	Maharashtra, India	19.913	77.578	73	Q2724580	পুসাদ|પુસદ|पुसद|ಪುಸಾದ್|ପୁସାଦ|புஸட்|పుసాద్
+Chopda	Maharashtra, India	21.246	75.299	73	Q1192614	चोपडा|ચોપડા|చోప్డ
+Zográfos	Attica, Greece	37.976	23.769	71	Q218375	Zografou
+Jimo	Shandong, China	36.39	120.462	71	Q713349
+Jiangyan	Jiangsu, China	32.506	120.143	70	Q75511
+Ji’an	Jilin, China	41.128	126.195	68	Q1016720
+Buldhana	Maharashtra, India	20.529	76.185	67	Q47934	புல்தானா
+Tarn Taran	Punjab, India	31.452	74.928	67	Q2341728	ترن تارن صاحب
+Jidd Ḩafş	Manama, Bahrain	26.219	50.548	67	Q248302	Jid Hafs
+Puliyankudi	Tamil Nadu, India	9.175	77.398	66	Q2230511	पुलियनकुडी|ପୁଲିୟାଁକୁଡ଼ି|புளியங்குடி|പുളിയാന്ഗ്
+Pulivendla	Andhra Pradesh, India	14.421	78.225	66	Q2228545	ਪੁਲੀਵੇਂਦੁਲਾ|புலிவெந்துலா|పులివెందుల|পুলিভেন্ডুলা|પુલિવેન્ડુલા|पुलिवेन्दुला|ಪುಲಿವೆಂಡುಲಾ
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	สมุทรสาคร
+Jitra	Kedah, Malaysia	6.268	100.422	63	Q4129994
+Żory	Silesia, Poland	50.045	18.701	63	Q393171
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905	Žodzina
+Djibo	Sahel, Burkina Faso	14.099	-1.627	61	Q1232175	Jibo
+Tianchang	Hebei, China	37.998	114.016	61	Q7800165	Jiujingxing|Jingnan|Jingxing
+Chinch'ŏn	North Chungcheong, South Korea	36.857	127.443	61	Q50327	Jincheon
+Poonamalle	Tamil Nadu, India	13.049	80.115	61	Q2229614	পুন্তমল্লী
+Lokoja	Kogi State, Nigeria	7.797	6.74	61	Q994085	Zokoja
+Jian’ou	Fujian, China	27.041	118.319	59	Q1374860	建瓯|建瓯市
+Jidong	Heilongjiang, China	45.256	131.116	59	Q142125
+Garoowe	Nugaal, Somalia	8.402	48.483	57	Q822679	غاروي‎
+Tiruvalla	Kerala, India	9.382	76.575	57	Q2336443	ترووالا
+Tirurangadi	Kerala, India	11.043	75.923	57	Q3595478	ترورنگاڑی
+Zouérat	Tiris Zemmour, Mauritania	22.735	-12.471	55	Q227072	Zouîrât|Zoueïratt
+Punganur	Andhra Pradesh, India	13.367	78.572	55	Q2566460	পুনঙ্গানুর|પુનગાનુર|पुंगनूर|ಪುಂಗನೂರ್|पुंगनुर|ପୁଙ୍ଗାନୁର|ਪੁੰਗਨੂਰ|புங்கனூர்|పుంగనూరు
+Puttur	Andhra Pradesh, India	13.442	79.553	54	Q1945739	পুত্তুর|ಪುತ್ತೂರು|ପୁତ୍ତୁର|புத்தூர்|పుత్తూరు|पुत्तूर
+Bhongir	Telangana, India	17.515	78.886	53	Q797132	புவனகிரி
+Puttur	Karnataka, India	12.76	75.202	53	Q1089504	പുത്തൂരു|পুত্তুর|પુટુર|पुत्तुर्|ಪುತ್ತೂರು|ପୁତ୍ତୁର|புத்தூர்|పుత్తూరు
+Niono	Ségou, Mali	14.251	-5.987	53	Q278746	Ɲɔnɔ
+Żoliborz	Mazovia, Poland	52.269	20.986	51	Q127098
+Cadereyta Jiménez	Nuevo León, Mexico	25.591	-100.001	50	Q27797571	Jimenez
+Dunhou	Jiangxi, China	27.05	114.9	50		Ji’an Xian
+Gebiley	Woqooyi Galbeed, Somalia	9.7	43.624	50		Jibile
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375	غۇلجا|غۇلجا شەھىرى
+Hepo	Guangdong, China	23.431	115.83	50	Q6488355	Jiexi
+Jequié	Bahia, Brazil	-13.859	-40.085	50	Q32130281	Jiquié|Jiquy
+Jiangbei	Chongqing, China	29.728	106.635	50
+Jiangkou	Fujian, China	25.487	119.198	50	Q11134032
+Jiangshan	Shandong, China	36.678	120.529	50
+Jianguang	Jiangxi, China	28.194	115.784	50	Q49355473
+Jiangyou	Sichuan, China	31.767	104.717	50	Q29621992
+Jiangzhuang	Shandong, China	36.494	119.794	50
+Jiang’an	Sichuan, China	28.733	105.068	50
+Jianshui	Yunnan, China	24.277	101.224	50
+Jiashan	Zhejiang, China	30.849	120.926	50	Q29622018
+Jiawang	Jiangsu, China	34.433	117.442	50
+Jiayue	Shandong, China	36.024	119.176	50
+Jiehu	Shandong, China	35.543	118.455	50	Q28798757
+Jietou	Yunnan, China	25.427	98.653	50
+Jihlava	Vysocina, Czechia	49.396	15.591	50
+Jijiang	Chongqing, China	29.29	106.25	50	Q49279031	Jiangjin Qu
+Jinding	Yunnan, China	26.439	99.441	50
+Jinfeng	Jiangxi, China	28.238	116.601	50
+Jing'an	Jiangsu, China	34.496	116.922	50
+Jinggou	Shandong, China	36.282	119.552	50
+Jingling	Hubei, China	30.65	113.1	50	Q28794447
+Jingzhi	Shandong, China	36.31	119.388	50
+Jing’an	Guangdong, China	22.211	113.292	50	Q49279041
+Jing’an	Shanghai, China	31.22	121.416	50
+Jinhua	Yunnan, China	26.538	99.917	50		Jianchuan
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507
+Jinji	Guangxi, China	23.228	110.826	50	Q28794456
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689
+Jinka	South Ethiopia Regional State, Ethiopia	5.65	36.65	50
+Jinniu	Yunnan, China	25.801	100.574	50
+Jinotega	Jinotega Department, Nicaragua	13.091	-86.002	50	Q124957052
+Jinsha	Jiangsu, China	32.09	121.074	50	Q49279051
+Jinshan	Shanghai, China	30.836	121.294	50
+Jinshi	Hunan, China	29.605	111.87	50	Q28794463
+Jinzhong	Shanxi, China	37.684	112.755	50
+Jinzhou	Dalian Shi, Liaoning, China	39.1	121.717	50	Q28794470	Jinxian
+Jirapa	Upper West, Ghana	10.537	-2.702	50	Q134554920
+Jishu	Jilin, China	44.317	126.8	50	Q28809587
+Jishui	Henan, China	33.733	115.4	50	Q28794475
+Jitai	Shandong, China	36.757	118.739	50
+Jiudian	Shandong, China	36.992	120.204	50
+Jiujiang	Jiangxi, China	29.705	116.002	50	Q28794481
+Jiupu	Liaoning, China	41.067	122.95	50	Q28857645
+Jixian	Heilongjiang, China	46.726	131.133	50	Q28809419
+Juhaynah	Sohag, Egypt	26.674	31.497	50	Q23949850	Jihaynah
+Kaiyuan	Liaoning, China	42.533	124.04	50	Q28809604	Jih-pen-tsu-chieh-ti
+Lianshan	Liaoning, China	40.764	120.853	50	Q13804088	Jinxi
+Linghai	Liaoning, China	41.165	121.367	50	Q28809657	Jinxian
+Mohammadiyeh	Qazvin Province, Iran	36.224	50.182	50		زیباشهر
+Nara-shi	Nara, Japan	34.685	135.805	50	Q49295303	ならし
+Qinggang	Heilongjiang, China	46.698	126.092	50	Q8836938	青冈|青冈镇|青冈县
+Sattahip	Chon Buri, Thailand	12.666	100.902	50	Q13025387	สัตหีบ
+Tajimi	Gifu, Japan	35.317	137.133	50	Q49368724	多治見市|多治見
+Toyonaka	Osaka, Japan	34.782	135.469	50	Q49369300	豊中
+Târgu Jiu	Gorj County, Romania	45.05	23.283	50	Q16898275	Jiu
+Xindi	Hubei, China	29.817	113.467	50	Q11082066	Jingsee
+Xiugu	Jiangxi, China	27.911	116.776	50		Jinxi|Jinxi Xian
+Yebaishou	Liaoning, China	41.398	119.641	50	Q49371348	Jianping
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294	Jianshi|Jianshi Xian
+Yunyang	Henan, China	33.447	112.714	50	Q10881339	Jiunanzhao
+Jinjiang	Jiangxi, China	28.401	116.9	49
+Jiawang Zhen	Jiangsu, China	34.422	117.468	49
+Zongo	Sud-Ubangi, Democratic Republic of the Congo	4.343	18.594	49	Q219930
+Kikugawa	Shizuoka, Japan	34.703	138.12	48		菊川
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Zombor
+Tevragh Zeina	Nouakchott West, Mauritania	18.099	-15.988	48		تفرغ زينه
+Jielong	Chongqing, China	29.249	106.777	48	Q11078145
+Jieshi	Chongqing, China	29.39	106.608	48
+Kifisia	Attica, Greece	38.074	23.811	47	Q769709	Κηφισιά
+Punalur	Kerala, India	9.02	76.923	47	Q742720	പുനലൂർ|পুনলুর|પુનાલુર|पुनालूर|ಪುನಲೂರ್|पुनलुर|ପୁନାଲୁର|புனலூர்|పునలూరు
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393	पडरौना
+Medak	Telangana, India	18.045	78.261	47	Q2330577	ᱢᱮᱫᱚᱠ
+Puttalam	North Western Province, Sri Lanka	8.036	79.828	46	Q3088741	புத்தளம்
+Zouzhuang	Jiangsu, China	34.6	118.05	45
+Keşan	Edirne, Turkey	40.855	26.633	45	Q951495	Zorlanae
+Jiushan	Shandong, China	36.196	118.465	44
+Jintur	Maharashtra, India	19.612	76.687	44	Q2444446
+Zuénoula	Sassandra-Marahoue, Ivory Coast	7.43	-6.051	44	Q23090991	Zouénoula
+Rtishchevo	Saratov Oblast, Russia	52.26	43.787	44	Q193371	Rtischtschewo
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	புனித தோமையார் மலை
+Rizhuang	Shandong, China	36.951	120.383	44		Jih-chuang
+Jilib	Middle Juba, Somalia	0.488	42.785	44	Q1509787
+Jingguan	Chongqing, China	29.895	106.564	44	Q13670873
+Okino	Kumamoto, Japan	32.87	130.792	43		おきの
+Jiangping	Guangxi, China	21.6	108.15	43
+Pu’an	Sichuan, China	32.037	105.467	43		Jiange|Jiange Xian
+Sumoto	Hyogo, Japan	34.343	134.889	42	Q369628	洲本
+Zhovti Vody	Dnipropetrovsk, Ukraine	48.345	33.497	42	Q639054	Żółte Wody
+Quxu	Tibet, China	29.355	90.732	42	Q8044897	曲水
+Kurobe-shi	Toyama, Japan	36.901	137.45	42	Q753864	黒部|黒部新
+Jiguaní	Granma Province, Cuba	20.368	-76.429	41	Q23795130
+Patti	Punjab, India	31.281	74.858	41	Q942642	ਪੱਟੀ
+Puranpur	Uttar Pradesh, India	28.513	80.148	40	Q2718070	পুরানপুর|પુરાણપુર|ಪುರಾನ್ಪುರ್|ପୁରଣପୁର|புரான்பூர்|పురాన్పూర్
+Zvolen	Banská Bystrica Region, Slovakia	48.574	19.153	40	Q11874	Zólyom
+Jisr ash Shughur	Idlib, Syria	35.814	36.32	39	Q798765	Jisr-esh-Shughour|Jisr Al-Shughour|Jisr ech Chorhour|Jisr ash Shāghūr|Jisr esh Shaur|Jisr esh Shughūr|Jisr Shagour
+Jinzhongzi	Shandong, China	36.335	119.258	39
+Żary	Lubusz, Poland	51.642	15.137	39	Q148849	Zóraw
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	புத்தகயா|புத்த காயா
+Jiachuan	Sichuan, China	32.209	106.215	38	Q10924004
+Kennedy Town	Central and Western, Hong Kong	22.283	114.13	38	Q3497036	Jiannidecheng
+Jinshan	Gansu, China	34.811	105.434	38
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539
+Zira	Punjab, India	30.969	74.991	37	Q2201222	زیرا، بھارت
+Phulbani	Odisha, India	20.481	84.231	37	Q2296037	புல்பாணி
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Jililyüzi|Jiliyuzi
+Pujali	West Bengal, India	22.468	88.145	37	Q2228596	ਪੁਜਾਲੀ
+Purna	Maharashtra, India	19.182	77.026	36	Q2545550	পুর্না|પુર્ણા|पुर्णा|ପୁର୍ନା
+Jipijapa	Manabí, Ecuador	-1.348	-80.579	36	Q11249733
+Zorgo	Plateau-Central, Burkina Faso	12.249	-0.615	35	Q929255	Zorogo|Zorgho
+Langao Chengguanzhen	Shaanxi, China	32.3	108.893	35	Q31853319	岚皋城关镇|岚皋县
+Pulgaon	Maharashtra, India	20.722	78.321	35	Q2719107	পুলগাঁও|पुलगांव|ପୁଲଗାଓଁ
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	สมุทรสงคราม
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	Jinin
+Pundri	Haryana, India	29.761	76.56	33	Q2737500	পুন্ডরী
+Zaidpur	Uttar Pradesh, India	26.831	81.329	33	Q2543268	زید پور
+San Kamphaeng	Chiang Mai, Thailand	18.745	99.12	33	Q13025277	สันกำแพง
+Jiulongshan	Chongqing, China	31.194	108.251	33	Q10879655
+Jiangzhuang	Jiangsu, China	34.492	117.397	32
+Thanneermukkom	Kerala, India	9.663	76.381	32	Q7710607	تہانیرموکوم
+Jiuxian	Chongqing, China	29.862	106.203	31	Q11086938
+Jinan-gun	Jeollabuk-do, South Korea	35.792	127.425	31	Q27288655
+Jinhu	Fujian, Taiwan	24.439	118.421	31	Q712993
+Zug	Switzerland	47.172	8.517	31		Zoug
+Tirukkoyilur	Tamil Nadu, India	11.966	79.203	30	Q1113675	تروکویلور
+Shangpa	Yunnan, China	26.919	98.952	30		上帕
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Jirgalanta|Jirgalantu
+Jingui	Ningxia, China	38.5	106.417	30
+Zouan-Hounien	Montagnes, Ivory Coast	6.919	-8.207	30	Q227017	Zoum Hounien|Zoun-Hounien
+Jinotepe	Carazo Department, Nicaragua	11.848	-86.199	30	Q137660829
+Chodavaram	Andhra Pradesh, India	17.829	82.935	29	Q5103763	చోడవరం|ચોડાવરમ|चोडवरम
+Turubah	Ha'il Region, Saudi Arabia	28.258	42.925	28		تربة
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156	पुंछ|ਪੁੰਛ
+Yahaba	Iwate, Japan	39.611	141.147	28		矢巾町
+Jinqiao	Shanghai, China	31.271	121.593	28
+Zolotonosha	Cherkasy, Ukraine	49.669	32.036	28	Q219769
+Zawyat ech Cheïkh	Beni Mellal-Khenifra, Morocco	32.644	-5.918	28	Q27509196	Zouiat ech Cheïkh
+Jiladiguda	Telangana, India	17.332	78.526	27		Jillalguda
+Jiasi	Chongqing, China	29.116	106.447	27	Q13683568
+Jiangxi	Gansu, China	33.999	105.2	27~
+Zomin Shaharchasi	Jizzakh Region, Uzbekistan	39.961	68.396	27	Q891867	Zomin
+Ar Rudayyif	Gafsa, Tunisia	34.383	8.155	27	Q2734177	Rdayif
+Buzen	Fukuoka, Japan	33.612	131.13	27	Q633601	豊前
+Phulera	Rajasthan, India	26.874	75.242	26	Q2718672	పులేరా
+Zouma	Chongqing, China	30.57	108.438	26
+Chinahsen	Somali, Ethiopia	9.506	42.609	25		Jinaasene
+Jiwani	Balochistan, Pakistan	25.049	61.746	25	Q2621751	Jiyuni|Jiunri|Jīnwri
+Zou	Montagnes, Ivory Coast	6.976	-7.798	25~	Q3576146
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	Jirāblus
+Tarana	Madhya Pradesh, India	23.334	76.043	25	Q2248410	ترانہ
+Punahana	Haryana, India	27.864	77.204	25	Q2557912	পুনাহানা|पुन्हाना
+San Luis Jilotepeque	Jalapa, Guatemala	14.647	-89.725	25	Q25175800	Jilotepeque
+Jiahanbage	Xinjiang, China	37.197	79.706	25		Jiahan Bage
+Zottegem	Flanders, Belgium	50.87	3.811	24	Q31596711
+Jiagao	Chongqing, China	30.889	109.176	24	Q13707225
+Hitokawame	Aomori, Japan	40.636	141.445	24		ヒトカワメ
+Jiquilpan de Juárez	Michoacán, Mexico	19.992	-102.718	24	Q6202949	Jilquilpan|Jiquilpan
+Samphanthawong	Bangkok, Thailand	13.737	100.512	24		สัมพันธวงศ์
+Longowal	Punjab, India	30.198	75.682	24	Q2241519	ਲੌਂਗੋਵਾਲ
+Djidja	Zou, Benin	7.344	1.934	24		Jiga
+Jiuhe	Yunnan, China	26.763	99.992	24
+Jiaoshi	Chongqing, China	29.716	107.598	23	Q13659669
+Pugalur	Tamil Nadu, India	11.074	78.021	23	Q7258913	पुगलूर|புகழூர்
+Lintan Chengguanzhen	Gansu, China	34.689	103.352	23	Q10929357	Jiucheng
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	పుల్పూర్
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Zogaj
+Zolochiv	Lviv, Ukraine	49.807	24.904	23	Q623594	Zolochev|Zolocsiv
+Pukhrayan	Uttar Pradesh, India	26.224	79.837	23	Q2718080	পুখ্রায়ন|पुखरायाँ|ಪುಖ್ರಯಾನ್|पुखरायण|ପୁଖରାୟାଁ|புக்ஹரயான்|పుఖ్రయన్
+Purwa	Uttar Pradesh, India	26.458	80.774	22	Q2718104	પુરવા|ಪುರ್ವ|ପୁର୍ୱା|పుర్వ
+Xiejiawan	Gansu, China	34.812	105.171	22		谢家湾乡|谢家湾
+Bhuvanagiri	Tamil Nadu, India	11.442	79.648	22	Q1320456	புவனகிரி வட்டம்
+Kam Tin	Yuen Long, Hong Kong	22.441	114.06	22		Jitianshi
+Jirapur	Madhya Pradesh, India	24.021	76.376	22	Q2314386
+Jinlong	Chongqing, China	29.514	106.061	22	Q13686439	Jiulongchang
+Pushkar	Rajasthan, India	26.49	74.552	22	Q749170	পুষ্কর|પુષ્કર|पुष्कर|पुस्कर|புஷ்கர்|పుష్కర్|ਪੁਸ਼ਕਰ|पुष्करनगरम्|പുഷ്കർ|ପୁଷ୍କର|ಪುಷ್ಕರ್
+Jiangnan	Chongqing, China	29.793	107.037	22
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	ચોટીલા|चोटीला
+Jimaguayú	Camagüey, Cuba	21.242	-77.826	21	Q179701
+Zaouiet Sousse	Sousse Governorate, Tunisia	35.786	10.627	21	Q3574797	Zowya
+Ji’an	Chongqing, China	29.159	105.747	21	Q10917092
+Thaikkattussery	Kerala, India	9.771	76.344	21	Q7709210	تہاائیکاٹوسیری
+Jiangkou	Chongqing, China	29.24	107.879	21
+Jining	Arunachal Pradesh, India	28.216	94.854	21
+Jindřichův Hradec	South Bohemian Region, Czechia	49.144	15.003	20	Q368929
+Jijoca de Jericoacoara	Ceará, Brazil	-2.895	-40.449	20
+Pulwama	Jammu and Kashmir, India	33.874	74.9	20	Q2351777	পুলওয়ামা|પુલવામા તહેસીલ|पुलवामा|ಪುಲ್ವಾಮಾ ತೆಹಸೀಲ್|ਪੁਲਵਾਮਾ|புல்வாமா டெஹசில்|పుల్వామా
+Bni Bouayach	Tanger-Tetouan-Al Hoceima, Morocco	35.105	-3.84	20
+Zonhoven	Flanders, Belgium	50.991	5.368	20	Q31596651
+Ghardimaou	Jendouba Governorate, Tunisia	36.448	8.441	20	Q1521438	غار الدماء
+Jiangluo	Gansu, China	33.901	105.822	19	Q11134675
+Jiaogong	Gansu, China	33.565	104.646	19
+Jirkov	Ústí nad Labem Region, Czechia	50.5	13.448	19	Q149097
+Punjai Puliyampatti	Tamil Nadu, India	11.352	77.167	19	Q2716706	पुंजई पुलियमपट्टी|புஞ்சைப் புளியம்பட்டி
+Jiaping	Chongqing, China	28.992	106.348	19
+Kowloon Tong	Kowloon City, Hong Kong	22.333	114.18	19		Jiulongtang
+Xico	Veracruz, Mexico	19.422	-97.008	19	Q2449120	Jico
+Taft	Yazd Province, Iran	31.744	54.203	18	Q30901	تفت
+Padampur	Rajasthan, India	29.709	73.625	18	Q2544326	ಪಡಂಪುರ್
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	చోటి సాద్రి
+Jiuchao	Guizhou, China	26.091	108.765	18
+Baruun-Urt	Sühbaatar, Mongolia	46.681	113.279	18	Q809657	Jibhulantu sharga|Jibholantu Sharga sumu|Jibhalanta Sharga Suma
+Jianlong	Chongqing, China	29.359	106.185	18
+Tirumala	Andhra Pradesh, India	13.683	79.35	18	Q3424247	تروملا
+Tral tehsil	Jammu and Kashmir, India	33.927	75.116	18	Q123256412	ترال
+Amorebieta	Basque Country, Spain	43.217	-2.733	18	Q24016818	Zornotza
+Nima	Gansu, China	34.001	102.071	18		Zoigê’nyinma
+San Pa Tong	Chiang Mai, Thailand	18.628	98.896	18	Q28721656	สันป่าตอง
+Jiuchi	Chongqing, China	30.798	108.371	18	Q10878941
+Jiayi	Xinjiang, China	36.855	81.635	18
+Jianshan	Chongqing, China	31.434	108.895	17	Q11038173
+Zolder	Flanders, Belgium	51.025	5.31	17	Q172868
+Jiraba	Dhaka Division, Bangladesh	23.911	90.322	17
+Zossen	Brandenburg, Germany	52.216	13.449	17	Q33729223
+Kepala Batas	Penang, Malaysia	5.517	100.427	17	Q2340155	Jia Pao Ba Di
+Jigani	Karnataka, India	12.786	77.639	17
+Jiangjia	Chongqing, China	29.393	106.819	17
+Tafresh	Markazi, Iran	34.693	50.016	16	Q614236	تفرش
+Poço Fundo	Minas Gerais, Brazil	-21.781	-45.965	16		Jimirim
+Jifeng	Gansu, China	33.655	105.658	16
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Jibhalanta|Jibhalantu|Jibholantu|Jibhulantu|Jibkhalantu
+Kushimoto	Wakayama, Japan	33.468	135.779	16		串本町
+Jičín	Hradec Králové Region, Czechia	50.437	15.352	16	Q656603	Jitschin
+Giruá	Rio Grande do Sul, Brazil	-28.028	-54.35	16	Q22041923	Jiruá
+Zola Predosa	Emilia-Romagna, Italy	44.49	11.218	16	Q30031999	Zola
+Jisr ez Zarqa	Haifa, Israel	32.537	34.913	16		Jisr Zarqa|Jisr|Jisr az-Zarqa
+Žytkavičy	Homyel’ Voblasc’, Belarus	52.217	27.856	16	Q955564	Jitkovichi
+Kamiigusa	Tokyo, Japan	35.723	139.606	16		上井草
+Zoukougbeu	Sassandra-Marahoue, Ivory Coast	6.762	-6.864	15	Q3576175	Zoukougbe
+Purushottampur	Odisha, India	19.52	84.885	15	Q2546752	ପୁରୁଷୋତ୍ତମପୁର|পুরুষোত্তমপুর|पुरुषोत्तमपुर
+Jabal Saraj	Parwan, Afghanistan	35.118	69.238	15	Q21754950	Jibal-as-Seraj
+Chopan	Uttar Pradesh, India	24.52	83.023	14	Q1193786	चोपन
+Trimbak	Maharashtra, India	19.933	73.529	12	Q2719283	ترمبک
+Jainpur	Uttar Pradesh, India	26.154	83.335	12	Q2441673	Jiyanpur|Jīanpur
+Jiran	Madhya Pradesh, India	24.309	74.891	12	Q2552146
+Orchha	Madhya Pradesh, India	25.352	78.64	12	Q201631	ఒరఛా
+Puduvayal	Tamil Nadu, India	10.103	78.846	11	Q2229546	पुदुवयल|புதுவயல்|പുഡ്വയൽ
+Puliyur	Pudukkottai, Tamil Nadu, India	10.634	78.841	11	Q2716506	पुलियूर|புலியூர்|പുലിയൂളർ
+Jitwarpur Nizamat	Bihar, India	25.849	85.801	11
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916	પડધરી|पडधरी
+Pullambadi	Tamil Nadu, India	10.941	78.91	10	Q2716576	પુલ્લમબાડી|पुल्लमबाडी|புள்ளம்பாடி|പുള്ളമ്പാടി
+Orathanadu	Tamil Nadu, India	10.623	79.255	10	Q2228527	ஒரத்தநாடு
+Puduvoyal	Tamil Nadu, India	13.33	80.146	9.7	Q24935697	പുതുവയൽ
+Jiraun Kasba	Madhya Pradesh, India	25.121	78.656	9.4
+Jitwarpur Chauth	Bihar, India	25.85	85.807	9.3
+Puttaparthi	Andhra Pradesh, India	14.165	77.812	9.0	Q1068595	पुट्टपर्थी|ಪುಟ್ಟಪರ್ತಿ|പുട്ടപർത്തി|पुट्टपार्थी|पुट्टपर्ती|புட்டபர்த்தி|పుట్టపర్తి|ਪੁੱਟਪਰਥੀ
+V. Pudur	Tamil Nadu, India	9.292	78.138	8.9	Q2231050	புதூர்
+Tarabha	Odisha, India	20.733	83.674	8.3	Q132295	تربھا
+Jiribam	Manipur, India	24.804	93.121	7.3	Q1478078
+Cholapuram	Tenkasi district, Tamil Nadu, India	9.352	77.568	6.6	Q1190702	चोलपुरम|चोळपुरम
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	পুরনো গোয়া|पुरानो गोवा

@@ -1,0 +1,1875 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Cairo	Egypt	30.063	31.25	9607	Q85	Masr
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352	Madras
+Madrid	Spain	40.416	-3.703	3256	Q2807	Madril|Magerit
+Brooklyn	New York, United States	40.65	-73.95	2736	Q18419	Marechkawick
+Mogadishu	Banaadir, Somalia	2.037	45.344	2587	Q2449	Maqdishu|Magadiscio
+Mashhad	Razavi Khorasan, Iran	36.298	59.606	2307	Q121157	Mashad
+Lubumbashi	Haut-Katanga, Democratic Republic of the Congo	-11.661	27.479	2222	Q187593	E’ville
+Manaus	Amazonas, Brazil	-3.102	-60.025	2220	Q40236	Manáos|Manos
+Mbuji-Mayi	East Kasai, Democratic Republic of the Congo	-6.136	23.59	2101	Q319660
+Aleppo	Syria	36.201	37.161	2098	Q41183	Madīnat Ḩalab
+Brazzaville	Republic of the Congo	-4.266	15.283	1982	Q3844	Maya-Maya
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	থানে|થાણે|థానే
+Maracaibo	Zulia, Venezuela	10.642	-71.611	1753	Q171632
+Recife	Pernambuco, Brazil	-8.054	-34.881	1653	Q48344	Mauricéa
+Manila	National Capital Region, Philippines	14.604	120.982	1600	Q1461	Maynila
+Makkah	Mecca Region, Saudi Arabia	21.427	39.826	1579	Q5806	Macoraba|Makka
+Mianyang	Sichuan, China	31.468	104.682	1550	Q426130	ميەنياڭ شەھىرى
+Manhattan	New York, United States	40.783	-73.966	1488	Q11299	Manathans|Manatte|Manathas|Manathes|Mannahattan|Manatans
+Makassar	South Sulawesi, Indonesia	-5.149	119.432	1474	Q14634	Macassar|Makasar|Makasser
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	Mathurai|Madura
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Mazaca
+Liuzhou	Guangxi, China	24.324	109.407	1437	Q38968	Mapinghsien|Ma-p’ing
+Milan	Lombardy, Italy	45.464	9.19	1371	Q490	Mailand
+Maoming	Guangdong, China	21.666	110.914	1308	Q38927	Mao-ming-shih
+Madinah	Medina Region, Saudi Arabia	24.469	39.614	1300	Q35484
+Maputo	Maputo City, Mozambique	-25.966	32.583	1255	Q3889	Mabutu
+Mandalay	Mandalay Region, Myanmar	21.975	96.084	1208	Q185518	Mandale
+Matola	Maputo Province, Mozambique	-25.962	32.459	1199	Q109949
+Maiduguri	Borno State, Nigeria	11.847	13.157	1110	Q221436	Maidugari|Maidiguri
+Ulsan	South Korea	35.539	129.312	1098	Q41278
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	அலகாபாத்|അലഹബാദ്|અલ્હાબાદ|ಅಲಹಾಬಾದ್|ਅਲਾਹਾਬਾਦ
+Maceió	Alagoas, Brazil	-9.666	-35.735	1032	Q168888	Maçayó|Macelo
+Marrakesh	Marrakesh-Safi, Morocco	31.634	-8	996	Q101625	Maraksh|Marrakech
+Managua	Managua Department, Nicaragua	12.133	-86.25	973	Q3274
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	Mahisūr|Maisūr|Maisūru
+São Luís	Maranhão, Brazil	-2.53	-44.303	917	Q28441	Maranham
+Abu Ghurayb	Baghdad, Iraq	33.306	44.185	900	Q335021	Mazārı‘ Abī Gharīb|Mazāri‘ Abī Ghurayb
+Malang	East Java, Indonesia	-7.98	112.63	889	Q11445	Maland
+Marseille	Provence-Alpes-Côte d'Azur, France	43.297	5.381	877	Q23482	Marsiglia|Marsilha|Marsiho|Marselha|Marseilla|Marselye|Marseglia
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Ulaan Baatar Hoto|Ulaanbaator|Ulaanbaator hota|Ulaanbaatur|Ulaan Baatar
+Pietermaritzburg	KwaZulu-Natal, South Africa	-29.617	30.393	839	Q185591	Maritzburg
+Muscat	Oman	23.584	58.408	797	Q3826	Masqaţ|Maskat|Masquat|Mascat
+Port Said	Egypt	31.265	32.302	781	Q134509	Madînet Port Said|Madînat Būr Sa‘īd
+Aligarh	Uttar Pradesh, India	27.881	78.075	753	Q201832	अलीगढ़|അലിഗഢ്|அலிகார்|ਅਲੀਗੜ|અલીગઢ|अलीगढ|అలీ ఘడ్
+Malatya	Turkey	38.35	38.317	750	Q165995	Malatia|Malatiyah
+Ma’anshan	Anhui, China	31.686	118.51	742	Q360235	Mang-shan|Ma-an-shan-shih
+Maianga	Luanda, Angola	-8.847	13.237	728	Q985130
+Evaton	Gauteng, South Africa	-26.533	27.85	725	Q4860484
+El Paso	Texas, United States	31.759	-106.487	679	Q16562	Magoffinsville
+Madinat an Nasr	Cairo, Egypt	30.067	31.3	668	Q1309979	Madinet el-Naṣr
+Frankfurt am Main	Hesse, Germany	50.116	8.684	650	Q1794
+Macau	Macao	22.201	113.546	649	Q14773
+Maturín	Monagas, Venezuela	9.746	-63.183	647	Q842779
+Ulyanovsk	Russia	54.328	48.387	627	Q5627	Uljanowska am Wolga
+Al Mansurah	Dakahlia, Egypt	31.036	31.381	622	Q223587	Manoura|Mansurah|Mansûra
+Jhang Sadr	Punjab, Pakistan	31.27	72.317	607	Q6190853	Maghiāna
+Makhachkala	Dagestan, Russia	42.978	47.5	596	Q5168	Machatsch-Kala
+Mar del Plata	Buenos Aires, Argentina	-38	-57.556	593	Q52607	Mar de Plata
+Al Maḩallah al Kubrá	Gharbia, Egypt	30.971	31.167	593	Q312723	Mahalla el Kubra
+Málaga	Andalusia, Spain	36.72	-4.42	592	Q8851
+Malacca	Melaka, Malaysia	2.196	102.24	579	Q61089	Malaka
+Manchester	England, United Kingdom	53.481	-2.237	569~	Q18125	Manceinion
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Mahn-a-wau-kee Seepe|Manawaukee|Mana'wa|Mahn-a-wauk-ee See-pe|Mahn-ah-wauk Seepe|Mahn-a-waukee Seepe|Man-a-wau-kee|Mahnawauk|Manayaukee|Maunahwauke|Manawaki|Mahn-a-waukie|Man-a-wauk-ee|Man-na-wah-kie
+Bloemfontein	Free State, South Africa	-29.121	26.214	557	Q37701	Mangaung
+Ulanqab	Inner Mongolia, China	40.993	113.133	550	Q571219
+Wanning	Hainan, China	18.799	110.384	546	Q997593	Maning|Manning|Manyun
+Mazar-e Sharif	Balkh, Afghanistan	36.709	67.111	523	Q130469	Mazāre S̄rīf|Mazār-i-Sharīf|Mazari-Sharif
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	Madīnet el Faiyūm
+Ulhasnagar	Maharashtra, India	19.217	73.15	517	Q460222
+Macapá	Amapá, Brazil	0.039	-51.066	513	Q180215
+Matsuyama	Ehime, Japan	33.839	132.766	511	Q200022	Matuyama
+Atlanta	Georgia, United States	33.749	-84.388	511	Q23556	Marthasville|Marthasdale
+Heroica Matamoros	Tamaulipas, Mexico	25.88	-97.504	511	Q738353
+Makati City	National Capital Region, Philippines	14.55	121.033	510	Q1508	Makati
+Maipú	Santiago Metropolitan, Chile	-33.514	-70.765	504	Q16918
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	Mangalur|Mangalore|Maikala|Manglapuram|Mangalooru
+Santa Marta	Magdalena Department, Colombia	11.239	-74.194	499	Q209016
+Matsudo	Chiba, Japan	35.78	139.901	499	Q320943
+Ciudad López Mateos	México, Mexico	19.544	-99.234	489	Q1963483
+Masina	Kinshasa, Democratic Republic of the Congo	-4.384	15.391	485	Q3297273
+Malegaon	Maharashtra, India	20.55	74.535	481	Q580965
+Kansas City	Missouri, United States	39.1	-94.579	475	Q41819	Maple Gardens
+Marikina City	National Capital Region, Philippines	14.648	121.113	471	Q17175	Marikina
+Mandaluyong City	National Capital Region, Philippines	14.583	121.041	466	Q9085	Mandayulong
+Maracay	Aragua, Venezuela	10.25	-67.595	465	Q333928
+Manado	North Sulawesi, Indonesia	1.482	124.849	459	Q15847
+Mek'ele	Tigray, Ethiopia	13.497	39.475	458	Q332319	Makalle|Maqalē|Macalle|Maqalle|Makale
+Malanje	Angola	-9.54	16.341	455	Q621001	Malandje|Malange
+Maheshtala	West Bengal, India	22.509	88.253	448	Q1807947
+Mataram	West Nusa Tenggara, Indonesia	-8.583	116.117	441	Q14126
+Mawlamyine	Mon, Myanmar	16.491	97.628	439	Q685941	Mawlamyaing
+Macheng	Hubei, China	31.18	115.022	435	Q1016939	Ma-ch’eng-hsien
+Manizales	Caldas Department, Colombia	5.067	-75.507	434	Q235190
+Machida	Tokyo, Japan	35.54	139.451	431	Q210628
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	அலோர் ஸ்டார்|ਅਲੋਰ ਸੇਤਾਰ
+Magnitogorsk	Chelyabinsk, Russia	53.398	59.007	413	Q95449	Magnetogorsk
+Chaoyang	Liaoning, China	41.57	120.459	410	Q75336	朝阳市
+Maringá	Paraná, Brazil	-23.425	-51.939	410	Q208669
+Zhijiang	Hubei, China	30.421	111.753	408	Q197789	Ma-chia-tien|Majiadian
+Makurdi	Benue State, Nigeria	7.734	8.521	390	Q994096	Makurdu
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703	Marache|Maraache|Marasion|Marash|Marasch|Maraş
+Mazatlán	Sinaloa, Mexico	23.222	-106.419	382	Q40194
+6th of October City	Giza, Egypt	29.817	31.05	369	Q335708	Madīnat Sittah Uktūbar
+Malmö	Skåne, Sweden	55.606	13.001	362	Q2211
+Manukau City	Auckland, New Zealand	-36.993	174.88	362	Q986198	Manukau
+Maradi	Maradi Region, Niger	13.5	7.102	362	Q664550
+Mingora	Khyber Pakhtunkhwa, Pakistan	34.779	72.363	361	Q31356	مينگوره
+Maseru	Lesotho	-29.317	27.483	360	Q3909
+Misratah	Libya	32.375	15.093	356	Q131323	Madīnat Mişrātah
+Mahilioŭ	Mogilev, Belarus	53.909	30.34	353	Q154835	Mahilyow
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	Ulanhad|Ulaan Hada
+Dire Dawa	Ethiopia	9.593	41.866	343	Q193486	ድሬዳዋ
+Makiyivka	Donetsk, Ukraine	48.048	37.926	339	Q157134	Makiivka|Makyevka|Makyeevka|Makeyevka|Makejewka|Makeevka|Makayevka|Makijivka|Makiejewka
+Markham	Ontario, Canada	43.867	-79.266	339	Q44016
+Viña del Mar	Valparaiso, Chile	-33.025	-71.552	334	Q184345
+Kwai Chung	Kwai Tsing, Hong Kong	22.368	114.139	332	Q591960	葵涌
+Mandaue City	Central Visayas, Philippines	10.324	123.922	331	Q1889017	Mandaue
+Mathura	Uttar Pradesh, India	27.503	77.672	331	Q200311	متھرا
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Ulpia
+Lincang	Yunnan, China	23.88	100.095	324	Q496837	Maning
+Alwar	Rajasthan, India	27.562	76.625	323	Q2722762	अलवर|ਅਲਵਰ|અલવાર|अल्वर|ଅଲ୍‌ୱର୍|அல்வார்
+Man’gyŏngdae-ri	Pyongyang, North Korea	38.992	125.659	322	Q1142667	Man’gyŏngdae|Mangyondae|Mankeidai|Mangyeongdaeri
+Maroua	Far North, Cameroon	10.591	14.316	314	Q818824	Marua
+Mannheim	Baden-Wurttemberg, Germany	49.489	8.467	308	Q2119
+Miri	Sarawak, Malaysia	4.399	113.992	301	Q986803	Marabu
+Mardan	Khyber Pakhtunkhwa, Pakistan	34.198	72.05	300	Q993859
+Malir Cantonment	Sindh, Pakistan	24.943	67.206	300	Q6743810
+Patan	Bagmati Province, Nepal	27.677	85.314	299	Q6647	Manigal
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135	Mao-ming|Mao-ming-hsien
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	ଥାଞ୍ଜାବର
+Machala	El Oro, Ecuador	-3.259	-79.959	289	Q215080
+Marienthal	Hamburg, Germany	53.567	10.083	287	Q1816
+Marabá	Pará, Brazil	-5.381	-49.132	284	Q509818
+Madison	Wisconsin, United States	43.073	-89.401	280	Q43788
+Efon-Alaaye	Ekiti State, Nigeria	7.656	4.922	279	Q1296439	Efon-Alaiye|Efon Alaye|Effon-Alaiye|Efon
+Santa Maria	Rio Grande do Sul, Brazil	-29.684	-53.807	272	Q740833
+Malolos	Central Luzon, Philippines	14.844	120.81	270	Q2180	Malalos|Malolas
+Mirpur Khas	Sindh, Pakistan	25.528	69.013	268	Q1020490	ميرپور خاص
+Saint-Marc	Artibonite, Haiti	19.111	-72.701	267	Q132189
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Ulan Hoto|Ulan-Khoto|Ulan Hot
+Macaé	Rio de Janeiro, Brazil	-22.385	-41.783	264	Q473250	Macahé
+Manta	Manabí, Ecuador	-0.949	-80.731	264	Q990738
+Maragheh	Razavi Khorasan, Iran	35.829	59.633	263	Q5852354	Maragheb
+Maragheh	East Azerbaijan, Iran	37.392	46.239	263	Q605021	Marāghen
+Mahajanga	Boeny, Madagascar	-15.717	46.317	261	Q218753	Majunga
+Marawi City	Autonomous Region in Muslim Mindanao, Philippines	8.003	124.284	260	Q592338	Maraur|Marawi
+Marg‘ilon	Fergana, Uzbekistan	40.472	71.725	254	Q261076	Margilan|Margelan|Marghilon
+Ambarnath	Maharashtra, India	19.2	73.167	253	Q584008	અંબરનાથ|अंबरनाथ|ಅಂಬರನಾಥ್
+Suihua	Heilongjiang, China	46.648	126.967	252	Q349985	绥化|绥化市
+Maracanaú	Ceará, Brazil	-3.877	-38.626	252	Q1794732
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539	Madīnat al ‘Āshir min Ramaḑān
+Mau	Uttar Pradesh, India	25.942	83.561	246	Q138315	مئو
+Magdeburg	Saxony-Anhalt, Germany	52.131	11.632	244	Q1733
+Magé	Rio de Janeiro, Brazil	-22.653	-43.041	244	Q841218
+Manisa	Turkey	38.612	27.426	244	Q147089	Magnesia ad Sipylum|Manissa|Magnisiyah|Mahnisa|Magnēsıa
+Mar’ino	Moscow, Russia	55.65	37.717	243	Q1958176
+Man	Montagnes, Ivory Coast	7.413	-7.554	242	Q1191011
+Matsumoto	Nagano, Japan	36.233	137.967	241	Q213324	Matumoto
+Alappuzha	Kerala, India	9.49	76.326	241	Q585026	अलप्पुळा
+Nacala	Nampula, Mozambique	-14.563	40.685	240	Q990080	Maiaia|Maaia
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	MacArthur
+Marília	São Paulo, Brazil	-22.214	-49.946	238	Q737660
+Pakdasht	Tehran, Iran	35.479	51.683	236	Q720714	Māmāzān
+Uluberiya	West Bengal, India	22.476	88.099	235	Q2318927	Uluberia|Ulubāria
+Pasir Mas	Kelantan, Malaysia	6.049	102.14	230	Q5158052
+Merca	Lower Shabeelle, Somalia	1.716	44.772	230	Q657428	Marka|Marca
+Mariupol	Donetsk, Ukraine	47.095	37.541	230	Q37133
+Ca Mau	Vietnam	9.177	105.152	226	Q25262
+Mainz	Rheinland-Pfalz, Germany	49.982	8.28	223	Q1720	Mayence
+San Pedro de Macorís	Dominican Republic	18.454	-69.309	218	Q680596
+Oulu	North Ostrobothnia, Finland	65.012	25.468	216	Q47048	Uleoborg|Uleåborg
+Wangsa Maju	Kuala Lumpur, Malaysia	3.201	101.74	216	Q7967900
+Marcory	Abidjan Autonomous, Ivory Coast	5.312	-3.994	214	Q3290197
+El Jadida	Casablanca-Settat, Morocco	33.257	-8.509	213	Q219583	Mazagan|Mazaghan
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Maros-Vásárhely|Marosvásárhely
+Mallawi	Minya, Egypt	27.733	30.841	213	Q393498	Mallauri
+Maricá	Rio de Janeiro, Brazil	-22.919	-42.819	212	Q847037
+Lijiang	Yunnan, China	26.869	100.221	211	Q205914	丽江市
+Maryvale	Arizona, United States	33.502	-112.178	208	Q6781780
+Madiun	East Java, Indonesia	-7.63	111.524	203	Q11444	Madioen
+Koronadal	Soccsksargen, Philippines	6.503	124.847	202	Q542154	Marbel
+Ciudad Madero	Tamaulipas, Mexico	22.247	-97.837	197	Q985365
+La Plata	Buenos Aires, Argentina	-34.921	-57.954	195	Q44059	Eva Perón
+Maharagama	Western Province, Sri Lanka	6.848	79.927	195	Q6733191
+Ambala	Haryana, India	30.361	76.798	195	Q456624	అంబాలా|അംബാല|અંબાલા|ಅಂಬಾಲ|अंबाला
+Manéah	Kindia, Guinea	9.733	-13.417	194	Q14944533	Manéa
+Matuga	Kwale County, Kenya	-4.168	39.571	194	Q6791953
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	Masulipatam|Masulipatnam
+Mehsana	Gujarat, India	23.599	72.385	191	Q1922283	Mahesāna
+Mahabubnagar	Telangana, India	16.744	77.986	190	Q2768192	Mahboobnagar|Mahbūbnagar
+Sunrise Manor	Nevada, United States	36.211	-115.073	189	Q993749
+Tottori-shi	Tottori, Japan	35.5	134.233	188	Q200731	鳥取市|鳥取
+Mabalacat City	Central Luzon, Philippines	15.223	120.571	188	Q55737	Mabalacat
+Dessalines	Artibonite, Haiti	19.262	-72.516	182	Q1200898	Marchand
+Barra Mansa	Rio de Janeiro, Brazil	-22.544	-44.171	182	Q808797
+Madanapalle	Andhra Pradesh, India	13.55	78.503	180	Q1017723
+Bet Shemesh	Jerusalem, Israel	31.731	34.993	177	Q152449	Maabarat Hartuv
+Marsa Matruh	Matruh, Egypt	31.353	27.237	176	Q393829	Madara
+Naga	Bicol Region, Philippines	13.619	123.181	175	Q2207	Maogmang Naga
+Mansfield	England, United Kingdom	53.133	-1.2	172	Q841979
+Mansa	Luapula Province, Zambia	-11.2	28.894	171	Q997069
+Malayer	Hamadan Province, Iran	34.302	48.822	170	Q605209
+Malda	West Bengal, India	25.004	88.146	170	Q1525057
+Yopal	Casanare Department, Colombia	5.336	-72.394	168	Q13591	Marroquín
+Mahabad	West Azerbaijan, Iran	36.763	45.722	168	Q335518
+Mary	Turkmenistan	37.594	61.83	167	Q5713
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	Majdal|Majdal ‘Asqalān
+Maicao	La Guajira Department, Colombia	11.378	-72.24	167	Q1937427
+Musoma	Mara, Tanzania	-1.5	33.8	164	Q847315	Mazama
+Salalah	Dhofar, Oman	17.015	54.092	163	Q1294439	صلالة
+Mostaganem	Algeria	35.931	0.089	163	Q849524	Mastaganeam
+Bandar-e Mahshahr	Khuzestan, Iran	30.557	49.189	163	Q605244	Māhshahr|Mashur|Mah Shahr|Markaz-e Bārgīrī-ye Bandar-e Māh Shahr
+Al Matariyah	Dakahlia, Egypt	31.183	32.031	162	Q2562082	Matarieh
+Madhyamgram	West Bengal, India	22.689	88.446	161	Q2230683	Maddham Gram
+Sayama	Saitama, Japan	35.853	139.412	161	Q824009	狭山市|狭山
+Malakal	Upper Nile, South Sudan	9.533	31.66	161	Q220049
+Manzanillo	Colima, Mexico	19.117	-104.342	160	Q739908
+Marbella	Andalusia, Spain	36.515	-4.886	156	Q484799
+Mariveles	Central Luzon, Philippines	14.434	120.486	156	Q54460
+York	England, United Kingdom	53.958	-1.083	156	Q42462	Efrog
+Malabo	Bioko Norte, Equatorial Guinea	3.756	8.782	156	Q3818
+San Martin Texmelucan	Puebla, Mexico	19.284	-98.439	156	Q1962265
+São Mateus	São Paulo, Brazil	-23.606	-46.479	156	Q7665632
+Thanesar	Haryana, India	29.973	76.832	155	Q2088448	थानेसर|থানেসার|થાનેશાર|ಥಾನೆಸರ್|ଥାନେସର|ਥਾਨੇਸਰ
+Zhaodong	Heilongjiang, China	46.052	125.955	154	Q197495	Man’gou|Man-kou
+Mit Ghamr	Dakahlia, Egypt	30.715	31.259	154	Q337123	ميت غمر
+Malatia-Sebastia	Yerevan, Armenia	40.174	44.446	150	Q1822985
+Malkajgiri	Telangana, India	17.448	78.526	150	Q640210
+Madrid City Center	Madrid, Spain	40.418	-3.703	150	Q1763376	Madrid Centro
+Marvdasht	Fars, Iran	29.874	52.803	149	Q604990
+Manama	Bahrain	26.228	50.586	147	Q3882	Manameh
+Matanzas	Matanzas Province, Cuba	23.044	-81.583	147	Q272471
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	Mahboobganj|Mahbubganj
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	Markaz Kasnazān
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Magyarürügy|Málom
+Kaithal	Haryana, India	29.802	76.4	145	Q1949385	কৈথল|कैथल|ਕੈਥਲ|கைத்தல்
+Le Mans	Pays de la Loire, France	48.002	0.203	145	Q1476
+Maykop	Adygeya Republic, Russia	44.608	40.102	142	Q3752	Maikop
+Mojokerto	East Java, Indonesia	-7.466	112.434	142	Q11447	Madjakerta
+Masai	Johor, Malaysia	1.491	103.879	142	Q6782396
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	Mandasor
+Mtwara	Tanzania	-10.267	40.183	141	Q646684	متوارا
+Manjhand	Sindh, Pakistan	25.908	68.237	141	Q29156325
+Debre Mark’os	Amhara, Ethiopia	10.35	37.733	141	Q1024659
+Metairie	Louisiana, United States	29.984	-90.153	138	Q126661	Maiterie
+Mandya	Karnataka, India	12.522	76.897	137	Q1006277
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517
+Kisarazu	Chiba, Japan	35.383	139.933	136	Q335427	きさらづ
+Malerkotla	Punjab, India	30.531	75.879	135	Q1470987	Māler Kotla
+São Mateus	Espírito Santo, Brazil	-18.72	-39.859	134	Q1763574
+San Mateo	Calabarzon, Philippines	14.698	121.124	134	Q106832
+Madinat Hamad	Northern, Bahrain	26.115	50.507	134	Q2088687
+Machiques	Zulia, Venezuela	10.061	-72.552	133	Q3236167
+Manokwari	West Papua, Indonesia	-0.863	134.064	132	Q848672
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Makham Tia
+Martapura	South Kalimantan, Indonesia	-3.411	114.864	131	Q19725410	Martapoera
+Matsubara	Osaka, Japan	34.567	135.55	131	Q774952
+Udon Thani	Thailand	17.416	102.786	131	Q816331	Mak Khaeng
+Masaya	Masaya Department, Nicaragua	11.973	-86.096	130	Q933439
+Mardin	Turkey	37.313	40.744	130	Q188022	Marde
+Mandi Bahauddin	Punjab, Pakistan	32.587	73.491	130	Q1252806
+Tokat	Tokat Province, Turkey	40.314	36.554	130	Q183651	Evdokia
+Malambo	Atlántico, Colombia	10.86	-74.774	129	Q568597
+Magelang	Central Java, Indonesia	-7.471	110.218	129	Q11017
+Al Manaqil	Al Jazirah, Sudan	14.246	32.989	128	Q4119840	Manaqil
+Manzanillo	Granma Province, Cuba	20.342	-77.119	128	Q115403
+Al Manzalah	Dakahlia, Egypt	31.158	31.936	127	Q3494688
+Södermalm	Stockholm, Sweden	59.313	18.076	127	Q740149	Maria-Gamlastan|Maria gamla stan
+Vila Mariana	São Paulo, Brazil	-23.588	-46.635	127	Q7929996
+Chiang Mai	Thailand	18.79	98.985	127	Q52028
+Mataró	Catalonia, Spain	41.542	2.445	127	Q11492
+Maxixe	Inhambane Province, Mozambique	-23.86	35.347	126	Q525118
+Munuf	Monufia, Egypt	30.466	30.932	126	Q951268	Manūf
+Mailsi	Punjab, Pakistan	29.801	72.174	125	Q3695872
+New Mirpur City	Azad Kashmir, Pakistan	33.148	73.752	124	Q2579925	ميرپور
+Marand	East Azerbaijan, Iran	38.433	45.775	124	Q721024
+Magangué	Bolívar, Colombia	9.242	-74.755	124	Q1011196	Mangue|Manague
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689
+Maastricht	Limburg, The Netherlands	50.848	5.689	122	Q1309	Maestricht
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827
+Ambikapur	Chhattisgarh, India	23.119	83.195	121	Q2088480	અંબિકાપુર|ಅಂಬಿಕಾಪುರ|अंबिकापूर|అంబికాపూర్
+Ulm	Baden-Wurttemberg, Germany	48.398	9.992	120	Q3012
+Dubai Marina	Dubai, United Arab Emirates	25.085	55.146	120	Q1135647
+Madhyapur Thimi	Bagmati Province, Nepal	27.681	85.388	120	Q1457909
+Evansville	Indiana, United States	37.975	-87.556	120	Q486459
+Malindi	Kilifi County, Kenya	-3.218	40.117	120	Q271411
+Marituba	Pará, Brazil	-1.355	-48.342	119	Q1805166
+Izeh	Khuzestan, Iran	31.83	49.868	119	Q430308	Malāmir
+Madhavaram	Tamil Nadu, India	13.148	80.231	119	Q1701113	Mādavaram
+Mandimba	Niassa Province, Mozambique	-14.352	35.651	119	Q6748076
+São Lourenço da Mata	Pernambuco, Brazil	-8.002	-35.018	118	Q1796467
+Maghaghah	Minya, Egypt	28.648	30.841	118	Q1827283	Magagha|Maghâgha|مغاغة
+Manolo Fortich	Northern Mindanao, Philippines	8.37	124.864	118	Q357272
+Manfalut	Asyut, Egypt	27.313	30.97	118	Q556095
+Punta Arenas	Region of Magallanes, Chile	-53.163	-70.909	117	Q51599	Magallanes
+Pyin Oo Lwin	Mandalay Region, Myanmar	22.035	96.457	117	Q1360318	Maymo|Maymyo
+Baripada	Odisha, India	21.935	86.729	117	Q712356	Mayurbhanj
+Manp’o	Chagang, North Korea	41.155	126.289	117	Q698064	Mampochin|Manhochin
+Masaka	Central Region, Uganda	-0.334	31.734	117	Q956659
+Makumbako	Njombe, Tanzania	-8.85	34.833	116	Q6272925	Makambako
+Mariara	Carabobo, Venezuela	10.295	-67.718	116	Q1816684
+Bani Mazar	Minya, Egypt	28.495	30.805	116	Q951324
+Mandera	Mandera County, Kenya	3.937	41.857	115	Q949915
+Ochakovo-Matveyevskoye	Moscow, Russia	55.684	37.447	114	Q1963371
+Pattoki	Punjab, Pakistan	31.02	73.853	114	Q2592708	Mandi Pattoki
+Satu Mare	Satu Mare County, Romania	47.799	22.863	112	Q185332
+Atbara	River Nile, Sudan	17.702	33.986	112	Q753906	Madent Atbara
+Manacapuru	Amazonas, Brazil	-3.3	-60.621	112	Q983526
+Kandy	Central Province, Sri Lanka	7.291	80.634	112	Q203197	Mahanuvara|Mahanuwara|Mahanurora
+Marzahn	State of Berlin, Germany	52.545	13.57	112	Q702521
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Matildaville
+Maran	Pahang, Malaysia	3.586	102.773	111	Q6754759
+Mabopane	Gauteng, South Africa	-25.509	28.064	111	Q747507
+Antioch	California, United States	38.005	-121.806	111	Q495357	Marshs Landing
+Manzini	Manzini Region, Eswatini	-26.499	31.38	111	Q495730	Manêini
+Masindi	Western Region, Uganda	1.674	31.715	110	Q1907120	Masinai
+Matsuto	Ishikawa, Japan	36.517	136.567	110	Q732395	Mattō
+Manchester	New Hampshire, United States	42.996	-71.455	110~	Q48370
+Maramag	Northern Mindanao, Philippines	7.763	125.005	110	Q357299
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	مغل سرائے
+Arsuz	Hatay, Turkey	36.413	35.89	110	Q705180	Uluçınar
+Marugame	Kagawa, Japan	34.283	133.783	110	Q460835	Marukame
+Matagalpa	Matagalpa Department, Nicaragua	12.928	-85.919	109	Q3851689
+Baia Mare	Maramureş, Romania	47.657	23.568	109	Q185280
+Mascara	Algeria	35.397	0.14	109	Q545707	Maskara
+Maranguape	Ceará, Brazil	-3.891	-38.686	109	Q1795232
+Everett	Washington, United States	47.979	-122.202	108	Q392599
+Mandurah	Western Australia, Australia	-32.527	115.722	108	Q595542
+Maidstone	England, United Kingdom	51.267	0.517	108	Q213180
+Catia La Mar	Vargas, Venezuela	10.605	-67.032	107	Q2725457
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	Macomades-Euphranta
+Mati	Davao Region, Philippines	6.955	126.217	106	Q314686
+Santa Maria	California, United States	34.953	-120.436	105	Q643953
+Mazyr	Homyel’ Voblasc’, Belarus	52.042	29.216	105	Q386487
+Mazabuka	Southern Province, Zambia	-15.856	27.748	104	Q1859663
+Male	Kaafu Atoll, Maldives	4.175	73.509	104~	Q9347	Maale
+Mandaqui	São Paulo, Brazil	-23.459	-46.641	104	Q6747827
+Vila Matilde	São Paulo, Brazil	-23.539	-46.518	104	Q10390966
+San Mateo	California, United States	37.563	-122.326	104	Q169943
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	Marmagoa|Marmugao|Marmagao
+Maldonado	Uruguay	-34.898	-54.95	102	Q16258
+Mairiporã	São Paulo, Brazil	-23.319	-46.587	102	Q931560
+Khanty-Mansiysk	Khanty-Mansia, Russia	61.002	69.027	101	Q6329
+Malappuram	Kerala, India	11.042	76.082	101	Q956893
+Medina Estates	Greater Accra, Ghana	5.666	-0.163	101	Q1316141	Madina
+Masjed Soleyman	Khuzestan, Iran	31.936	49.304	100	Q643172	Masjid-i-Sulaiman|Masjed Soleiman|Masjed-e Soleymān
+Seri Manjung	Perak, Malaysia	4.199	100.67	100	Q7454636
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Maria-Theresiopolis|Maria-Theresianopel|Maria-Theresiopel
+Manbij	Aleppo, Syria	36.528	37.955	99	Q1146939	Manbi|Manbej
+Manavgat	Antalya, Turkey	36.787	31.441	99	Q81643
+Mahuva	Gujarat, India	21.09	71.769	99	Q1924998	Mahura
+Minab	Hormozgan, Iran	27.131	57.087	98	Q691052	ميناب
+Parand	Tehran, Iran	35.472	50.975	97	Q7135454	Maḩal-e Eḩdās̄-e Shahrak-e Maskūnī-ye Parand
+Manjeri	Kerala, India	11.12	76.12	97	Q2568380
+Magway	Myanmar	20.15	94.932	97	Q957326	Magwe
+Maribor	Urban Municipality of Maribor, Slovenia	46.556	15.646	96	Q1010
+Khost	Khowst, Afghanistan	33.34	69.92	96	Q386682	Matun|متون
+Mainpuri	Uttar Pradesh, India	27.229	79.029	95	Q2287173
+Makrana	Rajasthan, India	27.044	74.724	94	Q2650203
+Magadan	Magadan Oblast, Russia	59.563	150.802	93	Q7968
+Maizuru	Kyoto, Japan	35.45	135.333	92	Q750573	Maiduru|Maidsuru
+Makhanda	Eastern Cape, South Africa	-33.304	26.533	92	Q951161
+Macon	Georgia, United States	32.841	-83.632	91	Q219656
+Greenville	North Carolina, United States	35.613	-77.366	91	Q1989904	Martinsborough
+Masvingo	Masvingo Province, Zimbabwe	-20.064	30.828	90	Q601142
+Marudi	Sarawak, Malaysia	4.183	114.317	90	Q1005701
+Mancherial	Telangana, India	18.871	79.429	90	Q720842	Mancherāl
+Mogok	Mandalay Region, Myanmar	22.918	96.51	90	Q2712129	Magok
+Msaken	Sousse Governorate, Tunisia	35.729	10.581	90	Q1014928	Masakin
+Maitland	New South Wales, Australia	-32.733	151.557	90	Q606900
+Ankleshwar	Gujarat, India	21.632	72.99	89	Q588924	અંકલેશ્વર|अंकलेश्वर|ಅಂಕಲೇಶ್ವರ|అంక్లేశ్వర్
+Marseille 13	Provence-Alpes-Côte d'Azur, France	43.319	5.408	89	Q175110
+Mahoba	Uttar Pradesh, India	25.291	79.875	89	Q1814470
+Mangaldan	Ilocos, Philippines	16.07	120.403	89	Q41996
+Toms River	New Jersey, United States	39.954	-74.198	89	Q7820392	Main Branch Toms River
+Bhimdatta	Sudurpashchim Pradesh, Nepal	28.964	80.177	88	Q1447167	Mahen Dkanagar
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Madīnat ath Thawrah
+Maumere	East Nusa Tenggara, Indonesia	-8.62	122.211	88	Q1911163	Mauniere|Maomere|Maoemere
+Maco	Davao Region, Philippines	7.362	125.855	88	Q315497
+Madgaon	Goa, India	15.275	73.958	88	Q515117	Margão
+Maghnia	Tlemcen, Algeria	34.85	-1.728	87	Q179604	Marnia
+Maladzyechna	Minsk, Belarus	54.317	26.854	87	Q201203	Maladziečna
+Anjar	Gujarat, India	23.113	70.027	87	Q1945434	અંજાર|अंजर|ಅಂಜಾರ್|అంజార్
+Effium	Ebonyi State, Nigeria	6.631	8.058	87	Q5347499
+Batticaloa	Eastern Province, Sri Lanka	7.71	81.692	87	Q810963	Maddakkalabbu|Madakalapuwra|Madakalapuva|Madakalapuwa|Maṭṭakkaḷappu
+Mayiladuthurai	Tamil Nadu, India	11.104	79.655	87	Q339986	Mayaveram|Māyavaram|Māyuram
+Makoko	Lagos, Nigeria	6.496	3.388	86	Q6739858
+Essaouira	Marrakesh-Safi, Morocco	31.512	-9.77	85	Q216939	Magador
+Makeni	Northern Province, Sierra Leone	8.886	-12.044	85	Q42678
+Madaripur	Dhaka Division, Bangladesh	23.171	90.209	85	Q2573174
+Mackay	Queensland, Australia	-21.153	149.166	84	Q704371
+Sabratah	Az Zawiyah, Libya	32.793	12.488	83	Q192918	Madīnat Şabrātah
+Marilao	Central Luzon, Philippines	14.758	120.948	83	Q54595
+Mar del Tuyu	Buenos Aires, Argentina	-36.574	-56.694	83	Q2321518
+Mansa	Punjab, India	29.988	75.402	83	Q2573916
+Montego Bay	Saint James Parish, Jamaica	18.471	-77.919	83	Q637555	Mantica Bahia
+Malapatan	Soccsksargen, Philippines	5.969	125.289	83	Q174457
+Manono	Tanganyika, Democratic Republic of the Congo	-7.299	27.399	82	Q3286489
+Madaba	Jordan	31.716	35.794	82	Q1683958	Mādeba
+Matay	Minya, Egypt	28.419	30.779	82	Q3498842
+Maple Ridge	British Columbia, Canada	49.219	-122.602	82	Q16740
+Malout	Punjab, India	30.211	74.482	81	Q2349902
+Nangen	Jeollabuk-do, South Korea	35.41	127.386	81	Q42087	Mangen
+Cranston	Rhode Island, United States	41.78	-71.437	81	Q49197	Mashapaug|Maushapoque|Maushapogue
+Klin	Moscow Oblast, Russia	56.332	36.729	81	Q153698	Ulin
+Kairana	Uttar Pradesh, India	29.395	77.205	80	Q2450872	कैराना|கைரனா|કૈરાણા|ਕੈਰਾਨਾ
+Manmad	Maharashtra, India	20.253	74.438	80	Q2317441
+Mamou	Mamou Region, Guinea	10.375	-12.091	79	Q644131
+Marseille 08	Provence-Alpes-Côte d'Azur, France	43.271	5.382	79	Q270211	Marseille 8eme|Marseille 8e|Marseille 8
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Martunakan|Martunashen
+Matala	Huíla, Angola	-14.733	15.035	78	Q1016739
+Marseille 15	Provence-Alpes-Côte d'Azur, France	43.372	5.354	78	Q191054
+Matehuala	San Luis Potosí, Mexico	23.648	-100.643	77	Q665723
+Mafikeng	North West, South Africa	-25.865	25.644	77	Q211055	Mafeking|Mahikeng
+Mawana	Uttar Pradesh, India	29.103	77.922	77	Q2544268
+Marseille 09	Provence-Alpes-Côte d'Azur, France	43.254	5.406	77	Q275105	Marseille 9eme|Marseille 9e|Marseille 9
+Mmabatho	North West, South Africa	-25.85	25.633	77	Q358762	Mabatho
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	કન્નોજ|कन्नौज|कनौज|কনৌজ|ಕನ್ನೌಜ್|కనౌజ్
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Marienfeld
+Upland	California, United States	34.098	-117.648	76	Q747466	Magnolia Villa
+Matara	Southern Province, Sri Lanka	5.949	80.535	76	Q13360574	Māttaṟai
+Maymana	Faryab, Afghanistan	35.921	64.784	76	Q309345	Maimanah|Maimāna|ميمنه ولسوالۍ
+Mashtul as Suq	Sharqia, Egypt	30.361	31.378	76	Q6025636	Mashtûl el-Sûq
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858
+Evanston	Illinois, United States	42.041	-87.69	76	Q462799
+Manteca	California, United States	37.797	-121.216	75	Q986109
+Ulu Tiram	Johor, Malaysia	1.6	103.817	75	Q1905342
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Évosmo|Évosmon
+Tosu	Saga, Japan	33.367	130.517	74	Q860674	鳥栖市|鳥栖
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	અંબાજોગાઈ|अंबाजोगाई|ಅಂಬಾಜೋಗೈ|అంబాజోగై
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Markaz Qaḑā‘ al Qā‘im
+Majene	West Sulawesi, Indonesia	-3.54	118.971	74	Q6737653	Madjene
+Marousi	Attica, Greece	38.05	23.8	72	Q992348	Maroussi
+Radès	Ben Arous Governorate, Tunisia	36.769	10.275	72	Q27062	Maxula-Radès|Maxula
+Mariano Roque Alonso	Central Department, Paraguay	-25.208	-57.532	72	Q37557
+Madinat as Sadat	Beheira, Egypt	30.367	30.509	72	Q4166063
+Medenine	Medenine Governorate, Tunisia	33.355	10.505	71	Q846653	Madanīn
+Markapur	Andhra Pradesh, India	15.735	79.268	71	Q11103996
+Maidenhead	England, United Kingdom	51.523	-0.72	70	Q238803
+Maebaru-chuo	Fukuoka, Japan	33.559	130.201	70	Q990362	Maeharu|Maebaru
+Martil	Tanger-Tetouan-Al Hoceima, Morocco	35.617	-5.275	70	Q2626632
+Mauban	Calabarzon, Philippines	14.191	121.731	70	Q103952
+Mangrol	Gujarat, India	21.123	70.115	70	Q2577440	Māngral
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	Maytag|Maytaƣ|Maytagh
+Bitola	North Macedonia	41.032	21.336	69	Q157246	Manastir|Manastiri
+Linjiang	Jilin, China	41.807	126.908	69	Q594843	Mao-tzu-shan|Mao-erh-shan|Maoerhshanchan
+Magalang	Central Luzon, Philippines	15.215	120.66	69	Q55709	Magalan
+Maple Grove	Minnesota, United States	45.072	-93.456	68	Q983741
+Macenta	Nzérékoré Region, Guinea	8.544	-9.471	68	Q1032064
+Malkapur	Buldhana, Maharashtra, India	20.886	76.199	68	Q2631025
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160	Խաչմազ
+Minchinabad	Punjab, Pakistan	30.164	73.569	67	Q3695838	Manchinabad
+Mannargudi	Tamil Nadu, India	10.666	79.451	67	Q2673456
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Machigonne|Machegony
+Marysville	Washington, United States	48.052	-122.177	67	Q970001
+Mansehra	Khyber Pakhtunkhwa, Pakistan	34.33	73.197	66	Q2662991
+Neryungri	Sakha, Russia	56.658	124.725	66	Q172470	Нүөрүҥгүрү
+Marondera	Mashonaland East Province, Zimbabwe	-18.185	31.552	66	Q1019991	Marandellas
+Mandamarri	Telangana, India	18.965	79.475	66	Q2483821
+Lesosibirsk	Krasnoyarsk Krai, Russia	58.235	92.484	66	Q157566	Maklakovo|Maklakova
+Alipurduar	West Bengal, India	26.483	89.523	65	Q548210	અલિપુર્દૌર|अलीपुर द्वार|ಅಲಿಪುರ್ದೌರ್|अलिपूरद्वार|ਅਲੀਪੁਰ ਦੁਆਰ|அலிப்பூர்துவார்|అలిపూర్దోర్
+Ganda	Benguela, Angola	-13.016	14.635	65	Q1024050	Mariano Machado
+Malanville	Alibori, Benin	11.868	3.383	65	Q2337446	Mallanville
+Puerto Madryn	Chubut, Argentina	-42.768	-65.038	65	Q748028	Madryn
+Mansfield	Texas, United States	32.563	-97.142	64	Q974040	Mansfeild
+Madera	California, United States	36.961	-120.061	64	Q851000
+Machakos	Machakos County, Kenya	-1.522	37.265	64	Q693093	Masaku
+Magong	Taiwan	23.565	119.586	64	Q701428	Makung|Mâ-kûng-sṳ
+Mangai	Kwilu, Democratic Republic of the Congo	-4.023	19.534	64	Q6748616
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Mahachai
+Margate	England, United Kingdom	51.381	1.386	63	Q618045
+Mila	Algeria	36.45	6.264	63	Q335676	ميلة
+Gorno-Altaysk	Altai, Russia	51.961	85.919	63	Q6025	Ulala
+Kuşadası	Aydın, Turkey	37.86	27.257	63	Q211952	Efes|Marathesium
+Mahdasht	Tehran, Iran	35.728	50.813	63	Q2430889	Mardābād
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	ਕਨੂਰ|কন্নুর|కన్నూర్|কন্নুৰ
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283
+Lake Elsinore	California, United States	33.668	-117.327	62	Q948102	Machadao
+Marseille 14	Provence-Alpes-Côte d'Azur, France	43.344	5.38	62	Q187112
+Maputsoe	Leribe, Lesotho	-28.887	27.899	62	Q1892158
+Mojo	Oromiya, Ethiopia	8.587	39.121	61	Q3319332	Maggio
+Malden	Massachusetts, United States	42.425	-71.066	61	Q54149
+Fethiye	Muğla, Turkey	36.64	29.128	60	Q207998	Makry|Makri
+Mangochi	Southern Region, Malawi	-14.478	35.264	60	Q1890257	Mangoche
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	Madīnat al Kuwayt
+Masaurhi Buzurg	Bihar, India	25.354	85.032	60	Q2453418	Masaurhi|Masaurki
+Metu	Oromiya, Ethiopia	8.3	35.583	60	Q3175104	Mattu
+Mandideep	Madhya Pradesh, India	23.082	77.533	60	Q2446436	Manideep
+Ullal	Karnataka, India	12.806	74.861	59	Q2738747	Ulaul|Ullai
+Manaoag	Ilocos, Philippines	16.044	120.486	59	Q1020685
+Marietta	Georgia, United States	33.953	-84.55	59	Q852684
+Mot’a	Amhara, Ethiopia	11.083	37.867	59	Q3325049	Mata
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435	Manzil Bū Ruqaybah|Manzil Būrgībah
+Marseille 12	Provence-Alpes-Côte d'Azur, France	43.296	5.436	59	Q1269245
+Hanyu	Saitama, Japan	36.167	139.533	59	Q847565	羽生市|羽生
+Sayama	Osaka, Japan	34.517	135.563	58	Q385864	狭山
+Barkam	Sichuan, China	31.901	102.221	58	Q808243	Ma-erh-k'ang
+Magsaysay	Davao Region, Philippines	6.767	125.183	58	Q314864
+Évreux	Normandy, France	49.024	1.151	58	Q171800	Evreaux|Evrieis
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	ลพบุรี
+Maulavi Bazar	Sylhet Division, Bangladesh	24.489	91.771	57	Q1856323	Maulvi Bāzār
+Garoowe	Nugaal, Somalia	8.402	48.483	57	Q822679	Magiamacarscio
+Macharla	Andhra Pradesh, India	16.476	79.435	57	Q2241562	Mācherla
+Margate	Florida, United States	26.245	-80.206	57	Q989468
+Mafraq	Jordan	32.343	36.208	57	Q276747
+Marseille 11	Provence-Alpes-Côte d'Azur, France	43.291	5.438	57	Q169256
+Malard	Tehran, Iran	35.666	50.977	57	Q2538472	Malār
+Masinloc	Central Luzon, Philippines	15.536	119.95	57	Q56572
+Anjangaon	Maharashtra, India	21.165	77.309	56	Q583982	અંજાનગાંવ|ಅಂಜಂಗೊನ್|अंजनगाव सुर्जी|అంజాన్ గావ్
+Manhattan	Kansas, United States	39.184	-96.572	56	Q856841
+Mandapeta	Andhra Pradesh, India	16.863	81.929	56	Q2249065
+Aïn Touta	Batna, Algeria	35.377	5.9	56	Q2876412	Mac Mahon
+Olympia	Washington, United States	47.045	-122.902	56	Q42735	Marshville
+Shibirghan	Jowzjan, Afghanistan	36.668	65.753	56	Q838954	Markaz-e Wilāyat-e Shibirghan
+Madhupur	Jharkhand, India	24.274	86.639	55	Q1883345
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197
+Mamoudzou	Mayotte	-12.782	45.229	55	Q132676	Mamoutzou|Mambutzou|Mamutzu
+Manzhouli	Inner Mongolia, China	49.6	117.433	55	Q890671	Man-chow-li|Manchuria|Man-chou-li-shih|Mandschurei|Manchzhuriya|Manchuli|Manchuriya|Man-chou-li
+Al Mayadin	Deir ez-Zor, Syria	35.02	40.452	55	Q310895	Mayadine|Mayādīn|ميادين
+Madhepura	Bihar, India	25.921	86.793	54	Q1929621	Madhupura|Madhipura
+Mahasamund	Chhattisgarh, India	21.107	82.095	54	Q2237531
+Macclesfield	England, United Kingdom	53.26	-2.126	54	Q868637
+Kasaragod	Kerala, India	12.498	74.99	54	Q317217	કસારાગોડ
+Kanakapura	Karnataka, India	12.547	77.42	54	Q2019137	कनकपुरा|কনকপুরা|ಕನಕಪುರ|કનકપુરા|ਕਨਕਪੁਰਾ|కనకపుర
+Maisons-Alfort	Île-de-France, France	48.812	2.439	54	Q208314
+Markala	Ségou, Mali	13.684	-6.074	54	Q976115	Marakala
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	Matifou
+Mariendorf	State of Berlin, Germany	52.438	13.381	53	Q602159
+Maiquetía	Vargas, Venezuela	10.595	-66.956	53	Q1677956
+Mansoûra	Tlemcen, Algeria	34.862	-1.339	52	Q3286584
+Maluñgun	Soccsksargen, Philippines	6.279	125.282	52	Q174468	Malungon
+Matamoros	Coahuila, Mexico	25.527	-103.228	52	Q1962172
+Nyagan	Khanty-Mansia, Russia	62.141	65.394	52	Q175576	Нягань
+Meybod	Yazd Province, Iran	32.25	54.017	52	Q664115	Maibud|ميبد
+Mahdia	Mahdia Governorate, Tunisia	35.505	11.062	52	Q466054	Madhia|Mahedia
+Mampong	Ashanti, Ghana	7.063	-1.4	52	Q992747	Mampon|Mampon Asante
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Maha Saragam|Maha Sarakam
+Mandvi	Kutch, Gujarat, India	22.833	69.352	51	Q2570689
+Martin	Žilina Region, Slovakia	49.067	18.924	51	Q27001
+Mannarkkad	Kerala, India	10.992	76.464	51	Q6750774	Mannārakkāt
+Mao	Kanem, Chad	14.123	15.312	51	Q1786045
+Merzifon	Amasya, Turkey	40.873	35.463	51	Q958135	Marsivan
+Matli	Sindh, Pakistan	25.043	68.656	50	Q6787679
+Ma'an	Jordan	30.196	35.734	50	Q31616
+Abreu e Lima	Pernambuco, Brazil	-7.912	-34.903	50	Q22061395	Maricota
+Al Mahmudiyah	Baghdad, Iraq	33.062	44.366	50		Mahmudie|Mahmudiyeh|Mahmūdīya
+Baharkah	Erbil, Iraq	36.316	44.035	50		Markaz Baḩirkah
+Beidao	Gansu, China	34.569	105.893	50	Q10903995	Maji Qu
+Evora	Portugal	38.566	-7.904	50	Q3349362
+Hulu Langat	Selangor, Malaysia	3.114	101.814	50		Ulu Langat
+Jing’an	Guangdong, China	22.211	113.292	50	Q49279041	井岸|井岸镇
+Kampung Manjoi	Perak, Malaysia	4.619	101.069	50		Manjoi
+Khalifah A City	Abu Dhabi, United Arab Emirates	24.426	54.605	50		Madīnat Khalīfah A
+Lishu	Jilin, China	43.307	124.334	50	Q28809662	Mai-mai-chieh
+Lüshun	Liaoning, China	38.8	121.267	50	Q35721903	旅顺口区
+Ma On Shan	Sha Tin, Hong Kong	22.406	114.241	50		Ma’an Shan|Ma’an Shan Cun
+Maba	Guangdong, China	24.684	113.598	50	Q14331791	Ma-pa-hsü|Ma-pa
+Mabai	Yunnan, China	23.013	104.451	50	Q14281188	Mapai|Makwan|Ma-kuan|Ma-kuan-hsien|Ma-pai-kuan|Makwan-hsien
+Macaíba	Rio Grande do Norte, Brazil	-5.858	-35.354	50	Q22017632	Macahyba
+Macaúbas	Bahia, Brazil	-13.019	-42.699	50	Q22040556	Macahubas
+Madhurampur Dehri	Bihar, India	24.969	84.196	50
+Madido	Lusaka Province, Zambia	-15.355	28.374	50
+Madrid	Cundinamarca, Colombia	4.732	-74.264	50~	Q23688040
+Maduravoyal	Tamil Nadu, India	13.068	80.163	50	Q2236279
+Maebashi	Gunma, Japan	36.4	139.083	50	Q49295288
+Mafinga	Mafinga Town Council, Iringa, Tanzania	-8.3	35.294	50	Q13123829
+Mafra	Santa Catarina, Brazil	-26.111	-49.805	50	Q22040600
+Magdalena Contreras	Mexico City, Mexico	19.332	-99.211	50	Q20237086
+Magugpo Poblacion	Davao Region, Philippines	7.447	125.805	50	Q725168	Magugpo
+Maijdi	Chittagong, Bangladesh	22.867	91.1	50		Maijdee Court|Makjdi
+Maison Blanche	Île-de-France, France	48.826	2.351	50
+Majadahonda	Madrid, Spain	40.474	-3.872	50	Q24012728
+Majalengka	West Java, Indonesia	-6.836	108.228	50	Q25124701	Madjalengka
+Majie	Yunnan, China	25.032	102.638	50	Q14179558	Ma-chieh
+Malabon	National Capital Region, Philippines	14.673	120.94	50
+Malacatán	San Marcos, Guatemala	14.911	-92.058	50	Q25177760
+Malaybalay	Northern Mindanao, Philippines	8.158	125.128	50
+Malingao	Soccsksargen, Philippines	7.161	124.475	50	Q31812179
+Malingshan	Jiangsu, China	34.204	118.356	50
+Malita	Davao Region, Philippines	6.415	125.612	50		Malit
+Maltepe	Istanbul, Turkey	40.936	29.155	50	Q35723656
+Malumfashi	Katsina State, Nigeria	11.789	7.621	50	Q49277861
+Manaung	Rakhine, Myanmar	18.855	93.729	50	Q15244479	Man-aung
+Mandaluyong	National Capital Region, Philippines	14.578	121.035	50
+Mandela	Greater Accra, Ghana	5.552	-0.339	50	Q134559442
+Mandi Dabwali	Sirsa, Haryana, India	29.966	74.7	50		Mandi Dabwal
+Mandoli	Delhi, India	28.703	77.31	50
+Manfredonia	Apulia, Italy	41.631	15.919	50	Q30027178
+Mangalagiri	Andhra Pradesh, India	16.431	80.568	50	Q2349939
+Mangina	North Kivu, Democratic Republic of the Congo	0.604	29.31	50
+Mango	Jharkhand, India	22.828	86.216	50
+Manhiça	Maputo Province, Mozambique	-25.402	32.807	50	Q10323671
+Manhuaçu	Minas Gerais, Brazil	-20.258	-42.034	50	Q22040695	Manhuassú
+Manicoré	Amazonas, Brazil	-5.809	-61.3	50	Q22054582
+Manikganj	Dhaka Division, Bangladesh	23.858	90.01	50
+Manresa	Catalonia, Spain	41.728	1.824	50	Q106869503
+Mansilingan	Western Visayas, Philippines	10.631	122.979	50	Q31812266
+Mantampay	Northern Mindanao, Philippines	8.167	124.217	50	Q31812269
+Mantilla	Havana, Cuba	23.068	-82.341	50
+Maocun	Jiangsu, China	34.377	117.251	50		Mao-ts’un-chen|Mao-ts’un|Maotsuntsi
+Maozhou	Guangdong, China	22.764	113.813	50		茅洲
+Maqin County	Qinghai, China	34.474	100.245	50
+Maraimalainagar	Tamil Nadu, India	12.798	80.025	50
+Marburg an der Lahn	Hesse, Germany	50.809	8.771	50	Q32121710	Marburg
+Marechal Cândido Rondon	Paraná, Brazil	-24.556	-54.057	50	Q22040784
+Marechal Deodoro	Alagoas, Brazil	-9.71	-35.895	50	Q22017947
+Margahayukencana	West Java, Indonesia	-6.971	107.567	50	Q24879713	Margahaju|Margahajoe|Margahayu
+Margareten	Vienna, Austria	48.185	16.354	50
+Mariana	Minas Gerais, Brazil	-20.378	-43.416	50	Q22040797	Marianna
+Marianao	Havana, Cuba	23.074	-82.43	50
+Mariano	Northern Mindanao, Philippines	8.833	125.117	50	Q31812301
+Marinilla	Antioquia, Colombia	6.174	-75.336	50	Q23686103
+Marj Al Hamam	Amman, Jordan	31.903	35.846	50
+Marl	North Rhine-Westphalia, Germany	51.657	7.09	50	Q32123602
+Marne La Vallée	Île-de-France, France	48.836	2.642	50
+Marsala	Sicily, Italy	37.799	12.437	50	Q30027283
+Marseille 10	Provence-Alpes-Côte d'Azur, France	43.279	5.415	50	Q35725340	Masalia|Massalia|Massilia
+Martínez de la Torre	Veracruz, Mexico	20.071	-97.061	50	Q20270603
+Masan	Gwangju, South Korea	35.127	126.831	50
+Masasi	Mtwara, Tanzania	-10.717	38.8	50	Q25619252	Massassi
+Massa	Tuscany, Italy	44.035	10.139	50	Q49280674
+Masumbwe	Geita, Tanzania	-3.633	32.183	50	Q35726021
+Matadi	Bas-Congo, Democratic Republic of the Congo	-5.839	13.463	50	Q22448964	Matidi
+Mateare	Managua Department, Nicaragua	12.235	-86.428	50	Q131334237
+Matera	Basilicate, Italy	40.666	16.605	50	Q49280675
+Matilda Estate	Singapore	1.399	103.903	50
+Matsue	Shimane, Japan	35.483	133.05	50	Q49295290	Matsu|Matue
+Matsusaka	Mie, Japan	34.579	136.537	50	Q460829
+Matão	São Paulo, Brazil	-21.603	-48.366	50	Q22040917	Mattão
+Maun	North-West, Botswana	-19.983	23.417	50	Q21858749
+Mauá	São Paulo, Brazil	-23.668	-46.461	50
+Maués	Amazonas, Brazil	-3.384	-57.719	50	Q22018095
+Mawlai-Mawïong	Meghalaya, India	25.623	91.882	50		Mawlai
+Mayagüez	Puerto Rico	18.201	-67.14	50	Q49286600	Mayagueez
+Mazara del Vallo	Sicily, Italy	37.655	12.59	50	Q49286610
+Mazatenango	Suchitepeque, Guatemala	14.534	-91.503	50	Q25177815
+Mechelen	Flanders, Belgium	51.026	4.478	50	Q21765751	Malines
+Mendaha	Jambi, Indonesia	-1.016	103.593	50	Q24879558	Mandahara
+Micheng	Yunnan, China	25.343	100.487	50		弥城
+Minhang	Shanghai, China	31.109	121.375	50		闵行
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		Makkabim|Makkabbim|Makkabbim Re‘ut
+Mohammadpur	Rajshahi Division, Bangladesh	24.898	88.528	50		Mahammadpur
+Msalatah	Al Marqab, Libya	32.583	14.036	50		Masallātah
+Muadamiyat al-Sham	Rif-dimashq, Syria	33.465	36.202	50		Ma’adamiet Shih|Ma‘ddamīyah
+Neue Neustadt	Saxony-Anhalt, Germany	52.15	11.633	50	Q1979660	Magdeburg-Neustadt
+Neyagawa	Osaka, Japan	34.766	135.628	50	Q49357726	寝屋川|寝屋川市
+Padre Hurtado	Santiago Metropolitan, Chile	-33.568	-70.806	50		Marruecoa|Marruecos
+Palma	Balearic Islands, Spain	39.569	2.65	50		Madina Mayurqa
+Ridgewood	New York, United States	40.7	-73.906	50	Q7332840	Evergreen
+Shangsi	Guangxi, China	22.156	107.98	50		思阳
+Taman Melawati	Selangor, Malaysia	3.211	101.748	50		Malawati
+Tekstylnyk	Donetsk, Ukraine	47.946	37.698	50		Malen'kyi V'yetnam|Malenkyi Vietnam
+Thi Tran Mao Khe	Quảng Ninh, Vietnam	21.059	106.593	50		Mạo Khê
+Ulan-Ude	Buryatiya Republic, Russia	51.826	107.6	50	Q6816
+Ullagaram	Tamil Nadu, India	12.979	80.197	50
+Ulu Bedok	Singapore	1.333	103.933	50
+Valença	Rio de Janeiro, Brazil	-22.246	-43.7	50	Q22030805	Marquês de Valença
+Yaroslavskiy	Moscow, Russia	55.883	37.717	50	Q4278668	Malyye Mytishchi
+Yuzhou	Henan, China	34.155	113.468	50	Q49279625	颍川
+Zayed City	Abu Dhabi, United Arab Emirates	23.654	53.705	50		Madīnat Zā’id|Madīnat Zāyid
+Zhefang	Yunnan, China	24.267	98.283	50		Mang-che-pan
+Évry	Île-de-France, France	48.633	2.44	50
+Ŭllyul	South Hwanghae, North Korea	38.514	125.19	50
+Marano di Napoli	Campania, Italy	40.897	14.188	50	Q72221	Marano
+Keskin	Kırıkkale, Turkey	39.673	33.614	50	Q596731	Maden
+Maych’ew	Tigray, Ethiopia	12.787	39.542	50	Q3111786	Maych’awu|Maichew|Mai Ciò|Mai Chio|Mai Keu|Mai Ceu|Maitchew
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525
+Mankweng	Limpopo, South Africa	-23.884	29.706	49
+Majalgaon	Maharashtra, India	19.155	76.21	49	Q2546703	Manjlegaon
+Megion	Khanty-Mansia, Russia	61.034	76.107	49	Q158405	Maron|Mayon
+Martaban	Mon, Myanmar	16.528	97.616	49	Q1950091	Marteban
+Maricopa	Arizona, United States	33.058	-112.048	49	Q79877
+Mahalapye	Central, Botswana	-23.104	26.814	48	Q170724	Mahalatswe
+Mao	Valverde Province, Dominican Republic	19.549	-71.078	48	Q23765188
+Mahnar Bazar	Bihar, India	25.61	85.481	48
+Mit Salsil	Dakahlia, Egypt	31.168	31.801	48		ميت سلسيل
+Babolsar	Mazandaran, Iran	36.699	52.65	48	Q643187	Mashhadsar|Mashhad-i-Sar
+Maracaju	Mato Grosso do Sul, Brazil	-21.614	-55.168	48	Q22040738
+Masbate	Bicol Region, Philippines	12.372	123.625	47
+Mairinque	São Paulo, Brazil	-23.546	-47.183	47	Q22064666	Mayrink
+Cutral-Có	Neuquen, Argentina	-38.934	-69.231	47	Q970536	Eva Perón
+Matsulu	Mpumalanga, South Africa	-25.523	31.357	47
+Marseille 04	Provence-Alpes-Côte d'Azur, France	43.302	5.401	47	Q230094	Marseille 4eme|Marseille 4e|Marseille 4
+Marine Parade	Singapore	1.303	103.908	47	Q6764201	Mǎlín Bǎiliè
+Ambah	Madhya Pradesh, India	26.704	78.227	47	Q583837	અંબાહ|ಅಂಬಾಹ್|అంబా
+Mata de São João	Bahia, Brazil	-12.53	-38.299	47	Q22040910	Matta de São João
+Mandeville	Manchester, Jamaica	18.042	-77.507	47	Q1807660	Mandivl
+Mattanur	Kerala, India	11.93	75.572	47	Q2475713	Mattannur
+Madison	Alabama, United States	34.699	-86.748	47	Q79987
+Manakara	Fitovinany Region, Madagascar	-22.149	48.011	47	Q991066	Manankara
+Mansfield	Ohio, United States	40.758	-82.515	47	Q983698
+Middletown	Connecticut, United States	41.562	-72.651	47	Q49192	Mattabeseck|Mattabesset|Mattabesett
+Maku	Bushehr, Iran	27.849	52.423	47		Makon|Makku|Māhkūh
+Maku	West Azerbaijan, Iran	39.29	44.46	47	Q720318
+Manvi	Karnataka, India	15.991	77.05	46	Q2451070
+Manglaur	Uttarakhand, India	29.791	77.878	46	Q2552130
+Makakilo / Kapolei / Honokai Hale	Hawaii, United States	21.337	-158.097	46
+Mangshi	Yunnan, China	24.453	98.57	46	Q1023762	Mang-shih-chieh|Mang-shih|Mang City
+Everett	Massachusetts, United States	42.408	-71.054	46	Q54151
+Mahmudabad	Uttar Pradesh, India	27.292	81.118	46	Q1925034
+Mairena del Aljarafe	Andalusia, Spain	37.345	-6.064	46	Q24014354
+Marromeu	Sofala, Mozambique	-18.291	35.945	46	Q1102996	Marrumeu
+Masi-Manimba	Kwilu, Democratic Republic of the Congo	-4.775	17.891	46	Q15250252
+Martigues	Provence-Alpes-Côte d'Azur, France	43.407	5.055	46	Q237516
+Mauriti	Ceará, Brazil	-7.389	-38.774	46		Maurity
+Yefremov	Tula Oblast, Russia	53.138	38.119	45	Q135809	Ефремов
+Marseille 03	Provence-Alpes-Côte d'Azur, France	43.303	5.376	45	Q223135	Marseille 3eme|Marseille 3e|Marseille 3
+Masagua	Escuintla, Guatemala	14.203	-90.848	45	Q25177799
+Mangbwalu	Ituri, Democratic Republic of the Congo	1.945	30.039	45
+Mafeteng	Lesotho	-29.823	27.237	45	Q1013379
+Mangaratiba	Rio de Janeiro, Brazil	-22.96	-44.041	45	Q22040674	Mangalatiba
+Moatize	Tete, Mozambique	-16.115	33.729	45	Q1289776	Maotize
+Mamanguape	Paraíba, Brazil	-6.839	-35.126	45	Q22017771
+Maroantsetra	Analanjirofo, Madagascar	-15.435	49.738	45	Q118175
+Masuda	Shimane, Japan	34.667	131.85	45	Q753731
+Marhanets	Dnipropetrovsk, Ukraine	47.631	34.624	45	Q610813
+Marau	Rio Grande do Sul, Brazil	-28.449	-52.2	45	Q22040765
+Maragogipe	Bahia, Brazil	-12.778	-38.919	45	Q22040746	Maragojipe
+May Pen	Clarendon, Jamaica	17.965	-77.245	45	Q1677434
+Maradu	Kerala, India	9.937	76.324	45
+Marseille 05	Provence-Alpes-Côte d'Azur, France	43.296	5.401	45	Q238661	Marseille 5eme|Marseille 5e|Marseille 5
+Mae Sot	Tak, Thailand	16.717	98.567	45	Q1015445	Mae Saut|Mae Sord
+Mach	Balochistan, Pakistan	29.864	67.33	45	Q639806
+Mawlaik	Sagaing Region, Myanmar	23.643	94.405	45
+Magdanly	Lebap, Turkmenistan	37.807	66.057	45	Q1023619
+Angul	Odisha, India	20.841	85.102	44	Q518237	ಅಂಗುಲ್|अंगुल|అంగుల్|અંગુલ
+Mantes-la-Jolie	Île-de-France, France	48.99	1.717	44	Q207253	Mantes-Sur-Seine|Mantes|Mantes-Gassicourt
+Marino	Lazio, Italy	41.77	12.659	44	Q30027266
+Malemba	Lualaba, Democratic Republic of the Congo	-10.378	24.545	44
+Mutubas	Kafr el-Sheikh, Egypt	31.294	30.522	44		Maţūbas
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	Madras Saint Thomas Mount
+Nova Viçosa	Bahia, Brazil	-17.892	-39.372	44	Q22038561	Marobá
+Kanuru	Krishna, Andhra Pradesh, India	16.286	81.255	44	Q2564832	কনুরু
+Masalani	Tana River County, Kenya	-1.694	40.17	44	Q6782500	Massalani
+Maruobara	Shizuoka, Japan	34.739	138.143	44		Makinohara
+Malgobek	Ingushetiya Republic, Russia	43.511	44.591	43	Q157955
+Marseille 06	Provence-Alpes-Côte d'Azur, France	43.288	5.379	43	Q35725308	Marseille 6eme|Marseille 6e|Marseille 6
+Mahallat	Markazi, Iran	33.911	50.453	43	Q613306
+Mariinsk	Kuzbass, Russia	56.21	87.732	43	Q49771
+Malmesbury	Western Cape, South Africa	-33.461	18.727	43	Q3113320
+Izúcar de Matamoros	Puebla, Mexico	18.602	-98.462	43	Q2686100	Matamoros de Izúcar
+Mahabubabad	Telangana, India	17.597	80.002	43	Q6732721	Mahboobabad|Mahbūbābād
+Maniwa	Okayama, Japan	35.106	133.72	43
+Manacor	Balearic Islands, Spain	39.57	3.21	43
+Machalí	O'Higgins Region, Chile	-34.181	-70.649	43	Q23660247
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	白朗县
+Famagusta	Ammochostos, Cyprus	35.125	33.941	43	Q193190	Magosa|Mağusa
+Thangadh	Gujarat, India	22.574	71.199	43	Q2231030	થાનગઢ|थानगढ़|ଥାନଗଡ଼
+Maubin	Ayeyarwady, Myanmar	16.731	95.654	42	Q3300083	Ma-oo-beng|Manbin
+Aland	Karnataka, India	17.564	76.569	42	Q2738477	అలాంద్
+Mali	Gansu, China	34.665	104.698	42~
+Malianzhuang	Shandong, China	37.075	120.463	42	Q14725754	Ma-lien-chuang
+Canning	West Bengal, India	22.314	88.665	42	Q4886236	कैनिंग
+Khairabad	Uttar Pradesh, India	27.527	80.755	42	Q599786	கைராபாத்
+Kannad	Maharashtra, India	20.257	75.138	42	Q2340084	કન્નડ|कन्नड|కన్నాడ్
+Maquela do Zombo	Uíge, Angola	-6.057	15.11	42		Maquela|Maguela do Zombo|Makello do Zombo
+Maragondon	Calabarzon, Philippines	14.273	120.738	42	Q62776	Maragandon
+Manica	Mozambique	-18.934	32.876	42	Q383170
+Mahé	Kerala, India	11.702	75.535	42	Q277480	Mayyazhi
+Manassas	Virginia, United States	38.751	-77.475	42	Q511876	Manassa Junction
+Manjo	Littoral, Cameroon	4.843	9.822	42	Q3285999
+Evere	Brussels Capital, Belgium	50.874	4.399	42	Q321718
+Marovoay	Boeny, Madagascar	-16.111	46.644	42	Q1902425
+Mankesim	Central, Ghana	5.272	-1.015	42	Q6750511	Mankessim
+Manicaragua	Villa Clara Province, Cuba	22.15	-79.979	42	Q2573328
+Massiogo	Sikasso, Mali	10.306	-6.11	41
+Marana	Arizona, United States	32.437	-111.225	41	Q762743
+Masantol	Central Luzon, Philippines	14.896	120.709	41	Q55710
+Madinat Wadi an Natrun	Beheira, Egypt	30.377	30.35	41
+Malilipot	Bicol Region, Philippines	13.319	123.739	41	Q493132
+Mankato	Minnesota, United States	44.159	-94.009	41	Q913243
+Marseille 01	Provence-Alpes-Côte d'Azur, France	43.298	5.384	41	Q161732	Marseille 1er|Marseille 1
+Machadinho d'Oeste	Rondônia, Brazil	-9.444	-61.981	41
+Mozdok	North Ossetia–Alania, Russia	43.74	44.652	41	Q46639	Masdok
+Manurewa	Auckland, New Zealand	-37.018	174.88	41	Q6753177
+Turaif	Northern Borders Region, Saudi Arabia	31.673	38.664	41	Q27255	Maḩaţţat aţ Ţurayf|Maḩaţţat al Ţurayf
+Sighetu Marmaţiei	Maramureş, Romania	47.932	23.886	41	Q16898380	Marmaroš Sihot|Máramarossziget|Marmarosska|Maramaros Szighet
+Maplewood	Minnesota, United States	44.953	-92.995	41	Q990856
+Mai Dich	Hanoi, Vietnam	21.033	105.783	41
+Manapparai	Tamil Nadu, India	10.608	78.426	41	Q2554965	Manaparai
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Makdaharn
+Mamatid	Calabarzon, Philippines	14.235	121.159	40	Q31812205
+Marcianise	Campania, Italy	41.031	14.299	40	Q30027234
+Maihar	Madhya Pradesh, India	24.266	80.761	40	Q747140
+Marlboro	New Jersey, United States	40.315	-74.246	40	Q20657273
+Mapusa	Goa, India	15.592	73.809	40	Q2087705
+Maştağa	Baki, Azerbaijan	40.53	50.006	40	Q4026905	Mashtagi|Mashtaghy|Mashtaga
+Maner	Bihar, India	25.646	84.873	40	Q2317827
+Malur	Karnataka, India	13.003	77.938	40	Q775609
+Mayyanad	Kerala, India	8.837	76.645	40
+Mappilaiurani	Tamil Nadu, India	8.836	78.135	40
+Mahanoro	Atsinanana, Madagascar	-19.9	48.8	40	Q2480166
+Melur	Tamil Nadu, India	10.032	78.339	40	Q2554919	Mailore
+Mapinga	Pwani, Tanzania	-6.6	39.067	40
+Massakory	Hadjer-Lamis, Chad	12.998	15.732	40	Q2498357	Massakori
+Marlborough	Massachusetts, United States	42.346	-71.552	40~	Q54189
+Maarssen	Utrecht, The Netherlands	52.139	5.042	40	Q932008	Maarsen
+Huixian Chengguanzhen	Gansu, China	33.768	106.081	40		徽县城关镇|徽县
+Mangalia	Constanța County, Romania	43.816	28.577	40	Q16898204	Mangalla
+Afşin	Kahramanmaraş, Turkey	38.248	36.914	40	Q138429385	Efsus
+Manakunnam	Kerala, India	9.886	76.373	40
+Mangbang	Yunnan, China	24.932	98.67	39
+Mantua	Lombardy, Italy	45.16	10.798	39	Q16204	Mantova|Mantoue
+Manggar	Bangka–Belitung Islands, Indonesia	-2.883	108.267	39	Q10904232
+Möng Yawng	Shan State, Myanmar	21.179	100.358	39	Q6899442	Maingyaung
+Al Manqaf	Al Ahmadi, Kuwait	29.096	48.133	39	Q4116005	Manqaf
+Metlaoui	Gafsa, Tunisia	34.321	8.402	39	Q983673	Matlaoui|متلوي
+Maintal	Hesse, Germany	50.15	8.833	39
+Menzel Temime	Nabeul Governorate, Tunisia	36.782	10.988	39	Q764435	Manzil Tamīm
+Majenang	Central Java, Indonesia	-7.298	108.764	39	Q24879430	Madjenang
+Marataizes	Espírito Santo, Brazil	-21.043	-40.824	39	Q22040763
+Gongping	Chongqing, China	31.127	109.197	39	Q10892901	川主宫
+Massy	Île-de-France, France	48.727	2.283	39
+Pirmam	Erbil, Iraq	36.385	44.197	39		صلاح الدين
+Marcq-en-Barœul	Hauts-de-France, France	50.667	3.083	39	Q271649	Marquette-en-Baroeul|Marq-en-Baroeul|Marq|Marcq
+Maibara	Shiga, Japan	35.317	136.283	38	Q824020	Maihara
+Ma‘ale Adummim	West Bank, Palestinian Territory	31.777	35.299	38		Ma‘ale Ha‘adumim
+Martinez	California, United States	38.019	-122.134	38	Q506439
+Malavalli	Karnataka, India	12.386	77.06	38	Q2451117
+Madinat `Isa	Southern Governorate, Bahrain	26.174	50.548	38	Q1017673
+Mabote	Berea, Lesotho	-29.279	27.524	38
+Masamba	South Sulawesi, Indonesia	-2.554	120.328	38	Q26730702	Masambe
+Ulianópolis	Pará, Brazil	-3.742	-47.495	38
+Madaoua	Tahoua Region, Niger	14.073	5.96	38	Q1883198	Madawa
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138
+Mateus Leme	Minas Gerais, Brazil	-19.986	-44.428	38	Q22040931	Matheus Leme
+Mango	Savanes, Togo	10.359	0.471	38	Q1392195	Maŋgʊ tɛtʊ
+Haedo	Buenos Aires, Argentina	-34.642	-58.592	38	Q635862	Mariano J. Haedo
+Mombaça	Ceará, Brazil	-5.743	-39.627	38	Q22018292	Maria Pereira
+Massapê	Ceará, Brazil	-3.523	-40.343	38
+Martina Franca	Apulia, Italy	40.704	17.338	38	Q30027299
+Machado	Minas Gerais, Brazil	-21.675	-45.92	38	Q22040564
+Mae Chan	Chiang Rai, Thailand	20.147	99.853	38	Q15310472
+Kawanoecho	Ehime, Japan	34.017	133.578	38	Q1132104	川之江町
+Matozinhos	Minas Gerais, Brazil	-19.558	-44.081	38	Q22037937	Mattosinhos
+Mandeni	KwaZulu-Natal, South Africa	-29.147	31.414	38	Q1888978
+Sun City	Arizona, United States	33.598	-112.272	37	Q1006586	Marinette
+Matamey	Zinder Region, Niger	13.423	8.475	37	Q1009529
+Malayinkeezhu	Kerala, India	8.49	77.037	37
+Marion	Iowa, United States	42.034	-91.598	37	Q955933
+Mananara	Analanjirofo, Madagascar	-16.169	49.766	37	Q657286
+Mableton	Georgia, United States	33.819	-84.582	37	Q2656942
+Great Malvern	England, United Kingdom	52.112	-2.325	37	Q1004173	Malvern
+Marratxí	Balearic Islands, Spain	39.621	2.725	37	Q23984059
+Malbork	Pomerania, Poland	54.036	19.027	37	Q146820
+Dashtobod	Jizzakh Region, Uzbekistan	40.127	68.494	36	Q3560309	Ul’yanovo
+Matale	Central Province, Sri Lanka	7.47	80.622	36	Q1540498	Māttaḷai
+Masohi	Maluku, Indonesia	-3.298	128.969	36
+Mangotsfield	England, United Kingdom	51.488	-2.504	36	Q2635933
+Maia	Porto, Portugal	41.236	-8.62	36	Q49286420
+Marion	Ohio, United States	40.589	-83.129	36	Q985636
+M’Daourouch	Souk Ahras, Algeria	36.078	7.82	36		Madauros
+Mattapan	Massachusetts, United States	42.272	-71.087	36	Q1499193	Matapan
+Marsabit	Marsabit County, Kenya	2.335	37.991	36	Q1709128
+Maasmechelen	Flanders, Belgium	50.965	5.695	36		Massmechelen
+Maspalomas	Canary Islands, Spain	27.761	-15.586	36	Q580743
+Mahalingapur(Rural)	Karnataka, India	16.389	75.109	36	Q63254836	Mahālingpur
+Malpura	Rajasthan, India	26.284	75.365	36	Q2544554
+Marseille 07	Provence-Alpes-Côte d'Azur, France	43.283	5.36	36	Q259408	Marseille 7e arrondissement|Marseille 7eme|Marseille 7e|Marseille 7
+Madayi	Puducherry, India	12.034	75.238	36
+Marignane	Provence-Alpes-Côte d'Azur, France	43.417	5.215	36	Q243317	Marignanc|Marinhana
+Develi	Kayseri, Turkey	38.391	35.492	36	Q1012921	Everek|Evrek
+Manhattan Beach	California, United States	33.885	-118.411	36	Q568610
+Mannar	Northern Province, Sri Lanka	8.989	79.878	36	Q1280127	Manaar|Manar
+Marialva	Paraná, Brazil	-23.485	-51.792	36	Q22040794
+Martinez	Georgia, United States	33.517	-82.076	36	Q2130062
+San Jose	Bicol Region, Philippines	13.35	123.55	36~	Q31504892	Macaagnay
+Madipakkam	Tamil Nadu, India	12.962	80.199	36	Q2231394
+Sosa	Chiba, Japan	35.715	140.553	36		匝瑳|匝瑳市
+Ambasamudram	Tamil Nadu, India	8.711	77.452	36	Q590143	അംബാസമുദ്രം|અંબાસુમુદ્રમ|ಅಂಬಾಸಮುದ್ರಂ|అంబసముద్రం
+Hot Springs	Arkansas, United States	34.504	-93.055	36	Q79924	Man-a-tak-a
+Mâcon	Bourgogne-Franche-Comté, France	46.314	4.828	35	Q174247
+Marvila	Lisbon, Portugal	38.74	-9.102	35
+Pilar	Alagoas, Brazil	-9.597	-35.957	35	Q22015458	Manguaba
+Mahemdavad	Gujarat, India	22.824	72.756	35	Q2233469
+Mapo	Jiangsu, China	34.517	117.067	35		Ma-p’o-chi
+Manali	Tamil Nadu, India	13.167	80.267	35	Q986582
+Mazarrón	Murcia, Spain	37.599	-1.315	35	Q24012543
+Matinhos	Paraná, Brazil	-25.832	-48.54	35
+Tunceli	Turkey	39.099	39.544	35	Q202195	Mameki|Mamiki|Mamekiye
+Magaria	Zinder Region, Niger	12.998	8.91	35	Q1003540
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Maikulaung|Mae Khlaung|Maklong|Mae Klong
+Marancheri	Kerala, India	10.741	75.971	35
+Magu	Mwanza, Tanzania	-2.591	33.446	35
+Malakwal City	Punjab, Pakistan	32.555	73.212	35	Q35723243
+Marijampolė	Marijampolė County, Lithuania	54.558	23.35	35	Q1351046	Mariampolės|Mariampolė|Mariyampol’|Mariyampole|Mariampol’|Marjampol
+Mafinga	Iringa Rural, Iringa, Tanzania	-7.25	35.067	35	Q35722398
+Torrington	Connecticut, United States	41.801	-73.121	35	Q755151	Mast Swamp
+São José do Belmonte	Pernambuco, Brazil	-7.861	-38.76	35	Q22013941	Manissobal|Maniçobal
+Dupnitsa	Kyustendil, Bulgaria	42.265	23.117	35	Q405279	Marek
+Mascouche	Quebec, Canada	45.75	-73.6	35	Q141748
+Malakwal	Punjab, Pakistan	32.554	73.213	35	Q446394
+Maddaloni	Campania, Italy	41.036	14.382	35	Q30026828
+Makouda	Tizi Ouzou, Algeria	36.786	4.063	35	Q3280947	Macouda
+Mandaguari	Paraná, Brazil	-23.521	-51.682	35	Q22064166
+Minas de Matahambre	Pinar del Río, Cuba	22.587	-83.946	34	Q12894454	Matahambre
+Margate	KwaZulu-Natal, South Africa	-30.864	30.371	34	Q631231
+Macuelizo	Santa Bárbara Department, Honduras	15.313	-88.541	34	Q25271882
+Angamaly	Kerala, India	10.191	76.388	34	Q530464	अंगमालि|अंगमली|ಅಂಗಮಾಲಿ
+Maravatío de Ocampo	Michoacán, Mexico	19.892	-100.442	34	Q20250866	Maravatío
+Mehidpur	Madhya Pradesh, India	23.489	75.658	34	Q2311223	Mahidpur
+Mãe do Rio	Pará, Brazil	-2.046	-47.551	34
+Kaoma	Western Province, Zambia	-14.783	24.8	34	Q1728285	Mankoye|Mankoya
+Manapla	Western Visayas, Philippines	10.958	123.123	34	Q195418	Manapala
+Matuail	Dhaka Division, Bangladesh	23.712	90.46	34	Q6791945
+Mahriz	Yazd Province, Iran	31.584	54.443	34	Q888964
+Malajkhand	Madhya Pradesh, India	22.052	80.716	34
+Mawlamyinegyunn	Ayeyarwady, Myanmar	16.377	95.265	34	Q27698203	Mawlamyainggyun
+Salto	Buenos Aires, Argentina	-34.292	-60.255	34	Q1025531	Marcelino Ugarte
+Matões	Maranhão, Brazil	-5.519	-43.199	34
+Olney	Maryland, United States	39.153	-77.067	34	Q754434	Machanicsville
+Hadjout	Tipaza, Algeria	36.513	2.414	34	Q3125565	Marengo
+Madruga	Mayabeque, Cuba	22.91	-81.857	34	Q23793981
+Marmaris	Muğla, Turkey	36.855	28.274	34	Q209908	Mararis|Marmarice
+Maubeuge	Hauts-de-France, France	50.279	3.973	34	Q138648
+Maromandia	Sofia, Madagascar	-14.217	48.083	34	Q283495
+Maruoka	Fukui, Japan	36.153	136.27	34	Q177273
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416
+Thana Bhawan	Uttar Pradesh, India	29.586	77.418	33	Q2231193	থানা ভবন|थाना भवन|ଥାନା ଭବନ
+Mawang	Chongqing, China	28.893	108.951	33	Q11175714	Ma-wang-ch’ang
+Kandana	Western Province, Sri Lanka	7.048	79.894	33	Q6361287	கந்தானை
+San Sebastián de Mariquita	Tolima Department, Colombia	5.199	-74.893	33	Q23686108	Mariquita
+Macuba	Western Province, Rwanda	-2.293	29.188	33
+Maragogi	Alagoas, Brazil	-9.012	-35.222	33	Q22017908	Maragogy
+Manghit	Karakalpakstan, Uzbekistan	42.116	60.06	33	Q3544447	Mangyt|Mangit
+Marrero	Louisiana, United States	29.899	-90.1	33	Q1902531
+Manendragarh	Chhattisgarh, India	23.213	82.202	33
+Manitowoc	Wisconsin, United States	44.089	-87.658	33	Q536759
+Badr	Cairo, Egypt	30.136	31.715	33	Q12197650	Madīnat Badr
+Marks	Saratov Oblast, Russia	51.71	46.746	33	Q158357
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Madan
+Moninnpébougou	Ségou, Mali	14.151	-5.521	33	Q1764824	Manimpé
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754	કૈમગજ
+Maassluis	South Holland, The Netherlands	51.923	4.25	33	Q497130
+Mamun	Punjab, India	32.282	75.698	33
+Kholmsk	Sakhalin Oblast, Russia	47.046	142.049	33	Q197609	Maoka|Mauka
+Maloyaroslavets	Kaluga Oblast, Russia	55.015	36.472	33	Q158005	Malojaroslawez
+Mason	Ohio, United States	39.36	-84.31	33	Q986779
+Al Abyar	Al Marj, Libya	32.19	20.597	33	Q1050731	Madīrat al Abyār
+Manuguru	Telangana, India	17.93	80.827	33	Q2483781	Manugur
+Shimada	Kumamoto, Japan	32.757	130.79	33		Mashiki
+Ulliyeri	Kerala, India	11.452	75.767	33
+Mateur	Bizerte Governorate, Tunisia	37.04	9.666	32		Matem|Māţir
+Manwath	Maharashtra, India	19.301	76.497	32	Q2546880	Mānwat
+Mazeikiai	Telsiai, Lithuania	56.317	22.333	32	Q203675	Mazheykyay|Mažeikių
+Almora	Uttarakhand, India	29.597	79.659	32	Q588817	અલમોડા|अल्मोड़ा|ಅಲ್ಮೋರ|अलमोडा|अल्मोडा|ਅਲਮੋੜਾ|அல்மோரா
+Anta	Rajasthan, India	25.15	76.3	32	Q585836	अंटाह
+Mawu	Chongqing, China	29.593	107.313	32
+Madhapar	Gujarat, India	23.238	69.699	32
+Macia	Gaza Province, Mozambique	-25.027	33.099	32	Q2653584
+Masyaf	Hama, Syria	35.065	36.341	32	Q825818	Maşşīyaf|Massyaf|Massiâf|Masyāb|Masyad
+Manamadurai	Tamil Nadu, India	9.673	78.471	32	Q2444092	Manamadura
+Massillon	Ohio, United States	40.797	-81.522	32	Q992289	Massilon|Masillon|Massillion
+Florence	Kentucky, United States	38.999	-84.627	32	Q985560	Maddontwon|Maddensville|Maddentown
+Kawasan Penempatan Ulu Benut Lima	Johor, Malaysia	1.744	103.321	32		Ulu Benut 5
+Kawasan Penempatan Ulu Benut Tiga	Johor, Malaysia	1.75	103.277	32		Ulu Benut 3
+Kawasan Penempatan Ulu Sungai Benut	Johor, Malaysia	1.754	103.28	32		Ulu Benut Sungai
+Macuspana	Tabasco, Mexico	17.761	-92.595	32	Q1962453
+Mascalucia	Sicily, Italy	37.575	15.05	32	Q478384
+Ma`arratmisrin	Idlib, Syria	36.012	36.672	32	Q6721179	Maarrat al Masrin|Maarret Misrine|Maarat Missrin|Ma‘arrat Misriyn|Maarret el Mesrine|Ma‘arrat Mişrīn|Ma'arrat Shemarin|Marshemarin
+Mannanchori	Kerala, India	9.572	76.352	32		Mannanchery
+Macau	Rio Grande do Norte, Brazil	-5.115	-36.634	32	Q22017659
+Puerto Iguazú	Misiones, Argentina	-25.599	-54.574	32	Q55378	Eva Perón
+Manouba	Tunisia	36.81	10.096	32	Q27159	Manūbah
+Malkapur	Satara Division, Maharashtra, India	17.262	74.176	32
+Makhdumpur	Bihar, India	25.066	84.972	32	Q2453320
+Maḩallat Damanah	Dakahlia, Egypt	31.073	31.495	32		Mahallet Damaha|Maḥâllet Damana|Maḩallat Dimnah
+Mamu Kanjan	Punjab, Pakistan	30.83	72.799	32	Q6745993
+Palmeiras de Goiás	Goiás, Brazil	-16.805	-49.926	32	Q22037124	Mataúna
+Maur	Punjab, India	30.083	75.25	32	Q3852404
+Mahmudabad	Mazandaran, Iran	36.632	52.263	32	Q862511
+Ulundi	KwaZulu-Natal, South Africa	-28.335	31.416	32	Q1013421
+Mariakani	Kilifi County, Kenya	-3.863	39.475	32	Q6761771
+Evergem	Flanders, Belgium	51.113	3.71	32	Q31579974	Everghem Rabot
+Ambad	Maharashtra, India	19.613	75.789	32	Q583887	અંબાડ|ಅಂಬಾದ್|अंबड|అంబడ్
+Mandaguaçu	Paraná, Brazil	-23.347	-52.095	31	Q22040636
+Makiki / Lower Punchbowl / Tantalus	Hawaii, United States	21.318	-157.831	31		Makiki
+Marapong	Limpopo, South Africa	-23.655	27.625	31
+Maluso	Autonomous Region in Muslim Mindanao, Philippines	6.543	121.875	31	Q802142
+Mangistau	Mangystau, Kazakhstan	43.691	51.322	31		Mangyshlak|Mangghyshlaq|Manghyshlaq|Mangghystaū
+Maralal	Samburu County, Kenya	1.097	36.698	31	Q2341879
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	Marsa el Brega|Marsá al Burayqah|Marsa Brega|Marsa Bregha
+Mehdya	Rabat-Salé-Kénitra, Morocco	34.256	-6.673	31		Mahdia Plage
+Al Mahawil	Babil, Iraq	32.661	44.409	31	Q2507006	Mahawil
+Mankachar	Meghalaya, India	25.533	89.864	31	Q720860	Manikarchar
+Malakanagiri	Odisha, India	18.364	81.888	31	Q2366445	Malkanagiri|Malakangairi|Mālkāngiri
+Mangrulpir	Maharashtra, India	20.314	77.342	31	Q2546668	Mangrūl Pīr
+Magba	West, Cameroon	5.95	11.217	31	Q6729772
+Mamporal	Miranda, Venezuela	10.366	-66.134	31	Q1008963	Manporal
+Massafra	Apulia, Italy	40.586	17.116	31	Q30027351
+Manavadar	Gujarat, India	21.498	70.138	31	Q1330938	Manawadar
+Macerata	The Marches, Italy	43.298	13.453	31	Q49280665
+Maduranthakam	Tamil Nadu, India	12.512	79.885	31	Q2242785	Madurāntakam
+Ithaca	New York, United States	42.441	-76.497	31	Q217346	Markle's Flats
+Wattala	Western Province, Sri Lanka	6.989	79.892	31	Q7974929	வத்தளை
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714	કૈજ
+Matthews	North Carolina, United States	35.117	-80.724	31	Q2028173
+Manchester	Connecticut, United States	41.776	-72.521	31~	Q753909
+Mahrajganj	Maharajganj, Uttar Pradesh, India	27.145	83.562	31	Q1026177	Mahārāganj
+Masaki	Ehime, Japan	33.788	132.711	31	Q1350953
+Mairo Inya	Nyandarua County, Kenya	0.025	36.409	31
+Manises	Valencia, Spain	39.491	-0.463	31	Q24017159
+Oued Sly	Chlef, Algeria	36.101	1.199	31	Q1649555	Malakoft
+Murzuk	Murzuq, Libya	25.916	13.918	30	Q526822	Marzūq
+Effiduase	Ashanti, Ghana	6.847	-1.396	30	Q5347451
+Kaysville	Utah, United States	41.035	-111.939	30	Q482516	Maysville
+Kasba	Bihar, India	25.856	87.538	30	Q2231019	কসবা|कसबा
+Mambali	Tabora, Tanzania	-4.55	32.683	30
+Manawar	Madhya Pradesh, India	22.236	75.089	30	Q2446481
+Mosonmagyaróvár	Győr-Moson-Sopron, Hungary	47.868	17.27	30	Q207406	Magyaróvár
+Madukkarai	Tamil Nadu, India	10.906	76.963	30	Q2236242	Madukarai
+Mansa	Gujarat, India	23.426	72.657	30	Q720211
+Mampikony	Sofia, Madagascar	-16.092	47.647	30	Q1099436	Mampikomy
+Madison Heights	Michigan, United States	42.486	-83.105	30	Q1013267	Madison Hts
+Muborak	Qashqadaryo, Uzbekistan	39.255	65.153	30	Q599533	Maburek
+Ulaangom	Uvs Province, Mongolia	49.981	92.067	30	Q822815	Ulaanggom|Ulaan Goom|Ulangom|Ulan Kan|Ulankom
+Minudasht	Golestan, Iran	37.23	55.372	30	Q2718241	مينودشت
+Maros	South Sulawesi, Indonesia	-5.006	119.573	30	Q185689	Maroesoe
+Masany	Chernihiv Oblast, Ukraine	51.533	31.231	30		Massan’
+Tulu Bolo	Oromiya, Ethiopia	8.667	38.217	30	Q4465171	Masno Gabado
+Marhaura	Bihar, India	25.973	84.868	30	Q2560728
+Marigliano	Campania, Italy	40.925	14.456	30	Q30027260
+Malvar	Calabarzon, Philippines	14.045	121.159	30
+Mandali	Diyala, Iraq	33.748	45.555	30	Q1382440
+Mavoor	Kerala, India	11.267	75.917	30	Q2475602
+Mathba	Barisal Division, Bangladesh	22.286	89.959	30	Q4285105	Matbāri|Matbaria
+Mekla	Tizi Ouzou, Algeria	36.682	4.264	30	Q1649145	Maqlaʿ
+Abqaiq	Eastern Province, Saudi Arabia	25.934	49.669	29	Q27177	Madinat Abqaiq
+Maynaguri	West Bengal, India	26.563	88.82	29	Q587516	Maināguri
+Malakoff	Île-de-France, France	48.82	2.3	29	Q253721
+Marfil	Guanajuato, Mexico	20.998	-101.285	29	Q20145219
+Machiya	Tokyo, Japan	35.748	139.781	29
+Mapun	Mimaropa, Philippines	6.975	118.514	29	Q155241	Mahalu
+Kampong Masjid Tanah	Melaka, Malaysia	2.35	102.117	29	Q1981796	Masjid Tanah
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	Marigaon
+Madhugiri	Karnataka, India	13.66	77.212	29	Q2238951	Maddagiri
+Makak	Centre, Cameroon	3.55	11.033	29	Q3280642	Maka
+Mahendragarh	Haryana, India	28.269	76.153	29	Q2249788
+Maó	Balearic Islands, Spain	39.889	4.266	29	Q23984458
+Mastung	Balochistan, Pakistan	29.8	66.846	29	Q2592655
+Marion	Indiana, United States	40.558	-85.659	29	Q286068
+Paripiranga	Bahia, Brazil	-10.688	-37.862	29	Q22037341	Malhada Vermelha
+Maki	Niigata, Japan	37.75	138.883	29	Q6739465
+Evans	Georgia, United States	33.534	-82.131	29	Q2437337	Evens
+Manhala	Punjab, Pakistan	31.533	74.55	29	Q122463569	Manhiāla Kalān
+Mariel	Artemisa, Cuba	22.99	-82.754	29	Q23793653
+Manoharpur	Rajasthan, India	27.298	75.95	29	Q26783833
+Marinha Grande	Leiria, Portugal	39.748	-8.932	29	Q49286541
+Masterton	Wellington Region, New Zealand	-40.96	175.657	29	Q1223916
+El Marsa	Western Sahara	27.096	-13.416	29	Q3544425	Marsa
+Manyama	North-Western, Zambia	-12.315	25.849	29
+Matsubushi	Saitama, Japan	35.919	139.811	29
+Maddur	Karnataka, India	12.583	77.043	29	Q591656
+Makuhari	Chiba, Japan	35.65	140.05	29		Makuwari
+Maiurno	Sennar, Sudan	13.417	33.667	29	Q35722822
+Marghera	Veneto, Italy	45.451	12.224	29	Q1024724
+Manga	Centre-Sud, Burkina Faso	11.665	-1.07	29	Q999498
+Majayjay	Calabarzon, Philippines	14.146	121.473	29	Q75888
+Alirajpur	Madhya Pradesh, India	22.304	74.356	28	Q582800	अलीराजपुर|अलीराजपुरम्|ಅಲಿರಾಜ್ಪುರ|அலிராஜ்பூர்|અલીરાજપુર|అలిరాజ్పూర్
+Makutano	West Pokot County, Kenya	1.259	35.096	28	Q6740490
+Maryville	Tennessee, United States	35.756	-83.97	28	Q1094500
+Marapanim	Pará, Brazil	-0.718	-47.7	28	Q22017923
+Mananwala	Punjab, Pakistan	31.588	73.689	28	Q33465446
+Migdal Ha‘Emeq	Northern, Israel	32.678	35.242	28	Q168337	Magidal
+Massaguet	Hadjer-Lamis, Chad	12.476	15.436	28	Q1907375	Massa Gueit|Massaquet|Masāqiṭ
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	Ulegei|Ulegey|Ulegy|Ul'gey
+Majie	Gansu, China	33.459	104.958	28
+Mavelikkara	Kerala, India	9.259	76.556	28	Q2283384	Mavalikara|Māvelikara
+Maisí	Guantánamo Province, Cuba	20.247	-74.152	28	Q911750	Maysi
+Millville	New Jersey, United States	39.402	-75.039	28	Q1088806	Maurice River Bridge
+Uliyazhathura	Kerala, India	8.582	76.922	28
+Ulu Kelang	Selangor, Malaysia	3.18	101.773	28	Q7880748	Ulu Klang
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	Mandav Nagar
+Massamá	Lisbon, Portugal	38.753	-9.281	28
+Machagai	Chaco, Argentina	-26.926	-60.049	28	Q1579325
+Matosinhos	Porto, Portugal	41.182	-8.689	28	Q3349324
+Maywood	California, United States	33.987	-118.185	28	Q774998
+Martorell	Catalonia, Spain	41.474	1.931	28
+Margasari	Central Java, Indonesia	-7.095	109.025	28	Q24879714	Margosari
+Mahna	Punjab, India	30.228	74.994	28
+Matam	Senegal	15.656	-13.255	28	Q1151582
+Evesham	England, United Kingdom	52.092	-1.949	28	Q585963
+Mathur	Tamil Nadu, India	13.171	80.248	28
+Mantena	Minas Gerais, Brazil	-18.782	-40.98	28
+Marshalltown	Iowa, United States	42.049	-92.908	28	Q913495	Marshall Town
+Magadi	Karnataka, India	12.957	77.224	28	Q2237425
+Mertule Maryam	Amhara, Ethiopia	10.833	38.267	28		Martula Mariam|Martula
+Mahad	Maharashtra, India	18.083	73.417	28	Q2238564
+Mae Sai	Chiang Rai, Thailand	20.434	99.876	28	Q15273763
+Maryborough	Queensland, Australia	-25.541	152.705	27	Q377975
+Maevatanana	Betsiboka, Madagascar	-16.95	46.833	27	Q1328830	Maevetanana|Mavatanana
+Malekan	East Azerbaijan, Iran	37.143	46.103	27	Q1295841	Malikkand|Malek Kandī|Malik Kandi
+Malkara	Tekirdağ, Turkey	40.891	26.902	27	Q937499
+Madang	Madang Province, Papua New Guinea	-5.222	145.787	27	Q586673
+Manduria	Apulia, Italy	40.399	17.637	27	Q30027174
+Maryland Heights	Missouri, United States	38.713	-90.43	27	Q606594
+Mazhan	Yunnan, China	25.211	98.484	27
+Mason City	Iowa, United States	43.154	-93.201	27	Q1444028
+Malargüe	Mendoza, Argentina	-35.478	-69.585	27	Q1886759
+Mandirituba	Paraná, Brazil	-25.779	-49.326	27
+May Cadera	Tigray, Ethiopia	14.073	36.568	27	Q101690262
+New London	Connecticut, United States	41.356	-72.1	27	Q49146	Mameeg
+Manari	Pernambuco, Brazil	-8.964	-37.628	27		Marianna
+Malinyi	Morogoro, Tanzania	-8.933	36.133	27	Q35723513
+Märsta	Stockholm, Sweden	59.622	17.855	27	Q54748	Maersta
+Milton	Massachusetts, United States	42.25	-71.066	27	Q739428	Massachusett
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	Madīnat ‘Annat al Jadīdah|Madīnat ‘Anah al Jadīdah
+Maghull	England, United Kingdom	53.516	-2.941	27	Q1951431
+Mapalo	Copperbelt, Zambia	-12.937	28.672	27
+Margherita	Assam, India	27.285	95.668	27	Q1924981
+MacPherson	Singapore	1.327	103.884	27		Màibōshēn
+Mahina	Kayes, Mali	13.904	-10.099	27
+Mananjary	Vatovavy Region, Madagascar	-21.23	48.342	27	Q2423152
+Marabella	San Fernando, Trinidad and Tobago	10.306	-61.447	27	Q3493518
+Mamidalapadu	Andhra Pradesh, India	15.854	78.015	27
+Aliganj	Uttar Pradesh, India	27.494	79.171	27	Q589296	અલીગંજ|अलीगंज|அலிகஞ்ச்|అలిగంజ్
+Manihari	Bihar, India	25.339	87.62	27	Q2453339
+Makubetsu	Hokkaido, Japan	45.371	141.821	27	Q35723157
+Magdalena de Kino	Sonora, Mexico	30.627	-110.962	27	Q1572516
+Manasa	Madhya Pradesh, India	24.478	75.141	27	Q5265542
+Mevaseret Zion	Jerusalem, Israel	31.802	35.151	27	Q1025294	Ma’oz Tsiyon
+Maramba	Tanga, Tanzania	-5.05	38.617	27	Q35724265
+Magna	Utah, United States	40.709	-112.102	27	Q255187
+Mansfield City	Connecticut, United States	41.766	-72.234	26	Q937718
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781
+Marneuli	Kvemo Kartli, Georgia	41.488	44.798	26	Q24683473
+Matoury	Guyane, French Guiana	4.849	-52.324	26	Q816739	Matoary
+Moutsamoudou	Anjouan, Comoros	-12.167	44.399	26	Q691016	Matsamudu
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	Malkieh|Malikiyeh
+Anjad	Madhya Pradesh, India	22.042	75.055	26	Q585729	अंजड़
+Plainview	New York, United States	40.776	-73.467	26	Q3476984	Manetto Hill
+Matsubase	Kumamoto, Japan	32.65	130.667	26	Q6788021
+Marolambo	Atsinanana, Madagascar	-20.05	48.117	26	Q3294590
+Maâtkas	Tizi Ouzou, Algeria	36.605	3.984	26
+Magugu	Manyara, Tanzania	-4.017	35.767	26	Q13123849	Magagu
+Maravilha	Santa Catarina, Brazil	-26.761	-53.172	26
+Malazgirt	Muş, Turkey	39.147	42.535	26	Q746811	Malâzkirt
+Chellalat el Adhaouara	Medea, Algeria	35.94	3.416	26	Q2962199	Maginot
+Mahates	Bolívar, Colombia	10.233	-75.19	26	Q23685924	Mahales
+Matundasi	Mbeya, Tanzania	-8.45	33.283	26		Matundas
+Mashiko	Tochigi, Japan	36.467	140.1	26	Q1346925
+Garmisch-Partenkirchen	Bavaria, Germany	47.492	11.096	26	Q32025801	Markt Garmisch-Partenkirchen
+Mangaldai	Assam, India	26.442	92.03	26	Q2308247	Mangaldoi
+Maracanã	Pará, Brazil	-0.771	-47.452	26	Q22017893
+Marín	Galicia, Spain	42.391	-8.701	26	Q23995594
+Mannachanallur	Tamil Nadu, India	10.91	78.699	26
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	Majilpur|Majilpur Jaynagar|Majilpur Joynagar|Mazilpur|Mazilpur Jaynagar|Mazilpur Joynagar
+Kailaras	Madhya Pradesh, India	26.305	77.616	26	Q2313276	কৈলারাস|कैलारस
+Mégrine	Tunis Governorate, Tunisia	36.769	10.236	26	Q3142546	Maqrīn
+Maao	Western Visayas, Philippines	10.49	122.991	26	Q31812026	Ma-ao Barrio
+Maksenyit	Amhara, Ethiopia	12.383	37.55	26	Q55813637	Maksegnit
+Madison	Mississippi, United States	32.462	-90.115	26	Q979251
+Marco	Ceará, Brazil	-3.124	-40.147	26	Q22017943
+Marseille 02	Provence-Alpes-Côte d'Azur, France	43.297	5.37	26	Q209524	Marseille 2eme|Marseille 2e|Marseille 2
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	Masuri
+Machachi	Pichincha, Ecuador	-0.513	-78.571	26	Q6723341	Machache
+Maple Valley	Washington, United States	47.393	-122.046	26	Q988204	Maplevalley
+Mechcheri	Tamil Nadu, India	11.834	77.944	26		Machcheri
+Marcavelica	Piura, Peru	-4.878	-80.705	26	Q34553958
+Metemma	Amhara, Ethiopia	12.955	36.155	26	Q1246740	Matamā
+Malinau	North Kalimantan, Indonesia	3.589	116.624	26	Q20455246
+Mar de Ajó	Buenos Aires, Argentina	-36.729	-56.683	26	Q991680
+Mehdawal	Uttar Pradesh, India	26.976	83.11	25	Q2544297	Mahdawal
+Malemba-Nkulu	Haut-Lomami, Democratic Republic of the Congo	-8.045	26.796	25
+Kamimaruko	Nagano, Japan	36.319	138.273	25	Q49355963	Mariko|Maruko
+Majuro	Majuro Atoll, Marshall Islands	7.09	171.38	25	Q12919
+Markkleeberg	Saxony, Germany	51.276	12.369	25	Q32122989
+Machhlishahr	Uttar Pradesh, India	25.686	82.411	25	Q2233483
+Yarmouth	Massachusetts, United States	41.706	-70.229	25	Q2305730	Mattacheeset
+Mata Grande	Alagoas, Brazil	-9.117	-37.732	25	Q22018051
+Maaseik	Flanders, Belgium	51.098	5.784	25	Q31824086	Maeseyck
+Malyn	Zhytomyr Oblast, Ukraine	50.768	29.242	25	Q148997	Malin
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	Mashīz
+Makó	Csongrád, Hungary	46.217	20.483	25	Q240504
+Mauldin	South Carolina, United States	34.779	-82.31	25	Q965679
+Mangrol	Rajasthan, India	25.331	76.51	25	Q674716
+Kanigiri	Andhra Pradesh, India	15.406	79.507	25	Q12992748	कनिगिरि|కనిగిరి
+Maplewood	New Jersey, United States	40.731	-74.273	25	Q32525
+Manyoni	Singida, Tanzania	-5.75	34.833	25	Q11204578	Manjoni
+Marayur	Kerala, India	10.276	77.162	25	Q6755124	Maraiyoor|Maraiyūr|Marayoor
+Marina di Carrara	Tuscany, Italy	44.038	10.041	25	Q16965
+Marutharod	Kerala, India	10.775	76.699	25
+Darreh Shahr	Ilam Province, Iran	33.144	47.38	25	Q862604	Madakto
+Machhiwara	Punjab, India	30.916	76.2	25	Q2241537
+Mehal Meda	Amhara, Ethiopia	10.312	39.659	25		Maha Meda|Mahil Mēda
+Kanth	Uttar Pradesh, India	29.059	78.63	25	Q2725679	Mānnagar
+Charkhari	Uttar Pradesh, India	25.403	79.749	25	Q886602	Māhārājnagar
+Martinópolis	São Paulo, Brazil	-22.146	-51.171	25	Q22040871
+Mahwa	Rajasthan, India	27.046	76.932	25	Q2234118
+Makokou	Ogooué-Ivindo, Gabon	0.574	12.864	25	Q1002583
+Manikchari	Chittagong, Bangladesh	22.84	91.841	25	Q4280439	Mānikchhari
+Market Harborough	England, United Kingdom	52.478	-0.921	25	Q783570
+Bintuni	West Papua, Indonesia	-2.11	133.525	25	Q4192395	Masu|Masoe
+Martos	Andalusia, Spain	37.721	-3.973	25	Q24013248
+Marcovia	Choluteca Department, Honduras	13.288	-87.31	25	Q25271956
+Manibaug Pasig	Central Luzon, Philippines	15.096	120.564	25	Q31812254	Manibaug
+Çayeli	Rize Province, Turkey	41.086	40.722	25	Q49278500	Mapavrı
+Maga	Far North, Cameroon	10.843	14.94	24
+Matéri	Atakora, Benin	10.696	1.063	24	Q3300020
+Hun	Al Jufrah, Libya	29.127	15.948	24	Q1991249	Madīnat Hūn
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	ભૉકરદન
+Maheshwar	Madhya Pradesh, India	22.176	75.587	24	Q1023674
+Matriz de Camaragibe	Alagoas, Brazil	-9.152	-35.533	24	Q22018086
+Massinga	Inhambane Province, Mozambique	-23.329	35.381	24
+Saint-Laurent-du-Maroni	Guyane, French Guiana	5.502	-54.029	24	Q319959	Maroni
+Maharajganj	Bihar, India	26.11	84.504	24	Q2733647	Mahārājgani
+Kaithoon	Rajasthan, India	25.124	75.972	24	Q2442050	कैथून|ਕੈਥੂਨ
+Mayang Imphal	Manipur, India	24.61	93.889	24	Q2564021
+Madaya	Mandalay Region, Myanmar	22.211	96.104	24	Q6726569	Mattaya
+Mahmutlar	Antalya, Turkey	36.495	32.091	24	Q798245
+Marcos Juarez	Cordoba, Argentina	-32.698	-62.107	24	Q1016881
+Alot	Madhya Pradesh, India	23.763	75.557	24	Q583826	ಅಲೋಟ್|அலோட்|અલોટ|అలోట్
+Aluva	Kerala, India	10.108	76.352	24		अलुवा|ಅಲುವ
+Mambuk	Binshangul Gumuz, Ethiopia	11.283	36.217	24	Q741847	Mambuc
+Medjez el Bab	Béja Governorate, Tunisia	36.65	9.612	24	Q1153895	Majāz al Bāb
+Moribabougou	Koulikoro, Mali	12.687	-7.864	24	Q1762572	Maribabougou
+Morrumbala	Zambezia Province, Mozambique	-17.327	35.584	24		Marrumbala
+Matai	Rukwa, Tanzania	-8.3	31.517	24	Q35726123
+Mahwah	New Jersey, United States	41.089	-74.144	24	Q1635175
+Nakashibetsu	Hokkaido, Japan	43.548	144.972	24		中標津|中標津町
+Maywood	Illinois, United States	41.879	-87.843	24	Q165247
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Խաշուրի
+Mayabandar	Andaman and Nicobar, India	12.91	92.903	24		Mayabunder
+Mamburao	Mimaropa, Philippines	13.223	120.596	24	Q107488	Mambulao
+Macaparana	Pernambuco, Brazil	-7.555	-35.453	24	Q22017652
+Makronia	Madhya Pradesh, India	23.848	78.799	24
+Marshall	Texas, United States	32.545	-94.367	24	Q52996
+Makongolosi	Mbeya, Tanzania	-8.4	33.15	24		Makongolozi|Makongalosi
+Ulundurpet	Tamil Nadu, India	11.691	79.287	24	Q17075549	Ulundur
+Malakpur Kohi Rangpur	Delhi, India	28.54	77.121	24		Malik Pur Kohi
+Alwaye	Kerala, India	10.106	76.355	24	Q588793	અલુવા|अलुवा|ಅಲುವ|అలువా
+Marcinelle	Wallonia, Belgium	50.392	4.444	24	Q785440
+Macas	Morona-Santiago Province, Ecuador	-2.307	-78.12	24	Q1014554
+Mariani	Assam, India	26.657	94.315	24	Q2330626
+Maintirano	Melaky, Madagascar	-18.064	44.03	24	Q2531012
+La Madeleine	Hauts-de-France, France	50.646	3.076	24		Madeleine
+Matsuura	Nagasaki, Japan	33.341	129.695	24	Q850465
+Mairwa	Bihar, India	26.232	84.163	24	Q2563828
+Malema	Nampula, Mozambique	-14.947	37.416	24
+Mojoagung	East Java, Indonesia	-7.567	112.35	24	Q7780292	Madja agoeng|Madjaagung
+Manjakandriana	Analamanga, Madagascar	-18.917	47.8	23	Q1523009
+Malpe	Karnataka, India	13.35	74.704	23	Q6744590
+Portlaoise	Leinster, Ireland	53.034	-7.3	23	Q822871	Maryboro'
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	Ma‘ariyah
+Mosta	Malta	35.909	14.426	23	Q20924999	Masta
+Mandal	Rajasthan, India	25.441	74.57	23	Q26783815
+Manesar	Haryana, India	28.353	76.94	23
+Manglai	Xinjiang, China	37.275	79.678	23
+Metahara	Oromiya, Ethiopia	8.9	39.917	23	Q3307328	Matahārā
+María la Baja	Bolívar, Colombia	9.983	-75.302	23	Q23686090
+Marikana	North West, South Africa	-25.699	27.475	23	Q1014271
+Maldon	England, United Kingdom	51.731	0.675	23	Q1011062
+Mansfield	Massachusetts, United States	42.033	-71.219	23	Q1193955
+Manoa	Hawaii, United States	21.316	-157.804	23	Q3273127
+Mandawa	Rajasthan, India	28.055	75.148	23	Q1710558
+Maharajpur	Madhya Pradesh, India	25.019	79.732	23
+Mangere	Auckland, New Zealand	-36.968	174.799	23	Q742714
+Marampilly	Kerala, India	10.114	76.442	23
+Macomia	Cabo Delgado Province, Mozambique	-12.247	40.121	23	Q56322261
+Mabéhiri	Bas-Sassandra, Ivory Coast	5.667	-6.417	23		Mabouhiri
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	થારંગમબદી
+Marki	Mazovia, Poland	52.321	21.105	23	Q1615800
+Masis	Ararat, Armenia	40.066	44.437	23	Q2001643	Ulukhanlu
+Mattigiri	Tamil Nadu, India	12.698	77.808	23		Mattagiri
+Massawa	Northern Red Sea, Eritrea	15.608	39.475	23	Q275635	Masawa|Massau|Massowa|Massaua|Massowah
+Mansalay	Mimaropa, Philippines	12.52	121.439	23	Q107567
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385
+Rodolfo Sánchez Taboada	Baja California, Mexico	31.723	-116.572	23	Q5991337	Maneadero
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	ڕواندز
+Vattalkundu	Tamil Nadu, India	10.161	77.759	23	Q298596	வத்தலக்குண்டு
+Machesney Park	Illinois, United States	42.347	-89.039	23	Q1013494
+Edineţ	Raionul Edineţ, Moldova	48.173	27.301	23	Q1150271	Единец|Единцы
+Shima	Chongqing, China	29.631	105.831	23	Q13674673	Mapaochang
+Marysville	Ohio, United States	40.236	-83.367	23	Q990973
+Maisons-Laffitte	Île-de-France, France	48.953	2.145	23	Q463951
+Morrinhos	Ceará, Brazil	-3.229	-40.125	23		Marrinho
+Kasrawad	Madhya Pradesh, India	22.127	75.611	23	Q2313249	કસરાવાદ|कसरावद|ಕಸ್ರಾವಾಡ್|கஸ்ரவாட்
+Manuel Ojinaga	Chihuahua, Mexico	29.564	-104.416	23	Q1971351
+Madhira	Telangana, India	16.923	80.363	23	Q3317083	Madhra|Madira
+Takinomiya	Kagawa, Japan	34.246	133.923	23		Matoba
+Mariano Comense	Lombardy, Italy	45.697	9.182	23	Q30027254
+Mathabhanga	West Bengal, India	26.342	89.216	23	Q2453407	Mātābhānga
+Maple Heights	Ohio, United States	41.415	-81.566	23	Q1007064
+Magenta	Lombardy, Italy	45.465	8.885	23	Q30026838
+Natagaima	Tolima Department, Colombia	3.621	-75.094	22	Q23687188	Matagaima
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	കന്യാകുമാരി|କନ୍ୟାକୁମାରୀ|কন্যাকুমারী|કન્યાકુમારી|कन्याकुमारी|ಕನ್ಯಾಕುಮಾರಿ|కన్యాకుమారి
+Massarosa	Tuscany, Italy	43.866	10.345	22	Q30027354
+Kailashahar	Tripura, India	24.332	92.004	22	Q2576072	কৈলাসহর|கைலாஷகர்|કૈલાશહર|कैलाशहर|कैलासहर
+Mazouna	Relizane, Algeria	36.122	0.899	22	Q978267
+Manjai Kunda	Banjul, Gambia	13.445	-16.703	22		Manjal Kunda
+Ankola	Karnataka, India	14.66	74.305	22	Q583926	ಅಂಕೋಲಾ|अंकोला|અંકોલા|అంకోల
+Mariahu	Uttar Pradesh, India	25.604	82.604	22	Q676662
+Menzel Jemil	Bizerte Governorate, Tunisia	37.236	9.914	22	Q3098585	Manzil Jamīl
+Manage	Wallonia, Belgium	50.503	4.236	22	Q31824089
+Mayahi	Maradi Region, Niger	13.955	7.671	22	Q1649487	Mayaki
+Nyandoma	Arkhangelskaya, Russia	61.672	40.212	22	Q175601	Няндома
+Maua	Meru County, Kenya	0.233	37.941	22	Q690356
+Mansourah	Bordj Bou Arréridj, Algeria	36.087	4.452	22	Q3286577
+Mena	Oromiya, Ethiopia	6.417	39.85	22	Q113656987	Masslo
+Maldegem	Flanders, Belgium	51.207	3.445	22	Q31824087
+Moloto South	Mpumalanga, South Africa	-25.463	28.65	22		Malotto
+Alliance	Ohio, United States	40.915	-81.106	22	Q985230	Mahoning
+Mazagão	Amapá, Brazil	-0.115	-51.289	22	Q22018104	Mazaganopolis
+Marakkanam	Tamil Nadu, India	12.192	79.942	22	Q2554778	Markanum
+Matinha	Maranhão, Brazil	-3.101	-45.034	22	Q22018066
+Maguan	Gansu, China	35.066	106.033	22
+Maswa	Simiyu, Tanzania	-2.683	33.983	22	Q35726029
+Maliana	Bobonaro, Timor Leste	-8.992	125.22	22	Q1020338
+Marsiling	Singapore	1.433	103.774	22	Q2346222
+Mahmudabad Nemuneh	Qazvin Province, Iran	36.29	49.901	22	Q2423640	Makhmudabad|Maḩmūdābād Sheykh ol Eslāmī
+Makurazaki	Kagoshima, Japan	31.267	130.317	22	Q548493	Mazuraki|Makurasaki
+Dubnica nad Váhom	Trenčín Region, Slovakia	48.96	18.166	22	Q481528	Máriatölgyes
+Marsberg	North Rhine-Westphalia, Germany	51.462	8.849	22	Q32124111
+Malanday	Calabarzon, Philippines	14.707	121.131	22	Q31812144
+Mangalvedha	Maharashtra, India	17.51	75.447	22
+Maniyur	Kozhikode, Kerala, India	11.552	75.65	22
+Tongjiaxi	Chongqing, China	29.685	106.444	22	Q13670657	童家溪|童家溪镇
+Mamuniyeh	Markazi, Iran	35.305	50.499	22
+Las Matas de Farfán	San Juan Province, Dominican Republic	18.873	-71.517	22	Q23767955	Matas de Farfan
+Conceição de Macabu	Rio de Janeiro, Brazil	-22.085	-41.868	22		Macabu
+Khadyzhensk	Krasnodar Krai, Russia	44.426	39.536	22	Q120299	Хъыдыжъы
+Massapequa	New York, United States	40.681	-73.474	22	Q954079
+El Mansouria	Casablanca-Settat, Morocco	33.746	-7.302	22		Mansouriah|Mansouria|Mansoriyeh
+Maamba	Southern Province, Zambia	-17.367	27.15	22	Q1436787
+Macarani	Bahia, Brazil	-15.568	-40.423	22
+Maracaçumé	Maranhão, Brazil	-2.043	-45.959	22	Q22017884	Maragassume|Maracassumé
+Mandalgarh	Rajasthan, India	25.194	75.072	22	Q2442085
+Kilwa Masoko	Lindi, Tanzania	-8.925	39.513	22	Q1021534	Masoko
+Mari	Paraíba, Brazil	-7.06	-35.319	22	Q22017955
+Mahadula	Maharashtra, India	21.253	79.081	21
+Masatepe	Masaya Department, Nicaragua	11.914	-86.145	21	Q31891699
+Ahfir	Oriental, Morocco	34.954	-2.1	21	Q2544620	Martimprey du Kiss
+Madre de Deus	Bahia, Brazil	-12.741	-38.621	21	Q22040595
+Matupá	Mato Grosso, Brazil	-10.169	-54.934	21
+Marang	Terengganu, Malaysia	5.206	103.206	21	Q2500063
+Evans	Colorado, United States	40.376	-104.692	21	Q1948681
+Mandan	North Dakota, United States	46.827	-100.89	21	Q28419
+Manosque	Provence-Alpes-Côte d'Azur, France	43.829	5.787	21	Q234274	Manòsca
+Mandawar	Uttar Pradesh, India	29.487	78.127	21	Q2441875
+Mehgaon	Madhya Pradesh, India	26.495	78.616	21	Q736251	Mahgawān
+Guocun	Chongqing, China	30.566	108.169	21	Q13658925	郭村|郭村镇
+Marquette	Michigan, United States	46.544	-87.395	21	Q12443
+Maro	Mandoul, Chad	9.223	17.71	21
+Jose Pañganiban	Bicol Region, Philippines	14.291	122.692	21	Q356681	Mambulao
+Marina	California, United States	36.684	-121.802	21	Q985077
+Ajnala	Punjab, India	31.845	74.763	21	Q585651	ಅಂಜಲಾ
+Anthiyur	Tamil Nadu, India	11.575	77.59	21	Q585742	अंतियूर
+March	England, United Kingdom	52.551	0.088	21	Q2569076
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598	Marsa Uasili
+Maesteg	Wales, United Kingdom	51.609	-3.658	21	Q2243637
+Mahdishahr	Semnan, Iran	35.711	53.354	21	Q888688
+Makakilo-Makaiwa Hills-Kunia	Hawaii, United States	21.367	-158.073	21
+Mäntsälä	Uusimaa, Finland	60.633	25.317	21	Q986318	Maentsaelae
+Marthandam	Tamil Nadu, India	8.308	77.221	21	Q6774641
+Maai Mahiu	Nakuru County, Kenya	-0.989	36.585	21
+Mai	Nakuru County, Kenya	-0.982	36.586	21
+Maracena	Andalusia, Spain	37.208	-3.635	21	Q24011344
+Malaba	Eastern Region, Uganda	0.644	34.261	21
+Mayuge	Eastern Region, Uganda	0.46	33.48	21	Q4357793
+Kaikalur	Andhra Pradesh, India	16.552	81.214	21	Q3430290	કૈકાલુરુ|कैकलुरु|கைகளூரு
+Alibag	Maharashtra, India	18.648	72.876	21	Q385394	अलीबाग|अलिबाग्|अलिबाग|అలీబాగ్|ਅਲੀਬਾਗ|அலிபாக்
+Alipur	Delhi, India	28.799	77.133	21	Q583709	అలీపూర్|अलिपुर|அலிப்பூர்
+Makueni Boma	Makueni County, Kenya	-1.804	37.624	21		Makueni
+Aboisso Comoé	Comoé, Ivory Coast	5.735	-3.403	21		Malamalasso
+Manlleu	Catalonia, Spain	42.002	2.285	21	Q24009572
+Madattukkulam	Tamil Nadu, India	10.559	77.366	21		Madathukulam
+Maraú	Bahia, Brazil	-14.104	-39.015	21	Q22040764	Marahú
+Manhumirim	Minas Gerais, Brazil	-20.358	-41.958	21	Q22040697
+Makoua	Cuvette, Republic of the Congo	0.007	15.633	21	Q1667693	Makoue
+Mazinde	Tanga, Tanzania	-4.8	38.217	21	Q15252357
+Mairena del Alcor	Andalusia, Spain	37.373	-5.75	21	Q20596778	Maireno del Alcor|Mairano del Alcor
+Maham	Haryana, India	28.969	76.295	20	Q429091
+Mit Abu Ghalib	Damietta, Egypt	31.288	31.677	20	Q12246436	ميت أبو غالب
+Maniar	Uttar Pradesh, India	25.985	84.172	20	Q2551277	Maniyar
+Maracás	Bahia, Brazil	-13.441	-40.431	20	Q22062986
+Mafemani	Mpumalanga, South Africa	-24.789	31.079	20
+Mamfe	South-West, Cameroon	5.751	9.314	20	Q1888230
+Mahajeran	Markazi, Iran	34.05	49.435	20	Q4305009	Maḩdūdeh-ye Shahr-e Jadīd-e Mahājerān
+Manay	Davao Region, Philippines	7.215	126.54	20	Q314671	Man-ay
+Hulu Yam Lama	Selangor, Malaysia	3.454	101.641	20	Q7880756	Ulu Yam|Ulu Yam Lama
+Maradong	Sarawak, Malaysia	2.083	111.617	20
+Malangawa	Madhesh, Nepal	26.856	85.56	20	Q1923693	Malankwa|Malangwa
+Mahd adh Dhahab	Medina Region, Saudi Arabia	23.5	40.884	20	Q97316502	Mahad Dhahab|Mahd el-Dahab|Mahd Dhahab
+Matui	Tanga, Tanzania	-4.8	38.25	20	Q35726228
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	Makr-Jadeidi
+Marina di Ardea-Tor San Lorenzo	Lazio, Italy	41.554	12.541	20	Q18454778
+Ma Tau Wai	Kowloon City, Hong Kong	22.321	114.187	20	Q837052
+Alor Gajah	Melaka, Malaysia	2.38	102.209	20	Q2251607	அலோர் காஜா
+Kaimori	Madhya Pradesh, India	23.385	79.744	20	Q2234399	कैमोर|கைமோர்
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	مئو
+Mau Aimma	Uttar Pradesh, India	25.695	81.923	20	Q2544231	Mau Aima|مئو ایما
+Mabare	Western Region, Uganda	-0.967	30.45	20
+Maksi	Madhya Pradesh, India	23.26	76.146	20	Q2446473
+Mahembe	Western Province, Rwanda	-2.239	29.293	20
+Makuyuni	Arusha, Tanzania	-3.55	36.1	20
+Matari (Kwango)	Kwango, Democratic Republic of the Congo	-6.163	17.644	20
+Matongo	Mara, Tanzania	-1.468	34.523	20
+Evaz	Fars, Iran	27.762	54.004	20	Q720652
+Mantes-la-Ville	Île-de-France, France	48.974	1.703	20	Q760624
+Mar’ina Gorka	Minsk, Belarus	53.509	28.147	20	Q201173	Maryina Gorka|Mar''ina Horka
+Málaga	Santander Department, Colombia	6.699	-72.732	20	Q23685947
+Madalena	Ceará, Brazil	-4.857	-39.577	20
+Evergreen Park	Illinois, United States	41.721	-87.702	20	Q391071
+Marblehead	Massachusetts, United States	42.5	-70.858	20	Q27416	Marble Harbor
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Խանլար
+Massy	Jalal-Abad Region, Kyrgyzstan	41.06	72.633	20	Q2223358
+Marchena	Andalusia, Spain	37.329	-5.417	20	Q23984024
+Castelo do Piauí	Piauí, Brazil	-5.322	-41.553	20	Q22024144	Marvão
+Tamuning-Tumon-Harmon Village	Tamuning, Guam	13.488	144.781	20	Q933714	Maria Christina
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Սևան
+Mankono	Woroba, Ivory Coast	8.059	-6.19	20	Q3286018
+Madisonville	Kentucky, United States	37.328	-87.499	20	Q989909
+Magamaga	Eastern Region, Uganda	0.52	33.347	20
+Maposeni	Ruvuma, Tanzania	-10.583	35.4	19	Q13123938
+Malabanban Norte	Calabarzon, Philippines	13.945	121.431	19	Q31812126	Malabanban
+Mahan	Kerman, Iran	30.059	57.292	19	Q1816961	Māhūn
+Mayen	Rheinland-Pfalz, Germany	50.328	7.223	19	Q32126362
+Mamaroneck	New York, United States	40.949	-73.733	19	Q3462076	Mamorineck|Mamoronock|Mamoranick
+Mandelia	Chari-Baguirmi, Chad	11.73	15.245	19	Q3285620
+Magumeri	Borno State, Nigeria	12.115	12.826	19	Q49277852
+Maholi	Sitapur, Uttar Pradesh, India	27.664	80.474	19	Q2543369
+Mahapleu	Montagnes, Ivory Coast	7.225	-7.931	19	Q3277577
+Mangalam	Andhra Pradesh, India	13.658	79.463	19
+Manyinga	North-Western, Zambia	-13.416	24.335	19	Q123174109
+Marechal Thaumaturgo	Acre, Brazil	-8.941	-72.792	19	Q22051326
+Mâncio Lima	Acre, Brazil	-7.614	-72.896	19	Q22054572
+Makabe	Ibaraki, Japan	36.267	140.1	19	Q431159
+Mandelieu-la-Napoule	Provence-Alpes-Côte d'Azur, France	43.546	6.937	19	Q239317	Mandatluec|Mandaluec la Napola|Mandelieu
+Helin	Chongqing, China	30.581	107.681	19	Q10921577	Majiachang
+Manatí	Atlántico, Colombia	10.446	-74.959	19~	Q23685990
+Maduraivayal	Tamil Nadu, India	13.063	80.172	19
+Matteson	Illinois, United States	41.504	-87.713	19	Q1998830
+Manzanares	Castille-La Mancha, Spain	38.999	-3.37	19	Q23984002
+Manshiyat al Qanatir	Giza, Egypt	30.185	31.106	19		Manshîyet el-Qanâṭir
+Mandiana	Kankan Region, Guinea	10.626	-8.694	19	Q6748057
+Mossendjo	Niari, Republic of the Congo	-2.95	12.704	19	Q3307130	Massendjo
+Madison	Connecticut, United States	41.28	-72.598	19	Q598553
+Marupe	Latvia	56.905	24.051	19	Q987175
+Marina di Massa	Tuscany, Italy	44.004	10.107	19
+Kihangara	Mwanza, Tanzania	-2.583	33.35	19	Q35696144	Magu Kahangara
+Menzel Abderhaman	Bizerte Governorate, Tunisia	37.237	9.863	19	Q3042186	Manzil ‘Abd ar Raḩmān
+Maple Shade	New Jersey, United States	39.953	-74.992	19	Q3017730
+Marmande	New Aquitaine, France	44.504	0.165	19	Q210742	Marmanda
+Malanday	Central Luzon, Philippines	14.717	120.958	19
+Marion Oaks	Florida, United States	29.009	-82.183	19	Q14686190
+Maurepas	Île-de-France, France	48.765	1.929	19
+Maatmeur	Monastir Governorate, Tunisia	35.752	10.691	19		Matmer|Matmeur|Maatmer
+Matías Romero Avendaño	Oaxaca, Mexico	16.877	-95.038	19	Q2447764	Matías Romero
+Matiari	Sindh, Pakistan	25.597	68.447	19	Q112453	Matari
+Kampung Baru Ulu Melaka	Kedah, Malaysia	6.352	99.788	19		Ulu Melaka
+Marturu	Kerala, India	10.172	76.426	19		Mattoor
+Manismata	West Kalimantan, Indonesia	-2.467	111.033	19	Q24879628
+Manga	Minas Gerais, Brazil	-14.756	-43.932	19	Q22040659
+Manchar	Maharashtra, India	19.004	73.943	19	Q1320215
+Marehra	Uttar Pradesh, India	27.737	78.569	19	Q2543304	Mārahra
+Malvan	Maharashtra, India	16.06	73.463	19	Q2450888	Malwan
+Mangnai Zhen	Qinghai, China	38.386	90.156	19		Mang-ya-chen
+Maliuzui	Chongqing, China	29.693	106.944	19	Q11175725
+Mayfield Heights	Ohio, United States	41.519	-81.458	19	Q2372404
+Nakhl-e Taqi	Bushehr, Iran	27.498	52.587	19	Q2632780	Makhi-i-Taqi
+Maithon	Jharkhand, India	23.78	86.81	19	Q2227385
+Matiri	Ruvuma, Tanzania	-10.75	34.9	19	Q35726160
+Mallasamudram	Tamil Nadu, India	11.493	78.031	19	Q745078
+Manturovo	Kostroma Oblast, Russia	58.326	44.759	19	Q158114
+Malacky	Bratislava Region, Slovakia	48.436	17.022	19	Q837464	Malacke|Malaczka|Malczka|Malacka
+Maqanshy	Abai Region, Kazakhstan	46.782	82.023	19		Makanshi|Makanchi
+Magole	Morogoro, Tanzania	-6.377	37.374	19	Q35722634
+Marechal Floriano	Espírito Santo, Brazil	-20.413	-40.683	19	Q22040785
+Mátészalka	Szabolcs-Szatmár-Bereg, Hungary	47.955	22.323	19	Q842976
+Edessa	Central Macedonia, Greece	40.803	22.048	19	Q209978	Έδεσσα
+Mandvi	Surat, Gujarat, India	21.255	73.304	19	Q2768275
+Niles	Ohio, United States	41.183	-80.765	19	Q548790	Mahoning|Mahoning Salt Springs
+Mamsapuram	Tamil Nadu, India	9.5	77.588	19
+Mangattidam	Kerala, India	11.843	75.544	19
+Marshfield	Wisconsin, United States	44.669	-90.172	19	Q1569760
+Mairi	Bahia, Brazil	-11.711	-40.149	19	Q22040605
+Yinping	Chongqing, China	30.542	107.575	19	Q13694851	Maliuchang
+Marquard	Free State, South Africa	-28.664	27.43	19	Q3643543
+Matipó	Minas Gerais, Brazil	-20.284	-42.341	19	Q22040948
+Mennzel Bou Zelfa	Nabeul Governorate, Tunisia	36.683	10.584	19	Q2724043	Manzil Bū Zalafah
+Macomb	Illinois, United States	40.459	-90.672	19	Q575389
+Marktoberdorf	Bavaria, Germany	47.78	10.617	19	Q32123404
+Malgrat de Mar	Catalonia, Spain	41.647	2.741	18	Q23995486
+Mukandgarh	Rajasthan, India	27.952	75.224	18	Q2442041	Mākundgarh
+Mandapam	Tamil Nadu, India	9.276	79.124	18	Q2540938
+Along	Arunachal Pradesh, India	28.17	94.801	18	Q519770	અલોંગ|अलोंग|ଅଲୋଙ୍ଗ|அலோங்
+Malakhovka	Moscow Oblast, Russia	55.648	38.025	18	Q1886651
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Evtara
+Majhiaon Kalan	Jharkhand, India	24.324	83.816	18		Majhiāon
+Mansfield Woodhouse	England, United Kingdom	53.165	-1.194	18	Q2737424
+Mauguio	Occitanie, France	43.617	4.007	18	Q753087	Mauguòu
+Maasin	Eastern Visayas, Philippines	10.133	124.841	18	Q1025387	Massin City
+McAlester	Oklahoma, United States	34.933	-95.77	18	Q1994656	MacAllister|MacAlister
+Martigny-Ville	Valais, Switzerland	46.103	7.072	18	Q15834158	Martigny
+Buerarema	Bahia, Brazil	-14.959	-39.3	18	Q22048865	Macuco
+Maraã	Amazonas, Brazil	-1.853	-65.574	18
+Marlow	England, United Kingdom	51.569	-0.774	18	Q508998
+Makakilo	Hawaii, United States	21.352	-158.087	18	Q384254
+Manchester	Missouri, United States	38.597	-90.509	18~	Q955441
+Marktredwitz	Bavaria, Germany	50.004	12.086	18	Q32123436	Martredwitz
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	கைரட்கஞ்
+Al Mahbulah	Al Ahmadi, Kuwait	29.145	48.13	18	Q4116012	Mahboola
+Mattoon	Illinois, United States	39.483	-88.373	18	Q575271
+Matelândia	Paraná, Brazil	-25.24	-53.982	18	Q22040930
+Anacortes	Washington, United States	48.513	-122.613	18	Q483595	Magic City
+Machai	Karnataka, India	15.793	74.484	18		Machche
+Madizini	Morogoro, Tanzania	-6.141	37.636	18
+Mahishadal community development block	West Bengal, India	22.186	87.981	18	Q6734114	Mahīshādal
+Mapastepec	Chiapas, Mexico	15.434	-92.9	18	Q3845187
+Maumelle	Arkansas, United States	34.867	-92.404	18	Q79548
+Hranice	Olomouc Region, Czechia	49.548	17.735	18	Q638306	Mährisch Weisskirchen
+Masal	Gilan Province, Iran	37.363	49.133	18	Q2715420
+Maganja	Zambezia Province, Mozambique	-17.312	37.508	18
+Akalkuva	Maharashtra, India	21.554	74.019	18		Makranifali
+Major Isidoro	Alagoas, Brazil	-9.532	-36.985	18	Q22017741	Major Izidoro
+Nima	Gansu, China	34.001	102.071	18		Matsyuy|Ma-ch’ü|Maqu|Maqu Xian
+Marion	Illinois, United States	37.731	-88.933	18	Q575399
+Maïné Soroa	Diffa, Niger	13.211	12.024	18	Q1025910
+Manalur	Kerala, India	10.493	76.103	18
+Markova	Irkutsk Oblast, Russia	52.207	104.218	18	Q4282080
+Mahis	Balqa, Jordan	31.986	35.77	18	Q2068805	Mahas
+Kannod	Madhya Pradesh, India	22.668	76.743	18	Q2447720	કનોદ|कन्नौद|ಕನ್ನೋಡ್|కన్నోడ్
+Mahudha	Gujarat, India	22.821	72.94	18	Q2606805
+Makinsk	Aqmola, Kazakhstan	52.633	70.419	18	Q1019392
+Martinsburg	West Virginia, United States	39.456	-77.964	18	Q1010194	Martins-Burgh|Martins Town|Martinsville
+Mangalam	Tiruppur, Tamil Nadu, India	11.101	77.271	18
+Marco Island	Florida, United States	25.941	-81.718	18	Q985306
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Makrinopolis
+Marseille 16	Provence-Alpes-Côte d'Azur, France	43.36	5.334	18	Q194401
+Maharda	Hama, Syria	35.248	36.572	18		Maḩarde|Maḩardih|Maharada
+Malacacheta	Minas Gerais, Brazil	-17.842	-42.077	18	Q22040607
+Maltby	England, United Kingdom	53.417	-1.2	18	Q2734841
+Madhuban	Bihar, India	26.439	85.136	18	Q6727440
+Arbatache	Boumerdes, Algeria	36.638	3.371	17	Q1649334	Maréchal Foch
+Maitland	Florida, United States	28.628	-81.363	17	Q2152022
+Cruz do Espírito Santo	Paraíba, Brazil	-7.14	-35.086	17	Q22024638	Maguari
+Maliu	Chongqing, China	31.434	108.245	17	Q11175722
+Calangute	Goa, India	15.544	73.755	17	Q861976	ਕੈਲਨਗੂਟ
+North Canton	Ohio, United States	40.876	-81.402	17	Q586285	Marchant
+Matões do Norte	Maranhão, Brazil	-3.632	-44.556	17
+Marly-le-Roi	Île-de-France, France	48.867	2.083	17	Q656505	Marly
+Shioiri	Kagawa, Japan	34.156	133.851	17		Mannō
+Maganoy	Autonomous Region in Muslim Mindanao, Philippines	6.865	124.442	17		Maganai|Maganui|Maganuy|Magonay
+Mareth	Gabès Governorate, Tunisia	33.618	10.285	17	Q3105874	Mārith|Māraṯ
+Vila Bela da Santíssima Trindade	Mato Grosso, Brazil	-15.008	-59.951	17		Matto Grosso
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176
+Evington	England, United Kingdom	52.6	-1.067	17	Q56612915
+Mannarai	Tamil Nadu, India	11.117	77.373	17
+Mala	Lima region, Peru	-12.658	-76.631	17	Q25767774
+Maynooth	Leinster, Ireland	53.385	-6.594	17	Q750265	Maigh Nuad
+Massapequa Park	New York, United States	40.68	-73.455	17	Q3451927
+Alnavar	Karnataka, India	15.427	74.741	17	Q583849	अलनावर
+Hermiston	Oregon, United States	45.84	-119.289	17	Q1922555	Maxwell
+Massaranduba	Santa Catarina, Brazil	-26.611	-49.008	17		Maçaranduba
+Mahayag	Zamboanga Peninsula, Philippines	8.118	123.445	17	Q31812111
+Mata Roma	Maranhão, Brazil	-3.625	-43.111	17
+Mariakerke	Flanders, Belgium	51.075	3.683	17	Q1015356
+Madambakkam	Tamil Nadu, India	12.852	80.047	17	Q2230752
+Mahiari	West Bengal, India	22.588	88.235	17	Q2563988
+Mahébourg	Grand Port, Mauritius	-20.408	57.7	17	Q1291379
+Maghar	Uttar Pradesh, India	26.756	83.128	17	Q1748623
+Manaquiri	Amazonas, Brazil	-3.428	-60.459	17
+Maféré	Comoé, Ivory Coast	5.415	-3.03	17	Q3276485
+Mabubas	Bengo, Angola	-8.524	13.686	17	Q6721652
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431
+Makum	Assam, India	27.487	95.436	17	Q2563541
+Malampaka	Simiyu, Tanzania	-3.133	33.533	17	Q35723265
+Malhada	Bahia, Brazil	-14.336	-43.774	17
+Marche-en-Famenne	Wallonia, Belgium	50.227	5.344	17	Q21765709	Marche
+La Magdalena Tlaltelulco	Tlaxcala, Mexico	19.283	-98.196	17	Q20224581	Magdalena Tlaltelulco
+Macatuba	São Paulo, Brazil	-22.502	-48.711	17	Q22064670
+Mwandiga	Kigoma, Tanzania	-4.83	29.658	17	Q20621755	Mandyga
+Ma'rib	Yemen	15.463	45.326	17	Q335478	Mar`rib|Magreb
+Makhan Nagar	Madhya Pradesh, India	22.703	77.935	17	Q765367
+Marienberg	Saxony, Germany	50.651	13.161	17	Q32122324
+Melegnano	Lombardy, Italy	45.358	9.324	17	Q30027422	Marignano|Marignan
+São Vicente Férrer	Pernambuco, Brazil	-7.591	-35.491	17		Manuel-Borba|Manoel Borba
+Malihabad	Uttar Pradesh, India	26.922	80.711	17	Q2543287
+Mangueirinha	Paraná, Brazil	-25.941	-52.176	17		Manguairinha
+Maardu	Harjumaa, Estonia	59.465	24.982	17	Q206555
+Kanungu	Western Region, Uganda	-0.958	29.79	17	Q2470025	Makiro
+Madhuban	Tripura, India	23.782	91.286	17
+Malahide	Leinster, Ireland	53.451	-6.154	17	Q987748
+Madarounfa	Maradi Region, Niger	13.309	7.156	17	Q984304	Madarunfa|Madaroumfa
+Manzanares	Caldas Department, Colombia	5.254	-75.154	17	Q23686044
+Zhongling	Chongqing, China	28.297	108.958	17	Q13713315	Malukou
+Maranhãozinho	Maranhão, Brazil	-2.243	-45.857	17
+Matsushima	Miyagi, Japan	38.374	141.061	16	Q1349082	Matsusima
+Kaleke Mandi	Punjab, Pakistan	31.976	73.6	16	Q35706664	Mandi Kaleke
+Mazkeret Batya	Central, Israel	31.854	34.846	16	Q1914736
+Maubara	Liquiçá, Timor Leste	-8.612	125.206	16	Q471072	Maubarú
+Moroto	Northern Region, Uganda	2.535	34.667	16	Q2193389	Maroto
+Al Munayzilah	Eastern Province, Saudi Arabia	25.383	49.667	16	Q31875344	Manaizlah|Manzilah
+Ambassa	Tripura, India	23.936	91.854	16	Q582186	అంబస్స
+Madukkur	Tamil Nadu, India	10.481	79.399	16	Q2236038
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Uliassutai|Uliyassutai|Uljassutai|Uljasutai|Ulyaasatay|Ulyasutay|Uliastai|Uliyasutai
+Mangla	Punjab, Pakistan	31.893	72.382	16	Q35723974
+Mazeras	Kwale County, Kenya	-3.964	39.55	16	Q6798454
+Cumaru	Pernambuco, Brazil	-8.006	-35.697	16	Q22024667	Malhadinha
+Surkhakhi	Ingushetiya Republic, Russia	43.188	44.902	16	Q2073382	Mamison
+Magdalena	Jalisco, Mexico	20.907	-103.977	16	Q50007275
+Mullanwala	Punjab, India	31.062	74.823	16		Mallānwāla|Mallanwala Khass
+Bačka Topola	Vojvodina, Serbia	45.815	19.632	16	Q597513	Mali Beograd
+Madison	New Jersey, United States	40.76	-74.417	16	Q938359
+Mariestad	Västra Götaland, Sweden	58.71	13.824	16	Q948117
+Maying	Gansu, China	33.596	104.846	16
+Maryland City	Maryland, United States	39.092	-76.818	16	Q753934
+Manati	Puerto Rico	18.427	-66.492	16	Q49286464
+Matsuzaki	Tottori, Japan	35.467	133.9	16
+Kampung Machap Baru	Melaka, Malaysia	2.383	102.331	16		Machap Baru
+Manafwa	Eastern Region, Uganda	0.952	34.27	16	Q6272973
+Makwassie	North West, South Africa	-27.316	25.995	16	Q3643549	Maquassi
+Abington	Massachusetts, United States	42.105	-70.945	16	Q1996418	Manamooskeagin
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Markaz-e Shahrak
+Maliya	Gujarat, India	23.093	70.759	16		Mālia|Mallia
+Machipanda	Manica, Mozambique	-18.986	32.736	16	Q6723773
+Mangalmé	Guéra, Chad	12.355	19.614	16	Q3285699
+Olecko	Warmia-Masuria, Poland	54.034	22.507	16	Q950436	Marggrabowa|Margrabowa
+Mário Campos	Minas Gerais, Brazil	-20.056	-44.188	16
+Nesvizh	Minsk, Belarus	53.222	26.677	16	Q201230	Нясвіж
+Barentu	Gash-Barka, Eritrea	15.106	37.591	16	Q808100	Mai Tsada
+Mankayan	Cordillera, Philippines	16.863	120.783	16	Q30356	Mancayan
+Mahires	Sfax Governorate, Tunisia	34.528	10.501	16	Q3176075	Maharès|Manharés|Mahrès
+Ulongué	Tete, Mozambique	-14.723	34.361	16	Q538263
+Marattakara	Kerala, India	10.473	76.256	16		Marathakkara
+Ashland	Massachusetts, United States	42.261	-71.463	16	Q1362736	Magunkaquog
+Longmeadow	Massachusetts, United States	42.05	-72.583	16	Q2302488	Masacksick
+Thandla	Madhya Pradesh, India	23.01	74.577	16	Q530401	থান্দলা|थांदला|ಥಾಂಡ್ಲಾ|థాన్ డ్లా
+Manassas Park	Virginia, United States	38.784	-77.47	16	Q502269
+Maruim	Sergipe, Brazil	-10.738	-37.082	16	Q22040877	Maroim|Mariom
+Marte	Borno State, Nigeria	12.365	13.829	16	Q33460816
+Manaveli	Puducherry, India	11.891	79.81	16
+Manthani	Telangana, India	18.651	79.665	16	Q6752062
+Malamulele	Limpopo, South Africa	-22.971	30.674	16	Q6741236
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569
+Manjil	Gilan Province, Iran	36.744	49.401	16	Q720942
+Maval	Maharashtra, India	18.755	73.444	16
+Kasara	Maharashtra, India	19.645	73.474	16	Q2390873	कसारा
+Marbach am Neckar	Baden-Wurttemberg, Germany	48.94	9.26	16	Q32121667	Marbach
+Mayenne	Pays de la Loire, France	48.303	-0.614	16	Q49272217
+Malaba	Busia County, Kenya	0.635	34.282	16	Q6740728
+Maullín	Los Lagos Region, Chile	-41.618	-73.598	16
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Makong Xai
+Malango	Guadalcanal Province, Solomon Islands	-9.425	160.053	16
+Magog	Quebec, Canada	45.267	-72.149	16	Q142004
+Makuyuni	Tanga, Tanzania	-4.733	38.1	16	Q35723172
+Mani Majra	Haryana, India	30.714	76.838	15	Q6749404
+Maale Iron	Northern, Israel	32.554	35.184	15
+Mastic	New York, United States	40.802	-72.841	15	Q3462195
+Minas de Marcona	Ica, Peru	-15.212	-75.11	15	Q33462619	Marcona
+Martha Lake	Washington, United States	47.851	-122.239	15	Q588153
+Malnate	Lombardy, Italy	45.794	8.881	15	Q30027152
+Marsella	Risaralda Department, Colombia	4.937	-75.738	15	Q23686126
+Madera	Chihuahua, Mexico	29.193	-108.143	15	Q2447269
+Mamafubedu	Free State, South Africa	-27.666	28.131	15	Q862013
+Magta' Lahjar	Brakna, Mauritania	17.506	-13.093	15	Q2579658
+Majd el Kurum	Northern, Israel	32.921	35.254	15		Majd al Kurum|Majd el Kirum|Maj’d el Krum|Majdal Krum|Majd al-Krum
+Mayma	Altai, Russia	52.003	85.897	15	Q1335832
+Efkarpia	Central Macedonia, Greece	40.688	22.953	15	Q2638864	Evkarpía
+Magtymguly	Balkan, Turkmenistan	38.436	56.284	15	Q4139824
+Makakilo City	Hawaii, United States	21.347	-158.086	15	Q384254
+Mechelen-aan-de-Maas	Flanders, Belgium	50.966	5.691	15	Q2090373	Maasmechelen (Mechelen-aan-de-Maas)
+Even Yehuda	Central, Israel	32.272	34.886	15	Q2915760	Even Yahuda
+Magdalena	Buenos Aires, Argentina	-35.08	-57.514	15	Q5787236
+Rio Azul	Paraná, Brazil	-25.733	-50.796	15		Marumbi|Marumby
+Mabama	Tabora, Tanzania	-5.133	32.533	15	Q35721976
+Manor Park	England, United Kingdom	51.549	0.049	15	Q2005010
+Ocna Mureş	Alba County, Romania	46.383	23.85	15	Q16898078	Marosújvár
+Mardakan	Baki, Azerbaijan	40.492	50.143	15	Q1026043	Mardakjan|Mardakyany|Mardakyan
+Ledyard	Connecticut, United States	41.44	-72.014	15	Q126051	Maushantuxet
+Massamagrell	Valencia, Spain	39.567	-0.333	15	Q24017157	Masamgrell
+Magarao	Bicol Region, Philippines	13.66	123.187	15	Q208845
+Mangilao Village	Mangilao, Guam	13.448	144.801	15	Q25187669	Manguuao|Manguilao
+Mahabalipuram	Tamil Nadu, India	12.621	80.193	15	Q208000	Mahābalipūr|Mahapalipuram|Mahâballipuram|Māmallapuram
+Marchienne-au-Pont	Wallonia, Belgium	50.406	4.395	15	Q941041
+Markaz-e Woluswali-ye Achin	Nangarhar, Afghanistan	34.126	70.708	15	Q21815785
+Mani	Est, Burkina Faso	13.258	-0.213	15	Q6750830	Manni
+Duxbury	Massachusetts, United States	42.042	-70.672	15	Q2429627	Mattakesett
+Masirah	Southeastern Governorate, Oman	20.651	58.873	15
+Makindu	Makueni County, Kenya	-2.278	37.819	15	Q6739546	Makendo
+Mahanje	Ruvuma, Tanzania	-9.933	35.333	15	Q35722686
+Ifatsy	Fitovinany Region, Madagascar	-22.4	47.75	15	Q3148087	Efasy|Efatsy
+Mamuju	West Sulawesi, Indonesia	-2.681	118.886	15	Q1070920	Mamudju|Mamoedjoe
+Masdar City	Abu Dhabi, United Arab Emirates	24.432	54.616	15
+Maurawan	Uttar Pradesh, India	26.429	80.88	15	Q656717	Maurānwān
+Madugula	Andhra Pradesh, India	17.916	82.816	15	Q3420577
+Manantheri	Kerala, India	11.841	75.609	15
+Makhu	Punjab, India	31.103	74.996	15	Q2444472
+Mauda	Maharashtra, India	21.146	79.398	15	Q6792282	Maunda
+Majitha	Punjab, India	31.757	74.959	15	Q584810
+Manikpur Sarhat	Uttar Pradesh, India	25.061	81.1	14	Q2544364	Mānikpur
+Manjathala	Tamil Nadu, India	11.362	76.779	14
+Mairang	Meghalaya, India	25.562	91.636	14	Q2606858
+Mailani	Uttar Pradesh, India	28.291	80.344	14	Q2606817
+Madayikonam	Kerala, India	10.372	76.225	14
+Manoharpur	Tripura, India	23.722	91.213	14
+Olpad	Gujarat, India	21.336	72.752	14	Q2726258	অল্পাদ
+Allahganj	Uttar Pradesh, India	27.545	79.687	14	Q589789	अल्लाहगंज
+Malsisar	Rajasthan, India	28.354	75.297	14
+Mangawan	Madhya Pradesh, India	24.668	81.546	14	Q2552252
+Mahabaleshwar	Ratnagiri, Maharashtra, India	17.56	73.4	14	Q463273	Malcolm Peth|Mahabaleshvar
+Mahabaleshwar	Satara Division, Maharashtra, India	17.923	73.659	13
+Mandal	Gujarat, India	23.289	71.919	13	Q26783813
+Manapakkam	Tamil Nadu, India	13.016	80.176	13	Q2541763
+Malkapur	Kolhapur, Maharashtra, India	16.92	73.935	13	Q2647760
+Mandakad	Tamil Nadu, India	8.161	77.279	13		Mandaikadu
+Majholi	Madhya Pradesh, India	23.501	79.924	13	Q2552260
+Manoharpur	Jharkhand, India	22.375	85.192	13	Q26783832
+Kanina khas	Haryana, India	28.331	76.311	13	Q1320976	कनीना खास
+Mallankinar	Tamil Nadu, India	9.598	78.056	13
+Madanpur	West Bengal, India	23.006	88.492	13	Q2563863
+Malaimachchampatti	Tamil Nadu, India	10.906	77.005	13		Malumichampatti
+Mandir Hasaud	Chhattisgarh, India	21.224	81.768	13
+Mangalapadi	Kerala, India	12.669	74.91	13		Mangalpady
+Malsian	Punjab, India	31.13	75.35	13	Q6744627
+B. Mallapuram	Tamil Nadu, India	11.982	78.248	13	Q590223	Manapuram|Mallāpuram
+Madhuru	Kerala, India	12.54	75.01	13		Madhur
+Maniyur	Kannur, Kerala, India	11.953	75.448	13		Maniyoor
+Murud	Maharashtra, India	18.328	72.962	13	Q1924853	Marad
+Manegaon	Madhya Pradesh, India	23.206	80.012	13
+Malkera	Jharkhand, India	23.782	86.288	13	Q2648554
+Mahendranagar	Gujarat, India	22.84	70.86	13
+Madanayakahalli	Karnataka, India	13.059	77.462	13		Madanaiyakanahalli
+Mayyil	Kerala, India	11.985	75.438	12
+Marandahalli	Tamil Nadu, India	12.388	78.003	12	Q2540915	Marandahally
+Bomminayakkanpatti	Tamil Nadu, India	11.682	78.055	12		Maramangalathupatti
+Malhipur	Bihar, India	25.407	86.023	12
+Alangudi	Tamil Nadu, India	10.361	78.985	12	Q589741	અલંગુડી|ಅಲಂಗುಡಿ|అలన్ గుడి
+Maindargi	Maharashtra, India	17.457	76.293	12	Q2546729
+Mandleshwar	Madhya Pradesh, India	22.176	75.66	12	Q2326728
+Alanganallur	Tamil Nadu, India	10.047	78.09	12	Q582312	अलंगानल्लूर|அலங்காநல்லூர்|അലങ്കാനല്ലൂർ
+Mavitayi	Kerala, India	11.841	75.477	12
+Mashat	Dadra and Nagar Haveli and Daman and Diu, India	20.245	73.008	12		Massate|Masat
+Marwar Junction	Rajasthan, India	25.725	73.603	12
+Cavelossim	Goa, India	15.173	73.942	12	Q5054993	कैवेलोसिम|ਕੈਵੇਲੋਸਿਮ
+Mankuwa	Gujarat, India	23.21	69.568	12		Mankuva
+Mana-Camp	Chhattisgarh, India	21.194	81.717	12
+Majhauli	Madhya Pradesh, India	24.12	81.63	12
+Maldhe	Maharashtra, India	20.522	74.553	12
+Mailaram	Telangana, India	17.501	78.124	12
+Aduthurai	Tamil Nadu, India	11.015	79.481	12	Q2444048	Maruthuvakudi
+Makron	Madhya Pradesh, India	23.507	76.075	12		Makdon
+Ullur	Tamil Nadu, India	10.971	79.406	12
+Masila	West Bengal, India	22.581	88.233	11	Q26792209
+Mangalam	Sivaganga, Tamil Nadu, India	9.765	78.64	11	Q2625490
+Mahalpur	Punjab, India	31.362	76.038	11
+Manimutharu	Tamil Nadu, India	8.658	77.414	11
+Manohar Thana	Rajasthan, India	24.24	76.802	11	Q931999
+Marungur	Tamil Nadu, India	8.172	77.504	11
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	అండ్రోట్
+Maidan Garhi	Delhi, India	28.5	77.206	11
+Anjugramam	Tamil Nadu, India	8.154	77.578	11	Q582661	अंजुग्रामम
+Mandawar	Rajasthan, India	27.864	76.55	11	Q26783818
+Mahu Khurd	Rajasthan, India	26.469	76.733	11		Mahu Kalan
+Mahagama	Jharkhand, India	25.034	87.319	11	Q6732805
+Manavalakurichi	Tamil Nadu, India	8.148	77.306	11	Q2541643
+Marudur	Tamil Nadu, India	10.916	78.451	11
+Mayapur	West Bengal, India	22.417	88.117	11
+Mauli Jagran	Chandigarh, India	30.692	76.826	11
+Mahuver	Gujarat, India	21.027	72.887	11		Mahuvar
+Maktampur	Gujarat, India	21.705	73.012	11
+Mandu	Madhya Pradesh, India	22.341	75.401	11	Q147886	Mandav
+Madhogarh	Uttar Pradesh, India	26.275	79.186	11	Q2237064
+Mallur	Tamil Nadu, India	11.544	78.141	11	Q2725565
+Marai Kalan	Jharkhand, India	24.021	85.351	10
+Manor	Maharashtra, India	19.724	72.91	10	Q3844824
+Manjanadi	Karnataka, India	12.783	74.898	10
+Kayatharu	Tamil Nadu, India	8.948	77.774	10	Q2125845	കൈയത്തരു
+Manglya	Madhya Pradesh, India	22.815	75.926	10		Mānglia|Manglaya Sadak
+Madhoganj	Uttar Pradesh, India	27.118	80.141	10	Q2232340
+Mandu	Jharkhand, India	23.795	85.469	10	Q5575259
+Chittanur	Tamil Nadu, India	11.672	78.088	10		Mallamooppampatti
+Mayiladi	Tamil Nadu, India	8.155	77.506	10
+Makhjan	Maharashtra, India	17.27	73.5	10	Q26783787
+Mankapur	Uttar Pradesh, India	27.052	82.23	9.7	Q926951
+Masinigudi	Tamil Nadu, India	11.568	76.641	9.6	Q26783851	Masnigudi
+Mahaban	Uttar Pradesh, India	27.433	77.743	9.5	Q544790
+Machalpur	Madhya Pradesh, India	24.128	76.317	9.5	Q2231756	Māohalpur
+Alwa Tirunagari	Tamil Nadu, India	8.606	77.94	9.3	Q582634	અલ્વારતિરુનગરી|अल्वारतिरुनगरी|ਅਲਵਰਥੀਰੂਨਗਰੀ
+Mandasa	Andhra Pradesh, India	18.868	84.463	9.3	Q3428070
+Mangalam	Cuddalore, Tamil Nadu, India	11.637	79.281	9.3
+Mattan	Jammu and Kashmir, India	33.763	75.209	9.2
+Maoli	Rajasthan, India	24.783	73.984	9.2	Q6794275	Mauli|Mavli Junction|Māvli
+Candolim	Goa, India	15.518	73.763	9.2	Q858424	कैंडोलिम
+Maheshari	Haryana, India	28.215	76.822	9.2
+Masinayakkanpatti	Tamil Nadu, India	11.667	78.228	9.1		Masinaickenpatty
+Manamodu	Tamil Nadu, India	11.197	79.595	9.0		Manalmedu
+Manjeshwar	Kerala, India	12.713	74.889	8.9	Q720793	Manjēshvar
+Mahroni	Uttar Pradesh, India	24.586	78.728	8.9	Q2543313	Mahrauni
+Mhasal	Maharashtra, India	20.75	78.636	8.9		Masala
+Manappakkam	Tamil Nadu, India	13.011	80.169	8.9	Q2541763
+Maragondahalli	Karnataka, India	12.834	77.656	8.8
+Midalam	Tamil Nadu, India	8.222	77.262	8.6		Mathicode
+Mataundh	Uttar Pradesh, India	25.436	80.157	8.6	Q2673424	متوندھ
+Manalurpet	Tamil Nadu, India	12.008	79.092	8.5	Q2540962
+Manu	Tripura, India	23.999	91.989	8.5
+Malhar	Chhattisgarh, India	21.893	82.283	8.5
+Bamora	Madhya Pradesh, India	24.055	78.089	8.5	Q636529	Mandi Bamora
+Maibong	Assam, India	25.301	93.138	8.4	Q2563522	Maibang
+Mandrem	Goa, India	15.653	73.723	8.3	Q6748193
+Malhargarh	Madhya Pradesh, India	24.283	74.99	8.3	Q2548648
+Antu	Uttar Pradesh, India	26.057	81.903	8.3	Q584960	अंतू
+Majhgawan	Madhya Pradesh, India	24.921	80.808	8.3
+Vilavancode	Tamil Nadu, India	8.313	77.205	8.3		Maruthancode
+Majgaon	Assam, India	26.652	92.791	8.2
+Makkinayakkinpatti	Tamil Nadu, India	10.645	77.029	8.1		Makkinampatti
+Mangasamudram	Andhra Pradesh, India	13.229	79.091	8.1
+Manali	Himachal Pradesh, India	32.257	77.175	8.1	Q83443
+Mahindale	Maharashtra, India	20.905	74.748	8.0
+Rampur	Odisha, India	20.198	83.52	7.9		Madanpur Rampur
+Mamit	Mizoram, India	23.927	92.49	7.9	Q2483873
+Alawalpur	Punjab, India	31.432	75.656	7.8	Q583873	अलावलपुर|అలవల్ పూర్
+Malayadi	Tamil Nadu, India	8.361	77.179	7.8
+Mallar	Karnataka, India	13.214	74.761	7.8
+Mangvadi	Maharashtra, India	18.431	73.86	7.7
+Mathurapur	Bihar, India	25.871	85.788	7.6
+Manpur	Madhya Pradesh, India	22.432	75.621	7.6	Q1924868
+Manda	Maharashtra, India	19.568	72.797	7.6
+Malaudh	Punjab, India	30.633	75.936	7.6	Q6741411
+Maholi	Sitapur, Uttar Pradesh, India	27.375	80.827	7.5
+Maan	Maharashtra, India	18.581	73.704	7.5~
+Mahrajganj	Azamgarh, Uttar Pradesh, India	26.259	83.116	7.5	Q2606051
+Malanpur	Madhya Pradesh, India	26.357	78.287	7.5
+Marwad	Dadra and Nagar Haveli and Daman and Diu, India	20.438	72.832	7.4		Marvor
+Maheshlundi	Jharkhand, India	24.176	86.266	7.4		Mahesh Mundi
+Manavalassery	Kerala, India	10.361	76.172	7.4
+Mairabari Town	Assam, India	26.454	92.423	7.2
+Mahur	Assam, India	25.183	93.113	7.2	Q1925068
+Manakkody	Kerala, India	10.486	76.17	7.2
+Malpur	Gujarat, India	23.36	73.466	7.0	Q2234238
+Mansar	Maharashtra, India	21.396	79.263	6.9	Q1320187
+Manjalumoodu	Tamil Nadu, India	8.375	77.222	6.8
+Majhauli Khetal	Bihar, India	26.11	85.366	6.8
+Mandai	Madhya Pradesh, India	23.219	79.985	6.7		Madai
+Mandwala	Rajasthan, India	25.426	72.519	6.7	Q6748269	Māndavla
+Aldona	Goa, India	15.593	73.875	6.6	Q584939	ਅਲਡੋਨਾ|அல்தோனா
+Alur	Karnataka, India	12.978	75.991	6.6	Q1320963	અલુર|अलूर|அலூர்
+Maro	Chhattisgarh, India	21.867	81.859	6.6
+Matarbari	Tripura, India	23.507	91.497	6.5
+Manwal	Punjab, India	32.303	75.676	6.5
+Mayakonda	Karnataka, India	14.289	76.083	6.4	Q6796800
+Mahrajganj	Raebareli, Uttar Pradesh, India	26.381	81.274	6.4	Q692633
+Mahlidih	Jharkhand, India	23.808	86.354	6.4
+Mamnur	Telangana, India	17.909	79.593	6.3		Mamnoor
+Magarlor	Chhattisgarh, India	20.749	81.852	6.3		Magarlod
+Madkai	Goa, India	15.414	73.94	6.2	Q6728253	Marcaim
+Manikkapuram	Tamil Nadu, India	11.025	77.275	6.2
+Mawpat	Meghalaya, India	25.599	91.925	6.2
+Markkayankottai	Tamil Nadu, India	9.853	77.36	6.1
+Mayar	Haryana, India	29.105	75.864	6.0		Mayyer
+Masratu	Jharkhand, India	23.983	85.324	6.0
+Mathadahatti	Karnataka, India	14.239	76.379	5.9		Matadakurubarahatti
+Mahuli	Bihar, India	25.543	85.227	5.9
+Matigara	Jharkhand, India	23.781	86.178	5.7
+Mahapoli	Maharashtra, India	19.406	73.086	5.7
+Mahragaon	Madhya Pradesh, India	22.606	77.756	5.6
+Mattur	Tamil Nadu, India	11.321	79.202	5.6	Q1155053
+Majhihara	Odisha, India	20.175	86	5.6
+Alapakkam	Tamil Nadu, India	11.599	79.719	5.6	Q4708319	അലപക്കം
+Anjani Budruk	Maharashtra, India	20.172	76.648	5.5	Q110351160	अंजनी बुद्रुक
+Magam	Jammu and Kashmir, India	34.093	74.59	5.5	Q2229351
+Mansur Chak	Bihar, India	25.623	85.921	5.4
+Marar	Jharkhand, India	23.671	85.508	5.3
+Matheran	Maharashtra, India	18.983	73.265	5.3	Q463526	متھے رن
+Kanadukattan	Tamil Nadu, India	10.172	78.779	5.3	Q981017	कनाडुकाथन|കനദുകാഥൻ
+Madhogarh	Madhya Pradesh, India	24.564	80.911	5.2	Q24906771	Madhagarh|Madhawgdha|Madhavgarh
+Malicherla	Andhra Pradesh, India	18.071	83.4	5.2
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036	कसौली|কসৌলী|കസോളി|ಕಸೌಲಿ|କସୌଲି|ਕਸੌਲੀ|కసౌలి
+Mahuda	Jharkhand, India	23.725	86.277	5.2
+Mangampeta	Andhra Pradesh, India	14.016	79.314	5.2
+Manethi	Haryana, India	28.158	76.389	5.1		Manahti
+Manjakollai	Tamil Nadu, India	10.756	79.82	5.0
+Majhiari	Jammu and Kashmir, India	33.597	74.225	5.0
+Manipura	Karnataka, India	13.296	74.793	5.0

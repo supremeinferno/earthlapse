@@ -1,0 +1,757 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Tianjin	China	39.142	117.177	13866	Q11736	天津|天津市
+Hong Kong	Asia	22.278	114.175	7396	Q8646	香港
+Abidjan	Abidjan Autonomous, Ivory Coast	5.354	-4.002	6321	Q1515	Abijan
+Riyadh	Riyadh Region, Saudi Arabia	24.688	46.722	4206	Q3692	Ar Riyādh
+Addis Ababa	Ethiopia	9.025	38.747	3860	Q3624
+Abuja	FCT, Nigeria	9.058	7.495	2690	Q3787
+Baku	Baki, Azerbaijan	40.378	49.892	2351	Q9248	Баку
+Abu Dhabi	United Arab Emirates	24.451	54.397	1807	Q1519	Abū Z̧aby|Abū Z̧abyo|Abū Z̧abye|Abū Z̧abī|Abu Ḑabi
+Rabat	Rabat-Salé-Kénitra, Morocco	34.013	-6.833	1656	Q3551	ar-Ribāṭ|ar-Rabāṭ
+Erbil	Iraq	36.191	44.009	1613	Q132754	Arbēla|Arbīl|Arbeel
+Abobo	Abidjan Autonomous, Ivory Coast	5.416	-4.016	1340	Q322624
+Arequipa	Peru	-16.399	-71.537	1196	Q159273	Arikipa|Ariqipa
+Aba	Abia State, Nigeria	5.107	7.367	1160	Q202162
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Січослав
+Abu Ghurayb	Baghdad, Iraq	33.306	44.185	900	Q335021	Abū Ghraib Farms|Abu Ghraib
+Arifwala	Punjab, Pakistan	30.291	73.066	854	Q2984767
+Erzurum	Turkey	39.909	41.277	768	Q122803	Arzan-ar-Rum|Ard-ar-Rum
+Abeokuta	Ogun State, Nigeria	7.156	3.345	735	Q206484
+Aracaju	Sergipe, Brazil	-10.911	-37.072	665	Q170578
+Honcho	Chiba, Japan	35.701	139.986	645	Q271417	船橋市|船橋
+Barnaul	Altai Krai, Russia	53.362	83.728	632	Q6014	Барнаул
+Arusha	Tanzania	-3.367	36.683	618	Q4301	Aruscha
+Irbid	Jordan	32.556	35.85	569	Q194165	Arbēla
+Ji’an	Jiangxi, China	27.117	114.979	539	Q363262	吉安|吉安市
+Ar Raqqah	Raqqa, Syria	35.953	39.008	532	Q283368
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	Arsinoë
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041	Брежнев
+Arak	Markazi, Iran	34.095	49.698	504	Q212628
+Imus	Calabarzon, Philippines	14.43	120.937	482	Q63145
+Bryansk	Bryansk Oblast, Russia	53.271	34.321	427	Q2801	Брянск
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	Ardebīl
+Arlington	Texas, United States	32.736	-97.108	388	Q17943
+Abomey-Calavi	Atlantique, Benin	6.449	2.356	386	Q2473939	Abome Calavi
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814
+Arkhangelsk	Arkhangelskaya, Russia	64.546	40.552	350	Q1851	Archangel|Archangelsk
+Brest	Belarus	52.109	23.717	347	Q140147	Брест|Брэст|Брест-Литовск
+Simferopol	Crimea, Ukraine	44.957	34.111	336	Q19566	Сімферополь
+Kamarhati	West Bengal, India	22.671	88.375	333	Q68953	کمرہاٹی
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Abbasabad|Աբբասապատ
+Armenia	Quindío Department, Colombia	4.537	-75.673	304~	Q328518
+Saint Paul	Minnesota, United States	44.944	-93.093	303	Q28848	Imnizha ska
+Swansea	Wales, United Kingdom	51.621	-3.943	300	Q23051	Abertawe
+Århus	Central Jutland, Denmark	56.157	10.211	285	Q25319
+Artux	Xinjiang, China	39.708	76.18	285	Q668353
+Poltava	Ukraine	49.589	34.554	280	Q156747	Балтавар
+Enshi	Hubei, China	30.3	109.483	279	Q1028110	恩施
+Imphal	Manipur, India	24.808	93.944	277	Q208097
+Abbottabad	Khyber Pakhtunkhwa, Pakistan	34.146	73.212	276	Q170315
+Imperatriz	Maranhão, Brazil	-5.526	-47.492	273	Q504755
+Ar Rayyan	Baladiyat ar Rayyan, Qatar	25.292	51.424	272	Q311272
+Russeifa	Zarqa, Jordan	32.018	36.046	268	Q2361176	ar-Russayfah|ar-Rusayfa
+Jersey City	New Jersey, United States	40.728	-74.078	264	Q26339	Arissheck
+Chiayi City	Taiwan	23.479	120.449	263	Q249995	嘉義市
+Arrah	Bihar, India	25.556	84.663	261	Q588587
+Embu das Artes	São Paulo, Brazil	-23.649	-46.852	260	Q651860	Imbu
+Bratsk	Irkutsk Oblast, Russia	56.133	101.614	257	Q132732	Братск
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539	10 Ramadan City|10th of Ramadan City
+Arapiraca	Alagoas, Brazil	-9.752	-36.661	244	Q626175
+Arica	Arica y Parinacota Region, Chile	-18.476	-70.301	242	Q2203
+Batumi	Adjara, Georgia	41.641	41.631	236	Q25475	Батуми
+Abadan	Khuzestan, Iran	30.339	48.304	231	Q63049
+Paris 15 Vaugirard	Île-de-France, France	48.841	2.3	230	Q191066	Arrondissement de Vaugirard
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	હોસુર|होसूर|होसुर|హోసూర్
+Jinchang	Gansu, China	38.501	102.194	229	Q532776	金昌|金昌市
+Ramadi	Anbar, Iraq	33.421	43.308	224	Q192961	Ar Ramādī
+Banja Luka	Srpska, Bosnia and Herzegovina	44.779	17.206	221	Q131127	Бања Лука
+Yamuna Nagar	Haryana, India	30.128	77.284	217	Q1807929	Abdullapur|Abdullāhpur
+Arakawa	Tokyo, Japan	35.738	139.78	217	Q232624
+Archway	England, United Kingdom	51.567	-0.134	216	Q123369
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	Abaga Pei-tzu-fu|Abagnar Qi
+Abha	'Asir Region, Saudi Arabia	18.216	42.505	211	Q190948
+Sidi Bel Abbes	Algeria	35.19	-0.631	210	Q852276
+Araçatuba	São Paulo, Brazil	-21.209	-50.433	208	Q626835
+Arlington	Virginia, United States	38.881	-77.104	208	Q49279759
+Turku	Southwest Finland, Finland	60.451	22.269	207	Q38511	Åbo
+Hosapete	Karnataka, India	15.27	76.387	206	Q33414	होसपेटे|હોસ્પેટ|होसपेट|होस्पेट|హోస్పేట
+Bobruysk	Mogilev, Belarus	53.147	29.205	206	Q207294	Бабруйск
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Arkopolis
+Arba Minch	South Ethiopia Regional State, Ethiopia	6.033	37.55	201	Q626861	Arba Mintch|Arba Mench
+Balakovo	Saratov Oblast, Russia	52.026	47.797	200	Q104560	Балаково|Балаково балһсн
+Armavir	Krasnodar Krai, Russia	44.998	41.115	200~	Q15767	Aramir|Armawir
+Arish	North Sinai, Egypt	31.132	33.798	199	Q238452
+Aberdeen	Scotland, United Kingdom	57.144	-2.098	199	Q36405
+Paris 20 Ménilmontant	Île-de-France, France	48.865	2.398	185	Q2701404	Arrondissement de Ménilmontant
+Abakan	Khakasiya Republic, Russia	53.715	91.426	184	Q875
+Paris 18 Buttes-Montmartre	Île-de-France, France	48.892	2.344	183	Q186115	Arrondissement de la Butte-Montmartre
+Araguaína	Tocantins, Brazil	-7.191	-48.207	183	Q625279
+Monywa	Sagaing Region, Myanmar	22.109	95.136	182	Q1360304	မုံရွာ
+Araure	Portuguesa, Venezuela	9.581	-69.239	182	Q626670
+Paris 13 Gobelins	Île-de-France, France	48.832	2.356	181	Q175129	Arrondissement des Gobelins
+Paris 19 Buttes-Chaumont	Île-de-France, France	48.882	2.382	179	Q204622	Arrondissement des Buttes-Chaumont
+Baranovichi	Brest, Belarus	53.133	26.008	170	Q237655	Баранавічы|Барановичи
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	होशियारपुर|హోసియాపూర్|होशियारपूर|હોશિયારપુર
+Kamalia	Punjab, Pakistan	30.727	72.646	167	Q2573596	کماليا|کمالیہ
+Bushehr	Iran	28.969	50.837	165	Q158928	Abu Shehr|Abuschehr|Abu Shahr
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Imeni Kost-Khetagurova
+Arnhem	Gelderland, The Netherlands	51.98	5.911	162	Q1310	Arnheim|Arnhim
+Araucária	Paraná, Brazil	-25.593	-49.41	162	Q1773313
+Paris 16 Passy	Île-de-France, France	48.864	2.277	159	Q194420	Arrondissement de Passy
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565	Arrondissement des Batignolles-Monceau
+Bordj Bou Arreridj	Algeria	36.074	4.761	159	Q544733
+Abaetetuba	Pará, Brazil	-1.718	-48.883	158	Q1615298
+Aberdeen	Southern, Hong Kong	22.248	114.153	157	Q24437	香港仔
+Ar Ramtha	Irbid, Jordan	32.559	36.008	156	Q31594
+Hanumangarh	Rajasthan, India	29.582	74.329	156	Q1707848	ہنومان گڑھ
+Abu Kabir	Sharqia, Egypt	30.725	31.671	154	Q335716	Abu Kebîr|Abū Kibīr
+Songnim-ni	North Hwanghae, North Korea	38.763	125.641	152	Q505930	송림리
+Hindupur	Andhra Pradesh, India	13.828	77.491	152	Q760056	ہندو پور
+Erzincan	Turkey	39.739	39.49	151	Q136217	Arzanjan
+Balashikha	Moscow Oblast, Russia	55.795	37.948	150	Q104557	Балашиха
+Arganzuela	Madrid, Spain	40.4	-3.696	149	Q2000929
+Arar	Northern Borders Region, Saudi Arabia	30.975	41.038	149	Q626199	Ara‘ar
+Abohar	Punjab, India	30.145	74.196	145	Q490878
+Le Mans	Pays de la Loire, France	48.002	0.203	145	Q1476	Ar Mañs
+Çanakkale	Turkey	40.156	26.413	144	Q199712	Abydus
+Inezgane	Souss-Massa, Morocco	30.355	-9.536	142	Q2736030	Imezgane
+Kamalshahr	Alborz Province, Iran	35.862	50.874	142	Q2430914	کمالشهر|کمال شهر|کمال آباد
+Abbotsford	British Columbia, Canada	49.058	-122.253	141	Q271730
+Kampung Sungai Ara	Penang, Malaysia	5.327	100.273	141	Q2330218
+Abéché	Ouadaï, Chad	13.829	20.832	140	Q242587	Abacher
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	Archambault
+Paris 11 Popincourt	Île-de-France, France	48.857	2.38	138	Q169293	Arrondissement de Popincourt
+Paris 12 Reuilly	Île-de-France, France	48.841	2.388	138	Q171689	Arrondissement de Reuilly
+Araruama	Rio de Janeiro, Brazil	-22.873	-42.343	138	Q1761549
+Paris 14 Observatoire	Île-de-France, France	48.833	2.326	136	Q187153	Arrondissement de l'Observatoire
+Araras	São Paulo, Brazil	-22.357	-47.384	136	Q580366
+San Nicolás de los Arroyos	Buenos Aires, Argentina	-33.334	-60.211	134	Q377965
+Abakaliki	Ebonyi State, Nigeria	6.325	8.114	134	Q304976
+Barysaw	Minsk, Belarus	54.228	28.505	134	Q19313	Барысаў
+Abengourou	Comoé, Ivory Coast	6.73	-3.496	131	Q1044225	Abenguru
+Arcahaie	Ouest, Haiti	18.77	-72.512	130	Q1122728	Archaie
+Abilene	Texas, United States	32.449	-99.733	125	Q128295
+Arapongas	Paraná, Brazil	-23.419	-51.424	125	Q1650073	Araponga
+Tsaritsyno	Moscow, Russia	55.625	37.65	123	Q147994	Imeni V.P. Chkalova|Imeni Chkalova V.P.
+Cabudwaaq	Galguduud, Somalia	6.246	46.225	120	Q335731	Abduuch|Abduuk|Abduwak|Abudwaq|Abudwak|Abudwaaq
+Rustaq	Al Batinah South, Oman	23.391	57.424	120	Q542678	Ar Rustāq
+Port Dickson	Negeri Sembilan, Malaysia	2.525	101.797	119	Q653801	Arang Arang Anchorage|Arang-Arang
+Araxá	Minas Gerais, Brazil	-19.593	-46.941	119	Q586057
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	होशङ्गाबाद|હોશંગાબાદ|होशंगाबाद
+Abomey	Zou, Benin	7.183	1.991	118	Q189685	Abome
+Punta Arenas	Region of Magallanes, Chile	-53.163	-70.909	117	Q51599
+Ann Arbor	Michigan, United States	42.278	-83.741	117	Q485172	A2
+Dinaig	Autonomous Region in Muslim Mindanao, Philippines	7.17	124.208	117	Q212432	Ara Rancheria
+Moncloa-Aravaca	Madrid, Spain	40.435	-3.732	117	Q2017682
+Ar Rifa'	Southern Governorate, Bahrain	26.13	50.555	115	Q1771398
+Arvada	Colorado, United States	39.803	-105.087	115	Q590849	Arvado
+Aryanah	Ariana Governorate, Tunisia	36.86	10.193	114	Q627487	Ariana
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135	عثمان آباد
+Abnub	Asyut, Egypt	27.269	31.152	112	Q975904
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	Abes
+Bataysk	Rostov, Russia	47.137	39.757	110	Q104649	Батайск
+Brovary	Kyiv Oblast, Ukraine	50.511	30.791	110	Q841026	Бровары|Бровари|Броварі
+Arsuz	Hatay, Turkey	36.413	35.89	110	Q705180	Arsus|Arúz
+Arzamas	Nizhny Novgorod Oblast, Russia	55.396	43.838	109	Q103789	Arsamas
+Broken Arrow	Oklahoma, United States	36.053	-95.791	107	Q835810
+Arlit	Agadez, Niger	18.737	7.385	106	Q675806	Arhli
+Longjiang	Heilongjiang, China	47.336	123.196	106	Q1810698	龙江|龙江镇|龙江县
+Abu Tij	Asyut, Egypt	27.045	31.318	105	Q3502865	Abu Tîg|Abu Tik
+Artyom	Primorye, Russia	43.358	132.191	102	Q103993	Artëm
+Brateyevo	Moscow, Russia	55.638	37.764	102	Q1963015	Братеево
+Hinganghat	Maharashtra, India	20.549	78.84	102	Q762823	ہنگن گھاٹ
+Argenteuil	Île-de-France, France	48.948	2.247	101	Q181946
+Errachidia	Drâa-Tafilalet, Morocco	31.931	-4.427	101	Q1980885	ar-Rachīdīya
+Arezzo	Tuscany, Italy	43.463	11.881	101	Q13378
+Siverskodonetsk	Luhansk, Ukraine	48.944	38.488	99	Q160584	Сіверськодонецьк
+Balashov	Saratov Oblast, Russia	51.551	43.171	98	Q104564	Балашов
+Arsi Negele	Oromiya, Ethiopia	7.355	38.675	98	Q704915
+Beshariq	Fergana, Uzbekistan	40.436	70.61	97	Q891824	Imeni Kirova
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	Arizonia|Arizona City
+Al-Qasim	Babil, Iraq	32.298	44.683	94	Q4120086	Imam Qasim
+Arden-Arcade	California, United States	38.602	-121.379	92	Q638819
+Erciş	Van, Turkey	39.026	43.36	92	Q695365	Arcis
+Imizu	Toyama, Japan	36.768	137.126	91	Q851411
+Abu Qurqas	Minya, Egypt	27.93	30.838	90	Q3646152	Abu Kerkae|Abu Gurgas|Abu Kirkas|Abu-Qirqas
+Mudon	Mon, Myanmar	16.256	97.725	89	Q6931858	မုဒုံမြို့
+Fulad Shahr	Isfahan, Iran	32.487	51.397	88	Q80816	Āryā Shahr
+Sarov	Nizhny Novgorod Oblast, Russia	54.948	43.315	88	Q193522	Arzamas-16
+Arayat	Central Luzon, Philippines	15.15	120.77	88	Q55694
+Balkanabat	Balkan, Turkmenistan	39.511	54.367	88	Q199762	Балканабат
+Aruppukkottai	Tamil Nadu, India	9.51	78.096	88	Q584327
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Imeni Kaganovicha
+Hingoli	Maharashtra, India	19.715	77.142	85	Q1708167	ہنگولی
+Ílion	Attica, Greece	38.033	23.7	85	Q556471	Ίλιον
+Areka	South Ethiopia Regional State, Ethiopia	7.067	37.7	84	Q4788771
+Paris 10 Entrepôt	Île-de-France, France	48.871	2.356	84	Q163948	10e Arrondissement|Arrondissement de l'Enclos-Saint-Laurent
+Fort Abbas	Punjab, Pakistan	29.193	72.855	83	Q3246255	Abbas
+Ar Rass	Al-Qassim Region, Saudi Arabia	25.869	43.497	82	Q1878991
+Yirga ‘Alem	Sidama Region, Ethiopia	6.75	38.417	82	Q2189137	Ābosto
+Balqash	Karaganda, Kazakhstan	46.845	74.982	81	Q805515	Балхаш|Балқаш
+Sokcho	Gangwon-do, South Korea	38.207	128.592	81	Q42109	속초
+Bakhmut	Donetsk, Ukraine	48.594	37.999	80	Q706857	Artemovskiy|Artemowsk|Artëmovsk|Artemivs'k|Artyomovsk|Бахмут
+Arakkonam	Tamil Nadu, India	13.084	79.671	79	Q584823	Arkonam
+Araria	Bihar, India	26.149	87.513	79	Q4660870
+Armant	Qena, Egypt	25.62	32.543	79	Q679056	Armanat
+Arraiján	Panamá Oeste Province, Panama	8.94	-79.64	77	Q1841186
+La Rochelle	New Aquitaine, France	46.163	-1.152	77	Q82185	Arroxela|Ar Rochell
+Arlington Heights	Illinois, United States	42.088	-87.981	76	Q997132
+Imerintsiatosika	Itasy, Madagascar	-18.983	47.317	74	Q3149001
+Arua	Northern Region, Uganda	3.02	30.911	72	Q500111
+Abancay	Apurímac Department, Peru	-13.634	-72.884	72	Q215238	Abancai|Abankay
+Shahrixon	Andijan Region, Uzbekistan	40.713	72.057	71	Q1659154	Imeni Stalina
+Missoula	Montana, United States	46.872	-113.994	71	Q189602	Im-i-sul-e-tiku
+Bayramaly	Mary, Turkmenistan	37.619	62.167	70	Q812715	Байрамали
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Arab-Shakhverdy|Arab Shakhverdi|Arab-Shakhberdy
+Abhar	Zanjan, Iran	36.147	49.218	70	Q643359	Abkhar
+Abu 'Arish	Jazan Region, Saudi Arabia	16.969	42.833	70	Q97290977	Abī ‘Arīsh|Abu al ‘Arish
+Bir el Djir	Oran, Algeria	35.72	-0.545	68	Q401759	Arcole
+Ardeşen	Rize Province, Turkey	41.191	40.979	68	Q588720	Ardaşen|Ardişin
+Abu al Matamir	Beheira, Egypt	30.91	30.174	67	Q4165179	Abu el Matāmīr|Abû ‘elwet-Maṭâmîr
+Bakıxanov	Baki, Azerbaijan	40.419	49.967	67	Q3299602	Бакиханова
+Ramos Arizpe	Coahuila, Mexico	25.539	-100.947	67	Q1013930	Arizpe
+North Little Rock	Arkansas, United States	34.77	-92.267	67	Q79902	Argenta
+Aran Bidgol	Isfahan, Iran	34.058	51.483	65	Q2431335	Ārān va Bīdgol|Arūn|Ārān
+Tendo	Yamagata, Japan	38.354	140.37	65	Q385779	天童
+Kotlovka	Moscow, Russia	55.659	37.604	64	Q1963145	Imeni Likhachëva
+Arni	Tamil Nadu, India	12.668	79.285	64	Q581497	Ārani
+Balakhna	Nizhny Novgorod Oblast, Russia	56.49	43.601	63	Q104559	Балахна
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366	Imeni Sverdlova
+Abu Hummus	Beheira, Egypt	31.093	30.314	61	Q4165804	Abou Hommos|Abu Humus|Abu Ḥuminuṣ
+Arambagh	West Bengal, India	22.883	87.783	61	Q582917
+Abyek	Qazvin Province, Iran	36.04	50.531	60	Q783176	Abiak Sarāi|Abiak
+Aboisso	Comoé, Ivory Coast	5.468	-3.207	59	Q521322	Abisso|Aboissa
+Abadeh	Fars, Iran	31.161	52.651	59	Q192928
+Ardakan	Yazd Province, Iran	32.31	54.017	59	Q580084	Ardekan
+Er Roseires	Blue Nile, Sudan	11.866	34.387	59	Q3055933	Ar Roseris|Ar Ruseris|Ar Ruşayriş
+Arsen'yev	Primorye, Russia	44.157	133.273	59	Q103850
+Arcadia	California, United States	34.14	-118.035	58	Q534536
+Larbaâ	Blida, Algeria	36.565	3.154	58	Q6488718	Arba
+Arzew	Oran, Algeria	35.85	-0.318	58	Q2084446	Arzeu|Arzen
+Ar Rumaythiyah	Hawalli, Kuwait	29.312	48.074	58	Q4116014
+Imaricho-ko	Saga, Japan	33.274	129.879	58	Q857266	Imarimachi|Imari
+Albu Kamal	Deir ez-Zor, Syria	34.452	40.919	58	Q152828	Abu Kemāl|Abou Kemal|Abū Kamāl
+Paris 09 Opéra	Île-de-France, France	48.872	2.34	57	Q2756450	Arrondissement de l'Opéra
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186	होसकोटे|હોસ્કોટ|హోస్ కోటే|होस्कोट
+Arcot	Tamil Nadu, India	12.906	79.319	56	Q589185
+Abu Road	Rajasthan, India	24.48	72.782	56	Q490659
+Abington	Pennsylvania, United States	40.121	-75.118	55	Q123653859
+Paris 05 Panthéon	Île-de-France, France	48.845	2.347	55	Q238723	Arrondissement du Panthéon
+Les Abymes	Guadeloupe	16.273	-61.505	54	Q13636	Abeymes|Abymes
+Arles	Provence-Alpes-Côte d'Azur, France	43.677	4.63	53	Q48292	Arle
+Arsikere	Karnataka, India	13.314	76.257	53	Q582968
+Ar Rastan	Homs, Syria	34.927	36.732	53	Q1867822	Arethousa|Arethus
+Ergani	Diyarbakır Province, Turkey	38.269	39.754	53	Q945363	Arghana
+Ar Riqqah	Al Ahmadi, Kuwait	29.146	48.095	52	Q3495496
+Arwal	Bihar, India	25.243	84.666	52	Q957719
+Abovyan	Kotayk, Armenia	40.272	44.633	51	Q31493	Աբովյան
+Hodal	Haryana, India	27.892	77.367	50	Q616583	होडल
+'Ardamata	Western Darfur, Sudan	13.475	22.485	50
+Aarsâl	Baalbek-Hermel Governorate, Lebanon	34.179	36.421	50		‘Arsāl
+Abadeh	Fars, Iran	28.832	53.173	50
+Abepura	Papua, Indonesia	-2.596	140.632	50	Q25093287
+Abiko	Chiba, Japan	35.867	140.017	50	Q49343930
+Abreu e Lima	Pernambuco, Brazil	-7.912	-34.903	50	Q22061395
+Abu Gharaq	Babil, Iraq	32.527	44.344	50		Abī Gharaq
+Abu al-Kahsib	Basra, Iraq	30.443	47.878	50
+Abu an Numrus	Giza, Egypt	29.95	31.2	50		Abu en Numrus|Abu el-Numrus
+Abyek	Markazi, Iran	36.067	50.55	50		Abiak
+Amur	Telangana, India	18.793	78.277	50		Ārmūr
+Ar Rumaylah	Ajman, United Arab Emirates	25.403	55.433	50
+Ara Damansara	Selangor, Malaysia	3.119	101.587	50
+Arabi	Somali, Ethiopia	9.963	42.493	50
+Arabkir	Yerevan, Armenia	40.206	44.504	50
+Aracruz	Espírito Santo, Brazil	-19.82	-40.273	50	Q22050456
+Araguari	Minas Gerais, Brazil	-18.647	-48.187	50	Q31857816	Araguar|Araguary
+Aramoko-Ekiti	Ekiti State, Nigeria	7.705	5.041	50	Q49277186	Araomoko Ekiti|Aramoko
+Arandas	Jalisco, Mexico	20.706	-102.345	50	Q20217932
+Aranjuez	Madrid, Spain	40.031	-3.602	50	Q31910934
+Arao	Kumamoto, Japan	32.979	130.446	50
+Araranguá	Santa Catarina, Brazil	-28.936	-49.495	50	Q22050490
+Araraquara	São Paulo, Brazil	-21.794	-48.176	50	Q31857863
+Araripina	Pernambuco, Brazil	-7.576	-40.498	50	Q22060597
+Arashiyama	Kyoto, Japan	35.015	135.678	50	Q2859566
+Arauca	Arauca Department, Colombia	7.085	-70.759	50	Q23696947
+Arcoverde	Pernambuco, Brazil	-8.419	-37.054	50	Q22061384
+Arecibo	Puerto Rico	18.472	-66.716	50	Q31887497	Arecivo|Arrec2 bo|Arezibo|Ariezibo
+Arenella	Campania, Italy	40.857	14.223	50
+Arganda	Madrid, Spain	40.301	-3.437	50	Q24002953
+Aricanduva	São Paulo, Brazil	-23.574	-46.516	50
+Arif Wala	Balochistan, Pakistan	26.325	66.296	50
+Ariquemes	Rondônia, Brazil	-9.913	-63.041	50		Arikemes
+Arjawinangun	West Java, Indonesia	-6.645	108.41	50	Q25016835	Ardjawinangoen-Koelan|Ardjawinangoen|Ardjawinangun
+Arjona	Bolívar, Colombia	10.254	-75.344	50	Q23697012
+Arnavutköy	Istanbul, Turkey	41.184	28.74	50		Arnavutkoey
+Arnsberg	North Rhine-Westphalia, Germany	51.383	8.083	50	Q31884219
+Arona	Canary Islands, Spain	28.1	-16.681	50	Q5705046
+Arrecife	Canary Islands, Spain	28.963	-13.548	50	Q23987592
+Arroyo Naranjo	Havana, Cuba	23.038	-82.377	50	Q23806713
+Artemisa	Cuba	22.814	-82.758	50	Q23805488
+Artur Alvim	São Paulo, Brazil	-23.54	-46.486	50
+Artur Nogueira	São Paulo, Brazil	-22.573	-47.172	50	Q22047918	Arthur Nogueira
+Arujá	São Paulo, Brazil	-23.396	-46.321	50	Q22064857
+Babushkin	Moscow, Russia	55.869	37.73	50	Q4074570	Бабушкин
+Baikonur	Kazakhstan	45.617	63.317	50		Байконур|Байқоңыр
+Dunhou	Jiangxi, China	27.05	114.9	50		吉安县
+Embu-Guaçu	São Paulo, Brazil	-23.832	-46.811	50	Q120861482	Imbu-Guaçu
+Hongkou	Shanghai, China	31.25	121.489	50		虹口
+Imabari	Ehime, Japan	34.07	133	50	Q461020	Imabaru-shi
+Imaichi	Tochigi, Japan	36.717	139.683	50	Q11376960
+Imara Daima Estate	Nairobi County, Kenya	-1.323	36.88	50		Imara Daima
+Imbituba	Santa Catarina, Brazil	-28.24	-48.67	50	Q49354379
+Imola	Emilia-Romagna, Italy	44.359	11.713	50	Q30026340
+Impasugong	Northern Mindanao, Philippines	8.31	125.002	50
+Longkou	Shandong, China	37.652	120.331	50	Q49274661	龙港|龙港街道
+Mediaş	Sibiu County, Romania	46.167	24.35	50	Q16898519	Aranyosmeggyes
+Mong Kok	Yau Tsim Mong, Hong Kong	22.319	114.171	50	Q1207691	Argyle
+Obonoma	Rivers State, Nigeria	4.711	6.791	50	Q33468685	Abonnema
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874	Ari
+Pôr do Sol	Federal, Brazil	-15.855	-48.124	50		Aris Pôr do Sol
+Renzhao	Shandong, China	36.639	120.204	50		仁兆
+Vilkhivskyi	Luhansk, Ukraine	48.543	39.282	50		Artemivskyi rayon|Artemivskyi
+Ávila	Castille and León, Spain	40.657	-4.7	50	Q55695431	Abela|Abila|Abula
+‘Ayn al ‘Arab	Aleppo, Syria	36.891	38.353	50	Q126415	‘Arab Būnār|Arab Peunar|‘Arab Bīnār
+Impfondo	Likouala, Republic of the Congo	1.618	18.06	49	Q1142926	Imponfo
+Chikugo	Fukuoka, Japan	33.205	130.492	49		筑後
+Kurayoshi	Tottori, Japan	35.433	133.817	49	Q642006	倉吉市|倉吉
+Araci	Bahia, Brazil	-11.333	-38.967	48	Q22050454	Aracy
+Kara-Balta	Chuy Region, Kyrgyzstan	42.814	73.848	48	Q2015760	Imeni Mikoyana
+Paris 07 Palais-Bourbon	Île-de-France, France	48.856	2.321	48	Q259463	Arrondissement du Palais-Bourbon
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Artemed
+Ar Rumaythah	Muthanna, Iraq	31.528	45.204	47	Q4532299
+Tire	İzmir Province, Turkey	38.089	27.735	47	Q630533	Arcadiopolis
+Abu Jibeha	Southern Kordofan, Sudan	11.456	31.229	47	Q12177914	Abu-Gebeiha|Abu Gibeyah|Abu Gubeiha|Abū Jubayhah
+Arras	Hauts-de-France, France	50.293	2.782	47	Q131329
+Sanjiao	Chongqing, China	29.488	105.868	46	Q36016110	三教|三教镇
+Myrnohrad	Donetsk, Ukraine	48.31	37.265	46	Q45872	Imeni Dimitrova
+Aribinda	Sahel, Burkina Faso	14.23	-0.865	46	Q657177	Arbinda
+Argungu	Kebbi, Nigeria	12.745	4.525	46	Q652068
+Aru	Ituri, Democratic Republic of the Congo	2.862	30.841	46	Q4801975
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Баян Түмэн
+Bryanka	Luhansk, Ukraine	48.511	38.672	45	Q1659768	Брянка
+Ar Rahmaniyah	Beheira, Egypt	31.105	30.641	44		Ar Rahmaniyyah
+Aracati	Ceará, Brazil	-4.562	-37.77	44	Q22026944	Aracaty
+Songhwa	South Hwanghae, North Korea	38.36	125.137	44		송화
+Artigas	Uruguay	-30.404	-56.469	44	Q712567
+Arcos	Minas Gerais, Brazil	-20.282	-45.539	44	Q22047767
+Abu Hammad	Sharqia, Egypt	30.538	31.679	43
+Khashm al Qirbah	Al Qadarif, Sudan	14.967	35.917	43	Q2345160	Abu Deleig
+Balykchy	Issyk-Kul, Kyrgyzstan	42.46	76.187	43	Q805876	Балыкчи|Ysyk-Köl|Балыкчы шаары
+Arlington	Massachusetts, United States	42.415	-71.156	43	Q2090461
+Arvi	Maharashtra, India	20.996	78.229	43	Q1935271
+Bhatpara Abhaynagar	Khulna Division, Bangladesh	23.015	89.439	43	Q4055238	Abhaynagar
+`Irbin	Rif-dimashq, Syria	33.537	36.366	42	Q250663	Arbine
+Armação dos Búzios	Rio de Janeiro, Brazil	-22.747	-41.882	42
+Mbala	Northern Province, Zambia	-8.84	31.366	42	Q1014108	Abercorn
+Imperia	Liguria, Italy	43.889	8.039	42	Q49280603
+Bilajari	Baki, Azerbaijan	40.444	49.806	42	Q2653344	Баладжары
+Poldasht	West Azerbaijan, Iran	39.348	45.071	42	Q2556849	Araplar
+Azilal	Beni Mellal-Khenifra, Morocco	31.962	-6.571	42	Q1934167	Arilal
+Arkalyk	Kostanay, Kazakhstan	50.25	66.904	42	Q698941	Arqalyk|Arqalyq
+Abdu Rahiman Nagar	Kerala, India	11.07	75.939	42
+Aracataca	Magdalena Department, Colombia	10.592	-74.19	42	Q23696930
+Barda	Azerbaijan	40.376	47.126	42	Q842869	Барда
+Paraguaçu Paulista	São Paulo, Brazil	-22.413	-50.576	41	Q22064590	Araguaçu
+Bazar-Korgon	Jalal-Abad Region, Kyrgyzstan	41.038	72.746	41	Q1703230	Базар-Коргон
+Aranthangi	Tamil Nadu, India	10.172	78.991	41	Q584889	Arrantangy|Arantāngi
+Annapolis	Maryland, United States	38.979	-76.492	41	Q28271	Arundelton|Arundel Towne
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	Aramaganori
+Ara-dong	Jeju-do, South Korea	33.469	126.528	40		Ara-ri
+Paris 06 Luxembourg	Île-de-France, France	48.849	2.33	40	Q245546	Arrondissement du Luxembourg
+Arawa	Bougainville, Papua New Guinea	-6.23	155.566	40	Q626729
+Imzouren	Tanger-Tetouan-Al Hoceima, Morocco	35.146	-3.851	40		Imsouren
+Araquari	Santa Catarina, Brazil	-26.37	-48.722	40	Q22063982
+Atlantic City	New Jersey, United States	39.364	-74.423	39	Q139564	Absecon Beach|Absecum Beach|Abseon Beach
+Aroor	Kerala, India	9.869	76.305	39	Q588767
+Gümüşhane	Gümüşhane Province, Turkey	40.46	39.472	39	Q214303	Argyrópolis
+Araioses	Maranhão, Brazil	-2.89	-41.903	39	Q22026960	Arayozes|Arayoses
+Kamar Mushani	Punjab, Pakistan	32.843	71.362	39	Q15233153	کمر مشانی
+Brčko	Bosnia and Herzegovina	44.872	18.816	39	Q322828	Брчко
+Abingdon	England, United Kingdom	51.671	-1.283	39	Q321381
+Anxiang	Henan, China	38.383	114.54	38		安香|安香乡
+Kumhari	Chhattisgarh, India	21.267	81.517	38	Q2234421	کمہاری (قصبہ)
+Songwŏn	Chagang, North Korea	40.377	125.879	38		송원|송원읍
+Songwŏn-ŭp	Chagang, North Korea	40.373	126.308	38		송원|송원읍
+Kaman	Rajasthan, India	27.658	77.269	38	Q8104138	کماں
+Abu Qir	Alexandria, Egypt	31.311	30.061	38	Q139773	Abou Kir|Abukir|Aboukir
+Arnold	England, United Kingdom	53	-1.133	38	Q694780
+Aghdam	Ağdam, Azerbaijan	39.991	46.927	38	Q540844	Աղդամ
+Bäherden	Ahal, Turkmenistan	38.436	57.432	38	Q2980062	Бахарден
+Baksan	Kabardino-Balkariya Republic, Russia	43.684	43.535	38	Q104538	Баксан|Баксан балһсн|Басхан
+Arrah	Comoé, Ivory Coast	6.673	-3.969	37	Q2863566	Arra
+Harasta	Rif-dimashq, Syria	33.559	36.365	37	Q2013262	Arasta Bassal
+Hojai	Assam, India	26.003	92.856	37	Q640538	होजाई|హోజాయ్
+Araçuaí	Minas Gerais, Brazil	-16.85	-42.07	37	Q22050457	Arassuahy|Arássuí|Arassuaí
+Arris	Batna, Algeria	35.259	6.347	37	Q1388056
+Ar Rahad	North Kordofan, Sudan	12.717	30.65	37	Q657012
+Arys	Turkistan, Kazakhstan	42.43	68.809	36	Q718108
+Arucas	Canary Islands, Spain	28.12	-15.523	36	Q23987609
+Quneitra	Syria	33.126	35.825	36	Q576368	Qhaitra
+Sanmiao	Chongqing, China	30.238	106.127	36	Q10866009	三庙|三庙镇
+Abashiri	Hokkaido, Japan	44.021	144.27	36	Q305640	Aburatsu|Abasiri
+Abucay	Central Luzon, Philippines	14.733	120.534	36	Q54455
+Aroa	Yaracuy, Venezuela	10.439	-68.895	36	Q8204791
+Abay	Karaganda, Kazakhstan	49.635	72.865	35	Q304827
+Paris 08 Élysée	Île-de-France, France	48.876	2.318	35	Q270230	Arrondissement de l'Élysée
+Arima	Borough of Arima, Trinidad and Tobago	10.637	-61.282	35	Q49295397
+Arzano	Campania, Italy	40.91	14.265	35	Q30022385
+Rishton	Fergana, Uzbekistan	40.357	71.285	35	Q250276	Imeni Kuybysheva
+Abinsk	Krasnodar Krai, Russia	44.871	38.158	35	Q15762
+Baltiysk	Kaliningrad Oblast, Russia	54.655	19.909	35	Q5660	Балтийск
+Abiy Adi	Tigray, Ethiopia	13.561	38.974	34		Abi Addi|Aby Adi|Abbi Addi|Abiy|Abi Abdi|Abi-Adi
+Imishli	İmişli, Azerbaijan	39.871	48.06	34	Q1996815	Imishly
+Argyroúpoli	Attica, Greece	37.906	23.75	34	Q15188471	Aryiroúpolis
+Aragua de Barcelona	Anzoátegui, Venezuela	9.456	-64.829	34	Q2859442
+Asilah	Tanger-Tetouan-Al Hoceima, Morocco	35.465	-6.034	34	Q730328	Arzīlah|Arcilas|Arsila|Arzila
+Artyomovskiy	Sverdlovsk Oblast, Russia	57.354	61.871	34	Q104030	Artemovsk|Artemovski|Artëmovskiy
+Araçoiaba da Serra	São Paulo, Brazil	-23.505	-47.614	34	Q22064865
+Yamanashi	Japan	35.672	138.698	33		山梨
+Araguatins	Tocantins, Brazil	-5.651	-48.111	33
+Aranda de Duero	Castille and León, Spain	41.67	-3.689	33	Q24013980	Aranda
+Aral	Kyzylorda, Kazakhstan	46.802	61.663	33	Q165450
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Imeni Voroshilovo|Imeni Il’icha
+Imbituva	Paraná, Brazil	-25.23	-50.604	33	Q22042442
+Oeiras do Pará	Pará, Brazil	-2.003	-49.854	33	Q22016826	Araticu
+Arraial do Cabo	Rio de Janeiro, Brazil	-22.966	-42.028	33	Q22047895
+Abbiategrasso	Lombardy, Italy	45.398	8.917	33	Q30021909
+Abu Suweir-el-Mahatta	Sharqia, Egypt	30.57	32.115	33		Abu Suweir|Abū Şuwayr al Maḩaţţah|Abū Şuwayr
+Imperial	Lima region, Peru	-13.059	-76.353	32	Q49277613
+Masyaf	Hama, Syria	35.065	36.341	32	Q825818	Imranie
+Ruma	Vojvodina, Serbia	45.008	19.822	32	Q144973	Árpatarló
+Paris 03 Temple	Île-de-France, France	48.864	2.361	32	Q223140	Arrondissement du Temple
+Curtea de Argeş	Arges, Romania	45.134	24.674	32	Q16898098	Argyasudvarhely
+Ahwiaa	Kwabre, Ashanti, Ghana	6.761	-1.594	32		Abwia
+Falmouth	England, United Kingdom	50.154	-5.071	32	Q478029	Aberfal
+Arfoud	Drâa-Tafilalet, Morocco	31.435	-4.233	32	Q648987
+İmamoğlu	Adana, Turkey	37.265	35.657	32	Q343879
+Oristano	Sardinia, Italy	39.904	8.593	32	Q49280709	Aristanis
+Hayama	Kanagawa, Japan	35.277	139.577	32	Q49005837	葉山
+Mundelein	Illinois, United States	42.263	-88.004	32	Q1812582	Area
+Barabinsk	Novosibirsk Oblast, Russia	55.351	78.359	32	Q104609	Барабинск|Бараба
+Arroyomolinos	Madrid, Spain	40.27	-3.919	31	Q24012779
+Ar-Rawdah	Damietta, Egypt	31.323	31.761	31
+Arcos de la Frontera	Andalusia, Spain	36.751	-5.811	31	Q24011952
+Aberdare	Wales, United Kingdom	51.714	-3.449	31	Q319369	Aberdâr
+Bayanhongor	Bayankhongor, Mongolia	46.194	100.718	31	Q804117	Баянхонгор
+Arendal	Agder, Norway	58.462	8.773	31	Q2699921
+Toretsk	Donetsk, Ukraine	48.395	37.848	31	Q2416525	Imeni Dzerzhinskogo
+Dahmani	Kef Governorate, Tunisia	35.944	8.828	31		Abbah Quşūr
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	Бромзавод
+Ban Aranyik	Phitsanulok, Thailand	16.826	100.285	31		Aranyik
+Abomsa	Amhara, Ethiopia	9.983	39.983	30	Q24032297	Abonsa
+Arrecifes	Buenos Aires, Argentina	-34.063	-60.103	30
+Balabanovo	Kaluga Oblast, Russia	55.182	36.661	30	Q104545	Балабаново
+Arrentela	Setúbal, Portugal	38.625	-9.102	30	Q31889379	Arrentella
+Arivonimamo	Itasy, Madagascar	-19.017	47.183	30	Q1820954	Arivonimamy
+Holenarasipura	Karnataka, India	12.786	76.243	30	Q1708089	होले नरसीपुर
+Arari	Maranhão, Brazil	-3.454	-44.78	30	Q22027007	Arary
+Araklı	Trabzon, Turkey	40.939	40.058	30	Q49277185	Arakly
+Aringay	Ilocos, Philippines	16.394	120.355	30
+Ariyankuppam	Puducherry, India	11.895	79.807	30
+Arteixo	Galicia, Spain	43.305	-8.507	30	Q12383329
+Armavir	Armenia	40.156	44.039	30	Q15771
+Yau Ma Tei	Yau Tsim Mong, Hong Kong	22.314	114.169	30		油麻地
+Arangaon	Maharashtra, India	19.027	74.715	30	Q26791827
+Yamaguma	Fukuoka, Japan	33.421	130.614	30		山隈
+Abalak	Tahoua Region, Niger	15.451	6.279	30	Q305203
+Arad	Southern, Israel	31.259	35.213	30	Q152473
+Abqaiq	Eastern Province, Saudi Arabia	25.934	49.669	29	Q27177	Abaqaiq|Abqayq|Abkayk|Abqaik
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Бачка Паланка
+Arvayheer	Övörhangay, Mongolia	46.264	102.775	29	Q123694513	Arbai Khere|Arbay Heere|Arbayin hure|Arwaïkheer|Arubai gere|Arbay Khere|Arbayin Khure|Arbay hure
+Bela	Balochistan, Pakistan	26.227	66.312	29	Q815082	Armail|Armel|Armabel
+Hajin	Deir ez-Zor, Syria	34.695	40.831	29	Q5639989	Abou Hardâne|Abū Ḩardūb|Abū Ḩardān
+Ariyalur	Tamil Nadu, India	11.138	79.076	29	Q589083
+Islamnagar	Uttar Pradesh, India	28.329	78.725	29	Q2725852	Aryānagar
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	होसदुर्ग|હોસાદુર્ગા
+Arapoti	Paraná, Brazil	-24.158	-49.827	28
+Dalnerechensk	Primorye, Russia	45.931	133.739	28	Q134760	Iman
+Aberdeen	South Dakota, United States	45.465	-98.486	28	Q236713
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703
+Aron	Madhya Pradesh, India	24.381	77.417	28	Q581765
+Guangcun	Hainan, China	19.642	109.355	28		光村
+Batken	Kyrgyzstan	40.06	70.819	28	Q478031	Баткен
+Abarkuh	Yazd Province, Iran	31.129	53.282	28	Q919547	Abarghoo|Abarqūh|Abarkū|Abar Qū
+Arai	Niigata, Japan	37.001	138.226	27	Q11501233
+Bakhchysaray	Crimea, Ukraine	44.755	33.858	27	Q158604	Бахчисарай
+Imperial Beach	California, United States	32.584	-117.113	27	Q917531
+Abasolo	Guanajuato, Mexico	20.45	-101.53	27	Q2991444
+Paris 04 Hôtel-de-Ville	Île-de-France, France	48.86	2.351	27	Q1469337	Arrondissement de l'Hôtel-de-Ville
+Arumuganeri	Tamil Nadu, India	8.569	78.091	27	Q582527
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	Ar Rīḩānah|Ar Rayḩānah
+Ar Rudayyif	Gafsa, Tunisia	34.383	8.155	27	Q2734177
+Imbé	Rio Grande do Sul, Brazil	-29.975	-50.128	27
+Arida	Wakayama, Japan	34.081	135.119	27	Q657843
+Armentières	Hauts-de-France, France	50.686	2.882	27	Q193925
+Abbeville	Hauts-de-France, France	50.105	1.835	26	Q28520	Abeville
+Câmpia Turzii	Cluj County, Romania	46.55	23.883	26	Q16898191	Aranyosgyéres
+Izegem	Flanders, Belgium	50.914	3.214	26	Q31811524	Yseghem
+Balakliya	Kharkiv, Ukraine	49.456	36.844	26	Q986263	Балаклія|Балаклея
+Bambesi	Binshangul Gumuz, Ethiopia	9.75	34.733	26	Q805930	Abu Matis|Abba Moti
+Ariguaní	Cesar Department, Colombia	10.25	-74	26	Q23697005
+Arlon	Wallonia, Belgium	49.683	5.817	26	Q12359550	Arel
+Areraj	Bihar, India	26.55	84.68	26	Q582958
+Arenillas	El Oro, Ecuador	-3.554	-80.067	26
+Semboku	Akita, Japan	39.709	140.747	26		仙北
+Artvin	Turkey	41.182	41.822	26	Q193445	Artwin|Artivin
+Imsil	Jeollabuk-do, South Korea	35.613	127.279	26	Q50319
+Arnstadt	Thuringia, Germany	50.84	10.952	26	Q31884282
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	‘Abbāsīya
+Riyad al Khabra'	Al-Qassim Region, Saudi Arabia	26.067	43.553	26		رِياض الخَبراء
+Aracoiaba	Ceará, Brazil	-4.371	-38.814	26	Q22026951	Aracoyaba
+Arame	Maranhão, Brazil	-4.886	-46.005	26
+Arizona	Atlántida Department, Honduras	15.633	-87.317	25~	Q25284929
+Aïn Arnat	Sétif, Algeria	36.187	5.313	25	Q2876253	Arnat
+Abala	Tigray, Ethiopia	14.233	37	25
+Itogawa	Wakayama, Japan	34.026	135.253	25		Aridagawa
+Ardmore	Oklahoma, United States	34.174	-97.144	25	Q639640
+Rumah	Riyadh Region, Saudi Arabia	25.564	47.164	25		Ar Rumāh|Ar Rimāḩ
+Ar Ruways	Abu Dhabi, United Arab Emirates	24.11	52.731	25	Q1023786	Ar Ru’ays
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	Ābu
+Yokneam Illit	Northern, Israel	32.647	35.092	25	Q167582	יקנעם עלית
+Ar'ara	Haifa, Israel	32.496	35.093	25	Q2915935	‘Ara-‘Ar‘ara
+Luoping	Chongqing, China	31.207	110.087	25	Q13708848	骡坪|骡坪镇
+Ar Ram wa Dahiyat al Barid	West Bank, Palestinian Territory	31.849	35.234	25	Q31886636	Ar Rām
+Kirovsk	Leningradskaya Oblast', Russia	59.88	30.995	25	Q15273	Imeni Kirova
+Arauco	Biobio, Chile	-37.246	-73.318	25	Q3632
+Imatra	South Karelia, Finland	61.172	28.752	25	Q23086315
+Abderafi	Amhara, Ethiopia	13.733	36.45	24		Abder Rafi|Abderraft
+Arriaga	Chiapas, Mexico	16.236	-93.9	24	Q20210367
+Armyansk	Crimea, Ukraine	46.109	33.692	24	Q688716	Armiansk
+Abong Mbang	East, Cameroon	3.983	13.183	24	Q322917
+Abim	Northern Region, Uganda	2.702	33.676	24
+Adra	Andalusia, Spain	36.748	-3.021	24	Q576408	Abdera
+Aranđelovac	Central Serbia, Serbia	44.307	20.56	24	Q583161	Arangjelovac|Arangelovac
+Ar Riyad	Kafr el-Sheikh, Egypt	31.242	30.945	24
+Immokalee	Florida, United States	26.419	-81.417	24	Q1660142
+Areia Branca	Rio Grande do Norte, Brazil	-4.956	-37.137	24	Q22027044
+Cachoeira do Arari	Pará, Brazil	-1.011	-48.963	24		Arariúna
+Abay	Turkistan, Kazakhstan	41.347	68.95	24
+Abou el Hassan	Chlef, Algeria	36.417	1.196	24	Q2821729	Abou el Hassen
+Arhribs	Tizi Ouzou, Algeria	36.794	4.312	24	Q1648638
+Abdanan	Ilam Province, Iran	32.993	47.42	24	Q862554
+Gherla	Cluj County, Romania	47.033	23.917	24	Q16898195	Armenopolis
+Araya	Sucre, Venezuela	10.58	-64.255	24	Q2859596
+Arbroath	Scotland, United Kingdom	56.563	-2.587	24	Q630668
+Gobo	Wakayama, Japan	33.882	135.17	23	Q847572	御坊市|御坊
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Arghyrocastro|Aryirokastron|Argirocastro|Argyrokastron|Argyrokastro
+Abu Zabad	West Kordofan, Sudan	12.35	29.25	23	Q31868120
+Brody	Lviv, Ukraine	50.089	25.146	23	Q465104	Броды|Броди
+Arnold	Maryland, United States	39.032	-76.503	23	Q755581
+Ara Ali	Oromiya, Ethiopia	5.967	41.033	23
+Arerti	Afar, Ethiopia	13.95	40.667	23
+Bavly	Tatarstan Republic, Russia	54.398	53.251	23	Q104345	Бавлы|Баулы
+Aradíppou	Larnaka, Cyprus	34.948	33.588	23	Q2009604	Aradip|Aradippu|Aradhippou
+Ardahan	Turkey	41.109	42.702	23	Q202188	Ardakhan|Ardagan
+Arcos de Valdevez	Viana do Castelo, Portugal	41.847	-8.419	23	Q31887240	Arcos de Vale de Vez|Arcos de Valle de Vez
+Aramboli	Tamil Nadu, India	8.25	77.522	23		Aramboly|Aralvaimozhi
+Artashat	Ararat, Armenia	39.955	44.549	23	Q39560	Armenian Carthage
+Imi-n-Tanout	Marrakesh-Safi, Morocco	31.172	-8.847	23		Imi n’Tanout
+Undurkhaan	Hentiy, Mongolia	47.319	110.656	23	Q297632	Өндөрхаан
+Aripuanã	Mato Grosso, Brazil	-10.176	-59.449	23	Q1805412
+Erdek	Balıkesir, Turkey	40.4	27.793	23	Q177298	Artaki|Artace
+Abaeté	Minas Gerais, Brazil	-19.16	-45.446	23	Q22049838
+Cumbum	Andhra Pradesh, India	15.582	79.111	23	Q10997530	کمبم، آندھرا پردیش
+Areia	Paraíba, Brazil	-6.963	-35.692	23	Q22027031
+Ariyallur	Kerala, India	11.083	75.849	23
+Ar Ruţbah	Anbar, Iraq	33.037	40.286	22	Q1029634
+Bryukhovetskaya	Krasnodar Krai, Russia	45.8	38.997	22	Q921641	Брюховецкая
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	Бағраш
+Argos	Peloponnese, Greece	37.633	22.733	22	Q189901
+Araçariguama	São Paulo, Brazil	-23.439	-47.061	22	Q22064866	Araçarariguama
+Arrasate / Mondragón	Basque Country, Spain	43.064	-2.49	22	Q24013538	Arrasate
+Arroio do Meio	Rio Grande do Sul, Brazil	-29.401	-51.945	22	Q22047906
+Artémida	Attica, Greece	37.967	23.997	22	Q706587	Ártemis
+Arta	Epirus, Greece	39.16	20.986	22~	Q208573
+Bakal	Chelyabinsk, Russia	54.942	58.808	22	Q104530	Бакал
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Imeni Vose
+Mari	Paraíba, Brazil	-7.06	-35.319	22	Q22017955	Araça
+Armilla	Andalusia, Spain	37.144	-3.625	21	Q24011413
+Arnold	Missouri, United States	38.433	-90.378	21	Q602688
+Armidale	New South Wales, Australia	-30.501	151.666	21	Q606169
+‘Ar‘ara BaNegev	Southern, Israel	31.16	35.023	21		Ar'arat an-Naqab|Aroer
+Arzignano	Veneto, Italy	45.52	11.334	21	Q30022390
+Abdulino	Orenburg Oblast, Russia	53.686	53.655	21	Q102682
+Areeiro	Lisbon, Portugal	38.741	-9.138	21
+Arouca	Aveiro, Portugal	40.931	-8.245	21
+Abrama	Gujarat, India	20.859	72.906	21	Q490916
+Ji’an	Chongqing, China	29.159	105.747	21	Q10917092	吉安|吉安镇
+Çermik	Diyarbakır Province, Turkey	38.135	39.445	21	Q1911118	Abarne
+Imouzzer Kandar	Fes-Meknes, Morocco	33.729	-5.011	21		Imouzzer du Kandar|Imouzzer|Immouzer
+Arvin	California, United States	35.209	-118.828	21	Q717385
+Oraiokastro	Central Macedonia, Greece	40.731	22.917	21	Q2274820	Ωραιόκαστρον|Ωραιόκαστρο
+Aboisso Comoé	Comoé, Ivory Coast	5.735	-3.403	21
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	Ar Reina
+Arroyo Seco	Santa Fe, Argentina	-33.154	-60.512	21	Q974987
+Takanosu	Akita, Japan	40.223	140.366	21	Q2389168	鷹巣|鷹巣町
+Ariel	Judea and Samaria Area, Israel	32.106	35.184	21	Q169310
+Arbutus	Maryland, United States	39.255	-76.7	20	Q630838
+Abaré	Bahia, Brazil	-8.72	-39.114	20
+Aragarças	Goiás, Brazil	-15.898	-52.251	20	Q624997
+Aranyaprathet	Sa Kaeo, Thailand	13.693	102.501	20	Q4784166	Aran Pradhet|Aran Prathet|Aran Pradhesa|Aranya Pradesa|Aranh|Aranya Pradhesa
+Uruburetama	Ceará, Brazil	-3.625	-39.508	20	Q22014925	Arraial
+Abba	Nana-Mambéré, Central African Republic	5.334	15.152	20		Aboa
+Abrisham	Isfahan, Iran	32.556	51.573	20	Q2614216
+Abyei	West Kordofan, Sudan	9.595	28.435	20	Q336469	Abyēy|Ab’ey
+Kampung Hutan Arau	Perlis, Malaysia	6.429	100.282	20		Arau
+Arewusitang	Xinjiang, China	43.798	81.524	20
+Araçoiaba	Pernambuco, Brazil	-7.79	-35.091	20	Q22026952	Arassoiaba
+Paris 02 Bourse	Île-de-France, France	48.865	2.343	20	Q209549	Arrondissement de la Bourse
+Araripe	Ceará, Brazil	-7.213	-40.137	20	Q22027016
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687	Arīḩā
+Şile	Istanbul, Turkey	41.179	29.611	20	Q49278584	Artane
+'Ali al Gharbi	Maysan, Iraq	32.462	46.688	20	Q26840630	Imām Ali Gherbi
+Arroyito	Cordoba, Argentina	-31.419	-63.051	20	Q671062
+El Arahal	Andalusia, Spain	37.263	-5.545	20	Q24014398	Arahal
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Imeni Andreyeva A. A.|Imeni Andreyeva
+Balykshi	Atyrau Oblisi, Kazakhstan	47.067	51.867	19	Q4077051	Балыкши|Балықшы
+Baytokay	Xinjiang, China	43.682	81.789	19		Байтоқай
+Popasna	Luhansk, Ukraine	48.632	38.371	19	Q2350804	Imeni Kaganovicha|Imeni L.M. Kaganovicha
+Arese	Lombardy, Italy	45.55	9.077	19	Q30022328
+Abadia de Goiás	Goiás, Brazil	-16.757	-49.438	19
+Albertville	Auvergne-Rhône-Alpes, France	45.675	6.391	19	Q159469	Arbèrtvela
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	હોનાવર|होन्नावर
+Arang	Chhattisgarh, India	21.196	81.969	19	Q589854
+Arita	Saga, Japan	33.183	129.9	19
+Abuko	Western, Gambia	13.404	-16.656	19	Q335811
+Arlington	Washington, United States	48.199	-122.125	19	Q1055866
+Ab Pakhsh	Bushehr, Iran	29.359	51.074	19	Q2634509
+Ystad	Skåne, Sweden	55.43	13.82	19	Q28287	Ystao
+Aberystwyth	Wales, United Kingdom	52.415	-4.083	19	Q213154
+Una	Himachal Pradesh, India	31.465	76.269	19	Q2317314	உன்ன
+Aroeiras	Paraíba, Brazil	-7.545	-35.708	19	Q22027067
+Arcelia	Guerrero, Mexico	18.318	-100.282	19	Q2446968
+Balaklava	Sevastopol City, Ukraine	44.511	33.599	19	Q748363	Балаклава
+Bronnitsy	Moscow Oblast, Russia	55.421	38.262	19	Q132739	Бронницы|Бронницы балһсн
+Art Khwajah	Takhar, Afghanistan	37.086	69.48	19	Q21765117	Āṟt Khvājeh (1)
+Agryz	Tatarstan Republic, Russia	56.523	52.994	19	Q102746	Əgyercye
+Barysh	Ulyanovsk, Russia	53.65	47.127	19	Q104646	Барыш|Барыш ош
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Балта
+Aburi	Eastern, Ghana	5.848	-0.174	18	Q336029
+Apatin	Vojvodina, Serbia	45.673	18.978	18	Q372110	Abthausen
+Ardon	North Ossetia–Alania, Russia	43.179	44.295	18	Q46736
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008	Arkhiyereyskiy
+Argentan	Normandy, France	48.744	-0.02	18	Q207622
+Abano Terme	Veneto, Italy	45.358	11.787	18	Q30021869	Abano
+Archena	Murcia, Spain	38.116	-1.3	18	Q24012554
+Abu Tisht	Qena, Egypt	26.12	32.095	18
+Baruun-Urt	Sühbaatar, Mongolia	46.681	113.279	18	Q809657	Баруун-Урт
+'Abasan al Kabirah	Gaza Strip, Palestinian Territory	31.319	34.34	18	Q3303148	Abasān|Abasân el-Kabîr|Abasān al Kabīr|Abasan al-Kabera|Abasan Kabera|Abasan alkabir
+Artik	Shirak, Armenia	40.619	43.972	18	Q1155098
+Arroyo Grande	California, United States	35.119	-120.591	18	Q703206
+Abaza	Khakasiya Republic, Russia	52.653	90.095	18	Q102469
+Areia Branca	Sergipe, Brazil	-10.758	-37.315	18	Q22047818
+Arukutti	Kerala, India	9.867	76.35	18	Q2449457	Arookutty Grama Panchayat
+Arele	Hetian, Xinjiang, China	36.813	81.667	18
+Arix	Xinjiang, China	36.755	81.608	18
+Honnāli	Karnataka, India	14.24	75.645	18	Q386529	હોનાલી|होन्नाली
+Handia	Uttar Pradesh, India	25.364	82.187	18	Q1707590	ہنڈیا (قصبہ)
+Arcata	California, United States	40.867	-124.083	18	Q631752
+La Baule-Escoublac	Pays de la Loire, France	47.292	-2.364	18	Q35707368	Ar Baol-Skoubleg
+Arroyo de la Miel	Andalusia, Spain	36.599	-4.535	18	Q8205060
+Arpino	Campania, Italy	40.889	14.32	18	Q18436874
+Pirapemas	Maranhão, Brazil	-3.727	-44.223	18	Q22015549	Arapema
+Arsanjan	Fars, Iran	29.912	53.309	18	Q2627738	Arsinjān|Arsenjān
+Abbey Wood	England, United Kingdom	51.487	0.107	18	Q147104
+Garching	Bavaria, Germany	48.249	11.651	18	Q33437789	Arching
+Kotsyubynske	Kyiv Oblast, Ukraine	50.488	30.33	18	Q2026969	Imeni Kotsyubinskogo
+Tijucas do Sul	Paraná, Brazil	-25.928	-49.18	18		Aruatã
+Abejorral	Antioquia, Colombia	5.789	-75.427	18	Q23697650
+Ararat	Armenia	39.855	44.695	18	Q39504
+Arroio Grande	Rio Grande do Sul, Brazil	-32.237	-53.087	18	Q22047908
+Baymak	Bashkortostan Republic, Russia	52.592	58.311	17	Q104374	Баймак
+Ariccia	Lazio, Italy	41.721	12.672	17	Q30022336	Aricia
+Arbatache	Boumerdes, Algeria	36.638	3.371	17	Q1649334	Arbatach
+Arta	Djibouti	11.526	42.852	17	Q705884
+Panórama	Central Macedonia, Greece	40.588	23.032	17	Q1014278	Arsaklí
+Arele	Kashi Diqu, Xinjiang, China	38.38	77.313	17
+Abelardo Luz	Santa Catarina, Brazil	-26.565	-52.328	17
+Arcueil	Île-de-France, France	48.8	2.333	17	Q467132
+Arinos	Minas Gerais, Brazil	-15.917	-46.106	17	Q22047858
+Arsk	Tatarstan Republic, Russia	56.093	49.878	17	Q103985
+Araruna	Paraíba, Brazil	-6.558	-35.742	17	Q22027020
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151	Arki
+Itaquitinga	Pernambuco, Brazil	-7.668	-35.102	17	Q22021137	Areias
+Gubadag	Dasoguz, Turkmenistan	42.079	59.95	17	Q4243466	Imeni Tel’mana
+Imperial	California, United States	32.848	-115.569	17	Q930766
+Ardea	Lazio, Italy	41.607	12.542	17	Q49281016
+Arai	Shizuoka, Japan	34.683	137.567	17
+Artesia	California, United States	33.866	-118.083	17	Q526814
+Bakhmach	Chernihiv Oblast, Ukraine	51.181	32.835	17	Q149144	Бахмач
+Arkalgud	Karnataka, India	12.762	76.06	17	Q582261
+Abreus	Cienfuegos Province, Cuba	22.278	-80.569	17	Q23806009	Abreu
+Arcore	Lombardy, Italy	45.627	9.325	17	Q30022313
+Az Zuwaydah	Gaza Strip, Palestinian Territory	31.44	34.381	17	Q59623	Ar Ruwaydah
+Araçagi	Paraíba, Brazil	-6.853	-35.381	17		Araçaji
+Balezino	Udmurtiya Republic, Russia	57.979	53.014	17	Q804913	Балезино
+Ario de Rosales	Michoacán, Mexico	19.208	-101.709	17	Q27787637	Ario
+Arfa Moussaïa	Faranah, Guinea	10.767	-11.367	17		Arfan
+San Estanislao	Bolívar, Colombia	10.398	-75.151	17	Q23683806	Arenal
+Midar	Oriental, Morocco	34.94	-3.533	16	Q2152433	Arba Laazib Midar
+Aabenraa	South Denmark, Denmark	55.044	9.417	16	Q154897	Åbrenrå|Åbenrå
+Arumanai	Tamil Nadu, India	8.367	77.243	16	Q582410
+Aberdeen	Washington, United States	46.975	-123.816	16	Q233808
+Brvenica	North Macedonia	41.967	20.981	16	Q850382	Брвеница|Брвенце
+Kamalganj	Uttar Pradesh, India	27.262	79.631	16	Q2441528	کمال گنج
+Arhavi	Artvin, Turkey	41.351	41.305	16	Q653312
+Ar Radisiyah Qibli	Red Sea, Egypt	24.907	32.886	16		Ar Ridīsīyah Qiblī|Ar Radsīyah Qiblī
+Arsin	Trabzon, Turkey	40.953	39.927	16	Q49277198	Arseni Zir
+Yeni Suraxanı	Baki, Azerbaijan	40.43	50.036	16	Q8052277	Imeni Kirova
+Yulong	Chongqing, China	29.546	105.81	16	Q13674612	玉龙|玉龙镇
+West Columbia	South Carolina, United States	33.993	-81.074	16	Q2374047	Aretasville
+Ardestan	Isfahan, Iran	33.379	52.37	16	Q639119	Ardistān
+Abington	Massachusetts, United States	42.105	-70.945	16	Q1996418
+Ciudad de Armería	Colima, Mexico	18.937	-103.965	16	Q5124173	Armeria
+Bar	Montenegro	42.094	19.098	16	Q115276	Бар
+Abhayapuri	Assam, India	26.323	90.685	16	Q490701
+Arzgir	Stavropol Kray, Russia	45.374	44.22	16	Q704844	Arsgir
+Balneário Arroio do Silva	Santa Catarina, Brazil	-28.987	-49.417	16		Arroio do Silva
+Holalkere	Karnataka, India	14.043	76.185	16	Q1122103	होललकेरे|હોલલકેર|హోలాల్కేరే
+Bahacheve	Cherkasy, Ukraine	49.012	31.047	16	Q219591	Багачеве|Багачево
+Choszczno	West Pomerania, Poland	53.169	15.421	16	Q640223	Arnswalde
+Kumarapalaiyam	Tamil Nadu, India	11.502	77.256	16		Ariyappampalayam
+Abuyog	Eastern Visayas, Philippines	10.747	125.011	16	Q212877
+Aboka	Sassandra-Marahoue, Ivory Coast	6.539	-6.816	16
+Baykal'sk	Irkutsk Oblast, Russia	51.515	104.14	16	Q104367	Байкальск
+Aberdeen	Maryland, United States	39.51	-76.164	16	Q319395
+Erskine	Scotland, United Kingdom	55.901	-4.45	16	Q1010175	Arascain
+Bar	Vinnytsia, Ukraine	49.074	27.674	15~	Q737925	Бар
+Arenys de Mar	Catalonia, Spain	41.582	2.549	15
+Bagayevskaya	Rostov, Russia	47.32	40.385	15	Q19426941	Багаевская
+Aramil	Sverdlovsk Oblast, Russia	56.698	60.837	15	Q103694
+Arslanbab	Jalal-Abad Region, Kyrgyzstan	41.338	72.929	15	Q965900	Arslanbob|Aryslanbob|Arslanbap|Arslonbob
+Paris 01 Louvre	Île-de-France, France	48.859	2.342	15	Q161741	Arrondissement du Louvre
+Imerimandroso	Alaotra Mangoro, Madagascar	-17.433	48.583	15	Q3148998
+Ar Rayayinah	Jabal al Gharbi, Libya	32.027	12.356	15
+Kunjanpalaiyam	Tamil Nadu, India	11.586	77.801	15		Arasiramani
+Abhanpur	Chhattisgarh, India	21.053	81.741	14	Q4667322
+Handwara	Jammu and Kashmir, India	34.397	74.281	14	Q720828	ہندواڑہ
+Ara	Jharkhand, India	23.76	85.541	14
+Hunasamaranahalli	Karnataka, India	13.144	77.617	13	Q1755419	உனசமாரனள்ளி
+Arumbavur	Tamil Nadu, India	11.381	78.73	12	Q585033	Arumbvur
+Aravakkurichchi	Tamil Nadu, India	10.776	77.909	12		Aravakurichi
+Arachchalur	Tamil Nadu, India	11.163	77.701	12		Arachalur
+Arwani	Jammu and Kashmir, India	33.782	75.067	12
+Arasur	Tamil Nadu, India	11.087	77.115	12
+Arshakunti	Karnataka, India	13.078	77.422	11		Arasinakunte
+Abbaspur	Jammu and Kashmir, India	33.817	73.976	10
+Arambol	Goa, India	15.687	73.704	10	Q4784002
+Arnia	Jammu and Kashmir, India	32.521	74.798	9.7	Q585098
+Arsande	Jharkhand, India	23.43	85.351	9.6
+Kumbi	Manipur, India	24.433	93.813	9.5	Q2238768	کمبی
+Kampil	Uttar Pradesh, India	27.613	79.277	9.2	Q2544221	کمپلی
+Arimalam	Tamil Nadu, India	10.255	78.884	8.9	Q582338
+Abiramam	Tamil Nadu, India	9.442	78.44	8.1	Q490715
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900	رِیٲسی
+Arjyapalli Marine	Odisha, India	19.317	84.974	8.0		Arjyapalli
+Ariyur	Tamil Nadu, India	12.876	79.103	7.3
+Kumsi	Karnataka, India	14.055	75.4	6.5	Q6444052	کمسی
+Arumbanur	Tamil Nadu, India	9.994	78.192	6.1
+Arak	Bihar, India	25.612	84.222	6.1
+Artist Village	Maharashtra, India	19.032	73.043	6.0	Q26794779
+Arsodiya	Gujarat, India	23.249	72.521	5.9
+Hosanagara	Karnataka, India	13.914	75.065	5.8	Q1706414	होसनगर|હોસનગારા|హోసనగర
+Arakandanallur	Tamil Nadu, India	11.972	79.223	5.7
+Aruvankad	Tamil Nadu, India	11.363	76.758	5.2	Q584458	Aravanghat|Aravandadu|Aravankādu
+Arkula	Karnataka, India	12.874	74.943	5.1
+Arempudi	Andhra Pradesh, India	17.27	82.375	5.1

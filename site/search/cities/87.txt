@@ -1,0 +1,645 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	Kharbin
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Ssu-ming|Ssu-ming-hsien
+Aleppo	Syria	36.201	37.161	2098	Q41183	Khalepion
+Khartoum	Sudan	15.552	32.532	1975	Q1963	Khartoun
+Khulna	Khulna Division, Bangladesh	22.81	89.564	1501	Q243325
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	كرج
+Kathmandu	Bagmati Province, Nepal	27.702	85.321	1442	Q3037	Khatmandu
+Kharkiv	Ukraine	49.982	36.255	1421	Q42308	Khar’kov
+Faridabad	Haryana, India	28.411	77.313	1414	Q200663	फरीदाबाद|ਫਰੀਦਾਬਾਦ|ഫരീദാബാദ്|ফরিদাবাদ|ફરીદાબાદ|ಫರಿದಾಬಾದ್|ଫରୀଦାବାଦ|ఫరీదాబాద్
+Guankou	Hunan, China	28.159	113.627	1380	Q10893880	关口
+Shiraz	Fars, Iran	29.61	52.531	1250	Q6397066	Schiras
+Shubra al Khaymah	Qalyubia, Egypt	30.125	31.251	1240	Q269960
+Karbala	Iraq	32.616	44.025	1219	Q199909	كربلاء|كربلاء المقدسة
+Kirkuk	Iraq	35.468	44.392	1031	Q173310	كركوك
+Khartoum North	Khartoum, Sudan	15.649	32.535	1012	Q310114
+Hanzhong	Shaanxi, China	33.075	107.022	1007	Q515573	Khan’chzhun
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	平阳|平阳府
+Odesa	Ukraine	46.486	30.744	907	Q1874	Khadjibey
+Dera Ismail Khan	Khyber Pakhtunkhwa, Pakistan	31.831	70.902	763	Q1249888
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Khegan
+Warangal	Telangana, India	18	79.583	705	Q25563103	ওয়ারাঙ্গল
+Adachi	Tokyo, Japan	35.763	139.808	695	Q213464	足立|足立区
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	Khuanshi
+Siping	Jilin, China	43.161	124.378	628	Q92297	Ssupingkai
+Khabarovsk	Russia	48.462	135.097	618	Q4454	Khabarovka
+Shihezi	Xinjiang, China	44.302	86.037	573	Q848680	石河子市|石河子|石河子乡
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131	Khota Bahru|Khota Baharu
+Asmara	Maekel, Eritrea	15.338	38.932	564	Q3642	ኣስመራ
+Sishui	Shandong, China	35.649	117.276	552	Q745725	Ssu-shui|Ssu-shui-hsien
+Xinzhou	Shanxi, China	38.409	112.733	545	Q73119	忻州|忻州市
+Üsküdar	Istanbul, Turkey	41.023	29.014	524	Q326339	Scutari
+Hengshui	Hebei, China	37.739	115.683	522	Q58724	Khenshuy
+Rahim Yar Khan	Punjab, Pakistan	28.42	70.303	517	Q989297
+Kirov	Kirov Oblast, Russia	58.598	49.658	507	Q5384	Khlynov
+Dera Ghazi Khan	Punjab, Pakistan	30.046	70.64	494	Q999076
+Hongjiang	Hunan, China	27.11	109.996	476	Q762724	Khuntszyan
+Huangshan	Anhui, China	29.711	118.312	461	Q180470	黃山市
+Al Kharj	Riyadh Region, Saudi Arabia	24.155	47.335	425	Q2162128
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Khotan
+Hancheng	Shaanxi, China	35.46	110.429	397	Q577415	Khanchen
+Khamis Mushait	'Asir Region, Saudi Arabia	18.3	42.733	388	Q759381	Khamīs Mushayt
+Huanggang	Hubei, China	30.451	114.87	367	Q71355	黃岡
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	Khurramshahr|Khūnīn Shahr|Khorramchahre|Khorram Shahr Ābādān
+Khorramabad	Lorestan Province, Iran	33.488	48.356	330	Q502212	Khur Ramābād
+Sochi	Krasnodar Krai, Russia	43.597	39.725	328	Q39420	Ssotschi
+Oskemen	East Kazakhstan, Kazakhstan	49.971	82.606	319	Q162548	Усть-Каменогорск
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Σαλονίκη
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926	Ssu-mao-chen|Ssu-mao-hsien|Ssu-mao
+Songea	Ruvuma, Tanzania	-10.683	35.65	286	Q794813	Ssongea
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	Khomeynīshahr
+Hakodate	Hokkaido, Japan	41.776	140.737	276	Q26418	Khakodate
+Linxia Chengguanzhen	Gansu, China	35.6	103.206	274	Q653608	Khechzhou
+Khmelnytskyi	Ukraine	49.418	26.979	274	Q156717	Khmel'nyts'kyy
+Mirpur Khas	Sindh, Pakistan	25.528	69.013	268	Q1020490
+Huayin	Shaanxi, China	34.565	110.066	263	Q785966	Khuayanchuan
+Hayy Khilda	Amman, Jordan	31.992	35.84	251	Q18648888	Khildā
+Shijie	Guangdong, China	23.095	113.792	247	Q7496512	石碣|石碣镇
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Khamil|Kha-mi
+Syktyvkar	Komi, Russia	61.664	50.816	245	Q2143	Усть-Сысольск
+Farrukhabad	Uttar Pradesh, India	27.391	79.579	241	Q4549	फरुखाबाद
+Khimki	Moscow Oblast, Russia	55.9	37.428	240	Q197582
+Scottsdale	Arizona, United States	33.509	-111.899	237	Q49221
+Soc Trang	Can Tho City, Vietnam	9.6	105.972	221	Q33418	Khanh Hong|Khánh Hưng
+Shakhty	Rostov, Russia	47.719	40.216	221	Q198206	Schachty
+Kharagpur	West Bengal, India	22.34	87.325	220	Q588477	Khargpur
+Khuzdar	Balochistan, Pakistan	27.812	66.611	218	Q1250138	Khozdar
+Khouribga	Beni Mellal-Khenifra, Morocco	32.881	-6.906	214	Q595974	Khouribja
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	Schuntak
+Shashamane	Oromiya, Ethiopia	7.2	38.6	208	Q731020	Sciasciamanne|Sciasciamanna
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	छपरा|छप्रा|ଛପ୍ରା
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381	Khoms
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551
+Khuy	West Azerbaijan, Iran	38.55	44.952	199	Q605105	Khoi|Khowy|Khoy|Khvoy
+Khammam	Telangana, India	17.248	80.144	196	Q1921496
+Khirdalan	Abşeron, Azerbaijan	40.448	49.755	196	Q642109	Khurdalan|Khyrdalan
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892	Khoan Khan
+Kafr ash Shaykh	Kafr el-Sheikh, Egypt	31.112	30.94	195	Q328176	كفر الشيخ
+Garhi Khairo	Sindh, Pakistan	28.057	67.979	193	Q65418940
+Khairpur Mir’s	Sindh, Pakistan	27.529	68.759	191	Q1179634	Khaipur
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Khodyent|Khojend|Khudzhand|Khodzhent
+Khuraybat as Suq	Amman, Jordan	31.879	35.921	186	Q12210432	Khirbat el-Suq|Khureibāt es Sūq|Khirbat es Sūq|Kherbet Al-Souk|Khirbat al-Suq
+Khanaqin	Diyala, Iraq	34.348	45.391	175	Q1004283	Khanikin|Khaniqin|Khanaqeen|Khāneqeyn|Khāneqīn
+Khan Yunis	Gaza Strip, Palestinian Territory	31.34	34.306	173	Q309348	Khān Yūnus|Khan Younes|Khan Yumus
+Hirosaki	Aomori, Japan	40.593	140.472	169	Q194087	Khirosaki
+Piranshahr	West Azerbaijan, Iran	36.701	45.141	168	Q3015863	Khāneh
+Rehovot	Central, Israel	31.894	34.809	167	Q207350	Khirbet Deirān
+Khobar	Eastern Province, Saudi Arabia	26.279	50.208	166	Q311266
+Hebron	West Bank, Palestinian Territory	31.529	35.094	160	Q168225	Khalil-el-Rahman
+Skudai	Johor, Malaysia	1.537	103.658	160	Q5254191	Scudai
+Khoroshëvo-Mnevniki	Moscow, Russia	55.784	37.471	159	Q630277	Khoroshëvo
+Ussuriysk	Primorye, Russia	43.805	131.957	157	Q196934	Уссурийск
+Harar	Harari, Ethiopia	9.314	42.118	157	Q190184	Kharer
+Akhmim	Sohag, Egypt	26.562	31.746	151	Q340572	Khemmis
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282
+Khemisset	Rabat-Salé-Kénitra, Morocco	33.824	-6.066	144	Q1046653
+Shahrisabz	Qashqadaryo, Uzbekistan	39.058	66.834	143	Q569766	Schachrissjabs
+Khanpur	Punjab, Pakistan	28.647	70.657	142	Q1250097
+Shinyanga	Tanzania	-3.664	33.421	140	Q818765	Schinjanga
+Kerdasa	Giza, Egypt	30.031	31.111	138	Q4165253	كرداسة
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Khandax
+Kushtia	Khulna Division, Bangladesh	23.903	89.119	136	Q1897952	Khustia
+Schaerbeek	Brussels Capital, Belgium	50.869	4.377	133	Q12887	Schaarbeek
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	布特哈旗
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403	Khashmar
+Shuangcheng	Heilongjiang, China	45.38	126.307	131	Q1000142	Schwang-tschöng-ting|Schwangcheng
+Nablus	West Bank, Palestinian Territory	32.221	35.254	130	Q214178	Schechem
+Kafr ad Dawwar	Beheira, Egypt	31.134	30.13	129	Q335769	كفر الدوار
+Khardah	West Bengal, India	22.719	88.378	128	Q2120110
+Khenifra	Beni Mellal-Khenifra, Morocco	32.935	-5.662	128	Q990115
+Khanna	Punjab, India	30.705	76.222	128	Q1101873
+Khasavyurt	Dagestan, Russia	43.249	46.586	127	Q147756
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Khorat
+Schöneberg	State of Berlin, Germany	52.498	13.344	123	Q313189	Schoeneberg
+Tuz Khurmatu	Salah ad Din, Iraq	34.888	44.633	121	Q1023334	Khurmati
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Khem Belder
+Khargone	Madhya Pradesh, India	21.823	75.614	116	Q1949134	Khargon
+Xiva	Xorazm Region, Uzbekistan	41.386	60.364	115	Q486195	Khorezm|Khiva|Khiwa
+Khenchela	Algeria	35.436	7.143	114	Q1649570
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Khohn Ken|Khon Kan|Khonkhaen|Khon Khen|Khonkean
+Tando Muhammad Khan	Sindh, Pakistan	25.124	68.537	114	Q3695618
+Wardha	Maharashtra, India	20.739	78.598	114	Q1772819	ওয়ারধা
+Hadera	Haifa, Israel	32.442	34.904	108	Q471886	Khederah
+Khurja	Uttar Pradesh, India	28.254	77.855	106	Q2235607
+Lida	Grodnenskaya, Belarus	53.883	25.3	103	Q241475	Ліда
+Kharian	Punjab, Pakistan	32.816	73.887	103	Q3696367
+Khushab	Punjab, Pakistan	32.297	72.353	103	Q1249939	Khushah
+Khanty-Mansiysk	Khanty-Mansia, Russia	61.002	69.027	101	Q6329	Khanty Mansisk
+Albany	New York, United States	42.653	-73.756	101	Q24861	Scheneghtada
+Solikamsk	Perm Krai, Russia	59.667	56.743	101	Q196384	Усолье Камское
+Glazov	Udmurtiya Republic, Russia	58.14	52.656	101	Q134433	Глаз|Глазов
+Nahiyat al Iskandariyah	Babil, Iraq	32.887	44.346	101	Q1029787	Khan Iskandarīya
+Ust'-Ilimsk	Irkutsk Oblast, Russia	58.001	102.662	100	Q196946	Усть-Илимск
+Renala Khurd	Punjab, Pakistan	30.879	73.599	100	Q3321405
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Schaulen
+Kfar Saba	Central, Israel	32.175	34.907	99	Q152436	كفار سابا
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	Khambāyat
+Khurarianwala	Punjab, Pakistan	31.499	73.268	97	Q6403122	Khurianwala|Khurrianwala
+Khost	Khowst, Afghanistan	33.34	69.92	96	Q386682
+Khamgaon	Maharashtra, India	20.707	76.568	95	Q2138775
+Hohoe	Volta, Ghana	7.152	0.474	92	Q1017008	Khokhoe
+Meshgin Shahr	Ardabil Province, Iran	38.399	47.682	91	Q720048	Khīyāv|Khiov|Khiyov|Kheyāv|Khīāv
+Thakhek	Khammouane Province, Laos	17.41	104.831	91	Q1018701	Khammouane
+Çankırı	Turkey	40.6	33.615	91	Q209925	Khanjarah
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350	ফরিদকোট|ફરીદકોટ|ಫರೀದ್ಕೋಟ್|फरीदकोट|ଫରିଦକୋଟ|ఫరీద్కోట్
+Glyfada	Attica, Greece	37.863	23.758	87	Q922959	Γλυφαδα
+Usol'ye-Sibirskoye	Irkutsk Oblast, Russia	52.752	103.645	86	Q196925	Усолье-Сибирское
+Dengzhou	Shandong, China	37.808	120.759	85	Q14763425	登州|登州街道
+Kafr az Zayyat	Gharbia, Egypt	30.825	30.818	83	Q951867	كفر الزيات
+Al Khankah	Qalyubia, Egypt	30.21	31.368	82	Q12186906	Khanka
+Scunthorpe	England, United Kingdom	53.579	-0.654	82	Q913386
+Kharghar	Maharashtra, India	19.05	73.07	81	Q2722343
+Khemis Miliana	Aïn Defla, Algeria	36.261	2.22	81	Q954285
+Khewra	Punjab, Pakistan	32.649	73.011	80	Q3696036
+Khrustalnyi	Luhansk, Ukraine	48.142	38.924	80	Q612773	Khrustal’nyy
+Kahna Nau	Punjab, Pakistan	31.367	74.369	79	Q10313603	Khāna
+Washim	Maharashtra, India	20.111	77.133	78	Q2299018	ওয়াসিম
+Khomeyn	Markazi, Iran	33.639	50.08	77	Q720750	Khūmaīn|Khomeīn|Khowmeyn
+Shulan	Jilin, China	44.411	126.948	77	Q1205127	Ssu-chia-fang
+Scranton	Pennsylvania, United States	41.409	-75.665	77	Q271395
+Khadki	Maharashtra, India	18.564	73.852	76	Q2234392
+Piła	Greater Poland, Poland	53.151	16.738	76	Q556200	Schneidemühl
+Schiedam	South Holland, The Netherlands	51.919	4.389	75	Q204709
+Keren	Anseba, Eritrea	15.778	38.451	75	Q534409	كرن
+Schaumburg	Illinois, United States	42.033	-88.083	75	Q988162	Schaumberg
+Kharar	Punjab, India	30.746	76.647	74	Q2722011
+Chalandri	Attica, Greece	38.024	23.801	74	Q992265	Khalándri|Khalándhrion|Khalándrion
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Ssergo
+Shostka	Sumy, Ukraine	51.864	33.473	73	Q1000454	Schostka
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Schumen
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406	كريات غات|كريات چات|كريات جات
+Faridpur	Uttar Pradesh, India	28.21	79.541	72	Q741724	ফরিদপুর|फरीदपुर|ફરિદપુર|ಫರೀದ್ಪುರ್|ਫਰੀਦਪੁਰ|ఫరిదాపూర్
+Khanabad	Kunduz, Afghanistan	36.683	69.113	72	Q1247205	Khān Ābād
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Khorgos|Khorges
+Khopoli	Maharashtra, India	18.786	73.346	71	Q12422734
+Schweizer-Reneke	North West, South Africa	-27.189	25.329	70	Q2568047	Schweizer-Reineke
+Khalis	Diyala, Iraq	33.808	44.533	70	Q2617652
+Khash	Sistan and Baluchestan, Iran	28.221	61.216	70	Q2112778
+Dobrich	Bulgaria	43.565	27.831	69	Q168668	Khadzhioglu Pazardzhik|Khadzhioglu Bazardzhik
+Xo‘jayli Shahri	Karakalpakstan, Uzbekistan	42.409	59.445	68	Q1400173	Khodzheyli|Khojeili|Khodzheili|Khŭjayli|Khŭjayli Shahri
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160	Khachmas|Khachmaz
+Liuhe	Jilin, China	42.285	125.745	67	Q1361265	柳河|柳河县
+Kherson	Ukraine	46.637	32.615	66	Q156732
+Sokhumi	Abkhazia, Georgia	43.007	40.989	65	Q40811	Ssuchum
+Schenectady	New York, United States	42.814	-73.94	65	Q331380
+Slavyansk-na-Kubani	Krasnodar Krai, Russia	45.251	38.121	65	Q195662	Sslawjanskaja
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	Kholm
+Khatauli	Uttar Pradesh, India	29.278	77.733	65	Q2120516
+Haskovo	Bulgaria	41.934	25.556	65	Q186254	Khaskovo
+Kuşadası	Aydın, Turkey	37.86	27.257	63	Q211952	Scalanuova
+Scarborough	England, United Kingdom	54.28	-0.404	62	Q743521
+Hashimoto	Wakayama, Japan	34.317	135.617	61	Q842098	橋本市|橋本
+Sal'sk	Rostov, Russia	46.475	41.542	61	Q193473	Ssalsk
+Upper Gilgil	Nyandarua County, Kenya	-0.212	36.272	61	Q3499651	Khirgil
+Shchëkino	Tula Oblast, Russia	54.007	37.506	61	Q198364	Schekino
+Swidnica	Lower Silesia, Poland	50.844	16.489	60	Q387396	Schweidnitz-Schlesian|Schweinitz|Schweidnitz
+Chełm	Lublin, Poland	51.143	23.472	60	Q234184	Kholm
+Hezuo	Gansu, China	34.986	102.909	59	Q1364651	Khuyankyr|Khuyankör
+Chalkída	Central Greece, Greece	38.464	23.603	59	Q200133	Khalkís
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341	ওয়ানি
+Glogovac	Pristina, Kosovo	42.628	20.894	59	Q1008042	Глоговац
+Uzlovaya	Tula Oblast, Russia	53.984	38.16	58	Q196815	Khrushchëvskaya
+Barkam	Sichuan, China	31.901	102.221	58	Q808243	Ssu-t'u
+Haripur	Khyber Pakhtunkhwa, Pakistan	33.998	72.935	57	Q520821	Kharipur
+Khartsyzk	Donetsk, Ukraine	48.043	38.14	56	Q1003757	Khartsysk|Khartsyzsk
+Świętochłowice	Silesia, Poland	50.296	18.917	56	Q45197	Schwientochlowitz|Schweintochlitz
+Chania	Crete, Greece	35.511	24.029	54	Q182299	Khaniá
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	ओट्टापालम|ওট্টপালম|ઓટ્ટાપાલમ|ਓਟਾਪਾਲਮ
+Shiogama	Miyagi, Japan	38.317	141.033	53	Q496448	Schiogama
+Khagaul	Bihar, India	25.579	85.046	52	Q2120482
+Susangerd	Khuzestan, Iran	31.564	48.19	51	Q888309	Khafajiyaz|Khafajiyah|Khafajiyeh
+Khurai	Madhya Pradesh, India	24.044	78.33	51	Q2234625
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863
+Khorramdarreh	Zanjan, Iran	36.208	49.195	51	Q862503	Khurramdarrekh|Khurramdarreh|Khorramdareh
+Forbesganj	Bihar, India	26.303	87.266	50	Q721265	ফরবেশগঞ্জ
+Khagrachhari	Chittagong, Bangladesh	23.108	91.97	50	Q1740472	Khabangpari|Khagrāchari
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Science City
+Al Khaburah	Al Batinah North, Oman	23.971	57.093	50	Q26201571	Khabura|Khābūrah
+Al Kharjah	New Valley, Egypt	25.451	30.547	50	Q4063326	Kharga|Kharga Oasis
+Bang Khae	Bangkok, Thailand	13.693	100.408	50		Khet Bang Khae
+Bangkok Noi	Bangkok, Thailand	13.763	100.478	50		Khet Bangkok Noi
+Cai Lay	Dong Thap, Vietnam	10.4	106.117	50		Khiêm Ích
+Dangkao	Phnom Penh, Cambodia	11.509	104.891	50		Khŭm Dângkaô
+Donghae City	Gangwon-do, South Korea	37.544	129.107	50		동해
+Gwa	Rakhine, Myanmar	17.594	94.58	50		Khwa
+Hachinohe	Aomori, Japan	40.5	141.5	50	Q49353204	八戸
+Huaidian	Henan, China	33.433	115.033	50	Q11120620	Khuaydyan
+Hämeenlinna	Kanta-Häme, Finland	60.996	24.464	50	Q31088252	Khamenlinna
+Kahror Pakka	Punjab, Pakistan	29.624	71.914	50	Q35698055	Kharor
+Khajoori Khas	Delhi, India	28.71	77.259	50
+Khalifah A City	Abu Dhabi, United Arab Emirates	24.426	54.605	50
+Khan Na Yao	Bangkok, Thailand	13.826	100.677	50
+Khanapuram Haveli	Telangana, India	17.262	80.168	50
+Khanzhonkivskyi	Donetsk, Ukraine	48.095	38.042	50
+Kharakvasla	Maharashtra, India	18.44	73.775	50	Q26787499	Khandakwalsa|Khadakvaslal|Khadakwasla
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		KhTZ District|KhTZ Settlement
+Kharkivskyi Masyv	Kyiv City, Ukraine	50.408	30.66	50		Kharkivskyy Masyv
+Khlong Chan	Bangkok, Thailand	13.781	100.645	50
+Khlong Kum	Bangkok, Thailand	13.788	100.68	50
+Khlong Luang	Pathum Thani, Thailand	14.065	100.646	50	Q11980574
+Khlong Sam Wa	Bangkok, Thailand	13.871	100.737	50
+Khlong San	Bangkok, Thailand	13.73	100.509	50
+Khlong Toei	Bangkok, Thailand	13.71	100.582	50
+Khwisero	Kakamega County, Kenya	0.171	34.595	50
+Khương Đình	Hanoi, Vietnam	20.984	105.815	50		Khuong GJinh
+Lat Krabang	Bangkok, Thailand	13.722	100.785	50		Khet Lat Krabang
+Linh Đàm	Hanoi, Vietnam	20.964	105.831	50		Khu đô thị Linh Đàm
+Lisovyi Masyv	Kyiv City, Ukraine	50.472	30.631	50		Лісовий масив
+Livyi Bereh	Donetsk, Ukraine	47.109	37.643	50		Лівобережний район|Лівобережний|Лівий Берег
+Livyi Bereh	Dnipropetrovsk, Ukraine	48.594	34.56	50		Лівий Берег
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	Khun Khlon
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	Khaimah
+San Sebastián de los Reyes	Madrid, Spain	40.556	-3.627	50	Q24012689	SS de los Reyes
+Sathon	Bangkok, Thailand	13.709	100.526	50		Khet Sathon
+Schweinfurt	Bavaria, Germany	50.049	10.222	50	Q116760957
+Schwerin	Mecklenburg-Vorpommern, Germany	53.629	11.413	50	Q32293124
+Schwerte	North Rhine-Westphalia, Germany	51.444	7.567	50	Q32293226
+Schwäbisch Gmünd	Baden-Wurttemberg, Germany	48.799	9.798	50	Q32730725	Schwaebisch Gmuend
+Sujiatun	Liaoning, China	41.659	123.339	50	Q28805018	Ssu-chia-t’un
+Uijeongbu-si	Gyeonggi-do, South Korea	37.742	127.047	50	Q27266917	의정부시|의정부
+Uiju	P'yŏngan-bukto, North Korea	40.199	124.532	50	Q27247024	의주
+Uiwang	Gyeonggi-do, South Korea	37.365	126.948	50		의왕
+Wulingyuan	Hunan, China	29.349	110.544	50		喻家咀
+Zhongxing	Jiangsu, China	33.704	118.679	50	Q49371675	Ssu-yang-hsien|Ssu-yang
+Khagaria	Bihar, India	25.502	86.467	50	Q2070587
+Xebat	Erbil, Iraq	36.278	43.671	49		Khabat
+Qayroqqum	Sughd, Tajikistan	40.266	69.796	49	Q615274	Khodzhent
+Khan Shaykhun	Idlib, Syria	35.442	36.651	49	Q603516	Khān Sheikhūn|Khan Cheykoun|Khan-Sheikhoun|Khâne Cheïkhoûn|Khâne Chaïkhoun
+Scafati	Campania, Italy	40.76	14.537	49	Q30030466
+Gyzylarbat	Balkan, Turkmenistan	38.977	56.278	49	Q1015618	Гызыларбат
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Schomburg
+Ust'-Kut	Irkutsk Oblast, Russia	56.798	105.787	48	Q196964	Усть-Кут
+Fyli	Attica, Greece	38.102	23.669	48	Q4677068	Khasiá
+Warud	Maharashtra, India	21.471	78.27	48	Q2546677	ওয়ারুদ
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496	ওয়াঙ্কানের
+Ishigaki	Okinawa, Japan	24.345	124.157	48		石垣|石垣市
+Montana	Bulgaria	43.413	23.222	47	Q220121	Khristo Mikhaylov
+Kafr al Battikh	Damietta, Egypt	31.404	31.738	47	Q6839370	كفر البطيخ
+Khemis el Khechna	Boumerdes, Algeria	36.65	3.331	47	Q3142813	Khemis El Khechma
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Scheschauen
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	Khetszin|Khotun-Symbul
+Warora	Maharashtra, India	20.229	79.003	47	Q584146	ওয়ারোরা
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634	Kharasana
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	Khurda|Khurdha
+Himora	Gash-Barka, Eritrea	14.304	36.606	46		Khimora-2
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	ಫರೂಕ್ ನಗರ್|ఫరూఖ్నగర్
+Kafranbel	Idlib, Syria	35.614	36.564	46	Q6346193	كفر نبل|كفرنبل
+Chaïdári	Attica, Greece	38.011	23.666	46	Q992397	Khaïdhári|Khaïdhárion
+As Salahat	Dakahlia, Egypt	31.002	31.626	46		كفر الصلاحات
+Khalilabad	Uttar Pradesh, India	26.773	83.072	45	Q2483802
+Scandicci	Tuscany, Italy	43.754	11.188	45	Q30030482	Scadicci
+Kafr al Kurdi	Dakahlia, Egypt	31.168	31.765	45		كفر الكردي
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Khukhan
+Kafr Şaqr	Sharqia, Egypt	30.793	31.626	45	Q4165658	كفر صقر
+Ust'-Labinsk	Krasnodar Krai, Russia	45.214	39.688	44	Q196975	Усть-Лабинск
+Usinsk	Komi, Russia	66.009	57.531	44	Q196904	Усинск|Ускар|Усинск балһсн
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44		Khanabadskiy|Khonobod
+Mitsuke	Niigata, Japan	37.533	138.933	43	Q649650	見附
+Schertz	Texas, United States	29.552	-98.27	43	Q974055
+Khashm al Qirbah	Al Qadarif, Sudan	14.967	35.917	43	Q2345160	Khashim al Qirba|Khasha al Qirbah|Khash al Qirbah|Khashm el Girba|Khasm el Gerba|Khasm el Qirba
+Khekra	Uttar Pradesh, India	28.866	77.284	42	Q2232961	Khekada
+Khairabad	Uttar Pradesh, India	27.527	80.755	42	Q599786
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	Khambhalia|Khambhaliva|Khambhāliya
+Schorndorf	Baden-Wurttemberg, Germany	48.805	9.527	42
+Vaijapur	Maharashtra, India	19.927	74.728	41	Q2451016	ওয়াইজাপুর
+Khurmuj	Bushehr, Iran	28.654	51.38	41	Q720039	Khurmoj|Khormūj|Khormoj|Khurmudj|Khowr Mūj|Khowrmūj
+Khawr Fakkan	Sharjah, United Arab Emirates	25.331	56.342	41	Q764279	Khor al Fakkan|Khor al Fākhān|Khor Fakkān|Khawr al Fakkān|Khor Fakhan|Khorfakan|Khorfakhan|Khor'fakkan|Khor Fakkan City
+Sciacca	Sicily, Italy	37.507	13.084	41	Q432681	Sciacea
+Sihu	Jiangsu, China	34.626	117.971	40		Ssu-hu|Ssu-hu-chen
+Shamakhi	Şamaxı, Azerbaijan	40.631	48.641	40	Q388224	Schemacha
+Khairpur	Sindh, Pakistan	28.064	69.704	40	Q35695062
+Chrzanów	Lesser Poland, Poland	50.135	19.402	40	Q93323	Khshanov
+Kord Kuy	Golestan, Iran	36.793	54.112	40		كردكوی
+Huixian Chengguanzhen	Gansu, China	33.768	106.081	40		Khuysyan’
+Khao Saming	Trat, Thailand	12.354	102.434	39
+Khwaeng Bang Khae	Bangkok, Thailand	13.692	100.404	39
+Chojnice	Pomerania, Poland	53.696	17.557	39	Q740241	Khoynitsy
+Schwabach	Bavaria, Germany	49.33	11.023	39	Q117337469
+Khairtal	Rajasthan, India	27.804	76.639	38
+Khlong Yai	Trat, Thailand	11.777	102.887	38	Q6401844	Khlaung Yai|Khlong
+Ellenabad	Haryana, India	29.453	74.661	38	Q1524663	Kharyal
+Be’er Ya‘aqov	Central, Israel	31.944	34.839	37		Khirbet Ibyār el Leimūn
+Schaffhausen	Switzerland	47.697	8.635	37		Schaffhouse|Sciaffusa|Schofhausen|Schaffusa
+Salyan	Azerbaijan	39.596	48.985	37	Q1017678	Ssaljany
+Schwäbisch Hall	Baden-Wurttemberg, Germany	49.111	9.739	37	Q1659255	Schwaebisch Hall
+Novokubansk	Krasnodar Krai, Russia	45.113	41.036	36	Q174155	Khutorok
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401
+Sheraro	Tigray, Ethiopia	14.401	37.934	36		Scheraro
+Setor Complementar de Indústria e Abastecimento	Federal, Brazil	-15.782	-47.988	36		SCIA
+Wai	Maharashtra, India	17.953	73.891	36	Q1748687	ওয়াই
+Hendek	Sakarya, Turkey	40.799	30.748	35	Q49277570	Khandak
+Warisaliganj	Bihar, India	25.017	85.64	35	Q2560534	ওয়ারিসালিগঞ্জ
+Khangah Dogran	Punjab, Pakistan	31.833	73.622	35	Q6400298	Khangah-Dogra|Khānqāh Dogrān|Khāngān Dogrān|Khanga Dogran
+Same	Kilimanjaro, Tanzania	-4.067	37.733	34	Q6120947	Ssame
+Khachrod	Madhya Pradesh, India	23.423	75.282	34	Q2120413
+Slavgorod	Altai Krai, Russia	53	78.647	34	Q194693	Sslawgorod
+Ust'-Dzheguta	Karachayevo-Cherkesiya Republic, Russia	44.083	41.976	34	Q196938	Усть-Джегута|Усть-Жэгуэтэ
+Schio	Veneto, Italy	45.713	11.357	34	Q30030506
+Schwedt (Oder)	Brandenburg, Germany	53.06	14.282	34	Q32292546	Schwedt
+Schoten	Flanders, Belgium	51.253	4.503	34	Q31514684	Schooten
+Khvaf	Razavi Khorasan, Iran	34.572	60.144	33	Q2421210	Khāf
+Koh Kong	Cambodia	11.615	102.984	33	Q1375645	Khemarak Phoumin Ville|Khemareah Phumint|Khemarak Phoumin
+Hoi An	Da Nang City, Vietnam	15.879	108.335	33	Q36160	會安市
+Kholmsk	Sakhalin Oblast, Russia	47.046	142.049	33	Q197609
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Khoshud
+Schiltigheim	Grand Est, France	48.607	7.749	32	Q22639	schilfigheim|Schiltighein
+Ferokh	Kerala, India	11.18	75.841	32	Q1525568	ফরোক|फरोक
+Hlukhiv	Sumy, Ukraine	51.68	33.917	32	Q864827	Глухів|Глухов
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Khara Shar
+Khaira	Maharashtra, India	19.787	72.762	32
+Kharagpur	Bihar, India	25.124	86.556	31	Q2120147
+Al Mahawil	Babil, Iraq	32.661	44.409	31	Q2507006	Khān al Mahawīl
+Shambu	Oromiya, Ethiopia	9.567	37.1	31	Q3481302	Sciambo
+Khairpur Tamewah	Punjab, Pakistan	29.581	72.238	31	Q15272287
+Wanghong	Ningxia, China	38.212	106.225	31		望洪一队
+Gumdag	Balkan, Turkmenistan	39.202	54.587	31	Q2661229	Khudaidag|Khuday-Dag
+Kharan	Balochistan, Pakistan	28.585	65.415	31	Q1740586	Kharon Kalat
+Cholargós	Attica, Greece	38	23.8	31	Q1247513	Kholargós
+Sabirabad	Azerbaijan	40.009	48.477	31	Q2148635	Ssabirabad
+Khorugh	Gorno-Badakhshan, Tajikistan	37.49	71.553	30	Q467501	Khorog
+Schönebeck	Saxony-Anhalt, Germany	52.017	11.731	30	Q32731125	Schoenebeck
+Kaeng Khoi	Saraburi, Thailand	14.586	100.998	30	Q15225134	Khwaeng Kaeng Khoi
+Khairpur Nathan Shah	Sindh, Pakistan	27.091	67.735	30	Q28105395	Khairpur Nathoshah
+Schwelm	North Rhine-Westphalia, Germany	51.286	7.294	30
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936
+Kifri	Diyala, Iraq	34.69	44.961	30	Q2626532	كفري|كفرى
+Shatura	Moscow Oblast, Russia	55.573	39.534	30	Q198190	Schatura
+Chalkidóna	Central Macedonia, Greece	40.732	22.6	30	Q3394779	Khalkidhón
+Fuyuan	Heilongjiang, China	48.363	134.298	30	Q737131	撫遠
+Nagqu	Tibet, China	31.477	92.057	30	Q1012460	Kheykhe
+Taman Scientex	Johor, Malaysia	1.512	103.917	30		Scientex|Scientex Park
+Luoyu	Gansu, China	33.841	105.231	30		洛峪
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Khobdo
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	Ssu-k’uai-shih
+Kirovsk	Murmansk, Russia	67.615	33.673	30	Q153609	Khibinogorsk
+Khedbrahma	Gujarat, India	24.03	73.046	29	Q9461
+Khowrzuq	Isfahan, Iran	32.778	51.647	29	Q2620521	Khowrz̄ūg|Khūzūq|Khurzuq|Khvorzūq|Khvor Z̄owq|Khorzūq
+Khandela	Rajasthan, India	27.605	75.502	29	Q2120436
+Sirdaryo	Sirdaryo Region, Uzbekistan	40.844	68.662	29	Q500666	Ssyr-Darja
+Schererville	Indiana, United States	41.479	-87.455	29	Q1018273
+Al Khurmah	Mecca Region, Saudi Arabia	21.911	42.031	28		Khurmah|Khurma
+Unterschleissheim	Bavaria, Germany	48.28	11.577	28	Q33510649	Schleisheim
+Khust	Zakarpattia, Ukraine	48.172	23.298	28	Q146469
+Schwandorf in Bayern	Bavaria, Germany	49.325	12.11	28	Q32290942	Schwandorf
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Устрада-ГӀала
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	كفر قاسم‎
+Safita	Tartus, Syria	34.821	36.118	28	Q1002557	Khokhu
+Khmilnyk	Vinnytsia, Ukraine	49.558	27.957	28	Q1011310
+Wara Seoni	Madhya Pradesh, India	21.762	80.043	27	Q2449438	ওয়ারা সেওনি
+Shingu	Wakayama, Japan	33.733	135.983	27	Q823526	Schingu
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758
+Kalat	Balochistan, Pakistan	29.027	66.594	27	Q49277644	Khelat
+Shofirkon Shahri	Bukhara, Uzbekistan	40.12	64.501	27	Q722941	Khodzha-arif
+Kheri	Uttar Pradesh, India	27.904	80.798	26	Q1928876
+Haqqulobod	Namangan, Uzbekistan	40.917	72.117	26	Q2892693	Khakkulabad|Khakulabad
+Schmallenberg	North Rhine-Westphalia, Germany	51.155	8.285	26
+Khoni	Maharashtra, India	19.317	73.06	26	Q2248426
+Scandiano	Emilia-Romagna, Italy	44.598	10.696	26	Q30030481
+Świecie	Kujawsko-Pomorskie, Poland	53.41	18.447	26	Q387502	Schwetz
+Khajuraho Group of Monuments	Madhya Pradesh, India	24.848	79.934	26	Q167298	Khajrāho|Khajurâho
+Khan Neshin	Helmand, Afghanistan	30.549	63.789	26		Khānnešīn|Khāneshīn|Khan Nashim|Khān Nashīn|Khān Nishīn|Khanashin
+Kheda	Gujarat, India	22.752	72.685	26	Q775759
+SS2	Kuala Lumpur, Malaysia	3.12	101.622	26
+Khategaon	Madhya Pradesh, India	22.596	76.913	25	Q939294
+Salamina	Attica, Greece	37.964	23.496	25	Q3500883	Σαλαμίς|Σαλαμίνα
+Khánh Hòa	An Giang, Vietnam	10.683	105.167	25~	Q4581371
+Saryaghash	Turkistan, Kazakhstan	41.46	69.168	25	Q630676	Ssary-Agatsch
+Kharkhauda	Haryana, India	28.879	76.911	25	Q3814962	Kharkhoda
+Ust'-Katav	Chelyabinsk, Russia	54.937	58.176	25	Q196953	Усть-Катав
+Ramshir	Khuzestan, Iran	30.893	49.408	25	Q862341	Khalafābād|Khalas Abad
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Schali
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Khalasah|كريات شمونة
+Scaggsville	Maryland, United States	39.145	-76.9	24	Q3886356
+Wangwu	Hainan, China	19.656	109.291	24	Q14584074	王五|王五镇
+Schleswig	Schleswig-Holstein, Germany	54.52	9.568	24	Q32285799
+Okoa	Centre, Cameroon	3.983	11.6	24	Q7549734	Scho
+Hisor	Republican Subordination, Tajikistan	38.525	68.551	24	Q655771	Khisor
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Scio|Khóra|Khíos
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Khasuri|Khachuri
+Scottburgh	KwaZulu-Natal, South Africa	-30.287	30.753	24	Q933028	Scottsburgh|Scottburg
+Batang	Chongqing, China	29.835	106.293	24	Q10892058	八塘|八塘镇
+Khromtau	Aktobe, Kazakhstan	50.252	58.436	24	Q1087785	Khrom-Tai
+Scotch Plains	New Jersey, United States	40.655	-74.39	24	Q262609	Scotchplains|Scotsplain
+Schoemansdal	Mpumalanga, South Africa	-25.709	31.51	23
+Schijndel	North Brabant, The Netherlands	51.623	5.432	23	Q9864
+Scheveningen	South Holland, The Netherlands	52.105	4.276	23
+İdil	Şırnak, Turkey	37.335	41.889	23	Q4595546	Khazak
+Khadbari	Koshi, Nepal	27.376	87.208	23	Q1740554	Khanbari|Khāndbāri
+Sheno	Oromiya, Ethiopia	9.329	39.293	23		Sciano
+Dar	Tboung Khmum, Cambodia	11.789	106.093	23		Khŭm Dar
+Kafr Kanna	Northern, Israel	32.747	35.342	23	Q2633158	كفر كنا|كفركنا
+Khirkiya	Madhya Pradesh, India	22.167	76.861	23	Q2233697	Khirkiān
+Bang Kho Laem	Bangkok, Thailand	13.693	100.501	23		Khwaeng Bang Kho Laem
+Schwetzingen	Baden-Wurttemberg, Germany	49.382	8.582	23	Q11085311
+Khairagarh	Chhattisgarh, India	21.419	80.979	23	Q3195939
+Kafr Takharim	Idlib, Syria	36.117	36.515	22	Q4120373	كفر تخاريم
+Khanpur Mahar	Sindh, Pakistan	27.841	69.413	22	Q35695663	Khanpoor
+Hartishek	Somali, Ethiopia	9.157	43.354	22	Q1587198	Khartishek
+Hoxtolgay	Xinjiang, China	46.519	86.002	22	Q5922700	Khoshutologoy|Khoshtologai hsien
+Khosrowshahr	East Azerbaijan, Iran	37.95	46.053	22	Q2407931	Khusroshāh|Khosrow Shāh|Khusraushāh
+Khanu Woralaksaburi	Kamphaeng Phet, Thailand	16.062	99.861	22	Q28572792	Khanworalak Buri
+Khansar	Isfahan, Iran	33.221	50.315	22	Q2718227	Khvonsār|Khavansar|Khūnsār|Khonsar|Khvānsār
+Kafr Zayta	Hama, Syria	35.374	36.603	22	Q6346221	كفر زيتة|كفر زيتا
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	كفر لاها
+Środa Wielkopolska	Greater Poland, Poland	52.228	17.276	22	Q52903	Schroda
+Świebodzin	Lubusz, Poland	52.248	15.534	22	Q387463	Schweibus|Schwiebus
+Khadyzhensk	Krasnodar Krai, Russia	44.426	39.536	22	Q120299	Khadyzhy
+Sceaux	Île-de-France, France	48.776	2.29	22
+Havza	Samsun, Turkey	40.971	35.662	22	Q2671132	Khavza
+Schortens	Lower Saxony, Germany	53.538	7.948	21	Q32289616
+Kafr Qari‘	Haifa, Israel	32.505	35.052	21	Q1721086	كفر قرع
+Samtredia	Imereti, Georgia	42.154	42.335	21	Q513727	Ssamtredia
+Khomam	Gilan Province, Iran	37.39	49.658	21	Q1753975	Khemam
+Khot'kovo	Moscow Oblast, Russia	56.257	37.995	21	Q197620
+Halaç	Lebap, Turkmenistan	38.072	64.879	21	Q5641122	Khalach
+Shek O	Southern, Hong Kong	22.233	114.251	21	Q25263779	石澳村|石澳
+Bang Pa-in	Phra Nakhon Si Ayutthaya, Thailand	14.228	100.576	20	Q2658511	Khwaeng U Thai
+Schofield-Wheeler	Hawaii, United States	21.484	-158.047	20
+Schilde	Flanders, Belgium	51.241	4.583	20	Q31514505
+Khombole	Thies, Senegal	14.764	-16.692	20	Q2277705
+Bet She'an	Northern, Israel	32.497	35.496	20	Q152368	Scythopolis
+Xo‘jaobod	Andijan Region, Uzbekistan	40.669	72.56	20	Q653461	Khodzhiabad|Khodzhaabad|Khoji-Abad|Khodzhavat|Khŭjaobod
+Khulayş	Mecca Region, Saudi Arabia	22.156	39.32	20	Q6402904	Khulais
+Schagen	North Holland, The Netherlands	52.788	4.799	20	Q465833
+Kheragarh	Uttar Pradesh, India	26.944	77.818	20	Q2232957	kheraghar
+Schroeder	Santa Catarina, Brazil	-26.413	-49.073	20	Q22032767
+Khowai	Tripura, India	24.08	91.6	20	Q643369
+Gabane	Kweneng, Botswana	-24.667	25.782	20	Q38855	Khabane
+Schwanewede	Lower Saxony, Germany	53.224	8.59	20
+Khalari	Jharkhand, India	23.651	85.007	20		Khelari
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Scharlotte Amelia
+Khosta	Krasnodar Krai, Russia	43.515	39.868	20	Q4500275
+Usman'	Lipetsk Oblast, Russia	52.045	39.726	20	Q196907	Усмань
+Khalifan	Erbil, Iraq	36.609	44.405	20
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Khanlar
+Şile	Istanbul, Turkey	41.179	29.611	20	Q49278584	Schile
+Khangarh	Punjab, Pakistan	29.914	71.161	20	Q35695649
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Ssewan
+Schmalkalden	Thuringia, Germany	50.721	10.444	20	Q32287794
+Schwalmtal	North Rhine-Westphalia, Germany	51.217	6.267	19	Q49289301
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739	Khwaeng Sena Yai
+Schopfheim	Baden-Wurttemberg, Germany	47.651	7.821	19	Q104581347
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	ওয়েইর
+Khanapur	Karnataka, India	15.64	74.508	19	Q2120803
+Hamina	Kymenlaakso, Finland	60.57	27.198	19	Q97206296	Khamina
+Schwalmstadt	Hesse, Germany	50.933	9.217	19
+Chhaprauli	Uttar Pradesh, India	29.21	77.175	19	Q888805	छपरौली
+Khonj	Fars, Iran	27.891	53.434	19	Q720695	Khunji|Khunj
+Schifferstadt	Rheinland-Pfalz, Germany	49.384	8.377	19	Q32284268
+Schneverdingen	Lower Saxony, Germany	53.117	9.792	19	Q32288986
+Shchigry	Kursk Oblast, Russia	51.876	36.905	19	Q146013	Schtschigry
+Khai Gala	Azad Kashmir, Pakistan	33.846	73.827	19
+Ghanzi	Botswana	-21.698	21.646	19	Q859319	Khanzi
+Khariar Road	Odisha, India	20.899	82.509	19
+Sélestat	Grand Est, France	48.262	7.449	19	Q22737	Schlestadt|Schlettstadt
+Kharsia	Chhattisgarh, India	21.99	83.105	19	Q2317203
+Harmanli	Haskovo, Bulgaria	41.932	25.902	19	Q406239	Kharmanlii|Kharmanliy|Kharmanli
+Khilchipur	Madhya Pradesh, India	24.039	76.578	19	Q2230387
+Al Khawr	Al Khor, Qatar	25.684	51.506	19	Q311717	Khawr Shaqīq|Khor Shaqīq|Khaur Shaqiq|Khor-al-Mahāndah|Khaur al-Mahanidah
+Schwalbach	Saarland, Germany	49.3	6.817	19	Q32290745
+Hrubieszów	Lublin, Poland	50.805	23.893	19	Q924103	Khrubeshuv
+Kharupatia	Assam, India	26.518	92.147	19	Q2120118
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19
+Schramberg	Baden-Wurttemberg, Germany	48.224	8.386	19	Q32289754
+Khao Yoi	Phetchaburi, Thailand	13.24	99.824	19	Q13025313
+Shumikha	Kurgan Oblast, Russia	55.229	63.286	18	Q145993	Schumicha
+Schkeuditz	Saxony, Germany	51.397	12.221	18	Q32285021
+Kherameh	Fars, Iran	29.499	53.312	18	Q888794	Kharāmeh
+Khali Kachigam	Dadra and Nagar Haveli and Daman and Diu, India	20.383	72.867	18
+Darchula	Sudurpashchim Pradesh, Nepal	29.83	80.55	18	Q33434243	Khalanga
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008	Schinoasa
+Kharabali	Astrakhan Oblast, Russia	47.408	47.254	18	Q197410
+Khetri	Rajasthan, India	28.001	75.786	18	Q2234697
+Kheri Nangal	Haryana, India	29.354	76.977	18
+Kafr Sa‘d	Damietta, Egypt	31.356	31.685	18	Q4118025	كفر سعد
+Jalq	Sistan and Baluchestan, Iran	27.603	62.71	18		Khooshab|Khvoshāb
+Dumont	New Jersey, United States	40.941	-73.997	18	Q1087474	Schraalenburgh|Schralenburg
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	Khwaeng Mae Tha Chang
+Khasab	Musandam Governorate, Oman	26.18	56.248	18	Q426646
+Scarsdale	New York, United States	41.005	-73.785	18	Q2300959
+Chortiatis	Central Macedonia, Greece	40.61	23.1	18	Q1076595	Khortiátis
+Sarai Mir	Uttar Pradesh, India	26.027	82.918	18	Q2717644	Khud Kāshta
+Kurayyimah	Irbid, Jordan	32.276	35.599	18	Q27122897	كريمة
+Hlybokaye	Vitebsk, Belarus	55.139	27.691	18	Q954114	Глубокое|Глыбокае
+Heinola	Paijat-Hame, Finland	61.206	26.038	18		Kheynola
+Hazorasp	Xorazm Region, Uzbekistan	41.319	61.074	18	Q650394	Khazarasp
+Kherli	Rajasthan, India	27.274	76.986	18
+Schmelz	Saarland, Germany	49.433	6.85	18	Q32287965
+Hopa	Artvin, Turkey	41.39	41.42	18	Q657127	Khoppa
+Kholmskiy	Krasnodar Krai, Russia	44.847	38.385	17	Q1968861	Kholmskaya
+Khongapani	Chhattisgarh, India	23.191	82.163	17
+Haukipudas	North Ostrobothnia, Finland	65.177	25.352	17	Q11861726	Khaukipudas
+Khabarabad	Tehran, Iran	35.543	51.148	17		Kheyrābād
+Schlüchtern	Hesse, Germany	50.349	9.525	17		Schluechtern
+Slaný	Central Bohemia, Czechia	50.23	14.087	17	Q1013909	Schlan
+Khowa	Eastern Cape, South Africa	-31.333	27.85	17	Q1880498
+Nevel'sk	Sakhalin Oblast, Russia	46.68	141.856	17	Q165790	Khonto
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991	Khadzhi-Eles|Khadzhi Eiles
+Scarborough	Tobago, Trinidad and Tobago	11.182	-60.735	17	Q966660
+Trzcianka	Greater Poland, Poland	53.041	16.456	17	Q934785	Schönlanke
+Al Khabra'	Al-Qassim Region, Saudi Arabia	26.072	43.625	17		Khabrah|Khobara
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Khencheshti|Khynchesht’
+Khed	Ratnagiri, Maharashtra, India	17.719	73.397	17	Q2245536
+Schneeberg	Saxony, Germany	50.595	12.641	17	Q32288744
+Vada	Maharashtra, India	19.653	73.148	17	Q4007184	ওয়াদা
+Khapat	Gujarat, India	21.654	69.613	17
+Scordia	Sicily, Italy	37.295	14.841	17	Q30030524
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663	Khou Khaw|Khaokao|Khao Khao
+Lidzbark Warmiński	Warmia-Masuria, Poland	54.126	20.58	17	Q751123	Kheyl'sberg
+Khatra	West Bengal, India	22.976	86.855	16	Q6400935
+Schofield Barracks	Hawaii, United States	21.498	-158.065	16	Q2430708
+Khada	Uttar Pradesh, India	27.183	83.883	16	Q2120506	Khadda
+Shilovo	Ryazan Oblast, Russia	54.32	40.88	16	Q1147452	Schilowo
+Schrobenhausen	Bavaria, Germany	48.561	11.261	16	Q504746
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	Khan Ngden|Khan Ngoen
+Scicli	Sicily, Italy	36.79	14.703	16	Q30030511
+Karimabad	Gilgit-Baltistan, Pakistan	36.327	74.661	16	Q607186	Khunza|كريم آباد
+Khaniadhana	Madhya Pradesh, India	25.03	78.127	16
+Schiffweiler	Saarland, Germany	49.367	7.133	16	Q32284292
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625
+Wang Saphung	Loei, Thailand	17.301	101.769	16	Q15265045	Khwaeng Wang Saphung
+Khetia	Maharashtra, India	21.671	74.585	16	Q2231812
+Khusropur	Bihar, India	25.482	85.385	16	Q26159875	Khusrupur
+Świdwin	West Pomerania, Poland	53.775	15.777	16	Q387406	Schivelbein
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388
+Khutar	Uttar Pradesh, India	28.203	80.27	16	Q2237055
+Khánh Hải	Khanh Hoa, Vietnam	11.591	109.041	16
+Long Beach	Mississippi, United States	30.35	-89.153	16	Q601477	Scotts Station
+Schwarzenberg	Saxony, Germany	50.538	12.785	15	Q32291764
+Schwechat	Lower Austria, Austria	48.14	16.477	15	Q27869298
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324	Khamīr
+Khao Wong	Kalasin, Thailand	16.7	104.09	15
+Schwyz	Switzerland	47.021	8.654	15		Schwytz
+Khapa	Maharashtra, India	21.422	78.982	15	Q2135471
+Khash	Nimroz, Afghanistan	31.529	62.791	15	Q21752345	Khās̄
+Shchuchyn	Grodnenskaya, Belarus	53.601	24.747	15	Q431779	Ščučyn
+Solec Kujawski	Kujawsko-Pomorskie, Poland	53.084	18.226	15	Q161912	Schulitz
+Khariar	Odisha, India	20.288	82.761	15	Q2120387	Kharhiāl
+Muang Không	Champasak Province, Laos	14.118	105.855	15	Q27435573	Khong|Khon
+Khanpur	Rajasthan, India	24.732	76.396	15	Q26787497
+Khargapur	Madhya Pradesh, India	24.823	79.144	15	Q2120489
+Khanpur	Uttar Pradesh, India	28.534	78.065	15	Q3418055
+Wadgaon	Pune Division, Maharashtra, India	18.739	73.639	15	Q2719142	ওয়াদগাঁও
+Raya	Punjab, India	31.542	75.236	15		Khurd
+Pakhi Khanauri	Punjab, India	29.843	76.114	14		Khanauri
+Kharela	Uttar Pradesh, India	25.543	79.812	14	Q2135557
+Farrukhnagar	Haryana, India	28.447	76.824	14	Q1525392	फर्रुखनगर
+Khem Karan	Punjab, India	31.144	74.559	13	Q581774	Khemkaran
+Khadkale	Maharashtra, India	18.761	73.558	13
+Khaga	Uttar Pradesh, India	25.772	81.104	13	Q2120073
+Khailar	Uttar Pradesh, India	25.341	78.531	13	Q2119908	Khailor
+Kharkhauda	Uttar Pradesh, India	28.836	77.742	13	Q2441889	Kharkhoda
+Khallikot	Odisha, India	19.609	85.086	13	Q2119974	Khalikote
+Khudaganj	Uttar Pradesh, India	28.146	79.715	13	Q2234182
+Vengurla	Maharashtra, India	15.861	73.632	12	Q2445434	ওয়েনগুরলা
+Kherdi	Maharashtra, India	17.519	73.557	12
+Khadki Buzurg	Maharashtra, India	20.668	77.022	12		Khadki Bk
+Kharar	West Bengal, India	22.722	87.678	12	Q2341768
+Khairabad	Rajasthan, India	24.66	75.931	12
+Kharaghoda	Gujarat, India	23.187	71.727	12
+Faridnagar	Uttar Pradesh, India	28.769	77.629	11	Q1523007	फरीदनगर
+Khawzawl	Mizoram, India	23.518	93.189	11
+Sampla	Rohtak, Haryana, India	28.778	76.776	11	Q26792647	Kheri Sāmpla
+Khujner	Madhya Pradesh, India	23.786	76.618	11	Q2235923
+Khanr	Madhya Pradesh, India	24.181	81.286	11		Khand
+Khaira Bari	Assam, India	26.511	90.969	10
+Kharod	Chhattisgarh, India	21.744	82.579	10	Q2120445
+Khonsa	Arunachal Pradesh, India	27.017	95.567	10	Q2231406	Khela
+Khamanon	Punjab, India	30.817	76.355	10	Q542614
+Khreuh	Jammu and Kashmir, India	34.019	74.999	9.9		Khrew
+Khamaria	Madhya Pradesh, India	23.213	80.031	9.8
+Khera Khurd	Delhi, India	28.776	77.1	9.8	Q2229262
+Khargupur	Uttar Pradesh, India	27.376	81.988	9.6	Q2120241
+Farah	Uttar Pradesh, India	27.321	77.762	9.2~	Q1522971	फराह
+Kharora	Chhattisgarh, India	21.401	81.928	9.2
+Khandpara	Odisha, India	20.264	85.177	9.0		Khandapada
+Khera Kalan	Delhi, India	28.774	77.117	8.3
+Wangjing	Manipur, India	24.589	94.064	8.1	Q1320773	ওয়াংজিং
+Kherwara	Rajasthan, India	23.986	73.595	7.6		Khairwāra
+Khed	Pune Division, Maharashtra, India	18.338	73.847	7.4	Q6401177
+Khapar	Maharashtra, India	21.533	73.931	7.2
+Kharsawan	Jharkhand, India	22.791	85.831	7.2	Q2120338
+Kherliganj	Rajasthan, India	24.881	76.668	7.0
+Khamharia	Chhattisgarh, India	20.976	82.251	7.0	Q6399948
+Khan Pur Dhani	Delhi, India	28.71	77.283	7.0
+Khore	Jammu and Kashmir, India	32.823	74.511	6.9
+Khaliapali	Odisha, India	21.364	83.616	6.9
+Khuda Alisher	Chandigarh, India	30.775	76.812	6.8
+Khamari	Maharashtra, India	21.427	80.234	6.8
+Khaur	Jammu and Kashmir, India	32.603	74.809	6.7	Q743744	Khour
+Khandbara	Maharashtra, India	21.306	74.044	6.5
+Khairi	Madhya Pradesh, India	22.598	80.392	6.4
+Fariha	Uttar Pradesh, India	27.322	78.473	6.4	Q1523018	फरीहा
+Khatiguda	Odisha, India	19.238	82.788	6.4
+Khori Kalan	Haryana, India	28.215	76.881	6.0
+Nagrota Bagwan	Himachal Pradesh, India	32.107	76.377	5.9		Khās Nagrota
+Khor	Madhya Pradesh, India	24.592	74.815	5.7
+Kharkhari	Jharkhand, India	23.778	86.239	5.7
+Khardi	Maharashtra, India	19.588	73.382	5.6
+Kharijapikon	Assam, India	26.033	90.667	5.5
+Khambra on Nakodar Road	Punjab, India	31.274	75.557	5.5
+Kharach	Gujarat, India	21.454	72.916	5.4
+Kharbav	Maharashtra, India	19.297	72.996	5.2
+Khotran	Punjab, India	31.201	75.801	5.0

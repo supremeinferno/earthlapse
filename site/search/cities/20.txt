@@ -1,0 +1,584 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Lagos	Nigeria	6.454	3.395	15388	Q8673	Logos
+London	England, United Kingdom	51.509	-0.126	8962	Q84
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	বেঙ্গালুরু|બેંગલોર|बेङ्गळूरु|बेङ्गलोर|ବେଙ୍ଗାଳୁରୁ|বেংগালুৰু|बेंगलुरु
+Zibo	Shandong, China	36.791	118.063	4704	Q198370	Tzu-po
+Los Angeles	California, United States	34.052	-118.244	3821	Q65
+Madrid	Spain	40.416	-3.703	3256	Q2807	Los Madriles
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	临沂|临沂市
+Lomé	Maritime, Togo	6.129	1.222	2188	Q3792
+Dazhou	Sichuan, China	31.211	107.463	1589	Q427488	達州
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161	Tz’u-hsi|Tz’u-ch’i
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	جاڭجياڭ شەھىرى
+Luoyang	Henan, China	34.673	112.437	1391	Q187136	Lo-yang|لوياڭ شەھىرى|Lo-yang-shih|Lo-yang-hsien|Lo-yand
+Luohe	Henan, China	33.574	114.033	1295	Q404599	Lo-ho-shih|Lo-he|Lo-ho-chai|Lo-ho
+Zigong	Sichuan, China	29.342	104.777	1262	Q29015	Tzu-kung|Tzeliuching|Tzuliutsing|Tzu-kung-shih|Tzekung|Tzeliutsing|Tzu-liu-ching
+Maputo	Maputo City, Mozambique	-25.966	32.583	1255	Q3889	Lourenço Marques
+Longyan	Fujian, China	25.075	117.018	1025	Q68862	Longyen shehiri
+Ziyang	Sichuan, China	30.121	104.648	906	Q207030	Tzeyang|Tzu-yang|Tzeyang-hsien|Tzu-yang-hsien
+Gurugram	Haryana, India	28.46	77.026	887	Q238508	ᱜᱩᱨᱩᱜᱟᱶ
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	جالندھر|جالنڌر
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026	বেরেলি
+Guntur	Andhra Pradesh, India	16.3	80.457	670	Q3120966	ᱜᱩᱱᱴᱩᱨ
+Leshan	Sichuan, China	29.562	103.764	663	Q426868	Lo-shan|Lo-shan-hsien
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Los Vegas
+Lodz	Łódź Voivodeship, Poland	51.771	19.474	640	Q580
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	Tjyen-tjyou
+Louisville	Kentucky, United States	38.254	-85.759	624	Q43668
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	বোরিবালি
+Cimahi	West Java, Indonesia	-6.872	107.543	582	Q10394	Tjimahi|Tjimaki
+Londrina	Paraná, Brazil	-23.31	-51.163	581	Q192387
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	বোকারো
+Cho Lon	Ho Chi Minh City (HCMC), Vietnam	10.753	106.659	561	Q2405555
+Wanning	Hainan, China	18.799	110.384	546	Q997593	萬寧
+Loni	Uttar Pradesh, India	28.751	77.29	516	Q61436	لونی، بھارت
+Loudi	Hunan, China	27.734	111.994	497	Q416988	Lou-ti-shih|Lou-ti|Lou-ti-chen
+Belagavi	Karnataka, India	15.852	74.504	490	Q270176	बेळगांव|बेळगावी|বেলগাউম|बेलगाँव|ବେଲଗାଁ|বেলগাম|બેલગામ|ਬੇਲਗਾਓ
+Ciudad López Mateos	México, Mexico	19.544	-99.234	489	Q1963483	López Mateos
+East London	Eastern Cape, South Africa	-33.015	27.912	479	Q209537
+Long Beach	California, United States	33.767	-118.189	474	Q16739
+Cilegon	Banten, Indonesia	-6.014	106.054	470	Q10124	Tjilegon
+Longshan	Jilin, China	42.885	125.137	465	Q92311
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	瓜拉登嘉楼
+Luxor	Egypt	25.699	32.642	422	Q130514	Louksor|Louxor
+London	Ontario, Canada	42.983	-81.233	422	Q92561
+Bogura	Rajshahi Division, Bangladesh	24.851	89.371	422	Q1918837	বগুড়া
+Ballari	Karnataka, India	15.142	76.924	410	Q429063	বেল্লারী|बेल्लारी|બેલ્લારી
+Tanga	Tanzania	-5.069	39.099	393	Q152902	Longa
+Lobito	Benguela, Angola	-12.364	13.536	393	Q223914
+Yanzhou	Shandong, China	35.553	116.829	376	Q246791	Tzu-yang|Tzeyang|Tzu-yang-ch’eng|Tzu-yang-hsien
+Huanggang	Hubei, China	30.451	114.87	367	Q71355	黄冈|黄冈市
+Cibinong	West Java, Indonesia	-6.482	106.854	363	Q401296	Tjibinong
+Logan City	Queensland, Australia	-27.639	153.109	345	Q1782552
+Cirebon	West Java, Indonesia	-6.706	108.557	345	Q10395	Tjeribon|Tjirebon|Tjerebon
+Brent	England, United Kingdom	51.553	-0.302	329	Q207201	London Borough of Brent
+Junagadh	Gujarat, India	21.52	70.46	319	Q11864	ജുനാഗഡ്|জুনাগড়|ଜୁନାଗଡ଼|જુનાગઢ|ಜುನಾಗಢ್|जुनागढ|జునాగఢ్
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196	Losantiville
+Cileungsi	West Java, Indonesia	-6.395	106.959	290	Q401434	Tjileungsir
+Long Xuyen	An Giang, Vietnam	10.386	105.435	286	Q1816394	Long Swiyen|Long-Shuyen
+Jalna	Maharashtra, India	19.841	75.886	286	Q30771	جالنہ|جالنہ، مہاراشٹر
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022
+Loja	Ecuador	-3.993	-79.204	274	Q944697
+Ha Long	Quảng Ninh, Vietnam	20.95	107.073	270	Q36077
+Nogales	Sonora, Mexico	31.309	-110.942	265	Q990001	Los Nogales
+Nianbo	Qinghai, China	36.48	102.416	260	Q984788	Lo-tu|Lo-tu-hsien
+Cilacap	Central Java, Indonesia	-7.726	109.009	257	Q10612	Tjilatjap
+Los Mochis	Sinaloa, Mexico	25.791	-108.998	257	Q752460
+Saint-Louis	Senegal	16.018	-16.49	254	Q273779
+Los Teques	Miranda, Venezuela	10.35	-67.043	252	Q695631
+Begusarai	Bihar, India	25.419	86.134	252	Q598985	বেগুসারাই|बेगूसराय|बेगुसराई|ବେଗୁସରାଇ|बेगुसराय|બેગુસુરાઈ|বেগুচৰাই|ਬੇਗੂਸਰਾਏ
+Gandhidham	Gujarat, India	23.083	70.133	248	Q41543	جاندحیدحام
+Lubuklinggau	South Sumatra, Indonesia	-3.295	102.861	234	Q8129	Loeboeklinggau
+Longueuil	Quebec, Canada	45.515	-73.468	229	Q139398
+Bexley	England, United Kingdom	51.442	0.149	228	Q146416	London Borough of Bexley
+San Lorenzo	Central Department, Paraguay	-25.34	-57.509	228~	Q938739
+Longgang	Guangdong, China	22.723	114.263	215	Q1001406
+Citeureup	West Java, Indonesia	-6.486	106.882	215	Q401513	Tjiteureup
+Loa Janan	East Kalimantan, Indonesia	-0.583	117.095	213	Q3359155	Loa Djanan
+Çorlu	Tekirdağ, Turkey	41.161	27.801	203	Q214655	Tzirallum|Tzurullum
+Fayetteville	North Carolina, United States	35.053	-78.878	202	Q331104	Lower Campbellton
+Yuen Long	Hong Kong	22.445	114.026	200	Q847174
+Yuen Long San Hui	Yuen Long, Hong Kong	22.433	114.033	200	Q3849453
+Haicheng	Liaoning, China	40.852	122.748	192	Q1011073	Lo-lang
+Curug	Banten, Indonesia	-6.266	106.556	191	Q3007853	Tjoeroeg|Tjurug
+Jhelum	Punjab, Pakistan	32.934	73.731	190	Q121551	جهلم
+Araguaína	Tocantins, Brazil	-7.191	-48.207	183	Q625279	Lontra
+Chattanooga	Tennessee, United States	35.046	-85.31	181	Q186702	Lookout City
+Guna	Madhya Pradesh, India	24.647	77.311	181	Q2038816	ᱜᱩᱱᱟ
+Cianjur	West Java, Indonesia	-6.822	107.139	175	Q10367	Tjandjoer|Tjiandjoer|Tjiandjur
+Gadag-Betageri	Karnataka, India	15.417	75.617	173	Q522115	جاداج-بیتاجیری
+Bao Loc	Lam Dong, Vietnam	11.548	107.808	171	Q35620
+Yuen Long Kau Hui	Yuen Long, Hong Kong	22.448	114.032	170	Q8060290
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	塔城|塔城乡
+Port Louis	Mauritius	-20.162	57.499	155	Q3929
+Wujiaqu	Xinjiang, China	44.163	87.522	154	Q787317	五家渠|五家渠市
+Logroño	La Rioja, Spain	42.466	-2.451	151	Q14325	Logronyo|Logronh
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	বেওয়ার
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	બેરાકપોર
+Le Mans	Pays de la Loire, France	48.002	0.203	145	Q1476	Lo Mans
+Lodhran	Punjab, Pakistan	29.534	71.632	145	Q1249783
+Jahrom	Fars, Iran	28.5	53.56	142	Q1020637	جهرم
+Lausanne	Vaud, Switzerland	46.516	6.633	139	Q807	Losanna
+Vĩnh Long	Vietnam	10.254	105.972	138	Q1306741
+Bettiah	Bihar, India	26.802	84.503	132	Q759222	বেতিয়া|बेतिया|બેટ્ટીઆ
+Botad	Gujarat, India	22.169	71.667	130	Q858162	বোতাদ
+Cikampek	West Java, Indonesia	-6.42	107.456	127	Q841625	Tjikampek
+Los Ángeles	Biobio, Chile	-37.47	-72.354	125	Q16910	Los Anjeles
+Lecheng	Guangdong, China	25.128	113.35	124	Q1023909	Loh Ch’ang|Lokchong|Lokcheon|Lohchong-hsien|Lo-ch’ang|Lo-ch’ang-hsien
+Lumajang	East Java, Indonesia	-8.133	113.225	124	Q11087	Loemadjang
+Dolisie	Niari, Republic of the Congo	-4.198	12.667	121	Q246554	Loubomo
+Gangapur City	Rajasthan, India	26.472	76.717	120	Q12422879	جانجاپور
+Jhunjhunu	Rajasthan, India	28.126	75.398	118	Q1006350	ಜುಂಜುನು|ജുൻജുനു|జుంజును
+Luodian	Shanghai, China	31.416	121.334	118	Q6704564	Lo-tien-chen|Lo-tien
+São Lourenço da Mata	Pernambuco, Brazil	-8.002	-35.018	118	Q1796467
+Longjing	Jilin, China	42.771	129.423	117	Q713327
+Los Baños	Calabarzon, Philippines	14.17	121.242	117	Q69793
+Gangavati	Karnataka, India	15.431	76.529	115	Q1656906	جانجاواتھی
+Lower Hutt	Wellington Region, New Zealand	-41.217	174.917	114	Q1015681
+Louga	Senegal	15.619	-16.224	113	Q280243
+Bagaha	Pashchim Champaran, Bihar, India	27.099	84.09	113	Q590593	बगहा
+Laoag	Ilocos, Philippines	18.198	120.596	112	Q39738	Loag
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	બગલકોટ
+Lomas de Zamora	Buenos Aires, Argentina	-34.757	-58.403	112	Q642057
+Cileunyi	West Java, Indonesia	-6.939	107.753	111	Q24989929	Tjileunji|Tjileunji 2
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Louiseville
+Lowell	Massachusetts, United States	42.633	-71.316	111	Q49162
+Qingnian	Shandong, China	36.841	115.711	110	Q1207099	临青
+Ciamis	West Java, Indonesia	-7.326	108.353	110	Q422577	Tjiamis
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	DDU Nagar
+Cikarang	West Java, Indonesia	-6.261	107.153	106	Q5119913	Tjikarang
+Longjiang	Heilongjiang, China	47.336	123.196	106	Q1810698
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	جازان
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	বেতুল|બેતુલ|బేతుల్
+Los Puertos de Altagracia	Zulia, Venezuela	10.715	-71.522	102	Q10319806
+Leuven	Flanders, Belgium	50.88	4.701	101	Q118958	Louvain|Löwen
+Lod	Central, Israel	31.953	34.892	94	Q207540
+Rohri	Sindh, Pakistan	27.692	68.895	92	Q33687	Lohri
+Longmont	Colorado, United States	40.167	-105.102	92	Q988283
+Lodja	Sankuru, Democratic Republic of the Congo	-3.521	23.601	91	Q1006137
+Londonderry County Borough	Northern Ireland, United Kingdom	54.997	-7.309	87	Q163584
+Louis Trichardt	Limpopo, South Africa	-23.044	29.903	87	Q1641474
+Helong	Jilin, China	42.54	128.997	86	Q699125	Longcheng Zhen
+Fnidek	Tanger-Tetouan-Al Hoceima, Morocco	35.849	-5.357	85	Q513678	Los Castillejos
+Londonderry	Northern Ireland, United Kingdom	54.998	-7.309	84	Q163584
+Lodwar	Turkana County, Kenya	3.12	35.596	83	Q995707
+Longview	Texas, United States	32.501	-94.74	82	Q852645
+Kaspiysk	Dagestan, Russia	42.882	47.639	82	Q145507	Двигательстрой
+Fili	Moscow, Russia	55.745	37.488	80	Q1002971	Фили
+Gurdaspur	Punjab, India	32.039	75.403	78	Q1707629	ᱜᱩᱨᱫᱟᱥᱯᱩᱨ
+Bodhan	Telangana, India	18.662	77.886	78	Q859167	বোধন|ବୋଧାନ୍
+Buchanan	Grand Bassa County, Liberia	5.877	-10.05	76	Q269222	Lower Buchanan
+Bodinayakkanur	Tamil Nadu, India	10.012	77.35	76	Q859153	ബോഡിനായക്കനൂർ
+Chekhov	Moscow Oblast, Russia	55.146	37.462	76	Q198087	Lopasnya
+Loveland	Colorado, United States	40.398	-105.075	75	Q876195
+Youssoufia	Marrakesh-Safi, Morocco	32.246	-8.529	74	Q2627209	Louis Gentil
+Logan Square	Illinois, United States	41.923	-87.699	74	Q3257855
+Lost Mountain	Georgia, United States	33.941	-84.702	73	Q65082532
+Finlyandskiy	Leningradskaya Oblast', Russia	59.968	30.364	72	Q548259	Финляндский
+Lowestoft	England, United Kingdom	52.475	1.752	71	Q986007
+Bolpur	West Bengal, India	23.663	87.697	71	Q858304	বোলপুর
+Beypore	Kerala, India	11.172	75.806	71	Q759539	বেয়পারে|ബേപ്പൂർ|বেপুর|બેપુર|बेपुर
+Fuyang	Zhejiang, China	30.053	119.952	70	Q1011103	富阳|富阳市
+Bellampalli	Telangana, India	19.056	79.493	67	Q759677	बेल्लमपल्ली|ବେଲ୍ଲାମ୍ପାଲ୍ଲୀ
+Hounslow	England, United Kingdom	51.468	-0.361	66	Q2022317	London Borough of Hounslow
+Loughborough	England, United Kingdom	52.767	-1.2	65	Q537323
+Lodi	California, United States	38.13	-121.272	65	Q852647
+Jatani	Odisha, India	20.16	85.707	64	Q2352196	جاٹنی
+Lorain	Ohio, United States	41.453	-82.182	64	Q609698
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	ബോർസാദ്|ବୋରସଦ
+Lushnje	Fier County, Albania	40.942	19.705	63	Q212680	Lousnia
+Los Andes	Valparaiso, Chile	-32.834	-70.598	63	Q16903
+Łomża	Podlasie, Poland	53.178	22.059	62	Q215633	Lomzha
+Lobnya	Moscow Oblast, Russia	56.027	37.468	62	Q157666
+Mizusawa	Iwate, Japan	39.133	141.133	61	Q1133151	水沢市
+Gaalkacyo	Mudug, Somalia	6.77	47.431	61	Q865586	جالكعيو
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662	いとまん
+Lokoja	Kogi State, Nigeria	7.797	6.74	61	Q994085
+Shegaon	Maharashtra, India	20.793	76.699	60	Q2566517	شے گاؤں
+Lonavla	Maharashtra, India	18.753	73.406	59	Q1929511	Lonauli|Lonavala|لوناولا
+Loum	Littoral, Cameroon	4.718	9.735	59	Q1828275
+Kırklareli	Turkey	41.735	27.225	58	Q206903	Lozen|Lozengrad
+Lorient	Brittany, France	47.748	-3.372	58	Q71724
+Volzhsk	Mariy-El Republic, Russia	55.867	48.359	58	Q133293	Lopatino|Lopatin
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Lobh Buri
+Lohardaga	Jharkhand, India	23.433	84.68	57	Q920947	لوہارڈاگا
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	ବୋବ୍ବିଲି
+Tsévié	Maritime, Togo	6.426	1.213	56	Q2060202	Tzevie
+Luang Prabang	Luang Prabang Province, Laos	19.893	102.153	55	Q190165	Louang Prabang|Louangphrabang|Louangphabang
+Himimachi	Toyama, Japan	36.856	136.988	55	Q646886	比美町
+Lozova	Kharkiv, Ukraine	48.891	36.314	54	Q889630	Losowaja|Łozowa
+Los Polvorines	Buenos Aires, Argentina	-34.503	-58.706	53	Q3723035	Los Palverines
+Venkatagiri	Andhra Pradesh, India	13.96	79.58	53	Q719838	বেঙ্কটগিরি
+Lower Sackville	Nova Scotia, Canada	44.776	-63.679	52	Q6693765
+Leesburg	Virginia, United States	39.116	-77.564	51	Q1012089	Louisburg
+Logan	Utah, United States	41.735	-111.834	50	Q482657
+Harrisburg	Pennsylvania, United States	40.274	-76.884	50	Q25280	Louisbourg
+Aoxi	Jiangxi, China	27.426	115.836	50		Lo-an|Lo-an-hsien|Lo-an-hsien-ch’eng
+Babushkin	Moscow, Russia	55.869	37.73	50	Q4074570	Losinoostrovskaya
+Baekrajan	Central Java, Indonesia	-6.767	110.854	50	Q25016421	Tjendono
+Baiquan	Heilongjiang, China	47.607	126.082	50	Q11077346	拜泉|拜泉镇|拜泉县
+Banan	Chongqing, China	29.379	106.54	50	Q11181469	Longzhouwan
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Tzu-hu-she-chih-chü|Tzu-hu
+Boshan	Shandong, China	36.483	117.833	50	Q28804482	Tzu-po-shih|Tzu-po
+Caringin	West Java, Indonesia	-6.706	106.821	50	Q11270829	Tjaringin
+Cepu	Central Java, Indonesia	-7.147	111.591	50	Q24989736	Tjepoe|Tjepu
+Chonglong	Sichuan, China	29.781	104.852	50	Q49278756	Tzu-chung|Tzechow|Tzechung-hsien|Tzu-chou|Tzechung|Tzu-chung-hsien
+Ciampea	West Java, Indonesia	-6.555	106.701	50	Q24989478	Tjampea 1|Tjampea
+Cicurug	West Java, Indonesia	-6.781	106.782	50	Q24992793	Tjitjoeroeg|Tjitjurug
+Ciputat	West Java, Indonesia	-6.237	106.696	50	Q24982547	Tjipoetat|Tjiputat|Tjipoetat 2|Tjiputat 2
+Ciranjang-hilir	West Java, Indonesia	-6.82	107.257	50	Q25033630	Tjirandjang-hilir
+Comal	Central Java, Indonesia	-6.905	109.535	50	Q24982616	Tjomal
+Dongning	Heilongjiang, China	44.084	131.118	50	Q10869992	东宁|东宁县|东宁镇
+Dongying	Shandong, China	37.463	118.492	50	Q14748782	胜利|胜利街道
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	黄冈
+Juhaynah	Sohag, Egypt	26.674	31.497	50	Q23949850	جهينة
+Kuala Nerus	Terengganu, Malaysia	5.373	103.021	50		瓜拉尼鲁斯县
+LOHAS Park	Sai Kung, Hong Kong	22.293	114.272	50
+La Louvière	Wallonia, Belgium	50.487	4.188	50	Q21921673	Louvierre
+Lambayong	Soccsksargen, Philippines	6.519	125.044	50	Q31811760	Lombaying|Lombayong
+Licheng	Guangdong, China	23.295	113.825	50	Q49279111	荔城|荔城街道
+Lo Prado	Santiago Metropolitan, Chile	-33.444	-70.726	50	Q23660262
+Long Bien	Hanoi, Vietnam	21.033	105.9	50
+Long Khánh	Dong Nai, Vietnam	10.927	107.248	50
+Long Mỹ	Can Tho City, Vietnam	9.681	105.572	50
+Longfeng	Hubei, China	30.388	109.507	50
+Longfeng	Heilongjiang, China	46.532	125.104	50	Q11180893
+Longgang	Chongqing, China	29.697	105.714	50	Q11181170
+Longgu	Jiangsu, China	34.903	116.807	50
+Longkou	Shandong, China	37.652	120.331	50	Q49274661	Longgang Jiedao
+Longling County	Yunnan, China	24.587	98.689	50
+Longnan	Gansu, China	33.398	104.917	50
+Longonjo	Huambo, Angola	-12.908	15.248	50	Q21413225
+Longquan	Yunnan, China	24.672	102.161	50	Q11181414
+Longshan	Yunnan, China	24.601	98.704	50		Longling
+Longshi	Chongqing, China	30.215	106.457	50	Q11181234
+Longshui	Chongqing, China	29.566	105.762	50	Q11181327
+Longtan	Chongqing, China	28.757	108.964	50
+Lorca	Murcia, Spain	37.671	-1.702	50	Q24012545	Lorka
+Lorena	São Paulo, Brazil	-22.731	-45.125	50	Q22064674
+Los Dos Caminos	Miranda, Venezuela	10.494	-66.829	50	Q5411186
+Los Patios	Norte de Santander Department, Colombia	7.838	-72.504	50	Q23730959
+Los Rastrojos	Lara, Venezuela	10.026	-69.242	50	Q31943619
+Los Reyes Acaquilpan	México, Mexico	19.358	-98.977	50	Q20141138	Los Reyes La Paz|Los Reyes
+Loures	Lisbon, Portugal	38.831	-9.168	50	Q35719701
+Loushanguan	Guizhou, China	28.137	106.822	50	Q10943812
+Louveira	São Paulo, Brazil	-23.086	-46.951	50	Q22040471
+Luocheng	Sichuan, China	29.385	104.029	50	Q28826124	Lo-ch’eng-p’u
+Luohuang	Chongqing, China	29.347	106.435	50	Q13683507	Lo-huang
+Luojiang	Sichuan, China	31.305	104.505	50		Lokiang-hsien|Lokiang|Lo-chiang|Lo-chiang-hsien|Lotszyan|Lo-chiang-chen
+Luomen	Gansu, China	34.754	105.025	50		Lo-men|Lo-men-chen
+Luorong	Guangxi, China	24.406	109.609	50	Q28794688	Lo-jung-hsien|Lo-jung-hsien-ch’eng|Lo-jung|Loyung-hsien
+Luoyang	Fujian, China	24.959	118.683	50	Q8611056	Lo-yang
+Lüeyang Chengguanzhen	Shaanxi, China	33.332	106.155	50		Loayang
+Paya Terubong	Penang, Malaysia	5.373	100.28	50		Lǒng wěi
+Shenglilu	Chongqing, China	29.35	105.877	50	Q31856051	胜利路|胜利路街道
+Shima	Fujian, China	24.446	117.812	50	Q14427320	Longhai
+Shuangyang	Jilin, China	43.523	125.659	50	Q28804994	双阳
+Tongren	Qinghai, China	35.515	102.016	50		Longwu Zhen
+Wayaobu	Shaanxi, China	37.136	109.66	50		Tzu-ch’ang
+Yicheng	Hubei, China	31.705	112.256	50	Q14096000	Tzu-chung|Tzu-chung-hsien
+Shuanghe	Chongqing, China	29.321	105.569	49		双河|双河镇
+Bail-Hongal	Karnataka, India	15.814	74.859	49	Q636552	બેલહોંગલ
+Shuangfu	Chongqing, China	29.414	106.27	48		双河场
+Long Eaton	England, United Kingdom	52.899	-1.271	48	Q1626288
+Luwuk	Central Sulawesi, Indonesia	-0.952	122.787	48	Q25281924	Loewoek
+Cuijiaji	Shandong, China	36.625	119.713	48		崔家集
+Jieshi	Chongqing, China	29.39	106.608	48		界石
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301	جاداروارا
+Lota	Biobio, Chile	-37.09	-73.158	47	Q16911
+Lokossa	Mono, Benin	6.639	1.717	47	Q219058	Locossa
+Loerrach	Baden-Wurttemberg, Germany	47.615	7.665	47	Q32627392	Lörrach
+Curup	Bengkulu, Indonesia	-3.47	102.521	46	Q24982694	Tjurup|Tjoeroep
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	తౌబాల్
+Martigues	Provence-Alpes-Côte d'Azur, France	43.407	5.055	46	Q237516	Lo Martegue
+Lohja	Uusimaa, Finland	60.249	24.065	46		Lojo
+Lompoc	California, United States	34.639	-120.458	44	Q852704
+Lombard	Illinois, United States	41.88	-88.008	44	Q404610
+Malgobek	Ingushetiya Republic, Russia	43.511	44.591	43	Q157955	Мэлгъэбэг
+Le Cannet	Provence-Alpes-Côte d'Azur, France	43.577	7.019	43	Q207967	Lo Canet
+Lomonosov	St. Petersburg, Russia	59.906	29.773	43	Q157688
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	ಜುರಾ
+Luobei	Heilongjiang, China	47.576	130.813	42	Q1404716	Lo-pei|凤翔|凤翔镇
+Yinggen	Hainan, China	19.038	109.84	42	Q8053707	琼中黎族苗族自治县
+Lokeren	Flanders, Belgium	51.104	3.993	41	Q31824083
+Loma Bonita	Oaxaca, Mexico	18.108	-95.881	41	Q61284200
+Mozdok	North Ossetia–Alania, Russia	43.74	44.652	41	Q46639	Мэздэгу
+Lodi	Lombardy, Italy	45.31	9.501	41	Q49280662
+Luolong	Sichuan, China	28.806	104.899	41		Lo-lung
+Lorica	Córdoba, Colombia	9.236	-75.814	41	Q23687836
+Lordegan	Chaharmahal and Bakhtiari, Iran	31.513	50.827	41	Q888694	Lordakān|Lordajān|Lordagān|Lord Jan|Lordgān
+Löhne	North Rhine-Westphalia, Germany	52.188	8.692	40	Q1485955	Loehne
+Mibu	Tochigi, Japan	36.417	139.8	39	Q1354910	壬生町
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	瓜拉江沙
+Los Reyes de Salgado	Michoacán, Mexico	19.589	-102.473	39	Q992162	Los Reyes
+Betamcherla	Andhra Pradesh, India	15.451	78.148	39	Q11028678	बेतमचर्ला|బేతంచర్ల
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	ബോധ് ഗയ|ବୋଧ ଗୟା
+Longshan	Gansu, China	35.032	106.081	38
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	جاوریبیدانور
+Loralai	Balochistan, Pakistan	30.371	68.598	38	Q2663236	Loraiar
+Los Banos	California, United States	37.058	-120.85	37	Q590932
+Lunavada	Gujarat, India	23.128	73.61	37	Q2240915	لوناواڈا
+Luoqi	Chongqing, China	29.722	106.932	37	Q11146131	Lo-ch’i|Lochi
+Longview	Washington, United States	46.138	-122.938	37	Q983801
+Los Palacios y Villafranca	Andalusia, Spain	37.162	-5.924	37	Q24014345
+Longtan	Chongqing, China	29.446	107.102	37
+Los Realejos	Canary Islands, Spain	28.385	-16.583	36	Q24014651
+Longxing	Chongqing, China	29.702	106.791	36	Q11180865
+Mont-de-Marsan	New Aquitaine, France	43.89	-0.497	36	Q188033	Lo Mont|Lo Mont de Marsan
+Usuki	Oita, Japan	33.123	131.804	36	Q49369754	臼杵市|臼杵
+Boisar	Maharashtra, India	19.804	72.756	36	Q858592	বোইসার
+Lobos	Buenos Aires, Argentina	-35.185	-59.098	36	Q1867123
+Longhe	Chongqing, China	29.84	107.985	36
+Gariadhar	Gujarat, India	21.539	71.577	36	Q536870	جاریادہار
+Ganaur	Haryana, India	29.13	77.018	36	Q1657099	جاناور
+Longhe	Chongqing, China	30.018	107.18	36
+Ziyang Chengguanzhen	Shaanxi, China	32.519	108.532	35	Q13843540	Tzeyan-hsien|Tziyanghsien|Tzu-yang-hsien|Tzeyang|Tzu-yang
+Loei	Thailand	17.491	101.727	35	Q598784	Loey
+Xã Long Hải	Ho Chi Minh City (HCMC), Vietnam	10.387	107.239	35	Q2202392	Long Hai
+Djamaa	El Mghair, Algeria	33.534	5.993	35	Q3032751	جامعة
+Longqiao	Chongqing, China	29.71	107.294	35
+Bagasra	Gujarat, India	21.487	70.955	35	Q589286	બગસરા|बगसरा
+Mandaguari	Paraná, Brazil	-23.521	-51.682	35	Q22064166	Lovat
+Logiya	Afar, Ethiopia	11.726	40.98	34	Q136360312	Logya|Loghia
+Goto	Nagasaki, Japan	32.684	128.807	34		五島
+Begamganj	Madhya Pradesh, India	23.599	78.341	34	Q760167	বেগমগঞ্জ|બેગમગંજ|बेगमगंज|బేగంగంజ్
+Longfeng	Chongqing, China	29.815	106.429	34
+Bay City	Michigan, United States	43.594	-83.889	34	Q746820	Lower Saginaw
+Shuanghekou	Chongqing, China	30.754	108.37	34	Q10912205	双河口|双河口街道
+Long Beach	New York, United States	40.588	-73.658	34	Q40209	Longbeach
+Harrismith	Free State, South Africa	-28.273	29.129	33	Q1586262	42nd Hill
+Loughton	England, United Kingdom	52.433	-2.567	33	Q3877713
+Lakhyabad	West Bengal, India	23.667	86.667	33	Q2238975	Loyabad
+La Verne	California, United States	34.101	-117.768	33	Q985347	Lordsburg
+Shaqlawah	Erbil, Iraq	36.404	44.326	33	Q2231235	شقلاوة
+Lola	Nzérékoré Region, Guinea	7.8	-8.533	33	Q1099959
+Shaqra	Riyadh Region, Saudi Arabia	25.24	45.251	32	Q27473	شقراء
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448	తౌరైయుర్
+Lower Earley	England, United Kingdom	51.427	-0.92	32	Q20055496
+Lommel	Flanders, Belgium	51.231	5.313	32	Q31824084
+Longju	Chongqing, China	30.611	108.635	32	Q11181912
+Leku	Sidama Region, Ethiopia	6.873	38.444	32	Q24027689	Locu
+Jam	Bushehr, Iran	27.83	52.325	31	Q862336	جامِ جَم
+Lohmar	North Rhine-Westphalia, Germany	50.839	7.214	31
+Bagru	Rajasthan, India	26.811	75.547	31	Q625695	बगरू
+Myrtle Beach	South Carolina, United States	33.689	-78.887	31	Q839805	Long Bay
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	বেরাসিয়া
+Long Branch	New Jersey, United States	40.304	-73.992	31	Q995231	Longbranch
+Wayne	Pennsylvania, United States	40.044	-75.388	31	Q3891562	Louella
+Los Gatos	California, United States	37.227	-121.975	31	Q747509
+Lokbatan	Baki, Azerbaijan	40.326	49.734	31	Q2027140
+Los Altos	California, United States	37.385	-122.114	31	Q864124
+Longsheng	Chongqing, China	29.081	106.816	31	Q13673289
+Jasim	Daraa, Syria	32.991	36.061	30	Q4116040	جاسم
+Giżycko	Warmia-Masuria, Poland	54.038	21.764	30	Q841356	Lözen
+Lomme	Hauts-de-France, France	50.644	2.987	30	Q590292
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333	جادہادا
+Kent	Ohio, United States	41.154	-81.358	30	Q989949	Lower Village
+Lowicz	Łódź Voivodeship, Poland	52.107	19.945	30	Q109992
+Lobatse	Botswana	-25.224	25.677	30	Q165768	Lobatsi
+Lower Wong Tai Sin Estate (I & II)	Wong Tai Sin, Hong Kong	22.339	114.194	30		Lower Wong Tai Sin Estate
+Behror	Rajasthan, India	27.888	76.281	30	Q760169	বেহরোর
+Louvain-la-Neuve	Wallonia, Belgium	50.668	4.614	30	Q665868
+Zunheboto	Nagaland, India	25.967	94.517	29	Q2484053	জুনহেব'ট'|জুনহেবোতো|જુન્હેમોટો જિલ્લો|ಜುನೆಬೋಟೊ|జునెబోటొ
+Longfellow Community	Minnesota, United States	44.943	-93.226	29
+Longxing	Chongqing, China	30.192	106.059	29	Q13684851
+Ceper	Central Java, Indonesia	-7.674	110.679	29	Q24989720	Tjepper|Tjeper
+Bemetara	Chhattisgarh, India	21.716	81.534	29	Q4885104	बेमेतरा|বেমেতারা|બેમેતારા|ବେମେତାରା
+Losal	Rajasthan, India	27.4	74.917	29	Q2233448	لوسل
+Longaví	Maule Region, Chile	-35.965	-71.684	28	Q23660287
+Longsha	Chongqing, China	30.64	108.237	28
+Lohne	Lower Saxony, Germany	52.666	8.238	28
+Lovech	Bulgaria	43.132	24.718	28	Q189328	Lovča|Lovetch|Loveč|Lovcha|Lowetsch|Lofça
+Longhua	Chongqing, China	29.21	106.207	28	Q11180928
+Sterling	Virginia, United States	39.006	-77.429	28	Q994379	Loudoun
+Loutété	Bouenza, Republic of the Congo	-4.296	13.851	28	Q6689873
+Beldanga	West Bengal, India	23.934	88.26	27	Q2341938	বেলডাঙা|बेलडांगा
+Longton	England, United Kingdom	52.983	-2.133	27	Q1609815
+Long Thành	Dong Nai, Vietnam	10.789	106.95	27	Q2625196
+El Amria	Aïn Témouchent, Algeria	35.524	-1.016	26	Q1657351	Lourmel|لورمل|لورمال
+Liwá	Al Batinah North, Oman	24.531	56.563	26	Q49344078	لوى
+Colomadu	Central Java, Indonesia	-7.533	110.75	26	Q24982613	Tjolomadu
+Tierralta	Córdoba, Colombia	8.174	-76.059	26	Q23682238	Los Bongos
+Lubalo	Luanda Norte, Angola	-9.154	19.281	26	Q2351441	Lobalu
+Junnar	Maharashtra, India	19.208	73.875	26	Q2445461	জুন্নার|जुन्नर|ജുന്നാർ|ಜುನ್ನಾರ್|జున్నార్
+Longchi	Shandong, China	36.945	119.325	26
+Lopez	Calabarzon, Philippines	13.884	122.26	26	Q103935
+Los Palacios	Pinar del Río, Cuba	22.588	-83.248	26	Q23794592
+Lochearn	Maryland, United States	39.341	-76.722	25	Q517396
+Lučenec	Banská Bystrica Region, Slovakia	48.332	19.667	25	Q728965	Losoncz|Losonc
+Lockport	Illinois, United States	41.589	-88.058	25	Q575596
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181	Физули
+Longcheng	Gansu, China	35.001	105.973	25
+Citong	Taiwan	23.758	120.5	25		Tz’u-t’ung-chuang|Tz’u-t’ung
+Gajwel	Telangana, India	17.848	78.683	25	Q5517641	جاجویل
+Lodi	New Jersey, United States	40.882	-74.083	25	Q1085972
+Longchi	Chongqing, China	28.61	109.049	25	Q11181362
+Beohari	Madhya Pradesh, India	24.024	81.378	25	Q2314377	বেওহারি|બેહારી|बेओहरी हिन्दी
+Longxing	Chongqing, China	30.251	105.909	25	Q11181257
+Shuangshi	Chongqing, China	29.4	105.838	24	Q10912420	双石|双石镇
+Loreto	Zacatecas, Mexico	22.272	-101.986	24~	Q20221899
+Le Bouscat	New Aquitaine, France	44.865	-0.599	24	Q192461	Lo Boscat
+Kuala Penyu	Sabah, Malaysia	5.571	115.598	24	Q118534	瓜拉班尤
+Loha	Maharashtra, India	18.945	77.116	24
+Loma Linda	California, United States	34.048	-117.261	24	Q837113	Lonesome Linda|Lomalinda
+Longowal	Punjab, India	30.198	75.682	24	Q2241519
+Dioïla	Koulikoro, Mali	12.487	-6.803	24	Q3028853	Dɔyila
+Los Barrios	Andalusia, Spain	36.185	-5.492	24	Q24011951
+Lobeda	Thuringia, Germany	50.896	11.602	24
+Lofthouse	England, United Kingdom	53.729	-1.497	23	Q3836404
+Loves Park	Illinois, United States	42.32	-89.058	23	Q578137	Love's Grove
+San Lorenzo	California, United States	37.674	-122.133	23~	Q2075078	Lorenzo
+Lonar	Maharashtra, India	19.985	76.52	23	Q606819	لونار
+Bewar	Uttar Pradesh, India	27.219	79.298	23	Q730492	बेवर
+Loanda	Paraná, Brazil	-22.923	-53.137	23	Q22040446
+Loandjili	Pointe-Noire, Republic of the Congo	-4.756	11.858	23	Q22643954	Louantili
+Alvarado	Veracruz, Mexico	18.771	-95.762	23	Q448370	Loma el Rosario
+Loon op Zand	North Brabant, The Netherlands	51.627	5.075	23	Q1019530
+Cizhu	Chongqing, China	29.985	106.74	23	Q13677442	Tz’u-chu
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	Lorang Trashikhyil
+Le Puy-en-Velay	Auvergne-Rhône-Alpes, France	45.044	3.885	23	Q184359	Lo Puèi de Velai
+Lohara	Maharashtra, India	20.39	78.09	23
+Kadima Zoran	Central, Israel	32.278	34.919	23	Q2670398	Tzoran-Kadima
+Lormont	New Aquitaine, France	44.877	-0.519	23	Q235300
+Taoru	Haryana, India	28.212	76.95	23	Q2557937	तौरू
+Belur	Karnataka, India	13.166	75.865	22	Q760603	बेलूर|బేలూరు|ബേലൂർ|বেলুরু|બેલુર
+Yuli	Xinjiang, China	41.337	86.257	22		Lopnur|لوپنۇر
+Losser	Overijssel, The Netherlands	52.261	7.004	22	Q2184767
+Lordelo do Ouro	Porto, Portugal	41.151	-8.648	22	Q1825945	Lordello|Lordelo
+Oakdale	California, United States	37.767	-120.847	22	Q984607	Longworth
+Lolodorf	South, Cameroon	3.233	10.733	22	Q324195	Lolodrof
+Lodeynoye Pole	Leningradskaya Oblast', Russia	60.726	33.561	22	Q15275	Lodeinoje Pole|Lodeyana
+Losino-Petrovskiy	Moscow Oblast, Russia	55.87	38.193	22	Q157723
+Loos	Hauts-de-France, France	50.61	3.019	22
+Marsiling	Singapore	1.433	103.774	22	Q2346222	马西岭
+Loma de Gato	Central Luzon, Philippines	14.789	120.999	22	Q31811935
+Artémida	Attica, Greece	37.967	23.997	22	Q706587	Loútsa
+Los Reyes Acozac	México, Mexico	19.774	-98.983	22	Q5980300	Los Reyes Xoloc
+Loja	Andalusia, Spain	37.169	-4.151	22~	Q23984691	Loxa
+Wexford	Leinster, Ireland	52.334	-6.457	22	Q209126	Loch Garman
+Loncoche	Araucania, Chile	-39.367	-72.631	21	Q23307510
+Bedi	Gujarat, India	22.501	70.044	21	Q516587	बेडी|બેડી બંદર
+Löbtau	Saxony, Germany	51.044	13.694	21	Q1879617	Loebtau
+Bagula	West Bengal, India	23.337	88.641	21	Q4842168	বগুলা|बगुला
+Begun	Rajasthan, India	24.983	75	21	Q759147	বেগুন|बेगुन|బేగన్
+Piqua	Ohio, United States	40.145	-84.242	21	Q998596	Lower Piqua
+Lomita	California, United States	33.792	-118.315	21	Q984162
+Longjumeau	Île-de-France, France	48.693	2.294	21	Q219045
+Lons-le-Saunier	Bourgogne-Franche-Comté, France	46.675	5.556	21	Q203529
+Lockport	New York, United States	43.171	-78.69	21	Q1077109
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	બેરાત
+Belsand	Bihar, India	26.444	85.401	21	Q721485	बेलसंड|বেলসান্দ|બેલસંડ
+Baud	Odisha, India	20.838	84.326	20	Q303761	ବୌଦ୍ଧ|বৌধগড়
+Portsmouth	Ohio, United States	38.732	-82.998	20	Q685335	Logtown
+Louisville	Colorado, United States	39.978	-105.132	20	Q994478
+Loudima	Bouenza, Republic of the Congo	-4.116	13.068	20	Q109505969	Louidma
+Longfeng	Chongqing, China	30.268	106.023	20	Q11180903
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783	Los Nogales
+Ma Tau Wai	Kowloon City, Hong Kong	22.321	114.187	20	Q837052	碼頭圍
+Los Llanos de Aridane	Canary Islands, Spain	28.659	-17.918	20	Q24019145	Los Llanos
+Hambantota	Southern Province, Sri Lanka	6.124	81.118	20	Q1025283	හම්බන්තොට
+Belonia	Tripura, India	23.252	91.454	20	Q757844	बेलोनिया
+Bokajan	Assam, India	26.021	93.779	20	Q633816	বোকাজান
+Llazicë	Prizren, Kosovo	42.555	20.763	20	Q16508693	Lozica
+Bourg-lès-Valence	Auvergne-Rhône-Alpes, France	44.947	4.895	20		Lo Borg|Lo Borg de Valença
+Lochristi	Flanders, Belgium	51.096	3.832	20	Q31824081	Loochristi|Loochristy
+Junagarh	Chhattisgarh, India	19.86	82.934	20	Q1937526	ଜୁନାଗଡ଼|জুনাগড়
+Beni Yakhlef	Casablanca-Settat, Morocco	33.684	-7.339	20		Louizia
+Jajarm	North Khorasan, Iran	36.95	56.38	20	Q720034	جاجرم
+Loznica	Central Serbia, Serbia	44.531	19.243	20	Q648489
+Los Álamos	Biobio, Chile	-37.628	-73.46	19
+Longkong	Chongqing, China	30.045	107.915	19
+Lomas del Sur	Jalisco, Mexico	20.492	-103.418	19	Q20283292
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739	ผักไห่
+Longmen	Chongqing, China	30.798	107.687	19	Q11181856
+Lora del Río	Andalusia, Spain	37.659	-5.528	19	Q24014358
+Louviers	Normandy, France	49.217	1.167	19
+Kuala Ketil	Kedah, Malaysia	5.6	100.65	19	Q6440978	瓜拉吉底
+Lumphat	Ratanakiri, Cambodia	13.491	106.98	19	Q27221179	Lomphat
+Longjing	Chongqing, China	31.089	109.887	19	Q31855858
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Tjertjen
+Julana	Haryana, India	29.124	76.405	19	Q3811046	জুলানা|जुलाना|ಜುಲಾನ
+Lonand	Maharashtra, India	18.04	74.187	19
+Lobakuya	Bas-Sassandra, Ivory Coast	5.091	-6.344	19	Q3257600
+Westminster	Maryland, United States	39.575	-76.996	19	Q755018	Logsdon Tavern Land
+Lorton	Virginia, United States	38.704	-77.228	19	Q1375895
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254
+Longchang	Guizhou, China	26.667	107.917	19
+Thoen	Lampang, Thailand	17.613	99.216	18		Lohm Red
+Löbau	Saxony, Germany	51.1	14.667	18	Q32627098	Loebau
+Los Vilos	Coquimbo Region, Chile	-31.913	-71.5	18
+Behat	Uttar Pradesh, India	30.172	77.614	18	Q757842	बेहत|বেহাত
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	جایراتجانج
+Longlin	Gansu, China	33.943	105.067	18
+Lavasan	Tehran, Iran	35.822	51.644	18	Q2566415	لواسان
+Lop	Xinjiang, China	37.079	80.182	18	Q929803	Lob|Lo-p’u-hsien|Lo-p’u-chen|Lo-p’u|لوپ
+Long Diền	Ho Chi Minh City (HCMC), Vietnam	10.483	107.217	18
+Louny	Ústí nad Labem Region, Czechia	50.357	13.797	18	Q616877
+Jadcherla	Telangana, India	16.774	78.137	18	Q3416192	जड्चर्ल|జడ్చర్ల
+Loulé	Faro, Portugal	37.138	-8.02	18	Q49286086
+Logansport	Indiana, United States	40.754	-86.357	18	Q1075847	Loganport
+Los Toldos	Buenos Aires, Argentina	-35	-61.039	18	Q521056
+Luganville	Sanma, Vanuatu	-15.52	167.162	18	Q876557	Louganville
+Kirksville	Missouri, United States	40.195	-92.583	18	Q966460	Long Point
+Jatara	Madhya Pradesh, India	25.01	79.049	17	Q2314429	جاتارا
+Tzaneen	Limpopo, South Africa	-23.833	30.164	17	Q964666
+Radford	Virginia, United States	37.132	-80.576	17	Q586070	Lovely Mount
+Louth	England, United Kingdom	53.367	-0.004	17	Q1554129
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695
+Loikaw	Kayah State, Myanmar	19.678	97.21	17	Q1017971
+Lospalos	Lautém, Timor Leste	-8.522	126.998	17	Q1017098	Lospalus|Los Palos
+Longshe	Chongqing, China	29.531	108.211	17	Q11181104
+Okolona	Kentucky, United States	38.141	-85.688	17	Q2535784	Lone Oak
+Lutuhyne	Luhansk, Ukraine	48.404	39.213	17	Q2415989	Loutougino
+Londuimbali	Huambo, Angola	-12.237	15.317	17	Q1026734
+Long’e	Guizhou, China	25.807	109.213	17
+Gandevi	Gujarat, India	20.812	72.998	17	Q721365	جاندیوی
+Longfield	England, United Kingdom	51.397	0.302	17	Q3259094
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019	شقيب السلام‎
+Beri	Haryana, India	28.701	76.577	17	Q2234154	बेरी|বেরী
+Laoang	Eastern Visayas, Philippines	12.57	125.014	17	Q174940	Loangan
+Los Reyes de Juárez	Puebla, Mexico	18.949	-97.804	17		Los Reyes
+Jask	Hormozgan, Iran	25.645	57.776	17	Q719781	جاسک
+Losheim	Saarland, Germany	49.51	6.745	17	Q32110632
+Zhongling	Chongqing, China	28.297	108.958	17	Q13713315	马路口
+Loma Plata	Boquerón Department, Paraguay	-22.383	-59.835	16	Q1704617
+Loxstedt	Lower Saxony, Germany	53.471	8.646	16	Q32111268
+Lochapada	Odisha, India	19.329	84.801	16
+Demerval Lobão	Piauí, Brazil	-5.358	-42.676	16	Q22024824	Lobão
+Loboc	Central Visayas, Philippines	9.638	124.035	16	Q405197
+Longxi	Chongqing, China	31.302	109.636	16	Q11181551
+Fremont	Ohio, United States	41.35	-83.122	16	Q934308	Lower Sandusky
+Lohr am Main	Bavaria, Germany	49.989	9.572	16	Q21612879	Lohr|Lohr a. Main
+Logoualé	Montagnes, Ivory Coast	7.108	-7.552	16	Q3258079	Logwale
+Loboville	Bas-Sassandra, Ivory Coast	6.137	-6.841	16
+Betma	Madhya Pradesh, India	22.687	75.615	16	Q757845	বেতমা|बेटमा|ਬੇਟਮਾ
+Port-de-Bouc	Provence-Alpes-Côte d'Azur, France	43.407	4.981	16	Q675925	Lo Pòrt de Boc
+Locarno	Ticino, Switzerland	46.171	8.8	16
+Lourdes	Occitanie, France	43.095	-0.046	16	Q3327	Lorda|Lourd
+Longmeadow	Massachusetts, United States	42.05	-72.583	16	Q2302488	Long Meadow
+Los Alcázares	Murcia, Spain	37.744	-0.85	16	Q24012530
+Bagar	Rajasthan, India	28.188	75.5	16	Q622610	बग्गर
+Tieshan	Chongqing, China	29.689	105.501	16	Q31854229	双河场
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569	جاریان
+Long Beach	Mississippi, United States	30.35	-89.153	16	Q601477
+Logoysk	Minsk, Belarus	54.206	27.851	16	Q200968
+Lognes	Île-de-France, France	48.835	2.63	16	Q268281
+Kampong Loyang	Singapore	1.378	103.959	15		Loyang
+Los Lunas	New Mexico, United States	34.806	-106.733	15	Q549516
+Łomianki	Mazovia, Poland	52.334	20.886	15	Q1906235
+Henderson	North Carolina, United States	36.33	-78.399	15	Q12891494	Lonesome Valley
+Loimaa	Southwest Finland, Finland	60.85	23.056	15		Loimijoki
+Lormi	Chhattisgarh, India	22.274	81.702	15	Q303819	لورمی
+Paris 01 Louvre	Île-de-France, France	48.859	2.342	15	Q161741	Louvre
+Loniya	Madhya Pradesh, India	22.062	78.913	15		Lonia Karbal
+Bodri	Madhya Pradesh, India	23.165	81.433	14	Q858405	বোদরি
+Loharu	Haryana, India	28.43	75.808	14	Q2240876	لوہارو
+Lohogaon	Maharashtra, India	18.599	73.927	14	Q4991869	Lohegaon
+Benaulim	Goa, India	15.264	73.928	12	Q2564851	বেনোলিম|બેનાલીમ|ਬੇਨੌਲੀਮ
+Belaguntha	Odisha, India	19.882	84.638	11	Q2444458	বেল্লাগুন্ঠা|बेलगुंठा|ବେଲଗୁଣ୍ଠା
+Bahsuma	Uttar Pradesh, India	29.201	77.972	11	Q287783	बेहसुमा
+Bagli	Madhya Pradesh, India	22.641	76.349	11	Q2719910	ಬಗ್ಲಿ
+Betul-Bazar	Madhya Pradesh, India	21.856	77.929	11	Q2314399	বেতুল-বাজার
+Beniganj	Uttar Pradesh, India	27.293	80.444	10	Q2442072	बेनीगंज
+Bethamangala	Karnataka, India	13.008	78.328	10	Q4897679	बेतमंगला
+Lohian	Punjab, India	31.162	75.21	10
+Begowal	Punjab, India	31.612	75.521	10	Q760357	ਬੇਗੋਵਾਲ|বেগোওয়াল|બેગોવાલ|बेगोवाल
+Bokakhat	Assam, India	26.64	93.601	10	Q859160	বোকাখাত
+Lodhikheda	Madhya Pradesh, India	21.582	78.859	10.0	Q2230836	Lodhīkhera
+Begampur	West Bengal, India	22.731	88.258	9.8	Q757843	ਬੇਗਮਪੁਰ|বেগমপুর|बेगमपुर
+Belur	Tamil Nadu, India	11.708	78.414	9.3	Q26791697	ബേലൂർ|बेलूर
+Loharda	Madhya Pradesh, India	22.592	76.596	9.2	Q2238757
+Bageshwar	Uttarakhand, India	29.837	79.772	8.7	Q638649	બગેશ્વર|ಬಗೇಶ್ವರ್
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	বোমডিলা|ബോംഡില|ବୋମଦିଲା
+Belthangady	Karnataka, India	12.988	75.282	7.6	Q757864	বেলতঙ্গড়ি|બેલ્થાંગાદી|बेल्तांगढी
+Belluru	Karnataka, India	12.981	76.733	7.6	Q283210	બેલ્લૂરુ|ਬੇਲੂਰੁ
+Longleng	Nagaland, India	26.49	94.818	7.6
+Jarod	Gujarat, India	22.439	73.335	7.2	Q2757535	جارود
+Lohara	Chhattisgarh, India	21.85	81.133	7.0
+Badhni Kalan	Punjab, India	30.681	75.291	6.8	Q585375	બધની કલાં|बधनी कलाँ
+Lohaghat	Uttarakhand, India	29.404	80.09	6.8	Q2236959
+Loisinga	Odisha, India	20.867	83.517	6.2	Q15242630	Loisingha
+Londa	Karnataka, India	15.469	74.519	6.1	Q13770162	لونڈا
+Beliatore	West Bengal, India	23.321	87.221	6.0	Q759158	বেলিয়াতোড়|बेलियातोड़
+Beswan	Uttar Pradesh, India	27.638	77.88	5.9	Q2442016	बेस्वान
+Jawalamukhi	Himachal Pradesh, India	31.875	76.32	5.4	Q2286867	ஜுவாலாமுகி

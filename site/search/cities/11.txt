@@ -1,0 +1,647 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	Gaa Ding
+Delhi	India	28.652	77.231	11035	Q1353	Old Delhi|دلھی
+New York City	New York, United States	40.714	-74.006	8804	Q60	Ga-no-no
+Kaohsiung	Takao, Taiwan	22.616	120.313	2738	Q181557	Gaoxiongshi|Gaoxiong|Gaosyongshih
+Gazipur	Dhaka Division, Bangladesh	23.998	90.422	2675	Q2460416
+Gaziantep	Turkey	37.059	37.383	2222	Q93338	Gazi-Ayintap
+Ganzhou	Jiangxi, China	25.847	114.933	1977	Q363166
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	Wwa
+Semarang	Central Java, Indonesia	-6.993	110.421	1695	Q11025	ꦏꦸꦛꦯꦼꦩꦫꦁ
+Erbil	Iraq	36.191	44.009	1613	Q132754	هەولێر
+Philadelphia	Pennsylvania, United States	39.952	-75.164	1574	Q1345	Ga-na-ta-jen-go-na
+Chelyabinsk	Russia	55.161	61.429	1202	Q906	Челябинск|Челепи|Челяба ош
+Gqeberha	Eastern Cape, South Africa	-33.961	25.615	1050	Q125434
+Guwahati	Assam, India	26.184	91.746	962	Q199605	Gauhāti
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Oleksandrivka
+Anqing	Anhui, China	30.514	117.047	804	Q360374	Ganking
+Tabuk	Tabuk Region, Saudi Arabia	28.4	36.572	667	Q244232	Gabouk
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Old Boston
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Old Town
+Ulyanovsk	Russia	54.328	48.387	627	Q5627	Чĕмпĕр
+Yaroslavl	Yaroslavl Oblast, Russia	57.63	39.874	609	Q2423	Ярославль|Ярославль ош
+Baltimore	Maryland, United States	39.29	-76.612	586	Q5092	Old Town|Oldtown
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	گلبرگہ
+Hamadan	Hamadan Province, Iran	34.799	48.515	528	Q28587	همدان
+Lisbon	Portugal	38.725	-9.15	518	Q597	Olisipo
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041	Яр Чаллы
+Cheboksary	Chuvash Republic, Russia	56.132	47.246	492	Q5470	Чебоксары|Чебоксара
+Eldoret	Uasin Gishu County, Kenya	0.52	35.27	476	Q322149	Olteret|Olderet
+Gaya	Bihar, India	24.797	85.004	474	Q251329
+Akola	Maharashtra, India	20.71	76.998	429	Q213014	اکولہ
+San Nicolás de los Garza	Nuevo León, Mexico	25.742	-100.302	412	Q914055
+Minneapolis	Minnesota, United States	44.98	-93.264	411	Q36091	Gakaabikaang
+Gaza	Gaza Strip, Palestinian Territory	31.502	34.467	410	Q47492
+Gaomi	Shandong, China	36.383	119.753	392	Q651101
+Gauriganj	Uttar Pradesh, India	26.208	81.693	390	Q15207942
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Galata
+Olinda	Pernambuco, Brazil	-8.009	-34.855	365	Q28301
+Hrodna	Grodnenskaya, Belarus	53.676	23.829	364	Q181376	Gardinas
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	Gana-ruru|Gana-Rura|Ganaruru|Ganaruro
+Kaesong	North Korea	37.971	126.554	338	Q109079	Gaeseong
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Gandzhe|Gandzha|Gandja|Gandza|Gandzak
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	ഷിമോഗ
+Cherepovets	Vologda Oblast, Russia	59.133	37.9	316	Q2144	Череповец
+Gatineau	Quebec, Canada	45.477	-75.702	300	Q141844
+Gandhinagar	Gujarat, India	23.217	72.683	293	Q11910
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135
+Chernihiv	Chernihiv Oblast, Ukraine	51.505	31.287	283	Q157053	Чернигов|Чернігів
+Gagnoa	Goh-Djiboua, Ivory Coast	6.132	-5.951	277	Q998640
+Kaili	Guizhou, China	26.586	107.98	276	Q1359251	凯里
+Cherkasy	Ukraine	49.445	32.057	270	Q157055	Черкассы|Черкаси
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449
+Gent	Flanders, Belgium	51.05	3.717	265	Q1296	Gand
+Chernivtsi	Ukraine	48.29	25.932	264	Q157725	Черновцы|Чернівці
+Gajuwaka	Andhra Pradesh, India	17.7	83.217	259	Q1657003
+Etawah	Uttar Pradesh, India	26.776	79.021	257	Q878237	اٹاوہ
+Gasteiz / Vitoria	Basque Country, Spain	42.85	-2.673	257	Q14318	Gasteiz
+Gandhidham	Gujarat, India	23.083	70.133	248	Q41543	Gandi Dham
+Gaborone	Botswana	-24.655	25.909	246	Q3919	Gaberones|Gaberones Village
+Golestan	Tehran, Iran	35.518	51.182	240~	Q2629477	گلستان
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	Gangānagar
+Oldham	England, United Kingdom	53.541	-2.118	237	Q202628
+Garland	Texas, United States	32.913	-96.639	237	Q49274
+Olongapo	Central Luzon, Philippines	14.829	120.283	221	Q56759
+Galati	Galați County, Romania	45.437	28.05	218	Q170996	Galaz|Galacz|Galatz|Galac
+Gilgit	Gilgit-Baltistan, Pakistan	35.919	74.312	217	Q609024	گلگت
+Rochester	New York, United States	43.155	-77.616	210	Q49218	Gaskosago|Ga-sko-sa-ga
+Gangneung	Gangwon-do, South Korea	37.753	128.872	208	Q42056	Gangreung
+Gandajika	Lomami, Democratic Republic of the Congo	-6.745	23.953	208	Q693554
+Gaoping	Sichuan, China	30.776	106.103	204	Q1200060
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Old Channel Little River|Old Channel
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Old Field Town
+Arba Minch	South Ethiopia Regional State, Ethiopia	6.033	37.55	201	Q626861	Gantar
+Nasim Shahr	Tehran, Iran	35.565	51.163	200	Q2629444	اکبر آباد
+Garhi Khairo	Sindh, Pakistan	28.057	67.979	193	Q65418940
+Chattanooga	Tennessee, United States	35.046	-85.31	181	Q186702	Old French Store
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388	真州|真州镇
+Garden Grove	California, United States	33.774	-117.941	175	Q50054	Gardengrove
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	ഷിംല
+Gadag-Betageri	Karnataka, India	15.417	75.617	173	Q522115
+Ramat Gan	Tel Aviv, Israel	32.082	34.811	172	Q192807	Gan
+Olsztyn	Warmia-Masuria, Poland	53.784	20.493	170	Q82765
+Tonk	Rajasthan, India	26.166	75.788	165	Q1000511	டாங்க்|టాంక్
+Garissa	Garissa County, Kenya	-0.453	39.646	163	Q845717
+Fès al Bali	Fes-Meknes, Morocco	34.07	-4.955	156	Q29080943	Old Fes
+Garanhuns	Pernambuco, Brazil	-8.882	-36.502	152	Q771575
+Gainesville	Florida, United States	29.652	-82.325	145	Q487999
+Hailin	Heilongjiang, China	44.571	129.385	144	Q117542	海林|海林市
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	ഷില്ലോങ്ങ്|షిల్లాంగ్
+Ghazni	Afghanistan	33.554	68.421	141	Q173731	Gazni|Gazna
+Damoh	Madhya Pradesh, India	23.833	79.442	140	Q1192231	டாமோஹ
+Gama	Federal, Brazil	-16.025	-48.071	139	Q93572
+Bertoua	East, Cameroon	4.577	13.685	138	Q657734	Gamane
+Olathe	Kansas, United States	38.881	-94.819	134	Q593022
+Olmaliq	Tashkent Region, Uzbekistan	40.845	69.598	133	Q986429
+Gao	Mali	16.272	-0.045	133	Q188904	Gàwó
+San Pedro Garza García	Nuevo León, Mexico	25.662	-100.403	132	Q1944489	Garza García
+Garut	West Java, Indonesia	-7.245	107.921	132	Q833632	Garoet
+Gapan	Central Luzon, Philippines	15.307	120.946	130	Q55596
+Gashua	Yobe State, Nigeria	12.874	11.041	126	Q5526456
+Dokri	Sindh, Pakistan	27.374	68.097	125	Q3249928	ڏوڪري
+Olanchito	Yoro Department, Honduras	15.481	-86.574	124	Q2720977	Olanchita
+Darjeeling	West Bengal, India	27.033	88.267	124	Q169997	டார்ஜீலிங்
+Dam Dam	West Bengal, India	22.633	88.423	123	Q649955	டம் டம்
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Черкесск|Черкесск шахар
+Gangapur City	Rajasthan, India	26.472	76.717	120	Q12422879
+Kadoma	Mashonaland West, Zimbabwe	-18.333	29.915	117	Q381560	Gatooma
+Gabela	Kwanza Sul, Angola	-10.851	14.38	117	Q1009549
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757	اعظم گڑھ
+Taldykorgan	Zhetysu Region, Kazakhstan	45.016	78.374	117	Q491102	Gavrilovskoye|Gavrilovka
+Dasha	Guangdong, China	23.11	113.442	116	Q16774811	大沙|大沙街道
+Gangavati	Karnataka, India	15.431	76.529	115	Q1656906	Gangāwati|Gangavathi
+Miami Gardens	Florida, United States	25.942	-80.246	113	Q721455
+Tadepalligudem	Andhra Pradesh, India	16.815	81.527	113	Q2235626	ടാടെപള്ളിഗുടെം
+Cambridge	Massachusetts, United States	42.375	-71.106	110	Q49111	Old Cambridge
+Manchester	New Hampshire, United States	42.996	-71.455	110~	Q48370	Old Harrytown
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	Gābis
+Ressano Garcia	Maputo Province, Mozambique	-25.443	31.995	110	Q279377
+Novo Gama	Goiás, Brazil	-16.059	-48.039	108	Q986754
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	Gasr Zaafrán
+Cherëmushki	Moscow, Russia	55.665	37.561	107	Q424148	Черёмушки
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Gazan
+Gardez	Paktia, Afghanistan	33.597	69.226	104	Q467632	Gardeyz|Gardīz
+Kallang	Singapore	1.333	103.867	101	Q4216846	Gā-láahng
+Albany	New York, United States	42.653	-73.756	101	Q24861	Ga-isch-ti-nic|Gaishtinic|Gaasch-tinick
+Mezhdurechensk	Kuzbass, Russia	53.69	88.062	101	Q158751	Ol’zheras
+Itarsi	Madhya Pradesh, India	22.615	77.762	101	Q928162	اٹارسی
+Vasco da Gama	Goa, India	15.396	73.816	100	Q978780
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141
+Datia	Madhya Pradesh, India	25.673	78.459	100	Q1192238	டாடிய
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	Old Lick
+Shikohabad	Uttar Pradesh, India	27.108	78.587	100	Q2717915	షికొహాబాద్
+Olomouc	Olomouc Region, Czechia	49.596	17.252	99	Q81137	Ołomuniec
+Guercif	Fes-Meknes, Morocco	34.226	-3.354	99	Q2330467	Garsif
+Gambela	Ethiopia	8.25	34.583	98	Q762656	Gambella|Gambeila
+Dogonbadan	Kohgiluyeh and Boyer-Ahmad, Iran	30.359	50.798	97	Q719982	Gachsārān
+Río Gallegos	Santa Cruz, Argentina	-51.625	-69.252	96	Q44242	Gallegos
+Gafsa	Tunisia	34.425	8.784	95	Q466006	Gafso
+Gambat	Sindh, Pakistan	27.352	68.522	94	Q5519605	Gampat
+Galle	Southern Province, Sri Lanka	6.046	80.21	93	Q319366
+Akot	Maharashtra, India	21.096	77.059	93	Q589224	اکوٹ
+Porto Amboim	Kwanza Sul, Angola	-10.733	13.768	92	Q1018592	Old Benguela
+Daisen	Akita, Japan	39.441	140.49	91	Q695920	大仙|大仙市
+Ga-Rankuwa	North West, South Africa	-25.617	27.995	91	Q2468130
+Gaoyou	Jiangsu, China	32.789	119.442	91	Q1253949
+Çankırı	Turkey	40.6	33.615	91	Q209925	Gangra Germanicopolis
+Gatchina	Leningradskaya Oblast', Russia	59.576	30.128	90	Q7436
+Olavarría	Buenos Aires, Argentina	-36.894	-60.323	90	Q1004149
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	ஷடோல்
+Tanda	Ambedkar Nagar, Uttar Pradesh, India	26.55	82.658	88	Q3980776	টান্ডা|टाण्डा
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Garachukhur
+Galway	Connacht, Ireland	53.272	-9.051	86	Q129610	Gaillimh
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Old Aksu
+Nangong	Hebei, China	37.355	115.389	82	Q1014384	南宫
+Gamagori	Aichi, Japan	34.833	137.233	80	Q694930
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	டால்ட்டோன்கஞ்
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617	Ganj Basoda
+Gateshead	England, United Kingdom	54.962	-1.602	78	Q216372
+Gary	Indiana, United States	41.593	-87.346	77	Q184116
+Oleksandriya	Kirovohrad, Ukraine	48.675	33.118	76	Q156734	Oleksandriia
+Chekhov	Moscow Oblast, Russia	55.146	37.462	76	Q198087	Чехов
+Gävle	Gävleborg, Sweden	60.675	17.142	75	Q25748	Gäfle|Gaevle
+Gastonia	North Carolina, United States	35.262	-81.187	75	Q943775
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	షియోపుర
+Chernogorsk	Khakasiya Republic, Russia	53.829	91.31	72	Q126758	Черногорск
+Vila Nova de Gaia	Porto, Portugal	41.124	-8.612	71	Q1982979	Gaia
+Gaithersburg	Maryland, United States	39.143	-77.201	67	Q752719
+Gairkata	West Bengal, India	26.7	89.026	66	Q1525244
+Aran Bidgol	Isfahan, Iran	34.058	51.483	65	Q2431335	گل آرا
+Gangarampur	West Bengal, India	25.401	88.53	65	Q1656762
+Gushikawa	Okinawa, Japan	26.359	127.867	65	Q1044035	具志川|具志川市
+Ganda	Benguela, Angola	-13.016	14.635	65	Q1024050
+Dishna	Qena, Egypt	26.122	32.467	65	Q6025025	دشنا
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Червоноград
+Palaio Faliro	Attica, Greece	37.928	23.701	64	Q1014231	Old Faliron
+Gadwal	Telangana, India	16.235	77.796	63	Q1525224
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241	Gallipia
+Pervomaysk	Mykolaiv, Ukraine	48.045	30.848	62	Q1025181	Olwiopol|Ol’viopol’
+Gaya	Dosso Region, Niger	11.884	3.449	62	Q766896
+Dabra	Madhya Pradesh, India	25.886	78.332	61	Q1190879	டாப்ரா
+Gaalkacyo	Mudug, Somalia	6.77	47.431	61	Q865586	Galka‘yo’|Gallacai|Galcaio|Gallacaio
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Old Fort Schuyler
+Gardena	California, United States	33.888	-118.309	60	Q846409
+Gangoh	Uttar Pradesh, India	29.78	77.263	60	Q1654816
+Galatsi	Attica, Greece	38.017	23.75	59	Q955459
+Gannan	Heilongjiang, China	47.92	123.5	59	Q562234
+Oltinko‘l	Karakalpakstan, Uzbekistan	43.069	58.904	59	Q3660788	Oltinkŭl
+Golpayegan	Isfahan, Iran	33.454	50.288	59	Q720421	گلپایگان
+Kitahiroshima	Hokkaido, Japan	42.976	141.567	59	Q817278	北広島|北広島市
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	Gamphaeng Phet|Gampheang Phet
+Chornomors’k	Odesa, Ukraine	46.299	30.655	58	Q889530	Черноморск
+Cheremkhovo	Irkutsk Oblast, Russia	53.147	103.082	57	Q197942	Черемхово
+Garoowe	Nugaal, Somalia	8.402	48.483	57	Q822679	Garoe|Garowe|Garoway
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	டாபோய்
+Olympia	Washington, United States	47.045	-122.902	56	Q42735
+Gaddi Annaram	Telangana, India	17.367	78.524	54	Q1523012	Gaddiannaram
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	Ganāveh
+Yartsevo	Smolensk Oblast, Russia	55.065	32.697	53	Q199004	Ярцево
+Tarhuna	Al Marqab, Libya	32.435	13.633	52	Q1642670	Gasr Tarhuna
+La Crosse	Wisconsin, United States	43.801	-91.24	52	Q936780	Gateway City
+Palm Desert	California, United States	33.723	-116.377	52	Q399976	Old McDonald Ranch
+Tafo	Ashanti, Ghana	6.732	-1.614	50	Q7674984	Old Tafo
+Gallarate	Lombardy, Italy	45.66	8.792	50	Q3969679
+Gajraula	Uttar Pradesh, India	28.846	78.24	50	Q1524653
+Galveston	Texas, United States	29.301	-94.798	50	Q135744
+Beidao	Gansu, China	34.569	105.893	50	Q10903995	北道|北道街道
+Berestovskyi	Donetsk, Ukraine	48.044	37.877	50		Червоногвардійський район|Червоногвардійський
+Cadiz	Andalusia, Spain	36.527	-6.289	50	Q31915930	Gades|Gadir
+Cheremushky	Odesa, Ukraine	46.433	30.712	50		Черемушки
+Chernaya Rechka	Leningradskaya Oblast', Russia	59.986	30.303	50	Q4518622	Черная речка
+Chertanovo Yuzhnoye	Moscow, Russia	55.591	37.595	50		Чертаново Второе
+Cogan	Central Visayas, Philippines	10.593	124.018	50	Q28842444	Old Carmen
+Degan	Chongqing, China	29.278	106.232	50	Q11071679	德感|德感街道
+Gadag	Karnataka, India	15.43	75.63	50	Q26789999
+Galesong	South Sulawesi, Indonesia	-5.317	119.366	50	Q24966245
+Gama	Bengo, Angola	-8.568	13.476	50
+Gamboru	Borno State, Nigeria	12.373	14.207	50	Q49277480	Gambaru|Gambaru Ngala
+Gamonal	Castille and León, Spain	42.357	-3.673	50	Q3095047
+Gamping Lor	Yogyakarta, Indonesia	-7.796	110.326	50	Q25080935
+Gandakha	Balochistan, Pakistan	28.011	67.85	50		Gandāka|Gandakna
+Gandia	Valencia, Spain	38.967	-0.183	50	Q23986070
+Gangshang	Jiangsu, China	34.521	118.118	50
+Gangu Chengguanzhen	Gansu, China	34.736	105.326	50	Q31853714	Gangu|Gangu Xian
+Ganshui	Chongqing, China	28.742	106.711	50	Q7210094
+Ganta	Nimba, Liberia	7.235	-8.984	50	Q744979	Gahnpa
+Gantang	Loudi Shi, Hunan, China	27.438	111.973	50
+Gaogou	Jiangsu, China	34.017	119.189	50	Q10566798
+Gaojing	Shanghai, China	31.322	121.475	50
+Gaoliu	Shandong, China	36.8	118.5	50
+Gapyeong	Gyeonggi-do, South Korea	37.831	127.511	50
+Garbsen	Lower Saxony, Germany	52.42	9.603	50	Q32024566
+García	Nuevo León, Mexico	25.801	-100.586	50	Q20234951
+Gare	Île-de-France, France	48.833	2.375	50
+Garhchiroli	Maharashtra, India	20.181	80.005	50		Garhchiroh|Gadchiroli
+Gaspar	Santa Catarina, Brazil	-26.931	-48.959	50	Q22041875
+Linkou	Heilongjiang, China	45.276	130.273	50	Q28809661	林口|林口县
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		Gane Modi‘in
+Nanma	Shandong, China	36.185	118.155	50	Q10909361	南麻镇|南麻
+Olbia	Sardinia, Italy	40.923	9.498	50	Q49280705
+Oldenburg	Lower Saxony, Germany	53.14	8.215	50	Q32067962
+Oleksandrivskyi	Donetsk, Ukraine	47.968	37.803	50		Oleksandrivka|Oleksandrivka District
+Oleksiyivka	Kharkiv, Ukraine	50.045	36.193	50	Q4061843	Oleksiivka
+Olupona	Osun State, Nigeria	7.6	4.193	50	Q33469283	Olupono
+Olímpia	São Paulo, Brazil	-20.737	-48.915	50	Q22064612
+San Tung Chung Hang	Islands, Hong Kong	22.279	113.943	50		Old Tung Chung Hang
+Shaping	Guangdong, China	22.77	112.958	50	Q11139739	Gaohe
+Stare misto	Crimea, Ukraine	44.947	34.109	50		Old Town|Old Simferopol
+Tanashicho	Tokyo, Japan	35.729	139.538	50	Q11577150	タナシチョウ
+Utsunomiya	Tochigi, Japan	36.567	139.883	50	Q49295349	宇都宮市|宇都宮
+Wanxian	Chongqing, China	30.816	108.374	50	Q9378711	Gaosuntang
+Wenjiang	Sichuan, China	28.388	104.563	50		Gaoxian
+Yaroslavskiy	Moscow, Russia	55.883	37.717	50	Q4278668	Ярославский
+Zyablikovo	Moscow, Russia	55.617	37.767	50	Q4194998	Зябликово
+Gangakhed	Maharashtra, India	18.97	76.749	50	Q1657013	Gangākher
+Qasr al Qarabulli	Tripoli, Libya	32.745	13.715	50	Q117397	Gasr el Gharabulli|Gasr el-Garabùlli|Gasr Garabúlli
+Gabú	Guinea-Bissau	12.28	-14.222	49	Q1015891	Gaba
+Gaoliang	Chongqing, China	30.824	108.302	49
+Gao’an	Chongqing, China	30.29	107.462	49	Q13698953
+Alytus	Lithuania	54.396	24.039	49	Q450625	Olita
+Gampengrejo	East Java, Indonesia	-7.764	112.035	49	Q24966418	Gampengredjo|Gampeng|Gampengredja
+Gatak	Central Java, Indonesia	-7.591	110.704	49	Q25080270
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092
+Gaoliu	Jiangsu, China	34.317	118.517	48
+Da’an	Chongqing, China	29.383	106.015	48		大安|大安镇
+Kainan	Wakayama, Japan	34.152	135.214	48	Q841309	海南市|海南
+Kokkola	Central Ostrobothnia, Finland	63.838	23.131	48	Q97203207	Gamla-Kargabyu|Gamla-Kergabyu|Gamlakarleby|Gamla-Karlabyu
+Genet	Oromiya, Ethiopia	9.067	38.5	48	Q3139315	Oletta
+Gabrovo	Bulgaria	42.874	25.318	48	Q180131	Gabrova|Gabrowo
+Ol Kalou	Nyandarua County, Kenya	-0.271	36.379	48	Q7082832
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301
+Sidi Bouzid	Sidi Bouzid Governorate, Tunisia	35.038	9.485	48	Q692716	Gammouda
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	Gabadalen
+Gulaothi	Uttar Pradesh, India	28.589	77.793	47	Q1707543	گلوٹھی
+Garoua Boulaï	East, Cameroon	5.883	14.55	47	Q5523752
+Chebarkul'	Chelyabinsk, Russia	54.978	60.366	47	Q197860	Чебаркуль
+Ganj Dundawara	Uttar Pradesh, India	27.733	78.941	46	Q1654851	Ganj Dundwāra
+Komoro	Nagano, Japan	36.317	138.433	46	Q838657	小諸市|小諸
+Garhwa	Jharkhand, India	24.16	83.808	46		Garwa
+Gavà	Catalonia, Spain	41.306	2.001	46	Q24001065
+Kebri Dahar	Somali, Ethiopia	6.74	44.278	46	Q614650	Gabredarre
+Bani Walid	Misratah, Libya	31.746	13.984	46	Q244230	Gasr Béni Ulíd
+Hashtpar	Gilan Province, Iran	37.797	48.905	45	Q2427450	Gashpar
+Gaoua	Sud-Ouest, Burkina Faso	10.331	-3.182	45	Q1011882	Gaua
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Черняховск
+Tanda	Rampur, Uttar Pradesh, India	28.976	78.942	45	Q1925445	टांडा
+Magdanly	Lebap, Turkmenistan	37.807	66.057	45	Q1023619	Gaurdakstroy|Gaurdstroi|Gaurdstroy|Gaurdak
+Dalli Rajhara	Chhattisgarh, India	20.586	81.075	44	Q1190684	دلی راجہارا
+Anekal	Karnataka, India	12.711	77.696	44	Q588701	એનાકલ
+Akkarampalle	Andhra Pradesh, India	13.65	79.42	44	Q585782	اکارامپلے
+Gaojia	Chongqing, China	30.02	107.86	44	Q13697599	Gaotszyachzhen’
+Olavanna	Kerala, India	11.218	75.832	44
+Ashburn	Virginia, United States	39.044	-77.487	44	Q724884	Old Farmwell
+Gaozuo	Jiangsu, China	33.903	118.04	43
+Lugoj	Timiș County, Romania	45.689	21.903	43	Q16898584	Oláh-Lugos
+Olival	Lisbon, Portugal	38.771	-9.25	43
+Gap	Provence-Alpes-Côte d'Azur, France	44.559	6.079	43	Q175081
+Famagusta	Ammochostos, Cyprus	35.125	33.941	43	Q193190	Gazimağusa|Gazi Magosa
+Partizansk	Primorye, Russia	43.12	133.123	42	Q178090	Ярансу
+Jajpur	Odisha, India	20.849	86.337	42	Q2008623	Gaypur
+Garça	São Paulo, Brazil	-22.211	-49.656	42	Q22066882
+Dhaka	Bihar, India	26.675	85.167	42	Q1257018	டாக்கா
+Dasht-e Qal'ah	Takhar, Afghanistan	37.154	69.444	42		دشت قلعه
+Gay	Orenburg Oblast, Russia	51.473	58.452	42	Q134371	Gai
+Geidam	Yobe State, Nigeria	12.894	11.926	41	Q49277489	Gaidam
+Gebre Guracha	Oromiya, Ethiopia	9.8	38.4	41	Q3100037	Gabra Guracha|Gabre Guracha
+Liwonde	Southern Region, Malawi	-15.067	35.225	41	Q1377361	Old Liwonde Boma
+Oliveira	Minas Gerais, Brazil	-20.696	-44.827	41	Q22038621	Olivera
+Gaurnadi	Barisal Division, Bangladesh	22.974	90.224	41	Q4134241
+Akividu	Andhra Pradesh, India	16.582	81.381	40	Q3418936	اکیویڑو
+Garango	Centre-Est, Burkina Faso	11.8	-0.551	40	Q2668534
+Taki	West Bengal, India	22.589	88.933	40	Q3980318	টাকি|टाकि
+Akalkot	Maharashtra, India	17.525	76.206	40	Q239809	اکلکوٹ
+Geiro	Morogoro, Tanzania	-6.15	36.867	40	Q49351106	Gairo
+Gangtou	Jiangsu, China	34.317	118.207	40
+Akluj	Maharashtra, India	17.892	75.021	40	Q4701451	اکلوج
+Garges-lès-Gonesse	Île-de-France, France	48.968	2.398	40	Q244271	Garges
+Gainesville	Georgia, United States	34.298	-83.824	39	Q651051
+Gagny	Île-de-France, France	48.883	2.533	38	Q179821
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	Gauibidanur
+Olkusz	Lesser Poland, Poland	50.281	19.565	38	Q764943	Ol'kush
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	షిరూర్
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	Garhmukteshwar
+Oleśnica	Lower Silesia, Poland	51.213	17.39	37	Q138229	Öls
+Hanawa	Akita, Japan	40.184	140.787	37	Q496499	鹿角市
+Akbarpur	Ambedkar Nagar, Uttar Pradesh, India	26.43	82.534	37	Q416835	اکبر پور، امبیڈکر نگر
+Daryapur	Maharashtra, India	20.925	77.326	36	Q1190791	டார்யாபுர்
+Slantsy	Leningradskaya Oblast', Russia	59.118	28.088	36	Q15311	Olantsy
+Gharyan	Jabal al Gharbi, Libya	32.172	13.02	36	Q867102	Gasr Gariàn|Garian
+Gadsden	Alabama, United States	34.014	-86.006	36	Q79389
+Shikaripura	Karnataka, India	14.27	75.356	36	Q583911	ஷிகரிப்பூர்
+Olive Branch	Mississippi, United States	34.962	-89.83	36	Q867475
+Shirdi	Maharashtra, India	19.766	74.477	36	Q1949112	షిర్డీ|ഷിർദി
+Paphos	Pafos, Cyprus	34.777	32.425	36	Q180918	Gazibaf
+Chernushka	Perm Krai, Russia	56.507	56.077	36	Q105548	Чернушка
+Sai Kung	Hong Kong	22.383	114.267	36	Q1753151	西貢
+Gariadhar	Gujarat, India	21.539	71.577	36	Q536870	Gariyadhar
+Ganaur	Haryana, India	29.13	77.018	36	Q1657099
+Oleiros	Galicia, Spain	43.333	-8.317	36	Q24011656
+Ofunato	Iwate, Japan	39.072	141.717	35	Q384934	大船渡|大船渡市
+Garibaldi	Rio Grande do Sul, Brazil	-29.256	-51.534	35	Q22041869
+Garoua	North, Cameroon	9.301	13.398	35	Q157915	Garua
+Gorinchem	South Holland, The Netherlands	51.837	4.972	35	Q33439227	Garkum
+Gahanna	Ohio, United States	40.019	-82.879	35	Q1924937	Gahana
+Oizumi-gakuencho	Tokyo, Japan	35.765	139.589	35		大泉学園町
+Gallatin	Tennessee, United States	36.388	-86.447	34	Q2464943
+Gelemso	Oromiya, Ethiopia	8.817	40.517	34	Q3100278	Galamso
+Gafargaon	Mymensingh Division, Bangladesh	24.432	90.558	34	Q4134288	Gaffargaon
+Olney	Maryland, United States	39.153	-77.067	34	Q754434
+Olivais	Lisbon, Portugal	38.77	-9.107	34	Q1786397	Olivaes
+Olot	Catalonia, Spain	42.181	2.49	34	Q23994114
+Delijan	Markazi, Iran	33.99	50.684	34	Q888740	دليجان
+Darsi	Andhra Pradesh, India	15.77	79.679	33	Q3298990	டார்சி
+Maragogi	Alagoas, Brazil	-9.012	-35.222	33	Q22017908	Gamela
+Oława	Lower Silesia, Poland	50.947	17.293	33	Q924049
+Garhakota	Madhya Pradesh, India	23.779	79.143	33	Q1655893
+Gajendragarh	Karnataka, India	15.736	75.97	32	Q1525274	Gajendragad
+Gandu	Bahia, Brazil	-13.744	-39.487	32	Q22041846
+Galapagar	Madrid, Spain	40.578	-4.004	32	Q24012743
+Garfield	New Jersey, United States	40.881	-74.113	32	Q1086053
+Gành Hào	Ca Mau, Vietnam	9.028	105.421	32
+Oldenzaal	Overijssel, The Netherlands	52.313	6.929	31	Q13188727
+Galesburg	Illinois, United States	40.948	-90.371	31	Q782574
+Ołbin	Lower Silesia, Poland	51.121	17.053	31
+Ganderkesee	Lower Saxony, Germany	53.036	8.545	31	Q32023504
+Ganning	Chongqing, China	30.669	108.281	31	Q13658143
+Jubayt	Red Sea, Sudan	18.953	36.834	31	Q6301728	Gabet
+Otake	Hiroshima, Japan	34.208	132.221	30	Q386250	大竹
+Ghormach	Badghis, Afghanistan	35.731	63.783	30	Q5556982	Garmak
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333
+Gaggenau	Baden-Wurttemberg, Germany	48.8	8.333	30	Q32021675
+Garzón	Huila Department, Colombia	2.196	-75.628	29	Q23690668
+Olhão	Faro, Portugal	37.029	-7.841	29	Q49287655
+Galdakao	Basque Country, Spain	43.231	-2.843	29	Q12261685	Galdacon|Galdacan|Galdácano
+Garh Maharaja	Punjab, Pakistan	30.834	71.905	29	Q49350942
+Germi	Ardabil Province, Iran	39.022	48.08	29	Q2570951	Garmī|Garmi Ejarood
+Gagarin	Smolensk Oblast, Russia	55.553	34.997	29	Q134318
+Busumbala	Western, Gambia	13.339	-16.688	29		Old-Busumbala
+Garupá	Misiones, Argentina	-27.483	-55.829	29	Q5524495
+Gusev	Kaliningrad Oblast, Russia	54.592	22.2	29	Q5663	Gabin
+Gangxia	Guangdong, China	22.54	114.061	29
+Oliva	Valencia, Spain	38.92	-0.119	28	Q55526462
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	Ölögey
+Kpandu	Volta, Ghana	6.995	0.293	28	Q1785891	Gabi
+Olindina	Bahia, Brazil	-11.367	-38.333	28	Q22038620
+Annigeri	Karnataka, India	15.425	75.433	28	Q589122	એન્નીગેરી
+Ganderbal	Jammu and Kashmir, India	34.226	74.775	28	Q2308228	Gāndarbal|গণ্ডেরবাল|गण्डेरबाल
+Shiggaon	Karnataka, India	14.991	75.225	28	Q1122693	ஷிக்கன்
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944	షియో హర్
+Garfield Heights	Ohio, United States	41.417	-81.606	28	Q1007032	Garfield Hts
+Garner	North Carolina, United States	35.711	-78.614	28	Q2028273	Gardners Station
+Rhennouch	Gabès Governorate, Tunisia	33.941	10.064	28		Ġannūš
+Sterling	Virginia, United States	39.006	-77.429	28	Q994379	Old Sterling
+Gasuba	South Ethiopia Regional State, Ethiopia	6.717	37.567	28	Q108293179
+Gangapur	Maharashtra, India	19.697	75.01	28	Q2546805
+Mantena	Minas Gerais, Brazil	-18.782	-40.98	28		Gabriel Emílio
+São Miguel do Iguaçu	Paraná, Brazil	-25.348	-54.238	28	Q22035381	Gaúcha
+Gabriel Leyva Solano	Sinaloa, Mexico	25.662	-108.637	28	Q18800799
+Shalqar	Aktobe, Kazakhstan	47.832	59.619	27	Q2374447	Челкар
+Gaur	Madhesh, Nepal	26.764	85.277	27	Q740050
+Winchester	Virginia, United States	39.186	-78.163	27	Q492355	Old Town
+Gulabpura	Rajasthan, India	25.904	74.66	27	Q1709684	گلابپورا
+Gadhinglaj	Maharashtra, India	16.223	74.35	27	Q1523294
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	康县
+Garden City	Kansas, United States	37.972	-100.873	27	Q983784
+Garden City	Michigan, United States	42.326	-83.331	27	Q1013879
+Gamboma	Plateaux, Republic of the Congo	-1.876	15.864	27	Q3307123
+Gao	Centre-Ouest, Burkina Faso	11.65	-2.178	26~
+Dellys	Boumerdes, Algeria	36.917	3.913	26	Q3021755	دلّس
+Wah Fu	Southern, Hong Kong	22.255	114.136	26	Q15043769	華富邨
+Aklera	Rajasthan, India	24.413	76.567	26	Q587185	اکلیرا
+Garrafão do Norte	Pará, Brazil	-1.934	-47.053	26
+Old Harbour	Saint Catherine Parish, Jamaica	17.941	-77.109	26	Q771267	Old Harbor
+Garmisch-Partenkirchen	Bavaria, Germany	47.492	11.096	26	Q32025801
+Garbagnate Milanese	Lombardy, Italy	45.574	9.075	26	Q30025997
+Ganguwa	Haryana, India	29.113	75.696	26		Gangwa
+Darwha	Maharashtra, India	20.31	77.773	26	Q1190716	டார்வா
+Olpe	North Rhine-Westphalia, Germany	51.029	7.851	26
+Igaci	Alagoas, Brazil	-9.537	-36.634	26	Q22020891	Olhos Dágua do Acioli
+Metemma	Amhara, Ethiopia	12.955	36.155	26	Q1246740	Gallabat
+Mount Gambier	South Australia, Australia	-37.832	140.779	26	Q327348	Gambier Town
+Oltiariq	Fergana, Uzbekistan	40.392	71.474	26	Q4063019
+Ganghwa-gun	Incheon, South Korea	37.747	126.486	26	Q27283999
+Ganei Tikva	Central, Israel	32.06	34.873	25	Q2920123	Ganné Tiqwa|Ganné Tikva|Gané Tiqwa|Gane Tikva
+Mwinilunga	North-Western, Zambia	-11.736	24.429	25	Q1956313	Wwinilunga
+Gadkhol	Gujarat, India	21.644	73.012	25
+Galt	California, United States	38.255	-121.3	25	Q985262
+Goldasht	Isfahan, Iran	32.628	51.439	25		گلدشت
+Oga	Akita, Japan	39.871	139.849	25	Q633935	男鹿|男鹿市
+Gan Yavne	Central, Israel	31.787	34.707	25	Q924849
+Gauripur	Assam, India	26.083	89.961	25	Q279871
+Yahyalı	Kayseri, Turkey	38.102	35.357	25	Q1011961	Gazibenli
+Gajwel	Telangana, India	17.848	78.683	25	Q5517641
+Gar	Tibet, China	32.501	80.098	25	Q2279283
+Ganshoren	Brussels Capital, Belgium	50.871	4.315	25	Q366552
+Gagarin Shahri	Jizzakh Region, Uzbekistan	40.665	68.168	25	Q769370
+Zafar	Tashkent Region, Uzbekistan	40.983	68.9	25	Q4062707	Olmazor
+G’allaorol Shahri	Jizzakh Region, Uzbekistan	40.027	67.588	25		Gallyaaral|Gallia-Aral|G‘allaorol
+Kajiado	Kajiado County, Kenya	-1.852	36.777	25	Q2349480	Ol Kejuado
+Oleshky	Kherson, Ukraine	46.626	32.724	25	Q207105
+Gądów-Popowice Południowe	Lower Silesia, Poland	51.127	16.97	25		Gądów-Popowice Pd.
+Bereket	Balkan, Turkmenistan	39.245	55.515	24	Q2578541	Gazanjyk
+Gaz-e Borkhar	Isfahan, Iran	32.805	51.621	24	Q80825	Gaz
+Oliveira do Douro	Porto, Portugal	41.125	-8.585	24	Q49358938
+Gampola	Central Province, Sri Lanka	7.164	80.57	24	Q8264065
+Gotvand	Khuzestan, Iran	32.246	48.813	24	Q2639110	Gatvand
+Gáldar	Canary Islands, Spain	28.147	-15.65	24	Q23986018
+Gotsucho	Shimane, Japan	35.009	132.226	24	Q11551240	Gatsu
+Gantang	Huaihua Prefecture, Hunan, China	26.716	109.769	24
+Olching	Bavaria, Germany	48.2	11.333	24	Q32206345
+Old Bridge	New Jersey, United States	40.415	-74.365	24	Q49358900	Oldbridge
+Old Shinyanga	Shinyanga, Tanzania	-3.55	33.4	24	Q49358905
+Gaigeturi	Jeju-do, South Korea	33.464	126.318	24	Q27288876	Gaigetsu-ri|Gaigetsu
+Olenegorsk	Murmansk, Russia	68.143	33.253	24	Q176364
+Allende	Veracruz, Mexico	18.154	-94.394	24	Q20268891	Gavilan de Allende
+Gaoqiao	Chongqing, China	31.369	108.242	24	Q1493802
+Garopaba	Santa Catarina, Brazil	-28.023	-48.613	24	Q612191	Garopada
+Oltu	Erzurum, Turkey	40.539	41.987	24	Q915429	Olty|Olti
+Galikesh	Golestan, Iran	37.273	55.434	23	Q719094	Gālīkash
+Olesa de Montserrat	Catalonia, Spain	41.544	1.894	23	Q23994097	Olesa
+Greenwood	South Carolina, United States	34.195	-82.162	23	Q520251	Old Greenwood
+Gallup	New Mexico, United States	35.528	-108.743	23	Q577981
+Dokuchayevsk	Donetsk, Ukraine	47.752	37.678	23	Q2416554	Olenivski karyery|Olenivski kariery
+Garmdarreh	Alborz Province, Iran	35.748	51.069	23	Q2430924	Garm Darreh
+Akaltara	Chhattisgarh, India	22.025	82.426	23	Q582949	اکالتارا
+Etmadpur	Uttar Pradesh, India	27.235	78.198	23	Q1524692	اعتماد پور
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	Gasr Iefren
+Olteniţa	Călărași County, Romania	44.083	26.633	23	Q16898183
+Gabiadji	Bas-Sassandra, Ivory Coast	5.023	-6.562	23	Q3093516
+Garden City	New York, United States	40.727	-73.634	23	Q739452
+Olivet	Centre-Val de Loire, France	47.862	1.899	23
+Gambiran Satu	East Java, Indonesia	-8.394	114.146	23	Q24966342	Gambiran
+Arroio do Meio	Rio Grande do Sul, Brazil	-29.401	-51.945	22	Q22047906	Gaspar Martins
+Oizumimachi	Tokyo, Japan	35.765	139.602	22		大泉町
+Oliveira dos Brejinhos	Bahia, Brazil	-12.317	-42.896	22	Q22038624	Oliveira do Brejinho
+Goaso	Ahafo, Ghana	6.804	-2.517	22	Q5575256	Gawso
+Gajowice	Lower Silesia, Poland	51.096	17.002	22
+G‘azalkent	Tashkent Region, Uzbekistan	41.558	69.771	22	Q891863
+Garston	England, United Kingdom	53.333	-2.9	21	Q5524303
+Galugah	Mazandaran, Iran	36.727	53.809	21		گلوگاه
+Galébré	Goh-Djiboua, Ivory Coast	6.006	-6.294	21
+Yarovoye	Altai Krai, Russia	52.927	78.575	21	Q198990	Яровое
+Garko	Gombe State, Nigeria	10.175	11.165	21	Q33437852
+Gardanne	Provence-Alpes-Côte d'Azur, France	43.455	5.469	21	Q318085	Gardana
+Olho d'Água das Flores	Alagoas, Brazil	-9.536	-37.294	21
+Gazojak	Lebap, Turkmenistan	41.187	61.404	21	Q4131635	Gaz-Achak|Gazajak
+Gaya	Kano State, Nigeria	11.861	9.003	21	Q49277482
+Hola	Tana River County, Kenya	-1.483	40.033	21	Q2738432	Galole
+Gardner	Kansas, United States	38.811	-94.927	21	Q2232927
+Tai Wo Hau	Kwai Tsing, Hong Kong	22.367	114.123	21		大窩口邨
+Grand Island	New York, United States	43.033	-78.963	21	Q942395	Gawenodowanneh|Ga-wah-no-geh|Gawanogeh|Ga-we-not
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758
+Akhnoor	Jammu and Kashmir, India	32.895	74.735	21	Q590115	اکھنور
+Gaofeng	Chongqing, China	30.22	107.408	21
+Qaisumah	Eastern Province, Saudi Arabia	28.311	46.127	21	Q3543647	Gaisun|Gaisum
+Gainsborough	England, United Kingdom	53.383	-0.767	21	Q288082	Gainesborough
+Chernogolovka	Moscow Oblast, Russia	56.001	38.365	20	Q198047	Черноголовка|Черноголовка балһсн
+Jarajus	Qena, Egypt	25.872	32.756	20	Q11984971	Garagûs|Garagos
+Gardner	Massachusetts, United States	42.575	-71.998	20	Q1829193
+Galeras	Sucre Department, Colombia	9.161	-75.048	20	Q23730964
+Cherepanovo	Novosibirsk Oblast, Russia	54.224	83.381	20	Q197954	Черепаново
+Gabane	Kweneng, Botswana	-24.667	25.782	20	Q38855
+Gawler	South Australia, Australia	-34.603	138.749	20	Q1007201
+Ganvié	Atlantique, Benin	6.464	2.393	20	Q1493703
+Golungo Alto	Cuanza Norte, Angola	-9.133	14.767	20	Q1619507	Galungo Alto
+Gaeta	Lazio, Italy	41.214	13.571	20	Q30025937	Gaète
+Hlohovec	Trnava Region, Slovakia	48.432	17.803	20	Q754773	Galgóc
+Gazaoua	Maradi Region, Niger	13.526	7.914	20	Q528016	Gazawa|Gaxaoua
+Minamishibetsucho	Hokkaido, Japan	44.154	142.373	20		南士別町
+Galapa	Atlántico, Colombia	10.897	-74.886	20	Q23691564
+Galatina	Apulia, Italy	40.174	18.17	20	Q30025954
+Yaransk	Kirov Oblast, Russia	57.305	47.874	20	Q198977	Яранск
+Gaofeng	Chongqing, China	30.713	108.342	20
+Gharo	Sindh, Pakistan	24.742	67.585	20	Q5555786	Garho
+Gannavaram	Andhra Pradesh, India	16.541	80.802	19	Q5521417	ಗಣ್ಣಾವರಂ
+Olympic	Yau Tsim Mong, Hong Kong	22.319	114.157	19
+Tamenglong	Manipur, India	25.016	93.485	19	Q633446	টামেনগ্লং
+Gauting	Bavaria, Germany	48.069	11.377	19	Q32026564
+Old Jamestown	Missouri, United States	38.835	-90.285	19	Q7084289
+Gallipoli	Apulia, Italy	40.056	17.991	19	Q30025972
+Siwani	Haryana, India	28.909	75.615	19	Q1115964	ஷிவானி
+Gaj	Lower Silesia, Poland	51.08	17.04	19
+Gangjia	Chongqing, China	30.221	107.504	19
+Garches	Île-de-France, France	48.842	2.182	19	Q246199
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565
+Akbarpur	Kanpur Dehat, Uttar Pradesh, India	26.384	79.949	19	Q583899	اکبرپور، کانپور دیہات
+Gadhra	Jharkhand, India	22.747	86.245	19
+Gangapur	Rajasthan, India	25.22	74.26	19	Q1655885
+Galich	Kostroma Oblast, Russia	58.379	42.346	19	Q134375
+Gautier	Mississippi, United States	30.386	-88.612	19	Q1778760
+Garuva	Santa Catarina, Brazil	-26.027	-48.855	19
+Galappo	Manyara, Tanzania	-4.267	35.85	19	Q49350802	Galapo
+Goroka	Eastern Highlands Province, Papua New Guinea	-6.085	145.387	19	Q498192	Garoka
+Lali	Khuzestan, Iran	32.33	49.093	18	Q585002	دشت لالی
+Gálvez	Santa Fe, Argentina	-32.03	-61.221	18	Q2407577
+Gazipaşa	Antalya, Turkey	36.269	32.318	18	Q844779
+Olten	Solothurn, Switzerland	47.35	7.903	18
+Thakurganj	Bihar, India	26.427	88.131	18	Q720796	டாக்குர்கஞ்சு
+Dover	New Jersey, United States	40.884	-74.562	18	Q1088760	Old Tye
+Gandiaye	Kaolack, Senegal	14.244	-16.272	18	Q3095100
+Galaat el Andeless	Ariana Governorate, Tunisia	37.063	10.118	18	Q3051293	Galaat el Andless|Galas el Andeless|Galaat el Anndlès
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	Gāiratganj
+Gaolou	Gansu, China	34.761	104.677	18
+Gaurela	Chhattisgarh, India	22.754	81.901	18	Q1656742	Gaurella
+Gämi	Ahal, Turkmenistan	37.907	58.47	18	Q5625912	Gaemi
+Gatumba	Bujumbura Rural, Burundi	-3.333	29.25	18	Q5527537
+Parsian	Hormozgan, Iran	27.208	53.036	18	Q1763105	Gabandi|Gāvbandī
+Chegem	Kabardino-Balkariya Republic, Russia	43.567	43.585	18		Чегем Первый|Чегем
+Olho d’Água das Cunhãs	Maranhão, Brazil	-4.139	-45.119	18
+Garching	Bavaria, Germany	48.249	11.651	18	Q33437789
+Ocean Springs	Mississippi, United States	30.411	-88.828	18	Q1769542	Old Biloxi
+Gameleira	Pernambuco, Brazil	-8.584	-35.387	18	Q22020385	Gamelleira
+Gadani	Balochistan, Pakistan	25.119	66.732	18	Q984103
+Carigara	Eastern Visayas, Philippines	11.298	124.679	17	Q212969	Garigara
+Garba Tula	Isiolo County, Kenya	0.534	38.519	17	Q5521974
+Gavrilov-Yam	Yaroslavl Oblast, Russia	57.303	39.853	17	Q134315
+Fuyong	Guangdong, China	22.672	113.815	17	Q5510976	福永|福永街道
+Cambundi Catembo	Malanje, Angola	-10.075	17.551	17	Q1621393	Gaia
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991	Първомай
+Garhshankar	Punjab, India	31.215	76.141	17	Q1655903	Garshankar|Garhshanker
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Ganchesty
+Ga-Malakhe	KwaZulu-Natal, South Africa	-30.806	30.335	17
+Gandevi	Gujarat, India	20.812	72.998	17	Q721365	Ganadevi|ગણદેવી|गणदेवी
+Beltsville	Maryland, United States	39.035	-76.907	17	Q753707	Old Vansville
+Qasr Khiyar	Tripoli, Libya	32.697	13.846	17		Gasr Kiar|Gasr Chiar|Gasr Gefára
+Gadouan	Sassandra-Marahoue, Ivory Coast	6.656	-6.166	17
+Changlong	Chongqing, China	30.306	107.413	17	Q13699667	Gaoqiaoba
+Cohoes	New York, United States	42.774	-73.7	17	Q1380598	Ga-ha-oos
+Gargždai	Klaipėda County, Lithuania	55.71	21.394	16		Gardždai|Garždai|Gargzhday|Garsden|Gargždų
+Gainesville	Texas, United States	33.626	-97.133	16	Q979889
+Pindaí	Bahia, Brazil	-14.492	-42.687	16		Gamelleira
+Damiao	Chongqing, China	29.644	106.07	16	Q10935381	大庙|大庙镇
+Ayang-ni	South Hwanghae, North Korea	38.247	125.795	16	Q27245803	Gayō-ri
+Worcester Park	England, United Kingdom	51.38	-0.244	16	Q8034205	Old Malden
+Gansbaai	Western Cape, South Africa	-34.583	19.35	16	Q1493629	Gans Bay
+Olecko	Warmia-Masuria, Poland	54.034	22.507	16	Q950436	Oletzko
+Garwolin	Mazovia, Poland	51.897	21.615	16	Q583896	Garvolin
+Gagny	Bas-Sassandra, Ivory Coast	5.049	-6.745	16
+Guéret	New Aquitaine, France	46.172	1.872	16	Q188511	Garait
+Olsberg	North Rhine-Westphalia, Germany	51.356	8.489	16	Q32207430
+Gwaram	Jigawa State, Nigeria	11.277	9.884	16	Q49277517	Old Gwaram
+Gaoulou	Bas-Sassandra, Ivory Coast	5.033	-6.151	16	Q141197764	Gaoulo
+Gatesville	Texas, United States	31.435	-97.744	16	Q980595
+Galliate	Piedmont, Italy	45.479	8.698	16	Q30025963
+Stará Ľubovňa	Prešov Region, Slovakia	49.299	20.686	16	Q605521	Ólubló
+Old Swan	England, United Kingdom	53.414	-2.909	16	Q7085164
+Gaogu	Chongqing, China	29.396	108.066	16	Q13714827
+Ala-Buka	Jalal-Abad Region, Kyrgyzstan	41.41	71.486	15	Q1838800	Ola-Bo‘qa|Ola-Bo‘ka
+Dänew	Lebap, Turkmenistan	39.263	63.184	15	Q5320159	Galkynyş
+Magtymguly	Balkan, Turkmenistan	38.436	56.284	15	Q4139824	Garrygala
+Galanta	Trnava Region, Slovakia	48.19	17.727	15	Q460767
+Chernyanka	Belgorod Oblast, Russia	50.938	37.815	15	Q918845	Чернянка
+Voznesenivka	Luhansk, Ukraine	48.078	39.787	15	Q664445	Червонопартизанск|Червонопартизанськ
+Gangolli	Karnataka, India	13.65	74.671	15	Q5521176	Ganguli
+Ganye	Adamawa, Nigeria	8.435	12.051	15	Q5521544
+Gayéri	Est, Burkina Faso	12.648	0.493	15	Q1496612
+Gates-North Gates	New York, United States	43.165	-77.701	15	Q3460469
+Garot	Madhya Pradesh, India	24.323	75.652	15	Q426470
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Червоноармійське
+Găeşti	Dâmbovița County, Romania	44.717	25.317	15	Q16898239
+Gammel Virum	Capital Region, Denmark	55.79	12.47	15		Old Virum
+Chandapuram	Tamil Nadu, India	8.158	77.365	15		Ganapathipuram
+Gautampura	Madhya Pradesh, India	22.987	75.519	15	Q2546430
+Gamdi	Gujarat, India	22.572	72.968	15
+Gandhigram	Tripura, India	23.892	91.282	15
+Garacharma	Andaman and Nicobar, India	11.614	92.704	14
+Olpad	Gujarat, India	21.336	72.752	14	Q2726258
+Garhi	Madhya Pradesh, India	25.045	79.688	14
+Garhi Pūkhta	Uttar Pradesh, India	29.55	77.309	13	Q1656913
+Gandai	Chhattisgarh, India	21.667	81.1	13	Q1656707	গণ্ডাই
+Galpadar	Gujarat, India	23.097	70.125	13
+Gandhinagar	Maharashtra, India	16.707	74.3	13
+Odlabari	West Bengal, India	26.836	88.629	12	Q26780991	Oldābāri
+Gangavalli	Tamil Nadu, India	11.498	78.65	12	Q1656922
+Ganguvarpatti	Tamil Nadu, India	10.169	77.697	12
+Ganjam	Odisha, India	19.387	85.051	12	Q12422937
+Akodia	Madhya Pradesh, India	23.38	76.599	12	Q582235	اکودیا
+Gakulnagar	Tripura, India	23.712	91.257	11
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	টাৱাং
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	એન્ડ્રૉટ
+Gangaikondan	Tirunelveli Kattabo, Tamil Nadu, India	8.858	77.78	11	Q1656451	Gangalkondan|Gaingundaun
+Gariaband	Chhattisgarh, India	20.633	82.062	11	Q5523278
+Gavaravaram	Andhra Pradesh, India	16.716	81.083	10
+Gajsinghpur	Rajasthan, India	29.66	73.44	10.0		Gajesinghpura
+Ganj Muradabad	Uttar Pradesh, India	26.957	80.184	10.0	Q268045
+Olagadam	Tamil Nadu, India	11.566	77.643	10.0
+Garautha	Uttar Pradesh, India	25.572	79.298	9.5	Q1654825
+Ganeshpur	Maharashtra, India	21.15	79.644	9.2
+Gandhinagar	Tamil Nadu, India	12.955	79.141	9.1
+Radhakishorepur	Tripura, India	23.537	91.492	9.1		Gakulpur
+Gawan	Uttar Pradesh, India	28.42	78.352	8.7	Q1654847
+Gamharia	Madhya Pradesh, India	23.86	78.814	8.0		Gamiria Sagar
+Garhi Harsaru	Haryana, India	28.445	76.939	7.9	Q5523241
+Gangadharpur	West Bengal, India	22.76	88.22	7.9	Q19891544
+Gardhiwala	Punjab, India	31.741	75.756	7.6	Q1657028	Garhdīwāla
+Gamharia	Jharkhand, India	22.809	86.103	7.5		Gamaria
+Gandhisagar Colony	Madhya Pradesh, India	24.69	75.567	7.2		Gandhi Sagar Hydel Col
+Akalgarh	Sangrur, Punjab, India	29.821	75.891	7.0	Q585750	اکال گڑھ، لدھیانہ
+Galiakot	Rajasthan, India	23.52	74.02	6.9	Q1656995
+Gangaikondan	Cuddalore, Tamil Nadu, India	11.539	79.477	6.4
+Garimellapadu	Telangana, India	17.539	80.622	6.3
+Gandipuram	Tamil Nadu, India	8.18	77.445	6.1
+Wadrupnagar	Chhattisgarh, India	23.766	83.206	6.0		Garia
+Gajapatinagaram	Andhra Pradesh, India	18.279	83.336	5.7
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	Old Goa
+Garra	Madhya Pradesh, India	21.809	80.141	5.5
+Gargeswari	Karnataka, India	12.239	76.895	5.3
+Garhi	Rajasthan, India	23.59	74.148	5.2

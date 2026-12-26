@@ -1,0 +1,143 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Baghdad	Iraq	33.341	44.401	7216	Q1530	بغداد
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	臨沂
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	珠海市|珠海
+Beirut	Lebanon	33.893	35.502	1916	Q3820	بيروت
+Nowrangapur	Odisha, India	19.231	82.548	1221	Q2085319	நபராங்க்பூர்
+Sargodha	Punjab, Pakistan	32.086	72.674	976	Q855997	ਸਰਗੋਧਾ
+Jerusalem	Israel	31.769	35.216	972	Q1218	بيت المقدس
+Leshan	Sichuan, China	29.562	103.764	663	Q426868	乐山|乐山市
+Irkutsk	Irkutsk Oblast, Russia	52.296	104.291	624	Q6576	Иркутск|Иркутскай
+Hrodna	Grodnenskaya, Belarus	53.676	23.829	364	Q181376
+Murmansk	Russia	68.968	33.099	295	Q1763	рыбная столица
+Petah Tikva	Central, Israel	32.089	34.887	270	Q190828	بتاح تكفا
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	哈密地区|哈密市
+Sikar	Rajasthan, India	27.612	75.14	244	Q33334	सीकर|সীকর|ਸੀਕਰ
+Rybinsk	Yaroslavl Oblast, Russia	58.046	38.838	217	Q193413	Рыбинск
+Yingtan	Jiangxi, China	28.233	117	214	Q363076	鹰潭市
+Birjand	South Khorasan Province, Iran	32.866	59.221	197	Q193806	بيرجند
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248	ਸੰਭਲ
+Beersheba	Southern, Israel	31.252	34.791	187	Q41843	بئر السبع|بير السبع|بيئر شيبع|بير سبع|بئير شيڤع|بئير شيبع|بئير شيفع
+Paris 20 Ménilmontant	Île-de-France, France	48.865	2.398	185	Q2701404	XXe
+Bet Shemesh	Jerusalem, Israel	31.731	34.993	177	Q152449	بيت شيمش
+Bayji	Salah ad Din, Iraq	34.929	43.489	174	Q803712	بيجي
+Sitapur	Uttar Pradesh, India	27.562	80.683	164	Q922701	सीतापूर|सीतापुर|সীতাপুর|సీతాపూర్|સીતાપુર
+Dhamar	Yemen	14.543	44.405	160	Q955523	ذمار
+Xinqiao	Shanghai, China	31.065	121.308	156	Q2164997	新桥|新桥镇
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	સીવાન
+Baidoa	Bay, Somalia	3.114	43.65	130	Q506578	بيدوا
+Niihama	Ehime, Japan	33.96	133.305	123	Q386628	新居浜|新居浜市
+Sambrial	Punjab, Pakistan	32.478	74.353	120	Q3246527	ਸੰਬੜਿਆਲ
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	新工街道
+Bishah	'Asir Region, Saudi Arabia	20.001	42.605	116	Q97290752	بيشة
+Zhuji	Zhejiang, China	29.719	120.242	111	Q198222	诸暨|诸暨市
+Marugame	Kagawa, Japan	34.283	133.783	110	Q460835	丸亀市|丸亀
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	सीहोर
+Baghlan	Afghanistan	36.131	68.708	108	Q732879	بغلان|بغلان جديد
+Sardarshahar	Rajasthan, India	28.441	74.491	96	Q2718805	সর্দারশাহার|સરદારશહેર|सरदार शहर|ಸರ್ದಾರ್ಷಹರ್|ସର୍ଦାରସହର|సర్దార్ షెహర్
+Hradec Králové	Hradec Králové Region, Czechia	50.209	15.833	91	Q180139
+Biyala	Kafr el-Sheikh, Egypt	31.174	31.222	89	Q6022753	بيلا
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	ਸੰਗਰੂਰ
+Raanana	Central, Israel	32.184	34.874	83	Q309164	רעננה
+Khrustalnyi	Luhansk, Ukraine	48.142	38.924	80	Q612773	Hrusztalnij
+Birkhadem	Algiers, Algeria	36.715	3.05	72	Q2904515	بئر خادم
+Yongfeng	Hunan, China	27.455	112.169	71	Q11130939	永丰
+Bir el Ater	Tébessa, Algeria	34.745	8.06	71	Q2904370	بئر العاتر|بير العاتر
+Sitamarhi	Bihar, India	26.594	85.491	68	Q2360633	সীতামঢ়ী|સીતામઢી|सीतामढ़ी|सीतामढी|ਸੀਤਾਮੜ੍ਹੀ|సీతామర్చి
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Ирпень
+Rath	Uttar Pradesh, India	25.595	79.567	62	Q3930467	ରଥ|રથ
+Sirhind	Punjab, India	30.643	76.384	61	Q2672955	सरहिंद फतेहगढ़|ਸਰਹਿੰਦ
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341	ونی، مہاراشٹر
+Bayt Lahya	Gaza Strip, Palestinian Territory	31.546	34.495	57	Q803986	بيت لاهيا
+Raxaul	Bihar, India	26.98	84.851	56	Q2087576	রক্সৌল|रक्सौल|రక్సాల్ నగరం
+Rîbniţa	Transnistria, Moldova	47.768	29.01	55	Q216363	Рыбница
+Rybatskoye	Leningradskaya Oblast', Russia	59.839	30.499	55	Q2536740	Рыбацкое
+Ghatal	West Bengal, India	22.662	87.734	55	Q1707341	ಘತಾಲ್|ఘతల్
+Sidhi	Madhya Pradesh, India	24.404	81.88	54	Q2483850	सीधी|સીધી
+Nasirabad	Rajasthan, India	26.305	74.734	52	Q3870501	நசிராபாத்
+Bijar	Kurdistan Province, Iran	35.867	47.605	50	Q720596	بيجار
+'Akra	Nineveh, Iraq	36.734	43.88	50		بيوك
+Arashiyama	Kyoto, Japan	35.015	135.678	50	Q2859566	嵐山
+Changsha	Guangdong, China	22.381	112.685	50	Q14372478	开平
+Gangu Chengguanzhen	Gansu, China	34.736	105.326	50	Q31853714	甘古城关镇
+Hruzkyi	Donetsk, Ukraine	48.065	37.936	50
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		רעות
+Niitsu-honcho	Niigata, Japan	37.8	139.122	50	Q17229560	新津市|新津本町
+Sado	Niigata, Japan	38.025	138.359	50		佐渡
+Xigang	Ningxia, China	38.553	106.348	50	Q10879735	习岗
+Yongxin	Chongqing, China	28.967	106.533	50	Q11132145	永新|永新镇
+Sardhana	Uttar Pradesh, India	29.146	77.614	50	Q2307984	सरधना|ಸರ್ಧಾನಾ|સરધાના|సర్ధనా
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610
+Takahama	Aichi, Japan	34.917	136.983	49	Q49368725	高浜市|高浜
+Okhtyrka	Sumy, Ukraine	50.309	34.895	47	Q1013471	Ахтырка
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	ᱠᱷᱚᱨᱫᱟ
+Akhtubinsk	Astrakhan Oblast, Russia	48.283	46.165	45	Q104201	Ахтубинск
+Balykchy	Issyk-Kul, Kyrgyzstan	42.46	76.187	43	Q805876	Рыбачье
+Kasai	Hyogo, Japan	34.926	134.845	43~	Q851155	加西
+Dhaka	Bihar, India	26.675	85.167	42	Q1257018	ڈھاکا
+Bitkine	Guéra, Chad	11.98	18.214	42	Q2594463	بتكين
+Irbit	Sverdlovsk Oblast, Russia	57.669	63.071	42	Q143079	Ирбит
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932	ਸੰਗਰੀਆ
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537	Ахангаран
+Sarangpur	Madhya Pradesh, India	23.567	76.473	37	Q2548329	সরঙ্গপুর
+Bayt Hanun	Gaza Strip, Palestinian Territory	31.535	34.536	37	Q74176	بيت حنون|بيت حانون
+Rawatsar	Rajasthan, India	29.267	74.403	35	Q667224	ரவாட்சர்
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	সীরকাজি
+Bayt al Faqih	Al Hudaydah, Yemen	14.516	43.324	34	Q579291	بيت الفقيه
+Sasaguri	Fukuoka, Japan	33.616	130.551	31	Q1206130	篠栗|篠栗町
+Sarkhej	Gujarat, India	22.983	72.502	30	Q3107283	सरखेज
+Qarek	Xinjiang, China	38.372	76.99	30		恰热克
+Bethlehem	West Bank, Palestinian Territory	31.705	35.204	29	Q5776	بيت لحم
+Guanzhuang	Chongqing, China	28.508	109.011	29	Q10948384	官庄|官庄镇
+Arai	Niigata, Japan	37.001	138.226	27	Q11501233	新井
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	بينجوين
+Beit Hanina	West Bank, Palestinian Territory	31.83	35.225	27	Q2919614	بيت حنينا
+Bi’r al ‘Abd	North Sinai, Egypt	31.019	33.01	26	Q5605018	بئر العبد|بير العبد
+Iradan	Batken, Kyrgyzstan	40.267	72.1	26	Q15228786	Ирадан
+Susaki	Kochi, Japan	33.395	133.291	26	Q49368556	須崎市|須崎
+Batabo	Aleppo, Syria	36.134	36.74	26		بتبو
+Kinzan	Chungcheongnam-do, South Korea	36.103	127.489	25	Q50216	금산
+Chenjiaba	Chongqing, China	30.808	108.408	25		陈家坝|陈家坝街道
+Kanowit	Sarawak, Malaysia	2.1	112.15	25	Q333774	加拿逸
+Khromtau	Aktobe, Kazakhstan	50.252	58.436	24	Q1087785	Hromtau
+Injambakkam	Tamil Nadu, India	12.916	80.249	23	Q1753737	ஈஞ்சம்பாக்கம்
+Yongle	Chongqing, China	31.01	109.505	22	Q11131042	永乐|永乐镇
+Aghsu	Agsu, Azerbaijan	40.57	48.401	22	Q1983868	Ахсу
+Ghatanji	Maharashtra, India	20.142	78.313	21	Q1707151	ಘತನ್ಜಿ|ఘతాంజి
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292	सरछिप
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	بيبلوس
+Sarwar	Rajasthan, India	26.243	75.129	20		सरवाड़
+Bet She'an	Northern, Israel	32.497	35.496	20	Q152368	بيسان
+Saraipali	Chhattisgarh, India	21.315	83.006	20	Q2559019	সরাইপালি|સરાઈપલી|सरायपाली|ಸರಾಯಿಪಾಲಿ|ସରାଇପାଳି
+Sawar	Rajasthan, India	25.756	75.223	20	Q2544188	सरवाड़|ಸರ್ವರ್|సర్వార్|સરવર
+Akhtyrskiy	Krasnodar Krai, Russia	44.855	38.303	19	Q341115	Ахтырский
+Sardulgarh	Punjab, India	29.692	75.236	19	Q2546476	सरदूलगढ़|ਸਰਦੂਲਗੜ੍ਹ
+Rybnoye	Ryazan Oblast, Russia	54.725	39.513	19	Q193419	Рыбное
+Mengman	Yunnan, China	22.322	100.888	19		勐满
+Hrubieszów	Lublin, Poland	50.805	23.893	19	Q924103
+Gaolou	Gansu, China	34.761	104.677	18		高楼
+Hranice	Olomouc Region, Czechia	49.548	17.735	18	Q638306
+Ranzan	Saitama, Japan	36.055	139.315	18		嵐山町|嵐山
+Sarai Mir	Uttar Pradesh, India	26.027	82.918	18	Q2717644	सरायमीर
+Akhaltsikhe	Samtskhe-Javakheti, Georgia	41.64	42.986	17	Q212546	Ахалцихе
+Sarai Aquil	Uttar Pradesh, India	25.379	81.51	17	Q2717527	सराय अकील
+Ryl'sk	Kursk Oblast, Russia	51.571	34.683	17	Q193425	Рыльск
+Seka	Bueng Kan, Thailand	17.929	103.955	16	Q28722399	เซกา
+Bayt Jala	West Bank, Palestinian Territory	31.715	35.188	16	Q803984	بيت جالا
+Ahal	Turkmenistan	38.22	58.016	16		Ахал
+Even Yehuda	Central, Israel	32.272	34.886	15	Q2915760	אבן יהודה
+Sayama	Kyoto, Japan	34.875	135.75	15		佐山
+Begova	Duhok, Iraq	37.237	43.163	15		بيكوفا
+Nazira	Assam, India	26.916	94.736	14	Q2733289	நசீரா
+Saraikela	Jharkhand, India	22.7	85.931	14	Q2575928	সরাইকেল্লা|સરાઈકેલા ખરસાવાં|सराइकेला|సరాయికేలా
+Sitamau	Madhya Pradesh, India	24.015	75.353	14	Q1815885	সীতামউ|सीतामऊ|సీతాము
+Sirmaur	Madhya Pradesh, India	24.836	81.364	12	Q1928918	সীরমর
+Sargur	Karnataka, India	12	76.396	11	Q7423978	सरगूर|ಸರಗೂರು
+Solim	Goa, India	15.615	73.767	11	Q2734452	સીઓલીમ
+Bidadi	Karnataka, India	12.799	77.387	9.9	Q462496	بيداڑى
+Sarupathar	Karbi Anglong, Assam, India	26.206	96.81	9.8	Q638291	সৰুপথাৰ|সরুপথার|सरुपथार
+Mustafabad	Haryana, India	30.202	77.149	9.0	Q3868703	सरस्वती नगर
+Sarila	Uttar Pradesh, India	25.776	79.675	8.0	Q2717870	ସରିଲା
+Seethanagaram	Andhra Pradesh, India	17.177	81.692	7.8	Q3420857	సీతానగరం|સીતાનગરમ|सीथानागरम|സീതനഗരം മണ്ഡൽ
+Sorbhog	Assam, India	26.486	90.886	7.6	Q584306	সৰভোগ|સરભોગ|सरभोग|ਸਰਭੋਗ
+Sardarpur	Madhya Pradesh, India	22.666	74.977	7.3	Q2546396	সরদারপুর|સરદારપુર|सरदारपुर|ಸರ್ದಾರ್ಪುರ್|సర్దార్పూర్

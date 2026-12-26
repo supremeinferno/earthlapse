@@ -1,0 +1,889 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	Peping|Pei-p'ing|Pei-ching-shih|Pei-ching|Pei-p'ing-shih|Peking
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Puyün
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	哈爾濱
+Pudong	Shanghai, China	31.24	121.501	5682	Q125378	P’u-tung
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Petrograd|Peterburg|Petrogrado
+Peshawar	Khyber Pakhtunkhwa, Pakistan	34.008	71.578	4759	Q1113311
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	Pueblo Los Angelos|Pueblo De Los Angeles
+Pujiang	Zhejiang, China	29.457	119.889	3590	Q1335006	P’u-yang-chen|P’u-chiang-hsien-ch’eng|P’u-chiang|Pukianghsien|Pukiang|Puyang Jiedao
+Ankara	Turkey	39.92	32.854	3517	Q3640	Анкара
+Tangshan	Hebei, China	39.644	118.183	3372	Q58422	唐山市|唐山
+Busan	South Korea	35.102	129.03	3285	Q16520	Pusan
+Pune	Maharashtra, India	18.52	73.855	3124	Q1538	Puna
+Kaohsiung	Takao, Taiwan	22.616	120.313	2738	Q181557	高雄市|高雄巿|高雄
+Perth	Western Australia, Australia	-31.952	115.861	2384	Q3183
+Puning	Guangdong, China	23.311	116.169	1999	Q1346536	P’u-ning-hsien
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Puyanghsien
+Puebla	Mexico	19.048	-98.207	1692	Q125293
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Pēniki|Pumpkinsville
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850
+Putian	Fujian, China	25.439	119.01	1539	Q68579	P’u-t’ien|P’u-t’ien-hsien|P’u-t’ien-hsien-ch’eng|Putyen shehiri
+Porto Alegre	Rio Grande do Sul, Brazil	-30.033	-51.23	1488	Q40269	Puerto Alegre
+Antalya	Turkey	36.908	30.696	1335	Q6487	Анталия
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	ଘଜିଆବାଦ
+Pekanbaru	Riau, Indonesia	0.517	101.442	1168	Q7786
+Pest	Budapest, Hungary	47.5	19.083	1002	Q210205
+San Jose	California, United States	37.339	-121.895	997~	Q16553	Pueblo De San Jose De Guadalupe|Pueblo De Alvarado
+Perm	Perm Krai, Russia	58.01	56.25	982	Q915
+Bengbu	Anhui, China	32.941	117.361	973	Q360069	Peng-pu
+Benxi	Liaoning, China	41.289	123.765	865	Q75091	Penki|Pen-ch’i-hu|Pen-hsi|Pen-ch’i|Pen Shi|Pen-ch’i-shih|Pen-ch’i-hsien|Penkihu|Pen-hsi-shih
+Shangyu	Zhejiang, China	30.016	120.871	840	Q1023800	Pekwan
+João Pessoa	Paraíba, Brazil	-7.115	-34.863	818	Q167436
+Petaling Jaya	Selangor, Malaysia	3.107	101.607	808	Q864965
+San Pedro Sula	Cortés Department, Honduras	15.506	-88.026	801	Q274584
+Anshun	Guizhou, China	26.25	105.933	765	Q486149	P’u-ting
+Andijon	Andijan Region, Uzbekistan	40.783	72.351	748	Q487656	Андижан|Андижон
+Binzhou	Shandong, China	37.367	118.017	683	Q373687	Pei-chen
+Puducherry	India	11.934	79.83	657	Q639421	Puduvai|Puduchcheri|Puducherri
+Puyang	Henan, China	35.756	115.044	656	Q404484
+Portland	Oregon, United States	45.523	-122.676	653	Q6106	Puddletown
+Makhachkala	Dagestan, Russia	42.978	47.5	596	Q5168	Petrovsk-Port
+Pelentong	Johor, Malaysia	1.524	103.824	584	Q7204554	Pelentung
+Iskandar Puteri	Johor, Malaysia	1.393	103.623	576	Q4650216
+Puente Alto	Santiago Metropolitan, Chile	-33.612	-70.576	568	Q51594
+Sungai Petani	Kedah, Malaysia	5.647	100.488	545	Q939738
+Beihai	Guangxi, China	21.483	109.115	525	Q210365	Pei-hai-shih|Pei-hai
+Penza	Penza Oblast, Russia	53.196	45.011	524	Q5540	Pensa
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824	Periyār
+Mukim Pulai	Johor, Malaysia	1.533	103.667	506	Q61085248
+Pereira	Risaralda Department, Colombia	4.814	-75.695	467	Q51111
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Pei-feng|Pei-feng-hsien
+Bei’an	Heilongjiang, China	48.267	126.6	436	Q814616	Pei-an|Pei-an-shih|Pehanchen|Pei-an-chen|Pei-an-hsien
+Awasa	Sidama Region, Ethiopia	7.062	38.476	422	Q755765	ሀዋሳ
+Petrolina	Pernambuco, Brazil	-9.399	-40.501	418	Q842143
+San-Pedro	Bas-Sassandra, Ivory Coast	4.749	-6.636	391	Q609831
+Pétionville	Ouest, Haiti	18.512	-72.285	377	Q1001440	Petyon-Vil
+Puchong	Selangor, Malaysia	3	101.617	375	Q7258228
+Puerto Cruz	Anzoátegui, Venezuela	10.214	-64.633	370	Q379509	Puerto la Cruz
+Petare	Miranda, Venezuela	10.477	-66.808	365	Q983946
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Perovsk
+Pengze	Jiangxi, China	29.899	116.546	350	Q1335508	P’eng-tse|P’eng-tse-hsien|Pengtseh-hsien|Pengtsch|P’eng-tse-hsien-ch’eng|Pengtseh
+Punasa	Madhya Pradesh, India	22.235	76.393	350	Q26780895
+San Pedro	Calabarzon, Philippines	14.36	121.047	349	Q75933
+Camagüey	Cuba	21.381	-77.917	348	Q115329	Puerto Principe
+Pizhou	Jiangsu, China	34.311	117.95	343	Q1342853	P’ei-hsien|Peixian
+Pelotas	Rio Grande do Sul, Brazil	-31.77	-52.341	336	Q109188
+Pucallpa	Ucayali, Peru	-8.379	-74.554	326	Q217071	Pulcalla|Pucalpa|Pukallpa
+Birkenhead	England, United Kingdom	53.393	-3.015	325	Q746718	Penbedw
+Pekalongan	Central Java, Indonesia	-6.889	109.675	325	Q11026
+New Delhi	Delhi, India	28.621	77.215	318	Q987	ନୂଆ ଦିଲ୍ଲୀ
+Coatzacoalcos	Veracruz, Mexico	18.149	-94.445	311	Q502023	Puerto Mexico
+Ciudad del Este	Alto Paraná Department, Paraguay	-25.504	-54.651	302	Q192235	Puerto Presidente Stroessner
+Valladolid	Castille and León, Spain	41.655	-4.724	301	Q8356	Pucela
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Шолжа-ГӀала
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926
+Petrópolis	Rio de Janeiro, Brazil	-22.505	-43.179	295	Q189043
+Dindigul	Tamil Nadu, India	10.369	77.98	293	Q853945	ڈنڈیگل
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Perre
+Purnia	Bihar, India	25.779	87.474	282	Q1771762	Purnea
+Pematangsiantar	North Sumatra, Indonesia	2.959	99.069	279	Q5979	Pematangsieantar
+Petrozavodsk	Karelia, Russia	61.785	34.347	279	Q1895
+Komsomolsk-on-Amur	Khabarovsk, Russia	50.55	137.01	276	Q154801	Permskoye
+Turpan	Xinjiang, China	42.948	89.179	273	Q192564	吐鲁番县|吐鲁番
+Petah Tikva	Central, Israel	32.089	34.887	270	Q190828	Petah Tikwah|Pethah Tiqvā|Petaẖ Tiqwa|Petach Tikva|Petaẖ Tiqva
+Manta	Manabí, Ecuador	-0.949	-80.731	264	Q990738	Puerto de Manta
+St. Petersburg	Florida, United States	27.771	-82.679	257~	Q49236
+Suihua	Heilongjiang, China	46.648	126.967	252	Q349985	Pei-t’uan-lin-tzu|Pei-lin-tzu
+Puerto Montt	Los Lagos Region, Chile	-41.469	-72.942	246	Q36214
+Bago	Bago Region, Myanmar	17.335	96.481	244	Q800122	Pegu
+Puente de Vallecas	Madrid, Spain	40.394	-3.662	244	Q2003054
+Angarsk	Irkutsk Oblast, Russia	52.56	103.914	243	Q103565	Ангарск
+Pathein	Ayeyarwady, Myanmar	16.779	94.732	237	Q870103	Puthein
+Nizhnekamsk	Tatarstan Republic, Russia	55.638	51.815	234	Q172657	Анат Кама
+Pemba	Cabo Delgado Province, Mozambique	-12.974	40.518	233	Q498048
+Purwokerto	Central Java, Indonesia	-7.421	109.234	230	Q650908	Purwakerta
+Ashdod	Southern, Israel	31.792	34.65	229	Q171639	אשדוד
+Puerto Vallarta	Jalisco, Mexico	20.617	-105.23	224	Q853258
+Puerto Princesa	Mimaropa, Philippines	9.739	118.735	223	Q111739	Puerta Princesa
+Kanchipuram	Tamil Nadu, India	12.835	79.7	222	Q212332	ᱠᱟᱸᱪᱤᱯᱩᱨᱚᱢ
+San Pedro de Macorís	Dominican Republic	18.454	-69.309	218	Q680596
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Pétervárad
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	Peitzemiao|Pei-tzu-miao|Pei-tzu-fu
+Nandyal	Andhra Pradesh, India	15.478	78.484	211	Q1772751	నంద్యాల|नंद्याल|ನಂದ್ಯಾಲ
+Punggol	Singapore	1.414	103.907	204	Q7260156
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Petit Rochelle|Petit Rocher|Petit Roche
+Tallahassee	Florida, United States	30.438	-84.281	202	Q37043	Pueblo Nueva
+Petropavl	North Kazakhstan, Kazakhstan	54.873	69.151	201	Q488379	Petropawlowsk
+Puri	Odisha, India	19.798	85.825	201	Q207799
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	Pech Morena
+Beiliu	Guangxi, China	22.707	110.349	200	Q814748	Pei-liu|Pei-liu-hsien
+Saidpur	Rangpur Division, Bangladesh	25.778	88.892	199	Q3347049	সৈয়দপুর
+Peicheng	Jiangsu, China	34.736	116.925	195	Q1361247	Peixian|P’ei|P’ei-hsien|P’ei-ch’eng-chen
+Hepu	Guangxi, China	21.659	109.2	193	Q1268277	合浦
+Angren	Tashkent Region, Uzbekistan	41.017	70.144	191	Q542966	Ангрен
+Peoria	Arizona, United States	33.581	-112.237	191	Q51686
+Beipiao	Liaoning, China	41.792	120.779	190	Q814826	Pei-p’iao|Pei-p’iao-chen|Pei-p’iao-hsien|Pehpiao
+Pemalang	Central Java, Indonesia	-6.892	109.383	184	Q10624
+Petropavlovsk-Kamchatsky	Kamchatka, Russia	53.064	158.628	181	Q7951	Petropavlovsk|Petropavlovsk Kamchatski|Petropavlovsk-Kamchatskiy
+Kyaukpyu	Rakhine, Myanmar	19.428	93.551	180	Q2362035	ကျောက်ဖြူမြို့
+Purwakarta	West Java, Indonesia	-6.557	107.443	179	Q1199917
+Puerto Cabello	Carabobo, Venezuela	10.473	-68.013	174	Q995695
+Sakura	Chiba, Japan	35.717	140.233	174	Q498011	佐倉市|佐倉
+Prizren	Kosovo	42.214	20.74	171	Q200061	Përzeren|Perzerin
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	אשקלון
+Pembroke Pines	Florida, United States	26.003	-80.224	167	Q370972
+Piraeus	Attica, Greece	37.942	23.646	164	Q58976	Peiraiá|Peiraieus|Peiraievs|Peiraeus
+Peterborough	England, United Kingdom	52.574	-0.248	163	Q172438	Peterbrough|Petersborough
+Rubtsovsk	Altai Krai, Russia	51.515	81.206	161	Q193380	Рубцовск
+Taunggyi	Shan State, Myanmar	20.789	97.038	160	Q1075566	တောင်ကြီးမြို့
+Perbaungan	North Sumatra, Indonesia	3.568	98.956	157	Q3361933
+Nalgonda	Telangana, India	17.054	79.267	154	Q1949850	नलगोंडा|நல்கொண்டா|నల్గొండ|नल्गोण्डा-नगरम्|नल्गोंडा|ನಲ್ಗೊಂಡ
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	Purbandar
+Washington Heights	New York, United States	40.85	-73.935	153	Q1370292	Pen-a-bick
+Beining	Liaoning, China	41.596	121.793	152	Q814966	Pei-chen|Pechen|Pehchen|Pei-chen-hsien
+Sasaram	Bihar, India	24.949	84.016	147	Q1949410	ಸಸ್ಸರಾಮ್
+Debre Birhan	Amhara, Ethiopia	9.68	39.533	147	Q1181637	ደብረ ብርሃን
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Pečuj|Peçuy-
+Puerto Cortez	Cortés Department, Honduras	15.826	-87.93	142	Q673089	Puerto Caballo|Puerto Cortés|Puerto de Caballos
+Punto Fijo	Falcón, Venezuela	11.692	-70.199	142	Q1020279
+Potosí	Potosí Department, Bolivia	-19.584	-65.753	141	Q35045	Putusi
+Peristeri	Attica, Greece	38.015	23.692	140	Q652895
+Petapa	Guatemala	14.502	-90.562	135	Q921966
+Pervouralsk	Sverdlovsk Oblast, Russia	56.905	59.944	134	Q19157
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Pu-t’e-ha-ch’i
+San Pedro Garza García	Nuevo León, Mexico	25.662	-100.403	132	Q1944489
+Puno	Peru	-15.84	-70.022	129	Q232842	Punu
+Rustavi	Kvemo Kartli, Georgia	41.563	44.979	128	Q182521	Рустави
+Pulong Santa Cruz	Calabarzon, Philippines	14.273	121.076	127	Q75938	Pulong Santa Rosa
+Puerto Ayacucho	Amazonas, Venezuela	5.66	-67.583	126	Q372920
+Saint Peters	England, United Kingdom	51.367	1.417	125	Q7595373
+Debre Tabor	Amhara, Ethiopia	11.85	38.017	125	Q163619	ደብረ ታቦር
+Rudnyy	Kostanay, Kazakhstan	52.972	63.111	124	Q1008853	Рудный
+Puruliya	West Bengal, India	23.331	86.363	123	Q307442	Purulia
+San Pedro de la Paz	Biobio, Chile	-36.839	-73.1	122	Q19344
+Ondjiva	Cunene, Angola	-17.067	15.733	122	Q635045	Pereira de Eca|Pereira d’Eca
+Ruse	Bulgaria	43.849	25.953	121	Q160173	Русе
+Perugia	Umbria, Italy	43.112	12.389	120	Q3437	Pérouse|Perusa
+Pescara	Abruzzo, Italy	42.458	14.203	120	Q2704
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885	Pehlevi
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	Pedda Uppal
+Pudukkottai	Tamil Nadu, India	10.381	78.821	118	Q921719	Pudukotah|Pudukattai
+Tigwav	Ouest, Haiti	18.431	-72.865	118	Q2009853	Petit Goâve
+Punta Arenas	Region of Magallanes, Chile	-53.163	-70.909	117	Q51599
+Novo-Peredelkino	Moscow, Russia	55.645	37.336	116	Q2364381	Peredelkino
+Peoria	Illinois, United States	40.694	-89.589	115	Q233129
+Punta Cardón	Falcón, Venezuela	11.658	-70.215	114	Q3410865	Puerto Cardon
+Petržalka	Bratislava Region, Slovakia	48.123	17.129	112	Q1013328
+Pulilan	Central Luzon, Philippines	14.902	120.849	111	Q54761
+Nandurbar	Maharashtra, India	21.367	74.241	111	Q2087583	नंदूरबार|ನಂದರ್ಬಾರ್|नंदुरबार|નંદરબાર|నందూర్బార్
+Perpignan	Occitanie, France	42.698	2.895	111	Q6730	Perpinyà|Perpinhan|Perpinyà la Catalana
+São Pedro da Aldeia	Rio de Janeiro, Brazil	-22.839	-42.103	111	Q581213
+Pelabuhanratu	West Java, Indonesia	-6.987	106.551	110	Q1154707	Pelabuanratu
+Pueblo	Colorado, United States	38.254	-104.609	109	Q675576
+Pearland	Texas, United States	29.564	-95.286	109	Q982550
+Taungoo	Bago Region, Myanmar	18.943	96.434	107	Q1193412	တောင်ငူမြို့
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	P’u-lan-tien-chen|P’u-lan-tien
+Prabumulih	South Sumatra, Indonesia	-3.434	104.231	103	Q8133	Peraboemoelih|Perabumulih
+Kashipur	Uttarakhand, India	29.214	78.957	103	Q1026180	ᱠᱟᱥᱤᱯᱩᱨ
+Pushkino	Moscow Oblast, Russia	55.995	37.829	103	Q184322
+Sungai Penuh	Jambi, Indonesia	-2.056	101.391	102	Q7592
+Putatan	National Capital Region, Philippines	14.399	121.05	102	Q25112769
+Los Puertos de Altagracia	Zulia, Venezuela	10.715	-71.522	102	Q10319806
+Perling	Johor, Malaysia	1.481	103.684	101	Q105560198
+Albany	New York, United States	42.653	-73.756	101	Q24861	Pempotuwuthut|Pem-pot-a-wut-hut
+Pechersk	Kyiv City, Ukraine	50.444	30.523	101	Q1585799	Pecserszkij kerület
+Puerto Barrios	Izabal Department, Guatemala	15.727	-88.598	101	Q991400
+Punta Cana	La Altagracia Province, Dominican Republic	18.582	-68.404	100	Q1568095
+Kasganj	Uttar Pradesh, India	27.809	78.646	99	Q2019118	ᱠᱟᱥᱜᱚᱸᱡᱽ
+Talara	Piura, Peru	-4.577	-81.272	99	Q723584	Puerto Talara
+Penzing	Vienna, Austria	48.2	16.267	98	Q1423660
+Ventura	California, United States	34.278	-119.293	97	Q490434	Pueblo de Canoas|Pueblo De las Canoas
+Sanand	Gujarat, India	22.992	72.382	96	Q2228906	ಸನಂದ್|సనంద్
+Río Gallegos	Santa Cruz, Argentina	-51.625	-69.252	96	Q44242	Puerto Gallegos|Puerto Río Gallegos
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	Pueblo de la Concepcion|Puutsiyumah
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959	Purli Vaijnath|Purli
+Budapest XVIII. kerület	Budapest, Hungary	47.444	19.176	93	Q11384977	Pestszentlőrinc‑Pestszentimre
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947
+Pergamino	Buenos Aires, Argentina	-33.891	-60.575	91	Q921239
+Fulad Shahr	Isfahan, Iran	32.487	51.397	88	Q80816	Pūlād Shahr
+Puli	Taiwan	23.966	120.97	86	Q706544	P’u-li-chieh|P’u-li
+Potiskum	Yobe State, Nigeria	11.714	11.081	86	Q3309364	Putuskum
+Poitiers	New Aquitaine, France	46.583	0.343	86	Q6616	Peitieus
+Peterborough	Ontario, Canada	44.3	-78.316	86	Q776930
+Dengzhou	Shandong, China	37.808	120.759	85	Q14763425	P’eng-lai-hsien|Penglai|Penglai Shi
+Puerto Maldonado	Madre de Dios, Peru	-12.589	-69.199	85	Q541435
+Sidi Kacem	Rabat-Salé-Kénitra, Morocco	34.221	-5.708	83	Q2089594	Petitjean|Pettijean
+Anzhero-Sudzhensk	Kuzbass, Russia	56.076	86.024	83	Q103620	Анжеро-Судженск
+Pernik	Bulgaria	42.597	23.033	82	Q185289
+Piotrkow Trybunalski	Łódź Voivodeship, Poland	51.405	19.703	80	Q158004	Petrokov|Petrikau
+Purmerend	North Holland, The Netherlands	52.505	4.96	80	Q9954	Purmerein
+Zrenjanin	Vojvodina, Serbia	45.384	20.382	80	Q201125	Petrovgrad
+Putatan	Sabah, Malaysia	5.926	116.061	78	Q1011949
+Milpitas	California, United States	37.428	-121.907	78	Q927510	Penitencia
+Putney	England, United Kingdom	51.461	-0.218	77	Q2465220
+Pedro Juan Caballero	Amambay Department, Paraguay	-22.549	-55.739	75	Q849292
+Perris	California, United States	33.783	-117.229	75	Q983609
+Prilep	North Macedonia	41.346	21.554	74	Q157032	Perlepé|Perlepes
+Peterhof	St. Petersburg, Russia	59.883	29.9	73	Q178310	Petergof
+Shostka	Sumy, Ukraine	51.864	33.473	73	Q1000454	Шостка
+Pusad	Maharashtra, India	19.913	77.578	73	Q2724580
+Purley	England, United Kingdom	51.337	-0.112	72	Q2118905
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Шолжа-пхье
+Peckham	England, United Kingdom	51.474	-0.07	72	Q2690524
+Ishimbay	Bashkortostan Republic, Russia	53.448	56.039	70	Q143376	Ишимбай
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Антиофілас|Антифіла
+Xiaoshi	Liaoning, China	41.297	124.121	69	Q8044300	Pen-ch’i-hsien|Pen-hsi|Pen-hsi-hsien|Pen-ch’i
+Ishim	Tyumen Oblast, Russia	56.113	69.487	68	Q143334	Ишим|Ишем
+Fuqing	Fujian, China	25.729	119.375	67	Q262208	Putsinghsien
+Przemyśl	Subcarpathia, Poland	49.785	22.767	67	Q208473	Peremyshl’|Peremishl’
+Puliyankudi	Tamil Nadu, India	9.175	77.398	66	Q2230511	Puliyangudi|Puliangudi
+Saint Charles	Missouri, United States	38.784	-90.481	66	Q773432	Petit Cotes
+Pulivendla	Andhra Pradesh, India	14.421	78.225	66	Q2228545	Pulivendula
+Puerto Madryn	Chubut, Argentina	-42.768	-65.038	65	Q748028
+Rossosh	Voronezh Oblast, Russia	51.121	38.512	64	Q16692697	Pervaya Rossosh’
+Punta Alta	Buenos Aires, Argentina	-38.88	-62.075	64	Q603592
+Budapest XX. kerület	Budapest, Hungary	47.437	19.101	63	Q851057	Pesterzsébet
+Limón	Limón Province, Costa Rica	9.991	-83.036	63	Q30620	Puerto Limón
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	ᱠᱟᱱᱱᱩᱨ
+Haverhill	Massachusetts, United States	42.776	-71.077	63	Q54132	Pentuckett|Pentucket
+Puerto Peñasco	Sonora, Mexico	31.317	-113.538	63	Q746968	Punta Peñasco|Punta Penasca
+Pervomaysk	Mykolaiv, Ukraine	48.045	30.848	62	Q1025181	Pervomaisk
+Mohammadia	Mascara, Algeria	35.589	0.069	62	Q2214777	Perrégaux
+Petrodvorets	St. Petersburg, Russia	59.896	29.801	62	Q178310	Petergof
+Yongning	Guangxi, China	22.761	108.484	62	Q7259786	P’u-maio|P’u-miao-chen|P’u-ching-hsü|P’u-miao-hsü|P’u-ching|Pu chi|P’u-ching-chen|Pumiao|Pumiao Zhen
+Punta de Mata	Monagas, Venezuela	9.691	-63.609	61	Q631483	Punta de Mota
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662	糸満
+Petaluma	California, United States	38.232	-122.637	60	Q720087	Petaloma
+Ostankinskiy	Moscow, Russia	55.83	37.616	60	Q2704188	Pushkinskoye
+Putra Heights	Selangor, Malaysia	2.994	101.573	60	Q7262399
+Petroúpolis	Attica, Greece	38.042	23.685	59	Q1997297
+Pestlőrinc	Budapest, Hungary	47.43	19.216	59	Q980114	Pestszentlőrinc
+Nuzvid	Andhra Pradesh, India	16.789	80.846	59	Q2734090	नूज़्वीड|నూజివీడు
+Petauke	Eastern Province, Zambia	-14.241	31.32	58	Q2073224
+Kawthoung	Tanintharyi Region, Myanmar	9.982	98.55	58	Q978611	Pulodua
+Pessac	New Aquitaine, France	44.806	-0.632	58	Q207156	Peçac|Peçac de Bordèu
+El Hatillo	Miranda, Venezuela	10.424	-66.826	58	Q975765	Pueblo el Hatillo
+Bergama	İzmir Province, Turkey	39.121	27.181	57	Q737822	Pergame|Pergamo|Pergamon|Pergamum
+Pul-e Khumri	Baghlan, Afghanistan	35.945	68.715	56	Q477148	Puli-Khumri|Pule Khumṟi|Pul-i-Khumri|Pul-i-Khomri|Puli Xumri
+Porterville	California, United States	36.065	-119.017	56	Q927173	Putnamville
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	אילת
+Petlad	Gujarat, India	22.477	72.8	55	Q2734226
+Rubizhne	Luhansk, Ukraine	49.008	38.38	55	Q922375	Рубіжне|Рубежное
+Punganur	Andhra Pradesh, India	13.367	78.572	55	Q2566460
+Presidente Franco	Alto Paraná Department, Paraguay	-25.564	-54.611	54	Q2201876	Puerto Presidente Franco
+Pemangkat	West Kalimantan, Indonesia	1.167	108.967	54	Q7161847
+Puttur	Andhra Pradesh, India	13.442	79.553	54	Q1945739
+Pensacola	Florida, United States	30.421	-87.217	54	Q486306	Pencocolos|Pensicola
+Anapa	Krasnodar Krai, Russia	44.895	37.316	54	Q15758	Анапа|Анаапа|Анапа балһсн
+Puttur	Karnataka, India	12.76	75.202	53	Q1089504
+Kingsport	Tennessee, United States	36.548	-82.562	53	Q241814	Peace Island
+Beisu	Hebei, China	38.155	114.807	53	Q4881412	Pei-su|Pei-su-chen
+Perth Amboy	New Jersey, United States	40.507	-74.265	53	Q985592	Perth Town
+Peabody	Massachusetts, United States	42.528	-70.929	53	Q54136
+Pursat	Cambodia	12.539	103.919	52	Q655547
+Kyaiklat	Ayeyarwady, Myanmar	16.445	95.724	52	Q6450659	ကျိုက်လတ်မြို့
+Pula	Istria, Croatia	44.868	13.848	52	Q4656	Pulj
+Antratsyt	Luhansk, Ukraine	48.116	39.089	52	Q609028	Антрацит
+Uriangato	Guanajuato, Mexico	20.142	-101.179	51	Q973918	Puriangato
+Pernampattu	Tamil Nadu, India	12.934	78.719	51	Q2716638	Peranāmbattu|Pernambut|Peranāmpattu
+Parsippany	New Jersey, United States	40.858	-74.426	51	Q532344	Percipany|Percipeny
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	Pechabun|Petchabun
+Nanjangud	Karnataka, India	12.118	76.684	51	Q2475042	ನಂಜನಗೂಡು|నంజనగూడు
+Pèlèngana	Ségou, Mali	13.427	-6.222	51	Q2425903	Pélenguéna|Pélennguéna
+Kyaukse	Mandalay Region, Myanmar	21.606	96.135	50	Q2246703	ကျောက်ဆည်မြို့
+Aoxi	Jiangxi, China	27.426	115.836	50		乐安县
+Ba Vì	Hanoi, Vietnam	21.083	105.383	50		X. Lũng
+Bandar Tasik Puteri	Selangor, Malaysia	3.285	101.474	50		Puteri Lake City
+Beibei	Chongqing, China	29.827	106.436	50	Q28804420	Pehpei|Pei-p’ei-shih|Pei-p’ei-ch’ang|Pei-p’ei-kuan-li-chü
+Beidao	Gansu, China	34.569	105.893	50	Q10903995	Pei-tao-pu
+Belen	Loreto, Peru	-3.76	-73.25	50	Q5555651	Puerto de Belén
+Buhe	Hubei, China	30.288	112.23	50	Q10930194	Pu-ho
+El Pueblito	Querétaro, Mexico	20.54	-100.441	50	Q20246301	Pueblito
+El Puerto de Santa María	Andalusia, Spain	36.594	-6.233	50	Q24011935	Puerto de Santa María|Puerto
+Fuling	Chongqing, China	29.71	107.394	50	Q28798480	Pei-ling
+Funtua	Katsina State, Nigeria	11.524	7.312	50	Q49277476	Puntua
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Petuna
+Hanjia	Chongqing, China	29.295	108.161	50		P’eng-shui-hsien|Pengshui Miaozu Tujiazu Zizhixian|Pengshui
+Ishwardi	Rajshahi Division, Bangladesh	24.129	89.066	50	Q7624766	ঈশ্বরদী
+Jijiang	Chongqing, China	29.29	106.25	50	Q49279031	几江|几江街道
+Kertosono	East Java, Indonesia	-7.583	112.1	50	Q24895479	Pĕlĕm
+Kwail-ŭp	South Hwanghae, North Korea	38.446	125.019	50		P’ungsan|P’ungch’ŏn
+Moa	Holguín Province, Cuba	20.658	-74.951	50	Q12894491	Puerto Cayo Moa
+Ning’er	Yunnan, China	23.041	101.037	50		Puerhfu|Pu-erh-pu|P’u-erh
+Paech’ŏn-ŭp	South Hwanghae, North Korea	37.993	126.301	50		Peachon
+Pan’an	Gansu, China	34.755	105.112	50		磐安镇
+Pecangaan	Central Java, Indonesia	-6.698	110.711	50	Q24847125	Petjangkan|Petjangaan|Petjangakan|Pecangakan
+Pedregal	Panamá, Panama	9.066	-79.426	50
+Pedreira	São Paulo, Brazil	-23.707	-46.65	50
+Pedro Leopoldo	Minas Gerais, Brazil	-19.618	-44.043	50	Q22035818
+Pendang	Kedah, Malaysia	5.995	100.479	50
+Penedo	Alagoas, Brazil	-10.29	-36.586	50	Q22035906
+Pengcheng	Hebei, China	36.431	114.17	50	Q28794861	Penchenchzhen’|P’eng-ch’eng-chen
+Pengpu	Shanghai, China	31.285	121.437	50		P’eng-p’u-chen
+Penápolis	São Paulo, Brazil	-21.42	-50.078	50	Q22066873	Pennapolis
+Perai	Penang, Malaysia	5.383	100.383	50	Q33471908
+Percut	North Sumatra, Indonesia	3.625	98.864	50	Q12504901	Pertjoet|Pertjut
+Perdizes	São Paulo, Brazil	-23.539	-46.681	50
+Periya Semur	Tamil Nadu, India	11.361	77.69	50
+Perus	São Paulo, Brazil	-23.405	-46.755	50
+Peruíbe	São Paulo, Brazil	-24.32	-46.998	50	Q22035995	Peruhybe
+Pesaro	The Marches, Italy	43.909	12.916	50
+Pesqueira	Pernambuco, Brazil	-8.358	-36.696	50	Q22015400
+Petrogradka	St. Petersburg, Russia	59.966	30.312	50	Q1716654
+Peñaflor	Santiago Metropolitan, Chile	-33.606	-70.876	50	Q23660543
+Peñalolén	Santiago Metropolitan, Chile	-33.468	-70.534	50
+Picheng	Jiangsu, China	34.467	117.967	50		P’ei|Peichow|P’ei-hsien|Peixian|P’ei-hsien-ch’eng
+Piripiri	Piauí, Brazil	-4.273	-41.777	50	Q22015573	Periperí|Peripery
+Pirojpur	Barisal Division, Bangladesh	22.58	89.975	50		Perijpur|Perojpur Municipality
+Plumbon	West Java, Indonesia	-6.705	108.473	50	Q24847469	Pelumbon
+Ponta Porã	Mato Grosso do Sul, Brazil	-22.536	-55.726	50	Q22036443	Punta Porá
+Pubal	Gyeonggi-do, South Korea	37.292	127.508	50	Q27290840
+Pucheng	Fujian, China	27.923	118.533	50	Q10908440	P’u-ch’eng-hsien
+Pueblo Nuevo	Madrid, Spain	40.426	-3.635	50	Q71753
+Puerto Berrío	Antioquia, Colombia	6.492	-74.403	50	Q23684209
+Puerto Padre	Las Tunas Province, Cuba	21.196	-76.604	50	Q23791634
+Puerto Plata	Dominican Republic	19.793	-70.688	50	Q23761059
+Puertollano	Castille-La Mancha, Spain	38.687	-4.107	50	Q23983014
+Puji	Shandong, China	36.132	119.721	50		Pushang|P’u-chi
+Pul Pehlad	Delhi, India	28.499	77.291	50
+Pulheim	North Rhine-Westphalia, Germany	51	6.806	50
+Puqi	Hubei, China	29.717	113.883	50	Q28794904	P’u-ch’i-hsien|Puchihhsien|P’u-ch’i
+Purbalingga	Central Java, Indonesia	-7.388	109.364	50	Q24847694	Purbolingo|Purbolinggo
+Purwodadi	Central Java, Indonesia	-7.087	110.916	50	Q25235781	Purwadadi
+Puth Kalan	Delhi, India	28.712	77.079	50
+Puthia	Rajshahi Division, Bangladesh	24.365	88.834	50
+Putrajaya	Malaysia	2.935	101.691	50	Q49755153
+Putuo	Shanghai, China	31.251	121.39	50		P’u-t’o
+Puxi	Shanghai, China	31.244	121.466	50
+Puyang Chengguanzhen	Henan, China	35.706	115.028	50	Q10929498	P’u-yang-hsien|Puyan’
+Rutchenkivskyi	Donetsk, Ukraine	47.976	37.697	50		Рутченківський район|Рутченківський|Рутченкове
+Sanhe	Chongqing, China	29.869	107.73	50		丰都县
+Shenjiamen	Zhejiang, China	29.958	122.298	50	Q11138177	P’u-t’o|沈家门街道|沈家门
+Tagawa	Fukuoka, Japan	33.633	130.8	50	Q49368691	田川市|田川
+Tailai	Heilongjiang, China	46.39	123.408	50	Q11145142	泰来|泰来镇|泰来县
+Tianpeng	Sichuan, China	30.987	103.939	50	Q10939583	Pensyan’|P’eng|P’eng-hsien|Pengxian
+Ullagaram	Tamil Nadu, India	12.979	80.197	50		Puzhithivakkam
+Voznesenskyi	Donetsk, Ukraine	47.932	37.63	50		Petrovskoye|Petrovskiy|Petrovskyi|Petrovskyi rayon|Petrovskyi District
+Wenxing	Hunan, China	28.682	112.879	50	Q49279471	湘阴县
+Xinzhi	Shanxi, China	36.499	111.705	50	Q14184959	Pei-ts’un
+Yuepu	Shanghai, China	31.427	121.421	50		月浦
+Zarechnyy	Kuznetskiy Rayon, Penza Oblast, Russia	53.133	46.583	50	Q33525459	Penza-19
+Peine	Lower Saxony, Germany	52.319	10.235	50	Q32219863
+Puławy	Lublin, Poland	51.417	21.969	50	Q320007	Putawy
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Petrin|Petriou|Petriu
+Perintalmanna	Kerala, India	10.977	76.225	50	Q720812	Perinthalmanna
+Perambalur	Tamil Nadu, India	11.233	78.883	50	Q1025402
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115	Puesto De Ouachitta
+Bridgend	Wales, United Kingdom	51.506	-3.577	50	Q6497774	Pen-y-bont ar Ogwr
+Peddapuram	Andhra Pradesh, India	17.077	82.138	49	Q25562337
+Ruzayevka	Mordoviya Republic, Russia	54.06	44.949	49	Q193403	Рузаевка
+Port of Spain	Trinidad and Tobago	10.667	-61.519	49	Q39178	Puerto España
+Pejë	Pec, Kosovo	42.659	20.288	49	Q112657	Peja
+Puryŏng-ŭp	North Hamgyong, North Korea	42.062	129.705	49	Q27247325	Puryong-ni|Puyong|Pu-rjong|Purong-dong|Punyŏng|Puryŏng|Puryŏng-dong|Punyŏng-dong
+Hitachi-ota	Ibaraki, Japan	36.551	140.528	49	Q838663	常陸太田
+Nangal	Punjab, India	31.39	76.376	48	Q2311518	नंगल
+Puerto Francisco de Orellana	Orellana Province, Ecuador	-0.45	-76.997	48	Q1014564
+Kyaikkami	Mon, Myanmar	16.077	97.564	48	Q3200882	ကျိုက္ခမီမြို့
+Pearl City	Hawaii, United States	21.397	-157.975	48	Q572052
+Aného	Maritime, Togo	6.228	1.592	48	Q1018574	Petit Popo
+Perth	Scotland, United Kingdom	56.395	-3.431	47	Q203000	Peairt
+Punalur	Kerala, India	9.02	76.923	47	Q742720
+Florida	Valle del Cauca Department, Colombia	3.324	-76.234	47~	Q23691486	Perodías
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Pechaburi|Petchaburi
+Sena Madureira	Acre, Brazil	-9.063	-68.672	47	Q22051197	Purús
+Puerto Tejada	Cauca Department, Colombia	3.232	-76.418	46	Q23684220
+Pechora	Komi, Russia	65.147	57.224	46	Q179387
+Penco	Biobio, Chile	-36.741	-72.995	46	Q23660148	Peñon
+Brighton	Massachusetts, United States	42.35	-71.156	46	Q915760	Pequenos Cambridge
+Puttalam	North Western Province, Sri Lanka	8.036	79.828	46	Q3088741
+Nandi Kotkur	Andhra Pradesh, India	15.857	78.266	45	Q6963320	નંદિકકોટ્કુર|नंदिकोटकूर|ನಂದಿಕೋಟ್ಕುರ್|నందికోట్కూరు
+Akçaabat	Trabzon, Turkey	41.021	39.571	45	Q424661	Pulathane
+Taman Permas Jaya	Johor, Malaysia	1.511	103.82	45		Permas Jaya
+Pederneiras	São Paulo, Brazil	-22.352	-48.775	45	Q22064571
+Petroşani	Hunedoara County, Romania	45.417	23.367	44	Q16898319	Petroşeni|Petrozsény
+Beiwangli	Hebei, China	38.621	115.396	44		Pei-wang-li
+Concord	New Hampshire, United States	43.208	-71.538	44	Q28249	Pennacook|Pencook|Penacook
+Bulancak	Giresun, Turkey	40.938	38.231	44	Q1947496	Pulandjak
+Juexi	Sichuan, China	28.924	104.262	44		蕨溪
+Samal	Davao Region, Philippines	7.074	125.708	44	Q1020674	Peñaplata|Pulung Lakanbalen Garden ning Samal
+Purísima de Bustos	Guanajuato, Mexico	21.03	-101.878	44	Q49998444	Purísima|Purísima del Rincón
+Luntai	Xinjiang, China	41.78	84.27	43	Q1023121	Pu-ku-erh
+Pedra Branca	Ceará, Brazil	-5.454	-39.717	43	Q22015249
+Pedreira	São Paulo, Brazil	-22.742	-46.901	43	Q22066874
+Periyakulam	Tamil Nadu, India	10.123	77.544	43	Q2543104
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124	Pervomayskiy
+Perumbaikad	Kerala, India	9.618	76.531	43
+Pu’an	Sichuan, China	32.037	105.467	43
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	P’ei-na-mu-tsung|Pen-nang-dsong|Pena Dzong|Pennang|Pelam|Pen-nang Dzong|Penam Dzong
+Poldasht	West Azerbaijan, Iran	39.348	45.071	42	Q2556849	Pul Dasht
+Pueblo Nuevo El Chivo	Zulia, Venezuela	8.962	-71.608	42	Q6090930
+Pugachev	Saratov Oblast, Russia	52.017	48.799	41	Q184220	Pugatschew
+Peddapalli	Telangana, India	18.614	79.374	41	Q7159046
+Peachtree Corners	Georgia, United States	33.97	-84.222	41	Q4846515
+La Puente	California, United States	34.02	-117.95	41	Q475724	Puente
+Puteaux	Île-de-France, France	48.883	2.239	41	Q234743	Puteux
+Buzi	Taiwan	24.21	120.573	40		Pu-tzu-li|Pu-tzu
+Peringathur	Kerala, India	11.714	75.586	40
+Pereslavl'-Zalesskiy	Yaroslavl Oblast, Russia	56.739	38.86	40	Q178188	Pereslawl-Saleski
+Puerto Real	Andalusia, Spain	36.528	-6.19	40	Q24011934
+Pallipalayam	Tamil Nadu, India	11.365	77.762	40	Q2716992	Pudupalayam Agraharam
+Pénjamo	Guanajuato, Mexico	20.431	-101.724	40	Q1962279
+Pekan Bahapal	North Sumatra, Indonesia	3.113	99.174	40	Q26756678
+Puranpur	Uttar Pradesh, India	28.513	80.148	40	Q2718070
+Svetlograd	Stavropol Kray, Russia	45.327	42.856	40	Q193604	Petrovskoye|Petrovskoe|Petrowskoje
+Puyallup	Washington, United States	47.185	-122.293	40	Q179336
+Kirov	Kaluga Oblast, Russia	54.069	34.299	39	Q153490	Pesochnaya|Pesochnya
+Bodrum	Muğla, Turkey	37.038	27.429	39	Q172267	Petronium
+Pantubig	Central Luzon, Philippines	14.968	120.955	39	Q31462862	Puting Tubig
+Hitachiomiya	Ibaraki, Japan	36.564	140.403	39		常陸大宮
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Pedro Point|Pedro Valley|Punta De Las Almejas
+Pehowa	Haryana, India	29.979	76.582	39	Q2451134
+Noorpur	Uttar Pradesh, India	29.15	78.408	39	Q2542987	नूरपुर|ନୂରପୁର
+Beypazarı	Ankara, Turkey	40.167	31.921	39	Q794382	Petobriga
+Bayana	Rajasthan, India	26.908	77.29	39	Q760257	بےانا
+Nandigama	Andhra Pradesh, India	16.772	80.286	38	Q3428280	నందిగామ|નંદિગામા|नंदीगाम|ನಂದಿಗಾಮ
+Nongthymmai	Meghalaya, India	25.564	91.906	38	Q2454723	নংথিম্মাই
+Pedro II	Piauí, Brazil	-4.425	-41.459	38	Q22015325	Pedro Segundo
+Pen	Maharashtra, India	18.737	73.096	38	Q1382194
+Pentecoste	Ceará, Brazil	-3.793	-39.27	38	Q22015367
+Puerto Píritu	Anzoátegui, Venezuela	10.059	-65.037	38	Q3132040
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	Pul-i-Vargān
+Puerto Varas	Los Lagos Region, Chile	-41.319	-72.985	38	Q51596
+Perote	Veracruz, Mexico	19.562	-97.242	38	Q2071648
+Perunkalattu	Tamil Nadu, India	12.918	80.082	37		Peerkankaranai|Perungalathur
+Péhonko	Atakora, Benin	10.227	2.002	37	Q60180998	Péounko|Péhunco|Péhumko|Péhunko|Pehonco
+Pedreiras	Maranhão, Brazil	-4.569	-44.592	37
+Pujali	West Bengal, India	22.468	88.145	37	Q2228596
+Peringottupulam	Kerala, India	11.027	76.099	37
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Андалып
+Haomen	Qinghai, China	37.376	101.622	37	Q11149193	Pei-ta-t’ung|Pehtatung
+Pehuajó	Buenos Aires, Argentina	-35.811	-61.899	37	Q3319248
+Purna	Maharashtra, India	19.182	77.026	36	Q2545550
+Pennsauken	New Jersey, United States	39.956	-75.058	36	Q1089732	Pennsoakin
+Petrolândia	Pernambuco, Brazil	-8.979	-38.219	36
+Sokolohirsk	Luhansk, Ukraine	48.628	38.524	36	Q1844446	Pervomaika|Pervomaisk
+Guayaramerín	Beni Department, Bolivia	-10.826	-65.358	36	Q1026253	Puerto Sucre
+Petagas	Sabah, Malaysia	5.912	116.05	36
+Puerto del Rosario	Canary Islands, Spain	28.5	-13.863	36	Q24013882	Puerto de Cabras|Puerto Cabras|Puerto Rosario
+Puntarenas	Puntarenas Province, Costa Rica	9.977	-84.838	36	Q30687
+Perumanna	Kerala, India	11.253	75.891	35
+Peachtree City	Georgia, United States	33.397	-84.596	35	Q2467256
+Pulgaon	Maharashtra, India	20.722	78.321	35	Q2719107
+Puzhathi	Kerala, India	11.901	75.389	35
+Perunad	Kerala, India	8.949	76.643	35
+Puqiakeqi	Xinjiang, China	37.317	79.705	35
+Panjakent	Sughd, Tajikistan	39.495	67.609	35	Q630805	Pendzhikent|Pendshikent|Pendzhakent|Penjikent
+Peruvallur	Kerala, India	11.105	75.933	35
+Tianzhong	Taiwan	23.858	120.586	35	Q718433	田中
+Périgueux	New Aquitaine, France	45.187	0.714	35	Q6588	Périguex|Perigüers|Perigús
+São Domingos do Maranhão	Maranhão, Brazil	-5.576	-44.385	34	Q22016525	Pucumã
+Puerto Rico	Caquetá, Colombia	1.91	-75.159	34~	Q23718574
+Penticton	British Columbia, Canada	49.481	-119.586	34	Q935519
+Puebloviejo	Magdalena Department, Colombia	10.994	-74.284	34	Q23684196	Pueblo Viejo
+Penha	Santa Catarina, Brazil	-26.769	-48.646	34	Q22035909
+Puerto Cabezas	North Caribbean Coast, Nicaragua	14.035	-83.389	34	Q139042248
+Petrovsk	Saratov Oblast, Russia	52.309	45.39	34	Q178857	Petrowsk
+Peixoto de Azevedo	Mato Grosso, Brazil	-10.223	-54.98	34
+Severoural'sk	Sverdlovsk Oblast, Russia	60.153	59.952	34	Q193906	Petropavlovskoye|Petropavlovski|Petropavlovsk|Petropavlovskiy
+Pundri	Haryana, India	29.761	76.56	33	Q2737500
+Puthenvelikara	Kerala, India	10.185	76.245	33		Puttanvelikara
+Poconé	Mato Grosso, Brazil	-16.257	-56.623	33	Q22036369	Peconé
+Beigang	Taiwan	23.57	120.302	33	Q473035	Pei-chiang-chen|Pei-chiang|Pei-kang|Peikang
+Beidou	Taiwan	23.873	120.524	33	Q718417	Pei-tou-chieh|Pei-tou
+Vahidiyeh	Tehran, Iran	35.714	51.471	33		وَحيديّيِه
+Pekin	Illinois, United States	40.568	-89.641	33	Q578328
+Pullman	Washington, United States	46.731	-117.18	33	Q983540
+Pirzadaguda	Telangana, India	17.395	78.59	33		Peerzadguda
+Penalva	Maranhão, Brazil	-3.294	-45.174	33	Q22015357
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	Peter's Point
+Ruma	Vojvodina, Serbia	45.008	19.822	32	Q144973	Рума
+Puerto de la Cruz	Canary Islands, Spain	28.417	-16.551	32	Q24014652
+Puerto Iguazú	Misiones, Argentina	-25.599	-54.574	32	Q55378	Puerto Aguirre
+Le Perreux-sur-Marne	Île-de-France, France	48.85	2.5	32	Q990408	Perreux-Sur-Marne
+Punta de Piedras	Nueva Esparta, Venezuela	10.901	-64.097	32		Punta de las Piedras
+Pekan	Pahang, Malaysia	3.484	103.4	32	Q3235637
+Saswad	Maharashtra, India	18.344	74.031	32	Q2544796	ससवाद|సస్వాడ్
+Puerto Wilches	Santander Department, Colombia	7.348	-73.896	32	Q23684221
+Puzhal	Tamil Nadu, India	13.165	80.204	32
+Puerto Cumarebo	Falcón, Venezuela	11.486	-69.353	32	Q1007242
+Kucove	Berat County, Albania	40.8	19.917	31	Q18774	Petrolia
+Puthuppariyaram	Kerala, India	10.813	76.629	31
+Puraini	Bihar, India	25.143	86.98	31
+Petrich	Blagoevgrad, Bulgaria	41.398	23.207	31	Q191099	Petritsch|Petrič|Petritch
+Pedana	Andhra Pradesh, India	16.256	81.144	31	Q2563472
+Campo Alegre de Lourdes	Bahia, Brazil	-9.517	-43.01	31		Peixe
+Sabirabad	Azerbaijan	40.009	48.477	31	Q2148635	Petropavlovskoye|Petropavlovka
+Puruándiro	Michoacán, Mexico	20.089	-101.516	31	Q20297997
+Puente-Genil	Andalusia, Spain	37.389	-4.767	30	Q24011696
+Purral	San José, Costa Rica	9.957	-84.032	30	Q531605
+Petrovskaya	Moscow Oblast, Russia	55.55	37.783	30	Q37959115
+Puerto del Carmen	Canary Islands, Spain	28.923	-13.666	30	Q1928400
+Puerto Escondido	Oaxaca, Mexico	15.863	-97.068	30	Q1752991
+Pulakkod	Kerala, India	11.31	75.95	30
+Puerto Asís	Putumayo Department, Colombia	0.505	-76.496	30	Q23730110
+Pedras de Fogo	Paraíba, Brazil	-7.402	-35.116	30	Q22015308
+Pueblo West	Colorado, United States	38.35	-104.723	30	Q1822794
+Puthuppally	Kerala, India	9.558	76.575	30
+Purificación	Tolima Department, Colombia	3.859	-74.931	30	Q23684250
+Abqaiq	Eastern Province, Saudi Arabia	25.934	49.669	29	Q27177	بقيق
+Puttankulam	Kerala, India	8.814	76.718	29
+Pacasmayo	La Libertad, Peru	-7.401	-79.571	29	Q1279608	Puerto de Pacasmayo
+Peliyagoda	Western Province, Sri Lanka	6.968	79.884	29	Q3533154
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	নংস্তৈন
+Änew	Ahal, Turkmenistan	37.888	58.516	29	Q844968	Аннау
+Pattambi	Kerala, India	10.8	76.184	29	Q3370142	Puttambi
+Gangxia	Guangdong, China	22.54	114.061	29		冈厦
+Zlatopil	Kharkiv, Ukraine	49.376	36.218	29	Q889579	Pervomaiskyi
+Perry Hall	Maryland, United States	39.413	-76.464	28	Q754681
+Passira	Pernambuco, Brazil	-7.995	-35.581	28	Q22017147	Pedra Tapada
+Hadapu Zhen	Gansu, China	34.231	104.223	28	Q10922234	哈达铺镇
+Maisí	Guantánamo Province, Cuba	20.247	-74.152	28	Q911750	Punta De Maisi
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156	Pūnch
+Perumbavoor	Kerala, India	10.107	76.474	28	Q2737591
+Nalbari	Assam, India	26.439	91.44	28	Q2573006	নলবাৰী|নলবাড়ী|નલબારી|नलबाड़ी|ನಲ್ಬಾರಿ|नलबारी|நல்பாரி|నల్బరి
+Puvatuparamba	Kerala, India	11.271	75.889	28		Peruvayal
+Shakhtarske	Dnipropetrovsk, Ukraine	48.348	36.396	28	Q604607	Perschotravensk
+San Pedro	San José, Costa Rica	9.928	-84.051	27	Q1815110	Pedro
+Peñaranda	Central Luzon, Philippines	15.351	121.004	27	Q55568
+Pulupandan	Western Visayas, Philippines	10.518	122.803	27	Q195489	Puhipandan
+Puerto Boyacá	Boyacá, Colombia	5.976	-74.585	27	Q23684210
+Permatang Kuching	Penang, Malaysia	5.463	100.381	27	Q33472007
+New London	Connecticut, United States	41.356	-72.1	27	Q49146	Pequot Town|Pequot Plantation
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	Pendsevine|Pendjevine|Pendjevin|Penjevin|Penjwin|Penjvīn|Penjwen|Pênciwên
+Perumpavur	Kerala, India	10.115	76.476	27	Q26780835
+Petershagen	North Rhine-Westphalia, Germany	52.375	8.965	27	Q2079639
+Puchuan	Yunnan, China	24.703	98.57	27
+Pucón	Araucania, Chile	-39.282	-71.954	27	Q23660586
+Dubrovnik	Dubrovnik-Neretva, Croatia	42.641	18.109	27	Q1722	Pearl of the Adriatic
+Pedro Betancourt	Matanzas Province, Cuba	22.728	-81.289	27	Q23792307
+Cobija	Pando, Bolivia	-11.027	-68.769	27	Q34995	Puerto Cobija
+Pearl	Mississippi, United States	32.275	-90.132	26	Q1998349
+Poldokhtar	Lorestan Province, Iran	33.152	47.71	26	Q2004387	Pul-i-Dukhtar
+Baigong Jiedao	Chongqing, China	30.295	108.034	26		忠县
+Bay Shore	New York, United States	40.725	-73.245	26	Q384692	Penataquit
+Pereiaslav	Kyiv Oblast, Ukraine	50.067	31.45	26	Q639839	Pereyaslav|Perejaslawl
+Puerto Colombia	Atlántico, Colombia	10.988	-74.955	26	Q23684211
+Ishqoshim	Gorno-Badakhshan, Tajikistan	36.725	71.613	26	Q913494	Ишкашим|Ишқошим
+Periyanayakkanpalaiyam	Tamil Nadu, India	11.153	76.952	26	Q2716607	Periyanaikanpalayam|Periyanaicken-palayam|Periyanaickenpalayam
+Nalhati	West Bengal, India	24.297	87.829	26	Q6960882	নলহাটি|नलहाटी
+Punaauia	Îles du Vent, French Polynesia	-17.633	-149.6	26	Q1969812	Punaavia
+Naruto	Chiba, Japan	35.6	140.417	26	Q852070	成東町
+Hjørring	North Denmark, Denmark	57.464	9.982	26	Q21185
+Hawarden	Wales, United Kingdom	53.185	-3.026	26	Q2398901	Penarlâg
+Pudsey	England, United Kingdom	53.795	-1.661	25	Q1009290
+Pérama	Attica, Greece	37.968	23.572	25	Q1960123
+Panjim	Xinjiang, China	44.008	81.425	25		Penjim
+Petrila	Hunedoara County, Romania	45.45	23.417	25	Q16898330
+Vilyuchinsk	Kamchatka, Russia	52.932	158.406	25	Q133093	Petropavlovsk-Kamchatskiy-50
+Ciudad Altamirano	Guerrero, Mexico	18.357	-100.67	25	Q2000092	Pungarabato
+Bandar Puncak Alam	Selangor, Malaysia	3.239	101.428	25		Puncak Alam
+Petit-Bourg	Guadeloupe	16.192	-61.591	25	Q844987
+Perundurai	Tamil Nadu, India	11.276	77.588	25	Q329934	Perundural
+Puyo	Pastaza Province, Ecuador	-1.492	-78.003	25	Q676931
+Perevalsk	Luhansk, Ukraine	48.439	38.828	25	Q2354490
+Pepa	Tanganyika, Democratic Republic of the Congo	-7.698	29.777	25	Q142296701
+Punahana	Haryana, India	27.864	77.204	25	Q2557912
+Kirovsk	Leningradskaya Oblast', Russia	59.88	30.995	25	Q15273	Pervoye Gorodok
+Jiahanbage	Xinjiang, China	37.197	79.706	25		加汗巴格
+Pezinok	Bratislava Region, Slovakia	48.29	17.267	24	Q659424
+Pérez	Santa Fe, Argentina	-32.998	-60.768	24	Q7264669
+Pedra Azul	Minas Gerais, Brazil	-16.005	-41.297	24	Q22035722
+Pedro do Rosário	Maranhão, Brazil	-2.972	-45.351	24
+Nandgaon	Maharashtra, India	20.307	74.655	24	Q1931382	నందగావ్|નંદગાંવ|ನಂದಗಾವ್
+Pereira Barreto	São Paulo, Brazil	-20.638	-51.109	24	Q22064562
+Pundong	Yogyakarta, Indonesia	-7.952	110.349	24	Q24847672	Pundung
+Perico	Matanzas Province, Cuba	22.769	-81.018	24	Q23792330
+Peekskill	New York, United States	41.29	-73.92	24	Q876191
+Kyonpyaw	Ayeyarwady, Myanmar	17.301	95.198	24	Q6452057	ကျုံပျော်မြို့
+Puerto San José	Escuintla, Guatemala	13.922	-90.819	24	Q25175756	Puerto de San José
+Pout	Thies, Senegal	14.771	-17.061	24	Q3400742	Put
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	Puthuvype
+Purépero de Echáiz	Michoacán, Mexico	19.91	-102.007	24	Q9064894	Puréparo de Echaíz|Purépero
+Putignano	Apulia, Italy	40.851	17.122	24	Q30029215
+Penugonda	Andhra Pradesh, India	16.654	81.746	24	Q7165343
+Kyeintali	Rakhine, Myanmar	18.006	94.49	24	Q13061735	ကျိန္တလီ|ကျိန္တလီမြို့
+Pisochyn	Kharkiv, Ukraine	49.952	36.103	24		Pesochin
+Pethapur	Gujarat, India	23.263	72.674	23
+Podunajské Biskupice	Bratislava Region, Slovakia	48.132	17.21	23	Q683983	Püspöki
+Easton	Massachusetts, United States	42.025	-71.129	23	Q2418423	Pequimmit
+Sanzhi	Taipei, Taiwan	25.258	121.502	23	Q570355	Pu-t’ou
+Penarth	Wales, United Kingdom	51.439	-3.173	23	Q427792
+Pugalur	Tamil Nadu, India	11.074	78.021	23	Q7258913	Punjai|Punjaipugalur
+Pedro Carbo	Guayas, Ecuador	-1.816	-80.234	23	Q11004410
+Ladang Seri Kundang	Selangor, Malaysia	3.286	101.519	23	Q33454839	Pengkalan Kundang
+Tamboril	Santiago Province, Dominican Republic	19.485	-70.611	23	Q23760505	Peña
+Pekan Nenas	Johor, Malaysia	1.51	103.514	23	Q1951088	Pekan Nanas
+Peringat	Kelantan, Malaysia	6.033	102.283	23	Q33471988
+Putten	Gelderland, The Netherlands	52.259	5.607	23	Q15881071
+Pipri	Aurangabad, Maharashtra, India	19.794	75.535	23	Q26780853	Peepri
+Boumahra Ahmed	Guelma, Algeria	36.458	7.514	23	Q1649113	Petit
+Pehladpur Bangar	Delhi, India	28.751	77.081	23
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927	সৈয়দপুর|સૈદપુર|सैदपुर
+Pelham	Alabama, United States	33.286	-86.81	23	Q79479
+Aramboli	Tamil Nadu, India	8.25	77.522	23		Perumālpuram
+El Calafate	Santa Cruz, Argentina	-50.341	-72.277	23	Q81561	Pueblo Calafate
+Campo de la Cruz	Atlántico, Colombia	10.378	-74.884	23	Q23696256	Puerto Real de la Cruz
+Frontera	Tabasco, Mexico	18.535	-92.646	23	Q2448297	Puerto Álvaro Obregon|Puerto Obregon
+Pedra	Pernambuco, Brazil	-8.497	-36.941	23	Q22015232
+Acajutla	Sonsonate Department, El Salvador	13.593	-89.828	23	Q937292	Puerto Acajutla
+Pulü	Chongqing, China	29.818	106.159	23	Q13691812
+Le Petit-Quevilly	Normandy, France	49.413	1.062	23	Q268362	Petit-Quevilly
+Nizhnyaya Tura	Sverdlovsk Oblast, Russia	58.624	59.852	23	Q173015	Анатри Турă
+Pedro Meoqui	Chihuahua, Mexico	28.268	-105.481	23	Q1921059
+Pukhrayan	Uttar Pradesh, India	26.224	79.837	23	Q2718080
+Puthencruz	Kerala, India	9.977	76.41	22		Puttan kuriśŭ
+Lebu	Biobio, Chile	-37.608	-73.654	22	Q14488	Puerto Lebu
+Montecarlo	Misiones, Argentina	-26.568	-54.758	22	Q648215	Puerto Montecarlo
+Purwa	Uttar Pradesh, India	26.458	80.774	22	Q2718104
+Peravurani	Tamil Nadu, India	10.29	79.202	22	Q2716752	Peravurni
+Pushun	Chongqing, China	30.472	107.603	22	Q11089933
+Quellón	Los Lagos Region, Chile	-43.118	-73.617	22	Q22618759	Puerto Quellón
+Canton	Massachusetts, United States	42.158	-71.145	22	Q2429670	Punkapoag
+Petatlán	Guerrero, Mexico	17.538	-101.269	22	Q4360151	Petlatlán
+Pushkar	Rajasthan, India	26.49	74.552	22	Q749170
+Kodamacho-kodamaminami	Saitama, Japan	36.185	139.132	22	Q35697994	児玉町児玉南
+Pedro Canário	Espírito Santo, Brazil	-18.03	-40.151	22
+Punakha	Bhutan	27.591	89.877	22	Q826112	Punākla|Punāka
+Pukekohe East	Auckland, New Zealand	-37.2	174.95	21	Q25660350
+Perrysburg	Ohio, United States	41.557	-83.627	21	Q998647
+Perdões	Minas Gerais, Brazil	-21.091	-45.091	21	Q22035955
+Penja	Littoral, Cameroon	4.639	9.68	21	Q7163055
+Péfki	Attica, Greece	38.06	23.793	21	Q2338831	Pevki
+Sanaur	Punjab, India	30.302	76.458	21	Q2545523	सनौर|ਸਨੌਰ
+Teofilândia	Bahia, Brazil	-11.483	-38.997	21		Pedras
+Pudupattanam	Tamil Nadu, India	12.509	80.15	21
+Puente de Ixtla	Morelos, Mexico	18.615	-99.318	21	Q2991369
+Püttlingen	Saarland, Germany	49.285	6.887	21		Puettlingen
+Perinjanam	Kerala, India	10.313	76.148	21
+East Ridge	Tennessee, United States	35.014	-85.252	21	Q2360439	Penny Row
+Puerto Carreño	Vichada Department, Colombia	6.19	-67.484	21	Q23730961
+Purranque	Los Lagos Region, Chile	-40.913	-73.159	21	Q23660583
+Gevgelija	North Macedonia	41.143	22.501	21	Q157061	Ðevđelijad
+Peritoró	Maranhão, Brazil	-4.383	-44.333	20
+Jaral del Progreso	Guanajuato, Mexico	20.372	-101.064	20	Q2651205	Pueblo Jaral del Progreso
+Purba Narsinghapur	Dhaka Division, Bangladesh	23.942	90.309	20
+La Pobla de Vallbona	Valencia, Spain	39.597	-0.555	20	Q24017144	Puebla de Vallbona
+Beitun	Xinjiang, China	47.352	87.821	20	Q814946	Pei-t’un
+Peterlee	England, United Kingdom	54.76	-1.336	20	Q2079502
+Alcalde Díaz	Panamá, Panama	9.123	-79.557	20	Q49277083	Peñoncito
+Penukonda	Andhra Pradesh, India	14.083	77.595	20	Q2572975
+San Lorenzo de Esmeraldas	Esmeraldas, Ecuador	1.286	-78.835	20	Q7414682	Puerto San Lorenzo
+Burqin	Xinjiang, China	47.703	86.864	20	Q1016896	Pu-erh-ching-hsien|Pu-erh-ching-chen|Pu-erh-ching-ch’eng|Pu-erh-chin|Pu-erh-ching|Puerhtsin
+Puliyankannu	Tamil Nadu, India	12.939	79.308	20
+Pudussery West	Kerala, India	10.788	76.728	20
+Pushchino	Moscow Oblast, Russia	54.834	37.611	20	Q184346
+Pulwama	Jammu and Kashmir, India	33.874	74.9	20	Q2351777	Pulawom
+Puerto Leguízamo	Putumayo Department, Colombia	-0.193	-74.782	20	Q23730825
+Andreyevskoye	Moscow Oblast, Russia	55.555	37.926	20	Q4065766	Андреевское
+Pelabuhan Klang	Selangor, Malaysia	3	101.393	20	Q11155122	Pelabuhan Kelang|Pelabohan Klang|Pelabuhan Kelang Selatan
+Pertuis	Provence-Alpes-Côte d'Azur, France	43.694	5.503	20
+Penzance	England, United Kingdom	50.119	-5.537	20	Q208209
+Selangau	Sarawak, Malaysia	2.525	112.325	20		Pekan Selangau
+Peto	Yucatán, Mexico	20.126	-88.923	20	Q1949370
+Bandar Putra Kulai	Johor, Malaysia	1.65	103.627	20		Putra Kulai
+Petrovsk-Zabaykal'skiy	Zabaykalskiy (Transbaikal) Kray, Russia	51.276	108.847	20	Q178870	Petrovski Zabaikalski|Petrovsk-Zabaikalski|Petrovsk Zabaikal’skiy|Petrovskiy Zavod
+Tysons Corner	Virginia, United States	38.919	-77.231	20	Q1374864	Peach Grove|Peach Grove Crossroads
+Lynbrook	New York, United States	40.655	-73.672	20	Q1878794	Pearsall's|Pearsall's Corners|Pearsallville
+São José da Coroa Grande	Pernambuco, Brazil	-8.898	-35.148	20	Q22013936	Puirassú|Puiraçu
+Pennadam	Tamil Nadu, India	11.404	79.242	19	Q2716691
+Kyauktaw	Rakhine, Myanmar	20.845	92.975	19	Q13642427	ကျောက်တော်မြို့|ကျောက်တော်
+Polonuevo	Atlántico, Colombia	10.777	-74.853	19	Q23685089	Pueblonuevo
+Punnayur	Kerala, India	10.652	75.995	19
+Pueblo Nuevo	Durango, Mexico	23.384	-105.371	19	Q7258458	Pueblo de Caña
+Puchheim	Bavaria, Germany	48.15	11.35	19	Q32237454
+Perdriel	Mendoza, Argentina	-33.075	-68.888	19
+Pinole	California, United States	38.004	-122.299	19	Q629763	Penole
+Budai	Taiwan	23.378	120.162	19		Pu-tai-chiang|Pu-tai-chen|Pu-tai|Putai
+Engaru	Hokkaido, Japan	44.048	143.545	19		むかいえんがる
+Tutong	Brunei	4.803	114.649	19	Q2299301	Pekan Tutong
+Anna	Voronezh Oblast, Russia	51.49	40.422	19	Q559317	Анна
+Pulai	Kedah, Malaysia	5.655	100.895	19
+Puerto El Triunfo	Usulutan, El Salvador	13.283	-88.55	19	Q164920	Puerto Del Triunfo
+Peterhead	Scotland, United Kingdom	57.505	-1.784	19	Q1016944
+Pułtusk	Mazovia, Poland	52.703	21.083	19	Q62937
+Puçol	Valencia, Spain	39.617	-0.3	19	Q23983042	Puzol
+Pyskowice	Silesia, Poland	50.4	18.633	19	Q1001326	Peiskretscham
+Petworth	of Columbia, United States	38.946	-77.025	19	Q7179432
+Punjai Puliyampatti	Tamil Nadu, India	11.352	77.167	19	Q2716706	Punjai Puliampatti
+Pedroso	Porto, Portugal	41.411	-8.749	19	Q49360292
+Pedra Preta	Mato Grosso, Brazil	-16.623	-54.474	19
+Peshtera	Pazardzhik, Bulgaria	42.034	24.3	19	Q407570	Peshchera|Pechtera|Peštera|Peščera|Peschtera
+Peacehaven	England, United Kingdom	50.793	-0.007	19	Q1935259
+Pizarro	Chocó, Colombia	4.955	-77.364	19	Q23696532	Puerto Pizarro
+Pueblo Nuevo	Falcón, Venezuela	11.948	-69.923	19	Q600959
+Puerto Natales	Region of Magallanes, Chile	-51.73	-72.506	19	Q1001339
+Naldurg	Maharashtra, India	17.817	76.282	18	Q2572967	নলদূর্গ|नलदुर्ग|நல்துர்க்
+Peraía	Central Macedonia, Greece	40.499	22.926	18	Q3554474
+Aguaytía	Ucayali, Peru	-9.038	-75.509	18	Q2723604	Puente Aguaytía
+Punta Gorda Isles	Florida, United States	26.918	-82.078	18	Q49362787
+Pélézi	Sassandra-Marahoue, Ivory Coast	7.282	-6.814	18	Q3411761
+Kurakhove	Donetsk, Ukraine	47.985	37.281	18	Q1023513	Petrovka
+Tiquisate	Escuintla, Guatemala	14.284	-91.361	18	Q25174157	Pueblo Nuevo Tiquisate
+Pushkino	Bilasuvar, Azerbaijan	39.458	48.545	18	Q2043938	Puşkin
+Punta Gorda	Florida, United States	26.93	-82.045	18	Q953543
+Puzi	Chongqing, China	29.633	108.328	18	Q11089654
+Pudunagaram	Kerala, India	10.68	76.684	18		Pudunagram|Puthunagaram
+Pelahiivka	Donetsk, Ukraine	48.108	38.613	18		Pelageyevskiy|Pelageevski|Pelageyevka|Pelahiyivka
+Piranvadi	Karnataka, India	15.802	74.48	18		Peeranwadi
+Ramachettipalaiyam	Tamil Nadu, India	10.958	76.92	18		Perur Chettipalayam
+Peddanayakkanpalaiyam	Tamil Nadu, India	11.651	78.509	18		Pethanaickenpalayam
+Rahimatpur	Maharashtra, India	17.592	74.2	18	Q2573077	ᱨᱚᱦᱤᱢᱚᱛᱯᱩᱨ
+Puerto Rico	Misiones, Argentina	-26.809	-55.021	17~	Q2530831	Puerto Libertador General San Martín|Puerto San Alberto
+Pennagaram	Tamil Nadu, India	12.134	77.895	17	Q2716664
+Peçanha	Minas Gerais, Brazil	-18.549	-42.557	17	Q22035698
+Puthur	Kerala, India	10.487	76.279	17
+Pedregal	Chiriquí Province, Panama	8.377	-82.429	17	Q4899055	Puerto Pedregal
+Pécel	Pest County, Hungary	47.49	19.342	17	Q222964
+Pudur	Erode, Tamil Nadu, India	11.436	77.676	17
+Puerto Triunfo	Antioquia, Colombia	5.873	-74.641	17	Q23730182
+Petawawa	Ontario, Canada	45.895	-77.28	17	Q1455440
+Pebane	Zambezia Province, Mozambique	-17.264	38.135	17
+Perdizes	Minas Gerais, Brazil	-19.353	-47.293	17
+Puma	Singida, Tanzania	-5	34.733	17
+Xiulin	Taiwan	24.12	121.626	17		P’u-ssu-lin-she|P’u-ssu-lin
+Pedra Branca do Amapari	Amapá, Brazil	0.778	-51.944	17
+Serra Dourada	Bahia, Brazil	-12.761	-43.95	17		Penamar
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	নংপো
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991	Pŭrvomai|Pŭrvomay
+Púchov	Trenčín Region, Slovakia	49.125	18.326	17	Q258481	Pucho|Puhó
+San Antonio Oeste	Rio Negro, Argentina	-40.732	-64.948	17	Q1894082	Puerto San Antonio Oeste
+Puerto Aysén	Aysén, Chile	-45.403	-72.692	17	Q1909281	Puerto Aisén
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		Pu-ho-lan-ta|Pu-k’o-lan-ta
+Pendleton	Oregon, United States	45.672	-118.789	17	Q944507
+La Libertad	La Libertad Department, El Salvador	13.488	-89.322	17~	Q2631462	Puerto La Libertad
+Boden	Norrbotten, Sweden	65.825	21.689	17	Q586179	Puuti
+Peralassery	Kerala, India	11.832	75.483	17
+Puerto Deseado	Santa Cruz, Argentina	-47.751	-65.897	17	Q923541	Puerto Deseadas
+Penrith	England, United Kingdom	54.666	-2.758	17	Q798906
+Puerto López	Meta Department, Colombia	4.099	-72.956	17	Q23684217
+Péruwelz	Wallonia, Belgium	50.508	3.594	17	Q21764327
+Pudusseri	Kerala, India	10.758	76.786	17		Pudussery Central
+Peqin	Elbasan County, Albania	41.046	19.751	17	Q821023	Pekini|Pecin|Pekinj
+Pelileo	Tungurahua Province, Ecuador	-1.331	-78.545	17	Q3773723
+Chickasha	Oklahoma, United States	35.053	-97.936	16	Q2794790	Pensee
+Petitgoa I	Bas-Sassandra, Ivory Coast	6.12	-6.713	16		Pétogoa|Pélégoua|Petigoa
+Pupiales	Nariño, Colombia	0.871	-77.64	16	Q23684241
+Petersberg	Hesse, Germany	50.56	9.713	16
+Morton	Illinois, United States	40.613	-89.459	16	Q1641904	Pumpkin Capital of the World
+Puerto Santander	Norte de Santander Department, Colombia	8.364	-72.406	16	Q23730105
+Puchi	Gansu, China	33.535	104.814	16
+Pully	Vaud, Switzerland	46.51	6.662	16	Q22620076
+Nuh	Haryana, India	28.103	77.001	16	Q629396	నూహ్|நூஹ்|नूँह|नूह
+Penonomé	Coclé, Panama	8.519	-80.357	16	Q654169
+Pelhřimov	Vysocina, Czechia	49.431	15.223	16	Q1000073
+Svyatopetrivske	Kyiv Oblast, Ukraine	50.382	30.323	16		Petrivske
+Huarmey	Ancash, Peru	-10.068	-78.152	16	Q430862	Puerto de Huarmey
+Pujilí	Cotopaxi, Ecuador	-0.958	-78.696	16	Q2117685
+Penicuik	Scotland, United Kingdom	55.831	-3.226	16	Q1011428
+Penzberg	Bavaria, Germany	47.753	11.377	16	Q32220678
+Petit Grabo	Bas-Sassandra, Ivory Coast	5.269	-7.314	16
+Püspökladány	Hajdú-Bihar, Hungary	47.317	21.117	16	Q842934
+Pecan Grove	Texas, United States	29.626	-95.732	16	Q978511
+Puurs	Flanders, Belgium	51.074	4.288	16	Q21764446	Puers
+Pèrèrè	Borgou, Benin	9.797	2.984	16	Q2716795
+Pestovo	Novgorod Oblast, Russia	58.594	35.802	16	Q178238	Pestowo
+Pearl River	New York, United States	41.059	-74.022	16	Q3273288
+Petushki	Vladimir Oblast, Russia	55.927	39.461	16	Q179372
+San Giovanni in Persiceto	Emilia-Romagna, Italy	44.638	11.184	16	Q30029953	Persiceto
+Pudukkottai	Madurai, Tamil Nadu, India	9.937	78.053	16
+Persianovka	Rostov, Russia	47.527	39.419	16	Q7217957	Persianovskiy
+Periyapatti	Namakkal, Tamil Nadu, India	11.205	78.151	16
+Peniche	Leiria, Portugal	39.356	-9.381	16	Q49360358
+Anadyr	Chukotka, Russia	64.734	177.51	16	Q7978	Анадырь
+Puerto Esperanza	Misiones, Argentina	-26.023	-54.614	16	Q3112889
+Peer	Flanders, Belgium	51.13	5.46	16	Q21764310
+Pedregulho	São Paulo, Brazil	-20.257	-47.477	16	Q22064566
+Fengling	Chongqing, China	31.319	109.555	16		峰灵|峰灵乡
+Pengerang	Johor, Malaysia	1.365	104.112	15	Q7162711
+Perry	Georgia, United States	32.458	-83.732	15	Q668422
+Mamafubedu	Free State, South Africa	-27.666	28.131	15	Q862013	Petrus Steyn
+Peribán de Ramos	Michoacán, Mexico	19.52	-102.415	15	Q20294313	Periban
+Purushottampur	Odisha, India	19.52	84.885	15	Q2546752	Purusottampur
+Putaendo	Valparaiso, Chile	-32.626	-70.718	15
+Penha de França	Goa, India	15.517	73.835	15
+Pèkon	Shan State, Myanmar	19.868	97.007	15
+Putte	Flanders, Belgium	51.053	4.633	15	Q21764443
+Pereiro	Ceará, Brazil	-6.042	-38.46	15
+Punata	Cochabamba, Bolivia	-17.542	-65.835	15	Q1026219
+Brunswick	Maine, United States	43.915	-69.965	15	Q518466	Pejebscot|Pejepscot
+Petlawad	Madhya Pradesh, India	23.011	74.798	15	Q2720761
+Puebla	Baja California, Mexico	32.566	-115.354	15~	Q20219196
+Pupri	Bihar, India	26.471	85.703	15	Q2453330
+Holambra	São Paulo, Brazil	-22.633	-47.056	15		Pedra da Mata
+Puerto Salgar	Cundinamarca, Colombia	5.463	-74.654	15	Q23684219
+Peresvet	Moscow Oblast, Russia	56.423	38.176	15	Q178175
+Pergamos	Larnaka, Cyprus	35.042	33.708	15	Q629564	Pergama
+Pudu	Kuala Lumpur, Malaysia	3.133	101.717	15		Pudoh
+Perole	Kerala, India	12.257	75.139	15
+Pelawal	Jharkhand, India	24.016	85.338	15
+Nurmahal	Punjab, India	31.097	75.594	15	Q10938567	নূর মহল|नूरमहल|ਨੂਰਮਹਿਲ|நூர்மகால்
+Pendra	Chhattisgarh, India	22.775	81.96	14	Q2558897
+Pedappai	Tamil Nadu, India	12.885	80.022	14
+Pennathur	Tiruvannamalai, Tamil Nadu, India	12.247	79.226	14	Q2716197	Pennāttūr
+Pudu	Karnataka, India	12.867	74.967	14
+Umri	Maharashtra, India	19.039	77.645	14		Peth Umri
+Pulangudi	Tamil Nadu, India	10.727	78.807	13
+Peramangalam	Kerala, India	10.573	76.169	13
+Puttalam	Tamil Nadu, India	8.098	77.464	13
+Puluvappatti	Tamil Nadu, India	10.963	76.816	13
+Peddaboddepalle	Andhra Pradesh, India	17.661	82.63	13
+Puliyur	Karur, Tamil Nadu, India	10.95	78.145	13		Pullyūr
+Perya	Kerala, India	11.833	75.854	13	Q7168944	Periya
+Pullur	Kerala, India	10.345	76.244	13
+Puthukkad	Kerala, India	10.418	76.27	13
+Pudur	Tenkasi district, Tamil Nadu, India	9	77.208	12
+Periyakoduveri	Tamil Nadu, India	11.478	77.299	12
+Peragam	Kerala, India	10.599	76.024	12
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299	સૈલાના|सैलाना
+Puduppatti	Theni, Tamil Nadu, India	9.766	77.307	12
+Pudur	Vellore, Tamil Nadu, India	12.998	79.144	11	Q26780888
+Pudupalayam	Tamil Nadu, India	12.362	78.878	11
+Puduvayal	Tamil Nadu, India	10.103	78.846	11	Q2229546
+Puliyur	Pudukkottai, Tamil Nadu, India	10.634	78.841	11	Q2716506
+Pudur	Salem, Tamil Nadu, India	11.633	78.105	11		Puthur Agraharam
+Perur	Andhra Pradesh, India	13.619	79.383	11
+Tottakkurichchi	Tamil Nadu, India	11.071	78.031	11		Punjai Thottakurichi
+Nangavalli	Tamil Nadu, India	11.762	77.891	11	Q2541538	नंगवल्ली|നംഗവരള്ളി
+Pulambadi	Tamil Nadu, India	11.412	78.714	11
+Nalagarh	Himachal Pradesh, India	31.042	76.723	11	Q1815875	ನಲಘರ್|నలఘర్
+Puranattukara	Kerala, India	10.545	76.152	11
+Puth Khurd	Delhi, India	28.77	77.049	11
+Periyapatti	Tiruppur, Tamil Nadu, India	10.758	77.271	11	Q2716679
+Naliya	Gujarat, India	23.261	68.827	11	Q6960925	નલિયા (તા. અબડાસા)|नलिया|ನಲಿಯಾ|நலியா
+Nandgaon	Uttar Pradesh, India	27.711	77.387	10	Q2627110	नंदगाँव
+Peraiyur	Tamil Nadu, India	9.736	77.79	10	Q2716592
+Pullambadi	Tamil Nadu, India	10.941	78.91	10	Q2716576	Pullampadi
+Puthukkadai	Tamil Nadu, India	8.276	77.179	9.9
+Nurpur	Himachal Pradesh, India	32.301	75.885	9.8	Q2391202	નૂરપુર|नूरपुर|ನೂರ್ಪುರ್|நூற்புர்|నూర్పూర్
+Puduvoyal	Tamil Nadu, India	13.33	80.146	9.7	Q24935697
+Periyapattinam	Tamil Nadu, India	9.273	78.902	9.7	Q7168972
+Pulampatti	Tamil Nadu, India	11.657	77.766	9.5
+Pennathur	Vellore, Tamil Nadu, India	12.847	79.111	9.4
+Pukkod	Kerala, India	10.624	76.043	9.4
+Puttaparthi	Andhra Pradesh, India	14.165	77.812	9.0	Q1068595
+Perumpandi	Tamil Nadu, India	10.969	79.374	8.6
+Puzhakkal	Kerala, India	10.547	76.178	8.6
+Perur	Tamil Nadu, India	10.975	76.913	8.3	Q2716122
+Puduppatti	Virudhunagar, Tamil Nadu, India	9.617	77.638	8.3
+Punadih	Bihar, India	25.548	85.265	8.3
+Peddikuppam	Tamil Nadu, India	13.441	80.122	8.0
+Pudur	Thoothukkudi, Tamil Nadu, India	8.869	77.994	8.0		Pudiyamputhur
+Periyanegamam	Tamil Nadu, India	10.743	77.103	7.9	Q2716525	Periya Negamam
+Puvalur	Tamil Nadu, India	10.899	78.83	7.9
+Purihasa	Jharkhand, India	22.745	86.193	7.9
+Nallakavundanpalaiyam	Tamil Nadu, India	11.592	78.014	7.8		Perumagoundampatti
+Periyakkurichchi	Tamil Nadu, India	11.54	79.489	7.6		Periyakurichi
+Puduppatti	Namakkal, Tamil Nadu, India	11.152	78.212	7.6	Q26780886
+Puduppatti	Namakkal, Tamil Nadu, India	11.496	78.271	7.5
+Perumanallur	Tamil Nadu, India	11.205	77.359	7.4	Q4740168
+Perungulam	Tamil Nadu, India	8.641	77.998	7.2	Q2716534
+Pettampalaiyam	Tamil Nadu, India	11.35	77.571	7.2		Pethampalayam
+Nanguneri	Tamil Nadu, India	8.493	77.658	7.0	Q2542321	નંગુનેરી|ನಂಗುನೇರಿ|నంగునేరి
+Chinnamanali	Tamil Nadu, India	11.394	78.084	6.9		Periyamanali
+Pedda bhogili	Andhra Pradesh, India	18.661	83.378	6.7	Q16310426	Pedabhogila
+Purne	Maharashtra, India	19.259	73.027	6.6
+Perumbakkam	Tamil Nadu, India	13.039	79.813	6.5
+Puliyoorsalai	Tamil Nadu, India	8.42	77.197	6.4
+Pub - Dhaniram Pather	Assam, India	26.014	92.872	6.3
+Peralam	Tamil Nadu, India	10.963	79.661	6.1
+Peruvila	Tamil Nadu, India	8.185	77.396	6.1
+Peranamallur	Tamil Nadu, India	12.571	79.433	5.8	Q638124
+Perumagalur	Tamil Nadu, India	10.198	79.192	5.6
+Peringandur	Kerala, India	10.625	76.199	5.6		Peringandoor
+Puderiyur	Tamil Nadu, India	8.215	77.434	5.6		Putheri
+Pugalur Agraharam	Tamil Nadu, India	11.088	78.006	5.6
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166
+Puttantura	Tamil Nadu, India	8.103	77.419	5.4
+Patrodih	Jharkhand, India	24.158	86.317	5.3		Pertodih
+Lakema	Nagaland, India	25.567	93.761	5.1		Peren

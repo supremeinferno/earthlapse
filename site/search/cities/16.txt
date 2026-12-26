@@ -1,0 +1,877 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hangzhou	Zhejiang, China	30.294	120.161	11936	Q4970	Hang-hsien|Hang-chou|Hanchow-fu|Hangchow|Hang|Hang-chou-shih|Hangzcouh
+Seoul	South Korea	37.566	126.978	10349	Q8684	Hanyang
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	Ha-erh-pin|Ha-erh-pin-shih|Ha’erbin
+Hanoi	Vietnam	21.024	105.841	8054	Q1858	Hà Nội
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	Han-chiang
+Haikou	Hainan, China	20.034	110.347	3002	Q189823	Haik-how|Hai-k’ou-shih|Haikow|Ha k’uo-shih|Hai-k’ou-so-ch’eng|Haijgouj
+Haiphong	Hai Phong, Vietnam	20.865	106.683	2625	Q72818
+Havana	Cuba	23.133	-82.383	2164	Q1563
+Port Harcourt	Rivers State, Nigeria	4.777	7.013	2120	Q217432
+Aleppo	Syria	36.201	37.161	2098	Q41183	Ḩalab|Haleb
+Hamburg	Germany	53.551	9.993	1974	Q1055
+Hyderabad	Sindh, Pakistan	25.397	68.377	1921	Q1640079	Haidarabad
+Thane	Maharashtra, India	19.197	72.964	1841	Q207749	ठाणे|ಠಾಣೆ|ਠਾਣੇ|ଠାଣେ
+Adana	Turkey	36.986	35.325	1817	Q38545	Адана
+Erbil	Iraq	36.191	44.009	1613	Q132754	Hawlēr
+Harare	Zimbabwe	-17.828	31.053	1543	Q3921
+Handan	Hebei, China	36.61	114.488	1358	Q58570	Han-tan|Han-tan-shih|Han-tan-hsien
+Changzhi	Changzhi Shi, Shanxi, China	36.184	113.105	1215	Q72945	Handian
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	सिरीनगर
+Howrah	West Bengal, India	22.577	88.319	1028	Q205697	Hawrah|Hāora
+Hanzhong	Shaanxi, China	33.075	107.022	1007	Q515573	Han-chung-fu|Han-chung-shih|Han-chung|Hantai|Hantai Qu
+Sialkot	Punjab, Pakistan	32.493	74.531	912	Q643883	ਸਿਆਲਕੋਟ
+Wuchuan	Guangdong, China	21.457	110.766	907	Q690255	Hai-lu
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	齐齐哈尔|齐齐哈尔市
+Zhabei	Shanghai, China	31.259	121.46	840	Q197124	闸北
+Jiaojiang	Zhejiang, China	28.698	121.473	826	Q513077	Hai-men-chen
+Hamamatsu	Shizuoka, Japan	34.7	137.733	792	Q185125	Hamamatu
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Hao-kang|Hao-kang-shih
+Hebi	Henan, China	35.732	114.286	635	Q404301	Hao-pi-shih|Hao-pi|Hao-pi-chen|Hao-pi-chi
+Ha'il	Ha'il Region, Saudi Arabia	27.522	41.691	606	Q675568	Hayil|Hael|Ḥâjel
+Vladivostok	Primorye, Russia	43.106	131.874	605	Q959	Hai-Shen-Wai
+Mar del Plata	Buenos Aires, Argentina	-38	-57.556	593	Q52607
+Pelentong	Johor, Malaysia	1.524	103.824	584	Q7204554	Plintong|Plentong
+Hachioji	Tokyo, Japan	35.656	139.324	579	Q208863	Hatiôzi
+Hamilton	Ontario, Canada	43.25	-79.85	569~	Q133116
+Hamhung	South Hamgyong, North Korea	39.918	127.536	559	Q109356	Hamheung
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434	సింహపురి
+Hamadan	Hamadan Province, Iran	34.799	48.515	528	Q28587	Hamedān
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	सिलीगुड़ी|സിലിഗുഡി|સિલીગુડી|ಸಿಲಿಗುರಿ|सिलिगुडी|ସିଲିଗୁଡ଼ି|ਸਿਲੀਗੁੜੀ|సిలిగురి
+Hanover	Lower Saxony, Germany	52.371	9.733	515~	Q5963	Hannover
+Hathazari	Chittagong, Bangladesh	22.505	91.813	498	Q3347430
+Hargeisa	Woqooyi Galbeed, Somalia	9.56	44.065	478	Q168652	Hargesa|Hargeysa
+The Hague	South Holland, The Netherlands	52.077	4.299	474	Q36600	Haag|Hague
+Mesa	Arizona, United States	33.422	-111.823	472	Q49261	Hayden
+Halifax	Nova Scotia, Canada	44.643	-63.577	472	Q218260
+Hamah	Hama, Syria	35.132	36.758	461	Q173545	Hamath
+Adama	Oromiya, Ethiopia	8.55	39.267	457	Q351427	Hadama
+Al-Hasakah	Syria	36.502	40.748	422	Q311321	Hasakah|Hassaké|Ḩasskih|Hassetche|Ḩasijih|Hasakeh
+Awasa	Sidama Region, Ethiopia	7.062	38.476	422	Q755765	Hawassa
+Wandsbek	Hamburg, Germany	53.583	10.083	411	Q1833	Hamburg-Wandsbek
+Hancheng	Shaanxi, China	35.46	110.429	397	Q577415	Han-ch’eng-hsien
+Hechuan	Chongqing, China	29.992	106.265	377	Q714045	合川
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	സിരമ്പാൻ
+Takatsuki	Osaka, Japan	34.848	135.617	354	Q335423	高槻市|高槻
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	Hana-ruru|Hana-Rura
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	Ha-ta
+Hada'iq al Qubbah	Cairo, Egypt	30.088	31.284	340	Q4115211
+Kaesong	North Korea	37.971	126.554	338	Q109079	개성시|개성특급시|개성
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Plovdin|Ploudin|Plodin
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	ସିମୋଗା
+Kaech’ŏn	South Pyongan, North Korea	39.701	125.893	320	Q716127	개천
+Hafizabad	Punjab, Pakistan	32.071	73.688	319	Q1253663
+Palangkaraya	Central Kalimantan, Indonesia	-2.208	113.917	318	Q14409	Plangkaraja
+Hamburg-Nord	Hamburg, Germany	53.589	9.984	316	Q1627
+Hamburg-Mitte	Hamburg, Germany	53.55	10.017	301	Q1626
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	Hao-chia-ch’uan
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	ഐസോൾ
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Адыяман
+Marienthal	Hamburg, Germany	53.567	10.083	287	Q1816	Hamburg-Marienthal
+Adapazarı	Sakarya, Turkey	40.781	30.403	287	Q175323	Адапазары
+Haifa	Israel	32.813	34.999	285	Q41621
+Plano	Texas, United States	33.02	-96.699	284	Q51689
+Hakodate	Hokkaido, Japan	41.776	140.737	276	Q26418
+Khmelnytskyi	Ukraine	49.418	26.979	274	Q156717	Płoskurów
+Ha Long	Quảng Ninh, Vietnam	20.95	107.073	270	Q36077
+Eimsbüttel	Hamburg, Germany	53.574	9.957	269	Q1632	Hamburg-Eimsbüttel
+Ha Tinh	Hà Tĩnh Province, Vietnam	18.343	105.906	266	Q33996	Ha Tin
+Ratlam	Madhya Pradesh, India	23.33	75.04	265	Q652376	Hatlam|રતલામ|रतलाम|ರತ್ಲಂ|ରତଲାମ|ਰਤਲਾਮ|ரத்லம்
+Plymouth	England, United Kingdom	50.372	-4.143	260	Q43382
+Nianbo	Qinghai, China	36.48	102.416	260	Q984788	Haidong
+Hanam	Gyeonggi-do, South Korea	37.54	127.206	254	Q42159
+Hayy Khilda	Amman, Jordan	31.992	35.84	251	Q18648888
+Altona	Hamburg, Germany	53.55	9.933	250	Q1630	Hamburg-Altona
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Ha-mi-ch’eng-chen|Ha-mi-shih|Ha-mi-hsien|Ha-mi-chen
+Sikar	Rajasthan, India	27.612	75.14	244	Q33334	સિકર|ಸಿಕರ್|ସିକାର|సికార్
+Hapur	Uttar Pradesh, India	28.73	77.781	243	Q11139912
+Hải Dương	Hai Phong, Vietnam	20.941	106.333	241	Q36354	Haidöng|Hai-Doung|Hai dzung|Hai Doong
+Katihar	Bihar, India	25.539	87.57	241	Q172903	Hafiz Saifganj
+Balıkesir	Turkey	39.649	27.886	238	Q199723	Hadrianutherae
+Halle (Saale)	Saxony-Anhalt, Germany	51.482	11.979	238	Q2814	Halle-on-the-Saale|Halle an der Saale|Halle / Sachsen-Anhalt
+Sylhet	Sylhet Division, Bangladesh	24.899	91.872	237	Q466221	সিলেট
+Sivakasi	Tamil Nadu, India	9.45	77.798	235	Q2061870	ਸਿਵਾਕਾਸੀ
+Fremont	California, United States	37.548	-121.989	232	Q49220	Hardscrabble
+Halwan	Cairo, Egypt	29.841	31.301	230	Q771345
+Blagoveshchensk	Amur Oblast, Russia	50.276	127.526	225	Q6934	Hailanpao
+Nadiad	Gujarat, India	22.694	72.862	225	Q219039	Hadiad
+Haeju	South Hwanghae, North Korea	38.041	125.715	222	Q714865	Hai-ju|Hai-dschu|Haitcheou|Hai-tjyou|Haijuube
+Singrauli	Madhya Pradesh, India	24.2	82.675	220	Q255780	সিংরাউলি|सिंगरौली|ସିଙ୍ଗରାଉଲି|સિંગરૌલી|ಸಿಂಗ್ರಾಲಿ|సింగ్రౌలి
+Shevchenkivskyi	Kyiv City, Ukraine	50.464	30.466	220	Q1817299	Шевченківський район|Шевченкивский
+Wuhai	Inner Mongolia, China	39.684	106.816	218	Q570768	Hai-po-wan|Hai-p’o-wan-shih|Haibowan
+Wangsa Maju	Kuala Lumpur, Malaysia	3.201	101.74	216	Q7967900	Hawthornden
+Hailar	Inner Mongolia, China	49.2	119.7	211	Q986724	Hairāru|Hai-la-erh-shih|Hai-la-erh
+Pskov	Pskov Oblast, Russia	57.819	28.332	211	Q2214	Pleskau
+Hangu	Tianjin, China	39.249	117.789	208	Q1331303	Han-ku|Han-ku-shih
+Nangloi Jat	Delhi, India	28.68	77.068	206	Q375592	நங்லோய் ஜாட்
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502	सिकंदराबाद|సికింద్రాబాద్|સિકંદરાબાદ|ಸಿಕಂದರಾಬಾದ್|ସିକନ୍ଦରାବାଦ|ਸਿਕੰਦਰਾਬਾਦ
+Debrecen	Hajdú-Bihar, Hungary	47.532	21.624	202	Q79880	Hajdúszentgyörgy|Hadházytelep
+Hagen	North Rhine-Westphalia, Germany	51.361	7.472	199	Q2871
+La Plata	Buenos Aires, Argentina	-34.921	-57.954	195	Q44059
+Kuala Kubu Baharu	Selangor, Malaysia	3.564	101.658	194	Q684062	新古毛
+Hamilton	Waikato Region, New Zealand	-37.783	175.283	192~	Q200028
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286	Had Yai|Haad Yai|Hatyai
+Haicheng	Liaoning, China	40.852	122.748	192	Q1011073	Haitschöng|Hai-ch’eng-hsien|Hai-ch’eng-chen
+Planaltina	Federal, Brazil	-15.618	-47.649	189	Q2577688
+Pilsen	Plzeň Region, Czechia	49.747	13.378	188	Q43453	Plzeň
+Zawiya	Az Zawiyah, Libya	32.752	12.728	186	Q221503	Haraf Az Zāwīyah|Ḩārat az Zāwiyah
+Haridwar	Uttarakhand, India	29.948	78.16	186	Q273030	Hardwār
+Le Havre	Normandy, France	49.493	0.108	186	Q42810
+Castelló de la Plana	Valencia, Spain	39.986	-0.049	184	Q15092
+Sirsa	Haryana, India	29.535	75.029	183	Q1797298	सिरसा|ସିର୍ସା|সিরসা|સિરસા|ಸಿರ್ಸಾ|सिर्सा|ਸਿਰਸਾ|సిర్సా
+Ploieşti	Prahova, Romania	44.95	26.017	181	Q179585	Ploeşti
+Edirne	Turkey	41.677	26.556	180	Q43387	Hadrianople|Hadrianopolis
+Silchar	Assam, India	24.827	92.798	179	Q944769	સિલચર|सिलचर|ସିଲ୍‌ଚର୍|ಸಿಲ್ಚಾರ್|ਸਿਲਚਰ|సిల్చార్
+Ciudad Camilo Cienfuegos	Havana, Cuba	23.161	-82.328	178	Q1566695	Habana del Este
+Tempe	Arizona, United States	33.415	-111.909	176	Q51685	Haydens Mill|Haydens Ferry|Haydens Butte
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	సిమ్లా
+Khan Yunis	Gaza Strip, Palestinian Territory	31.34	34.306	173	Q309348	Hanūt Yōnā
+Isparta	Turkey	37.764	30.552	172	Q171031	Hamitabat|Hamid-Abad|Hamid
+Haldia	West Bengal, India	22.06	88.11	171	Q12460009
+Harburg	Hamburg, Germany	53.461	9.984	169	Q1635	Hamburg-Harburg
+Hasilpur	Punjab, Pakistan	29.692	72.546	168	Q2603403	Hāsipur
+Iwata	Shizuoka, Japan	34.7	137.85	167	Q386651	磐田|磐田市
+Sitapur	Uttar Pradesh, India	27.562	80.683	164	Q922701	ಸೀತಾಪುರ|ସିତାପୁର
+Hawalli	Kuwait	29.333	48.029	164	Q3235220	Hawali-nogra|Hawaly|Hawally
+Hadano	Kanagawa, Japan	35.371	139.224	164	Q460806	Hatano|Hatano-machi
+Haarlem	North Holland, The Netherlands	52.381	4.637	163	Q9920	Haarlim
+Hebron	West Bank, Palestinian Territory	31.529	35.094	160	Q168225	Ḩabrūn
+Batala	Punjab, India	31.809	75.203	159	Q709254	بٹالا
+George Town	Penang, Malaysia	5.411	100.335	158~	Q61092	จอร์จทาวน์
+Hayward	California, United States	37.669	-122.081	158	Q491114	Haywood
+Centro Habana	Havana, Cuba	23.135	-82.369	158	Q1054312
+Admiralteisky	St. Petersburg, Russia	59.923	30.3	158	Q1267144	Адмиралтейский
+Harar	Harari, Ethiopia	9.314	42.118	157	Q190184	Harrar|ሐረር|Hārer
+Hanumangarh	Rajasthan, India	29.582	74.329	156	Q1707848
+Al Hawamidiyah	Giza, Egypt	29.9	31.25	155	Q337458	Hawamidyah
+Hassan	Karnataka, India	13.007	76.096	155	Q47264
+Fu’an	Fujian, China	27.091	119.644	154	Q1374581	Hanyang
+Hazaribagh	Jharkhand, India	23.992	85.362	154	Q1024667	Hazarybaugh|Hazārībāg
+Chincha Alta	Ica, Peru	-13.41	-76.132	153	Q990685	Hanan Chincha
+Washington Heights	New York, United States	40.85	-73.935	153	Q1370292	Harlem Heights
+Baqubah	Diyala, Iraq	33.754	44.605	153	Q270821	بعقوبة
+Astoria	New York, United States	40.772	-73.93	150	Q121765	Hallett's Cove
+Playa del Carmen	Quintana Roo, Mexico	20.627	-87.08	150	Q989988
+Harrow	England, United Kingdom	51.578	-0.332	149	Q54961
+Hajipur	Bihar, India	25.685	85.21	148	Q1949403
+Aktau	Mangystau, Kazakhstan	43.661	51.174	147	Q198989	Шевченко
+Hailin	Heilongjiang, China	44.571	129.385	144	Q117542	Hai-lin-chen|Hai-lin-ts’un
+Haldwani	Uttarakhand, India	29.223	79.529	139	Q1707839
+Siem Reap	Cambodia	13.362	103.861	139	Q11711	ក្រុងសៀមរាប
+Habra	West Bengal, India	22.842	88.656	139	Q1708439
+Plaza de la Revolución	Havana, Cuba	23.119	-82.392	139	Q2099152
+Hampton	Virginia, United States	37.03	-76.345	137	Q342043
+Phu Ly	Ninh Binh, Vietnam	20.545	105.912	137	Q35659	Ha-Nam
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	ସିୱାନ|সিওয়ান|सिवान|ಸಿವಾನ್
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835
+Madinat Hamad	Northern, Bahrain	26.115	50.507	134	Q2088687	Hamad Town
+New Haven	Connecticut, United States	41.308	-72.928	130	Q49145
+Halisahar	West Bengal, India	22.932	88.419	128	Q1707695	Halishahar
+Sirajganj	Rajshahi Division, Bangladesh	24.458	89.708	127	Q2579193	সিরাজগঞ্জ
+Płock	Mazovia, Poland	52.547	19.706	127	Q104725	Plotsk
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	เชียงใหม่
+Hathras	Uttar Pradesh, India	27.596	78.052	127	Q1709695
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576	Hau Hin
+Haimen	Guangdong, China	23.193	116.612	125	Q5639331	Haimung|Hai-men-so|Haimun
+Hagonoy	Central Luzon, Philippines	14.834	120.733	124	Q54592	Hagony|Hagunoy
+Hardoi	Uttar Pradesh, India	27.395	80.132	123	Q1708143
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Шеркеш шахар
+Haveli Lakha	Punjab, Pakistan	30.451	73.694	122	Q5683547	Haveli
+Hartford	Connecticut, United States	41.764	-72.685	121	Q33486	Halakepoka
+Plaridel	Central Luzon, Philippines	14.887	120.857	121	Q54760
+Bergedorf	Hamburg, Germany	53.485	10.229	120	Q1637	Hamburg-Bergedorf
+Battambang	Cambodia	13.103	103.198	119	Q748336	ក្រុងបាត់ដំបង
+Handa	Aichi, Japan	34.883	136.933	118	Q463171
+Harlem	New York, United States	40.808	-73.945	116	Q189074
+Westminster	Colorado, United States	39.837	-105.037	116	Q948129	Harris Park
+East Harlem	New York, United States	40.795	-73.942	116	Q1069687	Harlem del Este
+Ichinoseki	Iwate, Japan	38.917	141.133	114	Q390817	一関市|一関
+Pleiku	Gia Lai, Vietnam	13.983	108	114	Q30599	Plây Ku|Plây Cu
+Hatsukaichi	Hiroshima, Japan	34.35	132.333	114	Q736897	Hatukaiti
+Hammanskraal	North West, South Africa	-25.409	28.287	113	Q4936332
+Planaltina	Goiás, Brazil	-15.453	-47.614	112	Q1004078
+Hadejia	Jigawa State, Nigeria	12.453	10.041	111	Q5637733
+Matsuto	Ishikawa, Japan	36.517	136.567	110	Q732395	Hakusan
+Manchester	New Hampshire, United States	42.996	-71.455	110~	Q48370	Harrytown
+Hailun	Heilongjiang, China	47.447	126.925	110	Q1278514	Hai-lun-chen|Hai-lun-hsien
+Pelabuhanratu	West Java, Indonesia	-6.987	106.551	110	Q1154707	Plabuhanratu
+Habikino	Osaka, Japan	34.553	135.591	109	Q694308
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	ସିହୋର|સિહોર
+Handeni	Tanga, Tanzania	-5.433	38.017	109	Q20625093
+Hadera	Haifa, Israel	32.442	34.904	108	Q471886	Hadeyra
+Hammamet	Nabeul Governorate, Tunisia	36.4	10.617	106	Q339535
+Hòa Bình	Phu Tho, Vietnam	20.817	105.338	105	Q130324	Hao Binh
+Helsingborg	Skåne, Sweden	56.047	12.694	104	Q25411	Hälsingborg
+Salaqi	Inner Mongolia, China	40.541	110.511	104	Q14203457	萨拉齐
+Buxar	Bihar, India	25.575	83.98	103	Q861160	بکسر
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206	સિવની|सिवनी|സിയോനി|సివ్నీ
+Ryazanskiy	Moscow, Russia	55.733	37.767	101	Q1963165	Plyushchëvo
+Rosarito	Baja California, Mexico	32.36	-117.046	101	Q1020753	Playas de Rosarito
+Hà Tiên	An Giang, Vietnam	10.383	104.488	101	Q800154
+Hagere Hiywet	Oromiya, Ethiopia	8.983	37.85	100	Q1266796	Hagere Hiwot|Hagere Hiywot|Hagere-Hiywer
+Meihekou	Jilin, China	42.529	125.679	99	Q971498	Hai-lung|Hailong|Hai-lung-hsien
+Habboûch	Nabatieh, Lebanon	33.408	35.482	98	Q3125267	Habboush|Ḩabbūsh
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404	সিলবাস্সা|सिलवास|സിൽവാസ്സ|सिल्वासा|सिलवासा|ସିଲଭାସା|ਸਿਲਵਾਸਾ|সিলভাসা|ಸಿಲ್ವಾಸ್ಸಾ|సిల్వాస్సా
+Ceyhan	Adana, Turkey	37.025	35.818	96	Q185346	Hamidiye
+Sparks	Nevada, United States	39.535	-119.753	96	Q211629	Harriman
+Hayes	Greater London, England, United Kingdom	51.516	-0.423	94	Q678138
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715	Hadrumetum
+Harlow	England, United Kingdom	51.777	0.112	93	Q852729
+Hastings	England, United Kingdom	50.856	0.58	93	Q29245
+Plantation	Florida, United States	26.134	-80.232	93	Q984677
+Rahlstedt	Hamburg, Germany	53.602	10.157	93	Q1820	Hamburg-Rahlstedt
+Al Harithah	Basra, Iraq	30.585	47.761	92	Q3744534	Hartha|Harthah
+Huazhou	Guangdong, China	21.633	110.583	92	Q1374792	Hau-hsien
+Cubal	Benguela, Angola	-13.039	14.245	90	Q1142891	Hanha
+Pleven	Bulgaria	43.418	24.617	90	Q165420	Plewen|Plyeven|Plevna|Plevne
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	Ḩawmat as Sūq|Hamut-es-Suk
+Harrogate	England, United Kingdom	53.991	-1.537	89	Q215829
+Hartlepool	England, United Kingdom	54.686	-1.21	89	Q215752
+Habiganj	Sylhet Division, Bangladesh	24.38	91.413	89	Q478377
+Hawthorne	California, United States	33.916	-118.353	88	Q688596
+Hastings	Hawke's Bay Region, New Zealand	-39.638	176.849	88	Q1015690
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Hashoko *
+Hacienda Santa Fe	Jalisco, Mexico	20.518	-103.381	87	Q18481888
+Hansi	Haryana, India	29.102	75.963	87	Q1707791
+Hamakita	Shizuoka, Japan	34.8	137.783	87	Q853203
+Hamma Bouziane	Constantine, Algeria	36.412	6.596	84	Q3126488	Hamma|Hamma-Plaisance|Hamma Bouniane
+Harihar	Karnataka, India	14.513	75.807	83	Q1708108
+Sirsilla	Telangana, India	18.389	78.81	83	Q2563435	సిరిసిల్ల|सिरसिल्ला|सिरिसिल्ला|ସିର୍କିଲ୍ଲା|ਸਿਰੀਸਿਲਾ
+Hawsh 'Isa	Beheira, Egypt	30.913	30.29	83	Q4165211	Haush ‘Isá
+Havířov	Moravian-Silesian Region, Czechia	49.78	18.437	83	Q192904
+Halifax	England, United Kingdom	53.717	-1.85	83	Q826561
+Hanno	Saitama, Japan	35.852	139.318	80	Q850472
+Pleasanton	California, United States	37.662	-121.875	80	Q747444	Pleasonton
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	เชียงราย
+Hakkari	Turkey	37.574	43.741	78	Q206895	Hakâri
+Hammond	Indiana, United States	41.583	-87.5	78	Q856860
+Nazareth	Northern, Israel	32.701	35.297	77	Q430776	נצרת
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552	Hagios Georgios Keratsiniou
+Hassi Bahbah	Djelfa, Algeria	35.071	3.03	77	Q649908
+Matara	Southern Province, Sri Lanka	5.949	80.535	76	Q13360574	මාතර
+Ratnagiri	Maharashtra, India	16.992	73.31	76	Q1922257	রত্নগিরি|રત્નાગિરી|रत्नागिरि|ರತ್ನಾಗಿರಿ|रत्‍नागिरी|ରତ୍ନଗିରି|രത്നഗിരി|రత్నగిరి|ரத்னகிரி
+Plymouth	Minnesota, United States	45.011	-93.456	76	Q936753
+Sindhanur	Karnataka, India	15.77	76.756	76	Q2571844	সিন্ধনুর|सिन्धनूर|ಸಿಂಧನೂರು|ସିନ୍ଧନୁର
+Kampong Chhnang	Cambodia	12.25	104.667	75	Q1048147	ក្រុងកំពង់ឆ្នាំង
+Keren	Anseba, Eritrea	15.778	38.451	75	Q534409	Hamelmalo
+Harda	Madhya Pradesh, India	22.344	77.095	74	Q1707802
+Rapid City	South Dakota, United States	44.081	-103.231	74	Q213325	Hay Camp
+Sikandrabad	Uttar Pradesh, India	28.452	77.7	73	Q2717646	સિકંદરાબાદ|ସିକନ୍ଦରାବାଦ|সিকান্দারাবাদ|सिकंदराबाद|ಸಿಕಂದ್ರಾಬಾದ್|సికంద్రాబాద్
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	ក្រុងព្រះសីហនុ
+New Britain	Connecticut, United States	41.661	-72.78	73	Q49172	Hardware City
+Caidian	Hubei, China	30.583	114.033	72	Q1025837	Han-yang-hsien|Hanyang
+Érd	Pest County, Hungary	47.395	18.914	72	Q193050	Hamzsabég
+Ratangarh	Rajasthan, India	28.081	74.619	71	Q3930456	রতনগড়|રતનગઢ|रतनगढ़|ರತಂಗ್ಗಢ್|ରତନଗଡ଼|ரத்தங்கார்ஹ்|రతన్ ఘర్
+Hala	Sindh, Pakistan	25.815	68.422	71	Q3250492	Halu
+Passaic	New Jersey, United States	40.857	-74.128	71	Q170433	Haquequenunck
+Billstedt	Hamburg, Germany	53.55	10.133	71	Q1565	Hamburg-Billstedt
+Halmstad	Halland, Sweden	56.674	12.857	70	Q26521	Hamstad
+Adler	Krasnodar Krai, Russia	43.429	39.924	70	Q176878	Адлер|Адлерский район
+Haining	Zhejiang, China	30.536	120.686	70	Q286266	Hai-ning-hsien
+Dobrich	Bulgaria	43.565	27.831	69	Q168668	Hadži-Oghlu-Pazardžik
+Sheki	Shaki City, Azerbaijan	41.192	47.171	68	Q234783	Шеки
+Hashima	Gifu, Japan	35.329	136.681	68	Q819595
+Sitamarhi	Bihar, India	26.594	85.491	68	Q2360633	ಸಿತಮಾರಿ|ସିତାମାଢୀ
+Camarillo	California, United States	34.216	-119.038	68	Q846040	Pleasant Valley
+Haveri	Karnataka, India	14.794	75.404	67	Q1026885
+Siddipet	Telangana, India	18.105	78.849	67	Q260547	సిద్దిపేట|সিদ্দিপেট|સિદ્દીપેટ|सिद्दिपेट|ಸಿದ್ದಿಪೇಟ್|ସିଦ୍ଦିପେଟ|ਸਿੱਧੀਪੇਟ|సిద్ధిపేట
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	Halahashih|Ha-la-k’o-shih|Ha-la-k’a-shih
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379	Hada Ramatayim|Hadar Ramataim|Hadar Ramatayim
+Johnson City	Tennessee, United States	36.313	-82.353	66	Q770571	Haynesville
+Harlingen	Texas, United States	26.191	-97.696	66	Q868869
+Sinnar	Maharashtra, India	19.845	73.999	65	Q2724534	सिन्नर|সিন্নার|ସିନ୍ନାର|ಸಿನ್ನಾರ್|સિન્નાર|సిన్నార్
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851	सिउड़ी|সিউড়ী
+Greenville	South Carolina, United States	34.853	-82.394	65	Q574192	Pleasantburg
+Haskovo	Bulgaria	41.934	25.556	65	Q186254	Haskiöj|Hasköy
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Шептицький|Шептицкий
+Halol	Gujarat, India	22.503	73.472	64	Q1707605
+Kangar	Perlis, Malaysia	6.441	100.199	64	Q921155	加央
+New Halfa	Kassala, Sudan	15.33	35.599	64	Q4495188	Halfa el Jadida|Halfa el Gadida|Halfa Aj Jadīda|Halfa al-Gedida|Ḩalfā’ al Jadīdah|Halfā al Gadīdah|Halfa Aljadida
+Halton Hills	Ontario, Canada	43.64	-79.931	63	Q425070
+Sirsi	Karnataka, India	14.621	74.836	63	Q959109	सिरसी|ସିର୍ସି|સિરસી|सिर्सि|ಸಿರ್ಸಿ|సిర్సి
+Haverhill	Massachusetts, United States	42.776	-71.077	63	Q54132
+Hamilton	Ohio, United States	39.4	-84.561	62~	Q852673
+Sivasagar	Assam, India	26.984	94.638	62	Q1284453	सिबसागर
+Siddhapur	Gujarat, India	23.918	72.372	62	Q2572203	সিধপুর|સિદ્ધપુર|सिद्धपुर|ಸಿಧ್ಪುರ್|ସିଦ୍ଧପୁର|సిద్పూర్
+Kampong Cham	Cambodia	11.993	105.463	62	Q855724	ក្រុងកំពង់ចាម
+Hasuda	Saitama, Japan	35.971	139.649	62	Q857256
+Hashimoto	Wakayama, Japan	34.317	135.617	61	Q842098	Hasimoto
+Sirhind	Punjab, India	30.643	76.384	61	Q2672955	সিরহিন্দ-ফাতেগড়|સિરહિન્દ-ફતેગગઢ|ಸಿರ್ಹಿಂದ್-ಫತೆಘರ್|ସିରହିନ୍ଦ-ଫତେହଗଡ଼|సిరిహింద్-ఫతేఘర్
+Halesowen	England, United Kingdom	52.449	-2.049	60	Q612260
+Hamden	Connecticut, United States	41.396	-72.897	60	Q755271
+Haizhou	Jiangsu, China	34.582	119.129	59	Q1197727	Haichow|Hai-chou
+Hanyu	Saitama, Japan	36.167	139.533	59	Q847565
+Sillod	Maharashtra, India	20.303	75.653	58	Q2450958	सिल्लोड|সিলোদ|ସିଲ୍ଲୋଡ଼|ಸಿಲೋಡ್|સિલોદ|సిలోడ్
+Sira	Karnataka, India	13.742	76.904	58	Q2625412	સિરા|सिरा|ସିରା
+Hardenberg	Overijssel, The Netherlands	52.576	6.619	58	Q10013
+Hagere Maryam	Oromiya, Ethiopia	5.634	38.236	58	Q3125692	Hagere Mariam
+Harsin	Kermanshah Province, Iran	34.272	47.586	58	Q889116
+Hasanpur	Uttar Pradesh, India	28.722	78.284	57	Q12460079
+Halabja	Iraq	35.178	45.986	57	Q605544
+Hamada	Shimane, Japan	34.883	132.083	57	Q432055
+Haripur	Khyber Pakhtunkhwa, Pakistan	33.998	72.935	57	Q520821
+Winterhude	Hamburg, Germany	53.594	10.011	56	Q1148	Hamburg-Winterhude
+Hanford	California, United States	36.327	-119.646	56	Q375185
+Hashtgerd	Alborz Province, Iran	35.962	50.68	56	Q720668	Hashtjird|Hashtjerd
+Hà Giang	Tuyen Quang, Vietnam	22.823	104.984	56	Q36519
+Sihor	Gujarat, India	21.711	71.962	55	Q2572958	સિહોર|सिहोर|সিহোর|ಸಿಹೋರ್|సిహోర్
+Hamilton	Scotland, United Kingdom	55.767	-4.033	54~	Q4131
+Sidhi	Madhya Pradesh, India	24.404	81.88	54	Q2483850	সিধি|सिधी|ସିଧି|సిద్ది
+Hacienda Heights	California, United States	33.993	-117.969	54	Q577450
+Gilroy	California, United States	37.006	-121.568	53	Q837097	Pleasant Valley
+Wilhelmsburg	Hamburg, Germany	53.493	10.014	53	Q1068	Hamburg-Wilhelmsburg
+Harrisonburg	Virginia, United States	38.45	-78.869	53	Q511935
+Placentia	California, United States	33.872	-117.87	52	Q864130
+Siruguppa	Karnataka, India	15.63	76.892	52	Q2475052	સિરાગુપ્પા|सिरुगुप्पा|ସିରୁଗୁପ୍ପା|సిరగుప్ప
+Sironj	Madhya Pradesh, India	24.103	77.691	52	Q720147	সিরোঞ্জ|સિરંજ|सिरोंज|ಸಿರೊಂಜ್|ସିରୋଞ୍ଜ|సిరోన్జ్
+Hannan	Osaka, Japan	34.333	135.25	52	Q819670
+Plottier	Neuquen, Argentina	-38.967	-68.233	52	Q1017590
+Pula	Istria, Croatia	44.868	13.848	52	Q4656	Pluj
+Caldwell	Idaho, United States	43.663	-116.687	52	Q849592	Hamburg Siding
+Haabersti	Harjumaa, Estonia	59.426	24.646	51	Q1566254
+Plainfield	New Jersey, United States	40.634	-74.407	51	Q544890
+Sidlaghatta	Karnataka, India	13.389	77.864	51	Q2571862	ସିଦଲାଘାଟ|સિદલાઘટ્ટા|సిద్లఘాట్
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863	Harowabad|Harau
+Jesús Menéndez	Las Tunas Province, Cuba	21.162	-76.478	51	Q1332144	Hacienda Chaparra
+Havertown	Pennsylvania, United States	39.981	-75.309	50	Q5683883
+Harrisburg	Pennsylvania, United States	40.274	-76.884	50	Q25280
+Al-Manakh	Port Said, Egypt	31.268	32.285	50		Ḩayy al Manākh
+Assi Bou Nif	Oran, Algeria	35.692	-0.499	50		Hassi Bou Nif
+Bach Mai	Hanoi, Vietnam	20.983	105.833	50		Hanoi Bac Mai
+Boryeong	Chungcheongnam-do, South Korea	36.349	126.598	50	Q27267539	Hannae-ri
+Chom Thong	Bangkok, Thailand	13.677	100.484	50		จอมทอง
+Habirbari	Mymensingh Division, Bangladesh	24.317	90.4	50
+Hachinohe	Aomori, Japan	40.5	141.5	50	Q49353204
+Hafar Al-Batin	Eastern Province, Saudi Arabia	28.433	45.971	50	Q97290550	Haffar El Batin|Hafar
+Hai Bà Trưng	Hanoi, Vietnam	21.013	105.848	50		Hai BàTrưng
+Haikou	Yunnan, China	24.78	102.575	50	Q11150393
+Hajiawa	Sulaymaniyah, Iraq	36.236	44.795	50	Q5990197
+Hameln	Lower Saxony, Germany	52.104	9.356	50	Q32051531	Hamelin
+Hamm	North Rhine-Westphalia, Germany	51.68	7.821	50	Q32051612
+Hamura	Tokyo, Japan	35.762	139.32	50	Q270465
+Hanamaki	Iwate, Japan	39.383	141.117	50	Q49353321
+Hanau am Main	Hesse, Germany	50.134	8.914	50		Hanau
+Hanchuan	Hubei, China	30.65	113.767	50	Q28798574	Han-ch’uan-hsien|Hanchwan|Hanchwanhsien
+Hanfeng	Chongqing, China	31.169	108.403	50
+Haninge	Stockholm, Sweden	59.168	18.145	50	Q32249034
+Hanjia	Chongqing, China	29.295	108.161	50		Han-chia-chen
+Hanjishart	Kupwara, Jammu and Kashmir, India	34.393	74.34	50	Q32304823
+Hanjishart	Baramula, Jammu and Kashmir, India	34.393	74.34	50
+Hanting	Shandong, China	36.771	119.211	50	Q28798583	Han-t’ing-chen
+Hanyin Chengguanzhen	Shaanxi, China	32.891	108.505	50	Q31853608	Han-yin-hsien|Hanyintang|Han-yang|Han-yin-hsien-ch’eng|Hanyin|Hanyin Xian
+Hanyuan	Shaanxi, China	32.834	106.25	50
+Harunabad	Punjab, Pakistan	29.612	73.138	50	Q49353453	Haru Zbad|Haroonabad Municipality
+Hashtsal	Delhi, India	28.634	77.058	50
+Hasselt	Flanders, Belgium	50.931	5.338	50	Q21767697
+Hatogaya-honcho	Saitama, Japan	35.833	139.743	50	Q11675198	Hatagayachō|Hatogayamachi|Hatogaya
+Hattingen	North Rhine-Westphalia, Germany	51.399	7.186	50	Q32054087
+Hawr al ‘Anz	Dubai, United Arab Emirates	25.277	55.337	50
+Hà Đông	Hanoi, Vietnam	20.971	105.779	50	Q32197040	Ha GJong
+Hämeenlinna	Kanta-Häme, Finland	60.996	24.464	50	Q31088252	Haemeenlinna
+Hải Châu	Da Nang City, Vietnam	15.917	108.133	50
+Joso	Ibaraki, Japan	36.036	139.961	50		常総|常総市
+Nanjin	Chongqing, China	29.985	106.265	50	Q49279225	合川区
+Paech’ŏn-ŭp	South Hwanghae, North Korea	37.993	126.301	50		Hakusen
+Placetas	Villa Clara Province, Cuba	22.314	-79.654	50	Q23792540
+Planeta Rica	Córdoba, Colombia	8.412	-75.585	50	Q23685039
+Plano Piloto	Federal, Brazil	-15.794	-47.883	50
+Plauen	Saxony, Germany	50.497	12.138	50	Q32227563
+Plumbon	West Java, Indonesia	-6.705	108.473	50	Q24847469	Ploembon
+Saga	Japan	33.233	130.3	50	Q49295328	佐賀|佐賀市
+Shaping	Guangdong, China	22.77	112.958	50	Q11139739	Hao-shan
+Sharifabad	Punjab, Pakistan	33.434	73.363	50		Hājiān ki Dhok
+Shevchenkivskyi	Luhansk, Ukraine	48.563	39.332	50		Шевченківський|Шевченківський район
+Shevchenko	Poltava, Ukraine	49.565	34.539	50		Шевченківський район|Шевченко
+Tianzhuang	Shandong, China	36.796	119.737	50		田庄
+Xinxing	Gansu, China	34.776	105.322	50		新兴镇|新兴
+‘Alemaya	Oromiya, Ethiopia	9.393	42.01	50		Haramaya
+Hadali	Punjab, Pakistan	32.64	74.569	50	Q49353231
+Habaswein	Wajir County, Kenya	1.017	39.491	50	Q5636639
+Haiyang	Anhui, China	29.786	118.177	49	Q31853611	Hai-yang-chen
+Plato	Magdalena Department, Colombia	9.79	-74.782	49	Q23711810
+Nangal	Punjab, India	31.39	76.376	48	Q2311518	நங்கல்
+Nihtaur	Uttar Pradesh, India	29.324	78.387	48	Q2542663	नहटौर
+Hadero	Central Ethiopia Regional State, Ethiopia	7.2	37.667	48	Q126681164	Hadecho
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	Haibak
+Wauwatosa	Wisconsin, United States	43.049	-88.008	48	Q1006865	Harts Mills
+Shelekhov	Irkutsk Oblast, Russia	52.216	104.099	47	Q41993	Шелехов
+Al Hasaheisa	Al Jazirah, Sudan	14.753	33.298	47	Q12186462	Hasiheisa
+Hanwang	Jiangsu, China	34.194	117.083	47
+Harpanahalli	Karnataka, India	14.788	75.989	47	Q1707612
+El Hamma	Gabès Governorate, Tunisia	33.892	9.796	47	Q1324239	Hamma
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	恰卜恰
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	א טיבה
+Hattiesburg	Mississippi, United States	31.327	-89.29	47	Q384464
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	נצרת עלית
+La Goulette	Tunis Governorate, Tunisia	36.819	10.306	46	Q798445	Ḩalq al Wādī|Halq el Oued|Halk el Oued
+Chak Thirty-one -Eleven Left	Punjab, Pakistan	30.424	72.697	46	Q49353464	Hasan Abdāl
+Hansestadt Stade	Lower Saxony, Germany	53.594	9.473	46	Q32747857
+Havant	England, United Kingdom	50.857	-0.986	46	Q1234712
+Hashtpar	Gilan Province, Iran	37.797	48.905	45	Q2427450
+Shebekino	Belgorod Oblast, Russia	50.413	36.925	45	Q59828	Шебекино
+Akçaabat	Trabzon, Turkey	41.021	39.571	45	Q424661	Platana
+Hackensack	New Jersey, United States	40.886	-74.043	45	Q138458	Hackensac|Haginsack|Hackinsack
+Hagi	Yamaguchi, Japan	34.4	131.417	45	Q378225
+Hassi Messaoud	Ouargla, Algeria	31.68	6.073	44	Q1000139
+Hajiganj	Chittagong, Bangladesh	23.252	90.855	44	Q4494542
+Hammam-Lif	Ben Arous Governorate, Tunisia	36.729	10.342	44	Q1573684	Hamman-Lif|Ḩammām al Anf
+Haltom City	Texas, United States	32.8	-97.269	44	Q26500
+Sihora	Madhya Pradesh, India	23.487	80.104	44	Q2546438	সিহোরা|સિહોરા|सिहोरा|ಸಿಹೋರಾ|ସିହୋରା|సిహోర
+Hasanabad	Tehran, Iran	35.367	51.235	44	Q1776213
+Haflong	Assam, India	25.165	93.017	44	Q1026900	Haflang
+Han’airike	Xinjiang, China	37.542	80.117	44
+Hajjah	Yemen	15.694	43.606	44	Q1770704	Hajja|Ḥaggah|Hajje|Ḥage|Ḥaggiah
+Sainthia	West Bengal, India	23.948	87.68	43	Q740450	ସିନ୍ଥିଆ
+Simdega	Jharkhand, India	22.615	84.502	43	Q2483929	સિમડેગા|सिमडेगा|ସିମଦେଗା|সিমদেগা|ಸಿಮ್ಡೆಗಾ|ਸਿਮਡੇਗਾ|సిండేగ
+Hammam Sousse	Sousse Governorate, Tunisia	35.861	10.603	43	Q545273	Hadrumète|Hamman-Sousse|Hammam Susa|Ḩammām Sūsah
+Plainfield	Illinois, United States	41.627	-88.204	43	Q1012017
+Sikandra Rao	Uttar Pradesh, India	27.689	78.38	42	Q2717618	सिकंदरा राव|ସିକାନ୍ଦ୍ରା ରାଓ
+Hatfield	England, United Kingdom	51.763	-0.224	41	Q19788
+Shinjo	Yamagata, Japan	38.759	140.301	41	Q840603	新庄
+Hadong	Gyeongsangnam-do, South Korea	35.068	127.751	41
+Shepetivka	Khmelnytskyi, Ukraine	50.181	27.065	41	Q161965	Шепетівка|Шепетовка
+Nannambra	Kerala, India	10.992	75.908	41	Q16134922	நன்னம்பிரா
+Harderwijk	Gelderland, The Netherlands	52.342	5.621	41	Q13188385
+Kanegusuku	Okinawa, Japan	26.197	127.726	40		Haebaru
+Hagerstown	Maryland, United States	39.642	-77.72	40	Q755559	Hagers Town
+Haugesund	Rogaland, Norway	59.414	5.268	40	Q10518562
+Shamakhi	Şamaxı, Azerbaijan	40.631	48.641	40	Q388224	Шемаха
+Had Soualem	Casablanca-Settat, Morocco	33.42	-7.852	40
+Plasencia	Extremadura, Spain	40.031	-6.088	40	Q23993886
+Hasimara	West Bengal, India	26.747	89.354	40	Q14217868	Hashimara
+Thakurdwara	Uttar Pradesh, India	29.192	78.861	40	Q2716924	ठाकुरद्वारा|ঠাকুর ধরা|ઠાકુરદ્વારા|ಠಾಕುರ್ದ್ವಾರ|ଠାକୁରଦ୍ୱାର|ఠాకూద్వారా
+Amherst	Massachusetts, United States	42.367	-72.519	40	Q49164	Hadley Third Precinct|Hadley East|Hadley East Precinct
+Halberstadt	Saxony-Anhalt, Germany	51.896	11.056	40
+Radhanpur	Gujarat, India	23.832	71.605	40	Q2068178	ரதன்பூர்
+Hallandale Beach	Florida, United States	25.981	-80.148	39	Q986548	Hallandale
+Hamanoichi	Kagoshima, Japan	31.717	130.733	39	Q11557540	Hama-no-iti|Hayato
+Bodrum	Muğla, Turkey	37.038	27.429	39	Q172267	Halicarnassus
+Sirohi	Rajasthan, India	24.888	72.848	39	Q940829	সিরোহি|સિરોહી|सिरोही|ସିରୋହି|ಸಿರೋಹಿ|సిరోహి
+Hasaki	Chiba, Japan	35.733	140.833	39	Q11555522	Hazaki
+Haguenau	Grand Est, France	48.816	7.791	39	Q22730	Hagenau
+Hanover Park	Illinois, United States	41.999	-88.145	38	Q391077
+Harbel	Margibi County, Liberia	6.247	-10.356	38	Q600607
+Haltern am See	North Rhine-Westphalia, Germany	51.743	7.182	38	Q14900	Haltern in Westfalen|Haltern
+Plettenberg Bay	Western Cape, South Africa	-34.053	23.372	38	Q922360	Plettenbergbaai
+Hanover	Maryland, United States	39.193	-76.724	38~	Q5649355
+Pleasant Grove	Utah, United States	40.364	-111.739	38	Q482842	Pleasantgrove|Pleasant Grv
+Haedo	Buenos Aires, Argentina	-34.642	-58.592	38	Q635862
+Stendal	Saxony-Anhalt, Germany	52.606	11.861	38	Q49278247	Hansestadt Stendal
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428	સટાણા|सटाणा|ସଟାଣା
+Havelian	Khyber Pakhtunkhwa, Pakistan	34.053	73.16	38	Q2659092
+Plant City	Florida, United States	28.019	-82.115	37	Q1979443
+Harasta	Rif-dimashq, Syria	33.559	36.365	37	Q2013262
+Hanyuan	Gansu, China	34.011	105.292	37	Q31853606
+Sindgi	Karnataka, India	16.919	76.234	37	Q46566	সিন্দগি|સિંધાગી|सिंदगी|ಸಿಂದಗಿ|ସିନ୍ଦାଗି|ਸਿੰਧਗੀ|సిందగి
+Ratia	Haryana, India	29.69	75.577	37	Q2557870	रतिया|ರತಿಯಾ|ਰਤੀਆ
+Hanawa	Akita, Japan	40.184	140.787	37	Q496499
+Schwäbisch Hall	Baden-Wurttemberg, Germany	49.111	9.739	37	Q1659255	Hall
+Hang Hau	Sai Kung, Hong Kong	22.318	114.27	37	Q5647810
+Haomen	Qinghai, China	37.376	101.622	37	Q11149193	Hao-men-chen|Hao-wei
+Matale	Central Province, Sri Lanka	7.47	80.622	36	Q1540498	මාතලේ
+Betong	Sarawak, Malaysia	1.4	111.517	36	Q4898172	เบอตง
+Naharlagun	Arunachal Pradesh, India	27.105	93.695	36	Q2576091	ନହାର୍ଲଗୁନ
+Hangu	Khyber Pakhtunkhwa, Pakistan	33.532	71.059	36	Q1575544
+Plaisir	Île-de-France, France	48.823	1.954	36
+Hato Mayor del Rey	Hato Mayor Province, Dominican Republic	18.766	-69.256	36	Q23773611	Hato Mayor
+Harper	Maryland County, Liberia	4.378	-7.711	36	Q1019486
+Pleebo City	Maryland County, Liberia	4.59	-7.672	35	Q985312	Plibo|Plebo|Pleebo
+A Yun Pa	Gia Lai, Vietnam	13.4	108.435	35		Hậu Bổn
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	સિરકાઝી|ಸೀರ್ಕಾಳಿ|ସିର୍କାଲି|సిర్కాజి
+Pleasant Hill	California, United States	37.948	-122.061	35	Q950926
+Haitou	Hainan, China	19.506	108.951	35	Q11150509	Hai-t’ou-shih|Hai-t’ou-chiang
+Halle	Flanders, Belgium	50.734	4.235	34	Q31824017	Hal
+Hadishahr	East Azerbaijan, Iran	38.848	45.662	34	Q2407877	Hādī Shahr
+Katsuren-haebaru	Okinawa, Japan	26.333	127.874	34	Q49356313	Haebaru
+Hamirpur	Uttar Pradesh, India	25.955	80.148	34	Q2737448
+Haywards Heath	England, United Kingdom	50.998	-0.103	34	Q920646
+Hadjout	Tipaza, Algeria	36.513	2.414	34	Q3125565
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	Hailikandi
+Higashinozoe	Hyogo, Japan	34.718	134.882	34		Harima
+West Fargo	North Dakota, United States	46.875	-96.9	34	Q1001721	Haggert
+Hàm Ninh	An Giang, Vietnam	10.181	104.048	34	Q8010890
+Harrismith	Free State, South Africa	-28.273	29.129	33	Q1586262
+Namhkam	Shan State, Myanmar	23.833	97.68	33	Q1079874	Hambkan
+Salisbury	Maryland, United States	38.361	-75.599	33	Q755566	Handys Landing
+Nautanwa	Uttar Pradesh, India	27.428	83.418	33	Q2725709	ନଉତନୱା
+Haojiaqiao	Ningxia, China	38.017	106.283	33
+Hatta	Madhya Pradesh, India	24.134	79.601	32	Q2228628	Hatla
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022
+Halvad	Gujarat, India	23.015	71.18	32	Q1707007	Halwad
+Hajdúböszörmény	Hajdú-Bihar, Hungary	47.667	21.517	32	Q679224
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Ha-la-sha-erh
+Hakonegasaki	Tokyo, Japan	35.769	139.351	32
+Hayama	Kanagawa, Japan	35.277	139.577	32	Q49005837
+Placas	Pará, Brazil	-3.868	-54.22	32
+Hartbeestfontein-A	North West, South Africa	-25.441	27.511	32
+Sijua	Jharkhand, India	23.776	86.33	32	Q1925470	सिजुआ
+Hafnarfjordur	Capital Region, Iceland	64.067	-21.938	32	Q103725	Halfnarfjorður|Hafnarfjörður|Hafnarfirdi|Hafnarfjarðar|Hafnarfirði|Hafnarfjoerdur
+Mehdya	Rabat-Salé-Kénitra, Morocco	34.256	-6.673	31		Plage de Mehdia|Plage
+Singanallur	Tamil Nadu, India	10.999	77.032	31	Q26780654	സിംഗാനല്ലൂർ|सिंगानल्लूर
+Hadithah	Anbar, Iraq	34.137	42.377	31	Q944368	Haditha
+Baalbek	Baalbek-Hermel Governorate, Lebanon	34.006	36.218	31	Q178835	بعلبك
+Hawtah Bani Tamim	Riyadh Region, Saudi Arabia	23.496	46.878	31
+Harpenden	England, United Kingdom	51.817	-0.357	31	Q19785
+Aiken	South Carolina, United States	33.56	-81.72	31	Q404887	Plunkett
+Plainfield	Indiana, United States	39.704	-86.399	31	Q986631
+Playas	Guayas, Ecuador	-2.632	-80.388	31	Q3123278
+Seoni Malwa	Madhya Pradesh, India	22.45	77.466	30	Q2545959	सिवनी मालवा
+Oranjestad	Aruba	12.524	-70.027	30	Q131243	Playa
+Haji Zeynalabdin	Sumqayit, Azerbaijan	40.623	49.559	30	Q4120954	Hacı Zeynalabdin
+Betong	Yala, Thailand	5.774	101.072	30	Q2900126	เบตง
+Sola	Rogaland, Norway	58.889	5.653	30	Q4566829	Haaland|Håland
+Hamar	Innlandet, Norway	60.794	11.068	29	Q3738335
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Plakenburg
+Haan	North Rhine-Westphalia, Germany	51.194	7.013	29
+Hajin	Deir ez-Zor, Syria	34.695	40.831	29	Q5639989
+Leusden	Utrecht, The Netherlands	52.133	5.432	29	Q33456707	Hamersveld
+Harker Heights	Texas, United States	31.084	-97.66	29	Q982040
+Ipatovo	Stavropol Kray, Russia	45.718	42.906	29	Q143052	Ипатово|Ипатово балһсн
+Sirsaganj	Uttar Pradesh, India	27.057	78.687	29	Q2717329	सिरसागंज|ସିର୍ସାଗଞ୍ଜ
+Shelek	Almaty Region, Kazakhstan	43.596	78.257	29	Q3403059	Шелек
+Hajira	Azad Kashmir, Pakistan	33.774	73.894	29	Q13430389
+Nahan	Himachal Pradesh, India	30.56	77.294	29	Q781615	നഹാൻ|ನಹಾನ್|नहान|நஹான்
+El Marsa	Western Sahara	27.096	-13.416	29	Q3544425	Playa del Aaiun|Playa de Aaiún
+Sikka	Gujarat, India	22.432	69.842	29	Q1617473	સિક્કા (તા. જામનગર)|सिक्का
+Hammamet	Tébessa, Algeria	35.449	7.952	29	Q3126511
+Hayk'	Amhara, Ethiopia	11.3	39.683	28		Haik|Haix|Hāyek’
+Harrison	New York, United States	40.969	-73.713	28	Q3476507
+Hadapu Zhen	Gansu, China	34.231	104.223	28	Q10922234
+Plettenberg	North Rhine-Westphalia, Germany	51.209	7.873	28
+Hangal	Karnataka, India	14.765	75.125	28	Q1707624
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195
+Tirah	Central, Israel	32.234	34.95	28	Q167594	א טירה
+Hanwang	Gansu, China	33.343	105.01	28	Q11133353
+Plaque	Bissau, Guinea-Bissau	11.883	-15.617	28
+Paramonga	Lima region, Peru	-10.667	-77.833	28	Q25768004	Hacienda Paramonga
+Plum	Pennsylvania, United States	40.5	-79.749	28	Q943998
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363
+Hamminkeln	North Rhine-Westphalia, Germany	51.733	6.59	27	Q22692196
+Hayang	Gyeongsangbuk-do, South Korea	35.913	128.82	27	Q27283674
+Haverhill	England, United Kingdom	52.082	0.439	27	Q262092
+Hala'ib	Red Sea, Egypt	22.223	36.647	27	Q2577574	Haleib|Halla ’Ib|Ḥalayib|Ḥalayb
+Auburn	New York, United States	42.932	-76.566	27	Q225519	Hardenbergh's Corners
+Hartbeespoort	North West, South Africa	-25.729	27.87	27	Q3644243	Hartebeestpoort
+Saugus	Massachusetts, United States	42.465	-71.01	27	Q257438	Hammersmith
+Planalto	Bahia, Brazil	-14.67	-40.471	26
+Mercerville-Hamilton Square	New Jersey, United States	40.231	-74.672	26	Q1089240	Hamilton Square
+Hazro City	Punjab, Pakistan	33.91	72.492	26	Q3695085	Hazro
+Haqqulobod	Namangan, Uzbekistan	40.917	72.117	26	Q2892693
+Plainview	New York, United States	40.776	-73.467	26	Q3476984
+Innoshima	Hiroshima, Japan	34.283	133.183	26	Q432039	因島市
+Zouma	Chongqing, China	30.57	108.438	26		走马|走马镇
+Harelbeke	Flanders, Belgium	50.853	3.309	26	Q31824027	Harlebeke|Hailebeke
+Si Satchanalai	Sukhothai, Thailand	17.517	99.76	26	Q13025272	Hat Siao
+Hayashino	Okayama, Japan	35	134.15	26
+Hammam Bou Hadjar	Aïn Témouchent, Algeria	35.379	-0.968	26	Q887319	Hamman Bou Habjar
+Haysyn	Vinnytsia, Ukraine	48.813	29.379	26	Q574553	Hajsyn|Haisyn
+Silao	Bihar, India	25.084	85.428	26	Q2288094	ସିଲାଓ|সিলাউ|सिलाव
+Silapathar	Assam, India	27.594	94.724	26	Q2229047	सिलापथार|ਸਿਲਾਪਥਰ
+Hazelwood	Missouri, United States	38.771	-90.371	26	Q963585
+Ḩaql	Al Jawf Region, Saudi Arabia	29.286	34.947	26	Q2759519	Hagl|Haqal|Ḥakl|Haikl|Hagul
+Karor	Punjab, Pakistan	31.225	70.952	26	Q49356198	Haror
+Hawarden	Wales, United Kingdom	53.185	-3.026	26	Q2398901
+Harur	Tamil Nadu, India	12.053	78.48	25	Q1707447
+Haludbani	Jharkhand, India	22.751	86.21	25
+Harvey	Illinois, United States	41.61	-87.647	25	Q577973
+Hachimantai	Iwate, Japan	39.9	141.13	25	Q765884
+Hannoversch Münden	Lower Saxony, Germany	51.415	9.65	25	Q165380	Hannoverisch-Münden|Hann. Münden|Hannoversch Muenden
+Athens	Ohio, United States	39.329	-82.101	25	Q755420	Harpers Ferry
+Hattersheim	Hesse, Germany	50.069	8.486	25
+Härnösand	Västernorrland, Sweden	62.632	17.938	25	Q3240427	Haernoesand
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Шела
+Brownsburg	Indiana, United States	39.843	-86.398	25	Q991277	Harrisburgh
+Riverside	Ohio, United States	39.78	-84.124	25	Q428366	Harshmanville
+Hakha	Chin State, Myanmar	22.645	93.611	25		Haka
+Hastings	Nebraska, United States	40.586	-98.388	25	Q959512
+Hazleton	Pennsylvania, United States	40.958	-75.975	25	Q1186937	Hazelton
+Hatonuevo	La Guajira Department, Colombia	11.069	-72.767	25
+Ratanpur	Chhattisgarh, India	22.287	82.168	25	Q720204	রতনপুর|रतनपुर|रतनपूर
+Devrek	Zonguldak Province, Turkey	41.219	31.956	25	Q1207056	Hamidiye
+Pasinler	Erzurum, Turkey	39.98	41.67	25	Q2744950	Hasankale
+Qarawul	Kunduz, Afghanistan	37.22	68.78	25	Q21748632	Hazrat Imām|Hazrat Imam Saiyid
+Hakui	Ishikawa, Japan	36.883	136.783	25	Q822585	Hagui
+Harbu	Amhara, Ethiopia	10.92	39.787	24		Habru
+Singapur	Telangana, India	17.47	78.126	24	Q16339545	సింగాపూర్
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Halsa|Halasa
+Pasadena	Maryland, United States	39.119	-76.571	24	Q755602	Pleasantena
+Haitang	Chongqing, China	30.172	107.23	24	Q11150899
+Haliyal	Karnataka, India	15.329	74.756	24	Q1708060
+Sitarganj	Uttarakhand, India	28.929	79.704	24	Q2720109	সিতারগঞ্জ|સિતારગંજ|सितारगंज|ಸಿಟಾರ್ಗಂಜ್|ସିତାରଗଞ୍ଜ|సితార్గాంగ్
+Harsewinkel	North Rhine-Westphalia, Germany	51.962	8.228	24
+Sikandarpur	Uttar Pradesh, India	26.043	84.053	24	Q3960453	सिकंदरपुर|ସିକନ୍ଦରପୁର
+Haaksbergen	Overijssel, The Netherlands	52.157	6.739	24	Q10003
+Plymstock	England, United Kingdom	50.36	-4.09	24	Q2099884
+Hastinapur	Uttar Pradesh, India	29.16	78.008	24	Q459714
+Haenam	Jeollanam-do, South Korea	34.571	126.599	24	Q50342
+Zhanhe	Yunnan, China	26.859	100.914	24		战河
+Hajdúszoboszló	Hajdú-Bihar, Hungary	47.45	21.4	24	Q830404
+Dickinson	North Dakota, United States	46.879	-102.79	24	Q853559	Pleasant Valley Siding
+Hanworth	England, United Kingdom	51.433	-0.383	24	Q2660578
+Harappa	Punjab, Pakistan	30.633	72.87	24	Q185562
+Hadyach	Poltava, Ukraine	50.369	33.997	23	Q268638	Hadiach|Hadziacz|Hagyacs
+Hailsham	England, United Kingdom	50.862	0.258	23	Q1017052
+Halfaya	Hama, Syria	35.26	36.606	23	Q1704164
+Havlíčkův Brod	Vysocina, Czechia	49.607	15.579	23	Q954596
+Hajjiabad	Hormozgan, Iran	28.309	55.902	23	Q2160114
+Hazebrouck	Hauts-de-France, France	50.724	2.537	23		Hazebroek
+Seondha	Madhya Pradesh, India	26.154	78.781	23	Q2546462	ಸಿಂಯೊಂಧ|సింయోందా
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437
+Ara Ali	Oromiya, Ethiopia	5.967	41.033	23		Haro Ali
+Cizhu	Chongqing, China	29.985	106.74	23	Q13677442	茨竹|茨竹镇
+İdil	Şırnak, Turkey	37.335	41.889	23	Q4595546	Hazak
+Hanwella Ihala	Western Province, Sri Lanka	6.901	80.085	23	Q5651423	Hanwælla Balakotuwa|Haṉvellaik Kōṭṭai
+Hamme	Flanders, Belgium	51.098	4.137	23	Q31811416
+Haines City	Florida, United States	28.114	-81.62	23	Q2153814
+Kampot	Cambodia	10.61	104.181	23	Q876549	ក្រុងកំពត
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Hagios Saranta
+Hastings	Minnesota, United States	44.743	-92.852	23	Q994793
+Sirsi	Uttar Pradesh, India	28.639	78.643	23	Q956754	सिरसी|ସିର୍ସି
+Haren	Lower Saxony, Germany	52.793	7.241	23	Q32052824
+Le Plessis-Robinson	Île-de-France, France	48.789	2.271	23	Q259107	Plessis-Robinson
+Yuli	Xinjiang, China	41.337	86.257	22		Ha-la-k’u-mu-hsin-ch’eng|Ha-la-k’u-mu
+Hartbeesfontein	North West, South Africa	-26.766	26.42	22	Q2647523	Hartebeestfontein
+Kasamatsucho	Gifu, Japan	35.367	136.767	22	Q1203551	笠松町
+Płońsk	Mazovia, Poland	52.623	20.376	22	Q270656
+Sidhauli	Uttar Pradesh, India	27.282	80.835	22	Q2717642	सिधौली|সিধাউলি|સિધૌલી|ಸಿದ್ಹೌಲೀ|సిద్దవ్లీ
+Hajnówka	Podlasie, Poland	52.743	23.581	22	Q276859
+Siwana	Rajasthan, India	25.652	72.422	22	Q7532533	সিবানা|સિવાના|सिवाना|ಸಿವಾನಾ|సివాన
+Hamidiyeh	Khuzestan, Iran	31.483	48.433	22	Q888408	Hamidiya
+Haderslev	South Denmark, Denmark	55.249	9.488	22	Q29868	Hadersleben
+Hamtramck	Michigan, United States	42.393	-83.05	22	Q1013717
+Hartishek	Somali, Ethiopia	9.157	43.354	22	Q1587198
+Halden	Østfold, Norway	59.125	11.388	22	Q11494262
+Christiansburg	Virginia, United States	37.13	-80.409	22	Q1376400	Hans Meadow
+Playas del Rosario	Tabasco, Mexico	17.853	-92.932	22	Q6079339
+Tepecik	Istanbul, Turkey	41.029	28.55	22	Q6079693	Playa
+Hajjiabad	Fars, Iran	28.357	54.423	22	Q888104	Hājīābād
+Hadley Wood	England, United Kingdom	51.667	-0.17	22	Q5637990
+Ashburton	Canterbury, New Zealand	-43.898	171.73	22	Q724923	Hakatere
+Planadas	Tolima Department, Colombia	3.197	-75.645	22	Q23685037
+Havza	Samsun, Turkey	40.971	35.662	22	Q2671132
+Halle	North Rhine-Westphalia, Germany	52.06	8.361	21	Q32051131
+Habhab	Diyala, Iraq	33.784	44.507	21	Q5750762	Ḩabbah
+Hafshejan	Chaharmahal and Bakhtiari, Iran	32.227	50.793	21	Q2614231	Hafeshjān
+Çine	Aydın, Turkey	37.613	28.059	21	Q272856	Hanakpınar
+Haidong Zhen	Yunnan, China	25.71	100.261	21
+Sheksna	Vologda Oblast, Russia	59.21	38.511	21	Q2094501	Шексна
+Pleasant Plains	of Columbia, United States	38.927	-77.023	21	Q7203917
+Hacılar	Kayseri, Turkey	38.644	35.451	21	Q785077
+Hays	Kansas, United States	38.879	-99.327	21	Q1057071
+Halhul	West Bank, Palestinian Territory	31.58	35.102	21	Q2574933
+Ha Tsuen	Yuen Long, Hong Kong	22.447	113.992	21
+Hansestadt Salzwedel	Saxony-Anhalt, Germany	52.853	11.153	21	Q32276333
+Harstad	Troms, Norway	68.798	16.542	21	Q1034159	Hárštá
+Sarauli	Uttar Pradesh, India	28.494	79.092	21	Q567954	सिरौली गाँव
+Plainview	Texas, United States	34.185	-101.707	21	Q982448
+Heli Mandi	Haryana, India	28.345	76.757	21		Hailey Mandi
+Hauppauge	New York, United States	40.826	-73.203	21	Q3476502	Hauppaugs
+Unterhaching	Bavaria, Germany	48.066	11.616	21	Q49292092	Haching
+Haßloch	Rheinland-Pfalz, Germany	49.363	8.258	21	Q49283979	Hafsloch
+Halaç	Lebap, Turkmenistan	38.072	64.879	21	Q5641122
+Pleasantville	New Jersey, United States	39.39	-74.524	21	Q1084372
+Simpsonville	South Carolina, United States	34.737	-82.254	21	Q2155447	Plain
+Pleasant Prairie	Wisconsin, United States	42.553	-87.933	21	Q2291270	Pleasant Pr
+Harwich	England, United Kingdom	51.942	1.284	21	Q990616	Harwick
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	א רינה
+Ploemeur	Brittany, France	47.735	-3.43	21	Q128369	Plañvour
+Hashtrud	East Azerbaijan, Iran	37.478	47.051	21	Q720586
+Hammond	Louisiana, United States	30.505	-90.463	20	Q1014071
+Haramachi	Ehime, Japan	33.77	132.79	20
+Halewood	England, United Kingdom	53.36	-2.831	20	Q2198178
+Havelock	North Carolina, United States	34.879	-76.901	20	Q2027902
+Harvey	Louisiana, United States	29.904	-90.077	20	Q2181592
+Haldensleben I	Saxony-Anhalt, Germany	52.289	11.41	20	Q32050962	Haldensleben
+Hardi	Bihar, India	26.078	86.681	20
+Harij	Gujarat, India	23.694	71.907	20	Q1708423
+Hatvan	Heves County, Hungary	47.667	19.683	20	Q629849
+Haiger	Hesse, Germany	50.742	8.208	20
+Takanabe	Miyazaki, Japan	32.133	131.5	20	Q1206737	高鍋町
+Halluin	Hauts-de-France, France	50.786	3.126	20	Q631265
+Hazel Grove	England, United Kingdom	53.383	-2.117	20	Q18636
+Sekong	Xékong, Laos	15.346	106.724	20		ເຊກອງ
+Hadim	Konya, Turkey	36.988	32.457	20	Q349498
+Shemonaikha	East Kazakhstan, Kazakhstan	50.629	81.911	20	Q1047824	Шемонаиха
+Sirumugai	Tamil Nadu, India	11.321	77.005	20	Q2231112	सिरुमुगई|സിരുമുഖൈ
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Hamurgân
+Batang Berjuntai	Selangor, Malaysia	3.383	101.417	20	Q2998743	เบิซตารีจายา
+Hampton	England, United Kingdom	51.413	-0.367	20	Q766353
+Hambantota	Southern Province, Sri Lanka	6.124	81.118	20	Q1025283	Hambatota|Hambambota|Hambanbota
+Kratie	Cambodia	12.488	106.019	20	Q261892	ក្រចេះ
+Siswa Bazar	Uttar Pradesh, India	27.147	83.758	20	Q2231220	सिसवा बाज़ार
+Hayesville	Oregon, United States	44.986	-122.983	20	Q2689189
+Ibirama	Santa Catarina, Brazil	-27.057	-49.518	20	Q22063915	Hamônia
+Plattsburgh	New York, United States	44.699	-73.453	20	Q998669	Plattsburg|Platsbourg
+Hayrabolu	Tekirdağ, Turkey	41.213	27.107	20	Q1011282
+Pljevlja	Montenegro	43.357	19.358	19	Q211343	Pljevlje|Plevlja|Plevlje
+Hoveyzeh	Khuzestan, Iran	31.462	48.074	19	Q888725	Hawīzeh|Havizeh|Hawiza
+Hazel Dell	Washington, United States	45.672	-122.663	19	Q3478045
+Singur	West Bengal, India	22.809	88.229	19	Q2718731	সিঙ্গুর|सिंगूर|ਸਿੰਗੂਰ
+Singarayakonda	Andhra Pradesh, India	15.23	80.028	19	Q720856	सिंगरायकोंडा|సింగరాయకొండ
+Tuen Mun San Hui	Tuen Mun, Hong Kong	22.399	113.976	19		Han Hui
+Halwan	Sharjah, United Arab Emirates	25.346	55.422	19
+Hässleholm	Skåne, Sweden	56.159	13.766	19	Q847665	Haessleholm
+Hamina	Kymenlaakso, Finland	60.57	27.198	19	Q97206296
+Hamirpur	Himachal Pradesh, India	31.684	76.525	19	Q2575701
+Haslett	Michigan, United States	42.747	-84.401	19	Q2478103
+Rijokri	Delhi, India	28.514	77.115	19		Harjokri
+Siwani	Haryana, India	28.909	75.615	19	Q1115964	সিওয়ানি|સિવાનિ|सिवानी|ಸಿವಾನಿ|सिवानानी|సివాని
+Mineola	New York, United States	40.749	-73.641	19	Q2349502	Haviland
+Hawthorne	New Jersey, United States	40.949	-74.154	19	Q1086688
+Gangjia	Chongqing, China	30.221	107.504	19		杠家|杠家乡
+Arlington	Washington, United States	48.199	-122.125	19	Q1055866	Haller City|Haller
+Avon	Connecticut, United States	41.81	-72.831	19	Q791265	Hart's Nod
+Harmanli	Haskovo, Bulgaria	41.932	25.902	19	Q406239	Harmanly|Harmanlü
+Plunge	Telsiai, Lithuania	55.911	21.844	19	Q977255	Płungiany
+Augusta	Maine, United States	44.311	-69.779	19	Q28206	Harrington
+Haldaur	Uttar Pradesh, India	29.29	78.284	19	Q1707597
+Le Plessis-Trévise	Île-de-France, France	48.811	2.574	19	Q259352	Plessis-Trévise
+Haji Shah	Punjab, Pakistan	33.877	72.328	19
+Half Way Tree	Saint Andrew Parish, Jamaica	18.012	-76.799	19	Q1423367
+Harpalpur	Madhya Pradesh, India	25.288	79.333	19	Q1709670
+Hyattsville	Maryland, United States	38.956	-76.946	19	Q754367	Hart
+Plaisance-du-Touch	Occitanie, France	43.566	1.296	19
+Happy Valley	Oregon, United States	45.447	-122.53	18	Q1778806
+Haibara-akanedai	Nara, Japan	34.533	135.95	18	Q49353241	Hagihara|Hagiwara|Haibara
+Kamogatacho-kamogata	Okayama, Japan	34.537	133.59	18	Q6358946	鴨方町鴨方
+Thakurganj	Bihar, India	26.427	88.131	18	Q720796	ঠাকুরগঞ্জ|ठाकुरगंज
+Thasra	Gujarat, India	22.798	73.212	18	Q2759268	ઠાસરા
+Laudio / Llodio	Basque Country, Spain	43.143	-2.962	18	Q16572595	Plaza de Gogenuri|Plaza
+Hadleigh	England, United Kingdom	51.553	0.61	18	Q2346831
+Al Hazm	Al Jawf, Yemen	16.164	44.777	18	Q2038689	Hazm|Ḩazm al Jawf
+Afipskiy	Krasnodar Krai, Russia	44.9	38.843	18	Q383315	Афипский
+Marktredwitz	Bavaria, Germany	50.004	12.086	18	Q32123436	Harktrednitz
+Singampunari	Tamil Nadu, India	10.186	78.415	18	Q2715579	सिंगमपुनरी|സിങ്കമ്പുനാരി
+Hajdúnánás	Hajdú-Bihar, Hungary	47.85	21.433	18	Q739304
+Hanahan	South Carolina, United States	32.919	-80.022	18	Q2360629
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653
+Handia	Uttar Pradesh, India	25.364	82.187	18	Q1707590
+Pailin	Cambodia	12.849	102.609	18	Q27215834	ក្រុងប៉ៃលិន
+Hannibal	Missouri, United States	39.708	-91.358	18	Q961975
+Florina	West Macedonia, Greece	40.782	21.41	18	Q202272	Plorina
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Hadriana
+Halver	North Rhine-Westphalia, Germany	51.186	7.498	18
+Hazorasp	Xorazm Region, Uzbekistan	41.319	61.074	18	Q650394
+Pleszew	Greater Poland, Poland	51.896	17.785	18	Q555876	Pleßew
+Wo Che	Sha Tin, Hong Kong	22.39	114.192	18		Ha Wo Che
+Haar	Bavaria, Germany	48.109	11.727	18	Q32049744
+Hat Piplia	Madhya Pradesh, India	22.769	76.3	17		Hatpiplya
+Haydock	England, United Kingdom	53.467	-2.682	17	Q3783795
+Plainville	Connecticut, United States	41.675	-72.858	17	Q2446095
+Haukipudas	North Ostrobothnia, Finland	65.177	25.352	17	Q11861726
+Haslemere	England, United Kingdom	51.09	-0.708	17	Q2449644
+Harlesden	England, United Kingdom	51.538	-0.25	17	Q146335	Harlesdon
+Playa del Ingles	Canary Islands, Spain	27.757	-15.579	17	Q1929363
+Haaltert	Flanders, Belgium	50.906	4.001	17	Q21767627	Haeltert
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	ନଙ୍ଗପୋ|नॉँगपोह
+Plast	Chelyabinsk, Russia	54.369	60.814	17	Q179476
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991	Hadži-Jeiles|Hadži Ejles|Hadži-Eles
+Hanover	Massachusetts, United States	42.113	-70.812	17~	Q2559706
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Hânceşti
+Hayling Island	England, United Kingdom	50.784	-0.969	17	Q41491293
+Siralkoppa	Karnataka, India	14.381	75.25	17	Q2738775	সিরালকোপ্পা
+Hanumana	Madhya Pradesh, India	24.779	82.096	17		Hanummana
+Plavsk	Tula Oblast, Russia	53.708	37.295	17	Q179464	Plawsk
+Plumstead	England, United Kingdom	51.483	0.083	17	Q946533
+Hale	England, United Kingdom	53.378	-2.333	17	Q5641345
+Hazel Park	Michigan, United States	42.463	-83.104	17	Q583354
+Plácido de Castro	Acre, Brazil	-10.335	-67.186	17	Q22057030
+Hitoto	Ishikawa, Japan	36.986	136.903	17		一青
+Harringay	England, United Kingdom	51.582	-0.1	16	Q952515
+Jasaan	Northern Mindanao, Philippines	8.654	124.756	16	Q195717	Hasaan
+Hartley	England, United Kingdom	51.387	0.304	16	Q3243365
+Omalur	Tamil Nadu, India	11.741	78.046	16	Q9986	ومالور
+Hatti	Karnataka, India	16.198	76.66	16	Q582009
+Halstenbek	Schleswig-Holstein, Germany	53.633	9.839	16	Q32051353
+Harlingen	Friesland, The Netherlands	53.175	5.422	16	Q60475	Harns
+Ham Lake	Minnesota, United States	45.25	-93.25	16	Q987113
+Hakuromachi	Aomori, Japan	40.524	141.306	16
+Simga	Chhattisgarh, India	21.628	81.704	16	Q2734480	सिमगा|সিমগা|सिम्ग|ಸಿಮ್ಗ|સિમ્ગા|సిగ్మా
+Hajo	Assam, India	26.245	91.525	16	Q12059365
+Hayes	Greater London, England, United Kingdom	51.378	0.017	16	Q2690370
+Sisauli	Uttar Pradesh, India	29.414	77.469	16	Q2717503	सिसौली
+Haftkel	Khuzestan, Iran	31.447	49.53	16	Q888947	Haftgel
+La Grange	Illinois, United States	41.805	-87.869	16	Q968621	Hazel Glen
+Handlová	Trenčín Region, Slovakia	48.728	18.76	16	Q842011
+Haubourdin	Hauts-de-France, France	50.608	2.991	16	Q473892
+Harnoli	Punjab, Pakistan	32.279	71.554	16	Q49353422	Haranoli
+Zabbar	Malta	35.877	14.536	16	Q20923006	Haż-Żabbar
+Haripad	Kerala, India	9.284	76.455	16	Q500806
+Aberdeen	Maryland, United States	39.51	-76.164	16	Q319395	Halls Cross Roads
+Harare Western Suburbs	Mashonaland West, Zimbabwe	-17.841	30.877	16
+Hautmont	Hauts-de-France, France	50.251	3.921	16	Q498865
+Hayange	Grand Est, France	49.329	6.063	16	Q21872
+Plainfield	Connecticut, United States	41.676	-71.915	15	Q755199
+Hanover	Pennsylvania, United States	39.801	-76.983	15~	Q1182166
+South Hayling	England, United Kingdom	50.788	-0.977	15	Q41491293	Hayling
+Harrison	New Jersey, United States	40.746	-74.156	15	Q336330
+Obock	Djibouti	11.967	43.288	15	Q860179	Hayyou
+Naciria	Boumerdes, Algeria	36.746	3.832	15	Q6957278	Haussonvillers|Haussonviller
+Sayla	Gujarat, India	22.549	71.483	15	Q2775259	సయ్లా
+Hatta	Dubai, United Arab Emirates	24.801	56.127	15	Q770233	Hajrain|Hajarain|Ḩajarayn
+Pátapo	Lambayeque, Peru	-6.733	-79.636	15	Q34565852	Hacienda Pátapo
+Haslingden	England, United Kingdom	53.703	-2.324	15	Q2361633
+Chom Bueng	Ratchaburi, Thailand	13.62	99.592	15	Q28574152	จอมบึง
+Hatton	Central Province, Sri Lanka	6.892	80.596	15	Q390564
+Sidhpura	Uttar Pradesh, India	27.633	78.869	15	Q2733455	सिढ़पुरा
+Sayalgudi	Tamil Nadu, India	9.169	78.447	15	Q2716110	സയോവൽഗുഡി
+Siddapur Taluk	Karnataka, India	14.343	74.894	15	Q2571834	సిద్దపుర తాలుక|সিদ্ধাপুর|સિદ્દપુરા તાલુકો|ಸಿರ್ಸಿ ಸಿದ್ದಾಪುರ
+Hattin	Haryana, India	28.042	77.24	14		Hathin
+Hadgood	Gujarat, India	22.528	72.979	14
+Haldibari	West Bengal, India	26.339	88.782	14	Q919568	Haldibabi
+Sitamau	Madhya Pradesh, India	24.015	75.353	14	Q1815885	સિતામાઉ|ಸೀತಾಮು
+Sindi	Wardha, Maharashtra, India	20.805	78.888	14	Q1946403	সিন্ধি|सिन्दी
+Handwara	Jammu and Kashmir, India	34.397	74.281	14	Q720828	Handawer|Handawor
+Sirathu	Uttar Pradesh, India	25.643	81.319	14	Q2717592	സിരഥു|সিরাথু|સિરાથુ|सिराथू|ಸಿರಾತು|సిరతు
+Singaperumalkoil	Tamil Nadu, India	12.759	80.007	14	Q2551291	সিংহপেরুমালকোয়িল|सिंगारपेरुमल कोविल|സിംഗപ്പെരുംകോയിൽ
+Hajan	Jammu and Kashmir, India	34.299	74.617	13	Q1707355
+Ratannagar	Rajasthan, India	28.213	74.955	13	Q2718924	রতননগর|रतननगर
+Nannilam	Tamil Nadu, India	10.879	79.611	13	Q632960	நன்னிலம்
+Sirsa	Uttar Pradesh, India	25.263	82.092	13	Q3962064	सिरसा
+Hansot	Gujarat, India	21.585	72.808	13	Q2777153	Hansut
+Hadiaya	Punjab, India	30.328	75.502	13
+Harduaganj	Uttar Pradesh, India	27.944	78.158	12	Q1707052	Harduganj
+Hatwans	Madhya Pradesh, India	22.768	78.346	12		Hatwas
+Sikandra	Uttar Pradesh, India	26.367	79.63	12	Q16726968	सिकंदरा|ସିକନ୍ଦରା|ਸਿਕੰਦਰਾ
+Habibpur	Bihar, India	25.238	86.947	12
+Hata	Uttar Pradesh, India	26.741	83.745	12	Q3783627
+Sirmaur	Madhya Pradesh, India	24.836	81.364	12	Q1928918	સિરમૌર|सिरमौर|ಸಿರ್ಮೌರ್|సిర్మార్
+Hamirgarh	Rajasthan, India	25.188	74.631	12		Hameer Garh
+Hasanpur	Haryana, India	27.969	77.495	12	Q1708869	Hassan Pur|Hassanpur
+Harji	Rajasthan, India	25.292	72.86	11	Q5658069
+Sinor	Gujarat, India	21.911	73.34	11	Q2773921	সিনোর|ಸಿನೋರ್|సినోర్
+Hasir	Jharkhand, India	23.773	85.814	11
+Hanur	Karnataka, India	12.087	77.302	11	Q5651394	Hamūr
+Harrai	Madhya Pradesh, India	22.614	79.222	11	Q1706431
+Solim	Goa, India	15.615	73.767	11	Q2734452	সিওলিম
+Nangavalli	Tamil Nadu, India	11.762	77.891	11	Q2541538	நங்கவள்ளி
+Hanumantanpatti	Tamil Nadu, India	9.786	77.317	11
+Bithoor	Uttar Pradesh, India	26.607	80.271	11	Q861837	بٹھور
+Haludpukhur	Jharkhand, India	22.601	86.138	10
+Hatod	Madhya Pradesh, India	22.794	75.739	10	Q1706662
+Sirpur	Telangana, India	19.48	79.576	10	Q7530597	సిర్పూర్|ಸಿರ್ಪುರ್|સિરપુર|सिरपुर
+Hampi	Karnataka, India	15.335	76.46	10	Q48727106
+Halwara	Punjab, India	30.725	75.643	9.8	Q5643784
+Haringhata	West Bengal, India	22.965	88.575	9.7	Q15223039	Harringhatta
+Singoli	Madhya Pradesh, India	24.967	75.3	9.5	Q2722287	सिंगोली|সিঙ্গোলি
+Harbatpur	Uttarakhand, India	30.439	77.741	9.5	Q1707100
+Hajarmachi	Maharashtra, India	17.314	74.231	9.3
+Ottappatti	Tamil Nadu, India	9.896	78.09	9.0		Harveypatti
+Haraiya	Uttar Pradesh, India	26.795	82.464	9.0	Q1708550	Harraiya
+Hariana	Punjab, India	31.635	75.839	8.9	Q1706366
+Hamren	Assam, India	25.847	92.574	8.7
+Ratangarh	Madhya Pradesh, India	24.817	75.117	8.0	Q10357555	रतनगढ़|রতনগড়
+Hanspura	Bihar, India	25.057	84.549	7.9
+Harduli	Madhya Pradesh, India	22.928	79.903	7.7
+Sironcha	Maharashtra, India	18.848	79.964	7.4	Q7530566	সিরঞ্চা|સિરોન્ચા|सिरोंचा|ಸಿರೋಂಚಾ|సిరోన్చా
+Hat	Haryana, India	29.332	76.615	7.4
+Haripur	West Bengal, India	22.936	88.232	7.3	Q26792213
+Hathwa	Bihar, India	26.355	84.298	7.2		Hathua
+Harnai	Maharashtra, India	17.813	73.097	7.1	Q24950170
+Hariharpur	Jharkhand, India	23.889	86.131	6.9
+Hat Saraiya	Bihar, India	26.795	84.485	6.9
+Harekala	Karnataka, India	12.843	74.915	6.8
+Sini	Jharkhand, India	22.793	85.945	6.4	Q3961862	सिनी
+Singtam	Sikkim, India	27.235	88.502	6.1	Q934017	সিংতম|सिंगताम
+Hajipur	Punjab, India	31.977	75.754	6.1	Q26788930	Hājjīpur
+Hajira INA	Gujarat, India	21.113	72.65	5.6

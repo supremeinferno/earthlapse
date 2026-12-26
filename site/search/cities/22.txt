@@ -1,0 +1,777 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Peshawar	Khyber Pakhtunkhwa, Pakistan	34.008	71.578	4759	Q1113311	پشاور
+Pujiang	Zhejiang, China	29.457	119.889	3590	Q1335006	浦阳
+Nagpur	Maharashtra, India	21.146	79.085	2406	Q1513	ناگپور
+Paris	Île-de-France, France	48.853	2.349	2139	Q90	Ville-Lumière
+Chaozhou	Guangdong, China	23.654	116.623	1751	Q59227	潮州|潮州市
+Vienna	Austria	48.208	16.372	1691	Q1741
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850	Ville de Phnom Penh
+Kobe	Hyogo, Japan	34.691	135.183	1525	Q48320	神戸市|神戸
+Nashik	Maharashtra, India	19.997	73.791	1486	Q200235	ناسک
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	मदुराई|మదురై|मदुरै|मदुरई|મદુરાઇ|ਮਦੁਰਈ|ମଦୁରାଇ|मदुरा
+Port-au-Prince	Ouest, Haiti	18.543	-72.339	1235	Q34261	Ville de Port-au-Prince
+Virar	Maharashtra, India	19.456	72.811	1222	Q2487341
+Matola	Maputo Province, Mozambique	-25.962	32.459	1199	Q109949	Vila Salazar
+Omsk	Omsk Oblast, Russia	54.992	73.369	1172	Q898	Омск
+Vijayawada	Andhra Pradesh, India	16.507	80.647	1143	Q200017	Vijayavādā
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	Vizag|Vizagapatam|Visak|Visakha|Vizag City|Vishākhapatnam|Vizagapatnam|Vishakapatnam|Vishakhapatanam
+Victoria	Central and Western, Hong Kong	22.288	114.144	957~	Q963152
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	ಮೈಸೂರು|మైసూరు
+Teresina	Piauí, Brazil	-5.089	-42.802	871	Q165341	Vila Nova do Poti
+Viana	Luanda, Angola	-8.906	13.375	866	Q2304294
+Vientiane	Vientiane Prefecture, Laos	17.967	102.6	841~	Q9326	Viangchan|Vieng-Chan|Vien Can|Vien Chang|Vieng-Cæn|Vientane|Viang chan
+Taicang	Jiangsu, China	31.448	121.094	831	Q61985	城厢|城厢镇
+Vinh	Nghe An Province, Vietnam	18.673	105.692	790	Q33428	Vin
+Álvaro Obregón	Mexico City, Mexico	19.359	-99.203	727	Q14906254	Villa Obregón
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643	மொரதாபாத்
+Guadalupe	Nuevo León, Mexico	25.677	-100.259	674	Q938835	Villa de Guadalupe|Villa Guadalupe
+Villa Nueva	Guatemala	14.525	-90.585	618	Q1018584
+Cuiabá	Mato Grosso, Brazil	-15.596	-56.097	618	Q170762	Vila Real do Senhor Bom Jesus de Cuiabá
+Nanded	Maharashtra, India	19.16	77.315	551	Q855122	ناندیڑ
+Vilnius	Lithuania	54.689	25.28	542	Q216	Vil'nyus|Vil'no|Vilna|Vilnia|Vilniaus miestas
+Quebec	Canada	46.812	-71.215	532	Q2145	Ville de Québec
+Victoria de Durango	Durango, Mexico	24.02	-104.658	519	Q112813
+Niterói	Rio de Janeiro, Brazil	-22.883	-43.104	515	Q178725	Vila Real da Praia Grande|Villa Real da Praia Grande
+Matsuyama	Ehime, Japan	33.839	132.766	511	Q200022	まつやまし
+Kirov	Kirov Oblast, Russia	58.598	49.658	507	Q5384	Viatka|Vyatka
+Yan’an	Shaanxi, China	36.599	109.492	475	Q515388	延安
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207	Ville de Kenitra
+Pereira	Risaralda Department, Colombia	4.814	-75.695	467	Q51111	Villa de Robledo
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274	Ville du Cap
+Virginia Beach	Virginia, United States	36.853	-75.978	455	Q49259	Virginian Bch
+Vinnytsya	Vinnytsia, Ukraine	49.232	28.469	430	Q157144	Vinnicja
+Chimoio	Manica, Mozambique	-19.116	33.483	422	Q638509	Vila Pery
+Boa Vista	Roraima, Brazil	2.82	-60.673	420~	Q181056
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Ville de Porto-Rico|Ville de Sainte Jean de Porto Rico
+Viet Tri	Phu Tho, Vietnam	21.323	105.402	415	Q36082	Vietri
+Vitória da Conquista	Bahia, Brazil	-14.866	-40.839	397	Q22062839
+Al Hoceima	Tanger-Tetouan-Al Hoceima, Morocco	35.252	-3.937	396	Q310350	Villa Sanjurjo|Villa Alhucemas
+Saurimo	Lunda Sul, Angola	-9.661	20.392	393	Q635017	Vila Henrique de Carvalho
+Pétionville	Ouest, Haiti	18.512	-72.285	377	Q1001440	Ville de Pétion-Ville
+Vitebsk	Belarus	55.19	30.205	359	Q102217	Vitsyebsk|Viciebsk
+Tete	Mozambique	-16.156	33.587	357	Q388242	Vila-de-Santiago-Maior
+Cuito	Bíe, Angola	-12.383	16.933	355	Q843980	Vila Salva Porto
+Villahermosa	Tabasco, Mexico	17.986	-92.939	354	Q210886	Villa Hermosa
+São Vicente	São Paulo, Brazil	-23.963	-46.392	338~	Q272254
+Viña del Mar	Valparaiso, Chile	-33.025	-71.552	334	Q184345
+Ciudad Victoria	Tamaulipas, Mexico	23.741	-99.144	332	Q331661
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Vinipoppolis
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	Vijayapur|Visiapur
+Yanji	Jilin, China	42.888	129.502	327	Q713362	延吉市|延吉
+Uíge	Angola	-7.609	15.061	323	Q911191	Vila Marchel Carmona
+Villavicencio	Meta Department, Colombia	4.132	-73.626	322	Q749224
+Vitória	Espírito Santo, Brazil	-20.319	-40.338	313	Q168376
+Ciudad Benito Juárez	Nuevo León, Mexico	25.647	-100.091	308	Q1827219	Villa Juarez
+Vigo	Galicia, Spain	42.233	-8.723	294	Q8745
+Victoria	British Columbia, Canada	48.436	-123.352	290~	Q2132
+Villa Nicolás Romero	México, Mexico	19.626	-99.316	282	Q1962087
+Lichinga	Niassa Province, Mozambique	-13.313	35.241	281	Q667650	Vila Cabral
+Luena	Moxico, Angola	-11.783	19.917	274	Q618643	Villa Luso|Vila Luzu|Vila Luzo|Vila Luso
+Imperatriz	Maranhão, Brazil	-5.526	-47.492	273	Q504755	Vila Nova de Imperatriz
+Chula Vista	California, United States	32.64	-117.084	266	Q49270
+Toledo	Ohio, United States	41.664	-83.555	266~	Q49239	Vistula
+Gasteiz / Vitoria	Basque Country, Spain	42.85	-2.673	257	Q14318	Vitoria-Gasteiz
+Laredo	Texas, United States	27.506	-99.508	256	Q16868	Villa de San Augustine de Laredo
+Menongue	Cubango, Angola	-14.659	17.691	251	Q818731	Vila Serpa Pinto
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539	Ville de 10 Ramadan
+Vyhurivshchyna-Troyeshchyna	Kyiv City, Ukraine	50.511	30.603	240	Q62226	Vyhurivshchyna-Troieshchyna|Vygurivshchyna-Troyeshchyna|Vygurivshchyna-Troieshchyna
+Pallavaram	Tamil Nadu, India	12.968	80.15	234	Q1752584	پلاورم
+Viamão	Rio Grande do Sul, Brazil	-30.081	-51.023	232	Q732905
+Vizianagaram	Andhra Pradesh, India	18.117	83.411	229	Q3619248	Viguyanagram|Vizianagram|Vizianagram City
+Nagercoil	Tamil Nadu, India	8.179	77.432	225	Q847606	ناگرکوئل
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908
+Khuzdar	Balochistan, Pakistan	27.812	66.611	218	Q1250138	خضدار
+Eluru	Andhra Pradesh, India	16.713	81.104	218	Q1003496	ᱮᱞᱩᱨᱩ
+Ciudad Acuña	Coahuila, Mexico	29.323	-100.952	216	Q179841	Villa Acuña
+Vykhino-Zhulebino	Moscow, Russia	55.702	37.812	216	Q533860	Vykhino
+Biysk	Altai Krai, Russia	52.534	85.197	215	Q102667	Viysk
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	ಮೊರ್ಬಿ
+Nangloi Jat	Delhi, India	28.68	77.068	206	Q375592	نانگلوئی جاٹ
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	ಮೊರೆನಾ
+Khuy	West Azerbaijan, Iran	38.55	44.952	199	Q605105	خۆی
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	延安北路
+Ciudad Madero	Tamaulipas, Mexico	22.247	-97.837	197	Q985365	Villa de Cecilia
+Mocuba	Zambezia Province, Mozambique	-16.837	36.986	196	Q520687	Vila de Mocuba
+Nnewi	Anambra, Nigeria	6.02	6.917	194	Q2750772
+Mehsana	Gujarat, India	23.599	72.385	191	Q1922283	ಮೆಹ್ಸಾನಾ|மெகசானா|మెహసానా
+Nala Sopara	Maharashtra, India	19.416	72.801	185	Q12435629	نالا سوپارا
+Vĩnh Châu	Can Tho City, Vietnam	9.324	105.98	184	Q7932529
+Madanapalle	Andhra Pradesh, India	13.55	78.503	180	Q1017723	मदनपल्ली|మదనపల్లె|મદનપલ્લે|ಮದನಪಲ್ಲಿ
+Nador	Oriental, Morocco	35.168	-2.934	177	Q824594	Villa Nador
+Bella Vista	Nacional, Dominican Republic	18.455	-69.945	176	Q4883376
+Gurúè	Zambezia Province, Mozambique	-15.467	36.978	169	Q1027188	Vila Junqueiro
+Vila Andrade	São Paulo, Brazil	-23.626	-46.728	169	Q10390600
+Moratuwa	Western Province, Sri Lanka	6.773	79.882	168	Q867213	மொறட்டுவை
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	മൊഹാലി|ಮೊಹಾಲಿ|மொகாலி
+Bocoio	Benguela, Angola	-12.47	14.137	165	Q287756	Vila Sousa Lara
+El Vigía	Mérida, Venezuela	8.614	-71.657	162	Q2124390
+N'dalatando	Cuanza Norte, Angola	-9.298	14.912	162	Q985803	Villa Salazar|Vila Salazar
+Trà Vinh	Vinh Long, Vietnam	9.947	106.342	160	Q36136
+Bac Lieu	Ca Mau, Vietnam	9.294	105.728	156	Q36142	Vĩnh Lợi
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471
+Villa Canales	Guatemala	14.483	-90.534	155	Q174266	Villa Anales
+Tetuán de las Victorias	Madrid, Spain	40.46	-3.697	155	Q1773540
+Xai-Xai	Gaza Province, Mozambique	-25.052	33.644	154	Q318299	Vila-João-Belo|Vila de João Belo
+Nalgonda	Telangana, India	17.054	79.267	154	Q1949850	نالجوندا
+Viranşehir	Şanlıurfa, Turkey	37.223	39.755	154	Q497731
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537	ಮೇದಿನಿಪುರ್
+Crato	Ceará, Brazil	-7.234	-39.409	139	Q1004897	Vila Real do Crato
+Vĩnh Long	Vietnam	10.254	105.972	138	Q1306741
+Bush	Beni Suweif, Egypt	29.148	31.127	136	Q63233	ناصر-بوش سابقا
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835	Ville du Cap-Haitien
+Léogâne	Ouest, Haiti	18.511	-72.633	134	Q583445	Ville de Léogane
+Palwal	Haryana, India	28.145	77.325	132	Q2086217	پلول
+Villeurbanne	Auvergne-Rhône-Alpes, France	45.766	4.88	131	Q582
+Nablus	West Bank, Palestinian Territory	32.221	35.254	130	Q214178	نابلس
+Arcahaie	Ouest, Haiti	18.77	-72.512	130	Q1122728	Ville de l’Arcahaie
+Visalia	California, United States	36.33	-119.292	130	Q495373	Visaija|Vicealia
+Nankana Sahib	Punjab, Pakistan	31.45	73.707	130	Q2353077	نانڪانا صاحب
+Caála	Huambo, Angola	-12.852	15.561	130	Q1052090	Vila Robert Williams
+Leiria	Portugal	39.744	-8.807	129	Q206933	Vieira de Leiria
+Khenifra	Beni Mellal-Khenifra, Morocco	32.935	-5.662	128	Q990115	خنيفرة
+Vila Mariana	São Paulo, Brazil	-23.588	-46.635	127	Q7929996
+Villaverde	Madrid, Spain	40.35	-3.7	127	Q919536
+La Victoria	Aragua, Venezuela	10.227	-67.331	127	Q590133
+Les Cayes	Sud, Haiti	18.192	-73.749	126	Q984786	Ville des Cayes
+Virginia	Free State, South Africa	-28.104	26.866	123~	Q1027286
+Victorville	California, United States	34.536	-117.291	122	Q495353	Victor
+Ondjiva	Cunene, Angola	-17.067	15.733	122	Q635045	Vila Pereira d’Eça|Vila Pereira de Eça|Vila Pereira de Eco
+Gràcia	Catalonia, Spain	41.402	2.156	122	Q852697	Vila de Gràcia
+Lafayette	Louisiana, United States	30.224	-92.02	121	Q128891	Village of Saint Jean Au Vermilion
+Catchiungo	Huambo, Angola	-12.566	16.226	121	Q1619881	Vila-Nova
+Vĩnh Yên	Phu Tho, Vietnam	21.309	105.605	119	Q36088	Vieh Yen
+Ciudad de Villa de Álvarez	Colima, Mexico	19.267	-103.738	118	Q1853445	Villa de Alvarez
+Tigwav	Ouest, Haiti	18.431	-72.865	118	Q2009853	Ville de Petit Goâve
+Khenchela	Algeria	35.436	7.143	114	Q1649570	خنشلة
+Villa Lugano	Buenos Aires F.D., Argentina	-34.679	-58.473	114	Q731094
+Vihari	Punjab, Pakistan	30.044	72.356	113	Q1251249
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822	Vila da Taipa
+Vicenza	Veneto, Italy	45.547	11.547	112	Q6537	Vicence
+Beau Bassin-Rose Hill	Plaines Wilhems, Mauritius	-20.233	57.466	111	Q813337	Villes sœurs
+Vilhena	Rondônia, Brazil	-12.741	-60.146	110	Q1749958
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	ಮೊಘಲ್ಸಾರಾಯ್
+Balombo	Benguela, Angola	-12.354	14.772	109	Q805495	Vila Norton de Matos
+Pishin	Balochistan, Pakistan	30.582	66.994	108	Q2449537	پشی
+Dakhla	Western Sahara	23.685	-15.958	106	Q345204	Villa Cisneras|Villa Cisneros
+Nagaur	Rajasthan, India	27.202	73.734	105	Q2299130	ناگور
+Angoche	Nampula, Mozambique	-16.233	39.909	105	Q541656	Vila de António Enes
+Vila Matilde	São Paulo, Brazil	-23.539	-46.518	104	Q10390966
+Viseu	Portugal	40.662	-7.909	104	Q117676	Vizeu|Vizeu Celorico
+Vista	California, United States	33.2	-117.243	101	Q924241
+Nahiyat al Iskandariyah	Babil, Iraq	32.887	44.346	101	Q1029787	ناحية الإسكندرية
+Udine	Friuli Venezia Giulia, Italy	46.069	13.237	100	Q2790	Videm|Vidan|Viden
+Villa de Cura	Aragua, Venezuela	10.039	-67.489	100	Q2721732
+Saint-Laurent	Quebec, Canada	45.5	-73.666	99	Q2117999	Ville St Laurent|Ville Saint-Laurent
+Villupuram	Tamil Nadu, India	11.94	79.492	97	Q1325683	Villapurum|Vizhupparaiyar|Viluppuram
+Villa Alemana	Valparaiso, Chile	-33.048	-71.373	97	Q174744
+Villa Mercedes	San Luis, Argentina	-33.676	-65.458	97	Q1756745
+Labuan	Malaysia	5.28	115.248	95	Q2363616	Victoria Town
+Mainpuri	Uttar Pradesh, India	27.229	79.029	95	Q2287173	ಮೇನ್ಪುರಿ|మెయిన్పురి
+Ashiya	Hyogo, Japan	34.728	135.303	94	Q725514	芦屋市|芦屋
+Al-Qasim	Babil, Iraq	32.298	44.683	94	Q4120086	ناحية القاسم
+Doddaballapura	Karnataka, India	13.295	77.538	93	Q1264006	दोडबल्लापुर
+Villa María	Cordoba, Argentina	-32.408	-63.24	92	Q2525523
+Cubal	Benguela, Angola	-13.039	14.245	90	Q1142891	Vila do Cubal
+Montero	Santa Cruz Department, Bolivia	-17.339	-63.251	89	Q990706	Víbora
+Montepuez	Cabo Delgado Province, Mozambique	-13.126	39	88	Q1027174	Vila de Montepuez
+Mayiladuthurai	Tamil Nadu, India	11.104	79.655	87	Q339986	మైలాదుత్తురై
+Victorias	Western Visayas, Philippines	10.902	123.07	87	Q1026021
+Viacha	La Paz Department, Bolivia	-16.65	-68.3	86	Q1002035
+Ciudad Mante	Tamaulipas, Mexico	22.743	-98.972	85	Q736594	Villa Juárez|Villa Mante
+Rivera	Rivera Department, Uruguay	-30.905	-55.551	85	Q646498	Villa de Rivera
+Dondo	Sofala, Mozambique	-19.609	34.743	82	Q1241126	Vila do Dondo
+Le Tampon	Reunion	-21.277	55.518	82	Q13648	Village du Tampon
+Mhow	Madhya Pradesh, India	22.559	75.765	82	Q2283203	ಮೋಹ್ವ್
+Baudhuinville	Tanganyika, Democratic Republic of the Congo	-7.084	29.737	81	Q1986207	Virungu
+Vitry-sur-Seine	Île-de-France, France	48.787	2.403	81	Q72248	Vitry
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568	దోల్క సిటి
+Vyborg	Leningradskaya Oblast', Russia	60.708	28.753	79	Q14657	Vipuri|Viipuri
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	દોલતગંજ
+Nazareth	Northern, Israel	32.701	35.297	77	Q430776	ناصرة|ناصيرات
+Visnagar	Gujarat, India	23.699	72.552	77	Q2452712
+Luxembourg	Europe	49.61	6.133	77	Q1842	Ville de Luxembourg
+Nahavand	Hamadan Province, Iran	34.191	48.374	76	Q720045	نهاوند
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858	మదుబని
+Virac	Bicol Region, Philippines	13.585	124.237	75	Q192681
+Gobernador Gálvez	Santa Fe, Argentina	-33.03	-60.64	75	Q2280502	Villa Gobernador Gálvez
+Narnaul	Haryana, India	28.044	76.108	75	Q2341892	نارنول
+Pilkhua	Uttar Pradesh, India	28.713	77.656	74	Q2718583	پلکھوا
+Chibuto	Gaza Province, Mozambique	-24.687	33.531	73	Q1011972	Vila do Chibuto
+Virudunagar	Tamil Nadu, India	9.585	77.958	73	Q937745	Virudupatti|Virudhupatti|Virudhunagar
+Delgado	San Salvador Department, El Salvador	13.722	-89.169	72	Q723792	Villa Delgado|Villa Delcado
+Vila Nova de Gaia	Porto, Portugal	41.124	-8.612	71	Q1982979
+Nabeul	Nabeul Governorate, Tunisia	36.456	10.738	70	Q867615	نابل
+Las Piedras	Canelones, Uruguay	-34.73	-56.219	70~	Q615470	Villa de las Piedras
+Frontera	Coahuila, Mexico	26.928	-101.452	69	Q1997138	Villa Frontera
+Villa Carlos Paz	Cordoba, Argentina	-31.418	-64.49	69	Q48285
+Mettupalayam	Coimbatore, Tamil Nadu, India	11.3	76.935	69	Q198131	మెట్టుపాలయం కోయంబత్తూరు|ಮೆಟ್ಟುಪಾಳಯಂ
+Nahariyya	Northern, Israel	33.009	35.098	68	Q167749	نهاريا
+Modasa	Gujarat, India	23.463	73.299	68	Q2320097	ಮೊಡಾಸಾ
+Victoria	Texas, United States	28.805	-97.004	68~	Q784496
+Vicálvaro	Madrid, Spain	40.4	-3.6	66	Q589403
+Tissemsilt	Algeria	35.607	1.811	66	Q770447	Vialar
+Pulivendla	Andhra Pradesh, India	14.421	78.225	66	Q2228545	پلیویندلہ
+Villa de Vallecas	Madrid, Spain	40.367	-3.601	65	Q1947988
+Villasis	Ilocos, Philippines	15.902	120.588	65	Q43157
+Ganda	Benguela, Angola	-13.016	14.635	65	Q1024050	Vila Mariano Machado
+Bishnupur	West Bengal, India	23.074	87.32	64	Q533087	Vishnupur
+Nawalgarh	Rajasthan, India	27.852	75.274	64	Q2233964	ناوالگڑھ
+Chokwé	Gaza Province, Mozambique	-24.533	32.983	64	Q1022170	Vila Trigo de Morais
+Vinukonda	Andhra Pradesh, India	16.053	79.74	63	Q2566502
+Villeneuve-d'Ascq	Hauts-de-France, France	50.617	3.167	62	Q43295
+Chidambaram	Tamil Nadu, India	11.399	79.691	62	Q155332	چدمبرم
+Vyksa	Nizhny Novgorod Oblast, Russia	55.321	42.174	62	Q134163
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654
+Výronas	Attica, Greece	37.961	23.753	61	Q683555	Víron
+Neka	Mazandaran, Iran	36.651	53.299	61	Q531943	نارَنج باغ
+Vineland	New Jersey, United States	39.486	-75.026	61	Q153881
+Mokameh	Bihar, India	25.397	85.922	61	Q2453482	മൊകാമ
+Tacuarembó	Tacuarembó Department, Uruguay	-31.719	-55.979	61	Q833016	Villa de San Fructuoso|Villa de Tacuarembo
+Villa Vicente Guerrero	Tlaxcala, Mexico	19.121	-98.166	60	Q2474056
+Narsimhapur	Madhya Pradesh, India	22.949	79.184	60	Q1949462	نارسینگھپور
+Camacupa	Bíe, Angola	-12.017	17.483	59	Q10313689	Vila General Machado
+Vinto	Cochabamba, Bolivia	-17.391	-66.317	59	Q125924
+Kawthoung	Tanintharyi Region, Myanmar	9.982	98.55	58	Q978611	Victoria Point
+Villa Hayes	Presidente Hayes, Paraguay	-25.093	-57.527	57	Q135953	Villa Occidental
+Mettur	Tamil Nadu, India	11.788	77.801	57	Q2725572	ಮೆಟ್ಟೂರ್|మెట్టూర్
+Pul-e Khumri	Baghlan, Afghanistan	35.945	68.715	56	Q477148	پل خمری
+Namakkal	Tamil Nadu, India	11.221	78.165	56	Q9923	ناماکال
+Viramgam	Gujarat, India	23.126	72.05	56	Q2451172
+Vyaz'ma	Smolensk Oblast, Russia	55.21	34.297	56	Q102307	Vyasma
+Luau	Moxico, Angola	-10.707	22.225	55	Q1872804	Vila Teixera de Souza|Vila Teixeira de Sousa|Vila Teixeira de Souza|Vila Texeira de Sousa
+Viljoenskroon	Free State, South Africa	-27.208	26.949	55	Q2593872
+Palmaner	Andhra Pradesh, India	13.2	78.747	54	Q3429934	پلمنیر
+Vyshniy Volochëk	Tver Oblast, Russia	57.589	34.569	54	Q134181	Vyshny Volochyok
+Vikarabad	Telangana, India	17.338	77.904	53	Q568778	Vicarabad
+Victoria	Mimaropa, Philippines	13.177	121.278	52~	Q107618
+Nasirabad	Rajasthan, India	26.305	74.734	52	Q3870501	ناصرآباد، اجمیر
+Vidnoye	Moscow Oblast, Russia	55.552	37.709	52	Q133075
+Shujalpur	Madhya Pradesh, India	23.407	76.71	51	Q2720813	শুজলপুর|શુજલપુર|शुजालपुर|ಶುಜಾಲ್ ಪುರ್|ଶୁଜଳପୁର|శుజల్పూర్
+Nanjangud	Karnataka, India	12.118	76.684	51	Q2475042	ناجانگڑھ
+Villa Francisca	Nacional, Dominican Republic	18.483	-69.889	50	Q7930325
+Abu Gharaq	Babil, Iraq	32.527	44.344	50		ناحية ابي غرق
+Americana	São Paulo, Brazil	-22.739	-47.331	50	Q31857648	Vila Americana|Villa Americana
+Andulo	Bíe, Angola	-11.487	16.697	50		Vila Macedo de Cavaleiros
+Ayase	Kanagawa, Japan	35.435	139.426	50	Q792819	綾瀬
+Buíque	Pernambuco, Brazil	-8.623	-37.156	50	Q22027754	Vila Nova de Buíque
+Ceará-Mirim	Rio Grande do Norte, Brazil	-5.634	-35.426	50	Q22024239	Vila Nova de Estremoz
+Chengxiang	Chongqing, China	31.398	109.571	50		城厢|城厢镇
+Ciudad Real	Castille-La Mancha, Spain	38.986	-3.929	50	Q56241563	Villa-Real
+Cortazar	Guanajuato, Mexico	20.483	-100.964	50	Q25425552	Villa Cortazar
+Dakhla	Souss-Massa, Morocco	30.411	-9.553	50	Q27538945	Villa Cisneros
+El Pueblito	Querétaro, Mexico	20.54	-100.441	50	Q20246301	Villa del Pueblito
+El Viejo	Chinandega Department, Nicaragua	12.663	-87.167	50	Q31576423	Viejo
+GJien Ban	Da Nang City, Vietnam	15.889	108.254	50		Vĩnh Điện
+García	Nuevo León, Mexico	25.801	-100.586	50	Q20234951	Villa de García
+Gonaïves	Artibonite, Haiti	19.448	-72.689	50	Q26226700	Ville des Gonaïves
+Gustavo Adolfo Madero	Mexico City, Mexico	19.494	-99.111	50	Q20144006	Villa Gustavo A. Madero|Villa de Guadalupe|Villa Madero|Villa de Guadalupe Hidalgo
+Inhulets	Dnipropetrovsk, Ukraine	47.73	33.252	50		Інгулець
+Lappeenranta	South Karelia, Finland	61.059	28.189	50	Q23085466	Villmanstrand
+Las Tunas	Las Tunas Province, Cuba	20.961	-76.952	50		Victoria de las Tunas
+Lishi	Chongqing, China	29.079	106.262	50	Q31853256	李市|李市镇
+Maebashi	Gunma, Japan	36.4	139.083	50	Q49295288	マエバシ|マエバシシ
+Mafra	Santa Catarina, Brazil	-26.111	-49.805	50	Q22040600	Villa de Mafra
+Manhiça	Maputo Province, Mozambique	-25.402	32.807	50	Q10323671	Vila da Manhiça
+Matsue	Shimane, Japan	35.483	133.05	50	Q49295290	まつえし|まつえ
+Nayf	Dubai, United Arab Emirates	25.271	55.303	50	Q4117483	نايف
+Paine	Santiago Metropolitan, Chile	-33.808	-70.741	50	Q23660571	Villa Alegre de Paine
+Saint-Michel de l'Atalaye	Artibonite, Haiti	19.371	-72.335	50		Ville de Saint Michel
+Serra Talhada	Pernambuco, Brazil	-7.992	-38.298	50	Q22014146	Vila Bela|Villa Bella
+Viana	Espírito Santo, Brazil	-20.39	-40.496	50	Q22031053	Vianna
+Viana	Maranhão, Brazil	-3.22	-45.004	50	Q22015101	Vianna
+Viareggio	Tuscany, Italy	43.867	10.25	50	Q30031688	Viareggiu
+Vicente Pires	Federal, Brazil	-15.81	-48.031	50
+Videira	Santa Catarina, Brazil	-27.008	-51.152	50	Q22031067
+Vidradnyi	Kyiv City, Ukraine	50.432	30.422	50		Vidradnyy
+Viersen	North Rhine-Westphalia, Germany	51.254	6.394	50	Q49278397
+Viet Yen	Bac Ninh, Vietnam	21.267	106.133	50
+Vigevano	Lombardy, Italy	45.314	8.854	50	Q30031722
+Vigia	Pará, Brazil	-0.858	-48.142	50	Q22015117
+Vijalpor	Gujarat, India	20.922	72.909	50
+Vikindu	Pwani, Tanzania	-7.007	39.298	50	Q49370110
+Vila Curuca	São Paulo, Brazil	-23.51	-46.416	50
+Vila Flor	Luanda, Angola	-8.98	13.308	50
+Vila Formosa	São Paulo, Brazil	-23.568	-46.546	50
+Vila Guilherme	São Paulo, Brazil	-23.509	-46.606	50
+Vila Jacui	São Paulo, Brazil	-23.503	-46.462	50
+Vila Maria	São Paulo, Brazil	-23.514	-46.586	50
+Vila Medeiros	São Paulo, Brazil	-23.489	-46.578	50
+Vila Prudente	São Paulo, Brazil	-23.593	-46.573	50
+Vila Velha	Espírito Santo, Brazil	-20.33	-40.292	50	Q32153900
+Vila-real	Valencia, Spain	39.938	-0.101	50~	Q120173709
+Viladecans	Catalonia, Spain	41.314	2.014	50
+Vilanova i la Geltrú	Catalonia, Spain	41.224	1.725	50	Q23992018	Vilanova
+Vilkhivskyi	Luhansk, Ukraine	48.543	39.282	50
+Villa Bruzual	Portuguesa, Venezuela	9.332	-69.12	50	Q430981
+Villa Elisa	Central Department, Paraguay	-25.368	-57.593	50	Q33511961
+Villa Mercedes	Biobio, Chile	-37.404	-71.979	50	Q6162274
+Villa Poeta José Gálvez Barrenechea	Lima region, Peru	-12.213	-76.905	50
+Villa del Rosario	Norte de Santander Department, Colombia	7.834	-72.474	50	Q23680816	Villa Rosario
+Villach	Carinthia, Austria	46.61	13.856	50	Q21863743
+Ville-Marie	Quebec, Canada	45.499	-73.57	50
+Villeray–Saint-Michel–Parc-Extension	Quebec, Canada	45.559	-73.605	50
+Villingen-Schwenningen	Baden-Wurttemberg, Germany	48.062	8.494	50
+Vinh Thanh	Can Tho City, Vietnam	10.223	105.398	50
+Vinh Tuy	Hanoi, Vietnam	21	105.883	50
+Vinhedo	São Paulo, Brazil	-23.03	-46.975	50	Q22064374
+Vinhomes Ocean Park	Hanoi, Vietnam	20.995	105.947	50		Vinhomes Ocean City
+Vinhomes Smart City	Hanoi, Vietnam	21.005	105.74	50
+Vinhomes Times City	Hanoi, Vietnam	20.994	105.868	50
+Virapandi	Tamil Nadu, India	11.062	77.351	50
+Virappanchathiram	Tamil Nadu, India	11.353	77.713	50
+Viraraghavapuram	Tamil Nadu, India	13.073	80.108	50
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.515	79.328	50
+Viseu	Pará, Brazil	-1.197	-46.14	50~	Q22011422	Vizeu
+Vittoria	Sicily, Italy	36.952	14.528	50	Q30031916	Vittoira
+Vitória de Santo Antão	Pernambuco, Brazil	-8.118	-35.291	50	Q32153972
+Viçosa	Minas Gerais, Brazil	-20.754	-42.882	50	Q22031062
+Viçosa do Ceará	Ceará, Brazil	-3.562	-41.092	50	Q22015111
+Vynohradar	Kyiv City, Ukraine	50.514	30.425	50
+Yasu	Shiga, Japan	35.101	136.018	50		野洲
+Ibiza Town	Balearic Islands, Spain	38.909	1.433	50	Q31917011	Vila d'Eivissa
+Gabú	Guinea-Bissau	12.28	-14.222	49	Q1015891	Villa Gabu Sara
+Villarrica	Araucania, Chile	-39.286	-72.228	49	Q23660590
+Viedma	Rio Negro, Argentina	-40.815	-63	49	Q44240
+Vigan	Ilocos, Philippines	17.575	120.387	49	Q235004
+Nangal	Punjab, India	31.39	76.376	48	Q2311518	نانگال
+Vite	Maharashtra, India	17.273	74.538	48	Q7936679	Vita
+Concepción	Paraguay	-23.4	-57.432	48	Q840962	Villa Concepción
+Villejuif	Île-de-France, France	48.794	2.36	48	Q128466
+Paris 07 Palais-Bourbon	Île-de-France, France	48.856	2.321	48	Q259463	VIIe
+Ucu Seles	Kwanza Sul, Angola	-11.412	14.307	47		Vila Nova de Seles|Vila Nova do Seles
+Vikramasingapuram	Tamil Nadu, India	8.715	77.39	47	Q2541292
+Viterbo	Lazio, Italy	42.419	12.106	47	Q13395	Viterbe
+Jawhar	Middle Shabele, Somalia	2.781	45.5	47	Q646574	Villaggio Duca Abruzzi|Villaggio Duca degli Abruzzi|Villa Duca Abruzzi
+Vitina	Gjilan, Kosovo	42.321	21.358	47	Q1021775	Viti
+Medak	Telangana, India	18.045	78.261	47	Q2330577	మెదక్|ಮೆಡಕ್
+Dondaicha	Maharashtra, India	21.324	74.568	47	Q1264572	दोंडाईचा|दोंडाईचा-वरवडे
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Ville de Chechaouèn
+Nanpara	Uttar Pradesh, India	27.865	81.5	46	Q2307991	نانپارا
+Merta	Rajasthan, India	26.649	74.034	46	Q2544240	ಮೆರ್ಟಾ ನಗರ
+Vincennes	Île-de-France, France	48.849	2.438	46	Q193819
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	ناصيرات عيليت
+Nayudupeta	Andhra Pradesh, India	13.907	79.895	46	Q3418143	نائڈو پیٹ
+Nandi Kotkur	Andhra Pradesh, India	15.857	78.266	45	Q6963320	ناندیکوتکور
+Mocímboa da Praia	Cabo Delgado Province, Mozambique	-11.352	40.352	45		Vila de Mocímboa da Praia
+Mehkar	Maharashtra, India	20.151	76.568	45	Q2673732	ಮೆಹ್ಕರ್|மெஹக்கர்|మెహ్కర్
+Moatize	Tete, Mozambique	-16.115	33.729	45	Q1289776	Vila Moatize
+Vinzons	Bicol Region, Philippines	14.174	122.907	45	Q356898
+Visharam	Tamil Nadu, India	12.918	79.278	45
+Nandura	Maharashtra, India	20.834	76.459	44	Q546955	ناندورا
+Villa Constitucion	Santa Fe, Argentina	-33.228	-60.33	44	Q2584195
+Haltom City	Texas, United States	32.8	-97.269	44	Q26500	Village of Haltom City
+Naţanz	Isfahan, Iran	33.511	51.918	44	Q124669	نطنز
+Villa Angela	Chaco, Argentina	-27.577	-60.711	44	Q1657303
+Villa de Mayo	Buenos Aires, Argentina	-34.501	-58.682	43	Q3724044
+Luntai	Xinjiang, China	41.78	84.27	43	Q1023121	轮胎|轮胎县
+Vilankulo	Inhambane Province, Mozambique	-22	35.317	43	Q2006546	Vilanculos|Villancuios
+Vyshneve	Kyiv Oblast, Ukraine	50.388	30.368	43	Q997440	Vishnëvoye
+Ap Mot	Can Tho City, Vietnam	9.842	105.536	43		Vị Thanh 1|Vị Thanh Một
+Virei	Namibe, Angola	-15.727	12.95	43	Q2346656
+Zhuhai	Chongqing, China	29.369	105.883	42		茶山
+Juventino Rosas	Guanajuato, Mexico	20.643	-100.995	42	Q20207490	Villa Santa Cruz Galeana
+Mentakab	Pahang, Malaysia	3.485	102.348	42	Q2944710	மெந்தகாப்
+Poldasht	West Azerbaijan, Iran	39.348	45.071	42	Q2556849	پلدشت
+Nathdwara	Rajasthan, India	24.938	73.824	42	Q2281634	ناتھدوارا
+La Orotava	Canary Islands, Spain	28.391	-16.523	42	Q24014653	Villa Orotava|Villa de la Orotava|Villa de Orotava
+Narayanpet	Telangana, India	16.748	77.495	42	Q2575718	ناراین پیٹ
+Viborg	Central Jutland, Denmark	56.453	9.402	41	Q21176
+Villarrica	Guairá, Paraguay	-25.749	-56.435	41	Q288685	Villarrika
+Valentín Alsina	Buenos Aires, Argentina	-34.671	-58.409	41	Q2129610	Villa Alsina
+Paris 06 Luxembourg	Île-de-France, France	48.849	2.33	40	Q245546	VI Saint-Sulpice|VIe
+Maihar	Madhya Pradesh, India	24.266	80.761	40	Q747140	మైహార్|ಮೈಹಾರ್
+Villa Altagracia	San Cristóbal, Dominican Republic	18.673	-70.171	40	Q23756781
+Melur	Tamil Nadu, India	10.032	78.339	40	Q2554919	ಮೇಲೂರ್
+Bilaspur	Rampur, Uttar Pradesh, India	28.887	79.27	40	Q795800	پلاسپور، اترپردیش
+Vic	Catalonia, Spain	41.93	2.255	40	Q106869611
+Xicotepec de Juárez	Puebla, Mexico	20.276	-97.961	40	Q20232831	Villa Juárez
+Villamontes	Tarija Department, Bolivia	-21.262	-63.469	40	Q1014504	Villa Montes
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842
+Vyatskiye Polyany	Kirov Oblast, Russia	56.229	51.061	40	Q134302
+Vyazniki	Vladimir Oblast, Russia	56.242	42.149	39	Q134296	Vyaznika
+Visconde do Rio Branco	Minas Gerais, Brazil	-21.01	-42.841	39	Q22064990
+Vichuga	Ivanovo Oblast, Russia	57.215	41.926	39	Q133102
+Vitrolles	Provence-Alpes-Côte d'Azur, France	43.46	5.249	39
+Portimão	Faro, Portugal	37.139	-8.538	38	Q49362013	Vila Nova de Portimão
+Vilafranca del Penedès	Catalonia, Spain	41.346	1.697	38	Q23991991	Villafranca del Panadés|Vilafranca do Penedés|Vilafranca Penedes
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138	மௌடாஹ
+Vilagarcía de Arousa	Galicia, Spain	42.596	-8.764	38	Q23991995	Vilagarcía
+Attingal	Kerala, India	8.696	76.815	37	Q534444	ଆଟ୍ଟିଙ୍ଗାଲ୍|आट्टिंगल
+Morsi	Maharashtra, India	21.34	78.013	37	Q2546870	ಮೋರ್ಶಿ|மொர்ஸி
+Villaflores	Chiapas, Mexico	16.234	-93.27	37	Q2980929	Villa de Flores
+Villepinte	Île-de-France, France	48.962	2.533	37
+Villeta	Central Department, Paraguay	-25.507	-57.566	37	Q1093439	Villa Villeta
+Vilvoorde	Flanders, Belgium	50.928	4.429	37	Q31573419	Vilvorde
+Santiago	Nuevo León, Mexico	25.426	-100.154	37	Q3241435	Villa de Santiago
+Los Palacios y Villafranca	Andalusia, Spain	37.162	-5.924	37	Q24014345	Villafranca Los Palacios
+Vilappil	Kerala, India	8.522	77.04	36
+Viana do Castelo	Portugal	41.693	-8.833	36	Q49278394	Vianna do Castello
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	ಮೊಕೊಕ್ಚುಂಗ್
+Port Vila	Shefa, Vanuatu	-17.736	168.314	36	Q37806	Vila
+Saddat al Hindiyah	Babil, Iraq	32.716	44.279	36	Q4404528	ناحية سدة الهندية
+Medchal	Telangana, India	17.63	78.481	36	Q3430279	ಮೆಡ್ಚಾಲ್
+Ilhabela	São Paulo, Brazil	-23.778	-45.358	36	Q22064723	Vilabela|Villa Bella
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	Vigatpuri
+Paris 08 Élysée	Île-de-France, France	48.876	2.318	35	Q270230	VIIIe
+Villamaría	Caldas Department, Colombia	5.045	-75.512	35	Q23680805
+Pulgaon	Maharashtra, India	20.722	78.321	35	Q2719107	پل گاؤں
+Villena	Valencia, Spain	38.637	-0.866	35	Q23977930
+Victoria Falls	Matabeleland North, Zimbabwe	-17.933	25.831	35	Q1393804
+Vijapur	Gujarat, India	23.562	72.748	35	Q2234286
+Xangongo	Cunene, Angola	-16.744	14.975	35	Q1458892	Vila Roçadas
+Vijayapura	Bangalore Rural, Karnataka, India	13.297	77.802	35	Q2449175
+Vidin	Bulgaria	43.992	22.882	35	Q178531
+Narang Mandi	Punjab, Pakistan	31.904	74.516	35	Q6965345	نارنگ
+Villiappally	Kerala, India	11.625	75.629	35
+Victoriaville	Quebec, Canada	46.05	-71.966	34	Q141731
+Villianur	Puducherry, India	11.914	79.756	34	Q6163058	Villenour|Villiyanūr
+Victoria	Yoro Department, Honduras	14.938	-87.394	34~
+Nagalapuram	Andhra Pradesh, India	13.388	79.796	34	Q3411663	ناگلاپورم
+Asilah	Tanger-Tetouan-Al Hoceima, Morocco	35.465	-6.034	34	Q730328	Ville d’Arcila
+Nagua	María Trinidad Sánchez, Dominican Republic	19.383	-69.847	34	Q23764659	Villa Julia Molina
+Villajoyosa	Valencia, Spain	38.508	-0.233	34	Q23978009
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	मदिकेरी|ਮਦਿਕੇਰੀ
+Villa Bisonó	Santiago Province, Dominican Republic	19.564	-70.876	33	Q23756782
+Vyshhorod	Kyiv Oblast, Ukraine	50.583	30.486	33	Q1004257	Vyshgorod
+Villefranche-sur-Saône	Auvergne-Rhône-Alpes, France	45.99	4.72	33	Q208770	Villefranche
+Vitória do Mearim	Maranhão, Brazil	-3.462	-44.871	33	Q22011432	Victoria do Baixo Mearim|Vitória do Baixo Mearim
+Pilar	Ñeembucú Department, Paraguay	-26.859	-58.306	33	Q135970	Villa Pilar
+Ventspils	Latvia	57.395	21.561	33		Vindava|Vindau
+Víctor Rosales	Zacatecas, Mexico	22.949	-102.702	33	Q116475046
+Lenbe	Nord, Haiti	19.706	-72.403	33	Q26226202	Ville de Limbé
+Viernheim	Hesse, Germany	49.54	8.578	33
+Vinces	Los Ríos, Ecuador	-1.556	-79.752	32	Q5762368
+Nueva Italia de Ruiz	Michoacán, Mexico	19.025	-102.093	32	Q7068638	Villa de Nueva Italia de Ruiz
+Caucete	San Juan, Argentina	-31.651	-68.282	32	Q2498538	Villa Colón
+Victoria	Araucania, Chile	-38.233	-72.333	32~	Q23660625
+Villa de San Antonio	Comayagua Department, Honduras	14.326	-87.614	32	Q25267164	Villa San Antonio
+Vienne	Auvergne-Rhône-Alpes, France	45.526	4.875	32	Q26849	Viena del Delfinat|Vièna
+Macia	Gaza Province, Mozambique	-25.027	33.099	32	Q2653584	Vila de Macia
+Bijaynagar	Rajasthan, India	25.93	74.649	32		Vijainagar
+Villaguay	Entre Rios, Argentina	-31.868	-59.027	32	Q2297707
+Vilavoorkkal	Kerala, India	8.481	77.022	32
+Viby	Central Jutland, Denmark	56.123	10.151	32	Q1860611
+Villanueva	Casanare Department, Colombia	5.283	-71.967	32	Q23680807
+San Lorenzo	Salta, Argentina	-24.736	-65.487	32~	Q1981480	Villa San Lorenzo
+Villanueva	Cortés Department, Honduras	15.315	-87.994	32	Q25267168
+Vitorino Freire	Maranhão, Brazil	-4.288	-45.246	32	Q22011435
+Mandaguaçu	Paraná, Brazil	-23.347	-52.095	31	Q22040636	Vila Guaira
+Naspur	Telangana, India	18.846	79.462	31	Q2563445	ناسپور
+Villa Regina	Rio Negro, Argentina	-39.096	-67.084	31	Q1017096
+Viry-Châtillon	Île-de-France, France	48.672	2.393	31		Viry
+Victoria-Fraserview	British Columbia, Canada	49.217	-123.067	31
+Narsampet	Telangana, India	17.928	79.892	31	Q6966360	نارسامپیت
+Nahiyat Ghammas	Al-Qadisiyah, Iraq	31.743	44.62	31	Q4133105	ناحية غماس
+Vilangudi	Tamil Nadu, India	9.946	78.094	31
+Villeneuve-Saint-Georges	Île-de-France, France	48.732	2.449	31	Q244241	Villeneuve
+Maduranthakam	Tamil Nadu, India	12.512	79.885	31	Q2242785	मदुरांदकम
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	village near the Perekop bromine plant
+Playas	Guayas, Ecuador	-2.632	-80.388	31	Q3123278	Villamil
+Madukkarai	Tamil Nadu, India	10.906	76.963	30	Q2236242	मदुकरै
+Villenave-d'Ornon	New Aquitaine, France	44.779	-0.567	30	Q235733	Villenave|Vilanava
+Villazón	Potosí Department, Bolivia	-22.087	-65.594	30	Q431553
+Villiers-sur-Marne	Île-de-France, France	48.831	2.548	30	Q258636
+Nhamatanda	Sofala, Mozambique	-19.269	34.213	30	Q1390721	Vila Sede|Vila Machado|Vila Macahdo
+Rivas	Rivas Department, Nicaragua	11.44	-85.827	30	Q31489519	Villa of Nicaragua
+Vila Galvão	São Paulo, Brazil	-23.472	-46.579	30
+Vierzon	Centre-Val de Loire, France	47.222	2.068	30	Q208538
+Villa General San Martin	San Juan, Argentina	-31.44	-68.52	30	Q3558745
+Pilani	Rajasthan, India	28.367	75.604	30	Q1936947	پلانی
+Vyanda	Bururi, Burundi	-4.102	29.606	30	Q15627496
+Nirasaki	Yamanashi, Japan	35.7	138.45	29	Q290326	韮崎
+Constanza	La Vega, Dominican Republic	18.909	-70.745	29	Q23776742	Villa de Constanza
+Vijayapuram	Kerala, India	9.591	76.561	29
+Nakrekal	Telangana, India	17.163	79.428	29	Q3418811	ناکریکال
+Ipatovo	Stavropol Kray, Russia	45.718	42.906	29	Q143052	Vinodel’noye
+Nahan	Himachal Pradesh, India	30.56	77.294	29	Q781615	ناہن
+Vihti	Uusimaa, Finland	60.417	24.32	29	Q25453954	Vichtis
+Maddur	Karnataka, India	12.583	77.043	29	Q591656	మద్దూర్|મદુર|मद्दूर|ಮದ್ದೂರು
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	نانسٹوین
+Nalut	Libya	31.868	10.981	28	Q132409	نالوت
+Vinaròs	Valencia, Spain	40.47	0.476	28	Q23990528	Vinaroz
+Vinkovci	Vukovar-Srijem, Croatia	45.288	18.805	28	Q49370215	Vinkovcze|Vinkovce
+Ojinaga	Chihuahua, Mexico	29.567	-104.545	28		Villa de Ojinaga
+Villa Dolores	Cordoba, Argentina	-31.945	-65.19	28	Q374013
+Villemomble	Île-de-France, France	48.883	2.5	28	Q244716	Villemonble
+Vicuña	Coquimbo Region, Chile	-30.035	-70.713	28	Q23660298
+Vila do Conde	Porto, Portugal	41.353	-8.745	28	Q49292311
+Villaviciosa de Odón	Madrid, Spain	40.358	-3.904	28	Q24012648
+San Carlos	Maldonado, Uruguay	-34.791	-54.918	27	Q374670	Villa de San Carlos
+Eibar	Basque Country, Spain	43.185	-2.472	27	Q24001901	Villanueva de San Andrés de Heybar|Villanueva de San Andrés
+Abasolo	Guanajuato, Mexico	20.45	-101.53	27	Q2991444	Villa Abasolo
+Na'in	Isfahan, Iran	32.86	53.087	27	Q720388	نائین
+Malargüe	Mendoza, Argentina	-35.478	-69.585	27	Q1886759	Villa Malargüe
+Quesada	Alajuela Province, Costa Rica	10.327	-84.432	27	Q787675	Villa Quesada
+Ayakudi	Tamil Nadu, India	10.45	77.552	27	Q589926	आयकुडी|ஆயக்குடி|ആയക്കുടി
+Vicência	Pernambuco, Brazil	-7.657	-35.327	27	Q22015103
+Viñales	Pinar del Río, Cuba	22.619	-83.707	27	Q23785872
+Villagrán	Guanajuato, Mexico	20.514	-100.996	27	Q2651613
+Capitán Bermúdez	Santa Fe, Argentina	-32.823	-60.719	27	Q1620664	Villa Cassini
+Villiers-le-Bel	Île-de-France, France	49.009	2.398	27
+Vichy	Auvergne-Rhône-Alpes, France	46.127	3.426	27	Q93351	Vichèi
+Vera Cruz	Rio Grande do Sul, Brazil	-29.717	-52.503	27		Villa Thereza
+Vigneux-sur-Seine	Île-de-France, France	48.703	2.414	27	Q842037	Vigneux
+Villarrobledo	Castille-La Mancha, Spain	39.27	-2.601	27	Q24008440
+Wyszków	Mazovia, Poland	52.593	21.458	26	Q910997	Vyshkov
+Poldokhtar	Lorestan Province, Iran	33.152	47.71	26	Q2004387	پل دختر|پلدختر
+Mon	Nagaland, India	26.736	95.058	26~	Q3860362	ಮೋನ್
+Fray Bentos	Río Negro Department, Uruguay	-33.117	-58.311	26	Q849835	Villa de Fray Bentos|Villa Fray Bentos
+Matsubase	Kumamoto, Japan	32.65	130.667	26	Q6788021	まつばせ
+Apaseo el Grande	Guanajuato, Mexico	20.546	-100.688	26	Q2651604	Villa Apaseo
+El Zulia	Norte de Santander Department, Colombia	7.932	-72.601	26	Q23691357	Villa Zulia
+Vileyka	Minsk, Belarus	54.491	26.911	26	Q181632	Vilyeyka|Viliejka
+Mehsi	Bihar, India	26.356	85.093	26	Q6809876	മെഹ്സി
+Villa Nueva	Cordoba, Argentina	-32.433	-63.248	26	Q6162298
+Treinta y Tres	Treinta y Tres Department, Uruguay	-33.231	-54.386	26	Q830390	Villa de Treinta y Tres
+Catandica	Manica, Mozambique	-18.058	33.174	26	Q1050352	Vila Goveia|Vila Gouveia
+Villeneuve-sur-Lot	New Aquitaine, France	44.409	0.704	26	Q205638	Villeneuve|Vilanuèva dÒlt|Vilanuèva dAgen
+Villanueva de la Serena	Extremadura, Spain	38.977	-5.797	26	Q24009437
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	ମଶୋରୀ
+Silao	Bihar, India	25.084	85.428	26	Q2288094	Vikramasila
+Al-'Alam	Salah ad Din, Iraq	34.709	43.695	26		ناحية العلم
+Viswanatham	Tamil Nadu, India	9.43	77.8	26
+Mehdawal	Uttar Pradesh, India	26.976	83.11	25	Q2544297	ಮೆಹ್ಡಾವಾಲ್|மெஹடாவால்
+Queimadas	Bahia, Brazil	-10.978	-39.626	25	Q22036848	Vila Bela de Santo Antônio das Queimadas
+Doraha	Punjab, India	30.8	76.024	25	Q1193432	दोराहा|ਦੋਰਾਹਾ
+Ixtepec	Oaxaca, Mexico	16.561	-95.104	25	Q528875	Villa de San Jerónimo Doctor
+Omutninsk	Kirov Oblast, Russia	58.67	52.193	25	Q176395	Омутнинск
+Vynohradiv	Zakarpattia, Ukraine	48.141	23.036	25	Q752334
+Nanchital de Lázaro Cárdenas del Río	Veracruz, Mexico	18.071	-94.408	25	Q20273985	Villa Nanchital
+Yuriria	Guanajuato, Mexico	20.211	-101.132	25	Q20210961	Villa Yuriria
+Vilyuchinsk	Kamchatka, Russia	52.932	158.406	25	Q133093
+Victoria	Entre Rios, Argentina	-32.618	-60.155	25~	Q1905080
+Villaricca	Campania, Italy	40.92	14.193	25	Q30031867
+Vang Vieng	Vientiane, Laos	18.924	102.448	25	Q1012615	Viangviang
+Costa Rica	Sinaloa, Mexico	24.591	-107.39	25~	Q4559688	Villa de Costa Rica
+Vineyard	California, United States	38.464	-121.347	25	Q2252655
+Vittorio Veneto	Veneto, Italy	45.98	12.301	25	Q30031917	Vittorio
+Caledonia	Wisconsin, United States	42.808	-87.924	25	Q3345863	Village of Caledonia
+Vincentown	New Jersey, United States	39.934	-74.748	25	Q7932185	Vincent's Town|Vincent Town|Vincenttown
+Navalgund	Karnataka, India	15.559	75.353	25	Q2475087	ناولگوند
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	Vijeshwara
+Vi Thanh	Can Tho City, Vietnam	9.784	105.47	24	Q36114	Vi Tanh
+Victoria	Calabarzon, Philippines	14.228	121.329	24~	Q75953
+Viçosa	Alagoas, Brazil	-9.371	-36.241	24	Q22015107
+Vilankurichi	Tamil Nadu, India	11.071	77.017	24	Q515500
+Nandgaon	Maharashtra, India	20.307	74.655	24	Q1931382	نان گاؤں، مہاراشٹر
+Canelones	Uruguay	-34.524	-56.282	24	Q841342	Villa de Canelones
+Ventimiglia	Liguria, Italy	43.79	7.609	24	Q30031609	Vintimille
+Pando	Canelones, Uruguay	-34.717	-55.958	24~	Q639340	Villa de Pando
+Villeparisis	Île-de-France, France	48.942	2.615	24
+Virakeralam	Tamil Nadu, India	11.008	76.913	24
+Bhairunda	Madhya Pradesh, India	22.684	77.271	24	Q2446380	ناسرولاجانج
+Motozintla de Mendoza	Chiapas, Mexico	15.364	-92.247	24	Q3866443	Villa de Motozintla de Mendoza
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	Vypeen
+Comonfort	Guanajuato, Mexico	20.72	-100.761	24	Q2651278	Villa Comonfort
+Natham	Tamil Nadu, India	10.228	78.23	24	Q2554788	ناتھم
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	מראר
+Visby	Gotland, Sweden	57.641	18.296	23	Q54757
+Monoharpur	West Bengal, India	22.108	88.079	23	Q1125517	മൊനോഹർപൂർ
+Villa Gesell	Buenos Aires, Argentina	-37.264	-56.973	23	Q991574
+Vicksburg	Mississippi, United States	32.353	-90.878	23	Q493787
+Nakur	Uttar Pradesh, India	29.92	77.304	23	Q2234260	ناکر
+Trinidad	Flores Department, Uruguay	-33.517	-56.9	23	Q862508	Villa de la Trinidad|Villa de Porongos|Villa de Trinidad|Villa de la Santísima Trinidad
+Victoria	La Rivière Anglaise, Seychelles	-4.62	55.455	23~	Q3940
+Vícar	Andalusia, Spain	36.832	-2.643	23	Q23977883
+Naraingarh	Haryana, India	30.478	77.128	23	Q2734986	ناراینگڑھ
+Vimercate	Lombardy, Italy	45.615	9.368	23	Q30031891
+Nahiyat ash Shinafiyah	Al-Qadisiyah, Iraq	31.584	44.647	23	Q4533372	ناحية الشنافية
+Nagod	Madhya Pradesh, India	24.569	80.588	23	Q2007857	ناجود
+Vikhorevka	Irkutsk Oblast, Russia	56.121	101.178	22	Q133099
+Vilcún	Araucania, Chile	-38.669	-72.226	22	Q23660600
+Vignola	Emilia-Romagna, Italy	44.484	11.011	22	Q49292306	Viynola
+Nahrin	Baghlan, Afghanistan	36.065	69.133	22	Q6959392	نهرین|ناهرین
+Namagiripettai	Tamil Nadu, India	11.455	78.268	22	Q2554940	ناماگیریپیٹائی
+Vilnohirsk	Dnipropetrovsk, Ukraine	48.484	34.017	22	Q577225
+Villeneuve-la-Garenne	Île-de-France, France	48.939	2.315	22		Villeneuve
+Torre del Mar	Andalusia, Spain	36.742	-4.093	22	Q471963	Vina Malaga
+Villa Park	Illinois, United States	41.89	-87.989	22	Q1863204
+Mossaka	Cuvette, Republic of the Congo	-1.22	16.799	22	Q3324947	Village Mossaka
+Gorongosa	Sofala, Mozambique	-18.676	34.073	22	Q14216746	Vila Gorongosa|Vila Paiva de Andada|Vila Paiva de Andrada|Vila Paiva d’Andrada
+Napasar	Rajasthan, India	27.961	73.559	22	Q17077386	ناپاسار
+Vélizy-Villacoublay	Île-de-France, France	48.782	2.194	22	Q387447	Villacoublay
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751	दोडा|దోడా
+Mehgaon	Madhya Pradesh, India	26.495	78.616	21	Q736251	ಮೆಹಗಾವ್|மெஹகன்|మెహ్గావ్
+Vilar	Aveiro, Portugal	40.627	-8.632	21
+Caia	Sofala, Mozambique	-17.82	35.344	21		Vila Fontes
+Phayao	Thailand	19.192	99.879	21	Q1207122	พะเยา
+Vinnamala	Andhra Pradesh, India	13.907	79.909	21
+Vila-seca	Catalonia, Spain	41.111	1.148	21	Q23991984	Vilaseca|Vilaseca de Solcina
+Virú	La Libertad, Peru	-8.416	-78.752	21	Q3344843
+Vilassar de Mar	Catalonia, Spain	41.505	2.392	21	Q23992366	Vilassar del Mar
+Villiers	Free State, South Africa	-27.03	28.601	21	Q3643597
+Villeta	Cundinamarca, Colombia	5.009	-74.472	21	Q23680822
+Vyškov	South Moravian, Czechia	49.277	16.999	21	Q954569
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533
+Villa de San Diego de Ubaté	Cundinamarca, Colombia	5.309	-73.816	20	Q23730816
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783	Villa Rivas
+Ukmerge	Vilnius, Lithuania	55.25	24.75	20	Q213127	Vilkmergė|Vilkomir
+Pulwama	Jammu and Kashmir, India	33.874	74.9	20	Q2351777	پلوامہ
+Viadana	Lombardy, Italy	44.936	10.519	20	Q30031681	Viadena
+Vinhomes Royal City	Hanoi, Vietnam	21.003	105.815	20
+Vianen	Utrecht, The Netherlands	51.992	5.092	20	Q10052
+Livramento do Brumado	Bahia, Brazil	-13.651	-41.846	20	Q22040445	Villa Velha
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	ಮೊಯಿರಾಂಗ್
+Vila Rica	Mato Grosso, Brazil	-10.012	-51.116	20
+Villefontaine	Auvergne-Rhône-Alpes, France	45.613	5.151	20	Q1017253
+Castelo do Piauí	Piauí, Brazil	-5.322	-41.553	20	Q22024144	Vila de Castelo
+Vadakku Viravanallur	Tamil Nadu, India	8.698	77.519	20	Q2541311	Viravanallūr
+Visavadar	Gujarat, India	21.34	70.75	20	Q2452720	Visavedar
+Godo	Gifu, Japan	35.417	136.6	19	Q1203575	神戸町
+Marechal Thaumaturgo	Acre, Brazil	-8.941	-72.792	19	Q22051326	Villa Thaumaturgo
+Mâncio Lima	Acre, Brazil	-7.614	-72.896	19	Q22054572	Villa Nuncio Lima
+Vibo Valentia	Calabria, Italy	38.676	16.101	19	Q49280824
+Khonj	Fars, Iran	27.891	53.434	19	Q720695	خنج
+El Viso del Alcor	Andalusia, Spain	37.391	-5.72	19	Q24015557	Viso del Alcor
+Villa Ocampo	Santa Fe, Argentina	-28.487	-59.354	19	Q2430700
+Villa Paula de Sarmiento	San Juan, Argentina	-31.493	-68.538	19	Q3558706
+Vynnyky	Lviv, Ukraine	49.817	24.144	19	Q997412
+Villabate	Sicily, Italy	38.078	13.443	19	Q30031797
+Likisa	Liquiçá, Timor Leste	-8.588	125.342	19	Q49277836	Vila de Liquiçá|Vila de liquissa
+Vilar de Andorinho	Porto, Portugal	41.106	-8.586	19	Q2229479	Villar d’Andorinho|Vilar de Andorinha|Villar d’Andorinha
+Villa Rica	Cauca Department, Colombia	2.514	-76.849	19
+Vyselki	Krasnodar Krai, Russia	45.581	39.657	19	Q993797
+Nanauta	Uttar Pradesh, India	29.712	77.417	19	Q2542644	نانوتہ
+Choghadak	Bushehr, Iran	28.986	51.036	19	Q862356	چُقادَك|چُقابَك
+Villanueva	La Guajira Department, Colombia	10.608	-72.979	19	Q23680809
+Juan Aldama	Chihuahua, Mexico	28.838	-105.912	19	Q2450385	Villa Aldama
+Ischia	Campania, Italy	40.738	13.949	19	Q30026361	Villa Bagni
+Vila Franca de Xira	Lisbon, Portugal	38.955	-8.99	18	Q49292312
+Nehbandan	South Khorasan Province, Iran	31.542	60.036	18	Q2429202	نهبندان
+Milpa Alta	Mexico City, Mexico	19.193	-99.023	18	Q17374449	Villa Milpa Alta
+Villa del Prado 2da Sección	Baja California, Mexico	32.424	-116.972	18	Q1106077	Villa del Prado Segunda Sección
+Vinica	North Macedonia	41.881	22.511	18	Q928405
+Villa Yapacaní	Santa Cruz Department, Bolivia	-17.4	-63.833	18	Q1506556
+Krasnovishersk	Perm Krai, Russia	60.407	57.083	18	Q155560	Vizhaikha
+Cristinápolis	Sergipe, Brazil	-11.476	-37.755	18	Q22044346	Villa Christina|Vila Cristina
+Visaginas	Utena, Lithuania	55.597	26.44	18
+Vincennes	Indiana, United States	38.677	-87.529	18	Q585857	Vinsenne
+Primero de Enero	Ciego de Ávila Province, Cuba	21.945	-78.429	18	Q60827095	Violeta
+Maganja	Zambezia Province, Mozambique	-17.312	37.508	18		Vila da Maganja|Vila Maganja da Costa
+Visoko	Federation of B&H, Bosnia and Herzegovina	43.989	18.178	18	Q193229
+Nagamangala	Karnataka, India	12.819	76.755	18	Q2475066	ناجامانجالا
+Ocean Springs	Mississippi, United States	30.411	-88.828	18	Q1769542	Vieux Biloxi
+Vittal	Karnataka, India	12.763	75.099	18	Q7937138	Vitla
+Villeneuve-le-Roi	Île-de-France, France	48.737	2.401	18	Q669715	Villeneuve
+Chinde	Zambezia Province, Mozambique	-18.581	36.459	18	Q2261361	Vila do Chinde
+Villa del Rosario	Cordoba, Argentina	-31.554	-63.536	17	Q2314221	Villa de Rosario
+Villa Sarmiento	Buenos Aires, Argentina	-34.634	-58.57	17	Q9093903
+Vysočany	Prague, Czechia	50.109	14.517	17	Q2782104	Vysočan
+Viradouro	São Paulo, Brazil	-20.873	-48.297	17	Q22031093	Viradoura
+Viljandi	Viljandimaa, Estonia	58.363	25.592	17	Q44840	Vylandė|Vilande|Vil’yandi
+Vila Bela da Santíssima Trindade	Mato Grosso, Brazil	-15.008	-59.951	17		Villa Bella de Santissima Trinidade
+Aileu	Timor Leste	-8.728	125.566	17	Q405087	Vila General Carmona|Vila General Camona
+Athagad	Odisha, India	20.52	85.63	17	Q583798	আটগড়
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	Vinegar Hill
+Vitré	Brittany, France	48.123	-1.21	17	Q49370263
+Vitry-le-François	Grand Est, France	48.725	4.584	17	Q623374
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	Vīrarājendrapet
+Mendarda	Gujarat, India	21.321	70.441	17	Q2768932	ಮೆಂಡಾರ್ಡಾ|மென்டார்டா|మెండార్డా
+Vimodrone	Lombardy, Italy	45.515	9.288	17	Q30031892
+Visé	Wallonia, Belgium	50.738	5.699	17	Q21760086
+Villaquilambre	Castille and León, Spain	42.647	-5.558	17	Q24013056
+Vila Real	Portugal	41.3	-7.743	17	Q49278400
+Londuimbali	Huambo, Angola	-12.237	15.317	17	Q1026734	Vila Massano de Amorim
+Katerynivka	Luhansk, Ukraine	48.556	39.183	17		Ювілейне
+Tezoyuca	México, Mexico	19.59	-98.908	17	Q61234008	Villa Altezoyuca
+Tupungato	Mendoza, Argentina	-33.369	-69.148	17		Villa Tupungato
+Sabana Grande de Boyá	Monte Plata Province, Dominican Republic	18.945	-69.793	17	Q23762283	Villa de Sabana Grande de Boyá
+Villanueva de la Cañada	Madrid, Spain	40.447	-4.004	17	Q24012654
+Vilshofen	Bavaria, Germany	48.627	13.192	17	Q33512080
+Ushibukamachi	Kumamoto, Japan	32.201	130.022	17	Q1044026	うしぶかまち
+Virnur	Tamil Nadu, India	11.844	77.847	17
+Vienna	Virginia, United States	38.901	-77.265	17~	Q1002926
+Neópolis	Sergipe, Brazil	-10.32	-36.579	16	Q22038493	Villa Nova|Vila Nova
+Nova Resende	Minas Gerais, Brazil	-21.126	-46.42	16		Villa Nova de Resende
+Matsushima	Miyagi, Japan	38.374	141.061	16	Q1349082	まつしま
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	શુપિયાન|शुपियाँ|ಶುಪಿಯಾನ್
+Federal	Entre Rios, Argentina	-30.956	-58.78	16~	Q2158248	Villa Federal
+Tamuín	San Luis Potosí, Mexico	22.006	-98.78	16	Q2655761	Villa de Guerrero
+Madukkur	Tamil Nadu, India	10.481	79.399	16	Q2236038	મદુક્કર|ಮದುಕ್ಕುರ್|മദുക്കൂർ
+Viveiro	Galicia, Spain	43.662	-7.593	16	Q23990560
+Viroflay	Île-de-France, France	48.801	2.162	16	Q83432
+Vialonga	Lisbon, Portugal	38.872	-9.078	16	Q33511692
+Thi Tran Viet Quang	Tuyen Quang, Vietnam	22.415	104.807	16		Việt Quang
+Viewpark	Scotland, United Kingdom	55.827	-4.057	16	Q7928810
+Baukau	Baucau, Timor Leste	-8.476	126.456	16	Q811130	Vila Salazar
+Venilale	Baucau, Timor Leste	-8.643	126.378	16	Q49369955	Vila Viçosa
+Vicente Guerrero	Durango, Mexico	23.733	-103.982	16	Q10390252
+Vincent	Los Angeles County, California, United States	34.098	-117.924	16	Q1757523
+Vincent	Los Angeles County, California, United States	34.501	-118.116	16	Q1757523
+Villers-lès-Nancy	Grand Est, France	48.673	6.153	16	Q1414358	Villers
+Villafranca di Verona	Veneto, Italy	45.354	10.845	16	Q30031807
+Vijayapuri North	Telangana, India	16.585	79.32	16
+Vidyavihar	Rajasthan, India	28.368	75.584	16
+Narayankhed mandal	Telangana, India	18.034	77.773	16	Q10962828	نارایانخید
+Vitória do Xingu	Pará, Brazil	-2.88	-52.01	16
+Huanuni	Oruro, Bolivia	-18.289	-66.836	15	Q1632857	Villa Huanuni
+Vişeu de Sus	Maramureş, Romania	47.708	24.43	15	Q16898401	Vişăul-de-Sus|Vişeul|Vişăuel-de-Sus|Vişuel de-Sus|Vişeul de Sus
+Villukuri	Tamil Nadu, India	8.223	77.373	15
+Villa Independencia	Veracruz, Mexico	20.055	-97.052	15
+Vilattikulam	Tamil Nadu, India	9.132	78.166	15	Q2715973	Vilatikulam|Vilathikulam
+Lancenigo-Villorba	Veneto, Italy	45.713	12.257	15	Q902660	Villorba
+Vyazemskiy	Khabarovsk, Russia	47.533	134.758	15	Q134206	Vyazemskaya|Vyazemskoye
+Virum	Capital Region, Denmark	55.795	12.451	15	Q2315179
+Villa Hidalgo	Jalisco, Mexico	21.676	-102.588	15	Q20249350
+Villanova	Lazio, Italy	41.964	12.756	15	Q2526072
+Vidigal	Rio de Janeiro, Brazil	-22.995	-43.24	15	Q1754633
+Villanueva del Pardillo	Madrid, Spain	40.49	-3.964	15	Q24012653
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Vilnyansk
+Begova	Duhok, Iraq	37.237	43.163	15		ناحيا بێگوڤا
+Cacongo	Cabinda, Angola	-5.239	12.144	15		Vila Guilherme Capelo
+Makhu	Punjab, India	31.103	74.996	15	Q2444472	मखू|ਮਖੂ
+Mairang	Meghalaya, India	25.562	91.636	14	Q2606858	మైరాంగ్
+Vilavur	Tamil Nadu, India	8.267	77.305	14
+Namsai	Arunachal Pradesh, India	27.669	95.864	14	Q2484068	نامسائی، اروناچل پردیش
+Moth	Uttar Pradesh, India	25.726	78.95	14	Q2228666	மொத்
+Soalkuchi	Assam, India	26.168	91.571	14	Q249311	শুৱালকুছি|শুয়ালকুচি
+Attayampatti	Tamil Nadu, India	11.533	78.054	14	Q585898	आट्टयामपट्टी|ஆட்டையாம்பட்டி
+Nagri	Chhattisgarh, India	20.346	81.96	13	Q2444465	ناگری، چھتیس گڑھ
+Suchindram	Tamil Nadu, India	8.154	77.467	13	Q2548004	ശുചീന്ദ്രം
+Birbhaddar	Uttarakhand, India	30.071	78.282	13	Q2552151	Virbhadra
+Vikasnagar	Uttarakhand, India	30.469	77.773	13	Q2552200
+Madanpur	West Bengal, India	23.006	88.492	13	Q2563863	মদনপুর|मदनपुर
+Dostpur	Uttar Pradesh, India	26.275	82.471	13	Q1387112	दोस्तपुर
+Nannilam	Tamil Nadu, India	10.879	79.611	13	Q632960	ناننیلام
+Nagothana	Maharashtra, India	18.542	73.135	13	Q592673	ناگوتھانہ
+Vinchia	Gujarat, India	22.21	71.38	12	Q2773382	Vichhia|Vinchhiya
+Navelim	South Goa, Goa, India	15.259	73.966	12	Q512793	ناویلم
+Namchi	Sikkim, India	27.165	88.364	12	Q2483862	نامچی
+Vikravandi	Tamil Nadu, India	12.037	79.546	12	Q2540928
+Aduthurai	Tamil Nadu, India	11.015	79.481	12	Q2444048	ஆடுதுறை
+Narayanavanam	Andhra Pradesh, India	13.426	79.589	11	Q2349929	نارایناونم
+Meghraj	Gujarat, India	23.498	73.514	11	Q2673443	ಮೇಘರಾಜ್
+Dohrighat	Uttar Pradesh, India	26.272	83.509	11	Q1257816	दोहरी घाट
+McLeod Ganj	Himachal Pradesh, India	32.24	76.325	11	Q3072050	மெக்லியாட் கஞ்ச்
+Viralimalai	Tamil Nadu, India	10.602	78.547	11	Q7933620
+Viraganur	Salem, Tamil Nadu, India	11.476	78.736	11	Q26778067
+Nalagarh	Himachal Pradesh, India	31.042	76.723	11	Q1815875	نالاگڑھ
+Nandgaon	Uttar Pradesh, India	27.711	77.387	10	Q2627110	ناندگاؤں، اترپردیش
+Vayilathur	Kerala, India	10.639	76.016	10		Vylathur
+Pullambadi	Tamil Nadu, India	10.941	78.91	10	Q2716576	پلامباڈی
+Virpur	Gujarat, India	23.189	73.48	10	Q2773235
+Nagram	Uttar Pradesh, India	26.619	81.14	9.9	Q2542873	ناگرم
+Visrampuree	Chhattisgarh, India	20.079	81.772	9.6
+Pallathur	Tamil Nadu, India	10.146	78.803	9.6	Q2718112	پلاتھور
+Isapur	Maharashtra, India	19.884	79.326	9.4		Visapur
+Vilar	Tamil Nadu, India	10.731	79.155	9.0
+Bijeraghogarh	Madhya Pradesh, India	23.996	80.607	8.4		Vijayraghavgarh
+Vilavancode	Tamil Nadu, India	8.313	77.205	8.3
+Velappakkam	Tamil Nadu, India	12.853	79.296	8.2		Vilapakkam
+Vijaypur	Jammu and Kashmir, India	32.565	75.019	8.0		Vijay Pur
+Vilachcheri	Tamil Nadu, India	9.894	78.06	7.8		Vilacheri
+Narasimharajapura	Karnataka, India	13.611	75.512	7.8	Q2475130	ناراسیمہاراجاپورا
+Virinchipuram	Tamil Nadu, India	12.923	79.022	7.7		Virinjiuram
+Virudampattu	Tamil Nadu, India	12.959	79.144	7.7
+Navalur	Tamil Nadu, India	12.845	80.226	7.6	Q5043631	ناوالور
+Vijayapuri	Tamil Nadu, India	11.245	77.501	7.2	Q369303
+Mohpa	Maharashtra, India	21.31	78.83	7.1	Q751161	மொஹபா
+Viraganur	Madurai, Tamil Nadu, India	9.904	78.155	7.1
+Nanguneri	Tamil Nadu, India	8.493	77.658	7.0	Q2542321	نانجونیری
+Vilholi	Maharashtra, India	19.923	73.717	6.8
+Narsingi	Medak, Telangana, India	18.045	78.425	6.4	Q13001074	نارسنگی
+Vijayanagar	Gujarat, India	23.997	73.286	6.1		Vijaynagar
+Virapandiyanpattanam	Tamil Nadu, India	8.519	78.118	6.0
+Vikramgad	Maharashtra, India	19.797	73.095	6.0
+Pal Lahara	Odisha, India	21.434	85.192	5.7	Q3825816	پل لاہارا
+Vithal Udyognagar INA	Gujarat, India	22.534	72.925	5.0

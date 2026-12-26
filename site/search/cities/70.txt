@@ -1,0 +1,282 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Wuhan	Hubei, China	30.583	114.267	13739	Q11746	武汉|武汉市
+Addis Ababa	Ethiopia	9.025	38.747	3860	Q3624	Finfinne
+Dubai	United Arab Emirates	25.077	55.309	3790	Q612	दुबई
+Dakar	Senegal	14.694	-17.444	2647	Q3718	Ndakaaru
+Brazzaville	Republic of the Congo	-4.266	15.283	1982	Q3844	N'Tamo
+Agra	Uttar Pradesh, India	27.183	78.017	1430	Q42941	ஆக்ரா
+N'Djamena	Chad	12.107	15.044	1360	Q3659	Ndjemena
+Voronezh	Voronezh Oblast, Russia	51.668	39.192	1048	Q3426
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914
+Jerusalem	Israel	31.769	35.216	972	Q1218	ציון
+Ndola	Copperbelt, Zambia	-12.959	28.637	628	Q219671
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	Vokekyi Leuwi *
+Durgapur	West Bengal, India	23.516	87.308	519	Q5088	दुर्गापुर|दुर्गापूर|ദുർഗാപൂർ, പശ്ചിമ ബംഗാൾ|দুর্গাপুর|ദുർഗാപൂർ|దుర్గాపూర్|દુર્ગાપુર|ದುರ್ಗಾಪುರ
+Stavropol	Stavropol Kray, Russia	45.034	41.964	434	Q5206	Voroshilovsk
+Luhansk	Ukraine	48.568	39.306	398	Q134279	Voroshilovgrad
+Florence	Tuscany, Italy	43.779	11.246	367	Q2044	Firenze|Firence
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196	মজঃফরপুর
+Muzaffarnagar	Uttar Pradesh, India	29.471	77.703	350	Q2768828	মজঃফরনগর
+Avadi	Tamil Nadu, India	13.115	80.11	346	Q584494	ஆவடி
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Filipopol|Filippopol|Filiba|Filibe
+Volzhsky	Volgograd Oblast, Russia	48.786	44.78	323	Q98995	Volzh Sky|Volzhskiy
+Vologda	Vologda Oblast, Russia	59.224	39.884	312	Q1957
+Firozabad	Uttar Pradesh, India	27.151	78.398	306	Q1452991
+Volta Redonda	Rio de Janeiro, Brazil	-22.523	-44.104	280	Q276176
+Durg	Chhattisgarh, India	21.191	81.276	269	Q956602	দুর্গ|दुर्ग|ଦୁର୍ଗ|ದುರ್ಗ್|દુર્ગ|దుర్గ్
+Governador Valadares	Minas Gerais, Brazil	-18.851	-41.949	267	Q462218	Figueira
+Saint-Louis	Senegal	16.018	-16.49	254	Q273779	Ndar
+Netanya	Central, Israel	32.333	34.859	228	Q192225	Ntanya
+Esmeraldas	Ecuador	0.959	-79.654	219	Q149955	Volcán Chimborazo
+Fianarantsoa	Upper Matsiatra, Madagascar	-21.453	47.086	203	Q527441
+Humen	Guangdong, China	22.819	113.673	192	Q1637048	虎门|虎门镇
+Urayasu	Chiba, Japan	35.659	139.901	171	Q319729	浦安市
+Volgodonsk	Rostov, Russia	47.511	42.153	168	Q133175
+N'dalatando	Cuanza Norte, Angola	-9.298	14.912	162	Q985803	Ndalatanda
+Bukit Batok New Town	Singapore	1.359	103.764	158	Q2057489	武吉巴督
+Ussuriysk	Primorye, Russia	43.805	131.957	157	Q196934	Voroshilov
+Frisco	Texas, United States	33.151	-96.824	154	Q128269	Firsco
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	Fyzabad
+Serilingampalle	Telangana, India	17.493	78.302	151	Q2228801	శేరిలింగంపల్లి
+Pyatigorsk	Stavropol Kray, Russia	44.05	43.05	143	Q41970	Five Mountains
+Punto Fijo	Falcón, Venezuela	11.692	-70.199	142	Q1020279
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065	武吉班让
+Votorantim	São Paulo, Brazil	-23.547	-47.438	134	Q942083	Voturantim
+Thandwe	Rakhine, Myanmar	18.465	94.366	133	Q2357749	သံတွဲမြို့
+Chaman	Balochistan, Pakistan	30.918	66.453	130	Q1017644	چمن
+Tengyue	Yunnan, China	24.995	98.513	127	Q1355705	腾越
+Ntuzuma	KwaZulu-Natal, South Africa	-29.739	30.949	125	Q7067669
+Pattoki	Punjab, Pakistan	31.02	73.853	114	Q2592708	پتوكى|پتوڪي
+Hikone	Shiga, Japan	35.25	136.25	114	Q386635	彦根市|彦根
+Firozpur	Punjab, India	30.926	74.613	110	Q652098
+Alchevsk	Luhansk, Ukraine	48.469	38.797	106	Q161144	Voroshilovsk
+Votuporanga	São Paulo, Brazil	-20.423	-49.973	101	Q1759612
+Votkinsk	Udmurtiya Republic, Russia	57.049	53.987	99	Q133838
+Vostochnoe Degunino	Moscow, Russia	55.88	37.558	95	Q2366730
+Lianzhou	Guangdong, China	24.782	112.371	93	Q1023910	连州|连州镇
+Akot	Maharashtra, India	21.096	77.059	93	Q589224	ଆକୋଟ
+Volos	Thessaly, Greece	39.369	22.948	86	Q200036	Volo
+Mhow	Madhya Pradesh, India	22.559	75.765	82	Q2283203	మౌ
+Vorkuta	Komi, Russia	67.509	64.067	80	Q133529
+Fili	Moscow, Russia	55.745	37.488	80	Q1002971
+Voskresensk	Moscow Oblast, Russia	55.313	38.691	77	Q133825
+Fishers	Indiana, United States	39.956	-86.014	77	Q2284046
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Vojlovica
+Fylde	England, United Kingdom	53.833	-2.917	76	Q3307455
+Buchanan	Grand Bassa County, Liberia	5.877	-10.05	76	Q269222	Fish Town
+Ferkessédougou	Savanes, Ivory Coast	9.593	-5.194	72	Q2855736	Firkessédugu|Firkessédougou
+Finlyandskiy	Leningradskaya Oblast', Russia	59.968	30.364	72	Q548259
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	ଶେଓପୁର
+Khopoli	Maharashtra, India	18.786	73.346	71	Q12422734	खोपोली|ਖੋਪੋਲੀ
+Vol'sk	Saratov Oblast, Russia	52.042	47.383	70	Q133416
+Haining	Zhejiang, China	30.536	120.686	70	Q286266	硖石|硖石街道
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Fyeodosiya
+Haveri	Karnataka, India	14.794	75.404	67	Q1026885	ஆவேரி
+Finchley	England, United Kingdom	51.601	-0.195	66	Q150217
+Firuzabad	Fars, Iran	28.845	52.572	65	Q720952
+Fria	Boké Region, Guinea	10.367	-13.583	64	Q1456064	Firiya
+Urla	İzmir Province, Turkey	38.323	26.764	63	Q996670	Vourlah Skala
+Sheikhpura	Bihar, India	25.14	85.841	63	Q2341756	শেখপুরা|શેખપુરા|शेखपुरा|ଶେଇଖପୁରା
+Ntoum	Estuaire, Gabon	0.391	9.761	62	Q218714
+Shegaon	Maharashtra, India	20.793	76.699	60	Q2566517	শেগাঁও|शेगांव|ଶେ‌‌ଗାଓଁ|શેગાંવ|शेगाँव
+Finote Selam	Amhara, Ethiopia	10.7	37.267	58	Q2354276
+Volzhsk	Mariy-El Republic, Russia	55.867	48.359	58	Q133293
+Sherkot	Uttar Pradesh, India	29.327	78.574	57	Q2717652	शेरकोट|ଶେରକୋଟ
+Thanbyuzayat	Mon, Myanmar	15.969	97.727	57	Q5954345	သံဖြူဇရပ်မြို့
+Fiche	Oromiya, Ethiopia	9.8	38.733	57	Q3073074	Fitche|Fice|Ficce
+Fier	Fier County, Albania	40.725	19.558	56	Q190897
+Forest	Brussels Capital, Belgium	50.817	4.328	56~	Q72946	Vorst
+Puttur	Andhra Pradesh, India	13.442	79.553	54	Q1945739	پتور، آندھرا پردیش
+Pishva	Tehran, Iran	35.308	51.727	54	Q720560	پيشيان
+Dumraon	Bihar, India	25.553	84.151	54	Q1524667	দুমরাউঁ|ଦୁମରାଓଁ
+Voi	Taita Taveta, Kenya	-3.396	38.556	53	Q1552910
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	দুঙ্গারগড়|ದುಂಗಾರ್ಗಢ್|దుంగార్ ఘర్
+Miryang	Gyeongsangnam-do, South Korea	35.493	128.749	53	Q42096	밀양시
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	শোরাপুর|ଶୋରାପୁର
+Otradnyy	Samara Oblast, Russia	53.376	51.345	50	Q177770	Отрадный
+Aira	Kagoshima, Japan	31.774	130.592	50		姶良
+Altuf’yevskiy	Moscow, Russia	55.883	37.583	50	Q19906994	Vorob’yëvskiy
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	风冈|风冈镇
+Fiditi	Oyo State, Nigeria	7.714	3.917	50	Q33436194
+Fier-Çifçi	Fier County, Albania	40.717	19.567	50	Q22012402
+Financial District	New York, United States	40.708	-74.009	50	Q1050048
+Fiumicino	Lazio, Italy	41.771	12.237	50	Q33673009
+Liancheng	Fujian, China	25.718	116.749	50		连城
+Matsusaka	Mie, Japan	34.579	136.537	50	Q460829	松阪
+Nagornyy	Moscow, Russia	55.65	37.617	50		Volkhonka
+Skhidni Kvartaly	Luhansk, Ukraine	48.566	39.383	50		Vostok
+São Gonçalo do Amarante	Rio Grande do Norte, Brazil	-5.793	-35.329	50	Q22016569	Filipe Camarão
+Tukuyu	Mbeya, Tanzania	-9.25	33.65	50	Q995249	Ntukuju
+Voskresenka	Kyiv City, Ukraine	50.485	30.603	50
+Voznesenskyi	Donetsk, Ukraine	47.932	37.63	50
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544	秦安县
+Yuzivskyi	Donetsk, Ukraine	48	37.8	50		Voroshylovskyi Rayon|Voroshylovskyi|Voroshylovskyi District|Voroshylov District
+Majalgaon	Maharashtra, India	19.155	76.21	49	Q2546703	మజల్గావ్
+Ficksburg	Free State, South Africa	-28.872	27.875	49	Q1014580
+Paghman	Kabul, Afghanistan	34.588	68.951	49	Q2502256	پغمان
+Fyli	Attica, Greece	38.102	23.669	48	Q4677068
+Athani	Karnataka, India	16.726	75.064	48	Q583995	আথনি|ଆଥ୍‌ନି
+Dungarpur	Rajasthan, India	23.843	73.715	48	Q741991	দুঙ্গারপুর|దుంగర్పూర్
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472	दुमका|दुमका जिला|दुमका जिल्ला|দুমকা|દુમકા
+Pithoragarh	Uttarakhand, India	29.583	80.209	48	Q2249870	پتھورا گڑھ
+Pyapon	Ayeyarwady, Myanmar	16.285	95.679	47	Q3411169	ဖျာပုံမြို့
+Patancheru	Telangana, India	17.533	78.264	47	Q720824	پتنچیرو
+Figueira da Foz	Coimbra, Portugal	40.151	-8.862	47	Q134984001	Figueira de la Foç
+Figueres	Catalonia, Spain	42.266	2.962	46	Q24001398
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	ખોર્ધા|ఖోద్ర
+Volkhov	Leningradskaya Oblast', Russia	59.923	32.34	46	Q15245
+Champa	Chhattisgarh, India	22.035	82.642	45	Q3666066	چمپا، چھتیس گڑھ
+Filderstadt	Baden-Wurttemberg, Germany	48.657	9.22	44	Q32005466
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	শোরানুর|ଶୋରାନୁର
+Volksrust	Mpumalanga, South Africa	-27.365	29.882	43	Q118638	Volkrust
+Shimabara	Nagasaki, Japan	32.783	130.367	43	Q847594	島原市|島原
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124	Voroshilovskiy
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475	چمچمال|چەمچەماڵ
+Khairabad	Uttar Pradesh, India	27.527	80.755	42	Q599786	خیرآباد، سیتاپور
+Ndera	Kigali, Rwanda	-1.95	30.17	42	Q12881946
+Paithan	Maharashtra, India	19.475	75.386	42	Q2445534	پئے ٹھن
+Zelenokumsk	Stavropol Kray, Russia	44.41	43.88	41	Q139794	Vorontsovo-Aleksandrovskoye
+Findlay	Ohio, United States	41.044	-83.65	41	Q590191
+Vawkavysk	Grodnenskaya, Belarus	53.156	24.451	41	Q739491	Volkovysk
+Völklingen	Saarland, Germany	49.252	6.859	41		Voelklingen
+Sherghati	Bihar, India	24.559	84.792	41	Q2560001	শেরঘাঁটি|शेरघाटी|ଶେରଘାଟି
+Fitchburg	Massachusetts, United States	42.583	-71.802	41	Q54182
+Akividu	Andhra Pradesh, India	16.582	81.381	40	Q3418936	आकिवीडु|ਆਕੀਬੀਡੂ|ஆகிவீடு|ఆకివీడు
+Ndop	North-West, Cameroon	5.988	10.439	40	Q2450615
+Akalkot	Maharashtra, India	17.525	76.206	40	Q239809	আক্কলকোট
+Zugdidi	Samegrelo and Zemo Svaneti, Georgia	42.508	41.868	40	Q185336	ზუგდიდი
+Voghera	Lombardy, Italy	44.992	9.012	38	Q30031934
+Pathanamthitta	Kerala, India	9.267	76.783	38	Q1025266	پتانم تیٹا
+Voorburg	South Holland, The Netherlands	52.074	4.36	38	Q809821
+Volodymyr	Volyn, Ukraine	50.85	24.321	38	Q33544	Volodymir-Volyns’kyy
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138	मौदहा|ಮೌದಹಾ|મૌડાહા|మౌదహ
+Leh	Ladakh, India	34.165	77.584	37	Q230818	ᱞᱮᱦ
+Akbarpur	Ambedkar Nagar, Uttar Pradesh, India	26.43	82.534	37	Q416835	আকবরপুর|ଆକବରପୁର
+Port Vila	Shefa, Vanuatu	-17.736	168.314	36	Q37806	Fila
+Voerde	North Rhine-Westphalia, Germany	51.597	6.686	36	Q33512381
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	শোলিঙ্গনলুর
+N’diareme limamoulaye	Dakar, Senegal	14.781	-17.384	35	Q30744802
+Ndouci	Lagunes, Ivory Coast	5.864	-4.761	35	Q3334131	Ntuzi|N’Doussi
+Dubrajpur	West Bengal, India	23.79	87.376	35	Q656516	দুবরাজপুর|दुबराजपुर
+Voznesensk	Mykolaiv, Ukraine	47.562	31.336	33	Q615451
+Englewood	Colorado, United States	39.648	-104.988	33	Q991177	Fisks Gardens
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Voroshilovo
+Ndibène Dahra	Louga, Senegal	15.334	-15.477	33	Q49357477
+Rio Branco do Sul	Paraná, Brazil	-25.19	-49.314	33	Q22034328	Votuverava
+Maur	Punjab, India	30.083	75.25	32	Q3852404	ਮੌੜ|मौड़
+Fianga	Mayo-Kebbi Est, Chad	9.915	15.14	32	Q3071111
+Figuil	North, Cameroon	9.756	13.965	32	Q5447990	Fīgil
+Erandol	Maharashtra, India	20.922	75.326	31	Q1523435	ಎರಾಂಡೋಲ್|ఎర్నడోల్
+Sholinghur	Tamil Nadu, India	13.118	79.42	31	Q2229686	ଶୋଲିଙ୍ଗୁର
+Voluntari	Ilfov, Romania	44.49	26.173	30	Q16898376
+Mugala	Xinjiang, China	36.855	81.664	30		于田县
+Khedbrahma	Gujarat, India	24.03	73.046	29	Q9461	خیدبراہما
+Ferdows	South Khorasan Province, Iran	34.019	58.172	29	Q720397	Firdaus
+Duliajan	Assam, India	27.36	95.318	29	Q1387076	दुलियाजान|দুলিয়াজান
+Jowai	Meghalaya, India	25.436	92.191	28	Q2070576	ꯖꯣꯋꯥꯏ
+Voula	Attica, Greece	37.842	23.777	28	Q372378
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944	ଶେଓହାର
+Sheoganj	Rajasthan, India	25.139	73.068	28	Q2228878	শেওগঞ্জ|ଶେଓଗଞ୍ଜ
+Fitchburg	Wisconsin, United States	42.961	-89.47	28	Q1570633
+Ukiha	Fukuoka, Japan	33.356	130.75	28		うきは
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	ꯎꯈ꯭ꯔꯨꯜ
+Ndele	Bamingui-Bangoran, Central African Republic	8.411	20.647	27	Q612713	N’Delle
+Vohipaho	Atsimo-Atsinanana, Madagascar	-23.55	47.5	27	Q3562120	Vohipaha
+Stevens Point	Wisconsin, United States	44.524	-89.575	27	Q991209	First Island
+Filakit	Amhara, Ethiopia	11.667	38.8	26		Filaket|Filatit|Filagit
+Pallippatti	Tamil Nadu, India	11.94	78.402	26	Q26781021	എ. പല്ലിപ്പാട്ടി
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	મૌગંજ|ಮೌಗಾಂಜ್|మౌగంజ్
+Khoni	Maharashtra, India	19.317	73.06	26	Q2248426	खोणी
+Yushkovo	Moscow Oblast, Russia	55.557	36.972	25		Юшково
+Vohibinany	Atsinanana, Madagascar	-17.35	49.033	25	Q27572455
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181	Fizuli
+Funyan Bira	Oromiya, Ethiopia	9.402	42.318	25		Fiambiro|Fiyambiro
+Volokolamsk	Moscow Oblast, Russia	56.034	35.969	25	Q102152
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	ಮೌಂಟ್ ಅಬು|మౌంట్ అబూ
+Susurluk	Balıkesir, Turkey	39.914	28.158	25	Q1023133	Fırt
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	Fīrozpur Jhirka
+Longxing	Chongqing, China	30.251	105.909	25	Q11181257	茶店子
+Finnkolo	Sikasso, Mali	11.268	-5.511	24	Q2918915	Finkolo
+Ntcheu	Central Region, Malawi	-14.82	34.636	24	Q1022517
+Barstow	California, United States	34.899	-117.023	24	Q499174	Fishpond|Fishponds
+Iharan̈a	Sava, Madagascar	-13.35	50	23	Q218954	Vohimarina|Vohemar
+Ndali	Borgou, Benin	9.864	2.721	23	Q1115202
+Al Fintas	Al Ahmadi, Kuwait	29.174	48.121	23	Q5450984	Finţās|Fintass|Finatus
+Voinjama	Lofa County, Liberia	8.422	-9.748	23	Q1024888	Voinyamai|Vonjama
+Otradnaya	Krasnodar Krai, Russia	44.393	41.519	23	Q1010105	Отрадная
+Volla	Campania, Italy	40.874	14.341	23	Q30031939
+Valmiera	Latvia	57.541	25.428	23	Q108037	Vol'mar
+Dugda	Jharkhand, India	23.745	86.172	23	Q1387263	দুগদা|दुगदा
+Sholavandan	Tamil Nadu, India	10.022	77.961	23	Q2543146	ଶୋଲାବନ୍ଦନ
+Voorschoten	South Holland, The Netherlands	52.127	4.449	22	Q848324
+Otamanivka	Luhansk, Ukraine	48.346	39.652	22	Q2238005	Отаманівка
+Voiron	Auvergne-Rhône-Alpes, France	45.365	5.586	22	Q238205
+Volendam	North Holland, The Netherlands	52.495	5.071	22	Q903595
+Fidenza	Emilia-Romagna, Italy	44.867	10.06	22	Q30025702
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264	خیرالو
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Vose’
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	Fir‘aunābād|Firīnīābād
+Tsetserleg	Arkhangai Province, Mongolia	47.475	101.454	22	Q529834	Цэцэрлэг|Цэцэрлэг хот
+Chamba	Himachal Pradesh, India	32.555	76.126	22	Q1949346	چمبا، ہماچل پردیش
+Otradnoye	Leningradskaya Oblast', Russia	59.778	30.818	21	Q15323	Отрадное
+Volnovakha	Donetsk, Ukraine	47.601	37.494	21	Q3562943	Volovakha
+Ha Tsuen	Yuen Long, Hong Kong	22.447	113.992	21		厦村市
+Ntungamo	Western Region, Uganda	-0.879	30.264	21	Q938145
+Ndiyona	Kavango East, Namibia	-18.039	20.701	21
+Vogan	Maritime, Togo	6.333	1.533	21	Q2740491	Voga
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Vostitza|Vostítsa|Vostizza
+Ndioum	Saint-Louis, Senegal	16.513	-14.647	20	Q3337485	N’diom
+Ntandabale	Lusaka Province, Zambia	-15.39	28.422	20
+Kojomkul	Chuy Region, Kyrgyzstan	42.874	74.441	20	Q3195173	Voyenno-Antonovskoye|Voyenno-Antonovka
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	ಮೌ
+Khowai	Tripura, India	24.08	91.6	20	Q643369	ખોવાઈ|खोवाई|ఖోవాయ్
+Vondrozo	Atsimo-Atsinanana, Madagascar	-22.817	47.283	20	Q610203
+Filadelfia	Boquerón Department, Paraguay	-22.339	-60.032	20	Q733744
+Dareda	Manyara, Tanzania	-4.217	35.55	20	Q5222492	Ndareda
+Finglas	Leinster, Ireland	53.389	-6.297	20	Q2092179	Fionnghlas
+Filiaşi	Dolj, Romania	44.55	23.517	19	Q16898258	Filiaş
+Vorgashor	Komi, Russia	67.584	63.794	19	Q2032287
+Khilchipur	Madhya Pradesh, India	24.039	76.578	19	Q2230387	خیلچیپور
+Finsterwalde	Brandenburg, Germany	51.634	13.707	19	Q32006085
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	چەرچەن
+Otegen Batyra	Almaty Region, Kazakhstan	43.418	77.022	19	Q4163271	Отеген Батыра
+Edessa	Central Macedonia, Greece	40.803	22.048	19	Q209978	Vodená
+Dourbali	Chari-Baguirmi, Chad	11.806	15.867	19	Q9210387	Ndourbali
+Durgapur	Maharashtra, India	20.005	79.303	19	Q3716506	দুর্গাপুর|दुर्गापुर|दुर्गापूर (चंद्रपूर)
+Volochysk	Khmelnytskyi, Ukraine	49.536	26.207	18	Q219762
+Firmat	Santa Fe, Argentina	-33.459	-61.483	18	Q677450
+Khetri	Rajasthan, India	28.001	75.786	18	Q2234697	خیتری
+Five Corners	Washington, United States	45.685	-122.575	18	Q1504803
+Ndevana	Eastern Cape, South Africa	-32.908	27.51	18
+Firminy	Auvergne-Rhône-Alpes, France	45.39	4.289	18	Q387642
+Filadélfia	Bahia, Brazil	-10.743	-40.132	18
+Vordingborg	Zealand, Denmark	55.008	11.911	18	Q2608258
+Vobkent Shahri	Bukhara, Uzbekistan	40	64.502	18	Q500641
+Volgorechensk	Kostroma Oblast, Russia	57.444	41.163	18	Q133291
+Vovchansk	Kharkiv, Ukraine	50.291	36.941	17	Q1104773	Volchansk
+Firuzkuh	Tehran, Iran	35.757	52.771	17	Q1026069
+Ntungamo	Kanungu, Western Region, Uganda	-0.883	29.65	17	Q49358462
+Owase	Mie, Japan	34.067	136.2	17	Q847554	尾鷲
+Pathalgaon	Chhattisgarh, India	22.557	83.464	17	Q2558945	پتھل گاؤں
+Filingué	Tillabéri Region, Niger	14.352	3.317	17	Q508056
+Vostryakovo	Moscow Oblast, Russia	55.399	37.808	17	Q37955079
+Shuzenji	Shizuoka, Japan	34.97	138.922	16		修善寺|修善寺町
+Fiorano	Emilia-Romagna, Italy	44.539	10.812	16
+Dumra	Bihar, India	26.567	85.52	16	Q1387444	দুমরা
+Vohipeno	Fitovinany Region, Madagascar	-22.35	47.833	16	Q2638540	Vohipeao
+Chamgordan	Isfahan, Iran	32.393	51.339	16	Q81019	چمگردان
+Fillmore	California, United States	34.399	-118.918	16	Q985346
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Овруч|Овручов|Овручій|Овруче
+Voznesenivka	Luhansk, Ukraine	48.078	39.787	15	Q664445	Voznesenka
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214	ஆக்வா
+Maurawan	Uttar Pradesh, India	26.429	80.88	15	Q656717	मौरावाँ
+Majitha	Punjab, India	31.757	74.959	15	Q584810	मजीठा|ਮਜੀਠਾ|மஜிதா
+Shergarh	Uttar Pradesh, India	28.651	79.368	14	Q2717323	शेरगढ़
+Dudhi	Uttar Pradesh, India	24.214	83.241	13	Q1387427	দুধি|દુધી|दुद्धी|ದುಧಿ|దుధి
+Dudhani	Maharashtra, India	17.358	76.367	13	Q1387098	দুধানি|दुधनी
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	આથમલિક
+Erumaippatti	Tamil Nadu, India	11.147	78.29	12	Q1525142	எருமைப்பட்டி|എരുമൈപട്ടി
+Akodia	Madhya Pradesh, India	23.38	76.599	12	Q582235	আকোদা
+Khonsa	Arunachal Pradesh, India	27.017	95.567	10	Q2231406	खोन्सा|ఖోన్సా
+Fingeshwar	Chhattisgarh, India	20.969	82.04	9.8
+Eriyodu	Tamil Nadu, India	10.517	78.063	8.9	Q1525151	എരിയോട്|எரியோடு

@@ -1,0 +1,216 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	بېيجىڭ|بېيجىڭ شەھىرى
+Almaty	Kazakhstan	43.252	76.912	1977	Q35493	Алматы|Алма-Ата
+Virar	Maharashtra, India	19.456	72.811	1222	Q2487341	ویرار
+Vijayawada	Andhra Pradesh, India	16.507	80.647	1143	Q200017	وجئے واڑہ
+Goyang-si	Gyeonggi-do, South Korea	37.656	126.835	1062	Q42061	고양시|고양
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Аһш балһсн
+Luzhou	Sichuan, China	28.89	105.426	999	Q425492	泸州市
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	ಸೊಲ್ಲಾಪುರ
+Bengbu	Anhui, China	32.941	117.361	973	Q360069	بېڭبۇ شەھەرى
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	ಸೇಲಂ‌
+Xinyu	Jiangxi, China	27.804	114.933	839	Q362959	新喻
+Narela	Delhi, India	28.853	77.093	800	Q6965751	நரேலா
+Zaporizhzhya	Zaporizhzhia, Ukraine	47.852	35.117	710	Q157835	Алекса́ндровск
+Izhevsk	Udmurtiya Republic, Russia	56.852	53.199	648	Q5426	Ижевск|Иж|Ижкар|Ижау
+Nanded	Maharashtra, India	19.16	77.315	551	Q855122	ਨੰਦੇੜ
+Oujda	Oriental, Morocco	34.681	-1.909	540	Q193802	وجدة|وجدة-أنكاد|وجدة-أنجاد
+Aqsu	Xinjiang, China	41.184	80.279	536	Q421648	Ақсу
+Beihai	Guangxi, China	21.483	109.115	525	Q210365	بېيخەي شەھىرى
+Aktobe	Kazakhstan	50.28	57.207	501	Q477232	Ақтөбе
+Vellore	Tamil Nadu, India	12.918	79.133	485	Q300577	ویلور
+Rohtak	Haryana, India	28.894	76.589	374	Q1453180	रोहतक|રોહતક|రోహతక్
+Xiuying	Hainan, China	20.001	110.294	290	Q1339902	秀英
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	ಸೋನಿಪತ್
+Sumida	Tokyo, Japan	35.733	139.821	288	Q235135	墨田
+Vizianagaram	Andhra Pradesh, India	18.117	83.411	229	Q3619248	وجایانگرم
+Nandyal	Andhra Pradesh, India	15.478	78.484	211	Q1772751	ਨੰਦਿਆਲ
+Pskov	Pskov Oblast, Russia	57.819	28.332	211	Q2214	Pskow
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502	സെക്കന്ദ്രാബാദ്
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	Алтай
+Beersheba	Southern, Israel	31.252	34.791	187	Q41843	بِئِير شِڤَع
+Veraval	Gujarat, India	20.908	70.368	171	Q518791	ویراوال
+Pátrai	West Greece, Greece	38.246	21.735	168	Q133123	Πάτρα
+Aktau	Mangystau, Kazakhstan	43.661	51.174	147	Q198989	Ақтау
+Al'met'yevsk	Tatarstan Republic, Russia	54.904	52.318	140	Q103483	Альметьевск
+Negombo	Western Province, Sri Lanka	7.208	79.836	137	Q668616	நீர்கொழும்பு
+Olmaliq	Tashkent Region, Uzbekistan	40.845	69.598	133	Q986429	Алмалык
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	नर्मदापुरम|নর্মদাপুরম|నర్మదాపురం
+Narasaraopet	Andhra Pradesh, India	16.235	80.049	117	Q2483789	నరసరావుపేట|नरसराओपेट|ನರಸರಾವ್ಪೇಟ್|ਨਰਸਰਾਓਪੇਟ|நரசராவ்பெட்
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	เมืองขอนแก่น
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	ಸೇಹೋರ್|సెహోరే
+Alchevsk	Luhansk, Ukraine	48.469	38.797	106	Q161144	Алчевск|Алчевськ
+Villupuram	Tamil Nadu, India	11.94	79.492	97	Q1325683	ویلوپورم
+Roha	Maharashtra, India	18.437	73.12	90	Q15272986	रोहे|રોહા|रोहा|రోహ
+Menglang	Yunnan, China	22.562	99.91	87	Q1200512	勐朗
+Adwa	Tigray, Ethiopia	14.163	38.899	86	Q380096	አድዋ
+Pakse	Champasak Province, Laos	15.12	105.799	78	Q383622	ເມືອງປາກເຊ
+Neelankarai	Tamil Nadu, India	12.95	80.259	77	Q12435937	नीलंकरई|নীলাঙ্করাই|நீலாங்கரை
+Oleksandriya	Kirovohrad, Ukraine	48.675	33.118	76	Q156734	Александрия
+Narnaul	Haryana, India	28.044	76.108	75	Q2341892	नर्नौल|ನರ್ನಾಲ್|નરનૌલ
+Virudunagar	Tamil Nadu, India	9.585	77.958	73	Q937745	ویرودھونگر
+Koch'ang	Jeollabuk-do, South Korea	35.433	126.7	73	Q50210	고창|고창군
+Yelabuga	Tatarstan Republic, Russia	55.762	52.044	73	Q135650	Алабуга
+Gongju	Chungcheongnam-do, South Korea	36.456	127.125	72	Q42062	공주시|공주
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Али-Байрамлы
+Przemyśl	Subcarpathia, Poland	49.785	22.767	67	Q208473	Pshemys’l’
+Aleksin	Tula Oblast, Russia	54.505	37.067	67	Q103439	Алексин
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	喀拉喀什|喀拉喀什镇
+Aleksandrov	Vladimir Oblast, Russia	56.397	38.714	64	Q103377	Александров
+Palaio Faliro	Attica, Greece	37.928	23.701	64	Q1014231	Παλαιόν Φάληρον|Παλαιό Φάληρο|Παλιό Φάληρο
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	เมืองพิษณุโลก
+Vinukonda	Andhra Pradesh, India	16.053	79.74	63	Q2566502	وینوکوندا
+Kosong	Gangwon-do, South Korea	38.379	128.468	62	Q50209	고성|고성군
+Narwana	Haryana, India	29.599	76.119	62	Q2452693	নরওয়ানা|નર્વાણા|नरवाना
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654	ویردھوچالم
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	بِأُمِّ ٱلْنُّور
+Narsimhapur	Madhya Pradesh, India	22.949	79.184	60	Q1949462	നരസിംഹ് പൂർ|నరసింగాపూర్|নরসিংহপুর জিলা|નરસિંહપુર|नरसिंहपुर|ನರಸಿಂಗಪುರ|नरसिंहपूर|நர்ஷிங்பூர்
+Narasapur	Andhra Pradesh, India	16.434	81.698	59	Q379516	நரசாபுரம் மண்டலம்|నరసాపురం|નરસાપુરમ|नरसापुरम|ನರಸಾಪುರ್|नरसापूरम|ਨਰਸਾਪੁਰਮ
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	بِرُّجِن
+Sendhwa	Madhya Pradesh, India	21.686	75.096	56	Q2624000	ಸೆಂಧ್ವಾ|సెంద్వా
+Ropar	Punjab, India	30.969	76.527	56	Q2341875	रोपड
+Viramgam	Gujarat, India	23.126	72.05	56	Q2451172	ویرامگام
+Luang Prabang	Luang Prabang Province, Laos	19.893	102.153	55	Q190165	ເມືອງຫຼວງພະບາງ
+Venkatagiri	Andhra Pradesh, India	13.96	79.58	53	Q719838	وینکٹاگری
+Alekseyevka	Moscow Oblast, Russia	55.63	37.8	50	Q4061778	Алексеевка
+Altuf’yevskiy	Moscow, Russia	55.883	37.583	50	Q19906994	Алтуфьевский
+Chengxian Chengguanzhen	Gansu, China	33.748	105.733	50		成县城关镇|成县
+Dancheng	Henan, China	33.644	115.182	50	Q11081988	郸城
+Fengkou	Hubei, China	30.083	113.333	50	Q11052195	峰口|峰口镇
+Ko Samui	Surat Thani, Thailand	9.536	99.936	50	Q13025347	เกาะสมุย
+Lucheng	Anhui, China	31.234	117.281	50	Q11062781	庐江县
+Oleksiyivka	Kharkiv, Ukraine	50.045	36.193	50	Q4061843	Алексеевка
+Psie Pole	Lower Silesia, Poland	51.146	17.035	50
+Takasago	Hyogo, Japan	34.763	134.792	50	Q869037	高砂
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.515	79.328	50		ویردھوچالم
+Yotsuya	Tokyo, Japan	35.69	139.716	50		よつや
+Zhonghe	Chongqing, China	28.45	108.989	50		秀山土家族苗族自治县
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	เมืองฉะเชิงเทรา
+Narkatiaganj	Bihar, India	27.104	84.462	50	Q539905	নরকাটিয়াগঞ্জ|नरकटियागंज
+Alytus	Lithuania	54.396	24.039	49	Q450625	Алитус
+Nangal	Punjab, India	31.39	76.376	48	Q2311518	ਨੰਗਲ
+Vite	Maharashtra, India	17.273	74.538	48	Q7936679	ویتا، مہاراشٹر
+Sadasivpet	Telangana, India	17.619	77.953	48	Q2229196	ਸਦਾਸਿਵਪੇਟ|సదాశివపేట|सदाशिवपेट
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	เมืองเพชรบุรี
+Nilambur	Kerala, India	11.273	76.226	46	Q3525638	নীলাম্বুর
+Altay	East Kazakhstan, Kazakhstan	49.736	84.254	45	Q2139924	Алтай
+Aksu	Pavlodar Region, Kazakhstan	52.04	76.927	45	Q622780	Ақсу
+Alapayevsk	Sverdlovsk Oblast, Russia	57.85	61.694	44	Q103212	Алапаевск
+Saint Thomas Mount	Tamil Nadu, India	13.003	80.196	44	Q217341	സെന്റ് തോമസ് മൗണ്ട്
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	ಸೊಜಾತ್
+Alatyr'	Chuvash Republic, Russia	54.842	46.581	42	Q103255	Алатырь
+Vaijapur	Maharashtra, India	19.927	74.728	41	Q2451016	ویجاپور
+Mutang	Hainan, China	19.808	109.345	40	Q11093058	木棠|木棠镇
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766	ಸೊಲಾನ್
+Alexeyevka	Belgorod Oblast, Russia	50.631	38.69	40	Q103427	Алексеевка
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842	ویارا
+Sedam	Karnataka, India	17.179	77.29	39	Q2552553	ಸೇಡಮ್
+Vetapalem	Andhra Pradesh, India	15.785	80.307	39	Q2563456	ویٹاپالیم
+Nandigama	Andhra Pradesh, India	16.772	80.286	38	Q3428280	ਨੰਦੀਗਾਓਂ
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	રોબર્ટસગંજ
+Vettoor	Kerala, India	8.717	76.726	37	Q7923829	ویٹور
+Péhonko	Atakora, Benin	10.227	2.002	37	Q60180998	Pchumko|Pshumko
+Vuyyuru	Andhra Pradesh, India	16.363	80.844	37	Q3418817	ویورو
+Nargund	Karnataka, India	15.723	75.387	36	Q2340137	नरगुंद|নরগুন্দ|ನರಗುಂದ|நர்குண்ட்|నర్ గుంద్
+Neem ka Thana	Rajasthan, India	27.74	75.787	36	Q2544374	নীম-কা-থানা|નીમ-કા-થાના|नीमकाथाना|नीम का थाना|ਨੀਮ ਕਾ ਥਾਨਾ|நீம் -கா-தானா|నీమ్-క-ఠాణా
+Nilanga	Maharashtra, India	18.117	76.753	36	Q2546766	నీలంగా
+Paphos	Pafos, Cyprus	34.777	32.425	36	Q180918	Πάφος
+Rafiganj	Bihar, India	24.818	84.634	36	Q2560697	রফিগঞ্জ|रफीगंज|ରଫିଗଞ୍ଜ
+Yongjing	Taiwan	23.921	120.546	35		永靖
+Vijapur	Gujarat, India	23.562	72.748	35	Q2234286	ویجاپور
+Piskent	Tashkent Region, Uzbekistan	40.897	69.351	35	Q769846	Pskent
+Vijayapura	Bangalore Rural, Karnataka, India	13.297	77.802	35	Q2449175	وجے پورہ
+Aqsay	West Kazakhstan, Kazakhstan	51.168	52.998	35	Q622760	Ақсай
+Amnat Charoen	Thailand	15.859	104.629	35	Q473674	เมืองอำนาจเจริญ
+Vedaraniyam	Tamil Nadu, India	10.372	79.851	34	Q2541264	ویدارانیام
+Narsipatnam	Andhra Pradesh, India	17.667	82.612	34	Q2563464	નરસીપટ્ટનમ|ನರ್ಸಿಪಟ್ನಮ್|ନର୍ସିପାଟନମ୍|ਨਰਸੀਪਟਨਮ|நர்சிபட்டினம் மண்டலம்|నర్సీపట్నం
+Vemulawada	Telangana, India	18.465	78.869	34	Q59066208	ویمولاوڑا، راجنا سرسیلا ضلع
+Narsinghgarh	Madhya Pradesh, India	23.708	77.093	32	Q584544	ନର୍ସିଙ୍ଘଗଡ଼|নরসিংগড়|નરસિંગગઢ|नरसिंहगढ़|ನರಸಿಂಗ್ ಘರ್|நரசிங்க்கர்|నరసింగ్ ఘర్
+Kop’ung	Chagang, North Korea	40.604	125.947	32		고풍
+Krabi	Thailand	8.073	98.911	31	Q1000353	เมืองกระบี่
+Narsampet	Telangana, India	17.928	79.892	31	Q6966360	નરસમ્પેત|नरसमपेट|ನರಸಂಪೇಟೆ|நரசம்பேட்டை|నర్సంపేట మండలం
+Niimi	Okayama, Japan	34.983	133.467	31	Q873596	新見
+Psie Pole Zawidawie	Lower Silesia, Poland	51.148	17.114	30
+Alushta	Crimea, Ukraine	44.677	34.41	30	Q46001	Алушта
+Rusera	Bihar, India	25.754	86.026	29	Q2559014	रोसड़ा
+Aleysk	Altai Krai, Russia	52.496	82.775	28	Q102603	Алейск
+Aleksandrovskoye	Stavropol Kray, Russia	44.714	43.001	28	Q2643856	Александровское
+Xinsheng	Chongqing, China	30.844	107.724	28		新盛|新盛镇
+Goseong	Gyeongsangnam-do, South Korea	34.976	128.324	27	Q50208	고성
+Stantsiya Novyy Afon	Abkhazia, Georgia	43.081	40.838	27	Q42194	Psirtskha|Psyrtskha
+Narasannapeta	Andhra Pradesh, India	18.414	84.045	26	Q3429912	નરાસનાપેટા|नरसन्नपेटा|ನರಸಣ್ಣಪೇಟಾ|नरसण्णापेटा|నరసన్నపేట
+Aksu	Turkistan, Kazakhstan	42.422	69.827	26	Q2509316	Ақсу
+Nileshwaram	Kerala, India	12.26	75.135	25	Q12064134	നീലേശ്വരം|நீலேஸ்வரம்|নীলেশ্বৰম|नीलेश्वरम
+Pszczyna	Silesia, Poland	49.98	18.954	25	Q948304	Pszczyn
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	సైహ
+Vayalar Grama Panchayat	Kerala, India	9.712	76.339	25	Q3529962	ویالار
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	ಸೊಹಾಗ್ಪುರ್
+Kosan	Kangwŏn-do, North Korea	38.856	127.418	25	Q27245301	고산
+Oleshky	Kherson, Ukraine	46.626	32.724	25	Q207105	Алёшки
+Williamnagar	Meghalaya, India	25.495	90.617	25	Q2484012	ویلیامنگر
+Aldan	Sakha, Russia	58.612	125.4	24	Q103273	Алдан
+Kertih	Terengganu, Malaysia	4.514	103.448	24	Q2460772	เกอร์เตะฮ์
+Sadalgi	Karnataka, India	16.559	74.532	24	Q385985	सदलगा
+Ron	Karnataka, India	15.699	75.734	23	Q2624337	રોણ|రోన్
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927	సైదాపూర్|ಸೈದ್ಪುರ್
+Naraingarh	Haryana, India	30.478	77.128	23	Q2734986	நரைன்கர்ஹ்|નરૈનગઢ
+Naraura	Uttar Pradesh, India	28.201	78.387	22	Q2441434	नरौरा
+Nilakottai	Tamil Nadu, India	10.165	77.85	22	Q2541224	నీలక్కోట్టై
+Kowŏn-ŭp	South Hamgyong, North Korea	39.438	127.243	21	Q27245319	고원
+Liuping	Gansu, China	34.891	105.719	21		刘坪
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292	ಸೆರ್ಛಿಪ್|సెర్ఛిప్
+Tanushimarumachi-toyoki	Fukuoka, Japan	33.35	130.683	21	Q49368806	田主丸町豊城
+Naravarikuppam	Tamil Nadu, India	13.191	80.185	21	Q2554960	நரவரிக்குப்பம்
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	ಸೋನಾಪುರ್
+Beitun	Xinjiang, China	47.352	87.821	20	Q814946	بېيتۇن بازىرى
+Wellington	Tamil Nadu, India	11.366	76.784	20	Q1749236	ویلنگٹن
+Protaras	Ammochostos, Cyprus	35.013	34.058	20	Q2113430	Πρωταράς
+Rayevskiy	Bashkortostan Republic, Russia	54.064	54.934	20	Q1018495	Альшеево
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942	先拜巴扎|先拜巴扎镇
+Alagir	North Ossetia–Alania, Russia	43.043	44.22	20	Q103196	Алагир|Алагир балһсн
+Visavadar	Gujarat, India	21.34	70.75	20	Q2452720	ویساوادار
+Narwar	Madhya Pradesh, India	25.644	77.913	19	Q2317356	নরওয়ার|नरवर
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	وییر
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632	木造町
+Kaset Wisai	Roi Et, Thailand	15.656	103.584	19	Q28732540	เกษตรวิสัย
+Narauli	Uttar Pradesh, India	28.485	78.715	18	Q2542897	नरौली
+Nilokheri	Haryana, India	29.837	76.932	18	Q2558245	नीलोखेड़ी|ਨੀਲੋਖੇੜੀ
+Skadovsk	Kherson, Ukraine	46.113	32.91	18	Q669688	Алі-Агок
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861	Алтай
+Panórama	Central Macedonia, Greece	40.588	23.032	17	Q1014278	Πανόραμα
+Naregal	Karnataka, India	15.573	75.808	17	Q2552530	নরেগাল|नरेगल
+Preveza	Epirus, Greece	38.956	20.75	17	Q213898	Πρέβεζα
+Nilagiri	Odisha, India	21.462	86.768	17	Q2563320	नीलगिरि|নীলগিরি|ନୀଳଗିରି|நீலகிரி|నీలగిరి
+Virajpet	Karnataka, India	12.196	75.805	17	Q2571884	ویراجپیت
+Narnaund	Haryana, India	29.22	76.143	17	Q2452748	নরনাউন্দ
+Hexing	Chongqing, China	30.745	107.82	17	Q10916768	合兴|合兴镇
+Kaset Sombun	Chaiyaphum, Thailand	16.281	101.954	17	Q28732564	เกษตรสมบูรณ์
+Akkol’	Aqmola, Kazakhstan	53.296	69.6	17	Q6354066	Ақкөл
+Przasnysz	Mazovia, Poland	53.019	20.88	17	Q672964	Pshasnysh
+Toyota	Aomori, Japan	40.748	141.249	16		とよた
+Sashiki	Kumamoto, Japan	32.302	130.504	16		佐敷
+Aleksandrovsk	Perm Krai, Russia	59.158	57.571	15	Q103390	Александровск
+Ala-Buka	Jalal-Abad Region, Kyrgyzstan	41.41	71.486	15	Q1838800	Ала-Бука
+Veys	Khuzestan, Iran	31.486	48.875	15	Q888856	ویس
+Vilattikulam	Tamil Nadu, India	9.132	78.166	15	Q2715973	ویلاتھیکولام
+Naraini	Madhya Pradesh, India	25.19	80.475	15	Q2542976	નરૈની|नरैनी|நரைனி
+Takasaka	Saitama, Japan	36	139.4	15		高坂
+Vengurla	Maharashtra, India	15.861	73.632	12	Q2445434	وینگرلا
+Vedasandur	Tamil Nadu, India	10.531	77.95	12	Q2541116	ویداساندور
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299	ಸೈಲಾನಾ|సైలనా
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794	ڈلمئو
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723	ಸೊರಬ
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123	ಸೋನಾಮುರಾ
+Velankanni	Tamil Nadu, India	10.683	79.833	11	Q1510885	ویلنکانی
+Saitual	Mamit, Mizoram, India	23.972	92.575	11	Q2726255	సైతువాల్
+Viralimalai	Tamil Nadu, India	10.602	78.547	11	Q7933620	ویرالیمالائی
+Narasingapuram	Andhra Pradesh, India	13.608	79.317	11	Q15705106	నరసింగాపురం
+Needamangalam	Tamil Nadu, India	10.774	79.419	9.3	Q2540773	नीडामंगलम|நீடாமங்கலம்
+Roha	Gujarat, India	23.196	69.271	8.7	Q15242853	રોહા (તળેટી) (તા. નખત્રાણા)
+Rohru	Himachal Pradesh, India	31.203	77.755	8.2	Q2558692	रोहड़ू|રોહરૂ|రోహ్రు
+Narasimharajapura	Karnataka, India	13.611	75.512	7.8	Q2475130	নরসিংহরাজপুর|નરસિંમ્હારાજાપુરા|नरसिंहराजपुरा|ನರಸಿಂಹರಾಜಪುರ|நரசிம்மராஜபுரா|నరసింహరాజపుర
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	ڈلہوزی
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	ಸೋಮವಾರಪೇಟೆ
+Neemrana	Rajasthan, India	27.992	76.385	7.1	Q12063672	नीमराना|நீம்ரானா
+Vellanur	Tamil Nadu, India	13.158	80.106	6.1	Q7919141	ویلانور
+Naroda	Gujarat, India	23.07	72.657	5.4	Q6966092	नरोड़ा|நரோடா

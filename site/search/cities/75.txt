@@ -1,0 +1,542 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	Gia Định
+Seoul	South Korea	37.566	126.978	10349	Q8684	Wō-jō
+Tehran	Iran	35.694	51.422	7153	Q3616	طهران
+Giza	Egypt	30.009	31.209	4367	Q81788	Gizeh
+Jilin	China	43.847	126.561	1896	Q92277	Girin
+Nanyang	Henan, China	33.005	112.547	1812	Q404763	南阳市|南阳
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Wom Moon
+Erbil	Iraq	36.191	44.009	1613	Q132754	اربيل
+Qinzhou	Guangxi, China	21.982	108.651	1296	Q571766	Ginhcouh
+Anyang	Henan, China	36.096	114.383	1147	Q324293	灯塔路
+Voronezh	Voronezh Oblast, Russia	51.668	39.192	1048	Q3426	Woronesh
+Ottawa	Ontario, Canada	45.411	-75.698	1017	Q1930
+Fort Worth	Texas, United States	32.725	-97.321	1008	Q16558
+Jerusalem	Israel	31.769	35.216	972	Q1218	اريئيل
+Odesa	Ukraine	46.486	30.744	907	Q1874	Odessza
+Ota	Tokyo, Japan	35.561	139.716	748	Q217234
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	गोरखपुर|गोरखपूर|ગોરખપુર|गोरखपुरम्|ਗੋਰਖਪੁਰ ਲੋਕ ਸਭਾ ਹਲਕਾ|గోరఖ్‌పూర్
+Djibouti	Africa	11.589	43.145	627	Q3604	Gibuti
+Orumiyeh	West Azerbaijan, Iran	37.553	45.076	577	Q179665	ارومیه|ارومیّه
+Gujrat	Punjab, Pakistan	32.574	74.075	574	Q929062	گجرات
+Gimhae	Gyeongsangnam-do, South Korea	35.234	128.881	532	Q42082
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824	اروڑ
+Arak	Markazi, Iran	34.095	49.698	504	Q212628	اراک
+Jijiga	Somali, Ethiopia	9.35	42.8	483	Q755763	Giggigga|Giggiga
+Gaya	Bihar, India	24.797	85.004	474	Q251329	گیا
+Nanping	Fujian, China	26.645	118.174	468	Q68534	南平|南平市
+Rach Gia	An Giang, Vietnam	10.012	105.081	460	Q36093
+Bắc Giang	Bac Ninh, Vietnam	21.273	106.195	450	Q36736
+Wong Tai Sin	Hong Kong	22.35	114.183	425	Q8032027
+Christchurch	Canterbury, New Zealand	-43.533	172.633	419	Q79990	Ōtautahi
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	اردبیل|اردبيل
+Gifu	Japan	35.423	136.76	403	Q45798	Gihu
+Dhule	Maharashtra, India	20.901	74.777	376	Q773603	ধুলে|धुळे|ધુલે|धुले|ಧುಲೆ
+Ijebu Ode	Ogun State, Nigeria	6.819	3.917	360	Q1023726
+Otsu	Shiga, Japan	35	135.867	345	Q202907	Ōtu
+Wŏnju	Gangwon-do, South Korea	37.351	127.945	333	Q42131
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Gyandzha|Gəncə
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374
+Kikuyu	Kiambu County, Kenya	-1.246	36.663	324	Q1026079	Gikuyu
+Alwar	Rajasthan, India	27.562	76.625	323	Q2722762	ᱟᱞᱣᱟᱨ
+Varna	Bulgaria	43.219	27.91	319	Q6506	Odessos|Odessus
+Vologda	Vologda Oblast, Russia	59.224	39.884	312	Q1957	Wologda
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Woodrow
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413	دیواس
+Wollongong	New South Wales, Australia	-34.424	150.893	280	Q187861
+Gijón	Asturias, Spain	43.536	-5.662	272	Q12273
+Gyeongsan-si	Gyeongsangbuk-do, South Korea	35.823	128.738	267	Q42059	Gyeongsan
+Wolverhampton	England, United Kingdom	52.585	-2.123	264	Q126269
+Arrah	Bihar, India	25.556	84.663	261	Q588587	اراہ
+Woodlands	Singapore	1.438	103.789	254	Q3267838
+Jimma	Oromiya, Ethiopia	7.673	36.834	251	Q385341	Gimma|Gima
+Gilbert	Arizona, United States	33.353	-111.789	248	Q51684
+Gyeongju	Gyeongsangbuk-do, South Korea	35.843	129.212	245	Q42097
+Ota	Gunma, Japan	36.3	139.367	224	Q386179
+Gilgit	Gilgit-Baltistan, Pakistan	35.919	74.312	217	Q609024
+Gojra	Punjab, Pakistan	31.149	72.683	214	Q1250076	ਗੋਜਰਾ
+Bukit Mertajam	Penang, Malaysia	5.363	100.467	212	Q2158697	大山脚
+Worcester	Massachusetts, United States	42.263	-71.802	207	Q49179
+Sodo	South Ethiopia Regional State, Ethiopia	6.86	37.762	204	Q673275	Wolaita Sodo
+Deoghar	Jharkhand, India	24.49	86.699	203	Q1192453	دیوگھار
+Geneva	Switzerland	46.202	6.146	202	Q71	Ginevra
+Gyanpur	Uttar Pradesh, India	25.333	82.466	200	Q1557962	گیانپور
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	阿勒泰市|阿勒泰|阿勒泰镇
+Odawara	Kanagawa, Japan	35.256	139.16	189	Q267258	小田原市|小田原
+Odense	South Denmark, Denmark	55.396	10.388	181	Q25331	Ottensee
+Edirne	Turkey	41.677	26.556	180	Q43387	Odrin
+Gijang	Busan, South Korea	35.244	129.214	176	Q50217
+Gisenyi	Western Province, Rwanda	-1.703	29.256	172	Q830631
+Tonk	Rajasthan, India	26.166	75.788	165	Q1000511	ಟೋಂಕ್
+Alexandria	Virginia, United States	38.805	-77.047	159~	Q88	Gincatic Creek
+Girga	Sohag, Egypt	26.337	31.893	151	Q749187
+Gimcheon	Gyeongsangbuk-do, South Korea	36.122	128.12	150	Q42078
+Giá Rai	Ca Mau, Vietnam	9.234	105.458	145	Q137599955
+Godhra	Gujarat, India	22.775	73.615	144	Q1708114	ગોધરા|गोधरा|గోద్రా
+Teófilo Otoni	Minas Gerais, Brazil	-17.858	-41.505	143	Q1637552
+Wola	Mazovia, Poland	52.235	20.96	141	Q1020136
+Gingoog	Northern Mindanao, Philippines	8.828	125.1	139	Q1525029
+Odintsovo	Moscow Oblast, Russia	55.67	37.277	137	Q175742
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	دیماپور
+Tahta	Sohag, Egypt	26.769	31.502	134	Q951369	طهطا
+Gonda	Uttar Pradesh, India	27.132	81.953	134	Q2428556	ગોંડા|गोण्डा|गोंडा|ਗੋਂਡਾ|గోండా
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857	गोंदिया जिला|गोंदिया|ગોંડિયા|ਗੋਂਡੀਆ
+Dunedin	Otago, New Zealand	-45.874	170.504	133	Q133073	Ōtepoti
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685	دیوریا، اترپردیش
+Győr	Győr-Moson-Sopron, Hungary	47.683	17.635	129	Q134494	Gyirmót
+Worcester	Western Cape, South Africa	-33.647	19.449	128	Q1025649
+Yevlakh	Yevlax City, Azerbaijan	40.618	47.15	127	Q175459	Gəncə
+Giresun	Turkey	40.917	38.387	126	Q201095	Gireson
+Ottawa South	Ontario, Canada	45.392	-75.687	125	Q3357747
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355	罗阳
+Daito	Osaka, Japan	34.714	135.62	119	Q386668	大東
+Kitami	Hokkaido, Japan	43.803	143.891	119	Q265555	北見市|北見
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	য়েলাহান্কা
+East Harlem	New York, United States	40.795	-73.942	116	Q1069687	Otterspoor
+Anliu	Guangdong, China	23.698	115.68	116	Q10946960	Wongliutu
+Otaru	Hokkaido, Japan	43.189	141.002	115	Q242108
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Gimri
+Silopi	Şırnak, Turkey	37.244	42.463	115	Q1012881	Girikamo|Girikoma|Girgimaç
+Giridih	Jharkhand, India	24.186	86.309	115	Q202132
+Aryanah	Ariana Governorate, Tunisia	36.86	10.193	114	Q627487	اريانة
+Odessa	Texas, United States	31.846	-102.368	114	Q128361
+Worthing	England, United Kingdom	50.818	-0.375	114	Q671348
+Gondal	Gujarat, India	21.961	70.803	112	Q1536978	ગોંડલ|गोंडल|గోండల్
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618	دیسا
+Girón	Santander Department, Colombia	7.068	-73.17	108	Q1093497
+Hadera	Haifa, Israel	32.442	34.904	108	Q471886	חדרה
+Girardot City	Cundinamarca, Colombia	4.301	-74.808	107	Q186193	Girardot
+Alchevsk	Luhansk, Ukraine	48.469	38.797	106	Q161144	Woroschilowsk
+Abu Tij	Asyut, Egypt	27.045	31.318	105	Q3502865	Ⲧⲁⲡⲟⲑⲏⲕⲏ
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Gizán
+Weldiya	Amhara, Ethiopia	11.828	39.592	104	Q2429241	Woldia
+Woking	England, United Kingdom	51.319	-0.559	104	Q646225
+Worcester	England, United Kingdom	52.189	-2.22	102	Q1646181
+Gillingham	England, United Kingdom	51.389	0.549	101	Q610238
+Klagenfurt am Wörthersee	Carinthia, Austria	46.625	14.305	100	Q41753
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	گینگٹاک
+Girona	Catalonia, Spain	41.983	2.825	100	Q7038
+Ginowan	Okinawa, Japan	26.263	127.761	100	Q592065
+Seri Manjung	Perak, Malaysia	4.199	100.67	100	Q7454636	斯里曼绒
+Dipalpur	Punjab, Pakistan	30.67	73.653	100	Q2985681	دیپالپور
+Zelenodolsk	Tatarstan Republic, Russia	55.844	48.518	100	Q139743	Яшел Үзән
+Zhukovsky	Moscow Oblast, Russia	55.595	38.12	97	Q136435	Otdykh
+Omura	Nagasaki, Japan	32.921	129.954	95	Q385591	大村市|大村
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Woolsey
+Yilan	Taiwan	24.757	121.753	94	Q680842	Gî-lân-chhī
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658	دیوبند|دیوبَند
+Yingge	Taipei, Taiwan	24.956	121.351	88	Q516297	鶯歌|鶯歌區
+Aruppukkottai	Tamil Nadu, India	9.51	78.096	88	Q584327	اروپوکوٹائی
+Gitarama	Southern Province, Rwanda	-2.074	29.757	88	Q668180
+Kasoa	Central, Ghana	5.534	-0.417	87	Q656652	Oduponkpehe
+Gyoda	Saitama, Japan	36.141	139.46	86	Q860659
+Gia Nghia	Lam Dong, Vietnam	12.004	107.691	85	Q1822996
+Guider	North, Cameroon	9.933	13.947	82	Q2708439	Gider
+Giugliano in Campania	Campania, Italy	40.928	14.202	80	Q72125	Giugliano
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Gigatze
+Tan-Tan	Guelmim-Oued Noun, Morocco	28.438	-11.103	80	Q936316	طانطان
+Gokak	Karnataka, India	16.169	74.824	79	Q1708149	ગોકક|गोकाक|గోకాక్
+Arakkonam	Tamil Nadu, India	13.084	79.671	79	Q584823	اراکونام
+Araria	Bihar, India	26.149	87.513	79	Q4660870	ارریہ|ارریا
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Wolisso|Woliso|Wolliso|Giyon
+Welk'it'e	Central Ethiopia Regional State, Ethiopia	8.283	37.783	78	Q1110026	Wolkite
+Voskresensk	Moscow Oblast, Russia	55.313	38.691	77	Q133825	Woskressensk
+Dhulian	West Bengal, India	24.681	87.954	77	Q1265617	ধুলিয়ান|धुलियान
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Wojlowitz|Wojlowitza
+Odendaalsrus	Free State, South Africa	-27.874	26.691	76	Q3642588	Odendaalrust|Odendaalrus|Odendaals Rust
+Otawara	Tochigi, Japan	36.867	140.033	72	Q386322	Otahara
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749	టెన్కాసి
+Vol'sk	Saratov Oblast, Russia	52.042	47.383	70	Q133416	Wolsk
+Woodland Hills	California, United States	34.168	-118.606	70	Q1337818	Girard|Girad
+Odate	Akita, Japan	40.272	140.558	69	Q329996	Ōtate
+Nahariyya	Northern, Israel	33.009	35.098	68	Q167749	‏נהריה
+Woodbury	Minnesota, United States	44.924	-92.959	68	Q862672
+Gopalganj	Bihar, India	26.467	84.44	67	Q720133	ગોપાલગંજ|गोपालगंज|గోపాల్ గంజ్
+Ödemiş	İzmir Province, Turkey	38.228	27.97	67	Q293927
+Gairkata	West Bengal, India	26.7	89.026	66	Q1525244	گیرکاٹا
+Gohana	Haryana, India	29.138	76.702	66	Q12424844	ગોહાના|गोहाना|గోహాన
+Gitega	Burundi	-3.427	29.925	65	Q167551
+Tongaat	KwaZulu-Natal, South Africa	-29.574	31.116	65	Q993189	oThongathi
+Gimbi	Oromiya, Ethiopia	9.17	35.835	64	Q987235
+Arni	Tamil Nadu, India	12.668	79.285	64	Q581497	ارانی
+Dhubri	Assam, India	26.019	89.986	63	Q1266586	धुबरी|ধুবুৰী|ধুবড়ী|धुब्री|ଧୁବରି|ధుబ్రి
+Gadwal	Telangana, India	16.235	77.796	63	Q1525224	گیڈول
+Sheikhpura	Bihar, India	25.14	85.841	63	Q2341756	ஷேய்க்ஹ்புரா|షేక్ పుర
+Diphu	Assam, India	25.843	93.431	62	Q1227167	دیفو
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	Givaatayim
+Akim Oda	Eastern, Ghana	5.927	-0.986	61	Q418402	Oda
+Springfield	Ohio, United States	39.924	-83.809	60	Q40325	Gillistown
+Shegaon	Maharashtra, India	20.793	76.699	60	Q2566517	ஷேகான்
+Gobichettipalayam	Tamil Nadu, India	11.455	77.442	60	Q254244	ગોબીશેટીપલાયમ|गोबीचेट्टीपालयम|గోబీచేట్టిప్లాయం
+Wendo	Sidama Region, Ethiopia	6.6	38.417	59	Q2832862	Wondo
+Gola Gokarannath	Uttar Pradesh, India	28.078	80.471	59	Q12424722	गोला गोकर्णनाथ
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618	गोहद|ગોહાદ|గోహాద్
+Ardakan	Yazd Province, Iran	32.31	54.017	59	Q580084	اردکان
+Woodland	California, United States	38.679	-121.773	59	Q837129
+Zhigulevsk	Samara Oblast, Russia	53.403	49.511	57	Q136310	Otvazhnyy|Otvazhnoye
+Veszprém	Hungary	47.093	17.911	57	Q146317	Gyulafirátót
+Woluwe-Saint-Lambert	Brussels Capital, Belgium	50.844	4.429	57	Q211764
+Dhuri	Punjab, India	30.368	75.868	55	Q1259563	ধুরি|ଧୁରି
+Odienné	Denguélé, Ivory Coast	9.505	-7.564	55	Q506811
+Deglur	Maharashtra, India	18.548	77.577	54	Q1192446	دیگلور|டெக்ளுர்
+Deolali	Nashik Division, Maharashtra, India	19.944	73.834	54	Q958334	دیولالی
+Wokha	Nagaland, India	26.097	94.258	54	Q783836
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	Ottappālam
+Didwana	Rajasthan, India	27.401	74.575	54	Q1264589	دیدوانا
+Goalpara	Assam, India	26.177	90.626	53	Q579832	గోల్పారా|ગોલપારા|गोलपारा
+Gilroy	California, United States	37.006	-121.568	53	Q837097
+Arsikere	Karnataka, India	13.314	76.257	53	Q582968	ارسیکیر
+Gjilan	Kosovo	42.46	21.47	52	Q739808	Gilan
+Devakottai	Tamil Nadu, India	9.947	78.823	52	Q1260517	دیواکوتتای
+Arwal	Bihar, India	25.243	84.666	52	Q957719	اروال
+Gelendzhik	Krasnodar Krai, Russia	44.58	38.066	51	Q15775	Gyelyendzhik
+Gajraula	Uttar Pradesh, India	28.846	78.24	50	Q1524653	گجرولہ
+Otradnyy	Samara Oblast, Russia	53.376	51.345	50	Q177770	Otradny
+Alba Iulia	Alba County, Romania	46.067	23.583	50	Q16897566	Gyulafehérvár
+Bishan	Chongqing, China	29.595	106.225	50		璧山县
+Gebiley	Woqooyi Galbeed, Somalia	9.7	43.624	50		Gibeli
+Gia Lâm	Hanoi, Vietnam	21.02	105.939	50
+Gianicolense	Lazio, Italy	41.871	12.448	50
+Giessen	Hesse, Germany	50.587	8.676	50
+Gilgil	Nakuru County, Kenya	-0.504	36.318	50
+Gimpo-si	Gyeonggi-do, South Korea	37.624	126.714	50		Gimpo
+Gion	Hiroshima, Japan	34.433	132.467	50
+Githunguri	Machakos County, Kenya	-1.3	36.99	50
+Githunguri	Kiambu County, Kenya	-1.058	36.776	50
+Giurgiu	Giurgiu County, Romania	43.887	25.963	50	Q16898270	Gyurgyevó
+Giảng Võ	Hanoi, Vietnam	21.031	105.813	50
+Hatogaya-honcho	Saitama, Japan	35.833	139.743	50	Q11675198	ハトガヤホンチョウ
+Huangzhou	Hubei, China	30.45	114.8	50	Q28798681	Wongkong
+Japekrom	Bono, Ghana	7.576	-2.785	50	Q25101778	Gyapekurom
+Juhaynah	Sohag, Egypt	26.674	31.497	50	Q23949850	Giheina
+Nanzhang Chengguanzhen	Hubei, China	31.784	111.828	50	Q10929383	南漳城关镇
+Ode	Ondo State, Nigeria	7.79	5.712	50	Q33468722
+Odivelas	Lisbon, Portugal	38.793	-9.184	50	Q33698940
+Ota	Ogun State, Nigeria	6.689	3.232	50		Otta
+Ottakring	Vienna, Austria	48.217	16.3	50	Q1496772
+Tallang-dong	Jeju-do, South Korea	33.49	126.475	50		Wŏllang-dong
+Tamana	Kumamoto, Japan	32.947	130.574	50	Q49368770	たまな
+Tsuchiura	Ibaraki, Japan	36.09	140.21	50		土浦
+Uiju	P'yŏngan-bukto, North Korea	40.199	124.532	50	Q27247024	Gishū|Gisyū
+Vadhana	Bangkok, Thailand	13.73	100.585	50		วัฒนา
+Wang Thonglang	Bangkok, Thailand	13.785	100.612	50		วังทองหลาง
+Woburn	Ontario, Canada	43.767	-79.228	50
+Wolfenbüttel	Lower Saxony, Germany	52.164	10.541	50	Q32762414	Wolfenbuettel
+Wolfsburg	Lower Saxony, Germany	52.424	10.776	50	Q32067995
+Wonosari	Yogyakarta, Indonesia	-7.966	110.604	50		Wonosan|Wonasari
+Wonosobo	Central Java, Indonesia	-7.359	109.903	50		Wonosabo
+Worms	Rheinland-Pfalz, Germany	49.633	8.359	50		Wormatia
+Xiaoshan	Zhejiang, China	30.167	120.259	50	Q28795423	萧山|萧山县
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	য়েবলা
+Wodzisław Śląski	Silesia, Poland	50.004	18.472	50	Q500260	Wodisław-Śląski|Wodzisław
+Guangshun	Chongqing, China	29.375	105.527	49	Q11062593	广顺|广顺街道
+Wolmaransstad	North West, South Africa	-27.197	25.983	49	Q3642582	Wolmaranstad
+Gyzylarbat	Balkan, Turkmenistan	38.977	56.278	49	Q1015618
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	गोड्डा|ગોડ્ડા
+Woerden	Utrecht, The Netherlands	52.085	4.883	48	Q33518339
+Gumia	Jharkhand, India	23.797	85.825	48	Q1707401	गोमिया
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Էչմիաձին, Իեջմիածին
+Werota	Amhara, Ethiopia	11.917	37.7	48	Q3567308	Worota|Worrota
+Jawhar	Middle Shabele, Somalia	2.781	45.5	47	Q646574	Giohar
+Giddarbaha	Punjab, India	30.2	74.666	45	Q1708540
+Hashtpar	Gilan Province, Iran	37.797	48.905	45	Q2427450	Oţāq Sarāy|Otak Saray|Otāq Sarai
+Sayreville	New Jersey, United States	40.459	-74.361	45	Q1013228	Wood's Landing
+Shinden	Saitama, Japan	36	139.625	45		しんでん
+Worksop	England, United Kingdom	53.302	-1.124	45	Q2281091
+Coachella	California, United States	33.68	-116.174	45	Q948219	Woodspur
+Dêrelûk Devera Nihêliya	Duhok, Iraq	37.056	43.652	44	Q10950935	دیرلوك منطقه نهیلي
+Otofuke	Hokkaido, Japan	42.992	143.2	44	Q1210613	Otopuke
+Gobardanga	West Bengal, India	22.877	88.755	44	Q1707370	गोबरडांगा|ਗੋਬਰਡਾਂਗਾ
+Gereshk	Helmand, Afghanistan	31.821	64.57	44	Q3735459	Girishk
+G’ijduvon Shahri	Bukhara, Uzbekistan	40.102	64.682	43	Q1027045	Gydzh-Duvan|Gidzhduvan|Gizhduvan|Gydzha-Dovan|Gijduvan|Gijduvon
+Otwock	Mazovia, Poland	52.106	21.261	43	Q745059	Otvotsk
+Gifhorn	Lower Saxony, Germany	52.479	10.552	43	Q32031686
+Burlington	Vermont, United States	44.476	-73.212	42	Q31058	Odzihozek
+Jamaame	Lower Juba, Somalia	0.07	42.745	42	Q1017154	Giamane|Giamana|Giamama|Giamame
+Golaghat	Assam, India	26.512	93.96	42	Q1708160	ગોલાઘાટ|गोलाघाट|గోలాఘాట్
+Woonsocket	Rhode Island, United States	42.003	-71.515	41	Q54276
+Zelenokumsk	Stavropol Kray, Russia	44.41	43.88	41	Q139794	Woronzowo-Alexandrowskoje
+Dhupguri	West Bengal, India	26.589	89.007	41	Q1259697	धुपगुड़ी
+Wokingham	England, United Kingdom	51.411	-0.836	41	Q1000679
+Vawkavysk	Grodnenskaya, Belarus	53.156	24.451	41	Q739491	Wołkowysk
+Minamiashigara	Kanagawa, Japan	35.319	139.11	41	Q651742	南足柄|南足柄市
+Aranthangi	Tamil Nadu, India	10.172	78.991	41	Q584889	ارانتھانجی
+Woodstock	Ontario, Canada	43.133	-80.75	40	Q1642364
+Woburn	Massachusetts, United States	42.479	-71.152	40	Q54174	Wooborne
+Othukkungal	Kerala, India	11.028	76.029	39
+Wodonga	Victoria, Australia	-36.122	146.888	39	Q606307
+Wonopringgo	Central Java, Indonesia	-6.983	109.617	38
+Gisborne	New Zealand	-38.653	178.004	38	Q233467
+Woodlawn	Maryland, United States	39.323	-76.728	38	Q754435
+Dibai	Uttar Pradesh, India	28.208	78.262	38	Q592554	دیبائی
+Otan Ayegbaju	Osun State, Nigeria	7.948	4.788	38	Q3320817	Oton|Otan Aiyegbaju|Otan
+Ginch'i	Oromiya, Ethiopia	9.033	38.15	38	Q122881581	Ginsi
+Xiluo	Taiwan	23.799	120.463	37		西螺
+Odenton	Maryland, United States	39.084	-76.7	37	Q753584
+Giyani	Limpopo, South Africa	-23.302	30.719	37	Q1528852	Giyane
+Wołomin	Mazovia, Poland	52.34	21.242	37	Q930149
+Odorheiu Secuiesc	Harghita County, Romania	46.3	25.3	37	Q16898296	Oderhellen|Odorheiul Secuiesc|Odorheiu
+Girau do Ponciano	Alagoas, Brazil	-9.884	-36.829	36	Q22021420	Giral do Ponceano
+Issaquah	Washington, United States	47.53	-122.033	36	Q40251	Gilman
+Gigante	Huila Department, Colombia	2.387	-75.547	36	Q23690698
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	ഷോലിങ്ങനല്ലൂർ
+Uravakonda	Andhra Pradesh, India	14.943	77.255	36	Q736330	اراواکونڈا
+Ghinnir	Oromiya, Ethiopia	7.14	40.711	36	Q3106775	Ginnīr|Gīnīr
+Gidole	South Ethiopia Regional State, Ethiopia	5.65	37.367	36	Q3105416
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	இகாட்புரி
+Giddaluru	Andhra Pradesh, India	15.374	78.926	35	Q31500354	Giddalūr
+Korsakov	Sakhalin Oblast, Russia	46.634	142.783	35	Q155331	Ódomari|Ōtomari
+Torrington	Connecticut, United States	41.801	-73.121	35	Q755151	Wolcottville
+Awa	Tokushima, Japan	34.092	134.285	35		阿波
+Gerash	Fars, Iran	27.67	54.136	34	Q720672	Girāsh
+Odacho-oda	Shimane, Japan	35.19	132.508	34	Q384796	Ōda
+Gevrai	Maharashtra, India	19.264	75.75	34	Q1654133	گیورائی
+Otjiwarongo	Otjozondjupa Region, Namibia	-20.464	16.648	33	Q993149	Otiwarongo
+Voznesensk	Mykolaiv, Ukraine	47.562	31.336	33	Q615451	Woznesenśk
+Woodridge	Illinois, United States	41.747	-88.05	33	Q1020589
+Gyöngyös	Heves County, Hungary	47.783	19.928	33	Q209983
+Nanping	Chongqing, China	29.086	106.987	33		南平镇|南平
+Gillette	Wyoming, United States	44.291	-105.502	33	Q919040
+Agrigento	Sicily, Italy	37.311	13.577	33	Q13678	Girgenti
+Futian	Chongqing, China	31.222	109.711	32	Q13708557	福田|福田镇
+Otavalo	Imbabura, Ecuador	0.235	-78.262	32	Q1020794	Otovalo
+Gyula	Bekes County, Hungary	46.65	21.283	32	Q214938
+Hopkinsville	Kentucky, United States	36.866	-87.491	32	Q845461	Woods Settlement
+Hayama	Kanagawa, Japan	35.277	139.577	32	Q49005837	はやま
+Kita-Akita	Akita, Japan	40.2	140.394	32		北秋田
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161	Wolinchiti
+Gomoh	Jharkhand, India	23.874	86.152	31	Q1707276	गोमो
+Erandol	Maharashtra, India	20.922	75.326	31	Q1523435	एरंडोल|এরানদোল|એરાન્ડોલ
+Wobulenzi	Central Region, Uganda	0.728	32.512	31	Q15076215	Wobolenzi
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972	டெயில்கொண்  ராஜா
+Uran	Maharashtra, India	18.878	72.939	30	Q1113891	ارن
+Shibushi	Kagoshima, Japan	31.476	131.101	30	Q49367598	志布志市|志布志
+Otake	Hiroshima, Japan	34.208	132.221	30	Q386250
+Oddanchathiram	Tamil Nadu, India	10.48	77.75	30		Oddanchatram
+Giżycko	Warmia-Masuria, Poland	54.038	21.764	30	Q841356
+Woodstock	Georgia, United States	34.101	-84.519	30	Q2797172
+Gihombo	Western Province, Rwanda	-2.219	29.234	30
+Gloucester	Massachusetts, United States	42.614	-70.663	30	Q49156	Wonasquam
+Devarkonda	Telangana, India	16.692	78.921	30	Q1254798	دیواراکوندا
+Louvain-la-Neuve	Wallonia, Belgium	50.668	4.614	30	Q665868	Ottignies-Louvain-la-Neuve (Louvain-la-Neuve)
+Giv‘at Shmuel	Tel Aviv, Israel	32.078	34.849	29	Q152641	Giv‘at Shemu’el
+Wonji	Oromiya, Ethiopia	8.454	39.218	29
+Wongsorejo	East Java, Indonesia	-7.991	114.401	29	Q24826730	Wongsoredjo
+Ariyalur	Tamil Nadu, India	11.138	79.076	29	Q589083	اریالور
+Gorai	Maharashtra, India	19.25	72.783	29	Q4932603	गोरई|ગોરાઇ
+Devadurga	Karnataka, India	16.423	76.936	29	Q2558263	دیوادورجا
+Gil	Punjab, India	30.847	75.864	29
+Tekkali	Andhra Pradesh, India	18.606	84.235	29	Q58871127	టెక్కలి|టెక్కలి పట్టణం
+Hammamet	Tébessa, Algeria	35.449	7.952	29	Q3126511	Gidjel
+Alirajpur	Madhya Pradesh, India	22.304	74.356	28	Q582800	ᱟᱞᱤᱨᱟᱡᱽᱯᱩᱨ
+Wood Green	England, United Kingdom	51.6	-0.117	28	Q1992780
+Gierłoż	Warmia-Masuria, Poland	54.081	21.496	28	Q627409
+Devanahalli	Karnataka, India	13.247	77.712	28	Q2087756	دیوانہالی
+Giannitsá	Central Macedonia, Greece	40.792	22.407	28	Q929022
+Kurihashi	Saitama, Japan	36.133	139.7	28	Q1002916	栗橋町
+Afzalgarh	Uttar Pradesh, India	29.394	78.674	28	Q490688	افضال گڑھ
+Gibara	Holguín Province, Cuba	21.11	-76.13	28	Q23796526
+San Giovanni Rotondo	Apulia, Italy	41.706	15.728	27	Q30029959	Giovanni Rotondo
+Afzalpur	Karnataka, India	17.2	76.36	27	Q490654	افضلپور
+Gobindpur	Saraikela, Jharkhand, India	22.634	86.072	27	Q110078836	गोबिंदपुर
+Gingee	Tamil Nadu, India	12.253	79.417	27	Q1524976
+Wooster	Ohio, United States	40.805	-81.936	27	Q989567
+Kyrenia	Keryneia, Cyprus	35.336	33.317	27	Q206760	Girne
+Gibraltar	Europe	36.145	-5.353	27	Q1410	Gibilterra
+Giussano	Lombardy, Italy	45.7	9.209	26	Q30026126
+Ginan	Gifu, Japan	35.388	136.785	26
+Gokarna	Karnataka, India	14.55	74.317	26	Q1025271	गोकर्ण|గోకర్ణ|ગોકર્ણ|ਗੋਕਰਨਾ
+Wągrowiec	Greater Poland, Poland	52.808	17.2	26	Q645022	Wongrowiec
+Chinahsen	Somali, Ethiopia	9.506	42.609	25		Ginesenei
+Worabe	Central Ethiopia Regional State, Ethiopia	7.853	38.185	25	Q3569881
+Wolfen	Saxony-Anhalt, Germany	51.661	12.269	25	Q685939
+Woodstock	Illinois, United States	42.315	-88.449	25	Q991162
+Woodburn	Oregon, United States	45.144	-122.855	25	Q1762847
+Ahraura	Uttar Pradesh, India	25.016	83.033	25	Q587150	اہرورا
+Volokolamsk	Moscow Oblast, Russia	56.034	35.969	25	Q102152	Wolokolamsk
+Yaypan	Fergana, Uzbekistan	40.376	70.816	25	Q3608608	Яйпан
+Gitesi	Western Province, Rwanda	-2.114	29.402	25
+Gimja Bet Maryam	Amhara, Ethiopia	10.85	36.883	25		Gimjabet Mariam|Gimja Beit
+Ginja Bet	Amhara, Ethiopia	10.85	36.893	25		Gimjabet|Gimja Beit
+Al Qubbah	Darnah, Libya	32.757	22.241	25	Q2552984	Giovanni Berta
+Ottumwa	Iowa, United States	41.02	-92.411	25	Q853566
+Gorantla	Andhra Pradesh, India	13.984	77.772	25	Q3415057	గోరంట్ల|ગોરાંટલા|गोरंटला
+Guidiguis	Far North, Cameroon	10.134	14.707	25	Q12687157	Gidigis|Gidigig
+Xiyu	Gansu, China	34.052	105.304	24		西峪
+Otara	Auckland, New Zealand	-36.948	174.87	24	Q7108451
+Velenje	Urban Municipality of Velenje, Slovenia	46.357	15.113	24	Q15928	Wöllan
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	دینکانیکوتتای
+Wofo	Chongqing, China	29.908	105.787	24	Q10910151
+Gioia del Colle	Apulia, Italy	40.8	16.923	24	Q30026101	Gioja del Colle
+Giarre	Sicily, Italy	37.724	15.182	24	Q30026081	Girarre
+Gyál	Pest County, Hungary	47.384	19.221	24	Q842908
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	دیوں
+Hisor	Republican Subordination, Tajikistan	38.525	68.551	24	Q655771	Gissar
+Dina Nagar	Punjab, India	32.137	75.473	24	Q1258159	دینہ نگر
+Otsuki	Yamanashi, Japan	35.619	138.974	24	Q386508
+Guidan Roumdji	Maradi Region, Niger	13.658	6.696	24	Q568628	Gidan Roumji
+Tisaiyanvilai	Tamil Nadu, India	8.337	77.868	24	Q2716415	ഇവരൻവിലായ്
+Wondelgem	Flanders, Belgium	51.087	3.709	24	Q2332648
+Gif-sur-Yvette	Île-de-France, France	48.683	2.133	24	Q208851	Gif
+Ottaviano	Campania, Italy	40.852	14.478	23	Q30028468
+Greenwood	South Carolina, United States	34.195	-82.162	23	Q520251	Woodville
+Od	Gujarat, India	22.621	73.117	23
+Otradnaya	Krasnodar Krai, Russia	44.393	41.519	23	Q1010105	Otradnaja
+Todabhim	Rajasthan, India	26.917	76.817	23	Q2719210	ಟೋಡಾಭಿಮ್
+Guihulñgan	Central Visayas, Philippines	10.119	123.273	23	Q195197	Gihulngan
+Gimbicho	Central Ethiopia Regional State, Ethiopia	7.45	37.633	23	Q128797415	Gimbīchu
+Kachisi	Oromiya, Ethiopia	9.6	37.833	23	Q3106713	Ginde Beret
+Valmiera	Latvia	57.541	25.428	23	Q108037	Wolmar
+Woodford Green	England, United Kingdom	51.609	0.023	23	Q2679243
+Wenago	South Ethiopia Regional State, Ethiopia	6.317	38.267	23	Q3567215	Wonago
+Otamanivka	Luhansk, Ukraine	48.346	39.652	22	Q2238005
+Gympie	Queensland, Australia	-26.19	152.665	22	Q1558442
+Deogarh	Odisha, India	21.538	84.733	22	Q1193197	டெபாகர்|دیباگڑھ
+Gilan-e Gharb	Kermanshah Province, Iran	34.142	45.92	22	Q889013	Gīlān|گیلان غرب
+Shobu	Saitama, Japan	36.067	139.6	22	Q996464	ショウブ
+Ottosdal	North West, South Africa	-26.809	26.005	22	Q2304161
+Ayana	Oromiya, Ethiopia	9.883	36.617	22		Gida Ayana
+Dashu	Chongqing, China	31.211	109.322	22	Q31855867	大树|大树镇
+Oyama	Omaezaki-shi, Shizuoka, Japan	34.604	138.217	22		大山
+Otukpa	Benue State, Nigeria	7.102	7.659	22	Q27962980
+Otradnoye	Leningradskaya Oblast', Russia	59.778	30.818	21	Q15323
+Dindori	Madhya Pradesh, India	22.941	81.08	21	Q2483998	دیندوری
+Workington	England, United Kingdom	54.642	-3.544	21	Q1538358
+Volnovakha	Donetsk, Ukraine	47.601	37.494	21	Q3562943	Wolnowacha
+Telhara	Maharashtra, India	21.027	76.839	21	Q2544731	டெல்ஹார
+Dhulagari	West Bengal, India	22.582	88.171	21	Q26792208	ধুলাগড়
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	دیوجادہ باریہ
+Gikongoro	Southern Province, Rwanda	-2.464	29.574	21	Q1377368
+Chelenko	Oromiya, Ethiopia	9.397	41.561	21	Q89931553	Giallenco|Giallanco
+Gormi	Madhya Pradesh, India	26.6	78.512	21	Q590674	गोरमी
+Woodlawn	Virginia, United States	38.731	-77.117	21	Q8032979
+Alibag	Maharashtra, India	18.648	72.876	21	Q385394	ᱟᱞᱤᱵᱟᱜᱽ
+An Nasiriyah	Al Jafarah, Libya	32.633	12.874	21		Giordani
+Were Ilu	Amhara, Ethiopia	10.59	39.438	21	Q3567301	Woreyilu
+Vogan	Maritime, Togo	6.333	1.533	21	Q2740491	Woga|Wogan
+Giulianova	Abruzzo, Italy	42.754	13.966	20	Q33675952
+Gyömrő	Pest County, Hungary	47.427	19.401	20	Q854906	Gyoemro
+Zhuoshui	Chongqing, China	29.303	108.77	20	Q31852116	濯水|濯水镇
+Giengen an der Brenz	Baden-Wurttemberg, Germany	48.622	10.243	20	Q32031414	Giengen
+Govardhan	Uttar Pradesh, India	27.497	77.463	20	Q1707255	गोवर्धन|ਗੋਵਰਧਨ
+Gilly	Wallonia, Belgium	50.424	4.479	20
+Beolgyo	Jeollanam-do, South Korea	34.849	127.341	20	Q27270349	벌교
+Minamishibetsucho	Hokkaido, Japan	44.154	142.373	20		みなみしべつちょう
+Deoranian	Uttar Pradesh, India	28.63	79.476	20	Q1190738	دیورانیاں (قصبہ)
+Gheorgheni	Harghita County, Romania	46.723	25.601	20	Q16898294	Gyergòszentmiklòs|Gyergyo|Gyergyószentmiklós
+Wote	Makueni County, Kenya	-1.781	37.629	20	Q7193508
+Panagyurishte	Pazardzhik, Bulgaria	42.495	24.19	19	Q406222	Otalkiöj
+Nové Mesto nad Váhom	Trenčín Region, Slovakia	48.758	17.831	19	Q376987	Ótura
+Deoli	Maharashtra, India	20.649	78.48	19	Q2429122	டெஒலி|دیولی، مہاراشٹر
+Woodbridge	New Jersey, United States	40.558	-74.285	19	Q995263	Woodbridg|Woodbrige
+Ottobrunn bei München	Bavaria, Germany	48.065	11.663	19	Q32211704	Ottobrunn bei Muenchen
+Gomishan	Golestan, Iran	37.072	54.077	19	Q2159878	Gīsh Dafeh
+Giovinazzo	Apulia, Italy	41.185	16.671	19	Q30026109
+Arang	Chhattisgarh, India	21.196	81.969	19	Q589854	ارنگ
+Diyadin	Ağrı, Turkey	39.541	43.671	19	Q932913	Giyadîn
+Dizicheh	Isfahan, Iran	32.388	51.51	19	Q81029	دیزیچه
+Suhe	Gansu, China	34.062	105.222	19		苏合
+Otegen Batyra	Almaty Region, Kazakhstan	43.418	77.022	19	Q4163271	Ötegen Batyr
+Gioia Tauro	Calabria, Italy	38.425	15.898	19	Q30026104
+Volochysk	Khmelnytskyi, Ukraine	49.536	26.207	18	Q219762	Wołoczyska
+Ottawa	Illinois, United States	41.346	-88.843	18	Q576209	Ottowa
+Givors	Auvergne-Rhône-Alpes, France	45.591	4.769	18	Q1976
+Gämi	Ahal, Turkmenistan	37.907	58.47	18	Q5625912	Gyami
+Bishan	Chongqing, China	30.771	107.457	18	Q13695040	碧山|碧山镇
+Dabas	Pest County, Hungary	47.186	19.311	18	Q854940	Gyón
+Vobkent Shahri	Bukhara, Uzbekistan	40	64.502	18	Q500641	Wobkent
+Otahuhu	Auckland, New Zealand	-36.938	174.84	18	Q2036659
+Oxon Hill	Maryland, United States	38.803	-76.99	18	Q3888021	Gilman Corner
+Arsanjan	Fars, Iran	29.912	53.309	18	Q2627738	ارسنجان
+Devgarh	Rajasthan, India	25.525	73.908	18	Q1007981	دیوگڑھ
+Wo Che	Sha Tin, Hong Kong	22.39	114.192	18
+Depalpur	Madhya Pradesh, India	22.851	75.542	17	Q2446961	டெபால்பூர்|دیپالپور
+Saint Matthews	Kentucky, United States	38.253	-85.656	17	Q1144389	Gilmans Point
+Vovchansk	Kharkiv, Ukraine	50.291	36.941	17	Q1104773	Woltschansk
+Otacílio Costa	Santa Catarina, Brazil	-27.483	-50.122	17	Q22038717
+Wörth am Rhein	Rheinland-Pfalz, Germany	49.049	8.26	17	Q33521983	Wörth|Woerth am Rhein
+Otrokovice	Zlín, Czechia	49.209	17.539	17	Q1009095
+Wolfratshausen	Bavaria, Germany	47.913	11.422	17	Q33519583
+Woodmere	New York, United States	40.632	-73.713	17	Q2668941	Woodsburg|Woodburg
+Piquet Carneiro	Ceará, Brazil	-5.804	-39.418	17		Girau|Girão
+Owase	Mie, Japan	34.067	136.2	17	Q847554	Otaka
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Gynchesht’
+Ahor	Rajasthan, India	25.369	72.78	17	Q4696287	اہور
+Gilching	Bavaria, Germany	48.108	11.294	17	Q32031813
+Arkalgud	Karnataka, India	12.762	76.06	17	Q582261	ارکالجود
+Qormi	Malta	35.876	14.472	17	Q20924992	Ħal Qormi
+Wolcott	Connecticut, United States	41.602	-72.987	17	Q2305757
+Poço Fundo	Minas Gerais, Brazil	-21.781	-45.965	16		Gymirim|Gimirim
+Gokavaram	Andhra Pradesh, India	17.258	81.85	16	Q5578050	గోకవరం
+Wong Chuk Hang	Southern, Hong Kong	22.24	114.17	16
+Longxi	Chongqing, China	31.302	109.636	16	Q11181551	长溪河
+Wang Nam Yen	Sa Kaeo, Thailand	13.505	102.181	16	Q13025388	วังน้ำเย็น
+Dhulikhel	Bagmati Province, Nepal	27.622	85.543	16	Q576437	धुलिखेल नगरपालिका
+Ginosa	Apulia, Italy	40.577	16.757	16	Q30026096
+Wolf Trap	Virginia, United States	38.94	-77.286	16	Q1376367
+Ardestan	Isfahan, Iran	33.379	52.37	16	Q639119	اردستان
+Jičín	Hradec Králové Region, Czechia	50.437	15.352	16	Q656603	Gitschin
+Ginsheim-Gustavsburg	Hesse, Germany	49.971	8.345	16
+Worcester Park	England, United Kingdom	51.38	-0.244	16	Q8034205
+Giruá	Rio Grande do Sul, Brazil	-28.028	-54.35	16	Q22041923
+Gien	Centre-Val de Loire, France	47.693	2.631	16	Q475599
+Wang Noi	Phra Nakhon Si Ayutthaya, Thailand	14.227	100.716	16		วังน้อย
+Oderzo	Veneto, Italy	45.781	12.494	16	Q30028302
+Wang Saphung	Loei, Thailand	17.301	101.769	16	Q15265045	วังสะพุง
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789	Gimhavane
+Sinanju	South Pyongan, North Korea	39.598	125.61	16	Q6124985	Wŏnhŭng-ni
+Zabbar	Malta	35.877	14.536	16	Q20923006	Ħaż-Żabbar
+Odenthal	North Rhine-Westphalia, Germany	51.033	7.117	16	Q32204526
+Binyamina-Giv‘at ‘Ada	Haifa, Israel	32.523	34.945	16	Q863890	Giv‘ath Binyāmīn
+Otsego	Minnesota, United States	45.274	-93.591	16	Q990850
+Wombwell	England, United Kingdom	53.522	-1.397	16	Q2096359
+Bilicenii Vechi	Sîngerei, Moldova	47.656	28.047	15	Q2448288	Gilicheny
+Yashkino	Kuzbass, Russia	55.874	85.434	15	Q430857	Яшкино
+Gyomaendrőd	Bekes County, Hungary	46.933	20.833	15	Q732300	Gyoma
+Oymak	Xinjiang, China	47.878	86.99	15	Q14162148	Woyimoke|Woyimoke Xiang
+Giaginskaya	Adygeya Republic, Russia	44.862	40.072	15	Q1522211	Giaginskaja
+Xiping	Gansu, China	34.606	105.115	15		西坪
+Ottakkadai	Tamil Nadu, India	9.958	78.189	15		Othakadai
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214	اہوا
+Ahiri	Maharashtra, India	19.414	80.004	15	Q3606967	اہری، گڑھ چرولی
+Dewa	Uttar Pradesh, India	27.036	81.167	14	Q1253622	دیوا، بھارت
+Ikauna	Uttar Pradesh, India	27.531	81.969	14	Q1753938	इकौना|ইকুয়ানা|ಇಕೌನ|இக்கலான|ఇకోవ్నా
+Goshaingaon	Assam, India	26.439	89.963	14	Q1707386	गोसाइगाँव
+Odaipatti	Tamil Nadu, India	9.832	77.443	14
+Gopamau	Uttar Pradesh, India	27.535	80.285	14	Q734556	गोपामऊ
+Odaiyakulam	Tamil Nadu, India	10.568	76.91	13
+Gidi	Jharkhand, India	23.691	85.364	13	Q1707378
+Goshainganj	Uttar Pradesh, India	26.571	82.381	13	Q1707229	गोशाईगंज|ਗੋਸ਼ਾਈਂਗੰਜ
+Worthi	Maharashtra, India	21.24	79.644	13
+Devrukh	Maharashtra, India	17.067	73.615	13	Q5267962	دیوروکھ
+Odlabari	West Bengal, India	26.836	88.629	12	Q26780991
+Gohpur	Assam, India	26.882	93.616	12	Q1708616	गोहपुर
+Ottaikkalmantapam	Tamil Nadu, India	10.883	76.994	12		Othakalmandapam
+Erumaippatti	Tamil Nadu, India	11.147	78.29	12	Q1525142	एरुमैपट्टी
+Dhuwaran	Gujarat, India	22.238	72.759	11	Q2761882	ધુવારણ
+Gobindpur	Dhanbad, Jharkhand, India	23.836	86.519	11	Q1706442	गोबिंदपुर|ਗੋਬਿੰਦਪੁਰ
+Gola Bazar	Uttar Pradesh, India	26.345	83.353	11	Q1925043	गोला बाज़ार
+Govindgarh	Madhya Pradesh, India	24.378	81.296	11	Q2228620	गोविंदगढ़
+Devikapuram	Tamil Nadu, India	12.498	79.253	9.8	Q5267053	دیویکاپورم
+Arnia	Jammu and Kashmir, India	32.521	74.798	9.7	Q585098	ارنیہ
+Gosainganj	Uttar Pradesh, India	26.768	81.108	9.5	Q1707530	गोसांईगंज
+Ottapparai	Tamil Nadu, India	11.178	77.581	9.5
+Eral	Tamil Nadu, India	8.626	78.023	9.5	Q1525095	एरल|ஏரல்
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	دیدیاپادا تالوکا
+Ottappatti	Tamil Nadu, India	9.896	78.09	9.0
+Odugathur	Tamil Nadu, India	12.768	78.883	9.0	Q2716972	Odugattūr
+Iklehra	Madhya Pradesh, India	23.147	76.39	9.0	Q1753642	ইকলেহরা|इकलेहरा
+Eriyodu	Tamil Nadu, India	10.517	78.063	8.9	Q1525151	एरियोडु
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510	गोगुन्दा|గోగుండా|ગોગુન્ડા
+Golakganj	Assam, India	26.102	89.823	8.2	Q1707247	गोलकगंज
+Gogapur	Madhya Pradesh, India	23.557	75.517	7.6	Q1706788	गोगापुर
+Geedam	Chhattisgarh, India	18.974	81.399	7.4	Q1656961	Gidum|Gīdam|گیڈام
+Gohand	Uttar Pradesh, India	25.699	79.546	7.3	Q1707176	गोहांड
+Gopalpur	Odisha, India	19.259	84.905	7.2	Q1747725	गोपालपुर
+Goregaon	Maharashtra, India	18.155	73.291	7.2	Q3773513	गोरेगाँव
+Gorur	Karnataka, India	12.823	76.065	6.2	Q10762502	गोरुर
+Dehu	Maharashtra, India	18.719	73.766	6.1	Q1192430	دیہو
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	गोआ वेल्हा|गोवा वेल्हा|ਗੋਆ ਵੇਹਲਾ
+Odagaon	Odisha, India	20.016	84.987	5.4	Q7077227
+Aruvankad	Tamil Nadu, India	11.363	76.758	5.2	Q584458	اراونکادو
+Diguvametta	Andhra Pradesh, India	15.395	78.829	5.2	Q5276378	دیگوامیٹا

@@ -1,0 +1,575 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chongqing	China	29.56	106.558	22000	Q11725	چۇڭچىڭ شەھىرى
+Mexico City	Mexico	19.428	-99.128	12294	Q1489	Valle de México
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	چاڭچۈن شەھىرى
+Changzhou	Jiangsu, China	31.774	119.954	3291	Q57970	چاڭجو شەھىر
+Changsha	Hunan, China	28.199	112.971	3094	Q174091	چاڭشا شەھىر
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	Vapadedara
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	Varshava|Varsavia
+Valencia	Carabobo, Venezuela	10.162	-68	1619~	Q54880
+Novosibirsk	Novosibirsk Oblast, Russia	55.023	82.932	1613	Q883	Одсибирень ош
+Madurai	Tamil Nadu, India	9.919	78.12	1466	Q228405	মাদুরাই
+Agra	Uttar Pradesh, India	27.183	78.017	1430	Q42941	आगरा|ಆಗ್ರಾ|आग्रा|ആഗ്ര|আগ্রা|આગ્રા|ఆగ్రా|আগ্ৰা|ଆଗ୍ରା|ਆਗਰਾ
+Virar	Maharashtra, India	19.456	72.811	1222	Q2487341	Vasai-Virar City
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	Varanassi
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	Vaisākhapattanam
+Odesa	Ukraine	46.486	30.744	907	Q1874	Одесса|Одеса
+Valencia	Spain	39.474	-0.38	824	Q8818	Valentzia
+São José dos Campos	São Paulo, Brazil	-23.179	-45.887	727	Q191642	Vale do Paraíba|Vale Paraiba
+Valenzuela	National Capital Region, Philippines	14.7	120.967	725	Q1623
+Vancouver	British Columbia, Canada	49.25	-123.119	662	Q24639
+Wanning	Hainan, China	18.799	110.384	546	Q997593	Van Leng
+Van	Turkey	38.495	43.383	525	Q83061
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	ମାଙ୍ଗାଲୋରେ|মাঙ্গলুরু
+Valledupar	Cesar Department, Colombia	10.465	-73.253	490	Q376903
+Malegaon	Maharashtra, India	20.55	74.535	481	Q580965	മാലേഗാവ്|मालेगाव|মালেগাঁও|માલેગાંવ|मालेगांव|ಮಾಲೆಗಾಂವ್|மாலேகான்|మాలేగావ్
+Agartala	Tripura, India	23.836	91.279	400	Q170454	আগরতলা|আগৰতলা
+Vaughan	Ontario, Canada	43.836	-79.498	323	Q44013
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	ଶହାଜାହାନପୁର
+Varna	Bulgaria	43.219	27.91	319	Q6506
+Changyi	Shandong, China	36.854	119.391	302	Q1062186	奎聚
+Valladolid	Castille and León, Spain	41.655	-4.724	301	Q8356	Valhadolid
+Várzea Grande	Mato Grosso, Brazil	-15.647	-56.133	300	Q983884
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	আইজল|आइज़ोल|ଆଇଜୋଲ|आइजोल
+Valparaíso	Chile	-33.036	-71.63	282	Q33986
+Gyeongsan-si	Gyeongsangbuk-do, South Korea	35.823	128.738	267	Q42059	慶山市
+Governador Valadares	Minas Gerais, Brazil	-18.851	-41.949	267	Q462218
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Van’’yemyao
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	ಎಲ್.ಬಿ.ನಗರ
+Vantaa	Uusimaa, Finland	60.294	25.041	253	Q127623	Vanda
+Colonia del Valle	Mexico City, Mexico	19.386	-99.162	250	Q984797
+Vanderbijlpark	Gauteng, South Africa	-26.712	27.838	247	Q989955
+Valera	Trujillo, Venezuela	9.318	-70.604	245	Q1010367
+Puente de Vallecas	Madrid, Spain	40.394	-3.662	244	Q2003054
+Matsumoto	Nagano, Japan	36.233	137.967	241	Q213324	松本市|松本
+Paris 15 Vaugirard	Île-de-France, France	48.841	2.3	230	Q191066	Vaugirard
+Varamin	Tehran, Iran	35.324	51.646	226	Q518985
+Puerto Vallarta	Jalisco, Mexico	20.617	-105.23	224	Q853258
+NIA Valencia	Northern Mindanao, Philippines	7.906	125.094	224	Q2158	Valencia Lakanbalen
+Valparaíso de Goiás	Goiás, Brazil	-16.066	-47.979	218	Q983480
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Varadinum Petri|Vásáros-Várad
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Vásárhely
+Moreno Valley	California, United States	33.938	-117.231	204	Q494720
+Vasyl'evsky Ostrov	St. Petersburg, Russia	59.941	30.254	203	Q4104856
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053
+Mahabubnagar	Telangana, India	16.744	77.986	190	Q2768192	মাহবুবনগর
+Madanapalle	Andhra Pradesh, India	13.55	78.503	180	Q1017723	ମାଦାନାପାଲ୍ଲେ|মাদানাপাল্লে
+Spring Valley	Nevada, United States	36.108	-115.245	178	Q992507
+Malda	West Bengal, India	25.004	88.146	170	Q1525057	মালদা|मालदा
+Piranshahr	West Azerbaijan, Iran	36.701	45.141	168	Q3015863	پیرانشهر
+Deer Valley	Arizona, United States	33.684	-112.135	166	Q28228088
+Vapi	Gujarat, India	20.372	72.905	164	Q2087696
+Valle de La Pascua	Guárico, Venezuela	9.216	-66.007	153	Q1308292	Valle de Pascua
+Valencia	California, United States	34.444	-118.61	148~	Q1319893
+Pécs	Baranya, Hungary	46.076	18.228	145	Q45779	Vasas
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	মান্দসৌর|ମାନ୍ଦ୍ସାଉର୍
+Valsad	Gujarat, India	20.61	72.934	140	Q302654
+Mandya	Karnataka, India	12.522	76.897	137	Q1006277	মাণ্ড্য|માંડ્યા|मांड्या|மாண்டியா
+Odintsovo	Moscow Oblast, Russia	55.67	37.277	137	Q175742	Одинцово|Одинцово балһсн
+Van Nuys	California, United States	34.187	-118.449	136	Q769446
+West Valley City	Utah, United States	40.692	-112.001	136	Q52465
+Malerkotla	Punjab, India	30.531	75.879	135	Q1470987	মালেরকোটলা|मालेरकोटला|ಮಾಲೇರ್ ಕೋತ್ಲಾ|ମାଲେର୍କୋଟ୍ଲା|ਮਾਲੇਰਕੋਟਲਾ
+Valdivia	Los Ríos Region, Chile	-39.814	-73.246	133	Q160687
+Valinhos	São Paulo, Brazil	-22.971	-46.996	132	Q983511	Vallinhos
+Pilibhit	Uttar Pradesh, India	28.631	79.804	131	Q1197824	پیلی بھیت
+Västerås	Västmanland, Sweden	59.616	16.553	128	Q25412	Vaesteras
+Simi Valley	California, United States	34.269	-118.781	127	Q323414
+Vallejo	California, United States	38.104	-122.257	122	Q208445
+Nobeoka	Miyazaki, Japan	32.583	131.667	120	Q653389	延岡市|延岡
+Madhavaram	Tamil Nadu, India	13.148	80.231	119	Q1701113	माधवारम|মাধবরম|மாதவரம்|माधवरम
+Shaoshan	Hunan, China	27.917	112.517	118	Q838542	韶山|韶山市
+Urasoe	Okinawa, Japan	26.259	127.73	116	Q695895	浦添
+Vacoas	Plaines Wilhems, Mauritius	-20.298	57.478	115	Q27759738	Vacoa
+Vlorë	Vlorë County, Albania	40.47	19.484	115	Q159610	Vallona|Valona
+Balkh	Afghanistan	36.756	66.897	115	Q182159	Vazirabad
+Al Fqih Ben Çalah	Beni Mellal-Khenifra, Morocco	32.502	-6.688	111	Q2895854	Fkih Ben Salah
+Chalus	Mazandaran, Iran	36.655	51.42	107	Q862547	چالوس
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	মার্মাগাঁও
+Malappuram	Kerala, India	11.042	76.082	101	Q956893	মালাপ্পুরম|ମାଲାପ୍ପୁରମ୍|মালাপ্পুৰম
+Vasco da Gama	Goa, India	15.396	73.816	100	Q978780	Vasco
+Chalisgaon	Maharashtra, India	20.458	75.016	98	Q858598	چالیس گاؤں
+Nakhchivan	Azerbaijan	39.209	45.412	97	Q230104	Նախիջևան|Նաքսուանա
+Manjeri	Kerala, India	11.12	76.12	97	Q2568380	മഞ്ചേരി|মঞ্জেরী|மஞ்சேரி
+Kars	Kars Province, Turkey	40.598	43.085	97	Q127063	Vanand
+Vacaville	California, United States	38.357	-121.988	97	Q850823
+Vaniyambadi	Tamil Nadu, India	12.682	78.62	95	Q282212	Vānivambādi
+Makrana	Rajasthan, India	27.044	74.724	94	Q2650203	মাকরানা|ମାକ୍ରାନା
+Yulinshi	Shaanxi, China	38.292	109.738	91	Q515712	榆林|榆林市
+Valparai	Tamil Nadu, India	10.327	76.951	90	Q282137
+Mancherial	Telangana, India	18.871	79.429	90	Q720842	மஞ்செரியல்
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	शहदोल|शहडोल|ಶಹ್ಡಾಲ್
+Mahoba	Uttar Pradesh, India	25.291	79.875	89	Q1814470	মাহোবা
+Madgaon	Goa, India	15.275	73.958	88	Q515117	மார்கோ|মারগাও|ಮಾರ್ಗೋವಾ|మార్గోవా
+Vavoua	Sassandra-Marahoue, Ivory Coast	7.382	-6.478	87	Q12712267
+Vwawa	Songwe, Tanzania	-9.108	32.935	85	Q2535530	Vawa
+Akçapınar	Tunceli, Turkey	38.947	38.942	84	Q6937890	Vaskovan
+Mansa	Punjab, India	29.988	75.402	83	Q2573916	মানসা|માનસા|मानसा|ಮಾನ್ಸ|ମାନସା|ਮਾਨਸਾ|மானசா|మాన్సా
+Malout	Punjab, India	30.211	74.482	81	Q2349902	মালৌত|ମାଲୋଉତ୍
+Manmad	Maharashtra, India	20.253	74.438	80	Q2317441	মান্মাদ|ମାନ୍ମାଦ୍
+Tumen	Jilin, China	42.966	129.842	79	Q713323	图们
+Valvedditturai	Northern Province, Sri Lanka	9.817	80.167	78	Q2688290	Valvettithurai|Valvettiturai|Valveṭṭitureyi|Valveṭṭittuṟai
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337
+Mawana	Uttar Pradesh, India	29.103	77.922	77	Q2544268	মাওনা|மாவானா|માવાના
+Nagina	Uttar Pradesh, India	29.444	78.436	77	Q2441847	نگینہ
+Badagara	Kerala, India	11.598	75.581	76	Q2283340	Vatakara
+Matara	Southern Province, Sri Lanka	5.949	80.535	76	Q13360574	மாத்தறை
+Madhubani	Bihar, India	26.354	86.072	76	Q2767858	ମାଧୁବାନି
+Chandpur	Uttar Pradesh, India	29.135	78.272	74	Q861597	چاندپور، بجنور
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	چانناپاتنا
+Vaxjo	Kronoberg, Sweden	56.878	14.809	71	Q26152	Vaexjoe
+Markapur	Andhra Pradesh, India	15.735	79.268	71	Q11103996	मार्कापुर|மார்க்கப்பூர்|మార్కాపురం జిల్లా
+Zográfos	Attica, Greece	37.976	23.769	71	Q218375	Ζωγράφος|Ζωγράφου
+Chamrajnagar	Karnataka, India	11.923	76.939	70	Q2747508	چاماراجانگر
+Mangrol	Gujarat, India	21.123	70.115	70	Q2577440	માંગરોલ|मांगरोल|ମାଙ୍ଗ୍ରୋଲ୍|मांगरोळ
+Khash	Sistan and Baluchestan, Iran	28.221	61.216	70	Q2112778	Vāsht
+Chaibasa	Jharkhand, India	22.55	85.802	70	Q532883	چائیباسا
+Mannargudi	Tamil Nadu, India	10.666	79.451	67	Q2673456	মান্নারগুড়ি
+Mandamarri	Telangana, India	18.965	79.475	66	Q2483821	ମାନ୍ଦାମାରି
+West Des Moines	Iowa, United States	41.577	-93.711	64	Q923861	Valley Junction
+Valence	Auvergne-Rhône-Alpes, France	44.926	4.91	64	Q8848
+Nagari	Andhra Pradesh, India	13.321	79.586	62	Q3869911	نگری، آندھرا پردیش
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	মান্দি দাবওয়ালি
+Shahada	Maharashtra, India	21.545	74.471	61	Q1383573	શહાદા|शहादा|ಶಹಾಡಾ|శహద
+Valjevo	Central Serbia, Serbia	44.275	19.898	61	Q208015
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953	শহসবান
+Vavuniya	Northern Province, Sri Lanka	8.751	80.497	60	Q1191330
+Masaurhi Buzurg	Bihar, India	25.354	85.032	60	Q2453418	ಮಾಸೌರಿ|ମାସାଉର୍ହି
+Mandideep	Madhya Pradesh, India	23.082	77.533	60	Q2446436	মানদিদীপ
+Vasastaden	Stockholm, Sweden	59.35	18.033	58	Q3646335	Vasastan
+Macharla	Andhra Pradesh, India	16.476	79.435	57	Q2241562	మాచర్ల|ମାକେର୍ଲା
+Smyrna	Georgia, United States	33.884	-84.514	56	Q958676	Varners Station
+Mandapeta	Andhra Pradesh, India	16.863	81.929	56	Q2249065	ମାନ୍ଦାପେତା
+Valdosta	Georgia, United States	30.833	-83.28	56	Q1010240
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Vasylivka
+Petlad	Gujarat, India	22.477	72.8	55	Q2734226	پیتلاد
+Challakere	Karnataka, India	14.318	76.652	55	Q2340109	چالاکیری
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197	मांडला|மாண்ட்லா
+Madhepura	Bihar, India	25.921	86.793	54	Q1929621	माधेपुरा|ମାଧେପୁରା|మాధేపురా|মাধেপুরা
+Mahasamund	Chhattisgarh, India	21.107	82.095	54	Q2237531	ମାହାସାମୁନ୍ଦ୍
+Severomorsk	Murmansk, Russia	69.069	33.408	54	Q193898	Vayenga|Vaenka|Vaenga
+Pishva	Tehran, Iran	35.308	51.727	54	Q720560	پیشوا|پیچوا
+Charikar	Parwan, Afghanistan	35.014	69.171	54	Q944395	چاريكار|چاریکار
+Shahpur	Karnataka, India	16.696	76.842	53	Q3958999	ಶಹಾಪುರ
+Vallecas	Madrid, Spain	40.383	-3.617	53	Q10296
+Ashta	Madhya Pradesh, India	23.018	76.722	53	Q582291	आष्टा
+Shahabad	Karnataka, India	17.131	76.944	53	Q2738743	शहाबाद
+Mandvi	Kutch, Gujarat, India	22.833	69.352	51	Q2570689	માંડવી (કચ્છ)|ମାଣ୍ଡବୀ|মানভী|मांडवी|ಮಾಂಡ್ವಿ|മാണ്ഡ്വി|மாந்தவி|మాండివి
+Mannarkkad	Kerala, India	10.992	76.464	51	Q6750774	মান্নারখাদ
+Ciudad Valles	San Luis Potosí, Mexico	21.996	-99.011	50	Q1002537	Valles
+Donghe	Sichuan, China	32.233	106.301	50		Vantsanba
+Hunedoara	Hunedoara County, Romania	45.75	22.9	50	Q16898315	Vajdahunyad
+Miyazaki	Japan	31.917	131.417	50	Q49295295	宮崎|宮崎市
+Myŏngch’ŏn	North Hamgyong, North Korea	41.071	129.429	50		명천
+Myŏnggan-dong	North Hamgyong, North Korea	41.137	129.495	50		명간동
+Rivas-Vaciamadrid	Madrid, Spain	40.326	-3.511	50	Q23991386	Vaciamadrid
+Vaasa	Ostrobothnia, Finland	63.096	21.616	50	Q97205754	Vasa
+Vacaria	Rio Grande do Sul, Brazil	-28.512	-50.934	50	Q22030786	Vaccaria
+Vadhana	Bangkok, Thailand	13.73	100.585	50
+Vagonoremont	Moscow, Russia	55.9	37.55	50	Q4102262
+Val Dor	Penang, Malaysia	5.252	100.49	50		Valley of Gold
+Valdefuentes	Madrid, Spain	40.494	-3.636	50
+Valdemoro	Madrid, Spain	40.191	-3.679	50	Q24012669
+Valença	Rio de Janeiro, Brazil	-22.246	-43.7	50	Q22030805
+Valença	Bahia, Brazil	-13.37	-39.073	50	Q22030804
+Valle de Santiago	Guanajuato, Mexico	20.391	-101.191	50	Q1962136
+Valley Glen	California, United States	34.186	-118.42	50
+Valverde	Madrid, Spain	40.5	-3.679	50	Q31132
+Vannes	Brittany, France	47.657	-2.762	50	Q49277117
+Varese	Lombardy, Italy	45.821	8.825	50	Q49280818
+Vargem Grande	Maranhão, Brazil	-3.543	-43.916	50	Q22014977
+Vargem Grande Paulista	São Paulo, Brazil	-23.603	-47.026	50
+Varginha	Minas Gerais, Brazil	-21.551	-45.43	50	Q32153676
+Vaslui	Vaslui County, Romania	46.633	27.733	50	Q16898615	Vászló
+Vazhakkala	Kerala, India	10.012	76.326	50
+Várzea Paulista	São Paulo, Brazil	-23.211	-46.828	50	Q32154073
+Wayaobu	Shaanxi, China	37.136	109.66	50		Vayaopu
+Chahar Dangeh	Tehran, Iran	35.603	51.31	50	Q1772344	چهاردنگه
+Troy	New York, United States	42.728	-73.692	50	Q600301	Vanderheydens Ferry|Van Der Heyden Ferry|Van Der Heyden's Ferry
+Perintalmanna	Kerala, India	10.977	76.225	50	Q720812	پیرنتالمنا
+Perambalur	Tamil Nadu, India	11.233	78.883	50	Q1025402	پیرامبلور
+Majalgaon	Maharashtra, India	19.155	76.21	49	Q2546703	মাঝলেগাঁও|माजलगाँव|माजलगाव|ମଞ୍ଜଲେଗାଓଁ
+Valladolid	Yucatán, Mexico	20.688	-88.199	49	Q1024731
+Valle Hermoso	Tamaulipas, Mexico	25.673	-97.813	49	Q3849155
+Chaharbagh	Alborz Province, Iran	35.839	50.848	49		چهار دانگه|چهار باغ
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Vardgesavan|Valeroktista
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496	Vankaner Kathiawar
+Chabahar	Sistan and Baluchestan, Iran	25.292	60.643	47	Q862466	چاه بهار|چابهار
+Vattiyurkavu	Kerala, India	8.525	76.989	47		Vattiyoorkavu|Vattiyurkaavu|Vattiyoorkaavu
+Mattanur	Kerala, India	11.93	75.572	47	Q2475713	ମାତ୍ତାନ୍ନୁର୍
+Manvi	Karnataka, India	15.991	77.05	46	Q2451070	মানবি|मानवी|માનવી|ಮಾನವಿ|மான்வி|మాన్వి
+Manglaur	Uttarakhand, India	29.791	77.878	46	Q2552130	ମାଙ୍ଗ୍ଲାଉର୍
+Vahdat	Republican Subordination, Tajikistan	38.556	69.014	46	Q1018025	Vakhdat
+Vallenar	Atacama, Chile	-28.576	-70.759	45	Q200978
+Valenciennes	Hauts-de-France, France	50.359	3.525	45	Q163795	Valencianas
+Varangaon	Maharashtra, India	21.018	75.91	44	Q7915443
+Varkala	Kerala, India	8.733	76.717	43	Q1012951
+Warin Chamrap	Ubon Ratchathani, Thailand	15.193	104.863	43	Q13025393	Varindra
+Chavara	Kerala, India	8.967	76.542	43	Q5088466	چاوارا
+Varash	Rivne Oblast, Ukraine	51.34	25.855	42	Q997541
+Mahé	Kerala, India	11.702	75.535	42	Q277480	माहे|মাহে|માહે|ಮಾಹೆ|மாஹே|మాహె
+Slobozia	Ialomița County, Romania	44.565	27.363	42	Q16898336	Vaideei
+Pileru	Andhra Pradesh, India	13.656	78.939	41	Q14229374	پیلیرو
+Vasto	Abruzzo, Italy	42.111	14.706	41	Q30031570
+Vaijapur	Maharashtra, India	19.927	74.728	41	Q2451016
+Valentín Alsina	Buenos Aires, Argentina	-34.671	-58.409	41	Q2129610
+Baisheng	Chongqing, China	29.814	107.393	41	Q13659537	百胜|百胜镇
+Chakan	Maharashtra, India	18.761	73.864	41	Q1020740	چاکن، مہاراشٹر
+Vawkavysk	Grodnenskaya, Belarus	53.156	24.451	41	Q739491	Vaŭkavysk
+Val-des-Arbres	Quebec, Canada	45.598	-73.675	41
+Várzea Alegre	Ceará, Brazil	-6.789	-39.296	41
+Vangaindrano	Atsimo-Atsinanana, Madagascar	-23.35	47.6	41	Q3047030
+Manapparai	Tamil Nadu, India	10.608	78.426	41	Q2554965	মানাপ্পারাই|માનાપરાઇ
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	چاننارایاپاتنا
+Vargem Grande do Sul	São Paulo, Brazil	-21.832	-46.894	40	Q22030838
+Mapusa	Goa, India	15.592	73.809	40	Q2087705	মাপুসা|ಮಾಪುಸಾ|మాపుస
+Maner	Bihar, India	25.646	84.873	40	Q2317827	মানের|ମାନେର୍
+Malur	Karnataka, India	13.003	77.938	40	Q775609	மாலூர்|মালুর|मालुर|ಮಾಲೂರು|ମାଲୁର୍|మాలూర్
+Vadavalli	Tamil Nadu, India	11.025	76.897	40
+Kurinjipadi	Tamil Nadu, India	11.55	79.591	40	Q2242726	Vadalur
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405	Vādāsinor
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Vallemar
+Malavalli	Karnataka, India	12.386	77.06	38	Q2451117	মালাবল্লী|માલાવલ્લી|ମାଲାବାଲ୍ଲି|మాలవల్లి
+Chetwayi	Kerala, India	10.529	76.048	38	Q888436	چاواکڑ
+Valley Stream	New York, United States	40.664	-73.708	38	Q3476571
+Agar	Madhya Pradesh, India	23.712	76.016	38	Q489236	আগার|आगर
+Vavatenina	Analanjirofo, Madagascar	-17.467	49.2	38	Q1939515
+Pen	Maharashtra, India	18.737	73.096	38	Q1382194	پین، بھارت
+Vakfıkebir	Trabzon, Turkey	41.046	39.276	38	Q1947455
+Vaulx-en-Velin	Auvergne-Rhône-Alpes, France	45.787	4.925	37	Q13596	Vaulx
+Považská Bystrica	Trenčín Region, Slovakia	49.122	18.422	37	Q319787	Vagbeszterce
+Pilibangan	Rajasthan, India	29.45	74.101	37	Q2718833	پیلی بنگا
+Ashta	Maharashtra, India	16.949	74.409	37	Q588688	आष्टा
+Vasylkiv	Kyiv Oblast, Ukraine	50.18	30.312	37	Q997421	Vasil’kov|Vasilikov
+Vazhayur	Kerala, India	11.217	75.9	37
+Elixku	Xinjiang, China	38.709	77.371	37		艾里西湖
+Upplands Väsby	Stockholm, Sweden	59.518	17.911	37	Q54343	Väsby|Väsby Villastad
+Matale	Central Province, Sri Lanka	7.47	80.622	36	Q1540498	மாத்தளை
+Varaždin	Croatia	46.304	16.338	36	Q1059359	Varasdino|Varasd|Varasdinum
+Malpura	Rajasthan, India	26.284	75.365	36	Q2544554	মালপুরা|માલપુરા|मालपुरा|ಮಾಲ್ಪುರಾ|ମାଲ୍ପୁରା|மால்புறா|మాల్పురా
+Vassouras	Rio de Janeiro, Brazil	-22.404	-43.663	36	Q22030858
+Valuyki	Belgorod Oblast, Russia	50.197	38.117	36	Q132957
+Madipakkam	Tamil Nadu, India	12.962	80.199	36	Q2231394	মাড়িবক্কম
+Hot Springs	Arkansas, United States	34.504	-93.055	36	Q79924	Valley of Vapors
+Valrico	Florida, United States	27.938	-82.236	36	Q1924472
+Mahemdavad	Gujarat, India	22.824	72.756	35	Q2233469	মাহেমদাভাদ|माहेमदावाड़
+Manali	Tamil Nadu, India	13.167	80.267	35	Q986582	মানালি
+Vijayapura	Bangalore Rural, Karnataka, India	13.297	77.802	35	Q2449175	Vadigenhalli
+Sankeshwar	Karnataka, India	16.256	74.482	35	Q721843	শঙ্কেশ্বর
+Mehidpur	Madhya Pradesh, India	23.489	75.658	34	Q2311223	মাহিদপুর|માહિદપુર|ମାହିଦ୍ପୁର
+Varberg	Halland, Sweden	57.106	12.251	34	Q21168	Varburg
+Vapi INA	Gujarat, India	20.36	72.931	34
+Piro	Bihar, India	25.332	84.405	34	Q2228653	پیرو، بھوجپور
+Várzea da Palma	Minas Gerais, Brazil	-17.598	-44.734	34	Q22065001
+Vác	Pest County, Hungary	47.776	19.136	34	Q207408
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	মাদিকেরী|માડીકેરી
+Vagholi	Maharashtra, India	18.582	73.983	33
+Vahidiyeh	Tehran, Iran	35.607	51.035	33	Q4358559	Vaḥīdīeh
+Vahidiyeh	Tehran, Iran	35.714	51.471	33		Vaḩīdīyyeh|Vahīdīeh
+Chanderi	Madhya Pradesh, India	24.713	78.138	33	Q860192	چاندیری
+Valparaiso	Indiana, United States	41.473	-87.061	33~	Q868888
+Vallabh Vidyanagar	Gujarat, India	22.533	72.9	33	Q2234110	Vallabh Vidhyanagar|Vallabh
+Manuguru	Telangana, India	17.93	80.827	33	Q2483781	ମାନୁଗୁରୁ
+Manwath	Maharashtra, India	19.301	76.497	32	Q2546880	मानवत|মানওয়াথ
+Manamadurai	Tamil Nadu, India	9.673	78.471	32	Q2444092	மானாமதுரை|मानामदुरई
+Vallentuna	Stockholm, Sweden	59.534	18.078	32	Q54358
+Maur	Punjab, India	30.083	75.25	32	Q3852404	মাউর
+Vandœuvre-lès-Nancy	Grand Est, France	48.661	6.171	32	Q320308	Vandoeuvre|Vaudoeuvre
+Cachoeira Paulista	São Paulo, Brazil	-22.665	-45.009	32		Valparaíba
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640
+Valdepeñas	Castille-La Mancha, Spain	38.762	-3.385	31	Q23978603
+Mankachar	Meghalaya, India	25.533	89.864	31	Q720860	मानकाचर|ମାଙ୍କାକାର୍
+Valkenswaard	North Brabant, The Netherlands	51.351	5.46	31	Q1869375
+Malakanagiri	Odisha, India	18.364	81.888	31	Q2366445	ମାଲକାନଗିରି|মালকানগিরি
+Mangrulpir	Maharashtra, India	20.314	77.342	31	Q2546668	ಮಾಂಗ್ರುಲ್ಪಿರ್|ମାଙ୍ଗ୍ରୁଲ୍ପିର୍
+Manavadar	Gujarat, India	21.498	70.138	31	Q1330938	মানভাদর|માણાવદર|माणावदर|ମାନାବାଦାର୍|மாணவடார்
+Pedana	Andhra Pradesh, India	16.256	81.144	31	Q2563472	پیڈانا
+Vadanappally	Kerala, India	10.469	76.081	31
+Manawar	Madhya Pradesh, India	22.236	75.089	30	Q2446481	মানাওয়ার|માનાવર|ମାନାୱାର୍
+Mansa	Gujarat, India	23.426	72.657	30	Q720211	ମାନସା|માણસા|माणसा
+Yebao	Gansu, China	34.937	105.647	30		叶堡镇|叶堡
+Qarek	Xinjiang, China	38.372	76.99	30		چارەك
+Marhaura	Bihar, India	25.973	84.868	30	Q2560728	মারহাউরা|ମାର୍ହାଉରା
+Mavoor	Kerala, India	11.267	75.917	30	Q2475602	മാവൂർ|মাভুর|मावूर|ମାବୁର୍
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	শঙ্কাগিরি
+Maynaguri	West Bengal, India	26.563	88.82	29	Q587516	ମାଇନାଗୁଡ଼ି|மாயநகுறி
+Nagar Karnul	Telangana, India	16.482	78.325	29	Q2355868	نگرکرنول
+Vadakkuvalliyur	Tamil Nadu, India	8.383	77.612	29	Q2716330	Vadakku Valliyūr
+Morigaon	Assam, India	26.249	92.348	29	Q2484039	મારિગાંવ|ମାରିଗାଓଁ|మారిగావ్
+Madhugiri	Karnataka, India	13.66	77.212	29	Q2238951	ମାଧୁଗିରି
+Valente	Bahia, Brazil	-11.412	-39.462	29	Q22030806
+Vaihingen an der Enz	Baden-Wurttemberg, Germany	48.936	8.96	29	Q33723682	Vaihingen
+Maddur	Karnataka, India	12.583	77.043	29	Q591656	মাদ্দুর|ମାଦ୍ଦୁର୍
+Vandiyur	Tamil Nadu, India	9.909	78.161	29
+Tsushima	Nagasaki, Japan	34.206	129.291	29	Q991032	対馬市|対馬
+Mavelikkara	Kerala, India	9.259	76.556	28	Q2283384	മാവേലിക്കര|মাবেলিকরা|માવેલિકારા|मावेलिक्करा|ಮಾವೆಲಿಕ್ಕರ|मावेलीक्करा|மாவேலிக்கரா
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	মান্ডী|மாண்டி
+Miyaodai	Fukuoka, Japan	33.847	130.713	28		宮尾台
+Perumbavoor	Kerala, India	10.107	76.474	28	Q2737591	پیرومباوور
+Vadnagar	Gujarat, India	23.786	72.639	28	Q2570726
+Magadi	Karnataka, India	12.957	77.224	28	Q2237425	মাগড়ি|मागड़ी|ಮಾಗಡಿ|ମାଗାଦି|மாகடி|మాగడి
+Mahad	Maharashtra, India	18.083	73.417	28	Q2238564	মাহাদ
+Campos Sales	Ceará, Brazil	-7.074	-40.376	27	Q22023719	Várzea da Vaca
+Chakapara	West Bengal, India	22.632	88.349	27	Q857735	چاکاپاڑہ
+Vallauris	Provence-Alpes-Côte d'Azur, France	43.578	7.055	27	Q234205	Valàuria
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	எலமஞ்சிலி மண்டலம்|ఎలమంచిలి
+Vettanad	Kerala, India	8.606	76.942	27		Vattappara
+Margherita	Assam, India	27.285	95.668	27	Q1924981	মাৰ্ঘেৰিটা মহকুমা|মার্ঘেরিটা|मार्घेरिटा|ମାର୍ଘେରିତା
+Vadipatti	Tamil Nadu, India	10.085	77.961	27	Q2715963	Vadippatti
+Varappuzha	Kerala, India	10.076	76.272	27
+Manihari	Bihar, India	25.339	87.62	27	Q2453339	ମାନିହାରି
+Manasa	Madhya Pradesh, India	24.478	75.141	27	Q5265542	மானசா|માણસા|ମାନାସା|మానస
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	ମାଉଗଞ୍ଜ୍
+Nadbai	Rajasthan, India	27.223	77.196	26	Q2725552	ندبائی
+Papeete	Îles du Vent, French Polynesia	-17.535	-149.568	26	Q130800	Vaiete
+Vanves	Île-de-France, France	48.823	2.29	26	Q234728
+Mangaldai	Assam, India	26.442	92.03	26	Q2308247	ମାଙ୍ଗାଲ୍ଦୋଇ
+Vaudreuil-Dorion	Quebec, Canada	45.4	-74.033	26	Q141711
+Valente Diaz	Veracruz, Mexico	19.163	-96.216	26
+Wadgaon	Kolhapur, Maharashtra, India	16.836	74.313	26		Vadgaon|Vadgaon Kasba
+Nagar	Rajasthan, India	27.424	77.099	26	Q1925183	نگر، راجستھان|نگر
+Valle de Bravo	México, Mexico	19.195	-100.132	26	Q3058725
+Val-d'Or	Quebec, Canada	48.097	-77.797	26	Q22403378
+Chandwad	Maharashtra, India	20.331	74.245	25	Q5071517	چاندواد
+Machhlishahr	Uttar Pradesh, India	25.686	82.411	25	Q2233483	માછલી શહર|மாச்சலி ஷஹர்
+Varel	Lower Saxony, Germany	53.397	8.136	25	Q32752106
+Vayalar Grama Panchayat	Kerala, India	9.712	76.339	25	Q3529962	Vayalār
+Valls	Catalonia, Spain	41.286	1.25	25	Q23991860
+Mangrol	Rajasthan, India	25.331	76.51	25	Q674716	मांगरोल|ମାଙ୍ଗ୍ରୋଲ୍
+Vang Vieng	Vientiane, Laos	18.924	102.448	25	Q1012615	Vangviang
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	માઉન્ટ આબુ|माउंट अबू|ମାଉଣ୍ଟ ଆବୁ|ਮਾਊਂਟ ਆਬੂ
+Perundurai	Tamil Nadu, India	11.276	77.588	25	Q329934	پیروندورائی
+Machhiwara	Punjab, India	30.916	76.2	25	Q2241537	মাছিওয়ারা|माछीवाड़ा|ਮਾਛੀਵਾੜਾ|மாச்சீவாடா
+Mahwa	Rajasthan, India	27.046	76.932	25	Q2234118	মাহওয়া|માહવા
+Vale of Leven	Scotland, United Kingdom	55.971	-4.579	25
+Pindwara	Rajasthan, India	24.797	73.055	24	Q2718702	پیندوارا
+Lixi	Chongqing, China	28.531	108.611	24	Q11097310	李溪|李溪镇
+Ayanavelikulangara Vadakku	Kerala, India	9.043	76.523	24		Vadakkumthala
+Valparaíso	São Paulo, Brazil	-21.228	-50.868	24~	Q22030814
+Mayang Imphal	Manipur, India	24.61	93.889	24	Q2564021	মায়াং ইম্ফল|மாயாங்கு இம்பால்
+Fuquay-Varina	North Carolina, United States	35.584	-78.8	24	Q2028768	Varina
+Pompei	Campania, Italy	40.746	14.497	24	Q30029002	Valle di Pompei
+Penugonda	Andhra Pradesh, India	16.654	81.746	24	Q7165343	پینوگونڈا|Vasavi Penugonda
+Mariani	Assam, India	26.657	94.315	24	Q2330626	ମାରିଆନି
+Malpe	Karnataka, India	13.35	74.704	23	Q6744590	മാൽപെ|ਮਾਲਪੇ
+Jiaoshi	Chongqing, China	29.716	107.598	23	Q13659669	焦石|焦石镇
+Mandawa	Rajasthan, India	28.055	75.148	23	Q1710558	মান্দাওয়া|ମାନ୍ଦାୱା
+Mine	Yamaguchi, Japan	34.187	131.216	23		美祢
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	Vaikom
+Vänersborg	Västra Götaland, Sweden	58.381	12.323	23	Q54759	Vaenersborg
+Van Buren	Arkansas, United States	35.437	-94.348	23	Q79696	Vanburen
+Vadakkanandal	Tamil Nadu, India	11.782	78.835	23
+Vattalkundu	Tamil Nadu, India	10.161	77.759	23	Q298596
+Valinda	California, United States	34.045	-117.944	23	Q1309443
+Valmiera	Latvia	57.541	25.428	23	Q108037	Valmeena|Valmera|Valmeera
+Valley Station	Kentucky, United States	38.111	-85.87	23	Q2168889
+Madhira	Telangana, India	16.923	80.363	23	Q3317083	মাধিরা
+Mathabhanga	West Bengal, India	26.342	89.216	23	Q2453407	মাথাভাঙ্গা|माथाभांगा|ମାଥାଭାଙ୍ଗା
+Valašské Meziříčí	Zlín, Czechia	49.472	17.971	23	Q375651
+Valdagno	Veneto, Italy	45.645	11.299	23	Q30031452
+Valadares	Porto, Portugal	41.093	-8.632	22	Q2257407
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	چاپچال
+Marakkanam	Tamil Nadu, India	12.192	79.942	22	Q2554778	मारक्कानम
+Tubmanburg	Bomi County, Liberia	6.871	-10.821	22	Q1024906	Vai Tieda|Vaitown
+Várzea Alegre	Independência, Ceará, Brazil	-5.35	-40.383	22	Q22014990
+Mandalgarh	Rajasthan, India	25.194	75.072	22	Q2442085	मांडलगढ़|மாண்டல்கர்
+Vasudevanallur	Tamil Nadu, India	9.242	77.412	21	Q2541738
+Mandawar	Uttar Pradesh, India	29.487	78.127	21	Q2441875	মান্দাওয়ার|மாண்டவர்
+Valongo	Porto, Portugal	41.189	-8.499	21	Q49292234	Valonga
+Channagiri	Karnataka, India	14.024	75.926	21	Q885604	چانناجیری
+Várpalota	Veszprém, Hungary	47.199	18.14	21	Q755681
+Västervik	Kalmar, Sweden	57.758	16.637	21	Q54764	Vaestervik
+Vaterstetten	Bavaria, Germany	48.105	11.768	21	Q49292252
+Vakarai	Eastern Province, Sri Lanka	8.133	81.433	21	Q7908969
+Varennes	Quebec, Canada	45.683	-73.432	21	Q22410457
+Çermik	Diyarbakır Province, Turkey	38.135	39.445	21	Q1911118	Vagharshakupolis
+Valença do Piauí	Piauí, Brazil	-6.407	-41.746	21	Q22014961
+Valkeakoski	Pirkanmaa, Finland	61.264	24.031	21	Q120835063
+Vadakarai Kil Pidagai	Tamil Nadu, India	9.04	77.274	21		Vadakarai Keezhpadugai
+Latham	New York, United States	42.747	-73.759	21	Q14706769	Van Vranken's Corners|Van Vraken's Corners
+Vauréal	Île-de-France, France	49.033	2.033	21	Q1456036
+Vadali	Gujarat, India	23.942	73.038	21
+Vranov nad Topľou	Prešov Region, Slovakia	48.888	21.685	21	Q842005	Varannó
+Vadakakarai	Kerala, India	10.166	76.202	21		Vadakkekara
+Vasind	Maharashtra, India	19.408	73.263	21	Q7916821	Vashind
+Maham	Haryana, India	28.969	76.295	20	Q429091	মাহাম
+Chengjiao	Gansu, China	33.385	104.92	20		城郊
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	எல்லாப்புறா|ఎల్లాపుర
+Ramona	California, United States	33.042	-116.868	20	Q1928388	Valley of the Sun
+Šaľa	Nitra Region, Slovakia	48.151	17.881	20	Q391361	Vágsellye
+Penukonda	Andhra Pradesh, India	14.083	77.595	20	Q2572975	پینوکوندا
+Millburn	New Jersey, United States	40.725	-74.304	20	Q14705747	Vauxhall
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	మావూ
+Maksi	Madhya Pradesh, India	23.26	76.146	20	Q2446473	মাকসি
+Varadero	Matanzas Province, Cuba	23.157	-81.244	20	Q726751
+Nu‘ayjah	Baladiyat ad Dawhah, Qatar	25.246	51.532	20	Q7067764	نُعَيْجَة
+Vazante	Minas Gerais, Brazil	-17.987	-46.908	20	Q22030864
+Waikiki	Hawaii, United States	21.285	-157.836	20	Q254861	Vaititi
+Chandur	Amravati Division, Maharashtra, India	20.814	77.98	20	Q427333	چاندور، مہاراشٹر
+Vaalwater	Limpopo, South Africa	-24.296	28.114	20
+Vadakku Viravanallur	Tamil Nadu, India	8.698	77.519	20	Q2541311
+Varkaus	North Savo, Finland	62.315	27.873	20	Q120835048
+Vargem Alta	Espírito Santo, Brazil	-20.671	-41.007	20	Q22030832
+Vaalbank	Mpumalanga, South Africa	-25.152	28.856	20
+Aistala	West Bengal, India	23.18	88.58	19	Q585675	আইশতলা|आइशतला
+Nové Mesto nad Váhom	Trenčín Region, Slovakia	48.758	17.831	19	Q376987	Vágújhely
+Vakkam	Kerala, India	8.684	76.768	19		Vakkom
+Maduraivayal	Tamil Nadu, India	13.063	80.172	19		Vanagaram
+Värnamo	Jönköping, Sweden	57.186	14.04	19	Q54771	Vaernamo
+Manchar	Maharashtra, India	19.004	73.943	19	Q1320215	মানচার
+Marehra	Uttar Pradesh, India	27.737	78.569	19	Q2543304	মারেহরা|मारहरा|ਮਾਰਹਿਰਾ
+Malvan	Maharashtra, India	16.06	73.463	19	Q2450888	মালওয়ান|मालवन|मालवण|மால்வான்
+Valencia	Los Ríos, Ecuador	-0.953	-79.355	19~	Q7910637
+Varzelândia	Minas Gerais, Brazil	-15.701	-44.028	19	Q22065000
+Chandurbazar	Maharashtra, India	21.239	77.747	19	Q888920	چاندور بازار
+Varnamkhvast	Isfahan, Iran	32.356	51.379	19	Q80812	Varnamkhast|Varnām Khavāst
+Varto	Muş, Turkey	39.174	41.454	19	Q1004578
+Mandvi	Surat, Gujarat, India	21.255	73.304	19	Q2768275	માંડવી|मांडवी
+Vallabhi	Gujarat, India	21.889	71.879	19	Q2772307	Vala|Valabhīpur
+Vanino	Khabarovsk, Russia	49.098	140.252	19	Q178876	Vakino
+Valday	Novgorod Oblast, Russia	57.977	33.252	19	Q132947
+Turar Ryskulov	Turkistan, Kazakhstan	42.533	70.35	18	Q4736474	Vannovskoye|Vannovka
+Vazhakulam	Kerala, India	10.094	76.42	18
+Varjota	Ceará, Brazil	-4.194	-40.477	18	Q22014981
+Vadamadurai	Tamil Nadu, India	10.441	78.098	18	Q682755	Vada-Madura
+Vadlapudi	Andhra Pradesh, India	14.311	79.804	18	Q13009144
+Vobkent Shahri	Bukhara, Uzbekistan	40	64.502	18	Q500641	Vabkent|Vabkend
+Vazhapadi	Tamil Nadu, India	11.655	78.401	18
+Pennagaram	Tamil Nadu, India	12.134	77.895	17	Q2716664	پینناجارام
+Valley East	Ontario, Canada	46.645	-80.997	17
+Valenza	Piedmont, Italy	45.012	8.644	17	Q30031465
+Madambakkam	Tamil Nadu, India	12.852	80.047	17	Q2230752	মাসমবক্কম|मादमबाक्कम|மாதம்பாக்கம்|മാടമ്പാക്കം
+Mahiari	West Bengal, India	22.588	88.235	17	Q2563988	মাহিয়ারি|माहियारी
+Varam	Kerala, India	11.9	75.413	17
+Vanier	Ontario, Canada	45.44	-75.665	17	Q3554592
+Valvachatottam	Tamil Nadu, India	8.28	77.256	17		Valvaithankoshtam
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431	मञ्झानपुरम्|மஞ்ஹான்பூர்|માંઝનપુર
+Makum	Assam, India	27.487	95.436	17	Q2563541	মাকুম|माकुम
+Vandalur	Tamil Nadu, India	12.892	80.081	17	Q2541049
+Vasil'yevo	Tatarstan Republic, Russia	55.83	48.717	17	Q1015741	Vasileyevo
+Vathirairuppu	Tamil Nadu, India	9.635	77.639	17
+Beltsville	Maryland, United States	39.035	-76.907	17	Q753707	Vansville
+Vatomandry	Atsinanana, Madagascar	-19.33	48.978	17	Q2638549
+Vallam	Tamil Nadu, India	10.72	79.06	17	Q2231085
+Vada	Maharashtra, India	19.653	73.148	17	Q4007184
+Valavanur	Tamil Nadu, India	11.921	79.582	17	Q2715474
+Vári	Attica, Greece	37.833	23.803	17	Q2277252
+Piriyapatna	Karnataka, India	12.335	76.101	17	Q2738759	پیریاپاتنا
+Vammala	Pirkanmaa, Finland	61.333	22.9	17	Q18334534
+Vaghodia INA	Gujarat, India	22.305	73.4	17	Q1935461	Vāghodia
+Vallensbæk	Capital Region, Denmark	55.622	12.385	17	Q12340493
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Várkboksán|Vassafalva
+Valenzano	Apulia, Italy	41.044	16.885	16	Q30031466
+Vaniyamkulam	Kerala, India	10.783	76.334	16		Vāriyamkulam
+Vatra Dornei	Suceava, Romania	47.35	25.367	16	Q16898548
+Pishin	Sistan and Baluchestan, Iran	26.079	61.754	16	Q2112814	پیشین
+Vaso	Gujarat, India	22.661	72.755	16	Q2772372
+Chanasma	Gujarat, India	23.715	72.113	16	Q859113	چاناسما
+Västra Frölunda	Västra Götaland, Sweden	57.647	11.929	16		Vaestra Froelunda
+Pipraich	Uttar Pradesh, India	26.827	83.526	16	Q2718126	پیپرائچ
+Vadakkekkad	Kerala, India	10.664	76.003	16
+Bahacheve	Cherkasy, Ukraine	49.012	31.047	16	Q219591	Vatutine
+Elumalai	Tamil Nadu, India	9.865	77.699	16	Q1525119	എലുമലൈ
+Vadakancheri	Kerala, India	10.66	76.247	16		Vadakkāncheri
+Manthani	Telangana, India	18.651	79.665	16	Q6752062	மாந்தனி
+Pargas	Southwest Finland, Finland	60.3	22.3	15	Q1010550	Väståboland|Vaestaboland
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324	خَمير
+Veys	Khuzestan, Iran	31.486	48.875	15	Q888856	Vais
+Vakhsh	Khatlon Province, Tajikistan	37.715	68.835	15	Q2064329
+Petlawad	Madhya Pradesh, India	23.011	74.798	15	Q2720761	پیتلاواد
+Mahabalipuram	Tamil Nadu, India	12.621	80.193	15	Q208000	மாமல்லபுரம்
+Vandalia	Ohio, United States	39.891	-84.199	15	Q476669
+Chakia	Uttar Pradesh, India	25.049	83.222	15	Q3665752	چاکیہ، اترپردیش
+Vagator	Goa, India	15.598	73.745	15	Q3553247
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	ఎలబుర్గ
+Madugula	Andhra Pradesh, India	17.916	82.816	15	Q3420577	మాడుగుల|માડુગુલા|மாடுகுல
+Makhu	Punjab, India	31.103	74.996	15	Q2444472	মাখু
+Wadgaon	Pune Division, Maharashtra, India	18.739	73.639	15	Q2719142	Vadgaon
+Vanthli	Gujarat, India	21.477	70.331	15	Q16902519
+Majitha	Punjab, India	31.757	74.959	15	Q584810	মাজিথা
+Manikpur Sarhat	Uttar Pradesh, India	25.061	81.1	14	Q2544364	मानिकपुर सरहट के शैल चित्र
+Valayam	Kerala, India	11.726	75.649	14	Q7909302
+Pendra	Chhattisgarh, India	22.775	81.96	14	Q2558897	پینڈرا
+Moth	Uttar Pradesh, India	25.726	78.95	14	Q2228666	ಮಾತ್|మాత్
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	Vānsada
+Mandal	Gujarat, India	23.289	71.919	13	Q26783813	માંડલ|मांडल|ਮਾਂਡਲ
+Malkapur	Kolhapur, Maharashtra, India	16.92	73.935	13	Q2647760	মালকাপুর
+Majholi	Madhya Pradesh, India	23.501	79.924	13	Q2552260	মাঝোলি
+Vadugappatti	Tamil Nadu, India	10.104	77.573	13
+Vallachira	Kerala, India	10.438	76.227	13
+Pirawa	Rajasthan, India	24.155	76.027	13	Q2228786	پیراوا
+Vaghapur	Maharashtra, India	20.395	78.111	13
+Vangani	Maharashtra, India	19.092	73.297	13
+Vavol	Gujarat, India	23.225	72.621	13
+Malkera	Jharkhand, India	23.782	86.288	13	Q2648554	मालकेरा
+Vaddu	Karnataka, India	15.187	76.631	12
+Marandahalli	Tamil Nadu, India	12.388	78.003	12	Q2540915	मारंडहल्ली|மாரண்டஹள்ளி
+Sankheda	Gujarat, India	22.17	73.578	12	Q2774237	শঙ্কা্খেদা
+Kovilpalaiyampudur	Tamil Nadu, India	11.508	77.363	12		Vaniputhur
+Vav	Gujarat, India	24.365	71.512	12
+Ilampillai	Tamil Nadu, India	11.607	78.007	12	Q1753768	എലപില്ലായി
+Valangaiman	Tamil Nadu, India	10.89	79.393	12	Q2715648
+Vadakkumbagam	Kerala, India	10.142	76.417	12		Vadakkumbhagom
+Shahapur	Maharashtra, India	19.452	73.326	12	Q589527	शहापुर|ಶಹಾಪುರ್|शहापूर
+Vadapadam	Kerala, India	10.267	76.267	12		Vadama
+Masila	West Bengal, India	22.581	88.233	11	Q26792209	মাসিলা
+Vartej	Gujarat, India	21.739	72.066	11	Q2738371
+Velankanni	Tamil Nadu, India	10.683	79.833	11	Q1510885	Vailankanni
+Varsoli	Maharashtra, India	18.666	72.869	11
+Manavalakurichi	Tamil Nadu, India	8.148	77.306	11	Q2541643	മാനവലകുരിചി
+Valavilcheleri	Kerala, India	11.953	75.404	11
+Mandu	Madhya Pradesh, India	22.341	75.401	11	Q147886	মান্ডু|माण्डू|ಮಾಂಡು|മാണ്ഡു|மாண்டு|మాండు|मांडू
+Rengte	Assam, India	24.481	92.759	11		Vairengte
+Madhogarh	Uttar Pradesh, India	26.275	79.186	11	Q2237064	माधोगढ़
+Manor	Maharashtra, India	19.724	72.91	10	Q3844824	মানোর
+Vadakkumkara	Kerala, India	10.304	76.219	10
+Champua	Odisha, India	22.067	85.665	10	Q860201	چامپوا
+Madhoganj	Uttar Pradesh, India	27.118	80.141	10	Q2232340	माधोगंज
+Vayilathur	Kerala, India	10.639	76.016	10
+Mandu	Jharkhand, India	23.795	85.469	10	Q5575259	मांडू
+Valaiyampattu	Tamil Nadu, India	12.693	78.635	10		Valayambattu
+vadlamuru	Andhra Pradesh, India	17.095	82.166	10	Q7908331
+Periyapattinam	Tamil Nadu, India	9.273	78.902	9.7	Q7168972	پیریا پٹنم
+Mhasla	Maharashtra, India	18.133	73.112	9.7	Q2546690	மாசுலா|మాస్ల
+Vatakemuri	Kerala, India	10.418	76.154	9.6		Vadakkummuri
+Vaittilingapuram	Tamil Nadu, India	9.475	77.61	9.5
+Machalpur	Madhya Pradesh, India	24.128	76.317	9.5	Q2231756	माचलपुर
+Vadakkankulam	Tamil Nadu, India	8.259	77.608	9.2
+Valavandankottai	Tamil Nadu, India	10.761	78.837	9.2
+Maoli	Rajasthan, India	24.783	73.984	9.2	Q6794275	मावली
+Vavdi Bujarg	Gujarat, India	22.775	73.642	9.1
+Vareli	Gujarat, India	21.177	72.951	9.0
+Manjeshwar	Kerala, India	12.713	74.889	8.9	Q720793	മഞ്ചേശ്വരം|মঞ্জেশ্বরম|மஞ்சேஸ்வரம்
+Mahroni	Uttar Pradesh, India	24.586	78.728	8.9	Q2543313	মাহরোনী
+Valpoi	Goa, India	15.532	74.137	8.5	Q2734533	Valpoy
+Vanmenad	Kerala, India	10.557	76.062	8.4
+Maibong	Assam, India	25.301	93.138	8.4	Q2563522	মাইবং|माइबंग
+Vavarai	Tamil Nadu, India	8.292	77.162	8.4
+Mandrem	Goa, India	15.653	73.723	8.3	Q6748193	মান্দ্রেঁ|मान्द्रे
+Vallalappatti	Tamil Nadu, India	10.058	78.287	8.3
+Varadarajampettai	Tamil Nadu, India	11.355	79.419	8.3
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	Valarpattanam|Valapattanam
+Manali	Himachal Pradesh, India	32.257	77.175	8.1	Q83443	মানালি|মানালী
+Mamit	Mizoram, India	23.927	92.49	7.9	Q2483873	मामित|மாமித்|మమిట్|মামিত|મમિત|ममित|ಮಾಮಿತ್
+Agatti	Lakshadweep, India	10.835	72.182	7.7	Q2370885	আগাত্তি দ্বীপ
+Vaithisvarankoil	Tamil Nadu, India	11.196	79.707	7.7		Vaitheeswarankoil
+Manpur	Madhya Pradesh, India	22.432	75.621	7.6	Q1924868	মানপুর|मानपुर
+Nadigaon	Uttar Pradesh, India	26.108	79.023	7.6	Q2542862	ندی گاؤں
+Malaudh	Punjab, India	30.633	75.936	7.6	Q6741411	মালৌদ
+Valantaravai	Tamil Nadu, India	9.339	78.887	7.5
+Vadghar	Maharashtra, India	18.983	73.104	7.3
+Mahur	Assam, India	25.183	93.113	7.2	Q1925068	মাহুৰ|মাহুর|माहुर|மாகூர்
+Vanavasi	Tamil Nadu, India	11.75	77.88	7.1	Q510581
+Malpur	Gujarat, India	23.36	73.466	7.0	Q2234238	मालपुर|માલપુર
+Mansar	Maharashtra, India	21.396	79.263	6.9	Q1320187	মানসার
+Varamballi	Karnataka, India	13.364	74.763	6.8
+Vanganur	Tamil Nadu, India	13.183	79.455	6.6
+Mayakonda	Karnataka, India	14.289	76.083	6.4	Q6796800	ಮಾಯಕೊಂಡ|மாயகொண்டா
+Vaddeswaram	Andhra Pradesh, India	16.447	80.613	6.3
+Varphalia	Maharashtra, India	21.828	74.219	6.1		Vadfalya
+Pilerne	Goa, India	15.534	73.795	5.8	Q7193889	پیلرنے
+Mattur	Tamil Nadu, India	11.321	79.202	5.6	Q1155053	মাত্তুৰ|মাত্তুর|मात्तूर|மாத்தூர்
+Valathoor	Tamil Nadu, India	12.887	78.846	5.5		Valathur
+Magam	Jammu and Kashmir, India	34.093	74.59	5.5	Q2229351	मागाम
+Varca	Goa, India	15.232	73.943	5.4	Q2558931
+Vanapadi	Tamil Nadu, India	12.962	79.328	5.3
+Matheran	Maharashtra, India	18.983	73.265	5.3	Q463526	മാഥേരാൻ|মাথেরান|માથેરાન|माथेरान|மாத்தேரான்|మాథేరాన్

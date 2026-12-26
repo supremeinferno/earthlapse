@@ -1,0 +1,160 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Delhi	India	28.652	77.231	11035	Q1353	દિલ્હી|दिल्ली|ਦਿੱਲੀ|ଦିଲ୍ଲୀ|দিল্লি|দিল্লী|ദില്ലി
+Pune	Maharashtra, India	18.52	73.855	3124	Q1538	پونے|پوني|پونا
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	银川
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	আওরঙ্গাবাদ
+Laibin	Guangxi, China	23.747	109.222	910	Q572140	來賓
+Odesa	Ukraine	46.486	30.744	907	Q1874	Южная столица|Жемчужина у моря
+Qinhuangdao	Hebei, China	39.941	119.589	760	Q58560	秦皇岛市|秦皇島|秦皇岛
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Оренбург|Оренбург ош
+Koto	Kumamoto, Japan	32.779	130.745	544	Q215175	湖東
+Matsudo	Chiba, Japan	35.78	139.901	499	Q320943	松戸市|松戸
+Oral	West Kazakhstan, Kazakhstan	51.246	51.426	330	Q487439	Орал
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Орджоникидзе
+Orel	Oryol oblast, Russia	52.969	36.079	304	Q3118	Орёл
+Dindigul	Tamil Nadu, India	10.369	77.98	293	Q853945	दिंडुक्कल|ദിണ്ടിഗൽ|দিন্দিগুল|दिण्डुक्कल|દિંડીગુલ|ದಿಂಡಿಗಲ್|దిండిగల్
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413	ദിവാസ്
+Meguro	Tokyo, Japan	35.632	139.702	288	Q233903	目黒|目黒区
+Chuncheon	Gangwon-do, South Korea	37.883	127.729	285	Q42148	춘천시|춘천
+Purnia	Bihar, India	25.779	87.474	282	Q1771762	پورنیہ
+Orsk	Orenburg Oblast, Russia	51.232	58.488	247	Q47166	Орск|Орски
+Mau	Uttar Pradesh, India	25.942	83.561	246	Q138315	मऊ|मऊनाथ भंजन|મઊ
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	మొర్బి
+Chungju	North Chungcheong, South Korea	36.977	127.929	209	Q31094	충주|충주시
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	आणंद|आणन्द|આણંદ|ਆਣੰਦ
+Dinajpur	Rangpur Division, Bangladesh	25.627	88.638	206	Q4161769	দিনাজপুর
+Puri	Odisha, India	19.798	85.825	201	Q207799	پوری
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	మొరేనా
+Yuzhno-Sakhalinsk	Sakhalin Oblast, Russia	46.954	142.736	199	Q7859	Южно-Сахалинск
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	మచిలీపట్నం|മച്ചിലിപട്ടണം|ಮಚಿಲಿಪಟ್ನಮ್|மச்சிலிப்பட்டணம்
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	మొహాలీ
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	پور بندر
+Dibrugarh	Assam, India	27.48	94.908	145	Q1266637	ദിബ്രുഗഢ്|દિબ્રુગઢ|दिब्रुगढ|ଦିବୃଗଡ଼
+Zheleznodorozhnyy	Moscow Oblast, Russia	55.744	38.017	142	Q136023	Железнодорожный
+Wuyishan	Fujian, China	27.76	118.031	137	Q94945	武夷山|武夷山市
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	ദിമാപൂർ|દિમાપુર|ದಿಮಾಪುರ್|दिमापूर
+Tumxuk	Xinjiang, China	39.87	79.061	136	Q989606	图木舒克
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685	দিওরিয়া
+Orekhovo-Borisovo Severnoye	Moscow, Russia	55.617	37.683	128	Q1962775	Орехово-Борисово Северное
+Uruma	Okinawa, Japan	26.376	127.859	125	Q694313	うるま|うるま市
+Orekhovo-Zuyevo	Moscow Oblast, Russia	55.812	38.992	120	Q176636	Орехово-Зуево
+Pudukkottai	Tamil Nadu, India	10.381	78.821	118	Q921719	پودوکوٹائی
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	پورٹ بلیئر
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604	দিল্লী ক্যাণ্টনমেণ্ট|दिल्ली छावनी
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	پونانی
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Жезқазған|Жезказган
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550	আওরাঙ্গাবাদ
+Orsha	Vitebsk, Belarus	54.514	30.404	102	Q208609	Орша
+Zheleznogorsk	Kursk Oblast, Russia	52.342	35.359	98	Q72536	Железногорск
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	எம்மிகனூர்|ఎమ్మిగనూరు
+Zheleznogorsk	Krasnoyarsk Krai, Russia	56.251	93.531	94	Q135869	Железногорск
+Maizuru	Kyoto, Japan	35.45	135.333	92	Q750573	舞鶴市|舞鶴
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780	پولاچی
+Mahoba	Uttar Pradesh, India	25.291	79.875	89	Q1814470	మొహబ
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658	ದಿಯೋಬಂದ್|దియోబంద్
+Chalandri	Attica, Greece	38.024	23.801	74	Q992265	Φλύα
+Pusad	Maharashtra, India	19.913	77.578	73	Q2724580	پوسد
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Орджоникидзевская|Орджоникидзевски
+Tongyeong	Gyeongsangnam-do, South Korea	34.85	128.428	71	Q42152	충무
+Modasa	Gujarat, India	23.463	73.299	68	Q2320097	మొదాసా
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	พิษณุโลก
+Nianzishan	Heilongjiang, China	47.513	122.888	62	Q1236898	碾子山
+Diphu	Assam, India	25.843	93.431	62	Q1227167	దిఫు|દિફુ|दिफु|ଦିଫୁ
+Korosten	Zhytomyr Oblast, Ukraine	50.951	28.639	61	Q158904	Іскоростень
+Macharla	Andhra Pradesh, India	16.476	79.435	57	Q2241562	मचेर्लो
+New Brunswick	New Jersey, United States	40.486	-74.452	57~	Q138338	NB
+Deolali	Nashik Division, Maharashtra, India	19.944	73.834	54	Q958334	ਦਿਓਲਾਲੀ
+Didwana	Rajasthan, India	27.401	74.575	54	Q1264589	দিদওয়ানা|દિડવાણા|ದಿದ್ವಾನ|దివానా
+Puttur	Karnataka, India	12.76	75.202	53	Q1089504	پوتتور
+Lyon 06	Auvergne-Rhône-Alpes, France	45.768	4.851	53	Q3358	6ème
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070	پوسكام
+Baihecun	Guangxi, China	22.113	107.236	50	Q28804364	百合|百合村
+Beidao	Gansu, China	34.569	105.893	50	Q10903995	麦积区
+Chaozhou	Taiwan	22.55	120.541	50	Q708790	潮洲
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113	綦江县
+Huanan	Heilongjiang, China	46.236	130.546	50	Q11113570	桦南|桦南镇|桦南县
+Livyi Bereh	Donetsk, Ukraine	47.109	37.643	50		Орджонікідзевський район|Орджонікідзевський
+Luohuang	Chongqing, China	29.347	106.435	50	Q13683507	珞璜|珞璜镇
+Maebashi	Gunma, Japan	36.4	139.083	50	Q49295288	まえばしし|まえばし
+Okegawa	Saitama, Japan	36	139.557	50	Q49358856	桶川市|桶川
+Orekhovo-Borisovo	Moscow, Russia	55.613	37.726	50	Q37903400	Орехово-Борисово
+Qingyang	Gansu, China	35.71	107.645	50		庆阳
+Zhawa	Xinjiang, China	37.214	79.629	50		扎瓦
+Ruzayevka	Mordoviya Republic, Russia	54.06	44.949	49	Q193403	Оразай ош
+Jinjiang	Jiangxi, China	28.401	116.9	49		锦江|锦江镇
+Punalur	Kerala, India	9.02	76.923	47	Q742720	پونالور
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393	پڈراؤنا
+Porur	Tamil Nadu, India	13.036	80.158	47	Q2229484	پورور
+Digras	Maharashtra, India	20.104	77.718	45	Q1259725	দিগ্রাস|दिग्रस
+Polavaram	Andhra Pradesh, India	17.248	81.644	44	Q3420642	پولاورم
+Diglipur	Andaman and Nicobar, India	13.267	93	43	Q5276296	दिगलीपुर
+Dinhata	West Bengal, India	26.135	89.461	42	Q1264946	দিনহাটা|दिनहाटा
+Aland	Karnataka, India	17.564	76.569	42	Q2738477	ಆಳಂದ್|આણંદ
+Thin Gan Kyun Gyi	Yangon, Myanmar	16.957	96.155	42		သင်္ဃန်းကျွန်းကြီး
+Zhovti Vody	Dnipropetrovsk, Ukraine	48.345	33.497	42	Q639054	Жёлтые Воды
+Paris 06 Luxembourg	Île-de-France, France	48.849	2.33	40	Q245546	6e Arrondissement|6ème Arr|6ème arrondissement
+Mapusa	Goa, India	15.592	73.809	40	Q2087705	மப்பூசா|મપુસા
+Puranpur	Uttar Pradesh, India	28.513	80.148	40	Q2718070	پورن پور
+Yuzhnoural'sk	Chelyabinsk, Russia	54.448	61.264	39	Q198820	Южноуральск
+Pivdennoukrainsk	Mykolaiv, Ukraine	47.829	31.175	39	Q1013568	Южноукраинск|Южноукраїнськ
+Thanatpin	Bago Region, Myanmar	17.291	96.575	38	Q7710164	သနပ္ပင်မြို့နယ်
+Pokrov	Dnipropetrovsk, Ukraine	47.654	34.115	37	Q639476	Орджонікідзе
+Pujali	West Bengal, India	22.468	88.145	37	Q2228596	پوجالی
+Zhetysay	Turkistan, Kazakhstan	40.776	68.328	36	Q2378055	Жетісай|Жетысай
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	మొకొక్ఛుంగ్
+Phichit	Thailand	16.442	100.349	36	Q1365823	พิจิตร
+Dighwara	Bihar, India	25.744	85.01	33	Q1255941	দিগওয়ারা|दिघवारा
+Pivdenne	Odesa, Ukraine	46.625	31.102	33	Q586710	Южное|Южне
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	پوننیری
+Kanzakimachi-kanzaki	Saga, Japan	33.309	130.374	31	Q990392	神埼町神埼
+Yurigaoka	Fukuoka, Japan	33.847	130.63	31		百合ヶ丘
+Alandi	Maharashtra, India	18.678	73.899	29	Q589653	ಆಳಂದಿ|आळंदी|ஆளந்தி
+Zheleznogorsk-Ilimskiy	Irkutsk Oblast, Russia	56.577	104.13	28	Q135968	Железногорск-Илимский
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156	پونچھ|پونچھ، بھارت
+Polur	Tamil Nadu, India	12.512	79.124	28	Q745163	پولور
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Орга
+Andipatti	Tamil Nadu, India	9.998	77.621	27	Q591467	ആണ്ടിപ്പട്ടി|आण्डिपट्टी|ஆண்டிபட்டி
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295	پوڑی
+Mauganj	Madhya Pradesh, India	24.667	81.873	26	Q547781	मऊगंज
+Ḑamad	Jazan Region, Saudi Arabia	17.104	42.782	26		ضمد
+Zelino	Zhelino, North Macedonia	41.98	21.064	25	Q2740572	Желино
+Machhlishahr	Uttar Pradesh, India	25.686	82.411	25	Q2233483	ಮಚ್ಚಲಿ ಶಹರ್|మచ్చలి షహేర్
+Orhei	Moldova	47.385	28.825	25	Q423258	Орхей|Оргеев
+Zheleznovodsk	Stavropol Kray, Russia	44.143	43.005	25	Q135829	Железноводск
+Tsim Sha Tsui	Kowloon City, Hong Kong	22.3	114.167	25	Q15022	尖沙嘴|尖沙咀
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	দিউ
+Dina Nagar	Punjab, India	32.137	75.473	24	Q1258159	দিনা নগর|ദിന നഗർ
+Pokaran	Rajasthan, India	26.92	71.916	24	Q1779576	پوکھران
+Pawni	Maharashtra, India	20.792	79.636	23	Q2719440	پونی
+Mingda	Chongqing, China	30.726	107.657	23	Q11088202	明达|明达镇
+Ponda	Goa, India	15.403	74.015	23	Q2287007	پوندا
+Saiku	Mie, Japan	34.533	136.633	22	Q3135853	斎宮
+Orahovac	Gjakova, Kosovo	42.399	20.655	22	Q733155	Ораховац
+Sakti	Chhattisgarh, India	22.027	82.961	22	Q2734644	শক্তি|ଶକ୍ତି|ಶಕ್ತಿ|శక్తి|શક્તિ
+Digboi	Assam, India	27.393	95.618	22	Q1267577	दिग्बोई|ଦିଗବୋଇ
+Pushkar	Rajasthan, India	26.49	74.552	22	Q749170	پوشکار
+Dindori	Madhya Pradesh, India	22.941	81.08	21	Q2483998	দিন্দোরি|ದಿಂಡೋರಿ|दिंडोरी|దిండురి
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	मऊ जिला|મઊ|मऊ
+Mau Aimma	Uttar Pradesh, India	25.695	81.923	20	Q2544231	मऊ आइमा
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	พิบูลมังสาหาร|พิบูล|พิบูลฯ
+Yuzhnyy	Altai Krai, Russia	53.254	83.694	20	Q1669677	Южный
+Orlovskiy	Rostov, Russia	46.874	42.052	19	Q2031171	Орловский
+Deoli	Maharashtra, India	20.649	78.48	19	Q2429122	దియోలి
+Florina	West Macedonia, Greece	40.782	21.41	18	Q202272	Φλώρινα
+Depalpur	Madhya Pradesh, India	22.851	75.542	17	Q2446961	ದಿಪಾಲ್ಪುರ್
+Khabarabad	Tehran, Iran	35.543	51.148	17		خير آباد
+Dirba	Punjab, India	30.072	75.996	17	Q1257699	দিরবা|દિડબા|दिड़बा|ദിർബ|ਦਿੜਬਾ
+Yemva	Komi, Russia	62.588	50.863	16	Q135675	Железнодорожный
+Iziaslav	Khmelnytskyi, Ukraine	50.12	26.825	16	Q841029	Жеслав
+Hualin	Gansu, China	34.826	104.752	16	Q11113578	桦林乡|桦林
+Zherdevka	Tambov Oblast, Russia	51.854	41.455	16	Q136223	Жердевка
+Fortress Hill	Eastern, Hong Kong	22.289	114.194	15	Q5472724	炮臺山
+Digapahandi	Odisha, India	19.373	84.572	13	Q1255951	दिगपहंडी|ଦିଗପହଣ୍ଡି|দিগপাহান্দি
+Dayapar	Gujarat, India	23.634	68.902	12	Q15242758	દયાપર (તા. લખપત)
+Dispur	Assam, India	26.136	91.801	11	Q271911	दिसपुर|দিছপুৰ|দিসপুর|દિસપુર|ദിസ്‌പൂർ|दिसपूर|ଦିସପୁର|ਦਿਸਪੁਰ|দিশপুৰ|ದಿಸ್ಪುರ್|దిస్పూర్
+Masinigudi	Tamil Nadu, India	11.568	76.641	9.6	Q26783851	மசினகுடி
+Machalpur	Madhya Pradesh, India	24.128	76.317	9.5	Q2231756	মচালপুর
+Alwa Tirunagari	Tamil Nadu, India	8.606	77.94	9.3	Q582634	ఆళ్వార్తిరునగరి
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	ದೀಡಿಯಪದ ತಾಲ್ಲೂಕು
+Puttaparthi	Andhra Pradesh, India	14.165	77.812	9.0	Q1068595	پوٹاپرتی
+Diguvametta	Andhra Pradesh, India	15.395	78.829	5.2	Q5276378	దిగువమెట్ట

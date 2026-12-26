@@ -1,0 +1,333 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Kwangchow|Kwang-chowfu|Kwong Chau
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	佛山|佛山市
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	Kwan-cheng-tze
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Ленинград
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	Kweiyang|Kweichu|Kweiyangfu
+Zaozhuang	Shandong, China	34.865	117.554	3856	Q147187	枣庄市
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Kweisui|Kwei-hwa-ting|Kweisui-hsien|Kweihwa|Kwei-hwa-cheng|Kweihwa-Suiyuan
+Shangqiu	Henan, China	34.414	115.656	1860	Q404817	Kweiteh
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	Kweilin-hsien|Kweilin
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458	Kwatah
+Kobe	Hyogo, Japan	34.691	135.183	1525	Q48320	こうべし
+Gwangju	South Korea	35.155	126.916	1401	Q41283	Kwangju|Kwang-dschu|Kwang-choo
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	Kwangchowan|Kwangchow|Kwangchowwan
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	Srinigar
+Sofia	Sofia-Capital, Bulgaria	42.698	23.324	1153~	Q472	Sredets
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	Kwangsin
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	Kweihsien
+Pingdingshan	Henan, China	33.731	113.316	979	Q404116	平頂山
+Sialkot	Punjab, Pakistan	32.493	74.531	912	Q643883	سيالکوټ
+Guang’an	Sichuan, China	30.474	106.637	858	Q427367	Kwanganchow|Kwangan|Kwang-an-hsien
+São Bernardo do Campo	São Paulo, Brazil	-23.694	-46.565	840	Q184403	SBCampo
+Suez	Egypt	29.974	32.526	700	Q134514	Clysma
+Jambi City	Jambi, Indonesia	-1.6	103.617	635	Q7578	Sriindrapura
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	Kweichih|Kweighih|Kweichih-hsien
+Kawaguchi	Saitama, Japan	35.805	139.711	607	Q387136	カワグチ
+Qui Nhon	Gia Lai, Vietnam	13.776	109.224	519	Q36081	Kwinhon
+Guangyuan	Sichuan, China	32.442	105.823	516	Q426237	Kwangyüanhsien|Kwangyüan
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Қәшқәр
+Montes Claros	Minas Gerais, Brazil	-16.735	-43.862	438	Q651906
+Tseung Kwan O	Sai Kung, Hong Kong	22.328	114.25	413	Q7849588
+Gumi	Gyeongsangbuk-do, South Korea	36.114	128.336	405	Q42073	Kwimi
+Cleveland	Ohio, United States	41.499	-81.695	365	Q37320	Cleaveland
+Yangsan	Gyeongsangnam-do, South Korea	35.342	129.034	358	Q42123	양산|양산시
+Gwangmyeong	Gyeonggi-do, South Korea	37.477	126.866	358	Q42066	Kwangmyŏng
+Kochi	Japan	33.55	133.533	332	Q200251	こうちし|こうち
+Kwai Chung	Kwai Tsing, Hong Kong	22.368	114.139	332	Q591960
+Oral	West Kazakhstan, Kazakhstan	51.246	51.426	330	Q487439	Уральск
+Firozabad	Uttar Pradesh, India	27.151	78.398	306	Q1452991	ফিরোজাবাদ|ફિરોઝાબાદ|ಫಿರೋಜಾಬಾದ್|फिरोझाबाद|ఫిరోజాబాద్
+Morioka	Iwate, Japan	39.7	141.15	291	Q200077	盛岡市|盛岡
+Cluj-Napoca	Cluj County, Romania	46.767	23.6	287	Q100188	Cluj
+Dengzhou	Henan, China	32.683	112.089	285	Q13916333	邓州
+Satna	Madhya Pradesh, India	24.577	80.827	283	Q58794	ستنا
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994	Kwang Ngai
+Germiston	Gauteng, South Africa	-26.215	28.164	256	Q993721	kwaDukathole
+Santa Clara	Villa Clara Province, Cuba	22.407	-79.966	251	Q211590
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	Sriganga Najar|Sriganganagar
+Sylhet	Sylhet Division, Bangladesh	24.899	91.872	237	Q466221	Sreehatta|Srihôţţo
+Singida	Tanzania	-4.816	34.744	232	Q153331	سينجيدا
+Croix-des-Bouquets	Ouest, Haiti	18.577	-72.226	229	Q18149661	Kwadèbouke
+Sidi Bel Abbes	Algeria	35.19	-0.631	210	Q852276	سيدي بلعباس
+Bade	Taiwan	24.93	121.284	209	Q74052	八德|八德區
+Nicosia	Cyprus	35.173	33.354	200	Q3856	Λευκωσία
+Kofu	Yamanashi, Japan	35.667	138.567	190	Q201932	こうふし|こうふ
+Bolu	Turkey	40.736	31.606	185	Q200951	Claudiopolis
+Santa Clarita	California, United States	34.392	-118.543	182	Q491132
+Yangju	Gyeonggi-do, South Korea	37.833	127.062	180	Q42124	양주|양주시
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879	Sriracha|Srirachi|Sri Mahā Rājā
+Clarksville	Tennessee, United States	36.53	-87.359	167	Q328941
+KwaDukuza	KwaZulu-Natal, South Africa	-29.328	31.29	161	Q10676708
+Tochigi	Japan	36.383	139.733	159	Q44830	栃木市|栃木
+Limassol	Cyprus	34.684	33.038	154	Q185632	Λεμεσός
+Urganch	Xorazm Region, Uzbekistan	41.552	60.631	145	Q472925	Ургенч|Ургунҷ
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044	Kweichow|Kwei-chow-fu
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757
+Dong Hoi	Quang Tri, Vietnam	17.469	106.622	134	Q1877	Kwang Binh
+Santa Clara	California, United States	37.354	-121.955	126	Q159260
+Satara	Maharashtra, India	17.686	73.993	120	Q581562	ستارا
+Kwekwe	Midlands Province, Zimbabwe	-18.928	29.815	120	Q399083
+Clearwater	Florida, United States	27.966	-82.8	117	Q244146
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676	Sri Muktsar Sahib
+Sri Jayewardenepura Kotte	Western Province, Sri Lanka	6.883	79.907	116	Q41963	Sri Jayewardanepura|Sri Jayavardhanapura|Sri Jayewardanepura Kotte|Sri Jayawardenepura Kotte
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	Sri Vijaya Puram|Srivijayapuram
+Firozpur	Punjab, India	30.926	74.613	110	Q652098	फिरोजपूर|ଫିରୋଜପୁର|ফিরোজপুর|ફિરોઝપુર|फिरोजपुर|ಫಿರೋಜ್ಪುರ|ਫਿਰੋਜ਼ਪੁਰ|ఫిరోజ్ పూర్
+Leninsk-Kuznetsky	Kuzbass, Russia	54.657	86.174	109	Q157482	Ленинск-Кузнецкий
+Clovis	California, United States	36.825	-119.703	104	Q303794
+Śródmieście	Mazovia, Poland	52.229	21.016	100	Q7095
+Clinton Township	Michigan, United States	42.587	-82.92	100	Q2550281
+Closepet	Karnataka, India	12.722	77.281	95	Q13371953
+Leskovac	Central Serbia, Serbia	42.998	21.946	95	Q192606	Лесковац
+Cuamba	Niassa Province, Mozambique	-14.803	36.537	92	Q1142811	Kwamba
+Lefortovo	Moscow, Russia	55.767	37.7	91	Q1382617	Лефортово
+Marudi	Sarawak, Malaysia	4.183	114.317	90	Q1005701	Claudetown
+Lankaran	Lənkəran, Azerbaijan	38.754	48.851	89	Q228811	Ленкорань
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Kwa'apoge *
+Clifton	New Jersey, United States	40.858	-74.164	86	Q254428
+Yangpyeong	Gyeonggi-do, South Korea	37.49	127.491	83	Q50255	양평|양평군
+Gwangju	Gyeonggi-do, South Korea	37.41	127.257	82~	Q42069	Kwangju
+Kuacjok	Warrap, South Sudan	8.303	27.98	78	Q1010287	Kwajok|Kwacjok
+Ouarzazate	Drâa-Tafilalet, Morocco	30.919	-6.893	78	Q505208	Уарзазат
+Seyid Sadiq	Sulaymaniyah, Iraq	35.353	45.867	77	Q25630332	سيد صادق
+Srivilliputhur	Tamil Nadu, India	9.513	77.634	75	Q2562483
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	Kweiki|Kweikihsien
+Cloverdale	British Columbia, Canada	49.108	-122.728	73	Q2979739
+Sitrah	Manama, Bahrain	26.155	50.621	73	Q1416753	سترة|ستره|سترہ
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Kweitun
+Guiping	Guangxi, China	23.395	110.074	71	Q963782	Kweiping-hsien|Kweiping
+Kuandian	Liaoning, China	40.729	124.785	71	Q1367572	Kwan-tien
+Khash	Sistan and Baluchestan, Iran	28.221	61.216	70	Q2112778	Kwāsh
+Sayyan	Sanaa Governorate, Yemen	15.172	44.324	69	Q3474752	سيان
+Yachimata	Chiba, Japan	35.65	140.317	69	Q638296	八街市|八街
+Sayhat	Eastern Province, Saudi Arabia	26.483	50.048	67	Q2744182	سيهات
+Leninogorsk	Tatarstan Republic, Russia	54.597	52.451	66	Q157458	Лениногорск
+Lesosibirsk	Krasnoyarsk Krai, Russia	58.235	92.484	66	Q157566	Лесосибирск
+Urgut Shahri	Samarqand Region, Uzbekistan	39.419	67.261	65	Q263808	Ургут
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241	Clupea
+Yamethin	Mandalay Region, Myanmar	20.432	96.139	60	Q3571474	ရမည်းသင်းမြို့
+Ferizaj	Kosovo	42.371	21.155	60	Q738901	Урошевац
+Fort Beaufort	Eastern Cape, South Africa	-32.775	26.634	58	Q473216	KwaMaqoma
+Clay	New York, United States	43.186	-76.172	58	Q684627
+Anlong Veaeng	Ŏtâr Méanchey, Cambodia	14.232	104.081	57	Q557911	Srok Anlongweng
+Sribhumi	Assam, India	24.869	92.355	57	Q1729385
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	Sri Dungargarh
+Ridder	East Kazakhstan, Kazakhstan	50.345	83.516	53	Q986100	Лениногорск
+Kamifukuoka	Saitama, Japan	35.873	139.514	52	Q1349094	カミフクオカ
+Gjilan	Kosovo	42.46	21.47	52	Q739808	Гњилане
+Clacton-on-Sea	England, United Kingdom	51.79	1.156	51	Q985833	Clacton
+Baikonur	Kazakhstan	45.617	63.317	50		Ленинск
+Changyuan	Chongqing, China	29.405	105.588	50		荣昌县
+Clamart	Île-de-France, France	48.803	2.267	50
+Clementi Housing Estate	Singapore	1.316	103.765	50		Clementi|Clementi New Town
+Clermont-Ferrand	Auvergne-Rhône-Alpes, France	45.78	3.087	50		Clarmont dAlvèrnia|Clarmont|Clarmont-Ferrand|Cllârmont-Fèrrand
+Clichy	Île-de-France, France	48.9	2.31	50		Clicy
+Fuefuki	Yamanashi, Japan	35.635	138.639	50		笛吹
+GJien Ban	Da Nang City, Vietnam	15.889	108.254	50		Kwang Nam
+Guangshui	Hubei, China	31.62	113.998	50	Q11062290	Kwangshui|Kwangshia
+Guixi	Chongqing, China	30.334	107.345	50		垫江县
+Gwa	Rakhine, Myanmar	17.594	94.58	50		Kwa
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	Kwangchow
+Kamirenjaku	Tokyo, Japan	35.694	139.555	50	Q11360191	カミレンジャク
+Konosu	Saitama, Japan	36.069	139.517	50		こうのす
+Kwaggafontein	Mpumalanga, South Africa	-25.327	28.942	50
+Kwail-ŭp	South Hwanghae, North Korea	38.446	125.019	50		Kwail
+Kwangyang	Jeollanam-do, South Korea	34.975	127.589	50
+Lerik	Azerbaijan	38.774	48.415	50	Q32093850	Лерик
+Lesnoy	Sverdlovsk Oblast, Russia	57.62	63.078	50	Q15267902	Лесной
+Levoberezhnyy	Moscow, Russia	55.865	37.473	50	Q37858763	Левобережный|Левобережная
+Livyi Bereh	Dnipropetrovsk, Ukraine	48.594	34.56	50		Левый Берег
+Oleksandrivskyi	Donetsk, Ukraine	47.968	37.803	50		Ленінський район|Ленінський
+Pom Prap Sattru Phai	Bangkok, Thailand	13.758	100.513	50		ป้อมปราบศัตรูพ่าย
+Shevchenkivskyi	Luhansk, Ukraine	48.563	39.332	50		Ленінський район|Ленінський
+Shijonawate	Osaka, Japan	34.733	135.683	50		四条畷
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50		Srimahābhot|Srimahapho
+Sinah	Duhok, Iraq	36.809	43.039	50	Q26839159	سينة|سينە
+Sragen	Central Java, Indonesia	-7.426	111.022	50	Q24831073	Sregen
+Sri Petaling	Kuala Lumpur, Malaysia	3.069	101.69	50
+Srikalahasti	Andhra Pradesh, India	13.755	79.701	50	Q1772763
+Sripur	Dhaka Division, Bangladesh	24.2	90.473	50		Sreepur
+Sumayl	Duhok, Iraq	36.858	42.848	50		سيميل
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274	Kwangteh|Kwangtenchow|Kwangteh-hsien
+Uritsk	St. Petersburg, Russia	59.839	30.175	50	Q4477041	Урицк
+Xujiang	Jiangxi, China	26.839	116.32	50	Q11087165	Kwangchang|Kwangchang-hsien
+Yanghe	Shandong, China	36.138	119.914	50		洋河
+Yonezawa	Yamagata, Japan	37.91	140.117	50	Q49371458	米沢市|米沢
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702	Kwangsi-hsien|Kwangsichow
+Śródmieście	Lower Silesia, Poland	51.113	17.081	50
+Ŭllyul	South Hwanghae, North Korea	38.514	125.19	50		은률|은률읍
+Ŭnch’ŏn-ŭp	South Hwanghae, North Korea	38.566	125.427	50		은천|은천읍
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		은덕
+Kleve	North Rhine-Westphalia, Germany	51.788	6.139	49		Cleeve|Cleves|Cleve
+Bandar Sri Damansara	Selangor, Malaysia	3.19	101.611	49		Sri Damansara City
+Yuexi	Chongqing, China	30.911	108.159	48	Q11050659	岳溪|岳溪镇
+Sidi Bouzid	Sidi Bouzid Governorate, Tunisia	35.038	9.485	48	Q692716	سيدي بوزيد
+Sri Aman	Sarawak, Malaysia	1.247	111.453	47	Q33487024
+Selu	Maharashtra, India	19.455	76.441	47	Q2718737	سئی لو
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	Clendenin's Settlement|Clendenins Fort
+Shijiao	Chongqing, China	28.924	106.756	46	Q13672279	石角镇|石角
+Komotini	East Macedonia and Thrace, Greece	41.118	25.406	46	Q208403	Γκιουμουλτζίνα
+Cleveland Heights	Ohio, United States	41.52	-81.556	45	Q248922
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Srisaket|Srisakesa
+Sidi Salim	Kafr el-Sheikh, Egypt	31.271	30.786	45	Q12217667	سيدي سالم
+Koesan	North Chungcheong, South Korea	36.811	127.795	44	Q50213	Kwaesan|Kwaizan
+Kalaa Srira	Sousse Governorate, Tunisia	35.822	10.557	44		Srireh
+Cleveland	Tennessee, United States	35.16	-84.877	44	Q962118
+Hoeryŏng	North Hamgyong, North Korea	42.441	129.746	44	Q48888	Kwainei
+Lesozavodsk	Primorye, Russia	45.472	133.398	42	Q157478	Лесозаводск
+Uryupinsk	Volgograd Oblast, Russia	50.806	42.009	42	Q105538	Урюпинск
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	Урус-Мартан|Урыс-Мартан|Урус-Мартан балһсн
+Sehwan	Sindh, Pakistan	26.425	67.861	41	Q3308397	سيوھڻ شريف
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Srimongkhon
+Uray	Khanty-Mansia, Russia	60.13	64.789	40	Q196833	Урай
+Clovis	New Mexico, United States	34.405	-103.205	39	Q985559
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Srijemska Mitrovica|Srem. Mitrovica
+Cleethorpes	England, United Kingdom	53.56	-0.032	39	Q587765
+Sidi Khaled	Ouled Djellal, Algeria	34.387	4.988	39	Q2215511	سيدي خالد
+Leningradskaya	Krasnodar Krai, Russia	46.321	39.386	39	Q519788	Ленинградская
+Sidi Barani	Matruh, Egypt	31.612	25.925	38	Q1018010	سيدى برانى|سيدي براني
+Stirling	Scotland, United Kingdom	56.119	-3.937	38	Q182923	Sruighlea
+Sathyamangalam	Tamil Nadu, India	11.505	77.238	38	Q242563	ستیامنگلم
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428	ستنا، بھارت
+Kwidzyn	Pomerania, Poland	53.725	18.931	38	Q326582
+Clifton Park	New York, United States	42.866	-73.771	37	Q3709610	Cliftonpark
+Bake	Chongqing, China	29.901	107.023	37	Q10892543	八颗|八颗镇
+Claremont	California, United States	34.097	-117.72	36	Q506398
+Srono	East Java, Indonesia	-8.4	114.267	36	Q24831082
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414	Kwaeng Photharam
+Clinton	Maryland, United States	38.765	-76.898	36	Q755090
+Phichit	Thailand	16.442	100.349	36	Q1365823	Sra Luang
+Korem	Tigray, Ethiopia	12.506	39.523	36	Q3198925	Kworam
+Kahoku	Ishikawa, Japan	36.758	136.712	35	Q846335	かほく|かほく市
+Ceerigaabo	Sanaag, Somalia	10.616	47.368	34	Q1017183	سيريجابو
+New City	New York, United States	41.148	-73.989	34	Q3053698	Clarkstown
+El Aouinet	Tébessa, Algeria	35.867	7.887	33	Q921801	Clairefontaine|Clairfontaine
+San Kamphaeng	Chiang Mai, Thailand	18.745	99.12	33	Q13025277	Kwaeng Mae Om
+Srvanampatti	Tamil Nadu, India	11.076	77.004	33
+Gudermes	Chechnya, Russia	43.351	46.101	33	Q134693	Гъудэмэз
+Sélibaby	Guidimaka, Mauritania	15.158	-12.184	33	Q1010137	سيلبابي|سيليبابي
+Clermont	Florida, United States	28.549	-81.773	32	Q531446
+Bale Hawassa	South Ethiopia Regional State, Ethiopia	6.919	37.529	32	Q108208234	ባሌ ሀዋሳ
+Sidi Bin Zinah	An Nuqat al Khams, Libya	32.887	11.987	32		سيدي بن زينة
+Sri Madhopur	Rajasthan, India	27.466	75.597	31	Q967961
+Kuala Belait	Belait, Brunei	4.584	114.231	31	Q588045	Kwala Belait
+Cloppenburg	Lower Saxony, Germany	52.848	8.047	31	Q31933869
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	Kwisŏg|Kwisŏng
+Dharamsala	Himachal Pradesh, India	32.22	76.32	31	Q186182	ᱫᱷᱚᱨᱚᱢᱥᱟᱞᱟ
+Clearfield	Utah, United States	41.111	-112.026	31	Q483715
+Kwinana	Western Australia, Australia	-32.23	115.781	30	Q3817639
+Śrem	Greater Poland, Poland	52.089	17.015	30	Q387260	Srim
+Kuah	Kedah, Malaysia	6.326	99.843	30	Q1790824	Kwah
+Cláudio	Minas Gerais, Brazil	-20.443	-44.766	30	Q22081182
+Cleburne	Texas, United States	32.348	-97.387	30	Q534957
+Srandakan	Yogyakarta, Indonesia	-7.939	110.251	30	Q24831080
+Clichy-sous-Bois	Île-de-France, France	48.91	2.553	29	Q206931
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	Srakeo
+Kungyangon	Yangon, Myanmar	16.443	96.019	28		Kwon-khyan-gon
+Sidi Ghazi	Kafr el-Sheikh, Egypt	31.211	31.051	28		سيدي غازي
+Cleckheaton	England, United Kingdom	53.724	-1.713	27	Q1022447
+Krasnoural'sk	Sverdlovsk Oblast, Russia	58.364	60.041	27	Q155774	Уралмедьстрой
+Kouandé	Atlantique, Benin	6.4	2.067	27		Kwande|Kwade
+Srinivaspur	Karnataka, India	13.339	78.212	27	Q2552087
+Faizpur	Maharashtra, India	21.168	75.86	27	Q1523144	ফয়িজপুর
+Bandar Sri Sendayan	Negeri Sembilan, Malaysia	2.674	101.872	26		Sri Sendayan City|Sri Sendayan
+Clinton	Iowa, United States	41.844	-90.189	26	Q676421
+Clydebank	Scotland, United Kingdom	55.901	-4.406	26	Q996502
+Clinton	Mississippi, United States	32.342	-90.322	25	Q540861
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988
+Sriperumbudur	Tamil Nadu, India	12.968	79.942	25	Q2547993	Sriperumbubur
+Cliffside Park	New Jersey, United States	40.821	-73.988	25	Q1087360
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	ফিরোজাপুর ঝিরকা|ફિરોઝપુર જિર્કા|फिरोज़पुर झिरका|ಫೀರೋಜ್ಪುರ ಝಿರ್ಕ
+Phillaur	Punjab, India	31.019	75.791	25	Q2719352	ফিল্লাউর|ફિલૌર|फिलौर|ಫಿಲ್ಲೌರ್|ଫିଲ୍ଲାଉର|ਫਿਲੌਰ|ఫిల్లూర్
+Kuala Penyu	Sabah, Malaysia	5.571	115.598	24	Q118534	Kwala Penyu
+Srisailam	Andhra Pradesh, India	16.072	78.868	24	Q2269015	Srīsailain
+Yanggu	Gangwon-do, South Korea	38.106	127.989	24	Q50253	양구|양구군
+Zhuojiacun	Our Lady of Carmo, Macao	22.161	113.556	24	Q113131921	卓家村
+Nha Bích	Dong Nai, Vietnam	11.491	106.691	24		Sroc Nha Bich|Sroc Nha Binh|Srok Nhá Bích
+Lebedyn	Sumy, Ukraine	50.582	34.483	24	Q476688	Лебедин
+Lesnoy	Sverdlovsk Oblast, Russia	58.639	59.79	24	Q157523	Лесной
+Sbeitla	Kasserine Governorate, Tunisia	35.232	9.123	24	Q6471038
+Lensk	Sakha, Russia	60.724	114.934	24	Q157493	Ленск
+Srikandamangalam	Kerala, India	9.659	76.363	24
+Sidi Ifni	Souss-Massa, Morocco	29.38	-10.173	24	Q632361	سيدي إفني
+Sreekaryam	Kerala, India	8.549	76.917	24
+Lermontov	Stavropol Kray, Russia	44.107	42.978	23	Q157510	Лермонтов|Лермонтов балһсн
+Srimangal	Sylhet Division, Bangladesh	24.307	91.73	23
+Sremčica	Central Serbia, Serbia	44.677	20.392	23	Q1024086
+Lebedyan'	Lipetsk Oblast, Russia	53.015	39.145	23	Q157447	Лебедянь
+South Elgin	Illinois, United States	41.994	-88.292	22	Q2579218	Clintonville
+Paosha	Gansu, China	33.724	105.676	22	Q11076600	抛沙|抛沙镇
+Clarksville	Indiana, United States	38.297	-85.76	22	Q2360005	Clarkville
+Środa Wielkopolska	Greater Poland, Poland	52.228	17.276	22	Q52903	Środa
+Karanpur	Rajasthan, India	29.84	73.455	22	Q2441948	Sri Karanpur
+Clarines	Anzoátegui, Venezuela	9.94	-65.165	22	Q2975618
+Livadeia	Central Greece, Greece	38.436	22.877	21	Q210698	Λειβαδιά|Λεβάδεια
+Srisailam Project RFC Township	Andhra Pradesh, India	16.073	78.874	21
+Clinton	Utah, United States	41.14	-112.05	21	Q483185
+Lenger	Turkistan, Kazakhstan	42.182	69.886	21	Q2378015	Ленгер|Ленгір
+Qitang	Chongqing, China	29.779	106.285	21		七塘
+Lebedinovka	Chuy Region, Kyrgyzstan	42.885	74.678	21	Q82354	Лебединовка
+Hlohlolwane	Free State, South Africa	-28.916	27.57	21	Q1102116	Clocolan
+Kuseifa	Southern, Israel	31.245	35.093	21		כסיפה
+Clevedon	England, United Kingdom	51.442	-2.858	21	Q670079
+Dhing	Assam, India	26.468	92.473	21	Q1259385	ᱫᱷᱤᱝ
+Clement Town	Uttarakhand, India	30.264	78.009	21	Q1190648
+Clarence-Rockland	Ontario, Canada	45.55	-75.291	21	Q2364972
+Kwale	Delta, Nigeria	5.708	6.434	20	Q49277794
+Srinagar	Uttarakhand, India	30.222	78.783	20	Q2548709
+Sredneuralsk	Sverdlovsk Oblast, Russia	56.989	60.467	20	Q196466
+Clifton	Colorado, United States	39.092	-108.449	20	Q1101367
+Clemmons	North Carolina, United States	36.022	-80.382	20	Q1100440	Clementsville
+Cluses	Auvergne-Rhône-Alpes, France	46.063	6.575	20	Q654153	Clluses
+Massy	Jalal-Abad Region, Kyrgyzstan	41.06	72.633	20	Q2223358	Ленин-Джол
+Sriramnagar	Telangana, India	17.267	78.255	20	Q7586504	Sri Rama Nagar
+Clydach	Wales, United Kingdom	51.683	-3.9	19	Q5136817
+Clayton	North Carolina, United States	35.651	-78.456	19	Q1099274
+Leposaviq	Mitrovica, Kosovo	43.104	20.803	19	Q991313	Лепосавић
+Claremore	Oklahoma, United States	36.313	-95.616	19	Q2046869
+Sriramnagar	Andhra Pradesh, India	18.283	83.534	19
+Srirampur	West Bengal, India	22.948	88.02	19	Q2735433
+Cluain Meala	Munster, Ireland	52.355	-7.704	18	Q217057	Clonmel
+Clydesdale	Eastern Cape, South Africa	-30.298	29.938	18
+Clark-Fulton	Ohio, United States	41.464	-81.71	18	Q5127124
+Keta	Volta, Ghana	5.918	0.988	18	Q1471408	Kwitta
+Newburyport	Massachusetts, United States	42.813	-70.877	18	Q54134	Clipper City
+Nanuet	New York, United States	41.089	-74.013	18	Q3268640	Clarkstown Station|Clarkstown
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	سياه چِشمِه
+Lyepyel'	Vitebsk, Belarus	54.881	28.699	17		Лепель
+Phirangipuram	Andhra Pradesh, India	16.291	80.262	17	Q3430158	ఫిరంగిపురం
+Simin Shahr	Golestan, Iran	37.014	54.23	17		سيمين شهر
+Greenfield	California, United States	36.321	-121.244	17	Q983596	Clarke City
+Clarksdale	Mississippi, United States	34.2	-90.571	17	Q990145
+Kwun Tong	Hong Kong	22.312	114.222	17
+Ushibukamachi	Kumamoto, Japan	32.201	130.022	17	Q1044026	牛深町|牛深市
+Clevelândia	Paraná, Brazil	-26.405	-52.351	16	Q22046179
+Omalur	Tamil Nadu, India	11.741	78.046	16	Q9986	ওমালুর|ઓમાલુર|ओमलूर|ஓமலூர்
+Sparta	Peloponnese, Greece	37.074	22.43	16	Q5690	Σπαρτη
+Clarksburg	West Virginia, United States	39.281	-80.345	16	Q1010199	Clarkesburgh|Clarkesburg|Clarkes Town
+Broxburn	Scotland, United Kingdom	55.934	-3.471	16	Q991350	Srath Bhroc
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Փոքր Դիլի
+Clayton	Missouri, United States	38.643	-90.324	16	Q966922
+Srivaikuntam	Tamil Nadu, India	8.629	77.913	16	Q2715777
+Kamiigusa	Tokyo, Japan	35.723	139.606	16		カミイグサ
+Clive	Iowa, United States	41.603	-93.724	15	Q31811297
+Clemson	South Carolina, United States	34.683	-82.837	15	Q1984097
+Efkarpia	Central Macedonia, Greece	40.688	22.953	15	Q2638864	Λεμπέτ
+Clausthal-Zellerfeld	Lower Saxony, Germany	51.809	10.338	15	Q31933119
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Уручій
+Shrivardhan	Raigarh, Maharashtra, India	18.046	73.016	15	Q2566453	Srīvardhan
+Clearlake	California, United States	38.958	-122.626	15	Q376246
+Leninsk	Volgograd Oblast, Russia	48.703	45.196	15	Q157469	Ленинск|Ленинск балһсн
+Cloverly	Maryland, United States	39.108	-76.998	15	Q754904
+Cleveleys	England, United Kingdom	53.877	-3.04	15	Q371507
+Clorinda	Formosa, Argentina	-25.286	-57.722	15	Q106063
+Lyasny	Minsk, Belarus	54.007	27.696	15	Q3919901	Лесной
+Srimushnam	Tamil Nadu, India	11.401	79.404	14	Q2716515	Srimushnum
+Srirampura	Karnataka, India	12.255	76.622	11
+Satrikh	Uttar Pradesh, India	26.86	81.196	11	Q2717886	ستریکھ
+Srirampuram	Tamil Nadu, India	10.435	77.808	11
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	Sri Kolayatji
+Kwakta	Manipur, India	24.448	93.73	8.6
+Srigobindpur	Punjab, India	31.689	75.478	8.2		Sri Govindpur|Sri Hargobindpur
+Shravanabelagola	Karnataka, India	12.857	76.489	6.5	Q1026193	Srāvana Belgola
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	ഓൾഡ‍് ഗോവ
+Rangapuram	Tamil Nadu, India	13.145	79.398	5.0		Srikalikapuram

@@ -1,0 +1,146 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shijiazhuang	Hebei, China	38.041	114.479	5758	Q58401	石家庄市|石家庄|石家莊
+Yekaterinburg	Sverdlovsk Oblast, Russia	56.857	60.615	1495	Q887	Sverolovsk|Sverdlovsk
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883	晋江市
+Bozhou	Anhui, China	33.877	115.77	1409	Q360769	亳州|亳州市
+Luoyang	Henan, China	34.673	112.437	1391	Q187136	洛陽
+Nizhniy Novgorod	Nizhny Novgorod Oblast, Russia	56.329	44.002	1259	Q891	Горький
+Ufa	Bashkortostan Republic, Russia	54.743	55.968	1121	Q911	Уфа
+Pingdingshan	Henan, China	33.731	113.316	979	Q404116	平顶山|平顶山市
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Город миллиона роз
+Kawaguchi	Saitama, Japan	35.805	139.711	607	Q387136	かわぐち
+Kagoshima	Japan	31.567	130.55	595	Q15674	カゴシマ|カゴシマシ
+Zhangzhou	Fujian, China	24.513	117.656	590	Q68814	漳州市|漳州
+Hachioji	Tokyo, Japan	35.656	139.324	579	Q208863	八王子市|八王子
+Pingdu	Shandong, China	36.784	119.946	542	Q2060398	平度
+Homyel	Homyel’ Voblasc’, Belarus	52.434	30.975	501	Q2678	Гомель
+Kota Kinabalu	Sabah, Malaysia	5.975	116.072	500	Q137271	KK
+Yokkaichi	Mie, Japan	34.967	136.617	305	Q26410	四日市市|四日
+Sfax	Sfax Governorate, Tunisia	34.741	10.76	281	Q46325
+Yeosu	Jeollanam-do, South Korea	34.761	127.662	269	Q42125	여수시|여수
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	王爷庙
+Kelar	Sulaymaniyah, Iraq	34.628	45.319	250	Q2625872	كلار
+Horlivka	Donetsk, Ukraine	48.3	38.017	240	Q157260	Горловка|Горлівка
+Shibuya	Tokyo, Japan	35.659	139.707	231	Q193638	渋谷|渋谷区
+Ongole	Andhra Pradesh, India	15.504	80.045	208	Q1920249	ओंगोल|ઓંગોલે
+Saqqez	Kurdistan Province, Iran	36.25	46.273	165	Q348972	سَقِّز|سَكيز|سَغِز
+Gol’yanovo	Moscow, Russia	55.823	37.813	158	Q2365753	Гольяново
+Sabha	Libya	27.038	14.428	149	Q208389	سَبها
+Guelmim	Guelmim-Oued Noun, Morocco	28.987	-10.057	129	Q842806	كلميم
+Savannakhet	Savannakhet Province, Laos	16.57	104.762	126	Q750443	Svannakhét
+Kakegawa	Shizuoka, Japan	34.767	138.017	118	Q823988	掛川市|掛川
+Nasushiobara	Tochigi, Japan	36.977	140.066	116	Q498027	那須塩原|那須塩原市
+Yeoju	Gyeonggi-do, South Korea	37.296	127.634	112	Q50257	여주|여주시
+Novoural'sk	Sverdlovsk Oblast, Russia	57.255	60.091	94	Q175393	Sverdlovsk-44
+Semenyih	Selangor, Malaysia	2.952	101.843	92	Q737705	士毛月
+Ushiku	Ibaraki, Japan	35.967	140.133	85	Q844133	牛久|牛久市
+Yeongju	Gyeongsangbuk-do, South Korea	36.822	128.631	85	Q42126	영주|영주시
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	玛依塔柯山
+Budyonnovsk	Stavropol Kray, Russia	44.784	44.166	68	Q132832	Svetaya Kresta|Svyatoy Krest
+Belogorsk	Amur Oblast, Russia	50.912	128.512	68	Q104735	Svobodnyy-18
+Stróvolos	Nicosia, Cyprus	35.149	33.334	68	Q668370	Στρόβολος
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277	Горна Джумая
+Rishikesh	Uttarakhand, India	30.108	78.293	66	Q502141	ഋഷികേശ്|ঋষিকেশ|ઋષિકેશ|ऋषिकेश|ଋଷିକେଶ
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	Ջաբլե
+Supaul	Bihar, India	26.115	86.595	65	Q2341909	سپول
+As Safirah	Aleppo, Syria	36.077	37.373	64	Q575774	Sfīra|Sfiré|Sfaireh
+Gorno-Altaysk	Altai, Russia	51.961	85.919	63	Q6025	Горно-Алтайск
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905	Горад Жодзіна
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366	Sverdlovs'k
+Svetlogorsk	Homyel’ Voblasc’, Belarus	52.633	29.739	62	Q955359	Svyetlahorsk
+Svobodnyy	Amur Oblast, Russia	51.375	128.14	61	Q193636	Svobodny|Svobodni
+Sviblovo	Moscow, Russia	55.85	37.633	60	Q577065
+Solnechnogorsk	Moscow Oblast, Russia	56.175	36.971	59	Q196386	Гомзино
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622	Svoboda
+Kamifukuoka	Saitama, Japan	35.873	139.514	52	Q1349094	かみふくおか
+Gostivar	North Macedonia	41.796	20.908	51	Q157058	Гостивар
+Datong	Chongqing, China	28.596	106.667	50	Q11075969	打通|打通镇
+Holosiyiv	Kyiv City, Ukraine	50.344	30.552	50		Голосіїв|Голосіївський Район|Голосеев|Голосеевский Район
+Kamirenjaku	Tokyo, Japan	35.694	139.555	50	Q11360191	かみれんじゃく
+Kotka	Kymenlaakso, Finland	60.466	26.946	50	Q18660210	Svensksund
+Sfantu Gheorghe	Covasna County, Romania	45.867	25.783	50	Q16898222
+Shima	Chongqing, China	28.988	105.924	50	Q13682808	石蟆|石蟆镇
+Sumayl	Duhok, Iraq	36.858	42.848	50		سێمێل
+Svetlanovskiy	Leningradskaya Oblast', Russia	60.003	30.331	50	Q3506322
+Svyatoshyn	Kyiv City, Ukraine	50.463	30.346	50
+Yangcheng	Chongqing, China	30	106.256	50		阳城|阳城街道
+Yatou	Shandong, China	37.157	122.438	50	Q49279615	荣成|荣成市
+Yeongam	Jeollanam-do, South Korea	34.801	126.697	50		영암
+Yeonggwang	Jeollanam-do, South Korea	35.278	126.512	50	Q27264586	영광
+Yokkaichi	Oita, Japan	33.535	131.328	50		四日市
+Horishni Plavni	Poltava, Ukraine	49.008	33.629	50	Q998227	Горішні Плавні|Горишние Плавни
+Xebat	Erbil, Iraq	36.278	43.671	49		كلك
+Yŏch’im-dong	Chagang, North Korea	40.362	126.659	47		여침동
+Stavroupoli	Central Macedonia, Greece	40.669	22.938	46	Q1637062	Σταυρούπολη
+Yeongdong	North Chungcheong, South Korea	36.175	127.776	44	Q27264569	영동
+Villa de Mayo	Buenos Aires, Argentina	-34.501	-58.682	43	Q3724044	C. de Mayo
+Svitlovodsk	Kirovohrad, Ukraine	49.063	33.246	43	Q1011435
+Gori	Shida Kartli, Georgia	41.985	44.113	42	Q19583	Гори
+Svetlograd	Stavropol Kray, Russia	45.327	42.856	40	Q193604
+Gorod Shebekino	Belgorod Oblast, Russia	50.417	36.917	40		Город Шебекино
+Safed	Northern, Israel	32.965	35.496	39	Q188336	Sfat
+Hövsan	Baki, Azerbaijan	40.374	50.085	36	Q3294097	Говсан
+Jagodina	Central Serbia, Serbia	43.977	21.261	36	Q390358	Svetozarevo
+Ziyang Chengguanzhen	Shaanxi, China	32.519	108.532	35	Q13843540	紫阳城关镇|紫阳县
+Goryachevodskiy	Stavropol Kray, Russia	44.024	43.092	35	Q843017	Горячеводский
+Yeonil	Gyeongsangbuk-do, South Korea	36.004	129.319	35	Q27264619	연일
+Lüfeng	Chongqing, China	29.858	105.973	34	Q10887184	侣俸|侣俸镇
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	سخنين‎
+Kalaleh	Golestan, Iran	37.379	55.493	34	Q942587	كلاله
+Krasnoznamensk	Moscow Oblast, Russia	55.595	37.052	34	Q155615	Голицыно-2
+Gorna Oryahovitsa	Veliko Tarnovo, Bulgaria	43.128	25.702	33	Q115998	Горна Оряховица
+Udomlya	Tver Oblast, Russia	57.876	35.007	32	Q196798	Удомля
+Gorodets	Nizhny Novgorod Oblast, Russia	56.655	43.473	32	Q134506	Городец
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Svištov|Sveyestov|Svišlova|Svisclov
+Sardrud	East Azerbaijan, Iran	38.026	46.148	30	Q2407286	سَردارود|سَرد رُّد
+Shwe Lin Ban	Yangon, Myanmar	16.897	96.068	29		ရွှေလင်ဘန်း
+Horki	Mogilev, Belarus	54.286	30.986	29	Q954812	Горки|Горкі
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Sveti Vrač|Sveti Vrach|Svéti-Vratch
+Goryachiy Klyuch	Krasnodar Krai, Russia	44.634	39.136	28	Q134531	Горячий Ключ
+Sfizef	Sidi Bel Abbès, Algeria	35.235	-0.244	28	Q3481104	Sfissef|Sfisef
+Svendborg	South Denmark, Denmark	55.06	10.607	27	Q28031	Svenborg
+Holubivka	Luhansk, Ukraine	48.638	38.643	27	Q2234599	Голубівка
+Ron Phibun	Nakhon Si Thammarat, Thailand	8.179	99.854	27	Q13025268	ร่อนพิบูลย์
+Amizour	Béjaïa, Algeria	36.64	4.901	26	Q2214578	كلمار
+Neietsu	Gangwon-do, South Korea	37.184	128.468	25	Q27264604	영월
+Nasukarasuyama	Tochigi, Japan	36.652	140.161	25	Q847562	那須烏山|那須烏山市
+Sankt Pölten	Lower Austria, Austria	48.208	15.637	25	Q21865352	Sveti Hipolit
+Smaliavičy	Minsk, Belarus	54.025	28.089	24	Q201265	Горад Смалявічы
+Gornji Milanovac	Central Serbia, Serbia	44.026	20.462	24	Q714668	Горњи Милановац
+Svay Rieng	Cambodia	11.088	105.799	24	Q10861438	Svai Rieng
+Lesnoy	Sverdlovsk Oblast, Russia	58.639	59.79	24	Q157523	Sverdlovsk-45
+Nikaho	Akita, Japan	39.271	139.939	23		にかほ|にかほ市
+Svetlyy	Kaliningrad Oblast, Russia	54.675	20.135	22	Q5665	Svetlyj
+Livadeia	Central Greece, Greece	38.436	22.877	21	Q210698	Λιβαδειά
+Gotse Delchev	Blagoevgrad, Bulgaria	41.567	23.733	21	Q457141	Гоце Делчев
+Seminyih	Selangor, Malaysia	2.948	101.847	20		士毛月
+Gorodishche	Volgograd Oblast, Russia	48.803	44.475	20	Q1538386	Городище
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Իջևան|Իջեվան
+Carlos Casares	Buenos Aires, Argentina	-35.622	-61.365	19	Q3287283	C. Casares
+Hostomel	Kyiv Oblast, Ukraine	50.568	30.265	18	Q357038	Гостомель
+Goulmima	Drâa-Tafilalet, Morocco	31.692	-4.953	18		كلميمة
+Svobody	Stavropol Kray, Russia	44.026	43.05	18	Q2373384
+Goražde	Federation of B&H, Bosnia and Herzegovina	43.668	18.976	18	Q504058	Горажде
+Svalyava	Zakarpattia, Ukraine	48.547	22.987	17	Q146551	Svaliava
+Svilengrad	Haskovo, Bulgaria	41.768	26.198	17	Q405789
+Žiar nad Hronom	Banská Bystrica Region, Slovakia	48.592	18.85	17	Q393925	Svätý Kríž nad Hronom
+Gargždai	Klaipėda County, Lithuania	55.71	21.394	16		Горджи
+Zvenigorod	Moscow Oblast, Russia	55.734	36.859	16	Q136834	Svenigorod
+Yabase	Tottori, Japan	35.5	133.683	16		八橋
+Svyatopetrivske	Kyiv Oblast, Ukraine	50.382	30.323	16
+Svatove	Luhansk, Ukraine	49.409	38.155	16	Q2414524	Svatovo
+Golitsyno	Moscow Oblast, Russia	55.609	36.982	16	Q134446	Голицыно
+Horodok	Khmelnytskyi, Ukraine	49.172	26.564	16	Q219856	Городок
+Svitavy	Pardubice Region, Czechia	49.756	16.468	16	Q755698	Svitave
+Horodok	Lviv, Ukraine	49.785	23.648	16	Q930449	Городок
+Carmen de Areco	Buenos Aires, Argentina	-34.377	-59.823	16	Q858650	C. de Areco
+Kamiigusa	Tokyo, Japan	35.723	139.606	16		かみいぐさ
+Ké-Macina	Ségou, Mali	13.964	-5.358	16	Q2464832	Kɛ̀ɛmasina
+Ujar	Ucar, Azerbaijan	40.519	47.654	16	Q646809	Уджары
+Svetogorsk	Leningradskaya Oblast', Russia	61.112	28.863	16	Q15306
+Gornyak	Altai Krai, Russia	50.995	81.467	16	Q134493	Горняк
+Udachny	Sakha, Russia	66.43	112.402	15	Q196792	Удачный|Удачнай
+Schwyz	Switzerland	47.021	8.654	15		Svitto|Sviz
+Olpad	Gujarat, India	21.336	72.752	14	Q2726258	ઓલપાડ|ओलपाड|ಓಲ್ಪ್ಯಾಡ್|ఓల్పాడ్
+Lalam	Kerala, India	9.717	76.7	8.6	Q6480174	ളാലം
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863	ಛ್ಹುಯಿಖಾದಾನ್

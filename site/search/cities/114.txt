@@ -1,0 +1,1847 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	Baekging|Bak Ging|Bak Ping
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	Bangalore City|Bangalore
+Baghdad	Iraq	33.341	44.401	7216	Q1530	Բաղդադ|Bagdad
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322	青岛市|青岛
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	ᱚᱦᱢᱚᱫᱟᱵᱟᱫᱽ
+Bangkok	Thailand	13.754	100.501	5104	Q1861	Bankok
+Bamako	Mali	12.609	-7.975	4228	Q3703	Bammaco|Bamaku|Bammako|Bàmakɔ
+Buenos Aires	Buenos Aires F.D., Argentina	-34.613	-58.377	2891~	Q1486	Baires
+Baotou	Inner Mongolia, China	40.652	109.844	2762	Q569907
+Baoding	Hebei, China	38.873	115.462	2740	Q58584	Bawding shehiri
+Bazhong	Sichuan, China	31.869	106.744	2713	Q178945
+Salvador	Bahia, Brazil	-12.976	-38.491	2712	Q36947	Baía
+Bandung	West Java, Indonesia	-6.922	107.607	2528	Q10389	Bandoeng
+Baku	Baki, Azerbaijan	40.378	49.892	2351	Q9248	Baky|Բաքու
+Manaus	Amazonas, Brazil	-3.102	-60.025	2220	Q40236	Barra do Rio Negro
+Mbuji-Mayi	East Kasai, Democratic Republic of the Congo	-6.136	23.59	2101	Q319660	Bakwanga
+Beirut	Lebanon	33.893	35.502	1916	Q3820	Bayrūt
+Bayan Nur	Inner Mongolia, China	40.741	107.386	1760	Q571126
+Barcelona	Catalonia, Spain	41.389	2.159	1686	Q1492	Bartzelona
+Baoji	Shaanxi, China	34.368	107.237	1438	Q514796
+Bannu	Khyber Pakhtunkhwa, Pakistan	32.985	70.604	1358	Q806916
+Basrah	Basra, Iraq	30.509	47.78	1327	Q48195	Bassorah|Bassora|Bassra
+Maoming	Guangdong, China	21.666	110.914	1308	Q38927	茂名|茂名市
+Batam	Riau, Indonesia	1.149	104.025	1297	Q10103
+Ra's Bayrut	Beirut, Lebanon	33.9	35.483	1252	Q7294643
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Къазан
+Barquisimeto	Lara, Venezuela	10.065	-69.357	1241	Q4709	Barquisimito
+Barranquilla	Atlántico, Colombia	10.969	-74.781	1206	Q62823	Barrancas de San Nicolás
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	Banares|Banāras
+Fuzhou	Jiangxi, China	27.96	116.333	1090	Q363391	抚州市
+Bandar Lampung	Lampung, Indonesia	-5.429	105.261	1088	Q8156	Bandarlampung
+Dublin	Leinster, Ireland	53.333	-6.249	1024	Q1761	Baile Átha Cliath
+Khartoum North	Khartoum, Sudan	15.649	32.535	1012	Q310114	Bahri
+Bengbu	Anhui, China	32.941	117.361	973	Q360069	Bangbu
+Jerusalem	Israel	31.769	35.216	972	Q1218	Bayt al-Maqdis|Bayt al-Muqaddas
+Baoshan	Yunnan, China	25.116	99.164	936	Q496576
+Bahawalpur	Punjab, Pakistan	29.398	71.675	904	Q318156
+Qom	Qom Province, Iran	34.64	50.876	900	Q170573	قم
+Samarinda	East Kalimantan, Indonesia	-0.492	117.146	865	Q14499	Batoeng Panggol
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	Baru
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430
+Ahvaz	Khuzestan, Iran	31.319	48.684	841	Q170366	Bandar-e Nāşer|Bandar Nāsirī
+Barcelona	Anzoátegui, Venezuela	10.138	-64.688	815	Q391221
+Bangui	Central African Republic	4.361	18.555	812	Q3832
+Tyumen	Tyumen Oblast, Russia	57.152	65.527	768	Q5815	Тĕмен
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026
+Bağcılar	Istanbul, Turkey	41.039	28.857	740	Q746516
+Battagram	Khyber Pakhtunkhwa, Pakistan	34.677	73.023	700	Q3248338	Batgrām|Batgrān|Batagrām
+Balikpapan	East Kalimantan, Indonesia	-1.268	116.829	695	Q14492
+Bauchi	Nigeria	10.31	9.844	694	Q811144
+Banjarmasin	South Kalimantan, Indonesia	-3.32	114.591	658	Q14182	Bandgermasin|Banjermasin|Banyermasin|Bandjermasin|Bandjarmasin|Bandjermassin
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Baston
+Jingmen	Hubei, China	31.034	112.205	633	Q71323	荊門
+Barnaul	Altai Krai, Russia	53.362	83.728	632	Q6014
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Bākhtarān|Bāḫtarān
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	Baunagar
+Sangli	Maharashtra, India	16.854	74.564	601	Q429215	சாங்கலி
+Baltimore	Maryland, United States	39.29	-76.612	586	Q5092	Baltemore Town
+Malacca	Melaka, Malaysia	2.196	102.24	579	Q61089	Bandaraya Melaka
+Bahçelievler	Istanbul, Turkey	41.001	28.863	577	Q788634
+Jammu	Jammu and Kashmir, India	32.735	74.862	576	Q255455	சம்மு
+Balbala	Djibouti	11.562	43.107	554	Q804669
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	Banciao|Banchiao|Banciao District|Ban Ciao|Ban Ciao City
+Selayang Baru Utara	Selangor, Malaysia	3.255	101.667	542	Q2578179
+Pasir Gudang	Johor, Malaysia	1.462	103.905	535	Q1018693	Baxi Gudang
+Beihai	Guangxi, China	21.483	109.115	525	Q210365	Baekhaij
+Rahim Yar Khan	Punjab, Pakistan	28.42	70.303	517	Q989297	Bahim Yar Khan
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	قەشقەر|قەشقەر شەھىرى
+Karol Bagh	Delhi, India	28.651	77.191	505	Q13641055
+Mbandaka	Équateur, Democratic Republic of the Congo	0.049	18.26	455	Q211070	Bandaka
+Bacolod City	Western Visayas, Philippines	10.667	122.95	455	Q5217	Bacoloo City|Bacolod|Baclod City
+Batman	Turkey	37.887	41.132	452	Q159835
+Bắc Giang	Bac Ninh, Vietnam	21.273	106.195	450	Q36736
+Patiala	Punjab, India	30.336	76.392	446	Q208162	पतियाळा
+Basuo	Hainan, China	19.103	108.666	444	Q174123
+Buon Ma Thuot	Dak Lak, Vietnam	12.667	108.038	434	Q33469	Ban Me Thot|Ban-me-Thurt|Ban Mê Thuột|Ban Me Thaut|Ban Me Thnot|Ban Me Thout
+Tel Aviv	Israel	32.081	34.781	433	Q33935	تل أبيب|תל אביב-יפו|תל אביב|تل الربيع|تل أبيب يافا
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	Bandar Kuala Terengganu
+Toyota	Aichi, Japan	35.083	137.15	426	Q201117	豊田|豊田市
+Barra da Tijuca	Rio de Janeiro, Brazil	-22.998	-43.365	421	Q808789
+Bamenda	North-West, Cameroon	5.96	10.146	420	Q528432
+Santos	São Paulo, Brazil	-23.961	-46.334	419	Q81882	Baixada Santista
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	Badhan Firuz
+Ballari	Karnataka, India	15.142	76.924	410	Q429063
+Bengkulu	Indonesia	-3.8	102.266	397	Q8042	Bangkahulu
+Barinas	Venezuela	8.621	-70.231	397	Q695623
+Bauru	São Paulo, Brazil	-22.315	-49.061	393	Q241645
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	Ban Pak Nam
+Bawshar	Muscat, Oman	23.578	58.4	383	Q2892151	Baushar
+Bakersfield	California, United States	35.373	-119.019	374	Q49256	Baker's Field
+Bafoussam	West, Cameroon	5.478	10.418	373	Q799808	Bafusam|Bafousam
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	Bandar-e ‘Abbās
+Bahir Dar	Amhara, Ethiopia	11.594	37.391	350	Q464699	Babardur Georgis|Bāherdār-Giyorgis|Bahar Dar Ghiorghis|Bahar Dar|Bahrdar Giyorgis|Bahrdar Giyergio|Bahr Dar
+Hŭngnam	South Hamgyong, North Korea	39.842	127.632	346	Q224982	흥람
+Damanhur	Beheira, Egypt	31.034	30.468	318	Q328153	Bandar Damanhūr
+Baicheng	Jilin, China	45.618	122.833	317	Q92381
+Bari	Apulia, Italy	41.121	16.87	316~	Q3519
+Muar	Johor, Malaysia	2.044	102.569	315	Q1832744	Bandar Maharani
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	Barddhamān
+Miri	Sarawak, Malaysia	4.399	113.992	301	Q986803	Bandar Miri
+Batikent	Ankara, Turkey	39.968	32.731	300	Q4873407
+Bahía Blanca	Buenos Aires, Argentina	-38.718	-62.265	299	Q54108
+Barasat	West Bengal, India	22.722	88.482	298	Q685315
+Bally	West Bengal, India	22.649	88.341	297	Q601897
+Baiyin	Gansu, China	36.547	104.17	294	Q532981
+Banjarbaru	South Kalimantan, Indonesia	-3.441	114.837	293	Q14181	Bandjarbaru
+Batna	Algeria	35.556	6.174	290	Q338844
+Bac Ninh	Vietnam	21.186	106.076	288	Q33381	Bacht Ninh|Bak Ninh|Bak Nin
+Bathinda	Punjab, India	30.207	74.939	286	Q709319
+Henderson	Nevada, United States	36.04	-114.982	286	Q49267	Basic
+Poltava	Ukraine	49.589	34.554	280	Q156747	Baltavár
+Bab Ezzouar	Algiers, Algeria	36.726	3.183	276	Q59579
+Saugor	Madhya Pradesh, India	23.839	78.739	275	Q1006355	சாகர்
+Bani Suwayf	Beni Suweif, Egypt	29.074	31.098	273	Q394080
+Baguio	Cordillera, Philippines	16.416	120.593	273	Q1822
+Banda Aceh	Aceh, Indonesia	5.542	95.333	268	Q5779	Baiturahman|Banda Atjeh
+Bagerhat	Khulna Division, Bangladesh	22.657	89.791	266	Q13058909	Bāgherhāt
+Jurong Town	Singapore	1.334	103.723	263	Q14439130	Bandar Baharu Jurong
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	Bayan Tala
+Bariadi	Simiyu, Tanzania	-2.8	33.983	261	Q4624506	Bariati
+Baranagar	West Bengal, India	22.641	88.377	260	Q712504	Baranagore|Barahanagore
+Batu Caves	Selangor, Malaysia	3.238	101.682	254	Q687629
+Cox's Bazar	Chittagong, Bangladesh	21.44	92.01	254	Q949746
+Richards Bay	KwaZulu-Natal, South Africa	-28.783	32.038	253	Q1471757
+Bago	Bago Region, Myanmar	17.335	96.481	244	Q800122
+Baruta	Miranda, Venezuela	10.434	-66.876	244	Q3071358
+Puente de Vallecas	Madrid, Spain	40.394	-3.662	244	Q2003054	Barrio Puente de Vallecas
+Bahawalnagar	Punjab, Pakistan	29.998	73.253	242	Q1249932	Bahawatnagar
+Bahawalnagar	Okara, Punjab, Pakistan	30.551	73.391	242	Q1249932
+Balıkesir	Turkey	39.649	27.886	238	Q199723	Balikesr|Balikesri|Bali-Kessir|Balukisu
+Pathein	Ayeyarwady, Myanmar	16.779	94.732	237	Q870103	Bassein
+Kajang	Selangor, Malaysia	2.994	101.789	236	Q1946482	Bandar kajang
+Batumi	Adjara, Georgia	41.641	41.631	236	Q25475	Batum|Բաթում|Batoum
+Jinchang	Gansu, China	38.501	102.194	229	Q532776	Baijiazui
+Ciudad Lineal	Madrid, Spain	40.445	-3.651	228	Q1763694	Barrio Ciudad Lineal
+Baton Rouge	Louisiana, United States	30.443	-91.187	227	Q28218
+Changhua	Taiwan	24.069	120.551	227	Q195215	Bamboo Town
+Batu	East Java, Indonesia	-7.87	112.528	225	Q11434	Batoe
+Ternopil	Ukraine	49.554	25.591	225	Q156743	Тернополь|Тернопіль
+Banja Luka	Srpska, Bosnia and Herzegovina	44.779	17.206	221	Q131127	Banialuca|BanjaLucka
+Chon Buri	Thailand	13.362	100.983	219	Q138589	Bang Pla Soi|Bang Pla Soil|Ban Pla Soi|Baanburaisoi|Ban Pla Sai|Ban Bang Pla Soi
+Barking	England, United Kingdom	51.533	0.083	219	Q377720
+Badalona	Catalonia, Spain	41.45	2.247	218	Q15468
+Taiping	Perak, Malaysia	4.85	100.733	218	Q1011190	Bandar Taiping
+Bade	Taiwan	24.93	121.284	209	Q74052
+Bobruysk	Mogilev, Belarus	53.147	29.205	206	Q207294	Babruysk|Babrujsk
+Bandundu Province	Kwilu, Democratic Republic of the Congo	-3.317	17.381	203	Q736061	Banningville|Bandundu
+Babol	Mazandaran, Iran	36.551	52.679	203	Q605157	Barfrush|Bābul|Bārfurush|Barfarush|Balfrush
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	চাপরা|చాప్రా
+Barishal	Barisal Division, Bangladesh	22.705	90.37	202	Q747840	Barīsal Sadar|Barisāl
+Bandar Sunway	Selangor, Malaysia	3.069	101.607	200	Q4854426
+Balakovo	Saratov Oblast, Russia	52.026	47.797	200	Q104560
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248	சாம்பல்
+Kuala Kubu Baharu	Selangor, Malaysia	3.564	101.658	194	Q684062
+Bago City	Western Visayas, Philippines	10.533	122.833	193	Q628297
+Bayamo	Granma Province, Cuba	20.374	-76.643	193	Q115382
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286	Ban Haad Yai|Ban Hat Yai
+Barrancabermeja	Santander Department, Colombia	7.065	-73.855	191	Q808830
+Pak Kret	Nonthaburi, Thailand	13.912	100.498	190	Q3360716	Ban Pak Kret
+Santa Bárbara d'Oeste	São Paulo, Brazil	-22.754	-47.414	189	Q983747
+Sambalpur	Odisha, India	21.465	83.976	189	Q876483	சம்பல்பூர்
+Labuan Bajo	East Nusa Tenggara, Indonesia	-8.496	119.888	189	Q24881909	Badjo
+Baishan	Jilin, China	41.939	126.42	184	Q92348	Badaojiang
+Tirmiz	Surxondaryo Region, Uzbekistan	37.224	67.278	183	Q491879	Термез|Термиз
+Banha	Qalyubia, Egypt	30.46	31.184	182	Q336966	Bandar Banhā
+Bahraigh	Uttar Pradesh, India	27.574	81.595	182	Q638621	Bahraich|Baharaich
+Barra Mansa	Rio de Janeiro, Brazil	-22.544	-44.171	182	Q808797
+Baharampur	West Bengal, India	24.105	88.252	181	Q633530
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879	Ban Si Racha|Ban Sriracha
+Basel	Basel-City, Switzerland	47.558	7.573	178	Q78	Bâle|Basilea|Basle
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	പത്താൻകോട്ട്
+Badlapur	Maharashtra, India	19.155	73.266	174	Q588612	பத்லாபூர்
+Bayji	Salah ad Din, Iraq	34.929	43.489	174	Q803712	Baiji
+Tlemcen	Algeria	34.878	-1.315	174	Q185134	تلمسان
+Bata	Litoral, Equatorial Guinea	1.864	9.766	173	Q320792
+Izumo	Shimane, Japan	35.367	132.767	173	Q825166	出雲市|出雲
+Isparta	Turkey	37.764	30.552	172	Q171031	Baris
+Barreiras	Bahia, Brazil	-12.153	-44.99	172	Q1384520
+Bao Loc	Lam Dong, Vietnam	11.548	107.808	171	Q35620	Ban Lao
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471
+Temirtau	Karaganda, Kazakhstan	50.052	72.955	171	Q1001104	Темиртау|Теміртау
+Baranovichi	Brest, Belarus	53.133	26.008	170	Q237655	Baranoviche|Baranavichy|Baranowitschi
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	Baroach
+Fatehpur	Uttar Pradesh, India	25.928	80.813	166	Q1525461	பதேபூர்
+Nou Barris	Catalonia, Spain	41.442	2.177	166	Q1641049
+Bushehr	Iran	28.969	50.837	165	Q158928	Bandar Abu Shehr|Bandar Būshehr|Bandar-e Būshehr|Bandar Nādirīya|Bandar-e Būšahr
+Bandar-e Mahshahr	Khuzestan, Iran	30.557	49.189	163	Q605244	Bandar-mashoor|Bandar Ma‘shūr|Bandar-Mashour|Bandar Mah-Shahr|Bandar Ma‘sbur|Bandar Mah Sharh|Bandar Mah Shahr Terminal|Bār Andāz|Bandar-e Ma‘shūr
+Capas	Central Luzon, Philippines	15.331	120.59	163	Q56427	Bayan ng Capas
+Trảng Bàng	Tay Ninh, Vietnam	11.03	106.358	162	Q286486
+Budaun	Uttar Pradesh, India	28.038	79.127	162	Q798839	பதாவுன்
+Baubau	Southeast Sulawesi, Indonesia	-5.463	122.602	161	Q15378	Baoebaoe|Bau-Bau
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565	Batignolles|Batignolles-Monceau
+Batala	Punjab, India	31.809	75.203	159	Q709254
+Bukit Batok New Town	Singapore	1.359	103.764	158	Q2057489
+Perbaungan	North Sumatra, Indonesia	3.568	98.956	157	Q3361933	Baoengar|Baungan|Baoengan
+Batu Pahat	Johor, Malaysia	1.855	102.933	156	Q2891912	Bandar Penggaram
+Bac Lieu	Ca Mau, Vietnam	9.294	105.728	156	Q36142	Bak Lieu|Bac-Lien|Bach Lieu
+Fès al Bali	Fes-Meknes, Morocco	34.07	-4.955	156	Q29080943
+Balurghat	West Bengal, India	25.221	88.777	153	Q633291
+Dingzhou	Hebei, China	38.515	114.987	153	Q645183	定州
+Baqubah	Diyala, Iraq	33.754	44.605	153	Q270821	Baqubeh|Bakuba|Ba’qūba
+Banda	Uttar Pradesh, India	25.478	80.335	152	Q2575623
+Balvanera	Buenos Aires F.D., Argentina	-34.61	-58.398	152	Q805848
+Badajoz	Extremadura, Spain	38.878	-6.971	151	Q15679	Badajos
+Malatia-Sebastia	Yerevan, Armenia	40.174	44.446	150	Q1822985	Բանգլադեշ
+Balashikha	Moscow Oblast, Russia	55.795	37.948	150	Q104557	Balishikha|Balaschicha
+Santipur	West Bengal, India	23.247	88.433	150	Q2035284	சாந்திப்பூர்
+Berrechid	Casablanca-Settat, Morocco	33.266	-7.588	149	Q2191860	Barrechid
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	Bārākpur
+Kamsar	Boké Region, Guinea	10.65	-14.617	148	Q1723411	Bagataye
+Barrie	Ontario, Canada	44.4	-79.666	148	Q34183
+Rafsanjan	Kerman, Iran	30.407	55.994	148	Q575804	Bahrāmābād
+Sasaram	Bihar, India	24.949	84.016	147	Q1949410	சாசாராம்
+Basildon	England, United Kingdom	51.568	0.458	145	Q216649
+Balasore	Odisha, India	21.493	86.933	144	Q641098	Bāleshwar
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440	Bāxīlì
+Basirhat City	West Bengal, India	22.661	88.855	143	Q712515	Basīrhat
+Chas	Jharkhand, India	23.636	86.167	142	Q886561	चास
+Norzagaray	Central Luzon, Philippines	14.911	121.049	141	Q54598	Bayan ng Norzagaray
+Qeładizê	Sulaymaniyah, Iraq	36.183	45.13	141	Q2625858	قەڵادزێ|قەڵادزە
+Batang	Central Java, Indonesia	-6.485	110.708	139	Q3670469
+Barcarena	Pará, Brazil	-1.506	-48.626	139	Q2009595
+Bizerte	Bizerte Governorate, Tunisia	37.274	9.874	138	Q189546	Banzart
+Bilqas	Dakahlia, Egypt	31.215	31.358	137	Q950839	Balqās
+Bacau	Bacău County, Romania	46.567	26.914	136	Q10737004
+Shahreza	Isfahan, Iran	32.009	51.864	135	Q765571	قمشه
+Baturaja	South Sumatra, Indonesia	-4.129	104.167	135	Q4560051	Batoeradja|Baturadja|Batu Radia|Batoerradja
+Bankura	West Bengal, India	23.232	87.072	134	Q1949030
+Patan	Gujarat, India	23.851	72.13	134	Q579702	பதான்
+Barysaw	Minsk, Belarus	54.228	28.505	134	Q19313	Barysaŭ
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Ban Makham Tia|Ban Makham Tir|Bandaun|Ban Dohn|Ban Don
+Al Bab	Aleppo, Syria	36.371	37.516	131	Q310892	Bâb
+Udon Thani	Thailand	17.416	102.786	131	Q816331	Ban Dua Makeng|Ban Ma Keng|Ban Mak Khaeng|Bar Deua Ma Khong
+Bayan Lepas	Penang, Malaysia	5.3	100.261	130	Q4874282
+Baidoa	Bay, Somalia	3.114	43.65	130	Q506578	Baydhabo|Baidabho|Baidabo
+Mandi Bahauddin	Punjab, Pakistan	32.587	73.491	130	Q1252806	Bahauddin
+Bayambang	Ilocos, Philippines	15.813	120.456	130	Q41762	Bayembang
+Bat Yam	Tel Aviv, Israel	32.018	34.75	129	Q208725
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	Bayda|Baida|Balis|Balagrae
+Leiyang	Hunan, China	26.402	112.859	129	Q1025448	耒阳
+Bingoel	Bingöl, Turkey	38.885	40.494	129	Q208472	Badlis
+Buôn Hồ	Dak Lak, Vietnam	12.952	108.296	128	Q10733222	Ban Ho
+Barretos	São Paulo, Brazil	-20.557	-48.568	127	Q1637488
+Bayawan	Central Visayas, Philippines	9.365	122.804	127	Q812113
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576	Ban Hua Hin
+Bălţi	Moldova	47.763	27.929	125	Q37801	Baltsy
+Wuda	Inner Mongolia, China	39.499	106.712	123	Q1341562	Bayinsai
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Batalpashinsk
+Bagé	Rio Grande do Sul, Brazil	-31.331	-54.107	121	Q119140	Bajé
+Satara	Maharashtra, India	17.686	73.993	120	Q581562	சாத்தாரா
+Palm Bay	Florida, United States	28.034	-80.589	120	Q816809
+Battambang	Cambodia	13.103	103.198	119	Q748336	Battamban|Bătdâmbâng
+Barshi	Maharashtra, India	18.235	75.693	119	Q708645	Bārsi
+Bắc Quang	Tuyen Quang, Vietnam	22.483	104.867	119	Q2719004	Ban Quong|Bac Kwang|Bac Quong|Bak Kang|Ban Kwang
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885	Bandar Pahlevi|Bandar-e Pahlavī|Bandar Pahlavi
+Bama	Borno State, Nigeria	11.521	13.69	118	Q3331583
+Baran	Rajasthan, India	25.1	76.517	118	Q1816726
+Handa	Aichi, Japan	34.883	136.933	118	Q463171	半田市|半田
+Badin	Sindh, Pakistan	24.656	68.837	117	Q2625289
+Banfora	Cascades Region, Burkina Faso	10.641	-4.753	117	Q639674
+Los Baños	Calabarzon, Philippines	14.17	121.242	117	Q69793
+Baripada	Odisha, India	21.935	86.729	117	Q712356
+Barnala	Punjab, India	30.375	75.549	116	Q711996
+Pattaya	Chon Buri, Thailand	12.933	100.883	116	Q170919	Ban Hat Phatthaya (2)|Ban Phatthaya
+Bani Mazar	Minya, Egypt	28.495	30.805	116	Q951324
+Baidyabati	West Bengal, India	22.785	88.326	116	Q625394
+Basti	Uttar Pradesh, India	26.788	82.716	115	Q2574579
+Balkh	Afghanistan	36.756	66.897	115	Q182159	Bactra|Bactresh|Balhika|Bazirabad|Bamik|Bākhtar|Balx
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	ขอนแก่น
+Chililabombwe	Copperbelt, Zambia	-12.365	27.823	114	Q993200	Bancroft
+Bagram	Parwan, Afghanistan	34.967	69.265	113	Q814388
+Bagaha	Pashchim Champaran, Bihar, India	27.099	84.09	113	Q590593
+Ballarat	Victoria, Australia	-37.566	143.85	112	Q17856	Ballaarat
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	Bagalakote
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612
+Beau Bassin-Rose Hill	Plaines Wilhems, Mauritius	-20.233	57.466	111	Q813337
+Bayugan	Caraga, Philippines	8.756	125.767	110	Q1694
+Baneh	Kurdistan Province, Iran	35.998	45.885	110	Q643430	Bane
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664	Baghela|Baghailah
+Bataysk	Rostov, Russia	47.137	39.757	110	Q104649
+Balombo	Benguela, Angola	-12.354	14.772	109	Q805495
+Thunder Bay	Ontario, Canada	48.382	-89.25	109	Q34116
+Baia Mare	Maramureş, Romania	47.657	23.568	109	Q185280	Baja Mare
+Bansberia	West Bengal, India	22.954	88.401	108	Q622607	Bānsbāria
+Baghlan	Afghanistan	36.131	68.708	108	Q732879	Baghlin|Bagolaggo|Baglan
+Baía Farta	Benguela, Angola	-12.604	13.197	108	Q812706	Bahia Farta
+Bacabal	Maranhão, Brazil	-4.232	-44.782	108	Q1807313
+Basingstoke	England, United Kingdom	51.262	-1.087	108	Q810196
+Bandırma	Balıkesir, Turkey	40.352	27.977	108	Q214651	Banderma
+Bagong Silangan	National Capital Region, Philippines	14.706	121.108	107	Q4842071
+Baharestan	Isfahan, Iran	32.488	51.773	106	Q430773	Bahristān
+Ba Đồn	Quang Tri, Vietnam	17.754	106.424	106	Q2200829	Ba GJon
+Balsas	Maranhão, Brazil	-7.532	-46.036	106	Q1813001
+Derbent	Dagestan, Russia	42.066	48.288	106	Q131416	Темыркъалэ
+Bhairab Bazar	Dhaka Division, Bangladesh	24.052	90.976	105	Q21746018
+Baraki	Algiers, Algeria	36.667	3.096	105	Q2736044
+Green Bay	Wisconsin, United States	44.519	-88.02	105	Q47430
+Moratalaz	Madrid, Spain	40.407	-3.649	105	Q2076109	Barrio Moratalaz
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	Badnúr
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	يېڭىشەھەر
+Bath	England, United Kingdom	51.375	-2.362	102	Q22889
+Ngã Bảy	Can Tho City, Vietnam	9.814	105.821	101	Q10800290
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308
+Barra do Piraí	Rio de Janeiro, Brazil	-22.47	-43.826	101	Q1750175	Barra do Pirahy|Barra do Parai
+Yên Bái	Lao Cai, Vietnam	21.723	104.911	101	Q26019
+Puerto Barrios	Izabal Department, Guatemala	15.727	-88.598	101	Q991400
+Barakaldo	Basque Country, Spain	43.296	-2.988	100	Q487801	Baracaldo
+Raja Jang	Punjab, Pakistan	31.221	74.255	100	Q7285457	Baja Jang
+Bam	Kerman, Iran	29.106	58.357	99	Q106636
+Balangir	Odisha, India	20.704	83.49	98	Q632816
+Barika	Batna, Algeria	35.389	5.366	98	Q648253
+Balashov	Saratov Oblast, Russia	51.551	43.171	98	Q104564	Balachov|Balaschow
+Shamli	Uttar Pradesh, India	29.45	77.31	98	Q2450994	சாம்லி
+Chalisgaon	Maharashtra, India	20.458	75.016	98	Q858598	চালিশগাঁও|ચાળીસગાંવ|चालीसगाँव|ಚಾಲಿಸ್ಗಾವ್|चाळीसगाव|చాలిస్ గావ్
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	تلشیری
+Bekobod	Tashkent Region, Uzbekistan	40.221	69.27	97	Q815053	Bagevat
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	يِسوج
+Barmer	Rajasthan, India	25.746	71.392	96	Q808365
+Sardarshahar	Rajasthan, India	28.441	74.491	96	Q2718805	சார்தர்ஷஹார்
+Sahebganj	Jharkhand, India	25.244	87.635	96	Q2341439	சாஹெப்கஞ்
+Sanand	Gujarat, India	22.992	72.382	96	Q2228906	சாணான்ட்
+San Carlos de Bariloche	Rio Negro, Argentina	-41.146	-71.308	95	Q47772	Bariloche
+Yala	Thailand	6.54	101.281	94	Q1207083	Ban Yala
+Baraut	Uttar Pradesh, India	29.102	77.263	94	Q708505
+Kalibo	Western Visayas, Philippines	11.709	122.365	93	Q7206210	Banwa it Kalibo
+Bafra	Samsun, Turkey	41.568	35.903	93	Q799805
+Fatehpur	Rajasthan, India	27.995	74.956	93	Q2720811	பதேபூர்
+Ballarpur	Maharashtra, India	19.847	79.346	92	Q633427	Ballālpur
+Banga	Province of South Cotabato, Soccsksargen, Philippines	6.424	124.776	92	Q173870
+Al Badrashayn	Giza, Egypt	29.85	31.267	91	Q4165238	Badrashên
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	சாதோல்
+Bais	Central Visayas, Philippines	9.591	123.123	88	Q628590
+Balkanabat	Balkan, Turkmenistan	39.511	54.367	88	Q199762
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350	bajakhana
+Batticaloa	Eastern Province, Sri Lanka	7.71	81.692	87	Q810963	Batticoloa|Battikaloa
+Volos	Thessaly, Greece	39.369	22.948	86	Q200036	Βόλος
+Bangil	East Java, Indonesia	-7.599	112.819	86	Q9296802
+Barauni	Begusarai, Bihar, India	25.475	85.968	85	Q4858518	Barani|Bāruni
+Balaghat	Madhya Pradesh, India	21.816	80.188	84	Q640943
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461	Barrage
+Bambari	Ouaka, Central African Republic	5.768	20.676	83	Q805946
+Malapatan	Soccsksargen, Philippines	5.969	125.289	83	Q174457	Bayan ng Malapatan
+Bagamoyo	Pwani, Tanzania	-6.442	38.904	82	Q799843	Bagamojo
+Pagbilao	Calabarzon, Philippines	13.967	121.698	82	Q103971	Bayan ng Pagbilao
+Bartın	Turkey	41.636	32.337	82	Q211805	Bartan|Bartheni
+Barka'	Al Batinah South, Oman	23.679	57.886	82	Q808238
+Balqash	Karaganda, Kazakhstan	46.845	74.982	81	Q805515	Balkhash
+Baudhuinville	Tanganyika, Democratic Republic of the Congo	-7.084	29.737	81	Q1986207	Baudouinville
+Doğubayazıt	Ağrı, Turkey	39.547	44.084	81	Q849535	Bajesid|Bayazit|Baīazid|Bajasid|Bayazid|Bajaset|Bayezid|Bazîd
+São Miguel	São Paulo, Brazil	-23.494	-46.432	81~	Q7665638	Baquirivu
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	Baragarh
+Bakhmut	Donetsk, Ukraine	48.594	37.999	80	Q706857	Bahmut
+Zrenjanin	Vojvodina, Serbia	45.384	20.382	80	Q201125
+Bhadohi	Uttar Pradesh, India	25.395	82.57	79	Q759217	பதோகி
+Washim	Maharashtra, India	20.111	77.133	78	Q2299018	Băsim
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617
+Kambar	Sindh, Pakistan	27.588	68.001	77	Q921577	قمبر
+Barracas	Buenos Aires F.D., Argentina	-34.65	-58.383	77	Q680964
+Balrampur	Uttar Pradesh, India	27.429	82.185	77	Q612328
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	Bāramūla
+Surman	Az Zawiyah, Libya	32.757	12.572	77	Q2075535	Baladīyat Şurmān
+Baldwin Park	California, United States	34.085	-117.961	77	Q804878
+Kundla	Gujarat, India	21.342	71.306	77	Q2734216	சாவர்குண்டலா
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Banstadt
+Badagara	Kerala, India	11.598	75.581	76	Q2283340
+Bawku	Upper East, Ghana	11.059	-0.242	76	Q812036
+Basoko	Tshopo, Democratic Republic of the Congo	1.239	23.616	76	Q1101913
+Baytown	Texas, United States	29.735	-94.977	76	Q812646
+Babahoyo	Los Ríos, Ecuador	-1.805	-79.525	76	Q797568	Babahoya
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Ban That Choeng Chum
+Battersea	England, United Kingdom	51.475	-0.155	76	Q1138912
+Battaramulla South	Western Province, Sri Lanka	6.896	79.918	76	Q4869689	Battaramulla|பத்தரமுல்லை
+Basyun	Gharbia, Egypt	30.94	30.813	75	Q1072210
+Banská Bystrica	Banská Bystrica Region, Slovakia	48.739	19.149	75	Q144983
+Balotra	Rajasthan, India	25.832	72.24	74	Q638695
+Bosaso	Bari, Somalia	11.284	49.182	74	Q331556	Bandar Kassim|Bandar Qasim
+Bafia	Centre, Cameroon	4.75	11.233	74	Q799790
+Gbadolite	Nord-Ubangi, Democratic Republic of the Congo	4.279	21.003	74	Q833866	Badolite|Bado
+Bawana	Delhi, India	28.798	77.034	74	Q760346
+Al Buraymi	Al Buraimi, Oman	24.251	55.793	74	Q166427	Baraimi
+Chandpur	Uttar Pradesh, India	29.135	78.272	74	Q861597	चांदपुर
+Bat Khela	Khyber Pakhtunkhwa, Pakistan	34.618	71.972	74	Q2582559	Batkhel
+Balanga	Central Luzon, Philippines	14.676	120.536	73	Q1719
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	Ban Krathum Baen|Ban Talat Kathum Baen
+Tala	Monufia, Egypt	30.68	30.944	73	Q7678737	تلا
+Le Bardo	Tunis Governorate, Tunisia	36.811	10.135	72	Q27263	Bārdaw|Bardo|Bārdū
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	চান্নপত্তন|ચાનાપટના
+Barnsley	England, United Kingdom	53.55	-1.483	71	Q54212
+Zelenogorsk	Krasnoyarsk Krai, Russia	56.109	94.587	71	Q59704	Barga
+Bapatla	Andhra Pradesh, India	15.904	80.467	71	Q633274
+Buenavista	Caraga, Philippines	8.977	125.409	71	Q627390	Bayan ng Buenavista
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838
+Palani	Tamil Nadu, India	10.45	77.521	70	Q298706	பழனி|പഴനി
+Bayramaly	Mary, Turkmenistan	37.619	62.167	70	Q812715	Bairam Ali|Bayram-Ali|Bahrām Ali
+Mauban	Calabarzon, Philippines	14.191	121.731	70	Q103952	Bayan ng Mauban
+Chamrajnagar	Karnataka, India	11.923	76.939	70	Q2747508	ಚಾಮರಾಜನಗರ|चामराजनगर|চামরাজনগর|ચામરાજનગર|ਚਾਮਰਾਜਨਗਰ|சாமராசநகர்|చామరాజనగర్
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521
+Chaibasa	Jharkhand, India	22.55	85.802	70	Q532883	चाईबासा|চাইবাসা|ଚାଇବାସା|சாய்பாசா
+Dobrich	Bulgaria	43.565	27.831	69	Q168668	Bazargic
+Kampung Baru Balakong	Selangor, Malaysia	3.029	101.747	69	Q279392	Balakong
+Bargny	Dakar, Senegal	14.697	-17.23	69	Q2884475
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Теодосія
+Al Balyana	Sohag, Egypt	26.236	32.004	68	Q2210877	Balyana
+Barberton	Mpumalanga, South Africa	-25.788	31.053	68	Q807828
+Samastipur	Bihar, India	25.862	85.78	68	Q1925191	சமஸ்திபூர்
+Baladruz	Diyala, Iraq	33.696	45.078	68	Q804598
+Banepa	Bagmati Province, Nepal	27.633	85.522	68	Q1760422
+Tejen	Ahal, Turkmenistan	37.383	60.505	67	Q1983850	Теджен
+Babati	Manyara, Tanzania	-4.217	35.75	67	Q276746
+City of Isabela	Autonomous Region in Muslim Mindanao, Philippines	6.704	121.971	67	Q1710	Basilan City|Basilan
+Bakıxanov	Baki, Azerbaijan	40.419	49.967	67	Q3299602	Bakikhanov
+North Little Rock	Arkansas, United States	34.77	-92.267	67	Q79902	Barling Cross
+Bayside	New York, United States	40.768	-73.777	66	Q2892339	Bay Side
+Bayonne	New Jersey, United States	40.669	-74.114	66	Q812589
+Ladnu	Rajasthan, India	27.653	74.4	66	Q2238743	லட்னு
+Baqershahr	Tehran, Iran	35.532	51.405	65	Q1776179	Bāqerābād|Bāqerābād-e Bāqerof
+Bazarak	Panjshir, Afghanistan	35.313	69.515	65	Q1982148
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	Bāzār-e Khulm
+Bandar Seri Begawan	Brunei-Muara, Brunei	4.89	114.94	64	Q9279
+Bantul	Yogyakarta, Indonesia	-7.888	110.329	64	Q25094042	Bantoel
+Baheri	Uttar Pradesh, India	28.774	79.497	64	Q625710
+Newtownabbey	Northern Ireland, United Kingdom	54.66	-5.909	64	Q918947	Baile na Mainistreach
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Ban Mi Chai
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Ban Tachin|Ban Maha Chai
+Tetovo	North Macedonia	42.01	20.971	63	Q157024	Тетово
+Balakhna	Nizhny Novgorod Oblast, Russia	56.49	43.601	63	Q104559
+Baoqing	Heilongjiang, China	46.325	132.19	63	Q807075	Baotsin
+Bari	Rajasthan, India	26.647	77.616	63~	Q707848
+Bamyan	Afghanistan	34.822	67.827	62	Q214495	Bamian|Bamiyan|Bamion
+Bassar	Kara, Togo	9.25	0.782	62	Q810474
+Beja	Béja Governorate, Tunisia	36.726	9.182	62~	Q814982	Bājah
+Barh	Bihar, India	25.483	85.709	61	Q709313
+Banfield	Buenos Aires, Argentina	-34.746	-58.394	61	Q591791
+Bangor	Northern Ireland, United Kingdom	54.661	-5.668	61	Q806551
+Buluan	Autonomous Region in Muslim Mindanao, Philippines	6.72	124.802	61	Q212280	Bayan ng Buluan
+Bardoli	Gujarat, India	21.123	73.112	61	Q712003	Bardoti
+Langzhong	Sichuan, China	31.55	105.994	61	Q1200170	Baoning
+Bandar-e Kangan	Bushehr, Iran	27.834	52.063	60	Q862332
+Bambang	Cagayan Valley, Philippines	16.387	121.107	60	Q51479
+Bangaon	Bihar, India	25.867	86.512	60	Q5266882
+Balagtas	Central Luzon, Philippines	14.817	120.867	60	Q54553
+Baimajing	Hainan, China	19.712	109.218	60	Q4848510
+Bartlett	Tennessee, United States	35.205	-89.874	59	Q809451
+Barkam	Sichuan, China	31.901	102.221	58	Q808243
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Ban Hin Tang
+Jhargram	West Bengal, India	22.454	86.995	58	Q2287060	சார்கிராம்
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Ban Tha Hin
+Bando	Ibaraki, Japan	36.07	139.867	57	Q583931
+Tilhar	Uttar Pradesh, India	27.963	79.738	57	Q2551283	تلہر
+Bayt Lahya	Gaza Strip, Palestinian Territory	31.546	34.495	57	Q803986	Bayt Lāhiya|Bayt Lāhiyah
+Baden-Baden	Baden-Wurttemberg, Germany	48.761	8.24	57	Q4100
+Barbil	Kendujhar, Odisha, India	22.112	85.387	57	Q708828	Barabil|Bada Barabīl
+Livingston	Scotland, United Kingdom	55.903	-3.523	57	Q848287	Baile Lèibhinn
+Talegaon Dabhade	Maharashtra, India	18.735	73.676	56	Q2719127	تلے گاؤں دھباڑے
+Charkhi Dadri	Haryana, India	28.592	76.272	56	Q888946	চারখি দাদরি
+Bankra	West Bengal, India	22.603	88.278	56	Q637079
+Barabai	South Kalimantan, Indonesia	-2.583	115.383	56	Q2361905
+Chumphon	Thailand	10.496	99.18	56	Q637500	ชุมพร
+Barwani	Madhya Pradesh, India	22.032	74.9	56	Q809660
+Vyaz'ma	Smolensk Oblast, Russia	55.21	34.297	56	Q102307	Вязьма
+Barrow in Furness	England, United Kingdom	54.111	-3.228	55	Q671892	Barrow
+Beledweyne	Hiiraan, Somalia	4.736	45.204	55	Q815370	Bālad Weyn
+Challakere	Karnataka, India	14.318	76.652	55	Q2340109	চাল্লকেরে|சாளக்கெரி|ચાલાકેર
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Ban Neur
+Bhamo	Kachin State, Myanmar	24.253	97.234	55	Q854791	Banmaw|Banmo
+Barry	Wales, United Kingdom	51.4	-3.284	55	Q809009
+Bafang	West, Cameroon	5.157	10.177	55	Q667828
+Hamilton	Scotland, United Kingdom	55.767	-4.033	54~	Q4131	Baile Hamaltan
+Meikle Earnock	Scotland, United Kingdom	55.75	-4.033	54	Q6810058	Baile Hamaltan
+Bandarban	Chittagong, Bangladesh	22.195	92.219	54	Q806261	Bardarban
+Baramati	Maharashtra, India	18.152	74.578	54	Q712015
+Bahla'	Ad Dakhiliyah, Oman	22.979	57.305	54	Q1408909
+Samana	Punjab, India	30.154	76.199	54~	Q520197	சாமானா
+Bangassou	Mbomou, Central African Republic	4.741	22.818	54	Q806478	Bangasu|Bangassu
+Bandar-e Torkaman	Golestan, Iran	36.901	54.072	54	Q643394	Bandar-e Torkeman|Bandar Shāh|Bandar-e Torkman|Bandar-e Shāh
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Ban Tha Phi Liang
+Laxmangarh	Rajasthan, India	27.823	75.028	53	Q2237414	லட்சுமன்கர்ஹ்
+Baruipur	West Bengal, India	22.365	88.433	53	Q708616
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	Bandar-e-Gonāveh|Bandar-e Ganāveh|Bandar Ganāveh
+Kota Tinggi	Johor, Malaysia	1.738	103.9	53	Q935184	Bandar Kota Tinggi
+Bau	Sarawak, Malaysia	1.417	110.15	53	Q3268524
+Chake Chake	Pemba South, Tanzania	-5.246	39.767	52	Q993159	تشاكي تشاكي
+Battle Creek	Michigan, United States	42.317	-85.178	52	Q810998
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Ban Lat|Ban Talat|Ban Khlong Khleng
+Changanassery	Kerala, India	9.442	76.536	51	Q889300	ચાંગાનાસેરી|चांगनाशेरी|ଚାଙ୍ଗାନାସେରି
+El Nido	Mimaropa, Philippines	11.186	119.396	51	Q111483	Bacuit
+Baltim	Kafr el-Sheikh, Egypt	31.556	31.089	51	Q2510445
+Barranqueras	Chaco, Argentina	-27.481	-58.939	51	Q2885504
+Saluru	Andhra Pradesh, India	18.517	83.205	50	Q2563482	சாலூர்
+Balayan	Calabarzon, Philippines	13.937	120.732	50	Q59252
+Bhadrachalam	Telangana, India	17.668	80.889	50	Q759204	பத்ராச்சலம்
+Alba Iulia	Alba County, Romania	46.067	23.583	50	Q16897566	Bălgrad
+Arao	Kumamoto, Japan	32.979	130.446	50		アラオ
+Asakusa	Tokyo, Japan	35.717	139.796	50	Q720644	あさくさ
+Ba Dinh	Hanoi, Vietnam	21.037	105.836	50
+Ba Vì	Hanoi, Vietnam	21.083	105.383	50
+Babamba	Tshopo, Democratic Republic of the Congo	0.183	27.483	50
+Babila	Rif-dimashq, Syria	33.471	36.331	50		Bāb Bīlā
+Babu	Guangxi, China	24.417	111.517	50	Q28804356
+Babushkin	Moscow, Russia	55.869	37.73	50	Q4074570
+Bach Mai	Hanoi, Vietnam	20.983	105.833	50
+Bachuan	Chongqing, China	29.849	106.05	50
+Bacoor	Calabarzon, Philippines	14.459	120.939	50		Bakoor
+Bad Homburg vor der Höhe	Hesse, Germany	50.227	8.618	50		Bad Homburg|Bad Homburg v.d. Höhe|Bad Homburg vor der Hoehe
+Bad Salzuflen	North Rhine-Westphalia, Germany	52.086	8.744	50
+Baekrajan	Central Java, Indonesia	-6.767	110.854	50	Q25016421	Bae
+Bagaha	Gaya, Bihar, India	24.529	85.06	50	Q26791607
+Bagbera	Jharkhand, India	22.759	86.19	50	Q637774
+Bageqi	Xinjiang, China	37.141	79.835	50
+Bagheria	Sicily, Italy	38.079	13.512	50	Q30022490
+Baghestan	Tehran, Iran	35.647	51.134	50
+Bagong Barrio	National Capital Region, Philippines	14.666	120.993	50
+Bagong Silang	National Capital Region, Philippines	14.778	121.045	50
+Baharkah	Erbil, Iraq	36.316	44.035	50		Bahirka|Bahirkah|Barkah
+Baicheng	Shandong, China	36.327	119.779	50
+Baidi	Chongqing, China	31.058	109.591	50	Q803707
+Baihecun	Guangxi, China	22.113	107.236	50	Q28804364
+Baijiantan	Xinjiang, China	45.693	85.139	50	Q65307847
+Baikonur	Kazakhstan	45.617	63.317	50		Baykonur
+Bailundo	Malanje, Angola	-9.575	15.994	50
+Baiquan	Heilongjiang, China	47.607	126.082	50	Q11077346
+Bairro Militar	Bissau, Guinea-Bissau	11.875	-15.616	50
+Bairro Parque Nossa Senhora do Carmo	São Paulo, Brazil	-23.406	-46.316	50
+Bairro da Penha	São Paulo, Brazil	-23.368	-46.311	50
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	Baicheng Jiedao|Baksaek
+Baisha	Guangxi, China	21.717	109.683	50
+Baisha	Chongqing, China	29.062	106.119	50
+Baishishan	Jilin, China	43.583	127.567	50	Q28809198
+Baixi	Sichuan, China	28.7	104.549	50
+Bai’anba	Chongqing, China	30.763	108.437	50	Q13657589
+Bajos de Haina	San Cristóbal, Dominican Republic	18.415	-70.033	50	Q23778911	Bajos de Jaina
+Baki	Central Java, Indonesia	-7.613	110.784	50~	Q25016477
+Bakwa	Haut-Uele, Democratic Republic of the Congo	4.126	27.395	50		Babwa
+Balai Pungut	Riau, Indonesia	1.059	101.291	50	Q25015779	Balaipoengoet
+Balanbale	Galguduud, Somalia	5.769	45.763	50		Balanballe|Balanbal|Balan-bale|Balan-balle
+Balcón de la Lisa	Havana, Cuba	23.053	-82.448	50
+Baliuag	Central Luzon, Philippines	14.955	120.897	50		Baliwag
+Baljurashi	Al Bahah Region, Saudi Arabia	19.859	41.557	50	Q97291158	Baljurshī|Baljarshī
+Balneário Camboriú	Santa Catarina, Brazil	-26.991	-48.635	50	Q31859429	Balneário
+Bamban	Central Luzon, Philippines	15.274	120.567	50
+Bamberg	Bavaria, Germany	49.899	10.901	50	Q117757823
+Ban I Chang	Ratchaburi, Thailand	13.711	99.896	50		Ban Ichang
+Ban Khlong Prawet	Bangkok, Thailand	13.719	100.681	50
+Ban Khoan	Bokeo, Laos	20.35	100.09	50		Ban Kwan
+Ban Ko Sire	Phuket, Thailand	7.887	98.426	50		Ban Sire
+Ban Lak Song	Bangkok, Thailand	13.689	100.398	50
+Ban Lam Luk Ka	Pathum Thani, Thailand	13.977	100.778	50
+Ban Mai	Songkhla, Thailand	7.204	100.545	50
+Ban Pong	Ratchaburi, Thailand	13.816	99.877	50
+Ban Samae Dam	Bangkok, Thailand	13.59	100.387	50		Ban Same Dam
+Ban Tha Kham	Bangkok, Thailand	13.637	100.441	50
+Banan	Chongqing, China	29.379	106.54	50	Q11181469
+Banco Filipino Homes	National Capital Region, Philippines	14.434	121.022	50
+Bandar Bukit Raja	Selangor, Malaysia	3.087	101.433	50
+Bandar Kinrara	Selangor, Malaysia	3.049	101.642	50
+Bandar Labuan	Sabah, Malaysia	5.283	115.254	50
+Bandar Mahkota Cheras	Selangor, Malaysia	3.054	101.798	50
+Bandar Saujana Utama	Selangor, Malaysia	3.207	101.477	50
+Bandar Seri Alam	Johor, Malaysia	1.504	103.875	50
+Bandar Tasik Puteri	Selangor, Malaysia	3.285	101.474	50
+Bandar Utama	Kuala Lumpur, Malaysia	3.148	101.614	50
+Bandar-e Emam Khomeyni	Khuzestan, Iran	30.437	49.103	50	Q772940	Bandare Emm Xomeyni|Bandar Šâhpur|Bandar-e Shahpur|Bandar Shahpur
+Banes	Holguín Province, Cuba	20.961	-75.723	50	Q23804595
+Bang Bon	Bangkok, Thailand	13.662	100.396	50
+Bang Kapi	Bangkok, Thailand	13.765	100.647	50
+Bang Khae	Bangkok, Thailand	13.693	100.408	50
+Bang Khae Nuea	Bangkok, Thailand	13.706	100.389	50
+Bang Khun Thian	Bangkok, Thailand	13.663	100.434	50		Bangkhunthien
+Bang Kruai	Nonthaburi, Thailand	13.805	100.473	50	Q15199204	Bang Yai|Bang Krai|Ban Bang Yai
+Bang Na	Bangkok, Thailand	13.667	100.642	50		Ban Bang Na
+Bang Phlat	Bangkok, Thailand	13.794	100.504	50		Bangprat|Ban Bang Phlat
+Bang Rak	Bangkok, Thailand	13.731	100.524	50
+Bang Sue	Bangkok, Thailand	13.811	100.531	50
+Bang Sue subdistrict	Bangkok, Thailand	13.806	100.531	50
+Bangarda Chhota	Madhya Pradesh, India	22.744	75.814	50
+Bangkalan	East Java, Indonesia	-7.045	112.735	50
+Bangkok Noi	Bangkok, Thailand	13.763	100.478	50
+Bangkok Yai	Bangkok, Thailand	13.723	100.476	50
+Bani Yas City	Abu Dhabi, United Arab Emirates	24.31	54.629	50		Bani Yas
+Banjar	Bali, Indonesia	-8.19	114.968	50	Q25012325	Bandjar
+Banjar	West Java, Indonesia	-7.196	107.431	50	Q25012319	Bandjar
+Banjaran	West Java, Indonesia	-7.045	107.588	50	Q12474375	Bandjaran
+Bantayan	Central Visayas, Philippines	11.168	123.722	50		Banatayan
+Banyuwangi	East Java, Indonesia	-8.232	114.358	50	Q25294318	Banjuwangi|Banjoewangi
+Baní	Peravia, Dominican Republic	18.28	-70.332	50	Q23778952	Banti
+Bao'an	Guangdong, China	22.552	113.883	50
+Bao'an Centre	Guangdong, China	22.58	113.916	50
+Baoshan	Shanghai, China	31.408	121.49	50
+Baoshan	Heilongjiang, China	46.575	131.393	50	Q28831639
+Baoying	Jiangsu, China	33.229	119.309	50	Q28804413
+Baprola	Delhi, India	28.641	77.014	50		Bapraula
+Baranoa	Atlántico, Colombia	10.794	-74.916	50	Q23696558
+Barauni	Begusarai, Bihar, India	25.471	85.976	50
+Barbacena	Minas Gerais, Brazil	-21.226	-43.774	50	Q31859544
+Barbalha	Ceará, Brazil	-7.311	-39.304	50	Q22027282
+Barbil	Kendujhar, Odisha, India	22.102	85.378	50	Q26794010
+Barbosa	Antioquia, Colombia	6.438	-75.331	50	Q23696571
+Bargny Guèdj	Dakar, Senegal	14.687	-17.228	50
+Bargny Ngoude	Dakar, Senegal	14.694	-17.235	50
+Barinitas	Barinas, Venezuela	8.762	-70.412	50	Q2884528
+Bariq	'Asir Region, Saudi Arabia	18.93	41.93	50
+Barletta	Apulia, Italy	41.314	16.282	50	Q49280487
+Barra	Bahia, Brazil	-11.089	-43.142	50	Q22048142
+Barra do Corda	Maranhão, Brazil	-5.506	-45.243	50	Q22027311
+Barra do Dande	Bengo, Angola	-8.472	13.37	50
+Barra do Garças	Mato Grosso, Brazil	-15.89	-52.257	50	Q22067353
+Barreirinhas	Maranhão, Brazil	-2.756	-42.826	50	Q22027330
+Barreiro	Setúbal, Portugal	38.663	-9.072	50	Q31911550
+Barri de Sant Andreu	Catalonia, Spain	41.437	2.19	50
+Barriera di Lanzo	Piedmont, Italy	45.11	7.651	50		Bariera 'd Lans
+Barriera di Milano	Piedmont, Italy	45.092	7.694	50	Q3635186
+Bartolomé Masó	Granma Province, Cuba	20.167	-76.944	50	Q20578273
+Barueri	São Paulo, Brazil	-23.511	-46.876	50	Q31859731
+Bashan	Jiangxi, China	27.768	116.05	50		Baqiu
+Basirpur	Punjab, Pakistan	30.578	73.839	50	Q49345535
+Batac City	Ilocos, Philippines	18.055	120.565	50
+Batangas	Calabarzon, Philippines	13.757	121.058	50
+Batatais	São Paulo, Brazil	-20.891	-47.585	50	Q49345539	Batataes
+Battir	West Bank, Palestinian Territory	31.7	35.117	50
+Bauang	Ilocos, Philippines	16.531	120.333	50
+Bayamón	Puerto Rico	18.399	-66.156	50	Q49281326
+Bayan	Heilongjiang, China	46.076	127.394	50	Q11059076
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Bayinhot|Bayenhot|Bayanhaote Zhen|Bayanhot
+Bayeux	Paraíba, Brazil	-7.125	-34.932	50	Q22027403
+Bayiji	Jiangsu, China	34.267	117.683	50
+Bayreuth	Bavaria, Germany	49.948	11.579	50	Q117804450
+Bañga	Province of South Cotabato, Soccsksargen, Philippines	6.424	124.778	50	Q31493147
+Başakşehir	Istanbul, Turkey	41.106	28.791	50	Q49345654
+Bonao	Monseñor Nouel, Dominican Republic	18.942	-70.411	50	Q23778527	Banao
+Bondowoso	East Java, Indonesia	-7.913	113.821	50	Q24997187	Bandawasa|Bandowoso
+Boyolali	Central Java, Indonesia	-7.533	110.596	50		Bajalili|Bajalali
+Bragança Paulista	São Paulo, Brazil	-22.953	-46.544	50	Q31860328	Baragança
+Bueng Kum	Bangkok, Thailand	13.785	100.67	50		Ban Bueng Kum|Ban Cum
+Bârlad	Vaslui County, Romania	46.232	27.669	50	Q16898617
+Bắc Từ Liêm	Hanoi, Vietnam	21.065	105.747	50
+Cogan	Central Visayas, Philippines	10.593	124.018	50	Q28842444	Bayan ng Carmen
+El Banco	Magdalena Department, Colombia	9.001	-73.976	50	Q23692958	Banco
+El Ejido	Andalusia, Spain	36.776	-2.815	50	Q24009297	Barriada El Ejido
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375	伊梨
+Gwa	Rakhine, Myanmar	17.594	94.58	50		ဂွမြို့|ဂွ
+Harunabad	Punjab, Pakistan	29.612	73.138	50	Q49353453	Badruwāla Mandi
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	定城
+Ichikawa	Chiba, Japan	35.734	139.906	50		市川
+Jinsha	Jiangsu, China	32.09	121.074	50	Q49279051	通州|通州市
+Jose Rizal	Mimaropa, Philippines	8.877	117.504	50		Bayan ng Rizal
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713	Ban Kabin Buri
+Kampong Baharu Cheras Batu Sebelas	Selangor, Malaysia	3.05	101.767	50		Batu 11 Cheras|Batu 11
+Khlong Luang	Pathum Thani, Thailand	14.065	100.646	50	Q11980574	Ban Khlong Song (3)|Bang Wai|Ban Bang Wai
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	Ban Sam Yan|Ban Thang Kwian
+Ko Samui	Surat Thani, Thailand	9.536	99.936	50	Q13025347	Ban Suan Yang|Ban Natawn|Ban Na Dhaun|Ban Naton|Ban Na Thon|Ban Na Thaun
+Laem Chabang	Chon Buri, Thailand	13.088	100.884	50		Ban Laem Chabang
+Lambayong	Soccsksargen, Philippines	6.519	125.044	50	Q31811760	Banwa sang Lambayong|Bayan ng Lambayong
+Mong Kok	Yau Tsim Mong, Hong Kong	22.319	114.171	50	Q1207691	旺角
+Muling	Heilongjiang, China	44.916	130.517	50	Q49278706	Bamiantong
+Na Di	Prachin Buri, Thailand	14.116	101.782	50		Ban Na Di
+Nong Chok	Bangkok, Thailand	13.856	100.862	50		Ban Nong Chok
+Nong Khaem	Bangkok, Thailand	13.706	100.349	50		Ban Nong Khaem
+Nong Prue	Kanchanaburi, Thailand	14.608	99.458	50		Ban Hnong Proe|Ban Nong Pru
+Ongjin	South Hwanghae, North Korea	37.935	125.362	50	Q27244824	Bazan
+Paek'ak	South Pyongan, North Korea	39.463	125.606	50		Baekak
+Pateros	National Capital Region, Philippines	14.544	121.067	50		Bayan ng Pateros
+Phra Phutthabat	Saraburi, Thailand	14.726	100.796	50	Q15310499	Ban Khun Khlon
+Prachantakham	Prachin Buri, Thailand	14.064	101.516	50		Ban Prachantakham|Ban Kob Chae
+Sakai	Fukui, Japan	36.147	136.194	50		坂井
+Santa Cruz de Barahona	Barahona Province, Dominican Republic	18.209	-71.101	50	Q31903246	Barahona
+Sattahip	Chon Buri, Thailand	12.666	100.902	50	Q13025387	Ban Sata Hib|Ban Satahip|Ban Sattahip
+Selong	West Nusa Tenggara, Indonesia	-8.65	116.532	50		Balli
+Settsu	Osaka, Japan	34.778	135.595	50		摂津
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50		Ban Tha Prachum Chon
+Sri Petaling	Kuala Lumpur, Malaysia	3.069	101.69	50		Bandar Baru Sri Petaling
+Talagang	Punjab, Pakistan	33.073	71.932	50		تلہ گنگ
+Talat Yai	Phuket, Thailand	7.885	98.4	50		Ban Talat Yai
+Tekstil’shchiki	Moscow, Russia	55.7	37.743	50		Текстильщики
+Tekstylnyk	Donetsk, Ukraine	47.946	37.698	50		Текстильник
+Thanh Pho Ba Ria	Ho Chi Minh City (HCMC), Vietnam	10.496	107.168	50		Bà Rịa
+Thi Tran Thuan Chau	Sơn La Province, Vietnam	21.438	103.69	50		Ban Dhieng Ly|Bản Chiêng Lý
+Tianguá	Ceará, Brazil	-3.732	-40.992	50	Q22014579	Barracão
+Toli-Toli	Central Sulawesi, Indonesia	1.04	120.818	50		Baru
+Tongzhou	Beijing, China	39.904	116.662	50	Q28795252	通州
+Tuanbao	Hubei, China	30.337	109.135	50	Q10925643	团堡|团堡镇
+Tyoply Stan	Moscow, Russia	55.62	37.493	50	Q39211733	Тёплый Стан
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294	业州
+Yudong	Chongqing, China	29.385	106.519	50	Q11172932	Baxian
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644	சாஹிராபட்
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769	ଚାତ୍ରା|சாற்ற
+Rwamwanja Refugee Camp	Western Region, Uganda	0.348	30.654	50
+Qasr al Qarabulli	Tripoli, Libya	32.745	13.715	50	Q117397	قصر القرهبلي|قصر القربولي
+Baduria	West Bengal, India	22.744	88.787	50	Q585014	பதுரியா
+Chalakudy	Kerala, India	10.301	76.338	50	Q861830	ചാലക്കുടി|চালাকুড়ি|चालकुडी|चाल्ककुडी|சாலக்குடி|చాలకుడి|ಚಾಲಕ್ಕುಡಿ
+Bad Oeynhausen	North Rhine-Westphalia, Germany	52.207	8.804	50	Q798752	Bad Oeyhausen
+Kikuchi	Kumamoto, Japan	32.983	130.817	49	Q911709	菊池市|菊池
+Batouri	East, Cameroon	4.433	14.367	49	Q673185	Baturi
+Cha-am	Phetchaburi, Thailand	12.8	99.967	49	Q927810	Ban Chaam
+Bail-Hongal	Karnataka, India	15.814	74.859	49	Q636552	Bailahongala
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371	Ban Par Chong|Ban Pak Chong
+Barpeta	Assam, India	26.323	91.006	49	Q4128071
+Banbury	England, United Kingdom	52.063	-1.342	49	Q806160
+Bandar Sri Damansara	Selangor, Malaysia	3.19	101.611	49
+Baião	Pará, Brazil	-2.791	-49.672	48	Q22027182
+Banyumas	Central Java, Indonesia	-7.514	109.294	48	Q25012517	Banjoemas|Banjumas
+Baracoa	Guantánamo Province, Cuba	20.348	-74.497	48	Q23804602
+Bangued	Cordillera, Philippines	17.608	120.638	48	Q27995
+Banting	Selangor, Malaysia	2.814	101.502	48	Q1106689
+Bajil	Al Hudaydah, Yemen	15.059	43.287	48	Q5668451	Bāgil|Bâdjil
+Bayombong	Cagayan Valley, Philippines	16.481	121.15	48	Q51480
+Babolsar	Mazandaran, Iran	36.699	52.65	48	Q643187	Bābul Sar
+Bayburt	Bayburt Province, Turkey	40.256	40.223	48	Q211828	Baiburt
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Ban Takua Pa|Ban Yan Yao
+Barras	Piauí, Brazil	-4.244	-42.294	48	Q22027317
+Banyo	Adamaoua, Cameroon	6.75	11.817	48	Q520600	Banjo
+Bakhtiarpur	Patna, Bihar, India	25.456	85.533	48
+Baizi	Chongqing, China	30.094	105.713	48
+Barnstable	Massachusetts, United States	41.7	-70.299	48	Q808535
+Narathiwat	Thailand	6.426	101.823	48	Q535747	Bang Nara|Ban Bangnara
+Balung	East Java, Indonesia	-7.733	113.917	48	Q25012183	Baloeng
+Badulla	Uva Province, Sri Lanka	6.98	81.058	48	Q390096	பதுளை
+Ballia	Bihar, India	25.421	86.314	48	Q4851664	Balia
+Nagykanizsa	Zala County, Hungary	46.453	16.991	47	Q14424	Bagolasánc|Bagola|Bajcsa
+Sri Aman	Sarawak, Malaysia	1.247	111.453	47	Q33487024	Bandar Sri Aman
+Pran Buri	Prachuap Khiri Khan, Thailand	12.385	99.902	47	Q28731267	Ban Pak O Pran
+Rwamagana	Eastern Province, Rwanda	-1.949	30.435	47	Q246139	Rwanagana
+Battipaglia	Campania, Italy	40.609	14.982	47	Q30022665
+Barberena	Santa Rosa Department, Guatemala	14.307	-90.362	47	Q25181972	Barbarena
+Patancheru	Telangana, India	17.533	78.264	47	Q720824	பதஞ்செரு
+Bassila	Donga, Benin	9.008	1.665	47	Q1893077
+Chum Phae	Khon Kaen, Thailand	16.544	102.099	46	Q13025353	Ban Chum Phae|ชุมแพ
+Barranca	Lima region, Peru	-10.75	-77.767	46	Q2582671
+Banstead	England, United Kingdom	51.322	-0.207	46	Q2280322
+Sadao	Songkhla, Thailand	6.639	100.423	46	Q13025392	Ban Sadao
+Batu Gajah	Perak, Malaysia	4.469	101.041	46	Q1917064	Batu Gaah
+Baitao	Chongqing, China	29.551	107.487	46
+Barbigha	Bihar, India	25.217	85.733	46
+Bani 'Ubayd	Minya, Egypt	27.952	30.781	46
+Balfour	Mpumalanga, South Africa	-26.663	28.59	46	Q2188373
+Banka	Bihar, India	24.881	86.923	46	Q1609246
+Guaramirim	Santa Catarina, Brazil	-26.473	-49.003	46	Q22042245	Bananal
+Bauta	Artemisa, Cuba	22.982	-82.548	46	Q23804723
+Bani Walid	Misratah, Libya	31.746	13.984	46	Q244230	قصر بني وليد|قصر ليبيا
+Burhanuddin	Barisal Division, Bangladesh	22.495	90.724	46	Q4099948	Barahānuddin
+Bafq	Yazd Province, Iran	31.604	55.402	45	Q799795
+Barra Velha	Santa Catarina, Brazil	-26.632	-48.685	45	Q22063979
+Champa	Chhattisgarh, India	22.035	82.642	45	Q3666066	চম্পা|சாம்பா|चम्पा|चांपा
+Bangi	Selangor, Malaysia	2.9	101.783	45	Q1755453
+Bac Kan	Thai Nguyen, Vietnam	22.147	105.835	45	Q75700	Bắc Cạn|Bak Kan
+Masuda	Shimane, Japan	34.667	131.85	45	Q753731	益田市|益田
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Baintōmenhashū|Bain Tumen|Bayan Tumen|Bayn-Tumen
+Reino de Bandim	Bissau, Guinea-Bissau	11.85	-15.6	45		Bandim
+Bambanglipuro	Yogyakarta, Indonesia	-7.95	110.283	45	Q25012204
+Bandikui	Rajasthan, India	27.051	76.573	45	Q629203
+Balapur	Maharashtra, India	20.666	76.774	45	Q2315612
+Mae Sot	Tak, Thailand	16.717	98.567	45	Q1015445	Ban Mesod|Ban Me Ramat|Ban Me Sohd|Ban Mae Sot
+Bandar Baharu	Kedah, Malaysia	5.134	100.495	44		Bandar Bahru|Bandar Bharu
+Balcarce	Buenos Aires, Argentina	-37.846	-58.255	44	Q2365352
+Bayonne	New Aquitaine, France	43.493	-1.473	44	Q134674	Baiona
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Кърджали
+Lombard	Illinois, United States	41.88	-88.008	44	Q404610	Babock's Grove
+Bavet	Svay Rieng, Cambodia	11.063	106.136	44	Q1385809
+Bangangté	West, Cameroon	5.141	10.525	44	Q2449186	Banganté
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Badalung
+Barwala	Haryana, India	29.367	75.908	43	Q4865947
+Unnan	Shimane, Japan	35.243	132.9	43		雲南
+Hilo	Hawaii, United States	19.73	-155.091	43	Q216258	Baie de Hilo
+Bad Kreuznach	Rheinland-Pfalz, Germany	49.841	7.867	43	Q31897342
+Warin Chamrap	Ubon Ratchathani, Thailand	15.193	104.863	43	Q13025393	Ban That
+Bakau	Banjul, Gambia	13.478	-16.682	43	Q804275
+Barhiya	Bihar, India	25.288	86.021	43	Q638709	Barahiya
+Baichihe	Shandong, China	36.116	119.533	43
+Bairgania	Bihar, India	26.741	85.273	43	Q622827	Bairāgnia
+Balykchy	Issyk-Kul, Kyrgyzstan	42.46	76.187	43	Q805876
+Limbdi	Gujarat, India	22.565	71.811	43	Q715228	লিম্বদি|ಲಿಂಬ್ಡಿ|लिंबडी|ଲିମ୍ବିଡ଼ି|లింబ్డి
+Basauri	Basque Country, Spain	43.24	-2.886	43	Q765496
+Chavara	Kerala, India	8.967	76.542	43	Q5088466	ಚಾವರ|চাভারা
+Tha Yang	Phetchaburi, Thailand	12.958	99.906	43	Q15212080	Ban Tha Yang
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	Bainang|Bailang Xian
+Barra de São Francisco	Espírito Santo, Brazil	-18.755	-40.891	42	Q22048169
+Baola	Gujarat, India	22.828	72.364	42	Q712407	Bavla
+Baturaden	Central Java, Indonesia	-7.3	109.217	42		Baturraden
+Baardheere	Gedo, Somalia	2.345	42.276	42	Q797499
+Balulang	Northern Mindanao, Philippines	8.445	124.631	42
+Bilajari	Baki, Azerbaijan	40.444	49.806	42	Q2653344	Baku-Baladshary|Baladjary|Baladzhary
+Kearny	New Jersey, United States	40.768	-74.145	42	Q776648	Barbadoes Neck
+Balad	Salah ad Din, Iraq	34.015	44.146	42	Q1029645
+Barreiros	Pernambuco, Brazil	-8.818	-35.186	42	Q22027335
+Bautzen	Saxony, Germany	51.18	14.435	42	Q31906993
+Ban Phaeo	Samut Sakhon, Thailand	13.591	100.107	42		Ban Pheo
+Besni	Adıyaman Province, Turkey	37.693	37.861	42	Q816753	Bahisni
+Cuímba	Zaire, Angola	-6.121	14.621	42	Q1620763	Banza Cuimba
+Barauli	Bihar, India	26.381	84.586	42	Q12440787
+Baghpat	Uttar Pradesh, India	28.945	77.219	42	Q624402	Bagpat
+Bar Bigha	Bihar, India	25.219	85.733	42	Q712433
+Barda	Azerbaijan	40.376	47.126	42	Q842869
+Baihua	Sichuan, China	29.094	104.609	42
+Bang Bua Thong	Nonthaburi, Thailand	13.918	100.424	42	Q15199201
+Bartlett	Illinois, United States	41.995	-88.186	42	Q287459
+Barra dos Coqueiros	Sergipe, Brazil	-10.909	-37.039	42	Q22048173
+Beverly	Massachusetts, United States	42.558	-70.88	41	Q54138	Bass River
+Basankusu	Équateur, Democratic Republic of the Congo	1.221	19.802	41	Q1102117	Basankuzu
+Baisheng	Chongqing, China	29.814	107.393	41	Q13659537	Baijiachang
+Chakan	Maharashtra, India	18.761	73.864	41	Q1020740	চাকান|चाकण
+Nong Khae	Saraburi, Thailand	14.34	100.867	41	Q13025286	Ban Na Roeng
+Bazar-Korgon	Jalal-Abad Region, Kyrgyzstan	41.038	72.746	41	Q1703230	Bazar
+Bastia	Corsica, France	42.702	9.451	41	Q134698
+Rio Real	Bahia, Brazil	-11.485	-37.933	41	Q22034365	Barracão
+Balaka	Southern Region, Malawi	-14.979	34.956	41	Q804607
+Baihe	Chongqing, China	31.263	108.464	41	Q13702316
+Savanur	Karnataka, India	14.973	75.337	41	Q1026882	சாவனுர்
+Kalia	Khulna Division, Bangladesh	23.043	89.631	40	Q4210036	Bara Kālia
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Ban Srimongkhon|Ban Mouk|Ban Si Mongkhon
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	চান্নরায়পত্তন|ચાનારાયાપટના
+Mamatid	Calabarzon, Philippines	14.235	121.159	40	Q31812205	Barangay Mamatid
+Ban Na	Sukhothai, Thailand	17.017	99.733	40
+Bantwal	Karnataka, India	12.89	75.035	40	Q633136	Bantyal|Bartval|Bantvāl
+Ndop	North-West, Cameroon	5.988	10.439	40	Q2450615	Bamunka
+Balzar	Guayas, Ecuador	-1.366	-79.905	40	Q4853169
+Bakhri	Bihar, India	25.599	86.261	40	Q4849387	Bahadurpur
+Ballerup	Capital Region, Denmark	55.732	12.363	40	Q28143	Balleru
+Bandar Tun Hussein Onn	Selangor, Malaysia	3.055	101.759	40
+Bangsar	Kuala Lumpur, Malaysia	3.129	101.67	40
+Nowshahr	Mazandaran, Iran	36.649	51.496	40	Q720381	Bandar-e Now Shahr
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722
+Beni Saf	Aïn Témouchent, Algeria	35.301	-1.382	40	Q80408	Bani Ṣāf
+Baojia	Chongqing, China	29.439	108.313	40	Q10887639
+Bang Lamung	Chon Buri, Thailand	13.047	100.929	40	Q1390973	Ban Na-Glua|Bang La-muang|Ban Na Kloea|Ban Naklua
+Vyatskiye Polyany	Kirov Oblast, Russia	56.229	51.061	40	Q134302	Вятские Поляны
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550	Bachau
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405
+Wichian Buri	Phetchabun, Thailand	15.658	101.106	39	Q13025390	Ban Wichian
+Baishikante	Xinjiang, China	38.46	77.479	39
+Vyazniki	Vladimir Oblast, Russia	56.242	42.149	39	Q134296	Вязники
+Pinamar	Buenos Aires, Argentina	-37.111	-56.865	39	Q517783	Balneario Pinamar
+Higashimatsushima	Miyagi, Japan	38.409	141.179	39	Q511872	ヒガシマツシマ
+Baniyas	Tartus, Syria	35.182	35.949	39	Q263922	Bâniâs|Բանիաս
+Batley	England, United Kingdom	53.703	-1.634	39	Q810847
+Bandar Country Homes	Selangor, Malaysia	3.328	101.531	39
+Khao Saming	Trat, Thailand	12.354	102.434	39		Ban Khao Saming
+Khwaeng Bang Khae	Bangkok, Thailand	13.692	100.404	39		Ban Khlong Bang Kho Lat
+Bagneux	Île-de-France, France	48.796	2.308	39
+Balu	Jiangsu, China	34.189	117.913	39
+Backnang	Baden-Wurttemberg, Germany	48.947	9.437	39	Q31896551
+Beypazarı	Ankara, Turkey	40.167	31.921	39	Q794382	Baibazar
+Barendrecht	South Holland, The Netherlands	51.857	4.535	39	Q204239
+Papaya	Central Luzon, Philippines	15.32	120.836	39	Q55551	Bayan ng Heneral Tinio
+Binalbagan	Western Visayas, Philippines	10.195	122.858	39	Q195243	Banwa sang Binalbagan|Bayan ng Binalbagan
+Bailin	Chongqing, China	28.736	106.46	39	Q11108267	Bai Linchang
+Bayana	Rajasthan, India	26.908	77.29	39	Q760257	Bayaha
+Tallbisah	Homs, Syria	34.841	36.731	38	Q3458895	تلبيسة
+Pathanamthitta	Kerala, India	9.267	76.783	38	Q1025266	പത്തനംതിട്ട|পত্তনমতিট্টা|पतनमतिट्टा|पत्तनम्तिट्टा|பத்தனம்திட்டா|పతనంతిట్ట|ಪತ್ತನಂತಿಟ್ಟ
+Ban Sang	Prachin Buri, Thailand	13.996	101.221	38		Bang Kabao|Ban Bang Kabao
+Barrancas	La Guajira Department, Colombia	10.957	-72.795	38	Q23696586
+Bassano del Grappa	Veneto, Italy	45.767	11.727	38	Q30022648	Bassano
+Khlong Yai	Trat, Thailand	11.777	102.887	38	Q6401844	Ban Khlong Yai
+Chetwayi	Kerala, India	10.529	76.048	38	Q888436	ചാവക്കാട്|চাওঘাট|ચાવાક્કડ|चावक्काड|चावक्कड|சாவக்காடு
+Baniachang	Sylhet Division, Bangladesh	24.519	91.358	38	Q4077313	Baniyachong|Banivachong|Bāniyāchung
+Qaşr-e Qand	Sistan and Baluchestan, Iran	26.248	60.752	38	Q967001	Barqān
+Baja	Bács-Kiskun, Hungary	46.183	18.953	38	Q203344	Baya
+Ksour Essaf	Mahdia Governorate, Tunisia	35.418	10.995	38	Q3141573	قصور الساف
+Mae Chan	Chiang Rai, Thailand	20.147	99.853	38	Q15310472	Bān Mea Jan|Ban Kasa|Bān Gāsa|Ban Mae Chan
+Pathri	Maharashtra, India	19.259	76.434	38	Q2719439	பத்ரி
+Bati	Amhara, Ethiopia	11.192	40.017	38	Q2891356
+Bäherden	Ahal, Turkmenistan	38.436	57.432	38	Q2980062	Bakharden|Baharly|Baeherden
+Banikoara	Alibori, Benin	11.298	2.439	38	Q2200458
+Baksan	Kabardino-Balkariya Republic, Russia	43.684	43.535	38	Q104538	Bakssan
+Bangarmau	Uttar Pradesh, India	26.891	80.211	37	Q607333
+Bayt Hanun	Gaza Strip, Palestinian Territory	31.535	34.536	37	Q74176
+Bambey	Diourbel Region, Senegal	14.701	-16.459	37	Q2881786
+Pandan	Western Visayas, Philippines	11.745	122.1	37		Banwa kang Pandan|Bayan ng Pandan|Banwa sang Pandan|Banwa it Pandan
+Banjul	Gambia	13.453	-16.578	37	Q3726
+Sam Phran	Nakhon Pathom, Thailand	13.727	100.215	37	Q13025385	Ban Sam Phran
+Bantay	Ilocos, Philippines	17.585	120.389	37	Q12825
+Bandipura	Jammu and Kashmir, India	34.417	74.643	37	Q625761	Bandipur|Bandapur|Bandipore
+Bahía de Caráquez	Manabí, Ecuador	-0.6	-80.424	37	Q2749246	Bahia de Caráques
+Sukhothai	Thailand	17.008	99.823	37	Q986737	Ban Thani
+Bahadurganj	Bihar, India	26.262	87.824	37	Q622603
+Babile	Oromiya, Ethiopia	9.226	42.332	37	Q797696	Babilli|Babih
+Bake	Chongqing, China	29.901	107.023	37	Q10892543
+Barra	Campania, Italy	40.843	14.318	37	Q808771
+Kantharalak	Si Sa Ket, Thailand	14.641	104.65	37	Q11980393	Ban Nam Om
+Bartlesville	Oklahoma, United States	36.747	-95.981	37	Q809450
+Temryuk	Krasnodar Krai, Russia	45.269	37.398	37	Q15759	Темрюк
+Bibiani	Western North, Ghana	6.452	-2.316	36	Q4903040	Babianeha
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	Badnagar
+Photharam	Ratchaburi, Thailand	13.692	99.85	36	Q13025414	Ban Photharam
+Bathurst	New South Wales, Australia	-33.417	149.581	36	Q704978
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	Bālā Shahr-e Deh Bārez|Bālā Shahr
+Heunghae	Gyeongsangbuk-do, South Korea	36.109	129.345	36	Q27264645	흥해
+Ban Ang Sila	Chon Buri, Thailand	13.34	100.93	36
+Teykovo	Ivanovo Oblast, Russia	56.859	40.54	36	Q196643	Тейково
+Bad Vilbel	Hesse, Germany	50.179	8.738	36
+Paphos	Pafos, Cyprus	34.777	32.425	36	Q180918	Baf
+Bang Khlo	Bangkok, Thailand	13.699	100.512	36
+San Jose	Bicol Region, Philippines	13.35	123.55	36~	Q31504892	Barangay Oco
+Phichit	Thailand	16.442	100.349	36	Q1365823	Ban Nai Muang
+Det Udom	Ubon Ratchathani, Thailand	14.906	105.078	36	Q15310409	Ban Muang Det|Ban Muang Detudom
+Tuljapur	Maharashtra, India	18.008	76.07	36	Q2724627	تلجاپور
+Ban Phai	Khon Kaen, Thailand	16.06	102.731	36		Ban Keng
+Barpeta Road	Assam, India	26.503	90.969	36	Q712460
+Babina	Uttar Pradesh, India	25.239	78.47	36	Q585789
+Lingasugur	Karnataka, India	16.159	76.522	35	Q46641	লিঙ্গসুগুর|લિંગાસુગુર|लिंगसुगुर|ಲಿಂಗಸೂಗೂರು|ଲିଙ୍ଗସୁଗୁର|லிங்கசுகுர்|లింగసుగూర్
+Baradero	Buenos Aires, Argentina	-33.812	-59.505	35	Q2318528
+Badessa	South Ethiopia Regional State, Ethiopia	6.877	37.936	35	Q91353166
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359	Ban Tha Bau|Ban Tha Bo
+Baturité	Ceará, Brazil	-4.329	-38.885	35	Q22027394
+Iyo	Ehime, Japan	33.751	132.701	35	Q838678	伊予市|伊予
+Moussoro	Barh el Gazel, Chad	13.644	16.49	35	Q2369466	Bahr el Ghazal
+Barneveld	Gelderland, The Netherlands	52.14	5.585	35	Q2001429
+Bukit Kerinchi	Kuala Lumpur, Malaysia	3.106	101.668	35		Bangsar South
+Padre Bernardo	Goiás, Brazil	-15.165	-48.284	35	Q22037037	Barroca
+Baiyang	Chongqing, China	30.816	108.611	35		Bayang|Bayang Zhen
+San Isidro	San José, Costa Rica	9.367	-83.697	35	Q2518620	Barrio Ureña
+Bayview-Hunters Point	California, United States	37.729	-122.381	35
+Kathu	Phuket, Thailand	7.918	98.333	35	Q15629541	Ban Talat Kathu
+Amnat Charoen	Thailand	15.859	104.629	35	Q473674	Ban Bung
+Safidon	Haryana, India	29.406	76.67	35	Q2557947	சாபிடான்
+Rheinfelden	Baden-Wurttemberg, Germany	47.56	7.787	35		Badisch-Rheinfelden
+Bareli	Madhya Pradesh, India	23.004	78.23	35	Q708564	Barell|Baraily
+Salgótarján	Nógrád, Hungary	48.099	19.803	35	Q189769	Baglyasalja
+Barcellona Pozzo di Gotto	Sicily, Italy	38.148	15.215	35	Q42495
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Ban Nakhon Phnom
+Bajitpur	Dhaka Division, Bangladesh	24.216	90.95	35	Q4074953	Bajutpur
+Baltiysk	Kaliningrad Oblast, Russia	54.655	19.909	35	Q5660	Baltiisk|Baltijsk|Baltisk
+Bakhtiarpur	Patna, Bihar, India	25.462	85.532	35	Q622834	Bakhtiyārpur
+Bagasra	Gujarat, India	21.487	70.955	35	Q589286	Bagasara
+Baft	Kerman, Iran	29.233	56.602	35	Q1799624
+Balingen	Baden-Wurttemberg, Germany	48.275	8.855	34	Q31914615
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Ban Nong Bua
+Barra Bonita	São Paulo, Brazil	-22.495	-48.558	34	Q22048157
+Ferdowsiyeh	Tehran, Iran	35.601	51.065	34		Barātābād
+Bayt al Faqih	Al Hudaydah, Yemen	14.516	43.324	34	Q579291	Bait al Faqīh|Bayt al Fakīh al-Saghīr|Bayt al Fakīh Ibn ‘Udjayl|Bayt al-Fakīh
+Bako	South Ethiopia Regional State, Ethiopia	5.783	36.567	34	Q3110186	Baco|Bachio|Baka
+Fatehpur	Bara Banki, Uttar Pradesh, India	27.173	81.211	34	Q1524065	பதேபூர்
+Bay City	Michigan, United States	43.594	-83.889	34	Q746820
+Shahpura	Jaipur, Rajasthan, India	27.391	75.96	34	Q3823232	சாபுரா
+Zuwarah	An Nuqat al Khams, Libya	32.931	12.082	34	Q231167	زُوارة
+Baclaran	Calabarzon, Philippines	14.532	120.994	34
+Haywards Heath	England, United Kingdom	50.998	-0.103	34	Q920646	Baywards Heath
+Bahjoi	Uttar Pradesh, India	28.395	78.627	34	Q632831
+Baboua	Nana-Mambéré, Central African Republic	5.796	14.828	34		Babua
+Barreirinha	Amazonas, Brazil	-2.793	-57.07	34	Q22027327
+Basudevpur	Odisha, India	21.12	86.729	34	Q712632	Bāsudebpur
+Bauan	Calabarzon, Philippines	13.792	121.008	34	Q59272
+Bagh	Azad Kashmir, Pakistan	33.981	73.776	34	Q3321319
+Bay	Calabarzon, Philippines	14.184	121.286	34~	Q63763
+Ban Ratsada	Phuket, Thailand	7.91	98.402	34
+Bagnolet	Île-de-France, France	48.867	2.417	34	Q208943
+Bafatá	Guinea-Bissau	12.166	-14.662	34	Q799788
+Chaksu	Rajasthan, India	26.605	75.948	33	Q861891	चाकसू|চাকসু|சாக்சு|ચાક્સુ
+João Câmara	Rio Grande do Norte, Brazil	-5.537	-35.82	33	Q22021433	Baixa Verde
+Salaya	Gujarat, India	22.31	69.604	33	Q2734222	சாலயா
+Basavan Bagewadi	Karnataka, India	16.573	75.973	33	Q712019	Bāgevādi|Basavana Bāgevādi
+Baocheng	Hainan, China	18.64	109.699	33	Q10887575	Baoting|Baoting Lizu Miaozu Zizhixian
+Bayandai	Xinjiang, China	43.966	81.249	33
+Chanderi	Madhya Pradesh, India	24.713	78.138	33	Q860192	চান্দেরী|ಚಾಂದೇರಿ
+San Kamphaeng	Chiang Mai, Thailand	18.745	99.12	33	Q13025277	Ban San Kamphaeng Luang|Ban San Kamphaeng|Bān San Gampheang
+Badr	Cairo, Egypt	30.136	31.715	33	Q12197650
+Marks	Saratov Oblast, Russia	51.71	46.746	33	Q158357	Baronsk
+Juybar	Mazandaran, Iran	36.641	52.912	33	Q945447	Bāghlū
+Patratu	Jharkhand, India	23.665	85.304	33	Q2465700	पतरातू|ପତ୍ରାଟୁ
+Bairro Novo	Braga, Portugal	41.543	-8.407	33
+Vitória do Mearim	Maranhão, Brazil	-3.462	-44.871	33	Q22011432	Baixo Mearim
+Bamaur	Madhya Pradesh, India	26.339	78.101	33		Banmore
+Babanusah	West Kordofan, Sudan	11.333	27.8	33	Q4116057	Babanusa
+Badarganj	Rangpur Division, Bangladesh	25.674	89.054	33	Q4074931
+Badepalli	Telangana, India	16.755	78.144	33
+Baharak	Badakhshan, Afghanistan	37.003	70.907	33	Q4842442	Barak|Bakharak|Bagorak|Bahāristān
+Bangor	Maine, United States	44.799	-68.773	32	Q327012
+Fairbanks	Alaska, United States	64.838	-147.716	32	Q79638	Barnettes Cache
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797	చాబ్ర
+Bani Suwayf al Jadidah	Red Sea, Egypt	29.033	31.114	32
+Barrinha	São Paulo, Brazil	-21.194	-48.164	32	Q22064843
+San Pawl il-Bahar	Malta	35.951	14.416	32	Q54556713	Baia di San Paolo
+Meerpet	Telangana, India	17.321	78.53	32		Badangpet
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	சாமானியா
+Banigbé	Plateau, Benin	6.648	2.707	32		Banibe
+Barbacha	Béjaïa, Algeria	36.567	4.967	32	Q2214633
+Baliwan	Gansu, China	34.848	105.37	32
+Sattur	Tamil Nadu, India	9.356	77.925	32	Q2229604	சாத்தூர்
+Saswad	Maharashtra, India	18.344	74.031	32	Q2544796	சாஸ்வாட்
+Bandar Nabawan	Sabah, Malaysia	5.039	116.427	32
+Bale Hawassa	South Ethiopia Regional State, Ethiopia	6.919	37.529	32	Q108208234
+Bandjoun	West, Cameroon	5.376	10.413	32	Q2629132
+Dursh Khela	Khyber Pakhtunkhwa, Pakistan	35	72.452	32		Bara Drush Khel|Bar Durshkhela
+Barros Blancos	Canelones, Uruguay	-34.752	-56.003	32	Q808981
+Barnstaple	England, United Kingdom	51.08	-4.058	32	Q808532
+Bariri	São Paulo, Brazil	-22.074	-48.74	32	Q22064847	Bariry
+Barabinsk	Novosibirsk Oblast, Russia	55.351	78.359	32	Q104609
+Bandar	North Sumatra, Indonesia	2.05	99.75	31	Q24821695
+Ajka	Veszprém, Hungary	47.102	17.559	31	Q206872	Bakonygyepes
+Bale Robe	Oromiya, Ethiopia	7.123	40.004	31	Q3434314
+Bagre	Pará, Brazil	-1.9	-50.208	31		Bacre
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	قصر البريقة
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	Bāgh-e Shāh|Bāgh-ī-Shāh
+Baqa el Gharbiya	Haifa, Israel	32.421	35.043	31	Q2916599	Baqa al-Gharbiyah|Bāqa Al-Gharbiyye|Baqa el Garbiyya|Baka-el-Garbiya|Baq’a el Gharbia|Baqa al Gharbiya|Baqa el Garbiyye|Bāqa el Gharbiyya
+Bahau	Negeri Sembilan, Malaysia	2.808	102.405	31	Q2246812
+Bandeirantes	Paraná, Brazil	-23.11	-50.367	31	Q22048104
+Bani Suhayla	Gaza Strip, Palestinian Territory	31.343	34.323	31	Q1983186	Bani Suheila|Banī Suhayl
+General Salipada K. Pendatun	Autonomous Region in Muslim Mindanao, Philippines	6.826	124.722	31		Bayan ng Heneral Salipada K. Pendatun
+Bagru	Rajasthan, India	26.811	75.547	31	Q625695
+Bama	Boucle du Mouhoun, Burkina Faso	12.039	-4.402	31
+Barra do Choça	Bahia, Brazil	-14.881	-40.579	31
+Ban Khlong Bang Sao Thong	Samut Prakan, Thailand	13.642	100.833	31		Ban Bang Sao Thong
+Barbera Del Valles	Catalonia, Spain	41.516	2.125	31	Q23993262
+Yengisar	Xinjiang, China	38.926	76.171	31	Q1023063	يېڭىسار
+Yaring	Pattani, Thailand	6.866	101.369	31	Q12010953	Ban Yamu
+Saratoga	California, United States	37.264	-122.023	31	Q927163	Bank Mills
+Banning	California, United States	33.926	-116.876	31	Q806903
+Badami	Karnataka, India	15.915	75.677	31	Q590751
+Bayanhongor	Bayankhongor, Mongolia	46.194	100.718	31	Q804117
+Banda	Madhya Pradesh, India	24.045	78.961	31	Q13434378
+Baalbek	Baalbek-Hermel Governorate, Lebanon	34.006	36.218	31	Q178835	Ba‘labakk|Ba‘labak|Ba‘albak|Baalbeck|Բաալբեկ
+Baie-Mahault	Guadeloupe	16.267	-61.585	31	Q660165
+Barão de Cocais	Minas Gerais, Brazil	-19.946	-43.487	31	Q22048119
+Bad Hersfeld	Hesse, Germany	50.872	9.709	31
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430	Bashkala
+Baixo Guandu	Espírito Santo, Brazil	-19.519	-41.016	31	Q22064980
+Banamba	Koulikoro, Mali	13.548	-7.448	31	Q572737	Bananba
+Ballwin	Missouri, United States	38.595	-90.546	31	Q805392
+Ban Aranyik	Phitsanulok, Thailand	16.826	100.285	31
+Bandar-e Lengeh	Hormozgan, Iran	26.562	54.884	30	Q388620	Bandar-e-Langeh|Bandar Langeh
+Arrecifes	Buenos Aires, Argentina	-34.063	-60.103	30		Bartolomé Mitre
+Banmankhi Bazar	Bihar, India	25.888	87.194	30
+Bad Nauheim	Hesse, Germany	50.365	8.739	30
+Bakri	Johor, Malaysia	2.044	102.653	30	Q2251637	Bakeri
+Bardejov	Prešov Region, Slovakia	49.292	21.273	30	Q27007	Bártfa|Bartfeld
+Balabanovo	Kaluga Oblast, Russia	55.182	36.661	30	Q104545	Balobanovo|Balabanova
+Bankass	Mopti, Mali	14.078	-3.516	30	Q2616941	Bankas
+Togitsu	Nagasaki, Japan	32.833	129.85	30	Q1205851	時津町
+Barnet	England, United Kingdom	51.65	-0.2	30	Q2884709
+Baddi	Himachal Pradesh, India	30.958	76.791	30	Q462577
+Tallkalakh	Homs, Syria	34.668	36.26	30	Q24341	تل كلخ|تلكلخ
+Betong	Yala, Thailand	5.774	101.072	30	Q2900126	Ban Betong
+Barra do Bugres	Mato Grosso, Brazil	-15.072	-57.181	30	Q22048171	Barra do Rio dos Bugres|Barra Dos Bugres
+Bang Phae	Ratchaburi, Thailand	13.692	99.93	30	Q28574210	Ban Bang Phae|Ban Bang Phae Tai
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170
+Sagwara	Rajasthan, India	23.68	74.02	29	Q2718968	சாகுவாரா
+Bagong Pagasa	National Capital Region, Philippines	14.663	121.033	29	Q31475562	Bagong Pag-asa
+Colwyn Bay	Wales, United Kingdom	53.295	-3.727	29	Q527467	Bae Colwyn
+Shahpura	Bhilwara, Rajasthan, India	25.621	74.925	29	Q3959004	சாபுரா
+Bachhraon	Uttar Pradesh, India	28.927	78.235	29	Q582043
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		Ban Nam Khong
+Basni	Rajasthan, India	27.172	73.645	29	Q712619
+Bethlehem	West Bank, Palestinian Territory	31.705	35.204	29	Q5776	Bayt Laḩm
+Ballymena	Northern Ireland, United Kingdom	54.864	-6.276	29	Q805451
+Gbapleu	Montagnes, Ivory Coast	6.48	-7.165	29		Bapleu
+Itacaré	Bahia, Brazil	-14.279	-38.996	29	Q22042650	Barra do Rio de Contas
+Bahar	Hamadan Province, Iran	34.907	48.441	29	Q888201
+Bah-Bah	Caraga, Philippines	8.607	125.914	29	Q31476198
+Bamba	Gao, Mali	10.383	-7.15	29		Banba
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	Ban Sa Kaeo
+Balapulang	Central Java, Indonesia	-7.049	109.101	28	Q25015804	Balapoelang
+Baikunthpur	Chhattisgarh, India	23.262	82.561	28	Q623920	Baikunthapur
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	Bayan-Ulegey
+Banswada	Telangana, India	18.377	77.88	28	Q3428196
+Bang Bo District	Samut Prakan, Thailand	13.583	100.817	28		Bang Bo
+Voula	Attica, Greece	37.842	23.777	28	Q372378	Βούλα
+Bardaskan	Razavi Khorasan, Iran	35.262	57.971	28	Q4576750	Bardeskan|Badar Askān|Badr Eshkand|Bardeshkand
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	Ban Chamai
+Newton Mearns	Scotland, United Kingdom	55.773	-4.333	28	Q1018543	Baile Ùr na Maoirne
+Ban Chang	Rayong, Thailand	12.725	101.055	28
+Batubulan	Bali, Indonesia	-8.624	115.262	28
+Badr	Beheira, Egypt	30.575	30.711	28
+Sibulan	Central Visayas, Philippines	9.358	123.285	28	Q195106	Bayan ng Sibulan
+Batifa	Duhok, Iraq	37.175	43.012	28	Q3666300	Batūfa|Batufe|Bāţūfah|Batofa
+Baunatal	Hesse, Germany	51.252	9.407	28
+Ban Bang Kadi	Pathum Thani, Thailand	13.999	100.55	28
+Bamor	Madhya Pradesh, India	24.893	78.151	28	Q622611
+Termas de Rio Hondo	Santiago del Estero, Argentina	-27.494	-64.86	28	Q169334	Baños
+Baesweiler	North Rhine-Westphalia, Germany	50.91	6.189	28	Q200894	Basweilen|Bäsweiler
+Bad Neuenahr-Ahrweiler	Rheinland-Pfalz, Germany	50.543	7.111	28	Q31897664
+Nong Phai	Phetchabun, Thailand	15.99	101.062	28	Q20680206	Ban Nong Phai
+Batken	Kyrgyzstan	40.06	70.819	28	Q478031
+Ballitoville	KwaZulu-Natal, South Africa	-29.539	31.214	28	Q31876167
+Barcelos	Amazonas, Brazil	-0.974	-62.927	28	Q22055887	Barcellos
+Baspalli	Telangana, India	17.539	78.364	28		Bachpalle
+Bad Zwischenahn	Lower Saxony, Germany	53.185	8.003	28	Q31898329
+Bali	North-West, Cameroon	5.887	10.012	27~	Q4850827
+Conceição da Barra	Espírito Santo, Brazil	-18.593	-39.732	27	Q22046311	Barra de São Mateus
+Bakhchysaray	Crimea, Ukraine	44.755	33.858	27	Q158604	Bakczysaraj|Bakhchisaray|Bakhehisaray|Bachischissarai|Bachashisarai|Bakhchysarai
+Jardim	Ceará, Brazil	-7.582	-39.283	27		Barra do Jardim
+Balussheri	Kerala, India	11.447	75.829	27		Bālusseri
+Chakapara	West Bengal, India	22.632	88.349	27	Q857735	চাকাপাড়া|चाकापाड़ा
+Bady Bassitt	São Paulo, Brazil	-20.918	-49.445	27	Q22064851	Bady Brassitt|Barboleta
+Badr Ḩunayn	Medina Region, Saudi Arabia	23.783	38.79	27	Q27256	Badr Hunain
+Pathardi	Maharashtra, India	19.173	75.174	27	Q368499	പത്താർടി
+Balneário Piçarras	Santa Catarina, Brazil	-26.764	-48.672	27
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	Banjwīn|Banjiwayn
+Babat	East Java, Indonesia	-7.113	112.164	27	Q25016386	Babad
+Bagepalli	Karnataka, India	13.783	77.797	27	Q633164
+Beit Hanina	West Bank, Palestinian Territory	31.83	35.225	27	Q2919614	Bayt Ḩanīnā
+Back Mountain	Pennsylvania, United States	41.336	-75.996	27	Q1132234
+Ternivka	Dnipropetrovsk, Ukraine	48.527	36.071	27	Q574421	Терновка|Тернівка
+Boysun	Surxondaryo Region, Uzbekistan	38.208	67.207	27	Q609395	Baisun|Baysun|Baisuk|Bajsun
+Baraúna	Rio Grande do Norte, Brazil	-5.08	-37.617	27	Q22027278
+Samba	Jammu and Kashmir, India	32.562	75.12	27	Q2731787	சம்பா
+Zambezi	North-Western, Zambia	-13.543	23.105	27	Q145470	Balovale
+Bafoulabé	Kayes, Mali	13.808	-10.833	27	Q799794	Bafulabe|Báfilabɛn
+Baro	Niger State, Nigeria	8.616	6.418	27	Q3635086	Barbo
+Banmankhi	Bihar, India	25.889	87.194	27	Q4856831	Banmanki
+Chandur	Chandrapur, Maharashtra, India	19.734	79.172	27	Q3666120	চান্দুর
+Tha Muang	Kanchanaburi, Thailand	13.961	99.641	27	Q28735554	Ban Tha Muang
+Babaeski	Kırklareli, Turkey	41.428	27.097	27	Q268619	Babaiatik|Babaatik
+Baloda Bazar	Chhattisgarh, India	21.657	82.161	27	Q625680
+Ron Phibun	Nakhon Si Thammarat, Thailand	8.179	99.854	27	Q13025268	Ban Ron Phibun|Ban Romphi Bull
+Barogo	Plateau-Central, Burkina Faso	12.55	-0.967	27
+Shofirkon Shahri	Bukhara, Uzbekistan	40.12	64.501	27	Q722941	Baumana
+Bongao	Autonomous Region in Muslim Mindanao, Philippines	5.029	119.773	27	Q155195	Bangaw
+Batavia	Illinois, United States	41.85	-88.313	26	Q576876
+Bandiagara	Mopti, Mali	14.35	-3.61	26	Q538753	Bánjagara
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	Barwāh
+Santa Catalina	Central Visayas, Philippines	9.334	122.864	26	Q195074	Bayan ng Santa Catalina
+Bablai	Haryana, India	30.357	76.879	26		Babiyal
+Badagry	Lagos, Nigeria	6.415	2.881	26	Q798812	Badagri
+Taloda	Maharashtra, India	21.561	74.212	26	Q2570716	تلودے
+Bagh-e Malek	Khuzestan, Iran	31.524	49.886	26	Q2620725	Bagh Malek|Bagh-i-Malik
+Baigong Jiedao	Chongqing, China	30.295	108.034	26
+Bay Shore	New York, United States	40.725	-73.245	26	Q384692	Bayshore
+Balakliya	Kharkiv, Ukraine	49.456	36.844	26	Q986263	Balakleya|Balakliia|Bałaklija
+Oktyabr'sk	Samara Oblast, Russia	53.167	48.697	26	Q155818	Batrak Zernosovkhoz|Batraki
+Bambesi	Binshangul Gumuz, Ethiopia	9.75	34.733	26	Q805930	Bambīshī
+Batalha	Piauí, Brazil	-4.025	-42.075	26	Q22027375
+Basi	Ajitgarh, Punjab, India	30.588	76.845	26	Q1191548
+Barberton	Ohio, United States	41.013	-81.605	26	Q807830
+Berber	River Nile, Sudan	18.022	33.983	26	Q375935	Barbar
+Bank Colony	Dhaka Division, Bangladesh	23.844	90.253	26
+Bandar Sri Sendayan	Negeri Sembilan, Malaysia	2.674	101.872	26
+Ban Talat Bueng	Chon Buri, Thailand	13.071	101.003	26		Ban Boeng|Ban Bung
+Baden	Lower Austria, Austria	48.007	16.234	26	Q21879715
+Mashiko	Tochigi, Japan	36.467	140.1	26	Q1346925	益子
+Basi	Rajasthan, India	26.831	76.049	26	Q4868132	Bassi
+Poytug‘	Andijan Region, Uzbekistan	40.898	72.245	26	Q769908	Baytok
+Krasnoarmeysk	Saratov Oblast, Russia	51.023	45.697	26	Q155553	Bal’tser
+Gueznaia	Tanger-Tetouan-Al Hoceima, Morocco	35.702	-5.89	26		Badriouene
+Bandar-e Deylam	Bushehr, Iran	30.054	50.159	26	Q720292	Bandar Deylam|Bandar Dīlam|Bandar-e Delam|Bandar e Deilam|Bandar Deilam
+Tall Rif‘at	Aleppo, Syria	36.472	37.095	26	Q7697511	تل رفعت
+Kelishad va Sudarjan	Isfahan, Iran	32.551	51.528	26	Q2614223	Bābā ‘Abdollāh
+Baima	Chongqing, China	29.396	107.539	26	Q4415297
+Balakrishnapuram	Tamil Nadu, India	10.359	78.003	26
+Bang Pakong	Chachoengsao, Thailand	13.543	100.993	26	Q28735471	Ban Tha Saan
+Qilian	Qinghai, China	38.181	100.24	26	Q10892108	Bayuy|Babao
+Bacoli	Campania, Italy	40.797	14.073	26	Q30022474	Bauli
+Bafut	North-West, Cameroon	6.083	10.1	26	Q4841354
+Batabo	Aleppo, Syria	36.134	36.74	26
+Mar de Ajó	Buenos Aires, Argentina	-36.729	-56.683	26	Q991680	Balneario Mar de Ajó
+Bannur	Karnataka, India	12.333	76.862	25	Q622613
+Hŭkkyo-ri	North Hwanghae, North Korea	38.799	125.792	25	Q27245624	흑교리
+Kamimaruko	Nagano, Japan	36.319	138.273	25	Q49355963	上丸子
+Bad Honnef	North Rhine-Westphalia, Germany	50.643	7.228	25	Q12434
+Chandwad	Maharashtra, India	20.331	74.245	25	Q5071517	चांदवड़|சாண்ட்வட்|చాంద్వాడ్|চান্দবাদ|ચાંદવાડ
+Banganapalle	Andhra Pradesh, India	15.318	78.227	25	Q1553292	Banganapilly|Banaganapalli
+Babra	Gujarat, India	21.846	71.305	25	Q8239185
+Balch Springs	Texas, United States	32.729	-96.623	25	Q804712
+Bagha Purana	Punjab, India	30.688	75.098	25	Q625714	Baghaparana
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	Bardesīr
+Ban Xénô	Savannakhet Province, Laos	16.676	104.988	25
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	சாய்ஹா
+Chandauli	Uttar Pradesh, India	25.258	83.268	25	Q2733368	சான்டவுளி
+Batu Berendam	Melaka, Malaysia	2.249	102.246	25	Q2621054	பத்து பிரண்டாம்
+Pak Phanang	Nakhon Si Thammarat, Thailand	8.351	100.202	25	Q13025378	Ban Pakpenang|Ban Pak Phanang
+Bandar Puncak Alam	Selangor, Malaysia	3.239	101.428	25
+Padam	Ladakh, India	33.467	76.885	25	Q1297208	பதூம்
+Qeshm	Hormozgan, Iran	26.949	56.269	25	Q888344	Bandar-e Qeshm
+Baggabag B	Cagayan Valley, Philippines	16.506	121.19	25	Q31475378	Bagabag
+Yaypan	Fergana, Uzbekistan	40.376	70.816	25	Q3608608	Bazar-Yaypan
+Charkhari	Uttar Pradesh, India	25.403	79.749	25	Q886602	ચારખરી
+Tel Sheva‘	Southern, Israel	31.249	34.86	25	Q2298534	תל שבע|תל א סבע|تل السبع
+Yengitam	Xinjiang, China	43.746	81.657	25	Q14139087	يېڭىتام
+Talwara	Punjab, India	31.938	75.887	25	Q2465707	تلوارا
+Bamusso	South-West, Cameroon	4.459	8.903	25	Q4853554	Bamuso
+Bacchus Marsh	Victoria, Australia	-37.673	144.438	25	Q2878215
+Kut Chap	Udon Thani, Thailand	17.426	102.567	25	Q28727267	Ban Kut Chap
+Nan	Thailand	18.784	100.779	25	Q1014345	Ban Muang Nan
+Baarn	Utrecht, The Netherlands	52.212	5.287	25	Q33423050
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Ban Patok|Bang Kadi
+Ilha de Itamaracá	Pernambuco, Brazil	-7.748	-34.826	25	Q22061333	Baixa Verde
+Pezinok	Bratislava Region, Slovakia	48.29	17.267	24	Q659424	Bazin
+Barrancas	Barinas, Venezuela	8.77	-70.111	24	Q599527
+Bad Oldesloe	Schleswig-Holstein, Germany	53.812	10.374	24	Q31897708
+Glan	Soccsksargen, Philippines	5.824	125.203	24	Q174403	Bayan ng Glan
+Barstow Heights	California, United States	34.87	-117.056	24	Q49345465
+Tak	Thailand	16.87	99.129	24	Q118901	Ban Raheang|Baheng|Ban Rahaeng
+Barki Saria	Jharkhand, India	24.176	85.889	24	Q26791670
+Batangafo	Ouham-Fafa, Central African Republic	7.301	18.283	24	Q2626276
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	Bandar-e Deyyer
+Baldwin	New York, United States	40.656	-73.609	24	Q607108
+Ban Khlong Bang Bon	Bangkok, Thailand	13.636	100.377	24
+Sebastian	Florida, United States	27.816	-80.471	24	Q986174	Barefoot Bay
+Badou	Plateaux, Togo	7.583	0.6	24	Q2878806	Bādu
+Bajpur	Uttarakhand, India	29.153	79.108	24	Q637878	Bāzpur
+Batang	Chongqing, China	29.835	106.293	24	Q10892058
+Sawantwadi	Maharashtra, India	15.904	73.822	24	Q1130165	சாவந்த்வாடி
+Bainbridge Island	Washington, United States	47.626	-122.521	24	Q803903
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853	Ban Dauk Kam Tāi|Ban Dok Kham Tai
+Boshkengash	Dushanbe, Tajikistan	38.466	68.805	24	Q49346754	Bashkyngash
+Barstow	California, United States	34.899	-117.023	24	Q499174
+Buôn Trấp	Dak Lak, Vietnam	12.485	108.03	24	Q5003626	Ban Trap
+Balod	Chhattisgarh, India	20.731	81.206	24	Q921009
+Baileys Crossroads	Virginia, United States	38.85	-77.13	24	Q1376254	Baily's Cross Roads|Balls X Roads|Baileys Cross Roads|Bailey Crossroads
+Banko	Faranah, Guinea	10.717	-10.717	24
+Musselburgh	Scotland, United Kingdom	55.942	-3.05	24	Q37718	Baile nam Feusgan
+Bathgate	Scotland, United Kingdom	55.902	-3.644	24	Q810794
+Balik Pulau	Penang, Malaysia	5.349	100.239	24	Q4850899	Balek Pulau
+Bambuí	Minas Gerais, Brazil	-20.006	-45.977	24	Q22048062	Bambuhy
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	تلكيف
+Los Barrios	Andalusia, Spain	36.185	-5.492	24	Q24011951	Barrios
+Ban Bueng	Chon Buri, Thailand	13.312	101.113	24	Q13025368	Ban Ban Bung|Ban Boeng|Ban Bung (1)
+Muang Sing	Loungnamtha, Laos	21.192	101.148	24	Q1018697	Ban Muangsing
+Bartoszyce	Warmia-Masuria, Poland	54.254	20.808	23	Q809585
+Bayonet Point	Florida, United States	28.327	-82.683	23	Q240417
+Báishí Zhèn	Chongqing, China	30.317	107.882	23	Q13701853	Baishi
+Chhatapur Vidhan Sabha constituency	Bihar, India	26.22	87.005	23	Q5094790	சாதாபூர் சட்டமன்றத் தொகுதி
+Bangolo Tahouake	Montagnes, Ivory Coast	7.041	-7.168	23
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	Ban Komlasai|Ban Amphoe Kamalasai
+Ban Talat Nua	Phuket, Thailand	7.885	98.386	23
+Baza	Andalusia, Spain	37.491	-2.773	23	Q23987754
+Chok Chai	Nakhon Ratchasima, Thailand	14.728	102.165	23	Q15861673	Ban Chok Chai
+Bagnoli	Campania, Italy	40.813	14.168	23	Q799950
+Baglun	Gandaki Pradesh, Nepal	28.267	83.6	23	Q1659597
+Damnoen Saduak	Ratchaburi, Thailand	13.518	99.955	23	Q16022987	Ban Khlong Damnoen Saduak|Ban Damnoen Saduak
+Bandar Tun Razak	Pahang, Malaysia	2.903	102.888	23		Bandar Jengka
+Zeribet el Oued	Biskra, Algeria	34.683	6.511	23	Q3575264	Zribet el Oued
+Bad Soden am Taunus	Hesse, Germany	50.141	8.504	23		Bad Soden in Taunus|Bad Soden
+Tearce	North Macedonia	42.076	21.052	23	Q653186	Теарце
+Bataguassu	Mato Grosso do Sul, Brazil	-21.714	-52.422	23
+Siófok	Somogy County, Hungary	46.904	18.058	23	Q245126	Balatonújhely|Balatonkiliti
+Bavly	Tatarstan Republic, Russia	54.398	53.251	23	Q104345	Baulı
+Bad Harzburg	Lower Saxony, Germany	51.883	10.562	23	Q31897184
+Vattalkundu	Tamil Nadu, India	10.161	77.759	23	Q298596	Batlagundu
+Athlone	Leinster, Ireland	53.423	-7.937	23	Q369911	Baile Átha Luain
+Balarampur	West Bengal, India	23.097	86.223	23	Q3633212
+Forst	Brandenburg, Germany	51.735	14.64	23	Q32010766	Barsac|Baršć
+Baravat	Kerman, Iran	29.066	58.405	23	Q2420909	Barvat
+Barro	Ceará, Brazil	-7.178	-38.78	23
+Banqiao	Chongqing, China	29.513	105.953	23	Q11105127
+Bang Kho Laem	Bangkok, Thailand	13.693	100.501	23
+Tongyangdao	Inner Mongolia, China	41.77	109.97	23	Q14203191	Bayan Obo|Baiyun’ebo Kuangqu
+Bartley Green	England, United Kingdom	52.435	-1.997	23	Q4865443
+Batu Arang	Selangor, Malaysia	3.317	101.467	23	Q2155680
+Barreira	Ceará, Brazil	-4.287	-38.643	23
+Barbate	Andalusia, Spain	36.192	-5.922	23	Q23987702
+Bafilo	Kara, Togo	9.35	1.267	23	Q618060
+Bankapur	Karnataka, India	14.923	75.262	23
+Baswa	Rajasthan, India	27.15	76.583	23	Q26791684
+Gumaca	Calabarzon, Philippines	13.921	122.1	22		Bayan ng Gumaca
+Tulsipur	Uttar Pradesh, India	27.534	82.417	22	Q2543331	تلسی پور
+Bad Mergentheim	Baden-Wurttemberg, Germany	49.492	9.774	22	Q31897574
+Tha Mai	Chanthaburi, Thailand	12.622	102.005	22	Q15980679	Ban Tha Mai
+Barceloneta	Puerto Rico	18.451	-66.539	22	Q2025087	Barrgeloneta
+Batu Kurau	Perak, Malaysia	4.967	100.8	22
+Baraki Barak	Logar, Afghanistan	33.967	68.949	22	Q807234	Baraki Burak|Barakibarak|Barqi Barq|Barah Kī Barak
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		Ban Gāmara|Ban Kammara|Ban Kamara|Ban Kammala
+Balamban	Central Visayas, Philippines	10.504	123.716	22		Balanban
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	Bagrax|Baƣrax|Baghrash|博湖|博湖镇
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	Ban Nam Sum
+Badamibagh	Jammu and Kashmir, India	34.074	74.853	22
+Wanlaweyn	Lower Shabeelle, Somalia	2.619	44.894	22	Q1444410	Bahle Dogli
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444	Zbe
+Nang Rong	Buriram, Thailand	14.638	102.791	22	Q6664179	Ban Nang Rong
+Christiansburg	Virginia, United States	37.13	-80.409	22	Q1376400	Bangs
+Phanat Nikhom	Chon Buri, Thailand	13.447	101.185	22	Q13025381	Ban Phanat Nikhom
+Batu Anam	Johor, Malaysia	2.583	102.711	22	Q4873300	Batu Enam
+Ban Na San	Surat Thani, Thailand	8.8	99.364	22
+Kampung Batu Empat	Johor, Malaysia	1.776	103.874	22		Batu Empat Lekir|Batu Empat|Batu 4
+Taphan Hin	Phichit, Thailand	16.221	100.42	22	Q15980698	Ban Saphan Hin
+Bangolo	Montagnes, Ivory Coast	7.012	-7.486	22	Q2882487
+Sant Antoni de Portmany	Balearic Islands, Spain	38.981	1.304	22	Q11145023	Bahia de San Antonio
+Sakri	Maharashtra, India	20.991	74.315	22	Q13121881	சாக்ரி
+Bakal	Chelyabinsk, Russia	54.942	58.808	22	Q104530
+Baléyara	Tillabéri Region, Niger	13.784	2.952	22	Q14202231
+Balbriggan	Leinster, Ireland	53.608	-6.183	22	Q804704	Baile Brigín
+Ban Nong Wua So	Udon Thani, Thailand	17.267	103.225	22
+Yaloké	Ombella-M'Poko, Central African Republic	5.32	17.101	22	Q1123125	Bandourou
+Yasothon	Thailand	15.794	104.145	22	Q1017730	Ban Nai Muang|Ban Singh Tha
+Balachaur	Punjab, India	31.061	76.302	22	Q632824	Bālāchor
+Bad Pyrmont	Lower Saxony, Germany	51.986	9.252	22	Q31897755
+Beni Khiar	Nabeul Governorate, Tunisia	36.469	10.782	22	Q2737310	Banī Khiyār
+Honglu	Chongqing, China	29.352	105.727	22	Q13686988	红炉|红炉镇
+Trat	Thailand	12.244	102.515	22	Q1025964	Ban Prah|Ban Bang Phra|Bang Phra
+Banat	Uttar Pradesh, India	29.464	77.355	22	Q1320445
+Barara	Haryana, India	30.215	77.04	22
+Baie-Comeau	Quebec, Canada	49.217	-68.149	22	Q139654
+Bandar Baru Salak Tinggi	Selangor, Malaysia	2.812	101.736	22
+Bay Point	California, United States	38.029	-121.962	22	Q812085
+Bastos	São Paulo, Brazil	-21.922	-50.734	22	Q22048301
+Chamba	Himachal Pradesh, India	32.555	76.126	22	Q1949346	ചമ്പ|चम्बा|சாம்பா|চাম্বা
+Bansdih	Uttar Pradesh, India	25.884	84.218	21	Q637106
+Bacheli	Chhattisgarh, India	18.684	81.269	21		Bade Bacheli
+Basking Ridge	New Jersey, United States	40.706	-74.549	21	Q646329	Baskingridge|Baskinridge|Baskeridge
+Baoluan	Chongqing, China	29.764	107.678	21	Q10901670
+Bayi	Tibet, China	29.658	94.359	21	Q812546
+Bansalan	Davao Region, Philippines	6.786	125.213	21	Q314778
+Padmanabhapuram	Tamil Nadu, India	8.245	77.326	21	Q1815867	பத்மனாபபுரம்|പത്മനാഭപുരം|பத்மநாபபுரம்
+Bad Kissingen	Bavaria, Germany	50.202	10.078	21	Q118137589
+Channagiri	Karnataka, India	14.024	75.926	21	Q885604	চান্নগিরি
+Ban Laongam	Salavan Province, Laos	15.465	106.167	21
+Balwyn North	Victoria, Australia	-37.791	145.094	21	Q805854
+Telsiai	Lithuania	55.981	22.247	21	Q2222616	Тельшяй
+Bananeiras	Paraíba, Brazil	-6.75	-35.633	21	Q22027259
+Ghayl Ba Wazir	Muhafazat Hadramaout, Yemen	14.776	49.366	21	Q5555986	غيل با وزير
+Barnes	England, United Kingdom	51.474	-0.248	21	Q668140
+Bobonong	Central, Botswana	-21.966	28.436	21	Q165988	Bahonong
+Terek	Kabardino-Balkariya Republic, Russia	43.483	44.138	21	Q196649	Терек
+Telhara	Maharashtra, India	21.027	76.839	21	Q2544731	تلہارا
+Phayao	Thailand	19.192	99.879	21	Q1207122	Ban Nai Wiang
+Bayaguana	Monte Plata Province, Dominican Republic	18.75	-69.635	21	Q23779048
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	Bariya|Bāria
+Bagula	West Bengal, India	23.337	88.641	21	Q4842168
+Burunday	Almaty Region, Kazakhstan	43.356	76.855	21	Q4093446	Baranday
+Basotu	Manyara, Tanzania	-4.367	35.083	21	Q49345501
+Badnawar	Madhya Pradesh, India	23.022	75.233	21	Q584989
+Baena	Andalusia, Spain	37.617	-4.322	21	Q24011734
+Banga	Punjab, India	31.189	75.995	21	Q3634124
+Khomam	Gilan Province, Iran	37.39	49.658	21	Q1753975	Bāzār Khomām|Bāzār-i-Khuman
+Bangawan	Madhya Pradesh, India	23.193	82.127	21
+Barapali	Odisha, India	21.19	83.587	21	Q712508	Barpāli
+Bandariba	Curacao	12.093	-68.831	21
+Bad Berleburg	North Rhine-Westphalia, Germany	51.052	8.392	21
+Bandar-e Gaz	Golestan, Iran	36.774	53.948	21	Q2161178	Bandar-i-Jaz|Bandar-i-Gaz|Bander Gaz|Bandar Gaz
+Partizánske	Trenčín Region, Slovakia	48.629	18.385	21	Q754768	Baťovany
+Balş	Olt, Romania	44.35	24.1	21	Q16898455
+Bad Rappenau	Baden-Wurttemberg, Germany	49.238	9.102	21	Q31897765
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	Bairāt
+Baar	Zug, Switzerland	47.196	8.53	21
+Kuchinarai	Kalasin, Thailand	16.541	104.05	21		Ban Bua Khao
+Baião	Porto, Portugal	41.163	-8.035	21
+Barhalganj	Uttar Pradesh, India	26.282	83.506	21	Q709260
+Bayville	New Jersey, United States	39.909	-74.155	21	Q4875030
+Baijiawan	Gansu, China	34.696	105.289	20
+Bang Pa-in	Phra Nakhon Si Ayutthaya, Thailand	14.228	100.576	20	Q2658511	Ban Ko Bang Pa-in|Ban Len
+Bagan Serai	Perak, Malaysia	5.011	100.541	20	Q2711360
+Baud	Odisha, India	20.838	84.326	20	Q303761
+São Pedro	Rio de Janeiro, Brazil	-22.423	-42.966	20		Bairro de São Pedro
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Βοστίτσα
+Pataudi	Haryana, India	28.325	76.779	20	Q1025646	পতৌদি
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Тертер
+Barra da Estiva	Bahia, Brazil	-13.626	-41.327	20	Q22048166
+Bagua Grande	Amazonas, Peru	-5.756	-78.441	20	Q793765
+Bada	Rajasthan, India	26.065	75.022	20
+Barbosa	Santander Department, Colombia	5.932	-73.615	20	Q23696570
+Blaj	Alba County, Romania	46.175	23.916	20	Q16897960	Balázsfalva
+Manay	Davao Region, Philippines	7.215	126.54	20	Q314671	Bayan ng Manay
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293	Baindūr|Baindūri
+Chapar	Assam, India	26.273	90.446	20	Q2733320	চাপৰ|চাপর|चापर
+Bakoti	Western, Gambia	13.43	-16.698	20		Bakoteh|Bakotti
+Bawani Khera	Haryana, India	28.949	76.031	20		Bawāni
+Basi	Fatehgarh Sahib, Punjab, India	30.689	76.401	20	Q708589	Bassi Pathana
+Elko	Nevada, United States	40.832	-115.763	20	Q945084	Ballous Addition
+Karachayevsk	Karachayevo-Cherkesiya Republic, Russia	43.772	41.914	20	Q145073	Къарачай шахар
+Baras	Calabarzon, Philippines	14.517	121.266	20	Q106766
+Aranyaprathet	Sa Kaeo, Thailand	13.693	102.501	20	Q4784166	Ban Aran|Ban Aranyaprathet
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	גֻ'דֵידָה-מַכְּר
+Bailadores	Mérida, Venezuela	8.253	-71.828	20	Q803784
+Tyrnyauz	Kabardino-Balkariya Republic, Russia	43.383	42.918	20	Q196732	Къруукъуэ
+Sunagawa	Hokkaido, Japan	43.486	141.906	20	Q49368493	砂川市|砂川
+Barroso	Minas Gerais, Brazil	-21.187	-43.976	20	Q22048288
+Sing Buri	Thailand	14.888	100.405	20	Q1210752	Ban Bang Phutsa|Ban Bang Putsa|Bang Phutsa|สิงห์บุรี
+Saraipali	Chhattisgarh, India	21.315	83.006	20	Q2559019	சாரைப்பாளி
+Barañáin	Navarre, Spain	42.806	-1.677	20	Q24012341
+Batang Berjuntai	Selangor, Malaysia	3.383	101.417	20	Q2998743
+Abrisham	Isfahan, Iran	32.556	51.573	20	Q2614216	Bāgh Abrīsham|Bāgh-e Abrīsham
+Baki	Awdal, Somalia	9.892	43.385	20~	Q804427
+Batu Feringgi	Penang, Malaysia	5.471	100.245	20	Q4873309	Batu Ferringhi
+Bsharri	North Lebanon, Lebanon	34.251	36.011	20	Q181167	Basharrī
+Surian	Fars, Iran	30.455	53.651	20	Q888754	Bavanat
+Balen	Flanders, Belgium	51.168	5.17	20	Q2543386	Baelen
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	Ban Phimun
+Bali	Rajasthan, India	25.197	73.291	20~	Q632862
+Telavi	Kakheti, Georgia	41.92	45.47	20	Q209009	Телави
+Băicoi	Prahova, Romania	45.033	25.85	20	Q16898476
+Bad Friedrichshall	Baden-Wurttemberg, Germany	49.231	9.217	20	Q129084681
+Beolgyo	Jeollanam-do, South Korea	34.849	127.341	20	Q27270349	Bakkyō-ri
+Bad Waldsee	Baden-Wurttemberg, Germany	47.92	9.755	20	Q31898216
+Bahía Honda	Artemisa, Cuba	22.903	-83.16	20	Q23803953
+Baldwin	Pennsylvania, United States	40.338	-79.979	20	Q1132790
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Ban Wang Mai Khon|Ban Wang Mai Kaun
+Bandar Putra Kulai	Johor, Malaysia	1.65	103.627	20
+Ban Khlong Bang Ramat	Bangkok, Thailand	13.767	100.433	20		Ban Bang Ramat|Ban Bang Ramab
+Bani Na'im	West Bank, Palestinian Territory	31.516	35.164	20	Q2918596
+Ranot	Songkhla, Thailand	7.778	100.321	20	Q28599020	Ban Ranok|Ban Ranot|Ban Rahnot
+Chandur	Amravati Division, Maharashtra, India	20.814	77.98	20	Q427333	चांदूर
+Seminyih	Selangor, Malaysia	2.948	101.847	20		Bandar Seminyih
+Bad Schwartau	Schleswig-Holstein, Germany	53.919	10.697	20
+Sam Roi Yot	Prachuap Khiri Khan, Thailand	12.271	99.872	20	Q28731258	Ban Sam Roi Yot
+Bareja	Gujarat, India	22.849	72.591	20	Q2765922
+Samrala	Punjab, India	30.836	76.193	20	Q2545261	சாம்ராலா
+Baq'a'	Ha'il Region, Saudi Arabia	27.906	42.389	20
+Buriti dos Lopes	Piauí, Brazil	-3.175	-41.867	20	Q22027781	Baixo Longá
+Banderilla	Veracruz, Mexico	19.589	-96.937	20	Q20253078
+Bagnols-sur-Cèze	Occitanie, France	44.163	4.62	20		Bagnols|Banhòus|Banhòus de Céser
+Qingfeng	Chongqing, China	29.339	105.827	20		青锋|青锋镇
+Banyoles	Catalonia, Spain	42.117	2.767	20	Q24003122	Bañolas
+Baao	Bicol Region, Philippines	13.455	123.365	20	Q208672
+Badi	Madhya Pradesh, India	23.037	78.084	20	Q1321053
+Băileşti	Dolj, Romania	44.017	23.35	20	Q16898251
+Bad Driburg	North Rhine-Westphalia, Germany	51.733	9.02	20	Q31896923
+Pattan	Jammu and Kashmir, India	34.161	74.556	20	Q2228603	पत्तन
+Bagbahra	Chhattisgarh, India	21.046	82.386	20		Bagbahara
+Badger	Alaska, United States	64.8	-147.533	19	Q8239616
+Ban Dung	Udon Thani, Thailand	17.699	103.26	19
+Barrancas	Monagas, Venezuela	8.699	-62.197	19	Q2885485
+Baolong	Chongqing, China	30.942	110.006	19	Q11076790
+Alice	Texas, United States	27.752	-98.07	19	Q981528	Bandana
+Battle Ground	Washington, United States	45.781	-122.533	19	Q810999	Battleground
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739	Ban Phakhai|Ban Phak Hai
+Bayou Cane	Louisiana, United States	29.624	-90.751	19	Q3083417
+Baddomalhi	Punjab, Pakistan	31.99	74.664	19	Q4840703
+Baden	Aargau, Switzerland	47.473	8.306	19	Q22472048
+Balykshi	Atyrau Oblisi, Kazakhstan	47.067	51.867	19	Q4077051	Balyqshy
+Baytokay	Xinjiang, China	43.682	81.789	19		Baytoqay|Bayituohai
+Bandar-e Kong	Hormozgan, Iran	26.598	54.937	19	Q2986542	Bandar-e Gong
+Asagaya-minami	Tokyo, Japan	35.702	139.637	19	Q720383	あさがやみなみ
+Baijia	Chongqing, China	30.017	107.326	19
+Tha Ruea	Phra Nakhon Si Ayutthaya, Thailand	14.567	100.726	19	Q15980706	Ban Tah Roea|Ban Tha Rua
+Bashanet	Manyara, Tanzania	-4.233	35.417	19	Q49345495
+Barcelos	Braga, Portugal	41.532	-8.618	19	Q31910871
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	Ban Kui Nua|Ban Kui Buri|Ban Kui Kao
+El Goloso	Madrid, Spain	40.553	-3.7	19	Q10271137	Barrio El Goloso
+Barão de Grajaú	Maranhão, Brazil	-6.756	-43.024	19		Barão de Grajahú|Barrao Do Grajahu
+Bartow	Florida, United States	27.896	-81.843	19	Q809580
+Baoxing	Chongqing, China	29.622	105.693	19	Q10949293
+Balboa	Cauca Department, Colombia	2.042	-77.216	19	Q23696537
+Bang Krathum	Phitsanulok, Thailand	16.578	100.3	19	Q28732635	Ban Bang Krahtum|Bang Krathem|Bān Bang Gathum|Bang Kathum
+Bailén	Andalusia, Spain	38.096	-3.778	19	Q24013288
+Chandurbazar	Maharashtra, India	21.239	77.747	19	Q888920	চান্দুরবাজার|चांदूर बाज़ार|चांदुर बाजार
+Banaur	Punjab, India	30.554	76.719	19	Q629171	Banūr
+Bad Münder am Deister	Lower Saxony, Germany	52.196	9.464	19	Q33423202	Bad Münder|Bad Muender am Deister
+Una	Himachal Pradesh, India	31.465	76.269	19	Q2317314	ਊਨਾ|ఊనా
+Bad Dürkheim	Rheinland-Pfalz, Germany	49.462	8.172	19	Q49277227	Bad Duerkheim
+Kalininsk	Saratov Oblast, Russia	51.498	44.477	19	Q143697	Balanda
+Bacuri	Maranhão, Brazil	-1.728	-45.142	19
+Balaklava	Sevastopol City, Ukraine	44.511	33.599	19	Q748363	Bałakława
+Shuanglong	Chongqing, China	31.195	109.881	19		Bawuhe
+Ballincollig	Munster, Ireland	51.883	-8.583	19	Q2528844	Baile an Chollaigh
+Rwiimi	Western Region, Uganda	0.38	30.23	19
+Khon Buri	Nakhon Ratchasima, Thailand	14.525	102.246	19		Ban Khon Buri
+Bar-le-Duc	Grand Est, France	48.773	5.161	19
+Ischia	Campania, Italy	40.738	13.949	19	Q30026361	Bagno|Bagni|Bagno d'Ischia
+Pizarro	Chocó, Colombia	4.955	-77.364	19	Q23696532	Baudó|Bajo Baudó
+Barysh	Ulyanovsk, Russia	53.65	47.127	19	Q104646
+Bank	Madhya Pradesh, India	22.703	75.804	19
+Ban Bang Bamru	Bangkok, Thailand	13.783	100.483	19
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554
+Badiyah	Northeastern Governorate, Oman	22.45	58.8	18	Q49345150	Badiya
+Barkakana	Jharkhand, India	23.621	85.467	18	Q712388	Barkā Kānā
+Qasr-e Shirin	Kermanshah Province, Iran	34.516	45.579	18	Q8139321	قصرشیرین|قصر شیرین
+Thoen	Lampang, Thailand	17.613	99.216	18		Ban Lom Raet|Ban Laum Read|Ban Lohm Red
+Babor	Sétif, Algeria	36.49	5.539	18	Q23835648	Bābūr|Baladiyyat Bābūr
+Baroda	Madhya Pradesh, India	25.5	76.65	18		Badoda
+Non Sung	Nakhon Ratchasima, Thailand	15.18	102.257	18	Q15966556	Ban Non Sung
+Ban Tak	Tak, Thailand	17.043	99.081	18
+Baependi	Minas Gerais, Brazil	-21.959	-44.89	18	Q22047997	Baependy
+Barus	North Sumatra, Indonesia	2.011	98.398	18		Baroes
+Batalha	Alagoas, Brazil	-9.678	-37.125	18	Q22027376
+Bada Malhera	Madhya Pradesh, India	24.564	79.307	18
+Bangor	Wales, United Kingdom	53.228	-4.129	18	Q234178
+Ballenger Creek	Maryland, United States	39.373	-77.435	18	Q753926
+Százhalombatta	Pest County, Hungary	47.329	18.939	18	Q773203	Batta
+Baixa Grande	Bahia, Brazil	-11.96	-40.168	18	Q22081154
+Baruun-Urt	Sühbaatar, Mongolia	46.681	113.279	18	Q809657
+Barreiro do Jaíba	Minas Gerais, Brazil	-15.615	-43.592	18	Q22048258
+Baiguan	Gansu, China	33.966	104.914	18
+Bakarwala	Delhi, India	28.668	77.02	18		Bakkar Wala
+Baohe	Chongqing, China	30.061	107.702	18
+Baoro	Nana-Mambéré, Central African Republic	5.667	15.967	18	Q1772389
+Baihe	Gansu, China	33.87	104.852	18
+Chalong	Phuket, Thailand	7.845	98.339	18		Ban Chalong
+Bad Wildungen	Hesse, Germany	51.12	9.125	18
+Balmazújváros	Hajdú-Bihar, Hungary	47.617	21.35	18	Q789510
+Barjala	Tripura, India	23.618	91.356	18	Q26791668
+Batie	Sud-Ouest, Burkina Faso	9.883	-2.917	18	Q2278360
+Barwala	Gujarat, India	22.22	72.068	18
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	Ban Hang Dong
+Bang Len	Nakhon Pathom, Thailand	14.022	100.172	18	Q28726670	Ban Bang Len
+Bad Saulgau	Baden-Wurttemberg, Germany	48.017	9.501	18	Q138822880
+Masal	Gilan Province, Iran	37.363	49.133	18	Q2715420	Bāzār-e Māsāl
+Barrhead	Scotland, United Kingdom	55.799	-4.393	18	Q2598252
+Bayad	Gujarat, India	23.223	73.215	18		Bāäd
+Bastia umbra	Umbria, Italy	43.064	12.546	18	Q49281313
+Bambous	Black River, Mauritius	-20.257	57.406	18	Q431990
+Baoutifla	Sassandra-Marahoue, Ivory Coast	7.234	-6.475	18		Baboulifla|Baoulifla|Bahoulifla
+Babenhausen	Hesse, Germany	49.965	8.951	18	Q31896073
+Azamino	Kanagawa, Japan	35.57	139.545	18	Q4832207	あざみ野
+Banté	Collines, Benin	8.412	1.89	18	Q1133694
+Bad Aibling	Bavaria, Germany	47.864	12.011	18
+Baybay	Eastern Visayas, Philippines	10.678	124.801	18	Q812117
+Bairnsdale	Victoria, Australia	-37.823	147.61	18	Q803960	Bairsdale
+Balugan	Odisha, India	19.733	85.217	18
+Padmapur	Odisha, India	21	83.067	18	Q2576171	பத்மாபூர்
+Babana	Niger State, Nigeria	10.429	3.815	18	Q33423070
+Bay City	Texas, United States	28.983	-95.969	18	Q812071
+Baoding	Chongqing, China	29.749	105.758	18
+Bargi	Madhya Pradesh, India	22.991	79.876	18	Q26791664
+Back Bay	Massachusetts, United States	42.35	-71.087	18	Q141690
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638	Bān Chon Dean|Ban Chon Daen
+Baffa	Khyber Pakhtunkhwa, Pakistan	34.438	73.224	18	Q4079737
+Dursunbey	Balıkesir, Turkey	39.586	28.626	18	Q49277418	Balat
+Banki	Odisha, India	20.379	85.53	18	Q2563333
+Batemans Bay	New South Wales, Australia	-35.707	150.175	18	Q810756	Bateman|Batemans
+Lat Yao	Nakhon Sawan, Thailand	15.751	99.789	18	Q28735869	Ban Lat Yao|Bān Lād Yao|Bān Lāt Yāu
+Banapur	Odisha, India	19.779	85.17	17	Q632773	Bānpur
+Baymak	Bashkortostan Republic, Russia	52.592	58.311	17	Q104374
+Bad Tölz	Bavaria, Germany	47.761	11.559	17		Bad Toelz
+Bareta	Punjab, India	29.864	75.696	17
+Ban Phe	Rayong, Thailand	12.628	101.438	17		Bān Bhe|Ban Pe|Ban Pho
+Ban Selaphum	Roi Et, Thailand	16.017	103.95	17
+Bagdogra	West Bengal, India	26.699	88.312	17	Q4841529	Bāghdogra
+Mae Ramat	Tak, Thailand	16.984	98.517	17	Q15383176	Ban Mae Ramat
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Ban Lom Sak
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	Ban Takbai
+Balugaon	Odisha, India	20.178	85.113	17	Q632799
+Bahé-Blaon	Montagnes, Ivory Coast	6.671	-7.343	17		Bahé
+Laem Ngop	Trat, Thailand	12.171	102.395	17		Ban Laem Ngop|Ban Rian Va
+Banabuiú	Ceará, Brazil	-5.31	-38.921	17
+Barrett Town	Saint James Parish, Jamaica	18.515	-77.802	17
+Balatah	West Bank, Palestinian Territory	32.212	35.286	17	Q2880573	Balāta
+Bayside	California, United States	40.842	-124.064	17	Q812624
+Basukinath	Jharkhand, India	24.394	87.086	17
+Uttarkashi	Uttarakhand, India	30.73	78.443	17	Q1949097	Bārāhāt
+Phu Khiao	Chaiyaphum, Thailand	16.377	102.129	17	Q28732567	Ban Phak Pang
+Banaz	Uşak, Turkey	38.737	29.752	17	Q669172
+Den Chai	Phrae, Thailand	17.984	100.052	17	Q28727709	Ban Den Chai
+Banlung	Ratanakiri, Cambodia	13.739	106.987	17	Q1350362	Ban Lŭng
+Kaset Sombun	Chaiyaphum, Thailand	16.281	101.954	17	Q28732564	Ban Yang
+Barah	North Kordofan, Sudan	13.7	30.367	17	Q614453
+Bacabeira	Maranhão, Brazil	-2.971	-44.316	17
+Bage'awati	Xinjiang, China	38.489	77.54	17
+Bato	Bicol Region, Philippines	13.353	123.368	17	Q208683
+Barbastro	Aragon, Spain	42.036	0.127	17	Q24013418	Barbastre
+Bad Reichenhall	Bavaria, Germany	47.729	12.878	17
+Bakhmach	Chernihiv Oblast, Ukraine	51.181	32.835	17	Q149144	Bachmatsch
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Ban Tanyong Mat
+Bad Arolsen	Hesse, Germany	51.38	9.014	17
+Bayındır	İzmir Province, Turkey	38.217	27.647	17	Q2892381	Baindir
+Balaguer	Catalonia, Spain	41.791	0.811	17	Q24003096
+Bang Rakam	Phitsanulok, Thailand	16.758	100.117	17	Q28732633	Ban Bang Rakam|Bān Bāng Ragam
+Sawang Daen Din	Sakon Nakhon, Thailand	17.475	103.458	17	Q28726658	Ban Han
+Uchana	Haryana, India	29.467	76.178	17	Q2557959	Bara Uchāna
+Zeramedine	Monastir Governorate, Tunisia	35.575	10.735	17		Zramedine
+Baitu	Chongqing, China	30.597	108.811	17	Q13658903
+Bo Phloi	Kanchanaburi, Thailand	14.325	99.515	17	Q28735553	Ban Bo Phloi
+Bawal	Haryana, India	28.072	76.583	17	Q759164
+Santa Maria	Davao Region, Philippines	6.554	125.471	17	Q314980	Basiauan|Basiawan
+Serinyol	Hatay, Turkey	36.361	36.214	17	Q3233881	Batirga
+Baia Sprie	Maramureş, Romania	47.662	23.692	17	Q16898384
+Barra de Santo Antônio	Alagoas, Brazil	-9.405	-35.507	17	Q22027309
+Bad Langensalza	Thuringia, Germany	51.108	10.646	17	Q31897438
+Bản Na Hỷ	Nghe An Province, Vietnam	19.564	104.535	17	Q7071360
+Qasr Khiyar	Tripoli, Libya	32.697	13.846	17		قصر خيار
+Jask	Hormozgan, Iran	25.645	57.776	17	Q719781	Bandar-e Jāsk
+Babrala	Uttar Pradesh, India	28.264	78.406	17	Q589819
+Barrington	Rhode Island, United States	41.741	-71.309	17	Q641871
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392
+Balezino	Udmurtiya Republic, Russia	57.979	53.014	17	Q804913
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763	Ban Thap Than
+Pathalgaon	Chhattisgarh, India	22.557	83.464	17	Q2558945	पत्थलगाँव|பதால்கான்|పతాల్ గావ్
+Baliguda	Odisha, India	20.2	83.909	17	Q4850890	Baljiguda|Balliguda|Bāligurha
+Bang Ban	Phra Nakhon Si Ayutthaya, Thailand	14.374	100.485	17	Q28737753	Ban Bang Ban|Bāng Bāl|Ban Bang Bal
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663	Ban Nam Phrai|Bān Kāo Kāu|Ban Nem Phrai|Ban Khaokao
+Bagh	Punjab, Pakistan	31.189	72.347	17
+Plácido de Castro	Acre, Brazil	-10.335	-67.186	17	Q22057030	Barraca Rapirran
+Bad Säckingen	Baden-Wurttemberg, Germany	47.554	7.946	17	Q32386027
+Bareggio	Lombardy, Italy	45.479	8.998	17	Q30022597
+Blanchardstown	Leinster, Ireland	53.388	-6.376	17	Q496387	Baile Bhlainséir
+Bánovce nad Bebravou	Trenčín Region, Slovakia	48.721	18.258	16	Q549849	Banovce|Bán
+Lapai	Niger State, Nigeria	9.044	6.571	16	Q13140504	Badeggi|Badeji
+Toyota	Aomori, Japan	40.748	141.249	16		豊田
+Bad Salzungen	Thuringia, Germany	50.813	10.236	16	Q31897909
+Bargur	Tamil Nadu, India	12.543	78.357	16	Q712499
+Bayshore Gardens	Florida, United States	27.425	-82.59	16	Q812626
+Chakulia	Jharkhand, India	22.483	86.718	16	Q858180	চাকুলিয়া|चाकुलिया
+Atsabe	Ermera, Timor Leste	-8.925	125.398	16	Q757768	Batuane
+Bayota	Goh-Djiboua, Ivory Coast	6.465	-5.954	16	Q2892287
+Bahula	West Bengal, India	23.652	87.165	16	Q627065
+Baeza	Andalusia, Spain	37.994	-3.471	16	Q23987663
+Baiersbronn	Baden-Wurttemberg, Germany	48.503	8.377	16	Q31899697
+Bassum	Lower Saxony, Germany	52.851	8.728	16	Q31906285
+Zir Ab	Mazandaran, Iran	36.18	52.973	16	Q2007480	Bālā Zīrāb
+Bayt Jala	West Bank, Palestinian Territory	31.715	35.188	16	Q803984
+Banbridge	Northern Ireland, United Kingdom	54.35	-6.283	16	Q58270
+Bačka Topola	Vojvodina, Serbia	45.815	19.632	16	Q597513	Batsch-Topola|Bácstopolya
+Ít Ong	Sơn La Province, Vietnam	21.517	104.027	16		Ban Hit Ong|Bản It Ong
+Sawer	Madhya Pradesh, India	22.974	75.827	16	Q2571707	சாவெர்
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	Ban Khan Ngoen
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	Bajāpur
+Madison	New Jersey, United States	40.76	-74.417	16	Q938359	Battle Hill
+Bagale	Gauteng, South Africa	-26.066	27.648	16
+Phu Kradueng	Loei, Thailand	16.884	101.885	16	Q28727059	Ban Wong Wian
+Phanom Sarakham	Chachoengsao, Thailand	13.749	101.349	16	Q28735477	Ban Phanom Sarakham
+Bad Segeberg	Schleswig-Holstein, Germany	53.938	10.307	16
+Baibli	Montagnes, Ivory Coast	7.176	-7.297	16
+Basford	England, United Kingdom	52.967	-1.183	16	Q4866737
+Baukau	Baucau, Timor Leste	-8.476	126.456	16	Q811130
+Karimabad	Gilgit-Baltistan, Pakistan	36.327	74.661	16	Q607186	Baltit
+Balaungi	Punjab, India	30.731	76.694	16		Balongi
+Balneário Rincão	Santa Catarina, Brazil	-28.832	-49.237	16		Balneário de Rincão|Balneário do Rincão
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Bati Dara
+Bayeux	Normandy, France	49.277	-0.704	16	Q183910
+Ban Mo	Saraburi, Thailand	14.616	100.726	16
+Barrio de Peral	Murcia, Spain	37.625	-0.988	16	Q98829285	Barrio del Peral
+Chanasma	Gujarat, India	23.715	72.113	16	Q859113	ચાણસ્મા|चाणस्मा|ಚಾನಸ್ಮಾ|சானாஸ்மா|চানাস্মা
+Johnstone	Scotland, United Kingdom	55.829	-4.516	16	Q2240072	Baile Eòin
+Baskil	Elazığ, Turkey	38.569	38.816	16	Q125763815
+Barentu	Gash-Barka, Eritrea	15.106	37.591	16	Q808100
+Chandia	Madhya Pradesh, India	23.656	80.709	16	Q2446932	চান্দিয়া
+Bar	Montenegro	42.094	19.098	16	Q115276
+Wang Noi	Phra Nakhon Si Ayutthaya, Thailand	14.227	100.716	16		Ban Bang Pla Kot Noi|Ban Wang Noi
+Baguim do Monte	Porto, Portugal	41.192	-8.541	16	Q31897433	Baguim
+Balneário Arroio do Silva	Santa Catarina, Brazil	-28.987	-49.417	16
+Bahacheve	Cherkasy, Ukraine	49.012	31.047	16	Q219591	Bahaczewe
+Bangarda	Madhya Pradesh, India	22.759	75.795	16
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		Ban Muang Waritchaphum
+Nobres	Mato Grosso, Brazil	-14.72	-56.328	16	Q22038510	Bananal Nobre
+Wang Saphung	Loei, Thailand	17.301	101.769	16	Q15265045	Ban Wang Sa Pung|Ban Wang San Phung|Ban Wang Saphung
+Bad Essen	Lower Saxony, Germany	52.317	8.333	16	Q31897053
+Lido	Veneto, Italy	45.41	12.366	16	Q16866834	Bagni del Lido
+Bari Sadri	Rajasthan, India	24.413	74.473	16	Q712396
+Baildon	England, United Kingdom	53.847	-1.788	16	Q2575062
+Bagar	Rajasthan, India	28.188	75.5	16	Q622610	Baggar
+Balneário Gaivota	Santa Catarina, Brazil	-29.157	-49.579	16
+Ban Kèngkok	Savannakhet Province, Laos	16.444	105.198	16
+Al Bawiti	Giza, Egypt	28.348	28.869	16	Q4116186	Bawīti
+Badhoevedorp	North Holland, The Netherlands	52.337	4.785	16	Q568337
+Bang Mun Nak	Phichit, Thailand	16.028	100.379	16	Q15980700	Ban Mun Nak|Ban Bang Mun Nak
+Baben	Gujarat, India	21.137	73.096	16
+Baberu	Uttar Pradesh, India	25.547	80.704	16	Q590070
+Pa Sang	Lamphun, Thailand	18.526	98.939	16	Q28727197	Ban Pa Sang
+Baykal'sk	Irkutsk Oblast, Russia	51.515	104.14	16	Q104367
+Badshahpur	Haryana, India	28.393	77.049	16	Q4841149
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Ban Pradonchai
+Baituo	Gansu, China	34.851	106.002	16
+Balma	Occitanie, France	43.611	1.499	16	Q1047171
+Leteri	Madhya Pradesh, India	24.06	77.409	16	Q2237508	लटेरी|ಲಟೇರಿ
+Bad Bentheim	Lower Saxony, Germany	52.301	7.158	16	Q31896694
+Ban Houakhoua	Bokeo, Laos	20.247	100.454	16	Q27436752	Ban Houayxay
+Barra de Santa Rosa	Paraíba, Brazil	-6.72	-36.061	15
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	Ban Kluai
+Brahmanan di Bari	Jammu and Kashmir, India	32.644	74.911	15		Bari Brahamana
+Beni Khalled	Nabeul Governorate, Tunisia	36.65	10.59	15	Q2723645	Banī Khallād
+Bad Neustadt an der Saale	Bavaria, Germany	50.322	10.207	15	Q14664774	Bad Neustadt
+Bay Village	Ohio, United States	41.485	-81.922	15	Q812092
+Ban Phra	Prachin Buri, Thailand	14.095	101.389	15		Ban Pra
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132
+Ban Huai Thalaeng	Nakhon Ratchasima, Thailand	14.983	102.65	15
+Budgam	Jammu and Kashmir, India	34.015	74.721	15	Q2577678	Badgām|Badgom
+Bar	Vinnytsia, Ukraine	49.074	27.674	15~	Q737925
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Zbruchyi
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324
+Bang Racham	Sing Buri, Thailand	14.892	100.317	15	Q16363550	Ban Wang Wua|Ban Sing
+Baie du Tombeau	Pamplemousses, Mauritius	-20.119	57.491	15	Q2745517
+Bagayevskaya	Rostov, Russia	47.32	40.385	15	Q19426941	Bagajewskaja|Bagayevskiy
+Baonli	Rajasthan, India	26.326	76.228	15
+Bantva	Gujarat, India	21.488	70.076	15	Q625718	Bantwa
+Bandar Tenggara	Johor, Malaysia	1.87	103.616	15	Q4854430
+Bà Nà	Da Nang City, Vietnam	15.983	107.983	15
+Baraguá	Ciego de Ávila Province, Cuba	21.682	-78.626	15	Q1816192
+Râșnov	Brașov County, Romania	45.583	25.45	15	Q16898146	Barcarozsnyó
+Vyazemskiy	Khabarovsk, Russia	47.533	134.758	15	Q134206	Вяземский
+Roxas	Mimaropa, Philippines	10.322	119.345	15	Q111689	Barbacan
+Charam	Kohgiluyeh and Boyer-Ahmad, Iran	30.756	50.745	15	Q888941	تل گرد چرام
+Santa Teresita	Buenos Aires, Argentina	-36.541	-56.693	15	Q2223279	Balneario Santa Teresa
+Barrocas	Bahia, Brazil	-11.528	-39.076	15
+Bad Laasphe	North Rhine-Westphalia, Germany	50.931	8.425	15	Q31897405
+Taşucu	Mersin, Turkey	36.321	33.882	15	Q287715	Balacale
+Bad Lippspringe	North Rhine-Westphalia, Germany	51.783	8.817	15	Q31897533
+Chom Bueng	Ratchaburi, Thailand	13.62	99.592	15	Q28574152	Ban Chom Bung
+Erawan	Loei, Thailand	17.302	101.954	15		Ban Erawan
+Bang Saphan	Prachuap Khiri Khan, Thailand	11.213	99.512	15		Bangsabhan|Ban Bang Saphan Yai
+Toyoda	Mie, Japan	35.017	136.667	15		豊田
+Bange	Fukushima, Japan	37.564	139.822	15
+Babo-Pangulo	Central Luzon, Philippines	15.083	120.517	15	Q31472478
+Baeiapur	Uttar Pradesh, India	26.473	83.863	15
+Sumbal	Jammu and Kashmir, India	34.231	74.647	15	Q3976899	சம்பல்
+Batavia	New York, United States	42.998	-78.188	15	Q1380988
+Nakhon Luang	Phra Nakhon Si Ayutthaya, Thailand	14.463	100.609	15	Q28737728	Ban Nakhon Luang
+Un	Uttar Pradesh, India	29.585	77.255	15	Q1637459	ऊन
+Baraki	Logar, Afghanistan	33.939	68.922	15	Q4858275	Barqi Rājan|Bar Rajan
+Barţalah	Nineveh, Iraq	36.354	43.381	15		Barţallah|Bard Allāh|Bartila|Bartella
+Muadzam Shah	Pahang, Malaysia	3.063	103.089	15		Bandar Muadzam Shah
+Chakia	Uttar Pradesh, India	25.049	83.222	15	Q3665752	চাকিয়া|ચાકિયા
+Sarangarh	Chhattisgarh, India	21.586	83.079	15	Q2317301	சாரன்கர்
+Fatehgarh	Uttar Pradesh, India	27.364	79.631	15	Q1023671	பதேகர்
+Sayalgudi	Tamil Nadu, India	9.169	78.447	15	Q2716110	சாயல்குடி
+Bankner	Delhi, India	28.853	77.079	15
+Bariarpur	Bihar, India	25.288	86.576	15	Q15662903
+Bad	Uttar Pradesh, India	27.411	77.692	15
+Baqiabad	Delhi, India	28.733	77.247	14
+Bhanumukkala	Andhra Pradesh, India	15.312	78.228	14		Banumukkala
+Bansgaon	Uttar Pradesh, India	26.55	83.345	14	Q625687
+Bakewar	Uttar Pradesh, India	26.662	79.176	14	Q622609
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	சாத்தான்குளம்
+Balasamudram	Tamil Nadu, India	10.419	77.499	14
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	Bānsda
+Barhi	Madhya Pradesh, India	23.903	80.815	14	Q709090
+Basugaon	Assam, India	26.467	90.42	14	Q712428
+Barod	Madhya Pradesh, India	23.789	75.812	14		Badod
+Kadaura	Uttar Pradesh, India	25.985	79.838	14	Q2441694	Baoni Kadawa
+Patan	Maharashtra, India	17.375	73.901	14	Q3788531	ಪತನ್
+Baloda	Chhattisgarh, India	22.139	82.482	14	Q622838
+Badarwas	Madhya Pradesh, India	24.975	77.565	14	Q583295	பதாரவாஸ்
+Patiyali	Uttar Pradesh, India	27.691	78.998	14	Q2718589	પતિયાલી
+Badarpur	Assam, India	24.869	92.596	13	Q2563426	பதார்பூர்
+Bandh Dih	Jharkhand, India	23.659	86.017	13
+Sambra	Karnataka, India	15.87	74.611	13	Q7409088	சாம்பரா
+Baghamara	Meghalaya, India	25.19	90.648	13
+Bachra	Jharkhand, India	23.688	85.086	13
+Balichak	West Bengal, India	22.365	87.553	13	Q627043	Bāli Chak
+Chandla	Madhya Pradesh, India	25.071	80.193	13	Q858413	চান্দলা
+Banasthali	Rajasthan, India	26.404	75.87	13
+Bandora	Goa, India	15.408	73.981	13	Q720252
+Bachhrawan	Uttar Pradesh, India	26.471	81.116	13	Q582783
+Bare	Kerala, India	12.446	75.042	13
+Sawyerpuram	Tamil Nadu, India	8.682	78.027	13	Q7428745	சாயர்புரம்
+Bandlaguda	Telangana, India	17.351	78.391	13
+Bakhtawarpur	Delhi, India	28.823	77.175	13		Bakhtawar Pur
+Barela	Madhya Pradesh, India	23.097	80.051	13	Q637110
+Barharwa	Jharkhand, India	24.857	87.779	13	Q15196744
+Balitha	Gujarat, India	20.389	72.913	12
+Barjora	West Bengal, India	23.428	87.29	12	Q712475
+Bairo	Bihar, India	26.014	86.51	12
+Barghat	Madhya Pradesh, India	22.031	79.733	12	Q613463
+Balimila	Odisha, India	18.252	82.107	12	Q622840	Bālimela
+Bankimnagar	Tripura, India	23.819	91.431	12
+Balirampur	Maharashtra, India	19.121	77.339	12
+Barhi	Jharkhand, India	24.304	85.414	12
+Balagunda	Odisha, India	22.1	85.367	12		Balgoda
+Bandarulanka	Andhra Pradesh, India	16.583	81.962	11
+Bagra	Jharkhand, India	23.733	86.317	11	Q26791610
+Baragaon	Varanasi, Uttar Pradesh, India	25.429	82.817	11	Q625916
+Barkhera	Uttar Pradesh, India	28.452	79.807	11	Q712381
+Baruari	Bihar, India	26.03	86.596	11
+Bahsuma	Uttar Pradesh, India	29.201	77.972	11	Q287783
+Banskhoh	Rajasthan, India	26.831	76.152	11		Bānskho
+Bagrana	Rajasthan, India	26.885	75.932	11
+Bagli	Madhya Pradesh, India	22.641	76.349	11	Q2719910
+Baspiti	Bihar, India	26.094	86.529	11
+Talgram	Uttar Pradesh, India	27.048	79.648	11	Q2717357	تلگرام
+Babai	Rajasthan, India	27.888	75.762	11
+Paddhari	Gujarat, India	22.437	70.602	11	Q2575916	பத்தரி
+Baldev	Uttar Pradesh, India	27.407	77.822	11	Q637824	Baldeo
+Panposh	Odisha, India	22.248	84.81	10	Q2719244	Bānposi|Bānposh
+Bagicha	Chhattisgarh, India	22.977	83.657	10
+Champua	Odisha, India	22.067	85.665	10	Q860201	சாம்புஹா|ଚମ୍ପୁଆ|চম্পুয়া|चम्पुआ|ಚಾಂಪುವಾ
+Basna	Chhattisgarh, India	21.279	82.827	10	Q708834
+Barauni	Madhya Pradesh, India	25.685	78.375	10		Baroni Khurd|Baroni|Badoni
+Baikunthpur	Madhya Pradesh, India	24.728	81.41	10	Q629147	Baikanthpur
+Bamhni	Madhya Pradesh, India	22.482	80.372	10		Bamni|Bamhani
+Bahua	Uttar Pradesh, India	25.839	80.623	10	Q625684	Bahuwa
+Buxwaha	Madhya Pradesh, India	24.251	79.286	10	Q857776	Bakshwāho|Bakswāho
+Baliapur	Jharkhand, India	23.722	86.526	10
+Bastar	Chhattisgarh, India	19.203	81.93	10		Baster
+Balari urf Jagdishpur Deal	Bihar, India	25.812	85.808	10.0
+Chandabali	Odisha, India	20.775	86.741	9.9	Q5070914	ଚାନ୍ଦବାଲି|चाँदबाली
+Barkuhi	Madhya Pradesh, India	22.19	78.705	9.9	Q4861123
+Barsana	Uttar Pradesh, India	27.648	77.376	9.8	Q712494
+Bakani	Rajasthan, India	24.286	76.237	9.8	Q638714
+Bandbahal	Odisha, India	21.749	83.878	9.7
+Charama	Chhattisgarh, India	20.493	81.367	9.7	Q12426294	चारामा
+Bajpe	Karnataka, India	12.98	74.883	9.7	Q377407
+Bajwa	Gujarat, India	22.368	73.141	9.6
+Baua Kalan	Jharkhand, India	23.812	86.365	9.5
+Badagabettu	Karnataka, India	13.333	74.8	9.3
+Baragaon	Madhya Pradesh, India	24.568	79.019	9.3	Q2446953	Badagaon
+Bagh	Madhya Pradesh, India	22.359	74.791	9.3	Q1924964	Bāg
+Samayanallur	Tamil Nadu, India	9.979	78.036	9.2	Q7408927	சமயநல்லூர்
+Bargaon	Rajasthan, India	24.632	73.683	9.2
+Barhi Majra	Haryana, India	30.114	77.305	9.2
+Badi	Uttar Pradesh, India	27.266	80.812	9.1
+Baldeogarh	Madhya Pradesh, India	24.756	79.067	9.1	Q637094
+Balaga	Andhra Pradesh, India	18.315	83.893	9.1
+Bamna	Madhya Pradesh, India	23.095	74.762	9.0	Q26791633	Bāmnia
+Chabua	Assam, India	27.483	95.175	9.0	Q861884	চাবুৱা|চাবুয়া|சாபுவா
+Barwala	Delhi, India	28.761	77.063	8.9
+Baba Bakala	Punjab, India	31.555	75.264	8.9	Q4074110	Babahakala
+Barigarh	Madhya Pradesh, India	25.232	80.035	8.9
+Badarpur Railway Town	Assam, India	24.871	92.57	8.9
+Bageshwar	Uttarakhand, India	29.837	79.772	8.7	Q638649
+Barauda	Madhya Pradesh, India	23.558	75.249	8.7		Badawada
+Baruwali	Punjab, India	30.538	74.654	8.7		Bariwala
+Baragaon	Jhansi, Uttar Pradesh, India	25.476	78.712	8.7	Q627748
+Balakrishnanpatti	Tamil Nadu, India	11.239	78.486	8.6
+Barajamda	Jharkhand, India	22.165	85.427	8.6	Q712439
+Bargawan	Jharkhand, India	23.319	85.39	8.6		Bargarwa
+Bagnan	West Bengal, India	22.933	88.139	8.5	Q26792212
+Bamora	Madhya Pradesh, India	24.055	78.089	8.5	Q636529
+Chail	Uttar Pradesh, India	25.427	81.632	8.4	Q3665740	चायल
+Balapur	Telangana, India	17.31	78.5	8.3	Q4850068
+Brahmand	Madhya Pradesh, India	23.035	79.021	8.1	Q4955554	Barman|Barmhān Kalān|Barmhān
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	Baliapatam
+Badagrama	Karnataka, India	13.191	74.747	8.1
+Bamboo Flat	Andaman and Nicobar, India	11.7	92.717	8.0	Q721314
+Bashettihalli	Karnataka, India	13.262	77.554	7.9		Basettihalli
+Barika Chuburi	Assam, India	26.636	92.809	7.9
+Barwadih	Jharkhand, India	23.848	84.11	7.9	Q712480
+Bandhgora	Jharkhand, India	23.621	86.147	7.9
+Banavara	Karnataka, India	13.41	76.163	7.8	Q4853983	Bānāvar
+Barkot	Uttarakhand, India	30.809	78.206	7.7	Q2552248
+Bajna	Uttar Pradesh, India	27.898	77.678	7.7	Q2426646
+Barpathar	Assam, India	26.287	93.888	7.7	Q707805
+Bamun Sualkuchi	Assam, India	26.168	91.582	7.6
+Gamharia	Jharkhand, India	22.809	86.103	7.5		Bara Gamhāria
+Babugarh	Uttar Pradesh, India	28.724	77.847	7.2	Q584725
+Sabroom	Tripura, India	23.002	91.724	7.1	Q2733025	சாப்ரூம்
+Banbasa	Uttar Pradesh, India	28.991	80.076	7.1	Q637818
+Bonaigarh	Odisha, India	21.822	84.952	7.1		Banei|Banaigarh
+Badagal Ulipadi	Karnataka, India	12.952	74.958	7.1		Badagaulipady
+Batarashi	Assam, India	24.869	92.335	7.0
+Barhagarh	Odisha, India	19.645	84.408	7.0		Badagada
+Badh Malak	Haryana, India	28.92	77.096	6.9
+Balipatapur	Odisha, India	19.936	85.497	6.9
+Bambolim	Goa, India	15.464	73.853	6.9	Q627037
+Baddowal	Punjab, India	30.861	75.747	6.8
+Bahbari Gaon	Assam, India	27.481	95.326	6.8
+Badhni Kalan	Punjab, India	30.681	75.291	6.8	Q585375	பத்ணி காளன்
+Bankul	West Bengal, India	22.669	88.116	6.8
+Badampudi	Andhra Pradesh, India	16.826	81.474	6.7
+Barsur	Chhattisgarh, India	19.136	81.384	6.6
+Banda	Maharashtra, India	15.812	73.861	6.6	Q4854281
+Sanguem	Goa, India	15.229	74.151	6.4	Q614055	சாங்க்யும்
+Bali Koria	Assam, India	26.439	91.422	6.4
+Baral	Rajasthan, India	25.918	74.629	6.3
+Badamba	Odisha, India	20.419	85.345	6.3		Barāmba|Barambagarh|Barhamba
+Bar	Gujarat, India	23.163	73.423	6.0~
+Sairang	Mizoram, India	23.81	92.652	6.0	Q2726267	சாய்ராங்
+Bay	Rajasthan, India	27.314	75.296	5.9~
+Bangaon	Assam, India	26.417	91.333	5.9
+Bangramanjeshvara	Kerala, India	12.709	74.895	5.8		Bangra Manjeshwar
+Bangomunda	Odisha, India	20.343	82.911	5.8	Q4855523
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675	பழைய கோவா
+Baramkela	Chhattisgarh, India	21.565	83.261	5.6
+Samayapuram	Tamil Nadu, India	10.924	78.743	5.5	Q7408932	சமயபுரம்
+Bansatarkheda	Madhya Pradesh, India	23.792	79.339	5.5
+Barua Bari Gaon	Assam, India	26.118	91.966	5.4
+Bardol	Odisha, India	21.382	83.594	5.4
+Bashohli	Jammu and Kashmir, India	32.5	75.816	5.4
+Bahrampur	Punjab, India	32.131	75.396	5.4
+Badmal	Odisha, India	20.38	83.286	5.4
+Baghaula	Haryana, India	28.209	77.308	5.4		Baghola
+Bayanpur	Haryana, India	28.963	77.008	5.4		Bayyanpur
+Changsari	Assam, India	26.264	91.684	5.4	Q5072106	चांगसारी
+Bamunpara	West Bengal, India	22.663	88.08	5.3
+Bankoli	Delhi, India	28.812	77.141	5.3		Bankauli
+Balha	Bihar, India	26.045	86.545	5.2
+Bara	Bihar, India	24.806	84.79	5.2
+Badakodanda	Odisha, India	19.937	84.551	5.1
+Barla	Rajasthan, India	26.43	74.727	5.1		Badlya

@@ -1,0 +1,224 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	烏魯木齊
+Zaozhuang	Shandong, China	34.865	117.554	3856	Q147187	棗莊
+Xining	Qinghai, China	36.626	101.757	2468	Q69060	西宁|西宁市
+Nantong	Jiangsu, China	32.03	120.875	2273	Q57947	南通|南通市
+Abu Dhabi	United Arab Emirates	24.451	54.397	1807	Q1519	ابوظبی
+Erbil	Iraq	36.191	44.009	1613	Q132754	Էրբիլ
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850	ភ្នំកំពង់ត្រាច|ភ្នំពេញ
+Tripoli	Libya	32.887	13.187	1303	Q3579	طَرَابُلُس
+Luohe	Henan, China	33.574	114.033	1295	Q404599	漯河|漯河市
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	धनबाद|ધનબાદ|ಧನ್ಬಾದ್|ਧਨਬਾਦ|ధన్బాద్
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	اورنگ آباد
+Tiruchirappalli	Tamil Nadu, India	10.816	78.697	1023	Q207754	ट्रिचिमलैदुर्गम्|ટ્રિચી
+Shah Alam	Selangor, Malaysia	3.085	101.533	741	Q500033	ஷா ஆலாம்|ഷാ ആലം|షా ఆలమ్
+Okayama	Japan	34.65	133.933	725	Q200078
+Oklahoma City	Oklahoma, United States	35.468	-97.516	681	Q34863	Oklahoma Station|Okla city
+Dezhou	Shandong, China	37.447	116.367	680	Q162880	德州市|德州
+Wenchang	Hainan, China	19.552	110.803	561	Q997767	文昌市|文昌
+Huaihua	Hunan, China	27.563	110.004	553	Q416922	懷化
+Okara	Punjab, Pakistan	30.81	73.452	534	Q968211
+Ujjain	Madhya Pradesh, India	23.182	75.776	515	Q200119	اوجین
+Okene	Kogi State, Nigeria	7.551	6.236	479	Q2017187	Okeni
+Tartus	Syria	34.889	35.887	458	Q174916	Տարտուս
+Okazaki	Aichi, Japan	34.95	137.167	385	Q242783
+Thu Dau Mot	Ho Chi Minh City (HCMC), Vietnam	10.98	106.652	373	Q2186928	土龍木市社
+Avadi	Tamil Nadu, India	13.115	80.11	346	Q584494	اوادی
+Ganja	Gǝncǝ, Azerbaijan	40.682	46.361	331	Q131290	Կիրովաբադ
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	ஷாஹ்ஜஹான்புர்
+Bunkyo	Kanagawa, Japan	35.533	139.422	240	Q212713	文京
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	ગંગાનગર|गंगानगर
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	اوٹی
+Changzheng	Shanghai, China	31.239	121.368	230	Q13674062	长征|长征镇
+Ongole	Andhra Pradesh, India	15.504	80.045	208	Q1920249	اونگول
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	西東京市|西東京
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	文昌路|文昌路街道
+Awka	Anambra, Nigeria	6.213	7.072	168	Q791766	Óká
+Obihiro	Hokkaido, Japan	42.917	143.204	167	Q177149	帯広|帯広市
+Udupi	Karnataka, India	13.335	74.746	165	Q584295	اڈوپی
+Orai	Uttar Pradesh, India	25.99	79.453	158	Q640646	اورئی
+Zhaodong	Heilongjiang, China	46.052	125.955	154	Q197495	肇东|肇东镇|肇东市
+Disuq	Kafr el-Sheikh, Egypt	31.133	30.648	149	Q395863	دسوق
+Komaki	Aichi, Japan	35.283	136.917	149	Q389537	小牧市|小牧
+Abohar	Punjab, India	30.145	74.196	145	Q490878	ابوہر
+Abéché	Ouadaï, Chad	13.829	20.832	140	Q242587	ابيشي
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835	Okap
+Ebetsu	Hokkaido, Japan	43.108	141.551	134	Q496681	江別市|江別
+Okrika	Rivers State, Nigeria	4.742	7.084	133	Q7082573
+Erebuni	Yerevan, Armenia	40.133	44.53	130	Q733610	Էրեբունի|Էրեբունի վարչական շրջան
+Ala'er	Xinjiang, China	40.542	81.266	126	Q625554	阿拉尔|阿拉尔市
+Les Cayes	Sud, Haiti	18.192	-73.749	126	Q984786	Okay
+Gangapur City	Rajasthan, India	26.472	76.717	120	Q12422879	ગંગાપુર|गंगापुर सिटी|ಗಂಗಾಪುರ|గంగాపూర్
+Gangavati	Karnataka, India	15.431	76.529	115	Q1656906	ગંગાવટી|गंगावती|ಗಂಗಾವತಿ|గంగావతి
+Hailun	Heilongjiang, China	47.447	126.925	110	Q1278514	海伦|海伦镇|海伦市
+Oktyabrsky	Bashkortostan Republic, Russia	54.481	53.471	108	Q176325	Oktiabr’skil|Oktyabr’skiy
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550	اورنگ آباد
+Dikirnis	Dakahlia, Egypt	31.089	31.595	101	Q2900613	دكرنس
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	ગંગટોક|गंगटोक
+Shamli	Uttar Pradesh, India	29.45	77.31	98	Q2450994	షామ్లీ
+Basoda	Madhya Pradesh, India	23.852	77.937	78	Q714617	ಗಂಜ್ ಬಸೊಡಾ|గంజ్బసోడ|ગંજ બાસોડા|गंज बासौदा
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Կիրովական
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	西乡街道
+Gudur	Andhra Pradesh, India	14.151	79.852	75	Q1708134	గూడూరు|गूदूर|ಗೂಡೂರ್|ਗੂਦੂਰ
+Uwajima	Ehime, Japan	33.224	132.56	71	Q845857	宇和島市|宇和島
+Auraiya	Uttar Pradesh, India	26.465	79.509	71	Q582908	اوریا
+Abhar	Zanjan, Iran	36.147	49.218	70	Q643359	ابهر
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	西宁路
+Odate	Akita, Japan	40.272	140.558	69	Q329996	大館|大館市
+Dharmapuri	Tamil Nadu, India	12.128	78.158	69	Q9894	షాజాపూర్
+Gangarampur	West Bengal, India	25.401	88.53	65	Q1656762	गंगारामपुर|గంగారాంపూర్
+Gadwal	Telangana, India	16.235	77.796	63	Q1525224	ગઢવાલ|ಗಢವಾಲ್
+Okha	Gujarat, India	22.468	69.07	62	Q2726034	اوخا، بھارت
+Udumalaippettai	Tamil Nadu, India	10.588	77.248	61	Q2548014	اڈومالایپتائی
+Gangoh	Uttar Pradesh, India	29.78	77.263	60	Q1654816	गंगोह
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732	ধনে
+Ullal	Karnataka, India	12.806	74.861	59	Q2738747	اولال
+Una	Gujarat, India	20.823	71.038	59	Q1622928	اونا
+Obra	Uttar Pradesh, India	24.419	82.988	56	Q1008248	اوبرا، اترپردیش
+Hashtgerd	Alborz Province, Iran	35.962	50.68	56	Q720668	هشتگرد
+Abu Road	Rajasthan, India	24.48	72.782	56	Q490659	ابو روڈ
+Okaya	Nagano, Japan	36.057	138.045	54	Q838672
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	اوٹاپالم
+Ozar	Maharashtra, India	20.095	73.928	51	Q2719433	اوزر، ناسک ضلع
+Ubauro	Sindh, Pakistan	28.164	69.731	51	Q7876431	اباؤرو
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791	اونالا
+Abu Gharaq	Babil, Iraq	32.527	44.344	50		ابي غرق
+Changning	Sichuan, China	28.578	104.921	50		长宁
+Changning	Shanghai, China	31.217	121.421	50		长宁
+Jijiang	Chongqing, China	29.29	106.25	50	Q49279031	江津区
+Kashihara	Osaka, Japan	34.583	135.617	50	Q49356268	柏原
+Katanawa	Fukuoka, Japan	33.521	130.424	50		片縄
+Minamiuonuma	Niigata, Japan	37.083	138.874	50		南魚沼
+Nago	Okinawa, Japan	26.615	127.985	50	Q49357226	Ôkaneku
+Namyangju	Gyeonggi-do, South Korea	37.637	127.214	50	Q33465669	南楊州市
+Nanxi	Sichuan, China	28.842	104.98	50		南溪
+Okcheon	North Chungcheong, South Korea	36.301	127.568	50	Q27273049
+Oke Mesi	Osun State, Nigeria	7.817	4.917	50	Q33469140	Oke Messi
+Okegawa	Saitama, Japan	36	139.557	50	Q49358856	Okugawamachi
+Okigwe	Imo State, Nigeria	5.829	7.351	50	Q49277979	Okigwi
+Okinawa	Japan	26.336	127.801	50	Q49358857
+Saijo	Ehime, Japan	33.917	133.183	50	Q49364953	西条市|西条
+Wakayama	Japan	34.233	135.167	50	Q49295350	ワカヤマ|ワカヤマシ
+Xishan	Hunan, China	27.667	113.5	50	Q49279577	西山
+Xixiang	Shaanxi, China	32.987	107.764	50	Q31852328	西乡|西乡县
+Zyuzino	Moscow, Russia	55.656	37.568	50	Q16654643	Зюзино
+Gangakhed	Maharashtra, India	18.97	76.749	50	Q1657013	ગંગાખેડ|गंगाखेड़|ಗಂಗಾಖೇಡ್|గంగఖేడ్
+Gudalur	Nilgiris, Tamil Nadu, India	11.521	76.481	50	Q2407283	ഗൂഡല്ലൂർ
+Gooty	Andhra Pradesh, India	15.118	77.638	49	Q950921	गूटी|ગૂટી|ಗೂಟಿ
+Nanto	Toyama, Japan	36.513	136.894	48		南砺|南砺市
+Nanto-shi	Toyama, Japan	36.569	136.912	48	Q646805	南砺市|南砺
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301	ગઢવારા
+Gudalur	Theni, Tamil Nadu, India	9.678	77.25	47	Q1708408	गूडलूर
+Okhtyrka	Sumy, Ukraine	50.309	34.895	47	Q1013471
+Ganj Dundawara	Uttar Pradesh, India	27.733	78.941	46	Q1654851	गंजडुण्डवारा
+Hashtpar	Gilan Province, Iran	37.797	48.905	45	Q2427450	هشتپر|هشتپر توالش
+Bangi	Selangor, Malaysia	2.9	101.783	45	Q1755453	万宜
+Oku	North-West, Cameroon	6.25	10.433	44
+Kobayashi	Miyazaki, Japan	31.983	130.983	44	Q861283	小林
+Okubo-naka	Osaka, Japan	34.404	135.341	44
+Okino	Kumamoto, Japan	32.87	130.792	43
+Oshakati	Oshana Region, Namibia	-17.788	15.704	43	Q985622	Okatana
+Misawa	Aomori, Japan	40.687	141.39	43	Q496401	ミサワ
+Maniwa	Okayama, Japan	35.106	133.72	43		真庭
+Shahbad	Haryana, India	30.168	76.87	43	Q2557974	ஷாஹபாத் மார்க்கண்டா
+Oke Kan	Yangon, Myanmar	16.853	96.066	42		Okkan
+Ohrid	North Macedonia	41.117	20.802	42	Q1223508	Okhri
+Okawa	Fukuoka, Japan	33.206	130.375	39	Q385248
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537	Okhangaron
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	ગઢક્તેશ્વર|गढ़मुक्तेश्वर
+Tuensang	Nagaland, India	26.267	94.824	37	Q2726329	ट्वेनसांग
+Ausa	Maharashtra, India	18.247	76.499	36	Q591243	اوسا
+Sai Kung	Hong Kong	22.383	114.267	36	Q1753151	西贡
+Phichit	Thailand	16.442	100.349	36	Q1365823	Okhaburi
+Oke Ila	Ekiti State, Nigeria	7.95	4.983	35	Q7081882
+Okunoya	Ibaraki, Japan	36.283	140.417	35	Q49358877
+Umaria	Madhya Pradesh, India	23.525	80.837	33	Q2483919	اوماریا
+Egra	West Bengal, India	21.899	87.538	33	Q1525290	এগরা|एगरा
+Garhakota	Madhya Pradesh, India	23.779	79.143	33	Q1655893	गढ़ाकोटा
+Shimada	Kumamoto, Japan	32.757	130.79	33		シマダ
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584	ধনধুকা
+Yurigaoka	Fukuoka, Japan	33.847	130.63	31		Okagaki
+Okotoks	Alberta, Canada	50.729	-113.983	30	Q1363726
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333	ગઢડા|गढड़ा
+Armavir	Armenia	40.156	44.039	30	Q15771	Oktemberyan
+Dhanera	Gujarat, India	24.51	72.023	30	Q1266017	ಧನೇರಾ|ధనేరా
+Boon Lay	Singapore	1.311	103.694	30		文礼/文禮
+Avinashi	Tamil Nadu, India	11.193	77.269	29	Q278847	اویناشی
+Dhanaura	Uttar Pradesh, India	28.959	78.256	28	Q1258768	धनौरा
+Ganderbal	Jammu and Kashmir, India	34.226	74.775	28	Q2308228	గందర్బల్
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Oktyabr’
+Zolotonosha	Cherkasy, Ukraine	49.669	32.036	28	Q219769	Золотоноша
+Gangapur	Maharashtra, India	19.697	75.01	28	Q2546805	ગંગાપુર|ಗಂಗಾಪುರ|గంగాపూర్|गंगापुर|गंगापूर
+Abarkuh	Yazd Province, Iran	31.129	53.282	28	Q919547	ابرکوه|ابر قو
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	ಯಳಮಂಚಿಲಿ
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	اوکھارول
+Gadhinglaj	Maharashtra, India	16.223	74.35	27	Q1523294	ગઢિંગલાજ
+Zomin Shaharchasi	Jizzakh Region, Uzbekistan	39.961	68.396	27	Q891867	Зомин
+Okahandja	Otjozondjupa Region, Namibia	-21.981	16.903	27	Q597491	Okahanja
+Okuta	Kwara State, Nigeria	9.219	3.201	27	Q33469160
+Okha	Sakhalin Oblast, Russia	53.595	142.953	27	Q177782	Okhe
+Shahganj	Uttar Pradesh, India	26.05	82.684	27	Q2717661	ಷಾಹ್ ಗಂಜ್|ஷாஹ்கஞ்|షాహ్ గంజ్
+Oktyabr'sk	Samara Oblast, Russia	53.167	48.697	26	Q155818
+Avanigadda	Andhra Pradesh, India	16.021	80.918	26	Q3430115	اوانی گڈا
+Xituo	Chongqing, China	30.408	108.217	26	Q13711195	西沱|西沱镇
+Panjim	Xinjiang, China	44.008	81.425	25		Пәнҗим
+Ibra'	Northeastern Governorate, Oman	22.691	58.533	25		ابراء
+Dasuya	Punjab, India	31.817	75.653	25	Q1190082	دسوہہ
+Zhoubai	Chongqing, China	29.529	108.823	25	Q13679694	舟白|舟白街道
+Okoa	Centre, Cameroon	3.983	11.6	24	Q7549734
+Gotsucho	Shimane, Japan	35.009	132.226	24	Q11551240	江津町|江津
+Otsuki	Yamanashi, Japan	35.619	138.974	24	Q386508	大月市|大月
+Okawara	Miyagi, Japan	38.05	140.734	24	Q1155682
+Alamaiti	Xinjiang, China	38.582	77.476	24		阿拉买提
+Zolochiv	Lviv, Ukraine	49.807	24.904	23	Q623594	Золочів|Золочев
+Okuchi-shinohara	Kagoshima, Japan	32.068	130.624	22	Q49371929	Ōkuti|Ōkuchi
+Okemos	Michigan, United States	42.722	-84.427	21	Q1870758
+Ebara	Tokyo, Japan	35.613	139.703	21		荏原
+Oýrat	Dasoguz, Turkmenistan	41.946	59.909	21		Oktyabr’
+Hashtrud	East Azerbaijan, Iran	37.478	47.051	21	Q720586	هشترود
+Abrisham	Isfahan, Iran	32.556	51.573	20	Q2614216	ابریشم
+Evaz	Fars, Iran	27.762	54.004	20	Q720652	اوز
+Dhanaula	Punjab, India	30.282	75.573	20	Q1265949	ધનૌલા|धनौला|ਧਨੌਲਾ
+Aurad	Karnataka, India	18.254	77.418	20	Q582573	اوراد
+Pljevlja	Montenegro	43.357	19.358	19	Q211343	Пљевља
+Gangapur	Rajasthan, India	25.22	74.26	19	Q1655885	गंगापुर
+Una	Himachal Pradesh, India	31.465	76.269	19	Q2317314	اونا، ہماچل پردیش
+Okpo	Yangon, Myanmar	16.973	96.088	18
+Dastgerd	Isfahan, Iran	32.802	51.664	18	Q2613871	دستگرد
+Ovrin	Tehran, Iran	35.548	51.128	18	Q7114206	اورين
+Boujniba	Beni Mellal-Khenifra, Morocco	32.9	-6.775	18	Q2921654	ابي الجعد (البلدية)
+Okolona	Kentucky, United States	38.141	-85.688	17	Q2535784
+Garhshankar	Punjab, India	31.215	76.141	17	Q1655903	ગઢશંકર|गढ़शंकर
+Okromodou	Bas-Sassandra, Ivory Coast	5.351	-5.676	17		Okroinodou
+Gandevi	Gujarat, India	20.812	72.998	17	Q721365	గండేవి
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17		阿拉善右旗
+Langru	Xinjiang, China	36.893	79.621	17		朗如
+Hakuromachi	Aomori, Japan	40.524	141.306	16		ハクロウマチ
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Oktyabr’skoye|Oktjabr’skoe
+Kaukauna	Wisconsin, United States	44.278	-88.272	16	Q1570157	Okakaning
+Okrouyo	Bas-Sassandra, Ivory Coast	5.764	-6.408	16	Q3350079
+Gangolli	Karnataka, India	13.65	74.671	15	Q5521176	गंगोल्ली|ಗಂಗೊಳ್ಳಿ
+Abhanpur	Chhattisgarh, India	21.053	81.741	14	Q4667322	ابھن پور
+Garhi Pūkhta	Uttar Pradesh, India	29.55	77.309	13	Q1656913	गढ़ी पुख्ता
+Gandai	Chhattisgarh, India	21.667	81.1	13	Q1656707	गंडई
+Awantipur	Jammu and Kashmir, India	33.92	75.015	13	Q584971	اونتی پورہ
+Odlabari	West Bengal, India	26.836	88.629	12	Q26780991	اوڈلاباری
+Gangavalli	Tamil Nadu, India	11.498	78.65	12	Q1656922	गंगवल्ली|ഗംഗാവല്ലി
+Ganjam	Odisha, India	19.387	85.051	12	Q12422937	गंजाम|గంజాం
+Orchha	Madhya Pradesh, India	25.352	78.64	12	Q201631	اوڑچھا
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	G. Udayagiri
+Dispur	Assam, India	26.136	91.801	11	Q271911	دسپور
+Gangaikondan	Tirunelveli Kattabo, Tamil Nadu, India	8.858	77.78	11	Q1656451	गंगैकोण्डान|ഗംഗൈകോണ്ടൻ
+Ganj Muradabad	Uttar Pradesh, India	26.957	80.184	10.0	Q268045	गंज मुरादाबाद
+Uri	Jammu and Kashmir, India	34.086	74.032	9.4~	Q2226434	اوڑی
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035	ಯಳಂದೂರು|యళందూర్
+Dhanwar	Jharkhand, India	24.411	85.982	8.8	Q720234	धनवर
+Garhi Harsaru	Haryana, India	28.445	76.939	7.9	Q5523241	गढ़ी हरसरू
+Gangadharpur	West Bengal, India	22.76	88.22	7.9	Q19891544	ગંગાધરપૂર|गंगाधारपुर
+Uppiliyapuram	Tamil Nadu, India	11.264	78.514	7.7	Q2715639	اوپیلیوپورم
+Gardhiwala	Punjab, India	31.741	75.756	7.6	Q1657028	गढ़दीवाला
+Galiakot	Rajasthan, India	23.52	74.02	6.9	Q1656995	गलियाकोट
+Auras	Uttar Pradesh, India	26.914	80.508	6.6	Q582879	اورس
+Ugu	Uttar Pradesh, India	26.797	80.321	6.5	Q2231173	اوگو
+Oran	Uttar Pradesh, India	25.369	80.742	6.5~	Q1748417	اوران، بھارت
+Gudur	Telangana, India	17.492	78.823	5.6	Q12995868	గూడూరు (బీబీనగర్)

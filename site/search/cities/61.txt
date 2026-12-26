@@ -1,0 +1,416 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	СПб
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	کَلٕکَتا
+Wenzhou	Zhejiang, China	27.999	120.667	2650	Q42635	温州市|温州
+Gaziantep	Turkey	37.059	37.383	2222	Q93338	Qaziantep|Qazianteb
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Qaraötkel|Akmola|Akmolinsk
+Can Tho	Can Tho City, Vietnam	10.037	105.788	1507	Q216075	芹苴市
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Qaisariye
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	Qaşabeh-e Karaj
+Sendai	Miyagi, Japan	38.267	140.867	1097	Q46747	仙台市|仙台
+Chiba	Japan	35.6	140.117	980	Q170616	チバ|チバシ
+Jerusalem	Israel	31.769	35.216	972	Q1218	יְבוּס|יְרוּשָׁלָםִ|יְרוּשָׁלַםִ|יְרוּשָׁלַיִם
+Ziyang	Sichuan, China	30.121	104.648	906	Q207030	雁江
+Weihai	Shandong, China	37.509	122.114	844	Q373023	威海|威海市
+Zarqa	Jordan	32.073	36.088	793	Q148062	Qal‘at az Zarqā’
+Aligarh	Uttar Pradesh, India	27.881	78.075	753	Q201832	علی گڑھ
+Akure	Ondo State, Nigeria	7.253	5.193	730	Q423831	Akuce
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Qahremānshahr
+Ile-Ife	Osun State, Nigeria	7.482	4.56	560	Q180084	Ife
+Kuantan	Pahang, Malaysia	3.808	103.326	548	Q817578	กวนตัน
+Sevastopol	Sevastopol City, Ukraine	44.608	33.521	548	Q7525	Akhtyar|Akhiar
+Aqsu	Xinjiang, China	41.184	80.279	536	Q421648	Akoso|Aksou|Aksu New City|Ak Su Yangi Shahr|Akesu|Akesu Shi
+Kandahar	Afghanistan	31.613	65.71	523	Q45604	Qanḏahāṟ|Qandahor
+Ulhasnagar	Maharashtra, India	19.217	73.15	517	Q460222	উল্লাসনগর|उल्हासनगर|ਉਲਹਾਸਨਗਰ|উল্লাসনগৰ|ಉಲ್ಲಾಸ್ನಗರ|உல்ஹசநகர்|ઉલ્હાસનગર|ఉల్లాస్ నగర్
+Aktobe	Kazakhstan	50.28	57.207	501	Q477232	Aktubinsk|Aktiubinsk|Aktyubinsk
+Karaganda	Kazakhstan	49.802	73.102	498	Q484706	Qarağandı|Qaraghandy
+Ningde	Fujian, China	26.662	119.523	429	Q68919	宁德市|宁德
+Akola	Maharashtra, India	20.71	76.998	429	Q213014	Akula
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	Qarāvol
+Ivanovo	Ivanovo Oblast, Russia	57	40.973	406	Q2630
+Al Qadarif	Sudan	14.035	35.383	364	Q311199
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Ak-Mechet
+Qazvin	Qazvin Province, Iran	36.269	50.004	334	Q181578	Qazwên
+Aksaray	Turkey	38.373	34.025	328	Q182025
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	Qal‘eh Hasan|Qal‘eh-ye Ḩasan Khān
+Akowonjo	Lagos, Nigeria	6.61	3.31	309	Q4701564
+Kashan	Isfahan, Iran	33.982	51.428	304	Q240475	Qashan
+Akashi	Hyogo, Japan	34.655	135.007	304	Q26406	Akasi
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Qatuk'e'usht
+Qarshi	Qashqadaryo, Uzbekistan	38.861	65.789	278	Q644008
+Kaili	Guizhou, China	26.586	107.98	276	Q1359251	凱裡
+Dezful	Khuzestan, Iran	32.381	48.406	265	Q605142	Qantara al-Rum
+Qina	Qena, Egypt	26.164	32.727	253	Q336661	Qanā
+Qarchak	Tehran, Iran	35.429	51.578	252	Q2537446
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726	Ivano-Frankivszk
+Uluberiya	West Bengal, India	22.476	88.099	235	Q2318927	উলুবেড়িয়া|ઉલુબેરીયા|उलुबेरिया|ಉಲುಬೆರಿಯಾ|ਉਲੁਬੇਰੀਆ|ఉలుబెరియ
+Yishun New Town	Singapore	1.433	103.831	229	Q8053844	义顺
+Ifakara	Morogoro, Tanzania	-8.133	36.683	206	Q995454
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	允景洪
+Qa'em Shahr	Mazandaran, Iran	36.467	52.868	205	Q720937
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381	Qabilat al Khums
+Cajamarca	Cajamarca Department, Peru	-7.164	-78.5	201	Q205119	Qashamarka|Qajamarka
+Khandwa	Madhya Pradesh, India	21.824	76.351	201	Q1648551	کھنڈوا
+Nasim Shahr	Tehran, Iran	35.565	51.163	200	Q2629444	Akbarābād
+Qadirpur Ran	Punjab, Pakistan	30.292	71.672	200	Q7265783
+Akron	Ohio, United States	41.081	-81.519	198	Q163132
+Khammam	Telangana, India	17.248	80.144	196	Q1921496	کھمم
+Aihui	Heilongjiang, China	49.979	127.481	193	Q4696879	爱辉|爱辉镇
+Ivory Park	Gauteng, South Africa	-26.002	28.19	184	Q6099693
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	Qamişlo|Qamichli|Qāmishlīyah|Qamichlîyé|Qamichlīyah|Qāmeshli
+Paris 19 Buttes-Chaumont	Île-de-France, France	48.882	2.382	179	Q204622	19e Arrondissement|19ème Arr
+Sittwe	Rakhine, Myanmar	20.146	92.898	178	Q738748	Akyab
+Karaman	Turkey	37.181	33.215	175	Q262579	Ak Yokuş
+Awka	Anambra, Nigeria	6.213	7.072	168	Q791766	Akwa
+Unnao	Uttar Pradesh, India	26.547	80.488	162	Q939610	ਉਂਨਾਵ
+Qalyub	Qalyubia, Egypt	30.179	31.206	156	Q336724	Qaliub
+Higashimurayama	Tokyo, Japan	35.755	139.469	152	Q240489	東村山|東村山市
+Bintulu	Sarawak, Malaysia	3.167	113.033	152	Q594209	民都鲁
+Akhmim	Sohag, Egypt	26.562	31.746	151	Q340572	Akhmûn
+Split	Split-Dalmatia, Croatia	43.509	16.439	150	Q1663	Сплит
+Aktau	Mangystau, Kazakhstan	43.661	51.174	147	Q198989
+Kamalshahr	Alborz Province, Iran	35.862	50.874	142	Q2430914	Qaranţīneh-ye Kamālābād
+Qeładizê	Sulaymaniyah, Iraq	36.183	45.13	141	Q2625858	Qala Dīzeh|Qal‘at Dizah|Qalā Diza|Qaladiz|Qalādizay|Qaladiza|Qaladza|Qalādizī
+Al Hindiyah	Karbala, Iraq	32.542	44.225	140	Q2617657	Qaḑā’ al Hindīyah
+Kairouan	Tunisia	35.678	10.096	139	Q179570	Qairwan|Qairouan
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517	Qal‘eh-ye Marīvān
+Iranshahr	Sistan and Baluchestan, Iran	27.202	60.685	131	Q643687	Qal‘eh-ye Nāşerī
+Lao Cai	Vietnam	22.486	103.971	131	Q140607337	老街市
+Arcahaie	Ouest, Haiti	18.77	-72.512	130	Q1122728	Akayè
+Khardah	West Bengal, India	22.719	88.378	128	Q2120110	کھڑادھا
+Khanna	Punjab, India	30.705	76.222	128	Q1101873	کھنہ، پنجاب|کھنہ
+Kastamonu	Turkey	41.378	33.775	126	Q155915	Qastamuni
+Karabük	Karabük Province, Turkey	41.205	32.628	125	Q189697	Qarabük
+Ajapnyak	Yerevan, Armenia	40.199	44.471	123	Q1822966	Աջափնյակ|Աջափնյակ վարչական շրջան
+Rustaq	Al Batinah South, Oman	23.391	57.424	120	Q542678	Qal‘at Kasrá
+Khargone	Madhya Pradesh, India	21.823	75.614	116	Q1949134	کھرگون
+Bishah	'Asir Region, Saudi Arabia	20.001	42.605	116	Q97290752	Qal‘at Bīshah
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822	氹仔
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	Qabes|Qābis
+Kufa	Najaf, Iraq	32.051	44.44	110	Q186234	Qaḑā’ al Kūfah
+Qal‘at Sukkar	Dhi Qar, Iraq	31.863	46.073	110	Q2076861	Qal‘at Sikar|Qal‘at es Sikkar|Qal‘a Sikar
+Umm Qaşr	Basra, Iraq	30.036	47.92	108	Q842407
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	Qaşr Sirt|Qaşr Za‘farān
+Kharian	Punjab, Pakistan	32.816	73.887	103	Q3696367	کھاریاں
+Qasr Bin Ghashir	Tripoli, Libya	32.683	13.183	100	Q84168
+Acharnes	Attica, Greece	38.083	23.733	99	Q4670000	Akharnaí
+Kapurthala Town	Punjab, India	31.38	75.381	99	Q781354	کپور تھلہ
+Kars	Kars Province, Turkey	40.598	43.085	97	Q127063	Qars
+Gafsa	Tunisia	34.425	8.784	95	Q466006	Qafşah
+Aqaba	Jordan	29.527	35.008	95	Q180522	Qal`at el `Aqaba
+Aksum	Tigray, Ethiopia	14.121	38.723	94	Q5832	Akesum
+Al-Qasim	Babil, Iraq	32.298	44.683	94	Q4120086	Qāsim
+Akot	Maharashtra, India	21.096	77.059	93	Q589224
+Bugulma	Tatarstan Republic, Russia	54.538	52.798	92	Q132806	Бөгелмә
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	Qaryat Diyānā
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398
+Qamdo	Tibet, China	31.13	97.18	86	Q2003385
+Akhisar	Manisa, Turkey	38.919	27.84	85	Q209905	Akhissar
+Akçapınar	Tunceli, Turkey	38.947	38.942	84	Q6937890
+Kasserine	Kasserine Governorate, Tunisia	35.168	8.837	84	Q852735	Qasserine
+Higashiyamato	Tokyo, Japan	35.763	139.446	84	Q390788	東村山
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Ak Su Kona Shahr|Akoso|Aksu Old City|Aksou
+Kharghar	Maharashtra, India	19.05	73.07	81	Q2722343	کھارگھر
+Tikamgarh	Madhya Pradesh, India	24.743	78.831	79	Q2287213	ٹیکمگڑھ
+Kambar	Sindh, Pakistan	27.588	68.001	77	Q921577	Qambar
+Yurihonjo	Akita, Japan	39.389	140.058	76	Q602903	由利本荘|由利本荘市
+Khadki	Maharashtra, India	18.564	73.852	76	Q2234392	کھڑکی
+Kanaker-Zeytun	Yerevan, Armenia	40.22	44.538	76	Q1823735	Qanaqer-Zeytun varchakan shrjan
+Ulu Tiram	Johor, Malaysia	1.6	103.817	75	Q1905342	உலு திராம்
+Kharar	Punjab, India	30.746	76.647	74	Q2722011	کھرڑ|کھَرَر
+Ifrane	Fes-Meknes, Morocco	33.527	-5.11	74	Q1001887
+Aku	Enugu State, Nigeria	6.709	7.318	74	Q4701898
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406	Qastina Alef
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907
+Khopoli	Maharashtra, India	18.786	73.346	71	Q12422734	کھوپولی
+Chapayevsk	Samara Oblast, Russia	52.977	49.709	70	Q197677	Ivashchenkovo
+Aigáleo	Attica, Greece	37.983	23.683	70	Q985455	Αιγάλεω
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	Qarakash|Qara Qash
+Togane	Chiba, Japan	35.55	140.367	66	Q637913	東金市|東金
+Alipurduar	West Bengal, India	26.483	89.523	65	Q548210	علی پور دوار
+Khatauli	Uttar Pradesh, India	29.278	77.733	65	Q2120516	کھتولی
+Akşehir	Konya, Turkey	38.358	31.416	64	Q169974	Ak Shehr
+Kelaa Kebira	Sousse Governorate, Tunisia	35.873	10.537	63	Q2718742	Qalaa Kebira
+Tetovo	North Macedonia	42.01	20.971	63	Q157024	Qalqan Delen
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Qaryat al-Kabīrah
+Belebey	Bashkortostan Republic, Russia	54.108	54.117	63	Q104703	Бәләбәй
+Bamyan	Afghanistan	34.822	67.827	62	Q214495	Qal‘a Sarkārit|Qala Sarkāri
+Aketi	Bas-Uele, Democratic Republic of the Congo	2.739	23.783	61	Q417523
+Chichibu	Saitama, Japan	35.99	139.076	61	Q647079	秩父市|秩父
+Akim Oda	Eastern, Ghana	5.927	-0.986	61	Q418402	Akyem Oda
+Ullal	Karnataka, India	12.806	74.861	59	Q2738747	উল্লাল|उल्लाल
+Ivry-sur-Seine	Île-de-France, France	48.816	2.385	58	Q193877	Ivry
+Mafraq	Jordan	32.343	36.208	57	Q276747	Qal‘at el Mafraq|Qal‘at al Mafraq
+Unjha	Gujarat, India	23.804	72.391	57	Q767916	ઉંઝા|उंझा
+Vranje	Central Serbia, Serbia	42.551	21.9	56	Q211645	Ivranya
+Rhodes	South Aegean, Greece	36.436	28.222	56	Q188731	Ρόδος
+Zarrin Shahr	Isfahan, Iran	32.391	51.377	56	Q765759	Qal‘eh Rīz
+Ksar Hellal	Monastir Governorate, Tunisia	35.648	10.89	55	Q3174782	Qaşr Hallāl
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	‘Akka|Akkia|‘Akko
+'Ali Abad-e Katul	Golestan, Iran	36.91	54.867	53	Q2159819	علی آباد|علی آباد کتول
+Tarhuna	Al Marqab, Libya	32.435	13.633	52	Q1642670	Qaşr Tarhūnah
+Kariya	Hyogo, Japan	34.751	134.387	52	Q424813	Akaho|Akō
+Khagaul	Bihar, India	25.579	85.046	52	Q2120482	کھگول
+Krujë	Durrës County, Albania	41.509	19.793	51	Q194164	Akçehisar
+Ivanteyevka	Moscow Oblast, Russia	55.971	37.921	51	Q141538	Ivanteyevskiy
+Ali Sabih	Ali Sabieh, Djibouti	11.156	42.712	50	Q842854	علي صبيح
+'Akra	Nineveh, Iraq	36.734	43.88	50
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Akademicheskiy Gorodok
+Akademicheskoe	Leningradskaya Oblast', Russia	60.014	30.395	50	Q4059198
+Akihabara	Tokyo, Japan	35.698	139.773	50	Q418096
+Akiruno	Tokyo, Japan	35.729	139.232	50
+Akishima	Tokyo, Japan	35.721	139.38	50
+Akita	Japan	39.717	140.117	50	Q49344041
+Al Qatif	Eastern Province, Saudi Arabia	26.565	50.009	50	Q31875721	Qatif
+Al-Hamdaniya	Nineveh, Iraq	36.271	43.378	50	Q2995584	Qaraqush|Qaraqosh|Qarah Qōsh|Qaḑā’ al Ḩamdānīyah|Qarah Qūsh
+Ban Khoan	Bokeo, Laos	20.35	100.09	50		ກວານ
+Bonan	Yunnan, China	25.463	99.528	50		老街
+Hatogaya-honcho	Saitama, Japan	35.833	139.743	50	Q11675198	鳩ヶ谷本町
+Ifo	Ogun State, Nigeria	6.815	3.195	50	Q49277591	Ifaw
+Ivanovskoye	Moscow, Russia	55.767	37.833	50	Q21639870
+Ivato	Analamanga, Madagascar	-18.8	47.483	50
+Javanrud	Kermanshah Province, Iran	34.807	46.491	50		Qal‘eh Jūānrūd|Qal‘eh-ye Javānrūd|Qal‘a Jūanrūd
+Kabbasin	Aleppo, Syria	36.433	37.569	50		Qabbāsīn
+Levoberezhnyy	Moscow, Russia	55.865	37.473	50	Q37858763	Aksin’ino
+Ninghai	Zhejiang, China	29.289	121.425	50	Q28794830	宁海|宁海县
+Ninghai	Shandong, China	37.384	121.609	50	Q10946056	宁海|宁海街道
+Qabula	Punjab, Pakistan	30.178	73.065	50	Q6787974
+Sabbashahr	Tehran, Iran	35.58	51.114	50		Qāsemābād
+Suixi	Anhui, China	33.891	116.775	50	Q14341430	濉溪
+Khagaria	Bihar, India	25.502	86.467	50	Q2070587	کھگڑیا
+Qasr al Qarabulli	Tripoli, Libya	32.745	13.715	50	Q117397	Qaşr al Qarahbullī|Qarah Būllī|Qarabūllī
+Vratsa	Bulgaria	43.211	23.563	50	Q189502	İvraca
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610	Akhtala|Akhti|Akhta
+Xebat	Erbil, Iraq	36.278	43.671	49		Qalak|Qalaq
+Qayroqqum	Sughd, Tajikistan	40.266	69.796	49	Q615274	Qayraqqum
+`Afrin	Aleppo, Syria	36.512	36.87	49	Q302268	‘Ifrīn
+Qillin	Kafr el-Sheikh, Egypt	31.047	30.855	48		Qallīn
+Sidi Bouzid	Sidi Bouzid Governorate, Tunisia	35.038	9.485	48	Q692716	Qamūdah
+Okhtyrka	Sumy, Ukraine	50.309	34.895	47	Q1013471	Akhtyrka|Akhtirka
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	کھوردا
+Kebri Dahar	Somali, Ethiopia	6.74	44.278	46	Q614650	Qabridahare
+Caranavi	La Paz Department, Bolivia	-15.834	-67.566	46	Q1014468	Qarañawi
+Bani Walid	Misratah, Libya	31.746	13.984	46	Q244230	Qaşr Banī Walīd
+Spassk-Dal'niy	Primorye, Russia	44.601	132.82	45	Q196446	Спасское|Спасск-Дальний
+Akçaabat	Trabzon, Turkey	41.021	39.571	45	Q424661
+Aksu	Pavlodar Region, Kazakhstan	52.04	76.927	45	Q622780
+Gogrial	Warrap, South Sudan	8.533	28.1	45	Q1534350	Qaqriyal
+Akhtubinsk	Astrakhan Oblast, Russia	48.283	46.165	45	Q104201
+Akkarampalle	Andhra Pradesh, India	13.65	79.42	44	Q585782
+Akaiwa	Okayama, Japan	34.81	134.022	44
+Bulancak	Giresun, Turkey	40.938	38.231	44	Q1947496	Akköy
+G’ijduvon Shahri	Bukhara, Uzbekistan	40.102	64.682	43	Q1027045	Akmal’-Abad
+Qalqilyah	West Bank, Palestinian Territory	32.19	34.971	43	Q623159	Qalqīlye|Qalqīliya|Qalkilya
+Misawa	Aomori, Japan	40.687	141.39	43	Q496401	三沢|三沢市
+Khekra	Uttar Pradesh, India	28.866	77.284	42	Q2232961	کھیکاڑا
+Qa'en	South Khorasan Province, Iran	33.727	59.184	42	Q720028	Qāyen|Qaīn
+Ohrid	North Macedonia	41.117	20.802	42	Q1223508	Akhris
+Tiancheng	Chongqing, China	30.868	108.37	42	Q10939275	天城|天城镇
+Akanda	Estuaire, Gabon	0.607	9.329	42	Q21294265
+Xinglong	Chongqing, China	30.657	109.446	41		三角坝
+Birsk	Bashkortostan Republic, Russia	55.42	55.542	41	Q105133	Бөрө|Бөре
+Akividu	Andhra Pradesh, India	16.582	81.381	40	Q3418936
+Akalkot	Maharashtra, India	17.525	76.206	40	Q239809	Akkalkot
+Akluj	Maharashtra, India	17.892	75.021	40	Q4701451	Aklūi
+Qal'at Salih	Maysan, Iraq	31.528	47.294	40	Q43966851	Qalat Saleh|Qala Salih
+Ilopango	San Salvador Department, El Salvador	13.702	-89.109	39	Q1659066	Ylopango
+Aksay	Rostov, Russia	47.263	39.869	39	Q103176
+Oqtosh	Samarqand Region, Uzbekistan	39.921	65.925	38	Q510617	Aktash
+Akbou	Béjaïa, Algeria	36.458	4.535	38	Q2828968
+Karatau	Zhambyl, Kazakhstan	43.18	70.459	38	Q1850973	Qarataū
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537	Akhangaran|Akhangaron
+Qaşr-e Qand	Sistan and Baluchestan, Iran	26.248	60.752	38	Q967001	Qaşr Qand
+Aghdam	Ağdam, Azerbaijan	39.991	46.927	38	Q540844	Akn
+Kalba	Sharjah, United Arab Emirates	25.051	56.354	38	Q2204078	Qalba
+Akbarpur	Ambedkar Nagar, Uttar Pradesh, India	26.43	82.534	37	Q416835
+Uzunköprü	Edirne, Turkey	41.269	26.686	36	Q49278378	Ivanski
+Qaha	Qalyubia, Egypt	30.28	31.205	36	Q7265828
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	Qal‘eh-ye Deh Bārez|Qal‘eh-ye Deh-e Bārez
+Akoupé	Lagunes, Ivory Coast	6.384	-3.888	36	Q420598	Akupe
+Saddat al Hindiyah	Babil, Iraq	32.716	44.279	36	Q4404528	Qaryat Saddat al Hindīyah
+Sanjiao	Chongqing, China	29.05	106.736	35	Q31852887	三角|三角镇
+Akçakoca	Düzce, Turkey	41.089	31.124	35	Q610268	Akçaşehir|Akche Shehr|Akcheh
+Fereydun Kenar	Mazandaran, Iran	36.685	52.519	34	Q2714615	Qaşabeh
+Akwatia	Eastern, Ghana	6.04	-0.809	34	Q4702013
+Ylöjärvi	Pirkanmaa, Finland	61.556	23.596	34		Yläjarvi|Yloejaervi
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	סכנין
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934	Qārki
+Khvaf	Razavi Khorasan, Iran	34.572	60.144	33	Q2421210	Qaşabeh-ye Rūd
+Primorsko-Akhtarsk	Krasnodar Krai, Russia	46.048	38.179	33	Q184095	Akhtari
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Qafan
+Åkersberga	Stockholm, Sweden	59.479	18.3	33	Q54728
+Hatta	Madhya Pradesh, India	24.134	79.601	32	Q2228628	હત્તા|హత్త
+Farrokh Shahr	Chaharmahal and Bakhtiari, Iran	32.272	50.98	32	Q2614253	Qahferokh|Qahofrokh|Qatarokh
+Aki-takata	Hiroshima, Japan	34.674	132.682	32		Akitakata
+Akçakale	Şanlıurfa, Turkey	36.711	38.947	32	Q424700	Akchakale|Akcekale
+Akatsi	Volta, Ghana	6.132	0.799	32	Q4700362	Akachi
+Ivaiporã	Paraná, Brazil	-24.248	-51.685	32
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Qara Shahr|Qarasheher
+Hakonegasaki	Tokyo, Japan	35.769	139.351	32		箱根ケ崎
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	Qaryatayn|Qariateïne
+Al Burayqah	Al Wahat, Libya	30.406	19.574	31	Q36219	Qaşr al Burayqah|Qasr al Buraygah
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	Īvān
+Nemuro	Hokkaido, Japan	43.324	145.575	31	Q49357515	根室市|根室
+Al Mahawil	Babil, Iraq	32.661	44.409	31	Q2507006	Qaḑā’ al Maḩāwīl
+Fandriana	Amoron'i Mania, Madagascar	-20.233	47.383	31	Q1395492	Ifandriana
+Kasba	Bihar, India	25.856	87.538	30	Q2231019	Qasba
+Myoko	Niigata, Japan	37.025	138.256	30		妙高
+Jasim	Daraa, Syria	32.991	36.061	30	Q4116040	Qāsim
+Khair	Uttar Pradesh, India	27.942	77.842	30	Q2119936	کھیر|کھیر (شہر)
+Tomi	Nagano, Japan	36.356	138.361	30	Q840859	東御
+Akonolinga	Centre, Cameroon	3.767	12.25	30	Q2829121	Akomolinga
+Nili	Daykundi, Afghanistan	33.722	66.13	30	Q3241119	Qaryah-e Nīlī
+Qarek	Xinjiang, China	38.372	76.99	30		Qarak|Qarək
+Akora Khattak	Khyber Pakhtunkhwa, Pakistan	34.003	72.126	30	Q2475251	Akora
+Karahrud	Markazi, Iran	34.061	49.645	30	Q2624781	Qara Rūd
+Qahderijan	Isfahan, Iran	32.577	51.454	29	Q2614246	Qadrjā|Qadrijān
+Damavand	Tehran, Iran	35.718	52.07	29	Q745055	Qaşabeh-e Damāvand
+Khandela	Rajasthan, India	27.605	75.502	29	Q2120436	کھنڈیلا
+Alirajpur	Madhya Pradesh, India	22.304	74.356	28	Q582800	علیراجپور
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Qandyaghash
+Jinqiao	Shanghai, China	31.271	121.593	28		金桥
+Longhua	Chongqing, China	29.21	106.207	28	Q11180928	龙门
+Aleshtar	Lorestan Province, Iran	33.864	48.263	28	Q967701	Qal‘eh ‘Alishtār|Qal‘eh Moz̧affari
+Akesalayi	Xinjiang, China	37.169	79.69	27
+Paris 04 Hôtel-de-Ville	Île-de-France, France	48.86	2.351	27	Q1469337	IVe
+Akouda	Sousse Governorate, Tunisia	35.869	10.565	27	Q2734713	Akuda|Akkūdah
+Qa'emiyeh	Fars, Iran	29.852	51.588	27	Q2617059
+Qarah Zia' od Din	West Azerbaijan, Iran	38.892	45.026	27	Q862549	Qaraziadin|Qara Zīa ud Dīn|Qareh Zeyā ed Dīn|Qareh Zīyā ’Eddīn|Qareh Ẕīā’ od Dīn
+Aliganj	Uttar Pradesh, India	27.494	79.171	27	Q589296	علی گنج
+Akyurt	Ankara, Turkey	40.135	33.086	27	Q557607
+Kheri	Uttar Pradesh, India	27.904	80.798	26	Q1928876	کھیری
+Aklera	Rajasthan, India	24.413	76.567	26	Q587185
+Tekkalakote	Karnataka, India	15.534	76.877	26	Q429171	ٹیکالاتوٹے
+Aksu	Turkistan, Kazakhstan	42.422	69.827	26	Q2509316
+Khoni	Maharashtra, India	19.317	73.06	26	Q2248426	کھونی، مہاراشٹر
+Toin	Mie, Japan	35.095	136.601	26		東員町
+Khajuraho Group of Monuments	Madhya Pradesh, India	24.848	79.934	26	Q167298	کھجوراہو کی یادگاریں
+Kheda	Gujarat, India	22.752	72.685	26	Q775759	کھیڑا
+Qacha's Nek	Lesotho	-30.115	28.689	26	Q491829	Qachasnek Camp|Qacha’s Neck
+Shahedshahr	Tehran, Iran	35.573	51.085	26	Q4371417	علی آباد|علی آباد شهید آباد
+Goldasht	Isfahan, Iran	32.628	51.439	25		Qal‘eh-ye Shāh|Qal‘eh Shāh
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	Qal‘eh-ye Mashīz
+El Fahs	Zaghouan Governorate, Tunisia	36.374	9.907	25	Q657250	Qanţarat al Faḩş
+Akune	Kagoshima, Japan	32.017	130.2	25	Q15732
+Akyazı	Sakarya, Turkey	40.685	30.622	25	Q49277144	Akyaz
+Ivoti	Rio Grande do Sul, Brazil	-29.591	-51.161	25	Q22042868
+Nan	Thailand	18.784	100.779	25	Q1014345	น่าน
+Qarawul	Kunduz, Afghanistan	37.22	68.78	25	Q21748632	Qarāvol
+Al Qassasin	Sharqia, Egypt	30.564	31.934	24	Q5601921	Qaṣṣâṣîn
+Carthage	Tunis Governorate, Tunisia	36.861	10.332	24	Q28151514	Qarţājannah
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	Qal’eh Dīr
+Abdanan	Ilam Province, Iran	32.993	47.42	24	Q862554	Qal‘eh Āb-ī-Dānān|Qal‘eh-ye Āb Dānān|Qal‘a Ab-ī-Danan|Qal‘eh-ye Ābdārān
+Qadian	Punjab, India	31.822	75.377	24	Q1026436
+Sidi Ifni	Souss-Massa, Morocco	29.38	-10.173	24	Q632361	Ifni
+Ivrea	Piedmont, Italy	45.467	7.876	24	Q30026421	Ivrée
+Kax	Xinjiang, China	43.641	81.87	24	Q10923311	Qash
+Ağdaş	Azerbaijan	40.647	47.474	24	Q1983932	Akdash
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	Qaḑā’ Talkīf|Qaḑā’ Tallkayf
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437	Qazımǝmmǝd|Qazıməmməd
+Akdağmadeni	Yozgat, Turkey	39.66	35.884	23	Q1859513
+Akre	Nineveh, Iraq	36.76	43.894	23	Q421302
+Sühbaatar	Selenge Province, Mongolia	50.231	106.208	23~	Q46319	Сүхбаатар
+Akaltara	Chhattisgarh, India	22.025	82.426	23	Q582949
+Khairagarh	Chhattisgarh, India	21.419	80.979	23	Q3195939	کھیرا گڑھ
+Yuli	Xinjiang, China	41.337	86.257	22		Qaraqum
+Dax	New Aquitaine, France	43.71	-1.054	22	Q49272196	Akize
+Aghsu	Agsu, Azerbaijan	40.57	48.401	22	Q1983868	Akhsu
+Ivohibe	Ihorombe, Madagascar	-22.483	46.883	22
+Ilave	Puno, Peru	-16.083	-69.667	22	Q3348236	Ylave
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Ivantsevichi|Ivatsevichy|Ivacevičy
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Qapqal Xibe Zizhixian|Qapqal|Qapqal Zizhixian
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183	Qalbataū
+Kuppam	Andhra Pradesh, India	12.749	78.342	22	Q587868	کپم
+Shahrak-e 'Ala'in	Tehran, Iran	35.582	51.456	22		علائين
+Akaike	Fukuoka, Japan	33.692	130.765	21
+Habhab	Diyala, Iraq	33.784	44.507	21	Q5750762	Qaryat Habhab|Qariya Habhab
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598	Qaryat az Zuwaytīnah
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Qazakh
+Akhnoor	Jammu and Kashmir, India	32.895	74.735	21	Q590115	Akhnūr
+Alibag	Maharashtra, India	18.648	72.876	21	Q385394	علی باغ
+Alipur	Delhi, India	28.799	77.133	21	Q583709	علی پور
+Qaisumah	Eastern Province, Saudi Arabia	28.311	46.127	21	Q3543647
+Qarah	Rif-dimashq, Syria	34.156	36.743	21	Q3412425	Qārā
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Αίγιον|Αίγιο
+Qaryat Suluq	Banghazi, Libya	31.668	20.252	20	Q36060	Qaryat Salūq|Qaryat Salūg
+Likak	Kohgiluyeh and Boyer-Ahmad, Iran	30.895	50.093	20	Q2630625	Qal‘eh-i-Likak|Qal‘eh-ye Līkak
+'Ali al Gharbi	Maysan, Iraq	32.462	46.688	20	Q26840630	علي الغربي
+Ives Estates	Florida, United States	25.962	-80.177	20	Q2443533
+Baolong	Chongqing, China	30.942	110.006	19	Q11076790	抱龙|抱龙镇
+Akhtyrskiy	Krasnodar Krai, Russia	44.855	38.303	19	Q341115
+Longmen	Chongqing, China	30.798	107.687	19	Q11181856	龙门|龙门镇
+Ivdel'	Sverdlovsk Oblast, Russia	60.691	60.421	19	Q141578
+Karabulak	Zhetysu Region, Kazakhstan	44.909	78.49	19	Q2121436	Qarabulaq
+Qandala	Bari, Somalia	11.472	49.873	19	Q1668870
+Akureyri	Northeast, Iceland	65.684	-18.088	19	Q29042	Akureyrar|Akureyrarbær
+Qabatiyah	West Bank, Palestinian Territory	32.41	35.281	19	Q1899332	Qabātiya|Qabātye
+Khai Gala	Azad Kashmir, Pakistan	33.846	73.827	19		کھائیگلا
+Kharsia	Chhattisgarh, India	21.99	83.105	19	Q2317203	کھرسیا
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Qarqan
+Akbarpur	Kanpur Dehat, Uttar Pradesh, India	26.384	79.949	19	Q583899
+Gürgentepe	Ordu, Turkey	40.79	37.601	19	Q1948325	Akmescit
+Kelaat Mgouna	Drâa-Tafilalet, Morocco	31.246	-6.133	19	Q1018286	Qala’at Mgouna
+Qatana	Rif-dimashq, Syria	33.438	36.079	19	Q1280049
+Qasr-e Shirin	Kermanshah Province, Iran	34.516	45.579	18	Q8139321	Qasr-ī-Shīrīn
+Kadipur	Delhi, India	28.774	77.163	18		Qadi Pur
+Kanaishima	Kanagawa, Japan	35.344	139.117	18		金井島
+Galaat el Andeless	Ariana Governorate, Tunisia	37.063	10.118	18	Q3051293	Qal‘at al Andalus
+Akalkuva	Maharashtra, India	21.554	74.019	18		Akkalkuwa
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	Qareh Eynī
+Ivanovka	Chuy Region, Kyrgyzstan	42.888	75.085	18	Q1676038	Ivanovna
+Firuzkuh	Tehran, Iran	35.757	52.771	17	Q1026069	Qaşabeh-ye Fīrūz Kūh
+Akhaltsikhe	Samtskhe-Javakheti, Georgia	41.64	42.986	17	Q212546	Akhaltsikh|Akhaltsykha|Akhaltsykhe
+Qarquzah	Az Zawiyah, Libya	32.746	12.842	17
+Fada	Ennedi-Ouest, Chad	17.192	21.581	17	Q985562	فدا
+Qalansuwa	Central, Israel	32.285	34.981	17	Q168152	Qallansawah|Qalansawe
+Khed	Ratnagiri, Maharashtra, India	17.719	73.397	17	Q2245536	کھیڑ، رتناگری
+Akkol’	Aqmola, Kazakhstan	53.296	69.6	17	Q6354066
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019	שֶׂגֶב שָׁלוֹם
+Qasr Khiyar	Tripoli, Libya	32.697	13.846	17		Qaşr al Jifārah|Qaşr Khivāk|Qasr Al Akhyar
+Ifanadiana	Vatovavy Region, Madagascar	-21.3	47.633	17	Q1099548
+Aconibe	Wele-Nzas, Equatorial Guinea	1.297	10.937	17	Q2549481	Akonebe|Akonibe
+Khatra	West Bengal, India	22.976	86.855	16	Q6400935	کھاترا
+Aki	Kochi, Japan	33.5	133.9	16	Q417825
+Khada	Uttar Pradesh, India	27.183	83.883	16	Q2120506	کھڈا
+Zhushan	Chongqing, China	30.733	108.274	16	Q11109310	柱山|柱山乡
+Akwanga	Nasarawa State, Nigeria	8.911	8.407	16	Q49277143
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Qal‘eh Shahārak|Qal‘eh-ye Bati Darrah|Qala Batī Dara|Qala Shahārak|Qala Sharak
+Akjoujt	Inchiri, Mauritania	19.742	-14.385	16	Q419544	Akjout|Akjūjat
+Ivanovo	Brest, Belarus	52.147	25.532	16	Q956207	Ivanava
+Manujan	Kerman, Iran	27.399	57.497	16	Q385569	Qal‘eh-ye Manūjān
+Khutar	Uttar Pradesh, India	28.203	80.27	16	Q2237055	کھوتر
+Miyota	Nagano, Japan	36.337	138.513	16		御代田
+Bin Jawwad	Surt, Libya	30.804	18.077	16		Qaryat Wādī Bin Quwwād
+Ylivieska	North Ostrobothnia, Finland	64.083	24.55	15	Q120835076
+Aramil	Sverdlovsk Oblast, Russia	56.698	60.837	15	Q103694	Әрәмәле
+Akhisar	Bursa Province, Turkey	40.118	29.466	15	Q6074360
+Taşucu	Mersin, Turkey	36.321	33.882	15	Q287715	Akiman
+Khapa	Maharashtra, India	21.422	78.982	15	Q2135471	کھاپا
+Al Qawasim	Jabal al Gharbi, Libya	32.184	13.06	15		Qaryat al Qawāsim
+Ar Rayayinah	Jabal al Gharbi, Libya	32.027	12.356	15		Qabīlat Awlād Bū Ḩusayn
+Suluktu	Batken, Kyrgyzstan	39.937	69.568	15	Q2357921	Сүлүктү
+Qarqin	Jowzjan, Afghanistan	37.419	66.044	15	Q5199398	Qarkin
+Ifatsy	Fitovinany Region, Madagascar	-22.4	47.75	15	Q3148087
+Kupwara	Jammu and Kashmir, India	34.031	74.264	15	Q1949085	کپواڑہ
+Kharela	Uttar Pradesh, India	25.543	79.812	14	Q2135557	کھریلا
+Khem Karan	Punjab, India	31.144	74.559	13	Q581774	کھیم کرن
+Khaga	Uttar Pradesh, India	25.772	81.104	13	Q2120073	کھاگا
+Khailar	Uttar Pradesh, India	25.341	78.531	13	Q2119908	کھیلار
+Kharkhauda	Uttar Pradesh, India	28.836	77.742	13	Q2441889	کھرکھودا
+Akoda	Madhya Pradesh, India	26.533	78.904	13
+Captainganj	Uttar Pradesh, India	26.926	83.713	12	Q2544447	کپتان گنج، بھارت
+Hata	Uttar Pradesh, India	26.741	83.745	12	Q3783627	హత
+Kharar	West Bengal, India	22.722	87.678	12	Q2341768	کھرار، گھاٹال
+Akodia	Madhya Pradesh, India	23.38	76.599	12	Q582235
+Kharod	Chhattisgarh, India	21.744	82.579	10	Q2120445	کھروڑ
+Khamanon	Punjab, India	30.817	76.355	10	Q542614	کھمانوں
+Qazigund	Jammu and Kashmir, India	33.638	75.143	9.9	Q63066
+Khargupur	Uttar Pradesh, India	27.376	81.988	9.6	Q2120241	کھرگوپور
+Akera	Rajasthan, India	27.012	75.809	9.1		Akedadoongar
+Alawalpur	Punjab, India	31.432	75.656	7.8	Q583873	علاول پور
+Akalgarh	Ludhiana, Punjab, India	30.76	75.646	7.7
+Khed	Pune Division, Maharashtra, India	18.338	73.847	7.4	Q6401177	کھیڈ شیواپور
+Akaira	Haryana, India	28.231	76.851	7.1
+Akalgarh	Sangrur, Punjab, India	29.821	75.891	7.0	Q585750
+Akathiyur	Kerala, India	10.681	76.094	5.8		Akathiyoor

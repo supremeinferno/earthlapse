@@ -1,0 +1,1003 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Moscow	Russia	55.752	37.618	10381	Q649	Moskva|Moskwa|Moskau|Moscou
+Tokyo	Japan	35.69	139.692	9733	Q1490	Edo
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	Moukden
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	கொல்கத்தா|കൊൽക്കത്ത|ಕೊಲ್ಕತ್ತ
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903	Ed Dār el Baida
+Durban	KwaZulu-Natal, South Africa	-29.858	31.029	3338	Q5468	EThekwini
+Mogadishu	Banaadir, Somalia	2.037	45.344	2587	Q2449	Mogadiisho|Mogadisho|Mogadish|Mogadiscio
+Kowloon	Hong Kong	22.317	114.183	2232	Q239143	九龙
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885	ಕೊಯಂಬತ್ತೂರು
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	ᱵᱚᱰᱳᱫᱚᱨᱟ
+Adana	Turkey	36.986	35.325	1817	Q38545	Edene
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	ভোপাল|ഭോപ്പാൽ|ଭୋପାଳ
+Montreal	Quebec, Canada	45.509	-73.588	1763	Q340
+Chengtangcun	Shandong, China	35.084	117.191	1756	Q1207076	滕州|滕州市
+Qingyuan	Guangdong, China	23.7	113.033	1738	Q59213	清遠
+Mosul	Nineveh, Iraq	36.335	43.119	1683	Q83317	Mossoul|Moussoul|Mousl|موسڵ
+Ecatepec de Morelos	México, Mexico	19.6	-99.049	1645	Q15121208
+Monrovia	Montserrado County, Liberia	6.301	-10.797	1543	Q3748
+Makassar	South Sulawesi, Indonesia	-5.149	119.432	1474	Q14634	Ujungpandang
+Kyoto	Japan	35.021	135.754	1464	Q34600	キョウト
+Baoji	Shaanxi, China	34.368	107.237	1438	Q514796	宝鸡
+Montevideo	Montevideo Department, Uruguay	-34.903	-56.188	1271	Q1335
+Mombasa	Mombasa County, Kenya	-4.055	39.664	1208	Q225641	Mombassa
+Weinan	Shaanxi, China	34.504	109.509	1199	Q126995	渭南|渭南市
+Amritsar	Punjab, India	31.622	74.875	1159	Q48403	ਅੰਮ੍ਰਿਤਸਰ
+Monterrey	Nuevo León, Mexico	25.684	-100.317	1136	Q81033
+Mwanza	Tanzania	-2.517	32.9	1105	Q110218	موانزا
+Rangpur	Rangpur Division, Bangladesh	25.747	89.252	1031	Q994514	Mosque Rangpur
+Edmonton	Alberta, Canada	53.55	-113.469	1011	Q2096
+Kota	Rajasthan, India	25.183	75.839	1002	Q330531	ಕೋಟಾ
+Marrakesh	Marrakesh-Safi, Morocco	31.634	-8	996	Q101625	Morocco City
+Perm	Perm Krai, Russia	58.01	56.25	982	Q915	Molotov
+Austin	Texas, United States	30.267	-97.743	974	Q16559	Montopolis
+Pietermaritzburg	KwaZulu-Natal, South Africa	-29.617	30.393	839	Q185591	Mokokotlofo
+Morelia	Michoacán, Mexico	19.701	-101.184	743	Q200252
+Amsterdam	North Holland, The Netherlands	52.374	4.89	742	Q727	Mokum
+Muzaffarabad	Azad Kashmir, Pakistan	34.37	73.471	725	Q461307	مظفر آباد|مظفرآباد
+Moradabad	Uttar Pradesh, India	28.839	78.777	721	Q330643
+Edogawe	Tokyo, Japan	35.692	139.873	698	Q214056	Edogawa City|Edogawa
+Colombo	Western Province, Sri Lanka	6.935	79.849	648	Q35381	கொழும்பு
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	Motor City|Mo-Town|Motown
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	കൊച്ചി|கொச்சி|ಕೊಚ್ಚಿ
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	ᱵᱚᱨᱤᱵᱷᱟᱞᱤ
+Ha'il	Ha'il Region, Saudi Arabia	27.522	41.691	606	Q675568	حائل
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	ಕೊಜಿಕೊಡೆ
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698	ಕೊಲ್ಲಾಪುರ
+Mbeya	Tanzania	-8.9	33.45	542	Q335548	مبيا
+Ujjain	Madhya Pradesh, India	23.182	75.776	515	Q200119
+Edinburgh	Scotland, United Kingdom	55.952	-3.196	515	Q23436
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	ಕೊಡಿಯಾಲ್
+Shanwei	Guangdong, China	22.782	115.347	492	Q59189	汕尾|汕尾市
+Montería	Córdoba, Colombia	8.751	-75.878	491	Q852725
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171	Ujman
+Vellore	Tamil Nadu, India	12.918	79.133	485	Q300577	ভেলোর
+Modinagar	Uttar Pradesh, India	28.831	77.573	476	Q2451005
+Morogoro	Tanzania	-6.821	37.661	471	Q243319	موروغورو
+Yongji	Shanxi, China	34.866	110.44	452	Q950944	赵伊
+Mawlamyine	Mon, Myanmar	16.491	97.628	439	Q685941	Moulmein|Molamyaing
+Montes Claros	Minas Gerais, Brazil	-16.735	-43.862	438	Q651906
+Korba	Chhattisgarh, India	22.346	82.696	419	Q2008189	ಕೊರ್ಬಾ
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342	九龙城
+Thu Dau Mot	Ho Chi Minh City (HCMC), Vietnam	10.98	106.652	373	Q2186928
+Kollam	Kerala, India	8.881	76.585	367	Q321475	കൊല്ലം|கொல்லம்|ಕೊಲ್ಲಂ
+San Jose del Monte	Central Luzon, Philippines	14.814	121.045	358	Q2193
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196	مظفر پور
+Mahilioŭ	Mogilev, Belarus	53.909	30.34	353	Q154835	Mogilew
+Muzaffarnagar	Uttar Pradesh, India	29.471	77.703	350	Q2768828	مظفر نگر
+Quan Muoi Mot	Ho Chi Minh City (HCMC), Vietnam	10.764	106.644	333	Q1319960
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	Mohammerah
+Gundupalaiyam	Puducherry, India	11.941	79.803	300	Q277708	Uzhavarkarai
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135	Mowming
+Morioka	Iwate, Japan	39.7	141.15	291	Q200077
+Port Moresby	National Capital, Papua New Guinea	-9.477	147.151	284	Q36526
+St. Louis	Missouri, United States	38.627	-90.198	280	Q38022	Mound City
+Parnamirim	Rio Grande do Norte, Brazil	-5.916	-35.263	272	Q986261	Eduardo Gomes
+Mokpo	Jeollanam-do, South Korea	34.813	126.392	268	Q42094	Mokuho|Moppo|Mok-pho|Mogpo
+El Daein	Eastern Darfur, Sudan	11.462	26.126	265	Q288196	Ed Daein
+Mossoró	Rio Grande do Norte, Brazil	-5.188	-37.344	265	Q694845	Moçoró
+Mönchengladbach	North Rhine-Westphalia, Germany	51.185	6.442	262	Q2758	Moenchengladbach
+Arrah	Bihar, India	25.556	84.663	261	Q588587	અરાહ|அர்ரா
+Etawah	Uttar Pradesh, India	26.776	79.021	257	Q878237
+Los Mochis	Sinaloa, Mexico	25.791	-108.998	257	Q752460	Mochis
+Mossamedes	Namibe, Angola	-15.196	12.152	255	Q221914	Moçâmedes
+Montpellier	Occitanie, France	43.611	3.876	248	Q6441	Montpelhièr|Montpeller|Montpelyiér
+Puerto Montt	Los Lagos Region, Chile	-41.469	-72.942	246	Q36214
+Khimki	Moscow Oblast, Russia	55.9	37.428	240	Q197582	Moskau-Chimki|Химки|Химки балһсн
+Muzaffargarh	Punjab, Pakistan	30.073	71.194	236	Q301627	مظفر گڑھ
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417
+Mainz	Rheinland-Pfalz, Germany	49.982	8.28	223	Q1720	Mogontiacum
+Moshi	Kilimanjaro, Tanzania	-3.35	37.333	222	Q271733	Moschi|موشي
+Mbarara	Western Region, Uganda	-0.605	30.649	221	Q731039	مبارارا
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462	Mount Laviniya|Mount Lavania|Mount Lavina|Mount Lavinia
+Mokotów	Mazovia, Poland	52.193	21.035	218	Q1634585
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Újvidék
+Monclova	Coahuila, Mexico	26.907	-101.421	215	Q990007
+Des Moines	Iowa, United States	41.601	-93.609	214	Q39709
+Munger	Bihar, India	25.375	86.475	213	Q36796	Monghyr|مونگیر
+Modesto	California, United States	37.639	-120.997	211	Q204561
+Morvi	Gujarat, India	22.817	70.838	210	Q2087713	Morbi|موربی
+Móstoles	Madrid, Spain	40.322	-3.865	207	Q187826
+Mpanda	Katavi, Tanzania	-6.344	31.07	204	Q391599	مبندا
+Moreno Valley	California, United States	33.938	-117.231	204	Q494720
+Morena	Madhya Pradesh, India	26.499	77.995	200	Q1784846	مورینا
+Moundou	Logone Occidental, Chad	8.574	16.077	196	Q333074	Mondu|Mondou|Moundu|موندو
+Mocuba	Zambezia Province, Mozambique	-16.837	36.986	196	Q520687
+Montgomery	Alabama, United States	32.367	-86.3	195	Q29364
+Ambala	Haryana, India	30.361	76.798	195	Q456624	ਅੰਬਾਲਾ
+Severodvinsk	Arkhangelskaya, Russia	64.558	39.83	194	Q190499	Molotovsk|Molotowsk
+Mopti	Mali	14.484	-4.183	186	Q211227	Móti
+Haridwar	Uttarakhand, India	29.948	78.16	186	Q273030	அரித்துவார்|அரித்வார்
+Ad-Damazin	Blue Nile, Sudan	11.789	34.359	186	Q311307	Ed Damazin
+Modena	Emilia-Romagna, Italy	44.648	10.925	185	Q279	Modène
+Mobile	Alabama, United States	30.694	-88.043	183	Q79875	Mo-il-la|Moville|Mobille
+Paris 18 Buttes-Montmartre	Île-de-France, France	48.892	2.344	183	Q186115	Montmartre
+Sants-Montjuïc	Catalonia, Spain	41.373	2.155	183	Q753075
+Monywa	Sagaing Region, Myanmar	22.109	95.136	182	Q1360304
+Edirne	Turkey	41.677	26.556	180	Q43387	Ederné
+Idku	Beheira, Egypt	31.307	30.298	177	Q2988951	Edkou
+Al Muharraq	Muharraq, Bahrain	26.257	50.612	177	Q270500	Moharek
+Saint-Etienne	Auvergne-Rhône-Alpes, France	45.434	4.39	176	Q42716
+Moratuwa	Western Province, Sri Lanka	6.773	79.882	168	Q867213
+Hasilpur	Punjab, Pakistan	29.692	72.546	168	Q2603403	حاصل پور
+Mohali	Punjab, India	30.68	76.722	167	Q1949069
+Musoma	Mara, Tanzania	-1.5	33.8	164	Q847315	موسوما
+Moga	Punjab, India	30.814	75.169	163	Q259030	موگا، پنجاب|موگا
+Mostaganem	Algeria	35.931	0.089	163	Q849524
+San Juan de los Morros	Guárico, Venezuela	9.912	-67.354	161	Q999117
+Mogi Guaçu	São Paulo, Brazil	-22.368	-46.946	160	Q956172	Mogy Guassú|Moji-Guaçu
+Uzhhorod	Zakarpattia, Ukraine	48.624	22.295	160	Q156711	Użhorod|Uzhgorod
+Ede	Osun State, Nigeria	7.736	4.435	160	Q1283170	Edde
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565
+Etwatwa	Gauteng, South Africa	-26.125	28.455	152	Q5405099
+Kırşehir	Turkey	39.146	34.164	151	Q208005	Mocissus|Mokissus
+Moreno	Buenos Aires, Argentina	-34.634	-58.791	148	Q1496283
+Hajipur	Bihar, India	25.685	85.21	148	Q1949403	حاجی پور
+Kaithal	Haryana, India	29.802	76.4	145	Q1949385	ಕೈತಾಲ್|కైతల్
+Moriguchi	Osaka, Japan	34.733	135.567	143	Q694154
+Moro	Sindh, Pakistan	26.663	68	143	Q2977109
+Mojokerto	East Java, Indonesia	-7.466	112.434	142	Q11447	Modjokerto
+Debre Mark’os	Amhara, Ethiopia	10.35	37.733	141	Q1024659	Monkorer|Moncorer
+Valsad	Gujarat, India	20.61	72.934	140	Q302654	વલસાડ|ವಲ್ಸಾದ್|वलसाड|வல்சாட்|వల్సాడ్
+Újbuda	Budapest, Hungary	47.476	19.036	139	Q330026
+Kolar	Karnataka, India	13.138	78.13	138	Q727181	ಕೋಲಾರ
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857	கொண்டிய
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330
+Moanda	Bas-Congo, Democratic Republic of the Congo	-5.928	12.371	129	Q1024669
+Mosquera	Cundinamarca, Colombia	4.706	-74.23	128	Q2432909
+Yevlakh	Yevlax City, Azerbaijan	40.618	47.15	127	Q175459	Евлах
+Tengyue	Yunnan, China	24.995	98.513	127	Q1355705	Momein
+Motihari	Bihar, India	26.649	84.917	126	Q1774606	Motihan|Mothīhāri|موتیہاری
+Monza	Lombardy, Italy	45.58	9.272	124	Q6252
+Marand	East Azerbaijan, Iran	38.433	45.775	124	Q721024	Morand
+Ise	Mie, Japan	34.483	136.7	124	Q328067	Uji-Yamada|Uziyamada
+Beppu	Oita, Japan	33.279	131.498	123	Q273880	別府市|別府
+Victorville	California, United States	34.536	-117.291	122	Q495353	Mormon Crossing
+El Mourouj	Ben Arous Governorate, Tunisia	36.714	10.21	121	Q2536406
+Fernando de la Mora	Central Department, Paraguay	-25.339	-57.522	120	Q47062
+Modakeke	Osun State, Nigeria	7.383	4.26	120	Q6887995
+Moḩammad Shahr	Alborz Province, Iran	35.763	50.917	119	Q2430900
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	Edlābād
+Jhunjhunu	Rajasthan, India	28.126	75.398	118	Q1006350	ঝুনঝুনু|ઝુનઝુનુન|झुंझुनू
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	Monthon Nakhon Chai Si
+Manfalut	Asyut, Egypt	27.313	30.97	118	Q556095	Monfalut
+El Monte	California, United States	34.069	-118.028	117	Q595550	Monte
+Moncloa-Aravaca	Madrid, Spain	40.435	-3.732	117	Q2017682	Moncloa
+Xiva	Xorazm Region, Uzbekistan	41.386	60.364	115	Q486195	Хива
+Mengmao	Yunnan, China	24.001	97.865	113	Q1355911	Möng Mau|Möng Mao
+Gondal	Gujarat, India	21.961	70.803	112	Q1536978	கொண்டால்
+Mongu	Western Province, Zambia	-15.248	23.127	111	Q644799
+Montreuil	Île-de-France, France	48.864	2.443	111	Q193370
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	Moghal Sarai|Moghulserdai
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421	ᱥᱤᱦᱚᱨ
+Móng Cái	Quảng Ninh, Vietnam	21.525	107.966	109	Q33204	Monkai|Mon Gay|Mon Cay
+Yevpatoriya	Crimea, Ukraine	45.201	33.367	107	Q33345	Евпатория
+Texcoco de Mora	México, Mexico	19.514	-98.882	105	Q1141799
+Moratalaz	Madrid, Spain	40.407	-3.649	105	Q2076109
+Mostar	Federation of B&H, Bosnia and Herzegovina	43.343	17.808	105	Q93347
+Mazyr	Homyel’ Voblasc’, Belarus	52.042	29.216	105	Q386487	Mozyr’
+Campo Mourão	Paraná, Brazil	-24.043	-52.379	104	Q1773327	Mourão
+Al-Damir	River Nile, Sudan	17.599	33.972	104	Q311312	Ed Damer
+Edéa	Littoral, Cameroon	3.8	10.133	104	Q1002900
+Moers	North Rhine-Westphalia, Germany	51.453	6.633	103	Q3132	Mörs
+Edison	New Jersey, United States	40.519	-74.412	103	Q746801
+Mormugao	Goa, India	15.389	73.815	102	Q1814480	مورمگاو
+Al-Musayab	Babil, Iraq	32.779	44.29	102	Q4120374	Mosayab
+Mokopane	Limpopo, South Africa	-24.194	29.01	101	Q326927
+Újpest	Budapest, Hungary	47.569	19.085	101	Q330195
+Novoshakhtinsk	Rostov, Russia	47.76	39.933	99	Q155809	Molotovskiy
+Bhola	Barisal Division, Bangladesh	22.688	90.644	99	Q21748569	ভোলা জেলা
+Morón	Buenos Aires, Argentina	-34.651	-58.622	99	Q967746
+Kohima	Nagaland, India	25.675	94.111	99	Q234056	കൊഹിമ|ಕೋಹಿಮ
+Monkayo	Davao Region, Philippines	7.815	126.054	96	Q315543	Moncayo
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	ಕೊವಿಲ್ಪಟ್ಟಿ
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Montford
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	Mondhol Rajburi
+Muğla	Turkey	37.218	28.366	92	Q216912	Mobolla
+Edmond	Oklahoma, United States	35.653	-97.478	90	Q862645
+Mogok	Mandalay Region, Myanmar	22.918	96.51	90	Q2712129
+Modiin Ilit	Jerusalem, Israel	31.932	35.044	90	Q168140
+Kadiri	Andhra Pradesh, India	14.112	78.16	89	Q2351757	కదిరి|कदिरी|ಕದಿರಿ
+Montero	Santa Cruz Department, Bolivia	-17.339	-63.251	89	Q990706
+Montepuez	Cabo Delgado Province, Mozambique	-13.126	39	88	Q1027174
+Mobara	Chiba, Japan	35.426	140.296	88	Q502486	Mohara
+Mogoditshane	Kweneng, Botswana	-24.627	25.866	88	Q170717	Mogoditsane
+Jhumri Telaiya	Jharkhand, India	24.435	85.53	88	Q2355907	ଝୁମରିତିଲିଆ|ਝੁਮਰੀ ਤਲੱਈਆ
+Aruppukkottai	Tamil Nadu, India	9.51	78.096	88	Q584327	अरुप्पुकोट्टै|ଅରୁପ୍ପୁକ୍କୋଟ୍ଟାଇ|அருப்புக்கோட்டை
+Maladzyechna	Minsk, Belarus	54.317	26.854	87	Q201203	Molodechno|Molodeczno
+Nenjiang	Heilongjiang, China	49.174	125.22	87	Q6991629	Mo-erh-ken
+Ad Douiem	White Nile, Sudan	14.001	32.312	87	Q2501279	Ed Dueim
+Moncton	New Brunswick, Canada	46.095	-64.796	86	Q457334
+Moriyama	Shiga, Japan	35.067	135.983	85	Q857225
+Essaouira	Marrakesh-Safi, Morocco	31.512	-9.77	85	Q216939	Mogadar|Mogador|موكادور|موغادور
+Monte Chingolo	Buenos Aires, Argentina	-34.73	-58.354	85	Q3319094
+Edinburg	Texas, United States	26.302	-98.163	84	Q978246
+Montego Bay	Saint James Parish, Jamaica	18.471	-77.919	83	Q637555	Montego
+Cukai	Terengganu, Malaysia	4.25	103.417	82	Q2546441	Mokuan
+Edmonton	England, United Kingdom	51.626	-0.058	82	Q1997321
+Mount Pleasant	South Carolina, United States	32.794	-79.863	81	Q1010216
+Baudhuinville	Tanganyika, Democratic Republic of the Congo	-7.084	29.737	81	Q1986207	Moba
+Moabit	State of Berlin, Germany	52.526	13.339	81	Q699800
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	ᱵᱚᱨᱚᱜᱚᱰ
+Mountain View	California, United States	37.386	-122.084	80	Q486860	Mountainview
+Kairana	Uttar Pradesh, India	29.395	77.205	80	Q2450872	ಕೈರಾನ|కైరాన
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	ಕೋಥಗುಡೆಮ್
+Edfu	Aswan, Egypt	24.979	32.877	80	Q239107	Edfou
+Arakkonam	Tamil Nadu, India	13.084	79.671	79	Q584823	அரக்கோணம்|अरक्कोणम|અરાકોણમ|अराकोणम|ಅರಕೋಣಂ|ਅਰਾਕੋਣਮ
+Araria	Bihar, India	26.149	87.513	79	Q4660870	अररिया|अरारिया|અરરિયા|அரரியா|అరారియా
+Mossel Bay	Western Cape, South Africa	-34.183	22.146	79	Q995615	Mosselbaai
+Mooka	Tochigi, Japan	36.433	140.017	79	Q498060
+Valvedditturai	Northern Province, Sri Lanka	9.817	80.167	78	Q2688290	வல்வெட்டித்துறை
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	கெனிங்காவு
+Mawana	Uttar Pradesh, India	29.103	77.922	77	Q2544268	موانا
+Keshod	Gujarat, India	21.303	70.249	76	Q599414	ಕೆಶೋಡ್
+Bismarck	North Dakota, United States	46.808	-100.784	75	Q37066	Edwinton
+Molepolole	Kweneng, Botswana	-24.407	25.495	75	Q170725
+Moroni	Grande Comore, Comoros	-11.702	43.255	75	Q3901	موروني
+Yadgir	Karnataka, India	16.77	77.138	74	Q564781	ᱭᱟᱫᱽᱜᱤᱨ
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	Mominābād
+Moanda	Haut-Ogooué, Gabon	-1.567	13.199	71	Q1015100	Mouenda|Mouanda|Moanga
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	கொப்பல்|കൊപ്പൽ|ಕೊಪ್ಪಳ
+Moquegua	Moquegua Department, Peru	-17.197	-70.936	70	Q1000346
+Frederick	Maryland, United States	39.414	-77.411	69	Q472675	Monaquesy|Monockkasye|Monocacy
+Mobarakeh	Isfahan, Iran	32.346	51.502	69	Q81440	مبارکه
+Bitola	North Macedonia	41.032	21.336	69	Q157246	Monasteron
+Ad Dilinjat	Beheira, Egypt	30.828	30.536	69	Q7174045	Ed Dilingāt|Ed Delengat
+Mount Vernon	New York, United States	40.913	-73.837	69	Q835831
+Morón	Carabobo, Venezuela	10.487	-68.201	68	Q452706
+Munnar	Kerala, India	10.088	77.062	68	Q1025124	مونار
+Modasa	Gujarat, India	23.463	73.299	68	Q2320097	Modassa|موڈاسا
+Montemorelos	Nuevo León, Mexico	25.189	-99.829	67	Q765472
+Rockville	Maryland, United States	39.084	-77.153	67	Q327022	Montgomery Court House|Montgomery Courthouse
+La Mohammedia	Tunis Governorate, Tunisia	36.674	10.156	67	Q3099965	Mohamedla|Mohamedia
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	Moyu|Mo-yü-hsien|Mo-yü-chen
+Koratla	Telangana, India	18.822	78.712	67	Q2235879	கொரட்லா
+Kopargaon	Maharashtra, India	19.882	74.476	65	Q2241490	ಕೊಪರ್ಗಾನ್
+Meulaboh	Aceh, Indonesia	4.144	96.127	65	Q1026402	Mölabo
+Lodi	California, United States	38.13	-121.272	65	Q852647	Moquelumne|Mokelumne
+Montebello	California, United States	34.009	-118.105	64	Q664503
+Quimper	Brittany, France	47.996	-4.098	64	Q342	Montagne-sur-Odet
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	Moeang Kanchana Buri
+Arni	Tamil Nadu, India	12.668	79.285	64	Q581497	અરાની
+Lorain	Ohio, United States	41.453	-82.182	64	Q609698	Mouth of Black River
+Užice	Central Serbia, Serbia	43.859	19.849	64	Q59473
+Eden Prairie	Minnesota, United States	44.855	-93.471	63	Q985558
+Most	Ústí nad Labem Region, Czechia	50.503	13.636	63	Q146363
+Moknine	Monastir Governorate, Tunisia	35.633	10.9	63	Q2718752	Moknin
+Mohammadia	Mascara, Algeria	35.589	0.069	62	Q2214777
+Lake Elsinore	California, United States	33.668	-117.327	62	Q948102	Etengvo|Etengvo Wumona
+Songkhla	Thailand	7.199	100.595	62	Q795595	Monthon Nakhon Si Thammarat|Monthon Nakhon Si Thamarat
+Mora	Far North, Cameroon	11.046	14.14	62	Q2708675
+Monterey Park	California, United States	34.063	-118.123	61	Q927213
+Mojo	Oromiya, Ethiopia	8.587	39.121	61	Q3319332	Moccia|Mojjo|Mojjio|Modjo|Moggio
+Mokameh	Bihar, India	25.397	85.922	61	Q2453482	Mokamah|Mokāma|موكاما
+Bor	Nizhny Novgorod Oblast, Russia	56.359	44.073	61	Q105360	Motavka
+Keonjhargarh	Odisha, India	21.632	85.597	61	Q2142272	கென்டுஜ்ஹர்|కెందుఝార్|ಕೆಂದುಝರ
+Moramanga	Alaotra Mangoro, Madagascar	-18.949	48.23	60	Q2423165
+Moore	Oklahoma, United States	35.34	-97.487	60	Q917458
+Monze	Southern Province, Zambia	-16.271	27.477	60	Q1360369
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	കൊടുങ്ങല്ലൂർ|ಕೊಡುಂಗಲ್ಲೂರು|கொடுங்ஙல்லூர்
+Mölndal	Västra Götaland, Sweden	57.655	12.014	59	Q27437	Moelndal
+Mot’a	Amhara, Ethiopia	11.083	37.867	59	Q3325049	Motta
+Uzlovaya	Tula Oblast, Russia	53.984	38.16	58	Q196815
+Maulavi Bazar	Sylhet Division, Bangladesh	24.489	91.771	57	Q1856323	Moulvi Bazar|Moulvi Bazar Municipality|Moulvibazar
+Morley	England, United Kingdom	53.74	-1.599	57	Q1021179
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	കൊല്ലെഗൽ|ಕೊಳ್ಳೇಗಾಲ|கொள்ளேகால்
+Morondava	Menabe, Madagascar	-20.292	44.276	57	Q864109
+Ujhani	Uttar Pradesh, India	28.003	79.008	56	Q2717168
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	Etzion Geber
+Arcot	Tamil Nadu, India	12.906	79.319	56	Q589185	ਅਰਕੋਟ
+Morningside Heights	New York, United States	40.81	-73.963	56	Q748485
+Mozambique	Nampula	-15.035	40.734	56	Q331099	Moçambique
+San Rafael	Zulia, Venezuela	10.962	-71.73	56	Q30588	Moján
+At Tall	Rif-dimashq, Syria	33.61	36.311	56	Q2650067	Ett Tell
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	ಕೊಟ್ಟಾಯಂ
+Abington	Pennsylvania, United States	40.121	-75.118	55	Q123653859	Morestown
+Bina-Etawa	Madhya Pradesh, India	24.184	78.203	55	Q858501	Etāwa
+Edgewater	Illinois, United States	41.983	-87.664	55	Q3047557
+Idappadi	Tamil Nadu, India	11.586	77.839	55	Q9904	Edappadi|Edapadi
+Mount Prospect	Illinois, United States	42.066	-87.937	55	Q995793
+Mondlo	KwaZulu-Natal, South Africa	-27.983	30.718	54	Q2611079
+Mongo	Guéra, Chad	12.185	18.688	54	Q540895	مونقو|مونكو|مونجو
+Mubarakpur	Uttar Pradesh, India	26.089	83.291	53	Q12447218	مبارکپور
+Arsikere	Karnataka, India	13.314	76.257	53	Q582968	अरसीकेरे|ಅರಸೀಕೆರೆ|அர்ச்சிக்கேறி|అరసికెర
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	ಕೊಂಚ್|கொஞ்ச
+Montauban	Occitanie, France	44.018	1.354	52	Q172593
+Mudhol	Karnataka, India	16.334	75.283	52	Q1514203	مودھول
+Mokolo	Far North, Cameroon	10.742	13.802	52	Q2708658
+Arwal	Bihar, India	25.243	84.666	52	Q957719	अरवल|અરવલ|ଅରୱାଲ୍|ਅਰਵਲ|அர்வல்|అర్వాల్
+Morecambe	England, United Kingdom	54.068	-2.861	52	Q985279
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Monthon Ayutthaya
+Mochudi	Kgatleng, Botswana	-24.417	26.15	50	Q615877
+Modimolle	Limpopo, South Africa	-24.7	28.4	50	Q1111613
+Edina	Minnesota, United States	44.89	-93.35	50	Q957763
+Monapo	Nampula, Mozambique	-14.917	40.302	50	Q6464447
+Fungurume	Lualaba, Democratic Republic of the Congo	-10.618	26.321	50	Q3090897	Mokandame
+Moyobamba	San Martín Department, Peru	-6.034	-76.974	50	Q285672
+Al Aaroui	Oriental, Morocco	35.011	-3.009	50		Monte Arruit|Mont-Aroui|Mont-Arruit|Mont Arrouit|Monte ’Arrouit
+Az Za'ayin	Al Daayen, Qatar	25.577	51.483	50		Edh Dha’ain
+Baoshan	Shanghai, China	31.408	121.49	50		宝山
+Baoshan	Heilongjiang, China	46.575	131.393	50	Q28831639	宝山
+Dalai	Jilin, China	45.5	124.3	50	Q10938070	Mo-lo-hung-kang-tzu
+Edattala	Kerala, India	10.056	76.385	50		Edathala
+Ede	Gelderland, The Netherlands	52.033	5.658	50	Q2473978
+Etobicoke	Ontario, Canada	43.644	-79.57	50
+Ettadhamen	Ariana Governorate, Tunisia	36.832	10.11	50
+Hirnytskyi	Donetsk, Ukraine	48.021	37.969	50		Хирнийцкий
+Hitachi-Naka	Ibaraki, Japan	36.397	140.535	50	Q49353845	Хитачинака
+João Monlevade	Minas Gerais, Brazil	-19.81	-43.174	50	Q22039937	Monlevade
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713	Mong Krabin
+Koyilandy	Kerala, India	11.438	75.693	50		കൊയിലാണ്ടി
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		Moshkīnābād
+Moa	Holguín Province, Cuba	20.658	-74.951	50	Q12894491
+Moca	Espaillat Province, Dominican Republic	19.393	-70.523	50~	Q23764871
+Mocoa	Putumayo Department, Colombia	1.153	-76.652	50	Q31926367
+Mococa	São Paulo, Brazil	-21.468	-47.005	50	Q22064646
+Model Town	Punjab, Pakistan	31.481	74.326	50
+Modica	Sicily, Italy	36.859	14.76	50	Q30027585
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		Modi‘in
+Moema	São Paulo, Brazil	-23.595	-46.664	50
+Mogi Mirim	São Paulo, Brazil	-22.432	-46.958	50	Q22064645	Mogy-Mirim|Moji-Mirim
+Mogi das Cruzes	São Paulo, Brazil	-23.523	-46.188	50		Moji das Cruzes|Mogy das Cruzes
+Mohammadiyeh	Qazvin Province, Iran	36.224	50.182	50
+Mohammadpur	Rajshahi Division, Bangladesh	24.898	88.528	50
+Mohammed Bin Zayed City	Abu Dhabi, United Arab Emirates	24.348	54.554	50		Mohammed Bin Zayed
+Moju	Pará, Brazil	-1.884	-48.769	50	Q22018284
+Molarband	Delhi, India	28.503	77.314	50
+Moldavanka	Odesa, Ukraine	46.475	30.716	50
+Molenbeek-Saint-Jean	Brussels Capital, Belgium	50.85	4.312	50
+Molfetta	Apulia, Italy	41.2	16.599	50	Q30027612
+Molina de Segura	Murcia, Spain	38.055	-1.208	50	Q24012542
+Mollet del Vallès	Catalonia, Spain	41.54	2.213	50	Q23994797
+Mon Repos	San Fernando, Trinidad and Tobago	10.28	-61.446	50	Q35732011
+Moncalieri	Piedmont, Italy	44.999	7.682	50	Q30027654
+Mong Kok	Yau Tsim Mong, Hong Kong	22.319	114.171	50	Q1207691	Mongkok
+Mongaguá	São Paulo, Brazil	-24.093	-46.621	50	Q22064642
+Mons	Wallonia, Belgium	50.454	3.952	50	Q21765937
+Monsanto	Santarém, Portugal	39.462	-8.712	50	Q35732321
+Monte Alegre	Pará, Brazil	-2.001	-54.081	50	Q22018311
+Monte Alto	São Paulo, Brazil	-21.261	-48.496	50	Q22064640
+Monte Mor	São Paulo, Brazil	-22.947	-47.316	50	Q32132922
+Montelíbano	Córdoba, Colombia	7.979	-75.42	50	Q23686737
+Montenegro	Rio Grande do Sul, Brazil	-29.689	-51.461	50~	Q22038221
+Montesilvano	Abruzzo, Italy	42.511	14.145	50	Q49286909
+Montréal-Nord	Quebec, Canada	45.602	-73.631	50
+Mooca	São Paulo, Brazil	-23.561	-46.596	50
+Moonniyur	Kerala, India	11.06	75.903	50
+Morada Nova	Ceará, Brazil	-5.107	-38.373	50	Q22018327
+Moreno	Pernambuco, Brazil	-8.119	-35.092	50	Q22061312
+Moriya	Ibaraki, Japan	35.933	140	50	Q11450116
+Morrinhos	Goiás, Brazil	-17.731	-49.099	50	Q22038261
+Morumbi	São Paulo, Brazil	-23.596	-46.708	50
+Morón	Ciego de Ávila Province, Cuba	22.109	-78.627	50	Q23793323
+Motherwell	Eastern Cape, South Africa	-33.794	25.586	50
+Motijheel	Dhaka Division, Bangladesh	23.728	90.419	50
+Motril	Andalusia, Spain	36.751	-3.518	50	Q24011335
+Mott Haven	New York, United States	40.809	-73.923	50	Q6918623
+Mouscron	Wallonia, Belgium	50.745	3.206	50	Q37736670	Moeskroen
+Muadamiyat al-Sham	Rif-dimashq, Syria	33.465	36.202	50		Moaddamyé|Moadamiyeh|Modamiyeh|Moadamiyet al-Sham|Moadamiya|Moadamiyah
+Muncar	East Java, Indonesia	-8.433	114.333	50	Q24855160	Moentjar
+Muntilan	Central Java, Indonesia	-7.581	110.293	50	Q25106710	Moentilan
+Möng Yang	Shan State, Myanmar	21.848	99.677	50		Moeng Yang
+Ninghai	Shandong, China	37.384	121.609	50	Q10946056	Mou-p’ing|Mowping|Mou-p’ing-hsien
+Panshi	Jilin, China	42.937	126.057	50	Q28804892	Mo-p’an-shan|Mo-p’a-shan
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457	桥头
+Sagunto	Valencia, Spain	39.683	-0.267	50	Q31923541	Morvedre
+Set Ka Lay	Yangon, Myanmar	16.814	96.114	50		စက်ကလေး
+Shiroi	Chiba, Japan	35.8	140.067	50	Q49367664	白井市|白井
+Uji	Kyoto, Japan	34.89	135.803	50	Q49369643
+Yarmouk	Damascus Governorate, Syria	33.47	36.302	50	Q2918779	Mokhayam Al-Yarmouk Camp
+Monchegorsk	Murmansk, Russia	67.94	32.874	50	Q159217	Moncha Guba|Monchagorsk|Montšegorsk
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999	ભેંસા
+Moss	Østfold, Norway	59.434	10.658	50	Q13418001
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115
+Morong	Calabarzon, Philippines	14.518	121.238	50	Q106810
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525	Mo-chu-kung-ch'ia|Mo-chu-kung-k'a
+Uzgen	Osh Region, Kyrgyzstan	40.77	73.301	49	Q765887	Uzkend
+Edenvale	Gauteng, South Africa	-26.141	28.152	49	Q3643050
+Kotputli	Rajasthan, India	27.702	76.199	49	Q2241196	ಕೋಟ್ಪುಟ್ಲಿ
+Alto Molocue	Zambezia Province, Mozambique	-15.636	37.688	49		Molócué
+Martaban	Mon, Myanmar	16.528	97.616	49	Q1950091	Moktama
+Morar Cantonment	Madhya Pradesh, India	26.226	78.225	48	Q2725698	Morār
+Molo	Nakuru County, Kenya	-0.248	35.732	48	Q3506442
+Etterbeek	Brussels Capital, Belgium	50.833	4.388	48	Q192859
+Morden	England, United Kingdom	51.398	-0.198	48	Q3323858
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		Möng Takuapa
+Moyale	Marsabit County, Kenya	3.527	39.056	48	Q1009179	MoTown
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496	ವಂಕಾನೇರ್|వంకానేర్
+Monte Santo	Bahia, Brazil	-10.438	-39.333	48	Q22038223
+Monte Carmelo	Minas Gerais, Brazil	-18.725	-47.499	48	Q22038215	Monte Carmello
+Koraput	Odisha, India	18.812	82.71	47	Q2090260	ಕೋರಾಪುಟ್
+Montana	Bulgaria	43.413	23.222	47	Q220121
+Mozhga	Udmurtiya Republic, Russia	56.446	52.216	47	Q159149	Moshga
+Harpanahalli	Karnataka, India	14.788	75.989	47	Q1707612	அரப்பனள்ளி
+Kendrapara	Odisha, India	20.502	86.422	47	Q2082443	ಕೇಂದ್ರಪರಾ|கென்றப்பாரா
+At Tall al Kabir	Sharqia, Egypt	30.543	31.785	47	Q3983043	Et Tell el Kebīr
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	Et Tayyibeh|Et Taiyibe
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	Mouth of Elk
+Muara Teweh	Central Kalimantan, Indonesia	-0.947	114.896	47	Q19729450	Moearatewe|Moearateweh
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Moeang Bhejburi
+Mohale's Hoek	Lesotho	-30.151	27.477	47	Q1818943
+Mangshi	Yunnan, China	24.453	98.57	46	Q1023762	Mönghkwan
+At Taj	Al Kufrah, Libya	24.205	23.286	46	Q5352218	Et Tag
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	થૌબલ|थौबल
+Mangbwalu	Ituri, Democratic Republic of the Congo	1.945	30.039	45		Mongbwala|Mongbwalu
+Mocímboa da Praia	Cabo Delgado Province, Mozambique	-11.352	40.352	45
+Moatize	Tete, Mozambique	-16.115	33.729	45	Q1289776
+Montluçon	Auvergne-Rhône-Alpes, France	46.34	2.603	45	Q193256
+Pine Bluff	Arkansas, United States	34.228	-92.003	45	Q80012	Mount Maria
+Hassi Messaoud	Ouargla, Algeria	31.68	6.073	44	Q1000139	حاسي مسعود
+Kottakkal	Kerala, India	11.001	76.006	44	Q6434267	ಕೊಟ್ಟಕ್ಕಲ್
+Morowa	Aichi, Japan	35.1	137.067	44
+Etten-Leur	North Brabant, The Netherlands	51.571	4.637	44	Q9833	Etten en Leur
+Beaumont	California, United States	33.929	-116.977	44	Q813431	Edgar Station
+Rizhuang	Shandong, China	36.951	120.383	44		日庄
+Han’airike	Xinjiang, China	37.542	80.117	44		罕艾日克
+Muyuka	South-West, Cameroon	4.29	9.41	44	Q23667291	Mouyouka
+Mouila	Ngouni, Gabon	-1.868	11.056	43	Q746670
+Morshansk	Tambov Oblast, Russia	53.443	41.811	43	Q159230	Morschansk
+Moroleón	Guanajuato, Mexico	20.13	-101.191	43	Q605127
+Monheim am Rhein	North Rhine-Westphalia, Germany	51.092	6.892	43		Monheim
+Yatomi	Aichi, Japan	35.105	136.734	43		弥富
+Möng La	Shan State, Myanmar	21.671	100.013	43	Q1695650	Moeng La
+Morgan Hill	California, United States	37.13	-121.654	43	Q609084	Morganhill
+Arvi	Maharashtra, India	20.996	78.229	43	Q1935271	அர்வி
+Ait Ourir	Marrakesh-Safi, Morocco	31.565	-7.662	43	Q260908	Et Tleta
+Moline	Illinois, United States	41.507	-90.515	43	Q579736
+Moorhead	Minnesota, United States	46.874	-96.77	42	Q983754
+Montenegro	Quindío Department, Colombia	4.566	-75.75	42~	Q23686738
+Kekri	Rajasthan, India	25.971	75.15	42	Q2138432	ಕೆಕ್ರಿ|கெக்கரி|కెక్రి
+Mount Laurel	New Jersey, United States	39.934	-74.891	42	Q35734774
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	ಕೊಡಿನಾರ್
+Edmonds	Washington, United States	47.811	-122.377	41	Q1055845	Edmunds
+Yomitan	Okinawa, Japan	26.402	127.745	41		読谷村
+Mozdok	North Ossetia–Alania, Russia	43.74	44.652	41	Q46639	Mosdok
+Turaif	Northern Borders Region, Saudi Arabia	31.673	38.664	41	Q27255	Eṭ Ṭuraif
+Aranthangi	Tamil Nadu, India	10.172	78.991	41	Q584889	অরনথাঙ্গি|અર્નથાંગી|अरनतांगी|ಅರಾಂತಂಗಿ|അരന്താങ്ങി
+Edremit	Balıkesir, Turkey	39.596	27.024	41	Q1021818	Edremid
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Mokdaharn
+Ettumanur	Kerala, India	9.669	76.559	40
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	ಕೊವ್ವೂರು|கொவ்வூர்
+Molina	Maule Region, Chile	-35.114	-71.282	40	Q23660249
+Montclair	New Jersey, United States	40.826	-74.209	40	Q678437	Mont Clair
+Morohongo	Saitama, Japan	35.936	139.304	40	Q35733893	Moroyama
+Uzumlu	Erzincan, Turkey	39.709	39.7	40	Q49277344
+Mörön	Khövsgöl Province, Mongolia	49.634	100.162	39	Q572951	Moeroen
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Edgemar
+Mukondapalli	Tamil Nadu, India	12.751	77.802	39		Mookondapalli
+Aroor	Kerala, India	9.869	76.305	39	Q588767	अरूर|അരൂര്‍|அரூர்|ਅਰੂਰ|ಅರೂರ್
+Möng Yawng	Shan State, Myanmar	21.179	100.358	39	Q6899442	Mong Yong|Möng Yaung|Moeng Yawng
+Montigny-le-Bretonneux	Île-de-France, France	48.766	2.034	39	Q240798	Montigny
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	ಕೋತಮಂಗಲಂ
+Montrouge	Île-de-France, France	48.816	2.314	39	Q241021
+Montclair	California, United States	34.078	-117.69	39	Q853691	Monte Vista
+Ettlingen	Baden-Wurttemberg, Germany	48.941	8.408	39	Q31999949
+El-Tor	South Sinai, Egypt	28.242	33.622	38	Q867603	Et Tor
+Maudaha	Uttar Pradesh, India	25.683	80.114	38	Q580138	موداہا
+Monopoli	Apulia, Italy	40.949	17.297	38	Q30027690
+Mombaça	Ceará, Brazil	-5.743	-39.627	38	Q22018292
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	Mollāvarjān
+Monrovia	California, United States	34.148	-117.999	37	Q926988
+Morsi	Maharashtra, India	21.34	78.013	37	Q2546870	Morshi|مورسی
+Monterotondo	Lazio, Italy	42.052	12.62	37	Q30027937
+Tuensang	Nagaland, India	26.267	94.824	37	Q2726329	Mozūngjāmi
+Dargaz	Razavi Khorasan, Iran	37.444	59.108	37	Q719986	Moḩammadābād Arbāb
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	കൊടൈക്കനാൽ|ಕೊಡೈಕೆನಾಲ್|கொடைக்கானல்
+Uzunköprü	Edirne, Turkey	41.269	26.686	36	Q49278378	Uzunkoeprue
+Temblador	Monagas, Venezuela	9.005	-62.645	36	Q3517441	Morichal Temblador
+Modugno	Apulia, Italy	41.084	16.783	36	Q30027590
+M’Daourouch	Souk Ahras, Algeria	36.078	7.82	36		Montesquieu
+Mont-de-Marsan	New Aquitaine, France	43.89	-0.497	36	Q188033
+Boisar	Maharashtra, India	19.804	72.756	36	Q858592	ᱵᱚᱭᱤᱥᱟᱨ
+Moorpark	California, United States	34.286	-118.882	36	Q983829
+Mooresville	North Carolina, United States	35.585	-80.81	36	Q2027955
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	Mokokshung|موکاک چونگ
+Mount Pleasant	of Columbia, United States	38.931	-77.041	36	Q1950651
+Montélimar	Auvergne-Rhône-Alpes, France	44.555	4.755	36	Q234270	Montelaimar
+Tha Bo	Nong Khai, Thailand	17.85	102.581	35	Q13025359	Möng Ta Bo
+Moussoro	Barh el Gazel, Chad	13.644	16.49	35	Q2369466	موسورو
+Ciudad Melchor Múzquiz	Coahuila, Mexico	27.879	-101.516	35	Q20251740	Mozquiz
+Mokambo	Haut-Katanga, Democratic Republic of the Congo	-12.428	28.347	35	Q12735842
+Monroe	North Carolina, United States	34.985	-80.55	35	Q1019160
+Kuji	Iwate, Japan	40.188	141.769	34	Q695911	久慈
+Muddebihal	Karnataka, India	16.338	76.132	34	Q2340069	مودیبیہال
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	ಕೊಕ್ರಝಾರ್
+Mawlamyinegyunn	Ayeyarwady, Myanmar	16.377	95.265	34	Q27698203	Moulmeingyu|Moulmeingyun
+Mount Vernon	Washington, United States	48.421	-122.334	34	Q866311
+Quthing	Lesotho	-30.4	27.7	34	Q1003318	Moyeni
+Moose Jaw	Saskatchewan, Canada	50.4	-105.534	34	Q1019496
+Nzega	Southern Province, Rwanda	-2.479	29.556	34	Q49358527	Mont Nzega|Mount Nzega
+Mount Hagen	Western Highlands Province, Papua New Guinea	-5.857	144.231	34	Q1017362
+Morro do Chapéu	Bahia, Brazil	-11.549	-41.158	34	Q22038281	Morro de Chapeo|Morro do Chapéo
+Modřany	Prague, Czechia	50.011	14.41	34	Q3490542	Modřan
+Montcada i Reixac	Catalonia, Spain	41.483	2.183	33	Q23994801	Moncada i Reixac|Montcada
+Monteiro	Paraíba, Brazil	-7.889	-37.12	33	Q22018317	Monterio
+Mohnyin	Kachin State, Myanmar	24.778	96.369	33	Q3053133	Mohnyn
+Idangansalai	Tamil Nadu, India	11.627	77.989	33		Edaganasalai
+Kosamba	Gujarat, India	21.462	72.958	33	Q431049	കൊസമ്പ
+Monaco	Municipality of Monaco	43.737	7.421	33	Q49755141
+Motosu	Gifu, Japan	35.484	136.674	33	Q844047
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919	ভোকার
+Moninnpébougou	Ségou, Mali	14.151	-5.521	33	Q1764824	Monimpébougou|Monimpé|Monempé|Monimpebugu
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754	ಕೈಮ್ಗಂಜ್
+Motherwell	Scotland, United Kingdom	55.789	-3.992	33	Q737547
+Musabani	Jharkhand, India	22.511	86.457	33	Q2738423	Mosaboni Mines|Mosaboni|موسابانی
+Mörfelden-Walldorf	Hesse, Germany	49.995	8.584	33		Moerfelden-Walldorf
+Mount Lebanon	Pennsylvania, United States	40.355	-80.049	33~	Q1186932
+Jiulongshan	Chongqing, China	31.194	108.251	33	Q10879655	九龙山|九龙山镇
+Kholmsk	Sakhalin Oblast, Russia	47.046	142.049	33	Q197609	Moaka
+Kaïs	Khenchela, Algeria	35.495	6.925	33	Q3191996	Edgar-Quinet|Edgar-Ouinet
+Mol	Flanders, Belgium	51.192	5.117	33	Q31824099
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Monthon Prachin Buri
+Vallabh Vidyanagar	Gujarat, India	22.533	72.9	33	Q2234110	વલ્લભ વિદ્યાનગર|वल्लभ विद्यानगर
+Edapal	Kerala, India	10.783	76.008	33	Q5335694	Edappāl
+Mazeikiai	Telsiai, Lithuania	56.317	22.333	32	Q203675	Możejki
+Futian	Chongqing, China	31.222	109.711	32	Q13708557	桥头溪
+Sint-Amandsberg	Flanders, Belgium	51.059	3.749	32	Q2936941	Mont-Saint Amand
+Campo Alegre	Alagoas, Brazil	-9.782	-36.351	32	Q22023696	Mosquito
+Shepparton	Victoria, Australia	-36.38	145.399	32	Q707030	Mooroopna
+Montgomery Village	Maryland, United States	39.177	-77.195	32	Q754801
+Remchi	Tlemcen, Algeria	35.062	-1.434	32	Q3424477	Montagnac|مونتنياك
+Momostenango	Totonicapán, Guatemala	15.044	-91.409	32	Q25177850
+Morrelgonj	Khulna Division, Bangladesh	22.456	89.856	32	Q4303202	Morrellganj|Morrelganj
+Mozhaysk	Moscow Oblast, Russia	55.502	36.027	32	Q159139	Mozhaisk
+Mount Juliet	Tennessee, United States	36.2	-86.519	32	Q1523476
+Vandavasi	Tamil Nadu, India	12.504	79.606	32	Q2465640	વંદાવસી|वंदावसी|ವಂದವಾಸಿ|వందవాసి
+Dania Beach	Florida, United States	26.052	-80.144	31	Q986191	Modello
+Souk et Tnine Jorf el Mellah	Rabat-Salé-Kénitra, Morocco	34.492	-5.508	31		Et Tnine Jorf el Mellah
+Krabi	Thailand	8.073	98.911	31	Q1000353	Moeang Kra-bi
+Iteya	Oromiya, Ethiopia	8.133	39.233	31	Q3155920	Eteya|Etaya
+Banning	California, United States	33.926	-116.876	31	Q806903	Moore City
+Motala	Östergötland, Sweden	58.537	15.036	31	Q54357
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	ಕೊಂಡಾಗೋನ್|கொண்டாகன்
+Radnor	Pennsylvania, United States	40.046	-75.36	31	Q7281474	Morgans Corner
+Mompós	Bolívar, Colombia	9.242	-74.427	31		Mompox
+Barão de Cocais	Minas Gerais, Brazil	-19.946	-43.487	31	Q22048119	Morro Grande
+Morgantown	West Virginia, United States	39.63	-79.956	31	Q653636	Morgans Town|Morgan Town|Monongahela Court House|Morganstown
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714	ಕೈಜ್
+Mont Kiara	Kuala Lumpur, Malaysia	3.169	101.651	31
+Moodubidire	Karnataka, India	13.067	74.995	31	Q1949058	مودیبیدری
+Xingyi	Chongqing, China	29.956	107.816	31	Q10894054	泥巴溪
+Mohyliv-Podilskyy	Vinnytsia, Ukraine	48.443	27.8	31	Q997469	Mohylów Podolski|Mohyliv-Podilskyi
+Murzuk	Murzuq, Libya	25.916	13.918	30	Q526822	Mourzouk
+Muvattupuzha	Kerala, India	9.98	76.574	30	Q2341743	موواٹوپوژا
+Ujiie	Tochigi, Japan	36.683	139.967	30	Q7878197
+Mosonmagyaróvár	Győr-Moson-Sopron, Hungary	47.868	17.27	30	Q207406	Moson
+Motomiya	Fukushima, Japan	37.514	140.401	30	Q867106
+Montijo	Setúbal, Portugal	38.707	-8.974	30	Q49286912
+Ujeścisko-Łostowice	Pomerania, Poland	54.324	18.603	30	Q9364523
+Mukerian	Punjab, India	31.954	75.617	30	Q2442516	موکیریاں
+Mookgophong	Limpopo, South Africa	-24.517	28.717	30	Q2568503
+Morales	Cauca Department, Colombia	2.754	-76.628	30	Q23704478
+Morristown	Tennessee, United States	36.214	-83.295	29	Q2330995
+Montalbán	Carabobo, Venezuela	10.213	-68.327	29
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Újpalánka
+Morozovsk	Rostov, Russia	48.351	41.829	29	Q159222	Morosowski|Morosowskij
+Morigaon	Assam, India	26.249	92.348	29	Q2484039
+Ariyalur	Tamil Nadu, India	11.138	79.076	29	Q589083	அரியலூர்|అరియాలూర్|અરિયાલુર|अरियलूर|ಅರಿಯಲೂರ್|अरियालूर
+Makak	Centre, Cameroon	3.55	11.033	29	Q3280642	Mom-Nug’s
+Mahendragarh	Haryana, India	28.269	76.153	29	Q2249788	Mohindargarh
+Monterusciello	Campania, Italy	40.869	14.083	29	Q3862386
+Mollendo	Arequipa, Peru	-17.023	-72.015	29	Q2351948
+Montbéliard	Bourgogne-Franche-Comté, France	47.51	6.798	29	Q154715	Montoeliard
+Kotagiri	Tamil Nadu, India	11.421	76.86	29	Q279106	ಕೋತಗಿರಿ
+Kondotty	Kerala, India	11.142	75.966	29	Q6429029	കൊണ്ടോട്ടി|கொண்டோட்டி|ಕೊಂಡೋಟ್ಟಿ
+Moriki	Zamfara State, Nigeria	12.874	6.488	29	Q33464104
+Mondragone	Campania, Italy	41.114	13.892	29	Q30027669
+Motipur	Bihar, India	26.253	85.161	29
+Mouzaïa	Blida, Algeria	36.467	2.69	29	Q1649746
+Ben Mehidi	El Tarf, Algeria	36.77	7.906	28	Q253342	Morris
+Monterey	California, United States	36.6	-121.895	28	Q487315
+Monroeville	Pennsylvania, United States	40.421	-79.788	28	Q1184052
+Kottaikadu	Tamil Nadu, India	12.256	79.982	28		Edakalinadu
+Morro Agudo	São Paulo, Brazil	-20.731	-48.058	28	Q22064636
+Mocímboa	Cabo Delgado Province, Mozambique	-11.317	40.35	28	Q33463031
+Morón de la Frontera	Andalusia, Spain	37.121	-5.454	28	Q24014349
+Monção	Maranhão, Brazil	-3.492	-45.251	28	Q22018294
+El Dabaa	Matruh, Egypt	31.028	28.445	28		Ed Dab‘a
+Tirah	Central, Israel	32.234	34.95	28	Q167594	Et Tire|Eṭ Ṭīra
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680	Ed Dhaherie|Edh Dhāiriya|Eḍh Ḍhāhiriya|Edh Dhāhrīye
+Bouansa	Bouenza, Republic of the Congo	-4.219	13.762	28	Q4949228	Moukoukoulou|Moukoulou|Moukouloukoulou
+Moothakunnam	Kerala, India	10.19	76.201	27	Q6908723
+Glen Cove	New York, United States	40.862	-73.634	27	Q1006668	Mosquito Cove|Moscheto Cove
+Arumuganeri	Tamil Nadu, India	8.569	78.091	27	Q582527	അരുമുഗനേരി
+Mocajuba	Pará, Brazil	-2.584	-49.507	27	Q22018255
+Moyotzingo	Puebla, Mexico	19.248	-98.405	27	Q4407868	Moyatzingo
+Panglong	Shan State, Myanmar	24.101	98.313	27		Möng Ko
+Winona	Minnesota, United States	44.05	-91.639	27	Q773527	Montezuma
+Ettumanoor	Kerala, India	9.67	76.57	27	Q3530030
+Edaccheri	Kerala, India	11.682	75.625	27		Edacheri
+Monfalcone	Friuli Venezia Giulia, Italy	45.805	13.533	27	Q30027673
+Montebelluna	Veneto, Italy	45.775	12.049	27	Q30027783
+Sidi Akkacha	Chlef, Algeria	36.465	1.303	27	Q1650037	Montenotte
+Pallippatti	Tamil Nadu, India	11.94	78.402	26	Q26781021	அ. பள்ளிப்பட்டி
+Montigny-lès-Metz	Grand Est, France	49.096	6.153	26	Q22752	Montigny
+Mon	Nagaland, India	26.736	95.058	26~	Q3860362	مون، بھارت
+Moutsamoudou	Anjouan, Comoros	-12.167	44.399	26	Q691016	موتسامودو
+Kotturu	Karnataka, India	14.824	76.22	26	Q2475108	ಕೊಟ್ಟೂರು
+Mount Pleasant	Wisconsin, United States	42.697	-87.856	26	Q3345885
+Mungaoli	Madhya Pradesh, India	24.408	78.096	26	Q2446412	مونجاولی
+Mount Pleasant	Michigan, United States	43.598	-84.768	26	Q998748
+Edavai	Kerala, India	8.764	76.688	26
+Montreux	Vaud, Switzerland	46.433	6.911	26	Q69354
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	Mojilpur|Mojilpur Jaynagar|Mojilpur Joynagar|Mozilpur|Mozilpur Jaynagar|Mozilpur Joynagar
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Újverbász
+Koregaon	Pune Division, Maharashtra, India	18.646	74.059	26	Q15239667	ಕೋರೆಗಾಂವ್ ಭೀಮಾ
+Monsefú	Lambayeque, Peru	-6.874	-79.869	26	Q10976116
+Mogtédo	Plateau-Central, Burkina Faso	12.284	-0.837	26	Q8273596
+Mochibaru	Miyazaki, Japan	31.755	131.13	26
+Mount Gambier	South Australia, Australia	-37.832	140.779	26	Q327348
+Edgewood	Maryland, United States	39.419	-76.294	26	Q755908
+Canton	Georgia, United States	34.237	-84.491	25	Q2207351	Etowah
+Harur	Tamil Nadu, India	12.053	78.48	25	Q1707447	அரூர்
+Mul	Maharashtra, India	20.07	79.678	25	Q2768880	مول، بھارت
+Moskháton	Attica, Greece	37.948	23.679	25	Q1027210	Moschato|Moscháton
+Motatán	Trujillo, Venezuela	9.392	-70.591	25	Q2749319
+At Tafilah	Tafielah, Jordan	30.838	35.604	25	Q2550996	Et Tafīla
+Idaga Hamus	Tigray, Ethiopia	14.187	39.564	25	Q3147774	Edaga Hamus
+Utena	Lithuania	55.498	25.605	25	Q189157	Uzjany
+Edaicode	Tamil Nadu, India	8.383	77.198	25
+Clinton	Mississippi, United States	32.342	-90.322	25	Q540861	Mount Salus|Mount Dexter
+Mostovskoy	Krasnodar Krai, Russia	44.411	40.793	25	Q1949551	Mostovoye
+Mosbach	Baden-Wurttemberg, Germany	49.354	9.151	25	Q32147729
+Moscow	Idaho, United States	46.732	-117	25~	Q499927
+Mogaung	Kachin State, Myanmar	25.305	96.935	25	Q3043375	Mogoung
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188	ಕೊಲಾಸಿಬ್
+Muang Xay	Oudômxai, Laos	20.692	101.984	25	Q1026957	Mouang Sai
+Edwardsville	Illinois, United States	38.811	-89.953	25	Q577939
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	Mount Abu
+Ishige	Ibaraki, Japan	36.117	139.967	25	Q11584779	Moto-ishige
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341	ಕೋರೆಗಾಂವ್
+Mola di Bari	Apulia, Italy	41.06	17.09	25	Q30027608
+Mont-Dore	South Province, New Caledonia	-22.263	166.566	25	Q9732
+Monte Caseros	Corrientes, Argentina	-30.252	-57.635	25	Q765820
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	ಕೊದರ್ಮ
+Keshoraipatan	Rajasthan, India	25.293	75.939	25	Q2120381	ಕೇಶೋರಾಯ್ಪತ್ತನ್
+Etajima	Hiroshima, Japan	34.239	132.48	25
+Mortsel	Flanders, Belgium	51.167	4.451	25	Q31824113
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	ভোকারদান
+Kertih	Terengganu, Malaysia	4.514	103.448	24	Q2460772	கெர்த்தே
+Moulay Ali Cherif	Drâa-Tafilalet, Morocco	31.282	-4.265	24
+Monte Sião	Minas Gerais, Brazil	-22.433	-46.572	24	Q22038230
+Moribabougou	Koulikoro, Mali	12.687	-7.864	24	Q1762572	Moribabugu
+Mossuril	Nampula, Mozambique	-14.968	40.664	24	Q6436077
+Morrumbala	Zambezia Province, Mozambique	-17.327	35.584	24
+Mórfou	Nicosia, Cyprus	35.199	32.993	24	Q830638	Morphou
+Molins de Rei	Catalonia, Spain	41.417	2.017	24	Q23994793	Molins
+Loma Linda	California, United States	34.048	-117.261	24	Q837113	Mound City|Mound Station
+Morinda	Punjab, India	30.79	76.499	24	Q1748062	مورنڈہ، بھارت
+Moineşti	Bacău County, Romania	46.475	26.489	24	Q16898106
+Morombe	Atsimo-Andrefana, Madagascar	-21.745	43.361	24	Q1028252
+Mosopa	Ngwaketsi, Botswana	-24.772	25.422	24	Q170660	Moshupa
+Montfermeil	Île-de-France, France	48.898	2.579	24	Q237367
+Morrisville	North Carolina, United States	35.823	-78.826	24	Q2028159
+Bhairunda	Madhya Pradesh, India	22.684	77.271	24	Q2446380	ভেরুন্ডা
+Monteros	Tucuman, Argentina	-27.168	-65.499	24	Q1616963
+Motozintla de Mendoza	Chiapas, Mexico	15.364	-92.247	24	Q3866443	Motozintla
+Muluppilagadu	Kerala, India	11.798	75.451	24	Q2568413	موزاپیلنگاڈ
+Mojoagung	East Java, Indonesia	-7.567	112.35	24	Q7780292	Mojoangung|Modjoagoeng|Modjoagung
+Mojuí dos Campos	Pará, Brazil	-2.683	-54.643	24
+Mosta	Malta	35.909	14.426	23	Q20924999
+Morton Grove	Illinois, United States	42.041	-87.783	23	Q1641893	Mortongrove
+Monte Estoril	Lisbon, Portugal	38.706	-9.406	23	Q6022399
+Monoharpur	West Bengal, India	22.108	88.079	23	Q1125517
+Hajjiabad	Hormozgan, Iran	28.309	55.902	23	Q2160114	حاجی آباد
+Motul	Yucatán, Mexico	21.096	-89.283	23	Q944292
+Feira Grande	Alagoas, Brazil	-9.9	-36.678	23		Mocambo
+Mudanya	Bursa Province, Turkey	40.375	28.884	23	Q856171	Montagnae
+La Mornaghia	Manouba, Tunisia	36.759	10.017	23	Q3105883	Mornaguia|Mornarhia|Mornaghia
+Moulins	Auvergne-Rhône-Alpes, France	46.565	3.332	23	Q184883	Molins
+Mont-Saint-Aignan	Normandy, France	49.463	1.094	23	Q1055925
+Monte Alegre	Rio Grande do Norte, Brazil	-6.068	-35.332	23
+Montilla	Andalusia, Spain	37.586	-4.638	23	Q24011707
+Étampes	Île-de-France, France	48.435	2.162	23
+Mons-en-Barœul	Hauts-de-France, France	50.633	3.117	23	Q35732297
+Mojtame'-e Maskuni-ye Namju	Tehran, Iran	35.472	51.724	23
+Mombetsu	Hokkaido, Japan	44.352	143.352	23	Q692745	Monbetsu|Monbetu|Mobetsu
+Motomachi	Hokkaido, Japan	43.826	144.096	23	Q1355074
+Edineţ	Raionul Edineţ, Moldova	48.173	27.301	23	Q1150271	Ediniţa|Edintsy|Ediniţa-Târg|Ediniti
+Montgeron	Île-de-France, France	48.705	2.45	23	Q242569
+Oued el Abtal	Mascara, Algeria	35.456	0.688	23	Q3358012	Uzès-le-Due|Uzès-le-Duc
+Morrinhos	Ceará, Brazil	-3.229	-40.125	23		Morrinho
+Etmadpur	Uttar Pradesh, India	27.235	78.198	23	Q1524692
+Le Moule	Guadeloupe	16.332	-61.347	23	Q845039	Moule
+Moche	La Libertad, Peru	-8.171	-79.009	23	Q6887544
+Meng’a	Yunnan, China	22.199	100.417	23		Möng Ngot
+Moscavide e Portela	Lisbon, Portugal	38.779	-9.102	22	Q35734150
+Mount Pearl	Newfoundland and Labrador, Canada	47.517	-52.781	22	Q1950648
+Otamanivka	Luhansk, Ukraine	48.346	39.652	22	Q2238005	Molodogvardeyskoye|Molodogvardeysk|Molodohvardiysk|Molodohvardiisk
+Molde	Møre og Romsdal, Norway	62.738	7.159	22	Q10587563
+Kailashahar	Tripura, India	24.332	92.004	22	Q2576072	కైలాషహర్|ಕೈಲಾಶಹಾರ್
+Motru	Gorj County, Romania	44.803	22.972	22	Q16898277
+Monte Aprazível	São Paulo, Brazil	-20.773	-49.714	22	Q22064639
+Montecarlo	Misiones, Argentina	-26.568	-54.758	22	Q648215
+Mohammadabad	Uttar Pradesh, India	27.309	79.433	22	Q2228712
+Moskovskiy	Khatlon Province, Tajikistan	37.609	68.581	22
+Merrick	New York, United States	40.663	-73.552	22	Q2892204	Moroke
+Moses Lake	Washington, United States	47.13	-119.278	22	Q1065526
+Moloto South	Mpumalanga, South Africa	-25.463	28.65	22		Moloto
+Arrasate / Mondragón	Basque Country, Spain	43.064	-2.49	22	Q24013538	Mondragón|Mondrague|Mondragoe|Montdragon
+Mogliano Veneto	Veneto, Italy	45.556	12.243	22	Q30027598	Mogliano
+Ad Dana	Idlib, Syria	36.213	36.77	22	Q4702330	Ed Dâna
+Monreale	Sicily, Italy	38.081	13.289	22	Q30027692
+Nang Rong	Buriram, Thailand	14.638	102.791	22	Q6664179	Möng Nang Rawng
+Moncada	Valencia, Spain	39.546	-0.396	22	Q23984287	Montcada
+Mount Vernon Triangle	of Columbia, United States	38.902	-77.017	22
+Mondovì	Piedmont, Italy	44.396	7.818	22	Q30027668
+Kheralu	Gujarat, India	23.885	72.619	22	Q2236264	கெராலு
+Edegem	Flanders, Belgium	51.157	4.445	22	Q31575484	Edeghem
+Mossaka	Cuvette, Republic of the Congo	-1.22	16.799	22	Q3324947
+Musan-ŭp	North Hamgyong, North Korea	42.226	129.208	22	Q27247907	Mozan|Mosan
+Mooi River	KwaZulu-Natal, South Africa	-29.208	29.995	22	Q1946653	Mooirivier
+Mogán	Canary Islands, Spain	27.884	-15.725	22	Q23984218
+Hajjiabad	Fars, Iran	28.357	54.423	22	Q888104	حاجی آباد
+Jinlong	Chongqing, China	29.514	106.061	22	Q13686439	九龙场
+Edgewater	Florida, United States	28.989	-80.902	22	Q2227289
+Mount Barker	South Australia, Australia	-35.067	138.867	22	Q1010639
+Belén de Umbría	Risaralda Department, Colombia	5.202	-75.868	21	Q23696274	Mocatán
+Moularès	Gafsa, Tunisia	34.489	8.269	21	Q642846
+Qiaotou	Gansu, China	33.108	104.812	21		桥头
+Muara Bungo	Jambi, Indonesia	-1.49	102.115	21	Q26756291	Moearaboengo
+Moussadougou	Goh-Djiboua, Ivory Coast	6.154	-5.693	21
+Montmorency	Île-de-France, France	48.988	2.343	21	Q316891
+Mokwa	Niger State, Nigeria	9.295	5.054	21	Q49277906
+Molave	Zamboanga Peninsula, Philippines	8.084	123.491	21	Q132271
+Phayao	Thailand	19.192	99.879	21	Q1207122	Moeangbhayao
+Mountlake Terrace	Washington, United States	47.788	-122.309	21	Q1507087
+Bekily	Androy, Madagascar	-24.217	45.317	21		Morafeno Bekily
+Monte Santo de Minas	Minas Gerais, Brazil	-21.19	-46.98	21	Q22038226
+Moniquirá	Boyacá, Colombia	5.876	-73.573	21	Q23686702
+Montecchio Maggiore-Alte Ceccato	Veneto, Italy	45.504	11.412	21	Q49286905	Montecchio Maggiore
+Edosaki	Ibaraki, Japan	35.95	140.317	21	Q5340204
+Kaikalur	Andhra Pradesh, India	16.552	81.214	21	Q3430290	ಕೈಕಲೂರು|కైకలూరు
+Mountain Brook	Alabama, United States	33.501	-86.752	21	Q79814
+Mödling	Lower Austria, Austria	48.086	16.289	21	Q32235566	Moedling
+Edewecht	Lower Saxony, Germany	53.128	7.984	21	Q31983196
+Moreni	Dâmbovița County, Romania	44.983	25.644	21	Q16898235
+Morteros	Cordoba, Argentina	-30.711	-62.007	21	Q953723
+Edavilangu	Kerala, India	10.24	76.171	20
+Monte Azul	Minas Gerais, Brazil	-15.155	-42.875	20	Q22038210
+Monguno	Borno State, Nigeria	12.671	13.612	20	Q15043599	Mongono|Mongonu
+Wellington	Tamil Nadu, India	11.366	76.784	20	Q1749236	ਵਲਿੰਗਟਨ
+Montceau-les-Mines	Bourgogne-Franche-Comté, France	46.667	4.367	20	Q457728	Montceau
+Monserrato	Sardinia, Italy	39.256	9.144	20	Q30027699	Monserratu
+Montville Center	Connecticut, United States	41.479	-72.151	20	Q1898531	Montville
+Monte Alegre de Minas	Minas Gerais, Brazil	-18.871	-48.881	20	Q22038202
+Morwa	Gujarat, India	22.905	73.839	20	Q2769626	Morva|Morva (Hadaf)
+Monroe	Michigan, United States	41.916	-83.398	20	Q995533
+Emiliano Zapata	Tabasco, Mexico	17.741	-91.766	20	Q2670191	Montecristo|Montecrito
+Karuizawa	Nagano, Japan	36.35	138.633	20		軽井沢
+Mössingen	Baden-Wurttemberg, Germany	48.406	9.054	20	Q32662627
+Mokena	Illinois, United States	41.526	-87.889	20	Q2359062
+Morsang-sur-Orge	Île-de-France, France	48.662	2.353	20	Q990453	Morsang
+Moirang	Manipur, India	24.497	93.778	20	Q2625382	مویرانج
+Monino	Moscow Oblast, Russia	55.842	38.194	20	Q1944828	Monin
+Plattsburgh	New York, United States	44.699	-73.453	20	Q998669	Etsiénhne
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592	ಕೋಲಾರಸ್
+Campulung Moldovenesc	Suceava, Romania	47.533	25.567	20	Q16898543	Moldvahosszúmező
+Monção	Viana do Castelo, Portugal	42.079	-8.481	20	Q35733554	Monsão
+Kerura	Karnataka, India	16.014	75.546	20	Q2135572	ಕೆರೂರ
+Mokeri	Kerala, India	11.778	75.573	20
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Սեվան
+Montclair	Virginia, United States	38.611	-77.34	20	Q1374832
+Moguer	Andalusia, Spain	37.276	-6.839	20	Q24013481
+Monforte de Lemos	Galicia, Spain	42.522	-7.514	20	Q12393479	Monforte
+Selma	Alabama, United States	32.407	-87.021	20	Q79941	Moores Bluff
+Montgomery	Illinois, United States	41.731	-88.346	19	Q2127297
+Monor	Pest County, Hungary	47.351	19.447	19	Q749320
+Mamaroneck	New York, United States	40.949	-73.733	19	Q3462076	Momoroneck|Moraneck|Momoronack|Momomaroneck|Momaronak
+Vibo Valentia	Calabria, Italy	38.676	16.101	19	Q49280824	Monteleone di Calabria
+Rosedale	Maryland, United States	39.32	-76.516	19	Q648142	Mount Hayes|Mount Hays
+Mossendjo	Niari, Republic of the Congo	-2.95	12.704	19	Q3307130	Mossendio
+Arang	Chhattisgarh, India	21.196	81.969	19	Q589854	অরঙ্গ
+Montrose	Colorado, United States	38.478	-107.876	19	Q994436
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	Moeang Kui
+Monte Llano	Puerto Plata, Dominican Republic	19.735	-70.599	19
+Rémire-Montjoly	Guyane, French Guiana	4.917	-52.267	19	Q996222	Montjoli
+Moaña	Galicia, Spain	42.278	-8.739	19	Q24013857
+Morales	Izabal Department, Guatemala	15.472	-88.841	19	Q25180351
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462	ভোর
+Mougins	Provence-Alpes-Côte d'Azur, France	43.601	6.995	19	Q220673	Mogins
+Mont-Royal	Quebec, Canada	45.517	-73.649	19	Q139088	Mount Royal
+Montanha	Espírito Santo, Brazil	-18.127	-40.363	19	Q22038194
+Mo i Rana	Nordland, Norway	66.313	14.143	19	Q59169	Mo
+Mundgod	Karnataka, India	14.971	75.037	19	Q2282297	موندجود
+Kowloon Tong	Kowloon City, Hong Kong	22.333	114.18	19		九龙塘
+Komárom	Komárom-Esztergom, Hungary	47.743	18.119	19	Q625154	Újváros|Ujszony
+Moyo	Northern Region, Uganda	3.661	31.725	19	Q992016
+Montignies-sur-Sambre	Wallonia, Belgium	50.401	4.479	19	Q837453
+Murbad	Maharashtra, India	19.254	73.39	19	Q2546816	موربد
+Mohács	Baranya, Hungary	45.99	18.686	19	Q320798
+Monselice	Veneto, Italy	45.239	11.75	19	Q30027698
+Montevarchi	Tuscany, Italy	43.525	11.572	19	Q30027953
+Morales	Bolívar, Colombia	8.276	-73.868	19	Q23686754
+Peshtera	Pazardzhik, Bulgaria	42.034	24.3	19	Q407570	Momarsko
+Edessa	Central Macedonia, Greece	40.803	22.048	19	Q209978	Édhessa
+Vallabhi	Gujarat, India	21.889	71.879	19	Q2772307	વલ્લભીપુર
+Niles	Ohio, United States	41.183	-80.765	19	Q548790	Mohoning
+Morristown	New Jersey, United States	40.797	-74.482	19	Q962499	Morris Town
+East Molesey	England, United Kingdom	51.399	-0.349	19	Q36207513	Molesey
+West Molesey	England, United Kingdom	51.4	-0.38	19	Q24636671	Molesey
+Morros	Maranhão, Brazil	-2.864	-44.039	19	Q22059891
+Morro da Fumaça	Santa Catarina, Brazil	-28.651	-49.21	19	Q22038279
+Mölln	Schleswig-Holstein, Germany	53.621	10.687	18		Moelln
+Osku	East Azerbaijan, Iran	37.915	46.123	18	Q719770	Uzku
+Monsey	New York, United States	41.111	-74.068	18	Q2917470
+El Alia	Bizerte Governorate, Tunisia	37.169	10.035	18	Q3049704	Uzalis
+Kota	Chhattisgarh, India	22.295	82.024	18	Q2236924	ಕೋಟಾ
+Moram	Maharashtra, India	17.788	76.471	18	Q2546781	مورم، عثمان آباد
+Montecristi	Manabí, Ecuador	-1.046	-80.659	18	Q1014493
+Mouyondzi	Bouenza, Republic of the Congo	-3.994	13.927	18	Q3326889	Mouionzi|Mouyondji
+Mount Isa	Queensland, Australia	-20.725	139.497	18	Q606335
+Mori	Shizuoka, Japan	34.833	137.933	18	Q1345571
+Morlanwelz-Mariemont	Wallonia, Belgium	50.455	4.245	18	Q2358095	Morlanwelz
+Montagu	Western Cape, South Africa	-33.787	20.121	18	Q1800611
+Gaurela	Chhattisgarh, India	22.754	81.901	18	Q1656742	கௌரேலா
+Monte Azul Paulista	São Paulo, Brazil	-20.907	-48.641	18	Q22064638	Monte Azul do Turvo
+Moonak	Punjab, India	29.825	75.891	18	Q2546626
+Monroe	Washington, United States	47.855	-121.971	18	Q1055861
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Újhely
+Futog	Vojvodina, Serbia	45.239	19.714	18	Q368374	Újfutak
+Bhogpur	Punjab, India	31.554	75.643	18	Q796770	ভোগপুর
+Montecatini-Terme	Tuscany, Italy	43.882	10.772	18	Q30027798
+Arukutti	Kerala, India	9.867	76.35	18	Q2449457	अरूकुट्टी|അരൂക്കുറ്റി ഗ്രാമ പഞ്ചായത്ത്|அரூக்குற்றி ஊராட்சி
+Montigny-lès-Cormeilles	Île-de-France, France	48.982	2.2	18	Q1458741	Montigny
+Moita	Setúbal, Portugal	38.651	-8.99	18	Q49286887
+Monthey	Valais, Switzerland	46.255	6.954	18
+Godfrey	Illinois, United States	38.956	-90.187	18	Q1533793	Monticello
+Moreton	England, United Kingdom	53.4	-3.117	18	Q3862955
+Mölnlycke	Västra Götaland, Sweden	57.659	12.118	18	Q25462	Moelnlycke
+Morlaix	Brittany, France	48.578	-3.828	18	Q202368	Montroulez
+Montemurlo	Tuscany, Italy	43.927	11.037	18	Q30027908
+Yovon	Khatlon Province, Tajikistan	38.314	69.038	17	Q3375469	Ёвон
+Auhammadpur Majri	Delhi, India	28.729	77.038	17		Mohammad Pur Majri
+Montargis	Centre-Val de Loire, France	47.997	2.733	17	Q212352
+Moosburg	Bavaria, Germany	48.471	11.938	17	Q32142558	Mosburg
+Edakkazhiyur	Kerala, India	10.623	75.997	17
+Sidi Allal El Bahraoui	Rabat-Salé-Kénitra, Morocco	34.008	-6.531	17		Monod
+Athagad	Odisha, India	20.52	85.63	17	Q583798	અઠાગડ
+Mountsorrel	England, United Kingdom	52.717	-1.15	17	Q1612169
+Moïssala	Mandoul, Chad	8.34	17.766	17	Q3327099	Moissaia|مواسالا|مويسالا
+Moraga	California, United States	37.835	-122.13	17	Q594122
+Morocelí	El Paraíso Department, Honduras	14.117	-86.867	17	Q25272127	Moroceh
+Monsenhor Tabosa	Ceará, Brazil	-4.789	-40.063	17
+Monzón	Aragon, Spain	41.911	0.194	17	Q31918671	Montsó
+San Fernando de Monte Cristi	Monte Cristi Province, Dominican Republic	19.848	-71.646	17	Q23761060	Monte-Christi|Monte Cristy|Monte Cristi|Monte Cristo
+Montereau-Fault-Yonne	Île-de-France, France	48.383	2.95	17	Q242191	Montereau
+Mostyska	Lviv, Ukraine	49.795	23.151	17	Q1020108	Mościska|Mos’tsiska|Mostiska
+Monkey Bay	Southern Region, Malawi	-14.082	34.917	17	Q1944901
+Vandalur	Tamil Nadu, India	12.892	80.081	17	Q2541049	वंडालूर
+Moreh	Manipur, India	24.251	94.301	17
+Konark	Odisha, India	19.89	86.098	17	Q749189	ಕೊನಾರ್ಕ್|கொனார்க்
+Arkalgud	Karnataka, India	12.762	76.06	17	Q582261	अरकलगूड|ಅರಕಲಗೂಡು|అరకలగూడు
+Mocha	Ta‘izz, Yemen	13.318	43.25	17	Q339258
+Vallam	Tamil Nadu, India	10.72	79.06	17	Q2231085	വല്ലം|वल्लम|வல்லம்
+Valavanur	Tamil Nadu, India	11.921	79.582	17	Q2715474	वलवनूर
+Mount Vernon	Ohio, United States	40.393	-82.486	17	Q998575
+Moussadou	Nzérékoré Region, Guinea	8.767	-8.617	17
+Montivilliers	Normandy, France	49.545	0.188	17	Q845991
+Morganton	North Carolina, United States	35.745	-81.685	17	Q1021031
+Edmundston	New Brunswick, Canada	47.374	-68.325	17	Q991257
+Morretes	Paraná, Brazil	-25.477	-48.834	16
+Mount Clemens	Michigan, United States	42.597	-82.878	16	Q1431633
+Moi‘s Bridge	Uasin Gishu County, Kenya	0.872	35.122	16	Q6894532
+Demerval Lobão	Piauí, Brazil	-5.358	-42.676	16	Q22024824	Morrinho
+Morton	Illinois, United States	40.613	-89.459	16	Q1641904
+Moroto	Northern Region, Uganda	2.535	34.667	16	Q2193389
+Arumanai	Tamil Nadu, India	8.367	77.243	16	Q582410	अरुमनई|அருமனை|അരുമനൈനൈ
+Momil	Córdoba, Colombia	9.238	-75.675	16	Q23730094
+Moissy-Cramayel	Île-de-France, France	48.626	2.601	16		Moissy-Gramayel|Moissy
+Montijo	Extremadura, Spain	38.908	-6.618	16	Q23983188
+Krasnogvardeyskoye	Stavropol Kray, Russia	45.845	41.517	16	Q3462820	Moltovskoye|Molotovskoye|Molotowskoje
+Montbrison	Auvergne-Rhône-Alpes, France	45.608	4.065	16
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	Moeang Hlang Sūan
+Morong	Central Luzon, Philippines	14.679	120.266	16	Q54461
+Mount Pleasant	Texas, United States	33.157	-94.968	16	Q125934
+Mount Davis	Central and Western, Hong Kong	22.279	114.118	16
+Monte Negro	Rondônia, Brazil	-10.294	-63.325	16
+Kunda dya Baze	Malanje, Angola	-8.908	17.053	16	Q1621589	Montalegre
+Kombai	Tamil Nadu, India	9.847	77.296	16	Q1930255	കൊമ്പി
+Tlokoeng	Eastern Cape, South Africa	-30.693	28.506	16	Q3643045	Mount Fletcher
+Mozarlândia	Goiás, Brazil	-14.745	-50.571	16	Q22038297
+Molakalumuru	Karnataka, India	14.718	76.747	16
+Ujar	Ucar, Azerbaijan	40.519	47.654	16	Q646809
+Mont-Saint-Hilaire	Quebec, Canada	45.565	-73.187	16	Q22358543
+Morges	Vaud, Switzerland	46.511	6.499	16	Q22388872
+Mount Eden	Auckland, New Zealand	-36.882	174.762	16
+Uzhur	Krasnoyarsk Krai, Russia	55.318	89.831	16	Q196803
+Montalvo	Los Ríos, Ecuador	-1.79	-79.288	16	Q20861269
+Monte Plata	Monte Plata Province, Dominican Republic	18.807	-69.784	16	Q23764954
+Montornès del Vallès	Catalonia, Spain	41.542	2.267	16	Q67150375
+Morteẕá Gerd	Tehran, Iran	35.602	51.35	16	Q5791498
+Nova Pazova	Vojvodina, Serbia	44.944	20.219	15	Q917500	Újpázova
+Moskovskiy	Moscow, Russia	55.599	37.355	15	Q159261
+Moorreesburg	Western Cape, South Africa	-33.154	18.66	15	Q1003332
+Eden	North Carolina, United States	36.488	-79.767	15	Q1283521
+Slobozia	Transnistria, Moldova	46.729	29.704	15	Q603400	Moldavanskaya-Slobodzaya
+Morampudi	Andhra Pradesh, India	16.98	81.837	15
+Uchiko	Ehime, Japan	33.55	132.647	15		内子
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163	ಕೊರಟಗೆರೆ|கொறட்டகெரே
+Montesson	Île-de-France, France	48.909	2.138	15	Q830293
+Moritake	Akita, Japan	40.097	140.077	15		Moridake
+Mount Vernon	Illinois, United States	38.317	-88.903	15	Q577971
+Montichiari	Lombardy, Italy	45.413	10.398	15	Q30027974
+Mohiuddinnagar	Bihar, India	25.574	85.669	15	Q2564073	Mohiuddinagar
+Maurawan	Uttar Pradesh, India	26.429	80.88	15	Q656717	موراواں
+Mudukulathur	Tamil Nadu, India	9.342	78.514	15	Q944801	مودوکولاتھور
+Mohan	Uttar Pradesh, India	26.78	80.675	15	Q1925021	موہن، اترپردیش
+Walajabad	Tamil Nadu, India	12.79	79.824	15	Q2541273	വലജബാദ്
+Mauda	Maharashtra, India	21.146	79.398	15	Q6792282	Mouda
+Mohanur	Tamil Nadu, India	11.059	78.14	14	Q2540986
+Moth	Uttar Pradesh, India	25.726	78.95	14	Q2228666	موٹھ، اترپردیش
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452	ಕೆರಕಾಟ್|కెరకాట్
+Mora	Gujarat, India	21.178	72.659	14
+Kadaura	Uttar Pradesh, India	25.985	79.838	14	Q2441694	कदौरा
+Kumaralingam	Tamil Nadu, India	10.489	77.35	14	Q2236779	கொமாரலிங்கம்|കൊമരലിംഗം
+Kelamangalam	Tamil Nadu, India	12.603	77.852	13	Q2125834	கெலமங்கலம்
+Kodumudi	Tamil Nadu, India	11.078	77.884	13	Q2236709	கொடுமுடி|കൊടുമുടി
+Udala	Odisha, India	21.578	86.567	13	Q2228865	వూడల
+Edakkode	Kerala, India	8.681	76.852	13
+Ettaiyapuram	Tamil Nadu, India	9.144	77.991	13	Q1525166	Ettayapuram
+Edattirutti	Kerala, India	10.364	76.174	13		Edathirinji|Edathiruthy
+Vedasandur	Tamil Nadu, India	10.531	77.95	12	Q2541116	ভেদসান্দুর
+Arumbavur	Tamil Nadu, India	11.381	78.73	12	Q585033	अरुम्बावूर|அரும்பாவூர்|അരുമ്പാവൂർ
+Elandacheri	Tamil Nadu, India	13.19	80.271	12		Edayanchavadi
+Eti Koppaka	Andhra Pradesh, India	17.5	82.733	12	Q15691218	Etikoppāka
+Athner	Madhya Pradesh, India	21.624	77.915	12		अठनेर
+Mailaram	Telangana, India	17.501	78.124	12		Eddumailaram
+Valangaiman	Tamil Nadu, India	10.89	79.393	12	Q2715648	வலங்கைமான்|वलंगैमान
+Modameedipalle	Andhra Pradesh, India	14.736	78.561	11
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	Mön Tawang
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479	ਅੰਡਰੋਟ
+Mulaikkaraippatti	Tamil Nadu, India	8.545	77.768	11		Moolakaraipatti
+Ettapur	Tamil Nadu, India	11.662	78.476	11
+Moparipalaiyam	Tamil Nadu, India	11.133	77.147	11		Mopperipalayam
+Mayapur	West Bengal, India	22.417	88.117	11		Moyapur
+Mohgaon	Madhya Pradesh, India	21.639	78.736	10	Q2552172
+Mudki	Punjab, India	30.78	74.881	10	Q6907135	Moodkee
+Morongial	Assam, India	26.333	92.684	10
+Khonsa	Arunachal Pradesh, India	27.017	95.567	10	Q2231406	கொன்சா
+Arambol	Goa, India	15.687	73.704	10	Q4784002	अरम्बोल
+Modakkurichchi	Tamil Nadu, India	11.233	77.779	9.9		Modakurichi
+Mohpada	Maharashtra, India	18.9	73.182	9.7
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	ಕೋಲಾಯತ್|கொலையாட்
+Mudgere	Karnataka, India	13.134	75.642	9.7	Q2552562	مودیجیری
+Arnia	Jammu and Kashmir, India	32.521	74.798	9.7	Q585098	अरनिया|அரணியா
+Anjuna	Goa, India	15.58	73.745	9.6	Q4765908	ਅੰਜੁਨਾ
+Kaikaram	Andhra Pradesh, India	16.811	81.366	9.5	Q6347766	కైకరం
+Ettimadai	Tamil Nadu, India	10.891	76.909	9.4
+Konganapuram	Tamil Nadu, India	11.571	77.9	9.3	Q2234048	கொங்கணாபுரம்|കൊങ്കനപുരം
+Morak	Rajasthan, India	24.727	75.956	9.2		Modak
+Ujalaiwadi	Maharashtra, India	16.665	74.271	9.1
+Mowad	Maharashtra, India	21.465	78.451	9.0	Q2546907	Mowār|موواڑ
+Arimalam	Tamil Nadu, India	10.255	78.884	8.9	Q582338	अरिमलम|அரிமளம்|അരിമാലം
+Mogral	Kerala, India	12.573	74.958	8.9
+Molasur	Tamil Nadu, India	12.939	79.884	8.9		Molachur
+Nandgad	Karnataka, India	15.577	74.569	8.8		Mouje Nandgad
+Moran Town	Assam, India	27.187	94.915	8.4
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	ᱵᱚᱢᱰᱤᱞᱟ
+Covelong	Tamil Nadu, India	12.787	80.251	8.1	Q4991956	ಕೋವಲಾಂಗ್
+Edakkalathur	Kerala, India	10.593	76.123	8.0
+Jhulasan	Gujarat, India	23.329	72.473	8.0	Q2758980	ઝુલાસણ (તા. કડી)|झुलासन
+Morewadi	Maharashtra, India	16.662	74.254	7.2
+Mohpa	Maharashtra, India	21.31	78.83	7.1	Q751161	موہپا
+Moranhat	Assam, India	27.187	94.916	7.1	Q2733400	Morān|Morānha
+Moragudi	Andhra Pradesh, India	14.863	78.379	6.8	Q2563416
+Morjim	Goa, India	15.631	73.739	6.8	Q6912471	مورجم
+Bhagwantnagar	Uttar Pradesh, India	26.224	80.757	6.6	Q760193	भगवंत नगर
+Koradacheri	Tamil Nadu, India	10.77	79.492	6.5	Q2233889	கொரடாச்சேரி|കൊരഡാചേരി
+Kadakola	Karnataka, India	12.192	76.666	6.4	Q6344981	ಕದಕೋಲ
+Mota Natava	Gujarat, India	23.174	74.045	6.0
+Kovalam	Kerala, India	8.367	76.997	6.0	Q1785641	ಕೊವಲಂ
+Mohanpur	Bihar, India	26.605	85.518	5.8
+Morattuppalaiyam	Tamil Nadu, India	11.161	77.409	5.8
+Mohmaiki	Assam, India	26.636	93.629	5.6
+Mohanpur	Uttar Pradesh, India	28.253	80.245	5.6	Q1925007	موہن پور، اترپردیش
+Kadmat	Lakshadweep, India	11.225	72.775	5.4	Q3631656	ਕਦਮਤ ਟਾਪੂ|కద్మత్ ద్వీపం
+Mohana	Odisha, India	19.443	84.261	5.2
+Aruvankad	Tamil Nadu, India	11.363	76.758	5.2	Q584458	அரவங்காடு|अरुवंकाडु|അരുവനങ്കാട്
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998	ಕೊಪ್ಪ|கொப்ப
+Mosli Pt I	Assam, India	24.86	92.477	5.1
+Mudabettu	Karnataka, India	13.268	74.748	5.0		Moodabettu

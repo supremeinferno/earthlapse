@@ -1,0 +1,323 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	上海|上海市
+Istanbul	Turkey	41.014	28.95	15702	Q406	Κωνσταντινούπολις
+Zaozhuang	Shandong, China	34.865	117.554	3856	Q147187
+Belo Horizonte	Minas Gerais, Brazil	-19.921	-43.938	2722	Q42800	B.H.
+Zapopan	Jalisco, Mexico	20.721	-103.387	1476	Q147402
+Quanzhou	Fujian, China	24.914	118.586	1469	Q68695	Zayton|Zaitun
+Qujing	Yunnan, China	25.483	103.783	1408	Q496405	曲靖市|曲靖
+Bijie	Guizhou, China	27.302	105.286	1137	Q486319	畢節
+Voronezh	Voronezh Oblast, Russia	51.668	39.192	1048	Q3426	Воронеж|Воронежская область
+Zamboanga	Zamboanga Peninsula, Philippines	6.91	122.074	1019	Q1629
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Zarizyn|Волгоград
+Zaria	Kaduna State, Nigeria	11.111	7.723	980	Q147975	Zariya
+Taicang	Jiangsu, China	31.448	121.094	831	Q61985	太仓|太仓市
+Zarqa	Jordan	32.073	36.088	793	Q148062
+Zaporizhzhya	Zaporizhzhia, Ukraine	47.852	35.117	710	Q157835	Zaporizzsja|Zaporoże|Zaporozhye
+Zanzibar	Zanzibar Urban/West, Tanzania	-6.164	39.198	710	Q2222874
+Zaragoza	Aragon, Spain	41.656	-0.877	687	Q10305	Zargoza|Zaragosa
+Zagreb	Croatia	45.814	15.978	664	Q1435	Zagrabia|Zágráb|Zabreg|Zabrag|Zagabria
+Puducherry	India	11.934	79.83	657	Q639421	পণ্ডিচেরী|ପଣ୍ଡିଚେରୀ
+Zahedan	Sistan and Baluchestan, Iran	29.496	60.863	552	Q140561	Zahidan|Zaidān
+Zaoyang	Hubei, China	32.127	112.754	481	Q147171
+Zagazig	Sharqia, Egypt	30.588	31.502	430	Q140304	Zaqazîq
+Nagasaki	Japan	32.75	129.883	409	Q38234	ながさきし|ながさき
+Luhansk	Ukraine	48.568	39.306	398	Q134279	Ворошиловград
+Latur	Maharashtra, India	18.397	76.568	383	Q61394	लातूर|লাতুর|લાતૂર|ଲାତୁର୍|ಲಾತೂರ್|லாத்தூர்|లాతూర్
+Zanjan	Iran	36.676	48.496	357	Q146699
+Koshigaya	Saitama, Japan	35.89	139.789	345	Q497952	越谷市|越谷
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979	太河村
+Nakano	Tokyo, Japan	35.704	139.669	345	Q234087	なかの
+Volzhsky	Volgograd Oblast, Russia	48.786	44.78	323	Q98995	Волжский
+Naha	Okinawa, Japan	26.213	127.679	318	Q181966	ナハ|ナハシ
+Vologda	Vologda Oblast, Russia	59.224	39.884	312	Q1957	Вологда
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	قلعه حسن خان
+Zaxo	Duhok, Iraq	37.149	42.686	297	Q167800	Zakho|Zaxu
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	లాల్ బహదూర్ నగర్
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	通辽市
+Changhua	Taiwan	24.069	120.551	227	Q195215	半线
+Haeju	South Hwanghae, North Korea	38.041	125.715	222	Q714865	해주
+Taiping	Perak, Malaysia	4.85	100.733	218	Q1011190	太平
+Ongole	Andhra Pradesh, India	15.504	80.045	208	Q1920249	ఒంగోలు|ಒಂಗೊಲೆ
+Az Zawiyah	Libya	32.757	12.728	200	Q221503	Zawia|Zavia|Zauia
+Kumagaya	Saitama, Japan	36.135	139.39	195	Q41106	熊谷市|熊谷
+Zabrze	Silesia, Poland	50.325	18.786	192	Q103892	Zaborze
+Zawiya	Az Zawiyah, Libya	32.752	12.728	186	Q221503
+Zamora de Hidalgo	Michoacán, Mexico	19.984	-102.286	186	Q145865
+Volgodonsk	Rostov, Russia	47.511	42.153	168	Q133175	Волгодонск|Волгодонск балһсн
+Qalyub	Qalyubia, Egypt	30.179	31.206	156	Q336724	قليوب
+Janzur	Al Jafarah, Libya	32.819	13.017	154	Q1995276	Zanzūr
+Kokshetau	Aqmola, Kazakhstan	53.284	69.394	151	Q490643	Көкшетау
+Qeładizê	Sulaymaniyah, Iraq	36.183	45.13	141	Q2625858	قلعة دزة|قلادزي
+Lakhimpur	Uttar Pradesh, India	27.948	80.779	140	Q8584167	லாஹிம்பூர்
+Zaanstad	North Holland, The Netherlands	52.453	4.814	140	Q9978
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065	BP
+Zama	Kanagawa, Japan	35.488	139.391	132	Q145333
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Zalantun
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	Zauia el Beda|Zawiat al-Baida|Zāwiyat al Bayḑā’|Zāwiyat el-Bēḑā’
+Zacatecas	Mexico	22.768	-102.581	129	Q139242
+Lalitpur	Uttar Pradesh, India	24.69	78.419	126	Q1025286	ଲାଲିପୁର
+Zabol	Sistan and Baluchestan, Iran	31.031	61.495	122	Q139024
+Stara Zagora	Bulgaria	42.432	25.643	122	Q170415
+Bishah	'Asir Region, Saudi Arabia	20.001	42.605	116	Q97290752	قلعة بيشة
+Lomas de Zamora	Buenos Aires, Argentina	-34.757	-58.403	112	Q642057
+Qal‘at Sukkar	Dhi Qar, Iraq	31.863	46.073	110	Q2076861	قلعة سکر
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	পণ্ডিত দীন দয়াল উপাধ্যায় নগর
+Sergiyev Posad	Moscow Oblast, Russia	56.312	38.139	109	Q193722	Zagorsk
+Taitung	Taiwan	22.76	121.145	103	Q713381	臺東
+Kalmunai	Eastern Province, Sri Lanka	7.409	81.835	100	Q1101382	කල්මුනේ
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	ଲାଖିସରାଇ|லாஹிசாரை
+Dhahran	Eastern Province, Saudi Arabia	26.289	50.114	100	Q268915	Zahran
+Zárate	Buenos Aires, Argentina	-34.096	-59.024	99	Q246956
+Pandharpur	Maharashtra, India	17.679	75.331	99	Q1779418	பண்டரிபுரம்|പണ്ഡർപൂർ|ପଣ୍ଢରପୁର
+Votkinsk	Udmurtiya Republic, Russia	57.049	53.987	99	Q133838	Воткинск|Вотка|Воткинс
+Labuan	Malaysia	5.28	115.248	95	Q2363616	ਲਾਬੁਆਨ
+Vostochnoe Degunino	Moscow, Russia	55.88	37.558	95	Q2366730	Восточное Дегунино
+Bhandara	Maharashtra, India	21.168	79.649	92	Q759212	பண்டாரா
+Vorkuta	Komi, Russia	67.509	64.067	80	Q133529	Воркута|Воркута балһсн
+Bella Vista	Buenos Aires, Argentina	-34.565	-58.69	80	Q1886737	B. Vista
+Zarzis	Medenine Governorate, Tunisia	33.504	11.112	79	Q148142	Zarzia
+Zahle	Bekaa, Lebanon	33.847	35.902	78	Q26569	Zaḩlah
+Voskresensk	Moscow Oblast, Russia	55.313	38.691	77	Q133825	Воскресенск|Воскресенскай|Воскресенск балһсн
+Zahir Pir	Punjab, Pakistan	28.813	70.523	77	Q8076090
+Zaraza	Guárico, Venezuela	9.35	-65.325	74	Q147782
+Zaandam	North Holland, The Netherlands	52.439	4.826	72	Q211260
+Shakhtarsk	Donetsk, Ukraine	48.057	38.438	72	Q29756	Zapadno-Gruppskiy
+Panjim	Goa, India	15.496	73.826	71	Q214681	पणजी|பணஜி|ಪಣಜಿ|ਪਣਜੀ|પણજી
+Vol'sk	Saratov Oblast, Russia	52.042	47.383	70	Q133416	Вольск
+Palani	Tamil Nadu, India	10.45	77.521	70	Q298706	पळणी|पळनी|ಪಳನಿ|పళని
+Zadar	Croatia	44.116	15.225	67	Q3370	Zara
+Taihe	Chongqing, China	30.099	106.049	67	Q31852670	太河坝
+Kungur	Perm Krai, Russia	57.414	56.972	66	Q155974	Көңгер
+Tissemsilt	Algeria	35.607	1.811	66	Q770447	تسمسيلت
+Zamość	Lublin, Poland	50.723	23.252	66	Q145972	Zamose|Zamost’ye
+Ladnu	Rajasthan, India	27.653	74.4	66	Q2238743	লাদ্নু|લાડ્નુ|लाडनूं|ಲಾಡ್ನೂ|ଲାଣ୍ଡୁ|లాడ్నూ
+Broomfield	Colorado, United States	39.921	-105.087	65	Q492819	Zangs Spur
+Zarechnyy	Penza Oblast, Russia	53.204	45.192	64	Q136715
+Zagné	Montagnes, Ivory Coast	6.21	-7.483	63	Q3574567	Zanié
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241	قليبية
+Zalaegerszeg	Zala County, Hungary	46.837	16.844	62	Q60037
+Panruti	Tamil Nadu, India	11.777	79.553	60	Q2229494	பண்ணுருட்டி
+Panna	Madhya Pradesh, India	24.721	80.188	59	Q593695	பண்ணா
+Zarand	Kerman, Iran	30.813	56.564	59	Q147736
+Volzhsk	Mariy-El Republic, Russia	55.867	48.359	58	Q133293	Волжск
+Imaricho-ko	Saga, Japan	33.274	129.879	58	Q857266	伊万里町甲
+Zarrin Shahr	Isfahan, Iran	32.391	51.377	56	Q765759
+Palmaner	Andhra Pradesh, India	13.2	78.747	54	Q3429934	पळमनेर
+Zawiercie	Silesia, Poland	50.488	19.417	53	Q148827	Zavertse
+Zaragoza	Central Luzon, Philippines	15.449	120.796	53	Q28731	Zaragosa
+Zabid	Al Hudaydah, Yemen	14.195	43.315	53	Q138986
+Zarinsk	Altai Krai, Russia	53.708	84.943	52	Q136792
+Żoliborz	Mazovia, Poland	52.269	20.986	51	Q127098	Zalbórz
+Chusovoy	Perm Krai, Russia	58.289	57.813	50	Q198143	Zavod Chusovskoye
+Zacapu	Michoacán, Mexico	19.815	-101.792	50	Q2448294
+Aisai	Aichi, Japan	35.163	136.732	50		あいさいし
+Baikonur	Kazakhstan	45.617	63.317	50		Zarya
+Ben Jerrar	Souss-Massa, Morocco	30.262	-9.504	50		Zaouia Ben Jerrar
+Duobao	Hubei, China	30.67	112.69	50	Q10932569	多宝|多宝镇
+Fangchenggang	Guangxi, China	21.769	108.357	50		防城港
+Inagi	Tokyo, Japan	35.633	139.5	50	Q317847	稲城
+Juegang	Jiangsu, China	32.317	121.186	50	Q7232694	如东县
+Nagano	Japan	36.65	138.183	50	Q49295298	ながのし|ながの
+Nzagi	Cuanza Norte, Angola	-8.385	15.301	50		Zage
+Voskresenka	Kyiv City, Ukraine	50.485	30.603	50		Воскресенка
+Voznesenskyi	Donetsk, Ukraine	47.932	37.63	50		Вознесенський район|Вознесенський
+Wacheng Neighborhood	Henan, China	33.783	114.517	50	Q10943927	娲城
+Yuzivskyi	Donetsk, Ukraine	48	37.8	50		Ворошиловський район|Ворошиловський
+Zacapa	Guatemala	14.969	-89.527	50	Q25173852
+Zahirabad	Telangana, India	17.681	77.607	50	Q2577644
+Zalău	Sălaj County, Romania	47.2	23.05	50	Q16898508
+Zamora	Castille and León, Spain	41.506	-5.745	50	Q107658630
+Zamoskvorech’ye	Moscow, Russia	55.733	37.633	50	Q4185912
+Zango	Luanda, Angola	-9.012	13.384	50
+Zarechnyy	Kuznetskiy Rayon, Penza Oblast, Russia	53.133	46.583	50	Q33525459
+Zarichnyi	Sumy, Ukraine	50.904	34.809	50
+Zayed City	Abu Dhabi, United Arab Emirates	23.654	53.705	50
+Zaranj	Nimroz, Afghanistan	30.96	61.86	50	Q475802	Zaranas|Zarang
+Zaječar	Central Serbia, Serbia	43.904	22.264	50	Q144495
+Qillin	Kafr el-Sheikh, Egypt	31.047	30.855	48		قلين
+Zaafarana	Red Sea, Egypt	29.11	32.66	47		Za‘farânah|Zafarana
+Mangshi	Yunnan, China	24.453	98.57	46	Q1023762	芒市
+Uozu	Toyama, Japan	36.8	137.4	46	Q819613	魚津市|魚津
+Volkhov	Leningradskaya Oblast', Russia	59.923	32.34	46	Q15245	Волхов
+Zagora	Drâa-Tafilalet, Morocco	30.332	-5.838	44	Q140354
+Pallikaranai	Tamil Nadu, India	12.938	80.215	43	Q2716680	பள்ளிக்கரணை
+Qalqilyah	West Bank, Palestinian Territory	32.19	34.971	43	Q623159	قلقيلية
+Zavolzh'ye	Nizhny Novgorod Oblast, Russia	56.641	43.394	43	Q136528
+Tikrit	Salah ad Din, Iraq	34.616	43.679	42	Q165444	تكريت
+Zacatelco	Tlaxcala, Mexico	19.216	-98.24	42	Q2879423
+Zainsk	Tatarstan Republic, Russia	55.319	52.069	42	Q136576
+Barda	Azerbaijan	40.376	47.126	42	Q842869	Պարտավ
+Vawkavysk	Grodnenskaya, Belarus	53.156	24.451	41	Q739491	Волковыск
+Djenné	Mopti, Mali	13.906	-4.553	40	Q213507	Jɛ̀nɛ
+Pallipalayam	Tamil Nadu, India	11.365	77.762	40	Q2716992	பள்ளிபாளையம்
+Qal'at Salih	Maysan, Iraq	31.528	47.294	40	Q43966851	قلعة صالح
+Zacatecoluca	La Paz Department, El Salvador	13.509	-88.87	40	Q139248	Zacateccoluca
+Saña	Lambayeque, Peru	-6.919	-79.582	39	Q6171043	Zaña
+Zaïo	Oriental, Morocco	34.943	-2.733	39	Q144416
+Żary	Lubusz, Poland	51.642	15.137	39	Q148849
+Hitoyoshi	Kumamoto, Japan	32.217	130.75	38	Q49353848	人吉市|人吉
+Tasgaon	Maharashtra, India	17.037	74.602	38	Q2544755	تسگاؤں
+Volodymyr	Volyn, Ukraine	50.85	24.321	38	Q33544	Володимир-Волинський|Володимир
+Lalganj	Bihar, India	25.869	85.174	37	Q720183	ଲାଲଗଞ୍ଜ|लालगंज
+Lahar	Madhya Pradesh, India	26.194	78.941	36	Q2446370	લાહર
+Safranbolu	Karabük Province, Turkey	41.251	32.694	35	Q192501	Zafranboli
+Záběhlice	Prague, Czechia	50.057	14.504	35	Q3499406
+Zalinjay	Central Darfur, Sudan	12.909	23.471	35	Q4118131	Zalinje|Zalingei|Zalinji|Zalinguei
+Zarzal	Valle del Cauca Department, Colombia	4.396	-76.071	35	Q23680979
+Czechowice-Dziedzice	Silesia, Poland	49.913	19.005	35	Q263684	Zabracze
+Salgótarján	Nógrád, Hungary	48.099	19.803	35	Q189769	Zagyvapálfalva
+Lalsot	Rajasthan, India	26.56	76.329	34	Q2229760	লালসোট|લાલસોટ|लालसोट|ಲಾಲ್ಸಾಟ್|ଲାଲ୍ସୋତ୍|லால்சோட்|లాల్సోట్
+Same	Kilimanjaro, Tanzania	-4.067	37.733	34	Q6120947	Zame
+Zaida	Khyber Pakhtunkhwa, Pakistan	34.059	72.467	34	Q4184172
+Zacatlán	Puebla, Mexico	19.936	-97.961	34	Q20204353
+Voznesensk	Mykolaiv, Ukraine	47.562	31.336	33	Q615451	Вознесенск|Вознесенськ
+Zaidpur	Uttar Pradesh, India	26.831	81.329	33	Q2543268
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934	Zamm
+Reggane	Adrar, Algeria	26.716	0.171	33	Q582905	Zaouiet Reggane|Zaouiet Reggan
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Zangezur
+Zapotlanejo	Jalisco, Mexico	20.623	-103.068	32	Q20249482
+Zarqan	Fars, Iran	29.772	52.719	32	Q888646	Zargān|Zarghanak
+Zaqatala	Azerbaijan	41.632	46.645	32	Q147548	Zakataly|Zakatali|Zakatalsk
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	Zaminia
+General Jose de San Martin	Chaco, Argentina	-26.536	-59.341	32	Q2330916	Zapallar
+Zapala	Neuquen, Argentina	-38.901	-70.067	32	Q147196
+Koshu	Yamanashi, Japan	35.724	138.771	32		甲州
+Lumding Railway Colony	Assam, India	25.749	93.17	31	Q2244284	লামডিং|लामडिंग|லம்திங்
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430
+Diéma	Kayes, Mali	14.54	-9.192	31	Q924368	Jɛma
+Inami	Hyogo, Japan	34.748	134.913	30		稲美町
+Zahir Peer Mamay Wala	Punjab, Pakistan	29.177	71.354	30
+Lakheri	Rajasthan, India	25.672	76.177	30	Q2234659	ଲାଖେରି|লাখেরি|लाखेरी
+Az Zabadani	Rif-dimashq, Syria	33.725	36.1	30	Q374768	Zabadani|Zabdānī|Zabadany
+Ladwa	Haryana, India	29.994	77.046	29	Q2235937	লাদুওয়া|लाडवा|ଲାଦ୍ୱା
+Kartaly	Chelyabinsk, Russia	53.06	60.641	29	Q145426	Кәртәле
+Sa Kaeo	Thailand	13.814	102.072	28	Q1367916	สระแก้ว
+Lalgola	West Bengal, India	24.422	88.252	28	Q6480291	লালগোলা
+Hutan Melintang	Perak, Malaysia	3.877	100.933	28	Q5950522	半港
+Aioi	Hyogo, Japan	34.804	134.468	28	Q406318	あいおいし
+Pallipuram	Kerala, India	9.755	76.357	28	Q13113157	പള്ളിപ്പുറം
+Zaventem	Flanders, Belgium	50.884	4.473	28	Q31596381
+Zanandore	Gitega, Burundi	-3.255	30.114	28	Q8066021
+Zarechnyy	Sverdlovsk Oblast, Russia	56.811	61.325	28	Q136758
+Zawyat ech Cheïkh	Beni Mellal-Khenifra, Morocco	32.644	-5.918	28	Q27509196	Zaouia ech Cheïkh
+Wheeling	West Virginia, United States	40.064	-80.721	28	Q838112	Zanesburg
+Zakopane	Lesser Poland, Poland	49.299	19.949	27	Q144786
+Zomin Shaharchasi	Jizzakh Region, Uzbekistan	39.961	68.396	27	Q891867	Zaamin
+Zaliohouan	Sassandra-Marahoue, Ivory Coast	6.795	-6.236	27	Q3574690	Zaliouan|Zalihouan
+Latehar	Jharkhand, India	23.744	84.5	27	Q8787204	लातेहार|লাতিহার|લાતેહાર
+Zambezi	North-Western, Zambia	-13.543	23.105	27	Q145470
+Lar	Uttar Pradesh, India	26.204	83.969	27	Q3827036	लार रोड|ଲାର୍
+Zaltbommel	Gelderland, The Netherlands	51.81	5.244	26	Q73462
+Zawyat an Nwaçer	Casablanca-Settat, Morocco	33.38	-7.619	26	Q33697609
+Żagań	Lubusz, Poland	51.618	15.315	26	Q158459
+Zavodoukovsk	Tyumen Oblast, Russia	56.503	66.547	26	Q136471
+Zanesville	Ohio, United States	39.94	-82.013	25	Q146811	Zanes Town
+Qeshm	Hormozgan, Iran	26.949	56.269	25	Q888344	قشم
+Volokolamsk	Moscow Oblast, Russia	56.034	35.969	25	Q102152	Волоколамскай|Волоколамск|Волоколамск балһсн
+Zarnesti	Brașov County, Romania	45.561	25.318	25	Q16898150
+Gar	Tibet, China	32.501	80.098	25	Q2279283	Zangbu Juweihui
+Ar'ara	Haifa, Israel	32.496	35.093	25	Q2915935	עארה-ערערה
+Zafar	Tashkent Region, Uzbekistan	40.983	68.9	25	Q4062707
+Zaraysk	Moscow Oblast, Russia	54.763	38.881	25	Q136692	Zaraisk
+Taiping	Chongqing, China	30.262	107.293	24		太平|太平镇
+Zikhron Ya‘aqov	Haifa, Israel	32.569	34.954	24	Q198399	Zamarin|Zammārīn
+Samborondón	Guayas, Ecuador	-1.961	-79.726	24	Q368320	Zamborondón
+Zaragoza	Antioquia, Colombia	7.49	-74.869	24	Q23680975
+Zaragoza	Chimaltenango, Guatemala	14.65	-90.89	24	Q25173889
+Haenam	Jeollanam-do, South Korea	34.571	126.599	24	Q50342	해남
+Lalgudi	Tamil Nadu, India	10.874	78.819	24	Q2242627	ଲାଲଗୁଡି|লালগুদি|લાલગુડી|लालगुडी|ಲಾಲ್ಗುಡಿ|లాల్గుడి
+Lalganj	Pratapgarh, Uttar Pradesh, India	25.932	81.705	24	Q1749831	লালগঞ্জ|લાલગંજ|लालगंज|ಲಾಲ್ಗಂಜ್|ଲାଲଗଞ୍ଜ|லால்கஞ்|లాల్గంజ్
+Ząbki	Mazovia, Poland	52.293	21.105	23	Q248999
+Masis	Ararat, Armenia	40.066	44.437	23	Q2001643	Zangibasar
+Zacualtipán	Hidalgo, Mexico	20.645	-98.654	23	Q20295109
+Zafarwal	Punjab, Pakistan	32.345	74.9	23	Q16319283	Zaffarwal
+Pallikonda	Tamil Nadu, India	12.905	78.943	23	Q282347	பள்ளிகொண்டா|പള്ളിക്കൊണ്ട
+Kilkis	Central Macedonia, Greece	40.993	22.874	23	Q214347	Κιλκίς
+Zambrów	Podlasie, Poland	52.986	22.243	23	Q145719	Zambrov
+Zapotiltic	Jalisco, Mexico	19.627	-103.418	23	Q20295289
+Kanmaki	Nara, Japan	34.564	135.706	23		上牧|上牧町
+Lathi	Gujarat, India	21.723	71.388	23	Q2240989	লাঠি|ലാത്തി|લાઠી|लाठी|ଲାଥି
+Zarautz	Basque Country, Spain	43.284	-2.17	23		Zarauz
+Setti Fatma	Marrakesh-Safi, Morocco	31.225	-7.678	22	Q7616121	Zaouia Sti Fatma
+Vilnohirsk	Dnipropetrovsk, Ukraine	48.484	34.017	22	Q577225	Вольногорск
+Mrągowo	Warmia-Masuria, Poland	53.864	21.305	22	Q745085	Źadzbork
+Zalun	Ayeyarwady, Myanmar	17.479	95.559	22
+Bangolo	Montagnes, Ivory Coast	7.012	-7.486	22	Q2882487	Zagna
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Восеъ
+Zabré	Centre-Est, Burkina Faso	11.182	-0.632	22	Q3574468	Zabéré
+Zacatepec de Hidalgo	Morelos, Mexico	18.653	-99.191	22	Q20236723	Zacatepec
+Zabrat	Baki, Azerbaijan	40.477	49.942	21	Q4026836
+Volnovakha	Donetsk, Ukraine	47.601	37.494	21	Q3562943	Волноваха
+Zaouiet Sousse	Sousse Governorate, Tunisia	35.786	10.627	21	Q3574797	Zaouia Sousse|Zaouiet|Zāwiyat Sūsah
+Kataragama	Uva Province, Sri Lanka	6.413	81.335	21	Q302558	කතරගම
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	ಲಾಂಗ್ಟ್ಲೈ|लाँग्ट्लाइ|லாங்தலாய்
+Zaghouan	Zaghouan Governorate, Tunisia	36.403	10.143	21	Q12912434	Zarhouan|Zaghwān
+Namioka	Aomori, Japan	40.711	140.59	21	Q284665	ナミオカ
+Kojomkul	Chuy Region, Kyrgyzstan	42.874	74.441	20	Q3195173	Военно-Антоновка
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Zapfhaus
+Zavety Il’icha	Moscow Oblast, Russia	56.043	37.852	20
+Zinjibar	Abyan Governorate, Yemen	13.129	45.381	20	Q204391	Zanjibar
+Lawar	Uttar Pradesh, India	29.111	77.778	20	Q2244269	लावड़
+Žabovřesky	South Moravian, Czechia	49.214	16.573	19
+Kos	South Aegean, Greece	36.893	27.288	19	Q568212	Κως
+Aizu-misato Machi	Fukushima, Japan	37.409	139.813	19	Q1205357	あいづみさとまち
+Žatec	Ústí nad Labem Region, Czechia	50.327	13.546	19	Q393426
+Vorgashor	Komi, Russia	67.584	63.794	19	Q2032287	Воргашор
+Zaprešić	Zagreb County, Croatia	45.856	15.808	19	Q5408
+Zastron	Free State, South Africa	-30.302	27.084	19	Q148289
+Saylac	Awdal, Somalia	11.354	43.473	19	Q157800	Zayla
+Kokyar	Xinjiang, China	36.819	81.633	19	Q1584688	Көкяр
+Zakiyah	Rif-dimashq, Syria	33.334	36.159	19		Zakîyé|Zakyé|Zakieh
+Volochysk	Khmelnytskyi, Ukraine	49.536	26.207	18	Q219762	Волочиськ|Волочиск
+Zacoalco de Torres	Jalisco, Mexico	20.226	-103.57	18	Q20295068	Zacoalco|Zacoalco de Torre
+Izazi	Iringa, Tanzania	-7.2	35.733	18	Q6101781	Zasi
+Kasli	Chelyabinsk, Russia	55.888	60.755	18	Q145476	Кәсле
+Taiping	Chongqing, China	29.904	106.039	18		太平|太平镇
+Zapolyarnyy	Murmansk, Russia	69.426	30.811	18	Q136669
+Volgorechensk	Kostroma Oblast, Russia	57.444	41.163	18	Q133291	Волгореченск
+Zaysan	East Kazakhstan, Kazakhstan	47.467	84.871	18	Q1881641	Zaisan
+Tuantian	Yunnan, China	24.711	98.653	17		团田
+Vovchansk	Kharkiv, Ukraine	50.291	36.941	17	Q1104773	Волчанск|Вовчанськ
+Zaïbo	Sassandra-Marahoue, Ivory Coast	6.989	-6.667	17	Q3574980	Zahibo
+Lasalgaon	Maharashtra, India	20.143	74.239	17	Q2235584	লাসালগাঁও|लासलगाँव|लासलगाव
+Houba	Chongqing, China	31.205	108.506	17		厚坝
+Zaslawye	Minsk, Belarus	54.011	27.27	17	Q200917	Zaslav|Zaslavl’|Zaslaŭje
+Zvečan	Mitrovica, Kosovo	42.907	20.84	17	Q62172	Zaccan
+Zarumilla	Tumbes, Peru	-3.503	-80.273	17	Q2877763
+Qalansuwa	Central, Israel	32.285	34.981	17	Q168152	قلنسوة‎
+Zaragoza	Puebla, Mexico	19.771	-97.555	17	Q20232951	Zaragosa
+Vostryakovo	Moscow Oblast, Russia	55.399	37.808	17	Q37955079	Востряково
+Zachary	Louisiana, United States	30.649	-91.156	16	Q3240452
+Zafra	Extremadura, Spain	38.425	-6.417	16	Q24009432
+Uttukuli	Tamil Nadu, India	10.652	76.978	16		Zamin Uthukuli
+Zandvoort	North Holland, The Netherlands	52.371	4.533	16	Q33525262
+Qingyang	Chongqing, China	29.527	107.201	16	Q31854100	青羊|青羊镇
+Pandaria	Chhattisgarh, India	22.225	81.41	16	Q520157	பண்டரியா
+Iziaslav	Khmelnytskyi, Ukraine	50.12	26.825	16	Q841029	Zasław
+Nagasu	Kumamoto, Japan	32.933	130.443	16	Q1156411	ながす
+Assa	Guelmim-Oued Noun, Morocco	28.61	-9.43	16	Q685870	Zaouia Assa
+Zabbar	Malta	35.877	14.536	16	Q20923006
+Leteri	Madhya Pradesh, India	24.06	77.409	16	Q2237508	লাতেরি|લાતેરી|லாட்டரி
+Dzaoudzi	Mayotte	-12.783	45.257	15	Q846048	Zaudzi
+Zamora	Zamora Chinchipe, Ecuador	-4.064	-78.951	15	Q2283736
+Voznesenivka	Luhansk, Ukraine	48.078	39.787	15	Q664445	Вознесенівка
+Lalpur	Gujarat, India	22.191	69.964	15	Q2771361	લાલપુર|लालपुर
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Вольнянск
+Ząbkowice Śląskie	Lower Silesia, Poland	50.59	16.812	15	Q246693	Zabkowice
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118	লাখতার
+Dhasa	Gujarat, India	21.805	71.516	14	Q15121082	ઢસા વીશી (તા.ગઢડા)
+Lanja	Maharashtra, India	16.861	73.55	14	Q2237794	লান্জা|લાન્જા|लांजा|லான்ஜா
+Olpad	Gujarat, India	21.336	72.752	14	Q2726258	ஒல்பட்
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	பண்சடா
+Lakhipur	Cachar, Assam, India	24.793	93.009	13	Q12450962	లాఖిపూర్
+B. Mallapuram	Tamil Nadu, India	11.982	78.248	13	Q590223
+Lala	Assam, India	24.554	92.616	12	Q1929695	लाला|லாலா
+Panapakkam	Tamil Nadu, India	12.921	79.566	12	Q2716926	പണപ്പാക്കം
+Pallathur	Tamil Nadu, India	10.146	78.803	9.6	Q2718112	பள்ளத்தூர்
+Zafarabad	Uttar Pradesh, India	25.699	82.734	9.1	Q8064255
+Pallipattu	Tamil Nadu, India	13.339	79.445	8.9	Q2715119	பள்ளிப்பட்டு|పళ్ళిపట్టు
+Pannaikadu	Tamil Nadu, India	10.279	77.628	8.7	Q2716951	பண்ணைக்காடு
+Lansdowne	Uttarakhand, India	29.842	78.68	8.2	Q2233977	লানসোধনে|ಲಾನ್ಸ್ಡೌನ್|லான்ஸடௌன்|లాండ్స్ ఓన్
+Minakshipuram	Tamil Nadu, India	9.991	77.371	7.8		B. Meenakshipuram
+Ugu	Uttar Pradesh, India	26.797	80.321	6.5	Q2231173	ऊगू

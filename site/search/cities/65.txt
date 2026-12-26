@@ -1,0 +1,283 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	حیدر آباد دکن|حیدر آباد
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	அகமதாபாத்
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	कोलकाता|કોલકાતા|కోల్‌కాతా|ਕੋਲਕਾਤਾ|కోల్కత
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885	कोयंबतूर|કોઇમ્બતુર|कोइंबतूर|ਕੋਇੰਬਟੂਰ|कोयम्बत्तूरु|కోయంబత్తూరు|कोयम्बत्तूर
+Sapporo	Hokkaido, Japan	43.067	141.35	1974	Q37951	札幌市|さっぽろし|札幌|さっぽろ
+Hyderabad	Sindh, Pakistan	25.397	68.377	1921	Q1640079	حیدرآباد، سندھ
+Fukuoka	Japan	33.6	130.417	1612	Q26600	ふくおかし|ふくおか
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458	ਕੋਇਟਾ
+Kawasaki	Kanagawa, Japan	35.521	139.717	1538	Q164234	川崎市|川崎
+Liupanshui	Guizhou, China	26.594	104.833	1321	Q485918	六盤水
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	அவுரங்காபாத்
+Kota	Rajasthan, India	25.183	75.839	1002	Q330531	कोटा|કોટા|ਕੋਟਾ|కోట
+Jerusalem	Israel	31.769	35.216	972	Q1218	صهيون
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	कोच्चि|ਕੋਚੀ|कोची|કોચી
+Yingkou	Liaoning, China	40.665	122.232	591	Q75150	Eiko
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131	ਕੋਟਾ ਭਾਰੂ
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	కోళికోడ్|कोष़िक्कोड|कोळिकोड|કોળિક્કોટ્
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698	कोल्हापूर|કોલ્હાપૂર|कोल्हापुर|ਕੋਲਹਾਪੁਰ
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	محافظة الفيوم
+Mukim Pulai	Johor, Malaysia	1.533	103.667	506	Q61085248	வேளை
+Kota Kinabalu	Sabah, Malaysia	5.975	116.072	500	Q137271	ਕੋਟਾ ਕਿਨਾਬਾਲੂ
+Vellore	Tamil Nadu, India	12.918	79.133	485	Q300577	வேலூர்|ਵੇਲੂਰ|वेल्लोर|वेल्लूर|વેલ્લોર|वेल्लूरु
+Jijiga	Somali, Ethiopia	9.35	42.8	483	Q755763	ጅጅጋ
+Warder	Somali, Ethiopia	6.974	45.341	450	Q635334	Uorder
+Akola	Maharashtra, India	20.71	76.998	429	Q213014	अकोला|અકોલા|ಅಕೋಲಾ|অকোলা|அகோலா|ਅਕੋਲਾ|ଅକୋଲା|അകോല|అకోలా
+Korba	Chhattisgarh, India	22.346	82.696	419	Q2008189	कोरबा जिला|કોરબા|कोरबा|कोर्बा|కోర్బా
+Agartala	Tripura, India	23.836	91.279	400	Q170454	அகர்தலா
+Ahilyanagar	Maharashtra, India	19.095	74.738	367	Q223517	அகமத்நகர்
+Kollam	Kerala, India	8.881	76.585	367	Q321475	कोल्लम|कोल्लम्|કોલ્લમ
+Avadi	Tamil Nadu, India	13.115	80.11	346	Q584494	अवादी
+Fukushima	Japan	37.75	140.467	294	Q161176	ふくしまし|ふくしま
+Eimsbüttel	Hamburg, Germany	53.574	9.957	269	Q1632	Eimsbuettel
+Eixample	Catalonia, Spain	41.389	2.162	266	Q64124
+Fukui-shi	Fukui, Japan	36.064	136.223	262	Q201618	ふくいし
+Eindhoven	North Brabant, The Netherlands	51.441	5.478	236	Q9832
+Mdantsane	Eastern Cape, South Africa	-32.933	27.777	206	Q984406
+Kumarapalayam	Tamil Nadu, India	11.445	77.711	195	Q2236175	कोमारपालयम
+Mahabubnagar	Telangana, India	16.744	77.986	190	Q2768192	محبوب نگر
+Mopti	Mali	14.484	-4.183	186	Q211227	Mɔputi
+Sittwe	Rakhine, Myanmar	20.146	92.898	178	Q738748	စစ်တွေမြို့
+Al Muharraq	Muharraq, Bahrain	26.257	50.612	177	Q270500	محرق
+Veraval	Gujarat, India	20.908	70.368	171	Q518791	વેરાવળ|वेरावल|वेरावळ|வேராவல்
+Bahadurgarh	Haryana, India	28.693	76.936	171	Q633471	ᱵᱟᱦᱟᱫᱩᱨᱜᱟᱲ
+Mthatha	Eastern Cape, South Africa	-31.589	28.784	165	Q1020914
+Mtwara	Tanzania	-10.267	40.183	141	Q646684
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	صارح
+Kolar	Karnataka, India	13.138	78.13	138	Q727181	कोलार|કોલર|ਕੋਲਾਰ|కోలారు
+Sandacho	Hyogo, Japan	34.884	135.227	133	Q847607	さんだちょう
+Vejalpur	Gujarat, India	22.69	73.563	122	Q2558274	વેજલપુર (તા. દસ્ક્રોઇ)|வேயால்பூர்
+Moḩammad Shahr	Alborz Province, Iran	35.763	50.917	119	Q2430900	محمد شهر|محمّد آباد
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	ᱵᱟᱜᱟᱞᱠᱚᱴ
+Tsuyama	Okayama, Japan	35.052	133.999	102	Q841125	津山市|津山
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550	அவுரங்காபாத்
+Kohima	Nagaland, India	25.675	94.111	99	Q234056	कोहिमा|કોહિમા|ਕੋਹਿਮਾ|కోహిమా
+Parand	Tehran, Iran	35.472	50.975	97	Q7135454	محل احداث شهرک مسکونی پرند
+Pyinmana	Nay Pyi Taw, Myanmar	19.738	96.207	97	Q833073	ပျဉ်းမနားမြို့
+Sahebganj	Jharkhand, India	25.244	87.635	96	Q2341439	صاحب گنج
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	કોવિલપટ્ટી|कोविलपट्टी|కోవిల్ పట్టి
+Akot	Maharashtra, India	21.096	77.059	93	Q589224	অকোট|अकोट|ಅಕೋಟ್|அகோட்|અકોટ|అకోట్
+Yeongju	Gyeongsangbuk-do, South Korea	36.822	128.631	85	Q42126	Eishū
+Lingdong	Heilongjiang, China	46.554	131.145	84	Q1332785	岭东
+Madaba	Jordan	31.716	35.794	82	Q1683958	محافظة مادبا
+Mount Pleasant	South Carolina, United States	32.794	-79.863	81	Q1010216	Mt. Pleasant
+Kotkapura	Punjab, India	30.582	74.833	81	Q2235570	कोटकपूरा|ਕੋਟ ਕਪੂਰਾ
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	કોઠાગુડેમ|कोथगुडम|कोठगुडम
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Uolisò
+Nikko	Tochigi, Japan	36.75	139.617	78	Q235753	日光市|日光
+Welk'it'e	Central Ethiopia Regional State, Ethiopia	8.283	37.783	78	Q1110026	Uolkittè|Uolchitte
+Konnagar	West Bengal, India	22.705	88.344	76	Q2235942	कोननगर|ਕੋਨ ਨਗਰ
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	कोप्पल|कोप्पळ|કોપ્પલ|ਕੋੱਪਲ
+Tantou	Fujian, China	26.03	119.597	69	Q7683859	潭头|潭头镇
+Bhawanipatna	Odisha, India	19.907	83.167	69	Q759348	ଭବାନୀପାଟଣା|ভবানীপাটনা
+Koratla	Telangana, India	18.822	78.712	67	Q2235879	कोरट्ला|కోరుట్ల
+Kopargaon	Maharashtra, India	19.882	74.476	65	Q2241490	कोपरगाँव|कोपरगाव तालुका|કોપરગાંવ|కోపర్ గావ్|कोपरगाव
+Kodad	Telangana, India	16.998	79.966	64	Q3250597	కోదాడ|कोदड़
+Wik’ro	Tigray, Ethiopia	13.795	39.603	64	Q978759	Uogorò
+Thành Phố Uông Bí	Quảng Ninh, Vietnam	21.034	106.77	64	Q7897883	Uông Bí
+El Wak	Mandera County, Kenya	2.809	40.929	61	Q5352348	Eil Wak
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	कोडुंगलूर|कोडुंगल्लूर
+Wendo	Sidama Region, Ethiopia	6.6	38.417	59	Q2832862	Uondo
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	કોલેગલ|कोल्लेगाल|कोल्लेगल
+Eilat	Southern, Israel	29.558	34.948	56	Q134762
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	कोट्टायम|કોટ્ટયમ
+Satte	Saitama, Japan	36.073	139.726	55	Q868971	さって
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	വോഖ
+Kotharia	Gujarat, India	22.234	70.819	54	Q2729203	કોઠારીયા(સંભલપુર)તા.રાજકોટ|कोठारीया
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	कोंच|કોંચ
+Venkatagiri	Andhra Pradesh, India	13.96	79.58	53	Q719838	વેંકટગીરી|வேங்கடகிரி
+Kosi	Uttar Pradesh, India	27.794	77.437	52	Q2237390	कोसीकलाँ|ਕੋਸੀ ਕਲਾਂ
+Futtsu	Chiba, Japan	35.311	139.819	52	Q498023	フッツ
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	Eylandet Saint Croix
+Bhabhua	Bihar, India	25.04	83.607	50	Q759544	भबुआ
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791	அவன்லா
+Eisen	Gyeongsangbuk-do, South Korea	35.968	128.931	50	Q27264551
+Hanjia	Chongqing, China	29.295	108.161	50		彭水苗族土家族自治县|彭水
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		Eian
+Mdiq	Tanger-Tetouan-Al Hoceima, Morocco	35.683	-5.329	50		M’dia|Mdic|M’dik
+Mohammadiyeh	Qazvin Province, Iran	36.224	50.182	50		محمدیه
+Mtwapa	Kilifi County, Kenya	-3.939	39.749	50
+Tantou	Guangdong, China	22.751	113.835	50		潭头
+Zhonghe	Chongqing, China	28.45	108.989	50		中和|中和镇
+‘Ayn al ‘Arab	Aleppo, Syria	36.891	38.353	50	Q126415	Ein-al-Arab
+Ibiza Town	Balearic Islands, Spain	38.909	1.433	50	Q31917011	Eivissa
+Kotputli	Rajasthan, India	27.702	76.199	49	Q2241196	કોટપુટલી|कोटपुतली|కోట్ పుత్లి
+Wakasugi	Fukuoka, Japan	33.609	130.526	48		若杉
+Athani	Karnataka, India	16.726	75.064	48	Q583995	ಅಥಣಿ|अथणी तालुका|अथणी|અથાની|अथनी|అథని
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	Eybak
+Mtsensk	Oryol oblast, Russia	53.279	36.58	48	Q162698
+Koraput	Odisha, India	18.812	82.71	47	Q2090260	कोरापुट|કોરાપુટ|కోరాపుట్
+Mahmudabad	Uttar Pradesh, India	27.292	81.118	46	Q1925034	محمود آباد، بھارت
+Uozu	Toyama, Japan	36.8	137.4	46	Q819613	Uozo
+Al ‘Ayn as Sukhnah	Suez, Egypt	29.589	32.336	46	Q405881	Ein Sokhna|Ein-el-Sokhna
+Sundergarh	Odisha, India	22.117	84.033	45	Q2352156	ᱥᱩᱱᱫᱚᱨᱜᱚᱰ
+Kottakkal	Kerala, India	11.001	76.006	44	Q6434267	कोट्टक्कल
+Akkarampalle	Andhra Pradesh, India	13.65	79.42	44	Q585782	અકકારામપલ્લે|അക്കാരംപല്ലെ|அக்கரம்பல்லி|అక్కరంపల్లి
+Yeongdong	North Chungcheong, South Korea	36.175	127.776	44	Q27264569	Eidō
+Hajjah	Yemen	15.694	43.606	44	Q1770704	حجة
+Zhonghe	Chongqing, China	31.177	108.132	43		中和|中和镇
+Mahallat	Markazi, Iran	33.911	50.453	43	Q613306	محلات
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	કોડીનાર|कोडीनार
+Eisenach	Thuringia, Germany	50.981	10.315	41	Q31987608
+Akividu	Andhra Pradesh, India	16.582	81.381	40	Q3418936	અકીવીડુ
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	કોવવુર
+Akalkot	Maharashtra, India	17.525	76.206	40	Q239809	અક્કલકોટ|अक्कलकोट|ಅಕ್ಕಲಕೋಟೆ|அக்கல்கோட்|అక్కల్ కోట్
+Imzouren	Tanger-Tetouan-Al Hoceima, Morocco	35.146	-3.851	40		Einzoren|Eimoren|Einzorene
+Akluj	Maharashtra, India	17.892	75.021	40	Q4701451	अकलुज|अकलूज|அக்லூஜ்
+Bhavani	Tamil Nadu, India	11.446	77.682	40	Q1749241	ভবানী
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	કોઠમંગલમ|कोतमंगलम
+Vetapalem	Andhra Pradesh, India	15.785	80.307	39	Q2563456	వేటపాలెం
+Agar	Madhya Pradesh, India	23.712	76.016	38	Q489236	அகர்
+Tsubata	Ishikawa, Japan	36.67	136.74	38	Q432014	津幡
+Braine-l'Alleud	Wallonia, Belgium	50.684	4.368	38	Q31511377	Eigenbrakel
+Akbarpur	Ambedkar Nagar, Uttar Pradesh, India	26.43	82.534	37	Q416835	ਅਕਬਰਪੁਰ|अक्बरपुरम्|अकबरपुर|అక్బర్పూర్|அக்பர்பூர்|अकबरपूर (आंबेडकर नगर)
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	કોડાયકેનલ|कोडैकानल|कोदैकनाल|ਕੋਡੈਕਨਾਲ
+M’Daourouch	Souk Ahras, Algeria	36.078	7.82	36
+Eirunepé	Amazonas, Brazil	-6.66	-69.874	36	Q22054047
+Kovur	Andhra Pradesh, India	14.501	79.985	36	Q2733330	કોવુર|కోవూరు
+Baiyang	Chongqing, China	30.816	108.611	35		白羊|白羊镇
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	‘Ein Gannīm
+Yeonil	Gyeongsangbuk-do, South Korea	36.004	129.319	35	Q27264619	Eijitsu
+Uonuma	Niigata, Japan	37.245	138.962	34	Q850352
+Vedaraniyam	Tamil Nadu, India	10.372	79.851	34	Q2541264	वेदारण्यम|வேதாரண்யம்|വേദരണ്യം
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	कोकराझाड़ जिला|कोक्राझार|કોકરાઝાર|కోక్రఝార్|कोकराझाड़ जिल्ला
+Biharamulo	Kagera, Tanzania	-2.632	31.309	34	Q6273464	محافظة بيهارامولو
+Vemulawada	Telangana, India	18.465	78.869	34	Q59066208	வேமுலவாடா|వేములవాడ|वेमुलवाड
+Mount Hagen	Western Highlands Province, Papua New Guinea	-5.857	144.231	34	Q1017362	Mt Hagen
+Kopaganj	Uttar Pradesh, India	26.019	83.566	34	Q388795	कोपागंज
+Kosamba	Gujarat, India	21.462	72.958	33	Q431049	કોસંબા|कोसम्बा
+Mtubatuba	KwaZulu-Natal, South Africa	-28.418	32.185	33	Q1013531
+Baocheng	Hainan, China	18.64	109.699	33	Q10887575	保城
+Moninnpébougou	Ségou, Mali	14.151	-5.521	33	Q1764824	Mɔninpebugu
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448	থুরাইপুর|ಥುರೈಯ್ಯುರ್
+Eisenhüttenstadt	Brandenburg, Germany	52.15	14.65	32	Q16106	Eisenhuettenstadt
+Maḩallat Damanah	Dakahlia, Egypt	31.073	31.495	32		محلة دمنة
+Mahmudabad	Mazandaran, Iran	36.632	52.263	32	Q862511	محمود آباد
+Zhonghe	Hainan, China	19.743	109.345	32	Q10872665	中和|中和镇
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161	Uolenciti
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958
+San al Hajar al Qibliyah	Sharqia, Egypt	30.975	31.872	31	Q210598	صان الحجر القبلية
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	कोंडागांव|કોન્ડાગાંવ
+Einbeck	Lower Saxony, Germany	51.82	9.87	30	Q31987379
+Avinashi	Tamil Nadu, India	11.193	77.269	29	Q278847	அவிநாசி|અવિનાશી|अविनाशी|ಅವಿನಾಶಿ
+Kotagiri	Tamil Nadu, India	11.421	76.86	29	Q279106	कोटागिरी|કોટાગીરી|కోటగిరి
+Kondotty	Kerala, India	11.142	75.966	29	Q6429029	कोन्दोट्टी
+Koynanagar	Maharashtra, India	17.4	73.767	28	Q6435154	कोयनानगर
+Safita	Tartus, Syria	34.821	36.118	28	Q1002557	صافيتا
+Eibar	Basque Country, Spain	43.185	-2.472	27	Q24001901	Eybar
+Yigai'erqi	Xinjiang, China	38.341	77.469	27		依盖尔其
+Kotdwar	Uttarakhand, India	29.746	78.522	27	Q2087739	कोटद्वार
+Vepagunta	Andhra Pradesh, India	17.778	83.216	27	Q720888	વેપગુંટા|वेपगुंटा|వేపగుంట
+Mtinko	Singida, Tanzania	-4.55	34.85	27	Q13124290
+Fukuecho	Nagasaki, Japan	32.697	128.846	27	Q27920379	ふくえちょう
+Iwŏn-ŭp	South Hamgyong, North Korea	40.323	128.655	26	Q27248114	리원
+Kotturu	Karnataka, India	14.824	76.22	26	Q2475108	कोट्टुरु
+Aklera	Rajasthan, India	24.413	76.567	26	Q587185	অকলেরা|અક્લેરા|अकलेरा|ಅಕ್ಲೆರಾ|அக்லேரா|అక్లేర
+Mount Pleasant	Michigan, United States	43.598	-84.768	26	Q998748	Mt Pleasant
+Koregaon	Pune Division, Maharashtra, India	18.646	74.059	26	Q15239667	कोरेगाव भिमा
+Avanigadda	Andhra Pradesh, India	16.021	80.918	26	Q3430115	અવાનિગદ્દા|अवनीगड्डा|ಅವನಿಗಡ್ಡ|அவணிகட்டா|అవనిగడ్డ
+Wągrowiec	Greater Poland, Poland	52.808	17.2	26	Q645022	Eichenbrück
+Mount Gambier	South Australia, Australia	-37.832	140.779	26	Q327348	Mt Gambier
+Koilwar	Bihar, India	25.581	84.798	25	Q2241472	कोइलवर
+Ahraura	Uttar Pradesh, India	25.016	83.033	25	Q587150	அக்ரௌரா
+Elgin	Scotland, United Kingdom	57.649	-3.318	25	Q841074	Eilginn
+Velur	Tamil Nadu, India	11.108	78.001	25	Q2541007	വേളൂർ
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188	कोलासिब|કોલાસિબ
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341	કોરેગાંવ|कोरेगाँव|कोरेगांव|కోరగావ్
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	कोडरमा|कोडर्मा|કોદાર્માં|ਕੋਡਰਮਾ|కోదర్మ
+Muhammadabad	Mau, Uttar Pradesh, India	26.034	83.381	24	Q2542966	محمد آباد
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	صالح باي|صالح الباي
+Colachel	Tamil Nadu, India	8.179	77.258	23	Q727731	कोलचेल
+Wenago	South Ethiopia Regional State, Ethiopia	6.317	38.267	23	Q3567215	Uonago
+Ogre	Latvia	56.816	24.614	23	Q731915	Uogrė
+Akaltara	Chhattisgarh, India	22.025	82.426	23	Q582949	अकलतरा|অকালতারা|அகள்தார
+Takinomiya	Kagawa, Japan	34.246	133.923	23		滝宮
+Eisleben Lutherstadt	Saxony-Anhalt, Germany	51.528	11.548	23	Q31987930	Eisleben|Eißleben [a. 1650]
+Eislingen	Baden-Wurttemberg, Germany	48.695	9.707	22	Q31987942
+Mohammadabad	Uttar Pradesh, India	27.309	79.433	22	Q2228712	محمد آباد، فروخ آباد
+Mahmudabad Nemuneh	Qazvin Province, Iran	36.29	49.901	22	Q2423640	محمود آباد نمونه
+Mount Barker	South Australia, Australia	-35.067	138.867	22	Q1010639	Mt Barker
+Eysines	New Aquitaine, France	44.884	-0.651	21	Q467370
+Showa	Yamanashi, Japan	35.628	138.535	21		昭和町
+Akhnoor	Jammu and Kashmir, India	32.895	74.735	21	Q590115	அக்னூர்
+Métouia	Gabès Governorate, Tunisia	33.959	9.996	21	Q3127824	M’tuia
+Were Ilu	Amhara, Ethiopia	10.59	39.438	21	Q3567301	Uorra Ilu|Uorre Ilu
+Mahajeran	Markazi, Iran	34.05	49.435	20	Q4305009	محدوده شهر جدید مهاجران
+Wellington	Tamil Nadu, India	11.366	76.784	20	Q1749236	वेलिंग्टन
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592	કોલારસ|कोलारस
+Eitorf	North Rhine-Westphalia, Germany	50.767	7.45	20	Q1321328	Eitdorf
+Konnur	Karnataka, India	16.201	74.749	19	Q2238933	कोन्नूर
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	વેયર|వేర్
+Kothakota	Telangana, India	16.38	77.94	19	Q3424142	कोतकोटा
+Mtwango	Njombe, Tanzania	-9.017	34.8	19	Q6930518
+Iijima	Fukui, Japan	36.09	136.36	19		Eiheiji
+Eyl	Nugaal, Somalia	7.98	49.816	19	Q1019060	Eil
+Koath	Bihar, India	25.326	84.26	19	Q2239138	कोआथ
+Akbarpur	Kanpur Dehat, Uttar Pradesh, India	26.384	79.949	19	Q583899	அக்பர்பூர்|अकबरपूर|అక్బర్పూర్|અકબરપુર|अकबरपुर
+Isle of Lewis	Scotland, United Kingdom	58.219	-6.388	18		Eilean Leodhais
+Kota	Chhattisgarh, India	22.295	82.024	18	Q2236924	कोटा|કોટા|కోట
+Mount Isa	Queensland, Australia	-20.725	139.497	18	Q606335	Mt Isa
+Jianlong	Chongqing, China	29.359	106.185	18		健龙|健龙乡
+Vettaikkaranpudur	Tamil Nadu, India	10.562	76.913	18	Q2715968	वेट्टाईकारनपुदूर|வேட்டைக்காரன்புதூர்|വേട്ടൈക്കാരൻപുത്തൂർ
+Mto wa Mbu	Arusha, Tanzania	-3.35	35.85	18	Q995238
+‘Eyn-e Do	Khuzestan, Iran	31.346	48.601	18
+Baoding	Chongqing, China	29.749	105.758	18		宝顶
+Maharda	Hama, Syria	35.248	36.572	18		محردة
+Kodoli	Kolhapur, Maharashtra, India	16.876	74.191	18	Q2237032	कोडोली
+Al 'Ayzariyah	West Bank, Palestinian Territory	31.771	35.269	17	Q2181579	‘Eizarīya
+Bagdogra	West Bengal, India	26.699	88.312	17	Q4841529	ᱵᱟᱜᱽᱰᱚᱜᱽᱨᱟ
+Huoshilafu	Xinjiang, China	37.866	76.696	17		霍什拉甫乡|霍什拉甫
+Ejea de los Caballeros	Aragon, Spain	42.126	-1.137	17	Q24019979	Eixea
+Kawasaki	Fukuoka, Japan	33.6	130.815	17	Q49356328	川崎|川崎町
+Athagad	Odisha, India	20.52	85.63	17	Q583798	ಅಥಾಘಡ್|అథాఘడ్
+Eiras	Coimbra, Portugal	40.248	-8.415	17	Q142249531
+Wenji	Oromiya, Ethiopia	8.45	39.283	17	Q3567274	Uongi
+Sashiogi	Saitama, Japan	35.914	139.58	17		サシオウギ
+Konark	Odisha, India	19.89	86.098	17	Q749189	कोणार्क|ਕੋਨਾਰਕ|కోణార్క్
+Eilenburg	Saxony, Germany	51.46	12.633	17	Q31987228
+Eibergen	Gelderland, The Netherlands	52.1	6.649	16	Q1025665
+Kotpad	Chhattisgarh, India	19.143	82.325	16	Q2232499	कोटपाड़
+Mount Pleasant	Texas, United States	33.157	-94.968	16	Q125934	Mt Pleasant
+Kombai	Tamil Nadu, India	9.847	77.296	16	Q1930255	कोम्बई
+Koge	Tottori, Japan	35.41	134.255	16		久能寺
+Einsiedeln	Schwyz, Switzerland	47.128	8.747	16	Q22380143
+Sashiki	Kumamoto, Japan	32.302	130.504	16		サシキ
+Mount Eden	Auckland, New Zealand	-36.882	174.762	16		Mt Eden
+Vettavalam	Tamil Nadu, India	12.108	79.245	16	Q2540924	वेट्टवलम|வேட்டவலம்|വേട്ടവളം
+Kosigi	Andhra Pradesh, India	15.855	77.245	15	Q6433178	కోసిగి
+Kachhwa	Uttar Pradesh, India	25.206	82.714	15	Q2441584	कछवा
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163	कोरटगेरे|કોરાટાગેર
+Mount Vernon	Illinois, United States	38.317	-88.903	15	Q577971	Mt. Vernon
+Kottaiyur	Tamil Nadu, India	10.11	78.796	15	Q583767	कोट्टैयूर
+Kota	Uttar Pradesh, India	24.446	83.131	15	Q3816622	कोटा
+Kodala	Odisha, India	19.624	84.941	14	Q1170466	कोदला
+Kotwa	Madhya Pradesh, India	25.031	81.319	14	Q2231837	कोटवा
+Kodumudi	Tamil Nadu, India	11.078	77.884	13	Q2236709	कोडुमुडी
+Kot Ise Khan	Punjab, India	30.947	75.138	13	Q26786267	कोट ईसे खाँ
+Awantipur	Jammu and Kashmir, India	33.92	75.015	13	Q584971	അവാന്തിപുര|अवन्तिपुर|ਅਵੰਤੀਪੁਰਾ|அவந்திபோரா|అవంతిపొర
+Vengurla	Maharashtra, India	15.861	73.632	12	Q2445434	वेंगुर्ला|વેંગુર્લા
+Vedasandur	Tamil Nadu, India	10.531	77.95	12	Q2541116	વેદાસંદુર|वेडसंदूर|வேடசந்தூர்|വേദസന്ദൂർ
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	ಅಥ್ಮಲ್ಲಿಕ್
+Colva	Goa, India	15.28	73.923	12	Q3440760	કોલ્વા|ਕੋਲਵਾ
+Akodia	Madhya Pradesh, India	23.38	76.599	12	Q582235	अकोदिया|அகோடியா
+Velankanni	Tamil Nadu, India	10.683	79.833	11	Q1510885	வேளாங்கண்ணி|വേളാങ്കണ്ണി|वेलांकन्नी|वेलंनकन्नी|వేలాంకన్ని
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	કોલાયત
+Konanur	Karnataka, India	12.63	76.05	9.6	Q6428771	कोणनूर
+Needamangalam	Tamil Nadu, India	10.774	79.419	9.3	Q2540773	വേദമൂലം
+Konganapuram	Tamil Nadu, India	11.571	77.9	9.3	Q2234048	कोंगनपुरम
+Kothi	Madhya Pradesh, India	24.753	80.778	8.8	Q2233986	कोठी
+Korukollu	Andhra Pradesh, India	16.5	81.25	8.5	Q6432751	కోరుకొల్లు|कोरुकॊल्लु (कृष्णा)
+Kotra	Uttar Pradesh, India	25.808	79.309	8.5	Q2725557	कोटरा
+Agatti	Lakshadweep, India	10.835	72.182	7.7	Q2370885	அகத்தி தீவு
+Kotar	Madhya Pradesh, India	24.698	80.981	7.5	Q1924838	कोटर
+Konta	Telangana, India	17.805	81.387	7.0	Q6430315	कोंटा
+Akalgarh	Sangrur, Punjab, India	29.821	75.891	7.0	Q585750	ਅਕਾਲਗੜ੍ਹ|অকালগড়|અકાલગઢ|அக்கள்கர்
+Koira	Odisha, India	21.905	85.242	6.8	Q6426340	कोइड़ा
+Eyyal	Kerala, India	10.655	76.117	6.7
+Verna	Goa, India	15.355	73.925	6.6	Q6273207	वेर्णा
+Koradacheri	Tamil Nadu, India	10.77	79.492	6.5	Q2233889	कोरडाचेरी
+Kovalam	Kerala, India	8.367	76.997	6.0	Q1785641	कोवलम|ਕੋਵਲਮ|కోవలం
+Kodigenahalli	Karnataka, India	13.721	77.386	5.7	Q2234072	कोडिगेनहल्ली
+Colovale	Goa, India	15.635	73.824	5.7	Q939521	कोल्वाले
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998	કોપા|कोप्पा

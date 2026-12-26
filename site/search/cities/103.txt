@@ -1,0 +1,1521 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	Seung hoi
+Istanbul	Turkey	41.014	28.95	15702	Q406	Constantinopolis|Constantinople|Constantinopoli
+Seoul	South Korea	37.566	126.978	10349	Q8684	Seul
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Sunda Kelapa|Sundapura
+Suzhou	Jiangsu, China	31.304	120.595	6716	Q42622	Su-chou
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	Sealdah
+Surat	Gujarat, India	21.196	72.83	4591	Q4629
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Suiyüan
+Surabaya	East Java, Indonesia	-7.249	112.751	3018	Q11462	Surabaia|Surabaja
+Kumasi	Ashanti, Ghana	6.688	-1.624	2545	Q182059	Coomassie
+Queens	New York, United States	40.681	-73.837	2317	Q18424	Condado de Queens|Comté de Queens
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885
+Córdoba	Argentina	-31.406	-64.189	2107	Q44210
+Curitiba	Paraná, Brazil	-25.428	-49.273	1949	Q4361	Corityba
+Conakry	Guinea	9.538	-13.677	1928	Q3733
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Sunwui
+Semarang	Central Java, Indonesia	-6.993	110.421	1695	Q11025
+Suzhou	Anhui, China	33.636	116.979	1648	Q360643	Suchow|Suxian|Su-hsien
+Dazhou	Sichuan, China	31.211	107.463	1589	Q427488	Suydin|Sui-ting|Suting|Sui-ting-fu
+Philadelphia	Pennsylvania, United States	39.952	-75.164	1574	Q1345	Coaquannock
+Suqian	Jiangsu, China	33.949	118.296	1438	Q57787	Su-ch’ien-hsien|Sutsienhsien|Su-ch’eng-chen|Sutsien|Su-ch’ien-ch’eng|Su-ch’ien
+Konya	Turkey	37.871	32.485	1434	Q79857	Conia
+Suwon	Gyeonggi-do, South Korea	37.278	127.032	1235	Q20714	Suigen
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	Suryanagar
+Copenhagen	Capital Region, Denmark	55.676	12.566	1154	Q1748	Kjobenhavn
+Huaibei	Anhui, China	33.974	116.792	1113	Q360268	Sui-hsi-shih
+Sendai	Miyagi, Japan	38.267	140.867	1097	Q46747
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	Senya shehiri
+Cologne	North Rhine-Westphalia, Germany	50.933	6.95	1025	Q365	Colonia Agrippinensis
+Jacksonville	Florida, United States	30.332	-81.656	1010	Q16568	Cow Creek|Cowford|Cow Ford
+Sanhe	Hebei, China	39.98	117.069	965	Q132381	Sunhohsien
+Sultanah	Medina Region, Saudi Arabia	24.493	39.586	947	Q7636782
+Setagaya	Tokyo, Japan	35.642	139.647	940	Q231645
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	Selam
+Seongnam-si	Gyeonggi-do, South Korea	37.439	127.138	915	Q42108	Seongnam
+Columbus	Ohio, United States	39.961	-82.999	913	Q16567
+Sulaymaniyah	Iraq	35.565	45.433	878	Q191204	Sulaimaniya|Suleimaniyah
+Cochabamba	Bolivia	-17.382	-66.16	841	Q183124
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	Suifu|Süchow
+San Pedro Sula	Cortés Department, Honduras	15.506	-88.026	801	Q274584
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Setay
+Seattle	Washington, United States	47.606	-122.332	781	Q5083
+Xuancheng	Anhui, China	30.953	118.755	774	Q360942	Süancheng-hsien|Süancheng
+Serang	Banten, Indonesia	-6.115	106.154	736	Q10126
+Subang Jaya	Selangor, Malaysia	3.044	101.581	708	Q876876
+Suez	Egypt	29.974	32.526	700	Q134514	Suës
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	黃石市
+Seville	Andalusia, Spain	37.383	-5.973	687	Q8717	Sevilha
+Yuncheng	Shanxi, China	35.023	110.993	680	Q73073	運城
+Cotonou	Littoral, Benin	6.365	2.418	679	Q43595
+Suining	Sichuan, China	30.508	105.573	657	Q426644	Suynin|Sui-ning-hsien
+Calumbo	Bengo, Angola	-9.147	13.419	652	Q9674755	Columbo
+Colombo	Western Province, Sri Lanka	6.935	79.849	648	Q35381	Columbo
+Gold Coast	Queensland, Australia	-28	153.431	641	Q140075
+Comilla	Chittagong, Bangladesh	23.462	91.185	635	Q1006296
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	Cochin
+Suizhou	Hubei, China	31.711	113.363	619	Q71401	Sui|Suichow|Sui-hsien|Suixian
+Coyoacán	Mexico City, Mexico	19.347	-99.162	614	Q661315
+Sanming	Fujian, China	26.249	117.619	602	Q68614	Senming shehiri
+Suginami	Ibaraki, Japan	36.201	140.284	588	Q232631
+Surrey	British Columbia, Canada	49.106	-122.825	568	Q390583
+Sukkur	Sindh, Pakistan	27.703	68.859	564	Q868631
+Sevastopol	Sevastopol City, Ukraine	44.608	33.521	548	Q7525	Sewastopol|Sebastopol
+Sungai Petani	Kedah, Malaysia	5.647	100.488	545	Q939738	Sungai Patani|Sungei Patani
+Selayang Baru Utara	Selangor, Malaysia	3.255	101.667	542	Q2578179	Selayang
+Surakarta	Central Java, Indonesia	-7.556	110.832	527	Q4803
+Lipetsk	Lipetsk Oblast, Russia	52.588	39.552	510	Q3490	Липецк|Липецк балһсн
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Su-fu
+Arak	Markazi, Iran	34.095	49.698	504	Q212628	Sultānābād
+Port Sudan	Red Sea, Sudan	19.617	37.216	490	Q208718
+Caxias do Sul	Rio Grande do Sul, Brazil	-29.168	-51.179	480	Q110017
+Seeb	Muscat, Oman	23.67	58.189	471	Q948050
+Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas, Ecuador	-0.254	-79.176	459	Q1015654
+Colorado Springs	Colorado, United States	38.834	-104.821	457	Q49258	Colorado Spgs
+Mbandaka	Équateur, Democratic Republic of the Congo	0.049	18.26	455	Q211070	Coquilhatville|Cocquilhatville|Coquilhalville|Coquilhatstad
+Constantine	Algeria	36.365	6.615	448	Q187346
+Sunch’ŏn	South Pyongan, North Korea	39.432	125.933	437	Q715946
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	Su-chou|Suchow
+Sumgayit	Sumqayit, Azerbaijan	40.59	49.669	427	Q179833	Sumqayyt|Sumgait
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Sukarnopura|Sukarnapura
+Kassala	Sudan	15.451	36.4	401	Q686813	كسل|كسلا
+Sunshine Coast	Queensland, Australia	-26.657	153.08	399	Q828357
+Vitória da Conquista	Bahia, Brazil	-14.866	-40.839	397	Q22062839	Conquista
+Sejong	Sejong-si, South Korea	36.592	127.292	395	Q20929
+Suita	Osaka, Japan	34.761	135.516	386	Q653510	Suika
+Sector 3	Bucharest, Romania	44.423	26.169	385	Q2455368	Sectorul 3
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018	Cocanada|Coconada
+Cotabato	Autonomous Region in Muslim Mindanao, Philippines	7.224	124.246	383	Q726993	Cottabato
+Iasi	Iași County, Romania	47.167	27.6	379	Q46852	Copou-Târg|Copou
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	Sungai Ujong
+Sector 6	Bucharest, Romania	44.436	26.016	368	Q167280	Sectorul 6
+Kollam	Kerala, India	8.881	76.585	367	Q321475	Coilum
+Sukabumi	West Java, Indonesia	-6.918	106.927	366	Q10397
+Alanya	Antalya, Turkey	36.544	32	364	Q171810	Coracesium
+Sultanbeyli	Istanbul, Turkey	40.961	29.271	358	Q673890
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Kzyl-Orda
+Tapachula de Córdova y Ordóñez	Chiapas, Mexico	14.911	-92.265	354	Q988225
+Setapak	Selangor, Malaysia	3.207	101.727	353	Q7456354
+Sanandaj	Kurdistan Province, Iran	35.315	46.999	349	Q272093	Senneh|Senna
+Corrientes	Argentina	-27.468	-58.834	346	Q44211
+Coventry	England, United Kingdom	52.407	-1.512	345	Q6225
+Kosti	White Nile, Sudan	13.163	32.663	345	Q587715	Costi
+Serekunda	Banjul, Gambia	13.438	-16.678	340	Q217568	Serrekunda|Sere Kunda
+Karşıyaka	İzmir Province, Turkey	38.458	27.114	340	Q2670720	Cordaleo|Cordelio
+Tongshan	Jiangsu, China	34.18	117.157	330	Q1197650	Suchow|Süchow-fu
+Chongjin	North Hamgyong, North Korea	41.796	129.776	327	Q109336	Seisin|Seishin
+Córdoba	Andalusia, Spain	37.892	-4.773	326~	Q5818	Cordoue|Corduba|Còrdoa
+Suzano	São Paulo, Brazil	-23.543	-46.311	320	Q737670	Susano
+Constanţa	Constanța County, Romania	44.181	28.634	318	Q79808	Constantza
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Selanik
+Naha	Okinawa, Japan	26.213	127.679	318	Q181966	那覇市|那覇
+Corpus Christi	Texas, United States	27.801	-97.396	316	Q49242
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196	Covalts Station
+Coatzacoalcos	Veracruz, Mexico	18.149	-94.445	311	Q502023
+Sumbawanga	Rukwa, Tanzania	-7.967	31.617	304	Q115323
+South Dublin	Leinster, Ireland	53.29	-6.342	301	Q822865	Contae Átha Cliath Theas
+Surgut	Khanty-Mansia, Russia	61.258	73.418	300	Q183002
+Darbhanga	Bihar, India	26.152	85.897	296	Q1136189	ᱫᱚᱨᱵᱷᱚᱝᱜᱟ
+Murmansk	Russia	68.968	33.099	295	Q1763	Semenova
+Southend-on-Sea	England, United Kingdom	51.538	0.714	295	Q203995
+Semey	Abai Region, Kazakhstan	50.421	80.25	293	Q61944	Semipalatynsk|Semipalatinsk
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Semsûr
+Sector 2	Bucharest, Romania	44.453	26.133	291	Q2728790	Sectorul 2
+Sector 4	Bucharest, Romania	44.376	26.121	288	Q687235	Sectorul 4
+Sumida	Tokyo, Japan	35.733	139.821	288	Q235135
+Sumaré	São Paulo, Brazil	-22.822	-47.267	280	Q942135
+San Francisco Coacalco	México, Mexico	19.63	-99.104	278	Q14920600	Coacalco de Berriozábal|Coacalco de Berriozával|Coacalco
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	Sedeh
+Suncheon	Jeollanam-do, South Korea	34.95	127.488	276	Q42112	Sunchun
+Bani Suwayf	Beni Suweif, Egypt	29.074	31.098	273	Q394080
+Sector 5	Bucharest, Romania	44.388	26.071	272	Q167630	Sectorul 5
+Çorum	Turkey	40.549	34.953	270	Q206900
+Sengkang New Town	Singapore	1.392	103.894	268	Q7450577
+Sohag	Egypt	26.557	31.695	267	Q388108	Suwhaj|Suhaj|Suhag
+Sivas	Turkey	39.748	37.016	264	Q107401	Sevas|Sebastia|Sêwas
+Nada	Hainan, China	19.521	109.579	257	Q1015132	那大|那大镇
+Sumy	Ukraine	50.917	34.799	256	Q156752	Sumi
+Singkawang	West Kalimantan, Indonesia	0.909	108.985	254	Q14169	Sekawang
+Cox's Bazar	Chittagong, Bangladesh	21.44	92.01	254	Q949746
+Cotia	São Paulo, Brazil	-23.604	-46.919	254	Q669305
+Suihua	Heilongjiang, China	46.648	126.967	252	Q349985	Sui-hwa|Sui-hua-hsien|Sui-hua-chen
+Sétif	Algeria	36.191	5.414	252	Q244004
+Menongue	Cubango, Angola	-14.659	17.691	251	Q818731	Serpa Pinto
+A Coruña	Galicia, Spain	43.371	-8.396	250	Q8757	Coruña|Corunya|Coruñako
+Colonia del Valle	Mexico City, Mexico	19.386	-99.162	250	Q984797	Col. del Valle
+Singa	Sennar, Sudan	13.148	33.931	250	Q130364	Senga
+Coro	Falcón, Venezuela	11.408	-69.678	247	Q1134454
+Gyeongju	Gyeongsangbuk-do, South Korea	35.843	129.212	245	Q42097	Kjöng-dschu
+Sete Lagoas	Minas Gerais, Brazil	-19.466	-44.247	239	Q841226
+Tŏkch’ŏn	South Pyongan, North Korea	39.753	126.258	237	Q715931	Sudŏkch’ŏn
+Kismayo	Lower Juba, Somalia	-0.358	42.545	235	Q270787	كسمايو
+Colombo	Paraná, Brazil	-25.292	-49.224	232	Q926688
+Ordu	Turkey	40.978	37.89	229	Q184539	Cotyora
+Mohammedia	Casablanca-Settat, Morocco	33.686	-7.383	228	Q647417	Sedala
+Serampore	West Bengal, India	22.753	88.342	226	Q1815367	Serampur
+Sector 1	Bucharest, Romania	44.492	26.048	225	Q2162427	Sectorul 1
+Sucre	Chuquisaca Department, Bolivia	-19.033	-65.263	225~	Q2907	Sukri
+Cork	Munster, Ireland	51.898	-8.471	224	Q36647	Corcaigh
+Concepción	Biobio, Chile	-36.827	-73.05	224~	Q1880
+Tacoma	Washington, United States	47.253	-122.444	223	Q199797	Commencement City
+Sungai Buloh	Selangor, Malaysia	3.21	101.561	223	Q7640137	Sungai Buluh
+Kanchipuram	Tamil Nadu, India	12.835	79.7	222	Q212332	Conjeveram|Conjeeveram|Conjevaram
+Sousse	Sousse Governorate, Tunisia	35.825	10.637	222	Q180717	Susa|Sūsah
+Shevchenkivskyi	Kyiv City, Ukraine	50.464	30.466	220	Q1817299	Sevcsenkivszkij kerület
+Cape Coast	Central, Ghana	5.105	-1.247	212	Q221283
+Sepang	Selangor, Malaysia	2.693	101.75	212	Q20460195
+Cobán	Alta Verapaz, Guatemala	15.47	-90.375	212	Q867077
+Shashamane	Oromiya, Ethiopia	7.2	38.6	208	Q731020	ሻሸመኔ
+Columbus	Georgia, United States	32.461	-84.988	207	Q239870
+Sumbe	Kwanza Sul, Angola	-11.206	13.844	206	Q780534
+Ségou	Mali	13.44	-6.259	206	Q333476	Segu
+Kon Tum	Quang Ngai, Vietnam	14.355	108.008	206	Q36493	Công Tum
+Córdoba	Veracruz, Mexico	18.884	-96.926	205~	Q989492
+Xizhi	Taipei, Taiwan	25.066	121.66	205	Q570601	Se̍k-chí-khu
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502
+Nossa Senhora do Socorro	Sergipe, Brazil	-10.855	-37.126	204	Q1800687	Contiguiba|Cotingüiba
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	Subgoli
+Çorlu	Tekirdağ, Turkey	41.161	27.801	203	Q214655
+Bandar Sunway	Selangor, Malaysia	3.069	101.607	200	Q4854426	Sunway City|Sunway
+Severnyy	Moscow, Russia	55.936	37.549	200	Q780455
+Sumedang	West Java, Indonesia	-6.859	107.916	200	Q15073336
+Jaraguá do Sul	Santa Catarina, Brazil	-26.486	-49.067	200	Q849584
+Akron	Ohio, United States	41.081	-81.519	198	Q163132	Summitville
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Cocaeli
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053	Columbia Barracks
+Suzuka	Mie, Japan	34.883	136.583	196	Q207311
+Severodvinsk	Arkhangelskaya, Russia	64.558	39.83	194	Q190499	Sudostroy
+Alcalá de Henares	Madrid, Spain	40.482	-3.36	194	Q46940	Cómpluto
+Surulere	Lagos, Nigeria	6.502	3.358	192	Q994119	Sufu-Lere|Suru-Lere
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286	หาดใหญ่
+Sunrise Manor	Nevada, United States	36.211	-115.073	189	Q993749
+Sutton	England, United Kingdom	51.35	-0.2	188	Q3139238
+Khuraybat as Suq	Amman, Jordan	31.879	35.921	186	Q12210432
+Kütahya	Turkey	39.424	29.983	185	Q188894	Cotiaeum|Cotyaeum
+Sujangarh	Rajasthan, India	27.7	74.467	184	Q2248468
+Skikda	Algeria	36.876	6.909	183	Q2292517	Sukaikida|Sukaykida
+Porto Seguro	Bahia, Brazil	-16.45	-39.065	183	Q499922
+Shulin	Taipei, Taiwan	24.991	121.422	180	Q570493	Su-nà-khî
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278
+Chlef	Algeria	36.165	1.335	179	Q849561	كستلم تنجيتانم
+Seogwipo	Jeju-do, South Korea	33.253	126.562	179	Q42103
+Concepcion	Central Luzon, Philippines	15.325	120.657	179~	Q30934	Conception
+San Luis Río Colorado	Sonora, Mexico	32.456	-114.77	177	Q995380
+Siverek	Şanlıurfa, Turkey	37.755	39.317	175	Q216897	Suverek|Severek
+Cape Coral	Florida, United States	26.563	-81.95	175	Q462789
+Senador Canedo	Goiás, Brazil	-16.708	-49.093	175	Q985503
+São Caetano do Sul	São Paulo, Brazil	-23.623	-46.551	173	Q967648
+Fort Collins	Colorado, United States	40.585	-105.084	171	Q490732
+Bao Loc	Lam Dong, Vietnam	11.548	107.808	171	Q35620	Cong Hinh
+Sunderland	England, United Kingdom	54.905	-1.382	170	Q188304
+Chalco de Díaz Covarrubias	México, Mexico	19.261	-98.896	169	Q1962104
+Comitán	Chiapas, Mexico	16.24	-92.137	166	Q1961680
+Greater Sudbury	Ontario, Canada	46.49	-80.99	166	Q383434
+Saqqez	Kurdistan Province, Iran	36.25	46.273	165	Q348972	Seqiz
+Béchar	Algeria	31.617	-2.217	165	Q638704	Colomb-Béchar
+Corona	California, United States	33.875	-117.566	164	Q494707
+Itapecerica da Serra	São Paulo, Brazil	-23.717	-46.849	163	Q926662
+Suleja	Niger State, Nigeria	9.181	7.179	162	Q3505231	Suleija|Sulaija
+Coquimbo	Coquimbo Region, Chile	-29.953	-71.339	161	Q3871
+Sullana	Piura, Peru	-4.904	-80.685	161	Q510413
+Szeged	Csongrád, Hungary	46.253	20.148	161	Q81581	Seghedin
+Sukrah	Ariana Governorate, Tunisia	36.877	10.247	160	Q678697
+Skudai	Johor, Malaysia	1.537	103.658	160	Q5254191	Sekudai
+Newton	British Columbia, Canada	49.133	-122.85	159	Q7020399	Surrey Newton
+Sunggal	North Sumatra, Indonesia	3.576	98.615	158	Q12518013	Sungal
+Sunnyvale	California, United States	37.369	-122.036	156	Q208459
+Zemun	Central Serbia, Serbia	44.846	20.401	156	Q189419	Semlin
+Settat	Casablanca-Settat, Morocco	33.001	-7.617	155	Q818019
+La Serena	Coquimbo Region, Chile	-29.906	-71.25	155	Q14467
+Souk Ahras	Algeria	36.286	7.951	153	Q402992	Suk Aras
+Serilingampalle	Telangana, India	17.493	78.302	151	Q2228801	Serilingampally
+Malatia-Sebastia	Yerevan, Armenia	40.174	44.446	150	Q1822985
+Sabha	Libya	27.038	14.428	149	Q208389	Sebha|Sebhah
+Coquitlam	British Columbia, Canada	49.285	-122.782	149	Q643215
+Colima	Mexico	19.245	-103.713	147	Q61320
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	كسنزان|كسنزان اسماعيل|كسنزان سين اسماعيل|كستران ستي اسماعيل
+Colina	Santiago Metropolitan, Chile	-33.204	-70.675	146	Q3841
+Taishan	Guangdong, China	22.251	112.78	145	Q164904	Sünninghsien|Sunning
+Concordia	Entre Rios, Argentina	-31.392	-58.017	145	Q52578
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Cossitts Corners
+Kusatsu	Shiga, Japan	35.017	135.967	144	Q386677	Susatsu
+Surprise	Arizona, United States	33.631	-112.333	143	Q51687
+Columbia	South Carolina, United States	34.001	-81.035	142	Q38453
+Puerto Cortez	Cortés Department, Honduras	15.826	-87.93	142	Q673089
+Comodoro Rivadavia	Chubut, Argentina	-45.863	-67.494	141	Q221921
+Kampung Sungai Ara	Penang, Malaysia	5.327	100.273	141	Q2330218	Sungei Ara
+Coimbra	Portugal	40.207	-8.42	141	Q45412
+Conselheiro Lafaiete	Minas Gerais, Brazil	-20.66	-43.786	139	Q570312	Conselheiro Lafayete
+Sekondi-Takoradi	Western, Ghana	4.927	-1.758	139	Q243293
+Santa Cruz do Sul	Rio Grande do Sul, Brazil	-29.718	-52.426	138	Q781510
+Silifke	Mersin, Turkey	36.378	33.934	133	Q650630	Selefke|Seleucia|Selefkeh
+Sapucaia do Sul	Rio Grande do Sul, Brazil	-29.818	-51.146	132	Q370680
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	Combolcia|Combolcha
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Surashtradhani|Suras
+Seri Kembangan	Selangor, Malaysia	3.033	101.717	130	Q7454632	Serdang
+Colchester	England, United Kingdom	51.889	0.904	130	Q184163
+Sennar	Sudan	13.569	33.567	130	Q611867
+Coral Springs	Florida, United States	26.271	-80.271	129	Q505557
+Columbia	Missouri, United States	38.952	-92.334	129	Q59670
+Colatina	Espírito Santo, Brazil	-19.539	-40.631	129	Q933380	Collatina
+Copiapó	Atacama, Chile	-27.367	-70.332	129	Q3868
+Copacabana	Rio de Janeiro, Brazil	-22.969	-43.186	129	Q202730
+Concord	California, United States	37.978	-122.031	129	Q490441
+Serpukhov	Moscow Oblast, Russia	54.92	37.416	128	Q194067	Serpuchow
+Orekhovo-Borisovo Severnoye	Moscow, Russia	55.617	37.683	128	Q1962775
+Seto	Aichi, Japan	35.233	137.1	128	Q499493
+Sirajganj	Rajshahi Division, Bangladesh	24.458	89.708	127	Q2579193	Serajganj Municipality
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Corat
+Sunset Park	New York, United States	40.645	-74.012	126	Q2270906
+Savannakhet	Savannakhet Province, Laos	16.57	104.762	126	Q750443	Suvannakhet|Suwanakhet
+Sukawati	Bali, Indonesia	-8.491	115.046	125	Q4250760
+Sultan Kudarat	Autonomous Region in Muslim Mindanao, Philippines	7.229	124.258	125	Q212791
+Semnan	Iran	35.577	53.392	125	Q203045
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	Seleukeia|Seleucia|Seleucia Pieria|Suwaydīyah
+Ambikapur	Chhattisgarh, India	23.119	83.195	121	Q2088480	Surquja|Surguja
+Hartford	Connecticut, United States	41.764	-72.685	121	Q33486	Suckiag
+Santa Coloma de Gramenet	Catalonia, Spain	41.452	2.208	119	Q15473
+Setúbal	Portugal	38.524	-8.888	118	Q173699
+Serangoon	Singapore	1.363	103.897	117	Q10861231
+Serangoon New Town	Singapore	1.351	103.871	117	Q10861231
+Soreang	West Java, Indonesia	-7.033	107.518	117	Q212419	Sereang
+Beaumont	Texas, United States	30.086	-94.102	115	Q128282	Cow Bayou
+Nova Serrana	Minas Gerais, Brazil	-19.876	-44.984	115	Q1790206
+Tangará da Serra	Mato Grosso, Brazil	-14.619	-57.486	115	Q1806373
+Codó	Maranhão, Brazil	-4.455	-43.886	114	Q440078
+Siirt	Turkey	37.929	41.941	114	Q185084	Sêrt
+Punta Cardón	Falcón, Venezuela	11.658	-70.215	114	Q3410865	Cordon
+Itacoatiara	Amazonas, Brazil	-3.143	-58.444	114	Q1750426	Serpa
+Costa Mesa	California, United States	33.641	-117.919	113	Q499196
+Santa Lucía Cotzumalguapa	Escuintla, Guatemala	14.335	-91.023	113	Q404550
+Suryapet	Telangana, India	17.141	79.62	112	Q2573090	Suriāpet
+Sultanpur	Uttar Pradesh, India	26.258	82.073	110	Q1021406
+Sembawang Estate	Singapore	1.451	103.829	110	Q2591642	Sembawang|Sembawang Village
+Qal‘at Sukkar	Dhi Qar, Iraq	31.863	46.073	110	Q2076861
+Sutton Coldfield	England, United Kingdom	52.567	-1.817	110	Q868196
+Seversk	Tomsk Oblast, Russia	56.601	84.886	110	Q193909
+Corona	New York, United States	40.747	-73.86	110	Q5172108
+Sergiyev Posad	Moscow Oblast, Russia	56.312	38.139	109	Q193722	Sergiyev|Sergiyevskiy Posad
+Sehore	Madhya Pradesh, India	23.2	77.083	109	Q2077421
+Coronel Fabriciano	Minas Gerais, Brazil	-19.519	-42.629	109	Q80004
+West Covina	California, United States	34.069	-117.939	108	Q494728
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270	Şuḩār
+College Station	Texas, United States	30.628	-96.334	108	Q695511
+Coronel	Biobio, Chile	-37.034	-73.14	108	Q3873
+Koblenz	Rheinland-Pfalz, Germany	50.354	7.579	107	Q3104	Coblenz|Confluentes|Coblenza|Coblentz|Coblence
+As Suwayq	Al Batinah North, Oman	23.849	57.439	107	Q3505860	Suwayq|Suwaik
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	Sert
+Sergeli	Tashkent, Uzbekistan	41.198	69.222	106	Q7453928
+Subulussalam	Aceh, Indonesia	2.662	97.883	106	Q5789
+Coatepeque	Quetzaltenango, Guatemala	14.704	-91.864	105	Q2445821
+Séguéla	Woroba, Ivory Coast	7.961	-6.673	104	Q952665
+Lida	Grodnenskaya, Belarus	53.883	25.3	103	Q241475	Лида
+La Vega	Dominican Republic	19.22	-70.531	102	Q538953	Concepción de la Vega
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206
+Sebeta	Oromiya, Ethiopia	8.917	38.617	102	Q3476942
+Sungai Penuh	Jambi, Indonesia	-2.056	101.391	102	Q7592	Sungeipenu
+Zonguldak	Zonguldak Province, Turkey	41.451	31.793	102	Q187895	Sungul
+Suruç	Şanlıurfa, Turkey	36.976	38.425	101	Q917836
+Sungailiat	Bangka–Belitung Islands, Indonesia	-1.854	106.122	101	Q5261380
+Calasiao	Ilocos, Philippines	16.011	120.36	101	Q41855	Colasiao
+Colonia Lindavista	México, Mexico	19.492	-99.125	100	Q3433717	Col. Lindavista
+Seri Manjung	Perak, Malaysia	4.199	100.67	100	Q7454636
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287
+Suifenhe	Heilongjiang, China	44.4	131.148	100	Q1024736	Sui-fen-ho|Sui-fen-ho-shih
+Columbia	Maryland, United States	39.24	-76.839	100	Q397905
+Kfar Saba	Central, Israel	32.175	34.907	99	Q152436	כפר סבא
+Siverskodonetsk	Luhansk, Ukraine	48.944	38.488	99	Q160584	Severodonetsk
+Morón	Buenos Aires, Argentina	-34.651	-58.622	99	Q967746	Seis de Septiembre
+Compton	California, United States	33.896	-118.22	98	Q487119
+Serov	Sverdlovsk Oblast, Russia	59.597	60.586	98	Q189295
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404	Selvāsa
+Chitose	Hokkaido, Japan	42.819	141.652	98	Q693237	千歳市|千歳
+Yuma	Arizona, United States	32.725	-114.624	96	Q79820	Colorado City
+As Salamiyah	Hama, Syria	35.011	37.053	95	Q75621	Selemīya|Selemié|Sélémîyé
+Lysychansk	Luhansk, Ukraine	48.912	38.421	93	Q33280	Лисичанск|Лисичанськ
+Sunyani	Bono, Ghana	7.34	-2.327	93	Q406037
+Semenyih	Selangor, Malaysia	2.952	101.843	92	Q737705	Semenyeh|Semeyih
+Sendai	Kagoshima, Japan	31.817	130.3	92	Q15720
+Surallah	Soccsksargen, Philippines	6.375	124.745	91	Q173986
+Contai	West Bengal, India	21.78	87.749	89	Q1192104
+Suffolk	Virginia, United States	36.728	-76.585	88	Q342428	Contant's Wharf|Constances Warehouse
+Sugar Land	Texas, United States	29.62	-95.635	88	Q93340
+Samannud	Gharbia, Egypt	30.962	31.241	88	Q1243772	Sebennytos
+Concord	North Carolina, United States	35.409	-80.582	88	Q1030184
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Serebrovskiy|Serebovski|Serebrovski
+Sefrou	Fes-Meknes, Morocco	33.832	-4.828	87	Q1009308	Sefrú
+Lianozovo	Moscow, Russia	55.898	37.587	86	Q2367455	Лианозово
+Courbevoie	Île-de-France, France	48.897	2.257	85	Q189715
+Essaouira	Marrakesh-Safi, Morocco	31.512	-9.77	85	Q216939	Suira
+Sumenep	East Java, Indonesia	-7.012	113.86	85	Q11773508
+Sunrise	Florida, United States	26.134	-80.113	84	Q506375
+Anzhero-Sudzhensk	Kuzbass, Russia	56.076	86.024	83	Q103620	Sudzhenka
+Colombes	Île-de-France, France	48.919	2.254	82	Q174002
+Sama'il	Ad Dakhiliyah, Oman	23.298	57.953	81	Q3470608	Sumayil
+Serpong	West Java, Indonesia	-6.317	106.664	80	Q2750951
+Coffs Harbour	New South Wales, Australia	-30.296	153.114	79	Q604283
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Sunon
+Colón	Panama	9.36	-79.9	78	Q12825018
+Hakkari	Turkey	37.574	43.741	78	Q206895	Çölemerik
+Suva	Central, Fiji	-18.137	178.425	77	Q38807
+San Miguel de Cozumel	Quintana Roo, Mexico	20.5	-86.943	77	Q929946	Cozumel|Conzumel
+Aş Şuwayrah	Wasit, Iraq	32.926	44.776	77	Q4164616	Sewairah|Suweiri|Suweireh|Suwaira
+Siedlce	Mazovia, Poland	52.168	22.29	77	Q319813	Sedl'tse
+Shush	Khuzestan, Iran	32.194	48.244	77	Q4168823	Sūsa
+Seyid Sadiq	Sulaymaniyah, Iraq	35.353	45.867	77	Q25630332	Seyyed Şādeq
+Surman	Az Zawiyah, Libya	32.757	12.572	77	Q2075535
+Coyah	Kindia, Guinea	9.706	-13.385	77	Q1021470	Coya
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367	Coopers Ferry|Cooper's Point Ferry Village|Coopersville
+Manteca	California, United States	37.797	-121.216	75	Q986109	Cowell's Station|Cowell
+Sukagawa	Fukushima, Japan	37.283	140.383	75	Q819664
+Seosan	Chungcheongnam-do, South Korea	36.782	126.452	74	Q42105	Suisan
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Sergo
+Taman Senai	Johor, Malaysia	1.601	103.642	73	Q1059565	Senai
+Ferkessédougou	Savanes, Ivory Coast	9.593	-5.194	72	Q2855736	Serkessedougou
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Šumla|Šumen|Şumnu
+Suva Reka	Prizren, Kosovo	42.359	20.825	72	Q59086	Suharjeka|Suharekë|Sukarekë|Suha Reka|Suhareka|Suva Reki
+K'olito	Central Ethiopia Regional State, Ethiopia	7.317	38.083	72	Q2829449	Colito
+Mariano Roque Alonso	Central Department, Paraguay	-25.208	-57.532	72	Q37557	Colonia Roque Alonso|Colonia Mariano Roque Alonso
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Sunzhenskaya
+Takestan	Qazvin Province, Iran	36.071	49.696	71	Q655078	Seyādahan
+Serendah	Selangor, Malaysia	3.365	101.604	71	Q2232843
+Yilan	Heilongjiang, China	46.322	129.561	71	Q8053588	Sen-hsing
+Sur	Southeastern Governorate, Oman	22.567	59.529	71	Q737270
+Guiping	Guangxi, China	23.395	110.074	71	Q963782	Sunshow|Sün-chow-fu|Sünchow
+Suratgarh	Rajasthan, India	29.322	73.9	71	Q2566526
+Segamat	Johor, Malaysia	2.515	102.816	70	Q12683412
+Sayyan	Sanaa Governorate, Yemen	15.172	44.324	69	Q3474752	Seijân
+Suwałki	Podlasie, Poland	54.112	22.931	69	Q236083	Suvalkai|Suvalki
+Sunam	Punjab, India	30.129	75.799	69	Q512825
+Cordova	Tennessee, United States	35.156	-89.776	69	Q5170040
+Lupon	Davao Region, Philippines	6.898	126.01	69	Q314653	Sumlog
+Conroe	Texas, United States	30.312	-95.456	69	Q260282
+Corby	England, United Kingdom	52.496	-0.689	68	Q994925
+Concepción del Uruguay	Entre Rios, Argentina	-32.485	-58.232	68	Q727464
+Songjianghe	Jilin, China	42.186	127.479	68	Q11104677	Sung-chiang-ho
+Liepāja	Latvia	56.505	21.011	67	Q167668	Лиепая|Либава
+Bayonne	New Jersey, United States	40.669	-74.114	66	Q812589	Constabals Hoek
+Sokhumi	Abkhazia, Georgia	43.007	40.989	65	Q40811	Suchum|Sukhum|Sukhumi
+Supaul	Bihar, India	26.115	86.595	65	Q2341909
+Conway	Arkansas, United States	35.089	-92.442	65	Q79853
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851	Sūri
+Taman Senawang Indah	Negeri Sembilan, Malaysia	2.691	101.989	64	Q7450085	Senawang
+Santa Cruz	California, United States	36.974	-122.031	64~	Q159232	Surf City
+Sumbawa Besar	West Nusa Tenggara, Indonesia	-8.493	117.42	63	Q6271142	Sumbawa
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366	Selo Imeni Sverdlova
+Semporna	Sabah, Malaysia	4.482	118.611	63	Q2140804	Sempurna
+Council Bluffs	Iowa, United States	41.262	-95.861	63	Q695565	Council Blfs|Co Bluffs
+Coon Rapids	Minnesota, United States	45.12	-93.288	62	Q984534
+Smederevo	Central Serbia, Serbia	44.664	20.928	62	Q190774	Semendria
+Songkhla	Thailand	7.199	100.595	62	Q795595	Sung Kla|Senggora
+Kampong Cham	Cambodia	11.993	105.463	62	Q855724	Compon-lina
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662	Sunza|Sunja
+Zeist	Utrecht, The Netherlands	52.09	5.233	61	Q33527010	Seist
+Coney Island	New York, United States	40.578	-73.994	60	Q628201	Conyne Island|Conyn Island
+Sengkang	South Sulawesi, Indonesia	-4.128	120.03	60	Q3478554
+Coconut Creek	Florida, United States	26.252	-80.179	59	Q988906
+Suwayda	Syria	32.709	36.57	59	Q311099
+Suozhen	Shandong, China	36.954	118.105	59	Q633692
+Arsen'yev	Primorye, Russia	44.157	133.273	59	Q103850	Semenovka
+Serres	Central Macedonia, Greece	41.085	23.548	58	Q206957	Seres|Sérrai
+Korçë	Korçë County, Albania	40.619	20.781	58	Q116341	Coritza|Corizza|Corcë|Corriza|Coriza|Coritsa
+Colon	Entre Rios, Argentina	-32.223	-58.144	58~	Q52591
+Simpang Empat	Perak, Malaysia	4.95	100.633	58	Q12709336	Semanggol
+Santee	California, United States	32.838	-116.974	58	Q923799	Cowles Station|Cowlestown|Cowles
+Sundsvall	Västernorrland, Sweden	62.391	17.306	58	Q26476
+Palm Harbor	Florida, United States	28.078	-82.764	57	Q1964822	Sutherland
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	Collegal
+Colegiales	Buenos Aires F.D., Argentina	-34.574	-58.449	57	Q1108064
+Union	New Jersey, United States	40.698	-74.263	57	Q7885326	Connecticut Farms
+Sendhwa	Madhya Pradesh, India	21.686	75.096	56	Q2624000	Sendhawa
+Sukuta	Western, Gambia	13.41	-16.708	56	Q1013940	Sukuto|Sukutta
+Sleman	Yogyakarta, Indonesia	-7.716	110.356	56	Q2343135	Suleman
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622	Лиски|Лиски балһсн
+Corvallis	Oregon, United States	44.565	-123.262	56	Q748474
+Serowe	Central, Botswana	-22.388	26.711	56	Q855634
+Shibirghan	Jowzjan, Afghanistan	36.668	65.753	56	Q838954	Sebeṟghān
+Eminönü	Istanbul, Turkey	41.018	28.971	56	Q1767191	Seraglio|Serai
+Eqbaliyeh	Qazvin Province, Iran	36.231	49.925	55	Q2421098	Sultanabad
+Colton	California, United States	34.074	-117.314	55	Q846606
+Jalor	Rajasthan, India	25.346	72.616	54	Q1025468	Suvarngiri
+Suzaka	Nagano, Japan	36.65	138.317	54	Q850461	Susaka
+Severomorsk	Murmansk, Russia	69.069	33.408	54	Q193898
+Commerce City	Colorado, United States	39.808	-104.934	54	Q994452	Commerce Town
+Watsonville	California, United States	36.91	-121.757	54	Q913543	Sugar City
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Supan|Supanburi|Subhan Buri|Subharn|Supham Buri
+Consolação	São Paulo, Brazil	-23.552	-46.657	53	Q2994646
+Phaltan	Maharashtra, India	17.991	74.432	53	Q2341367	ફલટણ|फलटण|ଫଲଟନ|ఫల్టన్
+Sultanganj	Bihar, India	25.238	86.736	53	Q721917
+Cocorote	Yaracuy, Venezuela	10.32	-68.783	53	Q8347407
+Colcapirhua	Cochabamba, Bolivia	-17.386	-66.238	53	Q1107673	Colcapirua
+Burlington	North Carolina, United States	36.096	-79.438	52	Q1016633	Company Shops
+Secondigliano	Campania, Italy	40.9	14.267	52	Q1633376
+Qoryooley	Lower Shabeelle, Somalia	1.788	44.53	52	Q2054709	Coriolei|Coriole
+Susangerd	Khuzestan, Iran	31.564	48.19	51	Q888309	Sūsangird|Sūsangurd
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	Sūrāpur|Suratur
+Coronel Oviedo	Caaguazú Department, Paraguay	-25.446	-56.439	51	Q935504
+Susono	Shizuoka, Japan	35.174	138.907	51	Q847577
+Aïn Oulmene	Sétif, Algeria	35.923	5.296	51	Q2876362	Colbert
+Kapchorwa	Eastern Region, Uganda	1.401	34.45	51	Q2203142	Sebei
+Coral Gables	Florida, United States	25.721	-80.268	51	Q427559
+Seydişehir	Konya, Turkey	37.419	31.845	51	Q532164
+Suhum	Eastern, Ghana	6.041	-0.45	51	Q1450481
+Cumbernauld	Scotland, United Kingdom	55.947	-3.991	51	Q996616	Comar nan Allt
+Snezhinsk	Chelyabinsk, Russia	56.078	60.748	50	Q196357	Semidesyatka
+Azua	Azua Province, Dominican Republic	18.453	-70.735	50	Q108839354	Compostela de Azua
+Bandar Seri Alam	Johor, Malaysia	1.504	103.875	50		Seri Alam|Seri Alam City
+Bom Jesus da Lapa	Bahia, Brazil	-13.255	-43.418	50	Q22063172	Senhor Bom Jesus da Lapa
+Bukavu	South Kivu, Democratic Republic of the Congo	-2.491	28.843	50	Q22606054	Costermansville
+Campinas	São Paulo, Brazil	-22.906	-47.061	50	Q31928127	Conceição de Campinas
+Cerignola	Apulia, Italy	41.265	15.896	50	Q30024567	Corignola
+Chengxiang	Chongqing, China	31.398	109.571	50		巫溪县
+Chiyoda	Tokyo, Japan	35.684	139.751	50	Q1075077	千代田区
+Ch’ŏngdan-ŭp	South Hwanghae, North Korea	37.97	125.938	50		Seitan
+Coari	Amazonas, Brazil	-4.085	-63.141	50	Q22056215	Coary
+Coatepec	Veracruz, Mexico	19.452	-96.961	50	Q1104455
+Cogan	Central Visayas, Philippines	10.593	124.018	50	Q28842444
+Collado-Villalba	Madrid, Spain	40.635	-4.005	50	Q24012752
+Colmar	Grand Est, France	48.081	7.356	50
+Colonia Nativitas	Mexico City, Mexico	19.381	-99.137	50	Q20131009	Col. Nativitas
+Colón	Matanzas Province, Cuba	22.721	-80.904	50~	Q23798543
+Comal	Central Java, Indonesia	-6.905	109.535	50	Q24982616
+Comayagua	Comayagua Department, Honduras	14.456	-87.64	50	Q16537523
+Comitancillo	San Marcos, Guatemala	15.089	-91.75	50	Q25179569	Comitacillo
+Commonwealth	National Capital Region, Philippines	14.697	121.08	50
+Como	Lombardy, Italy	45.808	9.083	50
+Conceição do Coité	Bahia, Brazil	-11.564	-39.283	50	Q22046317	Conceicao Coite|Coité
+Concepción	Zulia, Venezuela	10.412	-71.689	50~	Q2835848
+Concórdia	Santa Catarina, Brazil	-27.234	-52.028	50	Q22046327
+Confederation	Saskatchewan, Canada	52.139	-106.704	50
+Congonhas	Minas Gerais, Brazil	-20.505	-43.859	50	Q31936579
+Consolación del Sur	Pinar del Río, Cuba	22.505	-83.513	50	Q23798625
+Contagem	Minas Gerais, Brazil	-19.932	-44.054	50	Q31936974
+Contramaestre	Santiago de Cuba Province, Cuba	20.299	-76.245	50	Q20586505
+Cornellà de Llobregat	Catalonia, Spain	41.35	2.083	50	Q24001670
+Coroatá	Maranhão, Brazil	-4.13	-44.124	50	Q22024527
+Corralillo	Villa Clara Province, Cuba	22.982	-80.585	50	Q23798684	Coralillo
+Corroios	Setúbal, Portugal	38.64	-9.151	50	Q34796721
+Cortazar	Guanajuato, Mexico	20.483	-100.964	50	Q25425552
+Corumbá	Mato Grosso do Sul, Brazil	-19.009	-57.653	50	Q22067412
+Coruripe	Alagoas, Brazil	-10.126	-36.176	50	Q22044264
+Cosenza	Calabria, Italy	39.299	16.253	50	Q49280530
+Coslada	Madrid, Spain	40.424	-3.561	50	Q24012750
+Cosmópolis	São Paulo, Brazil	-22.646	-47.196	50	Q22064788
+Cottbus	Brandenburg, Germany	51.758	14.329	50	Q31939750
+Crotone	Calabria, Italy	39.081	17.128	50	Q49280534	Cotrone
+Cuenca	Castille-La Mancha, Spain	40.067	-2.133	50	Q24011583	Conca
+Cuneo	Piedmont, Italy	44.391	7.548	50		Coni
+Cổ Đô	Hanoi, Vietnam	21.28	105.364	50		Co GJo
+Cờ Đỏ	Can Tho City, Vietnam	10.094	105.429	50		Co GJo
+El Pueblito	Querétaro, Mexico	20.54	-100.441	50	Q20246301	Corregidora
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	Seter Outpost|Seter|Seteerhmutotai
+Itapajé	Ceará, Brazil	-3.687	-39.586	50	Q22021101	Constituinte
+Jendouba	Jendouba Governorate, Tunisia	36.501	8.78	50		Sūq al Arba‘ā’
+Jolo	Autonomous Region in Muslim Mindanao, Philippines	6.052	121.002	50		Suluk|Sulu|Sug
+Kaiyuan	Liaoning, China	42.533	124.04	50	Q28809604	Sun-chia-t’ai
+Konstanz	Baden-Wurttemberg, Germany	47.66	9.176	50	Q32066622	Constance|Costnitz|Costanza|Costanz
+Kortrijk	Flanders, Belgium	50.828	3.265	50	Q21767298	Courtrai
+Lajeado	Rio Grande do Sul, Brazil	-29.467	-51.961	50	Q22040166	Costão
+Likhobory	Moscow, Russia	55.85	37.567	50	Q4264200	Лихоборы
+Lisovyi Masyv	Kyiv City, Ukraine	50.472	30.631	50		Лисовий Масив
+Livyi Bereh	Donetsk, Ukraine	47.109	37.643	50		Ливобережний
+Longonjo	Huambo, Angola	-12.908	15.248	50	Q21413225	Congonjo
+Madrid	Cundinamarca, Colombia	4.732	-74.264	50~	Q23688040	Serrezuela
+Nagar Naluakot	Dhaka Division, Bangladesh	24.156	90.773	50		Sutoria|Sutria
+North Hills	California, United States	34.236	-118.485	50	Q7055628	Sepulveda
+Nueva Guinea	South Caribbean Coast, Nicaragua	11.688	-84.456	50	Q31812672	Colonia Nueva Guinea
+Paju	Gyeonggi-do, South Korea	37.761	126.773	50		Suhuhyŏn|Suyuhyŏn
+Picheng	Jiangsu, China	34.467	117.967	50		Sunpeichow
+Polanco	Mexico City, Mexico	19.433	-99.199	50	Q785318	Colonia Polanco|Col. Polanco
+Saint-Michel de l'Atalaye	Artibonite, Haiti	19.371	-72.335	50		Sen Michèl Latalay
+Samara	Afar, Ethiopia	11.793	41.006	50	Q2750619	Semera
+San Francisco Tesistán	Jalisco, Mexico	20.797	-103.477	50	Q16628333	Colonia San Francisco Tesistán
+Sanlúcar de Barrameda	Andalusia, Spain	36.778	-6.351	50	Q12896923	Sunlucar de Barrameda
+Santiago de Compostela	Galicia, Spain	42.881	-8.546	50	Q23992507	Compostelako Donejakue
+Santiago de Surco	Lima region, Peru	-12.136	-77.007	50	Q49006072	Surco
+Se	Macao	22.191	113.547	50~
+Segovia	Castille and León, Spain	40.948	-4.118	50	Q107173751
+Seinäjoki	South Ostrobothnia, Finland	62.794	22.828	50	Q26723819	Seinaejoki
+Sekimachi	Gifu, Japan	35.483	136.917	50		Seki
+Sekondi	Western, Ghana	4.934	-1.715	50
+Sek’ot’a	Amhara, Ethiopia	12.631	39.035	50
+Selong	West Nusa Tenggara, Indonesia	-8.65	116.532	50
+Selva Alegre	Arequipa, Peru	-16.371	-71.527	50	Q48832917
+Semënovskoye	Moscow Oblast, Russia	55.683	37.55	50	Q21644362
+Sengerema	Mwanza, Tanzania	-2.667	32.65	50
+Senhor do Bonfim	Bahia, Brazil	-10.461	-40.189	50	Q22032807
+Sennan	Osaka, Japan	34.348	135.268	50
+Sentul	Kuala Lumpur, Malaysia	3.183	101.683	50
+Sepatan	West Java, Indonesia	-6.119	106.575	50	Q24842426	Sepaitan
+Seraing	Wallonia, Belgium	50.584	5.501	50	Q20622889
+Seremban 2	Negeri Sembilan, Malaysia	2.69	101.908	50
+Serian	Sarawak, Malaysia	1.167	110.567	50	Q61723506
+Seropédica	Rio de Janeiro, Brazil	-22.744	-43.708	50	Q22032831
+Serra	Espírito Santo, Brazil	-20.129	-40.308	50	Q31843670
+Serra Talhada	Pernambuco, Brazil	-7.992	-38.298	50	Q22014146
+Serrinha	Bahia, Brazil	-11.664	-39.008	50	Q22032860
+Sertãozinho	São Paulo, Brazil	-21.138	-47.99	50	Q32152007
+Sesto San Giovanni	Lombardy, Italy	45.533	9.226	50	Q30030668	Sesto
+Sesvete	Zagreb, Croatia	45.831	16.116	50	Q33483682
+Set Ka Lay	Yangon, Myanmar	16.814	96.114	50		Setgale
+Setia Alam	Selangor, Malaysia	3.102	101.456	50
+Setia Tropika	Johor, Malaysia	1.546	103.718	50
+Settsu	Osaka, Japan	34.778	135.595	50
+Seven Oaks	Manitoba, Canada	49.954	-97.136	50
+Sewon	Yogyakarta, Indonesia	-7.876	110.359	50	Q24838179
+Sfantu Gheorghe	Covasna County, Romania	45.867	25.783	50	Q16898222	Sepsiszentgyörgy
+Shuangyang	Jilin, China	43.523	125.659	50	Q28804994	Suan-yang-ho
+Sidi Husayn	Tunis Governorate, Tunisia	36.756	10.118	50		Sedjoumi|Sejoumi
+Sirs al Layyanah	Monufia, Egypt	30.443	30.97	50		Sers el-liyâneh
+Slawi	Central Java, Indonesia	-6.982	109.141	50		Selawi
+Sokaraja	Central Java, Indonesia	-7.458	109.288	50	Q24830396	Sukaradja|Sukaraja
+Songjiang	Shanghai, China	31.034	121.223	50	Q28795167	Sung-chiang-hsien|Sungkiang-hsien|Sung-chiang|Sunkiangfu|Sungkiang|Sunchiang|Sunkiang
+Songlingcun	Hebei, China	40.294	118.271	50	Q28809878	Sung-ling
+Sri Petaling	Kuala Lumpur, Malaysia	3.069	101.69	50		Seri Petaling
+Suan Luang	Bangkok, Thailand	13.73	100.651	50
+Subang	West Java, Indonesia	-6.57	107.757	50
+Subic	Central Luzon, Philippines	14.879	120.232	50
+Suceava	Romania	47.633	26.25	50	Q16898541
+Suicheng	Jiangsu, China	33.896	117.933	50	Q13797082	Sui-ch’eng-chen|Sui-ning-hsien|Sui-ning-ch’eng
+Suiling	Heilongjiang, China	47.235	127.108	50	Q13992688	Sui-leng Hsien|Sui-leng-chen|Suileng|Suileng Zhen|Suileng Xian
+Suixi	Anhui, China	33.891	116.775	50	Q14341430	Sui-hsi|Sui-ch’i-k’ou|Sui-ch’i-shih|Sui-ch’i|Sui-chi-chen
+Sujiatun	Liaoning, China	41.659	123.339	50	Q28805018	Su-chia-t’un|Sukiatun
+Sultan Pur Majra	Delhi, India	28.69	77.076	50
+Sultangazi	Istanbul, Turkey	41.107	28.868	50	Q49368460
+Sumayl	Duhok, Iraq	36.858	42.848	50		Summayl|Summēl|Summail|Sumêl|Sêmêl
+Sumber	West Java, Indonesia	-6.76	108.483	50	Q24830426
+Sumedang Utara	West Java, Indonesia	-6.85	107.917	50	Q24830439
+Sumusta al Waqf	Beni Suweif, Egypt	28.921	30.854	50		Sumusta el Waqf
+Sunabeda	Odisha, India	18.728	82.829	50	Q2726065
+Sunamganj	Sylhet Division, Bangladesh	25.069	91.402	50
+Surigao	Caraga, Philippines	9.789	125.495	50
+Surubim	Pernambuco, Brazil	-7.833	-35.755	50	Q22014312
+Suwaylih	Balqa, Jordan	32.022	35.844	50
+Suyangshan	Jiangsu, China	34.393	117.756	50		Su-yang-shan-wei|Su-yang-shan-hsü|Su-yang-shan-yü
+São Bento do Sul	Santa Catarina, Brazil	-26.25	-49.379	50	Q22035032	Serra Alta
+Villa Elisa	Central Department, Paraguay	-25.368	-57.593	50	Q33511961	Colonia Eliza
+Várzea Paulista	São Paulo, Brazil	-23.211	-46.828	50	Q32154073	Secundino Veiga
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	Suanhwa
+Xucheng	Guangdong, China	20.33	110.166	50	Q11070407	Suwenyun|Suwen
+Xunyang	Shaanxi, China	32.824	109.365	50		Sünyang-hsien
+Xuyong	Sichuan, China	28.17	105.435	50		Süyung-hsien|Suyüng
+Yotsuya	Tokyo, Japan	35.69	139.716	50		四ツ谷
+Phalodi	Rajasthan, India	27.131	72.368	50	Q2718721	फलोदी|ಫಲೋದಿ|ફલોદી|ఫలోడి|ਫਲੋੜੀ
+Niksar	Tokat Province, Turkey	40.592	36.952	50	Q513980	Sebaste
+Coelho Neto	Maranhão, Brazil	-4.257	-43.013	50	Q22024395
+Karapınar	Konya, Turkey	37.716	33.551	50	Q49277666	Sultaniye
+Copacabana	Antioquia, Colombia	6.346	-75.509	49	Q23694976
+Coeur d'Alene	Idaho, United States	47.678	-116.78	49	Q499681
+Sungai Siput	Perak, Malaysia	4.394	101.195	49		Sungei Sipid|Selatan
+Covina	California, United States	34.09	-117.89	49	Q838782
+Suwa	Nagano, Japan	36.038	138.113	49	Q846338
+Collierville	Tennessee, United States	35.042	-89.665	49	Q1940361
+Summerville	South Carolina, United States	33.019	-80.176	49	Q947304
+Cornwall	Ontario, Canada	45.018	-74.728	49	Q956690
+Consolacion	Central Visayas, Philippines	10.377	123.957	49		Consolation
+Gyzylarbat	Balkan, Turkmenistan	38.977	56.278	49	Q1015618	Serdar
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Coborszentmihály
+Cojutepeque	Cuscatlan, El Salvador	13.72	-88.933	48	Q2565407
+Puerto Francisco de Orellana	Orellana Province, Ecuador	-0.45	-76.997	48	Q1014564	Coca
+Concepción	Paraguay	-23.4	-57.432	48	Q840962
+Centenario	Neuquen, Argentina	-38.83	-68.132	48	Q2233683	Colonia Centenario
+Colonia del Sol	Baja California Sur, Mexico	22.913	-109.927	48	Q5148266
+Conceição do Araguaia	Pará, Brazil	-8.264	-49.27	48	Q22060288
+Cornélio Procópio	Paraná, Brazil	-23.181	-50.647	48	Q22044188	Cor Procopio
+Sungai Raya	West Kalimantan, Indonesia	0.7	108.9	48	Q24830461	Sungairaja|Sungairaya
+Sufalat Sama'il	Ad Dakhiliyah, Oman	23.317	58.017	48	Q33498994
+Merouana	Batna, Algeria	35.631	5.912	48	Q3174992	Corneille
+Suluova	Amasya, Turkey	40.831	35.648	48	Q1922386	Suluca
+Colomba	Quetzaltenango, Guatemala	14.707	-91.732	48	Q25179542
+Settimo Torinese	Piedmont, Italy	45.139	7.77	47	Q30030680	Settimo
+Ucu Seles	Kwanza Sul, Angola	-11.412	14.307	47		Seles
+Osório	Rio Grande do Sul, Brazil	-29.887	-50.27	47	Q22038711	Conceição do Arroio|Conceicao do Arrolo
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Şebinkarahisar
+Cono Norte	Arequipa, Peru	-16.324	-71.582	47
+Sevran	Île-de-France, France	48.945	2.527	47	Q387630
+Country Club	Florida, United States	25.948	-80.317	47	Q2464084
+Sowme'eh Sara	Gilan Province, Iran	37.301	49.315	47		Sumehsara|Sumesera
+Sunlou	Jiangsu, China	34.667	116.583	47
+Selu	Maharashtra, India	19.455	76.441	47	Q2718737
+Kyustendil	Bulgaria	42.283	22.692	47	Q189305	Kjustendil
+Livny	Oryol oblast, Russia	52.424	37.6	47	Q157576	Ливны|Ливны балһсн
+Columbus	Indiana, United States	39.201	-85.921	47	Q941870
+Surin	Thailand	14.882	103.494	47	Q1207067
+Seohara	Uttar Pradesh, India	29.209	78.588	47	Q2717525
+Collegno	Piedmont, Italy	45.079	7.567	47	Q18510058
+Sena Madureira	Acre, Brazil	-9.063	-68.672	47	Q22051197	Senna Madureira
+Corato	Apulia, Italy	41.152	16.411	47	Q30025075
+Sarakhs	Razavi Khorasan, Iran	36.545	61.158	46	Q765536	Serakhs
+Elmhurst	Illinois, United States	41.899	-87.94	46	Q579542	Cottage Hill
+Coyhaique	Aysén, Chile	-45.575	-72.066	46	Q3810	Coihaique
+Cologno Monzese	Lombardy, Italy	45.53	9.278	46	Q30024977	Cologno
+Sesto Fiorentino	Tuscany, Italy	43.832	11.199	46	Q30030667	Sesto
+Dohar	Dhaka Division, Bangladesh	23.593	90.143	46	Q4167336	Sutārpara
+Coonoor	Tamil Nadu, India	11.35	76.794	45	Q278964
+Contumo	Bissau, Guinea-Bissau	11.85	-15.617	45		Contume
+Meddappakkam	Tamil Nadu, India	12.917	80.194	45		Sembakkam
+Sedrata	Souk Ahras, Algeria	36.129	7.534	45	Q1649881
+Cordovil	Rio de Janeiro, Brazil	-22.825	-43.304	45	Q3693428
+Soliman	Nabeul Governorate, Tunisia	36.696	10.492	45	Q726858	Sulaymān
+Sundergarh	Odisha, India	22.117	84.033	45	Q2352156	Sundargarh
+Potomac	Maryland, United States	39.018	-77.209	45	Q755844	Section Eight
+Sentani	Papua, Indonesia	-2.569	140.513	45	Q26756958
+Suresnes	Île-de-France, France	48.871	2.229	45	Q193929
+Coachella	California, United States	33.68	-116.174	45	Q948219
+Sieradz	Łódź Voivodeship, Poland	51.596	18.73	44	Q745074	Seradz
+Sugito	Saitama, Japan	36.031	139.726	44	Q1345351
+Sonqor	Kermanshah Province, Iran	34.782	47.599	44	Q3964916	Sūnqūr
+Compiègne	Hauts-de-France, France	49.418	2.826	44	Q180871	Compenha
+Seabra	Bahia, Brazil	-12.417	-41.77	44	Q22032768
+Severn	Maryland, United States	39.137	-76.698	44	Q755156
+Şereflikoçhisar	Ankara, Turkey	38.939	33.539	44	Q388999	Şerefli
+Sarikei	Sarawak, Malaysia	2.117	111.517	44	Q7424083	Seriki
+Concord	New Hampshire, United States	43.208	-71.538	44	Q28249
+Coatbridge	Scotland, United Kingdom	55.862	-4.025	44	Q1018723
+Serrana	São Paulo, Brazil	-21.211	-47.596	44	Q22032853
+Bountiful	Utah, United States	40.889	-111.881	44	Q483219	Sessions Settlement
+Sevilla	Valle del Cauca Department, Colombia	4.265	-75.932	44	Q23682644
+Vera Cruz	Bahia, Brazil	-12.96	-38.609	44		Conceição de Vera Cruz
+Colmenar Viejo	Madrid, Spain	40.659	-3.768	44	Q24002162
+Shihao	Chongqing, China	28.541	106.681	44		石壕镇|石壕
+Sertolovo	Leningradskaya Oblast', Russia	60.144	30.202	44	Q15309
+Cové	Zou, Benin	7.221	2.34	44	Q22088254
+Suhl	Thuringia, Germany	50.609	10.694	44	Q14891
+Adeje	Canary Islands, Spain	28.123	-16.726	43	Q24014665	Costa Adeje
+Sébikhotane	Dakar, Senegal	14.745	-17.138	43	Q842200	Sébikotane|Sébikhoutane
+Santa Maria da Boa Vista	Pernambuco, Brazil	-8.808	-39.826	43	Q22016348	Coripós
+Su-ngai Kolok	Narathiwat, Thailand	6.03	101.966	43	Q1770801	Sungei Kolok|Sungai Kolok
+Seregno	Lombardy, Italy	45.65	9.205	43	Q30030600
+Sukheke Mandi	Punjab, Pakistan	31.865	73.509	43	Q21854871
+Comé	Collines, Benin	6.408	1.882	43	Q2991511
+Seodong	Jeju-do, South Korea	33.484	126.493	43
+Compostela	Davao Region, Philippines	7.673	126.089	43
+Partizansk	Primorye, Russia	43.12	133.123	42	Q178090	Sutschan|Suchan|Suchanskiy Rudnik
+Selebi-Phikwe	Selibe Phikwe, Botswana	-21.979	27.843	42	Q141263	Selibe|Selibe-Pikwe Mine Lease Area|Selebi|Selebi-Pikwe
+Suakin	Red Sea, Sudan	19.106	37.332	42	Q571215
+Soavinandriana	Itasy, Madagascar	-19.167	46.733	42	Q3117789	Seavinandriana
+Concón	Valparaiso, Chile	-32.922	-71.516	42
+Sumoto	Hyogo, Japan	34.343	134.889	42	Q369628
+Smara	Laayoune-Sakia El Hamra, Morocco	26.738	-11.672	42	Q842810	Semara
+Gutao	Shanxi, China	37.203	112.178	42	Q49278919	平遥县
+Coburg	Bavaria, Germany	50.259	10.964	42	Q118396558
+Surampatti	Tamil Nadu, India	11.327	77.711	42
+Ndera	Kigali, Rwanda	-1.95	30.17	42	Q12881946	Colline Ndera
+Cotui	Sánchez Ramírez, Dominican Republic	19.054	-70.151	42	Q23776091	Cotuy
+Comalcalco	Tabasco, Mexico	18.265	-93.224	41	Q868423
+Salon-de-Provence	Provence-Alpes-Côte d'Azur, France	43.642	5.095	41		Selon de Provença|Selon
+Coity	Wales, United Kingdom	51.522	-3.555	41	Q5141668	Coyty
+Colinas	Maranhão, Brazil	-6.026	-44.249	41	Q22024406
+Seevetal	Lower Saxony, Germany	53.4	9.967	41	Q32297915
+Constitución	Maule Region, Chile	-35.333	-72.412	41	Q23660139
+Coppell	Texas, United States	32.955	-97.015	41	Q982554
+Sehwan	Sindh, Pakistan	26.425	67.861	41	Q3308397
+Sesimbra	Setúbal, Portugal	38.445	-9.101	41	Q49367436
+Bharthana	Uttar Pradesh, India	26.752	79.222	41	Q662285	ఫలాసియా
+Covington	Kentucky, United States	39.084	-84.509	41	Q747599
+Sengkurong	Brunei-Muara, Brunei	4.883	114.833	41
+Sirinhaém	Pernambuco, Brazil	-8.591	-35.116	41	Q22014196	Serinhaem
+Sumter	South Carolina, United States	33.92	-80.341	41	Q1010203
+Sète	Occitanie, France	43.403	3.693	41	Q191141	Seta
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	Coilnapatam
+Corbeil-Essonnes	Île-de-France, France	48.606	2.488	41		Corbeil
+Beverly Cove	Massachusetts, United States	42.553	-70.854	40	Q49346084	Cove Village
+Sahab	Amman, Jordan	31.87	36.005	40	Q1020853	Sehab|سحاب
+Soe	East Nusa Tenggara, Indonesia	-9.861	124.284	40	Q1801267	Su
+Zugdidi	Samegrelo and Zemo Svaneti, Georgia	42.508	41.868	40	Q185336	Sugdidi
+Corfu	Ionian Islands, Greece	39.624	19.92	40	Q205832	Corcyra|Corfou
+Lisakovsk	Kostanay, Kazakhstan	52.545	62.499	40	Q657052	Лисаковск|Лисаков
+Segovia	Antioquia, Colombia	7.08	-74.699	40	Q23682622
+Colniza	Mato Grosso, Brazil	-9.409	-59.025	40
+Sŭngho 1-tong	Pyongyang, North Korea	38.991	125.978	40	Q27243863	Sŭngno-ri|Sŭngho|Sŭngho-dong
+Corozal	Sucre Department, Colombia	9.318	-75.293	40~	Q23695031
+Sanok	Subcarpathia, Poland	49.556	22.206	40	Q201729	Sunok
+Dimona	Southern, Israel	31.071	35.033	40	Q152396	דימונה
+Senekal	Free State, South Africa	-28.32	27.621	40	Q1021742
+Sedam	Karnataka, India	17.179	77.29	39	Q2552553	Seram
+Sultan sa Barongis	Autonomous Region in Muslim Mindanao, Philippines	6.8	124.637	39	Q212808
+Sumerpur	Rajasthan, India	25.154	73.082	39	Q2720796
+Coram	New York, United States	40.869	-73.001	39	Q3459236
+Bandar Country Homes	Selangor, Malaysia	3.328	101.531	39		Country Homes|Country Homes City
+Doctor Juan Eulogio Estigarribia	Caaguazú Department, Paraguay	-25.372	-55.705	39		Colonia General Alfredo Stroessner
+Kampung Setia	Selangor, Malaysia	3.242	101.533	39		Setia
+Sagauli	Bihar, India	26.764	84.743	39	Q7399079	Sugauli|Segowlie|Segowlee
+Pirmam	Erbil, Iraq	36.385	44.197	39		Selahedîn
+Furmanov	Ivanovo Oblast, Russia	57.254	41.111	38	Q197393	Sereda
+Køge	Zealand, Denmark	55.458	12.182	38	Q21184	Kjoge
+Condado	Sancti Spíritus Province, Cuba	21.876	-79.84	38	Q23798614
+Surbiton	England, United Kingdom	51.391	-0.298	38	Q2453259
+Sento Sé	Bahia, Brazil	-9.746	-41.885	38
+Sullurpeta	Andhra Pradesh, India	13.7	80.017	38	Q3316919	Sulurpeta|Sūlūrpet|Sūlūru
+Columbia Heights	of Columbia, United States	38.926	-77.029	38	Q5149710
+Lubao	Lomami, Democratic Republic of the Congo	-5.388	25.749	38	Q3264616	Senteri|Sentiry|Sentery
+Saint-Raphaël	Nord, Haiti	19.439	-72.199	38	Q26225154	Sen Rafayèl
+Uglich	Yaroslavl Oblast, Russia	57.523	38.323	38	Q196786	Углич|Угич
+Massapê	Ceará, Brazil	-3.523	-40.343	38		Serra Verde
+Coalville	England, United Kingdom	52.722	-1.37	38	Q955589
+Severna Park	Maryland, United States	39.07	-76.545	38	Q755102
+Sungurlu	Çorum, Turkey	40.167	34.374	38	Q1012915
+Sun City	Arizona, United States	33.598	-112.272	37	Q1006586
+Payandé	Tolima Department, Colombia	4.298	-75.097	37		Corregimiento de Payande
+Sewell	New Jersey, United States	39.767	-75.144	37	Q5790286
+Phulbani	Odisha, India	20.481	84.231	37	Q2296037	फूलबाणी|ఫూల్బని
+Sumusta as Sultani	Beni Suweif, Egypt	28.917	30.85	37	Q23935303	Sumusṭa el Sulṭâni
+Sestroretsk	St. Petersburg, Russia	60.098	29.964	37	Q194084	Sestrorezk
+Sderot	Southern, Israel	31.525	34.597	37	Q123196	Sederot
+San Pablo	Bolívar, Colombia	10.052	-75.268	37	Q23682938	Corregimiento San Pablo
+Zeghanghane	Oriental, Morocco	35.156	-3.002	37	Q184459	Segangan|Segangane
+Qorof	Somali, Ethiopia	6.582	46.433	37		Corof|Corrof
+Sukhothai	Thailand	17.008	99.823	37	Q986737	Sukodhai|Sukhothat|Sukauthai|Sukhobhai|Sukanthai|Sukhodhai
+Serik	Antalya, Turkey	36.917	31.105	37	Q1850419
+Belleville	New Jersey, United States	40.794	-74.15	37	Q34668632	Second River
+Santa Teresa	México, Mexico	19.845	-99.233	37	Q20132198	Colonia Santa Teresa
+Columbia	Tennessee, United States	35.615	-87.035	37	Q5675279
+Kumta	Karnataka, India	14.429	74.419	37	Q2238911	Coompta
+Sunan	Pyongyang, North Korea	39.203	125.693	37	Q196307
+Serdobsk	Penza Oblast, Russia	52.459	44.217	37	Q194048
+Coesfeld	North Rhine-Westphalia, Germany	51.943	7.168	37	Q31934904
+Juan Jose Castelli	Chaco, Argentina	-25.947	-60.62	37	Q568624	Colonia Castelli
+Kajaani	Kainuu, Finland	64.227	27.728	36	Q97202976	Kjana
+Sutton in Ashfield	England, United Kingdom	53.125	-1.261	36	Q2119187
+Luhuan	Saint Francis Xavier, Macao	22.118	113.552	36	Q135907986	Coloane
+Conflans-Sainte-Honorine	Île-de-France, France	49.002	2.097	36		Conflans
+Sukhoy Log	Sverdlovsk Oblast, Russia	56.908	62.034	36	Q196528
+Sugai	Kyoto, Japan	34.755	135.797	36		Seika
+Zutphen	Gelderland, The Netherlands	52.138	6.201	36	Q109535	Sutfen
+Commack	New York, United States	40.843	-73.293	36	Q3459193	Comock|Comac|Co-Mac|Comack|Commac
+Setouchi	Okayama, Japan	34.659	134.142	36
+Setor Complementar de Indústria e Abastecimento	Federal, Brazil	-15.782	-47.988	36
+Clinton	Maryland, United States	38.765	-76.898	36	Q755090	Surratts|Surrats|Surrattsville|Surratsville
+Colinas do Tocantins	Tocantins, Brazil	-8.059	-48.475	36
+Cottage Grove	Minnesota, United States	44.828	-92.944	36	Q268916
+Richmond	Indiana, United States	39.829	-84.89	36	Q548664	Coxborough
+Coyotepec	México, Mexico	19.776	-99.208	36	Q20264008
+General Alvear	Mendoza, Argentina	-34.977	-67.696	36	Q2284679	Colonia de General Alvear
+Coventry	Rhode Island, United States	41.7	-71.683	36	Q1016933
+Şaḩneh	Kermanshah Province, Iran	34.481	47.691	36	Q889731	Sehneh
+Uwa	Ehime, Japan	33.365	132.513	35	Q7903770	Seiyo
+Chur	Grisons, Switzerland	46.85	9.533	35	Q69007	Coire|Coira
+Cooper City	Florida, United States	26.057	-80.272	35	Q988926
+Conceição do Jacuípe	Bahia, Brazil	-12.317	-38.767	35	Q22046314	Concaição do Jacuípe
+Sumberpucung	East Java, Indonesia	-8.159	112.483	35	Q24830433	Sumberputjung
+Surandai	Tamil Nadu, India	8.976	77.419	35	Q2715986
+Sungai Lalang	Kedah, Malaysia	5.7	100.514	35
+Saïoua	Sassandra-Marahoue, Ivory Coast	6.485	-6.278	35	Q3474869	Seïéoua
+Cumberland	Rhode Island, United States	41.967	-71.433	35	Q1143667	Senechataconet
+Curumaní	Cesar Department, Colombia	9.2	-73.543	35	Q23692704	Corregimiento Curumaní
+Selama	Perak, Malaysia	5.224	100.693	35
+Beja	Portugal	38.015	-7.863	35	Q3344424	Conistorgis
+Satun	Thailand	6.623	100.067	35	Q1365666	Setul
+Sighișoara	Mureș County, Romania	46.221	24.793	35	Q16898419	Segesvár
+Sundbyberg	Stockholm, Sweden	59.361	17.971	35	Q49290908	Sundyberg
+Bela Vista de Goiás	Goiás, Brazil	-16.973	-48.953	34	Q22067250	Suçuapara|Sussuapara
+Seelze	Lower Saxony, Germany	52.395	9.595	34	Q32297661
+Cottonwood Heights	Utah, United States	40.62	-111.81	34	Q482523
+Sertânia	Pernambuco, Brazil	-8.074	-37.264	34	Q22014166
+Saraqib	Idlib, Syria	35.864	36.806	34	Q1895761	Seraqib|Serāqab|Serakab
+Serra do Ramalho	Bahia, Brazil	-13.542	-43.58	34
+Collinwood	Ohio, United States	41.558	-81.569	34	Q5147468
+Coatzintla	Veracruz, Mexico	20.487	-97.468	34	Q20265036	Coazintla
+Corinto	Cauca Department, Colombia	3.173	-76.263	34	Q23695016
+Concórdia do Pará	Pará, Brazil	-2.002	-47.95	34
+Colgong	Bihar, India	25.263	87.233	34	Q1190209
+Corsico	Lombardy, Italy	45.431	9.111	34	Q30025154
+Colíder	Mato Grosso, Brazil	-10.818	-55.451	34
+Suitland-Silver Hill	Maryland, United States	38.847	-76.926	34	Q754720
+Severoural'sk	Sverdlovsk Oblast, Russia	60.153	59.952	34	Q193906
+Ayagoz	Abai Region, Kazakhstan	47.964	80.434	33	Q2391391	Sergiopol’
+Segezha	Karelia, Russia	63.745	34.316	33	Q193922	Segesha
+Copperas Cove	Texas, United States	31.124	-97.903	33	Q974087	Coperas Cove
+Seaside	California, United States	36.611	-121.852	33	Q986900
+Security-Widefield	Colorado, United States	38.747	-104.714	33	Q2534229
+Sungkai	Perak, Malaysia	4	101.317	33	Q12710067	Sungkei
+Sélibaby	Guidimaka, Mauritania	15.158	-12.184	33	Q1010137	Sélibabi
+Setharja Old	Sindh, Pakistan	27.213	68.469	33	Q33483718
+Sebdou	Tlemcen, Algeria	34.637	-1.331	33	Q1649930
+Coronel Suárez	Buenos Aires, Argentina	-37.459	-61.933	33	Q3693997
+Karengera	Western Province, Rwanda	-2.517	29.033	33		Colline Karengera
+Yanai	Yamaguchi, Japan	33.967	132.117	32	Q819678	柳井
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	Cockade City
+Correntina	Bahia, Brazil	-13.343	-44.637	32	Q22081211
+Bangor	Maine, United States	44.799	-68.773	32	Q327012	Sunbury
+Sun Prairie	Wisconsin, United States	43.184	-89.214	32	Q1569489
+Comalapa	Chimaltenango, Guatemala	14.741	-90.888	32	Q25179564
+College Park	Maryland, United States	38.981	-76.937	32	Q668676
+Komárno	Okres Komárno, Nitra Region, Slovakia	47.764	18.123	32	Q210796	Comorn
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797	छबड़ा|ಛಬ್ರ|ਛਬੜਾ
+Florence	Kentucky, United States	38.999	-84.627	32	Q985560	Connersville
+Cochrane	Alberta, Canada	51.183	-114.469	32	Q1105163
+Colonia del Sacramento	Colonia, Uruguay	-34.463	-57.84	32	Q56064
+Coxim	Mato Grosso do Sul, Brazil	-18.507	-54.76	32	Q22044311
+Cookeville	Tennessee, United States	36.163	-85.502	32	Q2456192	Cookville|Cooksville
+Kyzyl-Kyya	Batken, Kyrgyzstan	40.257	72.128	32	Q2347569	Kzyl-Kiya
+Of	Trabzon, Turkey	40.941	40.259	32	Q988069	Sulaklı
+Saḩar	Sanaa Governorate, Yemen	15.316	44.309	32	Q20306887	سحر
+General Jose de San Martin	Chaco, Argentina	-26.536	-59.341	32	Q2330916	Colonia Zapallar
+Salqin	Idlib, Syria	36.139	36.452	32	Q1498128	Selkin
+Vitorino Freire	Maranhão, Brazil	-4.288	-45.246	32	Q22011435	Senador Vitorino Freire
+Sedhiou	Senegal	12.708	-15.557	32	Q671704	Sedhiu
+Confresa	Mato Grosso, Brazil	-10.644	-51.569	32
+Côte-Saint-Luc	Quebec, Canada	45.465	-73.666	31	Q139588
+Colomiers	Occitanie, France	43.611	1.335	31	Q318071	Colomèrs
+Cheongsong gun	Gyeongsangbuk-do, South Korea	36.434	129.057	31	Q50331	Seishō-gun|Seishō
+Cô Tô	An Giang, Vietnam	10.35	105.017	31	Q2874691
+Sarahs	Ahal, Turkmenistan	36.524	61.215	31	Q2588491	Serakhs
+Songbai	Hubei, China	31.757	110.673	31		Sung-hsiang-p’ing
+Likino-Dulevo	Moscow Oblast, Russia	55.708	38.954	31	Q157590	Ликино-Дулево
+Pompéu	Minas Gerais, Brazil	-19.224	-44.935	31	Q22036414	Conceção do Pompeó
+Taman Seremban Jaya	Negeri Sembilan, Malaysia	2.683	101.97	31	Q12710949	Seremban Jaya
+Senigallia	The Marches, Italy	43.716	13.209	31	Q30030583
+Dover	New Hampshire, United States	43.198	-70.874	31	Q48215	Cocheco|Cochecho
+Nsoatre	Bono, Ghana	7.404	-2.466	31	Q7067574	Suatre
+Conegliano	Veneto, Italy	45.888	12.302	31	Q30025041
+Quedas do Iguaçu	Paraná, Brazil	-25.453	-52.905	31		Colônia Campo Novo
+Suran	Hama, Syria	35.292	36.748	31	Q7645373
+Coria del Río	Andalusia, Spain	37.288	-6.054	31	Q24014376
+Cosamaloapan	Veracruz, Mexico	18.368	-95.799	31	Q506848
+Suzak	Jalal-Abad Region, Kyrgyzstan	40.898	72.905	31	Q4445602
+Kundapura	Karnataka, India	13.631	74.69	30	Q721359	Coondapoor
+Serenje	Central Province, Zambia	-13.233	30.235	30	Q2272373
+Cedar City	Utah, United States	37.677	-113.062	30	Q487212	Coal Creek
+Selogiri	Central Java, Indonesia	-7.783	110.867	30	Q24842281
+Corinth	Peloponnese, Greece	37.94	22.951	30	Q103011
+Seoni Malwa	Madhya Pradesh, India	22.45	77.466	30	Q2545959	Seoni Marwa
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406	Угольный
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Susa
+Fuyuan	Heilongjiang, China	48.363	134.298	30	Q737131	Sui-yüan
+Suong	Tboung Khmum, Cambodia	11.912	105.658	30	Q7641860
+Sesheke	Western Province, Zambia	-17.476	24.297	30	Q1756357
+Serra Negra	São Paulo, Brazil	-22.612	-46.701	30	Q22064426
+Kfar Yona	Central, Israel	32.315	34.936	30	Q2640074	כפר יונה
+Fayfa'	Jazan Region, Saudi Arabia	17.281	43.137	30	Q107652304	Sūq al Ithnayn
+Saint-Médard-en-Jalles	New Aquitaine, France	44.895	-0.718	30	Q238434	Sent Medard de Jalas
+Coyula	Jalisco, Mexico	20.661	-103.228	30	Q20276636
+Seýdi	Lebap, Turkmenistan	39.482	62.914	30	Q2660326
+Sebauh	Sarawak, Malaysia	3.117	113.267	30
+Sevenoaks	England, United Kingdom	51.273	0.189	30	Q939838
+Constanza	La Vega, Dominican Republic	18.909	-70.745	29	Q23776742	Costanza
+Courcelles	Wallonia, Belgium	50.464	4.375	29	Q31554196
+Setabganj	Rangpur Division, Bangladesh	25.805	88.459	29
+Collo	Skikda, Algeria	37.006	6.56	29
+Colwyn Bay	Wales, United Kingdom	53.295	-3.727	29	Q527467
+Cocula	Jalisco, Mexico	20.365	-103.822	29	Q20241676
+Seonghwan	Chungcheongnam-do, South Korea	36.916	127.131	29	Q27267410	Seikan-ri
+Codajás	Amazonas, Brazil	-3.837	-62.057	29	Q22056227	Codajáz
+Consett	England, United Kingdom	54.854	-1.832	29	Q2080364
+Gorai	Maharashtra, India	19.25	72.783	29	Q4932603	Corai
+Selçuk	İzmir Province, Turkey	37.951	27.368	29	Q876176
+Senftenberg	Brandenburg, Germany	51.525	14.002	29
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469
+Senhora da Hora	Porto, Portugal	41.186	-8.652	29	Q2117134
+Sumiyoshi	Shizuoka, Japan	34.75	138.25	29
+Sueca	Valencia, Spain	39.203	-0.311	29	Q23979400
+Coromandel	Minas Gerais, Brazil	-18.473	-47.2	29	Q22044195
+Zighout Youcef	Constantine, Algeria	36.533	6.712	29	Q166370	Condé-Smendou
+Ain el Hadjel	M'Sila, Algeria	35.67	3.882	29	Q1649776	Selamate
+Köthen	Saxony-Anhalt, Germany	51.752	11.971	29	Q49277802	Cöthen
+Sens	Bourgogne-Franche-Comté, France	48.197	3.283	29	Q212420
+Sue	Fukuoka, Japan	33.591	130.504	29
+Kopargo	Donga, Benin	9.841	1.542	29		Copargo
+Suryampalaiyam	Tamil Nadu, India	11.404	77.712	29
+El Copey	Cesar Department, Colombia	10.15	-73.961	29	Q23730078	Copei|Corregimiento El Copey
+Sept-Îles	Quebec, Canada	50.2	-66.382	29	Q141699
+Zlatopil	Kharkiv, Ukraine	49.376	36.218	29	Q889579	Лихачёво|Лихачеве
+Sequeira	Guarda, Portugal	40.554	-7.226	29	Q49367383
+Sumpango	Sacatepéquez, Guatemala	14.646	-90.734	28	Q25174948
+Courtenay	British Columbia, Canada	49.687	-124.994	28	Q1017477
+Conceição das Alagoas	Minas Gerais, Brazil	-19.915	-48.388	28	Q22046313
+Segrate	Lombardy, Italy	45.492	9.298	28	Q30030553
+Sujanpur	Punjab, India	32.316	75.607	28
+SeaTac	Washington, United States	47.448	-122.292	28	Q985072
+Cocal	Piauí, Brazil	-3.472	-41.557	28	Q22024362
+Suisun	California, United States	38.238	-122.04	28	Q204087
+Lipkovo	North Macedonia	42.157	21.586	28	Q3044293	Липково
+Conchal	São Paulo, Brazil	-22.33	-47.172	28	Q22046322
+Sungai Dua	Penang, Malaysia	5.443	100.43	28
+Cornelius	North Carolina, United States	35.487	-80.86	28	Q2028004
+Gölbaşı	Adıyaman Province, Turkey	37.784	37.637	28	Q519859	Serê Golan|Sergol
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	כפר קסם
+Mirandópolis	São Paulo, Brazil	-21.134	-51.102	28	Q22064650	Comandante Arbues
+Sulur	Tamil Nadu, India	11.024	77.126	28	Q2716112
+Kofele	Oromiya, Ethiopia	7.067	38.783	28	Q934205	Cofole
+Seguin	Texas, United States	29.569	-97.965	28	Q975549
+Sisak	Sisak-Moslavina, Croatia	45.466	16.377	28	Q49280775	Segesta
+Sunbury-on-Thames	England, United Kingdom	51.404	-0.418	28	Q2194010	Sunbury
+Sundern	North Rhine-Westphalia, Germany	51.328	8.004	28	Q33499550
+Contla	Tlaxcala, Mexico	19.329	-98.166	28	Q5165559
+Selm	North Rhine-Westphalia, Germany	51.697	7.468	28	Q32298755
+Conceição da Barra	Espírito Santo, Brazil	-18.593	-39.732	27	Q22046311
+Sestao	Basque Country, Spain	43.31	-3.007	27	Q24016787
+Sŏnbong	Rason, North Korea	42.351	130.383	27	Q1149302	Seonbong
+Corrente	Piauí, Brazil	-10.443	-45.162	27
+Sebeş	Alba County, Romania	45.956	23.571	27	Q16898028
+Conception Bay South	Newfoundland and Labrador, Canada	47.5	-52.998	27	Q1123842
+Zeya	Amur Oblast, Russia	53.736	127.256	27	Q139867	Seja
+Nur	Mazandaran, Iran	36.572	52.015	27	Q1553458	Sūlehdeh|Sūldeh
+Semirom	Isfahan, Iran	31.417	51.567	27	Q26879172
+Sungai Besar	Selangor, Malaysia	3.675	100.987	27	Q2318761
+Shenkottai	Tamil Nadu, India	8.977	77.246	27	Q2674690	Sumaitheerthapuram
+Pedro Betancourt	Matanzas Province, Cuba	22.728	-81.289	27	Q23792307	Corral Falso
+Coração de Maria	Bahia, Brazil	-12.233	-38.75	27	Q22044172
+Sé	Mono, Benin	6.511	1.828	27~
+Cobija	Pando, Bolivia	-11.027	-68.769	27	Q34995	Cobila|Cobya
+Superior	Wisconsin, United States	46.721	-92.104	27	Q984577
+Supía	Caldas Department, Colombia	5.452	-75.651	27	Q23681967
+Ségbana	Alibori, Benin	10.928	3.694	26	Q2202003
+Ad Dujayl	Salah ad Din, Iraq	33.847	44.234	26	Q988430	Sumeikeh|Sumekche|Summeicha|Sumaīka|Sumaikcheh|Sumaichah|Sumeicha|Suneiki|Sumaicha|Sumaykah
+Comiso	Sicily, Italy	36.949	14.607	26	Q30025002
+Colomadu	Central Java, Indonesia	-7.533	110.75	26	Q24982613
+Semiluki	Voronezh Oblast, Russia	51.682	39.03	26	Q105520
+Susaki	Kochi, Japan	33.395	133.291	26	Q49368556
+Congleton	England, United Kingdom	53.163	-2.213	26	Q1125738
+Sutrapada	Gujarat, India	20.844	70.483	26	Q2775790	Sutrāpēra|Sutrāpāra
+Bandar Sri Sendayan	Negeri Sembilan, Malaysia	2.674	101.872	26		Sendayan
+Colon	Buenos Aires, Argentina	-33.897	-61.099	26~	Q692762
+Sungai Udang	Melaka, Malaysia	2.269	102.143	26	Q2253266
+Costa Rica	Mato Grosso do Sul, Brazil	-18.544	-53.129	26~
+Conde	Bahia, Brazil	-11.814	-37.611	26	Q22046331
+Toyo	Tokyo, Japan	35.67	139.815	26		Susakibentenchō
+Semboku	Akita, Japan	39.709	140.747	26
+Suitland	Maryland, United States	38.849	-76.924	26	Q3886817
+Suşehri	Sivas, Turkey	40.16	38.084	26	Q1004566	Suşehiri
+Severobaykal'sk	Buryatiya Republic, Russia	55.638	109.327	26	Q193662
+Coleraine	Northern Ireland, United Kingdom	55.133	-6.667	26	Q1108185
+Sepuka	Singida, Tanzania	-4.75	34.533	26	Q13124872
+Concepcion Ibaba	Calabarzon, Philippines	13.923	121.461	26	Q31550988
+Coulsdon	England, United Kingdom	51.32	-0.141	26	Q2463831
+Subaykhan	Deir ez-Zor, Syria	34.853	40.6	26	Q12219781
+Colonelganj	Uttar Pradesh, India	27.134	81.699	26	Q1193537
+SS2	Kuala Lumpur, Malaysia	3.12	101.622	26		Sungai Way-Subang 2
+Sendafa	Oromiya, Ethiopia	9.152	39.023	26	Q3478522	Sendefà
+Colleyville	Texas, United States	32.881	-97.155	25	Q974075	Coleysville
+Senador Pompeu	Ceará, Brazil	-5.588	-39.372	25	Q22014109
+Coração de Jesus	Minas Gerais, Brazil	-16.685	-44.365	25	Q22044171
+Coloncito	Táchira, Venezuela	8.326	-72.087	25	Q2984186
+Sundarnagar	Himachal Pradesh, India	31.535	76.905	25	Q972593	Sundar Nagar
+Ibra'	Northeastern Governorate, Oman	22.691	58.533	25		Sufālat Ibrā’
+Surif City	West Bank, Palestinian Territory	31.651	35.064	25	Q2898863	Şūrīf
+Coudekerque-Branche	Hauts-de-France, France	51.023	2.394	25	Q243851	Coudekerque|Couderkerque-Branche
+Coihueco	Ñuble, Chile	-36.628	-71.831	25	Q23649433
+Ban Xénô	Savannakhet Province, Laos	16.676	104.988	25		Seno
+Ishii	Tokushima, Japan	34.068	134.442	25	Q1205943	石井|石井町
+Athens	Ohio, United States	39.329	-82.101	25	Q755420	Coates Ferry
+Bridgeton	New Jersey, United States	39.427	-75.234	25	Q913887	Cohansey Bridge
+Siwah	Matruh, Egypt	29.203	25.52	25	Q2008735	Sekhetam
+Sucy-en-Brie	Île-de-France, France	48.769	2.535	25		Sucy
+Conde	Paraíba, Brazil	-7.26	-34.907	25	Q22015118
+Seririt	Bali, Indonesia	-8.193	114.939	25	Q2297206
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Şela
+Gar	Tibet, China	32.501	80.098	25	Q2279283	Senge Juweihui
+Cobly	Atakora, Benin	10.492	1	25
+Costa Rica	Sinaloa, Mexico	24.591	-107.39	25~	Q4559688
+Selby	England, United Kingdom	53.783	-1.067	25	Q527846
+Susurluk	Balıkesir, Turkey	39.914	28.158	25	Q1023133	Susugurlu|Susughirli|Susığırlık
+Coronado	California, United States	32.686	-117.183	25	Q828753
+Sarandi	Rio Grande do Sul, Brazil	-27.944	-52.923	25	Q22032730	Colonia Sarandy
+Collinsville	Illinois, United States	38.67	-89.985	25	Q577845
+Las Heras	Santa Cruz, Argentina	-46.541	-68.932	25	Q2204862	Colonia Las Heras
+Seal Beach	California, United States	33.741	-118.105	25	Q593039
+Sevlievo	Gabrovo, Bulgaria	43.023	25.104	25	Q326312	Sevelijevo|Selvi|Sevlijevo|Seljvi|Sewliewo
+Sun City West	Arizona, United States	33.662	-112.341	25	Q1024100
+Cordeirópolis	São Paulo, Brazil	-22.482	-47.457	25	Q22064790	Cordeiros
+Coronel Brandsen	Buenos Aires, Argentina	-35.168	-58.237	24	Q3287314	Colonel Brandsen
+Šumperk	Olomouc Region, Czechia	49.965	16.971	24	Q392692
+Selma	California, United States	36.571	-119.612	24	Q983593
+Coral Terrace	Florida, United States	25.746	-80.305	24	Q2464051
+Kamojimacho-jogejima	Tokushima, Japan	34.068	134.35	24	Q28689595	カモジマチョウジョウゲジマ
+Semyonov	Nizhny Novgorod Oblast, Russia	56.788	44.496	24	Q193936	Semenowo|Semenow|Semënov
+Pasadena	Maryland, United States	39.119	-76.571	24	Q755602	Summit Knoll
+Columbine	Colorado, United States	39.588	-105.069	24	Q1112702
+Songgang	Guangdong, China	22.779	113.845	24	Q11104401	Sung-kang
+Colonia Caroya	Cordoba, Argentina	-31.022	-64.062	24
+Searcy	Arkansas, United States	35.251	-91.736	24	Q79709
+Colorado	Paraná, Brazil	-22.837	-51.973	24~	Q22064274
+Suryaraopeta	Andhra Pradesh, India	17	82.223	24
+As Sulayyil	Riyadh Region, Saudi Arabia	20.461	45.578	24	Q97291345	Sulaiyil
+Summerlin South	Nevada, United States	36.117	-115.33	24	Q1112096	Summerlin
+Qifţ	Qena, Egypt	25.998	32.818	24	Q935454	Coptos
+Sebastian	Florida, United States	27.816	-80.471	24	Q986174
+Setakamachi-takayanagi	Fukuoka, Japan	33.149	130.465	24	Q2274632	Sedaka|Setaka
+Corsicana	Texas, United States	32.095	-96.469	24	Q939602
+Sudbury	England, United Kingdom	52.039	0.731	24	Q1021319
+Sbeitla	Kasserine Governorate, Tunisia	35.232	9.123	24	Q6471038	Suffetula|Subayţilah|Sufetula
+Gonubie	Eastern Cape, South Africa	-32.944	28.015	24	Q5582119	Conubie Mouth
+Comăneşti	Bacău County, Romania	46.421	26.436	24	Q16898109
+Sèvres	Île-de-France, France	48.823	2.218	24	Q206493
+Lensk	Sakha, Russia	60.724	114.934	24	Q157493	Лиэнскэй
+Comonfort	Guanajuato, Mexico	20.72	-100.761	24	Q2651278
+Bishopbriggs	Scotland, United Kingdom	55.907	-4.219	24	Q866347	Coille Dobhair
+Semi	Ouémé, Benin	6.367	2.617	24		Sèmè
+Semikarakorsk	Rostov, Russia	47.517	40.808	24	Q193941	Semikarakovskaya
+Juan José Ríos	Sinaloa, Mexico	25.757	-108.824	24	Q13986486	Colonia Juan José Rios
+Selouane	Oriental, Morocco	35.073	-2.942	24	Q280853
+Seriate	Lombardy, Italy	45.685	9.725	24	Q30030603
+El Cerrito	California, United States	37.916	-122.312	24	Q996569	County Line
+Santa Cruz de El Seibo	El Seíbo, Dominican Republic	18.765	-69.04	24	Q23774625	Seibo|Seybo
+Corinto	Minas Gerais, Brazil	-18.381	-44.456	24	Q22044187	Corintho
+Al Kiswah	Rif-dimashq, Syria	33.358	36.242	24	Q2915767	كسوة
+Copertino	Apulia, Italy	40.268	18.054	23	Q30025066
+Sevilimedu	Tamil Nadu, India	12.808	79.686	23
+Collipulli	Araucania, Chile	-37.955	-72.434	23	Q23660267
+Shurugwi	Midlands Province, Zimbabwe	-19.67	30.006	23	Q1188217	Selukwe
+Selargius	Sardinia, Italy	39.258	9.163	23	Q30030556
+Sete Rios	Lisbon, Portugal	38.741	-9.161	23
+Coreaú	Ceará, Brazil	-3.551	-40.657	23	Q22024513
+Senador Guiomard	Acre, Brazil	-10.15	-67.737	23	Q22060406
+Colachel	Tamil Nadu, India	8.179	77.258	23	Q727731
+Tatsuno-kita	Nara, Japan	34.597	135.693	23		立野北
+Sisophon	Banteay Meanchey, Cambodia	13.586	102.974	23	Q855717	Sesopone|Serei Saophoan
+Sucre	Sucre Department, Colombia	8.811	-74.721	23~	Q23681949
+Columbus	Mississippi, United States	33.496	-88.427	23	Q985648
+Conceição do Mato Dentro	Minas Gerais, Brazil	-19.037	-43.425	23	Q22046318
+Seondha	Madhya Pradesh, India	26.154	78.781	23	Q2546462	Seora
+Cooper's Camp	West Bengal, India	23.166	88.589	23
+Sehnde	Lower Saxony, Germany	52.314	9.968	23	Q32298241
+Sechura	Piura, Peru	-5.557	-80.822	23	Q3236446
+Copiague	New York, United States	40.681	-73.4	23	Q3452286
+Safwan	Basra, Iraq	30.116	47.716	23	Q2669409	Sufwan
+Comrat	Gagauzia, Moldova	46.295	28.657	23	Q241122
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	फूलपुर|ફૂલપુર
+Severskaya	Krasnodar Krai, Russia	44.854	38.679	23	Q984411	Sewerskaja
+Columbus	Nebraska, United States	41.43	-97.368	23	Q932391
+Kafr Kanna	Northern, Israel	32.747	35.342	23	Q2633158	כפר כנא
+Sühbaatar	Selenge Province, Mongolia	50.231	106.208	23~	Q46319	Sühe Baatar|Sühe Batar|Sükhbaatar|Sukhe-Bator|Sukhe Batur|Suehbaatar
+Seveso	Lombardy, Italy	45.647	9.143	23	Q30030688
+Kampot	Cambodia	10.61	104.181	23	Q876549	Compong Baï
+Conversano	Apulia, Italy	40.968	17.113	23	Q30025062
+San Miguel Coatlinchán	México, Mexico	19.451	-98.874	23	Q20146893	Coatlinchán
+Seaford	England, United Kingdom	50.771	0.103	23	Q1640242
+Kampung Sedenak	Johor, Malaysia	1.711	103.528	23		Sedenak Village|Sedenak
+Cottage Lake	Washington, United States	47.744	-122.077	22	Q1502643
+Corcoran	California, United States	36.098	-119.56	22	Q913487
+Cosoleacaque	Veracruz, Mexico	17.999	-94.636	22	Q20135029
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	Comorin
+Senapparetti	Tamil Nadu, India	10.963	78.113	22		Senapiratti
+Conil de la Frontera	Andalusia, Spain	36.277	-6.088	22	Q24011947	Conil
+Cenon	New Aquitaine, France	44.856	-0.534	22	Q1053472	Senon
+Seaham	England, United Kingdom	54.839	-1.346	22	Q2345990
+Sergach	Nizhny Novgorod Oblast, Russia	55.528	45.457	22	Q194030
+Combs-la-Ville	Île-de-France, France	48.665	2.57	22	Q275375	Combs
+Suket	Rajasthan, India	24.646	76.042	22	Q2718626	Suke
+Coswig	Saxony, Germany	51.132	13.583	22	Q8693
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		หาดกมลา
+Setti Fatma	Marrakesh-Safi, Morocco	31.225	-7.678	22	Q7616121	Sette Fatna|Setti Fadma
+Senden	Bavaria, Germany	48.324	10.044	22
+Kafr Manda	Northern, Israel	32.811	35.261	22	Q2915534	כפר מנדא
+Sunny Isles Beach	Florida, United States	25.951	-80.123	22	Q2151584	Sunny Isles
+Summit	New Jersey, United States	40.716	-74.365	22	Q1000642
+Kalispell	Montana, United States	48.196	-114.313	22	Q853175	Collapsetown
+Fécamp	Normandy, France	49.758	0.375	22	Q269732	Sècamp
+Converse	Texas, United States	29.518	-98.316	22	Q982028
+Cormeilles-en-Parisis	Île-de-France, France	48.971	2.205	22	Q841957	Cormeilles
+Koksijde	Flanders, Belgium	51.116	2.638	22	Q15071298	Coxyde
+Serro	Minas Gerais, Brazil	-18.605	-43.379	22	Q22032865
+Seesen	Lower Saxony, Germany	51.891	10.178	22	Q32297790
+Coín	Andalusia, Spain	36.659	-4.756	22	Q24012608
+Linevo	Novosibirsk Oblast, Russia	54.459	83.376	22	Q1826775	Линёво
+Collingwood	Ontario, Canada	44.483	-80.216	22	Q3501912
+Conceição de Macabu	Rio de Janeiro, Brazil	-22.085	-41.868	22
+Lake Sebu	Soccsksargen, Philippines	6.225	124.71	22	Q31515335	Sebu
+Shendurjana	Maharashtra, India	21.525	78.284	22		Sendurjana
+Sugar Hill	Georgia, United States	34.106	-84.034	22	Q960986
+Surajgarh	Rajasthan, India	28.31	75.733	22	Q1818140
+Coronel Pringles	Buenos Aires, Argentina	-37.986	-61.35	22	Q585345
+Suai	Cova Lima, Timor Leste	-9.313	125.256	22	Q582712
+Selydove	Donetsk, Ukraine	48.147	37.302	22	Q951436	Selidovka|Selidovo|Sełydowe
+Sedalia	Missouri, United States	38.704	-93.228	22	Q966486	Seoville
+Cordeiro	Rio de Janeiro, Brazil	-22.029	-42.361	21	Q22044183
+Madre de Deus	Bahia, Brazil	-12.741	-38.621	21	Q22040595	Suape
+Concarneau	Brittany, France	47.875	-3.919	21	Q17393
+Sugita	Kanagawa, Japan	35.376	139.617	21
+Sire	Oromiya, Ethiopia	8.317	39.483	21	Q7530068	Serē|Seri
+Seligenstadt	Hesse, Germany	50.043	8.974	21
+Conda	Kwanza Sul, Angola	-11.109	14.336	21
+Conda	Idaho, United States	42.728	-111.532	21	Q5159128
+Siqueira Campos	Paraná, Brazil	-23.689	-49.834	21	Q22032917	Colonia Mineira
+Cowes	England, United Kingdom	50.763	-1.298	21	Q587996
+Serchhip	Mizoram, India	23.293	92.847	21	Q2726292
+Sasmuan	Central Luzon, Philippines	14.944	120.623	21	Q55734	Sexmoan
+Zemst	Flanders, Belgium	50.983	4.461	21	Q31596500	Sempst
+Sulmona	Abruzzo, Italy	42.049	13.926	21	Q30030961	Sulmo
+Kuseifa	Southern, Israel	31.245	35.093	21		كسيفة‎
+Kafr Qari‘	Haifa, Israel	32.505	35.052	21	Q1721086	כפר קרע
+Suvorov	Tula Oblast, Russia	54.122	36.497	21	Q196501
+Conway	South Carolina, United States	33.836	-79.048	21	Q659823
+Corinth	Texas, United States	33.154	-97.065	21	Q974334
+Contamana	Loreto, Peru	-7.333	-75.017	21	Q3317773	Contamena
+Senanga	Western Province, Zambia	-16.117	23.267	21	Q569090
+Cognac	New Aquitaine, France	45.696	-0.329	21	Q285	Conhac
+Conselheiro Pena	Minas Gerais, Brazil	-19.172	-41.472	21	Q22046359
+Conceição da Feira	Bahia, Brazil	-12.506	-38.999	21	Q22046312
+Šuto Orizare	Grad Skopje, North Macedonia	42.04	21.425	21
+Cockeysville	Maryland, United States	39.481	-76.644	21	Q754698
+Colleferro	Lazio, Italy	41.727	13.005	21	Q30024935
+Coligny	North West, South Africa	-26.332	26.321	21	Q2982574
+Suntu	Oromiya, Ethiopia	8.1	36.95	21	Q3100565
+Campestre	Minas Gerais, Brazil	-21.711	-46.246	21	Q22047077	Compestre
+Surovikino	Volgograd Oblast, Russia	48.61	42.857	21	Q196520
+Jenzan	Gyeongsangbuk-do, South Korea	36.241	128.298	21	Q16172711	Seonsan
+Sedan	Grand Est, France	49.702	4.94	21	Q184371
+Senago	Lombardy, Italy	45.576	9.126	21	Q30030578
+Coralville	Iowa, United States	41.676	-91.58	21	Q1913878
+Coronel Vivida	Paraná, Brazil	-25.98	-52.568	21	Q22044198
+Codlea	Brașov County, Romania	45.7	25.45	21	Q16898140
+Cocalzinho de Goiás	Goiás, Brazil	-15.794	-48.776	21
+Arbutus	Maryland, United States	39.255	-76.7	20	Q630838	Sulpher Spring
+Cota	Cundinamarca, Colombia	4.809	-74.098	20	Q23695068
+Secunda	Mpumalanga, South Africa	-26.55	29.167	20	Q2110377
+Suibara	Niigata, Japan	37.846	139.23	20	Q11548345
+Cojímar	Havana, Cuba	23.165	-82.301	20	Q1107295
+Sukhodilsk	Luhansk, Ukraine	48.351	39.726	20	Q2354470	Sukhodol’sk
+Sensuntepeque	Cabanas, El Salvador	13.876	-88.627	20	Q2335680	Sensuntepque
+Senden	North Rhine-Westphalia, Germany	51.856	7.483	20	Q32299127
+Cofradía	Cortés Department, Honduras	15.4	-88.15	20	Q3263949
+Harvey	Louisiana, United States	29.904	-90.077	20	Q2181592	Cosmopolite City
+Cuité	Paraíba, Brazil	-6.484	-36.154	20	Q22024656	Serra do Cuité
+Boca Suno	Orellana Province, Ecuador	-0.698	-77.141	20	Q23885707	Suno
+Senta	Vojvodina, Serbia	45.928	20.077	20	Q571136
+Yauco	Puerto Rico	18.035	-66.85	20	Q2798277	Coayuco
+Kontich	Flanders, Belgium	51.132	4.447	20	Q31824055	Contich
+Sebt Gzoula	Marrakesh-Safi, Morocco	32.108	-9.084	20		Sebt des Gzoula
+Galeras	Sucre Department, Colombia	9.161	-75.048	20	Q23730964	Corregimiento Nueva Granada
+Šaľa	Nitra Region, Slovakia	48.151	17.881	20	Q391361	Sellye
+Settur	Tamil Nadu, India	9.406	77.478	20		Seithur
+Quiterianópolis	Ceará, Brazil	-5.844	-40.702	20		Coutinho
+Sulphur	Louisiana, United States	30.237	-93.377	20	Q650810
+Surajpur	Chhattisgarh, India	23.213	82.868	20	Q2559270
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Sestafoni
+Colne	England, United Kingdom	53.857	-2.169	20	Q2374484
+Sekong	Xékong, Laos	15.346	106.724	20
+Senec	Bratislava Region, Slovakia	48.22	17.4	20	Q754790
+Suleswaranpatti	Tamil Nadu, India	10.639	77.008	20
+Sunagawa	Hokkaido, Japan	43.486	141.906	20	Q49368493	Sunigawa|Sunakawa
+Cornaredo	Lombardy, Italy	45.501	9.027	20	Q30025125
+Colombia	Las Tunas Province, Cuba	20.986	-77.426	20~	Q12889063
+Coconut Grove	Florida, United States	25.713	-80.257	20	Q1018680	Cocoanut Grove
+Lyman	Donetsk, Ukraine	48.99	37.808	20	Q2234641	Лиман
+Corabia	Olt, Romania	43.775	24.501	20	Q16898457
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Suermene
+Cormano	Lombardy, Italy	45.549	9.16	20	Q30025115
+Kampung Selang	Johor, Malaysia	2.35	102.876	20		Selang
+Sook Kalan	Punjab, Pakistan	32.597	74.147	20	Q19898433	Sūkh Kaiān
+Sultonobod	Andijan Region, Uzbekistan	40.765	72.976	20		Sultanabad
+Sungai Simpang	Singapore	1.438	103.827	20		Sungei Simpang Village
+Surian	Fars, Iran	30.455	53.651	20	Q888754	Sūrīyān|Sūreyān
+Surkhpur	Punjab, Pakistan	32.718	74.448	20	Q33499683	Surakhpur
+Cuemba	Bíe, Angola	-12.15	18.083	20	Q931987	Coemba
+San Juan de Urabá	Antioquia, Colombia	8.759	-76.53	20	Q23730179	Coco
+Sueyoshicho-ninokata	Kagoshima, Japan	31.65	131.017	20	Q49368420	Sueyoshi
+Johnstown	Pennsylvania, United States	40.327	-78.922	20	Q1070763	Conemaugh Town|Conemaugh
+Colfontaine	Wallonia, Belgium	50.414	3.856	20	Q31549500
+Sullya	Karnataka, India	12.561	75.387	20	Q2571896	Sulya|Sullia
+Cortlandt Manor	New York, United States	41.28	-73.872	20	Q5173351
+Filadelfia	Boquerón Department, Paraguay	-22.339	-60.032	20	Q733744	Colonia Filadelfia
+Siahkal	Gilan Province, Iran	37.153	49.871	20	Q2280675	Seyāh Kal
+Qaryat Suluq	Banghazi, Libya	31.668	20.252	20	Q36060	Sulūq
+Seddouk	Béjaïa, Algeria	36.547	4.686	20	Q2223541
+Likak	Kohgiluyeh and Boyer-Ahmad, Iran	30.895	50.093	20	Q2630625	Seh Laklak
+Selden	New York, United States	40.866	-73.036	20	Q2889137
+Selangau	Sarawak, Malaysia	2.525	112.325	20
+Cunduacán	Tabasco, Mexico	18.066	-93.173	20	Q4247181	Conduacán
+Rio Verde de Mato Grosso	Mato Grosso do Sul, Brazil	-18.918	-54.844	20	Q22034370	Coronel Galvão
+Plattsburgh	New York, United States	44.699	-73.453	20	Q998669	Sen-hah-lo-ne
+Sendamangalam	Tamil Nadu, India	11.281	78.234	20	Q2716115	Senthamangalam
+Seminyih	Selangor, Malaysia	2.948	101.847	20
+Castelo do Piauí	Piauí, Brazil	-5.322	-41.553	20	Q22024144	Costello
+Columbia Heights	Minnesota, United States	45.041	-93.263	20	Q1978865	Columbia Hts
+Suárez	Cauca Department, Colombia	2.954	-76.696	20	Q23730121
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625
+Seferihisar	İzmir Province, Turkey	38.197	26.839	20	Q2523774
+Sungai Jawi	Penang, Malaysia	5.198	100.492	20
+Selma	Alabama, United States	32.407	-87.021	20	Q79941
+Seymour	Indiana, United States	38.959	-85.89	19	Q1998315
+Piedade	Setúbal, Portugal	38.67	-9.159	19	Q49360622	Cova da Piedade
+Couëron	Pays de la Loire, France	47.215	-1.725	19	Q631274
+Shusha	Azerbaijan	39.76	46.75	19	Q158903	Şuşa|Şuşi
+Sengés	Paraná, Brazil	-24.113	-49.463	19	Q22032806
+Sulzbach-Rosenberg	Bavaria, Germany	49.501	11.746	19	Q33499358
+Senica	Trnava Region, Slovakia	48.679	17.367	19	Q750407
+El Retén	Magdalena Department, Colombia	10.611	-74.268	19	Q23732244	Corregimiento El Reten
+Corner Brook	Newfoundland and Labrador, Canada	48.95	-57.952	19	Q991363
+Sun Valley	Nevada, United States	39.596	-119.776	19	Q513757
+Sukumo	Kochi, Japan	32.933	132.733	19	Q655258
+Laksar	Uttarakhand, India	29.759	78.041	19	Q656164	sekh muanudin cisti
+Budai	Taiwan	23.378	120.162	19		布袋
+Sun City Center	Florida, United States	27.718	-82.352	19	Q2375873
+Kos	South Aegean, Greece	36.893	27.288	19	Q568212	Coo
+Sondrio	Lombardy, Italy	46.169	9.871	19	Q49280781	Sünders
+Shchigry	Kursk Oblast, Russia	51.876	36.905	19	Q146013	Suchigry
+Covington	Washington, United States	47.358	-122.122	19	Q1074503
+Corinto	Chinandega Department, Nicaragua	12.482	-87.173	19	Q31553134
+Senlis	Hauts-de-France, France	49.207	2.587	19	Q126668
+Suriyawan	Uttar Pradesh, India	25.464	82.419	19	Q2717599	Suriānwān
+Corquín	Copán Department, Honduras	14.567	-88.867	19	Q25280506	Corguin
+Siwani	Haryana, India	28.909	75.615	19	Q1115964	Sewāni
+Contenda	Paraná, Brazil	-25.679	-49.537	19
+Secaucus	New Jersey, United States	40.79	-74.057	19	Q1013249
+Sedeh Lanjan	Isfahan, Iran	32.379	51.316	19	Q81028	Sedeh
+Kyurdarmir	Kurdamir, Azerbaijan	40.343	48.156	19	Q1851063	Kjurdamir
+Sung Wong Toi	Kowloon City, Hong Kong	22.325	114.191	19		Sungwongtoi
+Cosquin	Cordoba, Argentina	-31.245	-64.466	19	Q48290
+Saratok	Sarawak, Malaysia	1.733	111.333	19	Q10818265	Seratok
+Conceição	Paraíba, Brazil	-7.562	-38.509	19
+Columbia City	Washington, United States	47.564	-122.275	19
+Melville	New York, United States	40.793	-73.415	19	Q3101080	Sun-quams
+Şemdinli	Hakkâri, Turkey	37.305	44.574	19	Q388797	Şemdinni
+Sélestat	Grand Est, France	48.262	7.449	19	Q22737
+Sarayköy	Denizli, Turkey	37.924	28.925	19	Q1639909	Seraikeui
+Cortland	New York, United States	42.601	-76.18	19	Q1380739
+Suhe	Gansu, China	34.062	105.222	19
+Montanha	Espírito Santo, Brazil	-18.127	-40.363	19	Q22038194	Comercinho de Palha
+Sierpc	Mazovia, Poland	52.857	19.669	19	Q928392	Serpts
+Cournon-d'Auvergne	Auvergne-Rhône-Alpes, France	45.741	3.196	19		Cournon
+Cocos	Bahia, Brazil	-14.184	-44.534	19
+Komárom	Komárom-Esztergom, Hungary	47.743	18.119	19	Q625154	Comorn
+Serrita	Pernambuco, Brazil	-7.933	-39.296	19
+Sunchales	Santa Fe, Argentina	-30.945	-61.56	19	Q2509609
+Sumag	Western Visayas, Philippines	10.601	122.919	19		Sum-Ag
+Compostela	Central Visayas, Philippines	10.455	124.011	19
+Suwanee	Georgia, United States	34.051	-84.071	19	Q1858545	Suwannee
+Morales	Bolívar, Colombia	8.276	-73.868	19	Q23686754	Corregimiento Morales
+Seara	Santa Catarina, Brazil	-27.149	-52.311	19
+Seputeh	Kuala Lumpur, Malaysia	3.117	101.683	19
+Saylac	Awdal, Somalia	11.354	43.473	19	Q157800	Séyla‘|Seylac|Seelaac
+Seynod	Auvergne-Rhône-Alpes, France	45.885	6.088	19	Q818981
+Serasa	Brunei-Muara, Brunei	5.018	115.058	19	Q20460361
+Phalauda	Uttar Pradesh, India	29.188	77.83	19	Q2718698	फलावदा
+Konz	Rheinland-Pfalz, Germany	49.7	6.577	19	Q32066624	Conz
+San Diego	Cesar Department, Colombia	10.334	-73.18	19	Q23730102	Corregimiento San Diego
+Santa Rosa Jáuregui	Querétaro, Mexico	20.742	-100.448	19	Q7419898	Colonia Santa Rosa de Jáuregui
+Jorat	Sumqayit, Azerbaijan	40.572	49.705	18	Q4120953	Corat
+Colina	São Paulo, Brazil	-20.713	-48.541	18		Collina
+Colomoncagua	Intibucá Department, Honduras	13.95	-88.283	18	Q25280415
+Comodoro	Mato Grosso, Brazil	-13.663	-59.786	18
+Narlıca	Hatay, Turkey	36.235	36.215	18	Q3233874	Senpiyer
+Astrea	Cesar Department, Colombia	9.498	-73.976	18	Q31843787	Corregimiento Astrea
+Sulejówek	Mazovia, Poland	52.252	21.269	18	Q953198
+Gazipaşa	Antalya, Turkey	36.269	32.318	18	Q844779	Selinti
+Seppa	Arunachal Pradesh, India	27.362	93.04	18
+Cotoca	Santa Cruz Department, Bolivia	-17.817	-63.05	18	Q1641337
+Cheranmahadevi	Tamil Nadu, India	8.675	77.57	18	Q17050556	Sermādevi
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008
+Dianshui	Chongqing, China	29.283	108.089	18	Q13715092	靛水|靛水乡
+Chivolo	Magdalena Department, Colombia	10.025	-74.623	18	Q23730054	Corregimiento Chivolo
+Sestu	Sardinia, Italy	39.298	9.092	18	Q30030673
+Sel’tso	Bryansk Oblast, Russia	53.368	34.103	18	Q193930
+Sulaco	Yoro Department, Honduras	14.917	-87.267	18	Q25269164
+Boone	North Carolina, United States	36.217	-81.675	18	Q893055	Councills Store
+Coalcomán de Vázquez Pallares	Michoacán, Mexico	18.777	-103.16	18	Q20236387	Coalcomán|Coalcomán de Matamoros
+Seminole	Florida, United States	27.84	-82.791	18	Q2155162
+Cobourg	Ontario, Canada	43.96	-78.165	18	Q1007418
+Koersel	Flanders, Belgium	51.059	5.271	18		Coursel
+Sulechów	Lubusz, Poland	52.084	15.625	18	Q457865
+Serra Preta	Bahia, Brazil	-12.16	-39.332	18
+Miracema do Tocantins	Tocantins, Brazil	-9.567	-48.392	18		Sussupara
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	หางดง
+Sanniquellie	Nimba, Liberia	7.362	-8.713	18	Q1968465	Senbui
+Major Isidoro	Alagoas, Brazil	-9.532	-36.985	18	Q22017741	Sertãosinho
+Cerro Azul	Paraná, Brazil	-24.824	-49.261	18		Serro Azul
+Colonial Heights	Virginia, United States	37.268	-77.407	18	Q501789
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798
+Colonia	New Jersey, United States	40.575	-74.302	18~	Q978569
+Santa Rosa	Salta, Argentina	-23.394	-64.425	18	Q2875302	Colonia Santa Rosa
+Kortenberg	Flanders, Belgium	50.89	4.544	18	Q21767295	Cortenberg
+Cocoa	Florida, United States	28.386	-80.742	18	Q986168
+Correntes	Pernambuco, Brazil	-9.129	-36.33	18
+‘Eyn-e Do	Khuzestan, Iran	31.346	48.601	18		Seyyed Karīm
+Colbún	Maule Region, Chile	-35.695	-71.406	18	Q23660289
+Covilha	Castelo Branco, Portugal	40.281	-7.505	18	Q34797275
+Compostela	Nayarit, Mexico	21.237	-104.901	18	Q20133103
+Settiyarpatti	Tamil Nadu, India	9.393	77.493	18
+Nueva Granada	Magdalena Department, Colombia	9.802	-74.393	17	Q23732243	Corregimiento Nueva Granada
+East Cleveland	Ohio, United States	41.533	-81.579	17	Q998878	Colamer|Collamer Station|Collamer
+Sudbury	Massachusetts, United States	42.383	-71.416	17	Q591591
+Seabrook	Maryland, United States	38.974	-76.849	17	Q936644
+Suvorovskaya	Stavropol Kray, Russia	44.19	42.66	17	Q2370099
+Cocal do Sul	Santa Catarina, Brazil	-28.599	-49.323	17	Q22046198
+Condeúba	Bahia, Brazil	-14.895	-41.969	17
+Serinhisar	Denizli, Turkey	37.581	29.266	17	Q1014103
+Perdizes	Minas Gerais, Brazil	-19.353	-47.293	17		Conceição do Araxá
+Selb	Bavaria, Germany	50.171	12.131	17	Q120798488
+Corbélia	Paraná, Brazil	-24.799	-53.307	17	Q22044176
+Condeixa-a-Nova	Coimbra, Portugal	40.113	-8.498	17	Q49282120	Condeixa
+Serra Dourada	Bahia, Brazil	-12.761	-43.95	17
+Eloy	Arizona, United States	32.756	-111.555	17	Q80072	Cotton City
+Conglin	Chongqing, China	29.03	106.97	17	Q10869315
+Porteiras	Ceará, Brazil	-7.535	-39.118	17		Conceição do Cariri
+Sumé	Paraíba, Brazil	-7.672	-36.88	17	Q22014305
+Colchester	Vermont, United States	44.544	-73.148	17	Q978718
+Coronda	Santa Fe, Argentina	-31.974	-60.919	17	Q52542	Cordona
+Sestri Levante	Liguria, Italy	44.273	9.397	17	Q30030671
+Serafina Corrêa	Rio Grande do Sul, Brazil	-28.712	-51.935	17		Serafina Correia|Serafina Torrein|Serafim Correia
+Sultanpur	Punjab, India	31.215	75.196	17	Q2545249
+Colwood	British Columbia, Canada	48.433	-123.486	17	Q1113057
+Boden	Norrbotten, Sweden	65.825	21.689	17	Q586179	Suttes
+Concord	Massachusetts, United States	42.46	-71.349	17	Q523240
+Country Club Hills	Illinois, United States	41.568	-87.72	17	Q578589
+Plavsk	Tula Oblast, Russia	53.708	37.295	17	Q179464	Sergiyevskoye
+Serinyol	Hatay, Turkey	36.361	36.214	17	Q3233881
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019
+Barra de Santo Antônio	Alagoas, Brazil	-9.405	-35.507	17	Q22027309	Coqueiral Cupe
+Cobham	England, United Kingdom	51.33	-0.411	17	Q1006990
+Suchiapa	Chiapas, Mexico	16.625	-93.099	17	Q2523090
+Sun Tin Wai	Sha Tin, Hong Kong	22.371	114.187	17
+Colle di Val d'Elsa	Tuscany, Italy	43.421	11.127	17	Q30024917	Colle Val d'Elsa
+Easton	Maryland, United States	38.774	-76.076	17	Q754306	Court House
+Sudak	Crimea, Ukraine	44.849	34.975	17	Q7830
+Suzzara	Lombardy, Italy	44.992	10.744	17
+Severo-Zadonsk	Tula Oblast, Russia	54.035	38.402	17	Q4412457
+Coalinga	California, United States	36.14	-120.36	17	Q985263	Coaling Station|Coalingo
+Seymour	Connecticut, United States	41.397	-73.076	17	Q2275932
+Coaraci	Bahia, Brazil	-14.641	-39.551	17	Q22046180
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502	Sellum
+Cohoes	New York, United States	42.774	-73.7	17	Q1380598
+Segbwema	Eastern Province, Sierra Leone	7.995	-10.95	17	Q2946720
+Cổ Lóa	Hanoi, Vietnam	21.117	105.867	17	Q798059
+Sekimachi-minami	Tokyo, Japan	35.721	139.581	17
+Cowley	England, United Kingdom	51.732	-1.206	16	Q1953777
+Seka	Bueng Kan, Thailand	17.929	103.955	16	Q28722399
+Sevierville	Tennessee, United States	35.868	-83.562	16	Q2168431	Severeville
+Sundakkampalaiyam	Tamil Nadu, India	10.567	77.214	16
+Susner	Madhya Pradesh, India	23.947	76.088	16	Q426442
+Concord	Missouri, United States	38.525	-90.357	16	Q600513
+Sertanópolis	Paraná, Brazil	-23.059	-51.036	16	Q22032872
+Seeheim-Jugenheim	Hesse, Germany	49.765	8.652	16
+Sunset	Florida, United States	25.706	-80.352	16	Q2019785
+Sulzbach	Saarland, Germany	49.299	7.057	16
+Sunnyside	Washington, United States	46.324	-120.009	16	Q1044814
+Ishinari	Saga, Japan	33.362	130.405	16		石動
+Truckee	California, United States	39.328	-120.183	16	Q506402	Coburn Station
+Momil	Córdoba, Colombia	9.238	-75.675	16	Q23730094	Corregimiento Momil
+Seseña	Castille-La Mancha, Spain	40.105	-3.698	16	Q24017276
+Cotorra	Córdoba, Colombia	9.039	-75.79	16	Q23730211	Corregimiento Cotorra
+Surkhakhi	Ingushetiya Republic, Russia	43.188	44.902	16	Q2073382	Surkhokhi
+Sudley	Virginia, United States	38.793	-77.497	16	Q1374664
+Coos Bay	Oregon, United States	43.367	-124.218	16	Q913266	Coose Bay
+San Vicente	Central Luzon, Philippines	15.292	120.655	16	Q31508678	Cobra
+Sukhinichi	Kaluga Oblast, Russia	54.1	35.343	16	Q196526	Suchinitschi
+Sulphur Springs	Texas, United States	33.138	-95.601	16	Q978175
+Concordia	Antioquia, Colombia	6.046	-75.907	16	Q23694941
+Sezze	Lazio, Italy	41.5	13.062	16	Q30030691
+Siuna	North Caribbean Coast, Nicaragua	13.733	-84.777	16	Q21053615	Suina
+Country Walk	Florida, United States	25.634	-80.432	16	Q2464065
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Cocin-Əvla|Cocin-Əvl|Cocin-Evl|Cocin-Jurt|Çoçi-Yurt
+Cordenons	Friuli Venezia Giulia, Italy	45.984	12.7	16	Q30025087	Cordenona
+Corvera de Asturias	Asturias, Spain	43.536	-5.889	16	Q6046174	Corvera
+Colônia Leopoldina	Pernambuco, Brazil	-8.916	-35.724	16	Q22024413
+Sunland Park	New Mexico, United States	31.797	-106.58	16	Q1002908
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ओडलगुरी
+Conisbrough	England, United Kingdom	53.482	-1.232	16	Q2734822	Conisborough
+Senirkent	Isparta, Turkey	38.104	30.549	16	Q1937212	Senikent
+Seagoville	Texas, United States	32.64	-96.538	16	Q976464
+Conyers	Georgia, United States	33.668	-84.018	16	Q985304
+Port Washington	New York, United States	40.826	-73.698	16	Q1399190	Cow Bay
+Sunel	Rajasthan, India	24.371	75.957	16	Q7639941
+Conceição do Almeida	Bahia, Brazil	-12.779	-39.17	16	Q22046315
+Santa Lucía	Atlántico, Colombia	10.324	-74.96	16	Q23730171	Corregimiento Santa Lucia
+Correia Pinto	Santa Catarina, Brazil	-27.585	-50.361	16	Q22044213	Correa Pinto
+Coronel João Sá	Bahia, Brazil	-10.284	-37.926	16
+Coelemu	Ñuble, Chile	-36.487	-72.703	16	Q17625650
+Semender	Dagestan, Russia	42.986	47.404	16
+Sumidouro	Rio de Janeiro, Brazil	-22.05	-42.675	16
+Colorado do Oeste	Rondônia, Brazil	-13.117	-60.542	16
+Correggio	Emilia-Romagna, Italy	44.767	10.783	16	Q33669484	Coreggio
+Colonia Wanda	Misiones, Argentina	-25.973	-54.563	16	Q3115808
+Dom Feliciano	Rio Grande do Sul, Brazil	-30.704	-52.108	15		Colonia São Feliciano
+Setauket-East Setauket	New York, United States	40.931	-73.102	15	Q996014
+Blackwood	Wales, United Kingdom	51.668	-3.208	15	Q880986	Coed-duon
+Wangjia	Chongqing, China	29.767	106.698	15		王家
+Condado	Pernambuco, Brazil	-7.586	-35.106	15	Q22024467
+Coremas	Paraíba, Brazil	-7.014	-37.946	15	Q22024515
+Seen (Kreis 3)	Zurich, Switzerland	47.476	8.77	15	Q2265422
+Siemiatycze	Podlasie, Poland	52.427	22.862	15	Q218980	Semyatichi
+Seoni Chhapara	Madhya Pradesh, India	22.394	79.542	15
+Suzun	Novosibirsk Oblast, Russia	53.785	82.316	15	Q916728
+Gomboussougou	Centre-Sud, Burkina Faso	11.426	-0.773	15		Comboussougou
+Seaford	New York, United States	40.666	-73.488	15	Q3451999
+Sucre	Manabí, Ecuador	-1.28	-80.418	15~	Q7633158
+Coulommiers	Île-de-France, France	48.815	3.085	15	Q251731
+Corupá	Santa Catarina, Brazil	-26.425	-49.243	15	Q22063944
+Coscomatepec de Bravo	Veracruz, Mexico	19.073	-97.047	15	Q5789868	Coseo Matepec|Coscomatepec
+Susanville	California, United States	40.416	-120.653	15	Q629584
+Conchas	São Paulo, Brazil	-23.015	-48.011	15	Q22081057
+Sereď	Trnava Region, Slovakia	48.291	17.733	15	Q429676	Sereg
+Mahabalipuram	Tamil Nadu, India	12.621	80.193	15	Q208000	Seven Pagodas
+Tetla	Tlaxcala, Mexico	19.442	-98.103	15	Q20224871	Sección Primera Santiago Tetla
+Sultan Pur	Delhi, India	28.496	77.161	15
+Seven Oaks	South Carolina, United States	34.049	-81.146	15	Q2776537
+Corigliano Scalo	Calabria, Italy	39.627	16.514	15	Q18429714
+Kozan	Hiroshima, Japan	34.583	133.05	15		Sera
+Sorada	Odisha, India	19.761	84.43	15	Q2545590	Surada
+Setsan	Yangon, Myanmar	16.81	96.114	15
+Coishco	Ancash, Peru	-9.023	-78.616	15	Q13190527	Coisco|Coshco
+Capela	Alagoas, Brazil	-9.408	-36.074	15	Q22023842	Conceição do Paraíba
+Sumbal	Jammu and Kashmir, India	34.231	74.647	15	Q3976899
+Suluktu	Batken, Kyrgyzstan	39.937	69.568	15	Q2357921	Sulyukta|Seluka|Selukta
+Suffolk Downs Station	Massachusetts, United States	42.39	-70.998	15	Q122542378
+Sur Bahir	West Bank, Palestinian Territory	31.737	35.233	15		Sūr Bāhit
+Suhagi	Madhya Pradesh, India	23.221	79.957	15
+Sendarappatti	Tamil Nadu, India	11.437	78.521	14		Sentharapatti
+Saraikela	Jharkhand, India	22.7	85.931	14	Q2575928	Seraikella
+Simaria	Madhya Pradesh, India	24.795	81.152	14	Q2720724	Semaria
+Sukma	Chhattisgarh, India	18.327	81.626	14
+Soalkuchi	Assam, India	26.168	91.571	14	Q249311	Sualkuchi|Suwālakuchi
+Suwasra	Madhya Pradesh, India	24.07	75.652	13
+Sukhpar	Gujarat, India	23.216	69.609	13
+Suchindram	Tamil Nadu, India	8.154	77.467	13	Q2548004
+Serula	Goa, India	15.548	73.843	13	Q282424
+Sembedu	Tamil Nadu, India	13.13	79.563	13
+Sirappalli	Tamil Nadu, India	11.454	78.245	12		Seerapalli
+Ghogha	Gujarat, India	21.688	72.276	12	Q1707463	Cogna
+Colva	Goa, India	15.28	73.923	12	Q3440760
+Sevugampatti	Tamil Nadu, India	10.199	77.805	12
+Orchha	Madhya Pradesh, India	25.352	78.64	12	Q201631	ওড়ছা
+Sevur	Tamil Nadu, India	12.955	78.853	11
+Suthalia	Madhya Pradesh, India	23.996	77.14	11
+Surappattu	Tamil Nadu, India	13.143	80.192	10
+Sukhpur Solhani	Bihar, India	26.064	86.544	10	Q7635826	Sukhpur
+Sultanpur	Madhya Pradesh, India	23.138	77.934	10	Q3976891
+Shivrinarayan	Chhattisgarh, India	21.721	82.593	9.7	Q2734545	Seorinaryan|Seorīnārāyan
+Sulibele	Karnataka, India	13.184	77.801	9.6	Q7636252
+Sufipind	Punjab, India	31.277	75.639	9.4
+Cortalim	Goa, India	15.402	73.909	9.1	Q5173213	Cortolim
+Senur	Tamil Nadu, India	12.947	79.107	9.1
+Odugathur	Tamil Nadu, India	12.768	78.883	9.0	Q2716972	ओडुगतूर
+Phulpur	Azamgarh, Uttar Pradesh, India	26.078	82.876	8.9	Q1925389	फूलपुर
+Sethiyathope	Tamil Nadu, India	11.437	79.543	8.8		Sethiathoppu
+Sultanpur	Maharashtra, India	20.087	76.519	8.7
+Sultanpur	Uttarakhand, India	29.755	78.11	8.5	Q26780047
+Sundarapandiyam	Tamil Nadu, India	9.613	77.674	8.5
+Sulebhavi	Karnataka, India	15.896	74.655	8.5
+Semmipalaiyam	Tamil Nadu, India	11.009	77.236	8.4
+Sorala	Odisha, India	19.131	84.751	8.3		Surala
+Seer Hamdan	Jammu and Kashmir, India	33.789	75.243	8.2
+Covelong	Tamil Nadu, India	12.787	80.251	8.1	Q4991956
+Suvani	Odisha, India	19.133	84.715	8.0
+Tira Sujanpur	Himachal Pradesh, India	31.834	76.505	7.9	Q592107	Sujanpur Tira
+Sewai	Jharkhand, India	23.618	85.678	7.9
+Sedaikavundanur	Tamil Nadu, India	11.64	78.181	7.8
+Seethanagaram	Andhra Pradesh, India	17.177	81.692	7.8	Q3420857
+Settithangal	Tamil Nadu, India	12.957	79.337	7.8
+Sembianallur	Tamil Nadu, India	11.177	77.241	7.6
+Koonimedu	Tamil Nadu, India	12.085	79.889	7.5		Conimere|Coonimode|Congi-medu|Congimer
+Sunari Kalan	Haryana, India	28.861	76.569	7.5
+Sunderbani	Jammu and Kashmir, India	33.048	74.488	6.9
+Semarwara	Rajasthan, India	23.567	73.743	6.9		Seemalwara
+Surankot	Jammu and Kashmir, India	33.627	74.275	6.7
+Selamba	Gujarat, India	21.518	73.822	6.7
+Sabathu	Himachal Pradesh, India	30.975	76.991	6.7	Q514228	Subathu
+Selattanpatti	Tamil Nadu, India	11.663	78.095	6.7		Selathampatti
+Corlim	Goa, India	15.496	73.934	6.6
+Surgana	Maharashtra, India	20.56	73.637	6.6	Q2341453
+Seota	Jharkhand, India	23.668	85.521	6.6
+Supaul	Samastipur, Bihar, India	25.825	85.851	6.4
+Sunakhala	Odisha, India	20.167	85.332	6.3		Sunakhalla
+Colovale	Goa, India	15.635	73.824	5.7	Q939521	Colvale
+Shuganu	Manipur, India	24.295	93.874	5.1		Sugnu
+Survepalle Bit ? II	Andhra Pradesh, India	14.269	79.962	5.1
+Subulia	Odisha, India	20.896	84.169	5.1	Q7630726	Subalaya
+Sengmai	Manipur, India	24.946	93.881	5.1		Sekmai Bazar

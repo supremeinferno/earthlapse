@@ -1,0 +1,190 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	广州
+Nanning	Guangxi, China	22.817	108.317	5977	Q179608	南寧
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	Үрүмчи
+Haikou	Hainan, China	20.034	110.347	3002	Q189823	海口市|海口
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	إمارة الشارقة
+Erbil	Iraq	36.191	44.009	1613	Q132754	إربيل
+Isfahan	Iran	32.652	51.675	1547	Q42053	اصفهان
+N'Djamena	Chad	12.107	15.044	1360	Q3659	إنجامينا
+Amritsar	Punjab, India	31.622	74.875	1159	Q48403	امرتسر|ᱟᱢᱨᱤᱛᱥᱚᱨ
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	إلٰه‌آباد
+Jerusalem	Israel	31.769	35.216	972	Q1218	إيلياء
+Odesa	Ukraine	46.486	30.744	907	Q1874	Південна Пальміра|Південна столиця
+Ibb	Ibb Governorate, Yemen	13.967	44.183	772	Q99648	إب
+Amravati	Maharashtra, India	20.933	77.75	647	Q269899	امراوتی
+Herat	Afghanistan	34.348	62.2	574	Q45313	هرات
+Irbid	Jordan	32.556	35.85	569	Q194165	إربد
+Tuen Mun	Hong Kong	22.392	113.972	508	Q1758751	屯门
+Hargeisa	Woqooyi Galbeed, Somalia	9.56	44.065	478	Q168652	هرجيسة
+Gaya	Bihar, India	24.797	85.004	474	Q251329	गया|ഗയ|গয়া|ગયા|ಗಯಾ|ଗୟା|గయ
+Ambattur	Tamil Nadu, India	13.098	80.162	466	Q456737	امبتور
+Esna	Qena, Egypt	25.293	32.554	463	Q626031	إسنا
+Bắc Giang	Bac Ninh, Vietnam	21.273	106.195	450	Q36736	北江市
+Otsu	Shiga, Japan	35	135.867	345	Q202907	大津市|大津
+Imphal	Manipur, India	24.808	93.944	277	Q208097	امفال
+Ambarnath	Maharashtra, India	19.2	73.167	253	Q584008	امبرناتھ
+Yishun New Town	Singapore	1.433	103.831	229	Q8053844	யீசூன் புதிய நகரம்
+Wuhai	Inner Mongolia, China	39.684	106.816	218	Q570768	海勃湾
+Gilgit	Gilgit-Baltistan, Pakistan	35.919	74.312	217	Q609024	ਗਿਲਗਿਟ
+Lijiang	Yunnan, China	26.869	100.221	211	Q205914	麗江
+Oxnard	California, United States	34.197	-119.177	207	Q209338
+Iringa	Tanzania	-7.767	35.7	202	Q735609	إيرينغا
+Zlatoust	Chelyabinsk, Russia	55.172	59.655	191	Q140087	Златоуст
+Idku	Beheira, Egypt	31.307	30.298	177	Q2988951	إدكو
+Amroha	Uttar Pradesh, India	28.903	78.47	176	Q584515	امروہہ
+Nishio	Aichi, Japan	34.867	137.05	170	Q317844	西尾市|西尾
+Oxford	England, United Kingdom	51.752	-1.256	162	Q34217
+Umarkot	Sindh, Pakistan	25.363	69.742	145	Q2625910	امرڪوٽ
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517	دِژ شاهپور
+Ajdabiya	Al Wahat, Libya	30.755	20.226	132	Q202991	إجدابيا
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330	এতাহ
+Idlib	Syria	35.931	36.634	129	Q504657	إدلب
+Pinsk	Brest, Belarus	52.122	26.067	123	Q204150	Пінск
+Ambikapur	Chhattisgarh, India	23.119	83.195	121	Q2088480	امبیکاپور
+Luodian	Shanghai, China	31.416	121.334	118	Q6704564	罗店
+Amreli	Gujarat, India	21.6	71.212	118	Q589163	امریلی
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Կումայրի|Կումրի
+Giridih	Jharkhand, India	24.186	86.309	115	Q202132	গিরিডি|गिरीडीह|गिरीडीह जिला|ગિરિડીહ|ಗಿರಿದಿಹ್|गिरिडीह|గిరిధి
+Dchira El Jihadia	Souss-Massa, Morocco	30.373	-9.548	110	Q3020034	ⴷⵛⵉⵔⴰ ⵍⵊⵉⵀⴰⴷⵉⵢⴰ
+Umm Qaşr	Basra, Iraq	30.036	47.92	108	Q842407	ام قصر
+Amaravati	Andhra Pradesh, India	16.514	80.516	103	Q19881964	امراوتی (ریاستی دارالحکومت)
+Entebbe	Central Region, Uganda	0.056	32.479	103	Q211970	إنتيبي
+Ibshaway	Faiyum, Egypt	29.359	30.681	86	Q2612130	إبشواي
+Edfu	Aswan, Egypt	24.979	32.877	80	Q239107	إدفو
+Ilioúpoli	Attica, Greece	37.931	23.768	78	Q1997239	Ηλιούπολη
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Χαρμάνκιοϊ
+Chalandri	Attica, Greece	38.024	23.801	74	Q992265	Χαλάνδριον|Χαλάνδρι
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	امباجوگائی
+Ifrane	Fes-Meknes, Morocco	33.527	-5.11	74	Q1001887	إفران
+Omidiyeh	Khuzestan, Iran	30.763	49.702	67	Q719776	امیدیه|امیدیه شرکت نفت
+Kurihara	Miyagi, Japan	38.75	141	67	Q469189	栗原
+Gairkata	West Bengal, India	26.7	89.026	66	Q1525244	গয়েরকাটা
+I`zaz	Aleppo, Syria	36.587	37.047	66	Q277674	إعزاز
+Yambol	Bulgaria	42.482	26.5	64	Q186569	Ямбол
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	ام الفحم
+Chalkída	Central Greece, Greece	38.464	23.603	59	Q200133	Χαλκίδα|Χαλκίς
+Harsin	Kermanshah Province, Iran	34.272	47.586	58	Q889116	هرسین
+Dehdasht	Kohgiluyeh and Boyer-Ahmad, Iran	30.793	50.565	57	Q888365	دِهدَست
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	إيلات
+Umred	Maharashtra, India	20.854	79.325	54	Q2544787	امریڈ
+Chania	Crete, Greece	35.511	24.029	54	Q182299	Χανιά|Χανίων
+Amalapuram	Andhra Pradesh, India	16.579	82.006	53	Q588625	امالاپورم
+Beisu	Hebei, China	38.155	114.807	53	Q4881412	北苏|北苏镇
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863	هرو آباد
+Oi	Saitama, Japan	35.851	139.52	51	Q3594022	大井
+Boryeong	Chungcheongnam-do, South Korea	36.349	126.598	50	Q27267539	보령|보령시
+Haikou	Yunnan, China	24.78	102.575	50	Q11150393	海口|海口镇
+Hatogaya-honcho	Saitama, Japan	35.833	139.743	50	Q11675198	はとがやほんちょう
+Itay al Barud	Beheira, Egypt	30.887	30.667	50		إيتاي البارود
+Linxi	Hebei, China	39.712	118.45	50	Q28794615	林西
+Minamirinkan	Kanagawa, Japan	35.495	139.443	50	Q24887671	南林間
+Munakata	Fukuoka, Japan	33.796	130.559	50		宗像
+Nandajie	Chongqing, China	29.338	105.892	50	Q10907308	南大街|南大街街道
+Nanhai	Guangdong, China	23.022	113.143	50		南海
+Nanjian	Yunnan, China	25.045	100.514	50		南涧
+Nishinomiya	Hyogo, Japan	34.716	135.332	50	Q11627660	西宮市|西宮浜|西宮
+Ohafia-Ifigh	Abia State, Nigeria	5.615	7.812	50	Q33469000
+Pivdenna Borshchahivka	Kyiv City, Ukraine	50.411	30.404	50		Південна Борщагівка|Південноборщагівський масив
+Pivdennyi Masyv	Chernivtsi, Ukraine	48.269	25.928	50		Південний масив|Південний житмасив|Південний житловий масив
+Schwäbisch Gmünd	Baden-Wurttemberg, Germany	48.799	9.798	50	Q32730725	Gmünd
+Umm Al Quwain City	Umm Al Quwain, United Arab Emirates	25.565	55.555	50	Q49278591	ام القیون|ام القوین
+Ximeicun	Fujian, China	24.988	118.386	50	Q14421779	西美|西美村
+Zhongduo	Chongqing, China	28.847	108.764	50		钟多|钟多镇
+Haiyang	Anhui, China	29.786	118.177	49	Q31853611	海阳|海阳镇
+Niagara Falls	New York, United States	43.094	-79.057	49	Q128133	Ohnià:kara
+Iriba	Wadi Fira, Chad	15.117	22.25	48	Q3154351	إريبا
+Ambah	Madhya Pradesh, India	26.704	78.227	47	Q583837	امباہ
+Dehloran	Ilam Province, Iran	32.694	47.268	46	Q862457	دِه لوران|دِه لُوان
+Chaïdári	Attica, Greece	38.011	23.666	46	Q992397	Χαϊδάρι
+Giddarbaha	Punjab, India	30.2	74.666	45	Q1708540	গিদ্দেরবাহা|ગિદ્દડબાહા|गिद्दड़बाहा|ਗਿੱਦੜਬਾਹਾ
+Altay	East Kazakhstan, Kazakhstan	49.736	84.254	45	Q2139924	Зыряновск|Зырян
+Azarshahr	East Azerbaijan, Iran	37.759	45.978	45	Q793611	دِهخوارِقان
+Himi	Toyama, Japan	36.847	136.984	44	Q646886	氷見市|氷見
+Okubo-naka	Osaka, Japan	34.404	135.341	44		大久保中
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	షోరనూర్
+Ohrid	North Macedonia	41.117	20.802	42	Q1223508	Ohri
+Rajgir	Bihar, India	25.028	85.421	42	Q863683	ಗಿರಿವ್ರಜ
+Pivdennoukrainsk	Mykolaiv, Ukraine	47.829	31.175	39	Q1013568	Південноукраїнськ
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537
+Boseong	Jeollanam-do, South Korea	34.771	127.08	37		보성
+Izki	Ad Dakhiliyah, Oman	22.933	57.767	36	Q2709635	إزكي
+Ambasamudram	Tamil Nadu, India	8.711	77.452	36	Q590143	امباسامودرام
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	షోలింగనల్లూరు
+Umarga	Maharashtra, India	17.838	76.623	35	Q1109355	امرگا
+Oxon Hill-Glassmanor	Maryland, United States	38.796	-76.975	35	Q754358
+Ozu	Kumamoto, Japan	32.88	130.872	35	Q1156406	大津|大津町
+Giddaluru	Andhra Pradesh, India	15.374	78.926	35	Q31500354	గిద్దలూరు
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	گِيدار پَلنَمنار
+Umreth	Gujarat, India	22.699	73.116	34	Q2724380	امریتھ
+Beigang	Taiwan	23.57	120.302	33	Q473035	北港
+Oława	Lower Silesia, Poland	50.947	17.293	33	Q924049	Ohiau
+Pivdenne	Odesa, Ukraine	46.625	31.102	33	Q586710	Південне
+Erraguntla	Andhra Pradesh, India	14.639	78.54	33	Q720903	యర్రగుంట్ల|यर्रगुंटला|ಯರ್ರಗುಂಟ್ಲ
+In Salah	Algeria	27.197	2.479	33	Q255251	إن صالح
+Oharu	Aichi, Japan	35.175	136.82	32
+el hed	Béjaïa, Algeria	36.65	4.774	32	Q23782972	إلماثن
+Ambad	Maharashtra, India	19.613	75.789	32	Q583887	امباڑ
+Eloor	Kerala, India	10.067	76.283	31	Q1525338	ஏழூர்
+Amir Kola	Mazandaran, Iran	36.597	52.666	30	Q2633407	امير كلا
+Śrem	Greater Poland, Poland	52.089	17.015	30	Q387260	Gmina Śrem
+Chalkidóna	Central Macedonia, Greece	40.732	22.6	30	Q3394779	Χαλκηδόνα
+Yemanzhelinsk	Chelyabinsk, Russia	54.755	61.321	30	Q135665	Яманъелга
+Obama	Fukui, Japan	35.496	135.746	29	Q41773	Ohama
+Zlatopil	Kharkiv, Ukraine	49.376	36.218	29	Q889579	Златополь|Златопіль
+Xiaomian	Chongqing, China	30.123	106.534	27	Q10959418	小沔镇|小沔
+Gingee	Tamil Nadu, India	12.253	79.417	27	Q1524976	গিঞ্জি|ગિંગી
+Świecie	Kujawsko-Pomorskie, Poland	53.41	18.447	26	Q387502	Gmina Świecie
+Ibra'	Northeastern Governorate, Oman	22.691	58.533	25		إبراء
+Awati	Xinjiang, China	38.608	77.396	25		阿瓦提
+Vsetín	Zlín, Czechia	49.339	17.996	25	Q513417	Wszetyn|Wsetin
+Pisochyn	Kharkiv, Ukraine	49.952	36.103	24		Пісочин
+Oxkutzkab	Yucatán, Mexico	20.307	-89.418	23	Q2199354	Oxkutzcab
+Chantilly	Virginia, United States	38.894	-77.431	23	Q328451	Ox Hill
+Öhringen	Baden-Wurttemberg, Germany	49.199	9.507	23	Q33730075
+Etmadpur	Uttar Pradesh, India	27.235	78.198	23	Q1524692	এতমাদপুর|એત્માપુર|एतमादपुर
+Quba	Azerbaijan	41.361	48.513	22	Q647982	Կուբա
+Oxford	Mississippi, United States	34.367	-89.519	22	Q983822
+Shobu	Saitama, Japan	36.067	139.6	22	Q996464	しょうぶ
+Oxford	Ohio, United States	39.507	-84.745	22	Q990940
+Świebodzin	Lubusz, Poland	52.248	15.534	22	Q387463	Gmina Świebodzin
+Hafshejan	Chaharmahal and Bakhtiari, Iran	32.227	50.793	21	Q2614231	هفشجان
+Oxford	Alabama, United States	33.614	-85.835	21	Q79358
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Կողթ
+Końskie	Świętokrzyskie, Poland	51.192	20.406	21	Q776499	Gmina Końskie
+Haramachi	Ehime, Japan	33.77	132.79	20		原町
+Beitun	Xinjiang, China	47.352	87.821	20	Q814946	北屯|北屯镇
+Ohara	Chiba, Japan	35.248	140.393	20	Q8081483
+Fulu	Chongqing, China	30.654	107.968	20		福禄|福禄镇
+Amarpatan	Madhya Pradesh, India	24.314	80.977	19	Q589830	امرپتن
+Pidhorodnye	Dnipropetrovsk, Ukraine	48.574	35.097	19	Q639442	Підгородне|Підгороднє
+Amlagora	West Bengal, India	22.846	87.336	19	Q26791803	املام گورا
+Sai Wan Ho	Eastern, Hong Kong	22.284	114.223	19		西湾河
+Amod	Gujarat, India	21.993	72.87	19	Q2724262	امود
+Idhna	West Bank, Palestinian Territory	31.559	34.974	19	Q2919205	إذنا
+Umm as Summaq	Amman, Jordan	31.885	35.854	18	Q27121068	ام السمّاق
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	গিরাটগঞ্জ
+Fuki	Nara, Japan	34.63	135.696	18		福貴
+Guangpu	Chongqing, China	29.336	106.145	18	Q11062280	广普|广普镇
+Oxon Hill	Maryland, United States	38.803	-76.99	18	Q3888021	Oxon|Oxen Hill
+Amet	Rajasthan, India	25.306	73.926	17	Q583756	امیت
+Tuchang	Chongqing, China	29.925	106.491	17	Q10927683	土场|土场镇
+Mboursou Léré	Mayo-Kebbi Ouest, Chad	9.764	14.154	17	Q35727157	امبورسو ليري
+Jędrzejów	Świętokrzyskie, Poland	50.639	20.305	17	Q249259	Gmina Jędrzejów
+Amta	West Bengal, India	22.583	88.01	17	Q25247439	امتا
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	షోపియన్
+Ambassa	Tripura, India	23.936	91.854	16	Q582186	امباسا
+Haftkel	Khuzestan, Iran	31.447	49.53	16	Q888947	هفتگل|هفتکل
+San Pablo Oztotepec	Mexico City, Mexico	19.187	-99.074	16		Oxtotepec
+Amlash	Gilan Province, Iran	37.097	50.187	15	Q2549164	املش
+Even Yehuda	Central, Israel	32.272	34.886	15	Q2915760	إيفن يهودا
+Amloh	Punjab, India	30.608	76.232	15	Q582278	املوہ
+Amarwara	Madhya Pradesh, India	22.298	79.169	14	Q585696	اماروارا
+Amethi	Uttar Pradesh, India	26.157	81.805	14	Q588636	امیٹھی
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	டபோரிஜு
+Amarpur	Tripura, India	23.526	91.659	12	Q589674	امارپور
+Hosakote	Karnataka, India	14.276	77.168	12	Q8045728	ಯ.ನಾ.ಹೊಸಕೋಟೆ
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878	यरकौड|ਯਰਕੌਡ
+Amanpur	Uttar Pradesh, India	27.712	78.738	10	Q582840	امن پور
+Ambagarh Chowki	Chhattisgarh, India	20.776	80.746	9.9	Q590056	امباگڑھ چوکی
+Elayirampannai	Tamil Nadu, India	9.27	77.825	6.8	Q1525566	ஏழாயிரம்பண்ணை

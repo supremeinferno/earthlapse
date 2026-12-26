@@ -1,0 +1,327 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	沈阳|沈阳市
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	Hwaiyin|Hwaiyin-hsien
+Yokohama	Kanagawa, Japan	35.433	139.65	3777	Q38283	よこはまし|よこはま
+Bursa	Bursa Province, Turkey	40.196	29.06	3102	Q40738	Prousa
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926
+Xuzhou	Jiangsu, China	34.204	117.284	1254	Q57719	徐州市|徐州
+Port-au-Prince	Ouest, Haiti	18.543	-72.339	1235	Q34261
+Shymkent	Kazakhstan	42.31	69.6	1200	Q485496	Шымкент
+Prague	Czechia	50.088	14.421	1166	Q1085	Praha
+Prayagraj	Uttar Pradesh, India	25.445	81.843	1073	Q162442	Prayāg
+Anqing	Anhui, China	30.514	117.047	804	Q360374	Hwaining-hsien|Hwaining
+Buraydah	Al-Qassim Region, Saudi Arabia	26.326	43.975	745	Q259253	بُرَيدَة
+Ribeirão Preto	São Paulo, Brazil	-21.177	-47.81	699	Q188892
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	Hwangshih
+Hwaseong-si	Gyeonggi-do, South Korea	37.207	126.817	641	Q42160	Hwaseong
+Pristina	Kosovo	42.673	21.167	550	Q25270	Prishtinë|Prishtina
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	Hwachwan
+Aktobe	Kazakhstan	50.28	57.207	501	Q477232	Актобе|Актюбинск
+Bratislava	Bratislava Region, Slovakia	48.148	17.107	424	Q1780	Presburg|Prešpurk|Pressburg|Preszburg|Prešporok
+San Juan	Puerto Rico	18.466	-66.106	418	Q41211	Prico
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252
+Bhawana	Punjab, Pakistan	31.569	72.649	374	Q854934	ڀوانا
+Praia Grande	São Paulo, Brazil	-24.006	-46.403	367	Q851292
+Huanggang	Hubei, China	30.451	114.87	367	Q71355	Hwang Chow|Hwang Chau|Hwangchow
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Ак-Мечеть
+Tongshan	Jiangsu, China	34.18	117.157	330	Q1197650	徐州|徐州市
+Xingyi	Guizhou, China	25.096	104.906	323	Q1359367	Hwangtsaopa|Hwantsaopa
+New Delhi	Delhi, India	28.621	77.215	318	Q987	নয়া দিল্লী|নয়াদিল্লি
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	Θεσσαλονίκη
+Preston	England, United Kingdom	53.763	-2.705	313	Q184090
+Nizamabad	Telangana, India	18.672	78.099	311	Q41473	నిజామాబాద్|നിസാമാബാദ്|నిజామాబాదు|निजामाबाद जिला|ନିଜାମାବାଦ|নিজামাবাদ|નિઝામાબાદ|ನಿಜಾಮಾಬಾದ್|निजामाबाद|ਨਿਜ਼ਾਮਾਬਾਦ|நிசாமாபாத்
+Ciudad del Este	Alto Paraná Department, Paraguay	-25.504	-54.651	302	Q192235	Presidente Stroessner
+Toshima	Tokyo, Japan	35.761	139.745	302	Q236680	としま
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	নয়ডা
+Kakogawacho-honmachi	Hyogo, Japan	34.769	134.829	272	Q750569	加古川市|加古川町本町
+Kapar	Selangor, Malaysia	3.133	101.383	270	Q6366466	加埔區
+Huayin	Shaanxi, China	34.565	110.066	263	Q785966	Hwayinhsien
+Probolinggo	East Java, Indonesia	-7.754	113.216	244	Q11450	Probalingga|Prabalingga|Probalinggo
+Sasebo	Nagasaki, Japan	33.168	129.725	243	Q328000	佐世保市|佐世保
+Xiangxiang	Hunan, China	27.733	112.533	235	Q1207051	湘乡|湘乡市
+Huanren	Liaoning, China	41.265	125.367	230	Q1331781	Hwanjen
+Puerto Princesa	Mimaropa, Philippines	9.739	118.735	223	Q111739
+Prokop'yevsk	Kuzbass, Russia	53.915	86.719	219	Q184147	Prokoyevsk|Prokop’yevo
+Bandundu Province	Kwilu, Democratic Republic of the Congo	-3.317	17.381	203	Q736061
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892
+Prato	Tuscany, Italy	43.88	11.097	195	Q13377	Pratu
+Providence	Rhode Island, United States	41.824	-71.413	191	Q18383
+Grand Prairie	Texas, United States	32.746	-96.998	188	Q51694
+Praga Południe	Mazovia, Poland	52.244	21.085	180	Q2107492
+Proddatur	Andhra Pradesh, India	14.75	78.548	178	Q2349966
+Badlapur	Maharashtra, India	19.155	73.266	174	Q588612	بدلاپور
+Prizren	Kosovo	42.214	20.74	171	Q200061
+Rehovot	Central, Israel	31.894	34.809	167	Q207350	רחובות
+Budaun	Uttar Pradesh, India	28.038	79.127	162	Q798839	بدایوں
+Shunan	Yamaguchi, Japan	34.081	131.826	150	Q643929	周南
+Prenzlauer Berg	State of Berlin, Germany	52.539	13.424	149	Q313186
+Aktau	Mangystau, Kazakhstan	43.661	51.174	147	Q198989	Актау
+Aix-en-Provence	Provence-Alpes-Côte d'Azur, France	43.528	5.45	147	Q47465
+Moriguchi	Osaka, Japan	34.733	135.567	143	Q694154	守口市|守口
+Huadian	Jilin, China	42.972	126.741	139	Q1020350	Hwatien
+Praia	Cabo Verde	14.932	-23.513	138	Q3751
+Pyay	Bago Region, Myanmar	18.82	95.216	135	Q691747	Prome
+Ramenki	Moscow, Russia	55.7	37.5	130	Q2359096	Раменки
+Presnenskiy	Moscow, Russia	55.759	37.558	122	Q2320761
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	सवाई माधोपुर|सवाई माधोपुरम्|ಸವಾಯ್ ಮಾಧೋಪುರ್|सवाई माधोपूर|સવાઇ માધોપુર|సవై మధోపూర్
+Kwekwe	Midlands Province, Zimbabwe	-18.928	29.815	120	Q399083	Hwe Hwe
+Itabira	Minas Gerais, Brazil	-19.619	-43.227	118	Q1638413	Presidente Vargas
+Badin	Sindh, Pakistan	24.656	68.837	117	Q2625289	بدين‎
+Provo	Utah, United States	40.234	-111.659	115	Q23443
+Bagram	Parwan, Afghanistan	34.967	69.265	113	Q814388	بگرام
+Borazjan	Bushehr, Iran	29.27	51.219	111	Q720683	بُرَزدجَن
+Prabumulih	South Sumatra, Indonesia	-3.434	104.231	103	Q8133	Praboemoelih|Prabumuli
+Twifu Praso	Central, Ghana	5.614	-1.55	101	Q7857921
+Shibata	Niigata, Japan	37.95	139.333	96	Q601950	新発田市|新発田
+Ramenskoye	Moscow Oblast, Russia	55.563	38.242	96	Q163643	Раменское
+Praga Północ	Mazovia, Poland	52.254	21.035	93	Q2107497	Praga-North
+Prosperidad	Caraga, Philippines	8.58	125.896	90	Q627144
+Takayama	Gifu, Japan	36.133	137.25	88	Q622594	高山|高山市
+Nirmal	Telangana, India	19.097	78.344	88	Q2087729	నిర్మల్|निर्मल|ନିର୍ମଲ|ਨਿਰਮਲ|নির্মল|નિર્મલ|ನಿರ್ಮಲ್|நிர்மல்
+Lyon 08	Auvergne-Rhône-Alpes, France	45.736	4.869	86	Q3363	8ème
+Karakol	Issyk-Kul, Kyrgyzstan	42.49	78.392	84	Q194452	Przheval’sk|Prjeval’sk
+Prešov	Prešov Region, Slovakia	48.999	21.235	83	Q26119
+Presidencia Roque Sáenz Peña	Chaco, Argentina	-26.791	-60.441	82	Q1656936	Presidente Roque Sáenz Peña
+Balqash	Karaganda, Kazakhstan	46.845	74.982	81	Q805515	Pribalkhashstroy|Pribalkhash
+Prince George	British Columbia, Canada	53.917	-122.753	79	Q590205
+Huangmei	Hubei, China	30.192	116.025	78	Q1337631	Hwangmei|Hwangmei-hsien
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	Hweichow|Hweichow Sihsen
+Rabkavi	Karnataka, India	16.476	75.111	74	Q2475119	ரபகவி
+Prilep	North Macedonia	41.346	21.554	74	Q157032
+Tanabe	Wakayama, Japan	33.733	135.367	71	Q304266	田辺市|田辺
+Budyonnovsk	Stavropol Kray, Russia	44.784	44.166	68	Q132832	Prikumsk
+Przemyśl	Subcarpathia, Poland	49.785	22.767	67	Q208473
+Huinan	Jilin, China	42.623	126.261	66	Q926818	Hwei-nan|Hweinan-ting
+Park Slope	New York, United States	40.67	-73.986	65	Q2607610	Prospect Hill
+Nipani	Maharashtra, India	16.399	74.383	63	Q2283213	নিপ্পাণি|निपाणी|ನಿಪ್ಪಾಣಿ
+Nimbahera	Rajasthan, India	24.622	74.68	62	Q2441995	নিমবহেরা|નિમ્બાહેરા|निम्बाहेड़ा|ನಿಂಬಾಹೆರಾ|ନିମ୍ବାହେରା|నింబహేర
+Prokhladnyy	Kabardino-Balkariya Republic, Russia	43.757	44.03	61	Q184200	Prochladnyj|Prochladnaja
+Vavuniya	Northern Province, Sri Lanka	8.751	80.497	60	Q1191330	වවුනියාව
+Hwasun	Jeollanam-do, South Korea	35.061	126.987	60	Q50345	Hwason|Hwansun
+Huangpi	Hubei, China	30.885	114.378	58	Q325432	Hwangpei-hsien|Hwangpei
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	بُروجان
+Pruszków	Mazovia, Poland	52.171	20.812	55	Q721937	Prushkov
+Presidente Franco	Alto Paraná Department, Paraguay	-25.564	-54.611	54	Q2201876
+La Crosse	Wisconsin, United States	43.801	-91.24	52	Q936780	Prairie La Crosse
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	טבריה
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Академгородок
+Akademicheskoe	Leningradskaya Oblast', Russia	60.014	30.395	50	Q4059198	Академическое
+Buni	Khyber Pakhtunkhwa, Pakistan	36.273	72.259	50		بُنِی
+Chumakivskyi	Donetsk, Ukraine	47.957	37.942	50		Proletarskyi Rayon|Proletarskyi|Proletarskyi District
+Crateús	Ceará, Brazil	-5.178	-40.669	50	Q22024593	Príncipe Imperial
+El Prat de Llobregat	Catalonia, Spain	41.328	2.095	50		Prat de Llobregat|Prat del Llobregat
+Huaiyuan Chengguanzhen	Anhui, China	32.959	117.166	50	Q10929441	Hwaiyüan|Hwaiyuanhsien
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	Hwangchwan|Hwangehwan|Hwangchwan-hsien
+Huangzhou	Hubei, China	30.45	114.8	50	Q28798681	Hwangkang-hsien|Hwangchow-fu|Hwangchow|Hwangkang
+Huicheng	Guangdong, China	23.038	116.29	50	Q11073352	Hweilai-hsien|Hweilai
+Huoqiu Chengguanzhen	Anhui, China	32.355	116.294	50	Q10929548	Hwokiu|Hwokiu-hsien
+Hwadae	North Hamgyong, North Korea	40.838	129.497	50		Hwat’ae-dong
+Hwado	Gyeonggi-do, South Korea	37.653	127.308	50	Q27290835
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50
+Hwawŏn	Daegu, South Korea	35.802	128.501	50	Q27295810
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		Район ХТЗ|Район харківського тракторного завода
+Levoberezhnyy	Moscow, Russia	55.865	37.473	50	Q37858763	Аксиньино
+Lucheng	Anhui, China	31.234	117.281	50	Q11062781	庐城
+Perai	Penang, Malaysia	5.383	100.383	50	Q33471908	Prai
+Prachantakham	Prachin Buri, Thailand	14.064	101.516	50		Prachan Tagām
+Prakanong	Bangkok, Thailand	13.702	100.602	50
+Pravyi Bereh	Donetsk, Ukraine	47.115	37.585	50		Pravyy Bereh
+Preaek Prasab	Kratie, Cambodia	12.354	106.036	50
+Presidente Prudente	São Paulo, Brazil	-22.126	-51.389	50	Q22066867
+Pryluky	Chernihiv Oblast, Ukraine	50.595	32.384	50	Q1000404	Priluki|Pryłuki
+Takaoka	Toyama, Japan	36.75	137.017	50	Q49368733	高岡市|高岡
+Takeo	Cambodia	10.991	104.785	50	Q27214639	Pràsàt
+Tanabe	Kyoto, Japan	34.822	135.766	50	Q49368778	田辺
+Thon Buri	Bangkok, Thailand	13.725	100.485	50		ธนบุรี
+Xucheng	Guangdong, China	20.33	110.166	50	Q11070407	徐城|徐城街道|徐城镇
+Yangcheng	Chongqing, China	30	106.256	50		合阳城
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458	永清
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115	Prairie of the Canoes|Prairie des Canots
+Baduria	West Bengal, India	22.744	88.787	50	Q585014	بدوڑیہ
+Prudentópolis	Paraná, Brazil	-25.213	-50.978	49	Q22036777
+Gaoliang	Chongqing, China	30.824	108.302	49		高粱|高粱镇
+Královské Vinohrady	Prague, Czechia	50.074	14.444	49	Q662985	Prague-Vinohrady
+Xianfeng	Chongqing, China	29.21	106.3	49	Q10890015	先锋|先锋镇
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Аккерман
+Raduzhny	Khanty-Mansia, Russia	62.096	77.475	48	Q184562	Радужный
+Pran Buri	Prachuap Khiri Khan, Thailand	12.385	99.902	47	Q28731267	Pran
+Nilambur	Kerala, India	11.273	76.226	46	Q3525638	നിലമ്പൂർ|ନିଳାମ୍ବୁର|நிலம்பூர்|ನಿಲಂಬೂರು
+Rasskazovo	Tambov Oblast, Russia	52.664	41.889	46	Q193269	Рассказово|Рассказово балһсн
+Presidente Dutra	Maranhão, Brazil	-5.29	-44.49	45	Q22015812
+Candi Prambanan	Central Java, Indonesia	-7.75	110.494	45	Q24847591	Prambanan
+Aksu	Pavlodar Region, Kazakhstan	52.04	76.927	45	Q622780	Аксу
+Pradera	Valle del Cauca Department, Colombia	3.42	-76.242	45	Q23684166
+Nidadavole	Andhra Pradesh, India	16.906	81.672	44	Q2563407	నిడదవోలు|निडदवोलु|ନିଦାଡାବୋଲ|நிடதவோலு|ನಿಡದವೋಲು
+Prievidza	Trenčín Region, Slovakia	48.774	18.628	44	Q208750	Privigye
+Prostějov	Olomouc Region, Czechia	49.472	17.112	43	Q470445	Prosznitz|Prosnitz
+Prescott Valley	Arizona, United States	34.61	-112.316	42	Q374697
+Pratapgarh	Rajasthan, India	24.032	74.782	42	Q1636939	Pratābgarh
+Prescott	Arizona, United States	34.54	-112.469	42	Q79931
+Jordan	Yau Tsim Mong, Hong Kong	22.305	114.17	42~		佐敦
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286	ಸವದತ್ತಿ
+Prescot	England, United Kingdom	53.429	-2.8	41	Q1976655
+Annapolis	Maryland, United States	38.979	-76.492	41	Q28271	Proctors
+Savanur	Karnataka, India	14.973	75.337	41	Q1026882	सवणूर|ಸವಣೂರ
+Přerov	Olomouc Region, Czechia	49.455	17.451	40	Q470380	Prerau
+Nibong Tebal	Penang, Malaysia	5.166	100.478	40	Q848853	நிபோங் திபால்|నిబొంగ్ తేబాల్
+Hwange	Matabeleland North, Zimbabwe	-18.364	26.499	40	Q1202229
+Presidente Epitácio	São Paulo, Brazil	-21.763	-52.116	40	Q22064520	Presidente Epistacio|Presidente Epitãclo
+Princeton	Florida, United States	25.538	-80.409	39	Q1967546
+Aksay	Rostov, Russia	47.263	39.869	39	Q103176	Аксай
+Phrae	Thailand	18.146	100.141	39	Q1207145	Pre|Prae
+Oqtosh	Samarqand Region, Uzbekistan	39.921	65.925	38	Q510617	Акташ
+Dhi as Sufal	Ibb Governorate, Yemen	13.834	44.115	38	Q20302206	ذي سفال|ذي السفال
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247	निवाई|নিওয়াই|ନିୱାଇ
+Progreso	Yucatán, Mexico	21.282	-89.663	37	Q657637
+Protvino	Moscow Oblast, Russia	54.868	37.216	37	Q184193
+Presidente Figueiredo	Amazonas, Brazil	-2.034	-60.025	37
+Prijedor	Srpska, Bosnia and Herzegovina	44.98	16.714	36	Q323986
+Neem ka Thana	Rajasthan, India	27.74	75.787	36	Q2544374	ನಿಮ್-ಕ -ಠಾಣಾ|ନିମ-କା-ଥାନା
+Nilanga	Maharashtra, India	18.117	76.753	36	Q2546766	निलंगा|নিলাঙ্গ|ನೀಲಾಂಗ|நிலாங்கா|નિલંગા
+Hwangju-ŭp	North Hwanghae, North Korea	38.67	125.776	36	Q27245649	Hwangju
+Prestea	Western, Ghana	5.434	-2.143	36	Q2109005
+Prattville	Alabama, United States	32.464	-86.46	35	Q79509
+Paris 08 Élysée	Île-de-France, France	48.876	2.318	35	Q270230	8e Arrondissement|8ème Arr
+Presidente Venceslau	São Paulo, Brazil	-21.876	-51.844	35	Q22064519	Presidente Wenceslaú
+Praya	West Nusa Tenggara, Indonesia	-8.705	116.27	35	Q967690	Praja
+Promissão	São Paulo, Brazil	-21.537	-49.858	35	Q22064517
+Prince Albert	Saskatchewan, Canada	53.2	-105.768	35	Q671431
+Prado	Bahia, Brazil	-17.341	-39.221	35	Q22036627
+Aqsay	West Kazakhstan, Kazakhstan	51.168	52.998	35	Q622760	Аксай
+Razzakov	Batken, Kyrgyzstan	39.839	69.528	34	Q1647776	Раззаков
+Prachuap Khiri Khan	Thailand	11.821	99.784	34	Q373340	Prachuab Khirakhanda|Prachūab Gīrīkhan|Prachuap|Prachuapgirikhand|Prachuab Kirikan|Prachuap Kirikan|Prachuap Giri Khan|Prachuab|PRACHUAB KHIRI KHAN
+Estreito	Maranhão, Brazil	-6.556	-47.441	33		Presidente Vargas
+Primorsko-Akhtarsk	Krasnodar Krai, Russia	46.048	38.179	33	Q184095	Primorsko-Achidrskaja
+Prey Veng	Cambodia	11.487	105.325	33	Q934619	Prei Veng
+Příbram	Central Bohemia, Czechia	49.69	14.01	33	Q841296
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Prachim|Prachin
+Privolzhskiy	Saratov Oblast, Russia	51.409	46.048	32	Q2111215
+Takahashi	Okayama, Japan	34.783	133.617	32	Q851675	高梁市|高梁
+Prestwich	England, United Kingdom	53.533	-2.283	32	Q1003559
+Rahachow	Homyel’ Voblasc’, Belarus	53.093	30.049	31	Q955468	Рагачоў
+Macerata	The Marches, Italy	43.298	13.453	31	Q49280665	Provinz Macerata|Province of Macerata|Province de Macerata|Provincia di Macerata
+Prainha	Pará, Brazil	-1.8	-53.48	30	Q22015782
+Princeton	New Jersey, United States	40.349	-74.659	30	Q138518	Prince Town|Princetown
+Razgrad	Bulgaria	43.533	26.518	29	Q189650	Разград
+Prata	Minas Gerais, Brazil	-19.307	-48.924	28	Q22036646
+Glen Ellyn	Illinois, United States	41.878	-88.067	28	Q1530761	Prospect Park
+Ojinaga	Chihuahua, Mexico	29.567	-104.545	28		Presidio del Norte|Presidio del Juntas
+Presidente Tancredo Neves	Bahia, Brazil	-13.453	-39.421	28
+Prokuplje	Central Serbia, Serbia	43.234	21.588	28	Q49278083	Prokuple
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	நியு தெக்ரி
+Premià de Mar	Catalonia, Spain	41.492	2.365	27	Q23993426
+Bidhuna	Uttar Pradesh, India	26.802	79.508	27	Q796775	بدھونا
+Prairieville	Louisiana, United States	30.303	-90.972	27	Q7238075
+Pirthipur	Madhya Pradesh, India	25.208	78.752	27		Prithvipur
+Praktiseer	Limpopo, South Africa	-24.584	30.317	27
+Propriá	Sergipe, Brazil	-10.211	-36.84	27	Q22036775
+Nadbai	Rajasthan, India	27.223	77.196	26	Q2725552	நடபாய்
+Aksu	Turkistan, Kazakhstan	42.422	69.827	26	Q2509316	Аксу
+Naduvannur	Kerala, India	11.488	75.775	26	Q6958003	നടുവന്നൂർ
+Prince Edward	Ontario, Canada	44	-77.249	25	Q385085
+Nileshwaram	Kerala, India	12.26	75.135	25	Q12064134	ನೀಲೇಶ್ವರಂ
+Profesor Salvador Mazza	Salta, Argentina	-22.049	-63.691	25	Q2038147
+Prior Lake	Minnesota, United States	44.713	-93.423	25	Q993458
+Itogawa	Wakayama, Japan	34.026	135.253	25		糸川
+Radovis	Radovish, North Macedonia	41.638	22.465	25	Q991318	Радовиш
+Sakleshpur	Karnataka, India	12.941	75.785	25	Q2475072	সকলেশপুর|सकलेशपुर|ಸಕಲೇಶಪುರ|സകലേഷ്പുര|ସକଳେଶପୁର|సక్లేష్పూర్
+Nainpur	Madhya Pradesh, India	22.43	80.106	25	Q2446391	নয়নপুর
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Prathum Thani|Pradhum Dhani
+Przymorze Wielkie	Pomerania, Poland	54.412	18.598	24	Q7253669
+Prigen	East Java, Indonesia	-7.683	112.617	24	Q24847603
+Providenciales	Turks and Caicos Islands	21.783	-72.252	24
+Raychikhinsk	Amur Oblast, Russia	49.796	129.403	24	Q184617	Райчихинск
+Pruszcz Gdański	Pomerania, Poland	54.262	18.636	24	Q988590	Praust|Pruszcz
+Prantij	Gujarat, India	23.436	72.845	24	Q2724388
+Nazca	Ica, Peru	-14.831	-74.939	24	Q1711521	Provincia de Nazca
+Princesa Isabel	Paraíba, Brazil	-7.737	-37.993	24	Q22015832	Princess Isabel|Princeza|Princesa
+Prudnik	Opole Voivodeship, Poland	50.321	17.575	23	Q986984
+Hwacheon	Gangwon-do, South Korea	38.107	127.706	23	Q50346	Hwach'ŏn
+Priego de Córdoba	Andalusia, Spain	37.438	-4.195	23	Q24011697	Priego
+Prichard	Alabama, United States	30.739	-88.079	22	Q79609
+Nilakottai	Tamil Nadu, India	10.165	77.85	22	Q2541224	নিলাকোট্টাি|નિલકકોટ્ટાઈ|निलक्कोट्टई|ನೀಲಕೋಟೈ|நிலக்கோட்டை|നിലക്കോട്ടൈ
+Sakti	Chhattisgarh, India	22.027	82.961	22	Q2734644	सक्ती|ਸਕਤੀ
+Prairie Village	Kansas, United States	38.992	-94.634	22	Q989487
+Coronel Pringles	Buenos Aires, Argentina	-37.986	-61.35	22	Q585345	Pringles
+Jiangnan	Chongqing, China	29.793	107.037	22		新场
+Bansdih	Uttar Pradesh, India	25.884	84.218	21	Q637106	நிம்பாஹிரா
+Phayao	Thailand	19.192	99.879	21	Q1207122	Prayao
+Prenzlau	Brandenburg, Germany	53.317	13.864	21	Q32235665
+Priyutovo	Bashkortostan Republic, Russia	53.9	53.933	21	Q685452
+Baud	Odisha, India	20.838	84.326	20	Q303761	بدھ گڑھ
+Nimaj	Rajasthan, India	26.15	74.001	20	Q7037551	নিমাজ|निमाज
+Przedmieście Oławskie	Lower Silesia, Poland	51.102	17.048	20
+Protaras	Ammochostos, Cyprus	35.013	34.058	20	Q2113430
+Nirmali	Bihar, India	26.314	86.585	20	Q545770	নিরমালী|निर्मली
+Rayevskiy	Bashkortostan Republic, Russia	54.064	54.934	20	Q1018495	Раевский|Раевка
+Presidente Getúlio	Santa Catarina, Brazil	-27.051	-49.623	20
+Tai’an	Chongqing, China	30.796	108.659	20		新场
+Langgar	Xinjiang, China	36.7	81.5	20		兰干
+Proletarsk	Rostov, Russia	46.702	41.725	19	Q184185
+Baddomalhi	Punjab, Pakistan	31.99	74.664	19	Q4840703	بدو ملهي
+Presidente Médici	Rondônia, Brazil	-11.175	-61.901	19	Q22057038	Presidente Hermes|Presidente
+Nimapada	Odisha, India	20.058	86.004	19	Q2563369	ନିମାପଡ଼ା|নিমপদ|निमापड़ा
+Prestatyn	Wales, United Kingdom	53.337	-3.408	19	Q1813948
+Pruzhany	Brest, Belarus	52.555	24.455	19	Q956159	Pruzhana|Pruzana|Pružany
+Tuohula	Xinjiang, China	37.242	79.693	19		托胡拉
+Presidente Olegário	Minas Gerais, Brazil	-18.418	-46.418	19	Q22036716
+Savli	Gujarat, India	22.562	73.223	18	Q7428379	సవ్లి
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977
+Rikuzen-Takata	Iwate, Japan	39.02	141.654	18		陸前高田
+Povorino	Voronezh Oblast, Russia	51.198	42.246	18	Q179495	Proverino
+Nilokheri	Haryana, India	29.837	76.932	18	Q2558245	নিলোখেরী
+Primero de Enero	Ciego de Ávila Province, Cuba	21.945	-78.429	18	Q60827095
+Privolzhsk	Ivanovo Oblast, Russia	57.384	41.292	18	Q183208
+Rozdilna	Odesa, Ukraine	46.855	30.071	18	Q737634	Раздельная
+Raduzhnyy	Vladimir Oblast, Russia	56.004	40.339	18	Q184537	Радужный
+Le Pré-Saint-Gervais	Île-de-France, France	48.885	2.404	18	Q175999	Pré Saint Gervais
+Nichlaul	Uttar Pradesh, India	27.312	83.725	18	Q691786	निचलौल
+Prunedale	California, United States	36.776	-121.67	18	Q3296010
+Presidente Sarney	Maranhão, Brazil	-2.591	-45.364	18
+Progreso de Obregón	Hidalgo, Mexico	20.249	-99.19	17	Q20297162	Progreso de Alvaro Obregon
+Nova Era	Minas Gerais, Brazil	-19.75	-43.038	17	Q22038547	Presidente Vargas
+Preveza	Epirus, Greece	38.956	20.75	17	Q213898
+Nilagiri	Odisha, India	21.462	86.768	17	Q2563320	ನೀಲಗಿರಿ|નિલગિરિ
+Promyshlennaya	Kuzbass, Russia	54.914	85.64	17	Q773103
+Primrose Place	England, United Kingdom	52.561	-0.109	17
+Pradópolis	São Paulo, Brazil	-21.359	-48.066	17	Q22064523
+Nayagarh	Odisha, India	20.129	85.096	17	Q586859	ନୟାଗଡ଼|নয়াগড়|નયાગઢ|नयागढ़|ನಯಾಘರ್|నయాగఢ్
+Pridonskoy	Voronezh Oblast, Russia	51.683	39.068	17	Q1718256
+Eğirdir	Isparta, Turkey	37.875	30.85	17	Q586434	Prostanna
+Akkol’	Aqmola, Kazakhstan	53.296	69.6	17	Q6354066	Акколь
+Przasnysz	Mazovia, Poland	53.019	20.88	17	Q672964
+Jhusi	Uttar Pradesh, India	25.437	81.906	17	Q2308530	Pratishthanpur
+Proletar	Sughd, Tajikistan	40.167	69.502	16	Q4122081
+Prospect Heights	Illinois, United States	42.095	-87.938	16	Q576257
+Radviliskis	Siauliai, Lithuania	55.817	23.533	16	Q318686	Радвилишкис
+Progreso	Canelones, Uruguay	-34.667	-56.218	16	Q2000138
+Sawer	Madhya Pradesh, India	22.974	75.827	16	Q2571707	సవేర్
+Prosper	Texas, United States	33.236	-96.801	16	Q620305
+Przeworsk	Subcarpathia, Poland	50.059	22.494	16	Q983875
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953	Раковски
+Preetz	Schleswig-Holstein, Germany	54.236	10.279	16	Q32235559
+Bhudgaon	Maharashtra, India	16.907	74.6	16	Q862083	بدھ گاؤں
+Rakhiv	Zakarpattia, Ukraine	48.055	24.203	16	Q146510	Рахів|Рахов
+Prakhon Chai	Buriram, Thailand	14.606	103.121	16	Q15380573	Pradonchai|Prakhan Chai
+Prince Edward	Kowloon City, Hong Kong	22.324	114.179	15
+Primeira Cruz	Maranhão, Brazil	-2.51	-43.438	15
+Udachny	Sakha, Russia	66.43	112.402	15	Q196792	Pribut
+Radomyshl	Zhytomyr Oblast, Ukraine	50.496	29.23	15	Q149163	Радомышль|Радомишль
+Presidente Dutra	Bahia, Brazil	-11.295	-41.986	15
+Nirsa	Jharkhand, India	23.784	86.707	15	Q2451059	নিরসা|निरसा
+Sakoli	Maharashtra, India	21.087	79.991	15	Q7403046	ಸಕೊಲಿ|సకోలి
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	સથંકુલમ
+Prasadampadu	Andhra Pradesh, India	16.612	80.684	14
+Nizamabad	Uttar Pradesh, India	26.053	83.058	14	Q2424539	निज़ामाबाद
+Pratapgarh	Uttar Pradesh, India	25.895	81.942	14	Q26780878
+Badarpur	Assam, India	24.869	92.596	13	Q2563426	بدر پور
+Serula	Goa, India	15.548	73.843	13	Q282424	সকরো
+Pratapsasan	Odisha, India	20.205	85.872	13
+Naduvattam	Tamil Nadu, India	11.481	76.544	12	Q2554761	நடுவட்டம்|നടുവട്ടം
+Pratap Singhwala	Punjab, India	30.928	75.779	11
+Niwari	Uttar Pradesh, India	28.876	77.538	10	Q3877398	निवाड़ी|निवारी (मध्य प्रदेश)|நிவாரி
+Prothrapur	Andaman and Nicobar, India	11.618	92.724	10
+Priol	Goa, India	15.417	73.983	8.2	Q7245354
+Sakit	Uttar Pradesh, India	27.435	78.779	7.8	Q2717655	सकीट
+Partabpur	Chhattisgarh, India	23.485	83.21	5.6		Pratappur
+Prisal	Jammu and Kashmir, India	33.756	75.042	5.1

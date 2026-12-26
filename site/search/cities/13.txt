@@ -1,0 +1,403 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+New York City	New York, United States	40.714	-74.006	8804	Q60	Aebura
+Yantai	Shandong, China	37.476	121.441	7102	Q210493	煙臺
+Hyderabad	Telangana, India	17.384	78.456	6993	Q1361	হায়দ্রাবাদ|হায়দরাবাদ|হায়দৰাবাদ|ହାଇଦ୍ରାବାଦ
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	iPhone City
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	کولکاتہ|کولکاتا
+Zaozhuang	Shandong, China	34.865	117.554	3856	Q147187	I-hsien
+Pyongyang	North Korea	39.034	125.754	3222	Q18808	평양직할시|평양시|평양
+Bursa	Bursa Province, Turkey	40.196	29.06	3102	Q40738	Бурса
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	I-chou
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885	کویمبٹور
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926	IPitoli
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458	کوټه|کوئٹہ
+Auckland	New Zealand	-36.849	174.763	1547	Q37100
+Yiwu	Zhejiang, China	29.315	120.077	1481	Q1011138	I-wu|I-wu-hsien
+Jinhua	Zhejiang, China	29.107	119.644	1464	Q58210	金華縣|金華
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	กัวลาลัมเปอร์
+Yichang	Hubei, China	30.714	111.285	1350	Q71266	I-chang|I-ch’ang-hsien|I-ch’ang-shih
+Tripoli	Libya	32.887	13.187	1303	Q3579	Aea
+Yixing	Jiangsu, China	31.361	119.82	1286	Q1015788	I-ch’eng-chen|I-hsing-hsien|I-hsing|I-hsing-ch’eng
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713
+Zoucheng	Shandong, China	35.401	116.966	1117	Q227034	邹城市
+Yichun	Jiangxi, China	27.833	114.4	1046	Q363326	I-ch’un-chen|I-ch’un-hsien|I-ch’un
+Howrah	West Bengal, India	22.577	88.319	1028	Q205697	হাওড়া|હાવડા|हावड़ा|हावरा|ହାଓଡ଼ା|ਹਾਵੜਾ
+Cologne	North Rhine-Westphalia, Germany	50.933	6.95	1025	Q365	Augusta Ubiorum
+Yishui	Shandong, China	35.785	118.628	1007	Q1198349	I-shui|I-shui-hsien
+Kota	Rajasthan, India	25.183	75.839	1002	Q330531	کوٹہ
+Austin	Texas, United States	30.267	-97.743	974	Q16559
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	I-pin-hsien|I-pin-shih|I-pin
+Ipoh	Perak, Malaysia	4.584	101.083	760	Q271619	怡保
+Amsterdam	North Holland, The Netherlands	52.374	4.89	742	Q727	Aemsterdam|Aemstelredamme
+Colombo	Western Province, Sri Lanka	6.935	79.849	648	Q35381	ෙකාළඹ
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	کوچی
+Irkutsk	Irkutsk Oblast, Russia	52.296	104.291	624	Q6576	Өркет
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698	کولہاپور
+Ujjain	Madhya Pradesh, India	23.182	75.776	515	Q200119	उज्जैन|ಉಜ್ಜೆಯನ್|উজ্জয়িনী|உஜ்ஜைன்|उज्जयिनी|ഉജ്ജയിൻ|ଉଜ୍ଜୈନ|ઉજ્જૈન|ఉజ్జయిన్|উজ্জয়িন
+Edinburgh	Scotland, United Kingdom	55.952	-3.196	515	Q23436	Aebura
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	กัวลาตรังกานู
+Korba	Chhattisgarh, India	22.346	82.696	419	Q2008189	کوربا، چھتیس گڑھ
+Kollam	Kerala, India	8.881	76.585	367	Q321475	کولم|کولام
+Aurora	Colorado, United States	39.729	-104.832	359	Q49246
+Taraz	Zhambyl, Kazakhstan	42.898	71.373	358	Q486545	Auliye-Ata|Aulie-Ata
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	کڈپہ
+Kukatpally	Telangana, India	17.485	78.414	342	Q2237435	کوکاڑ پالی
+Thessaloniki	Central Macedonia, Greece	40.641	22.935	318	Q17151	I Protévoussa ton Prosfígon
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Буро-ГӀала
+Augsburg	Bavaria, Germany	48.372	10.899	301	Q2749	Augsberg
+Bukhara	Uzbekistan	39.77	64.431	280	Q5764	Бухара|Бухоро
+Hapur	Uttar Pradesh, India	28.73	77.781	243	Q11139912	హాపూర్|হাপুর|હાપુર|हापुड़|हापुड|ହାପୁର
+Alappuzha	Kerala, India	9.49	76.326	241	Q585026	Aulapolai
+Qingzhou	Shandong, China	36.697	118.48	236	Q1360781	I-tu-hsien|I-tu
+Ipatinga	Minas Gerais, Brazil	-19.468	-42.537	235	Q318314
+Burgas	Bulgaria	42.507	27.469	211	Q6509	Бургас
+Aurora	Illinois, United States	41.761	-88.32	201	Q22595
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	I-hsien
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101	蔡厝港
+Paris 13 Gobelins	Île-de-France, France	48.832	2.356	181	Q175129	13e Arrondissement|13ème Arr|13ème Arrondissement
+Ipswich	England, United Kingdom	52.059	1.155	179	Q184775
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388	I-cheng-hsien|I-cheng|I-tcheng|I-chang
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	کڈالور
+Kumbakonam	Tamil Nadu, India	10.962	79.391	167	Q913399	کومبھکونم
+Udupi	Karnataka, India	13.335	74.746	165	Q584295	ᱩᱰᱩᱯᱤ
+York	England, United Kingdom	53.958	-1.083	156	Q42462	Aebura
+Yizhou	Guangxi, China	24.5	108.667	156	Q7267874	I-shan-hsien|I-shan-hsien-ch’eng|I-shan
+Hassan	Karnataka, India	13.007	76.096	155	Q47264	ಹಾಸನ|हासन|হাসান|हासनम्|ஹாசன்
+Hazaribagh	Jharkhand, India	23.992	85.362	154	Q1024667	হাজারিবাগ
+Yima	Henan, China	34.738	111.884	148	Q1311267	I-ma
+Hajipur	Bihar, India	25.685	85.21	148	Q1949403	हाजीपुर|ହାଜିପୁର|ஹாஜிப்பூர்|హాజీపూర్|হাজিপুর|હાજીપુર
+Saint-Quentin-en-Yvelines	Île-de-France, France	48.772	2.019	147	Q1120022
+Haldwani	Uttarakhand, India	29.223	79.529	139	Q1707839	ହାଲଦ୍ୱାନି|হা্লদ্বানি|ஹால்டவாணி|హాల్డ్వాని|হালদওয়ানি|হালদ্বানী
+Habra	West Bengal, India	22.842	88.656	139	Q1708439	हाबरा|ହାବରା|హాబ్రా నగరం|হাবড়া
+Kolar	Karnataka, India	13.138	78.13	138	Q727181	کولار
+Halisahar	West Bengal, India	22.932	88.419	128	Q1707695	हालिशहर|হালিসহর
+Hathras	Uttar Pradesh, India	27.596	78.052	127	Q1709695	ഹാഥ്റസ്|હાથરસ|हाथरस|ହାଥରସ|ஹாத்ரஸ்|హాత్రస్
+Les Cayes	Sud, Haiti	18.192	-73.749	126	Q984786	Aux Cayes
+Ipiranga	São Paulo, Brazil	-23.6	-46.616	116	Q1026722	Iparanga
+Vlorë	Vlorë County, Albania	40.47	19.484	115	Q159610	Au’lon
+Peoria	Illinois, United States	40.694	-89.589	115	Q233129	Au Pay|Au Pe
+Yuyao	Zhejiang, China	30.05	121.149	114	Q1011201	余姚
+Jaén	Andalusia, Spain	37.769	-3.79	113	Q15681	Aurgi
+Kotri	Sindh, Pakistan	25.366	68.308	107	Q2657702	کوٹری
+Aurangabad	Bihar, India	24.752	84.374	102	Q590550
+Kot Radha Kishan	Punjab, Pakistan	31.171	74.101	102	Q3321421	کوٹ رادھا کشن
+Albany	New York, United States	42.653	-73.756	101	Q24861	Aurania
+Chikusei	Ibaraki, Japan	36.316	139.982	101	Q694322	筑西|筑西市
+Olomouc	Olomouc Region, Czechia	49.596	17.252	99	Q81137	Aebura
+Kohima	Nagaland, India	25.675	94.111	99	Q234056	کوہیما
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	کوول پٹی
+Yilan	Taiwan	24.757	121.753	94	Q680842	I-lan-hsien|I-lan-shih|I-lan
+Kabirwala	Punjab, Pakistan	30.405	71.863	92	Q5491590	کبیر والا
+Bugulma	Tatarstan Republic, Russia	54.538	52.798	92	Q132806	Бугульма
+Ústí nad Labem	Ústí nad Labem Region, Czechia	50.661	14.032	90	Q156974	Auszig
+Kadayanallur	Tamil Nadu, India	9.073	77.342	90	Q2445990	کڈایانالور
+Kuhdasht	Lorestan Province, Iran	33.533	47.61	89	Q720059	کوهدشت
+Buzuluk	Orenburg Oblast, Russia	52.778	52.259	88	Q42234	Бузулук
+Hansi	Haryana, India	29.102	75.963	87	Q1707791	હાંસી|ହାନ୍ସି|ਹਾਂਸੀ|ஹான்சி
+Adwa	Tigray, Ethiopia	14.163	38.899	86	Q380096	Auda
+Atlantis	Western Cape, South Africa	-33.567	18.483	83	Q3493630	I-Atlantis
+Omihachiman	Shiga, Japan	35.129	136.098	82	Q385461	近江八幡市|近江八幡
+Kotkapura	Punjab, India	30.582	74.833	81	Q2235570	کوٹ کپورہ
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	کوتھاگوڈم
+Arakkonam	Tamil Nadu, India	13.084	79.671	79	Q584823	aఅరక్కోణం
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	کوچ بہار
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552	Άγιος Γεώργιος Κερατσινίου
+Auburn	Washington, United States	47.307	-122.228	77	Q661595
+Konnagar	West Bengal, India	22.705	88.344	76	Q2235942	کون نگر
+Harda	Madhya Pradesh, India	22.344	77.095	74	Q1707802	হারদা|ಹಾರ್ಡಾ
+Tando Jam	Sindh, Pakistan	25.428	68.529	72	Q7682470	ٹنڈو جام
+Agios Dimitrios	Attica, Greece	37.933	23.733	71	Q204361	Άγιος Δημήτριος
+Yilan	Heilongjiang, China	46.322	129.561	71	Q8053588	I-lan|I-lan-chen|I-lan-hsien
+Aubervilliers	Île-de-France, France	48.917	2.383	71	Q205632	Aubervilles
+Ain Temouchent	Algeria	35.297	-1.14	71	Q770504	Aebura
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	کوپپال
+Auraiya	Uttar Pradesh, India	26.465	79.509	71	Q582908
+Aigáleo	Attica, Greece	37.983	23.683	70	Q985455	Aegaleo
+Satpayev	Ulytau Region, Kazakhstan	47.904	67.541	70	Q1020484	Сәтбаев
+Budyonnovsk	Stavropol Kray, Russia	44.784	44.166	68	Q132832	Будённовск
+Haveri	Karnataka, India	14.794	75.404	67	Q1026885	হাবেরী|હાવેરી|हावेरी|ಹಾವೇರಿ
+Koratla	Telangana, India	18.822	78.712	67	Q2235879	کوراتلا
+Kopargaon	Maharashtra, India	19.882	74.476	65	Q2241490	کوپرگاؤں
+Halol	Gujarat, India	22.503	73.472	64	Q1707605	হালোল|હાલોલ|हालोल
+Kodad	Telangana, India	16.998	79.966	64	Q3250597	کوڈاڈ
+Kunnamkulam	Kerala, India	10.647	76.067	64	Q2234522	کونامکولم
+Auchi	Edo State, Nigeria	7.068	6.264	63	Q3509036
+Buynaksk	Dagestan, Russia	42.818	47.127	63	Q132931	Буйнахъск|Буйнакск
+Auburn	Alabama, United States	32.61	-85.481	62	Q79728
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	کوڈنگلور
+Agía Paraskeví	Attica, Greece	38.017	23.833	60	Q393594	Αγία Παρασκευή
+Évreux	Normandy, France	49.024	1.151	58	Q171800	Aebura
+Hasanpur	Uttar Pradesh, India	28.722	78.284	57	Q12460079	হাসানপুর
+Myaydo	Magway, Myanmar	19.368	95.215	57	Q6947282	Aunglanmyo|Aunglan
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	کولیجال
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	ડભોઇ
+Aurora	Ontario, Canada	44	-79.466	55	Q266438
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	کوٹایم
+Al Mayadin	Deir ez-Zor, Syria	35.02	40.452	55	Q310895	Audattha
+Buguruslan	Orenburg Oblast, Russia	53.655	52.442	54	Q132829	Бугуруслан
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	کونچ
+Kosi	Uttar Pradesh, India	27.794	77.437	52	Q2237390	کوسی کلاں
+Tundla	Uttar Pradesh, India	27.215	78.237	51	Q2717192	ٹنڈلا
+Aschaffenburg	Bavaria, Germany	49.977	9.152	50	Q118052365	Auscheffenburg
+Aulnay-sous-Bois	Île-de-France, France	48.938	2.494	50		Aulnay
+Awsim	Giza, Egypt	30.123	31.136	50	Q10423667	Ausîm
+Baixi	Sichuan, China	28.7	104.549	50		I-pin-hsien|I-pin
+Ban I Chang	Ratchaburi, Thailand	13.711	99.896	50		I-Chang
+Banan	Chongqing, China	29.379	106.54	50	Q11181469	龙洲湾
+Bohodukhivskyi	Donetsk, Ukraine	47.967	37.863	50		Будьоннівський район|Будьоннівський
+Evora	Portugal	38.566	-7.904	50	Q3349362	Aebura
+Fangcheng	Henan, China	33.257	113.001	50		方城城关镇|方城
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	I-huang-hsien-ch’eng|I-huang|I-huang-hsien
+Fengxiang	Shanghai, China	30.858	121.468	50		奉贤区|奉贤
+Fenyi	Jiangxi, China	27.811	114.668	50	Q10896811	I-chieh-ch’iao
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375	I-li Ti-ch’ü
+Gushu	Anhui, China	31.561	118.481	50	Q10943184	姑熟
+Hanyin Chengguanzhen	Shaanxi, China	32.891	108.505	50	Q31853608	汉阴城关镇|汉阴县
+Heshan	Hunan, China	28.569	112.347	50	Q28798915	I-yang-hsien|I-yang|I-yang-ch’eng|I-yeng|I-yang-shih
+Ipiales	Nariño, Colombia	0.825	-77.64	50	Q23689174
+Ipirá	Bahia, Brazil	-12.158	-39.737	50	Q22042564
+Ipixuna do Pará	Pará, Brazil	-2.558	-47.495	50
+Ipojuca	Pernambuco, Brazil	-8.399	-35.064	50	Q22021011
+Ipoti	Ekiti State, Nigeria	7.874	5.077	50	Q33448437
+Jiehu	Shandong, China	35.543	118.455	50	Q28798757	I-nan
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	金江
+Kut-e 'Abdollah	Khuzestan, Iran	31.239	48.656	50		کوت عبدالله
+Longquan	Yunnan, China	24.672	102.161	50	Q11181414	I-men|I-men-hsien
+Longshi	Chongqing, China	30.215	106.457	50	Q11181234	龙市|龙市镇
+Na Di	Prachin Buri, Thailand	14.116	101.782	50		นาดี
+Nanma	Shandong, China	36.185	118.155	50	Q10909361	I-yüan
+Ning’er	Yunnan, China	23.041	101.037	50		宁洱
+Poyang	Jiangxi, China	28.992	116.668	50	Q14598891	鄱阳|鄱阳县|鄱阳镇
+Pyeongtaek-si	Gyeonggi-do, South Korea	36.995	127.089	50		평택|평택시
+Tando Bago	Sindh, Pakistan	24.789	68.965	50	Q7682466	ٹنڈو باگو
+Yicheng	Hubei, China	31.705	112.256	50	Q14096000	I-ch’eng|I-ch’eng-hsien
+Yigou	Henan, China	35.811	114.317	50	Q28795594	I-kou-i|I-kou-chen|I-kou
+Yunnanyi	Yunnan, China	25.424	100.689	50		云南驿
+Yutan	Hunan, China	28.258	112.56	50	Q49279651	宁乡县
+Yuzhou	Henan, China	34.155	113.468	50	Q49279625	禹州
+Ávila	Castille and León, Spain	40.657	-4.7	50	Q55695431	Aebura
+Pobé	Plateau, Benin	6.98	2.665	49	Q21788686	Ipobe
+Kotputli	Rajasthan, India	27.702	76.199	49	Q2241196	کوتپوتلی
+Koraput	Odisha, India	18.812	82.71	47	Q2090260	کوراپوٹ
+Kotli	Azad Kashmir, Pakistan	33.518	73.902	47	Q2586558	کوٹلی
+Agrinio	West Greece, Greece	38.621	21.408	47	Q396807	Αγρίνιο|Αγρίνιον
+Kawardha	Chhattisgarh, India	22.009	81.231	47	Q1929610	کوردھا
+Augusto Corrêa	Pará, Brazil	-1.022	-46.635	46	Q22027133
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634	کورسیونج
+Coonoor	Tamil Nadu, India	11.35	76.794	45	Q278964	کونور
+Autlán de Navarro	Jalisco, Mexico	19.772	-104.366	45	Q20241266	Autlán
+Aubagne	Provence-Alpes-Côte d'Azur, France	43.293	5.571	45	Q184047	Aubanha
+Humnabad	Karnataka, India	17.771	77.125	44	Q1708205	હમનાબાદ|ஹம்னாபட்
+Kottakkal	Kerala, India	11.001	76.006	44	Q6434267	کوٹکل
+Sour el Ghozlane	Bouira, Algeria	36.148	3.691	44	Q312000	Aumate|Aumale|Aumale-d’Algérie
+Shefar‘am	Northern, Israel	32.806	35.169	44		שְׁפַרְעָם
+Haflong	Assam, India	25.165	93.017	44	Q1026900	হাফলং|હાફલોન્ગ|हाफलांग|ಹಾಫ್ಲೋಂಗ್|हाफलाँग|ହାଫଲଙ୍ଗ|హాఫ్లాంగ్
+Augusta	Georgia, United States	33.471	-81.975	43	Q181962
+Bucha	Kyiv Oblast, Ukraine	50.547	30.209	42	Q1013474	Буча
+Auxerre	Bourgogne-Franche-Comté, France	47.8	3.57	42	Q167600	Aussèrra
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	کودینار
+Bugojno	Federation of B&H, Bosnia and Herzegovina	44.057	17.451	41	Q934612	Бугојно
+Ipu	Ceará, Brazil	-4.322	-40.711	41	Q22021014
+Ipiaú	Bahia, Brazil	-14.134	-39.739	41	Q32129666
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	کوور
+Aurich	Lower Saxony, Germany	53.47	7.482	40	Q31888097
+Autazes	Amazonas, Brazil	-3.58	-59.131	40	Q22027139
+Anfu	Chongqing, China	29.359	105.467	40		安富|安富镇
+Hasimara	West Bengal, India	26.747	89.354	40	Q14217868	হাসিমারা|हासिमारा
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	กัวลากังซาร์
+Renyi	Chongqing, China	29.507	105.478	39	Q10883717	仁义|仁义镇
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	کوتامنگلم
+Kondapalle	Andhra Pradesh, India	16.62	80.542	39	Q6428948	کونڈاپلے، کاکیناڈا ضلع
+Santa Helena de Goiás	Goiás, Brazil	-17.814	-50.597	38	Q22034715	Ipeguari
+Ipanema	Rio de Janeiro, Brazil	-22.984	-43.203	37	Q468540
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		I-ning|吉里于孜
+Biyang	Anhui, China	29.929	117.946	37		I-hsien
+Buston	Sughd, Tajikistan	40.234	69.695	37	Q2997217	Бӯстон
+Ipueiras	Ceará, Brazil	-4.542	-40.719	37
+Kumta	Karnataka, India	14.429	74.419	37	Q2238911	کومتا
+Kantharalak	Si Sa Ket, Thailand	14.641	104.65	37	Q11980393	กันทรลักษณ์
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	کودایکانال
+Awash	Afar, Ethiopia	8.994	40.166	36	Q791636	Auasc
+Iperó	São Paulo, Brazil	-23.35	-47.689	36	Q102852931
+Butel	Grad Skopje, North Macedonia	42.031	21.447	36	Q935620	Бутел
+Ausa	Maharashtra, India	18.247	76.499	36	Q591243
+Iporá	Goiás, Brazil	-16.442	-51.118	36	Q22042576
+San Pablo Autopan	México, Mexico	19.357	-99.657	35	Q6119502	Autopan
+Ieper	Flanders, Belgium	50.851	2.886	35	Q31824036	Iper
+Aurillac	Auvergne-Rhône-Alpes, France	44.925	2.44	35	Q174234
+Oświęcim	Lesser Poland, Poland	50.034	19.21	34	Q7342	Auschwitz
+Ágioi Anárgyroi	Attica, Greece	38.03	23.724	34	Q393693	Άγιοι Ανάργυροι
+Kunigal	Karnataka, India	13.023	77.025	34	Q255432	کونیجال
+Hamirpur	Uttar Pradesh, India	25.955	80.148	34	Q2737448	হামিরপুর|ಹಮಿರ್ಪುರ್|ஹமிர்பூர்|હમીરપુર|हमीरपुर|हमीरपूर|హమీర్ పూర్
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	کوکراجھار
+Auderghem	Brussels Capital, Belgium	50.817	4.433	34	Q272228
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	হাইলাকান্দি|हाईलाकांदी
+Kopaganj	Uttar Pradesh, India	26.019	83.566	34	Q388795	کوپاگنج
+Erding	Bavaria, Germany	48.306	11.907	34	Q31997337	Aerding
+Kosamba	Gujarat, India	21.462	72.958	33	Q431049	کوسمبا
+Awlad Saqr	Sharqia, Egypt	30.931	31.699	33		Aulâd Ṣaqr
+Yufu	Oita, Japan	33.196	131.378	33		由布
+Hatta	Madhya Pradesh, India	24.134	79.601	32	Q2228628	হাত্তা|ஹாட்டா
+Wenquan	Inner Mongolia, China	47.176	119.948	32	Q717743	A’ershan Shi
+Yamashita	Kochi, Japan	33.566	133.703	32		山下
+Halvad	Gujarat, India	23.015	71.18	32	Q1707007	হালভাদ
+Rasra	Uttar Pradesh, India	25.858	83.855	32	Q2718120	رسرا
+Oudenaarde	Flanders, Belgium	50.852	3.609	32	Q31824126	Audenaarde|Audenarde
+Aurora do Pará	Pará, Brazil	-2.134	-47.559	32
+Kavar	Fars, Iran	29.205	52.69	32	Q888418	کوار
+Anlan	Chongqing, China	29.247	106.594	32		安澜
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161	Aualancheti
+Omaezaki	Shizuoka, Japan	34.599	138.219	31		御前崎|御前崎市
+Na Klang	Nong Bua Lamphu, Thailand	17.307	102.189	31	Q11990772	นากลาง
+Aungban	Shan State, Myanmar	20.661	96.635	31	Q4821924
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	کوندا گاؤں
+Augusta	Sicily, Italy	37.241	15.221	31	Q30022428
+Ipubi	Pernambuco, Brazil	-7.652	-40.149	31	Q22021019
+Orange	Provence-Alpes-Côte d'Azur, France	44.138	4.81	31	Q187796	Aurenja
+Kundapura	Karnataka, India	13.631	74.69	30	Q721359	کونداپورا
+Ipixuna	Amazonas, Brazil	-7.051	-71.695	30
+Aspropyrgos	Attica, Greece	38.061	23.59	30	Q2087513	Ασπρόπυργος
+Corinth	Peloponnese, Greece	37.94	22.951	30	Q103011	Aebura
+Yverdon-les-Bains	Vaud, Switzerland	46.779	6.641	30		Yverdon|Aebura
+Augustów	Podlasie, Poland	53.843	22.98	30	Q49281035
+Austintown	Ohio, United States	41.102	-80.765	30	Q769864	Austin Centre
+Ipatovo	Stavropol Kray, Russia	45.718	42.906	29	Q143052
+Kotagiri	Tamil Nadu, India	11.421	76.86	29	Q279106	کوتاجیری
+Kondotty	Kerala, India	11.142	75.966	29	Q6429029	کونڈوٹی
+Agawam	Massachusetts, United States	42.07	-72.615	29	Q577215	Auguan|Augawoam|Augawam|Augoam
+Avola	Sicily, Italy	36.908	15.139	29	Q30022454	Aebura
+Änew	Ahal, Turkmenistan	37.888	58.516	29	Q844968	Aenew
+Buturlinovka	Voronezh Oblast, Russia	50.826	40.598	29	Q132939	Бутурлиновка|Бутурлиновка балһсн
+Kukshi	Madhya Pradesh, India	22.207	74.758	28	Q2241499	کوکشی
+Ippy	Ouaka, Central African Republic	6.268	21.225	28	Q2428110	Ippi
+Higashikagawa	Kagawa, Japan	34.21	134.337	28		東かがわ
+Hangal	Karnataka, India	14.765	75.125	28	Q1707624	হানগল্|ಹಾನಗಲ್|ହାଙ୍ଗଳ|హానగల్
+Koynanagar	Maharashtra, India	17.4	73.767	28	Q6435154	کوئنانگر
+Aarschot	Flanders, Belgium	50.987	4.837	28	Q12358108	Aerschot
+Lagoa Seca	Paraíba, Brazil	-7.171	-35.854	28	Q22021607	Ipaarana|Ipauarana|Ipuarana
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363	হাদগাঁও|હાદગાંવ
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	ᱩᱠᱷᱨᱩᱞ
+Ipameri	Goiás, Brazil	-17.722	-48.16	27	Q22042559	Ipamery
+Kotdwar	Uttarakhand, India	29.746	78.522	27	Q2087739	کوٹ دوار
+Auburn	New York, United States	42.932	-76.566	27	Q225519
+Kudligi	Karnataka, India	14.905	76.385	27	Q794818	کودلیجی
+Agía Varvára	Attica, Greece	37.989	23.66	27	Q1996519	Αγία Βαρβάρα
+Buy	Kostroma Oblast, Russia	58.48	41.536	26	Q132855	Буй
+Kotturu	Karnataka, India	14.824	76.22	26	Q2475108	کوٹورو، کرناٹک
+Koregaon	Pune Division, Maharashtra, India	18.646	74.059	26	Q15239667	کورے گاؤں بھیما
+Aş Şanamayn	Daraa, Syria	33.072	36.183	26	Q2561767	Aeré
+Rustaq	Takhar, Afghanistan	37.126	69.83	26	Q2137857	رستاق
+Shahedshahr	Tehran, Iran	35.573	51.085	26	Q4371417	عَليابادِ دِرازِه
+Colonelganj	Uttar Pradesh, India	27.134	81.699	26	Q1193537	کولونل گنج
+Koilwar	Bihar, India	25.581	84.798	25	Q2241472	کولور
+Harur	Tamil Nadu, India	12.053	78.48	25	Q1707447	হারুর|हारूर
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188	کولاسیب
+Kushtagi	Karnataka, India	15.756	76.191	25	Q2230846	کوشتاجی
+Buzovna	Baki, Azerbaijan	40.519	50.114	25	Q2671322	Бузовна
+Kabrai	Uttar Pradesh, India	25.403	80	25	Q2441646	کبرئی
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341	کورے گاؤں
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	کودارما
+Austin	Minnesota, United States	43.667	-92.975	25	Q780944
+Longxing	Chongqing, China	30.251	105.909	25	Q11181257	龙形|龙形镇
+Auch	Occitanie, France	43.646	0.589	24	Q181725	Aush|Auski
+Staunton	Virginia, United States	38.15	-79.073	24	Q502250	Augusta Court House
+Haliyal	Karnataka, India	15.329	74.756	24	Q1708060	হালিয়াল|ஹாலியால்
+Kuala Penyu	Sabah, Malaysia	5.571	115.598	24	Q118534	กัวลาเปอญู
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	ഡ്യു
+Longowal	Punjab, India	30.198	75.682	24	Q2241519	کونگوال
+Gaigeturi	Jeju-do, South Korea	33.464	126.318	24	Q27288876	Aewŏl|Aewŏl-li
+Aurora	Ceará, Brazil	-6.942	-38.968	24	Q22027135
+Ivrea	Piedmont, Italy	45.467	7.876	24	Q30026421	Aebura
+Kulgam	Jammu and Kashmir, India	33.645	75.019	24	Q83661	کولگام
+Kumher	Rajasthan, India	27.317	77.371	24	Q1791992	کومہیر
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	กมลาไสย
+Ängelholm	Skåne, Sweden	56.243	12.862	23	Q54755	AEngelholm
+Hukeri	Karnataka, India	16.231	74.602	23	Q1755404	ہکیری
+Auburn	Maine, United States	44.098	-70.231	23	Q758545
+Alcalá la Real	Andalusia, Spain	37.461	-3.923	23	Q24013293	Aebura
+Auburn Hills	Michigan, United States	42.688	-83.234	23	Q758559
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Άγιοι Σαράντα
+Shuen Wan	Tai Po, Hong Kong	22.468	114.208	22		船湾
+I-n-Tillit	Gao, Mali	15.546	-0.461	22
+Nang Rong	Buriram, Thailand	14.638	102.791	22	Q6664179	นางรอง
+Aglantzia	Nicosia, Cyprus	35.154	33.396	22	Q2542169	Αγλαντζιά
+Auerbach	Saxony, Germany	50.512	12.401	21	Q31887013
+Burunday	Almaty Region, Kazakhstan	43.356	76.855	21	Q4093446	Бурундай
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Aegion|Aegium
+Buinsk	Tatarstan Republic, Russia	54.974	48.291	20	Q132846	Буинск|Буа
+Harij	Gujarat, India	23.694	71.907	20	Q1708423	হারিজ|હારીજ|हारीज|హారిజ్
+Burqin	Xinjiang, China	47.703	86.864	20	Q1016896	Бурчин
+Rensha	Chongqing, China	30.053	107.594	20		仁沙|仁沙乡
+Anak	North Hwanghae, North Korea	38.511	125.494	20	Q27245789	Aenak
+Aurad	Karnataka, India	18.254	77.418	20	Q582573
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592	کولاراس
+Ipanema	Minas Gerais, Brazil	-19.801	-41.713	20
+Hamirpur	Himachal Pradesh, India	31.684	76.525	19	Q2575701	ஹமிர்பூர்|హమీర్పూర్|হামিরপুর|હમીરપુર|हमीरपुर|ಹಮಿರ್ಪುರ್|हमीरपूर
+Kabudarahang	Hamadan Province, Iran	35.209	48.723	19	Q2639152	کبودر آهنگ|کبودرآهنگ
+Ipil	Zamboanga Peninsula, Philippines	7.784	122.586	19	Q131850
+Augusta	Maine, United States	44.311	-69.779	19	Q28206
+Koath	Bihar, India	25.326	84.26	19	Q2239138	کواتھ
+Aalter	Flanders, Belgium	51.09	3.447	19	Q21770025	Aeltre
+Kundgol	Karnataka, India	15.256	75.247	19	Q2240854	کوندجول
+Aue	Saxony, Germany	50.59	12.707	19	Q31886858
+Harpalpur	Madhya Pradesh, India	25.288	79.333	19	Q1709670	হারপলপুর
+Kota	Chhattisgarh, India	22.295	82.024	18	Q2236924	کوٹا، بلاسپور
+Howli	Assam, India	26.422	90.98	18	Q1707538	হাউলী|हाउली
+Autun	Bourgogne-Franche-Comté, France	46.951	4.299	18	Q190827
+Aurangabad Cantonment	Maharashtra, India	19.876	75.292	18
+Vincennes	Indiana, United States	38.677	-87.529	18	Q585857	Au Poste
+Budva	Montenegro	42.287	18.839	18	Q174237	Будва
+Handia	Uttar Pradesh, India	25.364	82.187	18	Q1707590	হান্দিয়া|હાન્ડિયા|ஹாண்டியா
+Ipinda	Mbeya, Tanzania	-9.483	33.9	18	Q6065152	Ipande
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Aegoe
+Äänekoski	Central Finland, Finland	62.6	25.733	18	Q49294864	AEaenekoski
+Kodoli	Kolhapur, Maharashtra, India	16.876	74.191	18	Q2237032	کوڈولی
+Auhammadpur Majri	Delhi, India	28.729	77.038	17
+Bulgan	Mongolia	48.812	103.535	17	Q945055	Булган
+Ipaba	Minas Gerais, Brazil	-19.414	-42.419	17	Q22042558
+Ipueiras	Piauí, Brazil	-7.033	-40.45	17	Q22021028
+Tanakpur	Uttarakhand, India	29.074	80.111	17	Q2317343	ٹنکپور
+Kutiyana	Gujarat, India	21.624	69.985	17	Q2238993	کوتیانا
+Konark	Odisha, India	19.89	86.098	17	Q749189	کونارک
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108	Au Glaize
+Auburn	Massachusetts, United States	42.195	-71.836	17	Q1362648
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	I-lin-tu-pa-su|I-lin-ta-pu-su
+Hatti	Karnataka, India	16.198	76.66	16	Q582009	হাত্তি
+Aurora	Calabarzon, Philippines	13.348	122.519	16	Q31470824
+Hajo	Assam, India	26.245	91.525	16	Q12059365	হাজো|हाजो
+Iperu	Ogun State, Nigeria	6.91	3.666	16	Q33448413
+Aurora	Ohio, United States	41.318	-81.345	16	Q777153
+Iporã	Paraná, Brazil	-24.003	-53.704	16	Q22042578
+Audincourt	Bourgogne-Franche-Comté, France	47.483	6.853	16	Q732475
+Kuchinda	Odisha, India	21.744	84.348	16	Q2241549	کوچیندا
+Agios Ioannis Rentis	Attica, Greece	37.965	23.665	15	Q614441	Άγιος Ιωάννης Ρέντης
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163	کوراتاجیری
+Korwai	Madhya Pradesh, India	24.118	78.04	15	Q949810	کوروے
+Auburndale	Florida, United States	28.065	-81.789	15	Q589279
+Kunnumma	Kerala, India	9.357	76.413	15	Q6444946	کونومما
+Kota	Uttar Pradesh, India	24.446	83.131	15	Q3816622	کوٹہ، اترپردیش
+Kotwa	Madhya Pradesh, India	25.031	81.319	14	Q2231837	کوٹوا، بھارت
+Kurara	Uttar Pradesh, India	25.98	79.99	13	Q2236466	کورارا
+Hansot	Gujarat, India	21.585	72.808	13	Q2777153	হানসত মহল|હાંસોટ|हांसोट|హాన్సట్
+Hata	Uttar Pradesh, India	26.741	83.745	12	Q3783627	হাতা|હાટા|हाटा|ஹாடா
+Colva	Goa, India	15.28	73.923	12	Q3440760	کولوا
+Hasanpur	Haryana, India	27.969	77.495	12	Q1708869	হাসানপুর
+Kavaratti	Lakshadweep, India	10.567	72.642	11	Q271287	کواراتی
+Harrai	Madhya Pradesh, India	22.614	79.222	11	Q1706431	হাররাই
+Kushalgarh	Rajasthan, India	23.199	74.451	11	Q2234705	کوشالگڑھ
+Kulathur	Tamil Nadu, India	9.003	78.193	11	Q6442842	کولاتھور، گندھاروا کوٹائی، پودوکوٹائی
+Hatod	Madhya Pradesh, India	22.794	75.739	10	Q1706662	হাতোড়|हातोद
+Tindwari	Uttar Pradesh, India	25.617	80.527	10	Q2717482	ٹنڈواری
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	aurangabad fort history
+Hampi	Karnataka, India	15.335	76.46	10	Q48727106	हम्पी|ஹம்பி|হাম্পি|હમ્પી|ହାମ୍ପି
+Kottapalli	Telangana, India	18.495	79.094	9.9	Q12994384	کوتھاپلی (حویلی)
+Halwara	Punjab, India	30.725	75.643	9.8	Q5643784	ಹಾಲವಾರ
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	کولایات
+Haraiya	Uttar Pradesh, India	26.795	82.464	9.0	Q1708550	હારિયા|ஹாரையா
+Kotra	Uttar Pradesh, India	25.808	79.309	8.5	Q2725557	کوٹرا، اترپردیش
+Covelong	Tamil Nadu, India	12.787	80.251	8.1	Q4991956	کوولونگ
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	ഡൽഹൗസി
+Auras	Uttar Pradesh, India	26.914	80.508	6.6	Q582879
+Kovalam	Kerala, India	8.367	76.997	6.0	Q1785641	کوولم
+Dusi	Tamil Nadu, India	12.776	79.679	5.6	Q2541621	ഡ്യൂസി
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998	کوپپا

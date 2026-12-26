@@ -1,0 +1,546 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	Pin-chiang|Pinkiang|Pin-chiang-hsien
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	بنگلور
+Pyongyang	North Korea	39.034	125.754	3222	Q18808	Pingyang|Pienyang
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926	Pitori
+Pimpri-Chinchwad	Maharashtra, India	18.619	73.804	1728	Q119219
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Астана
+Bannu	Khyber Pakhtunkhwa, Pakistan	32.985	70.604	1358	Q806916	بنوں
+Pimpri	Maharashtra, India	18.623	73.807	1285	Q11941642
+Pikine	Dakar, Senegal	14.765	-17.391	1171	Q1273644
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	بنارس
+Pingdingshan	Henan, China	33.731	113.316	979	Q404116	Pindinshan’|P’ing-ting-shan|P’ing-ting-shan-shih
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	Pingyang|Pingyangfu|臨汾
+Nay Pyi Taw	Myanmar	19.745	96.13	925	Q37400
+Bishkek	Kyrgyzstan	42.87	74.59	900	Q9361	Pishpek|Pishkek
+Pingxiang	Jiangxi, China	27.617	113.854	894	Q362865	Pingsiang|P’ing-hsiang-chen|P’ing-hsiang-shih|P’ing-hsiang-hsien|P’ing-hsiang|P’ing-hsiang-hsien-ch’eng|Pingsiang-hsien
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	新山
+Pietermaritzburg	KwaZulu-Natal, South Africa	-29.617	30.393	839	Q185591	Pietermaritsburg
+Ipoh	Perak, Malaysia	4.584	101.083	760	Q271619	ஈப்போ
+Benghazi	Banghazi, Libya	32.115	20.069	757	Q40816	بنغازي
+Binzhou	Shandong, China	37.367	118.017	683	Q373687	Pin-hsien|滨州市
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Piigisi
+Piura	Peru	-5.182	-80.657	630	Q223966	Piwra
+Las Piñas	National Capital Region, Philippines	14.451	120.983	616	Q8854
+Ya'an	Sichuan, China	29.985	102.999	612	Q427557	雨城|雨城区
+Shekhupura	Punjab, Pakistan	31.713	73.986	591	Q972756	ਸ਼ੇਖ਼ੂਪੁਰਾ
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434	நெல்லூர்|నెల్లూరు|നെല്ലൂർ|ನೆಲ್ಲೋರೆ
+Pingdu	Shandong, China	36.784	119.946	542	Q2060398	P’ing-tu-hsien|P’ing-tu
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927	Астрахань|Астархаан
+Pingliang	Gansu, China	35.539	106.686	505	Q533985	P’ing-liang-shih|Pinlyan|P’ing-liang-hsien
+Jalalpur Pirwala	Punjab, Pakistan	29.505	71.222	500	Q3695832
+Pindi Bhattian	Punjab, Pakistan	31.898	73.273	493	Q7195018	Pindi Battian|Pindi Bhatian
+Mek'ele	Tigray, Ethiopia	13.497	39.475	458	Q332319	መቀሌ|መቐለ
+Piracicaba	São Paulo, Brazil	-22.725	-47.649	441	Q330175
+Pingyin	Shandong, China	36.283	116.445	375	Q1337083	P’ing-yin-hsien
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	بندر عباس|بندرعباس
+São José dos Pinhais	Paraná, Brazil	-25.53	-49.208	350	Q478818
+Pizhou	Jiangsu, China	34.311	117.95	343	Q1342853
+Khorramshahr	Khuzestan, Iran	30.441	48.184	331	Q458396	بندر خرمشهر
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Pinople
+Pittsburgh	Pennsylvania, United States	40.441	-79.996	304	Q1342	Pitts-Bourg
+Valladolid	Castille and León, Spain	41.655	-4.724	301	Q8356	Pincia
+Greater Noida	Uttar Pradesh, India	28.496	77.536	294	Q2711899	நொய்டா பெருநகர்
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	நொய்டா|ನೋಯ್ಡಾ
+Henderson	Nevada, United States	36.04	-114.982	286	Q49267	Pittman
+Bedok New Town	Singapore	1.326	103.942	277	Q4879339	Piṭōk
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	रुरकेला|ਰੁੜਕੇਲਾ
+Bani Suwayf	Beni Suweif, Egypt	29.074	31.098	273	Q394080	بني سويف
+Polokwane	Limpopo, South Africa	-23.904	29.469	272	Q131662	Pietersburg|Pietrsburg
+Nonthaburi	Thailand	13.861	100.515	254	Q768864	เทศบาลนครนนทบุรี
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	ਸ਼੍ਰੀ ਗੰਗਾਨਗਰ
+Bole	Xinjiang, China	44.893	82.07	236	Q894256	بۆرتالا
+Bnei Brak	Tel Aviv, Israel	32.081	34.834	230	Q152467	بني براك
+Beni Mellal	Beni Mellal-Khenifra, Morocco	32.337	-6.35	210	Q817279	بني ملال
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	田無市
+Kishiwada	Osaka, Japan	34.467	135.367	206	Q740456	岸和田市|岸和田
+Beiliu	Guangxi, China	22.707	110.349	200	Q814748	Pie-liu
+Duyun	Guizhou, China	26.267	107.517	199	Q1207027	Pingchowhsien
+Hat Yai	Songkhla, Thailand	7.008	100.477	192	Q651286	เทศบาลนครหาดใหญ่
+Pilsen	Plzeň Region, Czechia	49.747	13.378	188	Q43453
+Pinar del Río	Cuba	22.416	-83.697	187	Q244139
+Abakan	Khakasiya Republic, Russia	53.715	91.426	184	Q875	Абакан
+Banha	Qalyubia, Egypt	30.46	31.184	182	Q336966	بنها
+Neyveli	Tamil Nadu, India	11.609	79.499	179	Q2326755	നെയ്‌വേലി|நெய்வேலி|నైవేలి|നെയ് വേലി
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	ਸ਼ਿਮਲਾ
+Pindamonhangaba	São Paulo, Brazil	-22.924	-45.462	173	Q974642
+Ramat Gan	Tel Aviv, Israel	32.082	34.811	172	Q192807	רמת גן
+Piranshahr	West Azerbaijan, Iran	36.701	45.141	168	Q3015863	Pīrān Shahr|Pîranşar
+Pembroke Pines	Florida, United States	26.003	-80.224	167	Q370972
+Bushehr	Iran	28.969	50.837	165	Q158928	بندر بوشهر
+Piraeus	Attica, Greece	37.942	23.646	164	Q58976	Piréefs|Pireo|Piraiévs
+Piedecuesta	Santander Department, Colombia	6.988	-73.05	163	Q2075634
+Bandar-e Mahshahr	Khuzestan, Iran	30.557	49.189	163	Q605244	بندر ماهشهر
+George Town	Penang, Malaysia	5.411	100.335	158~	Q61092	Pinang George Town|Pinang
+Lampang	Thailand	18.292	99.493	156	Q1012610	เทศบาลนครลำปาง
+Rudrapur	Uttarakhand, India	28.98	79.4	155	Q2333417	રુદ્રપુર|ରୁଦ୍ରପୁର|रुद्रपुरम्|रुद्रपुर|రుద్రాపూర్|রুদ্রপুর|रुद्रपूर|ਰੁਦਰਪੁਰ|ருத்ரபூர்
+Wazirabad	Punjab, Pakistan	32.443	74.12	153	Q1026613	وزيراباد|وزير آباد|وزیر آباد
+Piedras Negras	Coahuila, Mexico	28.7	-100.524	150	Q1856408	Piedrasnegras
+Pinetown	KwaZulu-Natal, South Africa	-29.821	30.887	144	Q985839
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	ਸ਼ਿਲਾਂਗ
+Pyatigorsk	Stavropol Kray, Russia	44.05	43.05	143	Q41970
+Piteşti	Arges, Romania	44.85	24.867	141	Q187938	Piteshti|Pitescï
+Bizerte	Bizerte Governorate, Tunisia	37.274	9.874	138	Q189546	بنزرت
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	ਸ਼੍ਰੀਕਾਕੁਲਮ
+Pitalito	Huila Department, Colombia	1.854	-76.051	136	Q1014922
+Pyay	Bago Region, Myanmar	18.82	95.216	135	Q691747	Pyit|Pye|Pyei
+Surat Thani	Thailand	9.14	99.333	132	Q840951	เทศบาลนครสุราษฎร์ธานี
+Kadoma	Osaka, Japan	34.738	135.574	132	Q496080	門真市|門真
+Pilibhit	Uttar Pradesh, India	28.631	79.804	131	Q1197824	Pilibhhit
+Udon Thani	Thailand	17.416	102.786	131	Q816331	เทศบาลนครอุดรธานี
+Pingxiang	Guangxi, China	22.097	106.757	130	Q1027734	P’ing-hsiang|Pingsiang-hsien|P’ing-hsiang-shih|P’ing-hsiang-hsien|Pingsiang
+Győr	Győr-Moson-Sopron, Hungary	47.683	17.635	129	Q134494	Pinnyéd
+Rustavi	Kvemo Kartli, Georgia	41.563	44.979	128	Q182521	რუსთავი
+Danshui	Guangdong, China	22.798	114.467	127	Q614902	惠阳区
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	เทศบาลนครนครราชสีมา
+Pithampur	Madhya Pradesh, India	22.602	75.696	126	Q2548346
+Pinsk	Brest, Belarus	52.122	26.067	123	Q204150
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	เทศบาลนครอุบลราชธานี
+Lafayette	Louisiana, United States	30.224	-92.02	121	Q128891	Pinhool
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885	بندر انزلی
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	เทศบาลนครนครปฐม
+Karatsu	Saga, Japan	33.443	129.97	118	Q738275	唐津市|唐津
+Pyin Oo Lwin	Mandalay Region, Myanmar	22.035	96.457	117	Q1360318
+Bani Mazar	Minya, Egypt	28.495	30.805	116	Q951324	بني مزار
+Peoria	Illinois, United States	40.694	-89.589	115	Q233129	Pimitoui|Piorias
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	เทศบาลนครขอนแก่น
+Pingshan	Guangdong, China	22.994	114.713	114	Q424854	Ping-shan-hsü
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	بنکاؤں
+Pisa	Tuscany, Italy	43.709	10.404	110	Q13375	Pise
+Pishin	Balochistan, Pakistan	30.582	66.994	108	Q2449537
+Rayong	Thailand	12.681	101.258	107	Q1015123	เทศบาลนครระยอง
+Roorkee	Uttarakhand, India	29.866	77.891	104	Q1020718	रुड़की|ਰੁੜਕੀ
+Piacenza	Emilia-Romagna, Italy	45.052	9.693	104	Q13329
+Taitung	Taiwan	22.76	121.145	103	Q713381	Pinamu
+Piatra Neamt	Neamț County, Romania	46.917	26.333	103	Q187945
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	เทศบาลนครนครศรีธรรมราช
+Barra do Piraí	Rio de Janeiro, Brazil	-22.47	-43.826	101	Q1750175
+P’yŏngsŏng	South Pyongan, North Korea	39.246	125.872	100	Q514136
+Chanthaburi	Thailand	12.61	102.104	100	Q1015899	เทศบาลเมืองจันทบุรี
+Pyinmana	Nay Pyi Taw, Myanmar	19.738	96.207	97	Q833073	Pyinmank
+Pickering	Ontario, Canada	43.9	-79.133	92	Q386626
+Ben Arous	Ben Arous Governorate, Tunisia	36.755	10.222	88	Q816443	بن عروس
+Neyyattinkara	Kerala, India	8.399	77.086	88	Q2569280	നെയ്യാറ്റിൻകര|ನೆಯ್ಯಾಟಿಂಕರಾ|நெய்யாற்றின்கரை|నెయ్యాటింకారా
+Ben Gardane	Medenine Governorate, Tunisia	33.138	11.22	87	Q1143002	بنڤردان
+Bonab	East Azerbaijan, Iran	37.34	46.056	85	Q720710	بناب
+Dien Bien Phu	GJien Bien Province, Vietnam	21.386	103.023	85	Q36027	Ðiện Biên Phủ
+Piet Retief	Mpumalanga, South Africa	-27.007	30.813	84	Q1395427
+Nakhon Sawan	Thailand	15.705	100.137	82	Q1012434	เทศบาลนครนครสวรรค์
+Kasongo	Maniema, Democratic Republic of the Congo	-4.427	26.667	82	Q587152	Piani Kasongo
+Pilar	Buenos Aires, Argentina	-34.459	-58.914	81	Q1786597
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	Pingyuan
+Piotrkow Trybunalski	Łódź Voivodeship, Poland	51.405	19.703	80	Q158004	Piotrków
+Phuket	Thailand	7.891	98.398	79	Q844430	เทศบาลนครภูเก็ต
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	เทศบาลนครเชียงราย
+Ramla	Central, Israel	31.926	34.864	76	Q221447	רמלה
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367	Pinchtown
+Piła	Greater Poland, Poland	53.151	16.738	76	Q556200	Pyla
+Asbest	Sverdlovsk Oblast, Russia	57.008	61.463	75	Q104059	Асбест
+Pilkhua	Uttar Pradesh, India	28.713	77.656	74	Q2718583	Pilkhuwa
+Pistoia	Tuscany, Italy	43.931	10.924	74	Q13376
+Prilep	North Macedonia	41.346	21.554	74	Q157032	pirlepe
+Yalova	Turkey	40.655	29.277	71	Q205942	Pythiae Thermae
+Missoula	Montana, United States	46.872	-113.994	71	Q189602	Hnme'suuli
+Las Piedras	Canelones, Uruguay	-34.73	-56.219	70~	Q615470	Piedras
+Pittsburg	California, United States	38.028	-121.885	69	Q281248
+General Pico	La Pampa, Argentina	-35.659	-63.758	67	Q58349	Pico
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Pylypiv Potik
+Pinheiros	São Paulo, Brazil	-23.567	-46.692	65	Q7195880
+Pico Rivera	California, United States	33.983	-118.097	64	Q828706	Pico
+Bongor	Mayo-Kebbi Est, Chad	10.281	15.374	64	Q892441	بنقور
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	เทศบาลเมืองกาญจนบุรี
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Hnohnggai|เทศบาลเมืองหนองคาย
+Piduguralla	Andhra Pradesh, India	16.479	79.886	63	Q10989700	Pidugurāla
+Nokha	Rajasthan, India	27.562	73.471	63	Q1749714	ನೋಖಾ
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Pisanuloke|Pitsanulok|Pitsanuloke|Pitsanoulok|เทศบาลนครพิษณุโลก
+Asaka	Andijan Region, Uzbekistan	40.642	72.239	62	Q378393	Асака
+Bin Xian	Heilongjiang, China	45.743	127.461	62	Q863489	Pin-chou|Pintschou|Pin-chou-chen|Pin-chow|Pin-hsien|Pin
+Pisco	Ica, Peru	-13.71	-76.205	62	Q290504	Pisqu llaqta
+Songkhla	Thailand	7.199	100.595	62	Q795595	เทศบาลนครสงขลา
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	אם אל פחם
+Bandar-e Kangan	Bushehr, Iran	27.834	52.063	60	Q862332	بندرِ كنگان
+Nedumangad	Kerala, India	8.603	77.001	60	Q932690	നെടുമങ്ങാട്|ನೆಡುಮುಂಗಡ್|நெடுமங்காடு|నెడుమంగద్
+Pine Hills	Florida, United States	28.558	-81.453	60	Q3294011
+Nerkunram	Tamil Nadu, India	13.062	80.209	60	Q2541166	நெற்குன்றம்|നെർകുൻറം
+Piekary Śląskie	Silesia, Poland	50.38	18.927	60	Q158488	Piekary Wielkie
+Pierrefonds	Quebec, Canada	45.46	-73.893	59	Q2360927
+Verkhnyaya Pyshma	Sverdlovsk Oblast, Russia	56.97	60.582	59	Q133037	Pyshma
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	เทศบาลเมืองอุตรดิตถ์
+Juye	Shandong, China	35.387	116.072	58	Q1198228	巨野|巨野镇
+Pianura	Campania, Italy	40.859	14.173	58	Q1101657
+Bankra	West Bengal, India	22.603	88.278	56	Q637079	بنکرا
+Piscataway	New Jersey, United States	40.499	-74.399	56	Q1428659	Piscattaway
+Ropar	Punjab, India	30.969	76.527	56	Q2341875	રુપનગર
+Chumphon	Thailand	10.496	99.18	56	Q637500	เทศบาลเมืองชุมพร
+Buthidaung Town	Rakhine, Myanmar	20.875	92.53	56	Q5002515	ဘူးသီးတောင်မြို့
+Pithapuram	Andhra Pradesh, India	17.117	82.253	55	Q2563530
+Asenovgrad	Plovdiv, Bulgaria	42.017	24.867	55	Q191871	Асеновград
+Bandar-e Torkaman	Golestan, Iran	36.901	54.072	54	Q643394	بندر ترکمن|بندرترکمن
+Pishva	Tehran, Iran	35.308	51.727	54	Q720560	Pīshyān|Pīchvā
+Novena	Singapore	1.317	103.844	53	Q2404134	நொவீணா
+Vikarabad	Telangana, India	17.338	77.904	53	Q568778	وقار آباد
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	بندر گناوه
+Pinellas Park	Florida, United States	27.843	-82.7	52	Q2151669	Pinellas City
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	เทศบาลนครพระนครศรีอยุธยา
+Pijijiapan	Chiapas, Mexico	15.686	-93.209	50	Q2571410	Pijijiápam
+Bandar-e Emam Khomeyni	Khuzestan, Iran	30.437	49.103	50	Q772940	بندرامام خمینی|بندر امام خمینی|بندر شاهپور
+Bianzhuang	Shandong, China	34.849	118.045	50	Q28804460	Pien-chuang
+Bishan	Chongqing, China	29.595	106.225	50		Pi-shan-hsien-ch’eng|Pi-shan|Pi-shan-hsien
+Buhe	Hubei, China	30.288	112.23	50	Q10930194	埠河|埠河镇
+Dongkan	Jiangsu, China	34	119.831	50	Q28798414	Pin-hai
+East Independence	Missouri, United States	39.096	-94.355	50	Q49349439	Pixley|Pixleys
+Feicheng	Linyi Shi, Shandong, China	35.261	117.968	50	Q28798457	Pi-hsien
+Hanfeng	Chongqing, China	31.169	108.403	50		开县
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507	P’ing-ti-ch’üan-chen|P’ing-ti-ch’üan
+Kunyang	Zhejiang, China	27.666	120.566	50	Q28794524	Pingyang|P’ing-yang-hsien-ch’eng|P’ing-yang-hsien
+Liaolan	Shandong, China	36.674	119.875	50		P’ing-nan
+Nanpiao	Liaoning, China	41.098	120.748	50	Q28804867	Pien-lien-tzu
+Nong Chok	Bangkok, Thailand	13.856	100.862	50		Hnongchok|Hnōhng Chōhk
+Picheng	Jiangsu, China	34.467	117.967	50		Pihsien
+Picos	Piauí, Brazil	-7.077	-41.467	50	Q31843667	Pikus
+Picpus	Île-de-France, France	48.843	2.4	50
+Piedade	São Paulo, Brazil	-23.712	-47.428	50	Q22064555
+Pierrefonds-Roxboro	Quebec, Canada	45.502	-73.842	50
+Pinar del Rey	Madrid, Spain	40.472	-3.647	50
+Pindi Gheb	Punjab, Pakistan	33.241	72.265	50	Q33472694
+Pindiga	Gombe State, Nigeria	9.984	10.952	50	Q33472716
+Pingjin	Chongqing, China	30.612	107.545	50	Q11042998	Ping-ching-pa|P’ing-chin-p’u
+Pingnan	Guangxi, China	23.542	110.389	50	Q11060696	Pingnam-hsien|Pingnam|Pingnamyün
+Pingwu County	Sichuan, China	32.407	104.527	50
+Pingyi	Shandong, China	35.501	117.631	50	Q28794890	P’ing-i-chi|P’ing-i|P’ing-i-chen
+Pingzhuang	Inner Mongolia, China	42.037	119.289	50	Q11060964	P’ing-chuang
+Pinhais	Paraná, Brazil	-25.445	-49.193	50	Q32135533
+Pinheiro	Maranhão, Brazil	-2.521	-45.083	50	Q22059874
+Pir Jo Goth	Sindh, Pakistan	27.592	68.618	50	Q33474354	Pir Goth
+Pir Mahal	Punjab, Pakistan	30.767	72.435	50	Q33474377
+Pirapora	Minas Gerais, Brazil	-17.345	-44.942	50	Q22036266
+Piraquara	Paraná, Brazil	-25.442	-49.068	50	Q32135658	Piraguara
+Pirassununga	São Paulo, Brazil	-21.996	-47.426	50	Q32135675	Pirassinunga
+Piripiri	Piauí, Brazil	-4.273	-41.777	50	Q22015573
+Pirituba	São Paulo, Brazil	-23.49	-46.732	50
+Pirojpur	Barisal Division, Bangladesh	22.58	89.975	50
+Pita Kotte	Western Province, Sri Lanka	6.891	79.901	50	Q27441329
+Pivdenna Borshchahivka	Kyiv City, Ukraine	50.411	30.404	50		Pivdennoborshchahivskyi Masyv
+Pivdennyi Masyv	Chernivtsi, Ukraine	48.269	25.928	50
+Pongch’ŏn-ŭp	South Hwanghae, North Korea	38.124	126.205	50		P’yŏngch’ŏn-ŭp|P’yŏngch’ŏn
+Pyeongtaek-si	Gyeonggi-do, South Korea	36.995	127.089	50		P’yŏngt’aeng-ni|Pyeongtaeg|Pyongtak|P’yŏngt’aek|Pyeongtaek
+Sao Lourenco	Guangdong, China	22.189	113.535	50~		風順堂區
+Tanashicho	Tokyo, Japan	35.729	139.538	50	Q11577150	田無町
+Tanghe	Henan, China	32.685	112.832	50	Q13911133	Pi-yüan
+Xiugu	Jiangxi, China	27.911	116.776	50		秀谷|秀谷镇
+Nohar	Rajasthan, India	29.183	74.771	50	Q2544415	ನೋಹರ್
+Piparia	Madhya Pradesh, India	22.757	78.355	49		Piparla
+Shtip	North Macedonia	41.746	22.196	48	Q147243	Штип
+Ramat HaSharon	Tel Aviv, Israel	32.146	34.839	48	Q845866	רמת השרון
+Pithoragarh	Uttarakhand, India	29.583	80.209	48	Q2249870	Pithoragari
+Koraput	Odisha, India	18.812	82.71	47	Q2090260	ᱠᱳᱨᱟᱯᱩᱴ
+Chabahar	Sistan and Baluchestan, Iran	25.292	60.643	47	Q862466	بندر چابهار
+Pyapon	Ayeyarwady, Myanmar	16.285	95.679	47	Q3411169	Pyabôn|Pyapun
+Nellikkuppam	Tamil Nadu, India	11.776	79.67	47	Q2541207	நெல்லிக்குப்பம்|നെല്ലിക്കുപ്പം
+Biantang	Jiangsu, China	34.423	117.645	46		Pien-t’ang|Pien-t’ang-chen
+Bani 'Ubayd	Minya, Egypt	27.952	30.781	46		بني عبيد
+Bani Walid	Misratah, Libya	31.746	13.984	46	Q244230	بني وليد
+Pingli	Shaanxi, China	32.385	109.346	45		Pin’li|P’ing-li-hsien
+Ping Shan	Yuen Long, Hong Kong	22.441	114.006	45
+Pine Bluff	Arkansas, United States	34.228	-92.003	45	Q80012
+Guxian	Shandong, China	36.734	120.226	45		P’ing-tung
+Petroşani	Hunedoara County, Romania	45.417	23.367	44	Q16898319	Pietroşani
+Panambi	Rio Grande do Sul, Brazil	-28.293	-53.502	44	Q22037161	Pindorama
+Piendamo	Cauca Department, Colombia	2.639	-76.531	44
+Píritu	Portuguesa, Venezuela	9.371	-69.21	44
+Picsi	Lambayeque, Peru	-6.718	-79.77	44	Q49278067	Pixi|Pisci
+Pirmasens	Rheinland-Pfalz, Germany	49.201	7.605	44	Q32226523
+Pinamalayan	Mimaropa, Philippines	13.046	121.462	44	Q107578
+Pinto	Madrid, Spain	40.241	-3.7	44	Q23993852
+Pittsfield	Massachusetts, United States	42.45	-73.245	43	Q49184
+Sivaganga	Tamil Nadu, India	9.847	78.484	43	Q1025396	ਸ਼ਿਵਗੰਗਾ
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	P’ing-nan
+Selebi-Phikwe	Selibe Phikwe, Botswana	-21.979	27.843	42	Q141263	Pikwe|Pikwe-Selibe
+Nainital	Uttarakhand, India	29.397	79.447	42	Q773213	ನೈನಿತಾಲ್|నైనీటాల్
+Gutao	Shanxi, China	37.203	112.178	42	Q49278919	Pin’yao|P’ing-yao-hsien|Pingyao County|Pingyao|Pingyao Xian
+Pyt-Yakh	Khanty-Mansia, Russia	60.75	72.858	42	Q184391
+Pileru	Andhra Pradesh, India	13.656	78.939	41	Q14229374	Piler
+Pirayiri	Kerala, India	10.765	76.632	41
+Saundatti	Karnataka, India	15.766	75.118	41	Q2282286	সবদত্তি|सौंदत्ती|సౌందట్టి
+Nong Khae	Saraburi, Thailand	14.34	100.867	41	Q13025286	Hnōhng Gā
+Tuxiang	Chongqing, China	30.713	109.156	41	Q10918039	吐祥|吐祥镇
+Pirot	Central Serbia, Serbia	43.153	22.586	41	Q309343
+Pinneberg	Schleswig-Holstein, Germany	53.659	9.797	41
+Pyu	Bago Region, Myanmar	18.481	96.437	40	Q7263956
+Sabalgarh	Madhya Pradesh, India	26.249	77.408	40	Q2548310	सबलगढ़|সবলগড়|ಸಬಲ್ಗಢ್|સબલગઢ|సబల్ ఘర్
+Pirna	Saxony, Germany	50.958	13.937	40	Q32226535
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722	بنسی
+Beni Saf	Aïn Témouchent, Algeria	35.301	-1.382	40	Q80408	بني صاف
+Büzmeýin	Ashgabat, Turkmenistan	38.054	58.197	39	Q304522	Абадан
+Pinamar	Buenos Aires, Argentina	-37.111	-56.865	39	Q517783
+Pirmam	Erbil, Iraq	36.385	44.197	39
+Pivdennoukrainsk	Mykolaiv, Ukraine	47.829	31.175	39	Q1013568	Piwdennoukrajinśk
+Gharaunda	Haryana, India	29.537	76.971	38	Q1708340	घरौंडा
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247	நெவாய்
+Bangarmau	Uttar Pradesh, India	26.891	80.211	37	Q607333	بنگرمئو
+Yingpan	Yunnan, China	26.45	99.15	37		Pi-chiang-she-chih-chü|Pi-chiang
+Pilibangan	Rajasthan, India	29.45	74.101	37	Q2718833	Pilibanga
+Nelamangala	Karnataka, India	13.1	77.394	37	Q2340194	நெலமங்கலம்|నెలమంగళం|ನೆಲಮಂಗಲ
+Pimenta Bueno	Rondônia, Brazil	-11.672	-61.194	37	Q22057018
+Pylaia	Central Macedonia, Greece	40.599	22.986	37	Q1637671	Pilaía|Pyléa
+Piparcity	Rajasthan, India	26.384	73.544	37	Q2718727	Pipar City|Pīpār
+Fort Lee	New Jersey, United States	40.851	-73.97	37	Q1013261	Pickletown
+Ichchapuram	Andhra Pradesh, India	19.114	84.687	36	Q952228	ઈચ્છાપુરમ
+Osmancık	Çorum, Turkey	40.978	34.805	36	Q49278012	Pimolisa
+Piaseczno	Mazovia, Poland	52.081	21.024	36	Q741876
+Piumhi	Minas Gerais, Brazil	-20.465	-45.958	36	Q22036332	Piumhy
+Bindki	Uttar Pradesh, India	26.036	80.576	36	Q858148	بندکی
+Pinjaur	Haryana, India	30.799	76.918	36	Q2557889	Pinjore
+Phichit	Thailand	16.442	100.349	36	Q1365823	Pichit
+Abay	Karaganda, Kazakhstan	49.635	72.865	35	Q304827	Абай
+Pilar	Alagoas, Brazil	-9.597	-35.957	35	Q22015458
+Pilão Arcado	Bahia, Brazil	-10.001	-42.48	35
+Tamura	Fukushima, Japan	37.431	140.603	35	Q734400	田村|田村市
+Shtime	Ferizaj, Kosovo	42.433	21.04	35	Q994737	Штимље
+Piskent	Tashkent Region, Uzbekistan	40.897	69.351	35	Q769846
+Abinsk	Krasnodar Krai, Russia	44.871	38.158	35	Q15762	Абинск|Абинск балһсн
+Pirgaaj	Rangpur Division, Bangladesh	25.856	88.359	35	Q4363295	Pīrganj
+Baltiysk	Kaliningrad Oblast, Russia	54.655	19.909	35	Q5660	Pilawa|Pillau
+Pila	Calabarzon, Philippines	14.232	121.365	34	Q75923
+Pioltello	Lombardy, Italy	45.501	9.331	34	Q30028899
+Imishli	İmişli, Azerbaijan	39.871	48.06	34	Q1996815	Имишли
+Piombino	Tuscany, Italy	42.926	10.526	34	Q33706719
+Piro	Bihar, India	25.332	84.405	34	Q2228653
+Pitangueiras	São Paulo, Brazil	-21.009	-48.222	34	Q22036311
+Pitoa	North, Cameroon	9.384	13.502	34	Q11818718	Pitowa|Piloa
+Pivijay	Magdalena Department, Colombia	10.462	-74.616	33	Q23685029
+Pilar	Ñeembucú Department, Paraguay	-26.859	-58.306	33	Q135970
+Pivdenne	Odesa, Ukraine	46.625	31.102	33	Q586710	Piwdenne
+Pirzadaguda	Telangana, India	17.395	78.59	33
+Pinhão	Paraná, Brazil	-25.696	-51.66	33	Q22036143
+Pires do Rio	Goiás, Brazil	-17.3	-48.279	32	Q22036290
+Pyawbwe	Mandalay Region, Myanmar	20.592	96.052	32		Pyawlow
+Juneau	Alaska, United States	58.302	-134.42	32	Q29445	Pilzburg
+San José	Alajuela Province, Costa Rica	10.952	-85.136	31~	Q3947406	Pizote
+Pindaré-Mirim	Maranhão, Brazil	-3.608	-45.343	31	Q22015476
+Pilczyce-Kozanów-Popowice Północne	Lower Silesia, Poland	51.131	16.977	31		Pilczyce-Kozanów-Popowice Pn.
+Bani Suhayla	Gaza Strip, Palestinian Territory	31.343	34.323	31	Q1983186	بني سهيلا
+Krabi	Thailand	8.073	98.911	31	Q1000353	เทศบาลเมืองกระบี่
+Písek	South Bohemian Region, Czechia	49.309	14.148	31	Q158245
+Pingkai	Chongqing, China	28.426	108.996	31	Q11060681
+Rudrapur	Uttar Pradesh, India	26.445	83.613	31	Q3942297	ରୁଦ୍ରପୁର|रुद्रपुर
+Pinerolo	Piedmont, Italy	44.885	7.331	31	Q30028889	Pignerol
+Pingtan	Chongqing, China	29.846	105.878	31	Q11061181
+Pikesville	Maryland, United States	39.374	-76.722	31	Q755020
+Bandar-e Lengeh	Hormozgan, Iran	26.562	54.884	30	Q388620	بندر لنگه
+Pililla	Calabarzon, Philippines	14.485	121.306	30	Q106817
+Pihani	Uttar Pradesh, India	27.62	80.203	30	Q2718692
+Binnish	Idlib, Syria	35.957	36.714	30	Q3012768	بنش
+Pitanga	Paraná, Brazil	-24.757	-51.761	30	Q22036303
+Pind Dadan Khan	Punjab, Pakistan	32.587	73.045	30	Q7194979	Pindi Dadan Khan
+Pilani	Rajasthan, India	28.367	75.604	30	Q1936947
+Nedumbassery	Kerala, India	10.156	76.402	30	Q6986357	നെടുമ്പാശ്ശേരി|நெடும்பாசேரி|ನೆಡುಂಬಾಸ್ಸೇರಿ
+Pinotepa Nacional	Oaxaca, Mexico	16.34	-98.053	30	Q2074180	Pinotepa
+Tuomuwusitang	Xinjiang, China	38.363	77.232	30		托木吾斯塘
+Ciro Redondo	Ciego de Ávila Province, Cuba	22.019	-78.704	30	Q1020273	Pina
+Piraju	São Paulo, Brazil	-23.194	-49.384	29	Q22064543
+Pingshan	Chongqing, China	30.097	107.424	29	Q10928869
+Pitou	Taiwan	23.895	120.479	29		P’i-t’ou-ts’un|P’i-t’ou
+Piton Saint-Leu	Reunion	-21.22	55.315	29	Q2365361
+Bachhraon	Uttar Pradesh, India	28.927	78.235	29	Q582043	بچھراؤں
+Piraí	Rio de Janeiro, Brazil	-22.629	-43.898	29	Q22036212	Pirahy
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469	ಸೌರ್|సౌర్
+Piracuruca	Piauí, Brazil	-3.928	-41.709	29	Q22015516
+Esztergom	Komárom-Esztergom, Hungary	47.793	18.741	29	Q171353	Pilisszentlélek
+Pilón	Granma Province, Cuba	19.906	-77.322	29	Q1935454	Pion
+Osipovichi	Mogilev, Belarus	53.306	28.629	29	Q742161	Асіпоповічы
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	நொங்ஸ்டாய்ன்
+Buri Ram	Buriram, Thailand	14.994	103.104	28	Q1026460	เทศบาลเมืองบุรีรัมย์
+Piravam	Kerala, India	9.867	76.5	28	Q12065916	Piravom
+Xinmin	Chongqing, China	30.398	107.389	28		新民|新民镇
+Pichanal	Salta, Argentina	-23.316	-64.218	28	Q1011210
+Pierrefitte-sur-Seine	Île-de-France, France	48.967	2.361	28	Q253939	Pierrefitte
+Rangia	Assam, India	26.449	91.614	28	Q2475022	ৰঙিয়া
+Pilar do Sul	São Paulo, Brazil	-23.813	-47.716	28	Q22064554
+Piscinola	Campania, Italy	40.893	14.234	28	Q2096936
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577	सौंसर|ಸೌಸರ್|సౌసార్
+Laitumkhrah	Meghalaya, India	25.571	91.898	27		Pynthormukhrah
+Baynjiwayn	Sulaymaniyah, Iraq	35.621	45.949	27	Q2625878	بنجوين
+Asino	Tomsk Oblast, Russia	56.999	86.155	27	Q104111	Асино
+Paramus	New Jersey, United States	40.945	-74.075	27	Q1021714	Pyramus
+Pirthipur	Madhya Pradesh, India	25.208	78.752	27
+Piešťany	Trnava Region, Slovakia	48.595	17.826	27	Q321074	Piešťanoch
+Pitangui	Minas Gerais, Brazil	-19.683	-44.89	27	Q22036319	Pitanguy
+Wethersfield	Connecticut, United States	41.714	-72.653	27	Q755202	Pyquaq
+Pineda de Mar	Catalonia, Spain	41.628	2.689	27	Q23993833	Pineda
+Nadbai	Rajasthan, India	27.223	77.196	26	Q2725552	नदबई
+Piri	Bengo, Angola	-8.534	14.436	26	Q7197977
+Piracaia	São Paulo, Brazil	-23.054	-46.358	26	Q22064544
+Tha Kham	Surat Thani, Thailand	9.111	99.232	26	Q6900620	เทศบาลเมืองท่าข้าม
+Bandar-e Deylam	Bushehr, Iran	30.054	50.159	26	Q720292	بندر ديلم
+Piraí do Sul	Paraná, Brazil	-24.526	-49.949	26	Q22036222	Pirahy|Piraí-Mirim
+Pita	Mamou Region, Guinea	11.059	-12.395	25	Q1152701
+Pirapozinho	São Paulo, Brazil	-22.275	-51.5	25	Q22066871
+Panjim	Xinjiang, China	44.008	81.425	25		Pənjim
+Pico Truncado	Santa Cruz, Argentina	-46.799	-67.958	25	Q81562	Pico Troncado
+Piranhas	Alagoas, Brazil	-9.624	-37.757	25
+Pinheiral	Rio de Janeiro, Brazil	-22.513	-44.001	25	Q22036148
+Pirenópolis	Goiás, Brazil	-15.851	-48.961	25	Q22036286	Pyrenopolis
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988	ਸ਼੍ਰੀਰੰਗਾਪਟਨਮ
+Pitsea	England, United Kingdom	51.564	0.509	25	Q2236621
+Piritiba	Bahia, Brazil	-11.73	-40.555	25	Q22036295
+Piracanjuba	Goiás, Brazil	-17.303	-49.017	25	Q22036197
+Nan	Thailand	18.784	100.779	25	Q1014345	เทศบาลเมืองน่าน
+Pianjiao	Yunnan, China	26.017	100.583	25		P’ien-chiao-chieh|P’ien-chiao
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	เทศบาลเมืองปทุมธานี
+Pindwara	Rajasthan, India	24.797	73.055	24	Q2718702
+Kamojimacho-jogejima	Tokushima, Japan	34.068	134.35	24	Q28689595	鴨島町上下島
+Pio	Central Luzon, Philippines	15.047	120.519	24	Q31470807
+Dharampur	Gujarat, India	20.537	73.174	24	Q2465676	घरमपुर
+Tak	Thailand	16.87	99.129	24	Q118901	เทศบาลเมืองตาก
+Srisailam	Andhra Pradesh, India	16.072	78.868	24	Q2269015	ਸ਼੍ਰੀਸ਼ੈਲ
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	بندر دیر
+Abay	Turkistan, Kazakhstan	41.347	68.95	24		Абай
+Pinheiros	Espírito Santo, Brazil	-18.37	-40.213	24
+Pipri	Wardha, Maharashtra, India	20.786	78.594	24
+Pinhal Novo	Setúbal, Portugal	38.631	-8.914	24	Q133836438
+Pisochyn	Kharkiv, Ukraine	49.952	36.103	24
+Pissila	Centre-Nord, Burkina Faso	13.164	-0.823	23	Q1484279
+Pindoretama	Ceará, Brazil	-4.027	-38.305	23
+Pinillos	Bolívar, Colombia	8.919	-74.468	23	Q23685637
+Piastów	Mazovia, Poland	52.184	20.84	23	Q778313
+Pishukan	Balochistan, Pakistan	25.124	62.067	23		Pishkan
+Pinamungahan	Central Visayas, Philippines	10.271	123.584	23	Q316259	Pihamungajan|Pinamangayan|Pinamunganjan|Pinamungajan|Pinamangajan
+Piteå	Norrbotten, Sweden	65.317	21.479	23	Q21169	Piitime
+Pipri	Aurangabad, Maharashtra, India	19.794	75.535	23	Q26780853
+Kajiki	Kagoshima, Japan	31.733	130.667	23	Q1044286	加治木町
+Picnic Point-North Lynnwood	Washington, United States	47.863	-122.295	23	Q1503678	Picnic Point
+Kone Ta La Paung	Yangon, Myanmar	17.008	96.15	23		ကုန်းတလပေါင်
+Pirajuí	São Paulo, Brazil	-21.999	-49.457	22	Q22064542	Pirajuhy
+Pýrgos	West Greece, Greece	37.675	21.441	22	Q216307	Pírgos
+Piúma	Espírito Santo, Brazil	-20.838	-40.722	22	Q22036336
+Pikalyovo	Leningradskaya Oblast', Russia	59.518	34.166	22	Q15235	Pikalëvo
+Pitrufquén	Araucania, Chile	-38.986	-72.637	22	Q23660606
+Pinhalzinho	Santa Catarina, Brazil	-26.848	-52.992	22
+Xinmin	Chongqing, China	30.903	109.467	22		新民|新民镇
+Pio XII	Maranhão, Brazil	-3.833	-45.153	22	Q22015505
+Banat	Uttar Pradesh, India	29.464	77.355	22	Q1320445	بنات، بھارت
+Portsmouth	New Hampshire, United States	43.077	-70.758	22	Q49191	Piscataqua
+Pilar de la Horadada	Valencia, Spain	37.866	-0.793	21	Q24009366
+Pirkkala	Pirkanmaa, Finland	61.461	23.632	21
+Abdulino	Orenburg Oblast, Russia	53.686	53.655	21	Q102682	Абдулино|Абдулла
+Piqua	Ohio, United States	40.145	-84.242	21	Q998596	Pickawillany|Picks Town
+Bandar-e Gaz	Golestan, Iran	36.774	53.948	21	Q2161178	بندر گز
+Agoura	California, United States	34.143	-118.738	21	Q9588470	Picture City
+Nellimarla	Andhra Pradesh, India	18.156	83.447	20	Q2563493	நெல்லிமர்லா|నెల్లిమర్ల
+Pittsburg	Kansas, United States	37.411	-94.705	20	Q1913953
+Itajuípe	Bahia, Brazil	-14.678	-39.375	20	Q22042719	Piranj|Pirangi
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293	بندور
+Pindobaçu	Bahia, Brazil	-10.742	-40.361	20	Q22036124	Pindobassú
+Nova Hartz	Rio Grande do Sul, Brazil	-29.584	-50.903	20		Picada Hartz
+Pionki	Mazovia, Poland	51.476	21.45	20	Q1753143
+Phibun Mangsahan	Ubon Ratchathani, Thailand	15.245	105.229	20	Q13025382	Pimool|Pibulmangsahan|Pimul|Pimun
+Picassent	Valencia, Spain	39.364	-0.459	20	Q23982718	Picasent
+Bani Na'im	West Bank, Palestinian Territory	31.516	35.164	20	Q2918596	بني نعيم
+Pickerington	Ohio, United States	39.884	-82.754	20	Q1925098
+Jakobstad	Ostrobothnia, Finland	63.675	22.703	20	Q97204511	Pietasaari|Pietarsaari
+Selma	Alabama, United States	32.407	-87.021	20	Q79941	Piachee|Piachi
+Pinahat	Uttar Pradesh, India	26.885	78.376	20	Q2718289
+Nainwa	Rajasthan, India	25.771	75.85	19	Q2544256	ನೈನ್ವಾ|నైన్వా
+Piedade	Setúbal, Portugal	38.67	-9.159	19	Q49360622
+Pinecrest	Florida, United States	25.667	-80.308	19	Q3286127
+Wazirganj	Uttar Pradesh, India	28.211	79.057	19	Q2542626	وزیر گنج
+Pinole	California, United States	38.004	-122.299	19	Q629763
+Pisz	Warmia-Masuria, Poland	53.627	21.813	19	Q985005
+Bandar-e Kong	Hormozgan, Iran	26.598	54.937	19	Q2986542	بندر گنگ|بندر کنگ
+Pinner	England, United Kingdom	51.594	-0.382	19	Q2453742
+Pidhorodnye	Dnipropetrovsk, Ukraine	48.574	35.097	19	Q639442	Pidhorodnie
+Pirane	Formosa, Argentina	-25.733	-59.11	19	Q2031369
+Pyskowice	Silesia, Poland	50.4	18.633	19	Q1001326	Pieskretscham
+Pietrasanta	Tuscany, Italy	43.96	10.228	19	Q30028849
+Las Rosas	Chiapas, Mexico	16.366	-92.371	19	Q49977782	Pínola
+Rangapara	Assam, India	26.838	92.669	19	Q2732997	ৰঙাপাৰা
+Picuí	Paraíba, Brazil	-6.511	-36.347	19	Q22015449	Picuhy
+Pijnacker	South Holland, The Netherlands	52.02	4.429	19	Q968044	Pynakker
+Pitt Meadows	British Columbia, Canada	49.221	-122.69	19	Q1369892	Pitts Meadows
+Pizarro	Chocó, Colombia	4.955	-77.364	19	Q23696532
+Pilar	Cordoba, Argentina	-31.681	-63.882	18	Q7193761
+Beni Amrane	Boumerdes, Algeria	36.668	3.591	18	Q2223571	بني عمران
+Pirapora do Bom Jesus	São Paulo, Brazil	-23.397	-47.002	18	Q22036268
+Pyatykhatky	Dnipropetrovsk, Ukraine	48.408	33.709	18	Q640661
+Pichor	Madhya Pradesh, India	25.176	78.189	18		Pichhore
+Abaza	Khakasiya Republic, Russia	52.653	90.095	18	Q102469	Абаза
+Piranvadi	Karnataka, India	15.802	74.48	18
+Pilar	Central Luzon, Philippines	14.66	120.565	18	Q54464
+Piazza Armerina	Sicily, Italy	37.384	14.369	18	Q30028811
+Pirapemas	Maranhão, Brazil	-3.727	-44.223	18	Q22015549
+Ebino	Miyazaki, Japan	32.048	130.844	18		えびの
+Pipili	Odisha, India	20.114	85.831	18	Q2471613	Pipli
+Pio IX	Piauí, Brazil	-6.835	-40.613	18	Q22015504	Pio Nôno
+Pangtara	Shan State, Myanmar	20.943	96.663	18	Q865309	Pindaya
+Piratini	Rio Grande do Sul, Brazil	-31.448	-53.104	18		Piratiny
+Jianshan	Chongqing, China	31.434	108.895	17	Q11038173	Pipa Dadian
+Bhikshandarkovil	Tamil Nadu, India	10.883	78.705	17		Pichandarkovil
+Pieksämäki	South Savo, Finland	62.3	27.133	17		Pieksämä|Pieksyamyaki|Pieksaemaeki
+Piquet Carneiro	Ceará, Brazil	-5.804	-39.418	17
+Xiulin	Taiwan	24.12	121.626	17		秀林
+Piranga	Minas Gerais, Brazil	-20.685	-43.3	17
+Bicholim	Goa, India	15.593	73.946	17	Q796819	بچولم
+Piatã	Bahia, Brazil	-13.152	-41.773	17
+Piñas	El Oro, Ecuador	-3.68	-79.682	17	Q7883868
+Piossasco	Piedmont, Italy	44.988	7.46	17	Q30028903
+Pinarayi	Kerala, India	11.805	75.481	17
+Druzhba	Xorazm Region, Uzbekistan	41.222	61.307	17	Q3661389	Pitnak
+Pitimbu	Paraíba, Brazil	-7.471	-34.809	17	Q22015581
+Penrith	England, United Kingdom	54.666	-2.758	17	Q798906	Pìoraid
+Piriyapatna	Karnataka, India	12.335	76.101	17	Q2738759
+Jask	Hormozgan, Iran	25.645	57.776	17	Q719781	بندرِ جاسک
+Easton	Maryland, United States	38.774	-76.076	17	Q754306	Pitts Bridge
+Pinewood	Florida, United States	25.869	-80.217	17	Q2368129
+Petitgoa I	Bas-Sassandra, Ivory Coast	6.12	-6.713	16		Pitigoa 1|Pitigoa Un
+Piancó	Paraíba, Brazil	-7.198	-37.929	16	Q22015409
+Pindaí	Bahia, Brazil	-14.492	-42.687	16
+Bikou	Gansu, China	32.746	105.241	16	Q4907432	Pi-k’ou|Pi-k’ou-tschön
+Pelhřimov	Vysocina, Czechia	49.431	15.223	16	Q1000073	Pilgram
+Piaçabuçu	Alagoas, Brazil	-10.406	-36.434	16	Q22036034	Piassabussu
+Pishin	Sistan and Baluchestan, Iran	26.079	61.754	16	Q2112814
+Piguee	Buenos Aires, Argentina	-37.603	-62.408	16	Q533416	Pigüé
+Pipraich	Uttar Pradesh, India	26.827	83.526	16	Q2718126
+Dumra	Bihar, India	26.567	85.52	16	Q1387444	ᱰᱩᱢᱨᱟ
+Pinehurst	North Carolina, United States	35.195	-79.469	16	Q119542
+Pimentel	Lambayeque, Peru	-6.837	-79.934	16	Q19950488
+Bin Jawwad	Surt, Libya	30.804	18.077	16		بن جواد
+Piera	Catalonia, Spain	41.522	1.751	15	Q23993811
+Bandar-e Khamir	Hormozgan, Iran	26.952	55.585	15	Q2415324	بندرخمير|بندر خمير
+Astraviec	Grodnenskaya, Belarus	54.614	25.955	15	Q261024	Астравец
+Pinhalzinho	São Paulo, Brazil	-22.779	-46.591	15
+Astara	Azerbaijan	38.456	48.875	15	Q266896	Астара
+Piratininga	São Paulo, Brazil	-22.413	-49.135	15	Q22066870
+Panth Piplia	Madhya Pradesh, India	24.195	75.006	15		Piplya Mandi
+Gautampura	Madhya Pradesh, India	22.987	75.519	15	Q2546430	রুঞ্জি গৌতমপুরা
+Shahkot	Punjab, India	31.082	75.337	14	Q2545272	ਸ਼ਾਹਕੋਟ
+Pirangut	Maharashtra, India	18.508	73.689	14
+Shankargarh	Uttar Pradesh, India	25.182	81.618	14	Q2717353	ਸ਼ੰਕਰਗੜ੍ਹ
+Shergarh	Uttar Pradesh, India	28.651	79.368	14	Q2717323	ਸ਼ੇਰਗੜ੍ਹ
+Bachhrawan	Uttar Pradesh, India	26.471	81.116	13	Q582783	بچھراواں
+Pirawa	Rajasthan, India	24.155	76.027	13	Q2228786
+Pinangwan	Haryana, India	27.896	77.102	13	Q7194825	Pinangwa|Pingawān
+Saurikh	Uttar Pradesh, India	27.031	79.488	12	Q2717561	सौरिख
+Pillanallur	Tamil Nadu, India	11.432	78.133	11
+Raha	Assam, India	26.233	92.517	11	Q7283287	ৰহা
+Piplya Kumar	Madhya Pradesh, India	22.768	75.912	11
+Pilikodu	Kerala, India	12.192	75.164	9.7		Pilicode
+Pipalrawan	Madhya Pradesh, India	23.163	76.47	9.7
+Gharghoda	Chhattisgarh, India	22.174	83.352	9.5	Q1706460	घरघोड़ा|ঘরঘোদা|ಘರ್ಗೋಡಾ|ઘરઘોડા
+Pipla	Madhya Pradesh, India	21.591	78.735	8.6
+Pippara	Andhra Pradesh, India	16.717	81.55	8.6	Q7197480
+Pithora	Chhattisgarh, India	21.25	82.517	8.4	Q745401
+Pimpalgaon	Yavatmal, Maharashtra, India	20.413	78.128	8.3
+Piploda	Ratlam, Madhya Pradesh, India	23.607	74.942	8.3
+Pipodara	Gujarat, India	21.361	72.96	7.8
+Piploda	Ujjain, Madhya Pradesh, India	23.35	75.433	7.7	Q2720099
+Sorbhog	Assam, India	26.486	90.886	7.6	Q584306	സർബോഗ്
+Nadigaon	Uttar Pradesh, India	26.108	79.023	7.6	Q2542862	नदीगाँव
+Rurka Kalan	Punjab, India	31.123	75.7	7.5	Q7380611	ਰੁੜਕਾ ਕਲਾਂ
+Hnahthial	Mizoram, India	22.966	92.93	7.2
+Sabroom	Tripura, India	23.002	91.724	7.1	Q2733025	सबरूम|ಸಬ್ರೂಮ್|સબરૂમ|సబ్రూమ్
+Pipri	Madhya Pradesh, India	22.063	75.401	6.8
+Sabathu	Himachal Pradesh, India	30.975	76.991	6.7	Q514228	সবাথু|सबाथू
+Shirgaon	Maharashtra, India	19.696	72.715	6.0	Q7498566	ਸ਼ਿਰਗਾਓਂ
+Pilerne	Goa, India	15.534	73.795	5.8	Q7193889
+Pimpalgaon	Nashik Division, Maharashtra, India	20.145	74.241	5.7

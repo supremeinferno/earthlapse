@@ -1,0 +1,213 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chongqing	China	29.56	106.558	22000	Q11725	重庆|重庆市
+Johannesburg	Gauteng, South Africa	-26.202	28.044	9418	Q34647	EGoli
+Mbuji-Mayi	East Kasai, Democratic Republic of the Congo	-6.136	23.59	2101	Q319660
+Hyderabad	Sindh, Pakistan	25.397	68.377	1921	Q1640079	حيدرآباد، سنڌ
+Omdurman	Khartoum, Sudan	15.645	32.478	1850	Q180921	Umm Durmān
+Sulaymaniyah	Iraq	35.565	45.433	878	Q191204	Սուլեյմանիա
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	ଥିରୁଅନନ୍ତପୁରମ
+Zhaotong	Yunnan, China	27.317	103.717	788	Q197519	昭通|昭通市
+Namangan	Uzbekistan	40.998	71.673	713	Q492552	Наманган
+Rizhao	Shandong, China	35.414	119.529	662	Q373101	日照|日照市
+Ümraniye	Istanbul, Turkey	41.016	29.125	573	Q334924
+Mbeya	Tanzania	-8.9	33.45	542	Q335548
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041	Набережные Челны
+Morogoro	Tanzania	-6.821	37.661	471	Q243319	Mrogoro
+Longshan	Jilin, China	42.885	125.137	465	Q92311	辽源市|辽源
+Mbandaka	Équateur, Democratic Republic of the Congo	0.049	18.26	455	Q211070
+Umuahia	Abia State, Nigeria	5.525	7.495	370	Q203301
+Huocheng	Xinjiang, China	44.053	80.872	360	Q1023079	霍城县|霍城
+Alwar	Rajasthan, India	27.562	76.625	323	Q2722762	ಅಳ್ವಾರ್
+Boma	Bas-Congo, Democratic Republic of the Congo	-5.851	13.054	297	Q223917	Mboma
+Haifa	Israel	32.813	34.999	285	Q41621	حيفا
+Mbour	Thies, Senegal	14.422	-16.964	284	Q1019431	Mbur
+Hakodate	Hokkaido, Japan	41.776	140.737	276	Q26418	函館市|函館
+Embu das Artes	São Paulo, Brazil	-23.649	-46.852	260	Q651860	M'Boy
+Hayy Khilda	Amman, Jordan	31.992	35.84	251	Q18648888	حي خلدا
+Nalchik	Kabardino-Balkariya Republic, Russia	43.498	43.619	239	Q5265	Нальчик|Налшык|Налчик
+Mutare	Manicaland, Zimbabwe	-18.971	32.671	225	Q399322	Umtali
+Mbarara	Western Region, Uganda	-0.605	30.649	221	Q731039
+Khirdalan	Abşeron, Azerbaijan	40.448	49.755	196	Q642109	Хырдалан
+Mansa	Luapula Province, Zambia	-11.2	28.894	171	Q997069	Mbila
+Mthatha	Eastern Cape, South Africa	-31.589	28.784	165	Q1020914	Umtata
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Назрань|Наьсар|Нана-Нааьсаре
+Mbanza Kongo	Zaire, Angola	-6.267	14.238	148	Q500189	Mbanza Congo
+Nakhodka	Primorye, Russia	42.844	132.918	147	Q156658	Находка
+Umarkot	Sindh, Pakistan	25.363	69.742	145	Q2625910	Umerkot
+Navoiy	Navoiy Region, Uzbekistan	40.084	65.379	144	Q763015	Навои
+Mbanza-Ngungu	Bas-Congo, Democratic Republic of the Congo	-5.258	14.858	143	Q857577
+Kislovodsk	Stavropol Kray, Russia	43.913	42.721	133	Q153676	Нартсанэ
+Umeå	Västerbotten, Sweden	63.828	20.26	130	Q25579
+Khanna	Punjab, India	30.705	76.222	128	Q1101873	கன்னா
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	صمان داغي
+Umuarama	Paraná, Brazil	-23.766	-53.325	123	Q593948
+Ejido	Mérida, Venezuela	8.547	-71.241	121	Q641706	Egido
+Gangapur City	Rajasthan, India	26.472	76.717	120	Q12422879	கங்காபூர்
+Gangavati	Karnataka, India	15.431	76.529	115	Q1656906	கங்காவதி
+Mbale	Eastern Region, Uganda	1.082	34.175	111	Q1015727
+Mbombela	Mpumalanga, South Africa	-25.475	30.969	110	Q170313
+Trincomalee	Eastern Province, Sri Lanka	8.578	81.229	108	Q323873	ත්‍රිකුණාමලය
+Umm Qaşr	Basra, Iraq	30.036	47.92	108	Q842407	Um Kasr
+Mbaké	Diourbel Region, Senegal	14.79	-15.908	101	Q965360	Mbacké
+Meihekou	Jilin, China	42.529	125.679	99	Q971498	梅河口
+Kohima	Nagaland, India	25.675	94.111	99	Q234056	কহিমা
+Serov	Sverdlovsk Oblast, Russia	59.597	60.586	98	Q189295	Надеждинск
+Nakhchivan	Azerbaijan	39.209	45.412	97	Q230104	Нахичевань
+Novopolotsk	Vitebsk, Belarus	55.526	28.593	95	Q750424	Наваполацк
+'Amran	Omran, Yemen	15.659	43.944	91	Q172597	‘Umrān
+Yegor'yevsk	Moscow Oblast, Russia	55.38	39.041	85	Q135572	Egor’ev|Egorievsk
+Mbalmayo	Centre, Cameroon	3.517	11.5	82	Q2702755	Mbalmajo
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499
+Mmabatho	North West, South Africa	-25.85	25.633	77	Q358762	Mbabatho
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	கன்னோசி
+Mbabane	Hhohho Region, Eswatini	-26.317	31.133	76	Q3904
+Am Timan	Salamat, Chad	11.043	20.283	75	Q451529	Umm Timman
+Évosmos	Central Macedonia, Greece	40.671	22.908	75	Q1021687	Εύοσμος
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	额尔古纳左旗
+Naro-Fominsk	Moscow Oblast, Russia	55.388	36.733	73	Q164001	Наро-Фоминск|Наро-Фоминск балһсн
+Mbouda	West, Cameroon	5.626	10.254	72	Q2709339
+Aigáleo	Attica, Greece	37.983	23.683	70	Q985455	Egaleo
+Gangarampur	West Bengal, India	25.401	88.53	65	Q1656762	கங்கராம்பூர்
+Asahi	Chiba, Japan	35.717	140.65	65	Q637868	旭市
+Kangar	Perlis, Malaysia	6.441	100.199	64	Q921155	கங்கார்
+Jitra	Kedah, Malaysia	6.268	100.422	63	Q4129994	日得拉
+Mbinga	Ruvuma, Tanzania	-10.933	35.017	61	Q15252474
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	Umm el Faham|Umm al Fahm
+Vavuniya	Northern Province, Sri Lanka	8.751	80.497	60	Q1191330	வவுனியா
+Thiruvarur	Tamil Nadu, India	10.773	79.637	59	Q1025399	થિરુવરુર
+Oumé	Goh-Djiboua, Ivory Coast	6.383	-5.418	59	Q1102546	Ume
+Ash Shamiyah	Al-Qadisiyah, Iraq	31.963	44.601	58	Q1030076	Ummal Barur
+Umm Ruwaba	North Kordofan, Sudan	12.906	31.216	57	Q2618048	Um Ruaba|Um Ruwwāba
+Eilat	Southern, Israel	29.558	34.948	56	Q134762	Umm Rashrāsh|Umrashash
+Nazarovo	Krasnoyarsk Krai, Russia	56.011	90.417	55	Q163907	Назарово
+Paris 05 Panthéon	Île-de-France, France	48.845	2.347	55	Q238723	5e Arrondissement|5ème Arr
+Narva	Ida-Virumaa, Estonia	59.377	28.19	54	Q102158	Нарва
+Kanakapura	Karnataka, India	12.547	77.42	54	Q2019137	கனகபுரா
+Umred	Maharashtra, India	20.854	79.325	54	Q2544787	Umrer
+Eger	Heves County, Hungary	47.903	20.373	54	Q167109
+Nichinan	Miyazaki, Japan	31.6	131.367	51	Q860669	日南市|日南
+Gelendzhik	Krasnodar Krai, Russia	44.58	38.066	51	Q15775	Хылъэжьый
+Al-Manakh	Port Said, Egypt	31.268	32.285	50		حي المناخ
+Eniwa	Hokkaido, Japan	42.894	141.576	50		恵庭
+Ezhva	Komi, Russia	61.813	50.728	50	Q3926683	Эжва
+Mbale	Vihiga County, Kenya	0.082	34.721	50
+Mbera	Hodh Ech Chargi, Mauritania	15.856	-5.791	50	Q113014996
+Nagornyy	Moscow, Russia	55.65	37.617	50		Нагорный
+Tefé	Amazonas, Brazil	-3.368	-64.721	50	Q22051330	Ega
+Umm Al Quwain City	Umm Al Quwain, United Arab Emirates	25.565	55.555	50	Q49278591	Umm al Qaiwain|Um al Quweim|Umm al Qawain|Umm al Qaywayn|Um al Kawain
+Mbuguni	Arusha, Tanzania	-3.567	36.95	50	Q6799799
+Umarkhed	Maharashtra, India	19.601	77.689	47	Q2718792
+Umeki	Kagoshima, Japan	31.667	130.383	47
+Mrirt	Beni Mellal-Khenifra, Morocco	33.164	-5.567	47
+Nadym	Yamalo-Nenets, Russia	65.533	72.517	46	Q5099	Надым
+Umluj	Tabuk Region, Saudi Arabia	25.021	37.269	46	Q32190969	Umm Lej|Umm Lujj
+Mbulu	Manyara, Tanzania	-3.85	35.533	45	Q17472898	Mburu|Umbulu
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417	થિરુત્તની|थिरुथानी
+Mbanga	Littoral, Cameroon	4.502	9.567	44	Q3303483	M’Bangé
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710	额尔古纳|额尔古纳市|额尔古纳右旗
+Mbala	Northern Province, Zambia	-8.84	31.366	42	Q1014108
+Kannad	Maharashtra, India	20.257	75.138	42	Q2340084	கன்னாட்
+Naryn	Naryn Region, Kyrgyzstan	41.428	75.996	41	Q311946	Нарын
+Mirzapur	Dhaka Division, Bangladesh	24.103	90.098	41	Q4295603	Mrizapur
+Mboro	Thies, Senegal	15.141	-16.887	41	Q3303551
+Tatsunocho-tominaga	Hyogo, Japan	34.864	134.552	40	Q49368849	龍野町富永
+Shuanghuai	Chongqing, China	30.184	106.556	40	Q10912141	渭溪场
+Umi	Fukuoka, Japan	33.568	130.51	40	Q945518
+Umán	Yucatán, Mexico	20.881	-89.748	40	Q3548253
+Bhachau	Gujarat, India	23.299	70.343	40	Q759550	ભચાઉ|भचाउ|ಭಚಾವ್|భచవ్
+Umm Ghuwaylinah	Al-Shahaniya, Qatar	25.587	51.15	39		Umm Ghuwaylīnā
+El Meghaïer	El Mghair, Algeria	33.951	5.922	39		Mrhaïer|M’Raïer
+Aweil	Northern Bahr al Ghazal, South Sudan	8.762	27.392	39	Q791685	Eweil
+Leningradskaya	Krasnodar Krai, Russia	46.321	39.386	39	Q519788	Umanskaya
+Nongthymmai	Meghalaya, India	25.564	91.906	38	Q2454723	Umpling
+Umm Hajar	Batha, Chad	13.295	19.697	38	Q2656174	Umm Hāǧar
+Ewing	New Jersey, United States	40.27	-74.8	37	Q19461648
+Mrauk U	Rakhine, Myanmar	20.59	93.191	36	Q1951490	Mrauk-oo
+ʻEwa Gentry-West Loch	Hawaii, United States	21.353	-158.028	36
+Umarga	Maharashtra, India	17.838	76.623	35	Q1109355
+Egypt Lake-Leto	Florida, United States	28.018	-82.506	35	Q2464022
+Okunoya	Ibaraki, Japan	36.283	140.417	35	Q49358877	奥谷
+Umreth	Gujarat, India	22.699	73.116	34	Q2724380
+Colgong	Bihar, India	25.263	87.233	34	Q1190209	कहलगाँव
+Nartkala	Kabardino-Balkariya Republic, Russia	43.554	43.855	33	Q165682	Нарткала|Нарткъалэ|Нарткала балһсн
+Umaria	Madhya Pradesh, India	23.525	80.837	33	Q2483919
+Egra	West Bengal, India	21.899	87.538	33	Q1525290
+Eunos	Singapore	1.323	103.898	33		芽籠東
+Masyaf	Hama, Syria	35.065	36.341	32	Q825818	‘Umraniya
+Tiruchchendur	Tamil Nadu, India	8.497	78.119	32	Q1792360	থিরুচেন্দুর|થિરુચેંદુર
+Guolemude	Qinghai, China	36.429	94.825	32		郭勒木德|郭勒木德镇
+Nakhabino	Moscow Oblast, Russia	55.849	37.178	32	Q1018392	Нахабино
+Egham	England, United Kingdom	51.432	-0.552	30	Q746681
+Umm Salal Muhammad	Umm Salal, Qatar	25.415	51.406	29	Q3298627	Umm Salal Mohammad|Umm es Slal|Umm Silal Mohammed|Umm es Salal|Umm Ses Salal|Umm Slal Mohammed
+Mbandjok	Centre, Cameroon	4.45	11.9	29	Q6799613	Mbandjock
+Umarkot	Chhattisgarh, India	19.665	82.206	29	Q2480586	Umerkote
+M’Bengué	Savanes, Ivory Coast	10.002	-5.9	29	Q3303518	Mbngué|Mbenguié|Mbingué|M’Bégué|M’Bégué Sôkoro
+Annigeri	Karnataka, India	15.425	75.433	28	Q589122	अण्णिगेरी|ಅಣ್ಣಿಗೇರಿ
+Mranggen	Central Java, Indonesia	-7.027	110.516	28	Q24855473
+Umargam	Gujarat, India	20.197	72.75	28		Umbargaon
+Gangapur	Maharashtra, India	19.697	75.01	28	Q2546805	கங்காபூர்
+Novogrudok	Grodnenskaya, Belarus	53.594	25.819	28	Q278743	Навагрудак
+Kanigiri	Andhra Pradesh, India	15.406	79.507	25	Q12992748	கனிகிரி
+Kanowit	Sarawak, Malaysia	2.1	112.15	25	Q333774	கனோவிட்
+Umbaúba	Sergipe, Brazil	-11.383	-37.658	24	Q22033891
+M’Batto	Comoé, Ivory Coast	6.472	-4.358	24	Q3334073	Mboto|Mbato
+‘Ewa Gentry	Hawaii, United States	21.34	-158.03	23	Q2102831
+Nadvirna	Ivano-Frankivsk, Ukraine	48.637	24.571	23	Q156820	Надвірна|Надворная
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	கன்னியாகுமரி
+Mrągowo	Warmia-Masuria, Poland	53.864	21.305	22	Q745085
+Mbaïki	Lobaye, Central African Republic	3.868	17.989	22	Q593435
+Umarsera	Maharashtra, India	20.371	78.123	22
+Moularès	Gafsa, Tunisia	34.489	8.269	21	Q642846	Umm al ‘Arā’is
+Qingping	Chongqing, China	29.977	106.521	21	Q35867364	清平|清平镇
+ʻEwa Beach-Iroquois Point	Hawaii, United States	21.315	-157.991	21
+Égkomi	Ammochostos, Cyprus	35.163	33.883	21	Q1343280
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Egion
+eMkhomazi	KwaZulu-Natal, South Africa	-30.207	30.796	20	Q2096887	Umkomaas
+Umm Shawkah	Sennar, Sudan	13.317	33.767	20		Umm Shoka
+Umbri	Maharashtra, India	20.714	77.026	20		Umri Pragane Balapur
+Umirim	Ceará, Brazil	-3.677	-39.35	20	Q22014876
+eMuziwezinto	KwaZulu-Natal, South Africa	-30.31	30.663	19	Q3643553	Umzinto
+Gannavaram	Andhra Pradesh, India	16.541	80.802	19	Q5521417	கன்னவரம்
+Umburanas	Bahia, Brazil	-10.733	-41.326	19
+M’Bahiakro	Lacs, Ivory Coast	7.457	-4.34	19	Q6711902	Mbayakro|M’Bakiakro|M’Bahiacro
+Al 'Aqiq	Al Bahah Region, Saudi Arabia	20.65	41.417	19		Umm ad Damār
+Baoxing	Chongqing, China	29.622	105.693	19	Q10949293	宝兴|宝兴镇
+Khilchipur	Madhya Pradesh, India	24.039	76.578	19	Q2230387	கஹீல்சிபுர்
+Umm as Summaq	Amman, Jordan	31.885	35.854	18	Q27121068	Um el Semmaq|Um es Summāq
+Nar'yan-Mar	Nenets, Russia	67.639	53.004	18	Q2174	Нарьян-Мар
+Umutara	Eastern Province, Rwanda	-1.295	30.323	18
+Pio IX	Piauí, Brazil	-6.835	-40.613	18	Q22015504	Umbuzeiro
+Egbe	Kogi State, Nigeria	8.219	5.508	18	Q5347702
+Kanke	Jharkhand, India	23.435	85.321	18	Q660473	କଙ୍କେ
+Ejea de los Caballeros	Aragon, Spain	42.126	-1.137	17	Q24019979	Egea de los Caballeros
+Mboursou Léré	Mayo-Kebbi Ouest, Chad	9.764	14.154	17	Q35727157
+Hincesti	Moldova	46.831	28.59	17	Q1141853	Хынчешты
+Eğirdir	Isparta, Turkey	37.875	30.85	17	Q586434	Egridir
+‘Ewa Beach	Hawaii, United States	21.316	-158.007	16	Q2138861
+Annamalai Nagar	Tamil Nadu, India	11.4	79.733	16	Q582822	அண்ணாமலை நகர்|അണ്ണാമലൈ നഗർ
+Dianga	Gansu, China	34.064	103.214	16	Q13989512	电尕|电尕村
+Mvurwi	Mashonaland Central, Zimbabwe	-17.033	30.85	16	Q6944595	Umvukwes
+Efkarpia	Central Macedonia, Greece	40.688	22.953	15	Q2638864	Ευκαρπία
+Hatta	Dubai, United Arab Emirates	24.801	56.127	15	Q770233	حتا
+Gangolli	Karnataka, India	13.65	74.671	15	Q5521176	கங்கொல்லி
+Eggenstein-Leopoldshafen	Baden-Wurttemberg, Germany	49.09	8.399	15	Q31984149
+Eggertsville	New York, United States	42.963	-78.804	15	Q5347902
+Umri	Maharashtra, India	19.039	77.645	14
+Canacona	Karnataka, India	14.996	74.051	12	Q5029212	கனகோனா
+Kanodar	Gujarat, India	24.089	72.394	12	Q2564896	கனோதர்
+Gangavalli	Tamil Nadu, India	11.498	78.65	12	Q1656922	கங்கவள்ளி
+Umrala	Gujarat, India	21.844	71.803	12	Q2725836
+Egarkunr	Jharkhand, India	23.751	86.769	12
+Gangaikondan	Tirunelveli Kattabo, Tamil Nadu, India	8.858	77.78	11	Q1656451	கங்கைகொண்டான்
+Umrangso	Assam, India	25.512	92.738	10
+Kangra	Himachal Pradesh, India	32.091	76.263	9.5	Q662868	கங்கிரா
+Umri	Madhya Pradesh, India	26.511	78.937	9.4	Q26778858
+Kantilo	Odisha, India	20.362	85.192	9.2	Q2549190	கன்டிலோ
+Antu	Uttar Pradesh, India	26.057	81.903	8.3	Q584960	அண்டு
+Umsning	Meghalaya, India	25.736	91.888	8.2		Umroi
+Gangadharpur	West Bengal, India	22.76	88.22	7.9	Q19891544	கங்காதர்பூர்
+Manda	Maharashtra, India	19.568	72.797	7.6		Umbar Pada Nandade
+Nongumlong	Meghalaya, India	25.564	91.831	7.4		Umlyngka
+Umbergaon INA	Gujarat, India	20.169	72.775	7.0
+Bhowali	Uttarakhand, India	29.39	79.505	5.7	Q796801	భొవాలి
+Umarkhanguda	Telangana, India	17.265	78.673	5.3

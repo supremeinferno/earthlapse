@@ -1,0 +1,98 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Moscow	Russia	55.752	37.618	10381	Q649	Мәскәү
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	阜陽
+Rostov-on-Don	Rostov, Russia	47.22	39.708	1130	Q908	Дондагъы Ростов|Дон-тӀера-Ростов|Дондағы Ростов
+Linfen	Shanxi, China	36.089	111.519	959	Q73156	临汾|临汾市
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Донецк|Донецьк|Донбас-сіті|Донецьке
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	D-town
+Tver	Tver Oblast, Russia	56.858	35.901	420	Q2288
+Ballari	Karnataka, India	15.142	76.924	410	Q429063	बळ्ळारी|బళ్లారి|ಬಳ್ಳಾರಿ
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	赤峰|赤峰市
+Greater Noida	Uttar Pradesh, India	28.496	77.536	294	Q2711899	বৃহত্তর নয়ডা
+Fuchu	Tokyo, Japan	35.675	139.482	263	Q208818	府中
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	巴彦塔拉
+Taiping	Perak, Malaysia	4.85	100.733	218	Q1011190	தைப்பிங்
+Gyanpur	Uttar Pradesh, India	25.333	82.466	200	Q1557962	জ্ঞানপুর|જ્ઞાનપુર|ज्ञानपुर|ಜ್ಞಾನಪುರ|ज्ञानपूर
+Jaranwala	Punjab, Pakistan	31.333	73.419	150	Q1251242	جړانواله
+Dimitrovgrad	Ulyanovsk, Russia	54.214	49.618	132	Q135285	Мәләкәс
+Murom	Vladimir Oblast, Russia	55.569	42.024	127	Q162677	Мөрәм
+Lalitpur	Uttar Pradesh, India	24.69	78.419	126	Q1025286	للتپور، بھارت
+Lod	Central, Israel	31.953	34.892	94	Q207540	לוד
+Yilan	Taiwan	24.757	121.753	94	Q680842	宜蘭|宜蘭市
+Gengqing	Sichuan, China	31.817	98.581	89	Q1641960	更庆|更庆镇
+Tanuku	Andhra Pradesh, India	16.754	81.681	78	Q2566481	तनुकु|ತನುಕು|ਤਨੁਕੁ
+Balrampur	Uttar Pradesh, India	27.429	82.185	77	Q612328	ବଳରାମପୁର
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	乌苏|乌苏市
+Dobrich	Bulgaria	43.565	27.831	69	Q168668	Добрич
+Dolgoprudnyy	Moscow Oblast, Russia	55.95	37.502	68	Q135394	Долгопрудный
+Dorogomilovo	Moscow, Russia	55.742	37.547	68	Q2358875	Дорогомилово
+Meleuz	Bashkortostan Republic, Russia	52.965	55.933	65	Q158798	Мәләүез|Мәләвез
+Tandur	Telangana, India	17.248	77.577	65	Q720922	ତନ୍ଦୁର
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366	Довжанськ
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	ବୃନ୍ଦାବନ|বৃন্দাবন
+Koga	Koga-shi, Fukuoka, Japan	33.733	130.467	59	Q768356	古賀
+Domodedovo	Moscow Oblast, Russia	55.442	37.754	54	Q135410	Домодедово|Домодедово балһсн
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	Tverya
+Donetsk	Rostov, Russia	48.337	39.952	51~	Q105433	Донецк|Донецк балһсн
+Fuchucho	Hiroshima, Japan	34.574	133.235	51	Q1204737	府中町|府中
+Bayan	Heilongjiang, China	46.076	127.394	50	Q11059076	巴彦|巴彦镇
+Lingao	Hainan, China	19.909	109.687	50	Q28794595	临城|临城镇
+Qincheng	Jiangxi, China	27.213	116.53	50		琴城|琴城镇
+Sakurai	Nara, Japan	34.5	135.85	50	Q49366733	桜井市|桜井
+Tongling	Anhui, China	30.95	117.783	50	Q14341998	铜陵|铜陵市
+Tsurusaki	Oita, Japan	33.245	131.692	50	Q11675988	鶴崎
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092	شَهرِ قِشلاق
+Jasdan	Gujarat, India	22.037	71.208	48	Q1714838	جسدان
+Shuangfu	Chongqing, China	29.414	106.27	48		双福|双福镇
+Devinuwara	Southern Province, Sri Lanka	5.928	80.589	45		Дондра
+Lashkar Gah	Helmand, Afghanistan	31.594	64.372	44	Q476800	لشكر گاه
+Akaiwa	Okayama, Japan	34.81	134.022	44		赤磐
+Erlin	Taiwan	23.901	120.369	44		二林
+Jaspur	Uttarakhand, India	29.279	78.828	43	Q2450948	جسپر
+Mali	Gansu, China	34.665	104.698	42~		马力乡
+Xinglong	Chongqing, China	30.657	109.446	41		兴隆|兴隆镇
+Bantwal	Karnataka, India	12.89	75.035	40	Q633136	বণ্টুয়াল
+Daxing	Chongqing, China	29.556	106.16	40	Q31854234	兴隆场
+Mörön	Khövsgöl Province, Mongolia	49.634	100.162	39	Q572951	Мөрөн
+Jisr ash Shughur	Idlib, Syria	35.814	36.32	39	Q798765	جسر الشغور
+Tasgaon	Maharashtra, India	17.037	74.602	38	Q2544755	తస్గావ్
+Qiamdasht	Tehran, Iran	35.524	51.651	36		شَهين دَشت
+Shuangjiang	Chongqing, China	30.218	105.745	34	Q10912169	双江|双江镇
+Dobryanka	Perm Krai, Russia	58.465	56.413	33	Q135386	Добрянка
+Bayandai	Xinjiang, China	43.966	81.249	33		巴彦岱
+Motosu	Gifu, Japan	35.484	136.674	33	Q844047	本巣|本巣市
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584	தந்துகா
+Donskoy	Tula Oblast, Russia	53.968	38.332	32	Q135427	Донской
+Dyurtyuli	Bashkortostan Republic, Russia	55.487	54.862	31	Q135549	Дюртюли
+Dobropillia	Donetsk, Ukraine	48.467	37.086	28	Q2415973	Доброполье|Добропілля
+Jaswantnagar	Uttar Pradesh, India	26.883	78.903	28	Q2441652	جسونتنگر
+Doboj	Srpska, Bosnia and Herzegovina	44.732	18.087	27	Q169247	Добој
+Shuanglu	Chongqing, China	29.485	105.763	27	Q10912557	双路|双路街道
+Dolynska	Kirovohrad, Ukraine	48.117	32.777	25	Q591822	Долинська|Долинская
+Dokuchayevsk	Donetsk, Ukraine	47.752	37.678	23	Q2416554	Докучаевск|Докучаєвськ
+Akaike	Fukuoka, Japan	33.692	130.765	21		赤池
+Furano	Hokkaido, Japan	43.35	142.383	21	Q654738	富良野|富良野市
+Thaikkattussery	Kerala, India	9.771	76.344	21	Q7709210	തൈക്കാട്ടുശേരി
+Xinglong	Chongqing, China	29.169	107.006	20		兴隆镇|兴隆
+Dolyna	Ivano-Frankivsk, Ukraine	48.972	23.966	20	Q157472	Долина
+Xinglong	Chongqing, China	29.889	106.706	20		兴隆|兴隆镇
+Xinglong	Gansu, China	34.038	105.344	20		兴隆
+Lirang	Chongqing, China	30.685	107.631	20	Q13694248	礼让|礼让镇
+Helin	Chongqing, China	30.581	107.681	19	Q10921577	和林|和林镇
+Koga	Onga-gun, Fukuoka, Japan	33.864	130.687	19		古賀
+Dongchuan	Qinghai, China	37.368	101.836	18	Q31853819	东川|东川镇
+Dobrush	Homyel’ Voblasc’, Belarus	52.415	31.314	18	Q955474	Добруш
+Muroto-misakicho	Kochi, Japan	33.287	134.168	18	Q21654937	室戸岬町|室戸市
+Tanakpur	Uttarakhand, India	29.074	80.111	17	Q2317343	తనక్పుర్
+Vandalur	Tamil Nadu, India	12.892	80.081	17	Q2541049	বণ্ডলুর
+Jasidih	Jharkhand, India	24.514	86.646	16	Q2558207	جسدہ
+Lijia	Chongqing, China	29.679	106.493	16	Q31856032	礼嘉|礼嘉镇
+Wakuya	Miyagi, Japan	38.545	141.135	16	Q1155902	涌谷|涌谷町
+Kinarut	Sabah, Malaysia	5.823	116.047	16	Q989407	京那律
+Donskoye	Stavropol Kray, Russia	45.453	41.972	15	Q1242136	Донское
+Joshimath	Uttarakhand, India	30.555	79.564	14	Q1026878	ജ്യോതിർമഠം|ଜ୍ୟୋତିର୍ମଠ|జ్యోతిమఠ్
+Jasrana	Uttar Pradesh, India	27.236	78.652	9.9	Q774370	جسرانہ
+Jasrasar	Rajasthan, India	27.707	73.813	8.0	Q83774241	جسراسار
+Thaikattussery	Kerala, India	10.46	76.244	7.7	Q7709211	തൈക്കാട്ടുശ്ശേരി വാർഡ്
+Jawalamukhi	Himachal Pradesh, India	31.875	76.32	5.4	Q2286867	জ্বালামুখী|ജ്വാലാമുഖി|জ্বালামুখী মন্দিৰ|ज्वालामुखी|జ్వాలాముఖి
+Jaswantpura	Rajasthan, India	24.804	72.46	5.1	Q15229430	جسونتپرا

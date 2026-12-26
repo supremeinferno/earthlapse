@@ -1,0 +1,633 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	Asumumbay
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	فۇشەن شەھىر
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	Qingjiang
+Wuxi	Jiangsu, China	31.569	120.289	4397	Q42651	無錫
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	فۇجو شەھىرى
+Incheon	South Korea	37.456	126.705	3015	Q20934
+Indore	Madhya Pradesh, India	22.718	75.833	1994	Q66616	Indaur|Indhur
+Accra	Greater Accra, Ghana	5.556	-0.197	1963	Q3761
+Jiading	Shanghai, China	31.386	121.245	1886	Q6191420	嘉定|嘉定镇街道|嘉定镇
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	Ash Shāriqah|Ash ’Mariqah|Ash Shāriqa
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Inchzhou
+Qingyuan	Guangdong, China	23.7	113.033	1738	Q59213	Qingcheng
+Isfahan	Iran	32.652	51.675	1547	Q42053	Aspadana
+Astana	Kazakhstan	51.18	71.446	1544	Q1520
+Asunción	Paraguay	-25.286	-57.647	1482	Q2933
+Xinyang	Henan, China	32.123	114.066	1417	Q404873	信阳
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883	Qingyang Zhen
+N'Djamena	Chad	12.107	15.044	1360	Q3659	Injamīnā|Inǧamīnā
+Qinzhou	Guangxi, China	21.982	108.651	1296	Q571766
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	डोंबिवली|ਡੋਂਬੀਵਲੀ
+Fes	Fes-Meknes, Morocco	34.033	-5	1192	Q80985	فاس
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	三亚|三亚市
+Ashgabat	Turkmenistan	37.95	58.383	1030	Q23438	Aşgabat|Ashkhabad|Ashkabad|Askhabad|Askabad|Ashqabad|Ashxobod
+Howrah	West Bengal, India	22.577	88.319	1028	Q205697	ಹೌರಾ|హౌరా|ہاوڑا
+Jerusalem	Israel	31.769	35.216	972	Q1218	ירושלם|ירושלים
+Indianapolis	Indiana, United States	39.768	-86.158	888	Q6346
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Qiqiha’er|Qiqiha’er Shi
+Sulaymaniyah	Iraq	35.565	45.433	878	Q191204	as-Sulaymāniyyah|as-Sulaimānīya
+Dandong	Liaoning, China	40.129	124.395	816	Q75110	丹东市
+Anshun	Guizhou, China	26.25	105.933	765	Q486149	安顺市
+Qinhuangdao	Hebei, China	39.941	119.589	760	Q58560
+Qingshan	Inner Mongolia, China	40.663	109.882	719	Q608239
+Suez	Egypt	29.974	32.526	700	Q134514	As Suways
+Acapulco de Juárez	Guerrero, Mexico	16.849	-99.909	659	Q81398	Acapulco|Acapulco, Acapulco de Juarez
+Shuangyashan	Heilongjiang, China	46.677	131.133	600	Q349973	雙鴨山
+Shekhupura	Punjab, Pakistan	31.713	73.986	591	Q972756	Qila Sheikhupura
+Asmara	Maekel, Eritrea	15.338	38.932	564	Q3642	Asmera
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927
+Asyut	Egypt	27.181	31.184	529	Q29962	Assiut|Assiout|Assuit|Asyout
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059
+Ulhasnagar	Maharashtra, India	19.217	73.15	517	Q460222	ᱩᱞᱦᱟᱥᱱᱚᱜᱚᱨ
+Asansol	West Bengal, India	23.683	86.983	504	Q202139	Asanol
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171	عجمان
+Seeb	Muscat, Oman	23.67	58.189	471	Q948050	As Sīb|As Sīb al Jadīdah|As Seeb al Jadidah
+Esna	Qena, Egypt	25.293	32.554	463	Q626031	Asnā
+Zagazig	Sharqia, Egypt	30.588	31.502	430	Q140304	As Zaqāzīq
+Alor Setar	Kedah, Malaysia	6.121	100.36	418	Q474868	AS
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703	Qəhrəmanmaraş
+Aswan	Egypt	24.091	32.899	380	Q29888	Assuan|Assouan
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Qızılorda
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979
+Safi	Marrakesh-Safi, Morocco	32.299	-9.237	337	Q183405	Asfi|Asafi
+Asahikawa	Hokkaido, Japan	43.771	142.365	334	Q200740
+Qibao	Shanghai, China	31.153	121.357	283	Q1875153
+Banda Aceh	Aceh, Indonesia	5.542	95.333	268	Q5779
+Indaiatuba	São Paulo, Brazil	-23.088	-47.212	256	Q616650
+Qina	Qena, Egypt	26.164	32.727	253	Q336661
+Afyonkarahisar	Afyonkarahisar Province, Turkey	38.757	30.543	252	Q166824	Acroënus
+Insein	Yangon, Myanmar	16.889	96.103	248	Q6037306	Inzein
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539
+Gorgan	Golestan, Iran	36.843	54.444	245	Q188155	Asterābād
+Hapur	Uttar Pradesh, India	28.73	77.781	243	Q11139912	ہاپوڑ
+Balıkesir	Turkey	39.649	27.886	238	Q199723	Achyraus
+Qingzhou	Shandong, China	36.697	118.48	236	Q1360781
+Teluk Intan	Perak, Malaysia	4.022	101.021	233	Q1317145	安顺市
+Jiayuguan	Gansu, China	39.811	98.286	232	Q532560	嘉峪关市|嘉峪關市
+Yishun New Town	Singapore	1.433	103.831	229	Q8053844	義順
+Ashdod	Southern, Israel	31.792	34.65	229	Q171639
+Sabya	Jazan Region, Saudi Arabia	17.149	42.625	228	Q1020805	Aş Şabyā
+Ciudad Acuña	Coahuila, Mexico	29.323	-100.952	216	Q179841	Acuña
+Kure	Hiroshima, Japan	34.232	132.567	215	Q223439	呉市
+Ashuganj City	Chittagong, Bangladesh	24.04	91.012	210	Q3349852	Āshuganj
+Atsiaman	Greater Accra, Ghana	5.698	-0.328	203	Q24698122	Achiaman
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Acropolis
+Petropavl	North Kazakhstan, Kazakhstan	54.873	69.151	201	Q488379	Qyzyljar|Qizilzhar
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Astacus
+Kafr ash Shaykh	Kafr el-Sheikh, Egypt	31.112	30.94	195	Q328176
+Ashaiman	Greater Accra, Ghana	5.7	-0.035	191	Q724730
+Acarigua	Portuguesa, Venezuela	9.555	-69.196	188	Q338059
+Kirikkale	Turkey	39.845	33.506	187	Q206891	Qırıxqele
+Ash Shaţrah	Dhi Qar, Iraq	31.409	46.173	182	Q2669841
+Qianjiang	Hubei, China	30.421	112.892	179	Q71489
+Chlef	Algeria	36.165	1.335	179	Q849561	aš-Šalif|ash-Shalif
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	Ashquelon|Ashqelon
+Inisa	Osun State, Nigeria	7.849	4.33	164	Q6034035
+Salalah	Dhofar, Oman	17.015	54.092	163	Q1294439	Aş Şalālah|As Salala
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	کندوز
+El Achir	Bordj Bou Arréridj, Algeria	36.064	4.627	158	Q3049676
+Hassan	Karnataka, India	13.007	76.096	155	Q47264	ہاسن
+Hazaribagh	Jharkhand, India	23.992	85.362	154	Q1024667	हजारीबाग|હજારીબાગ|ಹಜಾರಿಬಾಗ್|హజారీబాగ్
+As Samawah	Muthanna, Iraq	31.332	45.294	153	Q750679
+Kırşehir	Turkey	39.146	34.164	151	Q208005	Qırşeher
+Astoria	New York, United States	40.772	-73.93	150	Q121765
+Rafsanjan	Kerman, Iran	30.407	55.994	148	Q575804	رفسنجان
+As Salimiyah	Hawalli, Kuwait	29.334	48.076	148	Q3505782
+Ingombota	Luanda, Angola	-8.818	13.229	145	Q1004998
+Ashikaga	Tochigi, Japan	36.333	139.45	145	Q374477	Asikaga
+Acheng	Heilongjiang, China	45.546	126.952	145	Q145263	Ashiho|Asche-ho
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044	奉节县
+Qianjiang	Chongqing, China	29.533	108.775	144	Q713946
+Inezgane	Souss-Massa, Morocco	30.355	-9.536	142	Q2736030	Insgane
+Pasadena	California, United States	34.148	-118.145	142	Q485176	Indiana Colony
+Asaka	Saitama, Japan	35.805	139.602	141	Q646834
+Saham	Al Batinah North, Oman	24.172	56.889	140	Q3461496	As Şaham
+Asela	Oromiya, Ethiopia	7.95	39.133	140	Q740236	Asella|Asselle|Asalā|Assela|Aselle
+Újbuda	Budapest, Hungary	47.476	19.036	139	Q330026	11th District of Budapest
+Paris 11 Popincourt	Île-de-France, France	48.857	2.38	138	Q169293	11e Arrondissement|11ème Arr
+Inazawa	Aichi, Japan	35.25	136.783	135	Q389562	Inasawachō|Inasawa
+İnegol	Bursa Province, Turkey	40.078	29.513	134	Q343973	Inegeul
+Innsbruck	Tyrol, Austria	47.263	11.395	132	Q1735
+Sapucaia do Sul	Rio Grande do Sul, Brazil	-29.818	-51.146	132	Q370680	Açapucaí
+Acilia-Castel Fusano-Ostia Antica	Lazio, Italy	41.763	12.331	129	Q3604570
+Halisahar	West Bengal, India	22.932	88.419	128	Q1707695	ہالی شہر
+Hathras	Uttar Pradesh, India	27.596	78.052	127	Q1709695	ہاتھ رس
+Rafah	Gaza Strip, Palestinian Territory	31.297	34.244	126	Q172343	رفح
+Ajloun	Jordan	32.333	35.753	126	Q1141858	عجلون
+Ashmun	Monufia, Egypt	30.297	30.976	124	Q951186
+As Sinbillawayn	Dakahlia, Egypt	30.883	31.463	124	Q950953	As Sunbullāwayn
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	As Suwaydīyah
+Ingolstadt	Bavaria, Germany	48.765	11.424	121	Q3004
+Iguala de la Independencia	Guerrero, Mexico	18.345	-99.538	118	Q607167
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	ଉପ୍ପଳ କାଲାନ|உப்பல் கலான்|ఉప్పల్
+Achinsk	Krasnoyarsk Krai, Russia	56.268	90.501	118	Q104232
+Independence	Missouri, United States	39.091	-94.416	117	Q24603
+Faqus	Sharqia, Egypt	30.728	31.797	117	Q951439	فاقوس
+Ar Rifa'	Southern Governorate, Bahrain	26.13	50.555	115	Q1771398	رفاع
+Achalpur	Maharashtra, India	21.257	77.51	112	Q490886
+Inglewood	California, United States	33.962	-118.353	112	Q621549
+Ashoknagar Kalyangarh	West Bengal, India	22.864	88.637	111	Q583568	Ashokenagar Kalyangarh
+Encheng	Guangdong, China	22.187	112.304	111	Q1343673	恩城街道
+Açailândia	Maranhão, Brazil	-4.947	-47.505	111	Q1763534
+Qingnian	Shandong, China	36.841	115.711	110	Q1207099
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270	Aş Şuḩār
+As Salţ	Balqa, Jordan	32.039	35.727	108	Q867586
+As Suwayq	Al Batinah North, Oman	23.849	57.439	107	Q3505860	As Suwaiq
+Inzai	Chiba, Japan	35.835	140.164	105	Q637901
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Qīzān
+Assis	São Paulo, Brazil	-22.662	-50.412	105	Q742227	Assiz
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	玉溪|玉溪市
+Parsabad	Ardabil Province, Iran	39.648	47.917	103	Q720064	فارس آباد
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	Qianzhou
+New Bedford	Massachusetts, United States	41.635	-70.927	101	Q49147	Achushena|Acushnet Village
+Inda Silase	Tigray, Ethiopia	14.103	38.283	100	Q743859	Inda Selassie
+Acharnes	Attica, Greece	38.083	23.733	99	Q4670000	Acharne|Acharnae
+Asan	Chungcheongnam-do, South Korea	36.784	127.004	98~	Q42114
+Inhambane	Inhambane Province, Mozambique	-23.865	35.383	95	Q456577
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501
+Catumbela	Benguela, Angola	-12.43	13.547	95	Q1051360	Asseiceira
+As Salamiyah	Hama, Syria	35.011	37.053	95	Q75621
+Behshahr	Mazandaran, Iran	36.692	53.553	95	Q814594	Ashraf
+Ashiya	Hyogo, Japan	34.728	135.303	94	Q725514
+Kunjah	Punjab, Pakistan	32.53	73.975	91	Q6444811	کنجاہ
+Habiganj	Sylhet Division, Bangladesh	24.38	91.413	89	Q478377	হবিগঞ্জ
+Qiongshan	Hainan, China	20.009	110.354	88	Q1022262	Qiongzhou
+Indio	California, United States	33.721	-116.217	88	Q838789	Indian Wells
+Hansi	Haryana, India	29.102	75.963	87	Q1707791	ہانسی
+Asnières-sur-Seine	Île-de-France, France	48.917	2.283	87	Q191415	Asnières
+Harihar	Karnataka, India	14.513	75.807	83	Q1708108	ہاریہار
+Azov	Rostov, Russia	47.107	39.415	82	Q102762	Asow|Asoff
+Ashoknagar	Madhya Pradesh, India	24.576	77.731	82	Q589108	Ashok Nagar
+Sha Tin Wai	Sha Tin, Hong Kong	22.378	114.198	80	Q7459890	沙田圍|沙田|沙田围
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073	Qixia|Qixia Shi
+Colón	Panama	9.36	-79.9	78	Q12825018	Aspinwall
+Inowrocław	Kujawsko-Pomorskie, Poland	52.799	18.264	78	Q378821	Inowracław|Inovrotslav
+Aş Şuwayrah	Wasit, Iraq	32.926	44.776	77	Q4164616
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	فاضلکہ
+Ash Shuhada'	Monufia, Egypt	30.597	30.899	76	Q7504702	Ash Shudadā’
+Asbest	Sverdlovsk Oblast, Russia	57.008	61.463	75	Q104059
+Asaba	Delta, Nigeria	6.198	6.732	73	Q1061665
+Ash Shafa	Mecca Region, Saudi Arabia	21.073	40.318	72	Q4804436
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406	Qiryat Gat
+Sur	Southeastern Governorate, Oman	22.567	59.529	71	Q737270	As Sūr
+Hala	Sindh, Pakistan	25.815	68.422	71	Q3250492	ہالا، سندھ
+Passaic	New Jersey, United States	40.857	-74.128	71	Q170433	Acquackanonk Bridge|Acquackanonk Landing|Acquackanonk
+Tenri	Nara, Japan	34.583	135.833	71	Q502196	天理市|天理
+Missoula	Montana, United States	46.872	-113.994	71	Q189602	In-mae-soo-la|In-may-soo-let-que
+Inaruwa	Koshi, Nepal	26.607	87.148	70	Q2465447
+Indang	Calabarzon, Philippines	14.195	120.877	70	Q62729
+Asosa	Binshangul Gumuz, Ethiopia	10.067	34.533	70	Q532102
+Inongo	Mai-Ndombe, Democratic Republic of the Congo	-1.927	18.288	69	Q943652
+Ina	Nagano, Japan	35.828	137.954	68	Q840888
+Haveri	Karnataka, India	14.794	75.404	67	Q1026885	ہاویری
+Portland	Maine, United States	43.657	-70.259	67	Q49201	Indigreat
+Sayhat	Eastern Province, Saudi Arabia	26.483	50.048	67	Q2744182	As Sayhāt|As Saihāt
+Qionghu	Hunan, China	28.841	112.355	66	Q14267854
+Qiantang	Chongqing, China	30.184	106.317	66	Q13685378
+Afgooye	Lower Shabeelle, Somalia	2.138	45.121	65	Q383218	Asgoi
+Skhirate	Rabat-Salé-Kénitra, Morocco	33.853	-7.032	65	Q1333077	Aç Çkhirat
+Itauguá	Central Department, Paraguay	-25.393	-57.354	65	Q1093634	Ytaygua
+Asahi	Chiba, Japan	35.717	140.65	65	Q637868
+Halol	Gujarat, India	22.503	73.472	64	Q1707605	ہالول
+As Safirah	Aleppo, Syria	36.077	37.373	64	Q575774
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	کنور
+Ashford	Kent, England, United Kingdom	51.146	0.874	63	Q725261
+Qiryat Ata	Haifa, Israel	32.811	35.113	63	Q152602	Qiryat Atta
+Acton	England, United Kingdom	51.509	-0.276	62	Q83609
+Asaka	Andijan Region, Uzbekistan	40.642	72.239	62	Q378393	Assake
+Aş Şaff	Giza, Egypt	29.565	31.281	62	Q5599705
+Buluan	Autonomous Region in Muslim Mindanao, Philippines	6.72	124.802	61	Q212280	Ingud nu Buluan|Inged a Buluan
+Akim Oda	Eastern, Ghana	5.927	-0.986	61	Q418402	Insuaim
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732	डोन|డోన్
+Suwayda	Syria	32.709	36.57	59	Q311099	As-Suwayda
+Upleta	Gujarat, India	21.74	70.283	59	Q2734950	উপ্লেটা|ઉપલેટા|उपलेटा|ಉಪ್ಲೆಟಾ|உப்பிலிடா|ఉప్లేట
+Hongqiao	Hunan, China	26.768	112.108	58	Q4144384	Qidong
+Kırklareli	Turkey	41.735	27.225	58	Q206903	Qırxlareli
+Invercargill	Southland, New Zealand	-46.4	168.35	58	Q31805
+Acámbaro	Guanajuato, Mexico	20.032	-100.724	58	Q947689
+Ash Shamiyah	Al-Qadisiyah, Iraq	31.963	44.601	58	Q1030076	Ash Shāmīya
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821	کندوکور
+New Brunswick	New Jersey, United States	40.486	-74.452	57~	Q138338	Inian|Inians Ferry
+Muko	Kyoto, Japan	34.965	135.704	57	Q850640	向日
+Asadabad	Hamadan Province, Iran	34.782	48.12	56	Q888926
+Hashtgerd	Alborz Province, Iran	35.962	50.68	56	Q720668	Ashjird
+Oued Rhiou	Relizane, Algeria	35.961	0.919	55	Q1571443	Inkermann
+Asenovgrad	Plovdiv, Bulgaria	42.017	24.867	55	Q191871	Assenovgrad|Assenowgrad|Assenovgrade
+Ashta	Madhya Pradesh, India	23.018	76.722	53	Q582291
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	Accho|Acri
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	มหาสารคาม
+Qiryat Motsqin	Haifa, Israel	32.837	35.078	51	Q152567	Qiryat Motskin|Qiryat Moẕqin|Qiryat Motzkin
+Kangavar	Kermanshah Province, Iran	34.504	47.965	51	Q720604	کنگاور
+Acayucan	Veracruz, Mexico	17.95	-94.914	51	Q2384286
+Aspern	Vienna, Austria	48.218	16.483	51	Q93854
+Oshnaviyeh	West Azerbaijan, Iran	37.04	45.098	51	Q720699	Ashnooyeh
+Acaraú	Ceará, Brazil	-2.886	-40.12	50	Q22026595	Acarahú
+Acará	Pará, Brazil	-1.961	-48.197	50	Q22029943
+Acerra	Campania, Italy	40.945	14.371	50	Q30021924
+Acopiara	Ceará, Brazil	-6.095	-39.453	50	Q22026606
+Al-Manakh	Port Said, Egypt	31.268	32.285	50		Qism Al-Manākh
+Anjiang	Hunan, China	27.319	110.103	50	Q28804342	Qianyang
+As Sahil	Asyut, Egypt	27.063	31.344	50
+As Salihiyah al Jadidah	Sharqia, Egypt	30.631	31.939	50		Aṣ-Ṣāliḥiyyah al-Jadīdah
+As Sawani	Al Jafarah, Libya	32.717	13.067	50
+Asakura	Fukuoka, Japan	33.414	130.719	50
+Asakusa	Tokyo, Japan	35.717	139.796	50	Q720644
+Aschaffenburg	Bavaria, Germany	49.977	9.152	50	Q118052365
+Ash Sharqat	Salah ad Din, Iraq	35.517	43.228	50
+Ash-Shaykh Zayid	Giza, Egypt	30.02	31	50
+Asker	Akershus, Norway	59.833	10.437	50	Q3742792
+Assen	Drenthe, The Netherlands	52.997	6.562	50	Q49280472
+Assi Bou Nif	Oran, Algeria	35.692	-0.499	50
+Astanajapura	West Java, Indonesia	-6.802	108.631	50	Q25016302	Astanadjapura
+Asti	Piedmont, Italy	44.902	8.208	50	Q49280473
+Açu	Rio Grande do Norte, Brazil	-5.577	-36.909	50	Q22026608	Assu
+Caohe	Hubei, China	30.23	115.433	50	Q10396799	Qichun
+El Shorouk	Cairo, Egypt	30.138	31.616	50		Ash-Shurūq
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113	Qijiang|Qijiang Xian
+Hengyang	Hunan, China	26.889	112.619	50	Q28798606	衡阳市
+Hikari	Yamaguchi, Japan	33.955	131.95	50		光市
+Huilong	Jiangsu, China	31.811	121.655	50	Q11133079	Qidong|Qidong Shi
+Inada	Ibaraki, Japan	36.433	140.517	50		Inata
+Inagi	Tokyo, Japan	35.633	139.5	50	Q317847
+Indaial	Santa Catarina, Brazil	-26.898	-49.232	50	Q22042461	Indaval
+Indramayu	West Java, Indonesia	-6.326	108.32	50		Indramajoe|Indramaju
+Inhulets	Dnipropetrovsk, Ukraine	47.73	33.252	50		Ingulets
+Inhumas	Goiás, Brazil	-16.358	-49.496	50	Q22042532
+Inkisi	Bas-Congo, Democratic Republic of the Congo	-5.131	15.054	50
+International City	Dubai, United Arab Emirates	25.164	55.41	50
+Inuyama	Aichi, Japan	35.38	136.943	50	Q49354466
+Kuwana	Mie, Japan	35.052	136.67	50		桑名市|桑名
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709	Qionglai
+Mitoyo	Kagawa, Japan	34.211	133.675	50		三豊
+Qiaoguan	Shandong, China	36.564	118.884	50
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457
+Qincheng	Jiangxi, China	27.213	116.53	50
+Qingfu	Sichuan, China	28.437	104.516	50
+Qinggang	Chongqing, China	29.468	106.236	50	Q13693154
+Qinggang	Heilongjiang, China	46.698	126.092	50	Q8836938
+Qingpu	Shanghai, China	31.154	121.114	50
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	Qingshui Zhen
+Qingshuping	Hunan, China	27.381	112.021	50
+Qingxichang	Chongqing, China	28.404	108.904	50	Q13712366
+Qingyang	Gansu, China	35.71	107.645	50
+Qingyang	Shandong, China	37.496	121.258	50	Q14759586
+Qinnan	Jiangsu, China	33.253	119.913	50	Q28794967
+Qipan	Jiangsu, China	34.245	118.221	50
+Qishan	Anhui, China	29.844	117.719	50		Qimen
+Qishan	Jiangsu, China	34.633	116.8	50
+Qiuji	Jiangsu, China	33.8	118	50
+Santa Inês	Maranhão, Brazil	-3.667	-45.38	50	Q22016311	Inês
+Sidi Husayn	Tunis Governorate, Tunisia	36.756	10.118	50		As Sījūmī
+Wuxi	Hunan, China	26.584	111.859	50	Q11149479	Qiyang
+Xiayang	Shanghai, China	31.15	121.116	50		Qingpu Qu
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544	Qin’an|Qin’an Xian
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458	Qingshui|Qingshui Xian
+Zhutuo	Chongqing, China	29.018	105.849	50	Q11094336	朱沱|朱沱镇
+Ŭllyul	South Hwanghae, North Korea	38.514	125.19	50		Inritsu
+Troy	New York, United States	42.728	-73.692	50	Q600301	Ashleys Ferry
+Acireale	Sicily, Italy	37.609	15.166	49	Q49280863
+Xebat	Erbil, Iraq	36.278	43.671	49		Askī Kalak
+Aspen Hill	Maryland, United States	39.08	-77.073	49	Q753733
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092	Qishlaq
+Inabanga	Central Visayas, Philippines	10.031	124.067	49	Q405088
+Asadabad	Kunar, Afghanistan	34.873	71.147	48	Q685808	Assad-Abad
+Asunción Mita	Jutiapa, Guatemala	14.334	-89.711	48	Q25181955
+Qing’an	Jiangsu, China	33.969	117.881	48
+Qillin	Kafr el-Sheikh, Egypt	31.047	30.855	48
+McLean	Virginia, United States	38.934	-77.177	48	Q963138	Ingleside
+Qianliu	Yunnan, China	22.9	100.2	48
+Shinas	Al Batinah North, Oman	24.743	56.467	48	Q3482179	Ash Shinās
+Karmi’el	Northern, Israel	32.91	35.298	48	Q152418	Qiryat Karmiel
+Yuexi	Chongqing, China	30.911	108.159	48	Q11050659	Qiuxi
+Inverness	Scotland, United Kingdom	57.479	-4.224	48	Q160493	Inbhir Nis
+Higashine	Yamagata, Japan	38.439	140.401	48	Q49353744	東根市|東根
+Injibara	Amhara, Ethiopia	11	36.917	48	Q1110016	Ingiabara|Inja Bara
+Okhtyrka	Sumy, Ukraine	50.309	34.895	47	Q1013471	Achtyrka
+Qiryat Bialik	Haifa, Israel	32.828	35.086	47	Q152374	Qiryat-Beyaliq|Qiryat Bialiq
+Harpanahalli	Karnataka, India	14.788	75.989	47	Q1707612	ہارپاناہالی
+Inashiki	Ibaraki, Japan	35.956	140.324	47	Q838675
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	Qiabuqia
+Ayr	Scotland, United Kingdom	55.463	-4.634	46	Q654216	Inbhir Àir
+Asamankese	Eastern, Ghana	5.86	-0.663	46	Q720732
+As Sanţah	Gharbia, Egypt	30.746	31.13	46
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	Qiryat Naṣrat
+Farrukhnagar	Telangana, India	17.078	78.203	46	Q1525398	فاروق نگر
+As Salahat	Dakahlia, Egypt	31.002	31.626	46
+Achaguas	Apure, Venezuela	7.779	-68.224	45	Q742128
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Insterburg
+Vinzons	Bicol Region, Philippines	14.174	122.907	45	Q356898	Indan
+Inabe	Mie, Japan	35.113	136.572	45	Q281817
+Astaneh-ye Ashrafiyeh	Gilan Province, Iran	37.263	49.943	45	Q643176	Astane|Āstāneh
+Qisha	Guangxi, China	21.575	108.479	45
+Qingshanquan	Jiangsu, China	34.416	117.363	44
+Rafaḩ	North Sinai, Egypt	31.282	34.239	44	Q2457100	رفح
+Faya-Largeau	Borkou, Chad	17.926	19.104	44	Q516769	فايا لارجو
+Haflong	Assam, India	25.165	93.017	44	Q1026900	ہافلونج
+Ashton-under-Lyne	England, United Kingdom	53.489	-2.099	44	Q659803
+Ashburn	Virginia, United States	39.044	-77.487	44	Q724884
+Faraskur	Damietta, Egypt	31.33	31.715	43	Q4166604	فارسكور
+Innisfil	Ontario, Canada	44.3	-79.65	43	Q3492080
+Konarak	Sistan and Baluchestan, Iran	25.36	60.4	43	Q2112791	کنارک
+Asasa	Oromiya, Ethiopia	7.1	39.2	43	Q2866322
+Indralaya	South Sumatra, Indonesia	-3.252	104.676	42		Indralaja|Inderalaja|Inderalaya
+Azilal	Beni Mellal-Khenifra, Morocco	31.962	-6.571	42	Q1934167	Asila|Asilal
+Kannad	Maharashtra, India	20.257	75.138	42	Q2340084	کنڑ تعلقہ
+Guaraciaba do Norte	Ceará, Brazil	-4.167	-40.748	42	Q22020803	Inhuçu|Inhussu
+Qiryat Yam	Haifa, Israel	32.85	35.07	42	Q152387
+Yinggen	Hainan, China	19.038	109.84	42	Q8053707	Qiongzhong|Qiongzhong Lizu Miaozu Zizhixian
+Ascoli Piceno	The Marches, Italy	42.854	13.574	42	Q49280470	Ascoli
+Acacías	Meta Department, Colombia	3.987	-73.758	41	Q23697667
+Inhambupe	Bahia, Brazil	-11.784	-38.353	40	Q22042515	Inhambupo
+Åsane	Vestland, Norway	60.474	5.325	40	Q2403843
+Hasimara	West Bengal, India	26.747	89.354	40	Q14217868	ہاسی مارا
+Káto Lakatámeia	Nicosia, Cyprus	35.118	33.325	40	Q349503	Aşağı Lakatamya|Aşağı Lakadamya
+Asaita	Afar, Ethiopia	11.568	41.439	39	Q720557	Assayita|Āsayita|Asayta
+Astara	Gilan Province, Iran	38.431	48.87	39~	Q645855
+Ingeniero Pablo Nogués	Buenos Aires, Argentina	-34.478	-58.707	38
+Indi	Karnataka, India	17.177	75.953	38	Q1629848
+Kanker	Chhattisgarh, India	20.272	81.492	37	Q609848	کنکر
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	डोंगरगढ़|डोंगरगड|డో0 ఘర్
+Assin Foso	Central, Ghana	5.7	-1.65	37	Q4808889
+Ashta	Maharashtra, India	16.949	74.409	37	Q588688
+Indian Trail	North Carolina, United States	35.077	-80.669	37	Q2028087
+Qina	Yunnan, China	26.309	100.625	37
+Qiamdasht	Tehran, Iran	35.524	51.651	36		Qīām Dasht
+Jalilabad	Azerbaijan	39.21	48.492	36	Q1020627	Astrahanka|Astrakhanka|Astrakhan-Bazar|Astrakhanovka
+Quneitra	Syria	33.126	35.825	36	Q576368	Qinêtra
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922	Әйтеке Би
+Mount Pleasant	of Columbia, United States	38.931	-77.041	36	Q1950651	Ingleside
+Usilampatti	Tamil Nadu, India	9.969	77.786	35	Q2541109	உசிலம்பட்டி
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898
+Accrington	England, United Kingdom	53.754	-2.359	35	Q1622949
+Inver Grove Heights	Minnesota, United States	44.848	-93.043	35	Q985268	Inver Grove|Invergrove
+Namerikawa	Toyama, Japan	36.76	137.362	35	Q49357285	滑川市|滑川
+Argyroúpoli	Attica, Greece	37.906	23.75	34	Q15188471	Αργυρούπολη
+Asilah	Tanger-Tetouan-Al Hoceima, Morocco	35.465	-6.034	34	Q730328	Aṣīla|Assilah
+Toon	Ehime, Japan	33.794	132.89	34		東温
+Wakkanai	Hokkaido, Japan	45.409	141.674	34	Q267894	Inai
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	ہایلاکاندی
+Acornhoek	Limpopo, South Africa	-24.588	31.095	34	Q13034180
+As Suki	Sennar, Sudan	13.317	33.883	34	Q31890580
+Assis Chateaubriand	Paraná, Brazil	-24.42	-53.521	33
+Asha	Chelyabinsk, Russia	55	57.255	33	Q104262
+Achim	Lower Saxony, Germany	53.014	9.026	33	Q31869101
+Asakuchi	Okayama, Japan	34.535	133.603	33
+In Salah	Algeria	27.197	2.479	33	Q255251
+Futian	Chongqing, China	31.222	109.711	32	Q13708557	Qiaotouxi
+Actopan	Hidalgo, Mexico	20.269	-98.942	32	Q344513
+Shaqra	Riyadh Region, Saudi Arabia	25.24	45.251	32	Q27473	Ash Shaqrā’
+Inta	Komi, Russia	66.032	60.166	32	Q142996
+Halvad	Gujarat, India	23.015	71.18	32	Q1707007	ہالواد
+Kyzyl-Kyya	Batken, Kyrgyzstan	40.257	72.128	32	Q2347569	Qizilqiya
+Kucove	Berat County, Albania	40.8	19.917	31	Q18774	Qyteti Stalin
+Asbe Teferi	Oromiya, Ethiopia	9.086	40.867	31	Q764231	Asbatafari|Asebe Tafari|Asbe Tefen|Asba Littorio|Āsebe Teferī|Asbe Taferi|Asbar Tafari
+Karasu	Sakarya, Turkey	41.104	30.697	31	Q1012874	İncirli|İncili
+Farsan	Chaharmahal and Bakhtiari, Iran	32.257	50.561	31	Q2325495	فارسان
+Inseno	Central Ethiopia Regional State, Ethiopia	8.067	38.467	30
+Inami	Hyogo, Japan	34.748	134.913	30
+Aspropyrgos	Attica, Greece	38.061	23.59	30	Q2087513	Asprópirgos
+Ashmont	Massachusetts, United States	42.283	-71.069	30	Q4683678
+Qarek	Xinjiang, China	38.372	76.99	30		Qiareke
+Kimokawa	Hyogo, Japan	34.88	135.367	30		Inagawa
+Ajab Shir	East Azerbaijan, Iran	37.478	45.894	30	Q2718461	عجب شیر
+Caotang	Chongqing, China	31.09	109.624	30	Q13706728	草堂|草堂镇
+Ingenio	Canary Islands, Spain	27.919	-15.434	29	Q23984831
+Inca	Balearic Islands, Spain	39.721	2.911	29
+As Sarw	Damietta, Egypt	31.239	31.654	29	Q12188359	As-Sirw
+Qingxi	Chongqing, China	29.797	107.458	29	Q13659643
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	Asfazār
+Shizhi	Chongqing, China	30.053	107.794	29	Q10904673	十字路
+Inkhil	Daraa, Syria	33.018	36.128	29	Q4119742	Inkhel
+Wadayama	Hyogo, Japan	35.317	134.867	29		Asago
+Asse	Flanders, Belgium	50.91	4.198	29	Q31469777	Assche
+Inozemtsevo	Stavropol Kray, Russia	44.093	43.091	29	Q1407133
+Osipovichi	Mogilev, Belarus	53.306	28.629	29	Q742161	Asipovichy
+Kuvandyk	Orenburg Oblast, Russia	51.485	57.358	29	Q155912	Ҡыуандыҡ
+Qingshizui	Qinghai, China	37.467	101.433	29
+Kinwat	Maharashtra, India	19.626	78.199	28	Q2237173	کنوات
+Hangal	Karnataka, India	14.765	75.125	28	Q1707624	ہانجال
+San Francisco Acuautla	México, Mexico	19.347	-98.856	28	Q6118756	Acuautla
+Qiryat Mal'akhi	Southern, Israel	31.729	34.746	28	Q501543	Qiryat Malachi
+Ennis	Munster, Ireland	52.844	-8.986	28	Q209128	Inis
+Qibray	Tashkent Region, Uzbekistan	41.39	69.465	28	Q3926489
+Al Asabi'ah	Jabal al Gharbi, Libya	32.033	12.867	28	Q104658979	Asábaa
+Ashington	England, United Kingdom	55.177	-1.564	28	Q202348
+Inajá	Pernambuco, Brazil	-8.902	-37.824	27
+Ashford	Surrey, England, United Kingdom	51.432	-0.458	27	Q725270
+Acari	Rio de Janeiro, Brazil	-22.825	-43.341	27	Q3603915
+Kundarkhi	Uttar Pradesh, India	28.683	78.786	27	Q2236973	کنڈرکی
+Assandh	Haryana, India	29.521	76.606	27	Q583672	Āsandh
+Asino	Tomsk Oblast, Russia	56.999	86.155	27	Q104111
+Aso	Kumamoto, Japan	32.937	131.08	27	Q733681
+Qinglian	Chongqing, China	31.191	109.237	27
+Independence	Kentucky, United States	38.943	-84.544	27	Q1985848
+Indapur	Raigarh, Maharashtra, India	18.3	73.25	27	Q26788817
+Achern	Baden-Wurttemberg, Germany	48.631	8.076	27	Q15929780
+Ash Shaykh Zuwayd	North Sinai, Egypt	31.216	34.111	27		Ash Shaykh Zuwayyid
+Ashton in Makerfield	England, United Kingdom	53.483	-2.65	26	Q2557991
+Kebili	Kebili Governorate, Tunisia	33.704	8.969	26	Q27157	Qibilī
+Hazro City	Punjab, Pakistan	33.91	72.492	26	Q3695085	ਹਜ਼ਰੋ
+Astorga	Paraná, Brazil	-23.233	-51.666	26	Q22047930
+Innoshima	Hiroshima, Japan	34.283	133.183	26	Q432039
+Asheboro	North Carolina, United States	35.708	-79.814	26	Q725046
+Shaykh Miskin	Daraa, Syria	32.827	36.161	26	Q4703238	Ash Shaykh Maskīn|Ash Shaykh Miskīn
+Aserrí	San José, Costa Rica	9.861	-84.093	26	Q3624939	Aseri
+Kandla	Gujarat, India	23.033	70.217	26	Q581480	کنڈلا
+Acatzingo	Puebla, Mexico	18.982	-97.784	26	Q16487291
+Aş Şanamayn	Daraa, Syria	33.072	36.183	26	Q2561767
+Aschersleben	Saxony-Anhalt, Germany	51.757	11.461	26	Q31885464
+Qilian	Qinghai, China	38.181	100.24	26	Q10892108
+Indapur	Pune Division, Maharashtra, India	18.115	75.029	26	Q1753960
+Harur	Tamil Nadu, India	12.053	78.48	25	Q1707447	ہارور
+Assendelft	North Holland, The Netherlands	52.468	4.743	25	Q1614461
+Elmadağ	Ankara, Turkey	39.921	33.231	25	Q2900989	Asıyozgat
+Assemini	Sardinia, Italy	39.291	8.999	25	Q30022402
+Ashkhaneh	North Khorasan, Iran	37.562	56.921	25	Q2630658
+Qeshm	Hormozgan, Iran	26.949	56.269	25	Q888344	Qishm
+Qiryat HaYovel	Jerusalem, Israel	31.767	35.167	25	Q2778158
+Ingelheim am Rhein	Rheinland-Pfalz, Germany	49.971	8.059	25	Q32062387	Ingelheim
+Kunda	Uttar Pradesh, India	25.717	81.514	25	Q2413194	کنڈا، بھارت
+Yokneam Illit	Northern, Israel	32.647	35.092	25	Q167582	יָקְנְעָם עילית
+Kanth	Uttar Pradesh, India	29.059	78.63	25	Q2725679	کنٹھ، مرادآباد
+Longchi	Chongqing, China	28.61	109.049	25	Q11181362	龙池|龙池镇
+Anping	Chongqing, China	30.964	109.345	25	Q10946507	安坪|安坪乡
+Saltpond	Central, Ghana	5.209	-1.061	25	Q340149	Achimfu
+Inkster	Michigan, United States	42.294	-83.31	25	Q1663761
+Aci Catena	Sicily, Italy	37.606	15.142	25	Q341299
+Indjija	Vojvodina, Serbia	45.048	20.082	24	Q309341	Inđija|Ingyia|Ingija
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Qiryat Shemonah|Qiryat Shemona
+Kant	Uttar Pradesh, India	27.81	79.792	24	Q1748620	کنت (شاہ جہاں پور)
+Viçosa	Alagoas, Brazil	-9.371	-36.241	24	Q22015107	Assembléia
+Haliyal	Karnataka, India	15.329	74.756	24	Q1708060	ہالیال
+Shandan	Gansu, China	34.751	104.831	24	Q11044475	山丹乡
+As Sulayyil	Riyadh Region, Saudi Arabia	20.461	45.578	24	Q97291345	As Sullayyil
+Independência	Ceará, Brazil	-5.396	-40.309	24~	Q22020934
+Qifţ	Qena, Egypt	25.998	32.818	24	Q935454
+Asia	Western Visayas, Philippines	9.551	122.516	24	Q31469572
+Harappa	Punjab, Pakistan	30.633	72.87	24	Q185562	ਹੜੱਪਾ
+Assaré	Ceará, Brazil	-6.874	-39.875	23	Q22027106	Açaré
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Αργυρόκαστρον|Αργυρόκαστρο
+Injambakkam	Tamil Nadu, India	12.916	80.249	23	Q1753737
+Kato Polemidia	Limassol, Cyprus	34.697	32.993	23	Q2423938	Aşağı Binatlı|Aşağı Polemitya
+Asifabad	Telangana, India	19.359	79.284	23	Q589709	Asafabad
+Indargarh	Madhya Pradesh, India	25.911	78.562	23
+Aradíppou	Larnaka, Cyprus	34.948	33.588	23	Q2009604	Αραδίππου
+Acajutla	Sonsonate Department, El Salvador	13.593	-89.828	23	Q937292
+Lennox	California, United States	33.938	-118.353	23	Q1551721	Inglewood Rancho
+Inglewood-Finn Hill	Washington, United States	47.72	-122.232	23	Q1508424
+Inhapim	Minas Gerais, Brazil	-19.549	-42.12	23	Q22042524
+Nahiyat ash Shinafiyah	Al-Qadisiyah, Iraq	31.584	44.647	23	Q4533372	Ash Shināfīyah
+Qir Moav	Ma’an, Jordan	31.182	35.7	23	Q27125240
+Chebba	Mahdia Governorate, Tunisia	35.237	11.115	22	Q516356	Ash Shābbah
+Argos	Peloponnese, Greece	37.633	22.733	22	Q189901	Άργος
+Qingnian	Chongqing, China	28.865	106.838	22
+Ino	Kochi, Japan	33.55	133.433	22	Q1206590
+Acworth	Georgia, United States	34.066	-84.678	22	Q344933	Ackworth
+Acreúna	Goiás, Brazil	-17.396	-50.377	22
+Ashland	California, United States	37.695	-122.114	22	Q1006582
+Artémida	Attica, Greece	37.967	23.997	22	Q706587	Άρτεμις|Αρτέμιδα|Άρτεμη
+Arta	Epirus, Greece	39.16	20.986	22~	Q208573	Άρτα
+Intich’o	Tigray, Ethiopia	14.279	39.15	22	Q3055088	Intīch’ew
+Phumĭ Tnaôt	Kampong Thom, Cambodia	12.947	104.569	22		Inot
+Achères	Île-de-France, France	48.961	2.069	22
+As Siba'iyah	Aswan, Egypt	25.194	32.677	22		AS-SIBĀ‘IYYAH
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751	ડોડા|डोडा
+Ashburton	Canterbury, New Zealand	-43.898	171.73	22	Q724923
+Sahline	Monastir Governorate, Tunisia	35.752	10.711	22	Q49364945	As Sāḩilīn
+Boquira	Bahia, Brazil	-12.823	-42.731	21	Q22048722	Assuncão
+Asika	Odisha, India	19.611	84.66	21	Q588678	Aska
+Indabaguna	Tigray, Ethiopia	13.949	38.184	21	Q120823251	Inda Aba Guna|Inda Begoyna
+Inopacan	Eastern Visayas, Philippines	10.5	124.74	21	Q213042	Inopagan
+Assab	Southern Red Sea, Eritrea	13.009	42.739	21	Q738496	Aseb
+Assomada	Santa Catarina, Cabo Verde	15.1	-23.683	21	Q490573	Assumada
+Qiaotou	Gansu, China	33.108	104.812	21
+Qitang	Chongqing, China	29.779	106.285	21
+Qingping	Chongqing, China	29.977	106.521	21	Q35867364
+Ashland	Kentucky, United States	38.478	-82.638	21	Q725562
+Acajete	Puebla, Mexico	19.112	-97.952	21	Q4059354
+Acton	Massachusetts, United States	42.485	-71.433	21	Q344431
+Ashland	Oregon, United States	42.195	-122.709	21	Q450100
+Achampet	Telangana, India	16.398	78.638	21
+Acquaviva delle Fonti	Apulia, Italy	40.897	16.843	21	Q30021954
+Achhnera	Uttar Pradesh, India	27.178	77.757	21	Q490739	Achnera
+Libertyville	Illinois, United States	42.283	-87.953	20	Q1787181	Independence Grove
+Ashland	Ohio, United States	40.869	-82.318	20	Q725573
+Harij	Gujarat, India	23.694	71.907	20	Q1708423	ہارج
+Aspe	Valencia, Spain	38.345	-0.767	20	Q24008424	Asp
+Falakata	West Bengal, India	26.52	89.204	20	Q1525281	فالاکاٹا
+‘Inak	Eastern Province, Saudi Arabia	26.52	50.027	20
+Qir	Fars, Iran	28.483	53.035	20	Q888955
+Ingabu	Ayeyarwady, Myanmar	17.812	95.27	20	Q15228674	Ingapu
+Assebroek	Flanders, Belgium	51.194	3.262	20	Q739996	Assebrouck
+Inza	Ulyanovsk, Russia	53.853	46.351	20	Q141814
+Qingfeng	Chongqing, China	29.339	105.827	20
+Achocalla	La Paz Department, Bolivia	-16.574	-68.151	20	Q340576
+Fazelabad	Golestan, Iran	36.898	54.75	19		فاضل آباد
+Forest Park	Georgia, United States	33.622	-84.369	19	Q3261685	Astor
+As Samu'	West Bank, Palestinian Territory	31.397	35.066	19	Q1768653
+Acatlán de Osorio	Puebla, Mexico	18.203	-98.049	19	Q2651821	Acatlán
+Bandar-e Kong	Hormozgan, Iran	26.598	54.937	19	Q2986542	کنگ
+Asagaya-minami	Tokyo, Japan	35.702	139.637	19	Q720383	Asagaya
+Qiryat Tiv‘on	Haifa, Israel	32.712	35.125	19	Q1743479
+Acaponeta	Nayarit, Mexico	22.49	-105.361	19	Q429995
+Ashkezar	Yazd Province, Iran	31.997	54.209	19	Q643730	Ashkaz̄ar|Ash Kuzar|Ashk Dez|Āshkakzār|Askīzār
+Ashibetsu	Hokkaido, Japan	43.51	142.186	19	Q725311
+Sanxi	Chongqing, China	31.132	110.094	19	Q10866418	三溪|三溪乡
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Qərqən
+Ascención de Guarayos	Santa Cruz Department, Bolivia	-15.893	-63.189	19	Q721678
+Enkhuizen	North Holland, The Netherlands	52.703	5.292	19	Q9918	Inkhuzen
+Asni	Marrakesh-Safi, Morocco	31.247	-7.979	19	Q27527954
+İncirliova	Aydın, Turkey	37.852	27.724	19	Q343949
+Qianhu	Gansu, China	34.805	105.578	19
+Astrea	Cesar Department, Colombia	9.498	-73.976	18	Q31843787
+Inhapi	Alagoas, Brazil	-9.221	-37.749	18	Q22020968
+Ashtabula	Ohio, United States	41.865	-80.79	18	Q726287
+Inam Maniyachi	Tamil Nadu, India	9.171	77.851	18
+Indiaroba	Sergipe, Brazil	-11.519	-37.512	18	Q22042467
+El Astillero	Cantabria, Spain	43.401	-3.821	18	Q5820892	Astillero
+Dumjor	West Bengal, India	22.62	88.246	18	Q677375	डोमजुड़
+Ascot	England, United Kingdom	51.411	-0.675	18	Q723329
+Acqui Terme	Piedmont, Italy	44.676	8.469	18	Q17244	Acqui|Acqui Città
+Quisqueya	San Pedro de Macorís, Dominican Republic	18.555	-69.408	18		Ingenio Quisquella
+Ingá	Paraíba, Brazil	-7.281	-35.604	18	Q10302214
+‘Eyn-e Do	Khuzestan, Iran	31.346	48.601	18		عین دو
+Ashtarak	Aragatsotn, Armenia	40.298	44.362	18	Q39510	Achtarak
+Aci Castello	Sicily, Italy	37.556	15.145	18	Q30021927
+Achhibal	Jammu and Kashmir, India	33.684	75.218	18		Acchabal|Achhabal|Achhawāl|Achhiwāl|Achabal
+Indri	Haryana, India	29.88	77.06	17	Q1619362
+Yorosso	Sikasso, Mali	12.358	-4.777	17	Q1031835	Yɔrɔso
+Akhaltsikhe	Samtskhe-Javakheti, Georgia	41.64	42.986	17	Q212546	Achalziche|Achalzych
+Radford	Virginia, United States	37.132	-80.576	17	Q586070	Ingles Ferry
+El Asintal	Retalhuleu, Guatemala	14.596	-91.727	17	Q25179689	Acintal|Asintal
+Indergarh	Uttar Pradesh, India	26.935	79.671	17	Q1753651
+Killingly	Connecticut, United States	41.839	-71.869	17	Q31811640	Aspenock
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	Ashcroft Addition
+Ahmedbeyli	Saatlı, Azerbaijan	39.881	48.392	17	Q8083751	Əhmədbəyli
+Ashwaubenon	Wisconsin, United States	44.482	-88.07	17	Q2214450
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151	ירכא
+Indiara	Goiás, Brazil	-17.138	-49.988	17
+Acharipallam Vaniyakudi	Tamil Nadu, India	8.174	77.385	17		Asaripallam
+Uchana	Haryana, India	29.467	76.178	17	Q2557959	উচানা|उचाना|ਉਚਾਨਾ|ఉచానా
+Oshmyany	Grodnenskaya, Belarus	54.418	25.937	17	Q722836	Ashmyany|Ašmiany
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Ačhoj-Martan|Achkhoi-Martan
+Gennep	Limburg, The Netherlands	51.698	5.974	17	Q22933626	Asnapium
+Asind	Rajasthan, India	25.734	74.333	17	Q589902
+As Sallum	Matruh, Egypt	31.554	25.158	17	Q1245502
+Aconibe	Wele-Nzas, Equatorial Guinea	1.297	10.937	17	Q2549481
+Yuxi	Chongqing, China	30.324	105.777	16	Q13689270	玉溪|玉溪镇
+San Antonio Acahualco	México, Mexico	19.277	-99.774	16	Q20287258	Acahualco
+Erba	Lombardy, Italy	45.809	9.226	16	Q30025547	Incino
+Kankauli	Maharashtra, India	16.266	73.712	16	Q2549200	کنکاؤلی
+Progreso	Canelones, Uruguay	-34.667	-56.218	16	Q2000138	Ingeniero Eduardo García de Zúñiga
+Qingyang	Chongqing, China	29.527	107.201	16	Q31854100
+Arsin	Trabzon, Turkey	40.953	39.927	16	Q49277198	Aşağı Arsin
+Ashton	Western Cape, South Africa	-33.831	20.056	16	Q726350
+Asara	Uttar Pradesh, India	29.247	77.309	16
+Assa	Guelmim-Oued Noun, Morocco	28.61	-9.43	16	Q685870
+Asbury Park	New Jersey, United States	40.22	-74.012	16	Q201127
+Ashland	Massachusetts, United States	42.261	-71.463	16	Q1362736
+Asmar	Kunar, Afghanistan	35.033	71.358	16	Q21765090	Āsmā
+Sashiki	Kumamoto, Japan	32.302	130.504	16		Ashikita
+Indianola	Iowa, United States	41.358	-93.557	15	Q986640	Indianolo
+Aşkale	Erzurum, Turkey	39.921	40.695	15	Q2119751
+Kachhwa	Uttar Pradesh, India	25.206	82.714	15	Q2441584	کچھوا (قصبہ)
+Dornakal	Telangana, India	17.445	80.149	15	Q26789867	डोर्नकल|ਡੋਰਨਕਲ|డోర్నకల్
+Qinglong	Chongqing, China	30.78	109.256	15	Q13707492
+Inhuma	Piauí, Brazil	-6.668	-41.708	15	Q22020975
+Astraviec	Grodnenskaya, Belarus	54.614	25.955	15	Q261024	Astravyets
+Asso	Wakayama, Japan	33.7	135.417	15
+Safi	Karak, Jordan	31.036	35.465	15	Q27125336	Aş Şāfiyah|Aş Şāfī
+Astara	Azerbaijan	38.456	48.875	15	Q266896
+Acajutiba	Bahia, Brazil	-11.662	-38.017	15	Q22049860
+Ascheberg	North Rhine-Westphalia, Germany	51.783	7.617	15	Q31885341
+Markaz-e Woluswali-ye Achin	Nangarhar, Afghanistan	34.126	70.708	15	Q21815785	Achin-Ulusvali|Āčīn Oluswāli|Āchīn
+Inokura	Fukuoka, Japan	33.801	130.684	15
+Engkilili	Sarawak, Malaysia	1.139	111.667	15	Q5377943	英吉利里
+Kundalwadi	Maharashtra, India	18.807	77.77	15	Q2241450	کندل واڑی
+Dongargaon	Chhattisgarh, India	20.972	80.851	15	Q1387439	डोंगरगाँव
+Kankipadu	Andhra Pradesh, India	16.435	80.767	15	Q3428285	کنکی پاڈو
+Kunkuri	Chhattisgarh, India	22.742	83.951	14	Q6444847	کنکری|کنکری (قصبہ)
+Achanputtur	Tamil Nadu, India	9.041	77.297	14		Achampudur
+Asola	Delhi, India	28.457	77.184	13
+Hajan	Jammu and Kashmir, India	34.299	74.617	13	Q1707355	हजान
+Asangaon	Maharashtra, India	19.439	73.306	13	Q4803517
+Ashti	Jalna, Maharashtra, India	19.377	76.225	13	Q19898989
+Ashokapuram	Tamil Nadu, India	11.102	76.954	13
+Hansot	Gujarat, India	21.585	72.808	13	Q2777153	ہانسوت
+Hata	Uttar Pradesh, India	26.741	83.745	12	Q3783627	ہاٹا، بھارت
+Ashti	Bid, Maharashtra, India	18.805	75.176	12
+Uppala	Kerala, India	12.684	74.901	12	Q316209	ഉപ്പള|उप्पला|உப்பலா|ಉಪ್ಪಳ
+Acharapakkam	Tamil Nadu, India	12.403	79.817	10		Acharapokam|Achcharapākkam
+Achchippatti	Tamil Nadu, India	10.7	77.012	9.8		Achipatti
+Doiwala	Uttarakhand, India	30.177	78.117	8.2	Q1258676	डोइवाला
+Uppinangadi	Karnataka, India	12.836	75.246	7.8	Q7899091	ಉಪ್ಪಿನಂಗಡಿ
+Uppiliyapuram	Tamil Nadu, India	11.264	78.514	7.7	Q2715639	ઉપ્પિલિયાપુરમ|उप्पिलियापुरम|உப்பிலியாபுரம்|ഉപിലിയാപുരം
+Rurka Kalan	Punjab, India	31.123	75.7	7.5	Q7380611	رڑکا کلاں
+Indargarh	Rajasthan, India	25.728	76.19	7.4		Indragarh
+Asudubi	Assam, India	26.023	90.666	7.4
+Inda Chhoi	Haryana, India	29.64	75.79	7.0
+Asan Khurd	Haryana, India	29.404	76.873	6.9
+Asarganj	Bihar, India	25.15	86.686	6.3	Q589912
+Ashmuji Khalsa	Jammu and Kashmir, India	33.671	75.073	5.6

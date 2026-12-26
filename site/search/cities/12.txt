@@ -1,0 +1,500 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	Tin fu
+Tianjin	China	39.142	117.177	13866	Q11736	T’ien-ching-shih|T’ien-ching|Tientsin|T’ien-chin
+Lahore	Punjab, Pakistan	31.558	74.351	13004	Q11739	لاھور|لاہور|لاهور
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	ಬೆಂಗಳೂರು|ബെംഗളൂരു|బెంగుళూరు|బెంగళూరు జిల్లా
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	扬州市|扬州
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	Tikhva|Ti-hua-shih|Tihwa|Tikhua|Tihwafu|Ti-hua-hsien|Ti-hua-ch’eng|Ti-hua
+Tijuana	Baja California, Mexico	32.503	-117.004	1923	Q124739
+Jiangyin	Jiangsu, China	31.911	120.263	1780	Q1015823	澄江|澄江街道
+Tirunelveli	Tamil Nadu, India	8.727	77.684	1436	Q213248	Tinnevelli|Tinnevelly Junction|Tinnevelly
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Tiflis
+Tianshui	Gansu, China	34.58	105.742	1213	Q533157
+Vijayawada	Andhra Pradesh, India	16.507	80.647	1143	Q200017	బెజవాడ
+Tangier	Tanger-Tetouan-Al Hoceima, Morocco	35.767	-5.8	1035	Q126148	Tingis
+Tiruchirappalli	Tamil Nadu, India	10.816	78.697	1023	Q207754	Tiruchchināppalli|Tiruchchirāppalli|Tiruchi|tiruchirapalli
+Chiba	Japan	35.6	140.117	980	Q170616	Tiba
+Tiruppur	Tamil Nadu, India	11.115	77.355	963	Q836527	Tirupur
+Lhasa	Tibet, China	29.65	91.1	868	Q5869	لاسا شەھىرى
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	Tiruvananantapuram
+Tyumen	Tyumen Oblast, Russia	57.152	65.527	768	Q5815
+Latakia	Syria	35.531	35.791	709	Q200030	لاذقية
+Fuxin	Liaoning, China	42.016	121.659	689	Q34750	阜新市|阜新
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	Tiughsaghrondy
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	Tyondyū
+Hebi	Henan, China	35.732	114.286	635	Q404301	鶴壁
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	ಬೋರಿವಲಿ
+Jammu	Jammu and Kashmir, India	32.735	74.862	576	Q255455	ਜੰਮੂ
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	ಬೋಕಾರೋ
+Belagavi	Karnataka, India	15.852	74.504	490	Q270176	ಬೆಳಗಾವಿ|బెల్గాం|ബെൽഗാം
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394	یزد
+Tieling	Liaoning, China	42.293	123.841	460	Q75268	T’ieh-ling-hsien|T’ieh-ling
+Namp’o	North Korea	38.737	125.408	455	Q109386	Tinnanpo
+Barra da Tijuca	Rio de Janeiro, Brazil	-22.998	-43.365	421	Q808789
+Tirana	Albania	41.327	19.819	418	Q19689	Tiranë|Tyranna
+Latur	Maharashtra, India	18.397	76.568	383	Q61394	لاتور
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210	ಬೆರ್ಹಾಂಪುರ್
+Muzaffarpur	Bihar, India	26.123	85.391	354	Q1453196	Tirhoot
+Xingyi	Guizhou, China	25.096	104.906	323	Q1359367	兴义
+Newcastle upon Tyne	England, United Kingdom	54.973	-1.614	300	Q1425428
+Tirupati	Andhra Pradesh, India	13.636	79.42	295	Q1436816	Tirumalai|Tirumala - Tirupati|Tirupathi
+Tin Shui Wai	Yuen Long, Hong Kong	22.457	114.002	286	Q3135371	Tianshui Wei
+Tsu	Mie, Japan	34.733	136.517	275	Q203027	ツシ
+Petah Tikva	Central, Israel	32.089	34.887	270	Q190828	Tigrah
+Ha Tinh	Hà Tĩnh Province, Vietnam	18.343	105.906	266	Q33996
+Buffalo	New York, United States	42.886	-78.878	258	Q40435	Tick-e-ack-gou-ga
+Begusarai	Bihar, India	25.419	86.134	252	Q598985	ಬೇಗುಸರಾಯ್|బెగుసారై
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404
+Tiruvottiyur	Tamil Nadu, India	13.158	80.302	249	Q265743	Tiruvattiyūr
+Trabzon	Turkey	41.005	39.727	244	Q45301	Tirabzon|Tirabson
+Podgorica	Montenegro	42.441	19.263	237	Q23564	Titograd
+El Tigre	Anzoátegui, Venezuela	8.889	-64.253	222	Q1020297
+Tilburg	North Brabant, The Netherlands	51.556	5.091	222	Q26430	Tilburch
+Târgu Mureş	Mureș County, Romania	46.542	24.557	213	Q186349	Tîrgu Mureș|Tyrgu-Muresh
+Chungju	North Chungcheong, South Korea	36.977	127.929	209	Q31094	Tyūsyū
+Kon Tum	Quang Ngai, Vietnam	14.355	108.008	206	Q36493	Tỉnh Kontum
+Tirmiz	Surxondaryo Region, Uzbekistan	37.224	67.278	183	Q491879
+Baharampur	West Bengal, India	24.105	88.252	181	Q633530	బెర్హంపూర్
+Tiaret	Algeria	35.371	1.317	179	Q565568
+Timon	Maranhão, Brazil	-5.094	-42.837	174	Q240702
+Badlapur	Maharashtra, India	19.155	73.266	174	Q588612	बदलापूर|बदलापुर
+Hollywood	California, United States	34.098	-118.327	168	Q34006	Tinseltown
+Jind	Haryana, India	29.316	76.315	168	Q1807935	जींद|ਜੀਂਦ|جند
+Budaun	Uttar Pradesh, India	28.038	79.127	162	Q798839	બદૌન|बदायूँ|बदांयू|बदायूं
+Tiraspol	Transnistria, Moldova	46.843	29.628	157	Q132572
+Zhaodong	Heilongjiang, China	46.052	125.955	154	Q197495	T’ien-tsao-kang
+Janzur	Al Jafarah, Libya	32.819	13.017	154	Q1995276	جنزور
+Dingzhou	Hebei, China	38.515	114.987	153	Q645183	Ting-hsien-ch’eng-kuan|Tingchow|Ting|Ting-hsien
+Tiruvannamalai	Tamil Nadu, India	12.227	79.075	145	Q162830	Tirruvannamalai
+Tinh Bien	An Giang, Vietnam	10.596	104.937	143	Q2496740
+Timika	Central Papua, Indonesia	-4.614	136.677	143	Q1026405	Timoeka|Timuka
+Koga	Ibaraki, Japan	36.183	139.717	139	Q836836	古河市|古河
+Tyre	South Governorate, Lebanon	33.273	35.194	135	Q82070	Tyr
+Bettiah	Bihar, India	26.802	84.503	132	Q759222	ಬೇಟಿಯಾ|బెట్టియా
+Botad	Gujarat, India	22.169	71.667	130	Q858162	ಬೊಟಾದ್
+Tychy	Silesia, Poland	50.137	18.966	130	Q11977
+Titagarh	West Bengal, India	22.743	88.373	128	Q2287264
+Tsuruoka	Yamagata, Japan	38.722	139.822	125	Q734416	鶴岡市|鶴岡
+Tekirdağ	Turkey	40.978	27.511	122	Q182009	Təkirdağ
+Tigwav	Ouest, Haiti	18.431	-72.865	118	Q2009853
+Tinsukia	Assam, India	27.489	95.36	116	Q2249428
+Tinaquillo	Cojedes, Venezuela	9.919	-68.305	116	Q1517139
+Nova Serrana	Minas Gerais, Brazil	-19.876	-44.984	115	Q1790206	tito pinto
+Pleiku	Gia Lai, Vietnam	13.983	108	114	Q30599	Tỉnh Pleiku
+Shahdadpur	Sindh, Pakistan	25.925	68.623	113	Q3248111	شہدادپور
+Manchester	New Hampshire, United States	42.996	-71.455	110~	Q48370	Tyngstown|Tyng's Town
+Bender	Bender Municipality, Moldova	46.832	29.477	110	Q192176	Tigina|Tighina
+Dchira El Jihadia	Souss-Massa, Morocco	30.373	-9.548	110	Q3020034	Dcheira El Jihadia
+Didao	Heilongjiang, China	45.347	130.837	110	Q1210448	Ti-tao
+Tieli	Heilongjiang, China	46.975	128.048	108	Q1344820	T’ieh-li-chen|T’ieh-li|T’ieh-shan-pao|T’ieh-li-hsien
+Abu Tij	Asyut, Egypt	27.045	31.318	105	Q3502865
+Tizi Ouzou	Algeria	36.712	4.046	104	Q277201	Tizi Uzu|Tīzī Wuzū
+Tyler	Texas, United States	32.351	-95.301	104	Q499169
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	ಬೆಟುಲ್
+Tivaouane	Thies, Senegal	14.952	-16.815	103	Q1153620	Tiwawan
+Tima	Sohag, Egypt	26.908	31.435	101	Q2511670
+Lahijan	Gilan Province, Iran	37.204	50.009	101	Q569040	لاهیجان
+Hà Tiên	An Giang, Vietnam	10.383	104.488	101	Q800154
+Dschang	West, Cameroon	5.444	10.053	100	Q289267	Dchang
+Tiruchengode	Tamil Nadu, India	11.38	77.894	95	Q2229506
+Tiko	South-West, Cameroon	4.075	9.36	95	Q2228759
+Tiflet	Rabat-Salé-Kénitra, Morocco	33.895	-6.306	95	Q2501786
+Macon	Georgia, United States	32.841	-83.632	91	Q219656	Tiger Town
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025	شہدول
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	బెంగలూరు
+Timbuktu	Tombouctou, Mali	16.773	-3.007	84	Q9427	Timbuctoo|Timboctú
+Tiznit	Souss-Massa, Morocco	29.697	-9.732	82	Q587107
+Tikamgarh	Madhya Pradesh, India	24.743	78.831	79	Q2287213
+Bodhan	Telangana, India	18.662	77.886	78	Q859167	ಬೋಧನ್
+Shirpur	Maharashtra, India	21.348	74.88	77	Q7498967	شرپور
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Єнакієве
+Shirbin	Dakahlia, Egypt	31.197	31.524	76	Q1524502	شربين
+Xianshuigu	Tianjin, China	38.985	117.383	74	Q10921783	T’ien-ching|T’ien-ching-hsien
+Birobidzhan	Jewish Autonomous Oblast, Russia	48.793	132.92	74	Q7769	Tikhon’kaya Stantsiya|Tikhou’kaya Stantsiya
+Tindivanam	Tamil Nadu, India	12.234	79.656	73	Q2465629	Tindivangam|Tinthirivanam
+Beypore	Kerala, India	11.172	75.806	71	Q759539	ಬೇಪೂರ್
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838	ਬਦਵੇਲ|బద్వేలు
+Dongfeng	Jilin, China	42.674	125.529	68	Q5295871	东丰|东丰村
+Tepi	South West Ethiopia Peoples' Region, Ethiopia	7.2	35.45	67	Q1067163	Tippi
+Bellampalli	Telangana, India	19.056	79.493	67	Q759677	బెల్లంపల్లి|ಬೆಲ್ಲಂಪಲ್ಲಿ
+Tissemsilt	Algeria	35.607	1.811	66	Q770447	Tissemsil
+Ladnu	Rajasthan, India	27.653	74.4	66	Q2238743	لاڈنو
+Lala Musa	Punjab, Pakistan	32.701	73.957	65	Q3695697	لالہ موسی|لاله موسيٰ
+Tikhoretsk	Krasnodar Krai, Russia	45.853	40.119	64	Q196658	Tichorezk
+Tirupattur	Tamil Nadu, India	12.492	78.568	64	Q1109865	Tiruppattur
+Tohana	Haryana, India	29.713	75.904	64	Q527194	તોહાના|తోహానా
+Užice	Central Serbia, Serbia	43.859	19.849	64	Q59473	Titovo Užice
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	ಬೊರ್ಸಾದ್
+Trnava	Trnava Region, Slovakia	48.378	17.586	63	Q26175	Tyrnau
+Tiquipaya	Cochabamba, Bolivia	-17.338	-66.216	63	Q1020288	Tinquipaya|Tikipaya
+Tikhvin	Leningradskaya Oblast', Russia	59.639	33.526	62	Q15336	Tichwin
+Lar	Fars, Iran	27.683	54.342	62	Q721029	لار
+Shahada	Maharashtra, India	21.545	74.471	61	Q1383573	شہادا، مہاراشٹر
+Tianchang	Hebei, China	37.998	114.016	61	Q7800165
+Chichibu	Saitama, Japan	35.99	139.076	61	Q647079	Titubunomiya|Titibu
+Tiptur	Karnataka, India	13.256	76.478	61	Q2475078
+Yazman	Punjab, Pakistan	29.121	71.745	61	Q8050625	یزمان
+Tynemouth	England, United Kingdom	55.018	-1.426	61	Q1755020
+Las Anod	Sool, Somalia	8.477	47.36	60	Q1017223	لاسكانود
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Tirnovo
+Thiruvarur	Tamil Nadu, India	10.773	79.637	59	Q1025399	Tiruvarur|Tirnvalur|Tiruvālūr
+Veles	North Macedonia	41.717	21.772	58	Q157050	Titov Veles
+Tiruvalla	Kerala, India	9.382	76.575	57	Q2336443
+Tinley Park	Illinois, United States	41.573	-87.784	57	Q1761214	Tinleypark
+Tilhar	Uttar Pradesh, India	27.963	79.738	57	Q2551283
+Nogata	Fukuoka, Japan	33.741	130.723	57	Q861296	直方
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	ಬೊಬ್ಬಿಲಿ
+Tirurangadi	Kerala, India	11.043	75.923	57	Q3595478
+Tiruvallur	Tamil Nadu, India	13.144	79.909	56	Q608181	Tiruvellore
+Tirur	Kerala, India	10.914	75.921	56	Q2722267
+Tiruttangal	Tamil Nadu, India	9.483	77.833	55	Q2715599
+Timashyovsk	Krasnodar Krai, Russia	45.617	38.945	54	Q196654	Timoschewskaja|Timoshevskaya
+Tingo María	Huánuco Department, Peru	-9.295	-75.996	53	Q1974467	Tinku Mariya
+Lalian	Punjab, Pakistan	31.825	72.801	53	Q3298223	لالیاں
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	جنگوں ، وارنگل
+Tengréla	Savanes, Ivory Coast	10.481	-6.407	52	Q3518087	Tingréla
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	Tibériade
+Tiu Keng Leng	Kwun Tong, Hong Kong	22.299	114.251	52	Q7810377	Tiu Keng Wan|Tiaojingling
+Tigard	Oregon, United States	45.431	-122.771	51	Q1444136
+Tirupparangunram	Tamil Nadu, India	9.882	78.073	50	Q1936913	Tirupparankunram|Tiruparankundram
+Almirante Tamandaré	Paraná, Brazil	-25.325	-49.31	50	Q31857541	Timaneira|Timoneira
+Baikonur	Kazakhstan	45.617	63.317	50		Tyuratam
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Ting-yüan-ying
+Beidao	Gansu, China	34.569	105.893	50	Q10903995	T’ien-shui
+Choshi	Chiba, Japan	35.733	140.833	50		Tyôsi
+Dingjia	Chongqing, China	29.409	106.142	50	Q10864238	Ting-chia
+Dingtao	Shandong, China	35.074	115.566	50	Q28798392	Ting-t’ao|Ting-t’ao-hsien
+Dingxi	Gansu, China	35.571	104.623	50	Q31853829	Ting-an|Ting-hsi-hsien|Ting-hsi
+Dongtai	Jiangsu, China	32.852	120.309	50	Q10869755	东台|东台镇|东台市
+Guixi	Chongqing, China	30.334	107.345	50		Tien-chiang-hsien|Tienkiang|Tienkiang-hsien|Tien-chiang-hsien-ch’eng|Tien-ch’iang
+Jendouba	Jendouba Governorate, Tunisia	36.501	8.78	50		جندوبة
+Jingling	Hubei, China	30.65	113.1	50	Q28794447	T’ien-men|Tianmen|T’ien-men-hsien
+Lahbab	Dubai, United Arab Emirates	25.038	55.591	50		لهباب
+Lizhi	Chongqing, China	29.703	107.395	50		荔枝|荔枝街道
+Pavia	Lombardy, Italy	45.192	9.159	50	Q49280716	Ticinum
+Srikalahasti	Andhra Pradesh, India	13.755	79.701	50	Q1772763	شری کالاہستی
+Targoviste	Dâmbovița County, Romania	44.925	25.457	50	Q16898233	Tîrgoviște|Tirgovics
+Thodupuzha	Kerala, India	9.894	76.722	50	Q2568281	तोडुपुज़ा|तोडुपुळा
+Tianfu	Shandong, China	37.264	122.052	50	Q49279428
+Tianguá	Ceará, Brazil	-3.732	-40.992	50	Q22014579
+Tianliu	Shandong, China	37	118.783	50		T’ien-liu
+Tianpeng	Sichuan, China	30.987	103.939	50	Q10939583
+Tianzhuang	Shandong, China	36.796	119.737	50
+Tiefu	Jiangsu, China	34.533	118.033	50		T’ieh-fo-ssu|Tiefosi
+Tijucas	Santa Catarina, Brazil	-27.241	-48.634	50	Q22033491
+Timóteo	Minas Gerais, Brazil	-19.581	-42.65	50	Q22033519	Timothea
+Tinongan	Western Visayas, Philippines	10.215	123.035	50	Q31557156	Tinungan
+Tipitapa	Managua Department, Nicaragua	12.197	-86.097	50	Q131573214
+Tirhanimîne	Tanger-Tetouan-Al Hoceima, Morocco	35.236	-3.955	50	Q27509901
+Tirumangalam	Tamil Nadu, India	9.823	77.984	50
+Titiwangsa	Kuala Lumpur, Malaysia	3.178	101.703	50
+Tiébo	Diourbel Region, Senegal	14.633	-16.233	50	Q49369165
+Tomigusuku	Okinawa, Japan	26.186	127.682	50	Q49369193	Timigusuku
+Tongzhou	Beijing, China	39.904	116.662	50	Q28795252	Tingchow
+Tyoply Stan	Moscow, Russia	55.62	37.493	50	Q39211733
+Târgu Jiu	Gorj County, Romania	45.05	23.283	50	Q16898275	Tîrgu Jiu
+Vinhomes Times City	Hanoi, Vietnam	20.994	105.868	50		Times City-Parkhill|Times City
+Viraraghavapuram	Tamil Nadu, India	13.073	80.108	50		Tiruverkadu
+Dongcheng	Hainan, China	19.709	109.456	49	Q10870276	东成|东成镇
+Bail-Hongal	Karnataka, India	15.814	74.859	49	Q636552	ಬೈಲಹೊಂಗಲ|బైహోంగాల్
+Titao	Nord, Burkina Faso	13.767	-2.067	48	Q1861898
+Itahari	Koshi, Nepal	26.664	87.274	48	Q1675026	Titahari
+Tierra Blanca	Veracruz, Mexico	18.448	-96.359	48	Q22914819
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Tyras, Ophiusa, Asprokastron, Maurokastron
+Ishigaki	Okinawa, Japan	24.345	124.157	48		いしがき
+Tire	İzmir Province, Turkey	38.089	27.735	47	Q630533	Tira
+Tipton	England, United Kingdom	52.53	-2.068	47	Q1684337
+Tighri	Delhi, India	28.512	77.241	47		Tigri
+Tizimín	Yucatán, Mexico	21.143	-88.152	47	Q2085590	Titzimin
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	Tīvā
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	شفشاون
+Columbus	Indiana, United States	39.201	-85.921	47	Q941870	Tiptonia
+Timbaúba	Pernambuco, Brazil	-7.505	-35.318	46	Q22014596
+Timbó	Santa Catarina, Brazil	-26.823	-49.272	46	Q22033508
+Tinghir	Drâa-Tafilalet, Morocco	31.515	-5.533	46	Q335141	Tinerhir|Tineghir|Tinrhir
+Tindouf	Algeria	27.671	-8.147	46	Q328510
+Titusville	Florida, United States	28.612	-80.808	45	Q983779
+Drama	East Macedonia and Thrace, Greece	41.153	24.147	45	Q212841	Δράμα
+Thiruthani	Tamil Nadu, India	13.176	79.616	45	Q1557417	Tirutani|Tiruttani
+Tikapur	Sudurpashchim Pradesh, Nepal	28.528	81.118	45	Q1659926
+Jintur	Maharashtra, India	19.612	76.687	44	Q2444446	જીંતુર|جنتور
+Shefar‘am	Northern, Israel	32.806	35.169	44		شفا عمرو|شفاعمرو|شفاعمرو‎
+Campina Grande do Sul	Paraná, Brazil	-25.306	-49.055	44	Q22047080	Timbu
+Sovetsk	Kaliningrad Oblast, Russia	55.084	21.879	43	Q5647	Til’zit|Tilsit
+Tizayuca	Hidalgo, Mexico	19.842	-98.981	43	Q20264841
+Tikrit	Salah ad Din, Iraq	34.616	43.679	42	Q165444	Tikret
+Malianzhuang	Shandong, China	37.075	120.463	42	Q14725754	马连庄|马连庄镇
+Tieqiao	Chongqing, China	31.04	108.134	42	Q13702769	T’ieh-so-ch’iao
+Timmins	Ontario, Canada	48.467	-81.333	42	Q991310
+Tiancheng	Chongqing, China	30.868	108.37	42	Q10939275
+Dzhankoy	Crimea, Ukraine	45.713	34.393	42	Q161978	Dshankoi
+Tine Biougra	Souss-Massa, Morocco	30.209	-9.379	41
+Timizart	Tizi Ouzou, Algeria	36.8	4.267	41	Q3529010
+Chunggang	Chagang, North Korea	41.777	126.874	41		Tyūkōtin
+Tiel	Gelderland, The Netherlands	51.887	5.429	41	Q33506500
+Tighenif	Mascara, Algeria	35.417	0.33	40	Q7801608	Tighennif
+Tirkadavur	Kerala, India	8.924	76.591	39
+T'is Isat	Amhara, Ethiopia	11.483	37.583	39		Tisisat Dil Dil|Tisohà Dildil|T’īs Ābay
+Kavadarci	North Macedonia	41.433	22.012	39	Q158088	Tikveš
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	شرم الشيخ
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	ಬೋಧ್ ಗಯಾ
+Tinaco	Cojedes, Venezuela	9.699	-68.433	38	Q3529140
+Tirupati NMA	Andhra Pradesh, India	13.632	79.486	38
+Cheyyar	Tamil Nadu, India	12.661	79.543	38	Q5094634	Tiruvattiyūr|Tiruvetipuram|Tiruvettipuram
+Tietê	São Paulo, Brazil	-23.102	-47.715	38	Q22064404
+Zira	Punjab, India	30.969	74.991	37	Q2201222	జీరా
+Tynda	Amur Oblast, Russia	55.149	124.737	37	Q196729	Tinda|Tyndinskiy
+Lalganj	Bihar, India	25.869	85.174	37	Q720183	لال گنج
+Thiruninravur	Tamil Nadu, India	13.114	80.027	37	Q2716203	Tinnanūr
+Tilda Newra	Chhattisgarh, India	21.553	81.802	37
+Temryuk	Krasnodar Krai, Russia	45.269	37.398	37	Q15759	Tyemryuk
+Betong	Sarawak, Malaysia	1.4	111.517	36	Q4898172	బెరాంగ్
+Shirdi	Maharashtra, India	19.766	74.477	36	Q1949112	شرڈی
+Tyldesley	England, United Kingdom	53.514	-2.468	36	Q1616876
+Tit Mellil	Casablanca-Settat, Morocco	33.558	-7.486	36	Q27538113
+Lahar	Madhya Pradesh, India	26.194	78.941	36	Q2446370	لاہار، بھارت
+Tibati	Adamaoua, Cameroon	6.465	12.628	36	Q2005262
+Kohtla-Järve	Ida-Virumaa, Estonia	59.399	27.273	35	Q201391	Tyurpsal’
+Tiassalé	Lagunes, Ivory Coast	5.898	-4.823	35	Q12711544
+Tianzhong	Taiwan	23.858	120.586	35	Q718433	T’ien-chung-chuang|Tianjhong|T’ien-chung
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	جنين
+Ti Port-de-Paix	Nord-Ouest, Haiti	19.933	-72.833	35	Q26227987
+Bakhtiarpur	Patna, Bihar, India	25.462	85.532	35	Q622834	বখতিয়ারপুর|બખ્તિયારપુર|बख्तियारपूर|ਬਖਤਿਆਰਪੁਰ|बख़्तियारपुर
+Tibiri	Maradi Region, Niger	13.563	7.048	35	Q684925
+Wuying	Gansu, China	35.015	105.899	35	Q10882126	五营乡
+Cherchell	Tipaza, Algeria	36.605	2.191	34		شرشال
+Lalsot	Rajasthan, India	26.56	76.329	34	Q2229760	لالسوٹ
+Titlagarh	Odisha, India	20.29	83.152	34	Q1411490	Titlagar|Titilagarh
+Begamganj	Madhya Pradesh, India	23.599	78.341	34	Q760167	ಬೇಗಂಗಂಜ್
+Shobara	Hiroshima, Japan	34.85	133.017	34	Q857234	庄原市|庄原
+Gevrai	Maharashtra, India	19.264	75.75	34	Q1654133	ஜீவராய்
+Fujishiro	Ibaraki, Japan	35.917	140.117	33	Q5507483	藤代町
+Janjgir	Chhattisgarh, India	22.009	82.578	33	Q3634114	جنجگر
+Ticul	Yucatán, Mexico	20.399	-89.535	33	Q1997462
+Tiruchchendur	Tamil Nadu, India	8.497	78.119	32	Q1792360	Tiruchendūr|Tiruchendhur Murugan Temple
+Tirat Karmel	Haifa, Israel	32.76	34.969	32	Q168215	Tirat Hakarmel|Tirat Carmel|Tira
+Bisauli	Uttar Pradesh, India	28.308	78.937	32	Q862048	ಬೈಸೌಲಿ
+el hed	Béjaïa, Algeria	36.65	4.774	32	Q23782972	Timezrit Il Maten
+Tienen	Flanders, Belgium	50.807	4.938	32	Q31555441	Tirlemont
+Tirumuruganpundi	Tamil Nadu, India	11.165	77.308	32
+Shrigonda	Maharashtra, India	18.615	74.699	31	Q2566494	شری گونڈا
+Tigre	Buenos Aires, Argentina	-34.426	-58.58	31	Q54106
+Tianfu	Chongqing, China	29.874	106.498	31	Q10939566
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	ಬೆರೇಸಿಯ|బెరాసియా
+Badami	Karnataka, India	15.915	75.677	31	Q590751	બદામી
+Minase	Osaka, Japan	34.877	135.665	31		水無瀬
+Tillabéri	Tillabéri Region, Niger	14.207	1.454	31	Q1011866	Tillabéry
+Xingyi	Chongqing, China	29.956	107.816	31	Q10894054	兴义|兴义镇
+To‘rqao‘rg‘on	Namangan, Uzbekistan	41	71.512	30	Q722993	Tyurya-Kurgan
+Tirukkoyilur	Tamil Nadu, India	11.966	79.203	30	Q1113675	Tirukkovilur|Tirukoilur
+Rais Hamidou	Algiers, Algeria	36.817	3.013	30		لا بوانت بسكاد
+Baddi	Himachal Pradesh, India	30.958	76.791	30	Q462577	बद्दी
+Fălticeni	Suceava, Romania	47.45	26.3	30	Q16898545	Tîmpeşti
+Tirukkalikkunram	Tamil Nadu, India	12.608	80.055	29		Tirukalikundram
+Lamerd	Fars, Iran	27.334	53.179	29	Q740660	لامرد
+Timaru	Canterbury, New Zealand	-44.397	171.254	29	Q1016574
+Tambunan	Sabah, Malaysia	5.717	116.4	29		Tibabar
+Tayyibat al Imam	Hama, Syria	35.266	36.712	29	Q7689761	Tibbat al Imām|Tibet Iman
+Jandiala Guru	Punjab, India	31.562	75.028	29	Q3806985	ਜੰਡਿਆਲਾ ਗੁਰੂ|جنڈیالہ گرو
+Timbiras	Maranhão, Brazil	-4.255	-43.941	29	Q22014606
+Layka	Xinjiang, China	37.077	79.732	29	Q11076859	لايقا
+Ladwa	Haryana, India	29.994	77.046	29	Q2235937	لاڈوا
+Tiaoshi	Chongqing, China	29.277	106.642	29		T’iao-shih
+Târnăveni	Mureș County, Romania	46.332	24.297	29	Q16898421	Tîrnăveni
+Ruidian	Yunnan, China	25.532	98.409	29		Tien-t’an-ai
+Bemetara	Chhattisgarh, India	21.716	81.534	29	Q4885104	ಬೆಮೆಟಾರಾ|బెమేతర
+Lalgola	West Bengal, India	24.422	88.252	28	Q6480291	لالگولا
+Baikunthpur	Chhattisgarh, India	23.262	82.561	28	Q623920	ಬೈಕುಂಠ ಪುರ್|బైకుంటపూర్
+Chatan	Okinawa, Japan	26.309	127.77	28		Tyatan
+Tikil Dingay	Amhara, Ethiopia	12.984	37.044	28		Tikil Dingai
+Chengjiang	Chongqing, China	29.872	106.385	28	Q13670500	澄江|澄江镇
+Tizi Gheniff	Tizi Ouzou, Algeria	36.588	3.774	28	Q3529984	Tizi Ghenif|Tizi Rniff|Tizi-Reniff|Tizi Renif|Tizi R’Nif
+Tirah	Central, Israel	32.234	34.95	28	Q167594	Tīra
+Ilgın	Konya, Turkey	38.279	31.914	27	Q1914881	Tyriaeum
+Laï	Tandjilé, Chad	9.397	16.301	27	Q1856972	لاي
+Tikkotti	Kerala, India	11.483	75.617	27		Tikotti
+Lar	Uttar Pradesh, India	26.204	83.969	27	Q3827036	لار، بھارت
+Tirmitine	Tizi Ouzou, Algeria	36.654	3.981	26	Q3529393
+Tierralta	Córdoba, Colombia	8.174	-76.059	26	Q23682238	Tierra Alta
+Tianwei	Taiwan	23.893	120.524	26		Ting-t’ien-wei|T’ien-wei-ts’un|T’ien-wei
+Junnar	Maharashtra, India	19.208	73.875	26	Q2445461	جنار
+Tirawari	Haryana, India	29.801	76.928	26
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Titov Vrbas
+Fokino	Primorye, Russia	42.971	132.41	26	Q197383	Tikhookeanskiy
+Jandiala	Punjab, India	31.159	75.618	26	Q532365	ਜੰਡਿਆਲਾ|جنڈیالہ
+Tirora	Maharashtra, India	21.404	79.926	25
+Itsukaichi	Tokyo, Japan	35.725	139.218	25	Q852005	五日市町
+Tijara	Rajasthan, India	27.934	76.855	25	Q2719176
+Bintuni	West Papua, Indonesia	-2.11	133.525	25	Q4192395	Timbuni
+Tiruppuvanam	Tamil Nadu, India	9.826	78.258	25	Q3535783
+Beohari	Madhya Pradesh, India	24.024	81.378	25	Q2314377	ಬೇವೋಹಾರಿ|బెహారీ
+Tbilisskaya	Krasnodar Krai, Russia	45.365	40.197	24	Q984417	Tiflisskaya
+Tiébissou	Lacs, Ivory Coast	7.158	-5.225	24	Q2437339	Tiebissu
+Thiruthuraipoondi	Tamil Nadu, India	10.528	79.633	24	Q2716554	Tiruturaipundi|Tirutturaippūndi
+Meenambakkam	Tamil Nadu, India	12.985	80.175	24	Q1916794	Tirusulam
+Velenje	Urban Municipality of Velenje, Slovenia	46.357	15.113	24	Q15928	Titovo Velenje
+Lalgudi	Tamil Nadu, India	10.874	78.819	24	Q2242627	لالگوڈی
+Lalganj	Pratapgarh, Uttar Pradesh, India	25.932	81.705	24	Q1749831	لال گنج، اترپردیش
+Tía Juana	Zulia, Venezuela	10.259	-71.363	24
+Tisaiyanvilai	Tamil Nadu, India	8.337	77.868	24	Q2716415
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	Tilkayf
+Tiruverumbur	Tamil Nadu, India	10.794	78.769	23
+Todabhim	Rajasthan, India	26.917	76.817	23	Q2719210	तोडाभीम|તોડાભીમ|తోడాభీం
+Tiruchanur	Andhra Pradesh, India	13.607	79.449	23
+Dafni	Attica, Greece	37.95	23.734	23	Q2338667	Δάφνη
+Tittagudi	Tamil Nadu, India	11.407	79.122	23		Titagudi
+Tixtla de Guerrero	Guerrero, Mexico	17.567	-99.398	23	Q2448156	Tixtla
+Lathi	Gujarat, India	21.723	71.388	23	Q2240989	لاتہی، گوجاراٹ
+Belur	Karnataka, India	13.166	75.865	22	Q760603	ಬೇಲೂರು
+Tizi-n-Tleta	Tizi Ouzou, Algeria	36.546	4.057	22	Q3529987
+Timurni	Madhya Pradesh, India	22.371	77.227	22
+Tiverton	England, United Kingdom	50.902	-3.492	22	Q637298
+Thi Tran Tien Yen	Quảng Ninh, Vietnam	21.331	107.405	22		Tien Yer|Tiên Yên
+Lai Chi Van	Saint Francis Xavier, Macao	22.12	113.551	22		荔枝碗
+Timimoun	Algeria	29.264	0.236	22	Q131696790	Timmoun
+Tinde	Shinyanga, Tanzania	-3.883	33.2	22	Q49369134
+Tékane	Trarza, Mauritania	16.602	-15.349	22	Q153407	Tiékane
+Tivoli	Lazio, Italy	41.96	12.802	22	Q33721330
+Tiran	Isfahan, Iran	32.703	51.154	22	Q2633350	Tihrān|Tirūn
+Timbiquí	Cauca Department, Colombia	2.772	-77.665	22	Q23681220
+Tekari	Bihar, India	24.943	84.843	21	Q2733597	Tikari
+Tiom	Highland Papua, Indonesia	-3.924	138.455	21
+Tinja	Bizerte Governorate, Tunisia	37.16	9.761	21	Q3100611	Tindja
+Badnawar	Madhya Pradesh, India	23.022	75.233	21	Q584989	બદનાવર|बदनावर|బద్నావర్
+Begun	Rajasthan, India	24.983	75	21	Q759147	ಬೇಗನ್
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	لاونجتلای
+Wuqiao	Chongqing, China	30.78	108.455	21	Q10881913	五桥|五桥街道
+Tibagi	Paraná, Brazil	-24.509	-50.414	21	Q22033458	Tibaji|Tibagy
+Viratnagar	Rajasthan, India	27.435	76.183	21	Q2544533	ಬೈರತ್|బైరాత్
+Belsand	Bihar, India	26.444	85.401	21	Q721485	ಬೆಲ್ಸಾನ್ಡ್|బెల్సంద్
+Tilpat	Haryana, India	28.465	77.333	21	Q2561392
+Târgu Neamţ	Neamț County, Romania	47.2	26.367	20	Q16898449	Tîrgu Neamţ
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Tərtər
+Tilili	Amhara, Ethiopia	10.85	37.017	20
+Timayy al Imdid	Dakahlia, Egypt	30.944	31.529	20		Timai el-Amdîd|Timay al Amdīd
+Sharifabad	Qazvin Province, Iran	36.212	50.15	20		شریف آباد|شریفیه
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293	ಬೈಂದೂರು|బైందూర్
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Dshugeli
+Thiadiaye	Thies, Senegal	14.42	-16.703	20	Q3523969	Tiadaye|Tiadiay|Tiadiaye
+Tyrnyauz	Kabardino-Balkariya Republic, Russia	43.383	42.918	20	Q196732	Tyrny-Aus
+Timotes	Mérida, Venezuela	8.982	-70.739	20	Q442095
+Târgu Secuiesc	Covasna County, Romania	46	26.133	20	Q16898224	Tîrgu Secuesc|Tîrgul Săcuesc|Tîrgu Secuiesc
+Belonia	Tripura, India	23.252	91.454	20	Q757844	ബെലോണിയ|బెలోనియా
+Tías	Canary Islands, Spain	28.961	-13.645	20	Q2046900
+Time	Rogaland, Norway	58.733	5.7	20
+Finglas	Leinster, Ireland	53.389	-6.297	20	Q2092179	Tinglas
+Tirumeshi	Tamil Nadu, India	13.053	80.06	20
+Tamuning-Tumon-Harmon Village	Tamuning, Guam	13.488	144.781	20	Q933714	Timoneng
+Tysons Corner	Virginia, United States	38.919	-77.231	20	Q1374864	Tysons Crossroads|Tysons Cross Roads|Tysons
+Lawar	Uttar Pradesh, India	29.111	77.778	20	Q2244269	لاور
+Jansath	Uttar Pradesh, India	29.325	77.85	19	Q2441565	جنستھ
+Laqiyya	Southern, Israel	31.319	34.859	19	Q925908	לָקִיָּה
+Tiruppalai	Tamil Nadu, India	9.978	78.133	19
+Tielt	Flanders, Belgium	50.999	3.327	19	Q31555423
+Laksar	Uttarakhand, India	29.759	78.041	19	Q656164	لاکسار
+Qiryat Tiv‘on	Haifa, Israel	32.712	35.125	19	Q1743479	Tiv‘on|Tive‘on
+Tiruvattar	Tamil Nadu, India	8.331	77.267	19
+Erlanger	Kentucky, United States	39.017	-84.601	19	Q1998355	Timberlake
+Tiruvankod	Tamil Nadu, India	8.245	77.301	19	Q576435	Tiruvancode|Tiruvidāmkodu|Tiruvithancode
+Tillsonburg	Ontario, Canada	42.86	-80.726	19	Q2415848
+Tyagadurgam	Tamil Nadu, India	11.741	79.077	19
+Lali	Khuzestan, Iran	32.33	49.093	18	Q585002	لالی
+Tondi	Tamil Nadu, India	9.742	79.018	18	Q608219	तोंडी
+Ibipeba	Bahia, Brazil	-11.641	-42.011	18	Q22042362	Tiririca do Assuruá
+Tiquisate	Escuintla, Guatemala	14.284	-91.361	18	Q25174157	Tiquizate
+Tirumala	Andhra Pradesh, India	13.683	79.35	18	Q3424247
+Tiquisio	Bolívar, Colombia	8.557	-74.264	18	Q23730163
+Titabor Town	Jorhat, Assam, India	26.592	94.194	18
+Tizi Rached	Tizi Ouzou, Algeria	36.672	4.192	18	Q3529993
+Tinton Falls	New Jersey, United States	40.304	-74.1	18	Q1085364	Tintonfalls|Tintern Falls|Tinton
+Tiffin	Ohio, United States	41.114	-83.178	18	Q990934
+Tijucas do Sul	Paraná, Brazil	-25.928	-49.18	18
+Jarwal	Uttar Pradesh, India	27.163	81.542	18	Q2441603	जरवल
+Tembedgha	Hodh Ech Chargi, Mauritania	16.241	-8.173	17	Q986057	Timébédra|Timbédra|Timbedgha
+Tillmans Corner	Alabama, United States	30.589	-88.182	17	Q1268829
+Lasalgaon	Maharashtra, India	20.143	74.239	17	Q2235584	لاسل گاؤں
+Tiszaújváros	Borsod-Abaúj-Zemplén, Hungary	47.933	21.083	17	Q375097	Tiszaszederkény|Tiszaszederken
+Tirebolu	Giresun, Turkey	41.007	38.814	17	Q996077	Tireboli
+Ting Kau	Tsuen Wan, Hong Kong	22.37	114.079	17	Q7808116	Ting Kaw|Tingkao
+Tibau do Sul	Rio Grande do Norte, Brazil	-6.187	-35.092	17		Tibaú
+Tiwi	Bicol Region, Philippines	13.459	123.68	17	Q493444
+Tin Wan	Southern, Hong Kong	22.251	114.147	17
+Tifton	Georgia, United States	31.45	-83.508	17	Q2729512
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392	ಬೈಹರ್
+Langru	Xinjiang, China	36.893	79.621	17		لاڭرۇ
+Tita	Centre-Ouest, Burkina Faso	11.921	-2.515	16
+Tianjia	Chongqing, China	30.09	105.857	16
+Tingi	Ruvuma, Tanzania	-11.3	35.033	16	Q49369136
+Waterville	Maine, United States	44.552	-69.632	16	Q997170	Ticonic Falls
+Thimiri	Tamil Nadu, India	12.828	79.308	16		Timiri
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	బైకంగావ్
+Thiruvaiyaru	Tamil Nadu, India	10.884	79.104	16	Q2229514	Tiruvādi
+Jičín	Hradec Králové Region, Czechia	50.437	15.352	16	Q656603	Titschein
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Tili|Tilichan
+Bar	Montenegro	42.094	19.098	16	Q115276	Tivari
+Tintane	Hodh El Gharbi, Mauritania	16.395	-10.174	16	Q2118111
+Tieshan	Chongqing, China	29.689	105.501	16	Q31854229
+Tilst	Central Jutland, Denmark	56.194	10.113	16	Q7802966	Tiilst
+Tosham	Haryana, India	28.87	75.916	16	Q2557953	तोशाम
+Leteri	Madhya Pradesh, India	24.06	77.409	16	Q2237508	لاتیری
+Tindal	Tamil Nadu, India	11.317	77.674	15
+Thirthahalli	Karnataka, India	13.688	75.245	15	Q2350142	Tīrthahalli
+Shrivardhan	Raigarh, Maharashtra, India	18.046	73.016	15	Q2566453	شری وردھن
+Tipasa	Tipaza, Algeria	36.59	2.449	15	Q1328271
+Pupri	Bihar, India	26.471	85.703	15	Q2453330	جنکپور روڈ
+Tirunageswaram	Tamil Nadu, India	10.965	79.429	15
+Thilogne	Matam, Senegal	15.924	-13.658	15	Q3524626	Tilogne
+Thottiyam	Tamil Nadu, India	10.99	78.334	15	Q2229634	तोट्टियम
+Thiruvidaimaruthur	Tamil Nadu, India	10.999	79.452	15	Q2715676	Tiruvadamarudūr|Tiruvidaimardur|Tiruvadaimarudur|Tiruvidaimarudūr
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118	لاختار اسٹیٹ
+Lanja	Maharashtra, India	16.861	73.55	14	Q2237794	لانجا
+Tikkanbankad	Tamil Nadu, India	8.222	77.273	14
+Tikri Khurd	Delhi, India	28.835	77.12	14
+Tikadi	Maharashtra, India	21.258	79.226	14
+Tirupporur	Tamil Nadu, India	12.726	80.19	14		Tiruporur
+Tikri	Uttar Pradesh, India	29.229	77.355	14	Q656788
+Tilang Pur Kotla	Delhi, India	28.65	77.027	14
+Badarwas	Madhya Pradesh, India	24.975	77.565	14	Q583295	बदरवास
+Tingalachi	Tamil Nadu, India	8.201	77.304	14
+Timmapur	Telangana, India	19.048	78.641	13
+Badarpur	Assam, India	24.869	92.596	13	Q2563426	বদৰপুৰ|বদরপুর|बदरपुर
+Tirumullaivasal	Tamil Nadu, India	11.24	79.837	13	Q26778800
+Thirukattupalli	Tamil Nadu, India	10.844	78.956	13	Q2715717	Tirukattupalli|Tirukkāttuppalli
+Shirwal	Maharashtra, India	18.151	73.978	13	Q2544718	شروال
+Tirumalaiyampalaiyam	Tamil Nadu, India	10.879	76.93	12
+Tibri	Punjab, India	32.003	75.451	12
+Lala	Assam, India	24.554	92.616	12	Q1929695	لالا
+Jainpur	Uttar Pradesh, India	26.154	83.335	12	Q2441673	जीयनपुर
+Titron	Uttar Pradesh, India	29.668	77.324	12	Q2717487
+Tirurageswaram	Tamil Nadu, India	13.009	80.147	12
+Jiran	Madhya Pradesh, India	24.309	74.891	12	Q2552146	जीरन
+Thondamuthur	Tamil Nadu, India	10.991	76.842	11	Q2715755	तोंडामुथुर
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	जी उदयगिरि
+Tirumalarajanpatnam	Puducherry, India	10.872	79.83	11
+Tirupananthal	Tamil Nadu, India	11.092	79.453	11		Tirupanandal|Tiruppanandāl
+Bithoor	Uttar Pradesh, India	26.607	80.271	11	Q861837	ಬೈಥೂರು
+Tindwari	Uttar Pradesh, India	25.617	80.527	10	Q2717482
+Tirumakudalu Narasipura	Karnataka, India	12.212	76.902	10.0	Q2248455	Tirumakūdal Narsipur
+Tiruvennanallur	Tamil Nadu, India	11.859	79.366	9.6		Tiruvenneynallur
+Tirukurangudi	Tamil Nadu, India	8.436	77.566	9.3		Tirukurungudi|Tirukkurungudi
+Tittachcheri	Tamil Nadu, India	10.867	79.789	9.2		Titachery|Tittacheri
+Tiruvalam	Tamil Nadu, India	12.982	79.266	9.2		Tiruvallam
+Tittangulam	Tamil Nadu, India	9.171	77.898	9.1
+Tiruppundurutti	Tamil Nadu, India	10.862	79.081	9.1
+Tirodi	Madhya Pradesh, India	21.685	79.719	8.9	Q1121279
+Tiruppalaikudi	Tamil Nadu, India	9.546	78.917	8.8		Tiruppālaikkudi|Tirupalakudi
+Tikaitnagar	Uttar Pradesh, India	26.946	81.566	8.8	Q952853	Tikait Nagar
+Lalam	Kerala, India	9.717	76.7	8.6	Q6480174	لالام
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	ಬೋಮ್ ಡಿಲ
+Tikarapara	Odisha, India	19.624	83.495	8.3		Tikarpada
+Tiruvengadam	Tamil Nadu, India	9.259	77.675	8.3
+Tidavur	Tamil Nadu, India	11.494	78.697	8.2
+Tira Sujanpur	Himachal Pradesh, India	31.834	76.505	7.9	Q592107
+Titabor Town	Jorhat, Assam, India	26.601	94.204	7.8	Q2737015	Titābar
+Belthangady	Karnataka, India	12.988	75.282	7.6	Q757864	ಬೆಳ್ತಂಗಡಿ|ബെൽത്തങ്ങടി|బెల్థన్ గడి
+Belluru	Karnataka, India	12.981	76.733	7.6	Q283210	ബെല്ലൂരു|బెల్లూర్
+Jarod	Gujarat, India	22.439	73.335	7.2	Q2757535	જરોદ (તા. વાઘોડિયા)|जरोद
+Tilodih	Jharkhand, India	24.212	86.247	7.0
+Shravanabelagola	Karnataka, India	12.857	76.489	6.5	Q1026193	شروبیلگولا
+Topchanchi	Jharkhand, India	23.904	86.198	6.1	Q2735194	तोपचांची
+Tinpahar	Jharkhand, India	24.983	87.733	5.3

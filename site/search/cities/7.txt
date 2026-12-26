@@ -1,0 +1,748 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Xi'an	Shaanxi, China	34.258	108.929	12953	Q5826	Siking|Singan|Sian|Si-Gan-Fu|Sianfu
+Seoul	South Korea	37.566	126.978	10349	Q8684	Sye-ul|Syou-ouen
+Sydney	New South Wales, Australia	-33.868	151.207	5639	Q3130	Syd
+Singapore	Asia	1.29	103.85	5639	Q334	Syonan-to
+Bangkok	Thailand	13.754	100.501	5104	Q1861	Siayuthia
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Siamen
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	كابل
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903	كازابلانكا
+Xining	Qinghai, China	36.626	101.757	2468	Q69060	Siningfu|Sining-hsien|Sining|Sihningz
+Davao City	Davao Region, Philippines	7.073	125.613	1849	Q1473	Syudad han Davao
+Santa Cruz de la Sierra	Santa Cruz Department, Bolivia	-17.786	-63.181	1831	Q170688
+Kampala	Central Region, Uganda	0.316	32.582	1681	Q3894	كامبالا
+Kisangani	Tshopo, Democratic Republic of the Congo	0.515	25.191	1602	Q146723	Singitini
+Xinyang	Henan, China	32.123	114.066	1417	Q404873	Sinyang|Sinyang-hsien
+Fushun	Liaoning, China	41.887	123.944	1401	Q75026	撫順
+Xiangyang	Hubei, China	32.042	112.145	1295	Q71284	Siangyang|Siangyang-hsien|Siangfan
+Belgrade	Central Serbia, Serbia	44.804	20.465	1274	Q3711	Singidunum
+Xuchang	Henan, China	34.032	113.863	1266	Q404529	Syuychan
+Shiraz	Fars, Iran	29.61	52.531	1250	Q6397066	Şîraz
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	سری نگر
+Xinxiang	Henan, China	35.19	113.802	1047	Q404362	Sinsiang-hsien|Singsieng
+Xianyang	Shaanxi, China	34.338	108.703	1034	Q497341	Syanyan|Sienyanghsien
+Zamboanga	Zamboanga Peninsula, Philippines	6.91	122.074	1019	Q1629	Syudad han Zamboanga
+Lviv	Ukraine	49.838	24.023	986	Q36036	Львов|Львів
+Sargodha	Punjab, Pakistan	32.086	72.674	976	Q855997	سرگودھا
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Sicheslav
+Sialkot	Punjab, Pakistan	32.493	74.531	912	Q643883
+Xiaogan	Hubei, China	30.927	113.922	908	Q71339	Siaokan|Siaokanhsien
+Sulaymaniyah	Iraq	35.565	45.433	878	Q191204	Silêmanî
+Xinyu	Jiangxi, China	27.804	114.933	839	Q362959	Sinyü-hsien
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Singtai
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Sinshan Chzhen
+General Santos	Soccsksargen, Philippines	6.113	125.172	722	Q594275	Siyudad na Heneral Santos
+Seville	Andalusia, Spain	37.383	-5.973	687	Q8717	Siviglia
+Siping	Jilin, China	43.161	124.378	628	Q92297
+Ulyanovsk	Russia	54.328	48.387	627	Q5627	Simbirsk
+Xinmin	Liaoning, China	41.991	122.825	566	Q1362055	Sinmin
+Sishui	Shandong, China	35.649	117.276	552	Q745725
+Kuantan	Pahang, Malaysia	3.808	103.326	548	Q817578	关丹
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434	Simhapuri
+Xinzhou	Shanxi, China	38.409	112.733	545	Q73119	Sinchow|Sinhsien
+Asyut	Egypt	27.181	31.184	529	Q29962	Siut
+Guangyuan	Sichuan, China	32.442	105.823	516	Q426237	廣元
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	Silguri|Siligun
+Pingliang	Gansu, China	35.539	106.686	505	Q533985	平凉|平凉市
+Karaganda	Kazakhstan	49.802	73.102	498	Q484706	Қарағанды
+Saharanpur	Uttar Pradesh, India	29.968	77.545	485	Q242895	سہارنپور
+Xichang	Sichuan, China	27.896	102.263	482	Q224603	Sichang|Sichanghsien
+Seeb	Muscat, Oman	23.67	58.189	471	Q948050	Sib
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Sian
+Bacolod City	Western Visayas, Philippines	10.667	122.95	455	Q5217	Syudad han Bacolod
+Kahama	Shinyanga, Tanzania	-3.833	32.6	454	Q6346798	كاهاما
+Hsinchu	Taiwan	24.804	120.969	454	Q249994	Sinjhushih|Sîn-chuk-sṳ|Sin-tek-chhī
+Shyamnagar	West Bengal, India	22.833	88.367	442	Q5285403	Syāmnagar
+Wong Tai Sin	Hong Kong	22.35	114.183	425	Q8032027
+Aswan	Egypt	24.091	32.899	380	Q29888	Syeue|Syene|Syena
+Cuito	Bíe, Angola	-12.383	16.933	355	Q843980	Silva Porto
+Sinjhoro	Sindh, Pakistan	26.03	68.809	355	Q7524515	Sinjihoro
+Sikasso	Mali	11.318	-5.667	349	Q722827	Sikaso
+Sanandaj	Kurdistan Province, Iran	35.315	46.999	349	Q272093	Sinneh|Sinandij|Sine
+Cabanatuan City	Central Luzon, Philippines	15.486	120.966	344	Q55595	Siudad ti Cabanatuan|Siyudad na Cabanatuan
+Simferopol	Crimea, Ukraine	44.957	34.111	336	Q19566	Symferopol
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Sinople
+Zinder	Zinder Region, Niger	13.807	8.988	319	Q204365	Sinder
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	Syariin
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144	Sinsyū
+Kashan	Isfahan, Iran	33.982	51.428	304	Q240475	كاشان
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926	Simao|Simao Zhen
+Sinuiju	P'yŏngan-bukto, North Korea	40.101	124.398	288	Q156243	Sinyichju|Sin-eui-chu|Sin-gi-shu
+Chuncheon	Gangwon-do, South Korea	37.883	127.729	285	Q42148	Syunsen
+Chernihiv	Chernihiv Oblast, Ukraine	51.505	31.287	283	Q157053	Csernyihiv
+Qarshi	Qashqadaryo, Uzbekistan	38.861	65.789	278	Q644008	Қарши
+Sincelejo	Sucre Department, Colombia	9.305	-75.391	278	Q1043513
+Baguio	Cordillera, Philippines	16.416	120.593	273	Q1822	Siyudad na Baguio|Syudad nin Baguio
+Cherkasy	Ukraine	49.445	32.057	270	Q157055	Cserkaszi
+Malolos	Central Luzon, Philippines	14.844	120.81	270	Q2180	Syudad nin Malolos
+Shimonoseki	Yamaguchi, Japan	33.955	130.937	266	Q203308	Simonoseki
+Cité Soleil	Ouest, Haiti	18.58	-72.338	265	Q1016929	Site Solèy
+Chernivtsi	Ukraine	48.29	25.932	264	Q157725	Csernyivci|Csarnóca
+Sivas	Turkey	39.748	37.016	264	Q107401	Siwas
+Antsirabe	Vakinankaratra, Madagascar	-19.866	47.033	261	Q583184	Sirabe
+Tacloban	Eastern Visayas, Philippines	11.243	125.005	259	Q40626	Syudad han Tacloban|Syudad nin Tacloban
+Singkawang	West Kalimantan, Indonesia	0.909	108.985	254	Q14169
+San Fernando	Central Luzon, Philippines	15.034	120.684	251~	Q55740	Siyudad na San Fernando
+Singa	Sennar, Sudan	13.148	33.931	250	Q130364	Sinjah|Sinja
+Sinfra	Zanzan, Ivory Coast	6.621	-5.911	245	Q12709357
+Syktyvkar	Komi, Russia	61.664	50.816	245	Q2143	Syktywkar
+Sikar	Rajasthan, India	27.612	75.14	244	Q33334
+Xiantao	Hubei, China	30.371	113.443	239	Q71455	Sientaochen
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	Syudad han Ormoc
+Kasulu	Kigoma, Tanzania	-4.577	30.102	238	Q15554012	كاسولو
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	سری گنگا نگر
+Sylhet	Sylhet Division, Bangladesh	24.899	91.872	237	Q466221	Sileţ|Silhatta
+Xiangxiang	Hunan, China	27.733	112.533	235	Q1207051	Siangsiang|Siangsianghsien
+Sivakasi	Tamil Nadu, India	9.45	77.798	235	Q2061870
+Singida	Tanzania	-4.816	34.744	232	Q153331
+Lucena	Calabarzon, Philippines	13.931	121.617	229	Q104125	Siudad ti Lucena
+Upper West Side	New York, United States	40.787	-73.975	227	Q429687
+Batu	East Java, Indonesia	-7.87	112.528	225	Q11434	Sisir
+Sinop	Mato Grosso, Brazil	-11.864	-55.502	224~	Q180192
+Puerto Princesa	Mimaropa, Philippines	9.739	118.735	223	Q111739	Syudad han Puerto Princesa|Syudad nin Puerto Princesa
+Xintai	Shandong, China	35.901	117.752	222	Q1344683	Sintaihsien|Sintoihsien|Sintai
+Olongapo	Central Luzon, Philippines	14.829	120.283	221	Q56759	Syodad nin Olongapo|Siyudad na Olóngapo
+Singrauli	Madhya Pradesh, India	24.2	82.675	220	Q255780
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416	Silinghot
+Sidi Bel Abbes	Algeria	35.19	-0.631	210	Q852276	Sidi-Bal-Abbès|Sid Bel Abbès
+Xizhi	Taipei, Taiwan	25.066	121.66	205	Q570601	Sijhih|Sip-chṳ-khî
+Yuen Long	Hong Kong	22.445	114.026	200	Q847174	元朗|元朗墟
+Yuen Long San Hui	Yuen Long, Hong Kong	22.433	114.033	200	Q3849453	元朗新墟|元朗
+Sirjan	Kerman, Iran	29.451	55.681	200	Q605224
+Saidpur	Rangpur Division, Bangladesh	25.778	88.892	199	Q3347049	Syedpur
+Sibu	Sarawak, Malaysia	2.3	111.817	198	Q1048700	Siboe
+Knoxville	Tennessee, United States	35.961	-83.921	191	Q185582
+Syzran	Samara Oblast, Russia	53.158	48.468	189	Q2219	Sysran
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101	CCK
+Singosari	East Java, Indonesia	-7.892	112.666	183	Q3101693	Singasari
+Sirsa	Haryana, India	29.535	75.029	183	Q1797298	سرسا
+Wadi as Sir	Amman, Jordan	31.954	35.818	181	Q1020997
+Si Racha	Chon Buri, Thailand	13.173	100.932	179	Q13409879
+Silchar	Assam, India	24.827	92.798	179	Q944769
+Chlef	Algeria	36.165	1.335	179	Q849561	كاستيليوم تانجيتانيوم
+Sittwe	Rakhine, Myanmar	20.146	92.898	178	Q738748
+Siverek	Şanlıurfa, Turkey	37.755	39.317	175	Q216897
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	Siakiutai
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	Sindwara
+Naga	Bicol Region, Philippines	13.619	123.181	175	Q2207	Syudad nin Naga
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	Simla
+Sioux Falls	South Dakota, United States	43.544	-96.728	172	Q131335
+Dagupan	Ilocos, Philippines	16.043	120.333	171	Q875070	Siyudad na Dagupan
+Yuen Long Kau Hui	Yuen Long, Hong Kong	22.448	114.032	170	Q8060290	元朗舊墟|元朗旧墟
+Jamalpur	Mymensingh Division, Bangladesh	24.92	89.948	168	Q4159797	Singhjāni
+Sitapur	Uttar Pradesh, India	27.562	80.683	164	Q922701
+Sidon	South Governorate, Lebanon	33.558	35.371	164	Q163490
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422	سہرسہ
+Sitiawan	Perak, Malaysia	4.217	100.7	156	Q7531901	Simpang Ampat
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	ಫೈಸಾಬಾದ್|ఫైజాబాద్ (ఉత్తర ప్రదేశ్)
+Sinp’o	South Hamgyong, North Korea	40.04	128.194	153	Q511352
+Simele	Duhok, Iraq	36.858	42.85	153	Q1724848
+Sykhiv	Lviv, Ukraine	49.794	24.063	151	Q4421225	Sikhuv|Sichów|Sikhov
+Siguiri	Kankan Region, Guinea	11.423	-9.169	148	Q1100303	Sigiri
+Xinji	Hebei, China	37.926	115.219	146	Q8044604	Sin’tszi
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Sy-kuse
+Siem Reap	Cambodia	13.362	103.861	139	Q11711	Siemrãp|Siĕmréab
+Sidoarjo	East Java, Indonesia	-7.448	112.718	139	Q11129	Sidohardjo|Sidoardja|Sidaardja|Sidoardio|Sidoardjo
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	سریکاکولم
+Siwan	Bihar, India	26.221	84.356	135	Q2234098
+Sibiu	Sibiu County, Romania	45.8	24.15	134	Q83324
+Singaraja	Bali, Indonesia	-8.112	115.088	134	Q1013537	Singaradja
+Silifke	Mersin, Turkey	36.378	33.934	133	Q650630	Sılıfka
+Nablus	West Bank, Palestinian Territory	32.221	35.254	130	Q214178	Sykhem|Sychem
+Serpukhov	Moscow Oblast, Russia	54.92	37.416	128	Q194067	Sierpukhovo
+Sirajganj	Rajshahi Division, Bangladesh	24.458	89.708	127	Q2579193	Siranganj
+Siguatepeque	Comayagua Department, Honduras	14.597	-87.831	127	Q14837828
+Simi Valley	California, United States	34.269	-118.781	127	Q323414	Simiopolis|Simi|Simih
+Jorhat	Assam, India	26.758	94.203	127	Q1937201	Sibságar
+As Sinbillawayn	Dakahlia, Egypt	30.883	31.463	124	Q950953
+Toba Tek Singh	Punjab, Pakistan	30.971	72.483	123	Q2659599
+Siracusa	Sicily, Italy	37.075	15.287	122	Q13670	Syrakus|Syracusae|Sirakuze
+Silang	Calabarzon, Philippines	14.216	120.971	119	Q63110
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676	سری مکتسر صاحب
+Silopi	Şırnak, Turkey	37.244	42.463	115	Q1012881
+Siirt	Turkey	37.929	41.941	114	Q185084
+Kazerun	Fars, Iran	29.619	51.654	112	Q721060	كازرون
+Laoag	Ilocos, Philippines	18.198	120.596	112	Q39738	Syudad nin Laoag|Siyudad na Laoag
+Shilong	Guangdong, China	23.114	113.847	110	Q836034	石龙|石龙镇
+Siegen	North Rhine-Westphalia, Germany	50.875	8.024	107	Q3167
+Bagong Silangan	National Capital Region, Philippines	14.706	121.108	107	Q4842071
+Sirte	Surt, Libya	31.209	16.589	107	Q162413	Sirt|سرت
+Sydney	Nova Scotia, Canada	46.135	-60.183	106	Q932261
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	Sinhingchow|Sinhing
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	كۇچا
+Sidi Slimane	Rabat-Salé-Kénitra, Morocco	34.265	-5.926	102	Q2359952	Sidi Slamain|Sidi Sliman
+Simmering	Vienna, Austria	48.183	16.433	101	Q279028
+Sangju	Gyeongsangbuk-do, South Korea	36.415	128.161	101	Q42163	Syōsyū
+Suruç	Şanlıurfa, Turkey	36.976	38.425	101	Q917836	Syuryuch
+Nahiyat al Iskandariyah	Babil, Iraq	32.887	44.346	101	Q1029787	Sikandariyeh
+Inda Silase	Tigray, Ethiopia	14.103	38.283	100	Q743859
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Šiaulių
+Siverskodonetsk	Luhansk, Ukraine	48.944	38.488	99	Q160584	Syeverodonets'k|Sievierodonetsk
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404
+Shibata	Niigata, Japan	37.95	139.333	96	Q601950	sibata
+Yashio	Saitama, Japan	35.823	139.839	93	Q869032	八潮
+Sibolga	North Sumatra, Indonesia	1.74	98.781	92	Q5984
+Chinhoyi	Mashonaland West, Zimbabwe	-17.367	30.2	91	Q782743	Sinoia
+Takayama	Gifu, Japan	36.133	137.25	88	Q622594	飛騨の高山
+Kozan	Adana, Turkey	37.455	35.816	88	Q926426	Sis
+Kadugli	Southern Kordofan, Sudan	11.011	29.718	88	Q1011819	كادقلى|كادقلي
+Victorias	Western Visayas, Philippines	10.902	123.07	87	Q1026021	Syudad han Victorias
+Wanju	Jeollabuk-do, South Korea	35.845	127.148	84	Q50312	완주|완주군
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	Siennümiao
+Sirsilla	Telangana, India	18.389	78.81	83	Q2563435	Sircilla|سرسلہ
+Sinwŏn-ŭp	South Hwanghae, North Korea	38.235	125.762	83	Q705099	Sinwŏn|Sinwŏn-ni|Sinwon-eup
+Sioux City	Iowa, United States	42.5	-96.4	83	Q489255
+Sidi Kacem	Rabat-Salé-Kénitra, Morocco	34.221	-5.708	83	Q2089594	Sīdī Qāsim|Sidi Qacem
+Fatsa	Ordu, Turkey	41.029	37.5	82	Q375020	Side
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Siketze
+Sylmar	California, United States	34.308	-118.449	80	Q3506894
+Sagaing	Sagaing Region, Myanmar	21.879	95.98	79	Q1018173	Sitkaing
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Sinon
+Siedlce	Mazovia, Poland	52.168	22.29	77	Q319813
+Budapest XXI. kerület	Budapest, Hungary	47.422	19.066	76	Q613220	Csepel
+Sindhanur	Karnataka, India	15.77	76.756	76	Q2571844	Sindhnūr
+Döbling	Vienna, Austria	48.25	16.333	75	Q1692038	Sievering
+Srivilliputhur	Tamil Nadu, India	9.513	77.634	75	Q2562483	سری ولی پوتور
+Shangmei	Hunan, China	27.743	111.296	75	Q10867524	Sinhwa|Sinhwa-hsien
+Xinying	Taiwan	23.307	120.311	75	Q701497	Sinying|Sîn-yàng-khî|Sin-iâⁿ-khu
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	Sihsien
+Silao de la Victoria	Guanajuato, Mexico	20.944	-101.427	74	Q1962063
+Sarai Alamgir	Punjab, Pakistan	32.905	73.755	74	Q3243456	سرائے عالمگیر
+Sipalay	Western Visayas, Philippines	9.752	122.404	74	Q1027115
+Sikandrabad	Uttar Pradesh, India	28.452	77.7	73	Q2717646	Sikandarābād
+Siemianowice Śląskie	Silesia, Poland	50.327	19.029	73	Q158485	Siemianowice|Siemianowitz
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	Sihanouk|Sikanonville
+Balanga	Central Luzon, Philippines	14.676	120.536	73	Q1719	Syudad Balanga
+Sitrah	Manama, Bahrain	26.155	50.621	73	Q1416753	Sitra
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Sipso-Ġala
+Takestan	Qazvin Province, Iran	36.071	49.696	71	Q655078	Siakh-Degen|Sīahdehān|Siakhdekhan|Sīādehan
+Silver Spring	Maryland, United States	38.991	-77.026	71	Q755741
+Winneba	Central, Ghana	5.351	-0.623	71	Q1188560	Simpa
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116
+Haining	Zhejiang, China	30.536	120.686	70	Q286266	Siashih
+Sayyan	Sanaa Governorate, Yemen	15.172	44.324	69	Q3474752	Sian|Siryān
+Knysna	Western Cape, South Africa	-34.036	23.047	69	Q251137
+Sheki	Shaki City, Azerbaijan	41.192	47.171	68	Q234783	Şəki
+Calbayog City	Eastern Visayas, Philippines	12.067	124.596	68	Q577336	Syudad san Calbayog
+Sitamarhi	Bihar, India	26.594	85.491	68	Q2360633
+Şırnak	Turkey	37.514	42.454	68	Q131495
+Sidi Aïssa	M'Sila, Algeria	35.885	3.772	67	Q2214999	Sid Aïssa
+Siddipet	Telangana, India	18.105	78.849	67	Q260547
+Sayhat	Eastern Province, Saudi Arabia	26.483	50.048	67	Q2744182	Sīhāt
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	Қарақаш
+Silvan	Diyarbakır Province, Turkey	38.137	41.008	66	Q945404	Sıliwan
+Sinnar	Maharashtra, India	19.845	73.999	65	Q2724534
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851
+Sibi	Balochistan, Pakistan	29.543	67.877	64	Q2364754
+As Safirah	Aleppo, Syria	36.077	37.373	64	Q575774	سفيرة
+Shimodate	Ibaraki, Japan	36.3	139.983	64	Q7496952	Simodate
+Siddharthanagar	Lumbini Province, Nepal	27.5	83.45	63	Q1530936
+Sirsi	Karnataka, India	14.621	74.836	63	Q959109
+Semporna	Sabah, Malaysia	4.482	118.611	63	Q2140804	Simporan|Simporna
+Sivasagar	Assam, India	26.984	94.638	62	Q1284453	Sibsagor Naga Bhumi|Sibsāgar
+Siddhapur	Gujarat, India	23.918	72.372	62	Q2572203	Sidhpur|Siddhpur
+Songkhla	Thailand	7.199	100.595	62	Q795595	Singorra|Singora|Singgora
+Sibay	Bashkortostan Republic, Russia	52.718	58.667	62	Q194438
+Sig	Mascara, Algeria	35.528	-0.194	61	Q2744832
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953	سہاسوں
+Sirhind	Punjab, India	30.643	76.384	61	Q2672955	سرہند-فتح گڑھ
+Saravan	Sistan and Baluchestan, Iran	27.371	62.331	60	Q765671	سراوان
+Meriden	Connecticut, United States	41.538	-72.807	60	Q54220	Silver City
+Sengkang	South Sulawesi, Indonesia	-4.128	120.03	60	Q3478554	Singkang
+Galatsi	Attica, Greece	38.017	23.75	59	Q955459	Γαλάτσιον|Γαλάτσι
+Suwayda	Syria	32.709	36.57	59	Q311099	Siweyda
+Simpang Renggam	Johor, Malaysia	1.825	103.311	59	Q7520586	Simpang Rengam
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435	Sīdī Fatḩ Allāh
+Uzlovaya	Tula Oblast, Russia	53.984	38.16	58	Q196815	Узловая
+Sillod	Maharashtra, India	20.303	75.653	58	Q2450958
+Simpang Empat	Perak, Malaysia	4.95	100.633	58	Q12709336	Simpang Ampat|Simpang 4
+Chornomors’k	Odesa, Ukraine	46.299	30.655	58	Q889530	Csornomorszk
+Sira	Karnataka, India	13.742	76.904	58	Q2625412
+Tabaco	Bicol Region, Philippines	13.359	123.734	58	Q1706	Syudad nin Tabaco
+Woluwe-Saint-Lambert	Brussels Capital, Belgium	50.844	4.429	57	Q211764	Sint-Lambrechts-Woluwe
+Sitou	Shandong, China	36.313	118.412	56	Q10956770
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	Syaokhaotszy
+Sibonga	Central Visayas, Philippines	10.017	123.617	55	Q316404
+Sihor	Gujarat, India	21.711	71.962	55	Q2572958	Sihara
+Sittingbourne	England, United Kingdom	51.341	0.733	54	Q1626044
+Sidhi	Madhya Pradesh, India	24.404	81.88	54	Q2483850	Sidi
+Safaga	Red Sea, Egypt	26.749	33.939	54	Q986325	سفاجا
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155	Sicca Veneria
+Silivri	Istanbul, Turkey	41.074	28.246	53	Q732028	Siliviri
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	كاب ماتيفو
+Siruguppa	Karnataka, India	15.63	76.892	52	Q2475052	Siraguppa
+Sironj	Madhya Pradesh, India	24.103	77.691	52	Q720147
+Sar-e Pul	Sar-e Pol Province, Afghanistan	36.215	65.932	52	Q1649301	سر پل|سرپل
+Tiu Keng Leng	Kwun Tong, Hong Kong	22.299	114.251	52	Q7810377	调景岭
+Siocon	Zamboanga Peninsula, Philippines	7.706	122.135	51	Q132610	Sicogon|Siacon|Siokun|Siocin|Siokon
+Sidlaghatta	Karnataka, India	13.389	77.864	51	Q2571862
+Saint-Gilles	Brussels Capital, Belgium	50.828	4.344	50	Q237674	Sint-Gillis
+Butuan	Caraga, Philippines	8.949	125.544	50		Syudad nin Butuan
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Syudad han Cavite|Siyudad na Cavite
+Clementi Housing Estate	Singapore	1.316	103.765	50		Sit Estate
+Dubai Silicon Oasis	Dubai, United Arab Emirates	25.12	55.387	50		Silicon Oasis
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Sincheng
+Gongyi	Henan, China	34.755	113.011	50	Q49279703	紫荆路
+Ishikari	Hokkaido, Japan	43.24	141.354	50	Q49354525	石狩市|石狩
+Kampong Sidam	Kedah, Malaysia	5.533	100.567	50		Sidam
+Kashan	Isfahan, Iran	34.002	51.439	50		كاشان
+Lapu-Lapu City	Central Visayas, Philippines	10.31	123.949	50		Siudad ti Lapu-Lapu
+Merelani	Arusha, Tanzania	-3.562	36.979	50	Q35728053	Simanjiro district
+Molenbeek-Saint-Jean	Brussels Capital, Belgium	50.85	4.312	50		Sint-Jans-Molenbeek
+San Fernando	Ilocos, Philippines	16.616	120.317	50~	Q40584	Siyudad na San Fernando
+Shangsi	Guangxi, China	22.156	107.98	50		Siyang
+Shenjiamen	Zhejiang, China	29.958	122.298	50	Q11138177	Sinkeamun
+Shibganj	Bogra, Rajshahi Division, Bangladesh	25.001	89.323	50		Sibganj
+Shiojiri	Nagano, Japan	36.1	137.967	50	Q49367641	Sioziri
+Shizuoka	Japan	34.983	138.383	50	Q49295336	Sizuoka|Siduoka
+Si Maha Phot	Prachin Buri, Thailand	13.966	101.514	50
+Sidi Bennour	Casablanca-Settat, Morocco	32.652	-8.428	50
+Sidi Husayn	Tunis Governorate, Tunisia	36.756	10.118	50
+Sidi Taibi	Rabat-Salé-Kénitra, Morocco	34.187	-6.682	50
+Sidikalang	North Sumatra, Indonesia	2.749	98.313	50
+Siena	Tuscany, Italy	43.318	11.331	50	Q49280771	Sienne|Sienna
+Siheungdong	Seoul, South Korea	37.452	126.911	50		Sihŭng-ni
+Simões Filho	Bahia, Brazil	-12.784	-38.404	50	Q32152080
+Sinah	Duhok, Iraq	36.809	43.039	50	Q26839159	Sīnā|Sîne
+Sinan	Jeollanam-do, South Korea	34.826	126.109	50	Q27300225
+Sinch’ŏn-ŭp	South Hwanghae, North Korea	38.353	125.484	50		Sinch’ŏn|Sinch’ŏn-ni|Sincheoneup
+Sindelfingen	Baden-Wurttemberg, Germany	48.7	9.017	50	Q32741748
+Sinhyeon	Gyeongsangnam-do, South Korea	34.883	128.627	50	Q27288844	Sinhyŏn
+Sinnuris	Faiyum, Egypt	29.413	30.866	50
+Sino-Singapore Tianjin Eco-city	Tianjin, China	39.153	117.784	50
+Sint-Niklaas	Flanders, Belgium	51.165	4.144	50	Q31521097
+Sintang	West Kalimantan, Indonesia	0.067	111.5	50
+Sirs al Layyanah	Monufia, Egypt	30.443	30.97	50		Sirs el-Laiyân|Sirs el Laiyāna|Sirs al-Liyyan|Sirs el Laiana|Sirs al Layyan|سرس الليانة
+Situbondo	East Java, Indonesia	-7.706	114.01	50		Situbando|Sitoebanda|Sitoebondo
+Siu Lek Yuen	Sha Tin, Hong Kong	22.382	114.213	50		Siu Lik Yuen
+Songcheng	Fujian, China	26.882	120.001	50	Q14462303	Siapo|Siapu|Siapu-hsien
+Sumayl	Duhok, Iraq	36.858	42.848	50		Simel|Sīmayl
+Tagbilaran City	Central Visayas, Philippines	9.656	123.852	50	Q1826	Syudad han Tagbilaran
+Thanhlyin	Yangon, Myanmar	16.782	96.247	50		Syriam
+Vedado del Cotorro	Havana, Cuba	23.05	-82.25	50		Siboney
+Wabu	Gyeonggi-do, South Korea	37.59	127.22	50	Q27293490	와부
+Wacheng Neighborhood	Henan, China	33.783	114.517	50	Q10943927	Sihwahsien|Sikhua
+Wenxing	Hunan, China	28.682	112.879	50	Q49279471	Siangyinhsien|Siangyin|Siang-Yin|Siang Tin|Siangtin
+Wulingyuan	Hunan, China	29.349	110.544	50		军地坪
+Xiangcheng	Yunnan, China	25.467	100.562	50		Siangyün
+Xiangtan	Hunan, China	27.85	112.9	50	Q28795380	Siangtan|Siangtanhsien
+Xianju	Zhejiang, China	28.855	120.732	50	Q28795384	Sienkuhsien|Sienkü
+Xiaoshan	Zhejiang, China	30.167	120.259	50	Q28795423	Siaoshan|Siaoshanhsien
+Xifeng	Liaoning, China	42.737	124.722	50	Q28805148	Sifeng
+Xihe	Hubei, China	31.686	113.466	50	Q11152148	Sihochen
+Xindi	Hubei, China	29.817	113.467	50	Q11082066	Sinti|Singti|Sing Ti
+Xindian	Shandong, China	36.797	118.294	50	Q28795467	Sintien
+Xingren	Guizhou, China	25.433	105.233	50		Sincheng
+Xinhe	Shandong, China	36.925	119.593	50		Sinho
+Xinye	Henan, China	32.529	112.365	50	Q11133194	Sin-ye-hsien|Sinyeh-hsien
+Xinzhai	Shandong, China	36.4	118.617	50		Sinchai
+Xinzhou	Hubei, China	30.867	114.8	50	Q28795502	Sinchow
+Xiuyan	Liaoning, China	40.293	123.274	50	Q28805165	Siuyen
+Xixiang	Shaanxi, China	32.987	107.764	50	Q31852328	Sisiang-hsien
+Xuhui	Shanghai, China	31.196	121.447	50		Siccawei
+Yanta	Shandong, China	36.241	115.667	50	Q28795569	Sinhsien
+Yao	Osaka, Japan	34.617	135.6	50	Q49371264	八尾市|八尾
+Zhonghe	Chongqing, China	28.45	108.989	50		Siushan|Siushan-hsien
+Zhongxing	Jiangsu, China	33.704	118.679	50	Q49371675	Siyang
+Şişli	Istanbul, Turkey	41.06	28.987	50	Q49371964
+Sardhana	Uttar Pradesh, India	29.146	77.614	50	Q2307984	سردھنہ
+Silkeborg	Central Jutland, Denmark	56.17	9.545	50	Q21180
+Uzgen	Osh Region, Kyrgyzstan	40.77	73.301	49	Q765887	Узген
+Sillanwali	Punjab, Pakistan	31.825	72.541	49	Q3694879
+Qayroqqum	Sughd, Tajikistan	40.266	69.796	49	Q615274	Қайроққум
+Haiyang	Anhui, China	29.786	118.177	49	Q31853611	Siuning|Siuning-hsien
+Singaparna	West Java, Indonesia	-7.351	108.111	49	Q24838691
+Vigan	Ilocos, Philippines	17.575	120.387	49	Q235004	Siyudad na Vigan
+Sittard	Limburg, The Netherlands	50.998	5.869	48	Q73022
+Karmi’el	Northern, Israel	32.91	35.298	48	Q152418	כרמיאל
+Sufalat Sama'il	Ad Dakhiliyah, Oman	23.317	58.017	48	Q33498994	Sifālat Samāil
+Singen	Baden-Wurttemberg, Germany	47.759	8.84	48	Q32741775
+Sidi Bouzid	Sidi Bouzid Governorate, Tunisia	35.038	9.485	48	Q692716	Sidi Bou Zid|Sīdī Bū Zayd
+Sri Aman	Sarawak, Malaysia	1.247	111.453	47	Q33487024	Simmangang|Simmanggang|Simanggang
+Mozhga	Udmurtiya Republic, Russia	56.446	52.216	47	Q159149	Syuginskaya|Syuginskiy
+Sidrolândia	Mato Grosso do Sul, Brazil	-20.932	-54.961	47	Q22032899
+Sipe Sipe	Cochabamba, Bolivia	-17.454	-66.357	47	Q990709
+Singkil	Aceh, Indonesia	2.287	97.788	47	Q24818371	Singkel|Sinkel
+Sarakhs	Razavi Khorasan, Iran	36.545	61.158	46	Q765536	سرخس
+Sardasht	West Azerbaijan, Iran	36.155	45.479	46	Q862516	سردشت
+Sarpol-e Zahab	Kermanshah Province, Iran	34.461	45.863	45	Q765582	سر پل ذهاب
+Sidi Amar	Annaba, Algeria	36.82	7.716	45
+Sarab	East Azerbaijan, Iran	37.941	47.537	45	Q863240	سراب
+Sykies	Central Macedonia, Greece	40.649	22.951	45	Q1021683	Sikéai|Sykéai
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Sisakate
+Sidi Salim	Kafr el-Sheikh, Egypt	31.271	30.786	45	Q12217667
+Sieradz	Łódź Voivodeship, Poland	51.596	18.73	44	Q745074
+Siyabuswa	Mpumalanga, South Africa	-25.113	29.045	44	Q1934696
+Sihora	Madhya Pradesh, India	23.487	80.104	44	Q2546438
+Sarikei	Sarawak, Malaysia	2.117	111.517	44	Q7424083	Siriki
+Sierra Vista	Arizona, United States	31.555	-110.304	43	Q79891
+Shimabara	Nagasaki, Japan	32.783	130.367	43	Q847594	Simabara
+Simdega	Jharkhand, India	22.615	84.502	43	Q2483929
+Sicklerville	New Jersey, United States	39.717	-74.969	43	Q7507650	Sicklertown
+Sivaganga	Tamil Nadu, India	9.847	78.484	43	Q1025396
+Simão Dias	Sergipe, Brazil	-10.738	-37.811	43	Q22032911
+Sikandra Rao	Uttar Pradesh, India	27.689	78.38	42	Q2717618
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Қапшағай
+Sijung	Chagang, North Korea	41.079	126.375	42
+Sidi Yahia El Gharb	Rabat-Salé-Kénitra, Morocco	34.305	-6.304	41	Q1169845	Sidi Yahya du Rharb|Sidi Yanya du Rharb|Sïdi Yaya du Rhanb|Sidi Yahia del Garb|Sidi Yahia el Rharb|Sidi Yahia al Gharb
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Şəmkir
+Shinjo	Yamagata, Japan	38.759	140.301	41	Q840603	Sindscho|Sinzyo
+Sirinhaém	Pernambuco, Brazil	-8.591	-35.116	41	Q22014196
+Sinjai	South Sulawesi, Indonesia	-5.124	120.253	41	Q24838721	Sinjay|Sindjai
+Sighetu Marmaţiei	Maramureş, Romania	47.932	23.886	41	Q16898380	Sighet
+Mukdahan	Thailand	16.545	104.724	40	Q1017743	Si Mongkhon
+Sihu	Jiangsu, China	34.626	117.971	40
+Uchqŭrghon Shahri	Namangan, Uzbekistan	41.114	72.079	40	Q609406	Учкурган|Уч-Курган
+Knurów	Silesia, Poland	50.22	18.651	40	Q276860
+Shichuan	Chongqing, China	29.766	106.823	40	Q13677659	石船|石船镇
+Sipitang	Sabah, Malaysia	5.079	115.55	39	Q1011941	Sipitong
+El Abiodh Sidi Cheikh	El Bayadh, Algeria	32.893	0.548	39	Q3049673	Sidi Cheikh
+Sirohi	Rajasthan, India	24.888	72.848	39	Q940829	سروہی
+Siegburg	North Rhine-Westphalia, Germany	50.8	7.208	39	Q49278207
+Lalibela	Amhara, Ethiopia	12.032	39.048	39	Q207590	ላሊበላ
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Sirmion|Sirmium|Syrmisch-Mitrowitz
+Sidi Khaled	Ouled Djellal, Algeria	34.387	4.988	39	Q2215511	Sidi Kraled
+Sinjar	Nineveh, Iraq	36.321	41.877	38	Q955690	Sincar
+Sidi Barani	Matruh, Egypt	31.612	25.925	38	Q1018010	Sidi el-Barráni|Sīdī Barrānī
+Karatau	Zhambyl, Kazakhstan	43.18	70.459	38	Q1850973	Қаратау
+Sint-Truiden	Flanders, Belgium	50.817	5.186	38	Q15281225	Sint Truijen
+Uchaly	Bashkortostan Republic, Russia	54.358	59.436	38	Q197345	Учалы
+Phenix City	Alabama, United States	32.471	-85.001	38	Q79252	Knights Station
+Kahrizak	Tehran, Iran	35.346	51.844	38		كهريزك
+Hanyuan	Gansu, China	34.011	105.292	37	Q31853606	Siho|Si-ho-hién|Sikhe
+Sindgi	Karnataka, India	16.919	76.234	37	Q46566	Sindhagi
+Xiluo	Taiwan	23.799	120.463	37		Siluo
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	Sirūr
+Sinsheim	Baden-Wurttemberg, Germany	49.253	8.879	37	Q32741874
+Simpang	Jambi, Indonesia	-1.264	104.097	37	Q14725139
+Kajaani	Kainuu, Finland	64.227	27.728	36	Q97202976	Knyaani|Knyaaani
+Sakaiminato	Tottori, Japan	35.538	133.231	36	Q496431	境港市|境港
+Shibganj	Chapai Nababganj, Rajshahi Division, Bangladesh	24.685	88.156	36	Q4523584	Sibganj
+Sinkat	Red Sea, Sudan	18.84	36.835	36	Q7524554
+Sidi ech Chahmi	Oran, Algeria	35.659	-0.522	36	Q2621177	Sidi Chamy|Sidi Chami
+Sinendé	Borgou, Benin	10.35	2.379	35		Sinindé|Sinandé
+Sibu Jaya	Sarawak, Malaysia	2.24	111.971	35
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	Sirkali
+Simav	Kütahya, Turkey	39.088	28.978	35	Q1948344	Synaus
+Sinop	Turkey	42.027	35.163	35	Q599416	Sınob|Sinub
+Six-Fours-les-Plages	Provence-Alpes-Côte d'Azur, France	43.092	5.825	35	Q327993	Six Fours|Sièis Forns|Sieisforns de Mar|Six-Fours-la-Plage
+Safidon	Haryana, India	29.406	76.67	35	Q2557947	سفدوں
+Sitten	Valais, Switzerland	46.227	7.356	35		Sion
+Taoyuan	Yunnan, China	26.228	100.56	35		涛源
+Sighișoara	Mureș County, Romania	46.221	24.793	35	Q16898419
+Miercurea-Ciuc	Harghita County, Romania	46.35	25.8	34	Q16898293	Csíkszereda
+Saraqib	Idlib, Syria	35.864	36.806	34	Q1895761	سراقب
+Knokke-Heist	Flanders, Belgium	51.35	3.267	34	Q31824041	Knokkne
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	Sikhnin
+Sicuani	Cuzco Department, Peru	-14.269	-71.226	34	Q4419079
+Suitland-Silver Hill	Maryland, United States	38.847	-76.926	34	Q754720	Silver Hill
+Sitionuevo	Magdalena Department, Colombia	10.777	-74.72	33	Q23681849
+Sidi Abid	Sfax Governorate, Tunisia	34.7	10.695	33
+Shiroishi	Miyagi, Japan	38.003	140.618	33	Q823489	Siroisi
+Siaya	Siaya County, Kenya	0.061	34.288	33	Q2422035
+Sibiti	Lékoumou, Republic of the Congo	-3.682	13.35	33	Q739308	Sibidi
+Sidi Slimane Echcharaa	Oriental, Morocco	34.908	-2.351	33
+Shingu	Fukuoka, Japan	33.714	130.431	33	Q179185	Singū
+Sungkai	Perak, Malaysia	4	101.317	33	Q12710067	宋溪
+Sik	Kedah, Malaysia	5.833	100.75	33		Syed
+Xiasi	Sichuan, China	32.29	105.513	32	Q10868501	下寺|下寺镇
+Sint-Amandsberg	Flanders, Belgium	51.059	3.749	32	Q2936941
+Sibut	Kémo, Central African Republic	5.718	19.074	32	Q1757279
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Қарашәһәр
+Salqin	Idlib, Syria	36.139	36.452	32	Q1498128	Silkin
+Sidi Bin Zinah	An Nuqat al Khams, Libya	32.887	11.987	32		Sīdī Bū Zīnah
+Sijua	Jharkhand, India	23.776	86.33	32	Q1925470
+Ajka	Veszprém, Hungary	47.102	17.559	31	Q206872	Csékút
+Sri Madhopur	Rajasthan, India	27.466	75.597	31	Q967961	سری مادہوپور
+Siliana	Siliana Governorate, Tunisia	36.085	9.371	31	Q27216	Silyānah
+Singanallur	Tamil Nadu, India	10.999	77.032	31	Q26780654
+Šibenik	Šibenik-Knin, Croatia	43.734	15.894	31	Q49280856
+Sidi Moussa	Algiers, Algeria	36.606	3.088	31	Q2215533
+Pingtan	Chongqing, China	29.846	105.878	31	Q11061181	平滩|平滩镇
+San Luis de Sincé	Sucre Department, Colombia	9.244	-75.147	31	Q23730820	Sincé
+Synelnykove	Dnipropetrovsk, Ukraine	48.324	35.526	31	Q640798
+Xingang	Taiwan	23.557	120.346	31	Q718212	Singang
+Sint-Pieters-Leeuw	Flanders, Belgium	50.779	4.244	30	Q31521115
+Siraspur	Delhi, India	28.758	77.131	30
+Sidareja	Central Java, Indonesia	-7.485	108.792	30	Q24838318	Sidaredja
+Shibushi	Kagoshima, Japan	31.476	131.101	30	Q49367598	Sibusi
+Sidfa	Asyut, Egypt	26.966	31.38	30
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Sistova|Sistov
+Sesheke	Western Province, Zambia	-17.476	24.297	30	Q1756357	Sisheke
+Săcele	Brașov County, Romania	45.617	25.711	30	Q16898142	Sieben Dörfer
+Sardrud	East Azerbaijan, Iran	38.026	46.148	30	Q2407286	سردرود
+Sidi Amrane	El Mghair, Algeria	33.499	6.008	30	Q3325140
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	Sikuanshi
+Sidi Okba	Biskra, Algeria	34.745	5.898	29	Q2215485
+Silistra	Bulgaria	44.117	27.261	29	Q182428	Silistre
+Singojuruh	East Java, Indonesia	-8.317	114.233	29	Q24838712	Singodjoeroeh|Singodjuruh
+As Sarw	Damietta, Egypt	31.239	31.654	29	Q12188359	Sirw
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882	Šīndand
+Sirsaganj	Uttar Pradesh, India	27.057	78.687	29	Q2717329	سرساگنج
+Sikka	Gujarat, India	22.432	69.842	29	Q1617473	Siki|Sika
+Sirdaryo	Sirdaryo Region, Uzbekistan	40.844	68.662	29	Q500666	Syr-Novorossliski|Syr-Darjinskaja|Syrdar’ya|Sidare|Syr-Dar’inskiy|Syr-Novorossiyskiy
+Osipovichi	Mogilev, Belarus	53.306	28.629	29	Q742161	Sipovichi
+Xizhou	Taiwan	24.277	120.689	29		Sijhou
+Chortkiv	Ternopil, Ukraine	49.017	25.798	28	Q148473	Csortkiv
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Қандыағаш
+Sidi Ghazi	Kafr el-Sheikh, Egypt	31.211	31.051	28
+Sibulan	Central Visayas, Philippines	9.358	123.285	28	Q195106
+Sfizef	Sidi Bel Abbès, Algeria	35.235	-0.244	28	Q3481104	سفيزف
+Sisak	Sisak-Moslavina, Croatia	45.466	16.377	28	Q49280775	Sisseg
+Sijunjung	West Sumatra, Indonesia	-0.701	100.977	28	Q6055	Sidjoendjoeng|Sidjoendioeng|Sidjoengdjoeng|Sidjundjung
+Menuma	Saitama, Japan	36.222	139.382	28	Q6817684	妻沼|妻沼町
+Sitges	Catalonia, Spain	41.235	1.812	28
+Sita Road	Sindh, Pakistan	27.033	67.85	28	Q33503743
+Bouknadel	Rabat-Salé-Kénitra, Morocco	34.118	-6.739	28		Sidi Bou Knadel|Sidi Bouqnadel
+Bou Hanifia el Hamamat	Mascara, Algeria	35.315	-0.05	28	Q2911890	Sidi Bou Hanifia
+Shingu	Wakayama, Japan	33.733	135.983	27	Q823526	Singū
+Syracuse	Utah, United States	41.089	-112.065	27	Q482405
+Saint-Josse-ten-Noode	Brussels Capital, Belgium	50.854	4.373	27	Q272243	Sint-Joost-ten-Node
+Siburan	Sarawak, Malaysia	1.367	110.4	27	Q7507309
+Simen	Gansu, China	34.622	105.013	27		四门
+Sikonge	Tabora, Tanzania	-5.633	32.767	27	Q7513858
+Siavonga	Southern Province, Zambia	-16.538	28.709	27	Q2280835
+Semirom	Isfahan, Iran	31.417	51.567	27	Q26879172	Sīmrom
+Sinkassé	Savanes, Togo	11.104	0.009	27		Sinkasé
+Sibi	Koulikoro, Mali	12.376	-8.337	27	Q2430164	Siby
+Sidi Akkacha	Chlef, Algeria	36.465	1.303	27	Q1650037	Sidi Akacha
+Sintra	Lisbon, Portugal	38.476	-9.388	26	Q33716124
+Si Satchanalai	Sukhothai, Thailand	17.517	99.76	26	Q13025272
+Siyazan	Siyǝzǝn, Azerbaijan	41.078	49.116	26	Q1017683	Siazan’|Siyəzən
+Silao	Bihar, India	25.084	85.428	26	Q2288094
+Silapathar	Assam, India	27.594	94.724	26	Q2229047	Silapather
+Sepuka	Singida, Tanzania	-4.75	34.533	26	Q13124872	Sipuka
+Xiasi	Guizhou, China	26.517	107.783	25		Siasze
+Ossining	New York, United States	41.163	-73.862	25	Q2001670	Sing Sing
+Shardara	Turkistan, Kazakhstan	41.258	67.97	25	Q1047741	Syrdar’inskiy
+Berchem-Sainte-Agathe	Brussels Capital, Belgium	50.866	4.296	25	Q272272	Sint-Agatha-Berchem
+Sidi Mérouane	Mila, Algeria	36.521	6.261	25		Sidi Merouan
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	Siaha
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988	سرنگاپٹنا
+Sohagpur	Madhya Pradesh, India	22.701	78.195	25	Q2546550	سہاگ پور
+Siwah	Matruh, Egypt	29.203	25.52	25	Q2008735	Siuah|Siwe|Siwa|Siwa Oasis
+Knjazevac	Central Serbia, Serbia	43.566	22.257	25	Q1011275
+Sirari	Mara, Tanzania	-1.254	34.476	25	Q10996011
+Sriperumbudur	Tamil Nadu, India	12.968	79.942	25	Q2547993	سریپیرومبودور
+Kosan	Kangwŏn-do, North Korea	38.856	127.418	25	Q27245301	Sin’gosan
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	ఫెరోజెపూర్ ఝైర్కా
+Siraha	Madhesh, Nepal	26.654	86.208	25	Q1930452	Sirha
+Chharra	Uttar Pradesh, India	27.925	78.401	25	Q885492	छर्रा
+Singapur	Telangana, India	17.47	78.126	24	Q16339545
+Sahaspur	Uttar Pradesh, India	29.121	78.623	24	Q2717638	سہاسپور|سہسپور
+Kamojimacho-jogejima	Tokushima, Japan	34.068	134.35	24	Q28689595	かもじまちょうじょうげじま
+Siribala Coro	Ségou, Mali	14.043	-6.107	24	Q784897	Siribala|Siribala-Koro
+Syke	Lower Saxony, Germany	52.913	8.822	24	Q33500568
+Sitarganj	Uttarakhand, India	28.929	79.704	24	Q2720109
+Siuliban	Jharkhand, India	23.749	86.785	24
+Sikandarpur	Uttar Pradesh, India	26.043	84.053	24	Q3960453	Sikanderpur
+Srisailam	Andhra Pradesh, India	16.072	78.868	24	Q2269015	سریسیلم
+Fuquay-Varina	North Carolina, United States	35.584	-78.8	24	Q2028768	Sippehaw
+Dinuba	California, United States	36.543	-119.387	24	Q986906	Sibleyville
+Saint-Pol-sur-Mer	Hauts-de-France, France	51.031	2.34	24	Q1112729	Sint-Pols-aan-Zee
+Sidi Ifni	Souss-Massa, Morocco	29.38	-10.173	24	Q632361	Sidifni
+Kax	Xinjiang, China	43.641	81.87	24	Q10923311	Қаш
+Sidi Abdelli	Tlemcen, Algeria	35.069	-1.137	24	Q3483155
+L'govskiy	Kursk Oblast, Russia	51.631	35.278	24	Q157790	Льгов|Льговский
+Muang Sing	Loungnamtha, Laos	21.192	101.148	24	Q1018697	Sing
+Wangpu	Gansu, China	35.057	105.436	23		王铺
+Sisophon	Banteay Meanchey, Cambodia	13.586	102.974	23	Q855717	Sisobhon
+Sibaté	Cundinamarca, Colombia	4.492	-74.26	23	Q23730070
+Sivagiri	Tenkasi district, Tamil Nadu, India	9.345	77.429	23	Q3533189
+Siófok	Somogy County, Hungary	46.904	18.058	23	Q245126
+Simunjan	Sarawak, Malaysia	1.383	110.75	23	Q2004362
+Labuleng	Gansu, China	35.201	102.521	23	Q1799533	Syakhe
+Sibbo	Uusimaa, Finland	60.378	25.269	23		Sipoo|Sibbå
+Sinngu	Yangon, Myanmar	16.913	96.097	23		Sint Ngu|Sint Ngu Ward
+Čadca	Žilina Region, Slovakia	49.435	18.789	23		Csacza|Csaca
+Sirsi	Uttar Pradesh, India	28.639	78.643	23	Q956754	سرسی، اترپردیش
+Furukawa	Gifu, Japan	36.233	137.183	23	Q11411172	飛騨|飛騨市
+Hida	Gifu, Japan	36.245	137.173	23	Q847319	飛騨
+Sidi Rahal	Casablanca-Settat, Morocco	33.477	-7.936	23
+Sirakoro Méguétana	Koulikoro, Mali	12.564	-7.916	22		Sirakoro|Siracoro Meguetana
+Sisauli	Haryana, India	30.143	77.26	22
+Yuli	Xinjiang, China	41.337	86.257	22		Sinping
+Sifra	Afar, Ethiopia	11.605	40.017	22
+Silvânia	Goiás, Brazil	-16.667	-48.613	22
+Yatsuomachi-higashikumisaka	Toyama, Japan	36.567	137.133	22	Q49371307	八尾町東葛坂
+Sahawar	Uttar Pradesh, India	27.796	78.834	22	Q2717629	سہاور
+Sidhauli	Uttar Pradesh, India	27.282	80.835	22	Q2717642
+Moloto South	Mpumalanga, South Africa	-25.463	28.65	22		Sybrandskraal
+Siwana	Rajasthan, India	25.652	72.422	22	Q7532533
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183	Қалбатау
+Silva Jardim	Rio de Janeiro, Brazil	-22.651	-42.392	22	Q22032901
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	Si-ku
+Sysert'	Sverdlovsk Oblast, Russia	56.502	60.82	22	Q196531
+Siyeke	Xinjiang, China	36.885	81.523	22
+Shibetsu	Shibetsu-gun, Hokkaido, Japan	43.659	145.132	22	Q49367595	Sibetu|Sibetsu|Sipetu
+El Jem	Mahdia Governorate, Tunisia	35.3	10.717	22	Q291012	Sidi el Djem
+Siilinjärvi	North Savo, Finland	63.083	27.667	21	Q11893395	Siilinjaervi
+Sire	Oromiya, Ethiopia	8.317	39.483	21	Q7530068	Siriè|Sirre|Siri
+Chhata	Uttar Pradesh, India	27.724	77.508	21	Q888816	ಛಠಾ|ఛఠ
+Siqueira Campos	Paraná, Brazil	-23.689	-49.834	21	Q22032917
+Sitampiky	Boeny, Madagascar	-16.667	46.1	21	Q3485370	Sitampiki
+Sindi	Wardha, Maharashtra, India	20.742	78.587	21
+Sarauli	Uttar Pradesh, India	28.494	79.092	21	Q567954	Sirauli
+Silver Firs	Washington, United States	47.866	-122.155	21	Q49367790
+Senanga	Western Province, Zambia	-16.117	23.267	21	Q569090	Sinanga
+Sidney	Ohio, United States	40.284	-84.156	21	Q998626
+Partizánske	Trenčín Region, Slovakia	48.629	18.385	21	Q754768	Šimonovany|Simony
+Simpsonville	South Carolina, United States	34.737	-82.254	21	Q2155447
+Silvania	Cundinamarca, Colombia	4.404	-74.387	21	Q23682685
+Shilong	Chongqing, China	29.282	106.898	20	Q13679427	石龙|石龙镇
+Srinagar	Uttarakhand, India	30.222	78.783	20	Q2548709	سرینگر، اتراکھنڈ
+Greenville	Sinoe County, Liberia	5.011	-9.039	20	Q1022899	Sinoe|Sino|Sinu Village|Sinu
+Sirumugai	Tamil Nadu, India	11.321	77.005	20	Q2231112	Sirumugal
+Singanuram	Telangana, India	18.822	79.502	20
+Sing Buri	Thailand	14.888	100.405	20	Q1210752	Sing|Singha Buri
+Saraipali	Chhattisgarh, India	21.315	83.006	20	Q2559019	سرئی پلی
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Syurmene
+Sawar	Rajasthan, India	25.756	75.223	20	Q2544188	سرور
+Siswa Bazar	Uttar Pradesh, India	27.147	83.758	20	Q2231220
+Siahkal	Gilan Province, Iran	37.153	49.871	20	Q2280675	Sīyāh Kal|Sīāh Kal
+Sirka	Jharkhand, India	23.646	85.433	20
+Sarat 'Abidah	'Asir Region, Saudi Arabia	18.089	43.132	20		سراة عبيدة
+Şile	Istanbul, Turkey	41.179	29.611	20	Q49278584
+Simonésia	Minas Gerais, Brazil	-20.124	-42.001	20	Q22065038
+Sinchu Alagi	Western, Gambia	13.375	-16.678	20
+Sriramnagar	Telangana, India	17.267	78.255	20	Q7586504	سری رام نگر، رنگا ریڈی ضلع
+Sint-Katelijne-Waver	Flanders, Belgium	51.067	4.535	19	Q31521084
+Sil-li	South Pyongan, North Korea	39.495	125.474	19	Q27244154	Sin-ni
+Singur	West Bengal, India	22.809	88.229	19	Q2718731
+Singarayakonda	Andhra Pradesh, India	15.23	80.028	19	Q720856	Singaraya Konda Pagoda
+Sint-Andries	Flanders, Belgium	51.197	3.179	19	Q2676933
+Karabulak	Zhetysu Region, Kazakhstan	44.909	78.49	19	Q2121436	Қарабұлақ
+Sironko	Eastern Region, Uganda	1.231	34.248	19	Q2252605	Siroko
+Silverdale	Washington, United States	47.645	-122.695	19	Q1515408
+Suriyawan	Uttar Pradesh, India	25.464	82.419	19	Q2717599	سری یاوان
+Siwani	Haryana, India	28.909	75.615	19	Q1115964
+Silla	Valencia, Spain	39.363	-0.412	19	Q23979342
+Sylvania	Ohio, United States	41.719	-83.713	19	Q386862
+Si Mahosot	Prachin Buri, Thailand	13.888	101.405	19
+Sierpc	Mazovia, Poland	52.857	19.669	19	Q928392
+Mangnai Zhen	Qinghai, China	38.386	90.156	19		茫崖
+Syosset	New York, United States	40.826	-73.502	19	Q3056724
+Siu Sai Wan Estate	Eastern, Hong Kong	22.262	114.249	19		Siu Sai Wan
+Sinda	Eastern Province, Zambia	-14.21	31.763	19
+Srirampur	West Bengal, India	22.948	88.02	19	Q2735433	سری رام پور، بردوان
+Sinmak	North Hwanghae, North Korea	38.417	126.233	19	Q27244153
+Silvani	Madhya Pradesh, India	23.303	78.441	19		Silwani
+Csongrád	Hungary	46.713	20.142	19	Q649214
+Qianhu	Gansu, China	34.805	105.578	19		千户
+Sirgitti	Chhattisgarh, India	22.047	82.149	18
+Trenton	Michigan, United States	42.139	-83.178	18	Q547676	Sibley
+Gazipaşa	Antalya, Turkey	36.269	32.318	18	Q844779	Silinti
+Siquirres	Limón Province, Costa Rica	10.097	-83.507	18	Q3961977
+Sarvestan	Fars, Iran	29.273	53.22	18	Q765487	سروستان
+Singampunari	Tamil Nadu, India	10.186	78.415	18	Q2715579
+Sint-Genesius-Rode	Flanders, Belgium	50.746	4.358	18	Q21764808
+Sir Muttra	Rajasthan, India	26.515	77.372	18
+Sinzig	Rheinland-Pfalz, Germany	50.544	7.246	18	Q33487387
+Sarai Mir	Uttar Pradesh, India	26.027	82.918	18	Q2717644	سرائے میر
+Silappadi	Tamil Nadu, India	10.394	78.008	18
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	Siāh Chashmeh|Sīāh Cheshmeh|Sīyah Cheshmeh
+Sa'ir	West Bank, Palestinian Territory	31.579	35.14	18	Q7395443	Si‘īr
+Liulin	Gansu, China	34.59	103.504	18		Knyazya Dzhoni
+Sycamore	Illinois, United States	41.989	-88.687	18	Q432099
+Sin-le-Noble	Hauts-de-France, France	50.362	3.131	18	Q48543	Sin
+Sint-Gillis-Waas	Flanders, Belgium	51.219	4.124	18	Q21764811
+Sigatoka	Western, Fiji	-18.143	177.507	18		Singatoke|Singatoka
+Sigli	Aceh, Indonesia	5.385	95.961	18	Q26758439
+Sylvan Lake	Alberta, Canada	52.311	-114.084	17	Q2046751
+Sarai Aquil	Uttar Pradesh, India	25.379	81.51	17	Q2717527	سرائے عقیل
+Sidi Allal El Bahraoui	Rabat-Salé-Kénitra, Morocco	34.008	-6.531	17		Sidi Allal al Bahrawi|Sidi-Allal-Bahraoui
+Sivagirippatti	Tamil Nadu, India	10.45	77.53	17
+Cipó	Bahia, Brazil	-11.1	-38.514	17	Q22046130	Sipó
+Simin Shahr	Golestan, Iran	37.014	54.23	17
+Sitangkai	Autonomous Region in Muslim Mindanao, Philippines	4.661	119.396	17	Q155334	Si Tangkay|Sitankai
+Siwei	Hebei, China	38.017	114.153	17
+Sítio Novo	Maranhão, Brazil	-5.878	-46.699	17
+Xiulin	Taiwan	24.12	121.626	17		Sioulin
+Sint-Oedenrode	North Brabant, The Netherlands	51.568	5.46	17	Q9867
+Siralkoppa	Karnataka, India	14.381	75.25	17	Q2738775	Sirāikoppa
+Sithurajapuram	Tamil Nadu, India	9.421	77.787	17
+Sibanicú	Camagüey, Cuba	21.236	-77.526	17	Q537161
+Sierre	Valais, Switzerland	46.292	7.536	17	Q22623308	Siders
+Sivagiri	Erode, Tamil Nadu, India	11.12	77.788	17	Q1930271
+Poronaysk	Sakhalin Oblast, Russia	49.22	143.091	17	Q183093	Sikuka
+Sigmaringen	Baden-Wurttemberg, Germany	48.088	9.23	17	Q32741131
+Sikeston	Missouri, United States	36.877	-89.588	16	Q961229
+Sindkhed Raja	Maharashtra, India	19.954	76.126	16
+Surkhakhi	Ingushetiya Republic, Russia	43.188	44.902	16	Q2073382	Syrkhokh
+Siloam Springs	Arkansas, United States	36.188	-94.54	16	Q80016	Siloam City
+Siuna	North Caribbean Coast, Nicaragua	13.733	-84.777	16	Q21053615
+Simga	Chhattisgarh, India	21.628	81.704	16	Q2734480
+Sint-Kruis	Flanders, Belgium	51.214	3.249	16	Q2505670
+Srivaikuntam	Tamil Nadu, India	8.629	77.913	16	Q2715777	سریوےکونتام
+Port Washington	New York, United States	40.826	-73.698	16	Q1399190	Sinsinck
+Sisauli	Uttar Pradesh, India	29.414	77.469	16	Q2717503
+Sinnai	Sardinia, Italy	39.303	9.203	16	Q30030735
+Şimleu Silvaniei	Sălaj County, Romania	47.233	22.8	16	Q16898515	Simleul Silvaiei
+Sinanju	South Pyongan, North Korea	39.598	125.61	16	Q6124985	Sin-ansyū
+Siderno	Calabria, Italy	38.27	16.296	16	Q30030704
+Sim	Chelyabinsk, Russia	54.993	57.698	16	Q194623
+Siemiatycze	Podlasie, Poland	52.427	22.862	15	Q218980
+Simití	Bolívar, Colombia	7.958	-73.944	15	Q23682694
+Sinazongwe	Southern Province, Zambia	-17.261	27.462	15	Q996098	Sinasongwe
+Sinfin	England, United Kingdom	52.882	-1.487	15	Q7522524
+Phek	Manipur, India	25.667	94.5	15	Q2726376	ಫೆಕ್
+Uchkeken	Karachayevo-Cherkesiya Republic, Russia	43.945	42.517	15	Q1019438	Учкекен
+Čakovec	Međimurje, Croatia	46.384	16.434	15	Q167839	Csáktornya|Csakathurn
+Sinabang	Aceh, Indonesia	2.48	96.38	15	Q646700
+Sintansin	Daejeon, South Korea	36.454	127.431	15	Q27267862	Sint’anjin
+Sânpetru	Brașov County, Romania	45.711	25.637	15	Q15279385	Sînpetru
+Sidhpura	Uttar Pradesh, India	27.633	78.869	15	Q2733455
+Siddapur Taluk	Karnataka, India	14.343	74.894	15	Q2571834	Siddāpur
+Sivandipuram	Tamil Nadu, India	8.707	77.4	14		Sivanthipuram
+Saraikela	Jharkhand, India	22.7	85.931	14	Q2575928	سرائے قلعہ
+Sitamau	Madhya Pradesh, India	24.015	75.353	14	Q1815885
+Simaria	Madhya Pradesh, India	24.795	81.152	14	Q2720724
+Sivni	Maharashtra, India	20.688	77.049	14
+Sindi	Wardha, Maharashtra, India	20.805	78.888	14	Q1946403
+Chittayankottai	Tamil Nadu, India	10.269	77.833	14		Sithayankottai
+Sirathu	Uttar Pradesh, India	25.643	81.319	14	Q2717592	سراٹھو
+Singaperumalkoil	Tamil Nadu, India	12.759	80.007	14	Q2551291	Singaperumālkovil|Singapperumālkovil
+Sirsa	Uttar Pradesh, India	25.263	82.092	13	Q3962064	سرسا، اتر پردیش
+Singarva	Gujarat, India	23.023	72.697	13
+Siat	Rajasthan, India	25.888	73.738	12
+Sirappalli	Tamil Nadu, India	11.454	78.245	12
+Sikandra	Uttar Pradesh, India	26.367	79.63	12	Q16726968	Sikandara
+Sirmaur	Madhya Pradesh, India	24.836	81.364	12	Q1928918
+Shitab Diara	Bihar, India	25.756	84.613	12		Sitab-Diara
+Sidsar	Gujarat, India	21.719	72.111	12
+Sargur	Karnataka, India	12	76.396	11	Q7423978	سرگور
+Singhana	Rajasthan, India	28.1	75.839	11
+Sinor	Gujarat, India	21.911	73.34	11	Q2773921
+Solim	Goa, India	15.615	73.767	11	Q2734452	Siolim
+Sirugamani	Tamil Nadu, India	10.895	78.53	11
+Siltara	Chhattisgarh, India	21.381	81.664	11
+Sikkarayapuram	Tamil Nadu, India	13.018	80.103	10
+Sirpur	Telangana, India	19.48	79.576	10	Q7530597
+Singoli	Madhya Pradesh, India	24.967	75.3	9.5	Q2722287
+Sitapur	Chhattisgarh, India	22.781	83.495	9.4
+Sikandarpur	Haryana, India	29.415	76.934	8.9		Sikanderpur
+Simaluguri	Assam, India	26.919	94.757	8.3	Q7517346	Sibságar Road|Simalunguri
+Sirukkaveripakkam	Tamil Nadu, India	12.853	79.677	8.0
+Sarila	Uttar Pradesh, India	25.776	79.675	8.0	Q2717870	سریلا
+Sahapur	West Bengal, India	22.524	88.167	7.9	Q2733967	سہپر
+Sirgora	Madhya Pradesh, India	22.206	78.883	7.4	Q2719399
+Sironcha	Maharashtra, India	18.848	79.964	7.4	Q7530566
+Sikhong Sekmai	Manipur, India	24.638	94.093	7.4
+Sardarpur	Madhya Pradesh, India	22.666	74.977	7.3	Q2546396	Sirdārpore
+Silewara	Maharashtra, India	21.291	79.124	7.3		Sillewada
+Sirsia	Jharkhand, India	24.212	86.313	7.2
+Surgana	Maharashtra, India	20.56	73.637	6.6	Q2341453	سرگنا
+Silaiman	Tamil Nadu, India	9.873	78.191	6.4
+Sini	Jharkhand, India	22.793	85.945	6.4	Q3961862
+Silchar Part-X	Assam, India	24.817	92.814	6.3
+Sivunipalli	Telangana, India	17.844	79.382	6.2
+Singtam	Sikkim, India	27.235	88.502	6.1	Q934017	Singtom
+Sirukalathur	Tamil Nadu, India	12.982	80.055	6.1
+Sivar	Maharashtra, India	20.692	77.051	6.0
+Sarkar Periyapalaiyam	Tamil Nadu, India	11.131	77.404	6.0		Sircar Periapalayam
+Shirgaon	Maharashtra, India	19.696	72.715	6.0	Q7498566	Siri
+Sialgudri	Jharkhand, India	23.761	86.352	5.5
+Singhesar Asthan	Bihar, India	25.982	86.794	5.3
+Sinduria	Jharkhand, India	24.39	83.604	5.3
+Sihasa	Madhya Pradesh, India	22.703	75.779	5.0		Sinhasa
+Sikhera	Uttar Pradesh, India	28.862	77.571	5.0

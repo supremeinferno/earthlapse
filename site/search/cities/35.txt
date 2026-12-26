@@ -1,0 +1,249 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	گۇاڭجۇ شەھىرى
+Delhi	India	28.652	77.231	11035	Q1353	دهلي
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	长春市
+Dar es Salaam	Dar es Salaam Region, Tanzania	-6.823	39.27	5384	Q1960	دار السلام
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	گۇيياڭ شەھىرى
+Datong	Shanxi, China	40.094	113.291	3106	Q72877	داتۇڭ شەھىر|大同市
+Indore	Madhya Pradesh, India	22.718	75.833	1994	Q66616	ਇੰਦੌਰ
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848	داچىڭ شەھىر
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	گۇيلىن شەھىرى
+Mianyang	Sichuan, China	31.468	104.682	1550	Q426130	綿陽
+Guankou	Hunan, China	28.159	113.627	1380	Q10893880	浏阳市
+Chelyabinsk	Russia	55.161	61.429	1202	Q906	Чиләбе
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019	যোধপুর|ଯୋଧପୁର
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	ಗೋರಖಪುರ
+Ajmer	Rajasthan, India	26.452	74.639	542	Q200049	اجمیر
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824	ઇરોડ|इरोड|ଇରୋଡ|ইরোড
+Kirov	Kirov Oblast, Russia	58.598	49.658	507	Q5384	Wjatka
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171	اجمان
+Gdansk	Pomerania, Poland	54.352	18.649	487	Q1792
+Udaipur	Rajasthan, India	24.586	73.713	451	Q200340	Oodeypore
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	گۇجانباغ
+Tawau	Sabah, Malaysia	4.245	117.891	373	Q995163	斗湖
+Chita	Zabaykalskiy (Transbaikal) Kray, Russia	52.043	113.492	349	Q53139	Чита
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	دهوك|دهۆك
+Tumkur	Karnataka, India	13.341	77.102	307	Q911310	ટુમકુર
+Gandhinagar	Gujarat, India	23.217	72.683	293	Q11910	گاندھی نگر
+Ichalkaranji	Maharashtra, India	16.691	74.461	287	Q583818	ایچل کرنجی
+Imphal	Manipur, India	24.808	93.944	277	Q208097	ਇੰਫਾਲ
+Ranipet	Tamil Nadu, India	12.925	79.333	264	Q1421308	இராணிப்பேட்டை
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	ایل۔بی۔نگر
+Gajuwaka	Andhra Pradesh, India	17.7	83.217	259	Q1657003	گاجوواکا
+Gdynia	Pomerania, Poland	54.519	18.532	257	Q385
+Yamato	Kanagawa, Japan	35.473	139.451	242	Q386697	大和
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	Ootacamund
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	Oossoor
+Eluru	Andhra Pradesh, India	16.713	81.104	218	Q1003496	ایلورو
+Dadu	Sindh, Pakistan	26.73	67.777	201	Q1081635	دادُو
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	ᱯᱟᱴᱷᱟᱱᱠᱳᱴ
+East New York	New York, United States	40.667	-73.882	173	Q3294366	Oostwoud
+Gadag-Betageri	Karnataka, India	15.417	75.617	173	Q522115	గదగ్|ಗದಗ|গদাগ-বেতিগেরি|गदग|ਗਦਾਗ-ਬੇਟਾਗੇਰੀ
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	اجیت گڑھ
+Chirchiq	Tashkent Region, Uzbekistan	41.469	69.582	163	Q913406	Чирчик|Чирчиқ
+Dinapore	Bihar, India	25.637	85.048	153	Q1022305	داناپور
+Godhra	Gujarat, India	22.775	73.615	144	Q1708114	ಗೋಧ್ರಾ
+Ilam	Ilam Province, Iran	33.637	46.423	141	Q499470	ایلام
+Damoh	Madhya Pradesh, India	23.833	79.442	140	Q1192231	داموہ
+Amsterdam-Oost	North Holland, The Netherlands	52.352	4.934	136	Q478608
+Tyre	South Governorate, Lebanon	33.273	35.194	135	Q82070	Տյուրոս
+Gonda	Uttar Pradesh, India	27.132	81.953	134	Q2428556	ಗೊಂಡಾ
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	धौलपुर|ధౌల్పూర్
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857	ಗೊಂದಿಯಾ ಜಿಲ್ಲೆ|ಗೊಂದಿಯಾ
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330	ایٹا
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Яңа Мәскәү
+Rajapalayam	Tamil Nadu, India	9.453	77.553	130	Q2237707	இராஜபாளையம்
+Jorhat	Assam, India	26.758	94.203	127	Q1937201	যোৰহাট|যোরহাট
+Darjeeling	West Bengal, India	27.033	88.267	124	Q169997	دار جیلنگ
+Izeh	Khuzestan, Iran	31.83	49.868	119	Q430308	ایذه
+Daito	Osaka, Japan	34.714	135.62	119	Q386668	だいとうし
+Dohad	Gujarat, India	22.833	74.26	119	Q1262380	داہود
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	Oopal
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	येलहंका
+Hatsukaichi	Hiroshima, Japan	34.35	132.333	114	Q736897	廿日市市|廿日
+Gondal	Gujarat, India	21.961	70.803	112	Q1536978	ಗೊಂಡಾಲ್
+Novokuybyshevsk	Samara Oblast, Russia	53.097	49.94	112	Q175124	Яңа Куйбышев
+Jianchang	Jiangxi, China	27.558	116.64	109	Q521512	南城县
+Novotroitsk	Orenburg Oblast, Russia	51.201	58.313	106	Q175360	Яңа Троицк
+Datia	Madhya Pradesh, India	25.673	78.459	100	Q1192238	داتیا
+Airoli	Maharashtra, India	19.151	72.996	100	Q4698841	ایرولی
+Yemmiganuru	Andhra Pradesh, India	15.772	77.483	95	Q2734064	येम्मिगनूर|ਯੇਮੀਗਨੂਰ
+Obu	Aichi, Japan	35.018	136.949	93	Q384809	大府市|大府
+Gokak	Karnataka, India	16.169	74.824	79	Q1708149	ಗೋಕಾಕ
+Mooka	Tochigi, Japan	36.433	140.017	79	Q498060	真岡市|真岡
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	دالٹنجانج
+Ratnagiri	Maharashtra, India	16.992	73.31	76	Q1922257	இரத்தினகிரி
+Dazaifu	Fukuoka, Japan	33.513	130.524	73	Q728218	だざいふしやくしょ
+Darayya	Rif-dimashq, Syria	33.458	36.233	72	Q1033066	داريّا|داريا
+Dadri	Uttar Pradesh, India	28.553	77.554	71	Q1192802	دادری
+Darab	Fars, Iran	28.752	54.541	70	Q719977	داراب|داراب ٢
+Damghan	Semnan, Iran	36.168	54.343	68	Q720053	دامغان
+Gopalganj	Bihar, India	26.467	84.44	67	Q720133	ಗೋಪಾಲ್ಗಂಜ್
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379	هود هشارون
+Gohana	Haryana, India	29.138	76.702	66	Q12424844	ಗೋಹಾನಾ
+Ramanathapuram	Tamil Nadu, India	9.372	78.831	65	Q775255	இராமநாதபுரம்
+Gadwal	Telangana, India	16.235	77.796	63	Q1525224	गद्वाल|गदवाल|ਗਦਵਾਲ|గద్వాల
+Chistopol'	Tatarstan Republic, Russia	55.366	50.644	62	Q198102	Чистополь|Чистай
+Rayadurg	Andhra Pradesh, India	14.7	76.852	62	Q13008117	இராயதுர்கம்
+Dabra	Madhya Pradesh, India	25.886	78.332	61	Q1190879	دابرا
+Ilkal	Karnataka, India	15.959	76.114	60	Q2282329	इरकल
+Gobichettipalayam	Tamil Nadu, India	11.455	77.442	60	Q254244	ಗೋಬಿಚೆಟ್ಟಿಪಾಲಯಂ
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128	ایٹانگر
+Rajgarh	Churu, Rajasthan, India	28.642	75.386	59	Q3813160	இராஜ்கர்
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618	ಗೋಹದ್
+Dehdasht	Kohgiluyeh and Boyer-Ahmad, Iran	30.793	50.565	57	Q888365	دهدشت
+Ujhani	Uttar Pradesh, India	28.003	79.008	56	Q2717168	اجھانی
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554	دابہوی
+Zvyahel	Zhytomyr Oblast, Ukraine	50.591	27.609	56	Q149024	Звягель
+Idappadi	Tamil Nadu, India	11.586	77.839	55	Q9904	ایڈاپاڈی
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Чистяково
+Goalpara	Assam, India	26.177	90.626	53	Q579832	ಗೋಲ್ಪಾರಾ
+Tuni	Andhra Pradesh, India	17.359	82.546	53	Q2576041	টুনি|ಟುನಿ
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	டுண்கர்கர்ஹ்
+Ayodhya	Uttar Pradesh, India	26.799	82.205	53	Q186040	ایودھیا
+Tundla	Uttar Pradesh, India	27.215	78.237	51	Q2717192	টুন্ডলা
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	இராசிபுரம்
+Dar Naim	Nouakchott North, Mauritania	18.108	-15.927	50		دار النعيم
+Hawr al ‘Anz	Dubai, United Arab Emirates	25.277	55.337	50		هور العنز
+Jiang’an	Sichuan, China	28.733	105.068	50		江安
+Luocheng	Sichuan, China	29.385	104.029	50	Q28826124	罗城
+Luojing	Shanghai, China	31.478	121.339	50	Q13683139	罗泾|罗泾镇
+Nanbin	Chongqing, China	29.999	108.109	50		南宾|南宾镇
+Oosterhout	North Brabant, The Netherlands	51.645	4.86	50	Q12912978
+Ostend	Flanders, Belgium	51.216	2.927	50	Q21766156	Oostende
+Shimotoda	Saitama, Japan	35.815	139.685	50	Q21653267	シモトダ
+Wakayama	Japan	34.233	135.167	50	Q49295350	わかやまし|わかやま
+Yamato-Takada	Nara, Japan	34.517	135.75	50		大和高田
+Yamatokoriyama	Nara, Japan	34.607	135.77	50		大和郡山
+Zhaoyuan	Heilongjiang, China	45.52	125.076	50	Q28805238	肇源
+Yeola	Maharashtra, India	20.042	74.489	50	Q2445508	येवला|યેવલા|येओला
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	ಗೊದ್ದ
+Ratnapura	Sabaragamuwa Province, Sri Lanka	6.686	80.404	48	Q508753	இரத்தினபுரி
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	ایبک
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472	டும்கா
+Gadarwara	Madhya Pradesh, India	22.924	78.785	48	Q1525301	ಗದಾರ್ವಾರ|గదర్వార
+Joda	Odisha, India	22.017	85.422	47	Q2480567	ଯୋଡ଼ା
+Dehloran	Ilam Province, Iran	32.694	47.268	46	Q862457	دهلران
+Uozu	Toyama, Japan	36.8	137.4	46	Q819613	Oozu
+Kiryat Ono	Tel Aviv, Israel	32.061	34.856	45		קִרְיַת אוֹנוֹ
+Rameswaram	Tamil Nadu, India	9.289	79.313	45	Q1435144	இராமேசுவரம்|இராமேஸ்வரம்
+Daman	Dadra and Nagar Haveli and Daman and Diu, India	20.414	72.832	44	Q463252	دامن
+Nanjo	Okinawa, Japan	26.144	127.767	44	Q874691	南城
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	યેલાન્દુ|येल्लांदु
+Ramachandrapuram	Andhra Pradesh, India	16.836	82.029	44	Q542856	இராமசந்திரபுரம்
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124	Яңа Двинск
+Misawa	Aomori, Japan	40.687	141.39	43	Q496401	みさわ
+Dahegam	Gujarat, India	23.169	72.822	43	Q582485	داہیجام
+Novozybkov	Bryansk Oblast, Russia	52.537	31.937	43	Q174138	Яңа Зыбков
+Idar	Gujarat, India	23.841	73.001	42	Q1755548	ایدر، گجرات
+Durian Tunggal	Melaka, Malaysia	2.312	102.281	42	Q4449161	டுரியான் துங்கல்
+Golaghat	Assam, India	26.512	93.96	42	Q1708160	ಗೋಲಾಘಾಟ್
+Yagry	Arkhangelskaya, Russia	64.594	39.81	40	Q33522807	Ягры
+Jogbani	Bihar, India	26.399	87.265	39	Q2286929	যোগবনী
+Vyazniki	Vladimir Oblast, Russia	56.242	42.149	39	Q134296	Wjasnik
+Indi	Karnataka, India	17.177	75.953	38	Q1629848	ਇੰਦੀ
+Dar as Salam	Sohag, Egypt	26.278	32.056	38	Q4166337	دار السلام
+Rajakilpakkam	Tamil Nadu, India	12.919	80.17	38	Q7285664	இராஜகீழ்ப்பாக்கம்
+Hồng Lĩnh	Hà Tĩnh Province, Vietnam	18.529	105.706	37		鸿岭市社
+Tuensang	Nagaland, India	26.267	94.824	37	Q2726329	ଟୁଏନସାଙ୍ଗ
+Dadamtu	Xinjiang, China	43.98	81.314	37	Q14138460	دادامتۇ
+Novokubansk	Krasnodar Krai, Russia	45.113	41.036	36	Q174155	Яңа Кубанск
+Dachang	Chongqing, China	31.269	109.802	36	Q10935610	大昌|大昌镇
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	دهبارز
+Igatpuri	Maharashtra, India	19.695	73.563	35	Q1756158	ایگت پوری
+Aymanam	Kerala, India	9.607	76.501	34	Q4831479	ایمنم
+’Aïn Merane	Chlef, Algeria	36.163	0.97	34	Q374598	دائرة عين مران
+Gevrai	Maharashtra, India	19.264	75.75	34	Q1654133	గెవ్రాయ్
+Egra	West Bengal, India	21.899	87.538	33	Q1525290	ایگرا
+Gdyel	Oran, Algeria	35.781	-0.426	33		Gdeyel
+Shimada	Kumamoto, Japan	32.757	130.79	33		しまだ
+Al-`Ula	Medina Region, Saudi Arabia	26.609	37.923	32	Q27242	دادان
+Fushimi	Shizuoka, Japan	35.114	138.897	32		伏見
+Eloor	Kerala, India	10.067	76.283	31	Q1525338	ایلور
+Wenfeng	Chongqing, China	31.405	109.235	31	Q11079796	文峰|文峰镇
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	ایوان غرب
+Erandol	Maharashtra, India	20.922	75.326	31	Q1523435	ایراندول|இரண்டொல்
+Dharmadam	Kerala, India	11.775	75.465	31	Q1265354	ധർമ്മടം
+Irimbiliyam	Kerala, India	10.862	76.092	31	Q101199003	ഇരിമ്പിളിയം
+Gadhada	Gujarat, India	21.97	71.578	30	Q1525333	గదగ్
+Shiyeli	Kyzylorda, Kazakhstan	44.171	66.734	30	Q4523710	Чиили
+Da'il	Daraa, Syria	32.754	36.131	29		داعل
+Irinjalakuda	Kerala, India	10.342	76.211	29	Q1754141	ഇരിഞ്ഞാലക്കുട|ইরিঞ্জালকুটা|ઇરિજાલાકુડા|इरिंजालकुडा|ಇರಿಂಜಲಕುಡಾ|இரிஞ்சலகுடா|ఇరింజలకుడా|ایرنجالاکوڑا
+Shelek	Almaty Region, Kazakhstan	43.596	78.257	29	Q3403059	Чилик
+Ganderbal	Jammu and Kashmir, India	34.226	74.775	28	Q2308228	گاندربل|گانٛدَربَل
+Ouda-yamaguchi	Nara, Japan	34.459	135.954	28	Q863747	宇陀
+Qiryat Mal'akhi	Southern, Israel	31.729	34.746	28	Q501543	קִרְיַת מַלְאָכִי
+Dasna	Uttar Pradesh, India	28.677	77.523	28	Q1190804	داسنا
+Novoaleksandrovsk	Stavropol Kray, Russia	45.497	41.225	28	Q173883	Яңа Александровск
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	યેલામંચિલી
+Safashahr	Fars, Iran	30.613	53.195	27	Q888080	ده بید
+Oisterwijk	North Brabant, The Netherlands	51.579	5.189	26	Q3299324	Oosterwijk
+Iringal	Kerala, India	11.559	75.617	26	Q6070005	ഇരിങ്ങൽ|இரிங்கல்|ಇರಿಂಗಲ್
+Gokarna	Karnataka, India	14.55	74.317	26	Q1025271	ಗೋಕರ್ಣ
+Omigawa	Chiba, Japan	35.85	140.617	26	Q5120061	小見川町
+Irugur	Tamil Nadu, India	11.018	77.063	26	Q1753744	इरूगुर|இருகூர்
+Daliyat al Karmel	Haifa, Israel	32.694	35.047	25	Q1026821	دالية الكرمل
+Zverevo	Rostov, Russia	48.027	40.123	25	Q136848	Зверево|Зверево балһсн
+Gar	Tibet, China	32.501	80.098	25	Q2279283	藏布居委会
+Ratanpur	Chhattisgarh, India	22.287	82.168	25	Q720204	இரதன்பூர்
+Dataganj	Uttar Pradesh, India	28.025	79.408	25	Q1192215	داتاگنج
+Hun	Al Jufrah, Libya	29.127	15.948	24	Q1991249	هون
+Novopavlovsk	Stavropol Kray, Russia	43.959	43.632	24	Q175191	Яңа Павловск
+Abou el Hassan	Chlef, Algeria	36.417	1.196	24	Q2821729	دائرة أبو الحسن
+Chinobod	Andijan Region, Uzbekistan	40.877	71.973	24		Чинобод
+Dalsingh Sarai	Bihar, India	25.668	85.836	24	Q1192126	دالسینگھسارای
+Chinoz	Tashkent Region, Uzbekistan	40.936	68.761	24	Q770553	Чиноз|Чиназ
+Galikesh	Golestan, Iran	37.273	55.434	23	Q719094	گاليكش
+Banqiao	Chongqing, China	29.513	105.953	23	Q11105127	板桥|板桥镇
+Chishmy	Bashkortostan Republic, Russia	54.59	55.382	22	Q943380	Чишмы
+Oostkamp	Flanders, Belgium	51.154	3.231	21	Q18479689	Oostcamp
+Habhab	Diyala, Iraq	33.784	44.507	21	Q5750762	هبهب
+Ajnala	Punjab, India	31.845	74.763	21	Q585651	اجنالہ
+Dhulagari	West Bengal, India	22.582	88.171	21	Q26792208	ਧौलागरी|ਧੌਲਾਗਰੀ
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	યેલ્લાપુરા|येल्लापुर|येल्लापूर
+Tufanganj	West Bengal, India	26.317	89.665	20	Q2560618	டுபான்கஞ்
+Dhaurahra	Uttar Pradesh, India	27.998	81.09	20	Q1258440	धौरहरा
+Daran	Isfahan, Iran	32.987	50.411	20	Q2407798	داران
+Arewusitang	Xinjiang, China	43.798	81.524	20		阿热吾斯塘
+Kogota	Miyagi, Japan	38.55	141.05	20	Q6425818	小牛田町
+Hoveyzeh	Khuzestan, Iran	31.462	48.074	19	Q888725	هویزه
+Makabe	Ibaraki, Japan	36.267	140.1	19	Q431159	真壁町
+Qiryat Tiv‘on	Haifa, Israel	32.712	35.125	19	Q1743479	קִרְיַת טִבְעוֹן
+Yahotyn	Kyiv Oblast, Ukraine	50.275	31.763	19	Q997434	Яготин
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632	シモキヅクリ
+Chigiri	Amur Oblast, Russia	50.336	127.512	19		Чигири
+Shimoigusa	Tokyo, Japan	35.721	139.622	18		シモイグサ
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	ಗೈರತ್ ಗಂಜ್|గైరత్ గంజ్
+Parsian	Hormozgan, Iran	27.208	53.036	18	Q1763105	گاوبندی
+Dehaqan	Isfahan, Iran	31.94	51.647	18	Q2630618	دهاقان
+Arele	Hetian, Xinjiang, China	36.813	81.667	18		阿热勒
+Arele	Kashi Diqu, Xinjiang, China	38.38	77.313	17		阿热勒
+Ajara	Maharashtra, India	16.116	74.211	17	Q584021	اجرا
+Zvečan	Mitrovica, Kosovo	42.907	20.84	17	Q62172	Звечан
+Novouzensk	Saratov Oblast, Russia	50.463	48.142	17	Q175371	Яңа Үзән
+Ajaigarh	Madhya Pradesh, India	24.899	80.259	17	Q583090	اجے گڑھ
+Ilkhchi	East Azerbaijan, Iran	37.937	45.979	17	Q2633601	ایلخچی
+Zvenyhorodka	Cherkasy, Ukraine	49.078	30.961	16	Q219836	Звенигородка
+Zvenigorod	Moscow Oblast, Russia	55.734	36.859	16	Q136834	Звенигород|Звенигород балһсн
+Calhoun	Georgia, United States	34.503	-84.951	16	Q1022996	Oothcaloga Depot|Oothcaloga
+Hakuromachi	Aomori, Japan	40.524	141.306	16		はくろうまち
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789	داپولی
+Bijelo Polje	Montenegro	43.038	19.748	15	Q207470	Oпштина Бијело Поље
+Chirpan	Stara Zagora, Bulgaria	42.2	25.333	15	Q407340	Чирпан
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	યેલબુર્ગા|येलबुर्गा
+Ikauna	Uttar Pradesh, India	27.531	81.969	14	Q1753938	ایکونا
+Irikkur	Kerala, India	11.987	75.55	14	Q13110440	इरिक्कूर|ഇരിക്കൂർ|இரிக்கூர்|ಇರಿಕ್ಕೂರ್|ইরিক্কুর
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	داپوریجو
+Urakam	Thrissur, Kerala, India	10.433	76.217	13		Oorakam
+Ettaiyapuram	Tamil Nadu, India	9.144	77.991	13	Q1525166	ایتایاپورم
+Eti Koppaka	Andhra Pradesh, India	17.5	82.733	12	Q15691218	ایٹیکوپاکا
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878	યેરકાડ|യേർക്കാട്|येरकौड|యేర్కాడ్|ایرکاڈ
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	ایڈوکی
+Eraniel	Tamil Nadu, India	8.206	77.317	10	Q1525157	इरणियल|இரணியல்|ایرانئیل
+Dabhol	Maharashtra, India	17.59	73.18	9.1	Q5207479	دابھول
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035	યેલાનડુર|येलंदूर
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510	ಗೊಗುಂದ
+Dabolim	Goa, India	15.399	73.856	6.7	Q5207532	دابولیم
+Rampur Bushahr	Himachal Pradesh, India	31.449	77.631	6.2	Q2566469	இராம்பூர்
+Ramapuram	Nandyal, Andhra Pradesh, India	15.287	77.867	6.0	Q1605050	இராமபுரம்
+Jogindarnagar	Himachal Pradesh, India	31.987	76.789	5.3	Q2087722	যোগিন্দ্রনগর

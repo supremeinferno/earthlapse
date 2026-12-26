@@ -1,0 +1,635 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Wuhan	Hubei, China	30.583	114.267	13739	Q11746	Vujhan
+Delhi	India	28.652	77.231	11035	Q1353	देहली
+Foshan	Guangdong, China	23.027	113.131	9043	Q34412	Fo-shan-shih|Fo-shan-chen
+New York City	New York, United States	40.714	-74.006	8804	Q60	Njujork
+Peshawar	Khyber Pakhtunkhwa, Pakistan	34.008	71.578	4759	Q1113311	پېښور
+Wuxi	Jiangsu, China	31.569	120.289	4397	Q42651	Vuzsiz
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	Foochow|Fouzhou
+Dubai	United Arab Emirates	25.077	55.309	3790	Q612	Fort Dabei
+Busan	South Korea	35.102	129.03	3285	Q16520	Fousan
+Fortaleza	Ceará, Brazil	-3.717	-38.543	2400	Q43463
+Almaty	Kazakhstan	43.252	76.912	1977	Q35493	Vernyy
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Fou-yang-hsien|Fou-yang|Fowyang|Fowyang-hsien
+Khulna	Khulna Division, Bangladesh	22.81	89.564	1501	Q243325	খুলনা
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	Fort Bayard
+N'Djamena	Chad	12.107	15.044	1360	Q3659	Fort-Lamy
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	श्रीनगर|শ্রীনগর|శ్రీనగర్|ଶ୍ରୀନଗର|श्रीनगरम्|ശ്രീനഗർ|શ્રીનગર|ಶ್ರೀನಗರ
+Weinan	Shaanxi, China	34.504	109.509	1199	Q126995	Veynan
+Fort Worth	Texas, United States	32.725	-97.321	1008	Q16558
+Fuxin	Liaoning, China	42.016	121.659	689	Q34750	Fou-hsin|Fou-hsin-shih
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Vegas
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	Fort Cochin
+Malacca	Melaka, Malaysia	2.196	102.24	579	Q61089	ਮਲਾਕਾ
+Wenchang	Hainan, China	19.552	110.803	561	Q997767	Vun Sio
+Porto Velho	Rondônia, Brazil	-8.762	-63.904	549	Q172512	Velho
+Juiz de Fora	Minas Gerais, Brazil	-21.764	-43.35	541	Q193019
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	দেরাদুন|देहरादून|દેહરાદૂન|ਦੇਹਰਾਦੂਨ
+Mangaluru	Karnataka, India	12.917	74.856	499	Q127041	ಮಂಗಳೂರು|മംഗളൂരു|मंगळूर|మంగళూరు
+Vellore	Tamil Nadu, India	12.918	79.133	485	Q300577	Velluru
+Vereeniging	Gauteng, South Africa	-26.673	27.926	475	Q503056
+Jingdezhen	Jiangxi, China	29.295	117.208	474	Q34405	Fou-liang-hsien|Fowliang-hsien|Fou-liang|Fowliang
+Mykolayiv	Mykolaiv, Ukraine	46.976	31.993	470	Q41572	Vernoleninsk
+Vũng Tàu	Ho Chi Minh City (HCMC), Vietnam	10.346	107.084	465	Q1818274
+Shyamnagar	West Bengal, India	22.833	88.367	442	Q5285403	শ্যামনগর|श्यामनगर
+Davangere	Karnataka, India	14.467	75.927	435	Q519486	ਦੇਵਨਗਰੀ
+Venustiano Carranza	Mexico City, Mexico	19.444	-99.105	431	Q10832464
+Veracruz	Mexico	19.181	-96.143	428	Q173270
+Cleveland	Ohio, United States	41.499	-81.695	365	Q37320	Forest City
+Fengshan	Takao, Taiwan	22.627	120.361	356	Q633500	Fongshan|Fongshan District
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Fort Perovsky
+Chipata	Eastern Province, Zambia	-13.633	32.65	327	Q856151	Fort Jameson
+Osh	Osh Region, Kyrgyzstan	40.528	72.799	322	Q47282	Ош
+Cincinnati	Ohio, United States	39.127	-84.514	311	Q43196	Fort Washington
+Pittsburgh	Pennsylvania, United States	40.441	-79.996	304	Q1342	Fort Duquesne|Fort Pitt|Fort Trent|Fort Dunmore
+Foz do Iguaçu	Paraná, Brazil	-25.548	-54.588	297	Q202316	Foz do Iguassú|Foz de Iguassu|Foz de Iguazu
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Ves Dnaghildeqt
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413	দেওয়াস|દેવાસ|देवास|దేవాస్
+Toledo	Ohio, United States	41.664	-83.555	266~	Q49239	Fort Industry
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Fort Miami
+Verona	Veneto, Italy	45.439	10.994	258	Q2028	Vérone
+Rio Verde	Goiás, Brazil	-17.798	-50.928	241	Q942064
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	শ্রীগঙ্গানগর|श्रीगंगानगर|ಶ್ರೀ ಗಂಗಾನಗರ್|శ్రీ గంగానగర్
+Centurion	Gauteng, South Africa	-25.859	28.186	237	Q1054450	Verwoerdburg
+North Las Vegas	Nevada, United States	36.199	-115.118	235	Q143782	Vegas Verdi|Vegas Verdes
+Nzérékoré	Nzérékoré Region, Guinea	7.756	-8.818	226	Q1002799
+Serampore	West Bengal, India	22.753	88.342	226	Q1815367	श्रीरामपुर|শ্রীরামপুর|શ્રીરામપૂર|श्रीरामपूर (पश्चिम बंगाल)
+Varamin	Tehran, Iran	35.324	51.646	226	Q518985	Verāmin
+Velikiy Novgorod	Novgorod Oblast, Russia	58.521	31.271	223	Q2235	Veliky Novgorod
+Formosa	Argentina	-26.185	-58.173	222	Q44214
+Kharagpur	West Bengal, India	22.34	87.325	220	Q588477	খড়্গপুর|ଖଡ଼ଗପୁର|खड़गपुर
+Fontana	California, United States	34.092	-117.435	213	Q491128
+Deoghar	Jharkhand, India	24.49	86.699	203	Q1192453	ദേവ്ഘർ|देवघर|ଦେଓଗଡ଼|দেওঘর|દેવધર|దేవ్ ఘర్
+Njeru	Central Region, Uganda	0.442	33.179	201	Q1994275
+Nasim Shahr	Tehran, Iran	35.565	51.163	200	Q2629444	نسيم شهر
+Sibu	Sarawak, Malaysia	2.3	111.817	198	Q1048700	Fort Brooke
+Vancouver	Washington, United States	45.639	-122.661	196	Q234053	Fort Vancouver
+Brownsville	Texas, United States	25.902	-97.497	187	Q51693	Fort Taylor|Fort Brown
+Fort Lauderdale	Florida, United States	26.122	-80.143	183	Q165972
+Veraval	Gujarat, India	20.908	70.368	171	Q518791
+Mansa	Luapula Province, Zambia	-11.2	28.894	171	Q997069	Fort Rosebery
+Fort Collins	Colorado, United States	40.585	-105.084	171	Q490732
+Viranşehir	Şanlıurfa, Turkey	37.223	39.755	154	Q497731	Veeranshahr
+Kansas City	Kansas, United States	39.114	-94.627	153	Q486472	Fort Cavagnolle
+Malkajgiri	Telangana, India	17.448	78.526	150	Q640210	మల్కాజ్‌గిరి|मलकाजगिरि|மல்காஜ்கிரி
+Sabha	Libya	27.038	14.428	149	Q208389	Fort Leclerc
+Naperville	Illinois, United States	41.786	-88.147	147	Q243007	Fort Naper
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	শ্বিলং
+Mandsaur	Madhya Pradesh, India	24.072	75.07	142	Q1922275	મંદસૌર|मंदसौर|మంద్సౌర్
+Kousséri	Far North, Cameroon	12.077	15.031	139	Q697662	Fort-Foureau|Fort Fureau
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	Fort-Archambault
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	Vennyutetsi
+Vespasiano	Minas Gerais, Brazil	-19.692	-43.923	139	Q1012546
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	శ్రీకాకుళం|श्रीकाकुलम|শ্রীকাকুলাম|श्रीकाकुलम्|ଶ୍ରୀକାକୁଲମ|ಶ್ರೀಕಾಕುಲಂ|શ્રીકાકુલમ|ಶ್ರೀಕಾಕುಳಂ
+Mandya	Karnataka, India	12.522	76.897	137	Q1006277	ಮಂಡ್ಯ|మండ్య|मंड्या
+Foggia	Apulia, Italy	41.458	15.552	137	Q13464
+Malerkotla	Punjab, India	30.531	75.879	135	Q1470987	મલેરકોટલા|மலர்க்கொட்லா|మలేర్కోట్ల
+Foumban	West, Cameroon	5.727	10.899	130	Q1439847	Foumbam
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685	देवरिया|દેવરિયા|దేవరియా
+Khardah	West Bengal, India	22.719	88.378	128	Q2120110	খড়দহ|खड़दहा
+Nzega	Tabora, Tanzania	-4.217	33.183	125	Q25932601
+Bordj el Kiffan	Algiers, Algeria	36.749	3.192	123	Q1184993	Fort de l’Eau
+Veshnyaki	Moscow, Russia	55.724	37.82	122	Q1019199
+Vejalpur	Gujarat, India	22.69	73.563	122	Q2558274
+Ondjiva	Cunene, Angola	-17.067	15.733	122	Q635045	N’Jiva
+Lafayette	Louisiana, United States	30.224	-92.02	121	Q128891	Vermilion|Vermillionville|Vermillion Bridge|Vermilionville
+Bukittinggi	West Sumatra, Indonesia	-0.309	100.371	121	Q7248	Fort de Rock|Fort de Kock
+Manolo Fortich	Northern Mindanao, Philippines	8.37	124.864	118	Q357272
+Friedrichshain	State of Berlin, Germany	52.516	13.455	118	Q317056	Verwaltungsbezirk Friedrichshain
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676	শ্রীমুক্তসর সাহিব|ಶ್ರೀ ಮುಕ್ತಸರ್ ಸಾಹಿಬ್
+Forlì	Emilia-Romagna, Italy	44.222	12.041	117	Q13367
+Formosa	Goiás, Brazil	-15.537	-47.334	116~	Q1003392
+Provo	Utah, United States	40.234	-111.659	115	Q23443	Fort Utah
+Vihari	Punjab, Pakistan	30.044	72.356	113	Q1251249	Vehari
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	শ্রীবিজয়পুরম|श्री विजयपुरम|ശ്രീ വിജയ പുരം
+Sainte-Foy	Quebec, Canada	46.781	-71.292	111	Q14875569
+Waterbury	Connecticut, United States	41.558	-73.052	109	Q49178	Forest City
+Vedado	Havana, Cuba	23.138	-82.393	108	Q1748851
+Khurja	Uttar Pradesh, India	28.254	77.855	106	Q2235607	खुर्जा|ਖੁਰਜਾ|ಖುರ್ಜಾ
+Velikiye Luki	Pskov Oblast, Russia	56.341	30.544	103	Q101825	Velikie Luki
+La Vega	Dominican Republic	19.22	-70.531	102	Q538953
+Ciutat Vella	Catalonia, Spain	41.38	2.173	102	Q941385
+Venlo	Limburg, The Netherlands	51.37	6.168	102	Q9777
+Malappuram	Kerala, India	11.042	76.082	101	Q956893	मलप्पुरम|മലപ്പുറം|மலப்புறம்|ಮಲಪ್ಪುರಂ|મલપ્પુરમ|మలప్పురం
+Albany	New York, United States	42.653	-73.756	101	Q24861	Fort Orange
+Huacheng	Guangdong, China	24.067	115.613	101	Q5924961	华城|华城镇
+Manjeri	Kerala, India	11.12	76.12	97	Q2568380	मंजेरी|ಮಂಜೇರಿ
+Ventura	California, United States	34.278	-119.293	97	Q490434
+Fordham	New York, United States	40.859	-73.898	95	Q5468057
+Fuwwah	Kafr el-Sheikh, Egypt	31.204	30.549	93	Q4119537	Fouah|Fowa
+Doddaballapura	Karnataka, India	13.295	77.538	93	Q1264006	দোড্ডবল্লাপুর
+Njombe	Tanzania	-9.349	34.772	93	Q4623904	Njobe
+Macon	Georgia, United States	32.841	-83.632	91	Q219656	Fort Hawkins
+Masvingo	Masvingo Province, Zimbabwe	-20.064	30.828	90	Q601142	Fort Victoria
+Fort-de-France	Martinique	14.604	-61.074	90	Q81621	Fort Royal|Fort Royale
+Mancherial	Telangana, India	18.871	79.429	90	Q720842	మంచిర్యాల|मंचेरियल|मंचिर्याल
+Fort Smith	Arkansas, United States	35.386	-94.399	88	Q79535
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658	देवबन्द|দেওবন্দ|દેવબંદ|देवबंद
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	দৌসা
+Ogden	Utah, United States	41.223	-111.974	85	Q52471	Fort Buenaventura
+Versailles	Île-de-France, France	48.804	2.134	85	Q621	Versalles
+Fort Abbas	Punjab, Pakistan	29.193	72.855	83	Q3246255
+Tamanghasset	Tamanrasset, Algeria	22.785	5.523	82	Q205792	Fort Laperrine|Fort Laperine
+Malout	Punjab, India	30.211	74.482	81	Q2349902	मलोट|ਮਲੋਟ|மலௌத்
+Zrenjanin	Vojvodina, Serbia	45.384	20.382	80	Q201125	Veliki Bečkerek
+Danané	Montagnes, Ivory Coast	7.26	-8.155	79	Q15212705	Fort Hittos
+Fuorigrotta	Campania, Italy	40.833	14.2	77	Q1054523	Forerotta
+Folsom	California, United States	38.678	-121.176	76	Q984155
+Takefu	Fukui, Japan	35.904	136.167	76	Q1361136	武生市
+Khadki	Maharashtra, India	18.564	73.852	76	Q2234392	ഖഡ്കി|ಖಡಕೀ|खडकी|ఖడ్కీ
+Battaramulla South	Western Province, Sri Lanka	6.896	79.918	76	Q4869689	බත්තරමුල්ල
+Srivilliputhur	Tamil Nadu, India	9.513	77.634	75	Q2562483	ଶ୍ରୀବିଲ୍ଲିପୁଥୁର|శ్రీవిల్లి పుత్తూరు|श्रीविल्लीपुतूर|ശ്രീവില്ലിപുത്തൂർ
+Foumbot	West, Cameroon	5.508	10.633	74	Q608765	Foumbat
+Fort Myers	Florida, United States	26.622	-81.841	74	Q506451
+Venado Tuerto	Santa Fe, Argentina	-33.746	-61.967	72	Q1889146
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	શ્યોપુર|श्योपुरम्|श्योपुर
+Vaxjo	Kronoberg, Sweden	56.878	14.809	71	Q26152	Vexiö
+Tôlanaro	Anosy, Madagascar	-25.032	46.983	71	Q526568	Fort-Dauphin
+Wilmington	Delaware, United States	39.746	-75.547	71	Q174224	Fort Altena|Fort Christina
+Fordon	Kujawsko-Pomorskie, Poland	53.148	18.17	70	Q1437058
+Verdun	Quebec, Canada	45.46	-73.571	69	Q518076
+Munnar	Kerala, India	10.088	77.062	68	Q1025124	மூணார்|മൂന്നാർ
+Malkapur	Buldhana, Maharashtra, India	20.886	76.199	68	Q2631025	मलकापूर|মলকাপুর|मलकापुर
+Gaithersburg	Maryland, United States	39.143	-77.201	67	Q752719	Forest Oak
+Köpenick	State of Berlin, Germany	52.446	13.575	67	Q521521	Verwaltungsbezirk Köpenick
+Tataouine	Tunisia	32.93	10.452	67	Q817149	Foum Tataouine|Foum Tatahouine
+Fort McMurray	Alberta, Canada	56.727	-111.381	67	Q126624
+Folkestone	England, United Kingdom	51.082	1.167	66	Q375314
+Mandamarri	Telangana, India	18.965	79.475	66	Q2483821	మందమర్రి|मंदमर्री
+Wufeng	Taiwan	24.064	120.698	66	Q569763	Vú-fûng-hiông
+Gorno-Altaysk	Altai, Russia	51.961	85.919	63	Q6025	Ойрот-Тура
+Fochville	North West, South Africa	-26.489	27.494	62	Q2370739
+Hamilton	Ohio, United States	39.4	-84.561	62~	Q852673	Fort Hamilton
+Berat	Berat County, Albania	40.706	19.952	62	Q170244	Veration|Verati
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	मंडी डबवाली
+Veenendaal	Utrecht, The Netherlands	52.029	5.559	61	Q1840	Venendaal
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Fort Schuyler
+Neka	Mazandaran, Iran	36.651	53.299	61	Q531943	نكا|نكاء
+Fort Portal	Western Region, Uganda	0.662	30.275	61	Q500107
+Mangochi	Southern Region, Malawi	-14.478	35.264	60	Q1890257	Fort Johnston
+Vejle	South Denmark, Denmark	55.709	9.536	60	Q27116
+Fountainebleau	Florida, United States	25.773	-80.348	60	Q514636	Fountainbleau
+Mandideep	Madhya Pradesh, India	23.082	77.533	60	Q2446436	मंडीदीप
+Veliko Tŭrnovo	Veliko Tarnovo, Bulgaria	43.081	25.629	59	Q173474	Veliko Tırnovo
+Verkhnyaya Pyshma	Sverdlovsk Oblast, Russia	56.97	60.582	59	Q133037
+Fort Beaufort	Eastern Cape, South Africa	-32.775	26.634	58	Q473216
+Sanford	Florida, United States	28.801	-81.273	58	Q786770	Fort Mellon
+Veles	North Macedonia	41.717	21.772	58	Q157050
+Vénissieux	Auvergne-Rhône-Alpes, France	45.697	4.886	58	Q13598	Vènissiœx
+Fountain Valley	California, United States	33.709	-117.954	57	Q838769
+Veszprém	Hungary	47.093	17.911	57	Q146317	Vessprém
+Forest	Brussels Capital, Belgium	50.817	4.328	56~	Q72946
+Mandapeta	Andhra Pradesh, India	16.863	81.929	56	Q2249065	मंडपेटा|మండపేట
+Paris 05 Panthéon	Île-de-France, France	48.845	2.347	55	Q238723	Ve
+Mandla	Madhya Pradesh, India	22.599	80.371	55	Q605197	मंडला|మండ్ల|મંડલા|ಮಂಡ್ಲಾ
+Kaga-Bandoro	Nana-Grébizi, Central African Republic	6.99	19.187	55	Q1210015	Fort-Crampel
+Deglur	Maharashtra, India	18.548	77.577	54	Q1192446	देगलूर|দেগলুর|దేగలురు
+Deolali	Nashik Division, Maharashtra, India	19.944	73.834	54	Q958334	দেওলালি|देवलाली|देवळाली
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	श्री डूंगरगढ़
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	శ్యాండిల్
+Venkatagiri	Andhra Pradesh, India	13.96	79.58	53	Q719838
+Fontenay-sous-Bois	Île-de-France, France	48.854	2.483	52	Q193899	Fontenay
+Devakottai	Tamil Nadu, India	9.947	78.823	52	Q1260517	देवकोट्टई|দেবাকোট্টা|દેવકોટ્ટાઈ|దేవకొట్టి|ദേവകോട്ടൈ
+Khurai	Madhya Pradesh, India	24.044	78.33	51	Q2234625	খুরাই|ખુરાઇ|खुरई|ಖುರೈ|ఖురై
+Zhob	Balochistan, Pakistan	31.341	69.449	51	Q2665223	Fort Sanderman|Fort Sandeman
+Forbesganj	Bihar, India	26.303	87.266	50	Q721265
+Bailundo	Malanje, Angola	-9.575	15.994	50		Vunda
+Focșani	Vrancea, Romania	45.7	27.183	50	Q16898650	Foksány
+Foligno	Umbria, Italy	42.955	12.703	50	Q30025769
+Fontanar	Havana, Cuba	23.024	-82.408	50
+Forest Hills	New York, United States	40.716	-73.85	50	Q1202211	Forest Hill
+Formiga	Minas Gerais, Brazil	-20.464	-45.426	50	Q22045240
+Fort Garry	Manitoba, Canada	49.813	-97.176	50
+Fortechnyi	Kirovohrad, Ukraine	48.499	32.254	50
+Fuling	Chongqing, China	29.71	107.394	50	Q28798480	Fowchou|Fou-ling|Fowling|Fou-ling-hsien|Fou-chou|Fowchow|Fowlinghsien
+Huajing	Shanghai, China	31.122	121.449	50		华泾
+Huixing	Chongqing, China	29.684	106.615	50	Q10925450	回兴|回兴街道
+Mangalagiri	Andhra Pradesh, India	16.431	80.568	50	Q2349939	మంగళగిరి|मंगलगिरि
+Matsue	Shimane, Japan	35.483	133.05	50	Q49295290	マツエ|マツエシ
+Nzagi	Cuanza Norte, Angola	-8.385	15.301	50
+Sodegaura	Chiba, Japan	35.414	140.021	50		袖ケ浦
+Srikalahasti	Andhra Pradesh, India	13.755	79.701	50	Q1772763	ಶ್ರೀಕಾಳಹಸ್ತಿ|ଶ୍ରୀକଳାହସ୍ତୀ|శ్రీకాళహస్తి
+Ulan-Ude	Buryatiya Republic, Russia	51.826	107.6	50	Q6816	Verkhne-Udinsk
+Vedado del Cotorro	Havana, Cuba	23.05	-82.25	50
+Velampalaiyam	Tamil Nadu, India	11.138	77.311	50
+Velbert	North Rhine-Westphalia, Germany	51.335	7.043	50
+Velletri	Lazio, Italy	41.686	12.778	50	Q30031588
+Venice	Veneto, Italy	45.437	12.333	50	Q33723961	Venedig|Venècia|Venise|Venezia|Venetia
+Ventas	Madrid, Spain	40.422	-3.647	50
+Venâncio Aires	Rio Grande do Sul, Brazil	-29.606	-52.192	50	Q22030919	Venancia Ayres|Venancio Ayres
+Verhunskyi	Luhansk, Ukraine	48.586	39.372	50
+Verviers	Wallonia, Belgium	50.589	5.862	50	Q31571899
+Virapandi	Tamil Nadu, India	11.062	77.351	50		Veerapandi
+Virappanchathiram	Tamil Nadu, India	11.353	77.713	50		Veerappanchatiram
+Vélez-Málaga	Andalusia, Spain	36.781	-4.103	50	Q24012567
+Monroe	Louisiana, United States	32.509	-92.119	50	Q947115	Fort Miro
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	দৌন্দ
+Saginaw	Michigan, United States	43.419	-83.951	49	Q719	Fort Saginaw
+Verkhnyaya Salda	Sverdlovsk Oblast, Russia	58.045	60.551	49	Q133045
+El Empalme	Guayas, Ecuador	-1.045	-79.638	49	Q5351224	Velasco Ibarra
+Verrettes	Artibonite, Haiti	19.05	-72.466	49	Q26224553	Vèrèt
+Vengara	Kerala, India	11.051	75.978	49
+Moyale	Marsabit County, Kenya	3.527	39.056	48	Q1009179	Fort Harrington
+Montana	Bulgaria	43.413	23.222	47	Q220121	Velika Kutlovica
+Khemis el Khechna	Boumerdes, Algeria	36.65	3.331	47	Q3142813	Fondouk
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	Fort Clendennin
+Wejherowo	Pomerania, Poland	54.606	18.236	47	Q672949	Veykherovo
+Dondaicha	Maharashtra, India	21.324	74.568	47	Q1264572	দোনদাইচা-ওয়ারওয়াদে
+Manglaur	Uttarakhand, India	29.791	77.878	46	Q2552130	मंगलौर
+Khordha	Odisha, India	20.183	85.616	46	Q2241122	खुर्दा|খুরদা
+Hokota	Ibaraki, Japan	36.15	140.517	46	Q857297	鉾田|鉾田市
+Vercelli	Piedmont, Italy	45.322	8.42	46	Q49280822	Verceil
+Vélingara	Kolda, Senegal	13.15	-14.117	45	Q1014390
+Fouchana	Ben Arous Governorate, Tunisia	36.7	10.168	45	Q3079830
+Ft. Pierce	Florida, United States	27.447	-80.326	44	Q584340	Fort Pierce
+Véroia	Central Macedonia, Greece	40.524	22.202	44	Q201722	Vérroia
+Phumĭ Véal Srê	Takeo, Cambodia	10.981	104.778	44	Q27215867	Véal Srê
+Vera Cruz	Bahia, Brazil	-12.96	-38.609	44
+Murang’a	Kenya	-0.721	37.153	43	Q974323	Fort Hall
+Tarauacá	Acre, Brazil	-8.161	-70.766	43	Q22051308	Foz do Muru
+Fond du Lac	Wisconsin, United States	43.775	-88.439	43	Q985584
+Parasia	Madhya Pradesh, India	22.191	78.759	43	Q1390016	দোঙ্গার পারসিয়া
+Fontem	South-West, Cameroon	5.468	9.882	43	Q9261275
+Njoro	Nakuru County, Kenya	-0.33	35.944	42	Q7042495
+Kikinda	Vojvodina, Serbia	45.83	20.465	42	Q309355	Velika Kikinda
+Wilkes-Barre	Pennsylvania, United States	41.246	-75.881	41	Q745594	Fort Durkee
+Vellakkovil	Tamil Nadu, India	10.946	77.712	40		Vellakoil
+Vernon	British Columbia, Canada	50.267	-119.273	40	Q985671
+Malur	Karnataka, India	13.003	77.938	40	Q775609	મલુર
+Njala	Southern Province, Sierra Leone	8.232	-12.016	40	Q11792572
+Fondi	Lazio, Italy	41.358	13.427	40	Q30025775
+Venray	Limburg, The Netherlands	51.525	5.975	39	Q23015555	Venraai|Venraij
+Ikongo	Fitovinany Region, Madagascar	-21.883	47.433	39	Q1025754	Fort Carhot|Fort-Carnot
+Vetapalem	Andhra Pradesh, India	15.785	80.307	39	Q2563456
+Ventanas	Los Ríos, Ecuador	-1.443	-79.463	38	Q931224
+Malavalli	Karnataka, India	12.386	77.06	38	Q2451117	मलवल्ली|மலவல்லி
+Mango	Savanes, Togo	10.359	0.471	38	Q1392195	N’Zara
+Vettoor	Kerala, India	8.717	76.726	37	Q7923829	Vetchur|Vettūr
+Nakodar	Punjab, India	31.126	75.475	37	Q2546657	نكودر
+Vuyyuru	Andhra Pradesh, India	16.363	80.844	37	Q3418817
+Fort Lee	New Jersey, United States	40.851	-73.97	37	Q1013261
+Mungeli	Chhattisgarh, India	22.066	81.685	36	Q2452734	மூன்ஜெலி
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401	ખુન્તી|खुंटी|খুন্তি
+Vršac	Vojvodina, Serbia	45.117	21.304	36	Q209329	Versecz|Vershice|Versec
+Weituo	Chongqing, China	30.04	106.147	36	Q13685775	Veyte
+Venganoor	Kerala, India	8.396	77.003	36
+Fuman	Gilan Province, Iran	37.224	49.312	36	Q2151629	Fowman|Fowmen
+El Vendrell	Catalonia, Spain	41.217	1.533	36	Q23991945	Vendrell
+Owando	Cuvette, Republic of the Congo	-0.482	15.9	36	Q1201732	Fort Pousset|Fort-Rousset
+Xangongo	Cunene, Angola	-16.744	14.975	35	Q1458892	Forte Roçadas
+Boca do Acre	Amazonas, Brazil	-8.752	-67.398	35	Q22055933	Foz do Acre
+Formigine	Emilia-Romagna, Italy	44.573	10.847	34	Q30025821
+Vedaraniyam	Tamil Nadu, India	10.372	79.851	34	Q2541264	Vedaraniam|Vedaranayam|Vedāranniyam|Vedaranyam
+Vestavia Hills	Alabama, United States	33.449	-86.788	34	Q79695	Vestavia
+Nzega	Southern Province, Rwanda	-2.479	29.556	34	Q49358527
+Vemulawada	Telangana, India	18.465	78.869	34	Q59066208	Vemulavada|Vemalwāda
+Venaria Reale	Piedmont, Italy	45.126	7.631	34	Q30031597	Venaria
+Foster City	California, United States	37.559	-122.271	33	Q988691
+Verkhniy Ufaley	Chelyabinsk, Russia	56.055	60.226	33	Q133033
+Elmont	New York, United States	40.701	-73.713	33	Q3300920	Foster's Meadow
+Foothill Farms	California, United States	38.679	-121.351	33	Q1436505
+Villefranche-sur-Saône	Auvergne-Rhône-Alpes, France	45.99	4.72	33	Q208770	Velafranche
+Oyim	Andijan Region, Uzbekistan	40.82	72.742	33		Ойим
+Ventspils	Latvia	57.395	21.561	33		Ventspilis
+Vengola Kizhakkumbagam	Kerala, India	10.064	76.476	33		Vengola
+Velikiy Ustyug	Vologda Oblast, Russia	60.762	46.314	33	Q111048	Veliki Ustyug|Veliky Ustyug
+Petersburg	Virginia, United States	37.228	-77.402	32	Q511964	Fort Henry
+Châtillon	Île-de-France, France	48.802	2.293	32	Q3078166	Fort Châtillon
+Fonseca	La Guajira Department, Colombia	10.886	-72.849	32	Q23691492
+Danville	Illinois, United States	40.124	-87.63	32	Q577334	Vermilion Court House
+Sibut	Kémo, Central African Republic	5.718	19.074	32	Q1757279	Fort-Sibut
+’Aïn el Bell	Djelfa, Algeria	34.344	3.225	32	Q599887	Fontaine des Chameaux
+Ayabe	Kyoto, Japan	35.3	135.25	32	Q694370	綾部市|綾部
+Nieuw-Vennep	North Holland, The Netherlands	52.264	4.631	32	Q545457	Venneperdorp
+Mchinji	Central Region, Malawi	-13.798	32.88	32	Q1188150	Fort Manning
+Jam	Bushehr, Iran	27.83	52.325	31	Q862336	Velāyat
+Kharagpur	Bihar, India	25.124	86.556	31	Q2120147	খড়গপুর|खडगपूर|ખડગપુર
+Sri Madhopur	Rajasthan, India	27.466	75.597	31	Q967961	শ্রী মাধোপুর|શ્રી માધોપુર|श्री माधोपुर|ಶ್ರೀ ಮಧೋಪುರ್|ଶ୍ରୀ ମାଧୋପୁର|శ్రీ మధోపూర్
+Shrigonda	Maharashtra, India	18.615	74.699	31	Q2566494	শ্রীগোন্দা|શ્રીગોંડા|श्रीगोंदा|ଶ୍ରୀଗୋନ୍ଦା|శ్రీగోండా
+Verbania	Piedmont, Italy	45.921	8.552	31	Q49280821
+Foya Kamara	Lofa County, Liberia	8.36	-10.206	31		Foya Kamala Number 2
+Malakanagiri	Odisha, India	18.364	81.888	31	Q2366445	மல்கான்கிரி|మల్కనగిరి|મલ્કાનગિરિ જિલ્લો|मल्कानगिरि|ಮಲ್ಕನ್ಗಿರಿ|मलकनगिरी
+Mangrulpir	Maharashtra, India	20.314	77.342	31	Q2546668	मंगरुलपीर|मंगरुळपीर|మంగ్రుల్పిర్
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972	দেউলগাঁও রাজ|દેવલગાંવ રાજા|देऊलगाँव राजा
+Făgăraș	Brașov County, Romania	45.85	24.967	31	Q16898141	Fogaras
+Fort Erie	Ontario, Canada	42.9	-78.933	31	Q268103
+Los Gatos	California, United States	37.227	-121.975	31	Q747509	Forbestown|Forbes Mill
+Longsheng	Chongqing, China	29.081	106.816	31	Q13673289	隆盛|隆盛镇
+Vushtrri	Mitrovica, Kosovo	42.823	20.968	31	Q911241	Vuçitërnë|Vučitrn
+Moodubidire	Karnataka, India	13.067	74.995	31	Q1949058	ಮೂಡುಬಿದಿರೆ|மூதபித்ரி
+L’Arbaa Naït Irathen	Tizi Ouzou, Algeria	36.631	4.199	31	Q764741	Fort National
+Vera Cruz	Andaraí, Bahia, Brazil	-12.633	-41.033	31	Q22030934
+Forchheim	Bavaria, Germany	49.718	11.059	30	Q32010194
+Muvattupuzha	Kerala, India	9.98	76.574	30	Q2341743	मूवाट्टुपुषा|മൂവാറ്റുപുഴ|மூவாற்றுப்புழை|மூவாட்டுபுழ
+Vernier	Geneva, Switzerland	46.217	6.085	30	Q22417077
+Velika Gorica	Zagreb County, Croatia	45.712	16.076	30	Q33511516
+Multai	Madhya Pradesh, India	21.775	78.258	30	Q2446460	ಮಲ್ಟೈ
+Marhaura	Bihar, India	25.973	84.868	30	Q2560728	मढ़ौरा
+Bom Jardim	Rio de Janeiro, Brazil	-22.152	-42.419	30		Vergel
+Devarkonda	Telangana, India	16.692	78.921	30	Q1254798	దేవరకొండ|দেবারকোন্ডা|દેવારાકોન્ડા|देवराकोंडा
+Vechta	Lower Saxony, Germany	52.731	8.29	30	Q49278389
+Vertientes	Camagüey, Cuba	21.259	-78.149	30	Q643047
+Fort Cavazos	Texas, United States	31.135	-97.776	30	Q783854	Fort Hood CDP
+Vega Baja	Puerto Rico	18.444	-66.388	29	Q33723906
+Fort Bragg	North Carolina, United States	35.139	-79.006	29	Q991369	Fort Liberty
+Devadurga	Karnataka, India	16.423	76.936	29	Q2558263	দেবদুর্গ|દેવાદુર્ગા|देवदुर्ग|ଦେବଦୂର୍ଗା|దేవదుర్గ
+N'zeto	Zaire, Angola	-7.228	12.87	29	Q55627165
+Gobernador Virasoro	Corrientes, Argentina	-28.05	-56.033	29	Q2100648	Vuelta del Ombú
+Foça	İzmir Province, Turkey	38.67	26.757	29	Q1921294	Foujes|Fouges|Focha|Fokia|Foja|Foilleri
+Formia	Lazio, Italy	41.256	13.609	29	Q30025818
+Mandi	Himachal Pradesh, India	31.712	76.933	28	Q195931	मंडी|મંડી|ಮಂಡಿ|మండీ
+Veendam	Groningen, The Netherlands	53.107	6.879	28	Q14212973
+Devanahalli	Karnataka, India	13.247	77.712	28	Q2087756	দেবানহাল্লি|देवनहल्ली|দেবনহাল্লি|દેવાનાહલ્લી|దేవనహళ్లి
+Vestal	New York, United States	42.085	-76.054	28	Q3709158
+Fountain	Colorado, United States	38.682	-104.701	28	Q1003250
+Wheeling	West Virginia, United States	40.064	-80.721	28	Q838112	Fort Henry|Fort Fincastle
+Forquilhinha	Santa Catarina, Brazil	-28.747	-49.472	27	Q22045319	Forquilinho
+Vettanad	Kerala, India	8.606	76.942	27
+Njombé	Littoral, Cameroon	4.581	9.665	27~	Q7042482	Njombo
+Afzalpur	Karnataka, India	17.2	76.36	27	Q490654	আফজালপুর
+Verden	Lower Saxony, Germany	52.923	9.238	27	Q49278391
+Vepagunta	Andhra Pradesh, India	17.778	83.216	27	Q720888
+Srinivaspur	Karnataka, India	13.339	78.212	27	Q2552087	শ্রীনিবাসপুর|श्रीनिवासपुर|ଶ୍ରୀନିବାସପୁର
+Fontana	Chaco, Argentina	-27.42	-59.037	27	Q923414
+Vera Cruz	Rio Grande do Sul, Brazil	-29.717	-52.503	27
+Veranópolis	Rio Grande do Sul, Brazil	-28.936	-51.549	27	Q22030935
+Ventersdorp	North West, South Africa	-26.314	26.822	26	Q2000158
+Vernon Hills	Illinois, United States	42.219	-87.98	26	Q1973428
+Basi	Ajitgarh, Punjab, India	30.588	76.845	26	Q1191548	ദേര ബാസ്സി
+Fortuna Foothills	Arizona, United States	32.658	-114.412	26	Q1439085
+Matsubase	Kumamoto, Japan	32.65	130.667	26	Q6788021	マツバセ
+Four Corners	Florida, United States	28.333	-81.647	26	Q49350415
+Novo Aripuanã	Amazonas, Brazil	-5.121	-60.38	26	Q22053171	Foz do Aripuanã
+Vernon	Normandy, France	49.093	1.463	26
+Mangaldai	Assam, India	26.442	92.03	26	Q2308247	મંગલદાઇ|मंगलदोई|ಮಂಗಲ್ಡೊಯ್|మంగల్దోయ్
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Verbász
+Forest Hills	Michigan, United States	42.959	-85.49	26	Q2112536
+Formosa do Rio Preto	Bahia, Brazil	-11.048	-45.193	26	Q22045279
+Fokino	Primorye, Russia	42.971	132.41	26	Q197383
+Deori	Madhya Pradesh, India	23.39	79.016	26	Q1649811	দেওরি|देवरी
+Mul	Maharashtra, India	20.07	79.678	25	Q2768880	মূল|मूल|ಮಲ್|మల్
+Veghel	North Brabant, The Netherlands	51.617	5.549	25	Q12557060	Vechel
+Sandusky	Ohio, United States	41.449	-82.708	25	Q608207	Fort Stephenson
+Phumĭ Véal Tônsay	Kampong Speu Province, Cambodia	11.696	104.581	25		Veal Ansal
+Vezirköprü	Samsun, Turkey	41.144	35.455	25	Q2086353	Vezirkoeprue
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181	Ֆիզուլի
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988	ശ്രീരംഗപട്ടണം|শ্রীরঙ্গপত্তন|श्रीरंगपट्ट्नम|ಶ್ರೀರಂಗಪಟ್ಟಣ|श्रीरंगपट्टण|ଶ୍ରୀରଙ୍ଗାପାଟଣା|శ్రీరంగపట్టణం
+Vught	North Brabant, The Netherlands	51.653	5.287	25	Q12013510
+Velur	Tamil Nadu, India	11.108	78.001	25	Q2541007
+Vellalur	Tamil Nadu, India	10.977	77.026	25		Vellalore|Velialur
+Sriperumbudur	Tamil Nadu, India	12.968	79.942	25	Q2547993	ശ്രീപെരുംപുത്തൂർ|শ্রীপেরুম্বুদুর|શ્રીપેરુમબુદુર|श्रीपेरंबदुर|ಶ್ರೀಪೆರುಂಬುದೂರ್|श्रीपेरुम्बुदुर|శ్రీపెరంబదూర్
+Kanowit	Sarawak, Malaysia	2.1	112.15	25	Q333774	Fort Emma
+Fontenay-aux-Roses	Île-de-France, France	48.793	2.293	25	Q3578285	Fontenay
+Fort Dodge	Iowa, United States	42.497	-94.168	25	Q983761
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	Vejibyōr|Vejibyour
+Fontaine	Auvergne-Rhône-Alpes, France	45.193	5.688	25
+Wenceslau Guimarães	Bahia, Brazil	-13.686	-39.478	24		Venceslau Guimarães
+Forest Grove	Oregon, United States	45.52	-123.111	24	Q3448655
+Hucheng	Chongqing, China	30.815	107.542	24	Q13695092	虎城|虎城镇
+Pedra Azul	Minas Gerais, Brazil	-16.005	-41.297	24	Q22035722	Forteleza
+Velenje	Urban Municipality of Velenje, Slovenia	46.357	15.113	24	Q15928
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	દેન્કાનિકોટ્ટાઇ|देंकनिकोट्टई
+Zikhron Ya‘aqov	Haifa, Israel	32.569	34.954	24	Q198399	זיכרון יעקב
+Forquilha	Ceará, Brazil	-3.798	-40.261	24	Q22020239
+Srisailam	Andhra Pradesh, India	16.072	78.868	24	Q2269015	শ্রীশৈলম|श्रीशैल|ಶ್ರೀಶೈಲ|श्री शैल्यम|ଶ୍ରୀଶୈଳମ|శ్రీశైలం
+Ventimiglia	Liguria, Italy	43.79	7.609	24	Q30031609
+Baldwin	New York, United States	40.656	-73.609	24	Q607108	Fox Borough
+Verl	North Rhine-Westphalia, Germany	51.883	8.517	24
+Fountain Hills	Arizona, United States	33.612	-111.717	24	Q31820343
+Virakeralam	Tamil Nadu, India	11.008	76.913	24		Veerakeralam
+Veinticinco de Mayo	Buenos Aires, Argentina	-35.432	-60.172	24	Q2109979
+Narakal	Kerala, India	10.038	76.222	24		Njarackal
+Fougères	Brittany, France	48.352	-1.2	24	Q4043
+Ft. Washington	Maryland, United States	38.707	-77.023	24	Q754010	Fort Washington Estates|Fort Warburton|Fort Washington
+Muluppilagadu	Kerala, India	11.798	75.451	24	Q2568413	મૂળપ્પીલંગદ
+Dalyoni Bolo	Sughd, Tajikistan	39.749	68.996	24	Q5211799	Verkhni Dalyan|Verkhniy Dal’yan|Verkhm Dalyan
+Malpe	Karnataka, India	13.35	74.704	23	Q6744590	मल्पे|ಮಲ್ಪೆ|மல்பே
+Forécariah	Kindia, Guinea	9.431	-13.088	23	Q3077142	Forikaria|Forecaria
+Mandawa	Rajasthan, India	28.055	75.148	23	Q1710558	मंडावा
+Formby	England, United Kingdom	53.558	-3.07	23	Q2569221
+Vengattur	Tamil Nadu, India	13.1	79.932	23
+Niamtougou	Kara, Togo	9.768	1.105	23	Q201342	Njamtūu
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	Fort Dansborg
+Vicksburg	Mississippi, United States	32.353	-90.878	23	Q493787	Fort Nogales|Fort McHenry
+Vel’sk	Arkhangelskaya, Russia	61.069	42.099	23	Q132972
+Vero Beach South	Florida, United States	27.616	-80.413	23	Q2463887
+Loon op Zand	North Brabant, The Netherlands	51.627	5.075	23	Q1019530	Venloen op Zand
+Vertou	Pays de la Loire, France	47.169	-1.473	23	Q328077
+Shahriston	Sughd, Tajikistan	39.774	68.809	23	Q7462245	Verkhne-Dal’yan
+Forst	Brandenburg, Germany	51.735	14.64	23	Q32010766
+Vellur	Kerala, India	8.626	76.831	23		Veiloor
+Vereshchagino	Perm Krai, Russia	58.078	54.656	22	Q132977
+Deogarh	Odisha, India	21.538	84.733	22	Q1193197	દેવગઢ|দেবগড়|देवगढ़|देवगढ|ଦେବଗଡ଼|దేవగఢ్
+Vukovar	Vukovar-Srijem, Croatia	45.352	19.002	22	Q49280831
+Venice	Florida, United States	27.1	-82.454	22	Q57325
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Fol’vark Ivatseviche
+Foggy Bottom	of Columbia, United States	38.899	-77.053	22	Q2019662
+Fo Tan	Sha Tin, Hong Kong	22.398	114.193	22	Q8425382
+Deoli	Rajasthan, India	25.757	75.38	22	Q3299159	देवली
+Vertentes	Pernambuco, Brazil	-7.903	-35.988	22
+Pushun	Chongqing, China	30.472	107.603	22	Q11089933	普顺|普顺镇
+Fort Walton Beach	Florida, United States	30.421	-86.617	22	Q984368
+Verdun	Grand Est, France	49.16	5.383	22	Q154748
+Vélizy-Villacoublay	Île-de-France, France	48.782	2.194	22	Q387447	Vélizy
+Wieluń	Łódź Voivodeship, Poland	51.221	18.57	22	Q101530	Velyun'
+Doda	Jammu and Kashmir, India	33.149	75.547	22	Q1263751	ദോഡ
+Karanpur	Rajasthan, India	29.84	73.455	22	Q2441948	श्री करणपुर
+Mandalgarh	Rajasthan, India	25.194	75.072	22	Q2442085	મંડલગઢ|ಮಂಡಲ್ಘರ್|మండల్ ఘర్
+Fort St. John	British Columbia, Canada	56.25	-120.853	21	Q23021
+Fortín de las Flores	Veracruz, Mexico	18.908	-97	21	Q2652472	Fortín
+Forbach	Grand Est, France	49.188	6.893	21	Q22703
+Mandawar	Uttar Pradesh, India	29.487	78.127	21	Q2441875	મંદાવર|ಮಂದಾವರ್|మందవర్
+Veresegyház	Pest County, Hungary	47.646	19.295	21	Q843039
+Vecsés	Pest County, Hungary	47.407	19.286	21	Q36063
+Verena	Gauteng, South Africa	-25.483	29.028	21
+Follonica	Tuscany, Italy	42.928	10.765	21	Q30025771
+Carrboro	North Carolina, United States	35.91	-79.075	21	Q780330	Venable
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	দেবগড় বাড়িয়া|દેવગઢબારિયા|देवगढ़ बारिया|దేవగడ్ బారియా
+Versmold	North Rhine-Westphalia, Germany	52.04	8.153	21	Q33511654
+Fót	Pest County, Hungary	47.618	19.189	21	Q830652
+Vrakuňa	Bratislava Region, Slovakia	48.138	17.209	21	Q1020906	Verekne
+Velingrad	Pazardzhik, Bulgaria	42.028	23.992	20	Q405114
+Srinagar	Uttarakhand, India	30.222	78.783	20	Q2548709	श्रीनगर|ଶ୍ରୀନଗର|శ్రీనగర్ (ఉత్తరాఖండ్)
+Cumberland	Maryland, United States	39.653	-78.763	20	Q754868	Fort Cumberland
+Foso	Central, Ghana	5.701	-1.287	20	Q4808889
+Dergaon	Assam, India	26.7	93.967	20	Q1189812	देरगाँव|দেড়গাঁও|দেৰগাঁও
+Chitipa	Northern Region, Malawi	-9.702	33.27	20	Q1074915	Fort Hill
+Varadero	Matanzas Province, Cuba	23.157	-81.244	20	Q726751	Veradero
+Fomento	Sancti Spíritus Province, Cuba	22.103	-79.72	20	Q23797072
+Vesoul	Bourgogne-Franche-Comté, France	47.626	6.143	20	Q203309
+Vevey	Vaud, Switzerland	46.463	6.843	20	Q22418860
+General Mosconi	Salta, Argentina	-22.596	-63.811	20	Q2132246	Vespucio
+Vera	Santa Fe, Argentina	-29.46	-60.213	20	Q2540770
+Deoranian	Uttar Pradesh, India	28.63	79.476	20	Q1190738	देवरानियाँ
+Vulcan	Hunedoara County, Romania	45.383	23.267	20	Q16898311
+Verukulambu	Tamil Nadu, India	8.295	77.294	20		Verkilambi
+Fontainebleau	Île-de-France, France	48.409	2.702	20
+Vadakku Viravanallur	Tamil Nadu, India	8.698	77.519	20	Q2541311	Veeravanallur
+Forest Lake	Minnesota, United States	45.279	-92.985	20	Q1978857
+Wenceslau Braz	Paraná, Brazil	-23.874	-49.803	19	Q22030920	Vencesleu-Brás|Venceslau Braz
+Forest Park	Georgia, United States	33.622	-84.369	19	Q3261685	Forest Station|Forrest Park
+Vélez	Santander Department, Colombia	6.013	-73.674	19	Q23680707
+Velika Kladuša	Federation of B&H, Bosnia and Herzegovina	45.185	15.806	19	Q994287
+Deoli	Maharashtra, India	20.649	78.48	19	Q2429122	দেওলি|દેવલી|देवली
+Devadanapatti	Tamil Nadu, India	10.147	77.644	19	Q1260462	देवदानपट्टी|ദേവദാനപട്ടി
+Vendôme	Centre-Val de Loire, France	47.793	1.066	19	Q214575
+Manchar	Maharashtra, India	19.004	73.943	19	Q1320215	मंचर
+Mallasamudram	Tamil Nadu, India	11.493	78.031	19	Q745078	मल्लसमुद्रम|மல்லசமுத்திரம்
+Fossano	Piedmont, Italy	44.551	7.719	19	Q30025847
+Srirampur	West Bengal, India	22.948	88.02	19	Q2735433	শ্রীরামপুর|श्रीरामपुर
+Forest Park	Ohio, United States	39.29	-84.504	19	Q2233899
+Vence	Provence-Alpes-Côte d'Azur, France	43.723	7.112	19	Q192368	Vença
+Vellmar	Hesse, Germany	51.358	9.48	19
+Deshnoke	Rajasthan, India	27.798	73.343	18	Q1190784	देशणोक|দেশনোকে
+Forney	Texas, United States	32.748	-96.472	18	Q979126
+Formoso do Araguaia	Tocantins, Brazil	-11.797	-49.529	18	Q1801246	Formoso
+Fort Gloster	West Bengal, India	22.504	88.183	18	Q26789993
+Mori	Shizuoka, Japan	34.833	137.933	18	Q1345571	森町
+Oytograk	Xinjiang, China	36.833	81.933	18	Q10942482	Ойтоғрақ
+Fond Parisien	Ouest, Haiti	18.505	-71.981	18	Q3075771
+Vengikkal	Tamil Nadu, India	12.264	79.067	18
+Vettaikkaranpudur	Tamil Nadu, India	10.562	76.913	18	Q2715968	Vettakkāranpudūr|Vettagaranpudur|Vettaikaranpudur
+Veruela	Caraga, Philippines	8.073	125.956	18	Q627349
+Amsterdam	New York, United States	42.939	-74.188	18	Q478456	Veddersburg|Vedder's Mills|Veedersburgh
+Formosa da Serra Negra	Maranhão, Brazil	-6.445	-46.189	18
+Tiffin	Ohio, United States	41.114	-83.178	18	Q990934	Fort Ball
+Velp	Gelderland, The Netherlands	51.995	5.974	18	Q2375289
+Devgarh	Rajasthan, India	25.525	73.908	18	Q1007981	দেবগড়|દેવગઢ|देवगढ|దేవగర్
+Depalpur	Madhya Pradesh, India	22.851	75.542	17	Q2446961	দেপালপুর|દેપાલપુર|देपालपुर
+Mundwa	Rajasthan, India	27.063	73.823	17	Q2544352	मूंडवा
+Jianshan	Chongqing, China	31.434	108.895	17	Q11038173	尖山|尖山镇
+Fos-sur-Mer	Provence-Alpes-Côte d'Azur, France	43.438	4.945	17	Q455657	Fos
+Fomboni	Mohéli, Comoros	-12.288	43.743	17	Q1002823
+Fornacelle	Tuscany, Italy	43.924	11.035	17	Q18491340
+Mulki	Karnataka, India	13.091	74.794	17	Q2558126	ಮೂಲ್ಕಿ
+Venturosa	Pernambuco, Brazil	-8.575	-36.874	17
+Fada	Ennedi-Ouest, Chad	17.192	21.581	17	Q985562	Fort de Fada
+Foley	Alabama, United States	30.407	-87.684	17	Q79265
+Nehram	Nakhchivan, Azerbaijan	39.116	45.462	17	Q4620212	Նեհրամ
+Sitangkai	Autonomous Region in Muslim Mindanao, Philippines	4.661	119.396	17	Q155334	Venice of the Philippines
+Veracruz	Panamá Oeste Province, Panama	8.893	-79.623	17~	Q33511607
+Manjhanpur	Uttar Pradesh, India	25.53	81.376	17	Q2333431	मंझनपुर|ಮಂಜ್ಹಾನ್ಪುರ್|मंझनपूर|మంఝన్‌పూర్
+Oshmyany	Grodnenskaya, Belarus	54.418	25.937	17	Q722836	Ошмяны
+Verneuil-sur-Seine	Île-de-France, France	48.974	1.965	17	Q642326	Verneuil
+Verrières-le-Buisson	Île-de-France, France	48.746	2.268	17	Q747799	Verrières
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108	Fort Miamis|Fort Defiance|Fort Winchester
+Bousso	Chari-Baguirmi, Chad	10.485	16.711	17	Q658168	Fort Bretonnet
+Ushibukamachi	Kumamoto, Japan	32.201	130.022	17	Q1044026	ウシブカマチ
+Virnur	Tamil Nadu, India	11.844	77.847	17		Veerakkalpudur
+Malihabad	Uttar Pradesh, India	26.922	80.711	17	Q2543287	મલીહાબાદ|ಮಲಿಹಾಬಾದ್|மலிகாபட்|మలిహబాద్|मलीहाबाद
+Fortim	Ceará, Brazil	-4.452	-37.797	17		Fortinho
+Venezuela	Ciego de Ávila Province, Cuba	21.738	-78.793	17~	Q108691848
+Sevierville	Tennessee, United States	35.868	-83.562	16	Q2168431	Forks of Little Pigeon
+Fort Thomas	Kentucky, United States	39.075	-84.447	16	Q1998331
+Forssa	Kanta-Häme, Finland	60.815	23.621	16	Q64833815
+Matsushima	Miyagi, Japan	38.374	141.061	16	Q1349082	マツシマ
+Vero Beach	Florida, United States	27.639	-80.397	16	Q969026
+Khada	Uttar Pradesh, India	27.183	83.883	16	Q2120506	खड्डा
+Nzianouan	Lagunes, Ivory Coast	6.012	-4.821	16	Q1316489	Nzianoa
+Fontenay-le-Comte	Pays de la Loire, France	46.467	-0.806	16	Q213497
+Calhoun	Georgia, United States	34.503	-84.951	16	Q1022996	Fork Ferry
+Uherský Brod	Zlín, Czechia	49.025	17.647	16	Q664895	Vehersky Brod
+Vechelde	Lower Saxony, Germany	52.26	10.365	16	Q15930367
+Fonte Boa	Amazonas, Brazil	-2.514	-66.092	16	Q22060378
+Fort Hunt	Virginia, United States	38.733	-77.058	16	Q1374820
+Venilale	Baucau, Timor Leste	-8.643	126.378	16	Q49369955
+Vellakkinar	Tamil Nadu, India	11.074	76.957	16
+Forio	Campania, Italy	40.738	13.86	16	Q30025812
+Four Corners	Oregon, United States	44.928	-122.984	16	Q2693493
+Akjoujt	Inchiri, Mauritania	19.742	-14.385	16	Q419544	Fort Repoux
+Srivaikuntam	Tamil Nadu, India	8.629	77.913	16	Q2715777	শ্রীভাইকুন্তাম|શ્રીવૈવૈકુંતમ|ಶ್ರೀವೈಕುಂಠಮ್|శ్రీ వైకుంఠం
+Vermoim	Porto, Portugal	41.243	-8.607	16
+Fort William	Scotland, United Kingdom	56.816	-5.112	16	Q848909
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625	খুলদাবাদ|ખુલ્દાબાદ|खुलदाबाद|ಖುಲ್ದಾಬಾದ್|खुलताबाद|ਖੁਲਦਾਬਾਦ
+Khusropur	Bihar, India	25.482	85.385	16	Q26159875	খুসরোপুর|ਖੁਸਰੋਪੁਰ
+Venëv	Tula Oblast, Russia	54.351	38.263	16	Q132974	Venyov
+Manthani	Telangana, India	18.651	79.665	16	Q6752062	મંથાની|ಮಂಥನಿ|మంథని
+Khutar	Uttar Pradesh, India	28.203	80.27	16	Q2237055	खुटार
+Fortuna	Maranhão, Brazil	-5.733	-44.158	16	Q22020264
+Fouriesburg	Free State, South Africa	-28.62	28.21	16	Q3643680
+Venceremos	Querétaro, Mexico	20.551	-100.398	16	Q20246893
+Vettavalam	Tamil Nadu, India	12.108	79.245	16	Q2540924
+Venustiano Carranza	Chiapas, Mexico	16.339	-92.563	15	Q27767560
+Mastic	New York, United States	40.802	-72.841	15	Q3462195	Forge
+Verkhnodniprovsk	Dnipropetrovsk, Ukraine	48.656	34.326	15	Q639428	Verkhniodniprovsk
+Fortress Hill	Eastern, Hong Kong	22.289	114.194	15	Q5472724
+Great Falls	Virginia, United States	38.998	-77.288	15	Q972543	Forestville
+Jamestown	North Dakota, United States	46.911	-98.708	15	Q1052658	Fort Seward|Fort Cross
+Heusy	Wallonia, Belgium	50.575	5.866	15	Q2230185	Verviers (Heusy)
+Velserbroek	North Holland, The Netherlands	52.433	4.662	15	Q2187546
+Dickson	Tennessee, United States	36.077	-87.388	15	Q2354539	Forty-Two
+Velsen-Noord	North Holland, The Netherlands	52.472	4.647	15	Q2229853	Velseroord|Velzeroord
+Veys	Khuzestan, Iran	31.486	48.875	15	Q888856
+Shrivardhan	Raigarh, Maharashtra, India	18.046	73.016	15	Q2566453	শ্রীবর্ধন|श्रीवर्धन
+Mulanur	Tamil Nadu, India	10.794	77.712	15	Q2541013	மூலனூர்
+Fords	New Jersey, United States	40.529	-74.316	15	Q1086141
+Oymak	Xinjiang, China	47.878	86.99	15	Q14162148	Оймақ
+Natchez	Mississippi, United States	31.56	-91.403	15	Q944044	Fort Panmure|Fort Rosalie
+Khariar	Odisha, India	20.288	82.761	15	Q2120387	ଖଡ଼ିଆଳ|खड़ियार
+Fort Leonard Wood	Missouri, United States	37.706	-92.157	15	Q964399
+Cēsis	Cēsis Municipality, Latvia	57.312	25.275	15	Q107582	Venden
+Khargapur	Madhya Pradesh, India	24.823	79.144	15	Q2120489	খড়গপুর
+Vennandur	Tamil Nadu, India	11.515	78.091	15		Vennanthur
+Dewa	Uttar Pradesh, India	27.036	81.167	14	Q1253622	देवा
+Srimushnam	Tamil Nadu, India	11.401	79.404	14	Q2716515	श्रीमुश्नम
+Vengavasal	Tamil Nadu, India	12.899	80.169	14	Q26792893
+Malkapur	Kolhapur, Maharashtra, India	16.92	73.935	13	Q2647760	मलकापुर
+Veillyachi	Tamil Nadu, India	8.152	77.337	13		Vellimalai
+Birbhaddar	Uttarakhand, India	30.071	78.282	13	Q2552151	Veerbhadra
+Mundi	Madhya Pradesh, India	22.067	76.493	13	Q2552231	मूँदी
+Temanur	Tamil Nadu, India	8.333	77.252	13		Vellamcode
+Devrukh	Maharashtra, India	17.067	73.615	13	Q5267962	देवरुख
+Khudaganj	Uttar Pradesh, India	28.146	79.715	13	Q2234182	खुदागंज
+Vengurla	Maharashtra, India	15.861	73.632	12	Q2445434
+Vedasandur	Tamil Nadu, India	10.531	77.95	12	Q2541116
+Mandleshwar	Madhya Pradesh, India	22.176	75.66	12	Q2326728	मंडलेश्वर
+Kharar	West Bengal, India	22.722	87.678	12	Q2341768	খড়ার|खड़ार
+Delwada	Gujarat, India	20.775	71.046	12	Q16999192	દેલવાડા (તા. ઉના)
+Vedappatti	Tamil Nadu, India	10.999	76.896	12
+Veeraganur	Tamil Nadu, India	11.477	78.735	12	Q2541177
+Veluthur	Kerala, India	10.54	76.224	12
+Devipattinam	Tamil Nadu, India	9.478	78.896	12	Q2679071	દેવીપટ્ટિનામ|देवीपट्टिनम
+Velloorkunnam	Kerala, India	10.005	76.547	12
+Mangalam	Sivaganga, Tamil Nadu, India	9.765	78.64	11	Q2625490	મંગલમ
+Venkidanga	Kerala, India	10.519	76.086	11		Venkitangu
+Velankanni	Tamil Nadu, India	10.683	79.833	11	Q1510885	Velangann|Velānganni
+Vubatalai	Tamil Nadu, India	11.36	76.765	11
+Khujner	Madhya Pradesh, India	23.786	76.618	11	Q2235923	খুঞ্জের|खुजनेर
+Mallur	Tamil Nadu, India	11.544	78.141	11	Q2725565	मल्लूर|மல்லூர்|മല്ലൂർ
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594	ദൗലത്താബാദ്|দৌলতাবাদ
+Devikapuram	Tamil Nadu, India	12.498	79.253	9.8	Q5267053	देविकापुरम
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	श्रीकोलायत जी
+Mudgere	Karnataka, India	13.134	75.642	9.7	Q2552562	মূড়িগেরে|ಮೂಡಿಗೆರೆ|மூடிகேரே
+Debipur	West Bengal, India	24.25	88.618	9.6	Q26791191	দেবীপুর
+Venkatachalapuram	Tamil Nadu, India	9.375	77.91	9.5
+Vegarai	Tamil Nadu, India	11.09	77.968	9.3		Venkarai
+Mandasa	Andhra Pradesh, India	18.868	84.463	9.3	Q3428070	మందస|మందస మండలం
+Kavundanpalaiyam	Tamil Nadu, India	11.162	77.262	9.2		Velayudampalayam
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	దేదియపద తాలుకా
+Manjeshwar	Kerala, India	12.713	74.889	8.9	Q720793	मंजेश्वर|ಮಂಜೇಶ್ವರ|మంజేశ్వర్
+Vanmenad	Kerala, India	10.557	76.062	8.4		Venmanad
+Malhargarh	Madhya Pradesh, India	24.283	74.99	8.3	Q2548648	மல்ஹார்கர்ஹ்|మల్హర్ ఘర్|মলহারগড়|મલહારગઢ|मल्हारगढ़|ಮಲ್ಲಾರ್ಘಡ್
+Velappakkam	Tamil Nadu, India	12.853	79.296	8.2
+Vellookkara	Kerala, India	10.323	76.216	8.1
+Vehicle Factory Area Jabalpur	Madhya Pradesh, India	23.227	79.977	8.1
+Musafirkhana	Uttar Pradesh, India	26.378	81.796	8.1	Q2542407	మూసఫీర్ ఖానా
+Veppathur	Tamil Nadu, India	11.016	79.442	7.9	Q2540969
+Vellavadanparappu	Tamil Nadu, India	11.185	77.842	7.6		Vellottamparappu
+Daulatpur	West Bengal, India	25.326	88.33	7.6	Q26791187	দৌলতপুর
+Malaudh	Punjab, India	30.633	75.936	7.6	Q6741411	मलौद|ਮਲੌਦ
+Vengambur	Tamil Nadu, India	11.105	77.878	7.4		Vengampudur
+Venkatapuram	Tamil Nadu, India	12.534	78.202	7.4
+Vembadithalam	Tamil Nadu, India	11.567	78.011	7.3
+Venkatapura	Karnataka, India	14.032	74.533	6.9
+Veparala	Andhra Pradesh, India	14.857	78.348	6.7
+Verna	Goa, India	15.355	73.925	6.6	Q6273207
+Shravanabelagola	Karnataka, India	12.857	76.489	6.5	Q1026193	ശ്രാവണബെലഗോള|শ্রবণবেলগোলা|શ્રવણબેલગોડા|श्रवणबेलगोला|ಶ್ರವಣಬೆಳಗೊಳ|श्रवणबेळगोळ|ଶ୍ରବଣବେଲଗୋଳା|శ్రావణబెళగొళ
+Vellanikkara	Kerala, India	10.547	76.258	6.2
+Dehu	Maharashtra, India	18.719	73.766	6.1	Q1192430	देहू|দেহু
+Forest Village Lakhipathar	Assam, India	27.453	95.581	6.1
+Vellanur	Tamil Nadu, India	13.158	80.106	6.1	Q7919141
+Virapandiyanpattanam	Tamil Nadu, India	8.519	78.118	6.0		Veerapandianpattinam Town
+Venginissery	Kerala, India	10.468	76.201	5.5
+Vellakkalpatty	Tamil Nadu, India	11.703	78.103	5.5
+Desur	Tamil Nadu, India	12.437	79.481	5.3	Q1190753	देसुर|ദേശൂർ
+Vellarivalli	Tamil Nadu, India	11.267	77.455	5.1

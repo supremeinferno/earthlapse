@@ -106,7 +106,7 @@ async function findPlace(order) {
   if (point) {
     const center = [Number(point[1]), Number(point[2])];
     if (Math.abs(center[0]) > 90 || Math.abs(center[1]) > 180) throw new Problem("That point is off the map. Latitude comes first, then longitude, for example 18.99, 73.07.");
-    return { title: order.title || center.join(", "), matched: null, center, side: asked || 6000, notes: [], wiki: order.wiki || null };
+    return { title: order.title || center.join(", "), matched: null, region: order.region || null, center, side: asked || 6000, notes: [], wiki: order.wiki || null };
   }
 
   const top = best(await lookUp(typed));
@@ -479,7 +479,7 @@ async function make(order) {
   const side = place.side = Math.round(place.side / 100) * 100;
   const box = squareAround(center, side);
   if (box[0] < -180 || box[2] > 180) throw new Problem("That place is right on the date line, where the satellite's map ends. Try a point a little to the east or west of it.");
-  const known = { id: `search-${order.private ? "my-location" : center.join(",")}`, searched: true, title: place.title, matched: place.matched, center };
+  const known = { id: `search-${order.private ? "my-location" : center.join(",")}`, searched: true, title: place.title, matched: place.matched, region: place.region || null, center };
   postMessage({ found: known });
   sendGround(center).catch(() => { /* then the globe is just less sharp there */ });
   const wikipedia = article(place.wiki);

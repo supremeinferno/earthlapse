@@ -1,0 +1,221 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	UEruemqi
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	ಭೂಪಾಲ್|ভূপাল
+Makkah	Mecca Region, Saudi Arabia	21.427	39.826	1579	Q5806	مكة|مكة المكرمة
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	ਕੁਆਲਾ ਲੁੰਪੁਰ
+Nizhniy Novgorod	Nizhny Novgorod Oblast, Russia	56.329	44.002	1259	Q891	Нижний Новгород
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Хусан
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Յերեվան
+Ufa	Bashkortostan Republic, Russia	54.743	55.968	1121	Q911	Ĕпхӳ
+Gwalior	Madhya Pradesh, India	26.23	78.173	1054	Q158467	குவாலியர்
+Guwahati	Assam, India	26.184	91.746	962	Q199605	குவஹாத்தி|குவகாத்தி
+Gurugram	Haryana, India	28.46	77.026	887	Q238508	குர்காவுன்
+Muscat	Oman	23.584	58.408	797	Q3826	مسقط|مسقط، عمان
+Shaoyang	Hunan, China	27.238	111.462	753	Q194531	邵陽
+Guntur	Andhra Pradesh, India	16.3	80.457	670	Q3120966	குண்டூர்
+Comilla	Chittagong, Bangladesh	23.462	91.185	635	Q1006296	কুমিল্লা
+Ümraniye	Istanbul, Turkey	41.016	29.125	573	Q334924	UEmraniye
+Meknes	Fes-Meknes, Morocco	33.894	-5.547	568	Q178663	مكناس
+Kuantan	Pahang, Malaysia	3.808	103.326	548	Q817578	குவாந்தான்|ਕੁਆਂਤਾਨ
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	குல்பர்கா
+Üsküdar	Istanbul, Turkey	41.023	29.014	524	Q326339	UEskuedar
+Mykolayiv	Mykolaiv, Ukraine	46.976	31.993	470	Q41572	Николаев
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	કુર્નૂલ|कुर्नुल|କୁର୍ନୂଲ|कुरनूल|ਕੁਰਨੂਲ
+Juba	Central Equatoria, South Sudan	4.852	31.582	450	Q1947	Uula
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	ਕੁਆਲਾ ਤੇਰੇਂਗਾਨੂ
+Kuching	Sarawak, Malaysia	1.55	110.333	403	Q220445	ਕੁਚਿੰਗ
+Nizhny Tagil	Sverdlovsk Oblast, Russia	57.919	59.965	381	Q98967	Нижний Тагил
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	కడప|ಕಡಪ|કડપ્પા|कड़प्पा|कडप्पा|କଡପ୍ପା
+Kukatpally	Telangana, India	17.485	78.414	342	Q2237435	ಕುಕ್ಕಟಪಲ್ಲಿ|কুকটপল্লি|குக்கட்பள்ளி|कुकटपल्ली
+Kulti	West Bengal, India	23.732	86.844	305	Q256409	কুলটি|कुलटि
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	白銀市
+Jimma	Oromiya, Ethiopia	7.673	36.834	251	Q385341	ጅማ
+Niš	Central Serbia, Serbia	43.325	21.903	250	Q129259	Ниш
+Mzuzu	Northern Region, Malawi	-11.466	34.021	250	Q502216
+Nizhnevartovsk	Khanty-Mansia, Russia	60.934	76.553	245	Q172637	Нижневартовск
+Nizhnekamsk	Tatarstan Republic, Russia	55.638	51.815	234	Q172657	Нижнекамск
+Kasukabe	Saitama, Japan	35.983	139.75	230	Q376023	粕壁
+Quthbullapur	Telangana, India	17.501	78.458	226	Q2562718	కుత్బుల్లాపూర్‌
+Duyun	Guizhou, China	26.267	107.517	199	Q1207027	都匀
+Kumarapalayam	Tamil Nadu, India	11.445	77.711	195	Q2236175	குமாரபாளையம்
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Худжанд|Хужант|Хуҷанд|Хӯҷвнд
+Guna	Madhya Pradesh, India	24.647	77.311	181	Q2038816	குனா
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	કડલૂર|कडलूर|कडलूरु|કડ્ડલોર|ಕಡಲೂರು|కడలూర్
+Kumbakonam	Tamil Nadu, India	10.962	79.391	167	Q913399	கும்பகோணம்|कुंभकोणम|കുംഭകോണം|కుంభకోణం|কুম্ভকোণম|કુમ્બકોનમ|ಕುಂಭಕೋಣಂ
+Mostaganem	Algeria	35.931	0.089	163	Q849524	مستغانم
+Ueda	Nagano, Japan	36.403	138.282	157	Q844852
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	भूज|ভূজ
+Jeongeup	Jeollabuk-do, South Korea	35.6	126.917	140	Q42141	井邑市
+Umeå	Västerbotten, Sweden	63.828	20.26	130	Q25579	Uumaja
+Pakokku	Magway, Myanmar	21.335	95.084	127	Q1360275	ပခုက္ကူမြို့
+Guntakal	Andhra Pradesh, India	15.171	77.362	126	Q586397	குண்டக்கல்
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	ᱥᱟᱣᱟᱭ ᱢᱟᱫᱷᱚᱯᱩᱨ
+Gudivada	Andhra Pradesh, India	16.435	80.996	118	Q2350125	குடிவாடா
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270	صحار
+Khurja	Uttar Pradesh, India	28.254	77.855	106	Q2235607	குர்ஜா நகரம்
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Никополь|Никопіль
+Masjed Soleyman	Khuzestan, Iran	31.936	49.304	100	Q643172	مسجد سلیمان|مسجدسلیمان
+Gudiyatham	Tamil Nadu, India	12.946	78.874	94	Q1707438	குடியாத்தம்
+Bhandara	Maharashtra, India	21.168	79.649	92	Q759212	भंडारा|ભંડારા|ಭಂಡಾರ|భండారా
+Kunjah	Punjab, Pakistan	32.53	73.975	91	Q6444811	ਕੁੰਜਾਹ
+Kadayanallur	Tamil Nadu, India	9.073	77.342	90	Q2445990	कडैयनल्लूर
+Msaken	Sousse Governorate, Tunisia	35.729	10.581	90	Q1014928	مساكن
+Kadi	Gujarat, India	23.299	72.334	81	Q2726621	કડી|कडी|ಕಡಿ|କଡ଼ି|కడీ
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	କୁଚ୍ ବେହାର୍|குச் பெஹார்
+Gurdaspur	Punjab, India	32.039	75.403	78	Q1707629	குர்தாஸ்பூர்
+Ünye	Ordu, Turkey	41.14	37.289	78	Q334985	UEnye
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Енакиево
+Gudur	Andhra Pradesh, India	14.151	79.852	75	Q1708134	குதூர்
+Xianshuigu	Tianjin, China	38.985	117.383	74	Q10921783	津南|津南区
+Satpayev	Ulytau Region, Kazakhstan	47.904	67.541	70	Q1020484	Никольский
+Kunnamkulam	Kerala, India	10.647	76.067	64	Q2234522	কুন্নামকুলম|കുന്നംകുളം|କୁନ୍ନାମକୁଲାମ|குன்னங்குளம்|কুন্নমকুলাম|कुन्नमकुलम|ಕುನ್ನಂಕುಳಂ
+Kuchaman City	Rajasthan, India	27.147	74.857	62	Q2241376	কুচমান সিটি|कुचामन|குசாமான்
+Yongning	Guangxi, China	22.761	108.484	62	Q7259786	邕宁
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	ਵ੍ਰਿੰਦਾਵਨ|వ్రిందావన్
+Masaurhi Buzurg	Bihar, India	25.354	85.032	60	Q2453418	مسوڑھی
+Nikšić	Opština Nikšić, Montenegro	42.773	18.944	58	Q200733	Никшић
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821	কুন্ডুকুর
+Enerhodar	Zaporizhzhia, Ukraine	47.49	34.662	53	Q760617	Енергодар
+Gumla	Jharkhand, India	23.043	84.544	51	Q1708042	கும்லா
+Msalatah	Al Marqab, Libya	32.583	14.036	50		مسلاتة
+Natori-shi	Miyagi, Japan	38.167	140.883	50	Q642018	名取
+Nikol’skoye	Moscow, Russia	55.683	37.483	50	Q20644718	Никольское
+Nyvky	Kyiv City, Ukraine	50.465	30.406	50		Нивки
+Nyzhnodniprovsk	Dnipropetrovsk, Ukraine	48.475	35.117	50		Нижнеднепровск|Нижньодніпровськ-Вузол|Нижньодніпровськ
+Qingyang	Shandong, China	37.496	121.258	50	Q14759586	清洋|清洋街道
+Thodupuzha	Kerala, India	9.894	76.722	50	Q2568281	থোদুপুয্হ
+Ueno-ebisumachi	Mie, Japan	34.759	136.131	50	Q49369637	Ueno
+Xihe	Hubei, China	31.686	113.466	50	Q11152148	淅河|淅河镇
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702	中枢
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016	ঝজ্জর|झज्जर|ઝજર|ఝజ్జర్
+Mtsensk	Oryol oblast, Russia	53.279	36.58	48	Q162698	Mzensk
+Kunnamangalam	Kerala, India	11.305	75.878	47	Q6444914	കുന്ദമംഗലം|कुन्नमंगलम|குந்தமங்கலம்|ಕುನ್ನಮಂಗಲಂ
+Maku	Bushehr, Iran	27.849	52.423	47		مكو
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634	કુર્સેઓંગ|कुर्सियांग|ಕುರ್ಸೊಂಗ್|ਕੁਰਸਿਆਂਗ|குருஷேவ்ங்|కుర్సియాంగ్
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	থৌবাল
+Coonoor	Tamil Nadu, India	11.35	76.794	45	Q278964	કુન્નુર|कुन्नूर|കുന്നൂർ|குன்னூர்
+Laisu	Chongqing, China	29.266	105.778	41	Q11100001	来苏|来苏镇
+Bhalki	Karnataka, India	18.043	77.206	40	Q760166	భల్కి
+Massakory	Hadjer-Lamis, Chad	12.998	15.732	40	Q2498357	مسكوري
+Vyara	Gujarat, India	21.111	73.394	40	Q1964842	વ્યારા|व्यारा|ವ್ಯಾರ|వ్యారా
+Kurinjipadi	Tamil Nadu, India	11.55	79.591	40	Q2242726	कुरिंजिपाड़ी|குறிஞ்சிப்பாடி|കുറിഞ്ഞിപ്പാടി
+Baishikante	Xinjiang, China	38.46	77.479	39		白什坎特
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016	குஹாசி
+Nizhneudinsk	Irkutsk Oblast, Russia	54.907	99.034	39	Q172671	Нижнеудинск
+Kumhari	Chhattisgarh, India	21.267	81.517	38	Q2234421	কুমহারি|कुम्हारी
+Kumta	Karnataka, India	14.429	74.419	37	Q2238911	কুমতা|ಕುಮಟಾ|কুমুটা|કુમ્તા|कुमटा|कुमठा|கும்டா|కుమ్తా
+Khunti	Jharkhand, India	23.076	85.278	36	Q614401	ಕುಂತಿ|కుంతి
+Şaḩneh	Kermanshah Province, Iran	34.481	47.691	36	Q889731	صحنه
+Uelzen	Lower Saxony, Germany	52.964	10.567	35	Q32751803
+Kunigal	Karnataka, India	13.023	77.025	34	Q255432	कुणिगल|কুণিগল|ಕುಣಿಗಲ್|குனிகள்|કુનિગલ|కునిగల్
+Kadur	Karnataka, India	13.553	76.012	34	Q2340166	కడూరు|कडूर|ಕಡೂರು
+Asakuchi	Okayama, Japan	34.535	133.603	33		浅口
+Uekimachi-mono	Kumamoto, Japan	32.9	130.689	32	Q857843	Ueki
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161	Uelenciti
+Kurali	Punjab, India	30.834	76.577	31	Q2237445	কুরিলি|कुराली|ਕੁਰਾਲੀ|குரளி
+Sahnaya	Rif-dimashq, Syria	33.425	36.226	31	Q7399701	صحنايا
+Kundapura	Karnataka, India	13.631	74.69	30	Q721359	കുന്ദാപുര|কুন্দপুরা|કુંડાપુરા|कुंदापुर|ಕುಂದಾಪುರ|कुंदापूर|குந்தாபுரா|కుందాపుర
+Chichaoua	Marrakesh-Safi, Morocco	31.544	-8.763	30	Q2218997	Mzala Chichaoua
+Musiri	Tamil Nadu, India	10.953	78.444	30	Q2554808	مسیری
+Paung	Mon, Myanmar	16.618	97.459	29	Q7155434	ပေါင်မြို့
+Mzimba	Northern Region, Malawi	-11.9	33.6	29	Q1666876
+Kumbalam	Kerala, India	9.906	76.311	29	Q6443705	கும்பளம்|കുമ്പളം
+Gunupur	Odisha, India	19.08	83.809	29	Q1707762	குநுபுர்
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	ꯅꯣꯡꯁ꯭ꯇꯣꯏꯟ
+Kurunegala	North Western Province, Sri Lanka	7.484	80.368	29	Q776887	குருணாகல்
+Khust	Zakarpattia, Ukraine	48.172	23.298	28	Q146469	Хуст
+Massaguet	Hadjer-Lamis, Chad	12.476	15.436	28	Q1907375	مساقط
+Kukshi	Madhya Pradesh, India	22.207	74.758	28	Q2241499	কুকসি|કુક્ષી|कुक्षी|ಕುಕ್ಸಿ|குக்க்ஷி|కుక్షి
+Gundlupet	Karnataka, India	11.81	76.69	28	Q1708600	குண்டலுபேட்
+Kulittalai	Tamil Nadu, India	10.935	78.413	28	Q2243995	कुलितलई|குளித்தலை|കുലിഠലൈ
+Afzalgarh	Uttar Pradesh, India	29.394	78.674	28	Q490688	अफज़लगढ़|అఫ్జల్గఢ్
+Gulabpura	Rajasthan, India	25.904	74.66	27	Q1709684	குலாப்புரா
+Kundarkhi	Uttar Pradesh, India	28.683	78.786	27	Q2236973	कुन्दरकी
+Nikolayevsk-on-Amur	Khabarovsk, Russia	53.147	140.723	27	Q173037	Николаевск-на-Амуре
+Afzalpur	Karnataka, India	17.2	76.36	27	Q490654	અફઝલપુર|अफ़ज़लपुर|ಅಫಜಲ್ಪುರ|ଅଫଜଲପୁର|అఫ్జల్ పూర్
+Kudligi	Karnataka, India	14.905	76.385	27	Q794818	കുഡ്ലിഗി|কুড়লিগি|કુડલિગી|குடலிஜி|कुडलिगी
+Mussoorie	Uttarakhand, India	30.455	78.071	26	Q668395	مسوری، اتراکھنڈ
+Kuttippuram	Kerala, India	10.842	76.031	26	Q6448601	കുറ്റിപ്പുറം|कुट्टिप्पुरम|ಕುಟ್ಟಿಪ್ಪುರಂ|குற்றிப்புறம்|কুট্টিপুরম
+Übach-Palenberg	North Rhine-Westphalia, Germany	50.918	6.123	26	Q204966	UEbach-Palenberg
+Kuttampuzha	Kerala, India	10.15	76.735	25	Q6448567	കുട്ടമ്പുഴ
+Bhander	Madhya Pradesh, India	25.736	78.746	25	Q759166	భందేర్
+Kunda	Uttar Pradesh, India	25.717	81.514	25	Q2413194	कुंडा|কুন্ডা|ಕುಂಡ|குண்டா|કુન્ડા|కుందా
+Kushtagi	Karnataka, India	15.756	76.191	25	Q2230846	কুষ্টাগি|કુશ્તાગી|कुष्टगी|ಕುಷ್ಟಗಿ|குஷ்டாகி|కుస్టగి
+Nikol'sk	Penza Oblast, Russia	53.719	46.071	24	Q173064	Никольск
+Nizhniy Lomov	Penza Oblast, Russia	53.53	43.677	24	Q172696	Нижний Ломов
+Kutiatodu	Kerala, India	9.8	76.333	24	Q6448434	കുത്തിയതോട് ഗ്രാമ പഞ്ചായത്ത്|कुतीअतोड|குத்தியதோடு ஊராட்சி
+Kulgam	Jammu and Kashmir, India	33.645	75.019	24	Q83661	कुलगाम|কুলগাম তহসিল|कुल्गांव|ಕುಲ್ಗಮ್ ತೆಹ್ಸಿಲ್|குல்கம் டெஹஸில்|કુલગામ તહેસીલ|కులగం తెహ్సిల్|ਕੁਲਗਾਮ
+Kumher	Rajasthan, India	27.317	77.371	24	Q1791992	குமாஹீர்|కుంహార్|কুমহের|કુમેંર|कुम्हेर|ಕುಂಹೆರ್
+Kuchera	Rajasthan, India	26.987	73.971	23	Q2232971	कुचेरा|কুচেরা
+Colachel	Tamil Nadu, India	8.179	77.258	23	Q727731	കുളച്ചൽ|குளச்சல்
+Uenohara	Yamanashi, Japan	35.617	139.117	23	Q49369638
+Kudachi	Karnataka, India	16.628	74.854	23	Q2235245	कुडची|কুড়চি|குடாச்சி
+Kurduvadi	Maharashtra, India	18.093	75.416	23	Q2238903	কুরদুওয়াদি|कुर्डुवाडी|ಕುರ್ದುವಾಡಿ|குர்துவாடி
+Curchorem	Goa, India	15.263	74.109	23	Q1190690	कुडचडे
+Nizhnyaya Tura	Sverdlovsk Oblast, Russia	58.624	59.852	23	Q173015	Нижняя Тура
+Kurundwad	Maharashtra, India	16.683	74.589	22	Q2234384	কুরুন্দওয়াদ|कुरुंदवाड़|कुरुंदवाड|குருந்தவாட்
+Kuppam	Andhra Pradesh, India	12.749	78.342	22	Q587868	కుప్పం|কুপ্পাম|કુપ્પામ|कुप्पम|ಕುಪ್ಪಂ|ਕੁਪੱਮ|குப்பம்
+Guruvayur	Kerala, India	10.594	76.041	21	Q720084	குருவாயூர்
+Kuju	Jharkhand, India	23.725	85.51	21	Q1925136	कुजू
+Kuzhithurai	Tamil Nadu, India	8.318	77.192	21	Q2230820	कुड़ितुरई|குழித்துறை
+Gunnaur	Uttar Pradesh, India	28.24	78.44	21	Q1708842	குந்நுற்
+Bhanjanagar	Odisha, India	19.927	84.582	21	Q760179	भंजनगर
+Achhnera	Uttar Pradesh, India	27.178	77.757	21	Q490739	अछनेरा
+Judeida Makr	Northern, Israel	32.928	35.157	20	Q613180	مكر جديده
+Yeniseysk	Krasnoyarsk Krai, Russia	58.451	92.172	20	Q135686	Енисейск
+Kulu	Himachal Pradesh, India	31.958	77.108	20	Q83442	कुल्लू|കുളു|कुलु|কুলু|ಕುಲು|குலு|કુલ્લૂ|ਕੁੱਲੂ|కుల్లు
+Kattanam	Kerala, India	9.176	76.563	20	Q6378302	കറ്റാനം
+Kumbhraj	Madhya Pradesh, India	24.373	77.048	20	Q2239879	কুম্ভরাজ|कुम्भराज
+Henichesk	Kherson, Ukraine	46.168	34.809	20	Q761130	Еніче
+eMuziwezinto	KwaZulu-Natal, South Africa	-30.31	30.663	19	Q3643553	Mzinto
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Ниязовск
+Nikol'skoye	Leningradskaya Oblast', Russia	59.701	30.785	19	Q15281	Никольское
+Kulpahar	Uttar Pradesh, India	25.32	79.639	19	Q1393339	কুলপাহার|કુલપહાર|कुलपहाड़|ಕುಲ್ಪಹಾರ್|குல்பஹர்|కుల్పహార్
+Gummidipundi	Tamil Nadu, India	13.408	80.109	19	Q12423923	கும்மிடிப்பூண்டி
+Kundgol	Karnataka, India	15.256	75.247	19	Q2240854	কুন্দগোল|ಕುಂದಗೋಳ|कुंदगोल|କୁଣ୍ଡଗୋଳ|குந்துகோல்|કુન્ડગોલ|కుంద్గోల్|కుందగోల్
+Bhoom	Maharashtra, India	18.459	75.659	19	Q796520	भूम|ಭೂಮ್|భూమ్
+Gubbi	Karnataka, India	13.312	76.941	18	Q559413	குப்பி
+Uetersen	Schleswig-Holstein, Germany	53.689	9.662	18
+Nizhnyaya Salda	Sverdlovsk Oblast, Russia	58.078	60.72	17	Q173008	Нижняя Салда
+Nongpoh	Meghalaya, India	25.902	91.877	17	Q2483960	ꯅꯣꯡꯄꯣꯍ
+Kutiyana	Gujarat, India	21.624	69.985	17	Q2238993	কুটিয়ানা|કુતિયાણા|कुतियाणा|ಕುಟಿಯಾನಾ|குடியானா|కుటియానా
+Kadod	Gujarat, India	21.217	73.22	17	Q2726639	કડોદ|कडोद
+Ürgüp	Nevşehir Province, Turkey	38.63	34.912	17	Q335010	UErguep
+Cuncolim	Goa, India	15.177	73.994	17	Q1190666	कुंकोलिम|కుంకొలిమ్
+Curti	Goa, India	15.417	74.017	16	Q12420204	कुर्ती|কুর্তি
+Kuthalam	Tamil Nadu, India	11.074	79.562	16	Q2232430	कुतालम|குத்தாலம்|കുത്തലം
+Nikolayevsk	Volgograd Oblast, Russia	50.028	45.461	16	Q173026	Николаевск
+Kudal	Maharashtra, India	16.011	73.689	16	Q2239036	কুদাল|કુડલ|कुडाल|ಕುಡಾಲ್|कुडाळ|குடல்|కుడాల్
+Khuldabad	Maharashtra, India	20.007	75.192	16	Q1025625	కుల్దాబాద్
+Nikel	Murmansk, Russia	69.413	30.222	16	Q1002571	Никель
+Kuchinda	Odisha, India	21.744	84.348	16	Q2241549	କୁଚିଣ୍ଡା|કુચિન્ડા|कुचिण्डा|ಕುಚಿಂಡಾ|குச்சிண்டா|కుచిండా
+Kushalnagara	Karnataka, India	12.458	75.959	15	Q254885	কুশলনগর|कुशलनगर|ಕುಶಾಲನಗರ|குசால்நகர்
+Nizhnesortymskiy	Khanty-Mansia, Russia	62.44	71.76	15	Q1292268	Нижнесортымский
+Korwai	Madhya Pradesh, India	24.118	78.04	15	Q949810	কুরওয়াই|કુરવઇ|कुरवाई|ಕುರ್ವಾಯಿ|కుర్వై
+Misrikh	Uttar Pradesh, India	27.431	80.532	15	Q2544307	مسرکھ نیم سر
+Kunnumma	Kerala, India	9.357	76.413	15	Q6444946	കുന്നുമ്മ|குன்னும்மா
+Quepem	Goa, India	15.213	74.077	15	Q2561452	কুয়েপেম
+Kundalwadi	Maharashtra, India	18.807	77.77	15	Q2241450	কুন্দলওয়াদি|कुंडलवाड़ी
+Kupwara	Jammu and Kashmir, India	34.031	74.264	15	Q1949085	কুপারা|કુપવાડા|कुपवाड़ा|कुपवाडा|ਕੁਪਵਾੜਾ|குப்புவாரா|కుప్వారా
+Kodavasal	Tamil Nadu, India	10.862	79.48	15	Q2236517	कुडवासल|குடவாசல்
+Karambakkudi	Tamil Nadu, India	10.459	79.141	15	Q2443975	കറാമ്പകുടി
+Kunkuri	Chhattisgarh, India	22.742	83.951	14	Q6444847	कुनकुरी
+Kurud	Chhattisgarh, India	20.831	81.722	14	Q591621	कुरुद|কুরুদ
+Curtorim	Goa, India	15.276	74.022	13	Q5196020	कुड़तरी
+Kurara	Uttar Pradesh, India	25.98	79.99	13	Q2236466	कुरारा
+Kushalgarh	Rajasthan, India	23.199	74.451	11	Q2234705	কুশলগড়|કુશાલગઢ|कुशलगढ़|ಕುಶಾಲ್ಘರ್|குஷால்கர்|కుశాల్ ఘర్
+Kulathur	Tamil Nadu, India	9.003	78.193	11	Q6442842	குளத்தூர்
+Kumbi	Manipur, India	24.433	93.813	9.5	Q2238768	কুম্বি|कुम्बी|கும்பி
+Gudibanda	Karnataka, India	13.671	77.704	9.4	Q1706818	குடிபென்டா
+Katra	Jammu and Kashmir, India	32.992	74.932	9.1	Q2668323	கற்றா
+Cortalim	Goa, India	15.402	73.909	9.1	Q5173213	कुट्टाळी
+Kunnattur	Tiruppur, Tamil Nadu, India	11.273	77.411	8.8		குன்னத்தூர்|कुन्नाथुर
+Kurgunta	Karnataka, India	17.193	77.358	8.7	Q720834	কুরগুণ্টা|कुरगुंटा
+Musafirkhana	Uttar Pradesh, India	26.378	81.796	8.1	Q2542407	مسافر خانہ (قصبہ)
+Ghumarwin	Himachal Pradesh, India	31.442	76.715	7.9	Q1707166	குமார்வின்
+Kadipur	Uttar Pradesh, India	26.168	82.37	7.5	Q2308537	કડીપુર|ಕಡಿಪುರ್|కడిపూర్
+Thenzawl	Mizoram, India	23.317	92.75	7.3	Q2726305	थेनज़ौल|থেঞ্জাল
+Daspalla	Odisha, India	20.34	84.847	6.9	Q2238734	কুঞ্জবন|कुंजबन
+Queula	Goa, India	15.39	73.986	6.9	Q2734444	কুয়েনুলা
+Kumsi	Karnataka, India	14.055	75.4	6.5	Q6444052	ಕುಂಸಿ
+Asarganj	Bihar, India	25.15	86.686	6.3	Q589912	অছৰগঞ্জ

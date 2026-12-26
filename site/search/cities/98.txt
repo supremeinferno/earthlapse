@@ -1,0 +1,1035 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Mumbai	Maharashtra, India	19.073	72.883	12692	Q1156	Bombay
+Seoul	South Korea	37.566	126.978	10349	Q8684	한양|한성
+Bogotá	Bogota D.C., Colombia	4.61	-74.082	7674	Q2841
+Pune	Maharashtra, India	18.52	73.855	3124	Q1538	పూణే|പൂണെ|ਪੂਨਾ
+Bursa	Bursa Province, Turkey	40.196	29.06	3102	Q40738	Boursa
+Kyiv	Kyiv City, Ukraine	50.455	30.524	2952	Q1899	Киев|Київ|Киевом|Киеву
+Brooklyn	New York, United States	40.65	-73.95	2736	Q18419	Borough of Brooklyn
+Queens	New York, United States	40.681	-73.837	2317	Q18424	Borough of Queens
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Ruyin
+Recife	Pernambuco, Brazil	-8.054	-34.881	1653	Q48344
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Bozok
+Manhattan	New York, United States	40.783	-73.966	1488	Q11299	Borough of Manhattan
+Bozhou	Anhui, China	33.877	115.77	1409	Q360769	Boxian
+The Bronx	New York, United States	40.85	-73.866	1385	Q18426	Borough of Bronx
+Liaocheng	Shandong, China	36.451	116.002	1230	Q373564	聊城|聊城市
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Revan
+Zhuzhou	Hunan, China	27.833	113.15	1130	Q198266	株洲|株洲市
+Rui’an	Zhejiang, China	27.776	120.659	1125	Q713357
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	上饶|上饶市
+Bogor	West Java, Indonesia	-6.594	106.789	1078	Q10393
+Jingzhou	Hubei, China	30.35	112.19	1052	Q71247	荊州
+Bobo-Dioulasso	Hauts-Bassins, Burkina Faso	11.181	-4.295	905	Q223761	Bobo-Diulasso
+Bouaké	Vallée du Bandama, Ivory Coast	7.694	-5.03	832	Q271000
+Port Said	Egypt	31.265	32.302	781	Q134509	Bor Sa‘īd
+Dharavi	Maharashtra, India	19.05	72.867	700	Q649632	Bombay Dharavi
+Sarajevo	Federation of B&H, Bosnia and Herzegovina	43.849	18.356	697	Q11194	Bosna-Sarai
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100
+Chisinau	Chișinău Municipality, Moldova	47.009	28.859	636	Q21197	Кишинёв|Кишинэу
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	Borivali
+Borama	Awdal, Somalia	9.936	43.183	598	Q893092	Borime|Boramo|Boorama
+Rasht	Gilan Province, Iran	37.276	49.589	595	Q178373	Resht|Reşt
+Reynosa	Tamaulipas, Mexico	26.08	-98.285	589	Q738303	Reinosa
+Orumiyeh	West Azerbaijan, Iran	37.553	45.076	577	Q179665	Rezâiyye|Rezā’īyeh|Rezaeyeh
+South Boston	Massachusetts, United States	42.333	-71.049	571	Q1759693
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941
+Hamhung	South Hamgyong, North Korea	39.918	127.536	559	Q109356	함흥시|함흥
+Chuxiong	Yunnan, China	25.036	101.546	555	Q1090087	楚雄
+Ar Raqqah	Raqqa, Syria	35.953	39.008	532	Q283368	Reqa
+Kirov	Kirov Oblast, Russia	58.598	49.658	507	Q5384	Киров
+Ruiru	Kiambu County, Kenya	-1.147	36.961	490	Q302246
+Tula	Tula Oblast, Russia	54.196	37.618	483	Q2770	Тулă|Тула
+Staten Island	New York, United States	40.562	-74.14	469	Q18432	Borough of Staten Island
+Bornova	İzmir Province, Turkey	38.479	27.24	452	Q894012
+Constantine	Algeria	36.365	6.615	448	Q187346	قسنطينة
+Boksburg	Gauteng, South Africa	-26.212	28.26	445	Q891229
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	酒泉|酒泉市
+Bogura	Rajshahi Division, Bangladesh	24.851	89.371	422	Q1918837	Bogra
+Boa Vista	Roraima, Brazil	2.82	-60.673	420~	Q181056
+Ciudad Bolívar	Bolívar, Venezuela	8.124	-63.547	413	Q26906
+Bologna	Emilia-Romagna, Italy	44.494	11.339	395	Q1891	Bolonya|Bologne
+Tallinn	Harjumaa, Estonia	59.437	24.754	394	Q1770	Revel'|Reval
+Bochum	North Rhine-Westphalia, Germany	51.482	7.216	386	Q2103
+Rustenburg	North West, South Africa	-25.668	27.242	374	Q182049
+Annaba	Algeria	36.9	7.767	343	Q45942	Bona
+Bonn	North Rhine-Westphalia, Germany	50.734	7.095	331	Q586
+Chandrapur	Maharashtra, India	19.951	79.295	328	Q861194	ᱪᱚᱸᱫᱽᱨᱚᱯᱩᱨ
+Reading	England, United Kingdom	51.456	-0.971	318	Q161491
+Botshabelo	Free State, South Africa	-29.267	26.726	310	Q894856
+Rosetta	Beheira, Egypt	31.4	30.417	302	Q243699	Bolbitine
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	Bordhoman
+Boma	Bas-Congo, Democratic Republic of the Congo	-5.851	13.054	297	Q223917
+Rufisque	Dakar, Senegal	14.715	-17.273	295	Q1019424
+Resistencia	Chaco, Argentina	-27.464	-58.987	291	Q44206
+Purnia	Bihar, India	25.779	87.474	282	Q1771762	পূর্ণিয়া|पूर्णिया|பூர்ணியா|ಪೂರ್ನಿಯಾ|પૂર્ણિયા|పూర్నియ
+Bukhara	Uzbekistan	39.77	64.431	280	Q5764	Bokhara
+Volta Redonda	Rio de Janeiro, Brazil	-22.523	-44.104	280	Q276176
+Sumaré	São Paulo, Brazil	-22.822	-47.267	280	Q942135	Rebouças
+Turpan	Xinjiang, China	42.948	89.179	273	Q192564	Турпан
+Capao Redondo	São Paulo, Brazil	-23.669	-46.781	271	Q9696391
+Russeifa	Zarqa, Jordan	32.018	36.046	268	Q2361176	Rusaifa|Russayfah|Rusayfa
+Bordeaux	New Aquitaine, France	44.841	-0.58	265	Q1479	Bordele|Bordeus|Bordèu|Bourdel|Bordôx
+Reno	Nevada, United States	39.53	-119.814	264	Q49225
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	通遼
+Hanam	Gyeonggi-do, South Korea	37.54	127.206	254	Q42159	하남|하남시
+Borujerd	Lorestan Province, Iran	33.897	48.752	252	Q605454
+Rivne	Rivne Oblast, Ukraine	50.62	26.237	244	Q156739	Ruvne
+Boise	Idaho, United States	43.614	-116.203	236	Q35775
+Rewa	Madhya Pradesh, India	24.533	81.292	236	Q1000495
+Bole	Xinjiang, China	44.893	82.07	236	Q894256	Bortala
+Pallavaram	Tamil Nadu, India	12.968	80.15	234	Q1752584	পল্লাবরম|பல்லாவரம்
+Bo	Southern Province, Sierra Leone	7.965	-11.738	234	Q844878
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Туркменабад
+Croix-des-Bouquets	Ouest, Haiti	18.577	-72.226	229	Q18149661
+Rennes	Brittany, France	48.111	-1.674	228	Q647	Rènes
+Turkistan	Kazakhstan	43.295	68.257	227	Q848638	Туркестан
+Regina	Saskatchewan, Canada	50.45	-104.618	226	Q2123
+Ramadi	Anbar, Iraq	33.421	43.308	224	Q192961	Rumādīya|Rumādīyeh|Remadî
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Кирово
+Jamaica	New York, United States	40.691	-73.806	217~	Q1320403	Rustdorp
+Çiğli	İzmir Province, Turkey	38.496	27.07	214	Q1908058	Boşnaklar
+Panchkula	Haryana, India	30.695	76.85	211	Q882172	पंचकुला|ಪಂಚಕುಲ|పంచ్కులా
+Bobruysk	Mogilev, Belarus	53.147	29.205	206	Q207294	Bobruisk
+Puri	Odisha, India	19.798	85.825	201	Q207799	பூரி|పూరి
+Quan Bon	Ho Chi Minh City (HCMC), Vietnam	10.767	106.706	199	Q5283252
+Rzeszów	Subcarpathia, Poland	50.041	21.999	198	Q598	Reichshof
+Reims	Grand Est, France	49.265	4.029	197	Q41876	Rems
+Bontang	East Kalimantan, Indonesia	0.132	117.485	195	Q14495
+Bukan	West Azerbaijan, Iran	36.521	46.209	194	Q606564	Bokan|Bowkān
+Bojnurd	North Khorasan, Iran	37.475	57.329	192	Q317946	Bojnourd|Bojnord
+Boyeros	Havana, Cuba	23.007	-82.402	189	Q1936076
+Bhusawal	Maharashtra, India	21.044	75.785	187	Q796650	பூசாவால்
+Bolu	Turkey	40.736	31.606	185	Q200951
+Reggio Calabria	Calabria, Italy	38.11	15.661	182	Q8471	Reggio di Calabria|Reggio de Calabre|Reggio de Calàbria
+Borshchahivka	Kyiv City, Ukraine	50.432	30.39	180	Q4094861
+Béjaïa	Algeria	36.756	5.084	176	Q59975	Bougie
+Reggio Emilia	Emilia-Romagna, Italy	44.698	10.631	172	Q13360	Reggio|Reggio d'Émilie|Reggio nell'Emilia
+Rehovot	Central, Israel	31.894	34.809	167	Q207350	Ruhaybah
+Bushehr	Iran	28.969	50.837	165	Q158928	Bouchehr|Reyshahr
+Bocoio	Benguela, Angola	-12.47	14.137	165	Q287756	Bokoio
+Bournemouth	England, United Kingdom	50.72	-1.879	164	Q170478
+Baubau	Southeast Sulawesi, Indonesia	-5.463	122.602	161	Q15378	Boetoeng|Boeton
+Rubtsovsk	Altai Krai, Russia	51.515	81.206	161	Q193380	Rustovsk
+Bordj Bou Arreridj	Algeria	36.074	4.761	159	Q544733	Borj Bu Arrerij|Bordj Bou Arerridj
+Malabo	Bioko Norte, Equatorial Guinea	3.756	8.782	156	Q3818	Rev Malebo
+Rudrapur	Uttarakhand, India	28.98	79.4	155	Q2333417
+Musanze	Northern Province, Rwanda	-1.5	29.635	153	Q246145	Ruhengeri
+Regensburg	Bavaria, Germany	49.015	12.102	151	Q2978
+Watampone	South Sulawesi, Indonesia	-4.539	120.328	149	Q984451	Bone|Boni
+Borough Park	New York, United States	40.634	-73.997	149	Q2911280
+Kerch	Crimea, Ukraine	45.357	36.475	149	Q157065	Bospor
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349	Киз-Яр
+Renca	Santiago Metropolitan, Chile	-33.402	-70.706	147	Q56119
+Ruda Śląska	Silesia, Poland	50.258	18.856	146	Q108679	Ruda
+Botucatu	São Paulo, Brazil	-22.886	-48.445	145	Q1625598
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Bogardus Corners
+Touggourt	Algeria	33.111	6.07	143	Q852515	تقرت
+Rewari	Haryana, India	28.199	76.618	143	Q1949364
+Tuzla	Federation of B&H, Bosnia and Herzegovina	44.538	18.667	142	Q174684	Тузла
+Bondoukou	Zanzan, Ivory Coast	8.04	-2.8	142	Q892276	Boudoukou|Bondoukau|Bonduku
+Bolton	England, United Kingdom	53.583	-2.433	141	Q184579
+Siem Reap	Cambodia	13.362	103.861	139	Q11711
+Plaza de la Revolución	Havana, Cuba	23.119	-82.392	139	Q2099152
+Paris 12 Reuilly	Île-de-France, France	48.841	2.388	138	Q171689	Reuilly
+Resende	Rio de Janeiro, Brazil	-22.469	-44.447	138	Q913390	Rezende
+Divo	Goh-Djiboua, Ivory Coast	5.837	-5.357	137	Q1530295	Boudougou
+Shiqiao	Guangdong, China	22.946	113.358	135	Q7498163	番禺
+Singaraja	Bali, Indonesia	-8.112	115.088	134	Q1013537	Boelèlèng
+Barysaw	Minsk, Belarus	54.228	28.505	134	Q19313	Borisov|Borissow
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	ঢোলপুর
+Kislovodsk	Stavropol Kray, Russia	43.913	42.721	133	Q153676	Кисловодск|Кисловодск балһсн
+Palakkad	Kerala, India	10.773	76.654	133	Q1006240	પલક્કડ
+Palwal	Haryana, India	28.145	77.325	132	Q2086217	पलवल|ପଲୱାଲ|பல்வாள்|પલવાલ|ਪਲਵਲ ਜ਼ਿਲਾ|పల్వల్
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Bobriki
+Botad	Gujarat, India	22.169	71.667	130	Q858162
+Rustavi	Kvemo Kartli, Georgia	41.563	44.979	128	Q182521
+Orekhovo-Borisovo Severnoye	Moscow, Russia	55.617	37.683	128	Q1962775
+Retiro	Madrid, Spain	40.413	-3.683	126	Q2002296
+Rudnyy	Kostanay, Kazakhstan	52.972	63.111	124	Q1008853
+Relizane	Algeria	35.737	0.556	123	Q402738	Relizan
+Bordj el Kiffan	Algiers, Algeria	36.749	3.192	123	Q1184993	Bordj El Kifan
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355	Boluo
+Puruliya	West Bengal, India	23.331	86.363	123	Q307442	పూరూలియా
+Recklinghausen	North Rhine-Westphalia, Germany	51.614	7.197	122	Q3050
+Ruse	Bulgaria	43.849	25.953	121	Q160173	Rushtuk|Rusciuk|Russe|Ruščuk|Rushchuk|Rustschuk|Rusclink|Ruschuk|Ruschuq|Rustcuk
+Rustaq	Al Batinah South, Oman	23.391	57.424	120	Q542678
+Bonon	Sassandra-Marahoue, Ivory Coast	6.927	-6.049	120	Q2910327
+Bottrop	North Rhine-Westphalia, Germany	51.524	6.928	120	Q3069
+Reykjavík	Capital Region, Iceland	64.135	-21.895	119	Q1764
+Remscheid	North Rhine-Westphalia, Germany	51.18	7.192	117	Q3097
+Hofu	Yamaguchi, Japan	34.05	131.567	117	Q502209	Bōfu
+Reutlingen	Baden-Wurttemberg, Germany	48.491	9.204	113	Q3085
+Bushwick	New York, United States	40.694	-73.919	113	Q2288728	Boswijck
+Mengmao	Yunnan, China	24.001	97.865	113	Q1355911	Ruili
+Yeoju	Gyeonggi-do, South Korea	37.296	127.634	112	Q50257	Reishū
+Bou Saâda	M'Sila, Algeria	35.209	4.174	112	Q401741	Bou Sada
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	Bongaon
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567
+Borazjan	Bushehr, Iran	29.27	51.219	111	Q720683	Borāzjūn|Borazdjan
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664	Bogheili|Bogheileh
+Ressano Garcia	Maputo Province, Mozambique	-25.443	31.995	110	Q279377	Resano Garcia
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663	पंडित दीन दयाल उपाध्याय नगर
+Bolzano	Trentino-Alto Adige, Italy	46.491	11.34	107	Q6526	Bozen|Bolzanu
+Boulder	Colorado, United States	40.015	-105.271	107	Q192517
+Ranebennur	Karnataka, India	14.622	75.63	106	Q2737504	Renibennur
+Bundi	Rajasthan, India	25.439	75.637	105	Q862612	பூண்டி
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Bol’shoy Dzhezkazgan
+Bouaflé	Sassandra-Marahoue, Ivory Coast	6.99	-5.744	104	Q1588797
+Kiselëvsk	Kuzbass, Russia	53.99	86.662	104	Q153663	Киселевск
+Buzău	Buzău County, Romania	45.15	26.833	103	Q201404	Bodzavásár
+Reus	Catalonia, Spain	41.156	1.107	103	Q487096
+Malappuram	Kerala, India	11.042	76.082	101	Q956893	ᱢᱟᱞᱟᱯᱯᱩᱨᱚᱢ
+Albany	New York, United States	42.653	-73.756	101	Q24861	Rensselaerwyck
+Red Deer	Alberta, Canada	52.267	-113.802	101	Q23025
+Renton	Washington, United States	47.483	-122.217	100	Q679952
+Renala Khurd	Punjab, Pakistan	30.879	73.599	100	Q3321405	Renāla
+Alamar	Havana, Cuba	23.158	-82.278	100	Q4705825	Reparto Alamar
+Pandharpur	Maharashtra, India	17.679	75.331	99	Q1779418	पंढरपुर|ಪಂಢರಪುರ|पंढरपूर|పండరీపురము|પઢંરપુર
+Bocaue	Central Luzon, Philippines	14.798	120.926	99	Q54555
+Renqiu	Hebei, China	38.709	116.101	99	Q425804
+Balangir	Odisha, India	20.704	83.49	98	Q632816	Bolāngir|பலாங்கீர்
+Yasuj	Kohgiluyeh and Boyer-Ahmad, Iran	30.668	51.588	97	Q383129	يَسُّج
+Burdur	Turkey	37.72	30.291	95	Q211811	Bourdour
+Ruwa	Mashonaland East Province, Zimbabwe	-17.89	31.245	94	Q1972938
+Fall River	Massachusetts, United States	41.701	-71.155	94	Q49194	Border City Village
+Monastir	Monastir Governorate, Tunisia	35.778	10.826	93	Q208715	Ruspina
+Boca Raton	Florida, United States	26.359	-80.083	93	Q29422	Boca de Ratones|Bocaraton
+Rubio	Táchira, Venezuela	7.702	-72.356	93	Q1002638
+Kineshma	Ivanovo Oblast, Russia	57.437	42.128	93	Q153380	Кинешма|Киңәшмә
+Boyle Heights	California, United States	34.034	-118.205	93	Q2923029
+Ballarpur	Maharashtra, India	19.847	79.346	92	Q633427	பல்லார்பூர்
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Туркменбашы
+Redding	California, United States	40.587	-122.392	92	Q495361
+Kirovo-Chepetsk	Kirov Oblast, Russia	58.551	50.031	90	Q153565	Кирово-Чепецк
+Berdsk	Novosibirsk Oblast, Russia	54.754	83.096	90	Q104991	Bordsk
+Bougouni	Sikasso, Mali	11.418	-7.483	90	Q848574	Bougoum
+Reconquista	Santa Fe, Argentina	-29.15	-59.65	90	Q933165
+Mobara	Chiba, Japan	35.426	140.296	88	Q502486	モバラ
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	Revolution City
+Reading	Pennsylvania, United States	40.336	-75.927	88	Q237896
+Redditch	England, United Kingdom	52.306	-1.946	88	Q865716
+Balkanabat	Balkan, Turkmenistan	39.511	54.367	88	Q199762	Bolqonobod
+Bojonegoro	East Java, Indonesia	-7.15	111.882	87	Q3955907	Bodjonegoro|Bodjanegara
+Redwood City	California, United States	37.485	-122.236	85	Q505549	Redwood|Red Woods City
+Bonab	East Azerbaijan, Iran	37.34	46.056	85	Q720710
+Repentigny	Quebec, Canada	45.742	-73.45	85	Q139427
+Reinickendorf	State of Berlin, Germany	52.564	13.336	84	Q694034
+Botafogo	Rio de Janeiro, Brazil	-22.951	-43.182	83	Q894624
+Rutshuru	North Kivu, Democratic Republic of the Congo	-1.187	29.447	83	Q2177941	Ruchuru
+Bolgatanga	Upper East, Ghana	10.786	-0.851	82	Q4939409	Bolagatanga|Bolga
+Tiznit	Souss-Massa, Morocco	29.697	-9.732	82	Q587107	تزنيت
+Remedios de Escalada de San Martín	Buenos Aires, Argentina	-34.726	-58.397	81	Q2291654	Remedios de Escalada
+Palakollu	Andhra Pradesh, India	16.517	81.73	81	Q1945121	পলাকল্লু|पलाकोलू
+Dholka	Gujarat, India	22.727	72.441	81	Q1263568	ঢোলকা শহর
+Bolenge	Équateur, Democratic Republic of the Congo	0	18.217	80	Q4939168	Bolongi
+Reutov	Moscow Oblast, Russia	55.763	37.863	78	Q193293
+Zahle	Bekaa, Lebanon	33.847	35.902	78	Q26569	زحلة
+Rugby	England, United Kingdom	52.371	-1.264	78	Q623765
+Bodhan	Telangana, India	18.662	77.886	78	Q859167
+Bogenhausen	Bavaria, Germany	48.152	11.616	78	Q329707
+Hunchun	Jilin, China	42.867	130.357	77	Q128674	珲春|珲春市
+Rueil-Malmaison	Île-de-France, France	48.877	2.19	77	Q193920	Rueil
+Fylde	England, United Kingdom	53.833	-2.917	76	Q3307455	Borough of Fylde
+Ratnagiri	Maharashtra, India	16.992	73.31	76	Q1922257	Rutnagherry
+Bodinayakkanur	Tamil Nadu, India	10.012	77.35	76	Q859153	Bodinayakanur
+Palvancha	Telangana, India	17.602	80.705	75	Q772160	பல்வஞ்சா
+Rundu	Kavango East, Namibia	-17.918	19.773	75	Q662291	Runtu
+Hihya	Sharqia, Egypt	30.671	31.588	75	Q4165655	Rehia
+Balotra	Rajasthan, India	25.832	72.24	74	Q638695	பலோத்ரா
+Bolingbrook	Illinois, United States	41.699	-88.068	74	Q891359
+Bosaso	Bari, Somalia	11.284	49.182	74	Q331556	Boosaaso|Boosaso|Bosasso
+Boynton Beach	Florida, United States	26.525	-80.066	74	Q896048	Boynton
+Palghar	Maharashtra, India	19.697	72.765	72	Q2724596	পলঘর|பலகார்
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406	قسطينة أ
+Bothaville	Free State, South Africa	-27.389	26.617	72	Q2795307
+Borås	Västra Götaland, Sweden	57.721	12.94	72	Q26040
+Bouar	Nana-Mambéré, Central African Republic	5.934	15.596	72	Q512111
+Borongan	Eastern Visayas, Philippines	11.608	125.432	71	Q894059
+Guiping	Guangxi, China	23.395	110.074	71	Q963782	桂平|桂平镇
+Redlands	California, United States	34.056	-117.183	71	Q753830
+Bolpur	West Bengal, India	23.663	87.697	71	Q858304
+Palani	Tamil Nadu, India	10.45	77.521	70	Q298706	पलनी
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Тучков
+Bongabon	Central Luzon, Philippines	15.632	121.145	69	Q55544
+Toyoake	Aichi, Japan	35.038	136.999	69	Q817280	豊明|豊明市
+Boconó	Trujillo, Venezuela	9.254	-70.251	69	Q889344
+Bogale	Ayeyarwady, Myanmar	16.294	95.397	69	Q3358197
+Tuymazy	Bashkortostan Republic, Russia	54.606	53.712	69	Q196705	Туймазы
+Borisoglebsk	Voronezh Oblast, Russia	51.369	42.098	69	Q132698	Borissoglebsk
+Bouïra	Algeria	36.375	3.902	69	Q722522
+Redondo Beach	California, United States	33.849	-118.388	68	Q840678
+Bossier City	Louisiana, United States	32.516	-93.732	68	Q877897	Bossier
+Bourges	Centre-Val de Loire, France	47.083	2.4	68	Q132404	Borges
+Dhenkanal	Odisha, India	20.657	85.597	67	Q1931717	ଢେଙ୍କାନାଳ|ঢেঙ্কানাল|ढेंकनाल
+Rossendale	England, United Kingdom	53.685	-2.277	67	Q527423	Borough of Rossendale
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538
+Palasa Kasibugga	Andhra Pradesh, India	18.773	84.41	66	Q2734083	పలాస|पलासा काशीबुग्गा|ਪਲਾਸਾ ਕਾਸ਼ੀਬੁੱਗਾ|పలాస కాశీబుగ్గ
+Reseda	California, United States	34.201	-118.536	65	Q7315195
+Boditi	South Ethiopia Regional State, Ethiopia	6.967	37.867	65	Q965112	Bodity|Boditu
+Rechytsa	Homyel’ Voblasc’, Belarus	52.362	30.392	65	Q909612	Rechysta|Rechitsa|Rečyca
+Tuapse	Krasnodar Krai, Russia	44.101	39.083	64	Q196702	Туапсе|Туапсе балһсн
+Boryspil	Kyiv Oblast, Ukraine	50.351	30.953	64	Q158910	Borispol’|Boryspol
+Bognor Regis	England, United Kingdom	50.782	-0.68	64	Q890621	Bognor
+Boké	Boké Region, Guinea	10.932	-14.291	64	Q891240	Boqué
+Bongor	Mayo-Kebbi Est, Chad	10.281	15.374	64	Q892441
+Bowling Green	Kentucky, United States	36.99	-86.444	64	Q694545	Bowlinggreen
+Borsad	Gujarat, India	22.408	72.898	63	Q858219
+Botou	Hebei, China	38.074	116.567	63	Q894763	Bozhen|Botuchzhen’
+Renukoot	Uttar Pradesh, India	24.216	83.036	62	Q2566510	Renukūt
+Benslimane	Casablanca-Settat, Morocco	33.616	-7.122	62	Q1970952	Bouhault|Boulhaut|Boulhout
+Revda	Sverdlovsk Oblast, Russia	56.802	59.938	62	Q193277
+Runcorn	England, United Kingdom	53.342	-2.731	61	Q1009316
+Bor	Nizhny Novgorod Oblast, Russia	56.359	44.073	61	Q105360
+Giv‘atayim	Tel Aviv, Israel	32.072	34.813	61	Q152413	גיבעתיים
+Poonamalle	Tamil Nadu, India	13.049	80.115	61	Q2229614	पूनमल्ली|பூந்தமல்லி
+Redmond	Washington, United States	47.674	-122.122	61	Q223718
+Ksar el Boukhari	Medea, Algeria	35.889	2.749	60	Q3200144	Borhari|Boghari
+Verkhnyaya Pyshma	Sverdlovsk Oblast, Russia	56.97	60.582	59	Q133037	Тури Пышмă
+Menzel Bourguiba	Bizerte Governorate, Tunisia	37.154	9.786	59	Q27435	Bourguiba
+Er Roseires	Blue Nile, Sudan	11.866	34.387	59	Q3055933	Ruṣêreṣ
+Reston	Virginia, United States	38.969	-77.341	58	Q1375280
+Kisela Voda	Grad Skopje, North Macedonia	41.949	21.503	58	Q20933978	Кисела Вода
+Ar Rumaythiyah	Hawalli, Kuwait	29.312	48.074	58	Q4116014	Rumaithiya
+Bowie	Maryland, United States	38.943	-76.73	58	Q755142
+Bootle	England, United Kingdom	53.467	-3.017	58	Q893159
+Villa Hayes	Presidente Hayes, Paraguay	-25.093	-57.527	57	Q135953	Remanzo
+Boufarik	Blida, Algeria	36.574	2.912	57	Q2344308
+Borujen	Chaharmahal and Bakhtiari, Iran	31.965	51.287	57	Q888701	Borūjān
+Reyhanlı	Hatay, Turkey	36.268	36.567	57	Q945375	Rehaniye|Reyhaniye
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841
+Borovichi	Novgorod Oblast, Russia	58.394	33.919	57	Q132714
+Boudouaou	Boumerdes, Algeria	36.727	3.41	56	Q311984
+Kirishi	Leningradskaya Oblast', Russia	59.474	32.04	56	Q7938	Кириши
+Ropar	Punjab, India	30.969	76.527	56	Q2341875	Rūpar|Rūpnagar
+Bonga	South West Ethiopia Peoples' Region, Ethiopia	7.289	36.242	56	Q977149
+Bolvadin	Afyonkarahisar Province, Turkey	38.711	31.049	56	Q1915508
+Rumonge	Burundi	-3.974	29.439	56	Q3110231
+Bozüyük	Bilecik, Turkey	39.908	30.037	55	Q519741	Bozöyük|Bozueyuek
+Bossangoa	Ouham, Central African Republic	6.493	17.455	55	Q894513	Bossango
+Rubizhne	Luhansk, Ukraine	49.008	38.38	55	Q922375	Rubezhnaya|Rubezhnoye|Rubizsne
+Reghaïa	Algiers, Algeria	36.736	3.34	55	Q1649935
+Boghni	Tizi Ouzou, Algeria	36.542	3.953	55	Q1649016	Boghari|Borhni
+Palmaner	Andhra Pradesh, India	13.2	78.747	54	Q3429934	पलमनेर|ಪಲಂನೇರ್|பலமனேர்|పలమనేరు
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	ഒറ്റപ്പാലം|ஒற்றப்பாலம்
+Revere	Massachusetts, United States	42.408	-71.012	53	Q54154
+Kingsport	Tennessee, United States	36.548	-82.562	53	Q241814	Boat Yard|Boatyard
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503
+Antratsyt	Luhansk, Ukraine	48.116	39.089	52	Q609028	Bokovo-Antratsit
+Kimry	Tver Oblast, Russia	56.875	37.36	52	Q146435	Кимры
+Ar Riqqah	Al Ahmadi, Kuwait	29.146	48.095	52	Q3495496	Reqqa
+Boundiali	Savanes, Ivory Coast	9.522	-6.487	52	Q2922207	Boundiouli
+Tiu Keng Leng	Kwun Tong, Hong Kong	22.299	114.251	52	Q7810377	Rennie’s Mill|Rennie’s Mill Village|Rennie’s Mill Camp
+Bulaq Abu al 'Ila	Cairo, Egypt	30.06	31.231	52	Q1003523	Boulaq|Boulac|Boulak
+Bonita Springs	Florida, United States	26.34	-81.779	52	Q892635
+Redhill	England, United Kingdom	51.24	-0.17	52	Q1851095
+Ksar Chellala	Tiaret, Algeria	35.212	2.319	51	Q1648944	Reïbell|Reibel
+Bol	Lac, Chad	13.467	14.714	51	Q891241
+Tulun	Irkutsk Oblast, Russia	54.568	100.577	51	Q196709	Тулун
+Reservoir	Victoria, Australia	-37.717	145	51	Q7315303
+Repalle	Andhra Pradesh, India	16.018	80.83	51	Q2483836
+Boende	Tshuapa, Democratic Republic of the Congo	-0.282	20.881	51	Q616131
+Kingisepp	Leningradskaya Oblast', Russia	59.376	28.614	51	Q15270	Кингисепп
+Kizlyar	Dagestan, Russia	43.847	46.71	51	Q145810	Кизляр
+Al-Manakh	Port Said, Egypt	31.268	32.285	50		قسم المناخ
+Baise	Guangxi, China	23.89	106.627	50	Q14489623	Bose|Bose Zhen
+Boa Viagem	Ceará, Brazil	-5.128	-39.732	50	Q22027472
+Boadilla del Monte	Madrid, Spain	40.405	-3.878	50	Q24012772
+Bocholt	North Rhine-Westphalia, Germany	51.839	6.615	50	Q33425275
+Bogorodskoye	Moscow, Russia	55.814	37.721	50	Q21636206
+Bohicon	Zou, Benin	7.178	2.067	50	Q21787866
+Bohodukhivskyi	Donetsk, Ukraine	47.967	37.863	50		Bohodukhiv District
+Bohuniya	Zhytomyr Oblast, Ukraine	50.277	28.61	50		Boguniya|Bohuniia|Bohunia|Bohunskyi|Bohunskyi District|Bohunskyi rayon
+Boituva	São Paulo, Brazil	-23.283	-47.672	50	Q22064833
+Boli	Heilongjiang, China	45.753	130.585	50	Q10901115
+Bom Despacho	Minas Gerais, Brazil	-19.736	-45.252	50	Q22062765
+Bom Jesus da Lapa	Bahia, Brazil	-13.255	-43.418	50	Q22063172
+Bonan	Yunnan, China	25.463	99.528	50
+Bonao	Monseñor Nouel, Dominican Republic	18.942	-70.411	50	Q23778527
+Bondowoso	East Java, Indonesia	-7.913	113.821	50	Q24997187	Bondawasa
+Boryeong	Chungcheongnam-do, South Korea	36.349	126.598	50	Q27267539
+Boshan	Shandong, China	36.483	117.833	50	Q28804482
+Bosque Saúde	São Paulo, Brazil	-23.609	-46.623	50
+Bosse	Donetsk, Ukraine	47.955	37.8	50
+Botoşani	Botoșani County, Romania	47.75	26.667	50	Q16898131	Botosán
+Boulogne-Billancourt	Île-de-France, France	48.835	2.241	50		Boulogne-sur-Seine|Boulogne|Boulogne e Billancourt
+Bouskoura	Casablanca-Settat, Morocco	33.45	-7.652	50	Q33660549
+Boyolali	Central Java, Indonesia	-7.533	110.596	50		Bojolali
+Brumado	Bahia, Brazil	-14.204	-41.665	50	Q22048853	Bom Jesús dos Meiras
+Bồ Đề	Hanoi, Vietnam	21.056	105.867	50		Bo GJe
+Campinas	São Paulo, Brazil	-22.906	-47.061	50	Q31928127	Região de Campinas
+Dangkao	Phnom Penh, Cambodia	11.509	104.891	50		Rung
+Dawbon	Ayeyarwady, Myanmar	16.516	95.603	50		ဒေါပုံ
+Ercolano	Campania, Italy	40.808	14.35	50	Q30025556	Resina
+Erechim	Rio Grande do Sul, Brazil	-27.635	-52.275	50	Q31997407	Bôa Vista do Erechim
+Fontanar	Havana, Cuba	23.024	-82.408	50		Reparto Fontanar
+Fuyu	Jilin, China	45.183	124.817	50	Q28809424	Bodune
+Granada	Meta Department, Colombia	3.546	-73.707	50	Q23690740	Boca de Monte
+Guanyin	Sichuan, China	29.099	104.394	50		观音
+Honggang	Heilongjiang, China	46.397	124.884	50	Q13942063	红岗|红岗街道|红岗区
+Juegang	Jiangsu, China	32.317	121.186	50	Q7232694	Rudong Xian
+Kindrativskyi	Donetsk, Ukraine	48.303	38.055	50		Киндративский
+Kotka	Kymenlaakso, Finland	60.466	26.946	50	Q18660210	Ruotsinsalmi
+Kyivskyi	Donetsk, Ukraine	48.046	37.776	50		Київський район|Київський|Кийвский
+Kyivskyi	Poltava, Ukraine	49.609	34.529	50		Київський район|Кийвский
+Los Reyes Acaquilpan	México, Mexico	19.358	-98.977	50	Q20141138	Reyes|Reyes la Paz
+Lüshun	Liaoning, China	38.8	121.267	50	Q35721903	Rëdzyun
+Mantilla	Havana, Cuba	23.068	-82.341	50		Repartimiento Mantilla
+Melilla	Spain	35.294	-2.938	50	Q23984135	Rusaddir|Russadir|Rusadir
+Modi‘in Makkabbim Re‘ut	Central, Israel	31.894	35.015	50		Re‘ut
+Nehe	Heilongjiang, China	48.479	124.87	50	Q28804873	Bordotschan|Bordo
+Porvoo	Uusimaa, Finland	60.392	25.665	50	Q18287302	Borgo|Borgå
+Poyang	Jiangxi, China	28.992	116.668	50	Q14598891	Boyang
+Recanto das Emas	Federal, Brazil	-15.909	-48.064	50
+Redenção	Pará, Brazil	-8.029	-50.031	50
+Reef Al Fujairah City	Fujairah, United Arab Emirates	25.145	56.248	50
+Registro	São Paulo, Brazil	-24.488	-47.844	50	Q22064503
+Renfrew-Collingwood	British Columbia, Canada	49.245	-123.038	50
+Rengasdengklok	West Java, Indonesia	-6.159	107.298	50	Q24843306
+Renzhao	Shandong, China	36.639	120.204	50
+Republica	São Paulo, Brazil	-23.545	-46.641	50
+Retalhuleu	Guatemala	14.536	-91.678	50	Q25175593	Retalhuleo|Retalhuley
+Reşiţa	Caraș-Severin County, Romania	45.301	21.889	50	Q16898166	Resiczabánya|Reciţa|Resicza|Reschitza|Resicabánya
+Roeselare	Flanders, Belgium	50.947	3.123	50	Q12374162	Russelaers
+Rubí	Catalonia, Spain	41.492	2.033	50	Q23993138
+Rufisque est	Dakar, Senegal	14.716	-17.273	50	Q2419563
+Rugao	Jiangsu, China	32.37	120.576	50
+Rukban	Mafraq, Jordan	33.314	38.703	50
+Runan	Henan, China	33	114.346	50	Q49279320	Runing
+Ruqi	Awdal, Somalia	9.973	43.428	50		Ruki
+Rurópolis	Pará, Brazil	-4.096	-54.91	50
+Russas	Ceará, Brazil	-4.94	-37.976	50	Q22016129	Ruças
+Rutchenkivskyi	Donetsk, Ukraine	47.976	37.697	50		Rutchenkove|Rutchenkove District
+Rutoma	Western Region, Uganda	-0.567	30.383	50
+Rüsselsheim am Main	Hesse, Germany	49.99	8.423	50		Rüsselsheim|Ruesselsheim am Main
+Sai Mai	Bangkok, Thailand	13.921	100.646	50		สายไหม
+Sathon	Bangkok, Thailand	13.709	100.526	50		สาทร
+Song Cau	Dak Lak, Vietnam	13.456	109.223	50	Q32244964	Bông Cầu
+Worms	Rheinland-Pfalz, Germany	49.633	8.359	50		Borbetomagus
+Yecheon	Gyeongsangbuk-do, South Korea	36.657	128.455	50		Reisen
+Yeonggwang	Jeollanam-do, South Korea	35.278	126.512	50	Q27264586	Reiko
+Redford	Michigan, United States	42.383	-83.297	50	Q33474957
+Redford DUPLICATE OF https://www.geonames.org/5006917/redford.html	Michigan, United States	42.395	-83.296	50	Q2534964	Redford CDP
+Bonoua	Comoé, Ivory Coast	5.272	-3.596	49	Q2910328	Bonua
+Ruzayevka	Mordoviya Republic, Russia	54.06	44.949	49	Q193403	Ruzaevka|Rusaevka
+Izunokuni	Shizuoka, Japan	35.039	138.951	49	Q863758	伊豆の国
+Gyzylarbat	Balkan, Turkmenistan	38.977	56.278	49	Q1015618	Кизил-Арват|Кизыл-Арват
+Bornheim	North Rhine-Westphalia, Germany	50.763	6.991	49	Q31918506
+Bondy	Île-de-France, France	48.902	2.489	48	Q237394
+Bocaiúva	Minas Gerais, Brazil	-17.108	-43.815	48	Q22048534	Bocayuva
+Rudsar	Gilan Province, Iran	37.137	50.292	48	Q765726	Rūd-i-Sar
+Ar Rumaythah	Muthanna, Iraq	31.528	45.204	47	Q4532299	Rumetha|Rumeitheh|Rumaitha|Rumaithah|Rumaith
+Bolobo	Mai-Ndombe, Democratic Republic of the Congo	-2.158	16.232	47	Q2594437
+Boulogne-sur-Mer	Hauts-de-France, France	50.725	1.614	47		Boulogne|Bolonha de Mar
+Boca Chica	Santo Domingo Province, Dominican Republic	18.45	-69.6	46
+Böblingen	Baden-Wurttemberg, Germany	48.682	9.012	46	Q32419859	Boeblingen
+Bom Conselho	Pernambuco, Brazil	-9.17	-36.68	46	Q22027544
+Borgerhout	Flanders, Belgium	51.21	4.435	46	Q834850
+Bourg-en-Bresse	Auvergne-Rhône-Alpes, France	46.206	5.226	45		Bourg|Bôrg|Borg de Bressa
+Boston	England, United Kingdom	52.976	-0.027	45	Q311975
+Bobigny	Île-de-France, France	48.91	2.45	45	Q154724	Bobinhy
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	Bowringpet
+Rumia	Pomerania, Poland	54.571	18.388	45	Q78712	Rumja
+Reino de Bandim	Bissau, Guinea-Bissau	11.85	-15.6	45		Reino
+Balapur	Maharashtra, India	20.666	76.774	45	Q2315612	பலாப்பூர்
+Bordj Menaïel	Boumerdes, Algeria	36.743	3.717	45
+Regla	Havana, Cuba	23.126	-82.331	44	Q23790152	Regea
+Boû Arfa	Blida, Algeria	36.463	2.815	44	Q23820810
+Rembangan	Central Java, Indonesia	-6.704	111.342	44	Q15896852	Rembang
+Concord	New Hampshire, United States	43.208	-71.538	44	Q28249	Rumford
+Lashkar Gah	Helmand, Afghanistan	31.594	64.372	44	Q476800	Bost
+Cyangugu	Western Province, Rwanda	-2.485	28.907	44	Q782857	Rusizi|Rusisi
+Tutayev	Yaroslavl Oblast, Russia	57.873	39.53	44	Q196724	Тутаев
+Bountiful	Utah, United States	40.889	-111.881	44	Q483219
+Bodupal	Telangana, India	17.419	78.584	44
+Hoàn Lão	Quang Tri, Vietnam	17.584	106.534	44		Bố Trạch
+Bozeman	Montana, United States	45.68	-111.039	43	Q569678	Boseman|Bozetown
+Pittsfield	Massachusetts, United States	42.45	-73.245	43	Q49184	Boston Plantation
+Bowangshan	Sichuan, China	28.308	105.052	43
+Palenque	Chiapas, Mexico	17.509	-91.981	43	Q1573453	Ruinas de Palenque
+Bothell	Washington, United States	47.762	-122.205	43	Q303046
+Recodo	Zamboanga Peninsula, Philippines	6.952	121.964	43	Q16624559
+Redruth	England, United Kingdom	50.233	-5.224	43	Q1010210
+Boujdour	Western Sahara	26.131	-14.485	43
+Bourem	Gao, Mali	16.955	-0.349	42	Q2337119
+Palladam	Tamil Nadu, India	10.992	77.286	42	Q278755	પલ્લાડમ|पल्लडम|ಪಲ್ಲಡಮ್|பல்லடம்|పల్లాడం|പല്ലടം
+Rujewa	Mbeya, Tanzania	-8.7	34.383	42	Q7378832	Rujewo
+Borlänge	Dalarna, Sweden	60.486	15.437	42	Q54341	Borlaenge
+Kikinda	Vojvodina, Serbia	45.83	20.465	42	Q309355	Кикинда
+Borba	Amazonas, Brazil	-4.391	-59.589	42	Q22027644
+Ruteng	East Nusa Tenggara, Indonesia	-8.611	120.464	42	Q25289944
+Redcliff	Midlands Province, Zimbabwe	-19.033	29.783	42	Q584001
+Bazar-Korgon	Jalal-Abad Region, Kyrgyzstan	41.038	72.746	41	Q1703230	Bozorqo‘rg‘on
+Tuxiang	Chongqing, China	30.713	109.156	41	Q10918039	熊家塝
+Bou Ismaïl	Tipaza, Algeria	36.643	2.69	41	Q1438489	Bou Ismaël
+Esperantina	Piauí, Brazil	-3.902	-42.234	41	Q22024973	Retiro da Boa Esperança
+Hadong	Gyeongsangnam-do, South Korea	35.068	127.751	41		하동
+Borken	North Rhine-Westphalia, Germany	51.844	6.858	41	Q453
+Kitob	Qashqadaryo, Uzbekistan	39.122	66.886	41	Q722938	Китоб|Китаб
+Bolesławiec	Lower Silesia, Poland	51.264	15.57	41	Q156828	Boleslawice
+Bouznika	Casablanca-Settat, Morocco	33.789	-7.16	41	Q27536112	Bouzniqa|Bouzhika
+Remanso	Bahia, Brazil	-9.622	-42.081	41
+Bosconia	Cesar Department, Colombia	9.971	-73.888	41
+Boyampalaiyam	Tamil Nadu, India	11.149	77.354	41
+Reuleuet	Aceh, Indonesia	5.217	96.283	40	Q24819391
+Bolshoy Kamen	Primorye, Russia	43.111	132.35	40	Q105342	Bol'šoj Kamen'
+Bougadoum	Hodh Ech Chargi, Mauritania	15.867	-7.369	40	Q896238	Bou Gadoum
+Pallipalayam	Tamil Nadu, India	11.365	77.762	40	Q2716992	पल्लिपालयम
+Puranpur	Uttar Pradesh, India	28.513	80.148	40	Q2718070	पूरनपुर
+Boa Esperança	Minas Gerais, Brazil	-21.09	-45.566	40	Q22048427
+Boldumsaz	Dasoguz, Turkmenistan	42.128	59.672	40	Q938252
+Yesan	Chungcheongnam-do, South Korea	36.678	126.843	39	Q50307	Reisan|Reizan
+Chelsea	Massachusetts, United States	42.392	-71.033	39	Q54156	Rumney Marsh
+Bor	Central Serbia, Serbia	44.075	22.096	39	Q462461
+Bowmanville	Ontario, Canada	43.917	-78.683	39	Q2922719
+Kirov	Kaluga Oblast, Russia	54.069	34.299	39	Q153490	Киров
+Bodrum	Muğla, Turkey	37.038	27.429	39	Q172267	Bodurum
+Bom Jardim	Pernambuco, Brazil	-7.796	-35.587	39	Q22027550
+Rezé	Pays de la Loire, France	47.191	-1.569	39	Q326453	Reudied
+Bonito	Pernambuco, Brazil	-8.47	-35.729	39	Q22027597
+Los Reyes de Salgado	Michoacán, Mexico	19.589	-102.473	39	Q992162	Reyes
+Boucherville	Quebec, Canada	45.591	-73.436	39	Q141924
+Revelganj	Bihar, India	25.79	84.636	39	Q2453460
+Renyi	Chongqing, China	29.507	105.478	39	Q10883717
+Buaran	Central Java, Indonesia	-7.05	109.55	39	Q24992475	Boearan 1|Boearan
+Errenteria	Basque Country, Spain	43.312	-1.902	39	Q23992941	Rentería
+Kampung Baharu Nilai	Negeri Sembilan, Malaysia	2.803	101.797	39	Q33450412	Rulai
+Palia Kalan	Uttar Pradesh, India	28.432	80.581	39	Q2718673	पलिया कलाँ|ପଲାଇ କାଲାନ
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	Bodhgaya
+Bougara	Blida, Algeria	36.542	3.081	38	Q2573679	Bouguerra|Bouguera
+Padang Rengas	Perak, Malaysia	4.767	100.85	38	Q7123233	Rengas
+Rengo	O'Higgins Region, Chile	-34.406	-70.858	38	Q23660165
+Nova Olinda do Norte	Amazonas, Brazil	-3.892	-59.095	38	Q22016803	Boca do Fumaco|Bocca do Fumaco
+Rusape	Manicaland, Zimbabwe	-18.528	32.128	38	Q991725	Rusapi
+Qaşr-e Qand	Sistan and Baluchestan, Iran	26.248	60.752	38	Q967001	Borgan
+Bosconia	Cundinamarca, Colombia	4.856	-73.982	38
+Bopal	Gujarat, India	23.033	72.467	38
+Severna Park	Maryland, United States	39.07	-76.545	38	Q755102	Boon|Boons
+Rushden	England, United Kingdom	52.289	-0.602	38	Q1987237
+Boma la Ngombe	Kilimanjaro, Tanzania	-3.333	37.15	38		Boma ya Ngombe
+Rezh	Sverdlovsk Oblast, Russia	57.371	61.404	37	Q193288
+Rukungiri	Western Region, Uganda	-0.841	29.942	37	Q6700211	Rukungire
+Bom Jesus do Itabapoana	Rio de Janeiro, Brazil	-21.134	-41.68	37	Q22048612	Bom Jesus de Itabapoana
+Boseong	Jeollanam-do, South Korea	34.771	127.08	37
+Reynoldsburg	Ohio, United States	39.955	-82.812	37	Q1007924
+Sam Phran	Nakhon Pathom, Thailand	13.727	100.215	37	Q13025385	สามพราน
+Redcar	England, United Kingdom	54.617	-1.06	37	Q1193749
+Pujali	West Bengal, India	22.468	88.145	37	Q2228596	পূজালি|पूजाली
+Tursunzoda	Republican Subordination, Tajikistan	38.513	68.232	37	Q648709	Турсунзода|Турсунзаде
+Bek'oji	Oromiya, Ethiopia	7.533	39.25	37	Q815044	Bok’ojī|Boccoggi|Bokoggi|Bocoggi
+Bogorodsk	Nizhny Novgorod Oblast, Russia	56.101	43.51	37	Q105243
+Serdobsk	Penza Oblast, Russia	52.459	44.217	37	Q194048	Bol’shaya Serdoba
+Botataung	Yangon, Myanmar	16.772	96.173	37		Botahtaung
+Niederkassel	North Rhine-Westphalia, Germany	50.815	7.038	36	Q32187966	bonn-niederholtdorf
+Purna	Maharashtra, India	19.182	77.026	36	Q2545550	పూర్ణా
+Bocaranga	Ouham-Pendé, Central African Republic	6.985	15.641	36	Q1771423	Bougarnga|Bokaranga
+Bongouanou	Comoé, Ivory Coast	6.652	-4.204	36	Q2910064	Bonguanu|Bougouanou
+Borehamwood	England, United Kingdom	51.655	-0.278	36	Q19773
+Yaita	Tochigi, Japan	36.8	139.933	36	Q695926	矢板市|矢板
+Boisar	Maharashtra, India	19.804	72.756	36	Q858592
+Bodocó	Pernambuco, Brazil	-7.778	-39.941	36
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	Rūgan
+Kep	Cambodia	10.483	104.317	36	Q14204826	រូបភាពក្រុង
+Realejo Alto	Canary Islands, Spain	28.376	-16.586	36	Q20018122
+Longhe	Chongqing, China	29.84	107.985	36		观音寺
+Budhana	Uttar Pradesh, India	29.288	77.475	35	Q861968	பூதாநா
+Boardman	Ohio, United States	41.024	-80.663	35	Q887556
+Bollate	Lombardy, Italy	45.546	9.121	35	Q30022901
+Romans-sur-Isère	Auvergne-Rhône-Alpes, France	45.05	5.066	35		Rumans
+Bolarum	Telangana, India	17.556	78.348	35		Bollaram
+Boca do Acre	Amazonas, Brazil	-8.752	-67.398	35	Q22055933	Bocca do Acre
+Burriana	Valencia, Spain	39.889	-0.085	35	Q24011901	Borriana
+Boyarka	Kyiv Oblast, Ukraine	50.319	30.297	34	Q891175	Boiarka
+Kinel'	Samara Oblast, Russia	53.227	50.626	34	Q146468	Кинель
+Rubidoux	California, United States	33.996	-117.406	34	Q2104941
+Rehoboth	Hardap Region, Namibia	-23.317	17.09	34	Q700050
+Bordj Ghdir	Bordj Bou Arréridj, Algeria	35.901	4.898	34	Q2910772	Bordj Rédir|Bordj Rhedir|Bordj R’dir
+Remedios	Villa Clara Province, Cuba	22.495	-79.545	34	Q23790162
+Bodø	Nordland, Norway	67.283	14.375	34	Q39383
+Réo	Centre-Ouest, Burkina Faso	12.32	-2.471	34	Q1817933
+Pundri	Haryana, India	29.761	76.56	33	Q2737500	पूण्डरी|ਪੂੰਡਰੀ
+Kizilyurt	Dagestan, Russia	43.203	46.866	33	Q145799	Кизилюрт
+Remuna	Odisha, India	21.528	86.872	33	Q2428731
+Khvaf	Razavi Khorasan, Iran	34.572	60.144	33	Q2421210	Rūy|Rūi Khāf|Rūd
+Xiongjia	Chongqing, China	30.902	108.434	33	Q13658283	熊家|熊家镇
+Bom Jardim	Maranhão, Brazil	-3.543	-45.609	33
+Redan	Georgia, United States	33.737	-84.157	33	Q2111226
+Pápa	Veszprém, Hungary	47.33	17.467	33	Q214945	Borsosgyőr
+Reggane	Adrar, Algeria	26.716	0.171	33	Q582905	Reggan
+Buyo	Bas-Sassandra, Ivory Coast	6.275	-6.997	33		Bouyo
+Bogo	Far North, Cameroon	10.734	14.609	33	Q23012952
+Boryslav	Lviv, Ukraine	49.29	23.429	32	Q157525	Borysxaw|Borislav|Borysław|Borislau|Boriszlav
+Rethymno	Crete, Greece	35.366	24.482	32	Q200908	Retimo|Réthimnon|Rethýmne
+Bor	Niğde Province, Turkey	37.891	34.559	32	Q289143
+Boyolangu	East Java, Indonesia	-8.118	111.894	32	Q24997306	Bojolangoe|Bojolangu
+Komárno	Okres Komárno, Nitra Region, Slovakia	47.764	18.123	32	Q210796	Révkomárom
+El Triunfo	Guayas, Ecuador	-1.933	-79.967	32	Q5352286	Boca de los Sapos
+Bogdanovich	Sverdlovsk Oblast, Russia	56.777	62.051	32	Q105223	Bogdanovikhi|Bogdandvich
+Ruma	Vojvodina, Serbia	45.008	19.822	32	Q144973
+Rumbek	Lakes, South Sudan	6.806	29.677	32	Q607336
+Kimovsk	Tula Oblast, Russia	53.973	38.535	32	Q146419	Bol’shaya Mikhaylovka|Кимовск
+Bougaa	Sétif, Algeria	36.333	5.088	32	Q2921542
+Borj Cedria	Ben Arous Governorate, Tunisia	36.697	10.387	32
+Remchi	Tlemcen, Algeria	35.062	-1.434	32	Q3424477
+Sidi Bin Zinah	An Nuqat al Khams, Libya	32.887	11.987	32		Regdalin
+Bouarfa	Oriental, Morocco	32.534	-1.962	31		Bordj de Bou Arfa
+Ceylanpınar	Şanlıurfa, Turkey	36.847	40.05	31	Q917838	Resülayn
+Bowling Green	Ohio, United States	41.375	-83.651	31	Q895459
+Kicevo	Kichevo, North Macedonia	41.513	20.959	31	Q158079	Кичево
+Burgdorf	Lower Saxony, Germany	52.446	10.006	31	Q31925725	Borgtorff [a. 1654]
+Ruislip	England, United Kingdom	51.573	-0.423	31	Q2379971
+Iguape	São Paulo, Brazil	-24.708	-47.555	31	Q22064724	Bom Jesus da Ribeira
+Saratoga	California, United States	37.264	-122.023	31	Q927163	Redwood Mills
+Rutherglen	Scotland, United Kingdom	55.829	-4.214	31	Q2287588
+Goré	Logone Oriental, Chad	8.65	16.517	31		غوري
+Rudrapur	Uttar Pradesh, India	26.445	83.613	31	Q3942297	Rūdarpur
+Ruy Barbosa	Bahia, Brazil	-12.284	-40.494	31	Q22034448
+Reino de Antula	Bissau, Guinea-Bissau	11.9	-15.583	31		Reino
+Zarhalol	Khatlon Province, Tajikistan	37.465	68.169	31	Q6428430	Boshkala
+Izu	Shizuoka, Japan	34.972	138.946	31	Q696840	伊豆|伊豆市
+Pallappatti	Tamil Nadu, India	10.721	77.88	31	Q1320784	പല്ലപ്പട്ടി|पल्लपट्टी
+Kirzhach	Vladimir Oblast, Russia	56.153	38.855	31	Q153434	Киржач
+Borzya	Zabaykalskiy (Transbaikal) Kray, Russia	50.391	116.534	30	Q105372	Bolzhia
+Bonoufla	Sassandra-Marahoue, Ivory Coast	7.129	-6.474	30	Q2910329
+Rehli	Madhya Pradesh, India	23.637	79.063	30	Q2548659
+To‘rqao‘rg‘on	Namangan, Uzbekistan	41	71.512	30	Q722993	Тўрақўрғон
+Bouinan	Blida, Algeria	36.532	2.992	30	Q2921643
+Bogoroditsk	Tula Oblast, Russia	53.772	38.123	30	Q105235
+Narimasu	Tokyo, Japan	35.784	139.632	30		なります
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406	Bogoslovskiy
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Bolyok
+Burj Islam	Latakia, Syria	35.674	35.803	30	Q4998886	Borj Islâm|Bourj Islam
+Fuyuan	Heilongjiang, China	48.363	134.298	30	Q737131	抚远
+Ghormach	Badghis, Afghanistan	35.731	63.783	30	Q5556982	غورماچ|غورمچ
+Laplace	Louisiana, United States	30.067	-90.481	30	Q2279189	Bonnet Carre
+Triunfo	Rio Grande do Sul, Brazil	-29.943	-51.718	30	Q22033778	Bom Jesus do Triunfo|Bom Jesus de Triunfo
+Bom Jardim	Rio de Janeiro, Brazil	-22.152	-42.419	30
+Kirovsk	Murmansk, Russia	67.615	33.673	30	Q153609	Кировск
+Rembau	Negeri Sembilan, Malaysia	2.59	102.091	30	Q2219158
+Boxtel	North Brabant, The Netherlands	51.591	5.329	30	Q13443096	Bokstel
+Reddipalaiyam	Tamil Nadu, India	13.108	80.121	30
+Boon Lay	Singapore	1.311	103.694	30		பூன் லே
+Setabganj	Rangpur Division, Bangladesh	25.805	88.459	29		Bochāganj
+Giv‘at Shmuel	Tel Aviv, Israel	32.078	34.849	29	Q152641	גיבעת שמואל
+Palakonda	Andhra Pradesh, India	18.604	83.756	29	Q3415029	பலகொண்டா
+Hajin	Deir ez-Zor, Syria	34.695	40.831	29	Q5639989	Bou Hardane
+Renwal	Rajasthan, India	27.158	75.358	29
+Redondela	Galicia, Spain	42.283	-8.61	29	Q20547064
+Bochnia	Lesser Poland, Poland	49.969	20.43	29	Q815903	Bokhnya
+Russellville	Arkansas, United States	35.278	-93.134	29	Q79424
+Boaco	Boaco Department, Nicaragua	12.473	-85.66	29	Q124962768
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	Bou-Merdes
+Rusera	Bihar, India	25.754	86.026	29	Q2559014
+Redmond	Oregon, United States	44.273	-121.174	29	Q1650600
+Boukadir	Chlef, Algeria	36.066	1.126	29	Q1648911	Bou Kadir
+Ruidian	Yunnan, China	25.532	98.409	29
+Bom Jesus das Selvas	Maranhão, Brazil	-4.484	-46.853	29
+Xizhou	Taiwan	24.277	120.689	29		溪洲
+Rudehen	Tehran, Iran	35.733	51.906	29	Q1771945	Rūdīān|Rūd-e Hen
+Bozyazı	Mersin, Turkey	36.108	32.961	28	Q896218
+Rufa'a	Al Jazirah, Sudan	14.76	33.368	28	Q12213557
+Rendsburg	Schleswig-Holstein, Germany	54.302	9.672	28	Q32253367
+Pallipuram	Kerala, India	9.755	76.357	28	Q13113157	পল্লীপুরম|पल्लिपुरम|पल्लीपूरम
+Poonch	Jammu and Kashmir, India	33.77	74.093	28	Q2575156	પૂંચ|ಪೂಂಚ್|पूंच|பூஞ்ச்|పూంచ్
+Bo Ha	Bac Ninh, Vietnam	21.45	106.2	28
+Camiri	Santa Cruz Department, Bolivia	-20.041	-63.524	28	Q1026256	Refineria Camiri
+Bogd	Övörhangay, Mongolia	44.67	102.175	28	Q27704177
+Safita	Tartus, Syria	34.821	36.118	28	Q1002557	Borj Sâfîta
+Remuera	Auckland, New Zealand	-36.88	174.798	28	Q7312235
+Qibray	Tashkent Region, Uzbekistan	41.39	69.465	28	Q3926489	Кибрай
+Batken	Kyrgyzstan	40.06	70.819	28	Q478031	Botken
+Boyabat	Sinop, Turkey	41.469	34.767	28	Q895880
+Rexburg	Idaho, United States	43.826	-111.79	28	Q818311
+Bouknadel	Rabat-Salé-Kénitra, Morocco	34.118	-6.739	28		Bou Knadel
+Bou Hanifia el Hamamat	Mascara, Algeria	35.315	-0.05	28	Q2911890	Bou Hanifia|Bou Hanifia-les Thermes|Bou Hanifia el Hammamet
+Boboniessoko	Sassandra-Marahoue, Ivory Coast	6.966	-6.657	28		Bobo Niassoko|Bobo-Niasoko|Bobo
+Bouansa	Bouenza, Republic of the Congo	-4.219	13.762	28	Q4949228
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758	Кировское
+Bulakamba	Central Java, Indonesia	-6.875	108.956	27	Q24992578	Boelakamba
+Boane	Maputo Province, Mozambique	-26.042	32.33	27	Q887505
+Bady Bassitt	São Paulo, Brazil	-20.918	-49.445	27	Q22064851	Borboleta
+Redenção	Ceará, Brazil	-4.226	-38.731	27	Q22015994	Redempção
+Bourzanga	Centre-Nord, Burkina Faso	13.678	-1.546	27	Q4950372	Boulzanga|Bourzenga
+Boutilimitt	Trarza, Mauritania	17.546	-14.698	27	Q895292	Boutillmit|Boutilimit
+Santa Uxía de Ribeira	Galicia, Spain	42.554	-8.991	27		Reviera
+Ar Rudayyif	Gafsa, Tunisia	34.383	8.155	27	Q2734177	Redevef|Redeyef|Redevel
+Borşa	Maramureş, Romania	47.655	24.663	27	Q16898385
+Boysun	Surxondaryo Region, Uzbekistan	38.208	67.207	27	Q609395
+Boscoreale	Campania, Italy	40.773	14.481	27	Q30023044
+Reserva	Paraná, Brazil	-24.65	-50.851	27	Q22034211
+Bolton	Ontario, Canada	43.88	-79.738	27	Q891636
+Bor	Jonglei, South Sudan	6.209	31.559	27	Q893274
+Ružomberok	Žilina Region, Slovakia	49.075	19.308	27	Q27541
+Holubivka	Luhansk, Ukraine	48.638	38.643	27	Q2234599	Кировск
+Remseck am Neckar	Baden-Wurttemberg, Germany	48.872	9.273	27
+Bongao	Autonomous Region in Muslim Mindanao, Philippines	5.029	119.773	27	Q155195	Bonggao|Bonggaw
+Boisbriand	Quebec, Canada	45.617	-73.832	26	Q139474
+Rumoi	Hokkaido, Japan	43.934	141.643	26	Q714628	Rumoe
+Rēzekne	Latvia	56.51	27.34	26	Q180379	Rezhitsa
+Marneuli	Kvemo Kartli, Georgia	41.488	44.798	26	Q24683473	Borchalo
+Bombo	Central Region, Uganda	0.574	32.515	26
+Bambesi	Binshangul Gumuz, Ethiopia	9.75	34.733	26	Q805930	Bombasci
+Reforma	Chiapas, Mexico	17.859	-93.154	26	Q49977759
+Rugeley	England, United Kingdom	52.759	-1.937	26	Q1816620
+Bou Tlelis	Oran, Algeria	35.573	-0.9	26	Q2922617
+Reengus	Rajasthan, India	27.364	75.568	26	Q2718839
+Ban Talat Bueng	Chon Buri, Thailand	13.071	101.003	26		Boeng
+Bokoro	Hadjer-Lamis, Chad	12.378	17.059	26	Q2909258
+Novo Aripuanã	Amazonas, Brazil	-5.121	-60.38	26	Q22053171	Boca Aripuanã
+Renigunta	Andhra Pradesh, India	13.651	79.513	26	Q720932
+Reisterstown	Maryland, United States	39.47	-76.832	26	Q755255	Reisterville
+Raisio	Southwest Finland, Finland	60.486	22.169	26	Q31845197	Reso
+Key West	Florida, United States	24.555	-81.782	26	Q485186	Bone Island
+Retreat	Western Cape, South Africa	-34.055	18.476	26	Q7316910
+Rustaq	Takhar, Afghanistan	37.126	69.83	26	Q2137857	Rustak
+Reedley	California, United States	36.596	-119.45	26	Q984609
+Kireyevsk	Tula Oblast, Russia	53.93	37.921	26	Q153392	Киреевск|Киреевка
+Bungku	Central Sulawesi, Indonesia	-2.547	121.972	25		Boengkoe
+Repelón	Atlántico, Colombia	10.495	-75.124	25	Q23684424
+Bom Jesus	Piauí, Brazil	-9.074	-44.359	25	Q22059782
+Starkville	Mississippi, United States	33.45	-88.82	25	Q770470	Boardtown
+Requena	Loreto, Peru	-5.061	-73.85	25	Q3344103
+Reinbek	Schleswig-Holstein, Germany	53.518	10.249	25
+Rumphi	Northern Region, Malawi	-11.019	33.857	25	Q1022535	Rumpi Boma|Rumpi
+Reguiba	El Oued, Algeria	33.564	6.703	25	Q3325064
+Lockport	Illinois, United States	41.589	-88.058	25	Q575596	Runyontown
+Wendou Borou	Boké Region, Guinea	11.433	-13.883	25		Borou
+Bologoye	Tver Oblast, Russia	57.886	34.053	25	Q105298	Bologoje
+Gauripur	Assam, India	26.083	89.961	25	Q279871	غوری پور، بھارت
+Rumah	Riyadh Region, Saudi Arabia	25.564	47.164	25
+Bousse	Plateau-Central, Burkina Faso	12.661	-1.895	25	Q895281
+Ar Ruways	Abu Dhabi, United Arab Emirates	24.11	52.731	25	Q1023786	Ruwais
+Bojia	Hunan, China	26.467	111.968	25	Q28804477
+Borawar	Rajasthan, India	27.024	74.676	25
+Boeng Kak Pir	Phnom Penh, Cambodia	11.573	104.89	25
+Renhe	Yunnan, China	26.417	101.017	25
+Rudolstadt	Thuringia, Germany	50.72	11.34	25	Q32268990
+Reading	Massachusetts, United States	42.526	-71.095	25	Q2318684
+Kirovsk	Leningradskaya Oblast', Russia	59.88	30.995	25	Q15273	Кировск
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Rutschugiposten
+Boquim	Sergipe, Brazil	-11.147	-37.621	25	Q22048889
+Ranong	Ranong province, Thailand	9.966	98.635	25	Q1012440	Renong|Renawng
+Bouna	Zanzan, Ivory Coast	9.269	-2.995	24	Q2922170
+Bois-Colombes	Île-de-France, France	48.919	2.275	24	Q212566
+Renfrew	Scotland, United Kingdom	55.872	-4.393	24	Q615693
+Boca Del Mar	Florida, United States	26.345	-80.147	24	Q888940
+Ronse	Flanders, Belgium	50.746	3.6	24	Q31493468	Renaix
+Boulsa	Centre-Nord, Burkina Faso	12.667	-0.575	24	Q895110	Boulssa
+Reitz	Free State, South Africa	-27.801	28.427	24	Q2208947
+Kourou	Guyane, French Guiana	5.163	-52.643	24	Q273312	Bourg de Kourou
+Abou el Hassan	Chlef, Algeria	36.417	1.196	24	Q2821729	Bordj Abou el Hassen
+Ruaha	Morogoro, Tanzania	-7.657	36.983	24
+Bom Jesus de Goiás	Goiás, Brazil	-18.22	-49.73	24		Bom Jesus do Goiás
+Ruvo di Puglia	Apulia, Italy	41.118	16.484	24	Q33712478
+Boriziny	Sofia, Madagascar	-15.55	47.667	24	Q2911075
+South Portland Gardens	Maine, United States	43.639	-70.315	24	Q33491564	Redbank|Redbank Village
+Borne	Overijssel, The Netherlands	52.301	6.748	24
+Reoti	Uttar Pradesh, India	25.851	84.378	24	Q2718686
+Bezenchuk	Samara Oblast, Russia	52.981	49.432	24	Q829797	Borodinskiy
+Boshkengash	Dushanbe, Tajikistan	38.466	68.805	24	Q49346754	Boshkengosh
+Bonito	Mato Grosso do Sul, Brazil	-21.121	-56.482	24	Q22067422
+Balod	Chhattisgarh, India	20.731	81.206	24	Q921009	பலோட்
+Bogotol	Krasnoyarsk Krai, Russia	56.204	89.533	24	Q105253	Borotol
+Bathgate	Scotland, United Kingdom	55.902	-3.644	24	Q810794	Both Cheit
+Namsa	Jeollabuk-do, South Korea	35.933	127.05	24		Bokuho
+Bogo	Central Visayas, Philippines	11.052	124.005	24
+El Cerrito	California, United States	37.916	-122.312	24	Q996569	Rust
+Ban Bueng	Chon Buri, Thailand	13.312	101.113	24	Q13025368	Boeng
+Bontoc	Cordillera, Philippines	17.087	120.977	23	Q36025	Bontoz
+Cesano Boscone	Lombardy, Italy	45.442	9.094	23	Q30024622	Boscone
+Sucre	Sucre Department, Colombia	8.811	-74.721	23~	Q23681949	Boca de Granada
+Redhill	Mpumalanga, South Africa	-26.261	30.825	23
+Pallikonda	Tamil Nadu, India	12.905	78.943	23	Q282347	पल्लिकोंडा|ପଲ୍ଲିକୋଣ୍ଡା
+Boumahra Ahmed	Guelma, Algeria	36.458	7.514	23	Q1649113
+Botolan	Central Luzon, Philippines	15.29	120.025	23	Q56529
+Mendeleyevsk	Tatarstan Republic, Russia	55.897	52.311	23	Q158816	Bondyushskiy Zavod|Bondyuzhskiy|Bondyuzhski Zavod|Bondyuzhskiy Zavod
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	Rewandus|Ruwāndūz|Revandis|Ruwan Duz|Ṟewanduz
+Phulpur	Prayagraj, Uttar Pradesh, India	25.549	82.09	23	Q2413234	ಪೂಲ್ಪುರ್
+Tocantinópolis	Tocantins, Brazil	-6.329	-47.416	23		Boa Vista Do Tocantins
+Rubanda	Western Region, Uganda	-1.188	29.846	23
+El Gara	Casablanca-Settat, Morocco	33.277	-7.232	23		Boucheron
+Baravat	Kerman, Iran	29.066	58.405	23	Q2420909	Borūnābād
+Bondo	Siaya County, Kenya	-0.096	34.273	23
+Kirovgrad	Sverdlovsk Oblast, Russia	57.431	60.062	23	Q153549	Кировград
+Rees	North Rhine-Westphalia, Germany	51.763	6.398	23	Q243474
+Reichenbach/Vogtland	Saxony, Germany	50.623	12.303	23	Q32251794	Reichenbach|Reichenbach im Vogtland
+Řepy	Prague, Czechia	50.071	14.301	22	Q3499402
+Burj al ‘Arab	Alexandria, Egypt	30.903	29.553	22		Borg el-Arab
+Boukoumbé	Atakora, Benin	10.177	1.106	22	Q2269235	Boukombé|Boukomoé
+Ar Ruţbah	Anbar, Iraq	33.037	40.286	22	Q1029634	Rutbah|Rutba
+Ruston	Louisiana, United States	32.523	-92.638	22	Q2271328
+Borssele	Zeeland, The Netherlands	51.423	3.735	22	Q2911365	Borsele
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	Boron Sum
+Silvânia	Goiás, Brazil	-16.667	-48.613	22		Bonfim
+Purwa	Uttar Pradesh, India	26.458	80.774	22	Q2718104	পূর্বা|पूर्वा|பூர்வா
+Yabu	Hyogo, Japan	35.403	134.771	22	Q869014	養父市|養父
+Rulenge	Kagera, Tanzania	-2.717	30.633	22	Q49364488
+Retford	England, United Kingdom	53.322	-0.943	22	Q2462685
+Bom Jesus dos Perdões	São Paulo, Brazil	-23.135	-46.465	22	Q22064832
+Tubmanburg	Bomi County, Liberia	6.871	-10.821	22	Q1024906	Bomi Hills
+Caaporã	Paraíba, Brazil	-7.516	-34.908	22	Q22027792	Bocca de Matta
+Los Reyes Acozac	México, Mexico	19.774	-98.983	22	Q5980300	Reyes|Reyes Acozac
+Rembertów	Mazovia, Poland	52.261	21.164	22	Q1494474
+Reigate	England, United Kingdom	51.237	-0.206	22	Q1018418
+Kizel	Perm Krai, Russia	59.047	57.648	22	Q145735	Кизел
+Bostanabad	East Azerbaijan, Iran	37.846	46.835	22	Q2717320
+Yaloké	Ombella-M'Poko, Central African Republic	5.32	17.101	22	Q1123125	Bobandoro
+Bougado	Porto, Portugal	41.34	-8.552	22	Q31925314
+Boraure	Yaracuy, Venezuela	10.248	-68.77	22		Boruare
+Dhekiajuli	Assam, India	26.704	92.478	22	Q1258219	ঢেকীয়াজুলি|ढेकियाजुली
+Polkowice	Lower Silesia, Poland	51.504	16.073	22	Q246685	Bolkowice
+Boca da Mata	Alagoas, Brazil	-9.641	-36.22	22
+Bozova	Şanlıurfa, Turkey	37.362	38.527	22	Q896199
+Renxian	Chongqing, China	30.661	107.679	21	Q10883892
+Boquira	Bahia, Brazil	-12.823	-42.731	21	Q22048722
+Ruhango	Southern Province, Rwanda	-2.225	29.791	21	Q12884189
+Bogandé	Est, Burkina Faso	12.977	-0.147	21	Q890373
+Bobonong	Central, Botswana	-21.966	28.436	21	Q165988
+Reethapuram	Tamil Nadu, India	8.184	77.248	21
+Burunday	Almaty Region, Kazakhstan	43.356	76.855	21	Q4093446	Boralday
+Bordon	England, United Kingdom	51.114	-0.862	21	Q1613430
+Renens	Vaud, Switzerland	46.54	6.588	21	Q22596289
+Botevgrad	Sofia, Bulgaria	42.908	23.793	21	Q405426
+Bothfeld	Lower Saxony, Germany	52.417	9.796	21	Q69730084
+Retiro	Antioquia, Colombia	6.059	-75.503	21	Q23684430
+Bozoum	Ouham-Pendé, Central African Republic	6.319	16.38	21	Q896185	Bosum|Bozum
+Ar Rayna	Northern, Israel	32.722	35.316	21	Q2655682	Reina
+Bhanjanagar	Odisha, India	19.927	84.582	21	Q760179	Russelkonda|Russellkonda
+Bobrov	Voronezh Oblast, Russia	51.098	40.03	21	Q105215	Borrov|Bobrow
+Boudjima	Tizi Ouzou, Algeria	36.802	4.152	21	Q2921489
+Reçani	Drâa-Tafilalet, Morocco	31.283	-4.266	20	Q2154823
+Borgomanero	Piedmont, Italy	45.699	8.462	20	Q30023006
+Baud	Odisha, India	20.838	84.326	20	Q303761	Boudh
+Sainte-Marie	Martinique	14.784	-60.992	20	Q27729025	Bourg de Sainte Marie
+Bombinhas	Santa Catarina, Brazil	-27.152	-48.489	20	Q22063973
+Monte Azul	Minas Gerais, Brazil	-15.155	-42.875	20	Q22038210	Boa Vista do Tremendal
+Bohumín	Moravian-Silesian Region, Czechia	49.904	18.358	20	Q890949
+Boca Suno	Orellana Province, Ecuador	-0.698	-77.141	20	Q23885707
+Bogué	Brakna, Mauritania	16.592	-14.263	20	Q890721	Boghé
+Requena	Valencia, Spain	39.488	-1.1	20	Q24017136
+Boromo	Boucle du Mouhoun, Burkina Faso	11.745	-2.93	20	Q894055	Borom
+Millburn	New Jersey, United States	40.725	-74.304	20	Q14705747	Rum Brook
+Regente Feijó	São Paulo, Brazil	-22.221	-51.303	20	Q22064506
+Rrashbull	Durrës County, Albania	41.323	19.51	20	Q13045161	Režbul
+Boussu	Wallonia, Belgium	50.434	3.794	20	Q31510518
+Guézon	Montagnes, Ivory Coast	6.567	-7.702	20		Bodi-goazon
+Rensha	Chongqing, China	30.053	107.594	20
+Bowthorpe	England, United Kingdom	52.639	1.219	20	Q4951449
+Powai	Maharashtra, India	19.116	72.905	20	Q13118508	पंचकुटिर
+Ruangwa	Lindi, Tanzania	-10.067	38.933	20	Q49364353
+Vnukovo	Moscow, Russia	55.612	37.296	20	Q861805	Внуково
+Bornem	Flanders, Belgium	51.097	4.244	20	Q31510162	Bornhem
+Rubiataba	Goiás, Brazil	-15.164	-49.803	20	Q22034443
+Bonney Lake	Washington, United States	47.177	-122.187	20	Q657810
+Bokajan	Assam, India	26.021	93.779	20	Q633816
+Boriavi	Gujarat, India	22.611	72.933	20
+Paris 02 Bourse	Île-de-France, France	48.865	2.343	20	Q209549	Bourse
+Bordj Zemoura	Bordj Bou Arréridj, Algeria	36.275	4.857	20	Q1648662
+Bourg-lès-Valence	Auvergne-Rhône-Alpes, France	44.947	4.895	20		Bourg
+Borgaon	Maharashtra, India	20.723	78.604	20
+Reykjanesbaer	Southern Peninsula, Iceland	63.998	-22.561	20	Q27016214	Reykjanesbæ|Reykjanesbæjar|Reykjanesbar
+Sam Roi Yot	Prachuap Khiri Khan, Thailand	12.271	99.872	20	Q28731258	สามร้อยยอด
+Bo‘ka	Tashkent Region, Uzbekistan	40.811	69.194	20	Q3814773
+Borodino	Krasnoyarsk Krai, Russia	55.908	94.912	20	Q132724
+Resubelpara	Meghalaya, India	25.904	90.607	20
+Kiliya	Odesa, Ukraine	45.444	29.264	20	Q889966	Килия
+Rezvanshahr	Gilan Province, Iran	37.549	49.137	20	Q2630688	Rezvāndeh
+Bodegraven	South Holland, The Netherlands	52.083	4.75	19	Q832938
+Paranapanema	São Paulo, Brazil	-23.386	-48.724	19	Q22064585	Bom Successo
+Bönen	North Rhine-Westphalia, Germany	51.6	7.767	19
+El Retén	Magdalena Department, Colombia	10.611	-74.268	19	Q23732244	Reten
+Bouca	Ouham-Fafa, Central African Republic	6.507	18.277	19	Q2428295	Bouka
+Reinach	Basel-Landschaft, Switzerland	47.497	7.592	19
+Rémire-Montjoly	Guyane, French Guiana	4.917	-52.267	19	Q996222
+Riosucio	Caldas Department, Colombia	5.421	-75.703	19	Q23684480	Ruiosucio
+Boiro	Galicia, Spain	42.647	-8.885	19	Q20543946
+Bourg-la-Reine	Île-de-France, France	48.779	2.318	19		Bourge la Reine
+Borna	Saxony, Germany	51.124	12.496	19	Q31918484
+Relau	Penang, Malaysia	5.331	100.283	19
+Brigham City	Utah, United States	41.51	-112.016	19	Q482976	Box Elder
+Bonneuil-sur-Marne	Île-de-France, France	48.77	2.479	19	Q670957	Bonneuil
+Rutherford	New Jersey, United States	40.826	-74.107	19	Q589182	Boiling Springs
+Bormujos	Andalusia, Spain	37.374	-6.072	19	Q24014392
+Bourbonnais	Illinois, United States	41.154	-87.888	19	Q2110162
+Bhoom	Maharashtra, India	18.459	75.659	19	Q796520	பூம்
+Turinsk	Sverdlovsk Oblast, Russia	58.046	63.696	19	Q196711	Туринск
+Reni	Odesa, Ukraine	45.454	28.277	19
+Turar Ryskulov	Turkistan, Kazakhstan	42.533	70.35	18	Q4736474	Турара Рыскулова
+Kinel’-Cherkassy	Samara Oblast, Russia	53.467	51.494	18	Q1004270	Кинель-Черкассы
+Reriutaba	Ceará, Brazil	-4.142	-40.582	18	Q22016026
+Rufino	Santa Fe, Argentina	-34.262	-62.711	18	Q960119
+Borikhan	Bolikhamsai, Laos	18.563	103.727	18	Q4945129	Borikane|Borikham|Bolikhan|Bolikanh
+Bonnyrigg	Scotland, United Kingdom	55.873	-3.105	18	Q4942522
+Esperantinópolis	Maranhão, Brazil	-4.877	-44.882	18	Q22024975	Boa Esperança do Mearim
+Rubino	Lagunes, Ivory Coast	6.07	-4.311	18
+Boone	North Carolina, United States	36.217	-81.675	18	Q893055	Boon
+Reda	Pomerania, Poland	54.605	18.347	18	Q936933
+Boali	Ombella-M'Poko, Central African Republic	4.8	18.127	18	Q1772369	Bouali
+Boconoito	Portuguesa, Venezuela	8.847	-69.98	18
+Rhenen	Utrecht, The Netherlands	51.959	5.568	18	Q33475264	Renen
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Rudabányácska
+Regeneração	Piauí, Brazil	-6.231	-42.687	18	Q22016010
+Kirsanov	Tambov Oblast, Russia	52.651	42.735	18	Q153655	Кирсанов|Кирсанов балһсн
+Remígio	Paraíba, Brazil	-6.966	-35.795	18	Q22016019
+Bondo	Bas-Uele, Democratic Republic of the Congo	3.815	23.687	18	Q2909998
+Reinheim	Hesse, Germany	49.829	8.836	18
+Bohodukhiv	Kharkiv, Ukraine	50.161	35.524	18	Q889930	Bogodukhov|Bododukhov|Bogoduchow|Bohoduchiw
+Bolotnoye	Novosibirsk Oblast, Russia	55.673	84.395	18	Q105306	Bolotinskoe
+Rutigliano	Apulia, Italy	41.01	17.006	18	Q30029662
+Reftinskiy	Sverdlovsk Oblast, Russia	57.09	61.677	18	Q617472
+Restrepo	Meta Department, Colombia	4.258	-73.561	18	Q23684429
+Boqueirão	Paraíba, Brazil	-7.482	-36.132	18	Q22027642
+Boujniba	Beni Mellal-Khenifra, Morocco	32.9	-6.775	18	Q2921654
+Palera	Madhya Pradesh, India	25.02	79.228	17	Q2548639	पलेरा
+Bodri	Chhattisgarh, India	22.023	82.114	17
+Renningen	Baden-Wurttemberg, Germany	48.77	8.939	17	Q32253509
+Borda da Mata	Minas Gerais, Brazil	-22.274	-46.165	17	Q22048734	Borda da Matta
+Boksitogorsk	Leningradskaya Oblast', Russia	59.478	33.85	17	Q15236
+Venturosa	Pernambuco, Brazil	-8.575	-36.874	17		Boa Sorte
+Resplendor	Minas Gerais, Brazil	-19.326	-41.255	17	Q22034219
+Gribanovskiy	Voronezh Oblast, Russia	51.45	41.962	17	Q1546203	Bol’shaya Gribanovka
+Ruskin	Florida, United States	27.721	-82.433	17	Q2375809
+Bossembélé	Ombella-M'Poko, Central African Republic	5.267	17.65	17	Q1772365	Bosambéle|Bosembele|Bossembale
+Bom Sucesso	Minas Gerais, Brazil	-21.033	-44.758	17	Q22048616	Bom Successo
+Bom Jesus do Tocantins	Pará, Brazil	-5.051	-48.609	17	Q22060304
+Boumia	Beni Mellal-Khenifra, Morocco	32.724	-5.103	17
+Banlung	Ratanakiri, Cambodia	13.739	106.987	17	Q1350362	Boung Long|Bông Lông
+Parvomay	Plovdiv, Bulgaria	42.1	25.217	17	Q405991	Borissovgrade|Borisovgrad|Borisograd|Borissograd|Borissowgrad
+Realeza	Paraná, Brazil	-25.769	-53.532	17	Q22036986
+Ranpur	Gujarat, India	22.352	71.712	17	Q2770373	Rēnnur
+Bad Reichenhall	Bavaria, Germany	47.729	12.878	17		Reichenhall
+Bodmin	England, United Kingdom	50.472	-4.724	17	Q889888
+Boa Vista do Tupim	Bahia, Brazil	-12.662	-40.607	17
+Bonny	Rivers State, Nigeria	4.452	7.171	17	Q604978
+Boden	Norrbotten, Sweden	65.825	21.689	17	Q586179
+Macatuba	São Paulo, Brazil	-22.502	-48.711	17	Q22064670	Bocayuva
+Tuchkovo	Moscow Oblast, Russia	55.601	36.468	17	Q905428	Тучково
+Bouguenais	Pays de la Loire, France	47.179	-1.625	17	Q291197	Bougenais
+Nanaku	Aomori, Japan	40.401	141.273	17		ななく
+Bo Phloi	Kanchanaburi, Thailand	14.325	99.515	17	Q28735553
+Bousso	Chari-Baguirmi, Chad	10.485	16.711	17	Q658168
+Boguszów-Gorce	Lower Silesia, Poland	50.755	16.205	17	Q890709	Boguszów
+Türkmengala	Mary, Turkmenistan	37.425	62.338	17	Q7862481	Туркменгала|Туркмен-Кала
+Bobingen	Bavaria, Germany	48.271	10.834	17	Q31916756
+Bode Saadu	Kwara State, Nigeria	8.939	4.782	17	Q49277284	Bode-Sadu
+Bothell West	Washington, United States	47.805	-122.241	17	Q5732724
+Plácido de Castro	Acre, Brazil	-10.335	-67.186	17	Q22057030	Bocca do Rapirra|Boca do Rapirra
+Bovisio-Masciago	Lombardy, Italy	45.61	9.153	17	Q30023078	Bovisio
+Resen	North Macedonia	41.09	21.009	17	Q161827	Resna
+Bonito	Pará, Brazil	-1.363	-47.306	17
+Bobangui	Lobaye, Central African Republic	4.05	18.117	16	Q2907916	Boubangui|Bobongui
+Bogatynia	Lower Silesia, Poland	50.907	14.956	16	Q123438
+Red Wing	Minnesota, United States	44.562	-92.534	16	Q862727
+Bohnice	Prague, Czechia	50.133	14.417	16	Q2442419	Bohnitz
+Boshruyeh	South Khorasan Province, Iran	33.868	57.429	16	Q81444	Boshrūīyeh
+Ibitiara	Bahia, Brazil	-12.652	-42.218	16		Bonsucesso
+Bou Hadjar	El Tarf, Algeria	36.504	8.107	16
+Bon Air	Virginia, United States	37.525	-77.558	16	Q673772	Bonair
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Boksánbánya|Boksán|Bokša Romana|Bogsán|Bokschan
+Remagen	Rheinland-Pfalz, Germany	50.579	7.227	16	Q32253107
+Rijen	North Brabant, The Netherlands	51.591	4.919	16	Q2516342	Reijen
+Boppard	Rheinland-Pfalz, Germany	50.231	7.59	16	Q31918149
+Ar Radisiyah Qibli	Red Sea, Egypt	24.907	32.886	16		Redesia
+Tukums	Tukums Municipality, Latvia	56.968	23.156	16	Q636935	Тукумс|Туккум
+Pandaria	Chhattisgarh, India	22.225	81.41	16	Q520157	પંડારીયા|पंडरिया|ಪಂಡರಿಯಾ|పండరియ
+Madison	New Jersey, United States	40.76	-74.417	16	Q938359	Bottle Hill
+Hakuromachi	Aomori, Japan	40.524	141.306	16		博労町
+Republic	Missouri, United States	37.12	-93.48	16	Q267220
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ಒಡಾಲ್ಗುರಿ
+Bodaybo	Irkutsk Oblast, Russia	57.853	114.204	16	Q105272	Bodaibo
+Boothapandi	Tamil Nadu, India	8.266	77.446	16	Q858648	பூதப்பாண்டி
+Quixelô	Ceará, Brazil	-6.254	-39.202	16		Bom Jesus do Quixelo|Bom Jesus de Quixelô
+Rura	Uttar Pradesh, India	26.49	79.901	16	Q2717615
+Bunjwah	Jammu and Kashmir, India	33.146	75.948	16	Q104845911	Bounjwah
+Boissy-Saint-Léger	Île-de-France, France	48.751	2.512	16		Boissy
+Bonito	Bahia, Brazil	-11.969	-41.266	16
+Rutland	Vermont, United States	43.611	-72.973	16	Q25893
+Boom	Flanders, Belgium	51.092	4.372	16	Q21770396
+Bohuslav	Kyiv Oblast, Ukraine	49.546	30.874	16	Q1936339	Bohusław|Boguslaw|Boguslav
+Boulder City	Nevada, United States	35.979	-114.832	16	Q858801
+Bou Izakarn	Guelmim-Oued Noun, Morocco	29.177	-9.712	16		Bou Izakarene|Bou Izakaren
+Bortnychi	Kyiv City, Ukraine	50.385	30.695	16	Q4094780	Bortnitschi|Bortnichi
+Lithia Springs	Georgia, United States	33.794	-84.66	15	Q3130627	Bowden
+Boroon	Northern Mindanao, Philippines	8.183	124.177	15	Q31510168
+Bo	Phu Tho, Vietnam	20.673	105.536	15
+Borovskiy	Tyumen Oblast, Russia	57.041	65.72	15	Q894127
+Bostonia	California, United States	32.813	-116.944	15	Q894606
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	Redhākhol
+Gomboussougou	Centre-Sud, Burkina Faso	11.426	-0.773	15		Bonsungu|Boussougou|Bonsoungou
+Qinglong	Chongqing, China	30.78	109.256	15	Q13707492	青龙|青龙镇
+Solhan	Bingöl, Turkey	38.965	41.054	15	Q990328	Boğlan
+Borotou-Koro	Woroba, Ivory Coast	8.491	-7.179	15	Q2911259
+Bognonzra	Sassandra-Marahoue, Ivory Coast	6.943	-5.967	15
+Bommasandra Industrial Area	Karnataka, India	12.818	77.684	15		Bommasandra
+Boskoop	South Holland, The Netherlands	52.075	4.656	15
+Safi	Karak, Jordan	31.036	35.465	15	Q27125336	غورالصافي
+Bosanska Krupa	Federation of B&H, Bosnia and Herzegovina	44.883	16.151	15	Q841411
+Taşucu	Mersin, Turkey	36.321	33.882	15	Q287715	Bolcalı
+Bogovinje	North Macedonia	41.922	20.915	15	Q1643334	Bogovine|Bogovina|Bogovino
+Rekhasim	Haifa, Israel	32.75	35.101	15	Q135485
+Boguchar	Voronezh Oblast, Russia	49.935	40.554	15	Q105264
+Bolhrad	Odesa, Ukraine	45.678	28.618	15	Q890122	Bołgrad
+Tulchyn	Vinnytsia, Ukraine	48.674	28.868	15	Q997568	Тульчин
+Panchgani	Maharashtra, India	17.924	73.801	15	Q463437	ಪಂಚ್ ಗಣಿ|पंचगनी
+Gautampura	Madhya Pradesh, India	22.987	75.519	15	Q2546430	Runaj|Runji-Gautampura
+Bodri	Madhya Pradesh, India	23.165	81.433	14	Q858405
+Pandhana	Madhya Pradesh, India	21.698	76.225	14	Q2720747	पंधाना|పంధాన
+Borkheri	Maharashtra, India	20.948	79.015	13
+Udala	Odisha, India	21.578	86.567	13	Q2228865	ಊದಲ
+Reliance Complex	Gujarat, India	22.344	69.859	13
+Bomminayakkanpatti	Tamil Nadu, India	11.682	78.055	12
+Bodeli	Gujarat, India	22.273	73.716	12
+Bori	Maharashtra, India	20.912	79.004	12
+Pachmarhi	Madhya Pradesh, India	22.468	78.433	12	Q1949041	પંચમઢી
+Bolanikhodan	Odisha, India	22.113	85.336	12	Q26791392	Bolāni
+Rehti	Madhya Pradesh, India	22.738	77.434	12	Q2720270
+Budipuram	Tamil Nadu, India	10.004	77.446	11		Boothipuram
+Rengali	Sambalpur, Odisha, India	21.646	84.053	11	Q26780740
+Rengte	Assam, India	24.481	92.759	11
+Rurki	Punjab, India	30.37	76.474	11
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	Rungpo
+Revadanda	Maharashtra, India	18.554	72.926	10	Q7317762	Revdanda
+Orathanadu	Tamil Nadu, India	10.623	79.255	10	Q2228527	ഒറുതനാട്
+Bokakhat	Assam, India	26.64	93.601	10	Q859160
+Udpura	Rajasthan, India	24.734	75.975	10	Q2718780	ऊदपुरा
+Bora	Madhya Pradesh, India	23.659	76.811	9.9		Boda
+Borigumma	Chhattisgarh, India	19.047	82.553	9.8	Q4945128	Boriguma
+Pallathur	Tamil Nadu, India	10.146	78.803	9.6	Q2718112	പല്ലത്തൂർ
+Boyapalli	Telangana, India	16.781	77.991	9.2
+Run	Rajasthan, India	26.843	73.793	9.2
+Bogadi	Karnataka, India	12.303	76.598	9.0
+Chabua	Assam, India	27.483	95.175	9.0	Q861884	चबुआ
+Pallipattu	Tamil Nadu, India	13.339	79.445	8.9	Q2715119	पल्लिपट्टु
+Boraj	Rajasthan, India	26.454	74.61	8.8
+Rees	Maharashtra, India	18.895	73.2	8.6
+Boh	Punjab, India	30.381	76.88	8.5
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	Bomdilla
+Borpukhuri	Assam, India	26.016	92.845	8.3
+Bohari	Assam, India	26.254	91.139	8.3
+Borim	Goa, India	15.367	74	8.3	Q4945134
+Religara	Jharkhand, India	23.713	85.361	8.2
+Reodhar	Rajasthan, India	24.62	72.526	8.1	Q7313864	Reodar|Revdar
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900
+Reis Magos	Goa, India	15.508	73.81	8.1
+Rupahi Town	Assam, India	26.42	92.746	8.1
+Bamboo Flat	Andaman and Nicobar, India	11.7	92.717	8.0	Q721314	Bombooflat
+Palod	Gujarat, India	21.385	72.958	7.7		પલોડ
+Rekurti	Telangana, India	18.469	79.112	7.6
+Borgaon	Madhya Pradesh, India	21.561	78.813	7.5
+Rurka Kalan	Punjab, India	31.123	75.7	7.5	Q7380611	Rurka Klan|Rurka Khan
+Rehambal	Jammu and Kashmir, India	32.898	75.068	7.4
+Bonaigarh	Odisha, India	21.822	84.952	7.1		Bonai
+Borio	Jharkhand, India	25.034	87.593	7.0
+Borlai Panchaitan	Maharashtra, India	18.17	73.004	7.0		Borlai-Panchatan|Borlai Panchaitar
+Rudravati	Tamil Nadu, India	10.874	77.41	6.8
+Bontapalli	Telangana, India	17.662	78.364	6.6		Bonthapalle
+Rengali	Angul, Odisha, India	21.254	85.033	6.3
+Bondantila	Karnataka, India	12.904	74.925	5.9		Bondathila
+Borivali Tarf Rahur	Maharashtra, India	19.375	73.179	5.8
+Borla	Chhattisgarh, India	22.164	81.219	5.7		Bodla
+Bobruwada	Karnataka, India	14.653	74.294	5.4
+Chauparan	Jharkhand, India	24.387	85.253	5.4	Q5088351	चौपारण
+Borgolai Grant No.11	Assam, India	27.287	95.715	5.2
+Bongabar	Jharkhand, India	23.701	85.524	5.2
+Subulia	Odisha, India	20.896	84.169	5.1	Q7630726	redhakhol madhupur
+Bowluvada	Andhra Pradesh, India	17.745	82.989	5.0

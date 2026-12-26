@@ -1,0 +1,341 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	贵阳
+Baoding	Hebei, China	38.873	115.462	2740	Q58584	保定市|保定
+Shaoxing	Zhejiang, China	30.002	120.579	2300	Q42666	绍兴市
+Coimbatore	Tamil Nadu, India	11.006	76.966	2137	Q9885	கோயம்புத்தூர்|കോയമ്പത്തൂർ|கோயம்பத்தூர்|கோவை|କୋଇମ୍ବାଟୋର|কোয়েম্বাটুর|କୋଏମ୍ବାଟୁର
+Sapporo	Hokkaido, Japan	43.067	141.35	1974	Q37951	サッポロ|サッポロシ
+Chengtangcun	Shandong, China	35.084	117.191	1756	Q1207076	滕县
+Soweto	Gauteng, South Africa	-26.268	27.858	1695	Q217426	Mpanzaville
+Novosibirsk	Novosibirsk Oblast, Russia	55.023	82.932	1613	Q883	Новосибирск|Новониколаевск|Новосибирскай
+Fukuoka	Japan	33.6	130.417	1612	Q26600	フクオカ|フクオカシ
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	കോലാലമ്പൂർ|கோலாலம்பூர்
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Eusebeia
+Qinzhou	Guangxi, China	21.982	108.651	1296	Q571766	欽州
+Kota	Rajasthan, India	25.183	75.839	1002	Q330531	கோட்டா|കോട്ട|কোটা|କୋଟା
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Новий Кодак
+Shaoyang	Hunan, China	27.238	111.462	753	Q194531	邵阳市
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	கோரக்பூர்
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	কোচি|କୋଚି
+Ya'an	Sichuan, China	29.985	102.999	612	Q427557	雅安市
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	കോഴിക്കോട് ജില്ല|കോഴിക്കോട്‌|கோழிக்கோடு|কোঝিকোড়|କୋଳିକୋଡ଼
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698	കോലാപ്പൂർ|কোলাপুর|କୋହ୍ଲାପୁର|கோலாப்பூர்
+Novokuznetsk	Kuzbass, Russia	53.758	87.136	540	Q93910	Новокузнецк
+Aktobe	Kazakhstan	50.28	57.207	501	Q477232	Ukhtiubinskii
+Korba	Chhattisgarh, India	22.346	82.696	419	Q2008189	கோர்பா|কোরবা|କୋରବା
+Kollam	Kerala, India	8.881	76.585	367	Q321475	কোল্লম|କୋଲ୍ଲାମ୍
+Kawagoe	Saitama, Japan	35.909	139.485	355	Q319740	川越市|川越
+Plovdiv	Bulgaria	42.154	24.75	329	Q459	Eumolpias
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	થ્રિસુર|থ্ৰিচূৰ
+Kurume	Fukuoka, Japan	33.317	130.517	304	Q320934	久留米市|久留米
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	白银|白银市
+Fukushima	Japan	37.75	140.467	294	Q161176	フクシマ|フクシマシ
+Çorum	Turkey	40.549	34.953	270	Q206900	Euchaita
+Chigasaki	Kanagawa, Japan	35.336	139.404	243	Q633911	茅ケ崎
+Novorossiysk	Krasnodar Krai, Russia	44.732	37.762	242	Q15760	Новороссийск
+Ashdod	Southern, Israel	31.792	34.65	229	Q171639	Ukreir
+Velikiy Novgorod	Novgorod Oblast, Russia	58.521	31.271	223	Q2235	Новгород
+Novi Sad	Vojvodina, Serbia	45.252	19.837	215	Q55630	Нови Сад
+New Belgrade	Central Serbia, Serbia	44.806	20.424	210	Q252098	Нови Београд
+Mpanda	Katavi, Tanzania	-6.344	31.07	204	Q391599
+Kuala Kubu Baharu	Selangor, Malaysia	3.564	101.658	194	Q684062	கோலா குபு பாரு
+Holon	Tel Aviv, Israel	32.012	34.778	192	Q192213	حولون
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	અડોની
+Novozavodskyi	Chernihiv Oblast, Ukraine	51.489	31.256	180	Q12134083	Новозаводський район|Новозаводський|Новозаводский
+Eugene	Oregon, United States	44.052	-123.087	177	Q171224	Eugine City
+Novocherkassk	Rostov, Russia	47.422	40.094	167	Q175452	Новочеркасск
+Hawalli	Kuwait	29.333	48.029	164	Q3235220	حولي
+Melitopol	Zaporizhzhia, Ukraine	46.847	35.382	149	Q33349	Новоолександрівка
+El Eulma	Sétif, Algeria	36.153	5.69	145	Q401747
+Kaithal	Haryana, India	29.802	76.4	145	Q1949385	କୈଥଲ|કેથલ
+Godhra	Gujarat, India	22.775	73.615	144	Q1708114	கோதரா
+Norilsk	Krasnoyarsk Krai, Russia	69.353	88.203	141	Q175517	Норильск
+Mpumalanga	KwaZulu-Natal, South Africa	-29.813	30.636	140~	Q1005268
+Kolar	Karnataka, India	13.138	78.13	138	Q727181	কোলার|କୋଲାର୍|கோலார்
+Gonda	Uttar Pradesh, India	27.132	81.953	134	Q2428556	கோன்டா
+Sandacho	Hyogo, Japan	34.884	135.227	133	Q847607	サンダチョウ
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Новомосковск
+Ho	Volta, Ghana	6.601	0.471	131	Q615006	Но
+Udon Thani	Thailand	17.416	102.786	131	Q816331	อุดรธานี
+Tokat	Tokat Province, Turkey	40.314	36.554	130	Q183651	Eudoxia
+Kokubunji	Tokyo, Japan	35.702	139.476	129	Q317834	国分寺市|国分寺
+Novocheboksarsk	Chuvash Republic, Russia	56.111	47.478	128	Q175433	Новочебоксарск
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	อุบลราชธานี
+Eunápolis	Bahia, Brazil	-16.378	-39.58	121	Q1796277
+Noginsk	Moscow Oblast, Russia	55.865	38.449	116	Q175480	Ногинск|Ногинск балһсн
+Sri Jayewardenepura Kotte	Western Province, Sri Lanka	6.883	79.907	116	Q41963	கோட்டே
+Novo-Peredelkino	Moscow, Russia	55.645	37.336	116	Q2364381	Ново-Переделкино
+Ranyah	Sulaymaniyah, Iraq	36.255	44.882	114	Q1656131	ڕانيە
+Winterthur	Zurich, Switzerland	47.506	8.724	112	Q9125	Eulachstadt
+Novokuybyshevsk	Samara Oblast, Russia	53.097	49.94	112	Q175124	Новокуйбышевск
+Noyabrsk	Yamalo-Nenets, Russia	63.193	75.437	110	Q175524	Ноябрьск
+Mascara	Algeria	35.397	0.14	109	Q545707	معسكر‎|معسكر
+Butterworth	Penang, Malaysia	5.399	100.364	108	Q1018159	கோலப்புறை
+Yevpatoriya	Crimea, Ukraine	45.201	33.367	107	Q33345	Eupatoria|Eupatoriya
+Novotroitsk	Orenburg Oblast, Russia	51.201	58.313	106	Q175360	Новотроицк
+Bhairab Bazar	Dhaka Division, Bangladesh	24.052	90.976	105	Q21746018	ভৈরব বাজার
+Zhanaozen	Mangystau, Kazakhstan	43.341	52.862	104	Q1000852	Новый Узень
+Ukhta	Komi, Russia	63.569	53.691	102	Q197018
+Novyye Cherëmushki	Moscow, Russia	55.7	37.583	101	Q2549441	Новые Черёмушки
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	கேங்டாக்
+Novoshakhtinsk	Rostov, Russia	47.76	39.933	99	Q155809	Новошахтинск
+Kohima	Nagaland, India	25.675	94.111	99	Q234056	কোহিমা|கோகிமா|କୋହିମା
+Habboûch	Nabatieh, Lebanon	33.408	35.482	98	Q3125267	حبّوش
+Novopolotsk	Vitebsk, Belarus	55.526	28.593	95	Q750424	Новополоцк
+Kovilpatti	Tamil Nadu, India	9.172	77.87	95	Q2244024	கோவில்பட்டி
+Novogireyevo	Moscow, Russia	55.755	37.818	95	Q662318	Новогиреево
+Makrana	Rajasthan, India	27.044	74.724	94	Q2650203	مکرانا
+Novyy Urengoy	Yamalo-Nenets, Russia	66.083	76.633	94	Q175470	Новый Уренгой
+Novoural'sk	Sverdlovsk Oblast, Russia	57.255	60.091	94	Q175393	Новоуральск
+Wukari	Taraba State, Nigeria	7.871	9.778	93	Q3509190	Ukari
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	حومة السوق
+Novi Pazar	Central Serbia, Serbia	43.137	20.512	86	Q202453	Нови Пазар
+Yegor'yevsk	Moscow Oblast, Russia	55.38	39.041	85	Q135572	Егорьевск
+Uccle	Brussels Capital, Belgium	50.802	4.339	83	Q203312	Ukkel
+Kotkapura	Punjab, India	30.582	74.833	81	Q2235570	কোট কাপুরা|କୋତ୍ କାପୁରା
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	କୋଥାଗୁଡେମ୍|கோத்தகுடும்
+Gokak	Karnataka, India	16.169	74.824	79	Q1708149	கோகக்
+Araria	Bihar, India	26.149	87.513	79	Q4660870	അറാറിയ
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	কোচবিহার
+Ukunda	Kwale County, Kenya	-4.293	39.564	78	Q1251356	Ukundu
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	కేనింగుఁ
+Keshod	Gujarat, India	21.303	70.249	76	Q599414	কেশদ|કેશોદ|केशोद|କେଶୋଦ୍|கேஸோட்|కేశోడ్
+Konnagar	West Bengal, India	22.705	88.344	76	Q2235942	কোন্নগর
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	徽城|徽城镇
+Tando Jam	Sindh, Pakistan	25.428	68.529	72	Q7682470	ٽنڊو ڄام
+Khopoli	Maharashtra, India	18.786	73.346	71	Q12422734	கோபோலி
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	কোপ্পাল
+Samar	Dnipropetrovsk, Ukraine	48.629	35.259	71	Q640680	Новомосковск|Новоселиця|Новомосковськ
+Gopalganj	Bihar, India	26.467	84.44	67	Q720133	கோபால்கஞ்
+Ödemiş	İzmir Province, Turkey	38.228	27.97	67	Q293927	Eudemish
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013	ఝలావర్
+Koratla	Telangana, India	18.822	78.712	67	Q2235879	କୋରାତ୍ଲା
+Lesosibirsk	Krasnoyarsk Krai, Russia	58.235	92.484	66	Q157566	Новомаклаково
+Gohana	Haryana, India	29.138	76.702	66	Q12424844	கோஹனா
+Kopargaon	Maharashtra, India	19.882	74.476	65	Q2241490	কোপারগাঁও|கோபர்கான்
+Kodad	Telangana, India	16.998	79.966	64	Q3250597	கோடாட்
+Mpika	Muchinga, Zambia	-11.834	31.453	64	Q1004510
+Virudhachalam	Cuddalore, Tamil Nadu, India	11.518	79.324	61	Q2465654	वृद्धाचलम
+Novoaltaysk	Altai Krai, Russia	53.414	83.941	61	Q173903	Новоалтайск
+Anuradhapura	North Central Province, Sri Lanka	8.312	80.413	61	Q5724	අනුරාධපුර පෞරාණික නගරය
+Keonjhargarh	Odisha, India	21.632	85.597	61	Q2142272	କେନ୍ଦୁଝର|केओन्झार|কেন্দুঝর|કેન્દુઝાર|केन्दुझर|ਕੇਂਦੁਝਰ
+Mangochi	Southern Region, Malawi	-14.478	35.264	60	Q1890257	Mponda
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	વૃંદાવન|वृन्दावन|ವೃಂದಾವನ|वृंदावन|വൃന്ദാവനം
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	কোডুংগাল্লুৰ|কোডাঙ্গল্লুর
+Gobichettipalayam	Tamil Nadu, India	11.455	77.442	60	Q254244	கோபிச்செட்டிப்பாளையம்
+Chalkída	Central Greece, Greece	38.464	23.603	59	Q200133	Euripos
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618	கோஹட்
+Mpanda	Bubanza, Burundi	-3.17	29.403	59	Q2462776
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341	वणी|வணி
+Mpondwe	Western Region, Uganda	0.04	29.725	59	Q4305496
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	อุตรดิตถ์
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	কোল্লেগাল
+Zvyahel	Zhytomyr Oblast, Ukraine	50.591	27.609	56	Q149024	Новоград-Волынский|Новоград-Волинський
+Mpulungu	Northern Province, Zambia	-8.762	31.114	55	Q1951400	Mpolungu
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	കോട്ടയം|কোট্টায়ম|கோட்டயம்|কোট্টায়াম
+Satte	Saitama, Japan	36.073	139.726	55	Q868971	サッテ
+Euless	Texas, United States	32.837	-97.082	54	Q26483
+Goalpara	Assam, India	26.177	90.626	53	Q579832	கோஅல்பாரா
+Ma'an	Jordan	30.196	35.734	50	Q31616	معان
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Новосибирский Академгородок
+Asakusa	Tokyo, Japan	35.717	139.796	50	Q720644	浅草区|浅草
+Euclides da Cunha	Bahia, Brazil	-10.508	-39.016	50	Q22045013
+Euskirchen	North Rhine-Westphalia, Germany	50.661	6.787	50
+Eusébio	Ceará, Brazil	-3.89	-38.451	50	Q22025038	Euziebio
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		Новий Харків
+Kokubu-matsuki	Kagoshima, Japan	31.733	130.767	50	Q35698173	国分|国分松木
+Muadamiyat al-Sham	Rif-dimashq, Syria	33.465	36.202	50		معضمية|معضمية الشيخ|معضمية الشيح|معضمية الشام
+Novokuz’minki	Moscow, Russia	55.717	37.783	50	Q4322926	Новокузьминки
+Novovladykino	Moscow, Russia	55.85	37.583	50	Q19908140	Нововладыкино
+Novyye Kuz’minki	Moscow, Russia	55.7	37.75	50		Новые Кузьминки
+Rajin	Rason, North Korea	42.256	130.283	50	Q27247918	라진
+Tando Bago	Sindh, Pakistan	24.789	68.965	50	Q7682466	ٽنڊو باگو
+Uiju	P'yŏngan-bukto, North Korea	40.199	124.532	50	Q27247024	Eui-chu
+Uki	Kumamoto, Japan	32.622	130.662	50
+Ŭllyul	South Hwanghae, North Korea	38.514	125.19	50		Eullyul-eup
+Ŭnch’ŏn-ŭp	South Hwanghae, North Korea	38.566	125.427	50		Euncheon-eup
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		Eundeok
+Novovolynsk	Volyn, Ukraine	50.729	24.16	50	Q591719	Нововолынск|Нововолинськ
+Bhaisa	Telangana, India	19.113	77.963	50	Q759999	भैंसा
+Mpigi	Central Region, Uganda	0.225	32.314	50	Q933338
+Kotputli	Rajasthan, India	27.702	76.199	49	Q2241196	কোটপুতলি|கோட்பூத்லி
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	கோட்டா
+Euclid	Ohio, United States	41.593	-81.527	48	Q983758
+Koraput	Odisha, India	18.812	82.71	47	Q2090260	কোরাপুট|କୋରାପୁଟ|கோராபுட்
+Ucu Seles	Kwanza Sul, Angola	-11.412	14.307	47		Uku
+Marine Parade	Singapore	1.303	103.908	47	Q6764201	MP
+Kendrapara	Odisha, India	20.502	86.422	47	Q2082443	കേന്ദ്രപ്പാറ|କେନ୍ଦ୍ରାପଡ଼ା|কেন্দ্রপাড়া|કેન્દ્રાપડા|కేంద్రపడా
+Coonoor	Tamil Nadu, India	11.35	76.794	45	Q278964	কোন্যর
+Sakura	Tochigi, Japan	36.721	139.988	45		さくら
+Nova Kakhovka	Kherson, Ukraine	46.76	33.356	44	Q987491	Нова Каховка|Новая Каховка
+Kottakkal	Kerala, India	11.001	76.006	44	Q6434267	കോട്ടക്കൽ|கோட்டக்கல்|কোট্টাক্কাল
+Gobardanga	West Bengal, India	22.877	88.755	44	Q1707370	கோபர்தங்கா
+Novodvinsk	Arkhangelskaya, Russia	64.416	40.817	43	Q174124	Новодвинск
+Novozybkov	Bryansk Oblast, Russia	52.537	31.937	43	Q174138	Новозыбков|Новозыбков балһсн
+E’erguna	Inner Mongolia, China	50.224	120.171	42	Q1209710
+Golaghat	Assam, India	26.512	93.96	42	Q1708160	கோலாகாட்
+Kekri	Rajasthan, India	25.971	75.15	42	Q2138432	केकड़ी|কেকরি|કેક્રી
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	কোডিনার|கோடினார்
+Naze	Kagoshima, Japan	28.367	129.483	41	Q1206251	名瀬市
+Aranthangi	Tamil Nadu, India	10.172	78.991	41	Q584889	அறந்தாங்கி
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	କୋବ୍ବୁର୍
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	கோலாகங்சார்
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	കോതമംഗലം|কোটমঙ্গলম|கோத்தமங்கலம்
+Ma‘ale Adummim	West Bank, Palestinian Territory	31.777	35.299	38		معالي أدوميم‎
+Haedo	Buenos Aires, Argentina	-34.642	-58.592	38	Q635862	M.J. Haedo
+Havelian	Khyber Pakhtunkhwa, Pakistan	34.053	73.16	38	Q2659092	حویلیاں
+Novovoronezh	Voronezh Oblast, Russia	51.315	39.219	37	Q173943	Нововоронеж
+Liufeng	Gansu, China	34.735	105.386	37		六峰镇|六峰
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	কোড়াইকানাল|କୋଡ଼ାଇକାନାଲ
+Novokubansk	Krasnodar Krai, Russia	45.113	41.036	36	Q174155	Новокубанск|Новокубанск балһсн
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922	Новоказалинск
+Kovur	Andhra Pradesh, India	14.501	79.985	36	Q2733330	கோவூர்
+Nurlat	Tatarstan Republic, Russia	54.429	50.806	34	Q175533	Норлат
+Ungheni	Moldova	47.21	27.8	34	Q858713	Ukgeni Tyrg
+Sambir	Lviv, Ukraine	49.516	23.201	34	Q156593	Новий Самбір
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	কোকরাজহার|கோக்ராஜ்ஹர்|কোকৰাঝাৰ
+Ranam	North Hamgyong, North Korea	41.714	129.684	34	Q27247939	라남
+Salto	Buenos Aires, Argentina	-34.292	-60.255	34	Q1025531	M. Ugarte
+Artyomovskiy	Sverdlovsk Oblast, Russia	57.354	61.871	34	Q104030	Егоршино|Егоршинские Копи
+Kosamba	Gujarat, India	21.462	72.958	33	Q431049	கோசம்பா
+Eunos	Singapore	1.323	103.898	33		கேலாங் கிழக்கு
+Ma`arratmisrin	Idlib, Syria	36.012	36.672	32	Q6721179	معرة مصرين|معرتمصرين
+Kotma	Madhya Pradesh, India	23.204	81.979	32	Q2240936	কোতমা
+Novoyavorivs'k	Lviv, Ukraine	49.93	23.574	31	Q1025851	Новояворовск|Новояворівськ
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	झंझारपुर
+Yengisar	Xinjiang, China	38.926	76.171	31	Q1023063	Еңисар
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	কোন্দাগাঁও
+Mpophomeni	KwaZulu-Natal, South Africa	-29.568	30.186	31	Q2491104
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714	केज
+Mporokoso	Northern Province, Zambia	-9.373	30.125	30	Q1022156	Mpolokoso
+Mpwapwa	Dodoma, Tanzania	-6.35	36.483	30	Q3711197	Mpapwa|Mpapua
+Laplace	Louisiana, United States	30.067	-90.481	30	Q2279189	Eugenia
+Adoor	Kerala, India	9.156	76.732	30	Q490941	अडूर
+Kotagiri	Tamil Nadu, India	11.421	76.86	29	Q279106	কোটাগিরি|കോട്ടഗിരി|கோத்தகிரி|କୋଟାଗିରି
+Kondotty	Kerala, India	11.142	75.966	29	Q6429029	কোন্ডোট্টি
+Jhalod	Gujarat, India	23.101	74.155	29	Q3808247	ಝಲೋದ್|ఝలోద్
+Mukher	Maharashtra, India	18.706	77.368	29	Q2725579	مکھیڑ
+Addanki	Andhra Pradesh, India	15.811	79.973	29	Q65665421	ಅಡ್ಡಂಕಿ
+Novyi Rozdil	Lviv, Ukraine	49.471	24.134	28	Q156809	Новий Розділ|Новый Раздол
+Ukiha	Fukuoka, Japan	33.356	130.75	28
+Mponela	Central Region, Malawi	-13.531	33.739	28	Q1253227
+Novogrudok	Grodnenskaya, Belarus	53.594	25.819	28	Q278743	Новогрудок
+Novoaleksandrovsk	Stavropol Kray, Russia	45.497	41.225	28	Q173883	Новоалександровск|Новоалександровск балһсн
+Mu'aydhir Rawdat Rashid	Baladiyat ar Rayyan, Qatar	25.262	51.397	28		معيذر روضة راشد
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291
+Eureka	California, United States	40.802	-124.164	27	Q488702
+Kotdwar	Uttarakhand, India	29.746	78.522	27	Q2087739	কোটদ্বার
+Kemri	Uttar Pradesh, India	28.807	79.205	27	Q303932	केमरी
+Fukuecho	Nagasaki, Japan	32.697	128.846	27	Q27920379	フクエチョウ
+Stantsiya Novyy Afon	Abkhazia, Georgia	43.081	40.838	27	Q42194	Новый Афон
+Hennaya	Tlemcen, Algeria	34.951	-1.368	27	Q3130297	Eugéne-Étienne Hennaya|Eugène Étienne
+Balakliya	Kharkiv, Ukraine	49.456	36.844	26	Q986263	Ново-Серпухів|Ново-Серпухов
+Kotturu	Karnataka, India	14.824	76.22	26	Q2475108	কোট্টুরু
+Gokarna	Karnataka, India	14.55	74.317	26	Q1025271	கோகர்ணம்|கோகர்ணா
+Koregaon	Pune Division, Maharashtra, India	18.646	74.059	26	Q15239667	கோரேகான் பீமா
+Kheda	Gujarat, India	22.752	72.685	26	Q775759	கேடா
+Koilwar	Bihar, India	25.581	84.798	25	Q2241472	কোইলওয়ার
+Mpongwe	Copperbelt, Zambia	-13.509	28.155	25	Q996118
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188	কোলাসিব|கோலாசிப்
+Yengitam	Xinjiang, China	43.746	81.657	25	Q14139087	Еңитам
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341	கோரேகன்
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	কোদার্মা|கோடர்மா
+Keshoraipatan	Rajasthan, India	25.293	75.939	25	Q2120381	কেশবরায়পাটন|કેશોરાઇપાટણ|केशवरायपाटन|కేషోరాయపట్న
+Novopavlovsk	Stavropol Kray, Russia	43.959	43.632	24	Q175191	Новопавловск|Новопавловск балһсн
+Kuala Penyu	Sabah, Malaysia	5.571	115.598	24	Q118534	கோலா பென்யூ
+Bhairunda	Madhya Pradesh, India	22.684	77.271	24	Q2446380	भैरुंडा
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Нова Загора
+Ekeren	Flanders, Belgium	51.281	4.418	23	Q1797837	Eeckeren
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	معالوت ترشيحا|معلوت ترشيحا
+Hura	Southern, Israel	31.301	34.936	23	Q1638374	حورة‎
+Novotitarovskaya	Krasnodar Krai, Russia	45.238	38.981	23	Q984871	Новотитаровская
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	อุทัยธานี
+Novaya Usman'	Voronezh Oblast, Russia	51.644	39.411	22	Q2003465	Нов.Усмань|Новая Усмань
+Novy Oskol	Belgorod Oblast, Russia	50.763	37.864	21	Q60005	Новый Оскол
+Novomichurinsk	Ryazan Oblast, Russia	54.038	39.748	21	Q175141	Новомичуринск
+Égkomi	Ammochostos, Cyprus	35.163	33.883	21	Q1343280	Έγκωμη
+Ukmerge	Vilnius, Lithuania	55.25	24.75	20	Q213127
+Khowai	Tripura, India	24.08	91.6	20	Q643369	கோவாய்
+Govardhan	Uttar Pradesh, India	27.497	77.463	20	Q1707255	கோவர்தன்
+Eustis	Florida, United States	28.853	-81.685	20	Q988940
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592	কোলারাস|கோல்ராஸ்
+Kerura	Karnataka, India	16.014	75.546	20	Q2135572	কেরুর|केरुर
+Zhongzhai	Gansu, China	33.191	104.42	20		中寨
+Konnur	Karnataka, India	16.201	74.749	19	Q2238933	কোন্নুর
+Novopokrovskaya	Krasnodar Krai, Russia	45.958	40.698	19	Q477166	Новопокровская
+Kesinga	Odisha, India	20.188	83.219	19	Q2135894	কেসিঙ্গা|केसिंगा|କେସିଙ୍ଗା
+Kuala Kedah	Kedah, Malaysia	6.1	100.3	19	Q1078157	கோலா கெடா
+Novoanninskiy	Volgograd Oblast, Russia	50.528	42.675	19	Q173925	Новоаннинский
+Kuala Ketil	Kedah, Malaysia	5.6	100.65	19	Q6440978	கோலா கெட்டில்
+Baijia	Chongqing, China	30.017	107.326	19		白家|白家乡
+Eeklo	Flanders, Belgium	51.187	3.557	19	Q31575952	Eecloo
+Eyl	Nugaal, Somalia	7.98	49.816	19	Q1019060	Eeyl
+Koath	Bihar, India	25.326	84.26	19	Q2239138	কোথ
+Kota	Chhattisgarh, India	22.295	82.024	18	Q2236924	কোতা|கோட்டா
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Новосадовое
+Kharabali	Astrakhan Oblast, Russia	47.408	47.254	18	Q197410	Хәрәбәле
+Eersel	North Brabant, The Netherlands	51.358	5.318	18	Q1920620
+Norak	Khatlon Province, Tajikistan	38.389	69.323	18	Q1018201	Норак
+Eupen	Wallonia, Belgium	50.628	6.036	18	Q31579678
+Yegorlykskaya	Rostov, Russia	46.566	40.657	18	Q1000831	Егорлыкская
+Kegalle	Sabaragamuwa Province, Sri Lanka	7.252	80.344	18	Q1968268	கேகாலை
+Kodoli	Kolhapur, Maharashtra, India	16.876	74.191	18	Q2237032	কোদোলি
+Calangute	Goa, India	15.544	73.755	17	Q861976	કેલનગૂટે
+Bhanpuri	Chhattisgarh, India	21.092	80.932	17	Q720123	भनपुरी
+Novoul'yanovsk	Ulyanovsk, Russia	54.148	48.386	17	Q175380	Новоульяновск
+Eutin	Schleswig-Holstein, Germany	54.135	10.611	17
+Novouzensk	Saratov Oblast, Russia	50.463	48.142	17	Q175371	Новоузенск|Новоузенск балһсн
+Xiangshui	Chongqing, China	30.655	108.193	17	Q10922306	响水|响水镇
+Vandalur	Tamil Nadu, India	12.892	80.081	17	Q2541049	வண்டலூர்
+Konark	Odisha, India	19.89	86.098	17	Q749189	କୋଣାର୍କ|কোণার্ক
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	Новосельское
+Valavanur	Tamil Nadu, India	11.921	79.582	17	Q2715474	வளவனூர்|വളവനൂർ
+Jhusi	Uttar Pradesh, India	25.437	81.906	17	Q2308530	झूसी
+Novoukrayinka	Kirovohrad, Ukraine	48.317	31.524	16	Q591863	Новоукраинка|Новоукраїнка
+Bhainsdehi	Madhya Pradesh, India	21.645	77.63	16	Q759139	भैंसदेही|ভৈনসদেহি|ભૈન્સદેહી
+Kotpad	Chhattisgarh, India	19.143	82.325	16	Q2232499	କୋଟପାଡ଼|কোটপাড়|கோட்பேடு
+Pantai Remis	Perak, Malaysia	4.456	100.629	16	Q3196683	班台
+Kombai	Tamil Nadu, India	9.847	77.296	16	Q1930255	கோம்பை
+Ukiah	California, United States	39.15	-123.208	16	Q837105
+Kuchinda	Odisha, India	21.744	84.348	16	Q2241549	কোচিনদা
+Nova Pazova	Vojvodina, Serbia	44.944	20.219	15	Q917500	Нова Пазова
+Maale Iron	Northern, Israel	32.554	35.184	15		معاليه عيرون‎
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163	কোরটাগেরে
+Novosilikatnyy	Altai Krai, Russia	53.31	83.624	15	Q4325499	Новосиликатный
+Novhorod-Siverskyi	Chernihiv Oblast, Ukraine	52.007	33.263	15	Q147758	Новгород-Северский|Новгород-Сіверський|Новгород|Новий Город|Новгородок
+Kenda	West Bengal, India	23.196	86.515	15	Q2138474	কেন্দা|केन्दा
+Capela	Alagoas, Brazil	-9.408	-36.074	15	Q22023842	Euclydes Malta
+Empuluzu	Mpumalanga, South Africa	-26.305	30.774	15		Mpuluzi
+Novi Kodaky	Dnipropetrovsk, Ukraine	48.487	34.956	15		Новий Кодак|Нові Кодаки|Нові Кайдаки
+Quepem	Goa, India	15.213	74.077	15	Q2561452	केपें
+Kottaiyur	Tamil Nadu, India	10.11	78.796	15	Q583767	கோட்டையூர்|കോട്ടായ്യൂർ
+Kota	Uttar Pradesh, India	24.446	83.131	15	Q3816622	কোতা
+Kyelang	Himachal Pradesh, India	32.572	77.024	14	Q932399	কেলং|કેલોન્ગ|केलांग|ਕੇਲਾਂਗ|கேலாங்|కేలాంగ్
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452	કેરાકત|केराकत|கேராக்கட்
+Kodala	Odisha, India	19.624	84.941	14	Q1170466	কোদালা|କୋଦଳା|கோடலா
+Allahganj	Uttar Pradesh, India	27.545	79.687	14	Q589789	ਅੱਲਾਹਗੰਜ
+Khem Karan	Punjab, India	31.144	74.559	13	Q581774	கேம்கரன்
+Kelamangalam	Tamil Nadu, India	12.603	77.852	13	Q2125834	केलमंगलम|കേലാമംഗലം
+Uklanamandi	Haryana, India	29.511	75.878	13	Q2735016	Uklana Mandi|Uklāna
+Madanpur	West Bengal, India	23.006	88.492	13	Q2563863	معدنپور، بھارت
+Canacona	Karnataka, India	14.996	74.051	12	Q5029212	కేనకోన
+Colva	Goa, India	15.28	73.923	12	Q3440760	কোল্ভা|കോൾവ
+Adalaj	Gujarat, India	23.165	72.581	12	Q2350169	અડાલજ|अडालज
+Keskal	Chhattisgarh, India	20.084	81.587	11	Q6395091	केशकाल
+McLeod Ganj	Himachal Pradesh, India	32.24	76.325	11	Q3072050	مکلوڈ گنج
+Kesabpur	West Bengal, India	22.968	88.263	11	Q2733584	কেশবপুর|केशबपुर
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	কোলায়াত
+Keolari	Madhya Pradesh, India	22.37	79.906	9.7	Q6393039	केवलारी|କେଓଲାରି
+Kenduadih	Jharkhand, India	23.736	86.374	9.0	Q2138555	কেন্দুয়াডিহ|केंदुआडीह
+Kothi	Madhya Pradesh, India	24.753	80.778	8.8	Q2233986	কোঠী
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510	கோகுன்டா
+Covelong	Tamil Nadu, India	12.787	80.251	8.1	Q4991956	কোবলম|கோவளம்|കോവ്ലോംഗ്
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	വളപട്ടണം|வளபட்டணம்
+Ukal	Gujarat, India	21.237	73.578	7.5		Ukai
+Ukwa	Madhya Pradesh, India	21.971	80.466	7.4	Q2720304
+Gopalpur	Odisha, India	19.259	84.905	7.2	Q1747725	கோபால்பூர்
+Apra	Punjab, India	31.086	75.879	6.3	Q21484418	ਅੱਪਰਾ
+Gorur	Karnataka, India	12.823	76.065	6.2	Q10762502	கோரூர்
+Kovalam	Kerala, India	8.367	76.997	6.0	Q1785641	കോവളം|கோவளம்|কোভালম|কোবলম
+Kodigenahalli	Karnataka, India	13.721	77.386	5.7	Q2234072	কোড়িগেনহাল্লি
+Colovale	Goa, India	15.635	73.824	5.7	Q939521	কোলভালে|கோல்வாளே
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998	কোপ্পা

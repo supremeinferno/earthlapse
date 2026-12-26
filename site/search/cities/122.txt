@@ -1,0 +1,545 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Singapore	Asia	1.29	103.85	5639	Q334	சிங்கப்பூர்
+Taiyuan	Shanxi, China	37.869	112.56	5305	Q72778	تەييۈەن شەھىرى
+Chattogram	Chittagong, Bangladesh	22.338	91.832	3920	Q376749	চট্টগ্রাম
+Bursa	Bursa Province, Turkey	40.196	29.06	3102	Q40738	Brousse|Brusa|Broussa|Brussa|Brossa
+Brisbane	Queensland, Australia	-27.468	153.028	2780	Q34932
+Brooklyn	New York, United States	40.65	-73.95	2736	Q18419	Breuckelen|Breukelen
+Brasília	Federal, Brazil	-15.78	-47.93	2208	Q2844
+Brazzaville	Republic of the Congo	-4.266	15.283	1982	Q3844	Braza
+Taizhou	Zhejiang, China	28.663	121.433	1486	Q58273	تەيجۇ شەھىرى
+The Bronx	New York, United States	40.85	-73.866	1385	Q18426	Bronx
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	சிறிநகர்
+Birmingham	England, United Kingdom	52.481	-1.9	1158	Q2256	Brum
+Brussels	Brussels Capital, Belgium	50.85	4.349	1019	Q239	Bruxelles|Brussel
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	BBSR
+Wroclaw	Lower Silesia, Poland	51.103	17.03	673	Q1799	Breslavia|Breslavl’|Breslau
+E’zhou	Huanggang Shi, Hubei, China	30.396	114.887	669	Q71305	鄂州市|鄂州
+Brampton	Ontario, Canada	43.683	-79.766	656	Q44198
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	British Cochin
+Bhavnagar	Gujarat, India	21.763	72.153	606	Q242992	பவநகர்
+Bremen	Germany	53.076	8.807	547	Q24879
+Kandahar	Afghanistan	31.613	65.71	523	Q45604	قندهار
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	சிலிகுரி
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041	Brezhnev
+Bristol	England, United Kingdom	51.455	-2.597	479	Q23154	Bryste
+Bryansk	Bryansk Oblast, Russia	53.271	34.321	427	Q2801	Brjansk
+Bratislava	Bratislava Region, Slovakia	48.148	17.107	424	Q1780
+Rio Branco	Acre, Brazil	-9.975	-67.81	419	Q171612
+Brno	South Moravian, Czechia	49.195	16.608	404	Q14960	Brünn
+Bhagalpur	Bihar, India	25.244	86.972	400	Q760714	பகல்பூர்
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	சிரம்பான்
+Bradford	England, United Kingdom	53.794	-1.752	366	Q22905
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Кызылорда
+Brest	Belarus	52.109	23.717	347	Q140147	Brześć nad Bugiem|Brześć-Litewski|Brześć-Litewsk
+Bydgoszcz	Kujawsko-Pomorskie, Poland	53.123	18.008	330	Q41252	Bromberg
+Brent	England, United Kingdom	51.553	-0.302	329	Q207201
+Varna	Bulgaria	43.219	27.91	319	Q6506	Варна
+Tumkur	Karnataka, India	13.341	77.102	307	Q911310	تمکر
+Brakpan	Gauteng, South Africa	-26.237	28.369	306	Q897489
+Aomori	Japan	40.817	140.733	298	Q146790	アオモリシ|アオモリ
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Brownville
+Brighton	England, United Kingdom	50.828	-0.139	284	Q131491
+Brahmanbaria	Chittagong, Bangladesh	23.975	91.112	279	Q897330
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Zsitomir
+Bratsk	Irkutsk Oblast, Russia	56.133	101.614	257	Q132732
+Brasov	Brașov County, Romania	45.649	25.606	253	Q82174	Brazov|Brassó
+Qina	Qena, Egypt	26.164	32.727	253	Q336661	قنا
+Braunschweig	Lower Saxony, Germany	52.266	10.527	245	Q2773	Brunswyck
+Sikar	Rajasthan, India	27.612	75.14	244	Q33334	চিকৰ|சிகர்
+Sivakasi	Tamil Nadu, India	9.45	77.798	235	Q2061870	சிவகாசி
+Bnei Brak	Tel Aviv, Israel	32.081	34.834	230	Q152467
+Singrauli	Madhya Pradesh, India	24.2	82.675	220	Q255780	சிங்றூழி
+Biskra	Algeria	34.85	5.728	205	Q312759	Briskra
+Secunderabad	Telangana, India	17.504	78.543	204	Q1003502	சிக்கந்தராபாத்
+Vasyl'evsky Ostrov	St. Petersburg, Russia	59.941	30.254	203	Q4104856	Васильевский остров|Василеостровский
+Brescia	Lombardy, Italy	45.536	10.215	200	Q6221
+Arish	North Sinai, Egypt	31.132	33.798	199	Q238452	Rhinocolura|Rhinocolorum|Rhinocorura|Rhinokorura
+Reims	Grand Est, France	49.265	4.029	197	Q41876	Rheims
+Braga	Portugal	41.551	-8.423	193	Q83247
+Brownsville	Texas, United States	25.902	-97.497	187	Q51693
+Paris 20 Ménilmontant	Île-de-France, France	48.865	2.398	185	Q2701404	20e Arrondissement|20ème Arr
+Breda	North Brabant, The Netherlands	51.587	4.776	184	Q40844
+Sirsa	Haryana, India	29.535	75.029	183	Q1797298	சிர்சா
+Baharampur	West Bengal, India	24.105	88.252	181	Q633530	பகரம்பூர்
+Shivpuri	Madhya Pradesh, India	25.424	77.662	180	Q2036966	சிவபுரீ
+Silchar	Assam, India	24.827	92.798	179	Q944769	சில்சார்
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	ಚಿಂದ್ವಾರಾ|చింద్వారా
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786	சிம்லா
+Klaipėda	Klaipėda County, Lithuania	55.707	21.139	172	Q776965	Клайпеда
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Zsigmondháza
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	Broach
+Rehovot	Central, Israel	31.894	34.809	167	Q207350	Rhovot
+Kamalia	Punjab, Pakistan	30.727	72.646	167	Q2573596	ڪماليه
+Ludwigshafen am Rhein	Rheinland-Pfalz, Germany	49.481	8.446	163	Q2910
+Oxford	England, United Kingdom	51.752	-1.256	162	Q34217	Rhydychen
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	قندوز|قندز
+Chittoor	Andhra Pradesh, India	13.211	79.096	161	Q11198998	चित्तूर|చిత్తూరు|சித்தூர்|ଚିତ୍ତୂର|চিত্তুর|ચિત્તૂર|ಚಿತ್ತೂರು
+Anderlecht	Brussels Capital, Belgium	50.836	4.315	161	Q12886	Bruxelles (Anderlecht)|Brussel (Anderlecht)
+Brusque	Santa Catarina, Brazil	-27.098	-48.913	155	Q329488
+Brăila	Brăila County, Romania	45.272	27.974	155	Q188478	Brailov|Brajla
+Bridgeport	Connecticut, United States	41.179	-73.189	148	Q49174
+Chitradurga	Karnataka, India	14.223	76.4	146	Q46415	চিত্রদুর্গ|चित्रदुर्ग|ಚಿತ್ರದುರ್ಗ ನಗರ|चित्रदुर्गम्|சித்ரதுர்கா|ചിത്രദുർഗ്ഗ|ચિત્રાદુર્ગા|చిత్రదుర్గ
+Brest	Brittany, France	48.39	-4.486	145~	Q12193
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752	சில்லாங்
+Ghardaïa	Algeria	32.491	3.673	143	Q622841	Rhardaïa
+Siwan	Bihar, India	26.221	84.356	135	Q2234098	சிவன்
+Bragança	Pará, Brazil	-1.054	-46.766	132~	Q320487
+Jiazi	Guangdong, China	22.879	116.073	130	Q6191985	甲子|甲子镇
+Brits	North West, South Africa	-25.635	27.78	122	Q3948
+Chikmagalur	Karnataka, India	13.322	75.774	121	Q980917	ಚಿಕ್ಕಮಗಳೂರು|ചിക്കമഗളൂർ|ಚಿಕ್ಕಮಗಳೂರು ನಗರ|চিকমাগালুর|ચિકમંગલુર|चिकमगलूर|चिकमगळूर|ଚିକ୍ମାଗାଲୁର୍|சிக்மகளூர்|చిక్మగళూర్
+Rize	Rize Province, Turkey	41.021	40.522	120	Q201101	Rhizus
+Bremerhaven	Bremen, Germany	53.554	8.576	119	Q2706
+Brugge	Flanders, Belgium	51.209	3.224	119	Q12994	Bruges
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Кызыл
+Chittorgarh	Rajasthan, India	24.89	74.624	116	Q41827	चित्तौड़गढ़|চিতোরগড়|चित्तौडगढ|चित्तोडगढ|சித்தோர்கார்|ચિત્તોડગઢ|ਚਿੱਤੌੜ|చిత్తౌర్‌గఢ్|चित्तौरगढ|ಚಿತ್ತೌರ್ಗಢ
+Breves	Pará, Brazil	-1.682	-50.48	116	Q1804770
+Porz am Rhein	North Rhine-Westphalia, Germany	50.886	7.058	113	Q458242
+Bagaha	Pashchim Champaran, Bihar, India	27.099	84.09	113	Q590593	பகஹா
+Petržalka	Bratislava Region, Slovakia	48.123	17.129	112	Q1013328	Bratislava – mestská časť Petržalka
+Manzini	Manzini Region, Eswatini	-26.499	31.38	111	Q495730	Bremersdorp
+Brovary	Kyiv Oblast, Ukraine	50.511	30.791	110	Q841026	Browary
+Arsuz	Hatay, Turkey	36.413	35.89	110	Q705180	Rhossus
+Broken Arrow	Oklahoma, United States	36.053	-95.791	107	Q835810
+Brantford	Ontario, Canada	43.133	-80.266	105	Q34180
+Brandon	Florida, United States	27.938	-82.286	103	Q898109	Brando
+West Bromwich	England, United Kingdom	52.519	-1.994	103	Q212826
+Buxar	Bihar, India	25.575	83.98	103	Q861160	பக்ஸார்
+Seoni	Madhya Pradesh, India	22.085	79.55	102	Q2287206	சியோனி
+Brateyevo	Moscow, Russia	55.638	37.764	102	Q1963015	Brat”yevo
+Chilakaluripet	Andhra Pradesh, India	16.09	80.167	101	Q1105252	चिलकालूरिपेट|ଚିଲାକାଲୁରିପେଟ୍|ਚਿਲਕਾਲੁਰੀਪੇਟ|சிலக்கலூரிப்பேட்டை|చిలకలూరిపేట
+Phagwara	Punjab, India	31.225	75.774	100	Q338696	பக்வாரா
+Roanoke	Virginia, United States	37.271	-79.941	100	Q501796	Rhoanoke
+Shikohabad	Uttar Pradesh, India	27.108	78.587	100	Q2717915	சிக்கோபாத்
+Bridgetown	Saint Michael, Barbados	13.107	-59.62	99	Q36168
+Silvassa	Dadra and Nagar Haveli and Daman and Diu, India	20.274	72.997	98	Q318404	சில்வாசா
+Brikama	Western, Gambia	13.271	-16.649	97	Q916988
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411	சிராக்பூர்
+Brockton	Massachusetts, United States	42.083	-71.018	95	Q49193
+Quincy	Massachusetts, United States	42.253	-71.002	94	Q49143	Brantree
+Chirala	Andhra Pradesh, India	15.824	80.352	93	Q1193800	চিরালা|ચિરાલા|ಚಿರಾಲ|चिराळा|ଚିରାଲା|ਚਿਰਾਲਾ
+Sirsilla	Telangana, India	18.389	78.81	83	Q2563435	சிர்சில்லா
+Uccle	Brussels Capital, Belgium	50.802	4.339	83	Q203312	Bruxelles (Uccle)|Brussel (Ukkel)
+Bryan	Texas, United States	30.674	-96.37	82	Q695556
+Tamanghasset	Tamanrasset, Algeria	22.785	5.523	82	Q205792	تمنراست
+Žilina	Žilina Region, Slovakia	49.223	18.739	81	Q25797	Zsolna
+Klin	Moscow Oblast, Russia	56.332	36.729	81	Q153698	Клин|Клин балһсн
+Brajarajnagar	Odisha, India	21.817	83.917	80	Q860215	Brajrajnagar
+Brooklyn Park	Minnesota, United States	45.094	-93.356	79	Q864128
+Toyooka	Hyogo, Japan	35.54	134.82	78	Q696388	豊岡市|豊岡
+Rheinhausen	North Rhine-Westphalia, Germany	51.401	6.712	78	Q469928
+Shirpur	Maharashtra, India	21.348	74.88	77	Q7498967	சிர்பூர்
+Brookes Point	Mimaropa, Philippines	8.772	117.837	77	Q111386
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	قنوج
+Bracknell	England, United Kingdom	51.414	-0.751	76	Q783210
+Chintamani	Karnataka, India	13.401	78.052	76	Q5766625	చింతామణి|चिंतामणि|சிந்தாமணி|ಚಿಂತಾಮಣಿ|ચિંતામણી|চিন্তামণি
+Kalamazoo	Michigan, United States	42.292	-85.587	76	Q167155	Bronson
+Brownsville	New York, United States	40.661	-73.92	74	Q991279	Brown's Village
+Bawana	Delhi, India	28.798	77.034	74	Q760346	பவானா
+Sikandrabad	Uttar Pradesh, India	28.452	77.7	73	Q2717646	சிகன்றாபேட்
+Bromma	Stockholm, Sweden	59.34	17.94	72	Q4973721
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224	சியோப்பூர்
+Agios Dimitrios	Attica, Greece	37.933	23.733	71	Q204361	Brakhámi
+Abu 'Arish	Jazan Region, Saudi Arabia	16.969	42.833	70	Q97290977	ٲبو عريش
+Brossard	Quebec, Canada	45.45	-73.466	70	Q139104
+Rhondda	Wales, United Kingdom	51.659	-3.449	70	Q1859627
+Sitamarhi	Bihar, India	26.594	85.491	68	Q2360633	சிட்டமர்ஹி
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013	Brijnagar
+Siddipet	Telangana, India	18.105	78.849	67	Q260547	சிட்டிபேட்
+Klintsy	Bryansk Oblast, Russia	52.76	32.239	66	Q153715	Клинцы|Клинцы балһсн
+Brixton	England, United Kingdom	51.466	-0.107	66	Q146690
+Sinnar	Maharashtra, India	19.845	73.999	65	Q2724534	சின்னார்
+Broomfield	Colorado, United States	39.921	-105.087	65	Q492819
+Bandar Seri Begawan	Brunei-Muara, Brunei	4.89	114.94	64	Q9279	Brunei Town|Bruni
+Chinnachowk	Andhra Pradesh, India	14.475	78.835	64	Q721289	చిన్నచౌకు|சின்னாசௌக்|चिन्नाचौक
+Chikkaballapur	Karnataka, India	13.435	77.728	64	Q1023689	চিকবল্লাপুর|चिकबलपुर|ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲೆ|चिकबल्लपूर|சிக்கபள்ளாப்பூர்|చిక్బళ్లాపూర్
+Buduburam	Central, Ghana	5.523	-0.477	63	Q4985179	Bruburam
+Sirsi	Karnataka, India	14.621	74.836	63	Q959109	சிர்சி
+Brighouse-City Centre	British Columbia, Canada	49.167	-123.133	63	Q4967335
+Chidambaram	Tamil Nadu, India	11.399	79.691	62	Q155332	చిదంబరం|சிதம்பரம்|ചിദംബരം|चिदंबरम|চিদাম্বারম|ಚಿದಂಬರಂ|ચિદમ્બરમ્
+Sivasagar	Assam, India	26.984	94.638	62	Q1284453	சிவாசகர்
+Siddhapur	Gujarat, India	23.918	72.372	62	Q2572203	சித்புர்
+Valjevo	Central Serbia, Serbia	44.275	19.898	61	Q208015	Ваљево
+Sirhind	Punjab, India	30.643	76.384	61	Q2672955	சிர்இந்த்-பதேகர்
+Brentwood	New York, United States	40.781	-73.246	61	Q3300932
+Bristol	Connecticut, United States	41.672	-72.949	60	Q755149
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	Brindāban
+Brentwood	California, United States	37.932	-121.696	59	Q846426
+Brookline	Massachusetts, United States	42.332	-71.121	59	Q49142
+Hongqiao	Hunan, China	26.768	112.108	58	Q4144384	洪桥
+Sillod	Maharashtra, India	20.303	75.653	58	Q2450958	சில்லோட்
+Sira	Karnataka, India	13.742	76.904	58	Q2625412	சிரா
+Chikhli	Maharashtra, India	20.35	76.258	58	Q3674596	चिखली|চিখলি|ચિખલી
+Chhibramau	Uttar Pradesh, India	27.149	79.501	57	Q985000	চিব্রামু|చిబ్రమావ్
+Sattenapalle	Andhra Pradesh, India	16.394	80.152	57	Q3445011	சட்டெனப்பள்ளி
+Forest	Brussels Capital, Belgium	50.817	4.328	56~	Q72946	Bruxelles (Forest)|Brussel (Vorst)
+Vranje	Central Serbia, Serbia	42.551	21.9	56	Q211645	Врање
+Rhodes	South Aegean, Greece	36.436	28.222	56	Q188731
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Василівка
+Brazlândia	Federal, Brazil	-15.679	-48.197	56	Q3643980	Braslândia
+Klimovsk	Moscow Oblast, Russia	55.364	37.53	55	Q153684	Климовск|Климовскай|Климовск балһсн
+Chiplun	Maharashtra, India	17.533	73.509	55	Q1117869	ചിപ്ലുൺ|চিপলুন|ચિપલુન|चिपलून|ಚಿಪ್ಲುನ್|चिपळूण|சிப்பிலும்|చిప్లున్
+Sihor	Gujarat, India	21.711	71.962	55	Q2572958	சிஹார்
+Bradenton	Florida, United States	27.499	-82.575	54	Q582121	Braidentown|Bradentown|Braiden Town|Braden Town
+Briarwood	New York, United States	40.709	-73.815	54	Q2925063
+Lakewood	New Jersey, United States	40.098	-74.218	54	Q14705694	Bricksburg
+Braintree	England, United Kingdom	51.878	0.553	53	Q676067
+Brive-la-Gaillarde	New Aquitaine, France	45.159	1.533	53	Q6393	Brive|Briva
+Brentwood	England, United Kingdom	51.621	0.306	53	Q909993
+Siruguppa	Karnataka, India	15.63	76.892	52	Q2475052	சிறகுப்பா
+Jette	Brussels Capital, Belgium	50.873	4.334	52	Q241918	Bruxelles (Jette)|Brussel (Jette)
+Sironj	Madhya Pradesh, India	24.103	77.691	52	Q720147	சிரோன்ஜ்
+Queens Village	New York, United States	40.727	-73.742	52	Q62145	Brushville
+Brookhaven	Georgia, United States	33.858	-84.34	52	Q154462
+Sidlaghatta	Karnataka, India	13.389	77.864	51	Q2571862	சித்லகட்டா
+Al-Hamdaniya	Nineveh, Iraq	36.271	43.378	50	Q2995584	قضاء الحمدانية
+Bragança Paulista	São Paulo, Brazil	-22.953	-46.544	50	Q31860328
+Brandenburg an der Havel	Brandenburg, Germany	52.417	12.55	50	Q32067884
+Brasilandia	São Paulo, Brazil	-23.449	-46.688	50
+Brejo da Madre de Deus	Pernambuco, Brazil	-8.146	-36.371	50	Q22027727
+Breu Branco	Pará, Brazil	-4.001	-49.507	50
+Breña	Lima region, Peru	-12.056	-77.053	50
+Brick	New Jersey, United States	40.059	-74.137	50
+Brigittenau	Vienna, Austria	48.243	16.376	50
+Brindisi	Apulia, Italy	40.632	17.936	50	Q49280507
+Brno střed	South Moravian, Czechia	49.193	16.607	50
+Brumado	Bahia, Brazil	-14.204	-41.665	50	Q22048853
+Dingxi	Gansu, China	35.571	104.623	50	Q31853829	定西|定西市
+Fuling	Chongqing, China	29.71	107.394	50	Q28798480	涪陵
+Itami	Hyogo, Japan	34.784	135.401	50	Q335444	伊丹市|伊丹
+Kai	Yamanashi, Japan	35.685	138.51	50		甲斐
+Koka	Shiga, Japan	34.98	136.158	50		甲賀|甲賀市
+Lizhi	Chongqing, China	29.703	107.395	50		涪陵区
+Molenbeek-Saint-Jean	Brussels Capital, Belgium	50.85	4.312	50		Bruxelles (Molenbeek-Saint-Jean)|Brussel (Sint-Jans-Molenbeek)
+Rheine	North Rhine-Westphalia, Germany	52.282	7.441	50
+Târgu Jiu	Gorj County, Romania	45.05	23.283	50	Q16898275	Zsilvásárhely
+Vagonoremont	Moscow, Russia	55.9	37.55	50	Q4102262	Вагоноремонт
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769	ಚಟ್ರಾ
+Brejo Santo	Ceará, Brazil	-7.493	-38.987	50	Q22027731	Brejo dos Santos
+Bridgend	Wales, United Kingdom	51.506	-3.577	50	Q6497774
+Vratsa	Bulgaria	43.211	23.563	50	Q189502	Враца
+Brandon	Manitoba, Canada	49.847	-99.953	49	Q61432
+Bruchsal	Baden-Wurttemberg, Germany	49.124	8.598	48	Q104586329
+Bria	Haute-Kotto, Central African Republic	6.542	21.986	47	Q598667
+Rho	Lombardy, Italy	45.532	9.04	47	Q30029337
+Rheda-Wiedenbrück	North Rhine-Westphalia, Germany	51.85	8.3	46	Q6896	Rheda-Wiedenbrueck
+Brighton	Massachusetts, United States	42.35	-71.156	46	Q915760
+Pakur	Jharkhand, India	24.639	87.842	46	Q2575907	ପକୌର|పకూర్
+Vahdat	Republican Subordination, Tajikistan	38.556	69.014	46	Q1018025	Ваҳдат|Вахдат
+Chittaranjan	West Bengal, India	23.857	86.903	45	Q277935	চিত্তরঞ্জন|चित्तरंजन|ਚਿਤਰੰਜਨ
+Pathardih	Jharkhand, India	23.666	86.432	45	Q2734924	पथरदीह
+Slavonski Brod	Brod-Posavina, Croatia	45.162	18.016	45	Q49280780	Brod
+Tumsar	Maharashtra, India	21.383	79.733	45	Q338371	تمسر
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Brin Tumen
+Bryanka	Luhansk, Ukraine	48.511	38.672	45	Q1659768	Bryanskiy|Bryanskiy Rudnik|Brianka
+Mae Sot	Tak, Thailand	16.717	98.567	45	Q1015445	Branch Amphoe Mē Sōhd
+Bridgewater	New Jersey, United States	40.601	-74.648	44	Q367285
+Brühl	North Rhine-Westphalia, Germany	50.829	6.905	44	Q7036	Bruehl
+Sihora	Madhya Pradesh, India	23.487	80.104	44	Q2546438	சிஹாரா
+Chidawa	Rajasthan, India	28.239	75.64	44	Q1190810	চিরাওয়া|ચિરાવા|चिड़ावा|ಚಿರಾವಾ|சிரவா|చిరావ
+Simdega	Jharkhand, India	22.615	84.502	43	Q2483929	சிம்தேகா
+Bothell	Washington, United States	47.762	-122.205	43	Q303046	Brackett's Landing
+Sivaganga	Tamil Nadu, India	9.847	78.484	43	Q1025396	சிவகங்கை
+Limbdi	Gujarat, India	22.565	71.811	43	Q715228	લીંબડી|लीम्बडी|லீம்புடி
+Webuye	Bungoma County, Kenya	0.6	34.771	43	Q185340	Broderick Falls
+Chinnamanur	Tamil Nadu, India	9.84	77.381	42	Q1104025	चिन्नमनूर|சின்னமனூர்|ചിന്നമനാനൂർ
+Varash	Rivne Oblast, Ukraine	51.34	25.855	42	Q997541	Вараш
+Brea	California, United States	33.917	-117.9	42	Q302612
+Baghpat	Uttar Pradesh, India	28.945	77.219	42	Q624402	பக்ஹ்ப்பட்
+Brentwood	Tennessee, United States	36.033	-86.783	42	Q3096621
+Evere	Brussels Capital, Belgium	50.874	4.399	42	Q321718	Bruxelles (Evere)|Brussel (Evere)
+Kyshtym	Chelyabinsk, Russia	55.716	60.551	42	Q156320	Кыштым
+Bridgwater	England, United Kingdom	51.128	-3.004	41	Q914015
+Bronkhorstspruit	Gauteng, South Africa	-25.81	28.742	41	Q927671
+Vawkavysk	Grodnenskaya, Belarus	53.156	24.451	41	Q739491	Ваўкавыск
+Rio Real	Bahia, Brazil	-11.485	-37.933	41	Q22034365	Brejo Grande
+Bakhri	Bihar, India	25.599	86.261	40	Q4849387	பக்ரீ சட்டமன்றத் தொகுதி
+Bhavani	Tamil Nadu, India	11.446	77.682	40	Q1749241	பவானி
+Bremerton	Washington, United States	47.567	-122.633	40	Q695417
+Sipitang	Sabah, Malaysia	5.079	115.55	39	Q1011941	சிபித்தாங் நகரம்
+Sirohi	Rajasthan, India	24.888	72.848	39	Q940829	சிரோஹி
+Brčko	Bosnia and Herzegovina	44.872	18.816	39	Q322828
+Brumadinho	Minas Gerais, Brazil	-20.143	-44.2	39	Q22048852
+Bragado	Buenos Aires, Argentina	-35.116	-60.49	39	Q1222265
+Chikodi	Karnataka, India	16.429	74.586	38	Q1105246	চিকোদি|ಚಿಕ್ಕೋಡಿ|चिकोडी तालुका|चिक्कोडी|চিকোড়ি|ચિકોડી|चिकोडी|சிகோடி|చికోడి
+Brzeg	Opole Voivodeship, Poland	50.861	17.467	38	Q214640
+Bradford	Ontario, Canada	44.117	-79.566	38	Q4954551
+Brookfield	Wisconsin, United States	43.061	-88.106	38	Q929024
+Bron	Auvergne-Rhône-Alpes, France	45.739	4.913	38	Q1291
+Park Ridge	Illinois, United States	42.011	-87.841	38	Q576273	Brickton
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428	சட்டனா
+Brighton	Colorado, United States	39.985	-104.821	38	Q252949
+Phenix City	Alabama, United States	32.471	-85.001	38	Q79252	Brownville|Browneville
+Braine-l'Alleud	Wallonia, Belgium	50.684	4.368	38	Q31511377
+Braintree	Massachusetts, United States	42.204	-71.002	37	Q16101
+Sindgi	Karnataka, India	16.919	76.234	37	Q46566	சித்தாகி
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	சிறுர்
+Vasylkiv	Kyiv Oblast, Ukraine	50.18	30.312	37	Q997421	Васильков|Васильків
+Brasschaat	Flanders, Belgium	51.291	4.492	37	Q31511597	Brasschaet|Brasschaep
+Brejo	Maranhão, Brazil	-3.684	-42.75	37	Q22027719
+Brighton	New York, United States	43.148	-77.551	37	Q3644692
+Vršac	Vojvodina, Serbia	45.117	21.304	36	Q209329	Вршац
+Varaždin	Croatia	46.304	16.338	36	Q1059359	Вараждин
+Bramhapuri	Maharashtra, India	20.611	79.861	36	Q2546796	Brahmapuri|Bramhapari
+Valuyki	Belgorod Oblast, Russia	50.197	38.117	36	Q132957	Валуйки
+Abashiri	Hokkaido, Japan	44.021	144.27	36	Q305640	網走|網走市
+Dúbravka	Bratislava Region, Slovakia	48.189	17.035	36	Q616170	Bratislava – mestská časť Dúbravka
+Boardman	Ohio, United States	41.024	-80.663	35	Q887556	Broadman
+Bragança	Portugal	41.807	-6.759	35	Q49277300
+Briton Ferry	Wales, United Kingdom	51.631	-3.819	35	Q1858117
+Bridlington	England, United Kingdom	54.083	-0.192	35	Q527391
+Bromsgrove	England, United Kingdom	52.336	-2.06	35	Q1190876
+Brunswick	Ohio, United States	41.238	-81.842	35	Q263238
+Rheinfelden	Baden-Wurttemberg, Germany	47.56	7.787	35
+Satun	Thailand	6.623	100.067	35	Q1365666	สตูล
+Brant	Ontario, Canada	43.133	-80.35	34
+Auderghem	Brussels Capital, Belgium	50.817	4.433	34	Q272228	Bruxelles (Auderghem)|Brussel (Oudergem)
+Braço do Norte	Santa Catarina, Brazil	-28.275	-49.166	34	Q22063967
+Puerto Cabezas	North Caribbean Coast, Nicaragua	14.035	-83.389	34	Q139042248	Bragman’s Bluff
+Fürstenfeldbruck	Bavaria, Germany	48.179	11.255	34		Bruck
+Bray	Leinster, Ireland	53.203	-6.098	34	Q652000	Bré|Bri Chualann
+Brugherio	Lombardy, Italy	45.553	9.299	33	Q30023183
+Yarim	Ibb Governorate, Yemen	14.298	44.378	33	Q568905	يريم
+Brighouse	England, United Kingdom	53.703	-1.784	33	Q183296
+Tamalous	Skikda, Algeria	36.838	6.64	33	Q1650231	تمالوس
+Chittur-Thathamangalam	Kerala, India	10.7	76.747	32	Q1193979	चित्तूर-तत्तमंगलम|ଚିତ୍ତୋର-ଥାଥାମଙ୍ଗଳମ୍|சிற்றூர் வட்டம்|ಚಿತ್ತೂರು-ತತ್ತಮಂಗಲಂ
+Rheinberg	North Rhine-Westphalia, Germany	51.546	6.595	32	Q32255301
+Brasília de Minas	Minas Gerais, Brazil	-16.206	-44.433	32	Q22048801	Brazilia
+Kyzyl-Kyya	Batken, Kyrgyzstan	40.257	72.128	32	Q2347569	Кызыл-Кия|Кызыл-Кыя
+Chitapur	Karnataka, India	17.124	77.082	31	Q1192111	চিত্তাপুর|ચિતાપુર|चित्तापुर|ಚಿತ್ತಾಪುರ|చితాపూర్
+Kaminokawa	Tochigi, Japan	36.433	139.917	31	Q1345604	上三川
+Singanallur	Tamil Nadu, India	10.999	77.032	31	Q26780654	சிங்காநல்லூர்
+Ramapuram	Chittoor, Andhra Pradesh, India	13.101	79.184	31	Q15700404	చిట్లూరు
+Brooklyn Center	Minnesota, United States	45.076	-93.333	31	Q929519
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	Bromzavod
+Bretten	Baden-Wurttemberg, Germany	49.037	8.707	30	Q32414492
+Arad	Southern, Israel	31.259	35.213	30	Q152473	עֲרָד
+Branford	Connecticut, United States	41.28	-72.815	29	Q898484
+Machiya	Tokyo, Japan	35.748	139.781	29		町屋
+Brunssum	Limburg, The Netherlands	50.947	5.971	29	Q9803	Brunsum
+Bregenz	Vorarlberg, Austria	47.503	9.747	29	Q21882134
+Bergerac	New Aquitaine, France	44.852	0.482	28	Q187911	Brageirac
+Bramsche	Lower Saxony, Germany	52.409	7.973	28	Q31919979
+Rhennouch	Gabès Governorate, Tunisia	33.941	10.064	28
+Brierley Hill	England, United Kingdom	52.482	-2.121	28	Q2734868
+Brufut	Western, Gambia	13.389	-16.75	28	Q992037
+Saint-Josse-ten-Noode	Brussels Capital, Belgium	50.854	4.373	27	Q272243	Bruxelles (Saint-Josse-ten-Noode)|Brussel (Sint-Joost-ten-Node)
+Brodnica	Kujawsko-Pomorskie, Poland	53.26	19.397	27	Q690030
+Lindenhurst	New York, United States	40.687	-73.373	27	Q2336904	Breslau
+Pathardi	Maharashtra, India	19.173	75.174	27	Q368499	ಪಥಾರ್ಡಿ|పథాడ్రి
+Brilon	North Rhine-Westphalia, Germany	51.395	8.571	27	Q31921832
+Jeffersontown	Kentucky, United States	38.194	-85.564	27	Q2018277	Brunerstown|Bruners Town
+Brasiléia	Acre, Brazil	-11.016	-68.748	27	Q22060418
+Bristol	Tennessee, United States	36.595	-82.189	27	Q917821
+Rheinbach	North Rhine-Westphalia, Germany	50.626	6.949	26
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Врбас
+Cheepurupalli	Andhra Pradesh, India	18.311	83.568	26	Q3416910	চিপুরুপল্লী|ચિપુરુપલ્લી|ಚೀಪುರುಪಲ್ಲಿ
+Brawley	California, United States	32.979	-115.53	26	Q902878
+Rhyl	Wales, United Kingdom	53.319	-3.492	26	Q2020203
+Břeclav	South Moravian, Czechia	48.759	16.882	26	Q581478
+Bresso	Lombardy, Italy	45.538	9.189	26	Q30023136
+Silapathar	Assam, India	27.594	94.724	26	Q2229047	চিলাপথাৰ
+Clydebank	Scotland, United Kingdom	55.901	-4.406	26	Q996502	Bruach Chluaidh
+Rhosllannerchrugog	Wales, United Kingdom	53.01	-3.058	25	Q616452	Rhos|Rhosllanerchrugog
+Vohibinany	Atsinanana, Madagascar	-17.35	49.033	25	Q27572455	Brickaville
+Brodowski	São Paulo, Brazil	-20.991	-47.659	25	Q22048849	Brodovsky
+Berchem-Sainte-Agathe	Brussels Capital, Belgium	50.866	4.296	25	Q272272	Bruxelles (Berchem-Sainte-Agathe)|Brussel (Sint-Agatha-Berchem)
+Watermael-Boitsfort	Brussels Capital, Belgium	50.802	4.414	25	Q272262	Bruxelles (Watermael-Boitsfort)|Brussel (Watermaal-Bosvoorde)
+Chinna Salem	Tamil Nadu, India	11.634	78.874	25	Q130577	चिन्नासेलम|சின்ன சேலம்
+Bridgeton	New Jersey, United States	39.427	-75.234	25	Q913887
+Brooklin	Ontario, Canada	43.958	-78.96	25	Q4974685
+Brownsburg	Indiana, United States	39.843	-86.398	25	Q991277
+Brackel	North Rhine-Westphalia, Germany	51.526	7.544	25
+Ganshoren	Brussels Capital, Belgium	50.871	4.315	25	Q366552	Bruxelles (Ganshoren)|Brussel (Ganshoren)
+Brahmana Periya Agraharam	Tamil Nadu, India	11.369	77.706	25
+Brasil Novo	Pará, Brazil	-3.307	-52.539	25
+Chilaw	North Western Province, Sri Lanka	7.576	79.795	25	Q2495639	சிலாபம்
+Vincentown	New Jersey, United States	39.934	-74.748	25	Q7932185	Brimstone Neck
+Bystrc	South Moravian, Czechia	49.226	16.53	25		Brno-Bystrc
+Líšeň	South Moravian, Czechia	49.207	16.695	25		Brno-Líšeň
+Coronel Brandsen	Buenos Aires, Argentina	-35.168	-58.237	24	Q3287314	Brandsen
+Bruay-la-Buissière	Hauts-de-France, France	50.483	2.55	24	Q206539	Bruay-en-Artois
+Bridlewood	Ontario, Canada	45.285	-75.857	24
+Brétigny-sur-Orge	Île-de-France, France	48.611	2.306	24		Bretigny
+Chikkanayakana Halli	Karnataka, India	13.416	76.621	24	Q1105843	চিকনায়কনহাল্লি|ચિક્કાનાયાકણા હાલી|चिक्कनायकन हल्ली|ಚಿಕ್ಕನಾಯಕನಹಳ್ಳಿ|चिक्कनायकनहळ्ळी|சிக்கனாயகனா ஹல்லி|చిక్కనాయకనహళ్లి
+Hitokawame	Aomori, Japan	40.636	141.445	24		ひとかわめ
+Sitarganj	Uttarakhand, India	28.929	79.704	24	Q2720109	சிதார்காஞ்
+Královo Pole	South Moravian, Czechia	49.225	16.59	24	Q599929	Brno-Kráľovó|Brno-Královo Pole
+Brunoy	Île-de-France, France	48.694	2.492	24	Q212541
+North Haven	Connecticut, United States	41.391	-72.86	24	Q754769	Bricktown
+Bra	Piedmont, Italy	44.698	7.851	24	Q30023087
+Brotas	São Paulo, Brazil	-22.284	-48.127	24	Q22081059
+Brockville	Ontario, Canada	44.591	-75.687	24	Q34047
+Ammanford	Wales, United Kingdom	51.793	-3.988	24	Q2472406	Rhydaman
+Brookings	South Dakota, United States	44.311	-96.798	24	Q1650462
+Raahe	North Ostrobothnia, Finland	64.683	24.483	24	Q17984057	Brahestad
+Brandon	Mississippi, United States	32.273	-89.986	24	Q1998371
+Tallkayf	Nineveh, Iraq	36.491	43.121	24	Q2418956	قضاء تلكيف
+Francisco Sá	Minas Gerais, Brazil	-16.476	-43.488	23	Q22045362	Brejo das Almas
+Pawni	Maharashtra, India	20.792	79.636	23	Q2719440	पवनी
+Chitrakoot Dham	Uttar Pradesh, India	25.215	80.916	23	Q2341590	ચિત્રકૂટ ધામ|चित्रकूट धाम|చిత్రకూట్|ಚಿತ್ರಕೂಟ ಧಾಮ|चित्रकूटधाम|ଚିତ୍ରାକୁଟ ଧାମ|சிற்றக்கூட் தம்
+Broadstairs	England, United Kingdom	51.358	1.442	23	Q922739
+Brody	Lviv, Ukraine	50.089	25.146	23	Q465104
+Sivagiri	Tenkasi district, Tamil Nadu, India	9.345	77.429	23	Q3533189	சிவகிரி
+Valmiera	Latvia	57.541	25.428	23	Q108037	Валмиера
+Bristol	Rhode Island, United States	41.677	-71.266	23	Q917809
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	يفرن
+Bryukhovetskaya	Krasnodar Krai, Russia	45.8	38.997	22	Q921641
+Sidhauli	Uttar Pradesh, India	27.282	80.835	22	Q2717642	சித்தஉள்ளி
+Timimoun	Algeria	29.264	0.236	22	Q131696790	تميمون
+Siwana	Rajasthan, India	25.652	72.422	22	Q7532533	சிவனா
+Koekelberg	Brussels Capital, Belgium	50.861	4.331	22	Q219244	Bruxelles (Koekelberg)|Brussel (Koekelberg)
+Kizel	Perm Krai, Russia	59.047	57.648	22	Q145735	Кыдзоль
+Brent	Florida, United States	30.469	-87.236	22	Q909661
+Brushy Creek	Texas, United States	30.514	-97.74	22	Q982131
+Brummen	Gelderland, The Netherlands	52.09	6.156	21	Q16069702
+Patharia	Madhya Pradesh, India	23.899	79.194	21	Q2443517	पथरिया
+Ampasimanolotra	Atsinanana, Madagascar	-18.817	49.067	21	Q474422	Brickaville
+Brandýs nad Labem-Stará Boleslav	Central Bohemia, Czechia	50.187	14.663	21	Q898468
+Sarauli	Uttar Pradesh, India	28.494	79.092	21	Q567954	சிரௌலி
+Chincholi	Karnataka, India	17.465	77.419	21	Q1104235	চিঞ্চোলি|ચિન્કોલી|चिंचोली|ಚಿಂಚೋಳಿ|சின்சோலி|చించోలి
+Kumakura	Fukushima, Japan	37.153	140.168	21		熊倉
+Orăştie	Hunedoara County, Romania	45.833	23.2	21	Q16898317	Broos
+Bressuire	New Aquitaine, France	46.842	-0.49	21	Q210760
+Bruchköbel	Hesse, Germany	50.179	8.923	21		Bruchkoebel
+Timayy al Imdid	Dakahlia, Egypt	30.944	31.529	20		تمي الإمديد
+Rheinstetten	Baden-Wurttemberg, Germany	48.968	8.307	20	Q32255472
+Khombole	Thies, Senegal	14.764	-16.692	20	Q2277705	Rhombol
+Srinagar	Uttarakhand, India	30.222	78.783	20	Q2548709	சிறீநகர்
+Braine-le-Comte	Wallonia, Belgium	50.61	4.147	20	Q31511408
+Sirumugai	Tamil Nadu, India	11.321	77.005	20	Q2231112	சிறுமுகை
+Brøndbyvester	Capital Region, Denmark	55.645	12.41	20	Q979259	Brøndby
+Powai	Maharashtra, India	19.116	72.905	20	Q13118508	पवई|பவய்
+Vrangel'	Primorye, Russia	42.73	133.084	20	Q4126992	Врангель
+Bryant	Arkansas, United States	34.596	-92.489	20	Q79427
+King of Prussia	Pennsylvania, United States	40.089	-75.396	20	Q1186442	Brandywine Village
+Brough	England, United Kingdom	53.729	-0.572	20	Q990921
+Brezno	Banská Bystrica Region, Slovakia	48.804	19.636	20	Q465312	Bries
+Araripe	Ceará, Brazil	-7.213	-40.137	20	Q22027016	Brejo Secco|Brejo Sêco
+Ghardimaou	Jendouba Governorate, Tunisia	36.448	8.441	20	Q1521438	Rhardimaou
+Singur	West Bengal, India	22.809	88.229	19	Q2718731	சிங்கூர்
+Žabovřesky	South Moravian, Czechia	49.214	16.573	19		Brno-Žabovřesky
+Igusa	Saitama, Japan	35.967	139.467	19		伊草
+Katav-Ivanovsk	Chelyabinsk, Russia	54.753	58.201	19	Q145552	Кытау-Ивановск
+Qandala	Bari, Somalia	11.472	49.873	19	Q1668870	قندلة
+Bremervörde	Lower Saxony, Germany	53.485	9.146	19	Q33426057	Bremervoerde
+Broadview Heights	Ohio, United States	41.314	-81.685	19	Q1911269	Broadview Hts
+Rhede	North Rhine-Westphalia, Germany	51.835	6.696	19	Q33475245
+Brezina	El Bayadh, Algeria	33.099	1.261	19	Q2924791	Brexina
+Bronte	Sicily, Italy	37.789	14.834	19	Q49281531
+Brownwood	Texas, United States	31.709	-98.991	19	Q981222
+Brookfield	Illinois, United States	41.824	-87.852	19	Q2486605
+Židenice	South Moravian, Czechia	49.197	16.647	19	Q10284840	Brno-Židenice
+Chicholi	Bhandara, Maharashtra, India	21.469	79.702	19	Q1104151	চিচোলি|चिचोली
+Yafa	Northern, Israel	32.689	35.278	19		يفيع|يفّيَع
+Brook Park	Ohio, United States	41.398	-81.805	19	Q928714
+Brigham City	Utah, United States	41.51	-112.016	19	Q482976	Brigham
+Amod	Gujarat, India	21.993	72.87	19	Q2724262	Broach
+Bronnitsy	Moscow Oblast, Russia	55.421	38.262	19	Q132739	Bronnitsi
+Vanino	Khabarovsk, Russia	49.098	140.252	19	Q178876	Ванино
+Bredasdorp	Western Cape, South Africa	-34.532	20.04	19	Q1640898
+Kristinehamn	Värmland, Sweden	59.31	14.108	19	Q215832	Bro
+Valday	Novgorod Oblast, Russia	57.977	33.252	19	Q132947	Валдай
+Tsukawaki	Oita, Japan	33.277	131.156	18	Q49369525	塚脇
+Braniewo	Warmia-Masuria, Poland	54.38	19.82	18	Q160814	Brunsberga
+Rhoon	South Holland, The Netherlands	51.858	4.422	18	Q687584
+Singampunari	Tamil Nadu, India	10.186	78.415	18	Q2715579	சிங்கம்புணரி
+Brymbo	Wales, United Kingdom	53.067	-3.067	18	Q4980803
+Rhenen	Utrecht, The Netherlands	51.959	5.568	18	Q33475264
+Sint-Genesius-Rode	Flanders, Belgium	50.746	4.358	18	Q21764808	Rhode-Saint-Genèse
+Breaza	Prahova, Romania	45.183	25.667	18	Q20835949
+Brakel	North Rhine-Westphalia, Germany	51.718	9.186	18	Q31919909
+Braník	Prague, Czechia	50.035	14.415	18	Q2499127
+Berezhany	Ternopil, Ukraine	49.446	24.937	18	Q793424	Brzeżany
+Brightwood	of Columbia, United States	38.961	-77.027	18	Q4967829	Bright Wood
+Shirhatti	Karnataka, India	15.234	75.58	18	Q2571876	சிரகட்டி
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638	ชนแดน
+Brasnorte	Mato Grosso, Brazil	-12.12	-58.003	17
+Tembedgha	Hodh Ech Chargi, Mauritania	16.241	-8.173	17	Q986057	تمبدغة
+Broken Hill	New South Wales, Australia	-31.965	141.451	17	Q270734
+Moraga	California, United States	37.835	-122.13	17	Q594122	Rheem Valley|Rheem
+Bramhall	England, United Kingdom	53.358	-2.165	17	Q2161108
+Breyten	Mpumalanga, South Africa	-26.302	29.987	17	Q2586861	Breyton
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151	يركا|يركا‎
+Brockley	England, United Kingdom	51.464	-0.037	17	Q2216536
+Bristol	Virginia, United States	36.596	-82.188	17	Q503366
+Broad Ripple	Indiana, United States	39.867	-86.142	17	Q182666
+Bredbury	England, United Kingdom	53.417	-2.117	17	Q3303731
+Brzesko	Lesser Poland, Poland	49.969	20.606	17	Q324884	Briegel|Brigel
+Braunstone	England, United Kingdom	52.618	-1.179	17	Q4383696
+Vasil'yevo	Tatarstan Republic, Russia	55.83	48.717	17	Q1015741	Васильево
+Achkhoy-Martan	Chechnya, Russia	43.192	45.283	17	Q757773	ТІехьа-Марта
+Sivagiri	Erode, Tamil Nadu, India	11.12	77.788	17	Q1930271	சிவகிரி
+Brixham	England, United Kingdom	50.394	-3.516	17	Q921326
+Brenham	Texas, United States	30.167	-96.398	17	Q908929
+Sekimachi-minami	Tokyo, Japan	35.721	139.581	17		関町南
+Bridgeview	Illinois, United States	41.75	-87.804	16	Q913915
+Puchi	Gansu, China	33.535	104.814	16		蒲池
+Brvenica	North Macedonia	41.967	20.981	16	Q850382	Brvence
+Bry-sur-Marne	Île-de-France, France	48.838	2.525	16		Bry
+Brak	Wadi ash Shati', Libya	27.55	14.271	16	Q1196877	Brach
+Braemar Hill	Eastern, Hong Kong	22.283	114.2	16
+Brunswick	Georgia, United States	31.15	-81.491	16	Q994144
+Brake (Unterweser)	Lower Saxony, Germany	53.333	8.483	16	Q31919904	Brake
+Brüggen	North Rhine-Westphalia, Germany	51.241	6.184	16	Q49281551
+West Columbia	South Carolina, United States	33.993	-81.074	16	Q2374047	Brookland
+Simga	Chhattisgarh, India	21.628	81.704	16	Q2734480	சிம்கா
+Bracebridge	Ontario, Canada	45.033	-79.316	16	Q896553
+Brad	Hunedoara County, Romania	46.133	22.783	16	Q16898312
+Broxburn	Scotland, United Kingdom	55.934	-3.471	16	Q991350
+Brie-Comte-Robert	Île-de-France, France	48.692	2.611	16
+Bressanone	Trentino-Alto Adige, Italy	46.715	11.656	16	Q30023134	Brixen|Brixen in Südtirol
+Bruckmühl	Bavaria, Germany	47.879	11.911	16	Q33426585
+Bahacheve	Cherkasy, Ukraine	49.012	31.047	16	Q219591	Ватутино|Ватутіне
+Talladega	Alabama, United States	33.436	-86.106	16	Q79975	Bride of the Mountain
+Bryn Mawr-Skyway	Washington, United States	47.494	-122.241	16	Q1508150
+Bradley	Illinois, United States	41.142	-87.861	16	Q2548702
+Govlar	Tovuz, Azerbaijan	40.946	45.732	16	Q4140877	Ղովլար
+Elghabra	Assaba, Mauritania	16.647	-12.671	15	Q3049869	Rhabra
+Fortress Hill	Eastern, Hong Kong	22.289	114.194	15	Q5472724	砲台山
+Winnie Mandela	Free State, South Africa	-28.7	26.458	15	Q2805770	Brandfort
+Brahmanan di Bari	Jammu and Kashmir, India	32.644	74.911	15
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Вручай|Вручев
+Sayan	Gujarat, India	21.32	72.882	15		சயான்
+Brownsville	Florida, United States	25.822	-80.241	15	Q2084300
+Brusciano	Campania, Italy	40.922	14.424	15	Q30023200
+Vakhsh	Khatlon Province, Tajikistan	37.715	68.835	15	Q2064329	Вахш
+Brunswick	Maine, United States	43.915	-69.965	15	Q518466
+Brackenheim	Baden-Wurttemberg, Germany	49.078	9.066	15	Q31919771
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883	Кызыл-Суу
+Brignoles	Provence-Alpes-Côte d'Azur, France	43.406	6.062	15	Q207584	Brinhòla
+Brasilândia de Minas	Minas Gerais, Brazil	-17.01	-46.009	15
+Siddapur Taluk	Karnataka, India	14.343	74.894	15	Q2571834	சித்தப்புறா  தாளுக்
+Pawai	Madhya Pradesh, India	24.266	80.162	14	Q2720731	पवई|પવાઇ|పవాయి
+Brahmakulam	Kerala, India	10.581	76.069	14
+Chinchani	Maharashtra, India	19.875	72.685	14	Q1104169	চিনচানি|चिंचणी
+Chirgaon	Uttar Pradesh, India	25.572	78.814	14	Q932111	चिरगाँव|ಚಿರ್ಗಾಂವ್|ચિરગાંવ|చిర్గాన్
+Sitamau	Madhya Pradesh, India	24.015	75.353	14	Q1815885	சிதமு
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	சிரோ
+Sirathu	Uttar Pradesh, India	25.643	81.319	14	Q2717592	சிறது
+Singaperumalkoil	Tamil Nadu, India	12.759	80.007	14	Q2551291	சிங்கபெருமாள்கோவில்
+Chinnasekkadu	Tamil Nadu, India	13.161	80.257	12	Q1103998	चिन्नसेकाडु|சின்னசேக்காடு|ചിന്നസെക്കാട്
+Sirmaur	Madhya Pradesh, India	24.836	81.364	12	Q1928918	சிரமயூர்
+Cherrapunjee	Meghalaya, India	25.301	91.696	12	Q211030	ചിറാപുഞ്ചി|చిరపుంజీ|ಚಿರಾಪುಂಜಿ
+Chikiti	Odisha, India	19.202	84.615	12	Q1105855	चिकिटी|ଚିକିଟି|চিকিতি
+Rehti	Madhya Pradesh, India	22.738	77.434	12	Q2720270	Rheti
+Sinor	Gujarat, India	21.911	73.34	11	Q2773921	சினோர்
+Bagli	Madhya Pradesh, India	22.641	76.349	11	Q2719910	பக்லி
+Bramhabarada	Odisha, India	20.743	86.245	11		Brahmabarada
+Brahmani	Maharashtra, India	21.248	78.906	10
+Chichli	Madhya Pradesh, India	22.834	78.826	10	Q1104216	চিচলি
+Sirpur	Telangana, India	19.48	79.576	10	Q7530597	சிர்பூர்
+Singoli	Madhya Pradesh, India	24.967	75.3	9.5	Q2722287	சிங்கோலி
+Pahalgam	Jammu and Kashmir, India	34.016	75.319	9.3	Q2085326	பகல்கம்
+Brahmand	Madhya Pradesh, India	23.035	79.021	8.1	Q4955554
+Chitalwana Tehsil	Rajasthan, India	24.909	71.661	8.1	Q5102202	चितलवाना
+Chicalim	Goa, India	15.398	73.842	7.8	Q1105928	চিকালিম|ચિકાલીમ|चिकालिम
+Chikhli	Gujarat, India	20.758	73.063	7.5	Q1945471	ચિખલી|চিকলি|चिखली|ಚಿಕಲಿ|சிகிலி|చికిలి
+Sironcha	Maharashtra, India	18.848	79.964	7.4	Q7530566	சிரோன்ச்சா
+Chinchinim	Goa, India	15.214	73.976	7.4	Q1105849	চিনচিনিম|ચિનચિનીમ
+Briddhanagar	Tripura, India	23.845	91.351	7.0
+S. Rayavaram	Andhra Pradesh, India	17.455	82.806	6.6	Q10971266	சிருங்கராயவரம் மண்டலம்
+Chikjajur	Karnataka, India	14.127	76.141	6.2	Q5097431	चिक्कजाजूर
+Singtam	Sikkim, India	27.235	88.502	6.1	Q934017	சிங்தாம்
+Rhenok	Sikkim, India	27.178	88.647	5.9	Q3248884	Rhenak|Rhenock

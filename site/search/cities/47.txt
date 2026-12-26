@@ -1,0 +1,1569 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chongqing	China	29.56	106.558	22000	Q11725	Ch’ung-ch’ing-shih|Ch’ung-ch’ing|Chungking
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	Ch’eng-tu|Ch’eng-tu-shih|Ch’eng-tu-hsien
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854
+Wuhan	Hubei, China	30.583	114.267	13739	Q11746	ۋۇخەن شەھىرى
+Xi'an	Shaanxi, China	34.258	108.929	12953	Q5826	Ch’ang-an|Ch’ang-an-hsien
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	Charbin
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	Chi-nan-shih|Chi-nan
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322	Ch’ing-tao|Ch’ing-tao-shih
+Yantai	Shandong, China	37.476	121.441	7102	Q210493	Chifu|Chefoo
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	Cheng|Cheng-hsien|Chengchow|Cheng-chou-shih|Cheng-chou
+Shijiazhuang	Hebei, China	38.041	114.479	5758	Q58401	Chentow|Chen-t’ou
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	Ch’ang-ch’un-hsien|Ch’ang-ch’un-shih
+Bangkok	Thailand	13.754	100.501	5104	Q1861	Changwat Phra Nakhon
+Zibo	Shandong, China	36.791	118.063	4704	Q198370	Chang-tien-shih|Chang-chou-shih|Chang-tien
+Chennai	Tamil Nadu, India	13.088	80.278	4681	Q1352
+Yangzhou	Jiangsu, China	32.397	119.436	4560	Q57906	Chiang-tu|Chiang-tu-hsien
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	Ch’ing-chiang|Ch’ing-chiang-shih|Ch’ing-chiang-p’u
+Wuxi	Jiangsu, China	31.569	120.289	4397	Q42651	ۋۇشى شەھىرى
+Chattogram	Chittagong, Bangladesh	22.338	91.832	3920	Q376749	Chittagong Ghat|Chôţţogram
+Ningbo	Zhejiang, China	29.878	121.549	3731	Q42780	Chiang-pei-an
+Changzhou	Jiangsu, China	31.774	119.954	3291	Q57970	Chang-chow-fu|Changchow|Ch’ang-chou|Ch’ang-chou-shih
+Changsha	Hunan, China	28.199	112.971	3094	Q174091	Ch’ang-sha-shih|Ch’ang-sha-hsien
+Incheon	South Korea	37.456	126.705	3015	Q20934	Chemulpo
+Baoding	Hebei, China	38.873	115.462	2740	Q58584	Ching-yuang|Ch’ing-yüan-hsien
+Chicago	Illinois, United States	41.85	-87.65	2664	Q1297
+Mashhad	Razavi Khorasan, Iran	36.298	59.606	2307	Q121157	سناباد
+Kowloon	Hong Kong	22.317	114.183	2232	Q239143	Chiu-lung
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	Chu-hai|Chyu Hoy|Chu Hoi
+La Paz	La Paz Department, Bolivia	-16.5	-68.15	2005	Q1491	Chukiyawu|Chuqiyapu|Chuqi Yapu
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323	Chieh-yang|Chien Yang|Chieh-yung|Chieh-yang-hsien
+Jilin	China	43.847	126.561	1896	Q92277	Chi-lin-shih|Chi-ling|Chi-lin
+Jiading	Shanghai, China	31.386	121.245	1886	Q6191420	Chia-ting|Chia-ting-hsien|Chia-tang
+Jiangmen	Guangdong, China	22.583	113.083	1795	Q59132	Chiang-men-shih|Chiang-men-ch’eng|Chiang-men
+Jiangyin	Jiangsu, China	31.911	120.263	1780	Q1015823	Chiang-yin|Chiang-yin-ch’eng|Chiang-yin-hsien|Chengjiang Jiedao
+Chengtangcun	Shandong, China	35.084	117.191	1756	Q1207076
+Chaozhou	Guangdong, China	23.654	116.623	1751	Q59227	Ch’ao-chou-chen|Chau chu fu|Ch’ao-an-hsien|Chaochowfu|Chauchow|Ch’ao-chou|Chao’an|Chaochow|Ch’ao-chou-shih
+Qingyuan	Guangdong, China	23.7	113.033	1738	Q59213	Ch’ing-yüan-hsien|Ch’ing-yüan
+Pimpri-Chinchwad	Maharashtra, India	18.619	73.804	1728	Q119219
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164	Chao-ch’ing|Chao-king|Chao-chou|Chao-ch’ing-chen
+Jinzhou	Jinzhou Shi, Liaoning, China	41.108	121.142	1524	Q28996	Chinchow|Chin-chou|Chin-chou-shih|Chin|Chin-hsien|Chien-hsien
+Yiwu	Zhejiang, China	29.315	120.077	1481	Q1011138	Choucheng
+Quanzhou	Fujian, China	24.914	118.586	1469	Q68695	Ch’üan-chou-shih|Ch’üan-chou|Chin-chiang|Chinchew|Chin-chiang-hsien|Chüanchowfu|Chinchu|Chüenju shehiri
+Jinhua	Zhejiang, China	29.107	119.644	1464	Q58210	Chin-hua-hsien|Chin-hua|Chin-hua-shih|Chin-hua-hsien-ch’eng
+Changde	Hunan, China	29.032	111.698	1457	Q416544	Ch’ang-te|Changteh|Changteh-hsien|Ch’ang-te-shih|Ch’ang-te-ch’eng|Ch’ang-te-hsien
+Liuzhou	Guangxi, China	24.324	109.407	1437	Q38968	柳州|柳州市
+Kharkiv	Ukraine	49.982	36.255	1421	Q42308	Charkow
+Jinjiang	Fujian, China	24.82	118.574	1416	Q128883	Chin-chiang|Ch’ing-yang-chen|Ch’ing-yang
+Qujing	Yunnan, China	25.483	103.783	1408	Q496405	Chiu-ch’ü-ching|Ch’ü-ching-hsien|Ch’ü-ching
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	Chan-chiang-shih|Chankiang|Chan-chiang
+Fushun	Liaoning, China	41.887	123.944	1401	Q75026	Chiu-fu-shun
+Yichang	Hubei, China	30.714	111.285	1350	Q71266	Che-Kéou-chan
+Qinzhou	Guangxi, China	21.982	108.651	1296	Q571766	Ch’in-chou-chen|Ch’in-chou|Ch’in-hsien|Ch’in-chou-chuang-tsu-tzu-chih-hsien|Ch’in|Chinchow
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	Chiang-ch’eng-chen
+Shiraz	Fars, Iran	29.61	52.531	1250	Q6397066	Chimaz
+Jining	Shandong, China	35.405	116.581	1241	Q372791	Chi-ning-shih|Chi-ning|Chi-ning-hsien
+Changzhi	Changzhi Shi, Shanxi, China	36.184	113.105	1215	Q72945	Ch’ang-chih-hsien|Ch’ang-chih-shih|Chang-chi|Ch’ang-chih
+Chelyabinsk	Russia	55.161	61.429	1202	Q906	Cheliabinsk
+Shymkent	Kazakhstan	42.31	69.6	1200	Q485496	Chimkent
+Jiaxing	Zhejiang, China	30.752	120.75	1180	Q58178	Chia-hsing|Chiahsing-Fu|Chia-hsing-hsien|Chia-hsing-hsien-ch’eng
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	Chhatrapati Sambhaji Nagar|Chhatrapati Sambhajinagar
+Zhongwei	Ningxia, China	37.511	105.191	1175	Q197922	Chung-wei|Chung-wei-hsien|Chzhunvey
+Anyang	Henan, China	36.096	114.383	1147	Q324293	Chang-te|Changteh|Changten|Changte-fu
+Zhuzhou	Hunan, China	27.833	113.15	1130	Q198266	Chu-chou-shih|Chuchow|Chu-chou
+Zoucheng	Shandong, China	35.401	116.966	1117	Q227034	Chou-hsien
+Oslo	Norway	59.913	10.746	1083	Q585	Christiania
+Jingzhou	Hubei, China	30.35	112.19	1052	Q71247	Chiang-ling-hsien|Chiang-ling|Ching-chou|Chingchou-fu
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	Chao-kuan|Ch’ü-chiang-hsien|Ch’ü-chiang
+Changwon	Gyeongsangnam-do, South Korea	35.228	128.681	1026	Q243327
+Zhu Cheng City	Shandong, China	35.995	119.403	1000	Q198184
+Meizhou	Guangdong, China	24.289	116.118	992	Q59184	Chia-ying
+Laiwu	Shandong, China	36.193	117.657	990	Q373234	Chiu-lai-wu
+Chiba	Japan	35.6	140.117	980	Q170616
+Pingdingshan	Henan, China	33.731	113.316	979	Q404116	Chu-ko-chen|Chu-ko-miao
+Chandigarh	India	30.736	76.788	971	Q43433
+Zhenjiang	Jiangsu, China	32.211	119.455	951	Q57958	Chenkiang|Chinkiang|Chen-chiang-hsien|Chen-chiang|Chen-chiang-shih|Chen-chiang-ch’eng|Chinking|Chinkiang Fu
+Chihuahua	Mexico	28.635	-106.089	926	Q61302
+Chengde	Hebei, China	40.952	117.959	920	Q58675	Ch’eng-te-shih|Ch’eng-te-hsien|Chengteh|Ch’eng-te
+Charlotte	North Carolina, United States	35.227	-80.843	911	Q16565
+Quzhou	Zhejiang, China	28.959	118.869	903	Q58235	Chuchowfu|Ch’ü-hsien-ch’eng|Ch’ü-hsien|Ch’ü-chou|Chu-chow
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Ch’i-ch’i-ha-erh-shih|Ch’i-ch’i-ha-erh
+Jiaozuo	Henan, China	35.239	113.239	865	Q404429	Chiao-tso-shih|Chiao-tso-kung-k’uang-ch’ü|Chiao-tso-chen|Chiao-tso
+Cheongju-si	North Chungcheong, South Korea	36.637	127.49	852	Q42147	Cheongju
+Zhabei	Shanghai, China	31.259	121.46	840	Q197124	Cha-pei
+Taicang	Jiangsu, China	31.448	121.094	831	Q61985	Chengxiang Zhen
+Petaling Jaya	Selangor, Malaysia	3.107	101.607	808	Q864965	八打灵再也
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Chin-t’ai
+Zhaotong	Yunnan, China	27.317	103.717	788	Q197519	Chao-t’ung-hsien|Chao-t’ung
+Chuzhou	Anhui, China	32.322	118.298	783	Q114045	Ch’u-ch’üan|Chuchow|Ch’u-hsien|Chuxian|Chuju shehiri
+Qinhuangdao	Hebei, China	39.941	119.589	760	Q58560	Ch’in-huang-tao|Ch’in-huang-tao-shih|Chinwangtao|Chinxuangdaw shehiri|Ching Wang Tao
+Zhuanghe	Liaoning, China	39.701	122.991	742	Q198159	Chwangho|Chuang-ho|Chuang-ho-hsien|Chuang-ho-chen|Chuang-ho-chieh
+Zhumadian	Henan, China	32.984	114.026	722	Q198240	Chu-ma-tien-shih|Chu-ma-tien-chen|Chu-ma-tien
+Subang Jaya	Selangor, Malaysia	3.044	101.581	708	Q876876	梳邦再也
+Leshan	Sichuan, China	29.562	103.764	663	Q426868	Chia-ting
+Cheonan	Chungcheongnam-do, South Korea	36.806	127.152	659	Q42146	Ch’ŏnan
+Lingyuan	Liaoning, China	41.24	119.401	646	Q1333417	Chien-ch'ang
+Mingguang	Anhui, China	32.78	117.964	645	Q1334907	Chia-shan-hsien|Chia-shan
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	Chunju|Chŏngju|Chenju|Chŏnju
+Chisinau	Chișinău Municipality, Moldova	47.009	28.859	636	Q21197
+Tshikapa	Kasai, Democratic Republic of the Congo	-6.416	20.8	635	Q277966	Chikapa
+Chunian	Punjab, Pakistan	30.966	73.979	634	Q3695904
+Jingmen	Hubei, China	31.034	112.205	633	Q71323	Ching-men|Ching-men-hsien
+Jiaozhou	Shandong, China	36.284	120.003	619	Q289051	Chiao-hsien|Chiao
+Khabarovsk	Russia	48.462	135.097	618	Q4454	Chabarowsk
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	Chih-chow-fu|Ch’ih-chou-chen|Ch’ih-chou|Chihchow|Chichau
+Chiclayo	Lambayeque, Peru	-6.77	-79.855	609	Q260911	Chiklayu
+Shuangyashan	Heilongjiang, China	46.677	131.133	600	Q349973	Chien-shan
+Zhangzhou	Fujian, China	24.513	117.656	590	Q68814	Chang-chou|Changchowfu|Changchow|Chang-chou-shih
+Baltimore	Maryland, United States	39.29	-76.612	586	Q5092	Charm City
+Cimahi	West Java, Indonesia	-6.872	107.543	582	Q10394	Chimahi
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Chkalov
+Cho Lon	Ho Chi Minh City (HCMC), Vietnam	10.753	106.659	561	Q2405555
+Chuxiong	Yunnan, China	25.036	101.546	555	Q1090087	Ch’u-hsiung-hsien|Ch’u-hsiung
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	Ch’a-mu-ssu|Chia-mu-ssu-shih|Chieh-mu-ssu|Chia-mu-ssu
+Ji’an	Jiangxi, China	27.117	114.979	539	Q363262	Chi-an|Chi-an-shih
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059	Ch’iung-tung|Ch’iung-tung-hsien|Chia-chi|Ch’iung-hai|Chia-chi-shih|Chia-chi-chen
+Üsküdar	Istanbul, Turkey	41.023	29.014	524	Q326339	Chrysopolis
+Naberezhnyye Chelny	Tatarstan Republic, Russia	55.737	52.42	510	Q95041
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	Changyen|Chang-i|Chang-yeh-hsien|Chang-yeh|Chang-yeh-shih
+Zhoukou	Henan, China	33.615	114.65	505	Q198061	Chou-chia-k’ou|Chow-kia-kow|Chou-k’ou-chen|Chou-k’ou
+Zhucheng	Shandong, China	35.995	119.397	499	Q198184	Chu-hsien|Chu-ch’eng
+Cheboksary	Chuvash Republic, Russia	56.132	47.246	492	Q5470	Cheboksar’
+Jeju City	Jeju-do, South Korea	33.51	126.522	489	Q42142	Chu-sung|Chyei Chyu
+Jincheng	Shanxi, China	35.502	112.833	477	Q72990	Chin-ch’eng-hsien|Chin-ch’eng
+Hongjiang	Hunan, China	27.11	109.996	476	Q762724	Ch’ien-yang
+Shouguang	Shandong, China	36.88	118.737	474	Q1357984	Chiu-shou-kuang
+Jingdezhen	Jiangxi, China	29.295	117.208	474	Q34405	Ching-te-chen|Ching-te-chen-shih
+Cilegon	Banten, Indonesia	-6.014	106.054	470	Q10124	Chilegon
+Namp’o	North Korea	38.737	125.408	455	Q109386	Channampo|Chinnamp’o|Chinnanpo
+Yongji	Shanxi, China	34.866	110.44	452	Q950944	Chao-i|Chao-i-chen|Chao-i-ts’un
+Lishui	Zhejiang, China	28.46	119.91	451	Q58294	Ch’u-chou|Chuchow|Chuchowfu|Chuzhoufu
+Zhongxiang	Hubei, China	31.166	112.583	439	Q197919	Chung-hsiang|Chung-hsiang-hsien|Chungsiang
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	Chiu-ch’üan|Chiu-ch’üan-shih|Chiu-ch’üan-hsien
+Chimoio	Manica, Mozambique	-19.116	33.483	422	Q638509	Chimoyo
+Christchurch	Canterbury, New Zealand	-43.533	172.633	419	Q79990
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342	Chiu-lung-ku-ch’eng
+Tseung Kwan O	Sai Kung, Hong Kong	22.328	114.25	413	Q7849588	Cheung Kwan O|Cheung Kwan|Chan ji
+Chaoyang	Liaoning, China	41.57	120.459	410	Q75336	Chaiyang|Ch’ao-yang-shih|Ch’ao-yang-hsien|Ch’ao-yang-chen
+Zhijiang	Hubei, China	30.421	111.753	408	Q197789	Chih-chiang|Chikiang
+Jixi	Heilongjiang, China	45.293	130.962	404	Q28979	Chi-ning|Chi-hsi-shih|Chi-hsi|Chi-ning-chieh
+Liaozhong	Liaoning, China	41.506	122.724	395	Q142130	Chiu-liao-chung
+Chak Jhumra	Punjab, Pakistan	31.568	73.183	385	Q3321415	Chak Jumra
+Yanzhou	Shandong, China	35.553	116.829	376	Q246791	Ch’ie-fou
+Chitungwiza	Harare, Zimbabwe	-18.013	31.076	371	Q399119
+Cibinong	West Java, Indonesia	-6.482	106.854	363	Q401296	Chibinong|Chibinung
+Keelung	Taiwan	25.131	121.741	362	Q249996	Chi-lung-shih|Chi-lung
+Jizhou	Hebei, China	37.551	115.569	362	Q166771	Chi|Chi-hsien|Chi-chou|Chi-hsien-ch’eng-kuan
+Sinjhoro	Sindh, Pakistan	26.03	68.809	355	Q7524515	سنجھورو
+Sanandaj	Kurdistan Province, Iran	35.315	46.999	349	Q272093	سنندج
+Chita	Zabaykalskiy (Transbaikal) Kray, Russia	52.043	113.492	349	Q53139
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	Ch’ih-feng|Ch’ih-feng-shih|Ch’ih-feng-chou|Ch’ih-feng-hsien
+Qitaihe	Heilongjiang, China	45.768	130.995	345	Q349979	Ch’i-t’ai-ho|Ch’i-ho-ho
+Cirebon	West Java, Indonesia	-6.706	108.557	345	Q10395	Cheribon
+Wŏnju	Gangwon-do, South Korea	37.351	127.945	333	Q42131	원주시
+Kochi	Japan	33.55	133.533	332	Q200251	コウチ|コウチシ
+Kwai Chung	Kwai Tsing, Hong Kong	22.368	114.139	332	Q591960	Chung Kwai Chung
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374	원산시|원산
+Chandrapur	Maharashtra, India	19.951	79.295	328	Q861194	Chānda
+Chipata	Eastern Province, Zambia	-13.633	32.65	327	Q856151
+Chongjin	North Hamgyong, North Korea	41.796	129.776	327	Q109336	Chonjin
+Yanji	Jilin, China	42.888	129.502	327	Q713362	Chü-tzu-kai|Chü-tzu-chieh
+Tsuen Wan	Hong Kong	22.371	114.113	319	Q1758914	Ch’üan-wan
+Chiniot	Punjab, Pakistan	31.721	72.978	318	Q1017651	Chinot|Chaniot
+Chimbote	Ancash, Peru	-9.075	-78.594	317	Q518431	Chimputi
+Corpus Christi	Texas, United States	27.801	-97.396	316	Q49242
+Cherepovets	Vologda Oblast, Russia	59.133	37.9	316	Q2144	Cherepovetz
+Muar	Johor, Malaysia	2.044	102.569	315	Q1832744	麻坡
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144
+Changyi	Shandong, China	36.854	119.391	302	Q1062186	Ch’ang-i|Ch’ang-i-hsien
+Cholula	Puebla, Mexico	19.064	-98.304	293	Q1007232
+Atyrau	Atyrau Oblisi, Kazakhstan	47.105	51.884	291	Q486913	Chapayev
+Long Xuyen	An Giang, Vietnam	10.386	105.435	286	Q1816394	Chơlong Xuyen
+Chuncheon	Gangwon-do, South Korea	37.883	127.729	285	Q42148	Chhun-chhen|Ch’unch’ŏn
+Qibao	Shanghai, China	31.153	121.357	283	Q1875153	Ch’i-pao-chen|Ch’i-pao
+Chernihiv	Chernihiv Oblast, Ukraine	51.505	31.287	283	Q157053	Chernigov
+Chapecó	Santa Catarina, Brazil	-27.096	-52.618	283	Q817387
+Linxia Chengguanzhen	Gansu, China	35.6	103.206	274	Q653608
+Khmelnytskyi	Ukraine	49.418	26.979	274	Q156717	Chmielnicki
+Cherkasy	Ukraine	49.445	32.057	270	Q157055	Cherkassy
+Çorum	Turkey	40.549	34.953	270	Q206900	Chorum
+Chengzhong	Hubei, China	30.945	113.553	266	Q5091392
+Chula Vista	California, United States	32.64	-117.084	266	Q49270	Chulavista
+Chernivtsi	Ukraine	48.29	25.932	264	Q157725	Chernovtsy|Chernovitsy|Chernovits
+Chiayi City	Taiwan	23.479	120.449	263	Q249995	Chia-i-hsien|Chia-i|Chia-i-shih|Chiayi
+Chandler	Arizona, United States	33.306	-111.841	261	Q49272
+Chilanzar	Tashkent, Uzbekistan	41.282	69.181	261	Q2637617
+Shiqi	Guangdong, China	22.517	113.385	257	Q7498162	Chung-shan|Chung-shan-ku-chih
+Cilacap	Central Java, Indonesia	-7.726	109.009	257	Q10612	Chilachap
+Nada	Hainan, China	19.521	109.579	257	Q1015132	Chan-hsien
+Chingola	Copperbelt, Zambia	-12.529	27.884	257	Q431533
+Singa	Sennar, Sudan	13.148	33.931	250	Q130364	سنجة
+Częstochowa	Silesia, Poland	50.796	19.124	248	Q103217	Chenstokhov|Chenstochov
+Chemnitz	Saxony, Germany	50.836	12.929	247	Q2795
+Chitato	Luanda Norte, Angola	-7.3	20.733	247	Q1620718	Chilalo
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Chamil
+Chigasaki	Kanagawa, Japan	35.336	139.404	243	Q633911	Chigaraki
+Jiyuan	Henan, China	35.089	112.588	242	Q997623	Chi-yüan-hsien|Chi-yüan
+Qingzhou	Shandong, China	36.697	118.48	236	Q1360781	Ch’ing-chou
+Chesapeake	Virginia, United States	36.819	-76.275	235	Q49222	Chesapeack
+Dali	Yunnan, China	25.585	100.212	235	Q855228	Chung-ho-chen
+Kismayo	Lower Juba, Somalia	-0.358	42.545	235	Q270787	Chisimaio|Chisimayu
+Dzerzhinsk	Nizhny Novgorod Oblast, Russia	56.244	43.455	233	Q76493	Chernoye|Chernorech’ye
+Jiayuguan	Gansu, China	39.811	98.286	232	Q532560	Chiayukwan|Chia-yü-kuan|Ch’ia-hsu-kuan
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Chardzhou|Chärjew|Charjou|Chardzha|Chardzhui|Chardzhuy|Chardzhev
+Huanren	Liaoning, China	41.265	125.367	230	Q1331781	Chiu-huai-jen
+Changzheng	Shanghai, China	31.239	121.368	230	Q13674062
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	ஓசூர்
+Chang-hua	Taiwan	24.073	120.563	227	Q195215	Chang Hwa
+Changhua	Taiwan	24.069	120.551	227	Q195215	Chiong-hòa|Chiang-hòa
+Sucre	Chuquisaca Department, Bolivia	-19.033	-65.263	225~	Q2907	Chuqichaka
+Tacoma	Washington, United States	47.253	-122.444	223	Q199797	Chebaulip
+Jiexiu	Shanxi, China	37.024	111.912	222	Q1362530	Chieh-hsiu|Chieh-hsiu-hsien|Chieh-hsien
+Chí Linh	Hai Phong, Vietnam	21.067	106.317	220	Q10807114
+Chon Buri	Thailand	13.362	100.983	219	Q138589	Chor Buri|Cholburi|Changwat Chon Buri|Chonburi
+Zhubei	Taiwan	24.838	121.008	213	Q29624	Chupei|Chu-pei
+Chandpur	Chittagong, Bangladesh	23.227	90.654	212	Q3346357	Chadpur
+Chungju	North Chungcheong, South Korea	36.977	127.929	209	Q31094	Chhung|Chūshū
+Phan Rang-Tháp Chàm	Khanh Hoa, Vietnam	11.564	108.989	208	Q19013
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Ch’e-li|Ching-te|Chianghung|Ch’e-li-hsien|Ching-hung|Chiu-lung-chiang
+Çorlu	Tekirdağ, Turkey	41.161	27.801	203	Q214655	Chorlu
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	Chupra
+Nawabganj	Rajshahi Division, Bangladesh	24.59	88.274	201	Q7223092	Chapainawabganj|Chapai|Chapai Nawabganj
+Charleroi	Wallonia, Belgium	50.411	4.444	200	Q81046
+Yachiyo	Chiba, Japan	35.735	140.124	199	Q328651	八千代|八千代市
+Changji	Xinjiang, China	44.008	87.305	199	Q994523	Chantszi|Ch’ang-chi|Chanki|Ch’ang-chi-hsien|Changki|Ch’ang-chi-chen
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248	سنبھل
+Aihui	Heilongjiang, China	49.979	127.481	193	Q4696879	Chiu-ai-hun
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	Chenghwa|Chenkhua|Chenghwasze|Cheng-hua-sze|Ch’eng-hua-ssu|Ch’eng-hua-hsien|Ch’eng-hua
+Kofu	Yamanashi, Japan	35.667	138.567	190	Q201932	コウフ|コウフシ
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101	Choa Chu Kang|Chua Chu Kang|Chhòa Chhù Káng
+Chilpancingo	Guerrero, Mexico	17.552	-99.501	187	Q207935
+Vĩnh Châu	Can Tho City, Vietnam	9.324	105.98	184	Q7932529
+Baishan	Jilin, China	41.939	126.42	184	Q92348	八道江
+Chattanooga	Tennessee, United States	35.046	-85.31	181	Q186702
+Chandannagar	West Bengal, India	22.862	88.368	181	Q695591	Chandernagore|Chandernagor
+Shulin	Taipei, Taiwan	24.991	121.422	180	Q570493	Chhiū-nâ-khu
+Qianjiang	Hubei, China	30.421	112.892	179	Q71489	Chien-kou|Ch’ien-chiang|Ch’ien-chiang-hsien
+Paris 19 Buttes-Chaumont	Île-de-France, France	48.882	2.382	179	Q204622
+Chlef	Algeria	36.165	1.335	179	Q849561
+Fengcheng	Chongqing, China	29.826	107.06	176	Q10896203	Changshou Qu|Changshohein
+Salem	Oregon, United States	44.943	-123.035	176	Q43919	Chemeketa
+Tân Châu	An Giang, Vietnam	10.798	105.239	175	Q399864
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	Chiu-t’ai|Chiu-t’ai-hsien|Chiu-t’ai-chen
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	Chindwara
+Cianjur	West Java, Indonesia	-6.822	107.139	175	Q10367	Chianjur
+Chicoloapan de Juárez	México, Mexico	19.417	-98.902	173	Q20295608	Chicoloapan
+Chetumal	Quintana Roo, Mexico	18.52	-88.304	169	Q459553
+Chalco de Díaz Covarrubias	México, Mexico	19.261	-98.896	169	Q1962104	Chalco
+Wan Chai	Hong Kong	22.281	114.173	167	Q281527
+Chirchiq	Tashkent Region, Uzbekistan	41.469	69.582	163	Q913406	Chirchik
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Chuguchalk|Chuguchak|Chuguchuk|Ch’ukuchak|Chöchek
+Chatuchak	Bangkok, Thailand	13.829	100.559	161	Q1936390
+Chittoor	Andhra Pradesh, India	13.211	79.096	161	Q11198998	Chittūru|Chittor
+Alexandria	Virginia, United States	38.805	-77.047	159~	Q88	Chincoteague Creek
+Zhicheng	Hubei, China	30.296	111.505	159	Q2009842	Chih-chiang-hsien|Chihkianghsien|Chih-chiang|Chih-ch’eng|Chih-chiang-chen|Chihkiang|Chi-Kiang
+Lampang	Thailand	18.292	99.493	156	Q1012610	Changwat Muang Nagorn Lambang|Changwat Muang Lampang|Changwat Lampang
+Tuy Hoa	Dak Lak, Vietnam	13.095	109.321	156	Q35747	Chau Thanh
+Yizhou	Guangxi, China	24.5	108.667	156	Q7267874	Ch’ing-yüan|Ch’ing-yüan-chen
+Fu’an	Fujian, China	27.091	119.644	154	Q1374581	Chengyang Xiang
+Zhaodong	Heilongjiang, China	46.052	125.955	154	Q197495	Chzhaodun|Chao-tung-chen|Chao-tung
+Xai-Xai	Gaza Province, Mozambique	-25.052	33.644	154	Q318299	Chai Chai
+Yangchun	Guangdong, China	22.167	111.783	154	Q1023923	Ch’un-ch’eng-chen|Chuncheng
+Chincha Alta	Ica, Peru	-13.41	-76.132	153	Q990685
+Beining	Liaoning, China	41.596	121.793	152	Q814966	Ch’eng-hsiang
+Chillan	Ñuble, Chile	-36.607	-72.103	150	Q3774
+Chishtian	Punjab, Pakistan	29.797	72.858	150	Q1250229	Chistian
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	Chanak
+Lárisa	Thessaly, Greece	39.628	22.421	147	Q178405	Λάρισα
+Chamberí	Madrid, Spain	40.434	-3.704	146	Q1763370
+Chitradurga	Karnataka, India	14.223	76.4	146	Q46415	Chitaldurg|Chitaldroog|Chitrakaldurga|Chitteldrug|Chitaldrug|Chitradurg
+Qianjiang	Chongqing, China	29.533	108.775	144	Q713946	Chengxi Jiedao
+Çanakkale	Turkey	40.156	26.413	144	Q199712	Chanak|Chanaq
+Chhatarpur	Madhya Pradesh, India	24.918	79.589	142	Q1071519	Chkatarpur|Chantarpur
+Jieshou	Anhui, China	33.263	115.361	142	Q1018527	Chiehshow|Chieh-shou-shih|Chieh-shou|Chieh-shou-chi|Chieh-shou-chen
+Chas	Jharkhand, India	23.636	86.167	142	Q886561
+Chichicastenango	Quiché, Guatemala	14.943	-91.111	142	Q603423
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Chieh-ku-shih|Chieh-ku-to|Chieh-ku-chen|Chieh-ku
+Mian Channun	Punjab, Pakistan	30.441	72.357	140	Q4311575
+Chamartin	Madrid, Spain	40.462	-3.677	140	Q1766348
+Choloma	Cortés Department, Honduras	15.614	-87.953	139	Q998218
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	Ch’üan-ning
+Ksar El Kebir	Tanger-Tetouan-Al Hoceima, Morocco	35	-5.904	138	Q52603
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	Chicacole
+Jieshi	Guangdong, China	22.81	115.831	137	Q6192219	Chieh-shih|Chieh-shih-ch’eng
+Jiagedaqi	Inner Mongolia, China	50.417	124.117	137	Q1283517	Chia-ko-ta-ch’i
+Cheras	Kuala Lumpur, Malaysia	3.108	101.726	136	Q279392
+High Wycombe	England, United Kingdom	51.629	-0.749	133	Q64116	Chepping
+Charleston	South Carolina, United States	32.776	-79.933	133	Q47716	Charlstown|Charles Town|Charles Towne|Charlestowne|Charlstoun
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Chzhalantun|Cha-lan-tun
+Surat Thani	Thailand	9.14	99.333	132	Q840951	Changwat Surat Thani|Changwat Surat
+Shangzhi	Heilongjiang, China	45.206	128.002	131	Q1015925	Chu-ho-hsien|Chu-ho|Chu-he
+Udon Thani	Thailand	17.416	102.786	131	Q816331	Changwat Udaunthani|Changwat Udon Thani
+Jiazi	Guangdong, China	22.879	116.073	130	Q6191985	Chia-tzu
+Chaman	Balochistan, Pakistan	30.918	66.453	130	Q1017644
+Sennar	Sudan	13.569	33.567	130	Q611867	سنار
+Pingxiang	Guangxi, China	22.097	106.757	130	Q1027734	Chiu-p’ing-hsiang
+Charlottenburg	State of Berlin, Germany	52.517	13.283	129	Q162049
+Charallave	Miranda, Venezuela	10.242	-66.857	129	Q163464
+Chũ	Bac Ninh, Vietnam	21.374	106.566	128	Q2580178
+Chiang Mai	Thailand	18.79	98.985	127	Q52028	Chiengmai|Chiangmai|Changwat Chiang Mai
+Cikampek	West Java, Indonesia	-6.42	107.456	127	Q841625	Chikampek
+Khasavyurt	Dagestan, Russia	43.249	46.586	127	Q147756	Chassaw-Jurt
+Simi Valley	California, United States	34.269	-118.781	127	Q323414	Chimii
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	Changwat Nakhon Rarchasima|Changwat Nakhon Rat Sima
+Chinandega	Chinandega Department, Nicaragua	12.63	-87.131	126	Q974354
+Giresun	Turkey	40.917	38.387	126	Q201095	Choerades
+Chía	Cundinamarca, Colombia	4.859	-74.059	124	Q1093102
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692	八代市
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	Chiacho|Chiao-ho-hsien|Chiao-ho|Chiao-ho-chen
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	Changwat Ubon Ratchathani|Changwat Muang Ubon
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590
+Chikmagalur	Karnataka, India	13.322	75.774	121	Q980917	Chikmugalūr|Chikkamagalūru|Chikmanglur|Chickmagalur
+Chico	California, United States	39.728	-121.837	121	Q432152
+Charsadda	Khyber Pakhtunkhwa, Pakistan	34.148	71.741	120	Q1642808
+Churu	Rajasthan, India	28.304	74.967	120	Q1192416
+Zhaoyuan	Shandong, China	37.365	120.41	120	Q197524	Chao-yüan|Chao-yüan-hsien
+Cheltenham	England, United Kingdom	51.9	-2.08	119	Q206988
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	Changwat Nakhon Chai Si|Changwat Nakhon Pathom
+Kristiansand	Agder, Norway	58.147	7.996	117	Q26772254	Christiansand
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Chi-ch’i-erh
+Chittorgarh	Rajasthan, India	24.89	74.624	116	Q41827	Chitorgarh|Chitor|Chittaurgarh|Chittor
+Xiva	Xorazm Region, Uzbekistan	41.386	60.364	115	Q486195	Chiwa
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Գումբրի|Գումրի
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Changwat Muang Khon Kaen|Changwat Khon Kaen
+Tung Chung	Islands, Hong Kong	22.288	113.942	114	Q2914815
+Zhaozhou	Heilongjiang, China	45.706	125.266	114	Q13942909	Chao-chi|Chao-chou|Chao-chou-hsien|Chao Chow|Chao-chou-chen
+Chililabombwe	Copperbelt, Zambia	-12.365	27.823	114	Q993200	Chiliabombwe|Chilabombwe|Chiliadomewe
+Chorzów	Silesia, Poland	50.306	18.974	113	Q104302	Cherzów
+Chesterfield	England, United Kingdom	53.25	-1.417	113	Q823600
+Chanduasi	Uttar Pradesh, India	28.452	78.783	113	Q858672	Chandausi
+Wuzhishan	Hainan, China	18.782	109.501	112	Q1001424	Chongshan|Chongshan Zhen
+Chichawatni	Punjab, Pakistan	30.53	72.692	112	Q3321325
+Chelmsford	England, United Kingdom	51.736	0.47	112	Q210985
+Chiquimula	Guatemala	14.801	-89.546	112	Q261613
+Zhuji	Zhejiang, China	29.719	120.242	111	Q198222	Chu-chi|Chuki|Chukihsien|Chu-chi-hsien-ch’eng|Chu-chi-hsien
+Ciamis	West Java, Indonesia	-7.326	108.353	110	Q422577	Chiamis
+Jianchang	Jiangxi, China	27.558	116.64	109	Q521512	Chien-ch’ang
+Dehui	Jilin, China	44.537	125.694	109	Q1022278	Chang-chia-wan
+North Charleston	South Carolina, United States	32.855	-79.975	108	Q847538
+Jalai Nur	Inner Mongolia, China	49.45	117.7	108	Q11075879	Chaiainor|Chzhalaynor|Cha-lai-no-erh|Chalainor
+Chalus	Mazandaran, Iran	36.655	51.42	107	Q862547
+Rayong	Thailand	12.681	101.258	107	Q1015123	ระยอง
+Cherëmushki	Moscow, Russia	55.665	37.561	107	Q424148
+Cikarang	West Java, Indonesia	-6.261	107.153	106	Q5119913	Chikarang
+Longjiang	Heilongjiang, China	47.336	123.196	106	Q1810698	Chukiakan|Chu-chia-k’an
+Sergeli	Tashkent, Uzbekistan	41.198	69.222	106	Q7453928	Chartak
+Chinautla	Guatemala	14.703	-90.5	105	Q1027001	Chignautla
+Chikushino-shi	Fukuoka, Japan	33.496	130.516	103	Q844140	chikushino
+Jishou	Hunan, China	28.319	109.733	102	Q10879925	Chi-shou|Ch’ien-ch’eng|Chi-shou-hsien
+Ukhta	Komi, Russia	63.569	53.691	102	Q197018	Chib’yu
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	Changwat Nakhon Si Thammarat
+Chilliwack	British Columbia, Canada	49.166	-121.953	101	Q983026
+Chilakaluripet	Andhra Pradesh, India	16.09	80.167	101	Q1105252	Chilakalūrupet
+Sangju	Gyeongsangbuk-do, South Korea	36.415	128.161	101	Q42163	Ch’angju
+Albany	New York, United States	42.653	-73.756	101	Q24861	Ches-co-don-ta
+Chakwal	Punjab, Pakistan	32.933	72.854	101	Q1251473
+Huacheng	Guangdong, China	24.067	115.613	101	Q5924961	Ch’ang-lo|Changlok|Chonglok
+Novyye Cherëmushki	Moscow, Russia	55.7	37.583	101	Q2549441
+Errachidia	Drâa-Tafilalet, Morocco	31.931	-4.427	101	Q1980885	Ksar es-Souk
+Chikusei	Ibaraki, Japan	36.316	139.982	101	Q694322
+Chinatown	California, United States	37.797	-122.409	101	Q1073644
+Chust	Namangan, Uzbekistan	41.003	71.238	100	Q1090050
+Ginowan	Okinawa, Japan	26.263	127.761	100	Q592065	Chinōn
+Chanthaburi	Thailand	12.61	102.104	100	Q1015899	Chantaburi|Chantaboun|Chandha Buri|Chantabun|Chiyandburii|Changwat Chanthaburi|Chandaburi|Chentabun
+Niagara Falls	Ontario, Canada	43.1	-79.066	100	Q274120	Chutes Niagara
+Clinton Township	Michigan, United States	42.587	-82.92	100	Q2550281	Charter Township of Clinton
+Dschang	West, Cameroon	5.444	10.053	100	Q289267	Chang
+Xinle	Hebei, China	38.349	114.685	99	Q1027327	Changshou
+Choma	Southern Province, Zambia	-16.809	26.988	99	Q1076003
+Xinshi	Hubei, China	31.047	113.141	98	Q11082530	Ching-shan-hsien|Ching-shan
+Chengzihe	Heilongjiang, China	45.336	131.005	98	Q1070059	Ch’eng-tzu-ho
+Chitose	Hokkaido, Japan	42.819	141.652	98	Q693237
+Yeyuan	Shandong, China	36.417	118.5	98	Q10895545	Chih-yuan
+Chalisgaon	Maharashtra, India	20.458	75.016	98	Q858598
+Khurarianwala	Punjab, Pakistan	31.499	73.268	97	Q6403122	Chak Two Hundred Sixty-six Rakh Branch
+Soligorsk	Minsk, Belarus	52.79	27.536	96	Q201393	Chizhevichi
+Chomedey	Quebec, Canada	45.533	-73.75	94	Q2964407
+Yala	Thailand	6.54	101.281	94	Q1207083	Changwat Yala
+Chirala	Andhra Pradesh, India	15.824	80.352	93	Q1193800
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	Changwat Rat Buri
+Hohoe	Volta, Ghana	7.152	0.474	92	Q1017008	Chochoe|Chokhoe
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	سۆران
+Chauk	Magway, Myanmar	20.899	94.818	91	Q2746921	Chouk
+Chinhoyi	Mashonaland West, Zimbabwe	-17.367	30.2	91	Q782743	Chinoyi
+San Leandro	California, United States	37.725	-122.156	91	Q851034	Cherry City of California
+Çankırı	Turkey	40.6	33.615	91	Q209925	Changri|Chankiri|Changra
+Chester	England, United Kingdom	53.191	-2.892	91	Q170263
+Kirovo-Chepetsk	Kirov Oblast, Russia	58.551	50.031	90	Q153565	Chepetsk|Chepets|Cheptsa
+Chinatown	New York, United States	40.716	-73.996	90	Q866332
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	سنگرور
+Chosica	Lima region, Peru	-11.943	-76.709	89	Q5767299
+Qiongshan	Hainan, China	20.009	110.354	88	Q1022262	Ch’iung-shan|Ch’iung-chou|Ch’iung-shan-hsien
+Menglang	Yunnan, China	22.562	99.91	87	Q1200512	Chen-pien|Chen-pien-ting
+Chaykovskiy	Perm Krai, Russia	56.763	54.113	87	Q197654	Chaykovsky
+Qamdo	Tibet, China	31.13	97.18	86	Q2003385	Chamudo|Chhamdo|Ch’ang-tu|Ch’ang-tu-hsien|Chamdo|Ch’ang-tu-tsung|Ch’a-mu-to|Changdu
+Champaign	Illinois, United States	40.116	-88.243	86	Q577964
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	ᱫᱳᱣᱥᱟ
+Chino	California, United States	34.012	-117.689	86	Q506395
+Qufu	Shandong, China	35.597	116.991	85	Q210287	Chü-fu|Ch’ü-fou|Ch’ü-fou-hsien-ch’eng|Ch’u-fu-hsien|Ch’ü-fou-hsien
+Chita	Aichi, Japan	35.003	136.864	84	Q495826
+Jinxiang	Zhejiang, China	27.433	120.606	84	Q14051435	Chin-hsiang|Chin-chen-wei-ch’eng|Chin-chen-wei
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	Chiang-tu
+Kimitsu	Chiba, Japan	35.35	139.87	83	Q637928	君津市|君津
+Charlesbourg	Quebec, Canada	46.899	-71.305	83	Q1660491
+Cukai	Terengganu, Malaysia	4.25	103.417	82	Q2546441	Chukei|Chukai
+Nakhon Sawan	Thailand	15.705	100.137	82	Q1012434	Changwat Nakhon Sawan|Changwat Muang Nakhon Sawan
+Shiwan	Guangdong, China	23.001	113.077	82	Q2184398	石湾|石湾街道
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Умань
+Ozersk	Chelyabinsk, Russia	55.756	60.703	81	Q175802	Chelyabinsk-65|Chelyabinsk-40
+Chatham	England, United Kingdom	51.379	0.528	81	Q729006
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	Chao-kou
+Phuket	Thailand	7.891	98.398	79	Q844430	Changwat Phuket
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073	Ch’i-hsia|Ch’i-hsia-hsien
+Kaambooni	Lower Juba, Somalia	-1.638	41.587	79	Q1719488	Chiamboni|Chiambone
+Chiang Rai	Thailand	19.909	99.832	79	Q856772	Changwat Chiang Rai|Changwat Muang Jieng Rai|Chang Rai|Changwat Muang Chiang Rai|Chiengrai
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Chitu
+Chino Hills	California, United States	33.994	-117.759	78	Q852721
+Xixiang	Guangdong, China	22.593	113.889	78	Q7211059	Chiu-chieh
+Champigny-sur-Marne	Île-de-France, France	48.816	2.494	77	Q192378	Champigny
+Fenghua	Zhejiang, China	29.656	121.406	77	Q713372	Chung-cheng
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Changwat Sakon Nakhon|Changwat Muang Sakhon Nakhon
+Chintamani	Karnataka, India	13.401	78.052	76	Q5766625
+Sindhanur	Karnataka, India	15.77	76.756	76	Q2571844	سندھنور
+Chekhov	Moscow Oblast, Russia	55.146	37.462	76	Q198087
+Cheektowaga	New York, United States	42.903	-78.755	75	Q3461383
+Keren	Anseba, Eritrea	15.778	38.451	75	Q534409	Cheren
+Changnyeong	Gyeongsangnam-do, South Korea	35.541	128.495	75	Q50328	Ch’angnyŏng
+Chalandri	Attica, Greece	38.024	23.801	74	Q992265
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Kseba
+Chimbas	San Juan, Argentina	-31.493	-68.533	74	Q5766474
+Chandpur	Uttar Pradesh, India	29.135	78.272	74	Q861597
+Chibuto	Gaza Province, Mozambique	-24.687	33.531	73	Q1011972
+Chopda	Maharashtra, India	21.246	75.299	73	Q1192614
+Sangareddy	Telangana, India	17.625	78.087	72	Q59061593	سنگاریڈی
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Choumèn
+Chiryu	Aichi, Japan	35	137.033	72	Q223496
+Larnaca	Larnaka, Cyprus	34.922	33.628	72	Q171882	Chittim|Λάρνακα
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	Channapatan
+Chernogorsk	Khakasiya Republic, Russia	53.829	91.31	72	Q126758
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Chorgos
+Changtu	Liaoning, China	42.779	124.095	71	Q11087566	Ch’ang-t’u-chen|Ch’ang-tu-chan|Chantu
+Wilmington	Delaware, United States	39.746	-75.547	71	Q174224	Christinahamn
+Jimo	Shandong, China	36.39	120.462	71	Q713349	Chi-mo|Chi-mo-hsien
+Tongyeong	Gyeongsangnam-do, South Korea	34.85	128.428	71	Q42152	Chungmoo|Ch’ungmu
+Chingford	England, United Kingdom	51.63	0.001	71	Q3778007
+Santa María Chimalhuacán	México, Mexico	19.422	-98.95	71	Q195769	Chimalhuacán
+Cherry Hill	New Jersey, United States	39.935	-75.031	70	Q2710598
+Jiangyan	Jiangsu, China	32.506	120.143	70	Q75511	Chiang-yen|Chiang-yen-chen
+Chivacoa	Yaracuy, Venezuela	10.16	-68.895	70	Q3499515
+Châu Đốc	An Giang, Vietnam	10.7	105.117	70	Q373214	Cho Dok|Chau Phú|Chaudok|Chau GJoc
+Chapayevsk	Samara Oblast, Russia	52.977	49.709	70	Q197677	Chapaevsk
+Rabwah	Punjab, Pakistan	31.755	72.914	70	Q1069835	Chenab Nagar
+Chamrajnagar	Karnataka, India	11.923	76.939	70	Q2747508	Chamarajanagar
+Chaibasa	Jharkhand, India	22.55	85.802	70	Q532883
+Chicoutimi	Quebec, Canada	48.42	-71.064	69	Q952269
+Chulucanas	Piura, Peru	-5.093	-80.162	69	Q1089449	Chulucana
+Tangzhai	Anhui, China	34.433	116.591	68	Q28826952	Chü-tzu-chieh
+Changwat Sara Buri	Saraburi, Thailand	14.533	100.917	68	Q686387
+Ji’an	Jilin, China	41.128	126.195	68	Q1016720	Chi-an-hsien|Chi-an|Chi-an-chen
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160	Chatschmas
+Sangamner	Maharashtra, India	19.568	74.212	67	Q2466083	سنگم نیر
+Kstovo	Nizhny Novgorod Oblast, Russia	56.148	44.199	67	Q155893
+Trang	Thailand	7.556	99.611	67	Q1014322	Changwat Trang
+Huinan	Jilin, China	42.623	126.261	66	Q926818	Chiu-hui-nan
+Cheria	Tébessa, Algeria	35.273	7.752	66	Q736205
+Kherson	Ukraine	46.637	32.615	66	Q156732	Chersoń
+Chegutu	Mashonaland West, Zimbabwe	-18.13	30.141	66	Q1068972	Cheguto
+Chengalpattu	Tamil Nadu, India	12.692	79.977	66	Q888769	Chengalpat|Chingleput
+Chivilcoy	Buenos Aires, Argentina	-34.897	-60.019	66	Q686736
+Sinnar	Maharashtra, India	19.845	73.999	65	Q2724534	سنار|سنار (شہر)
+Fengrun	Hebei, China	39.827	118.138	65	Q1196668	Chiu-feng-jun
+Cheyenne	Wyoming, United States	41.14	-104.82	65	Q39042
+Chacao	Miranda, Venezuela	10.496	-66.854	65	Q374734
+Haskovo	Bulgaria	41.934	25.556	65	Q186254	Chaskovo|Chasköi|Chaskowo
+Yangzhou	Shaanxi, China	33.222	107.543	64	Q11145577	洋县
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Chervonograd|Chervonohrad
+Chinnachowk	Andhra Pradesh, India	14.475	78.835	64	Q721289	Chinna Chowk
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	Changwat Kanchanaburi
+Chokwé	Gaza Province, Mozambique	-24.533	32.983	64	Q1022170	Chokué|Choque
+Chikkaballapur	Karnataka, India	13.435	77.728	64	Q1023689	Chik Ballāpur
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Changwat Nong Khai|Changwat Nang Khai
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Changwat Samut Sakhon
+Botou	Hebei, China	38.074	116.567	63	Q894763	Chiao-ho
+Phitsanulok	Thailand	16.825	100.259	63	Q867579	Changwat Phitsanulok
+Chistopol'	Tatarstan Republic, Russia	55.366	50.644	62	Q198102
+Chidambaram	Tamil Nadu, India	11.399	79.691	62	Q155332	Chitdambaram
+Nianzishan	Heilongjiang, China	47.513	122.888	62	Q1236898	Ch’ien-nien-tzu-shan
+Songkhla	Thailand	7.199	100.595	62	Q795595	Changwat Songkhla
+Chambéry	Auvergne-Rhône-Alpes, France	45.566	5.921	62	Q165090
+Tianchang	Hebei, China	37.998	114.016	61	Q7800165	Ching-nan|Ching-hsing|Ching-ching|Ching-hsing-hsien|Chiu-ching-hsing
+La Chorrera	Panamá Oeste Province, Panama	8.878	-79.78	61	Q774405	Chorrera
+Chichibu	Saitama, Japan	35.99	139.076	61	Q647079
+Novoaltaysk	Altai Krai, Russia	53.414	83.941	61	Q173903	Chesnokovo|Chesnokovskoye|Chesnokovka
+Chinch'ŏn	North Chungcheong, South Korea	36.857	127.443	61	Q50327	Chinsen
+Petaluma	California, United States	38.232	-122.637	60	Q720087	Chickaluma
+Monze	Southern Province, Zambia	-16.271	27.477	60	Q1360369	Chief Monze
+Chełm	Lublin, Poland	51.143	23.472	60	Q234184
+Chelsea	England, United Kingdom	51.488	-0.169	60	Q743535
+Zhujiajiao	Shanghai, China	31.108	121.057	60	Q198220	Ching-t’ing-chiang|Chu-chia-chiao|Chu-chieh-ko
+Ksar el Boukhari	Medea, Algeria	35.889	2.749	60	Q3200144
+Chapel Hill	North Carolina, United States	35.913	-79.056	60	Q671812
+Jian’ou	Fujian, China	27.041	118.319	59	Q1374860	Chien-ou-hsien|Chien-ou-hsien-ch’eng|Chien-ning|Chien-ou
+Chalkída	Central Greece, Greece	38.464	23.603	59	Q200133	Chalcis|Chalkís
+Haizhou	Jiangsu, China	34.582	119.129	59	Q1197727	Chiu-tung-hai
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	Changwat Kamphaeng Phet|Changwat Muang Kam Bheng Bhej
+Jidong	Heilongjiang, China	45.256	131.116	59	Q142125	Chi-tung|Chi-tung-chen
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Chaiyapoom|Chai Phum|Chalyaphum|Chaiaphum|Chaiyaphun|Changwat Chaiyaphum|Changwat Chaiyaphun|Chaiapum
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	Changwat Muang Utaradith|Changwat Uttaradit
+Hongqiao	Hunan, China	26.768	112.108	58	Q4144384	Ch’i-tung
+Juye	Shandong, China	35.387	116.072	58	Q1198228	Chin-yeh|Chü-yeh|Chü-yeh-hsien
+Chornomors’k	Odesa, Ukraine	46.299	30.655	58	Q889530
+Chikhli	Maharashtra, India	20.35	76.258	58	Q3674596
+Lop Buri	Lopburi, Thailand	14.798	100.654	58	Q1363891	Changwat Lop Buri|Changwat Thahanbok Lop Buri
+Cheremkhovo	Irkutsk Oblast, Russia	53.147	103.082	57	Q197942
+Chitral	Khyber Pakhtunkhwa, Pakistan	35.852	71.786	57	Q12126543	Chetrar
+Chhibramau	Uttar Pradesh, India	27.149	79.501	57	Q985000
+Chicopee	Massachusetts, United States	42.149	-72.608	57	Q1650454
+Chakradharpur	Jharkhand, India	22.676	85.629	57	Q278913	Chakardharpore|Chakardharpur
+Chino	Nagano, Japan	35.994	138.154	56	Q838660
+Charkhi Dadri	Haryana, India	28.592	76.272	56	Q888946	Charki Dadri|Charki Dadrai
+Changling	Jilin, China	44.273	123.976	56	Q1062078	Ch’ang-ling-chen|Ch’ang-ling-tzu|Ch’ang-ling-hsien
+Chumphon	Thailand	10.496	99.18	56	Q637500	Chumpon|Chumporn|Chumphaun|Changwat Chumphon|Champawn
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Śnieżne
+Chicago Lawn	Illinois, United States	41.775	-87.696	56	Q2963317
+Ksar Hellal	Monastir Governorate, Tunisia	35.648	10.89	55	Q3174782
+Challakere	Karnataka, India	14.318	76.652	55	Q2340109
+Chiplun	Maharashtra, India	17.533	73.509	55	Q1117869
+Šabac	Central Serbia, Serbia	44.747	19.69	55	Q204472	Chabats
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Changwat Muang Kalasin|Changwat Kalasin
+Chelghoum el Aïd	Mila, Algeria	36.163	6.167	54	Q2215445	Châteaudun de Rhumel|Châteaudun-du Rummel|Châteaudun-du-Rhumel|Châteaudun-du-Rhummel
+Krasnokamensk	Zabaykalskiy (Transbaikal) Kray, Russia	50.093	118.032	54	Q155624	Chindachi|Chindachinskaya|Chandacha
+Chania	Crete, Greece	35.511	24.029	54	Q182299
+Chenaran	Razavi Khorasan, Iran	36.645	59.121	54	Q2570968	Chanārān|Chinārān
+Charikar	Parwan, Afghanistan	35.014	69.171	54	Q944395	Charekar|Chāirkār|Chahārīkār
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155	Chikka Benar|Chakbanaria
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Chistyakovo|Chystiakove
+Chortoq	Namangan, Uzbekistan	41.069	71.824	53	Q722997	Chartak|Chertak
+Suphan Buri	Thailand	14.474	100.122	53	Q978805	Changwat Suphan Buri
+Châteauroux	Centre-Val de Loire, France	46.812	1.694	53	Q174251
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	سندیلہ
+Cholet	Pays de la Loire, France	47.059	-0.88	53	Q185066
+Kingsport	Tennessee, United States	36.548	-82.562	53	Q241814	Christiansville
+Chagni	Ethiopia	10.956	36.505	52	Q2947580
+Chake Chake	Pemba South, Tanzania	-5.246	39.767	52	Q993159	Chaki Chaki
+Lamia	Central Greece, Greece	38.899	22.433	52	Q192980	Λαμία
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Changwat Maha Sarakham
+Ksar Chellala	Tiaret, Algeria	35.212	2.319	51	Q1648944	Chellala|Chellala-Reibell
+Changanassery	Kerala, India	9.442	76.536	51	Q889300	Changanacherry|Changanācheri|Changanasseri
+Chautara	Bagmati Province, Nepal	27.776	85.713	51	Q1847588	Choutarā
+Jesús Menéndez	Las Tunas Province, Cuba	21.162	-76.478	51	Q1332144	Chaparra
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Changwat Phra Nakhon Si Ayutthaya
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	Changwat Phetchabun|Changwat Muang Bhĕia Būrn|Changwat Muang Phetchabun
+Çarşamba	Samsun, Turkey	41.199	36.722	50	Q272649	Charshambah|Charshembe
+Khagrachhari	Chittagong, Bangladesh	23.108	91.97	50	Q1740472	Changrachhari
+Chusovoy	Perm Krai, Russia	58.289	57.813	50	Q198143	Chusovaya
+Snezhinsk	Chelyabinsk, Russia	56.078	60.748	50	Q196357	Chelyabinsk-70
+Anjiang	Hunan, China	27.319	110.103	50	Q28804342	Ch’ien-yang|Ch’ien-yang-hsien
+Bashan	Jiangxi, China	27.768	116.05	50		Chongren Xian|Ch’ung-jen|Ch’ung-jen-hsien-ch’eng|Ch’ung-jen-hsien
+Berestovskyi	Donetsk, Ukraine	48.044	37.877	50		Chervonohvardiyskyi rayon|Chervonohvardiyskyi
+Bonan	Yunnan, China	25.463	99.528	50		Chiu-ch’eng|Ch’ü-tung|Ch’ü-t’ung-chieh
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494	Changhsien
+Caohe	Hubei, China	30.23	115.433	50	Q10396799	Ch’i-ch’un
+Cepu	Central Java, Indonesia	-7.147	111.591	50	Q24989736	Chepu
+Chaeryŏng-ni	South Pyongan, North Korea	38.736	125.231	50
+Chaeryŏng-ŭp	South Hwanghae, North Korea	38.399	125.616	50	Q27245812	Cheyong|Chaenyŏng|Chaeryŏng
+Chaguanas	Trinidad and Tobago	10.517	-61.417	50	Q49295401
+Chaigou	Shandong, China	36.249	119.624	50		Chaikouchi|Ch’ai-kou
+Chaihe	Heilongjiang, China	44.76	129.678	50	Q11110173	Ch’ai-ho
+Chakwama	Jigawa State, Nigeria	11.56	9.664	50
+Changam-ch’on	South Hamgyong, North Korea	40.606	128.782	50
+Changbai	Jilin, China	41.418	128.196	50		Ch’ang-pai-chen|Changpai-fu|Changpaishan|Ch’ang-pai-ch’ao-hsien-tsu-tzu-chih-hsien|Ch’ang-pai-hsien|Chang-pai
+Changcheng	Shandong, China	36.091	119.452	50
+Changle	Guangxi, China	21.833	109.417	50
+Changle	Shandong, China	36.706	118.828	50		Ch’ang-lu|Ch’ang-lo-hsien|Ch’ang-lo
+Changleng	Jiangxi, China	28.7	115.817	50	Q28804519	Ch’ang-t’ou-ling|Ch’ang-ling-chen
+Changli	Hebei, China	39.706	119.16	50	Q28804520	Ch’ang-li-hsien|Ch’ang-li-ch’eng-kuan
+Changning	Sichuan, China	28.578	104.921	50		Ch’ang-ning-hsien
+Changning	Shanghai, China	31.217	121.421	50
+Changping	Beijing, China	40.216	116.235	50	Q34791751	Ch’ang-p’ing-ch’ü|Ch’ang-p’ing-chen|Ch’ang-p’ing-hsien
+Changqing	Shandong, China	36.557	116.727	50	Q28824701	Ch’ang-ch’ing-hsien|Changtsing|Ch’ang-ch’ing
+Changsha	Guangdong, China	22.381	112.685	50	Q14372478	Ch’ang-sha-chen
+Changshu	Jiangsu, China	31.646	120.742	50	Q28809258
+Changyuan	Chongqing, China	29.405	105.588	50
+Changzhi	Yuncheng Shi, Shanxi, China	35.209	111.739	50	Q28804534	Ch’ang-chih
+Chaohu	Anhui, China	31.6	117.867	50	Q28804536	Chaoxian|Ch’ao-hsien|Ch’ao
+Chaoyang	Jilin, China	42.662	126.026	50	Q11092687	Ch’ao-yang-chen|Ch’ao-yang-shen
+Chaozhou	Taiwan	22.55	120.541	50	Q708790	Ch’ao-chou-chang|Chaojhou|Ch’ao-chou|Chaochou
+Chapadinha	Maranhão, Brazil	-3.742	-43.36	50	Q22024267
+Charleville-Mézières	Grand Est, France	49.769	4.725	50	Q2960786	Charleville
+Chaumu	Rajasthan, India	27.17	75.722	50	Q1194555	Chomūn|Chomu
+Chenggu	Shaanxi, China	33.149	107.326	50		Ch’eng-ku-hsien|Chengu|Ch’eng-ku
+Chengguan Qu	Tibet, China	29.638	91.044	50
+Chenghua	Guangdong, China	23.461	116.77	50	Q28804547	Ching hai|Ch’eng-hai-hsien|Chengcheng
+Chengqiao	Shanghai, China	31.631	121.393	50		Ch’ung-ming-hsien|Ch’ung-ming
+Chengxian Chengguanzhen	Gansu, China	33.748	105.733	50		Ch’eng|Chensyan’|Ch’eng-hsien|Chengxian|Chengguan Zhen
+Chengxiang	Chongqing, China	31.398	109.571	50
+Chengyang	Shandong, China	35.579	118.833	50	Q28804551	Chü-hsien|Chüchow
+Chenzhou	Hunan, China	25.8	113.033	50	Q28804558	Chenchow|Ch’en-chou-shih|Ch’en-hsien|Ch’en
+Cheremushky	Odesa, Ukraine	46.433	30.712	50
+Chernaya Rechka	Leningradskaya Oblast', Russia	59.986	30.303	50	Q4518622
+Chertanovo Yuzhnoye	Moscow, Russia	55.591	37.595	50
+Cheruvannur	Kerala, India	11.19	75.828	50
+Chicacao	Suchitepeque, Guatemala	14.543	-91.326	50	Q25182206
+Chiclana de la Frontera	Andalusia, Spain	36.42	-6.144	50	Q24011946	Chiclana
+Chigorodó	Antioquia, Colombia	7.666	-76.681	50	Q23695253
+Chiguayante	Biobio, Chile	-36.926	-73.028	50	Q23660631
+Chikuma	Nagano, Japan	36.527	138.089	50
+Chilanga Township	Lusaka Province, Zambia	-15.571	28.27	50
+Chilca	Junin, Peru	-12.086	-75.208	50	Q130483284
+Chilla Soroda Bangar	Delhi, India	28.596	77.302	50
+Chimaltenango	Guatemala	14.659	-90.822	50	Q25182232
+Chinchiná	Caldas Department, Colombia	4.983	-75.605	50	Q23695299
+Chinú	Córdoba, Colombia	9.106	-75.398	50	Q23695311
+Chirmiri	Chhattisgarh, India	23.191	82.353	50
+Chiyoda	Tokyo, Japan	35.684	139.751	50	Q1075077
+Chodov	Prague, Czechia	50.037	14.504	50
+Chofu	Tokyo, Japan	35.659	139.548	50	Q49005780
+Chokolivka	Kyiv City, Ukraine	50.424	30.447	50
+Chom Thong	Bangkok, Thailand	13.677	100.484	50
+Chonglong	Sichuan, China	29.781	104.852	50	Q49278756
+Chongming	Shanghai, China	31.619	121.696	50
+Chongwe	Lusaka Province, Zambia	-15.329	28.682	50	Q31906348
+Chongzuo	Guangxi, China	22.382	107.368	50
+Choshi	Chiba, Japan	35.733	140.833	50		Chosi
+Choudwar	Odisha, India	20.539	85.915	50
+Chuhar Kana	Punjab, Pakistan	31.75	73.8	50	Q34794713	Chuchar-kana Mandi|Chūhar Kānd
+Chumakivskyi	Donetsk, Ukraine	47.957	37.942	50		Chumakove|Chumakove District
+Chunga	Lusaka Province, Zambia	-15.317	28.269	50
+Chuo	Tokyo, Japan	35.67	139.775	50
+Châlons-en-Champagne	Grand Est, France	48.954	4.367	50		Châlons|Châlons-sur-Marne
+Châu Phong	An Giang, Vietnam	10.717	105.133	50
+Chóngfú	Zhejiang, China	30.531	120.431	50	Q11053146	Ch’ung-te-hsien-ch’eng|Chongde|Ch’ung-te-hsien|Ch’ung-te-chen|Ch’ung-te|Ch’ung-fu-chen
+Chơn Thành	Dong Nai, Vietnam	11.428	106.635	50
+Ch’ŏngdan-ŭp	South Hwanghae, North Korea	37.97	125.938	50		Changdan|Ch’ŏndan|Ch’ongdan|Cheongda-eup
+Ciro	Central Ethiopia Regional State, Ethiopia	7.833	38.233	50		Chiro
+Ciudad Choluteca	Choluteca Department, Honduras	13.306	-87.179	50	Q33663822	Choluteca|Chollolteca
+Coari	Amazonas, Brazil	-4.085	-63.141	50	Q22056215	Choary
+Comal	Central Java, Indonesia	-6.905	109.535	50	Q24982616	Chiomal|Chomal
+Cái Răng	Can Tho City, Vietnam	10.001	105.751	50		Châu Thành
+Danjiangkou	Hubei, China	32.543	111.509	50	Q28799760	Chün-hsien
+En Nedjma	Oran, Algeria	35.648	-0.57	50		Chteibo
+Fangshan	Beijing, China	39.687	115.997	50	Q28798455	Chou-k’ou-tien-ch’ü
+Feicheng	Linyi Shi, Shandong, China	35.261	117.968	50	Q28798457	Chiu-fei-hsien
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031	奋斗|奋斗街道
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	Chiu-i-huang
+Fengyi	Yunnan, China	25.584	100.312	50		Chao-chou|Chaochow
+Fenyi	Jiangxi, China	27.811	114.668	50	Q10896811	Chieh-ch’iao|Chieh-ch’iao-chen
+Gunan	Chongqing, China	29.023	106.648	50	Q10913113	Ch’i-chiang-hsien|Ch’i-chiang|Chi-kiang
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Chencang Qu
+Hanyuan	Shaanxi, China	32.834	106.25	50		Ch’iang-chou
+Heishan	Liaoning, China	41.689	122.113	50	Q28809476	Chen-an
+Hengshan	Heilongjiang, China	45.208	130.898	50	Q10942322	奋斗
+Hepo	Guangdong, China	23.431	115.83	50	Q6488355	Chieh-hsi|河婆
+Hirnytskyi	Donetsk, Ukraine	48.021	37.969	50		Гірницький район|Гірницький
+Huanan	Heilongjiang, China	46.236	130.546	50	Q11113570	Ch’ien-chen-hsiang|Ch’ien-chen-chieh
+Huilong	Jiangsu, China	31.811	121.655	50	Q11133079	Ch’i-tung|Ch’i-tung-hsien|Chen-yang-shih
+Hulan	Heilongjiang, China	45.893	126.578	50	Q28809530	Chu-lan-tschöng
+Jiangbei	Chongqing, China	29.728	106.635	50		Chiang-pei
+Jiangkou	Fujian, China	25.487	119.198	50	Q11134032	Chiang-k’ou
+Jiangshan	Shandong, China	36.678	120.529	50		Chiang-shan|Chiang-shan-chen
+Jiangzhuang	Shandong, China	36.494	119.794	50		Chiang-chuang
+Jiang’an	Sichuan, China	28.733	105.068	50		Chiang-an-hsien|Chiang-an
+Jiawang	Jiangsu, China	34.433	117.442	50		Chia-wang|Chia-chia-wang
+Jiayue	Shandong, China	36.024	119.176	50		Chia-yüeh
+Jiehu	Shandong, China	35.543	118.455	50	Q28798757	Chieh-hu|Chieh-hu-chi
+Jijiang	Chongqing, China	29.29	106.25	50	Q49279031	Chiang-ching|Chiang-ching-hsien|Chiang-chin|Chiang-ching-ch’eng
+Jingzhi	Shandong, China	36.31	119.388	50		Ching-chih-chen|Ching-chih
+Jing’an	Guangdong, China	22.211	113.292	50	Q49279041	Ching-an
+Jing’an	Shanghai, China	31.22	121.416	50		Ching-an
+Jinhua	Yunnan, China	26.538	99.917	50		Chien-ch’uan|Chien-ch’uan-hsien
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507	Chi-ning|Chi-ning-hsien|Chi-ning-shih
+Jinji	Guangxi, China	23.228	110.826	50	Q28794456	Chin-chi-hsü|Chin-chi
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	Ching-mae|Ch’eng-mai New City|Chin-chiang|Ch’eng-mai-hsien|Chin-chiang-chen|Chengmai|Chin-chiang-shih|Chinkiang|Chengmai Xian
+Jinsha	Jiangsu, China	32.09	121.074	50	Q49279051	Chin-sha|Chin-sha-chen
+Jinshi	Hunan, China	29.605	111.87	50	Q28794463	Ching-shih-chen|Ching-shih|Chin-shih|Ching-shih-shih
+Jinzhou	Dalian Shi, Liaoning, China	39.1	121.717	50	Q28794470	Chin-chou|Chin-chow|Chin-hsien|Chin|Chin-chou-chen
+Jishu	Jilin, China	44.317	126.8	50	Q28809587	Chi-shu
+Jishui	Henan, China	33.733	115.4	50	Q28794475	Chi-shui|Chi-shui-chi
+Jiudian	Shandong, China	36.992	120.204	50		Chiu-tien
+Jiujiang	Jiangxi, China	29.705	116.002	50	Q28794481	Chiu-chiang-hsien|Chiu-chiang|Chiu-chiang-shih
+Jixian	Heilongjiang, China	46.726	131.133	50	Q28809419	Chi-hsien
+Juegang	Jiangsu, China	32.317	121.186	50	Q7232694	Chüehkiang|Chüeh-chiang-chen|Chüeh-kang|Chüeh-chiang
+Junlian	Sichuan, China	28.171	104.512	50		Chün-lien
+Kaitong	Jilin, China	44.809	123.081	50	Q49279067	Ch’i-ching-tzu|Ch’i-ching-tsa
+Kampong Baharu Cheras Batu Sebelas	Selangor, Malaysia	3.05	101.767	50		Cheras Batu 11
+Kangsŏn	South Pyongan, North Korea	38.936	125.581	50		Ch’ŏllima
+Konosu	Saitama, Japan	36.069	139.517	50		コウノス
+Ksar	Nouakchott West, Mauritania	18.099	-15.957	50
+Lhoka	Tibet, China	29.243	91.772	50	Q665203	Chethang
+Lianshan	Liaoning, China	40.764	120.853	50	Q13804088	Chinshi|Chinsi|Chin-hsi-chen|Chin-hsi
+Linghai	Liaoning, China	41.165	121.367	50	Q28809657	Chin|Chin-hsien
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709	Chiung-lai-hsien|Ch’iung-lai|Chiungchou
+Lishu	Jilin, China	43.307	124.334	50	Q28809662	Chiu-li-shu
+Luorong	Guangxi, China	24.406	109.609	50	Q28794688	Chiu-lo-jung
+Maba	Guangdong, China	24.684	113.598	50	Q14331791	Ch’ü-chiang
+Manaung	Rakhine, Myanmar	18.855	93.729	50	Q15244479	Cheduba
+Mingshui	Shandong, China	36.717	117.5	50	Q14612367	Chang-ch’iu
+Picheng	Jiangsu, China	34.467	117.967	50		Chiu-p’ei-hsien
+Qiaoguan	Shandong, China	36.564	118.884	50		Ch’iao-kuan
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457	Ch’iao-t’ou-chen|Ch’iao-t’ou
+Qingfu	Sichuan, China	28.437	104.516	50		Ch’ing-fu|Ch’ing-fu-hsien
+Qinggang	Heilongjiang, China	46.698	126.092	50	Q8836938	Ch’ing-kang|Ch’ing-kang-hsien|Ch’ing-kang-chen
+Qingpu	Shanghai, China	31.154	121.114	50		Ch’ing-p’u|Ch’ing-p’u-hsien
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	Ch’i-shui|Ch’i-shui-hsien-ch’eng
+Qingshuping	Hunan, China	27.381	112.021	50		Ch’ing-shu-p’ing
+Qinnan	Jiangsu, China	33.253	119.913	50	Q28794967	Ch'in-nan-ts'ang|Ch'in-nan
+Qishan	Anhui, China	29.844	117.719	50		Ch’i-men-hsien|Ch’i-men
+Qishan	Jiangsu, China	34.633	116.8	50		Ch’i-shan
+Qiuji	Jiangsu, China	33.8	118	50		Ch’iu-chi
+Shijonawate	Osaka, Japan	34.733	135.683	50		四條畷
+Shikang	Guangxi, China	21.767	109.317	50		Chekchong
+Shikokuchuo	Ehime, Japan	33.975	133.549	50	Q838666	四国中央
+Shizilu	Shandong, China	35.171	118.829	50	Q49367674	Chü-nan
+Shuangliao	Jilin, China	43.511	123.501	50	Q13863021	Chengkiatun|Cheng-chia-t’un|Cheng-chia-t’un-chen
+Shubarsu	Turkistan, Kazakhstan	42.486	69.409	50		Chubarsu
+Skanes	Monastir Governorate, Tunisia	35.775	10.795	50	Q21095801	Chekanes
+Thon Buri	Bangkok, Thailand	13.725	100.485	50		Changwat Thon Buri
+Tianfu	Shandong, China	37.264	122.052	50	Q49279428	Chiu-wen-teng
+Tokushima	Japan	34.067	134.567	50	Q49295344	徳島市|徳島
+Wuxi	Hunan, China	26.584	111.859	50	Q11149479	Ch’i-yang|Ch’i-yang-ch’eng|Ch’i-yang-hsien
+Xihu	Taiwan	23.957	120.479	50	Q715864	Ch’i-hu-chuang|Ch’i-hu
+Ximeicun	Fujian, China	24.988	118.386	50	Q14421779	Ch’i-wei|Ch’i-mei-chen
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544	Ch’ing-ang|Ch’in-an-hsien|Ch’in-an
+Xiugu	Jiangxi, China	27.911	116.776	50		Chin-hsi|Chin-ch’i-hsien-ch’eng|Chin-ch’i|Chin-ch’i-hsien
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234	Ch’ang-chia-k’ou-shih
+Yame	Fukuoka, Japan	33.228	130.649	50		八女
+Yebaishou	Liaoning, China	41.398	119.641	50	Q49371348	Chien-p’ing
+Yezhou	Hubei, China	30.604	109.723	50	Q10869294	Chien-shih|Chien-shih-hsien
+Yinzhu	Shandong, China	35.879	119.975	50	Q14721165	Chiao-nan
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458	Ch’ing-shui-hui-tsu-tzu-chih-chen|Ch’ing-shui-hsien|Ch’ing-shui
+Yucheng	Shandong, China	34.929	116.465	50	Q28795638	Chiu-yü-t’ai
+Yudong	Chongqing, China	29.385	106.519	50	Q11172932	Chi-chia-t’o
+Yunyang	Henan, China	33.447	112.714	50	Q10881339	Chiu-nan-chao
+Zhangfeng	Yunnan, China	24.191	97.802	50		Chang-feng|Chang-Feng-Cheh|Chang-feng-chieh|Changfengkai
+Zhangji	Jiangsu, China	34.138	117.376	50		Chang-chi
+Zhangjiachuan	Gansu, China	34.988	106.209	50	Q11066856	Chzhantszyachuan’|Chang-ch’uan|Chang-chia-ch’uan-hui-tsu-tzu-chih-hsien|Chang-ch’uan-chen|Chang-chia-ch’uan-chen|Chang-chia-ch’uan-hui-tsu-tzu-chih-ch’ü|Chang-chia-ch’uan
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649	Chzhantseyakou|Chang-kia-k’ou|Chang-chia-k’ou|Changchiakow|Changkiakow|Chang-chia-k’ou-shih
+Zhangzhai	Jiangsu, China	34.617	116.95	50		Chang-chai
+Zhaobaoshan	Zhejiang, China	29.97	121.688	50	Q49279671	Chinhai|Chen-hai|Chen-hai-hsien-ch’eng|Chen-hai-hsien|招宝山|招宝山街道
+Zhaodun	Jiangsu, China	34.303	117.857	50		Chao-tun
+Zhaogezhuang	Hebei, China	39.765	118.412	50	Q12011200	Chao-ko-chuang|Chaokochwang|Chao-chia-chuang
+Zhaoyuan	Heilongjiang, China	45.52	125.076	50	Q28805238	Chao-chou|Chaochow|Chzhaochzhou|Chao-yüan-hsien|Chao-yüan-chen|Chzhaoyuan’|Chao-yüan|Chzhaoyuan’gay
+Zhefang	Yunnan, China	24.267	98.283	50		Che-fang
+Zhengding	Hebei, China	38.145	114.566	50		Chzhendin|Cheng-ting-ch’eng-kuan|Chengtingfu|Cheng-ting-hsien|Cheng-ting
+Zhenlai	Jilin, China	45.85	123.198	50	Q28805241	Chen-lai|Chen-lai-chen|Chen-tung|Chen-tung-hsien|Ch’a-kan-shao|Chzhendun|Ch’a-kan-nao
+Zhenping	Henan, China	33.035	112.228	50		Chen-p’ing-hsien|Chen-p’ing|Chengguan Zhen
+Zhenxi	Chongqing, China	29.899	107.465	50	Q13659583	Chen-hsi-chen
+Zhicheng	Zhejiang, China	31.008	119.909	50	Q14232581	Changhing|Changxing Xian|Changhing-hsien|Ch’ang-hsing|Ch’ang-hsing-hsien|Ch’ang-hsing-hsien-ch’eng
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702	Chung-shu-chen
+Zhongxin	Yunnan, China	26.617	101.272	50		Chiu-hua-p’ing|Chung-hsin-chen
+Zhongxing	Jiangsu, China	33.704	118.679	50	Q49371675	Chunking|Chunghing|Chung-hsing|Chung-hsing-chen
+Zhoucun	Shandong, China	36.817	117.817	50	Q28795738	Chou-lin-chen|Chou-ts’un-chen|Chou-ts’un|Chowtsun
+Zhudong	Taiwan	24.732	121.091	50	Q713780	Chu-tung-chuang|Chu-tung
+Zhujing	Shanghai, China	30.901	121.16	50	Q11094342	Chu-ching-chen|Chin-shan|Chin-shan-hsien|Chu-ching|Chuking
+Zhutuo	Chongqing, China	29.018	105.849	50	Q11094336	Chu-t’o
+Chatra	Jharkhand, India	24.206	84.871	50	Q5087769
+Chahar Dangeh	Tehran, Iran	35.603	51.31	50	Q1772344
+Changdian	Jiangsu, China	34.776	116.583	50
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Chacherngsao|Chaxoengsao|Changwat Chachoengsao|Chachurngsao|Chaxerngsao
+Chilmari	Rangpur Division, Bangladesh	25.556	89.671	50	Q4515965	Chillmari
+Chalakudy	Kerala, India	10.301	76.338	50	Q861830	Chālakudi
+Ch’iko	Sidama Region, Ethiopia	6.583	38.333	50		Chuko
+Cha-am	Phetchaburi, Thailand	12.8	99.967	49	Q927810
+Jinjiang	Jiangxi, China	28.401	116.9	49		Chin-chiang|Chin-chiang-chen
+Chaharbagh	Alborz Province, Iran	35.839	50.848	49		Chahār Bāgh
+Chikugo	Fukuoka, Japan	33.205	130.492	49
+Sheboygan	Wisconsin, United States	43.751	-87.715	49	Q984834	Chair City
+Asadabad	Kunar, Afghanistan	34.873	71.147	48	Q685808	Chaghasarāy|Chigha Sarāi|Chagha Serai|Chigha Serai|Chaghasarai|Chegheh Sarāy|Chagha-Sari|Chigkhasaray|Chagsarai|Chaghah Sarāy
+Chenlou	Jiangsu, China	34.389	118.05	48
+Qianliu	Yunnan, China	22.9	100.2	48		Ch’ien-liu
+Santa Ana Chiautempan	Tlaxcala, Mexico	19.307	-98.188	48	Q2605356	Chiautempan
+Jielong	Chongqing, China	29.249	106.777	48	Q11078145	Chieh-lung-ch’ang|Chieh-lung
+Damxung	Tibet, China	30.478	91.106	48	Q5212956	当曲卡
+Chesterfield	Missouri, United States	38.663	-90.577	48	Q959443
+Churachandpur	Manipur, India	24.334	93.67	48	Q11680729
+Narathiwat	Thailand	6.426	101.823	48	Q535747	Changwat Narathiwat|Changwat Naradhiwas
+Chhaya	Gujarat, India	21.629	69.634	48
+Chabahar	Sistan and Baluchestan, Iran	25.292	60.643	47	Q862466	Chāh Bahār
+Chalon-sur-Saône	Bourgogne-Franche-Comté, France	46.781	4.854	47		Chalon|Chalons|Chalons sur Saône
+Changsha	Chongqing, China	31	108.305	47	Q13703317
+Chioggia	Veneto, Italy	45.219	12.278	47	Q30024695
+Chelles	Île-de-France, France	48.881	2.593	47
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	Ch’ia-pu-ch’ia|Ch’ia-pai-t’a-leng|Ch’ia-pu-ch’ia-kou|Ch’ia-pu-ch’ia-chen
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	Charles Town
+Chhatarpur	Delhi, India	28.498	77.183	47	Q5094801	Chattarpur|Chhattarpur|Chatarpur
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Chichaouene|Chechaouèn|Chaouèn|Chechaouene|Chauen
+Surin	Thailand	14.882	103.494	47	Q1207067	Changwat Surin
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	Changwat Phet Buri
+Charlottesville	Virginia, United States	38.029	-78.477	47	Q123766	Charlottesvle
+Chomutov	Ústí nad Labem Region, Czechia	50.46	13.418	47	Q146356
+Chebarkul'	Chelyabinsk, Russia	54.978	60.366	47	Q197860
+Chacabuco	Buenos Aires, Argentina	-34.642	-60.471	46	Q2755081
+Chum Phae	Khon Kaen, Thailand	16.544	102.099	46	Q13025353
+Curup	Bengkulu, Indonesia	-3.47	102.521	46	Q24982694	Churup
+Binghamton	New York, United States	42.099	-75.918	46	Q213814	Chenango Point
+Chefushan	Jiangsu, China	34.475	117.751	46		Ch’e-fu-shan-yü|Ch’e-i-shan
+Cherthala	Kerala, India	9.684	76.336	46	Q888665
+Chak Thirty-one -Eleven Left	Punjab, Pakistan	30.424	72.697	46	Q49353464
+Chaïdári	Attica, Greece	38.011	23.666	46	Q992397
+Chirakkal	Kerala, India	11.913	75.361	46
+West Lafayette	Indiana, United States	40.426	-86.908	46	Q166481	Chauncey
+Chirkunda	Jharkhand, India	23.748	86.788	46
+Chittaranjan	West Bengal, India	23.857	86.903	45	Q277935
+Chiquinquirá	Boyacá, Colombia	5.616	-73.817	45	Q23695323
+Champa	Chhattisgarh, India	22.035	82.642	45	Q3666066
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Chernyakovsky|Chernikovsk
+Chiapa de Corzo	Chiapas, Mexico	16.707	-93.012	45	Q2085574	Chiapa|Chiapa de Corza
+Sundergarh	Odisha, India	22.117	84.033	45	Q2352156	سندرگڑھ
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Choibolsan|Choybolsan|Choybalsan
+Xique-Xique	Bahia, Brazil	-10.823	-42.728	45	Q22031142	Chique-Chique
+Chone	Manabí, Ecuador	-0.699	-80.093	45	Q2756591
+Si Sa Ket	Thailand	15.115	104.329	45	Q1207432	Changwat Si Sa Ket|Changwat Khu Khan
+Qisha	Guangxi, China	21.575	108.479	45		Ch’i-sha|Ch’i-sha-hsü
+Shuitu	Chongqing, China	29.782	106.497	45	Q11129709	Chiang-pei-hsien|Chiang-pei
+Chieti	Abruzzo, Italy	42.348	14.165	44		Chieta
+Jiushan	Shandong, China	36.196	118.465	44		Chiu-shan
+Qingshanquan	Jiangsu, China	34.416	117.363	44		Ch’ing-shan-ch’üan|Ch’ing-shan-ch’üan-chi
+Sonqor	Kermanshah Province, Iran	34.782	47.599	44	Q3964916	سنقر
+Fatehpur	Punjab, Pakistan	31.178	71.205	44	Q34791338	Chak Two Hundred Forty-Nine TDA|Chak Two Hundred Forty-nine Thal Development Authority
+Zhushan	Taiwan	23.756	120.682	44		Chu-shan-chuang|Chu-wei-tan|Chu-shan
+Chidawa	Rajasthan, India	28.239	75.64	44	Q1190810	Chirāwa
+Tchaourou	Borgou, Benin	8.886	2.598	44	Q21786442	Chauru
+Chartres	Centre-Val de Loire, France	48.447	1.489	44	Q130272	Chartrez
+Pattani	Thailand	6.868	101.25	44	Q1025966	Changwat Pattani
+Cheshunt	England, United Kingdom	51.7	-0.03	44	Q19790
+Jingguan	Chongqing, China	29.895	106.564	44	Q13670873	Ching-kuan-ch’ang|Ching-kuan-chen
+Ch’ŏsal-li	South Pyongan, North Korea	39.403	125.509	44		Ch’ŏsan-ni|Cheosalli
+Chatham	Ontario, Canada	42.412	-82.185	44	Q5087616
+Juexi	Sichuan, China	28.924	104.262	44		Chüeh-hsi-chen
+Phatthalung	Thailand	7.618	100.078	44	Q179539	Changwat Phattalung|Changwat Phatthalung
+Choornikkara	Kerala, India	10.088	76.341	43
+Lamphun	Thailand	18.581	99.007	43	Q1211214	Changwat Lamphun|Changwat Muang Lamphun
+Zhigou	Shandong, China	35.917	119.217	43		Chih-kou|Chü-pei|Chih-kou-chen
+Zhengji	Jiangsu, China	34.437	117.039	43		Cheng-chi
+Châteauguay	Quebec, Canada	45.383	-73.749	43	Q141522
+Sharypovo	Krasnoyarsk Krai, Russia	55.54	89.201	43	Q198173	Chernenko
+Chavara	Kerala, India	8.967	76.542	43	Q5088466
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475	Chemchemāl|Chamchamāl
+Pu’an	Sichuan, China	32.037	105.467	43		Chien-chou|Chien-ko-hsien|Chien-kê|Chien-ko
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	Chiao-lo|Chiao-cho
+Zhuhai	Chongqing, China	29.369	105.883	42		Chashan
+Qushi	Yunnan, China	25.217	98.6	42		Ch’ü-shih-lien|Ch’ü-shih
+Chinnamanur	Tamil Nadu, India	9.84	77.381	42	Q1104025	Chinnammanur
+Chilecito	La Rioja, Argentina	-29.162	-67.499	42	Q1072833
+Lalmohan	Barisal Division, Bangladesh	22.338	90.737	42	Q4253424	Char Lālmohan|Char Lalmohun
+Jangseong	Jeollanam-do, South Korea	35.298	126.784	42		Chŏngsong|Chōjō|Changsŏng
+Chepén	La Libertad, Peru	-7.224	-79.425	42	Q2962698	Chipin
+Kikinda	Vojvodina, Serbia	45.83	20.465	42	Q309355	Chichinda Mare
+Quxu	Tibet, China	29.355	90.732	42	Q8044897	Ch'ü-shui|Chhushu|Chushul Dzong|Chu-shul
+Yinggen	Hainan, China	19.038	109.84	42	Q8053707	Ch’iung-chung
+Chengxi	Chongqing, China	30.209	107.259	41	Q13699100	Ch’eng-hsi
+Chongxing	Ningxia, China	38.033	106.3	41
+Chakan	Maharashtra, India	18.761	73.864	41	Q1020740
+Chunggang	Chagang, North Korea	41.777	126.874	41		Chung-kang-chin|Chūkōchin
+Chisankane	Lusaka Province, Zambia	-15.482	28.351	41
+Icchannur	Kerala, India	11.361	75.778	41		Chelannur
+Cheorwon	Gangwon-do, South Korea	38.209	127.218	41		Ch’ŏrwŏn|Cheolwan
+Yirga Ch'efe	South Ethiopia Regional State, Ethiopia	6.167	38.2	41	Q2600425	Chefe
+Crystal Lake	Illinois, United States	42.241	-88.316	40	Q577478	Chrystal Lake
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	Chanzarayapatna
+Chiredzi	Masvingo Province, Zimbabwe	-21.05	31.667	40	Q1074697
+Chak	Sindh, Pakistan	27.858	68.834	40	Q34791333
+Charikot	Bagmati Province, Nepal	27.668	86.052	40	Q1590869
+Charlottenlund	Capital Region, Denmark	55.752	12.575	40	Q1373658
+Choa Saidan Shah	Punjab, Pakistan	32.72	72.986	40	Q3311334	Choa Saidanshah
+Chrzanów	Lesser Poland, Poland	50.135	19.402	40	Q93323	Kshonev
+Chascomus	Buenos Aires, Argentina	-35.577	-58.012	40	Q2677190
+Chenshi	Chongqing, China	29.314	105.993	40
+Chenghai	Yunnan, China	26.462	100.679	40
+Çatalca	Istanbul, Turkey	41.141	28.46	40	Q272681	Chataldja|Chatalja
+Huixian Chengguanzhen	Gansu, China	33.768	106.081	40		Chengguan Zhen
+Chaklasi	Gujarat, India	22.653	72.945	40	Q607388
+Chelsea	Massachusetts, United States	42.392	-71.033	39	Q54156
+Changyŏn	South Hwanghae, North Korea	38.251	125.096	39	Q27245881	Chōen
+Chhagalnaiya	Chittagong, Bangladesh	23.025	91.511	39	Q4518421	Chhagalnaia|Chhagainaya|Chhagalnaya
+Chhatak	Sylhet Division, Bangladesh	25.039	91.67	39	Q4518434	Chhatar Bazaar|Chatak|Chattakbazar
+Karakkad	Kerala, India	10.588	76.039	39		Chavakkad
+Chika	Haryana, India	30.049	76.343	39		Cheeka
+Gongping	Chongqing, China	31.127	109.197	39	Q10892901	Chuanzhugong
+Charlottetown	Prince Edward Island, Canada	46.235	-63.126	39	Q2127
+Chinsali	Muchinga, Zambia	-10.541	32.082	39	Q1074444	Chinsala
+Chojnice	Pomerania, Poland	53.696	17.557	39	Q740241
+Phrae	Thailand	18.146	100.141	39	Q1207145	Changwat Muang Phrae|Changwat Muang Bhré|Changwat Phrae
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Cherm|Charm el-Cheikh
+Jiachuan	Sichuan, China	32.209	106.215	38	Q10924004	Chia-ch’uan|Chia-ch’uan-chen
+Choi Wan	Wong Tai Sin, Hong Kong	22.334	114.214	38
+Chikodi	Karnataka, India	16.429	74.586	38	Q1105246
+Sinjar	Nineveh, Iraq	36.321	41.877	38	Q955690	Sncar|سنجار
+Channelview	Texas, United States	29.776	-95.115	38	Q982006
+Chorod	Kerala, India	11.628	75.591	38
+Chak Azam Sahu	Punjab, Pakistan	30.752	73.028	38	Q34791343	Chak Azam Saho|Chak Āzam Saffo
+Chetwayi	Kerala, India	10.529	76.048	38	Q888436	Chaughat|Chowghat|Chetwagi|Chitwye|Chāvakkād
+La Chaux-de-Fonds	Neuchâtel, Switzerland	47.1	6.826	38	Q68124	Chaux-de-Fonds
+Rajakilpakkam	Tamil Nadu, India	12.919	80.17	38	Q7285664	Chitlapakkam
+Karatau	Zhambyl, Kazakhstan	43.18	70.459	38	Q1850973	Chulak-Tau
+Chiúre	Cabo Delgado Province, Mozambique	-13.383	39.782	38	Q5102562
+Changshouhu	Chongqing, China	29.905	107.238	38	Q13681561
+Cheyyar	Tamil Nadu, India	12.661	79.543	38	Q5094634
+Ksour Essaf	Mahdia Governorate, Tunisia	35.418	10.995	38	Q3141573	Ksursef|Ksour Essef
+Mae Chan	Chiang Rai, Thailand	20.147	99.853	38	Q15310472	Chiengsen|Chieng Sean|Chiang Saen
+Chettipalaiyam	Tamil Nadu, India	11.167	77.335	38
+Chadderton	England, United Kingdom	53.545	-2.14	38	Q2199102
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539	Chin-men|Chin-men-hsien-ch’eng|Chin-men-hsien|Chin-ch’eng
+Sewell	New Jersey, United States	39.767	-75.144	37	Q5790286	Chewville
+Gecheng	Chongqing, China	31.949	108.661	37	Q13695841	Chengkou Xian|Chenkow|Ch’eng-k’ou-hsien|Chengkow-hsien
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Chi-lin-hsü-tzu-hsiang
+Châtellerault	New Aquitaine, France	46.817	0.545	37	Q205576
+Jungpyong	North Chungcheong, South Korea	36.785	127.582	37	Q50324	Ch’ojung|Chung-dong|Changjung|Chŭngp’yŏng-ni|Chŭngp’yŏng
+Lagkadás	Central Macedonia, Greece	40.75	23.067	37	Q2643058	Λαγκαδάς
+Sukhothai	Thailand	17.008	99.823	37	Q986737	Changwat Sukhothai|Changwat Sukhodhai|Changwat Sukhobhai
+Chester-le-Street	England, United Kingdom	54.859	-1.574	37	Q2570025
+Buston	Sughd, Tajikistan	40.234	69.695	37	Q2997217	Chkalovsk|Chkalov
+Chetouane	Tlemcen, Algeria	34.921	-1.295	37	Q2962883
+Chieri	Piedmont, Italy	45.011	7.821	37	Q30024683
+Clifton Park	New York, United States	42.866	-73.771	37	Q3709610	Chou-en-da-ho-wa
+Chuhuyiv	Kharkiv, Ukraine	49.835	36.687	37	Q889618	Chuguyev|Chuhuiv
+Chunar	Uttar Pradesh, India	25.128	82.882	36	Q1192683
+Rome	Georgia, United States	34.257	-85.165	36	Q6580	Chihara
+Sheraro	Tigray, Ethiopia	14.401	37.934	36		Cheraro
+Chernushka	Perm Krai, Russia	56.507	56.077	36	Q105548
+Chippenham	England, United Kingdom	51.46	-2.125	36	Q775299
+Phichit	Thailand	16.442	100.349	36	Q1365823	Changwat Muang Bichit|Changwat Muang Phichit|Changwat Phichit
+Kyŏngsŏng	North Hamgyong, North Korea	41.588	129.606	36	Q27247838	Chuŭronjang|Churuonjan|Chuŭl
+Choisy-le-Roi	Île-de-France, France	48.768	2.419	36	Q212987	Choisy
+Abay	Karaganda, Kazakhstan	49.635	72.865	35	Q304827	Churubay-Nura|Churbay-Nura
+Chirundu	Southern Province, Zambia	-16.036	28.843	35	Q489790
+Chur	Grisons, Switzerland	46.85	9.533	35	Q69007
+Langao Chengguanzhen	Shaanxi, China	32.3	108.893	35	Q31853319	Chuan-p’ing
+Loei	Thailand	17.491	101.727	35	Q598784	Changwat Muang Lai|Changwat Muang Loei|Changwat Loei
+Châtelet	Wallonia, Belgium	50.403	4.528	35	Q31544320
+Tchéboa	North, Cameroon	9.029	13.185	35		Cheboa
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Changwat Samut Songkkhram
+A Yun Pa	Gia Lai, Vietnam	13.4	108.435	35		Cheo Reo
+Notsé	Plateaux, Togo	6.95	1.167	35	Q3173182	Ŋwɛcɩ
+Charqueadas	Rio Grande do Sul, Brazil	-29.955	-51.625	35	Q22046055
+Xangongo	Cunene, Angola	-16.744	14.975	35	Q1458892	Chingongo
+Nishihara	Okinawa, Japan	26.254	127.744	35	Q11627331	ニシバル
+Changling	Chongqing, China	30.768	108.484	35
+Chipinge	Manicaland, Zimbabwe	-20.188	32.624	35	Q994412	Chipinga
+Chambishi	Copperbelt, Zambia	-12.632	28.054	35	Q1060709	Chambezi
+Chemancheri	Kerala, India	11.405	75.724	35
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	Changwat Nakhon Phanom|Changwat Muang Nakhon Phanom
+Jangheung	Jeollanam-do, South Korea	34.682	126.907	35	Q50322	Chōkō|Changhŭng
+Satun	Thailand	6.623	100.067	35	Q1365666	Changwat Satun
+Char Bhadrasan	Dhaka Division, Bangladesh	23.309	90.227	34	Q4507348
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Changwat Nong Bua Lamphu
+Mechraa Bel Ksiri	Rabat-Salé-Kénitra, Morocco	34.574	-5.956	34	Q27515214	Ksiri
+Cherchell	Tipaza, Algeria	36.605	2.191	34		Cherchez|Cherche|Cherchel
+Chalinze	Pwani, Tanzania	-6.638	38.354	34	Q20613672
+Zhelou	Guizhou, China	24.967	105.817	34		Che-lou|Che-fu|Che-shu|Che-lou-chen
+Chelambra	Kerala, India	11.151	75.872	34
+Zhuxi	Chongqing, China	29.536	105.667	34		Chu-hsi
+Chester	Pennsylvania, United States	39.848	-75.358	34	Q368045
+Aykel	Amhara, Ethiopia	12.55	37.067	34	Q4831256	Ch’ilgīya|Ch’elgā|Chilga
+Chelmsford	Massachusetts, United States	42.6	-71.367	34	Q2318398
+Chorley	England, United Kingdom	53.65	-2.617	34	Q2078535
+Chilibre	Panamá, Panama	9.154	-79.62	34	Q5098951
+Prachuap Khiri Khan	Thailand	11.821	99.784	34	Q373340	Changwat Prachuap Khiri Khan
+Chillum	Maryland, United States	38.964	-76.991	34	Q754960
+Chamran	Khuzestan, Iran	30.708	49.163	34
+Chand Chaur	Bihar, India	25.728	85.786	33
+Chimbarongo	O'Higgins Region, Chile	-34.712	-71.043	33	Q23660168
+Chaksu	Rajasthan, India	26.605	75.948	33	Q861891	Chātsu
+Kizilyurt	Dagestan, Russia	43.203	46.866	33	Q145799	Chir-Yurt
+Kaka	Ahal, Turkmenistan	37.348	59.614	33	Q782190	Chaacha
+Çeşme	İzmir Province, Turkey	38.326	26.306	33	Q217720	Chesnie|Chesme|Cheshme
+Chichigalpa	Chinandega Department, Nicaragua	12.57	-87.028	33	Q137503076
+Chanderi	Madhya Pradesh, India	24.713	78.138	33	Q860192
+Cheb	Carlsbad Region, Czechia	50.08	12.374	33	Q193719
+Sneek	Friesland, The Netherlands	53.033	5.659	33	Q23070	Snits
+Ngur	Mizoram, India	23.538	93.373	33		Champhai
+Châtenay-Malabry	Île-de-France, France	48.765	2.267	33	Q200945	Châtenay|Châtenay-lès-Bagneux
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	Changwat Prachin Buri
+Zhoujia	Chongqing, China	30.419	107.538	33	Q10920269	Chou-chia
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Chinshuykhoza|Chimshuikhosa|Ch’ing-shui-ho-i|Ch’ing-shui-ho-tzu|Ch’ing-shui-ho-jih-ma|Ch’ing-shui-ho
+Châtillon	Île-de-France, France	48.802	2.293	32	Q3078166
+Chocope	La Libertad, Peru	-7.791	-79.222	32	Q5103685
+Chittur-Thathamangalam	Kerala, India	10.7	76.747	32	Q1193979	Chittur-Cochin|Chittūr
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797
+Chalchuapa	Santa Ana Department, El Salvador	13.987	-89.681	32	Q2565837
+Chestermere	Alberta, Canada	51.033	-113.819	32	Q999303
+Ts'khinvali	Shida Kartli, Georgia	42.228	43.969	32	Q79863	Chreba
+Oceanside	New York, United States	40.639	-73.64	32	Q3452069	Christian Hook
+Chachapoyas	Amazonas, Peru	-6.232	-77.869	32	Q757133	Chachapuyas
+Chindumbo	Benguela, Angola	-11.95	14.467	32
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		Chengguan Zhen
+Chhota Gobindpur	Jharkhand, India	22.746	86.259	32
+Chichester	England, United Kingdom	50.837	-0.78	32	Q207639
+Zhonghe	Hainan, China	19.743	109.345	32	Q10872665	Chiu-tan-hsien
+Mchinji	Central Region, Malawi	-13.798	32.88	32	Q1188150	Chimji
+Jiuxian	Chongqing, China	29.862	106.203	31	Q11086938	Chiu-hsien
+Chemmumiahpet	Andhra Pradesh, India	14.463	78.812	31	Q886385
+Christchurch	England, United Kingdom	50.736	-1.781	31	Q925424
+Wenxian Chengguanzhen	Gansu, China	32.947	104.681	31		Chengguan Zhen
+Cheongsong gun	Gyeongsangbuk-do, South Korea	36.434	129.057	31	Q50331	Ch'ŏngsong-gun
+Chitapur	Karnataka, India	17.124	77.082	31	Q1192111
+Krabi	Thailand	8.073	98.911	31	Q1000353	Changwat Krabi
+Chuo	Yamanashi, Japan	35.595	138.503	31
+Cheriyamundam	Kerala, India	10.948	75.956	31
+Ramapuram	Chittoor, Andhra Pradesh, India	13.101	79.184	31	Q15700404	Chitlur
+Chilapa de Álvarez	Guerrero, Mexico	17.594	-99.177	31	Q1962047	Chilapa
+Zhong’ao	Chongqing, China	29.765	105.666	31	Q10875586	Chung-ao-chen
+Chapadão do Sul	Mato Grosso do Sul, Brazil	-18.794	-52.623	31
+Charenton-le-Pont	Île-de-France, France	48.822	2.412	31	Q212793	Charenton
+Chanika	Tanga, Tanzania	-5.417	38.017	31	Q34791816
+Champotón	Campeche, Mexico	19.342	-90.723	31	Q584115	Chakanputun|Chanputun
+Cholargós	Attica, Greece	38	23.8	31	Q1247513
+Jinhu	Fujian, Taiwan	24.439	118.421	31	Q712993	Chin-hu
+Chak Five Hundred Seventy-five	Punjab, Pakistan	31.545	73.829	31	Q7968864
+Chajarí	Entre Rios, Argentina	-30.755	-57.982	31	Q2654603
+Cheranellur	Kerala, India	10.054	76.29	31
+Chemor	Perak, Malaysia	4.721	101.119	30	Q3524227	Chemur
+Chichaoua	Marrakesh-Safi, Morocco	31.544	-8.763	30	Q2218997	Chichaua
+Chimichagua	Cesar Department, Colombia	9.258	-73.812	30	Q23695283	Chimicragua
+Chicago Heights	Illinois, United States	41.506	-87.636	30	Q578277
+Nsanje	Southern Region, Malawi	-16.92	35.262	30	Q1939876	Chimombi
+Cherukavu	Kerala, India	11.173	75.909	30
+Chahe	Jiangsu, China	34.533	117.883	30		Ch’a-ho|Ch’a-ho-chen
+Chatou	Île-de-France, France	48.89	2.159	30	Q240752
+Chalkidóna	Central Macedonia, Greece	40.732	22.6	30	Q3394779	Chalkidón
+Barnet	England, United Kingdom	51.65	-0.2	30	Q2884709	Chipping Barnet
+Chato	Geita, Tanzania	-2.638	31.767	30	Q34792171
+Cherpulassery	Kerala, India	10.877	76.309	30	Q5092251
+Chmistâr	Baalbek-Hermel Governorate, Lebanon	33.965	36.017	30	Q5103255	Chemestar
+Qarek	Xinjiang, China	38.372	76.99	30		Ch’ia-je-k’o|Charek
+Shiyeli	Kyzylorda, Kazakhstan	44.171	66.734	30	Q4523710	Chiili
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Chirgalantu|Chzhirgalantu
+Charneca de Caparica	Setúbal, Portugal	38.62	-9.194	30	Q34792022	Charneca
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	Changhai|Ch’ang-shan|Ch’ang-hai-hsien
+Waegwan	Gyeongsangbuk-do, South Korea	35.993	128.398	30	Q27266966	Chilgok
+Yamaguma	Fukuoka, Japan	33.421	130.614	30		Chikuzen
+Chengamanad	Kerala, India	10.154	76.342	30
+Lawksawk	Shan State, Myanmar	21.248	96.867	30	Q6503613	ရပ်စောက်မြို့
+Cheshire	Connecticut, United States	41.499	-72.901	29	Q755226
+Chaotian	Sichuan, China	32.645	105.885	29		Chzhaotyan’|Ch’ao-t’ien|Ch’ao-t’ien-kuan|Ch’ao-t’ien-i
+Cheruthazham	Kerala, India	12.081	75.263	29
+Chendamangalam	Kerala, India	10.163	76.235	29	Q886578
+Chŏngju-si	P'yŏngan-bukto, North Korea	39.693	125.214	29	Q27245981	Chŏngju|Chŏngju-ŭp
+Shelek	Almaty Region, Kazakhstan	43.596	78.257	29	Q3403059	Chiliksk|Chilik
+Chodavaram	Andhra Pradesh, India	17.829	82.935	29	Q5103763
+Chaumont	Grand Est, France	48.111	5.141	29	Q193880	Chaumant
+Cheadle Hulme	England, United Kingdom	53.376	-2.19	29	Q2597496
+Chillán Viejo	Ñuble, Chile	-36.623	-72.132	29	Q3779
+El Charco	Nariño, Colombia	2.481	-78.11	29	Q23692061	Charco
+Chaupimarca	Pasco, Peru	-10.407	-76.462	29	Q34792226
+Boukadir	Chlef, Algeria	36.066	1.126	29	Q1648911	Charon|Charron
+Chuk Yuen	Wong Tai Sin, Hong Kong	22.345	114.193	29	Q5116002	Chuk Un
+Xizhou	Taiwan	24.277	120.689	29		Ch’i-chou
+Qingshizui	Qinghai, China	37.467	101.433	29		Ch’ing-shih-tsui
+Chortkiv	Ternopil, Ukraine	49.017	25.798	28	Q148473
+Wacha	South West Ethiopia Peoples' Region, Ethiopia	7.151	35.817	28	Q127429313	Chena Woreda|Chena
+Buri Ram	Buriram, Thailand	14.994	103.104	28	Q1026460	Changwat Buriram
+Chamblee	Georgia, United States	33.892	-84.299	28	Q2527605
+Thung Song	Nakhon Si Thammarat, Thailand	8.165	99.68	28	Q15199303	Chamai
+Chatan	Okinawa, Japan	26.309	127.77	28
+Sachin	Gujarat, India	21.087	72.882	28	Q2774361	سچن
+Chengjiang	Chongqing, China	29.872	106.385	28	Q13670500	Ch’eng-chiang-chen
+Livingston	New Jersey, United States	40.796	-74.315	28	Q35718445	Cheapside
+Cheraga	Algiers, Algeria	36.768	2.959	28	Q335751
+Charata	Chaco, Argentina	-27.218	-61.187	28	Q1578300
+Zhengxing	Chongqing, China	29.457	106.129	28	Q11123325	Cheng-hsing
+Champs-sur-Marne	Île-de-France, France	48.85	2.6	28		Champs
+Saratoga Springs	New York, United States	43.083	-73.785	28	Q1144357	Chi-co-pee
+Chongkan	Chongqing, China	30.156	105.612	28	Q11053218
+Khmilnyk	Vinnytsia, Ukraine	49.558	27.957	28	Q1011310	Chmielnik
+Charef	Djelfa, Algeria	34.621	2.795	28	Q1649151	Charet
+Ch’ench’a	South Ethiopia Regional State, Ethiopia	6.25	37.567	28	Q2962633
+Chandrapura	Jharkhand, India	23.749	86.12	27	Q858238
+Shalqar	Aktobe, Kazakhstan	47.832	59.619	27	Q2374447	Chelkar
+Shakaskraal	KwaZulu-Natal, South Africa	-29.449	31.215	27	Q3643009	Chakaskraal
+Jiasi	Chongqing, China	29.116	106.447	27	Q13683568	Chia-ssu|Chia-ssu-ch’iao
+Chakapara	West Bengal, India	22.632	88.349	27	Q857735	Chakpara
+Chanpatia	Bihar, India	26.944	84.538	27
+Shalkar	Atyrau Oblisi, Kazakhstan	48.033	48.9	27	Q27348185	Chalkhar
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	Chiu-k’ang-hsien
+Chiriguaná	Cesar Department, Colombia	9.362	-73.603	27	Q23695344
+Chengam	Tamil Nadu, India	12.309	78.791	27	Q888598
+Chancay	Lima region, Peru	-11.571	-77.267	27	Q11168982
+Siavonga	Southern Province, Zambia	-16.538	28.709	27	Q2280835	Chapvonga
+Qa'emiyeh	Fars, Iran	29.852	51.588	27	Q2617059	Chenār Shāhījān
+Chawinda	Punjab, Pakistan	32.344	74.705	27	Q5088564
+Chinguar	Bíe, Angola	-12.557	16.338	27	Q2342456	Chingwari
+Chandur	Chandrapur, Maharashtra, India	19.734	79.172	27	Q3666120
+Cherbourg	Normandy, France	49.64	-1.616	27	Q160199
+Francisco I. Madero	Coahuila, Mexico	25.773	-103.271	27		Chávez
+Chiavari	Liguria, Italy	44.318	9.322	27	Q30024678
+Echemmaia Est	Marrakesh-Safi, Morocco	32.081	-8.625	27		Chemaïa
+Oulad Barhil	Souss-Massa, Morocco	30.64	-8.469	27		Ksar Oulad Abbou
+Salor	Tashkent Region, Uzbekistan	41.375	69.352	26	Q4405699	Chirchik
+Changsu	Jeollabuk-do, South Korea	35.648	127.515	26	Q50321	Chōsui-ri
+Chacarita	Puntarenas Province, Costa Rica	9.984	-84.779	26	Q3665705
+Baigong Jiedao	Chongqing, China	30.295	108.034	26		Chzhunsyan’|Chung-hsien|Chungchow|Chungchou|Chung
+Zhuyang	Chongqing, China	29.064	105.945	26	Q11094243	Chu-yang-hsi
+Xialu	Chongqing, China	29.942	108.084	26	Q10868723	下路|下路镇
+Chinnalapatti	Tamil Nadu, India	10.285	77.923	26
+Anuppanadi	Tamil Nadu, India	9.904	78.143	26		Chinna Anuppanadi
+Chellalat el Adhaouara	Medea, Algeria	35.94	3.416	26	Q2962199	Challaba|Chellalat El Adhouara|Chellala-des-Adaouras|Challalat El Adhaoura
+Shaykh Miskin	Daraa, Syria	32.827	36.161	26	Q4703238	Chikh Meskine|Cheïkh Meskîne
+Cheepurupalli	Andhra Pradesh, India	18.311	83.568	26	Q3416910	Chīpurupalle
+Chumukedima	Nagaland, India	25.825	93.776	26
+Chhota Udepur	Gujarat, India	22.304	74.016	26	Q612721	Chota Udaipur|Chhota Udaipur
+Cangkat Jong	Perak, Malaysia	3.985	101.124	26		Changkat Jong
+Zhongxing New Village	Taiwan	23.959	120.685	26	Q197930	Chung-hsing-hsin-tsun|Chung Hsing New Village
+Chinahsen	Somali, Ethiopia	9.506	42.609	25		Chinhausen|China-Khasen|Ch’īna Hasen
+Shardara	Turkistan, Kazakhstan	41.258	67.97	25	Q1047741	Chardara
+Chandwad	Maharashtra, India	20.331	74.245	25	Q5071517	Chāndor|Chāndwar|Chāndvad
+Chanhassen	Minnesota, United States	44.862	-93.531	25	Q1992901
+Chitaguppa	Karnataka, India	17.697	77.215	25		Chitgoppa
+Choi Wan Estate (I & II)	Wong Tai Sin, Hong Kong	22.333	114.213	25
+Chaska	Minnesota, United States	44.789	-93.602	25	Q280102
+Chai Badan	Lopburi, Thailand	15.2	101.133	25	Q15222417
+Chinna Salem	Tamil Nadu, India	11.634	78.874	25	Q130577	Chinnasalem
+Changxin	Ningxia, China	38.675	106.33	25		Ch’ang-hsin-p’u
+Lushan	Guizhou, China	26.65	107.783	25		Ch’ing-p’ing
+Chengannur	Kerala, India	9.316	76.615	25	Q888384
+Chandauli	Uttar Pradesh, India	25.258	83.268	25	Q2733368
+Christiana	North West, South Africa	-27.914	25.161	25	Q1082602
+Sandi	Uttar Pradesh, India	27.289	79.952	25	Q2717539	سندی، اترپردیش
+Chitembo	Bíe, Angola	-13.55	16.633	25
+Sho‘rchi	Surxondaryo Region, Uzbekistan	37.999	67.787	25	Q891639	Chourtchi
+Chalk Farm	England, United Kingdom	51.543	-0.15	25	Q2648511
+Charkhari	Uttar Pradesh, India	25.403	79.749	25	Q886602
+Churi	Jharkhand, India	23.655	85.013	25
+Chimala	Mbeya, Tanzania	-8.856	34.024	25	Q34793055
+Chenjiaba	Chongqing, China	30.808	108.408	25
+Chilaw	North Western Province, Sri Lanka	7.576	79.795	25	Q2495639	Chilan
+Chentuan	Shandong, China	35.505	119.267	25		Chenchung|Chen-t’uan-chen
+Nan	Thailand	18.784	100.779	25	Q1014345	Changwat Nan|Changwat Nana|Changwat Muang Nan
+Ranong	Ranong province, Thailand	9.966	98.635	25	Q1012440	Changwat Ranong|ระนอง
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	Changwat Pathum Thani
+Chharra	Uttar Pradesh, India	27.925	78.401	25	Q885492
+Longxing	Chongqing, China	30.251	105.909	25	Q11181257	Ch’a-tien|Chadianzi
+Jumet	Wallonia, Belgium	50.442	4.437	25	Q843315	Charleroi (Jumet)
+Chikkanayakana Halli	Karnataka, India	13.416	76.621	24	Q1105843	Chiknāyakanhalli
+Chekkiad	Kerala, India	11.717	75.642	24
+Tak	Thailand	16.87	99.129	24	Q118901	Changwat Tak
+Chambas	Ciego de Ávila Province, Cuba	22.193	-78.914	24	Q1060628
+Chettipalayam	Tamil Nadu, India	10.912	77.037	24	Q2443984
+Chak One Hundred Twenty Nine Left	Punjab, Pakistan	30.429	73.045	24	Q49356004
+Chinobod	Andijan Region, Uzbekistan	40.877	71.973	24		Chinovat|Chinabad
+Zhuojiacun	Our Lady of Carmo, Macao	22.161	113.556	24	Q113131921	Cheoc Ca Chün
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Chóra
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Chaschuri
+Chaves	Pará, Brazil	-0.16	-49.988	24
+Changdao	Gansu, China	34.205	105.337	24
+Champlin	Minnesota, United States	45.189	-93.397	24	Q987126
+Linfeng	Chongqing, China	29.891	107.22	24	Q13681405	邻封|邻封镇
+Zhanhe	Yunnan, China	26.859	100.914	24		Chan-ho
+Ciudad Serdán	Puebla, Mexico	18.989	-97.446	24	Q2277969	Chalchicomula|Chalchicomula de Sesma
+Chinoz	Tashkent Region, Uzbekistan	40.936	68.761	24	Q770553	Chinaz
+Marcinelle	Wallonia, Belgium	50.392	4.444	24	Q785440	Charleroi (Marcinelle)
+Comonfort	Guanajuato, Mexico	20.72	-100.761	24	Q2651278	Chamacuero de Comonfort
+Chestnut Hill	Massachusetts, United States	42.331	-71.166	24	Q990957
+Chinnur	Telangana, India	18.858	79.796	24
+Chrudim	Pardubice Region, Czechia	49.951	15.796	24	Q986070
+Jiaoshi	Chongqing, China	29.716	107.598	23	Q13659669	Chiao-shih-pa
+Chhatapur Vidhan Sabha constituency	Bihar, India	26.22	87.005	23	Q5094790	Chhātāpur
+Chok Chai	Nakhon Ratchasima, Thailand	14.728	102.165	23	Q15861673	Choc Chai
+Chitrakoot Dham	Uttar Pradesh, India	25.215	80.916	23	Q2341590	Chitrakoot
+Shurugwi	Midlands Province, Zimbabwe	-19.67	30.006	23	Q1188217	Churugwi
+Chiffa	Blida, Algeria	36.463	2.739	23	Q2963503
+Tcholliré	North, Cameroon	8.402	14.17	23	Q549251	Chollire|Choliré
+Chapeltown	England, United Kingdom	53.465	-1.472	23	Q3666269
+Chantilly	Virginia, United States	38.894	-77.431	23	Q328451
+Lintan Chengguanzhen	Gansu, China	34.689	103.352	23	Q10929357	Chiu-t’ao-ch’eng|Chiu-ch’eng|Chiu-ch’eng-chen|Chiu-t’ao-chou
+Chivasso	Piedmont, Italy	45.191	7.89	23	Q30024724
+Chrang Chamreh Muoy	Phnom Penh, Cambodia	11.63	104.885	23
+Chitarpur	Jharkhand, India	23.573	85.654	23	Q24938661
+Chorwad	Gujarat, India	21.029	70.233	23		Chorwar|Chorvad
+Ceadîr-Lunga	Gagauzia, Moldova	46.062	28.831	23	Q1012924	Chadyr-Lunga
+Ponda	Goa, India	15.403	74.015	23	Q2287007	फोंडा
+Nahiyat ash Shinafiyah	Al-Qadisiyah, Iraq	31.584	44.647	23	Q4533372	Chinafiyah
+Willoughby	Ohio, United States	41.64	-81.406	23	Q2233824	Chagrin|Chagrin Mills
+Chala	Rukwa, Tanzania	-7.583	31.267	23	Q34791352
+Chiềng Cơi	Sơn La Province, Vietnam	21.3	103.9	23
+Chambly	Quebec, Canada	45.45	-73.282	23	Q142069
+Sholavandan	Tamil Nadu, India	10.022	77.961	23	Q2543146	Cholavandān
+Shuen Wan	Tai Po, Hong Kong	22.468	114.208	22		Chuanwan
+Sifra	Afar, Ethiopia	11.605	40.017	22		Chiefera|Chefera|Chifra
+Chuka	Tharaka - Nithi, Kenya	-0.333	37.646	22	Q731562
+Tsirang	Bhutan	27.022	90.123	22		Chirang
+Chebba	Mahdia Governorate, Tunisia	35.237	11.115	22	Q516356
+Snina	Prešov Region, Slovakia	48.989	22.151	22	Q754788
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	Changwat Uthai Thani|Changwat Muang Uthai Thani
+Shabestar	East Azerbaijan, Iran	38.18	45.703	22	Q765501	Chabiastar
+Zhongchao	Guizhou, China	26.137	109.22	22	Q10875844	Chung-ch’ao|Chung-ch’ao-so
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Ch’a-pu-ch’a-erh|Ch’a-pu-ch’a-erh-hsi-po-tzu-chih-hsien|Ch’a-pu-ch’a-erh-ch’eng|Ch’a-pu-ch’a-erh-hsi-po-tsu-tzu-chih-hsien|Chabucha’er
+Charentsavan	Kotayk, Armenia	40.403	44.644	22	Q1451780	Ch’arants’avan|Choentsavan|Charencavan
+Chhanera	Madhya Pradesh, India	21.961	76.695	22
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	Chatrapur
+Chishmy	Bashkortostan Republic, Russia	54.59	55.382	22	Q943380
+Hoxtolgay	Xinjiang, China	46.519	86.002	22	Q5922700	Chia-shih-t’o-lo-kai
+Zhouzhuang	Jiangsu, China	31.118	120.844	22	Q61948	Chou-chuang-chen|Chou-chuang
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	Chou-ch’ü|Chou-ch’ü-hsien
+Christiansburg	Virginia, United States	37.13	-80.409	22	Q1376400
+Chachaura	Madhya Pradesh, India	24.176	77	22		Chāchora
+Chandrakona	West Bengal, India	22.733	87.517	22	Q859119	Chandshona
+Chatuchak subdistrict	Bangkok, Thailand	13.827	100.555	22
+El Ksiba	Beni Mellal-Khenifra, Morocco	32.573	-6.019	22	Q3050022	Ksiba
+Chalthan	Gujarat, India	21.154	72.961	22
+Chiconcuac	México, Mexico	19.559	-98.899	22	Q8345331
+Chillicothe	Ohio, United States	39.333	-82.982	22	Q988739	Chilcotha|Chilicothe|Chillakothe|Chilicotha|Chilecothe
+Yasothon	Thailand	15.794	104.145	22	Q1017730	Changwat Yasothon
+Chapala	Jalisco, Mexico	20.292	-103.19	22	Q1062635
+Trat	Thailand	12.244	102.515	22	Q1025964	Changwat Trat
+Chemini	Béjaïa, Algeria	36.6	4.617	22	Q2962465
+Chamba	Himachal Pradesh, India	32.555	76.126	22	Q1949346
+Chaksawari	Azad Kashmir, Pakistan	33.264	73.785	21
+Bayi	Tibet, China	29.658	94.359	21	Q812546	Chagyib
+Judian	Yunnan, China	27.306	99.649	21		Chü-tien
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942
+Channagiri	Karnataka, India	14.024	75.926	21	Q885604
+Nakhon Nayok	Thailand	14.205	101.213	21	Q595853	Changwat Nakhon Nayok
+Chhata	Uttar Pradesh, India	27.724	77.508	21	Q888816
+Chã Grande	Pernambuco, Brazil	-8.238	-35.462	21	Q22024265
+Oxford	Alabama, United States	33.614	-85.835	21	Q79358	Snow Creek|Snows Creek
+Charleston	Illinois, United States	39.496	-88.176	21	Q577909
+Chhor	Sindh, Pakistan	25.513	69.784	21	Q15209971	Chor
+Hoeyang	Kangwŏn-do, North Korea	38.71	127.598	21	Q27245615	Chunyang
+Phayao	Thailand	19.192	99.879	21	Q1207122	Changwat Phayao
+Yachiyo	Ibaraki, Japan	36.182	139.891	21		八千代町
+Mahdishahr	Semnan, Iran	35.711	53.354	21	Q888688	سنگسر
+Chester	Virginia, United States	37.357	-77.442	21	Q1375884
+Chaudfontaine	Wallonia, Belgium	50.583	5.634	21	Q31541936
+Chelora	Kerala, India	11.895	75.44	21
+Nova Xavantina	Mato Grosso, Brazil	-14.664	-52.359	21		Chavantina
+Kurchaloy	Chechnya, Russia	43.205	46.088	21	Q1794350	Chkalovo
+Chelenko	Oromiya, Ethiopia	9.397	41.561	21	Q89931553	Chalanco|Ch’alango|Ch’alank’o
+Chincholi	Karnataka, India	17.465	77.419	21	Q1104235
+Echigawa	Shiga, Japan	35.167	136.2	21		愛知川
+Chambersburg	Pennsylvania, United States	39.938	-77.661	21	Q1133562	Chambers-town
+Chakia	Bihar, India	26.416	85.047	21
+Chek Chue	Southern, Hong Kong	22.218	114.212	21	Q770689	Chiktsui|Chik Chu
+Chesham	England, United Kingdom	51.7	-0.6	21	Q962767
+Jumunjin	Gangwon-do, South Korea	37.891	128.826	21		Chūmonjin|Chūbunshin|Chūmonshin|Chumunjin
+Chełmno	Kujawsko-Pomorskie, Poland	53.349	18.425	21	Q161962
+Chorfa	Bouira, Algeria	36.365	4.326	21	Q2964506	Cheurfa
+Barhalganj	Uttar Pradesh, India	26.282	83.506	21	Q709260	Chillūpār
+Bayville	New Jersey, United States	39.909	-74.155	21	Q4875030	Chaseford
+Chernogolovka	Moscow Oblast, Russia	56.001	38.365	20	Q198047
+Chengjiao	Gansu, China	33.385	104.92	20
+Charlestown	Massachusetts, United States	42.378	-71.062	20	Q1756813	Charlton|Charles Towne
+Zhuoshui	Chongqing, China	29.303	108.77	20	Q31852116	Cho-shui
+Chapar	Assam, India	26.273	90.446	20	Q2733320
+Chamalières	Auvergne-Rhône-Alpes, France	45.774	3.067	20		Chamalèira|Chamaleiras
+Chorozinho	Ceará, Brazil	-4.3	-38.498	20	Q22024303
+Cherepanovo	Novosibirsk Oblast, Russia	54.224	83.381	20	Q197954
+Chevilly-Larue	Île-de-France, France	48.765	2.35	20	Q258757	Chevilly
+Chinnavadampatti	Tamil Nadu, India	11.061	76.984	20
+Chalfont Saint Peter	England, United Kingdom	51.609	-0.556	20	Q2006494	Chalfont St Peter
+Cheppad	Kerala, India	9.235	76.473	20
+Sing Buri	Thailand	14.888	100.405	20	Q1210752	Changwat Sing Buri
+Gilly	Wallonia, Belgium	50.424	4.479	20		Charleroi (Gilly)
+Chitipa	Northern Region, Malawi	-9.702	33.27	20	Q1074915	Chipita
+Abyei	West Kordofan, Sudan	9.595	28.435	20	Q336469	Chief Kwai Arab
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Charlotte Amalia
+Chaparral	Tolima Department, Colombia	3.724	-75.484	20	Q23695644
+Chunchupally	Telangana, India	17.523	80.604	20
+Charthaval	Uttar Pradesh, India	29.547	77.594	20	Q766888	Charthāwal
+Araçoiaba	Pernambuco, Brazil	-7.79	-35.091	20	Q22026952	Châ do Estevam|Chã do Estêvão
+Chebli	Blida, Algeria	36.577	3.009	20	Q1649700
+Chetput	Tamil Nadu, India	12.464	79.348	20
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	Changwat Sawankhalok|Changwat Muang Sawarngalok
+Ranot	Songkhla, Thailand	7.778	100.321	20	Q28599020	Cha Thing Phra|ระโนด
+Chinna Andankovil	Tamil Nadu, India	10.951	78.068	20
+Chandur	Amravati Division, Maharashtra, India	20.814	77.98	20	Q427333
+Chodzież	Greater Poland, Poland	52.995	16.92	20	Q51434
+Painesville	Ohio, United States	41.724	-81.246	20	Q998689	Champion
+Cheung Chau	Islands, Hong Kong	22.211	114.028	20
+Chhapar	Rajasthan, India	27.819	74.439	20	Q888928
+Snellville	Georgia, United States	33.857	-84.02	20	Q1639930	Snell
+Zhongzhai	Gansu, China	33.191	104.42	20		Chung-chai
+Chignahuapan	Puebla, Mexico	19.839	-98.032	20	Q22826817
+Charipara	Tripura, India	23.809	91.248	20
+Chubek	Khatlon Province, Tajikistan	37.615	69.705	20	Q34794008
+Chabet el Ameur	Boumerdes, Algeria	36.637	3.695	20	Q37926868
+Chessington	England, United Kingdom	51.362	-0.304	19	Q2220767
+Xitole	Bafatá, Guinea-Bissau	11.733	-14.817	19		Chitoli|Chitole
+Singur	West Bengal, India	22.809	88.229	19	Q2718731	سنگور
+Singarayakonda	Andhra Pradesh, India	15.23	80.028	19	Q720856	سنگارایاکونڈہ
+Chipiona	Andalusia, Spain	36.737	-6.437	19	Q24011945	Chipiana
+Chapada dos Guimarães	Mato Grosso, Brazil	-15.461	-55.75	19	Q22046029	Chapada do Guimarães|Chapada
+Chalatenango	Chalatenango Department, El Salvador	14.041	-88.94	19	Q2290501	Chalatenanga
+Chiroqchi	Qashqadaryo, Uzbekistan	39.034	66.572	19	Q2631684	Chirakchya|Chirakchi
+Chunghwa	Pyongyang, North Korea	38.864	125.8	19	Q27245552	Chūwa
+Central Falls	Rhode Island, United States	41.891	-71.392	19	Q54273	Chocolate Mill
+Chhaprauli	Uttar Pradesh, India	29.21	77.175	19	Q888805
+Jiangluo	Gansu, China	33.901	105.822	19	Q11134675	Chiang-lang-pa|Chiang-lo-chen|Chiang-lo-pa
+Chopinzinho	Paraná, Brazil	-25.856	-52.523	19	Q22046092	Chopim|Chopin
+Kampung Cheng	Melaka, Malaysia	2.264	102.218	19		Cheng
+Chautapal	Telangana, India	17.258	78.898	19		Choutuppal
+Challans	Pays de la Loire, France	46.846	-1.879	19	Q7148
+Harmanli	Haskovo, Bulgaria	41.932	25.902	19	Q406239	Charmanlii
+Chavuma	North-Western, Zambia	-13.067	22.683	19	Q1022152
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Cherchen|Charchan|Ch’ien-mo|Ch’e-erh-ch’eng|Charchan Bazar|Ch’ieh-mo|Ch’ieh-mo-ch’eng|Cherchen Bazar|Ch’ieh-mo-hsien
+Changloon	Kedah, Malaysia	6.434	100.431	19	Q4921700	Changlun
+Chilly-Mazarin	Île-de-France, France	48.715	2.316	19
+Chicholi	Bhandara, Maharashtra, India	21.469	79.702	19	Q1104151
+Chhipa Barod	Rajasthan, India	24.624	76.708	19		Chhīpa
+Chhiri	Gujarat, India	20.378	72.941	19
+Chandurbazar	Maharashtra, India	21.239	77.747	19	Q888920	Chāndūr Bāzār
+Chanod	Gujarat, India	20.347	72.928	19
+Montignies-sur-Sambre	Wallonia, Belgium	50.401	4.479	19	Q837453	Charleroi (Montignies-sur-Sambre)
+Chaville	Île-de-France, France	48.806	2.189	19	Q494125
+Chuhar Jamali	Sindh, Pakistan	24.394	67.993	19	Q34794059
+Choghadak	Bushehr, Iran	28.986	51.036	19	Q862356	Chaghādak|Choqābak|Chagbadak|Choqādak
+Galich	Kostroma Oblast, Russia	58.379	42.346	19	Q134375	Умарь ош
+Yinping	Chongqing, China	30.542	107.575	19	Q13694851	荫平|荫平镇
+Chandili	Odisha, India	19.247	83.406	19
+Chigiri	Amur Oblast, Russia	50.336	127.512	19
+Chowchilla	California, United States	37.123	-120.26	19	Q985260
+FELDA Chini	Pahang, Malaysia	3.375	102.943	18		Chini
+La Chapelle-sur-Erdre	Pays de la Loire, France	47.3	-1.552	18	Q681819	Chapel-Erzh
+Chicholi	Nagpur Division, Maharashtra, India	21.266	79.116	18
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875
+Cheranmahadevi	Tamil Nadu, India	8.675	77.57	18	Q17050556	Cheranmadevi
+Chennevières-sur-Marne	Île-de-France, France	48.797	2.54	18		Chennevières
+Krapkowice	Opole Voivodeship, Poland	50.475	17.965	18	Q983729	Chrapkowice
+Kharabali	Astrakhan Oblast, Russia	47.408	47.254	18	Q197410	Charabalinskoje|Charabali
+Chivolo	Magdalena Department, Colombia	10.025	-74.623	18	Q23730054	Chibolo|Chivoto
+Chapel Allerton	England, United Kingdom	53.829	-1.538	18	Q2393670
+Charamaddi	Barisal Division, Bangladesh	22.642	90.426	18
+Chalong	Phuket, Thailand	7.845	98.339	18
+Fatehgarh Churian	Punjab, India	31.864	74.957	18	Q1524046	Chaurian Fatehgarh
+Visaginas	Utena, Lithuania	55.597	26.44	18		Sniečkus|Snechkus
+Chegem	Kabardino-Balkariya Republic, Russia	43.567	43.585	18
+Chichén-Itzá	Yucatán, Mexico	20.667	-88.567	18	Q20275587
+Changuinola	Bocas del Toro Province, Panama	9.43	-82.52	18	Q2956095
+Kishaba	Okinawa, Japan	26.303	127.794	18		Chishaba
+Miracema do Tocantins	Tocantins, Brazil	-9.567	-48.392	18		Cherente
+Changtan	Chongqing, China	30.739	108.6	18	Q31855917
+Chortiatis	Central Macedonia, Greece	40.61	23.1	18	Q1076595	Chortiáti
+Nima	Gansu, China	34.001	102.071	18		Cho-ko-ni-ma
+Choi Hung Estate	Wong Tai Sin, Hong Kong	22.336	114.206	18
+Çerkeş	Çankırı, Turkey	40.812	32.894	18	Q2248795	Cherkesh|Cherkes
+Oswego	New York, United States	43.455	-76.51	18	Q1017583	Choneguen|Chonaquen|Choueguen
+Lugu	Taiwan	23.746	120.752	18	Q35720934	Ch’iang-tzu-liao
+Liulin	Gansu, China	34.59	103.504	18		Chzhoni|Cho-ni|Cho-ni-she-chih-chü
+Chaguaramas	Guárico, Venezuela	9.338	-66.253	18	Q113973951	Chaguaramos
+Chettinayakkanpatti	Tamil Nadu, India	10.394	77.975	18		Chettinaickenpatti
+Chaita	Bihar, India	25.767	85.879	18
+Goris	Syunik, Armenia	39.511	46.342	18	Q319735	Գորիս
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638
+Chinde	Zambezia Province, Mozambique	-18.581	36.459	18	Q2261361
+Chaves	Vila Real, Portugal	41.74	-7.469	18	Q49281908
+Settiyarpatti	Tamil Nadu, India	9.393	77.493	18		Chettiarpatti
+Kholmskiy	Krasnodar Krai, Russia	44.847	38.385	17	Q1968861	Cholmskaja
+Chudovo	Novgorod Oblast, Russia	59.122	31.681	17	Q198135
+Chhala	Gujarat, India	23.308	72.774	17	Q2757294
+Cham	Bavaria, Germany	49.226	12.655	17	Q31930806
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	Changwat Muang Lom Sak|Changwat Muang Hlom Sak
+Chiquinquirá	Zulia, Venezuela	10.443	-71.647	17
+Chenini Nahal	Gabès Governorate, Tunisia	33.872	10.055	17
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	Chayhay|Chavhay|Che He
+Tsuiki	Fukuoka, Japan	33.673	131.038	17	Q7850022	Chikujō
+Chisasa	North-Western, Zambia	-12.109	25.496	17
+Châtelineau	Wallonia, Belgium	50.415	4.52	17	Q2712642
+Chalakilakakara	Kerala, India	11.854	75.439	17
+Chalala	Gujarat, India	21.411	71.166	17	Q858287
+Chisec	Alta Verapaz, Guatemala	15.813	-90.289	17	Q25182279
+Chuk Yuen North Estate	Wong Tai Sin, Hong Kong	22.346	114.192	17
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	ระแงะ
+Chelamartam	Kerala, India	10.137	76.457	17		Chelamattom
+Bang Rakam	Phitsanulok, Thailand	16.758	100.117	17	Q28732633	Chum Saeng
+Challapalle	Andhra Pradesh, India	16.118	80.931	17	Q3424066	Challapalli
+Chalmette	Louisiana, United States	29.943	-89.965	17	Q528541
+Chelak	Samarqand Region, Uzbekistan	39.92	66.862	17	Q4508384	Chelek|Chelekskiy Rayon
+Cobham	England, United Kingdom	51.33	-0.411	17	Q1006990	Church Cobham
+Cham	Zug, Switzerland	47.182	8.464	17
+Chanaje	Maharashtra, India	18.861	72.953	17		Chanje
+Phaphund	Uttar Pradesh, India	26.599	79.464	17	Q2718260	फफूंद (नगर)
+Changlong	Chongqing, China	30.306	107.413	17	Q13699667
+Yujing	Taiwan	23.125	120.461	17	Q49371521	Chiao-pa-nien
+Roseau	Saint George Parish, Dominica	15.302	-61.388	17	Q36281	Charlotte Town
+Seymour	Connecticut, United States	41.397	-73.076	17	Q2275932	Chusetown
+Jiangjia	Chongqing, China	29.393	106.819	17		Chiang-chia
+Sekimachi-minami	Tokyo, Japan	35.721	139.581	17		せきまちみなみ
+Chandameta	Madhya Pradesh, India	22.191	78.73	16
+Chickasha	Oklahoma, United States	35.053	-97.936	16	Q2794790
+Snuol	Kratie, Cambodia	12.072	106.421	16		Snoul
+Chendrappini	Kerala, India	10.356	76.128	16
+Jussara	Bahia, Brazil	-11.044	-41.971	16		Chapada
+Chakulia	Jharkhand, India	22.483	86.718	16	Q858180	Chākuha
+Longxi	Chongqing, China	31.302	109.636	16	Q11181551	Changxihe
+Chennimalai	Tamil Nadu, India	11.164	77.604	16	Q888377
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Chdzibkhalantu|Chzhibgalantu Somon|Chzhibkhalantu|Chzhibkholantu sumu
+Shizukuishi	Iwate, Japan	39.694	140.984	16	Q1348478	雫石
+Sparta	Peloponnese, Greece	37.074	22.43	16	Q5690	Λακεδαιμων
+Chunskiy	Irkutsk Oblast, Russia	56.092	99.636	16	Q909079	Chuna
+Chengalam	Kerala, India	9.597	76.468	16
+Cherukunnu	Kerala, India	11.996	75.287	16
+Chevvoor	Kerala, India	10.459	76.209	16
+Chongoyape	Lambayeque, Peru	-6.641	-79.389	16	Q5767159
+Zherdevka	Tambov Oblast, Russia	51.854	41.455	16	Q136223	Chibisovka|Chibizovka
+Châteaudun	Centre-Val de Loire, France	48.071	1.338	16	Q181886
+Cherry Hill	Virginia, United States	38.57	-77.267	16	Q2842510
+Chertsey	England, United Kingdom	51.388	-0.508	16	Q1070428
+Château-Thierry	Hauts-de-France, France	49.046	3.403	16	Q194145
+Chanasma	Gujarat, India	23.715	72.113	16	Q859113
+Barentu	Gash-Barka, Eritrea	15.106	37.591	16	Q808100	ባረንቱ
+Chandia	Madhya Pradesh, India	23.656	80.709	16	Q2446932
+Cerveteri	Lazio, Italy	41.991	12.091	16	Q2914373	Chisra
+Chenôve	Bourgogne-Franche-Comté, France	47.293	5.005	16
+Choszczno	West Pomerania, Poland	53.169	15.421	16	Q640223
+Chokkanathapuram	Tamil Nadu, India	9.992	77.357	16
+Chislehurst	England, United Kingdom	51.417	0.069	16	Q122917
+Chengala	Kerala, India	12.498	75.05	16
+North Myrtle Beach	South Carolina, United States	33.816	-78.68	16	Q2690579	Chicora
+Chamgordan	Isfahan, Iran	32.393	51.339	16	Q81019	Chamagurdān|Cham-e Gordān|Cham-e Gordūn|Cham Gordān|Chamgardān
+Chiari	Lombardy, Italy	45.538	9.927	16	Q30024673
+Charqueada	São Paulo, Brazil	-22.51	-47.778	16	Q22046052	Chargeada
+Çaşgyn	Mary, Turkmenistan	37.797	61.549	15	Q17070452	Chashkent
+Chai Nat	Thailand	15.186	100.124	15	Q1059129	Chai Nad|Changwat Muang Chainat|Changwat Chainat|Cheinat|Chainat
+Winder	Georgia, United States	33.993	-83.72	15	Q2443384	Snodon
+Chełmża	Kujawsko-Pomorskie, Poland	53.185	18.605	15	Q850688
+Dickson	Tennessee, United States	36.077	-87.388	15	Q2354539	Sneedville|Sneedville Station|Sneedsville
+Shal	Qazvin Province, Iran	35.898	49.769	15	Q2421115	Chāl
+Chimbel	Goa, India	15.493	73.875	15
+Changba	Chongqing, China	29.335	107.475	15	Q13700039	Ch’ang-pa
+Chernyanka	Belgorod Oblast, Russia	50.938	37.815	15	Q918845
+Charam	Kohgiluyeh and Boyer-Ahmad, Iran	30.756	50.745	15	Q888941	Cherum
+Voznesenivka	Luhansk, Ukraine	48.078	39.787	15	Q664445	Chervonopartzansk|Chervonopartizansk|Chervonopartyzansk
+Chiengi	Luapula Province, Zambia	-8.66	29.161	15	Q996085	Chienji
+Marchienne-au-Pont	Wallonia, Belgium	50.406	4.395	15	Q941041	Charleroi (Marchienne-au-Pont)
+Chom Bueng	Ratchaburi, Thailand	13.62	99.592	15	Q28574152	Chohm Boeng|Chaum Boeng|Chom Bung
+Chirpan	Stara Zagora, Bulgaria	42.2	25.333	15	Q407340
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Chervonoarmiyske
+Sumbal	Jammu and Kashmir, India	34.231	74.647	15	Q3976899	سنبل
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	Chaghcharān|Chakcharan|Chakhcharan|Chekcheran
+Chakia	Uttar Pradesh, India	25.049	83.222	15	Q3665752
+Chingoli	Kerala, India	9.25	76.452	15
+Churhat	Madhya Pradesh, India	24.427	81.669	15	Q1191532	Chorhāt
+Chowwara	Kerala, India	10.127	76.387	15
+Chhawala	Delhi, India	28.563	77.003	15
+Chandapuram	Tamil Nadu, India	8.158	77.365	15
+Chik Banavar	Karnataka, India	13.082	77.502	14
+Chinchani	Maharashtra, India	19.875	72.685	14	Q1104169	Chinchni
+Chammanad	Kerala, India	12.48	75.007	14		Chemnad
+Chebrolu	Andhra Pradesh, India	16.822	81.397	14
+Chirgaon	Uttar Pradesh, India	25.572	78.814	14	Q932111
+Chamkor	Punjab, India	30.897	76.415	14		Chamkaur Sahib
+Cheruthuruthi	Kerala, India	10.746	76.274	14	Q5092634
+Chityal	Telangana, India	17.232	79.128	14
+Sindi	Wardha, Maharashtra, India	20.805	78.888	14	Q1946403	سندی، مہاراشٹر
+Chittayankottai	Tamil Nadu, India	10.269	77.833	14
+Chopan	Uttar Pradesh, India	24.52	83.023	14	Q1193786
+Vikasnagar	Uttarakhand, India	30.469	77.773	13	Q2552200	Chūharpur
+Chaurai	Madhya Pradesh, India	22.055	79.252	13
+Chandla	Madhya Pradesh, India	25.071	80.193	13	Q858413
+Chundal	Kerala, India	10.624	76.092	13		Choondal
+Kankon	Goa, India	15.027	74.046	12		Chauri|Chauri Town
+Chinnasekkadu	Tamil Nadu, India	13.161	80.257	12	Q1103998
+Chennithala	Kerala, India	9.281	76.518	12
+Chandkapur	Maharashtra, India	21.281	79.104	12
+Chandwa Block	Jharkhand, India	23.676	84.74	12	Q5071515	Chandwā
+Chilla Saroda Khadar	Delhi, India	28.588	77.304	12
+Cherrapunjee	Meghalaya, India	25.301	91.696	12	Q211030	Cherapunji|Cherripunji|Cherrapunji
+Chechat	Rajasthan, India	24.767	75.883	12	Q885611
+Chikiti	Odisha, India	19.202	84.615	12	Q1105855	Chīkati
+Chiman	Punjab, India	30.094	75.688	12		Cheema
+Chikkabidarakallu	Karnataka, India	13.052	77.488	12
+Chinnakkampalaiyam	Tamil Nadu, India	10.706	77.457	12
+Charari Sharief	Jammu and Kashmir, India	33.863	74.765	12	Q886556	Cherar-i-Sharif|Charar-i-Sharif|Charar Sharif|Charar-i-Sharief
+Chakai	Bihar, India	24.549	86.398	12
+Chitegaon	Maharashtra, India	19.758	75.29	12
+Chandur	Medak, Telangana, India	17.875	78.1	11	Q12996459
+Chapra	Assam, India	24.87	92.558	11
+Chhutmalpur	Uttar Pradesh, India	30.032	77.753	11	Q1105774
+Cheyyur	Tamil Nadu, India	12.349	80.003	11	Q5308120	Chaeur|Cheyūr
+Chiramanangad	Kerala, India	10.69	76.118	11
+Varsoli	Maharashtra, India	18.666	72.869	11		Chendhare
+Chandur	Nalgonda, Telangana, India	16.981	79.059	11
+Valavilcheleri	Kerala, India	11.953	75.404	11		Cheleri
+Choglamsar	Ladakh, India	34.112	77.588	11
+Chhachhrauli	Haryana, India	30.245	77.36	11	Q885359
+Chakghat	Madhya Pradesh, India	25.043	81.728	11
+Chandarun	Rajasthan, India	26.927	74.336	11
+Champua	Odisha, India	22.067	85.665	10	Q860201
+Chapakhowa Town	Assam, India	27.915	95.766	10
+Chichli	Madhya Pradesh, India	22.834	78.826	10	Q1104216
+Chhatral INA	Gujarat, India	23.287	72.438	10		Chhatral
+Chittanur	Tamil Nadu, India	11.672	78.088	10
+Ghagga	Punjab, India	30.02	76.104	10	Q682492	Chagga|Chagghar
+Chhapra	Gujarat, India	20.925	72.929	10
+Chiranellur	Kerala, India	10.632	76.141	10
+Chandabali	Odisha, India	20.775	86.741	9.9	Q5070914	Chāndbāli
+Chima	Punjab, India	30.685	76.086	9.9	Q26792664
+Chikhli Kalan	Madhya Pradesh, India	22.215	78.743	9.8
+Chiloda	Gujarat, India	23.103	72.662	9.7
+Charama	Chhattisgarh, India	20.493	81.367	9.7	Q12426294
+Chottanikkara	Kerala, India	9.936	76.381	9.3
+Chicholi	Madhya Pradesh, India	22.012	77.671	9.3
+Chandiman	Haryana, India	30.732	76.899	9.1
+Chekonidhara	Assam, India	26.735	94.211	9.0
+Chabua	Assam, India	27.483	95.175	9.0	Q861884
+Chelakkara	Kerala, India	10.693	76.344	8.9	Q5089799	Chēlakara
+Chinnamudalippatti	Tamil Nadu, India	11.244	78.177	8.9
+Chandrapur	Gujarat, India	22.604	70.959	8.9
+Chinnampalaiyam	Tamil Nadu, India	10.66	77.025	8.7
+Chittode	Tamil Nadu, India	11.395	77.659	8.6
+Nangal Chaudhri	Haryana, India	27.893	76.112	8.5		Chaudhri ka Nāngal
+Chhapera	Madhya Pradesh, India	23.895	76.454	8.5		Chhapiheda
+Chail	Uttar Pradesh, India	25.427	81.632	8.4	Q3665740
+Chinnatadagam	Tamil Nadu, India	11.082	76.867	8.4
+Chhapi	Gujarat, India	24.032	72.401	8.4
+Chhurikala	Chhattisgarh, India	22.481	82.613	8.2
+Chinniyampalaiyam	Tamil Nadu, India	11.056	77.064	8.2		Chinniam palayam
+Chatibor Gaon	Assam, India	26.518	90.523	8.2
+Chainpur	Jharkhand, India	24.012	84.047	8.2		Chain Pur
+Chitalwana Tehsil	Rajasthan, India	24.909	71.661	8.1	Q5102202	Chītalwāna
+Chennasamudram	Tamil Nadu, India	11.059	77.9	8.1
+Chain Singh Patti	Bihar, India	26.15	86.621	8.0
+Chintapalle	Andhra Pradesh, India	17.871	82.351	7.9
+Cherpu	Kerala, India	10.431	76.199	7.9
+Chicalim	Goa, India	15.398	73.842	7.8	Q1105928	Chiquilim
+Settithangal	Tamil Nadu, India	12.957	79.337	7.8		Chettithangal
+Chandrapada	Maharashtra, India	19.362	72.882	7.8
+Chandrapur	Chhattisgarh, India	21.708	83.235	7.7
+Chantongia	Nagaland, India	26.546	94.686	7.5		Changtongya
+Gamharia	Jharkhand, India	22.809	86.103	7.5		Chota Gamahria
+Chikhli	Gujarat, India	20.758	73.063	7.5	Q1945471
+Chinchinim	Goa, India	15.214	73.976	7.4	Q1105849
+Chuhal	Punjab, India	31.595	75.968	7.3		Chohal
+Chittarkonda	Odisha, India	18.125	82.109	7.3	Q26791131	Chitrakonda
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863
+Chennamukkapalle	Andhra Pradesh, India	14.06	78.77	7.1
+Chittilapilli	Kerala, India	10.566	76.153	7.0		Chittilappilly
+Chatrapatti	Tamil Nadu, India	9.345	77.921	6.9
+Chinnamanali	Tamil Nadu, India	11.394	78.084	6.9
+Charhi	Jharkhand, India	23.854	85.445	6.8
+Choozhal	Tamil Nadu, India	8.31	77.128	6.8
+Cholapuram	Thanjavur, Tamil Nadu, India	11.054	79.413	6.8
+Chandan Hola	Delhi, India	28.469	77.183	6.8
+Chengappalli	Tamil Nadu, India	11.199	77.423	6.6
+Chanari	Bihar, India	24.916	83.797	6.6
+Cholapuram	Tenkasi district, Tamil Nadu, India	9.352	77.568	6.6	Q1190702
+Chadoora	Jammu and Kashmir, India	33.945	74.797	6.5		Chadura
+Chidiga	Andhra Pradesh, India	16.963	82.212	6.4
+Chota Haibor	Assam, India	26.331	92.694	6.3
+Changlang	Arunachal Pradesh, India	27.132	95.735	6.2
+Chikjajur	Karnataka, India	14.127	76.141	6.2	Q5097431	Chikkajajur
+Chikhlakasa	Chhattisgarh, India	20.6	81.078	6.2		Chikhalakasa
+Cherlopalle	Andhra Pradesh, India	13.614	79.365	6.1	Q5092016	Cherlopalli
+Chhura	Chhattisgarh, India	20.811	82.209	6.1
+Chittanda	Kerala, India	10.677	76.211	5.9	Q5102416
+Chintalavalasa	Andhra Pradesh, India	18.067	83.409	5.9	Q721344
+Chelur	Karnataka, India	13.708	78.099	5.9	Q5090267
+Chegunta	Telangana, India	17.971	78.459	5.7	Q3422611
+Chalantapara Pt IV	Assam, India	26.262	90.585	5.7
+Chinnachintakunta	Telangana, India	16.447	77.806	5.6
+Chandigarh	Tripura, India	23.502	91.337	5.6~
+Chitkul	Telangana, India	17.559	78.223	5.6	Q108473136
+Chenar Village	Rajasthan, India	27.202	73.76	5.6
+Chandpur	Odisha, India	19.943	85.407	5.6		Chandapur
+Chulissheri	Kerala, India	10.591	76.19	5.4		Choolissery
+Chuganwan	Punjab, India	31.706	74.663	5.4		Chogawan
+Chauparan	Jharkhand, India	24.387	85.253	5.4	Q5088351	Choparan
+Chathirareddipatti	Tamil Nadu, India	9.625	77.967	5.4
+Changsari	Assam, India	26.264	91.684	5.4	Q5072106
+Chennagiri	Tamil Nadu, India	11.536	78.068	5.3
+Cherra	Jharkhand, India	24.012	85.75	5.3
+Chak Nur	Bihar, India	25.874	85.76	5.2
+Ratnu Chak	Jammu and Kashmir, India	32.667	74.927	5.2		Chak Ratnu
+Chinna Kalaiyamputtur	Tamil Nadu, India	10.471	77.466	5.2		Chinnakalayamputhur
+Chikhaldara	Maharashtra, India	21.4	77.319	5.2		Chikalda
+Chandrapur Baghicha	Assam, India	26.238	91.929	5.1
+Charingia Gaon	Assam, India	26.733	94.146	5.1
+Chembagaramanpudur	Tamil Nadu, India	8.246	77.491	5.0		Chenbagaramanputhur

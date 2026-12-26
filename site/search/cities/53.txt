@@ -1,0 +1,268 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Quezon City	National Capital Region, Philippines	14.649	121.051	3084	Q1475	Q.C
+Izmir	İzmir Province, Turkey	38.413	27.138	2938	Q35997	Azmir
+Nagpur	Maharashtra, India	21.146	79.085	2406	Q1513	Ajni
+Rabat	Rabat-Salé-Kénitra, Morocco	34.013	-6.833	1656	Q3551	رباط
+Sofia	Sofia-Capital, Bulgaria	42.698	23.324	1153~	Q472	София
+Meishan	Sichuan, China	30.044	103.837	1108	Q427097	眉山|眉山市
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Солов'яненкове|Iuzivka|Iuzovka|Iuziv|Iuzove|Iuzov
+Bishkek	Kyrgyzstan	42.87	74.59	900	Q9361	Бишкек
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	ᱡᱚᱞᱚᱱᱫᱷᱚᱨ
+Lhasa	Tibet, China	29.65	91.1	868	Q5869	拉薩
+Chuzhou	Anhui, China	32.322	118.298	783	Q114045	滁州|滁州市
+Yuncheng	Shanxi, China	35.023	110.993	680	Q73073	安邑
+Athens	Attica, Greece	37.984	23.728	664	Q1524	Αθήνα|Αθήναι
+Ajegunle	Lagos, Nigeria	6.452	3.331	550	Q4699703
+Ajmer	Rajasthan, India	26.452	74.639	542	Q200049
+Ujjain	Madhya Pradesh, India	23.182	75.776	515	Q200119	ਉੱਜੈਨ
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171
+Zagazig	Sharqia, Egypt	30.588	31.502	430	Q140304	Az Zaqāzīq|Az Zagāzīg
+Gaza	Gaza Strip, Palestinian Territory	31.502	34.467	410	Q47492	Azzah|`Azzā
+Agartala	Tripura, India	23.836	91.279	400	Q170454	Ajarthala
+Rohtak	Haryana, India	28.894	76.589	374	Q1453180	روہتک
+Kosti	White Nile, Sudan	13.163	32.663	345	Q587715	ربك
+Sochi	Krasnodar Krai, Russia	43.597	39.725	328	Q39420	Сочи
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	사리원시|사리원
+Surgut	Khanty-Mansia, Russia	61.258	73.418	300	Q183002	Соргыт
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Соьлжа-ГӀала|Соьлжа-ГІала|Соьлж-ГІала
+Deir ez-Zor	Syria	35.336	40.141	272	Q239097	Azaura
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	科尔沁区
+Biysk	Altai Krai, Russia	52.534	85.197	215	Q102667	Бийск
+Longgang	Guangdong, China	22.723	114.263	215	Q1001406	龙岗|龙岗街道|龙岗区
+Az Zawiyah	Libya	32.757	12.728	200	Q221503
+Paris 18 Buttes-Montmartre	Île-de-France, France	48.892	2.344	183	Q186115	18ème Arr|18ème arrondissement
+Udupi	Karnataka, India	13.335	74.746	165	Q584295	ಉಡುಪಿ|उडुपी|ഉഡുപ്പി|উড়ুপি|उडुपीमण्डलम्|ઉડ્ડપી|ਉਡੁਪੀ|ఉడిపి
+Geneina	Western Darfur, Sudan	13.453	22.447	163	Q311309	Aj Jinēna
+Bibirevo	Moscow, Russia	55.883	37.6	159	Q1187471	Бибирево
+Rudrapur	Uttarakhand, India	28.98	79.4	155	Q2333417	رودارپور
+Erzincan	Turkey	39.739	39.49	151	Q136217	Aziris
+Dawei	Tanintharyi Region, Myanmar	14.082	98.192	137	Q1018167	ထားဝယ်မြို့
+Rabak	White Nile, Sudan	13.181	32.74	135	Q1004008	ربك
+Ajdabiya	Al Wahat, Libya	30.755	20.226	132	Q202991
+Al Ajaylat	An Nuqat al Khams, Libya	32.757	12.376	131	Q1051137
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	Az Zāwiyah al Bayḑā’
+Iwakuni	Yamaguchi, Japan	34.163	132.22	129	Q329797	岩国市|岩国
+Ajloun	Jordan	32.333	35.753	126	Q1141858	‘Ajlūn
+Ajapnyak	Yerevan, Armenia	40.199	44.471	123	Q1822966
+Az Zubayr	Basra, Iraq	30.392	47.702	123	Q227509	Az Zubair|Az Zuhair
+Ajax	Ontario, Canada	43.85	-79.033	120	Q386567
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079	ਉੱਪਲ ਕਲਾਂ
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757
+Anliu	Guangdong, China	23.698	115.68	116	Q10946960	安流|安流镇
+Anning	Yunnan, China	24.923	102.485	107	Q6540098	安宁|安宁市
+Azare	Bauchi, Nigeria	11.675	10.191	106	Q793588
+Robat Karim	Tehran, Iran	35.485	51.083	105	Q967688	رباط كريم
+Roorkee	Uttarakhand, India	29.866	77.891	104	Q1020718	روڑکی
+Sangju	Gyeongsangbuk-do, South Korea	36.415	128.161	101	Q42163	상주
+Solikamsk	Perm Krai, Russia	59.667	56.743	101	Q196384	Соликамск|Соль Камская
+Nakhchivan	Azerbaijan	39.209	45.412	97	Q230104	Ապովատիրիոն
+Azimpur	Dhaka Division, Bangladesh	23.73	90.385	97	Q4832613
+Soligorsk	Minsk, Belarus	52.79	27.536	96	Q201393	Солигорск
+Sanjo	Niigata, Japan	37.617	138.95	95	Q817273	三条市|三条
+Azumino	Nagano, Japan	36.288	137.887	94	Q534667
+Rohri	Sindh, Pakistan	27.692	68.895	92	Q33687	روہڑی|روھڙي
+Roha	Maharashtra, India	18.437	73.12	90	Q15272986	روہا
+Akhisar	Manisa, Turkey	38.919	27.84	85	Q209905	Azarion
+Gununo	South Ethiopia Regional State, Ethiopia	6.925	37.653	85	Q108166787	ጉኑኖ
+Azov	Rostov, Russia	47.107	39.415	82	Q102762
+Bihać	Federation of B&H, Bosnia and Herzegovina	44.817	15.871	76	Q204434	Бихаћ
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	歙县
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	根河|根河市
+Birobidzhan	Jewish Autonomous Oblast, Russia	48.793	132.92	74	Q7769	Биробиджан
+Bitola	North Macedonia	41.032	21.336	69	Q157246	Битола|Битољ
+Sosnovyy Bor	Leningradskaya Oblast', Russia	59.9	29.086	69	Q15335	Сосновый Бор
+Wenling	Zhejiang, China	28.375	121.384	67	Q524250	温岭
+I`zaz	Aleppo, Syria	36.587	37.047	66	Q277674	Azaz
+Qiantang	Chongqing, China	30.184	106.317	66	Q13685378	钱塘|钱塘镇
+Azul	Buenos Aires, Argentina	-36.778	-59.858	65	Q54118
+Udumalaippettai	Tamil Nadu, India	10.588	77.248	61	Q2548014	ઉડુમલાઇપેતાઈ|उडुमलईपेट्टई|ఉడుమాలైపెట్టై
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	ਉੱਤਰੀ ਲਖੀਮਪੁਰ
+Azrou	Fes-Meknes, Morocco	33.434	-5.221	59	Q794128
+Solnechnogorsk	Moscow Oblast, Russia	56.175	36.971	59	Q196386	Солнечногорск|Солнечногорск балһсн
+Sokol	Moscow, Russia	55.8	37.517	57	Q376831	Сокол
+Ropar	Punjab, India	30.969	76.527	56	Q2341875	روپنگر
+Netivot	Southern, Israel	31.423	34.589	56	Q167649	Azata|Azzata
+Zouérat	Tiris Zemmour, Mauritania	22.735	-12.471	55	Q227072	Azuwayrāt|Az Zuwayrāt
+Ajaccio	Corsica, France	41.919	8.738	54	Q40104
+Miyoshi	Hiroshima, Japan	34.8	132.85	54	Q840591	三次市|三次
+Ayodhya	Uttar Pradesh, India	26.799	82.205	53	Q186040	Ajodhya
+Acre	Northern, Israel	32.928	35.076	53~	Q126084	عكا
+Al 'Aziziyah	Al Jafarah, Libya	32.532	13.018	52	Q312307	Azizia
+Coronel Oviedo	Caaguazú Department, Paraguay	-25.446	-56.439	51	Q935504	Ajos
+Hyères	Provence-Alpes-Côte d'Azur, France	43.12	6.129	50	Q192574	Ieras
+Az Za'ayin	Al Daayen, Qatar	25.577	51.483	50		Az̧ Z̧a‘āyim|Az̧ Z̧a‘ā’in
+Az Zulfi	Riyadh Region, Saudi Arabia	26.299	44.815	50	Q31894563	Az Zilfī
+Az-Zuhur	Port Said, Egypt	31.265	32.264	50
+Azcapotzalco	Mexico City, Mexico	19.487	-99.186	50	Q20236918
+Azua	Azua Province, Dominican Republic	18.453	-70.735	50	Q108839354
+Az̧ Z̧ulayl	Zarqa, Jordan	32.121	36.28	50		Az̧ Z̧alīl
+Biryulëvo	Moscow, Russia	55.586	37.678	50	Q4087175	Бирюлёво
+Biryulëvo Zapadnoye	Moscow, Russia	55.587	37.646	50	Q4239618	Бирюлёво Западное
+Darnytskyi Masyv	Kyiv City, Ukraine	50.443	30.628	50		Соцмісто
+Dengbu	Jiangxi, China	28.208	116.817	50	Q14547545	余江县
+Dingjia	Chongqing, China	29.409	106.142	50	Q10864238	丁家|丁家镇
+Khanzhonkivskyi	Donetsk, Ukraine	48.095	38.042	50		Совєтський район|Совєтський
+Kharkiv Tractor Plant Microdistrict	Kharkiv, Ukraine	49.943	36.37	50		Соцмістечко Новий Харків
+Lianghu	Zhejiang, China	29.992	120.898	50	Q11114209	梁湖|梁湖镇
+Longgang	Chongqing, China	29.697	105.714	50	Q11181170	龙岗|龙岗街道
+Samch’ŏn	South Hwanghae, North Korea	38.359	125.326	50		삼천
+Shenliu	Hunan, China	29.414	112.164	50	Q28804350	安乡城关镇|安乡
+Sokol’niki	Moscow, Russia	55.802	37.672	50		Сокольники
+Solntsevo	Moscow, Russia	55.637	37.381	50	Q4427888	Солнцево
+Sosnovka	St. Petersburg, Russia	60.017	30.35	50	Q4429641	Сосновка
+Sotsmisto	Donetsk, Ukraine	48.737	37.591	50		Соцмісто|Соцмисто
+Tianpeng	Sichuan, China	30.987	103.939	50	Q10939583	天彭
+Xunchang	Sichuan, China	28.454	104.715	50	Q11056274	巡场
+Azusa	California, United States	34.134	-117.908	50	Q794396
+Sorokyne	Luhansk, Ukraine	48.293	39.733	49	Q158053	Сорокине|Сорокино
+Sombor	Vojvodina, Serbia	45.774	19.112	48	Q204475	Сомбор
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Iejmiatsin
+Dungarpur	Rajasthan, India	23.843	73.715	48	Q741991	डूंगरपुर
+Azadshahr	Golestan, Iran	37.086	55.172	48	Q2630350
+Rudsar	Gilan Province, Iran	37.137	50.292	48	Q765726	رودسر
+Azna	Lorestan Province, Iran	33.456	49.456	47	Q604576
+Azna	Lorestan Province, Iran	33.609	48.931	47	Q4832799
+Aga	Dakahlia, Egypt	30.942	31.29	47	Q10961074	Ajā
+Zaafarana	Red Sea, Egypt	29.11	32.66	47		Az Za‘farānah
+Azarshahr	East Azerbaijan, Iran	37.759	45.978	45	Q793611
+Al 'Aziziyah	Wasit, Iraq	32.909	45.064	45	Q4120367	‘Aziziyeh|Azizie|Azizīya|Azīzīyah
+Azemmour	Casablanca-Settat, Morocco	33.29	-8.342	45	Q33659274	Azzegour|Azimur|Azamor
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44		Советабад
+Sovetsk	Kaliningrad Oblast, Russia	55.084	21.879	43	Q5647	Советск
+Saran	Karaganda, Kazakhstan	49.802	72.832	43	Q1703483	Соран
+Sokol	Vologda Oblast, Russia	59.462	40.121	42	Q196378	Сокол
+Samcheok	Gangwon-do, South Korea	37.441	129.171	42	Q27270559	삼척
+Azilal	Beni Mellal-Khenifra, Morocco	31.962	-6.571	42	Q1934167
+Gujo	Gifu, Japan	35.737	136.959	42	Q857243	郡上|郡上市
+Birsk	Bashkortostan Republic, Russia	55.42	55.542	41	Q105133	Бирск|Бирск балһсн
+Bilychi	Kyiv City, Ukraine	50.465	30.347	40		Биличи
+Phrae	Thailand	18.146	100.141	39	Q1207145	แพร่
+Robertsganj	Uttar Pradesh, India	24.689	83.068	38	Q1709323	روبرٹس گنج
+Bijeljina	Srpska, Bosnia and Herzegovina	44.759	19.214	38	Q21718762	Бијељина
+Kanekomachi	Gunma, Japan	36.411	138.996	37	Q11646599	金古町
+Adjumani	Northern Region, Uganda	3.378	31.791	37	Q3499673	Ajumani
+Jesi	The Marches, Italy	43.521	13.244	37	Q30026428	Iesi
+Tamamura	Gunma, Japan	36.3	139.117	36	Q49368769	玉村町
+Izki	Ad Dakhiliyah, Oman	22.933	57.767	36	Q2709635	Azkī
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	رودان|روگَن
+Sokolohirsk	Luhansk, Ukraine	48.628	38.524	36	Q1844446	Сокологірськ
+Uravakonda	Andhra Pradesh, India	14.943	77.255	36	Q736330	ഉറവക്കൊണ്ട
+Ieper	Flanders, Belgium	50.851	2.886	35	Q31824036
+Yecla	Murcia, Spain	38.614	-1.115	35	Q24012532	Iecla
+Miaoyu	Chongqing, China	30.869	109.646	35	Q11063182	庙宇|庙宇镇|庙宇槽
+Azogues	Canar, Ecuador	-2.74	-78.846	35	Q786758	Azoguez
+Aznakayevo	Tatarstan Republic, Russia	54.858	53.08	35	Q102755	Aznakay
+Azuqueca de Henares	Castille-La Mancha, Spain	40.566	-3.268	35	Q24011254	Azuqueca
+Azzaba	Skikda, Algeria	36.739	7.105	34	Q23823384
+Ajanur	Kerala, India	12.336	75.093	33
+Zintan	Jabal al Gharbi, Libya	31.932	12.253	33	Q61102	Az Zintān
+Halvad	Gujarat, India	23.015	71.18	32	Q1707007	હળવદ|ஹள்வத்
+Sosnovoborsk	Krasnoyarsk Krai, Russia	56.122	93.338	32	Q196402	Сосновоборск
+Samjiyŏn-ŭp	Yanggang-do, North Korea	41.804	128.319	31	Q700618	삼지연읍
+Airmadidi	North Sulawesi, Indonesia	1.428	124.978	31		Ajer Madidi|Ajĕrmadidih
+Ajka	Veszprém, Hungary	47.102	17.559	31	Q206872
+Sorochinsk	Orenburg Oblast, Russia	52.429	53.15	31	Q196392	Сорочинск
+Iki	Nagasaki, Japan	33.783	129.721	30		壱岐
+Yegyi	Bono East, Ghana	8.225	-0.649	30	Q2599988	Yɛgyi
+Azhiyur Grama Panchayat	Kerala, India	11.693	75.56	30	Q16135476	Azhiyūr
+San Miguel Ajusco	Mexico City, Mexico	19.222	-99.202	30		Ajusco
+Sovetskaya Gavan'	Khabarovsk, Russia	48.972	140.289	30	Q196374	Советская Гавань
+Ajab Shir	East Azerbaijan, Iran	37.478	45.894	30	Q2718461	Ajabshahr
+Az Zabadani	Rif-dimashq, Syria	33.725	36.1	30	Q374768
+Sosnogorsk	Komi, Russia	63.597	53.892	29	Q196415	Сосногорск|Сӧснагорт|Сосногорск балһсн
+Iúna	Espírito Santo, Brazil	-20.346	-41.536	29	Q22042861
+Yoshioka	Miyagi, Japan	38.441	140.876	29		吉岡
+Sanqu	Chongqing, China	29.642	105.622	29	Q10867135	三驱|三驱镇
+Rudehen	Tehran, Iran	35.733	51.906	29	Q1771945	رودهن|رودِ هِن|روديان
+Ajalpan	Puebla, Mexico	18.379	-97.259	28	Q2651855
+Newry	Northern Ireland, United Kingdom	54.178	-6.337	28	Q269980	Iubhar Cinn Trágha|Iúr Cinn Trá
+Chongkan	Chongqing, China	30.156	105.612	28	Q11053218	光辉
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680
+Soroca	Moldova	48.157	28.285	27	Q853785	Сорока|Сороки
+Sol'-Iletsk	Orenburg Oblast, Russia	51.162	54.992	27	Q196387	Соль-Илецк
+Azhoor	Kerala, India	8.644	76.799	27
+Raver	Maharashtra, India	21.248	76.035	27	Q2362462	رویر، مہاراشٹر
+Az Zarqa	Damietta, Egypt	31.209	31.635	27	Q4119153
+Azazga	Tizi Ouzou, Algeria	36.745	4.372	27	Q2875118
+Zhuyang	Chongqing, China	29.064	105.945	26	Q11094243	朱杨|朱杨镇
+Sofiivska Borschahivka	Kyiv Oblast, Ukraine	50.409	30.359	26		Софіївська Борщагівка|Софиевская Борщаговка
+Az Zahra'	Al Jafarah, Libya	32.679	12.873	26
+Rustaq	Takhar, Afghanistan	37.126	69.83	26	Q2137857	روستاق
+Qilian	Qinghai, China	38.181	100.24	26	Q10892108	祁连县
+Azhikkod	Kerala, India	11.92	75.335	25		Azhikode|Azhikod|Azhikode North|Azhikode South
+Biny Selo	Baki, Azerbaijan	40.451	50.087	25	Q2339034	Бина
+Ravansar	Kermanshah Province, Iran	34.715	46.653	25	Q889039	روانسر
+Bjelovar	Bjelovar-Bilogora, Croatia	45.898	16.851	24	Q5707	Бјеловар
+Ajim	Medenine Governorate, Tunisia	33.726	10.757	24	Q979167
+Haliyal	Karnataka, India	15.329	74.756	24	Q1708060	ಹಳಿಯಾಳ
+Adjarra	Ouémé, Benin	6.534	2.668	24	Q2476120	Ajarra
+Sovetskiy	Khanty-Mansia, Russia	61.361	63.584	24	Q196377	Советский
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Ienizagra
+Shoham	Central, Israel	31.999	34.946	24	Q304448	שוהם
+Ron	Karnataka, India	15.699	75.734	23	Q2624337	رون
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437	Aja Kabul
+Azla	Tanger-Tetouan-Al Hoceima, Morocco	35.553	-5.245	23
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	رواندز
+`Izra	Karak, Jordan	31.159	35.693	23	Q27123168	‘Azrā
+Yafran	Jabal al Gharbi, Libya	32.063	12.529	23	Q1018215	Iefren
+Yuli	Xinjiang, China	41.337	86.257	22		尉犁|尉犁县|尉犁镇
+Shuen Wan	Tai Po, Hong Kong	22.468	114.208	22		船灣
+Bom Jesus dos Perdões	São Paulo, Brazil	-23.135	-46.465	22	Q22064832	Ajuritiba
+Kafr Zayta	Hama, Syria	35.374	36.603	22	Q6346221	Az Zaytīyah
+Santa María Atzompa	Oaxaca, Mexico	17.102	-96.777	22		Azompa
+Dum Duma	Assam, India	27.569	95.557	22	Q1387064	डूमडूमा|ಡೂಮ್ ಡೂಮಾ
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	فَروان آباد|فَرن آباد
+Chemini	Béjaïa, Algeria	36.6	4.617	22	Q2962465	Azrou-n-Aït Chemini|Azerou Aït Chemini
+Azambuja	Lisbon, Portugal	39.07	-8.868	21	Q31894609
+Ajnala	Punjab, India	31.845	74.763	21	Q585651
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598
+Solin	Split-Dalmatia, Croatia	43.543	16.493	21	Q642828	Солин
+Aytos	Burgas, Bulgaria	42.703	27.255	21	Q275178	Ajtos
+Sortavala	Karelia, Russia	61.712	30.71	21	Q196397	Сортавала
+Hashtrud	East Azerbaijan, Iran	37.478	47.051	21	Q720586	Āz̄arān
+Sobinka	Vladimir Oblast, Russia	55.99	40.021	20	Q196359	Собинка
+Sokal	Lviv, Ukraine	50.475	24.281	20	Q1000927	Сокаль
+Azacualpa	Santa Bárbara Department, Honduras	14.712	-88.09	20	Q25279724
+Ajiki	Chiba, Japan	35.833	140.233	20
+Emirdağ	Afyonkarahisar Province, Turkey	39.02	31.15	20	Q1911759	Aziziye
+Az Zayniyah Qibli	Luxor, Egypt	25.751	32.678	20	Q28747894	Az-Zayniyyah Qiblī
+Zinjibar	Abyan Governorate, Yemen	13.129	45.381	20	Q204391	Az Zanjabār
+Udangudi	Tamil Nadu, India	8.429	78.03	20	Q2229709	उडंगुडी
+Yamata	Saitama, Japan	36.082	139.372	20		山田
+Bikin	Khabarovsk, Russia	46.813	134.25	20	Q105056	Бикин
+Samho-rodongjagu	South Hamgyong, North Korea	39.947	127.871	19	Q27244299	삼호로동자구
+Azeitão	Setúbal, Portugal	38.519	-9.014	19
+Guchang	Chongqing, China	29.487	105.589	18	Q10913348	梁家场
+Pushkino	Bilasuvar, Azerbaijan	39.458	48.545	18	Q2043938	Билясувар
+Longlin	Gansu, China	33.943	105.067	18		龙林
+Azaguié	Lagunes, Ivory Coast	5.63	-4.082	18	Q2875068
+Sovetsk	Kirov Oblast, Russia	57.589	48.955	18	Q196369	Советск|Совецк
+Azamino	Kanagawa, Japan	35.57	139.545	18	Q4832207
+Shioiri	Kagawa, Japan	34.156	133.851	17		塩入
+Ajara	Maharashtra, India	16.116	74.211	17	Q584021	Ajra
+Heishui	Chongqing, China	29.056	108.796	17	Q11179234	黑水|黑水镇
+Zeramedine	Monastir Governorate, Tunisia	35.575	10.735	17		Az Zarāmidīn
+Az Zuwaydah	Gaza Strip, Palestinian Territory	31.44	34.381	17	Q59623
+Ajaigarh	Madhya Pradesh, India	24.899	80.259	17	Q583090
+Midar	Oriental, Morocco	34.94	-3.533	16	Q2152433	Azib de Midar
+Ahal	Turkmenistan	38.22	58.016	16		Бирлешик Первый
+Rura	Uttar Pradesh, India	26.49	79.901	16	Q2717615	رورا
+Rosso	Trarza, Mauritania	16.514	-15.805	16	Q861580	روصو
+Binyamina-Giv'at Ada	Haifa, Israel	32.518	34.954	16		בִּנְיָמִינָה-גִּבְעַת עָדָה
+Azhatebage	Xinjiang, China	38.659	77.466	16
+Ajeetgarh	Rajasthan, India	27.419	75.821	15
+Naciria	Boumerdes, Algeria	36.746	3.832	15	Q6957278	Azib Zamoun
+Sofrino	Moscow Oblast, Russia	56.15	37.933	15	Q915653	Софрино
+Yamada	Iwate, Japan	39.467	141.95	15	Q1023790	山田|山田町
+Astara	Azerbaijan	38.456	48.875	15	Q266896	Azerbaydzhanskaya Astara
+Ajaokuta	Kogi State, Nigeria	7.562	6.655	15	Q33420633
+Paris 01 Louvre	Île-de-France, France	48.859	2.342	15	Q161741	Ier
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Софіївка
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794	डलमऊ
+Azhagiapandipuram	Tamil Nadu, India	8.301	77.444	11		Azhakiapandipuram
+Ajjampur	Karnataka, India	13.728	76.007	11	Q4699851
+Uri	Jammu and Kashmir, India	34.086	74.032	9.4~	Q2226434	ഉറി|उड़ी
+Azara	Assam, India	26.124	91.612	8.8
+Rohru	Himachal Pradesh, India	31.203	77.755	8.2	Q2558692	روہرو
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	Azhikal
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180	डलहौजी|डलहौसी|ਡਲਹੌਜ਼ੀ|డల్హౌసీ

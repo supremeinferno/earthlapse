@@ -1,0 +1,560 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	天府
+Rawalpindi	Punjab, Pakistan	33.597	73.048	3358	Q93230	راولپنڈی|راولپنډي
+Durban	KwaZulu-Natal, South Africa	-29.858	31.029	3338	Q5468	ITheku
+Buenos Aires	Buenos Aires F.D., Argentina	-34.613	-58.377	2891~	Q1486
+Gaziantep	Turkey	37.059	37.383	2222	Q93338	Ayıntap|Aintab
+Konya	Turkey	37.871	32.485	1434	Q79857	Qonia|Qonya|Qonye
+Rajkot	Gujarat, India	22.292	70.793	1391	Q11854	راجکوٹ
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Ayrivan
+Ufa	Bashkortostan Republic, Russia	54.743	55.968	1121	Q911	Өфө
+Ranchi	Jharkhand, India	23.343	85.309	1120	Q174461	رانچی
+Raipur	Chhattisgarh, India	21.233	81.633	1027	Q372773	رائے پور
+Hubballi	Karnataka, India	15.348	75.134	944	Q33412	ஹூப்ளி
+Qom	Qom Province, Iran	34.64	50.876	900	Q170573
+Lhasa	Tibet, China	29.65	91.1	868	Q5869	拉萨|拉萨市
+Al Ain City	Abu Dhabi, United Arab Emirates	24.192	55.761	847	Q234600
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	叙州城
+Dodoma	Tanzania	-6.172	35.739	765	Q3866	Idodoma
+Okayama	Japan	34.65	133.933	725	Q200078	岡山市|岡山
+Sanmenxia	Henan, China	34.781	111.193	669	Q404636	三門峽
+Mudanjiang	Heilongjiang, China	44.548	129.626	666	Q217646	牡丹江|牡丹江市
+Itabashi	Tokyo, Japan	35.749	139.715	584	Q232635
+Dera Ghazi Khan	Punjab, Pakistan	30.046	70.64	494	Q999076	ډېره غازي خان
+Tieling	Liaoning, China	42.293	123.841	460	Q75268	铁岭
+Ramagundam	Peddapalli, Telangana, India	18.801	79.452	452	Q1780338	راماگڈم
+Rajpur Sonarpur	West Bengal, India	22.438	88.432	424	Q261988	راج پور سونارپور
+Shinagawa	Ehime, Japan	33.636	133.006	422	Q233495	品川区
+Ichinomiya	Aichi, Japan	35.3	136.8	380	Q270810	Itinomiya
+Rajahmundry	Andhra Pradesh, India	17.005	81.778	376	Q1639492	راجامنڈری
+Iligan City	Soccsksargen, Philippines	8.25	124.4	312	Q285488	Idigan
+Qods	Tehran, Iran	35.721	51.109	310	Q766974
+Rampur	Uttar Pradesh, India	28.81	79.027	296	Q1487593	رام پور
+Itajaí	Santa Catarina, Brazil	-26.908	-48.662	295	Q842713	Itajahi
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	Aizwal|Aijal|Aizal
+Itagüí	Antioquia, Colombia	6.185	-75.599	282	Q1527934	Itaguei
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	راؤرکیلا
+Aachen	North Rhine-Westphalia, Germany	50.777	6.083	265	Q1017	Aix-la-Chapelle
+Ranipet	Tamil Nadu, India	12.925	79.333	264	Q1421308	رانی پیٹ
+Qo‘qon	Fergana, Uzbekistan	40.529	70.942	260	Q489890
+Rishon LeTsiyyon	Central, Israel	31.971	34.789	259	Q201051	Ayun Kara
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Qomul
+Ramagundam	Peddapalli, Telangana, India	18.755	79.474	243	Q1780338	راماگڈم
+Itapevi	São Paulo, Brazil	-23.549	-46.934	241	Q955510	Itapevy
+Jubail	Eastern Province, Saudi Arabia	27.017	49.623	237	Q27430	‘Aynayn|Ainain|Ainan
+Raichur	Karnataka, India	16.205	77.356	234	Q916838	رائےچور
+Heihe	Heilongjiang, China	50.244	127.49	224	Q349983	Aigun|Ai-hun-hsien|Ai-hun|黑河市|黑河
+Itaquera	São Paulo, Brazil	-23.532	-46.444	211	Q6094072
+Kostanay	Kazakhstan	53.214	63.625	210	Q488990	Qostanay
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	Aimand
+Itaim Paulista	São Paulo, Brazil	-23.503	-46.386	205	Q10304155
+Cachoeiro de Itapemirim	Espírito Santo, Brazil	-20.849	-41.113	198	Q1439193
+Itabuna	Bahia, Brazil	-14.786	-39.28	196	Q460750
+Laayoune	Western Sahara	27.142	-13.188	196	Q47837	Aiun
+Aihui	Heilongjiang, China	49.979	127.481	193	Q4696879	Ai-hun|Ai-hun-ts’un|Ai-hui-ts’un|Ai-kun|Aigun|Aygun’|Ai-hui-hsiang
+Ait Melloul	Souss-Massa, Morocco	30.342	-9.504	188	Q2384142
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	رائے بریلی
+Idku	Beheira, Egypt	31.307	30.298	177	Q2988951
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772	हूगळी-चिन्सुराह
+Itu	São Paulo, Brazil	-23.264	-47.299	175	Q957653
+Izumo	Shimane, Japan	35.367	132.767	173	Q825166	Itsumo
+Haldia	West Bengal, India	22.06	88.11	171	Q12460009	হলদিয়া|हल्दिया|ஹல்டியா
+East Helsinki	Uusimaa, Finland	60.21	25.083	171	Q3784748	Itä-Helsinki
+Raiganj	West Bengal, India	25.613	88.124	170	Q2304045	رائے گنج
+Ituzaingo	Corrientes, Argentina	-27.585	-56.687	168	Q1470601
+Itapetininga	São Paulo, Brazil	-23.592	-48.053	164	Q942071
+Rajnandgaon	Chhattisgarh, India	21.097	81.029	163	Q1949009	راج نان گاؤں
+Aydin	Turkey	37.845	27.84	163	Q170457	Aïdin|Aïdínion
+Itapecerica da Serra	São Paulo, Brazil	-23.717	-46.849	163	Q926662
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	Qondūz
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Qoqek
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565	17e Arrondissement|17ème Arr
+Orai	Uttar Pradesh, India	25.99	79.453	158	Q640646	उरई|ਉਰਈ
+Raigarh	Chhattisgarh, India	21.898	83.397	150	Q1922254	رائے گڑھ
+Aix-en-Provence	Provence-Alpes-Côte d'Azur, France	43.528	5.45	147	Q47465	Aix|Ais de Provença
+Kaithal	Haryana, India	29.802	76.4	145	Q1949385	کیتھل
+Ayacucho	Peru	-13.164	-74.223	140	Q504215	Ayaquchu
+Haldwani	Uttarakhand, India	29.223	79.529	139	Q1707839	हल्द्वानी|ಹಲ್ದ್ವಾನಿ|હલ્દવાની|ਹਲਦਵਾਨੀ|హల్ద్వానీ|હલ્દ્વાની|ஹல்த்வானி|ହଲଦ୍ୱାନି
+Itapipoca	Ceará, Brazil	-3.494	-39.579	139	Q1797985
+Itaituba	Pará, Brazil	-4.276	-55.984	135	Q655734
+Shahreza	Isfahan, Iran	32.009	51.864	135	Q765571	Qowmsheh|Qomīsheh|Qomsheh
+Sandacho	Hyogo, Japan	34.884	135.227	133	Q847607	三田町
+Rajapalayam	Tamil Nadu, India	9.453	77.553	130	Q2237707	راجاپالایم
+Idlib	Syria	35.931	36.634	129	Q504657	Idleb
+Puerto Ayacucho	Amazonas, Venezuela	5.66	-67.583	126	Q372920
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	民主
+Itatiba	São Paulo, Brazil	-23.006	-46.839	123	Q773065
+Aizu-Wakamatsu	Fukushima, Japan	37.491	139.945	118	Q237699	Aizuwakamatsu
+Itabira	Minas Gerais, Brazil	-19.619	-43.227	118	Q1638413
+Aïn Beïda	Oum el Bouaghi, Algeria	35.796	7.393	116	Q2088349	Aïne Beïda
+Ichinoseki	Iwate, Japan	38.917	141.133	114	Q390817	Itinoseki|Itschinoseki
+Ranyah	Sulaymaniyah, Iraq	36.255	44.882	114	Q1656131	رانية
+Itacoatiara	Amazonas, Brazil	-3.143	-58.444	114	Q1750426
+Itumbiara	Goiás, Brazil	-18.419	-49.215	113	Q193350
+Itanhaém	São Paulo, Brazil	-24.183	-46.789	112	Q983491	Itanhaen
+Nandurbar	Maharashtra, India	21.367	74.241	111	Q2087583	ᱱᱟᱱᱫᱩᱨᱵᱟᱨ
+Itaperuna	Rio de Janeiro, Brazil	-21.205	-41.888	107	Q1675245
+Ituiutaba	Minas Gerais, Brazil	-18.974	-49.462	107	Q1756328	Ituyutaba
+Ranebennur	Karnataka, India	14.622	75.63	106	Q2737504	رانیبینوورو
+Iğdır	Turkey	39.924	44.045	102	Q483331	Îdir
+Itaim Bibi	São Paulo, Brazil	-23.586	-46.682	101	Q6092447
+Itarsi	Madhya Pradesh, India	22.615	77.762	101	Q928162
+Airoli	Maharashtra, India	19.151	72.996	100	Q4698841
+Raja Jang	Punjab, Pakistan	31.221	74.255	100	Q7285457	راجہ جنگ
+Acharnes	Attica, Greece	38.083	23.733	99	Q4670000	Αχαρναί|Αχαρνές
+Aïn Oussera	Djelfa, Algeria	35.451	2.906	98	Q651497
+Closepet	Karnataka, India	12.722	77.281	95	Q13371953	راماناجارا
+Qonce	Eastern Cape, South Africa	-32.881	27.394	93	Q1016100
+Rajpura	Punjab, India	30.479	76.593	92	Q2546585	راجپورا
+Rayachoti	Andhra Pradesh, India	14.057	78.751	91	Q2349951	رائے چوٹی
+Airdrie	Alberta, Canada	51.3	-114.035	90	Q408537
+Ramgarh Cantonment	Jharkhand, India	23.63	85.522	89	Q1026876	رام گڑھ چھاؤنی
+Qorveh	Kurdistan Province, Iran	35.166	47.806	88	Q765594
+Idiofa	Kwilu, Democratic Republic of the Congo	-4.966	19.592	88	Q2594467	Idiofo
+Glyfada	Attica, Greece	37.863	23.758	87	Q922959	Aixone
+Qus	Qena, Egypt	25.915	32.763	84	Q1816589	Qous
+Karakol	Issyk-Kul, Kyrgyzstan	42.49	78.392	84	Q194452	Qoraqoʻl
+Kairana	Uttar Pradesh, India	29.395	77.205	80	Q2450872	کیرانہ
+Edfu	Aswan, Egypt	24.979	32.877	80	Q239107	Idfu Baḥari|Idfū Baḩri|Idfū
+Rahat	Southern, Israel	31.395	34.757	78	Q167617	رهط|راهط
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552	Áyios Yeóryios|Ayios Yeoryios Keratsiniou
+Keshod	Gujarat, India	21.303	70.249	76	Q599414	کیشود
+Aylesbury	England, United Kingdom	51.817	-0.815	75	Q213474
+Itsa	Faiyum, Egypt	29.238	30.789	74	Q6044316
+Ramhormoz	Khuzestan, Iran	31.28	49.604	74	Q888697	رامهرمز
+Radès	Ben Arous Governorate, Tunisia	36.769	10.275	72	Q27062	رادس
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Qorghas|卡拉苏
+Agios Dimitrios	Attica, Greece	37.933	23.733	71	Q204361	Áyios Dhimítrios
+Rayagada	Odisha, India	19.171	83.414	71	Q2352184	رایگڑا
+Ranaghat	West Bengal, India	23.176	88.567	71	Q2036954	رانا گھاٹ
+Ain Temouchent	Algeria	35.297	-1.14	71	Q770504	Ain Temushent|Aïne Temouchent|Ain Temonchent|Aïn Témoucheni
+Aigáleo	Attica, Greece	37.983	23.683	70	Q985455
+Ito	Shizuoka, Japan	34.967	139.083	69	Q721163
+Idah	Kogi State, Nigeria	7.113	6.739	69	Q3048500
+Rajsamand	Rajasthan, India	25.071	73.88	68	Q2440875	راجساماند
+Aïn M’Lila	Oum el Bouaghi, Algeria	36.037	6.572	65	Q722562	Aïne Mlila
+Ramanathapuram	Tamil Nadu, India	9.372	78.831	65	Q775255	راماناتھاپورام
+Itauguá	Central Department, Paraguay	-25.393	-57.354	65	Q1093634
+Tongaat	KwaZulu-Natal, South Africa	-29.574	31.116	65	Q993189	ITongaat
+Halol	Gujarat, India	22.503	73.472	64	Q1707605	ಹಲೋಲ್|ஹலால்|హలోల్
+Ras Tanura	Eastern Province, Saudi Arabia	26.707	50.067	62	Q27222	رأس تنورة
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662
+Keonjhargarh	Odisha, India	21.632	85.597	61	Q2142272	کیندوجھر
+Itogon	Cordillera, Philippines	16.364	120.677	60	Q30335
+Agía Paraskeví	Attica, Greece	38.017	23.833	60	Q393594	Ayía Paraskeví
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128
+Rajgarh	Churu, Rajasthan, India	28.642	75.386	59	Q3813160	راجگڑھ
+Idaho Falls	Idaho, United States	43.467	-112.034	59	Q496360
+Aïn Touta	Batna, Algeria	35.377	5.9	56	Q2876412
+Snizhne	Donetsk, Ukraine	48.023	38.762	56	Q1749424	Сніжне|Снежное
+Raxaul	Bihar, India	26.98	84.851	56	Q2087576	راکسال
+Ain Defla	Algeria	36.264	1.968	55	Q168846
+Idappadi	Tamil Nadu, India	11.586	77.839	55	Q9904
+Ain El Aouda	Rabat-Salé-Kénitra, Morocco	33.803	-6.795	54	Q1170305	’Aïn al ’Awda|Aïn el Apuda
+Ajaccio	Corsica, France	41.919	8.738	54	Q40104	Aiacciu
+Rajampet	Andhra Pradesh, India	14.195	79.159	54	Q11102384	راجمپیٹ
+Dumraon	Bihar, India	25.553	84.151	54	Q1524667	डुमराँव
+Rampur Hat	West Bengal, India	24.177	87.783	53	Q2120473	رامپورہات
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	ડુંગરગઢ
+Ayodhya	Uttar Pradesh, India	26.799	82.205	53	Q186040
+Katerini	Central Macedonia, Greece	40.27	22.506	53	Q210470	Aikateríni
+Bordj el Bahri	Algiers, Algeria	36.791	3.25	53	Q2215503	رأس ماتيفو
+Qoryooley	Lower Shabeelle, Somalia	1.788	44.53	52	Q2054709	Qoreyole|Qoryolay
+Ramnagar	Uttarakhand, India	29.392	79.128	51	Q2669058	رام نگر، اتراکھنڈ
+Aïn Oulmene	Sétif, Algeria	35.923	5.296	51	Q2876362
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Ayouthia|Ayutia|Ayutya|Ayuthia|Ayutthia|Ayutthaya|Ayudhya|Ayuthaya|Ayuthya
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	Ay Ay|Ayay
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	راسیپورام
+Snezhinsk	Chelyabinsk, Russia	56.078	60.748	50	Q196357	Снежинск
+'Izbat 'Ali as Sayyid	Beheira, Egypt	31.157	30.148	50		عزبة علي السيد
+Abiko	Chiba, Japan	35.867	140.017	50	Q49343930	我孫子市|我孫子
+Aihara	Kanagawa, Japan	35.6	139.317	50
+Aira	Kagoshima, Japan	31.774	130.592	50
+Aisai	Aichi, Japan	35.163	136.732	50
+Ayapel	Córdoba, Colombia	8.314	-75.14	50	Q23696766
+Ayase	Kanagawa, Japan	35.435	139.426	50	Q792819
+Aylmer	Quebec, Canada	45.4	-75.806	50
+Ayvalık	Balıkesir, Turkey	39.319	26.693	50	Q49277220	Aivali
+Aïn Harrouda	Casablanca-Settat, Morocco	33.637	-7.45	50		Aïn el Harrouda
+Danao	Province of Cebu, Central Visayas, Philippines	10.521	124.027	50		Idanao
+Dongying	Shandong, China	37.463	118.492	50	Q14748782	東營
+Idaiyarpalaiyam	Tamil Nadu, India	11.039	76.924	50
+Idanre	Ondo State, Nigeria	7.113	5.116	50	Q33447582
+Itabaiana	Sergipe, Brazil	-10.685	-37.425	50	Q22042628
+Itaberaba	Bahia, Brazil	-12.527	-40.307	50	Q22042633
+Itabirito	Minas Gerais, Brazil	-20.253	-43.801	50	Q22042641
+Itaboraí	Rio de Janeiro, Brazil	-22.744	-42.859	50	Q32129776	Itaborahy
+Itaguaí	Rio de Janeiro, Brazil	-22.852	-43.775	50	Q32129830	Itaquahy
+Itajubá	Minas Gerais, Brazil	-22.426	-45.453	50	Q22042718
+Itamaraju	Bahia, Brazil	-17.039	-39.531	50	Q22042721
+Itami	Hyogo, Japan	34.784	135.401	50	Q335444	Itan
+Itapajé	Ceará, Brazil	-3.687	-39.586	50	Q22021101	Itapagé
+Itapecuru Mirim	Maranhão, Brazil	-3.393	-44.359	50	Q22021105	Itapicurú-Mirim
+Itapema	Santa Catarina, Brazil	-27.09	-48.611	50	Q22042760
+Itapetinga	Bahia, Brazil	-15.249	-40.248	50	Q22042766
+Itapeva	São Paulo, Brazil	-23.982	-48.876	50	Q22042769
+Itapira	São Paulo, Brazil	-22.436	-46.822	50	Q22066881
+Itapoã	Federal, Brazil	-15.749	-47.769	50
+Itaquaquecetuba	São Paulo, Brazil	-23.486	-46.348	50		Itaquaquicetuba
+Itay al Barud	Beheira, Egypt	30.887	30.667	50		Ityāy al Bārūd|Îtâi el-Bârûd|Ityâi el-Bârûd
+Itaúna	Minas Gerais, Brazil	-20.075	-44.576	50	Q22042822
+Itoshima	Fukuoka, Japan	33.542	130.184	50
+Itupiranga	Pará, Brazil	-5.135	-49.327	50	Q22021158
+Kabbasin	Aleppo, Syria	36.433	37.569	50		Qoubbâssîne
+Katori-shi	Chiba, Japan	35.898	140.499	50	Q49356304	香取|香取市
+Ras al-Khaimah	United Arab Emirates	25.79	55.943	50	Q2126436	راس الخیمہ|رأس الخیمه
+Rawalakot	Azad Kashmir, Pakistan	33.858	73.76	50	Q49278111	راولا کوٹ
+Rio do Sul	Santa Catarina, Brazil	-27.214	-49.643	50	Q22034342	Itajahy do Sul
+Tamba	Hyogo, Japan	35.175	135.031	50		丹波市
+Tanba	Hyogo, Japan	35.16	135.039	50		丹波
+‘Ayn al ‘Arab	Aleppo, Syria	36.891	38.353	50	Q126415	Aïn el Aarab
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	ฉะเชิงเทรา
+Yamaga	Kumamoto, Japan	33.017	130.689	49	Q861214	山鹿|山鹿市
+Aïn Fakroun	Oum el Bouaghi, Algeria	35.971	6.874	49	Q2876323	Aïne Fakroun
+Itahari	Koshi, Nepal	26.664	87.274	48	Q1675026	Ithari
+Ramat HaSharon	Tel Aviv, Israel	32.146	34.839	48	Q845866	رامات هاشارون
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	Āybak
+Donggang	Taiwan	22.465	120.449	48		東港
+Dungarpur	Rajasthan, India	23.843	73.715	48	Q741991	ડુંગરપુર|डुंगरपूर
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472	डुम्का|ଡୁମକା
+Aïn Sefra	Naama, Algeria	32.75	-0.583	47	Q2745712	Aïne Sefra
+Kendrapara	Odisha, India	20.502	86.422	47	Q2082443	کیندارپاڑا
+Ayr	Scotland, United Kingdom	55.463	-4.634	46	Q654216
+Nawanshahr	Punjab, India	31.125	76.116	46	Q2301731	ᱱᱟᱶᱟᱥᱚᱦᱚᱨ
+Ranavav	Gujarat, India	21.687	69.745	46	Q2570700	راناواو
+Al 'Ayyat	Giza, Egypt	29.62	31.258	46	Q12242255	Ayat
+El Aïoun	Oriental, Morocco	34.583	-2.506	46	Q3049730	Aioun Sidi Mellouk
+Rampura Phul	Bathinda, Punjab, India	30.256	75.241	46	Q2545513	رامپورا پھول
+Ain Sukhna	Suez, Egypt	29.6	32.317	46		Ain El Sukhna
+Al ‘Ayn as Sukhnah	Suez, Egypt	29.589	32.336	46	Q405881	Ain Sokhna|Ain Soukna|‘Ayn Sukhnah
+Râs el Oued	Bordj Bou Arréridj, Algeria	35.944	5.031	45	Q655669	رأس الوادي|رأس الواد
+Rameswaram	Tamil Nadu, India	9.289	79.313	45	Q1435144	رامیشورم
+Humnabad	Karnataka, India	17.771	77.125	44	Q1708205	ഹംനാബാദ്
+Itararé	São Paulo, Brazil	-24.113	-49.332	44	Q22064697
+Sugito	Saitama, Japan	36.031	139.726	44	Q1345351	杉戸
+Ramnagar	Varanasi, Uttar Pradesh, India	25.269	83.03	44	Q1749044	رام نگر، وارانسی
+Raisen	Madhya Pradesh, India	23.33	77.781	44	Q2350113	رائے سین
+Iwanuma	Miyagi, Japan	38.105	140.859	44	Q49354603	岩沼
+Ramallah	West Bank, Palestinian Territory	31.9	35.204	44	Q158119	رام الله
+Shefar‘am	Northern, Israel	32.806	35.169	44		שפרעם
+Ramachandrapuram	Andhra Pradesh, India	16.836	82.029	44	Q542856	رام چندرن پورم
+Itaberaí	Goiás, Brazil	-16.02	-49.81	44	Q22042636	Itaborahy|Itaberahy
+Heerenveen	Friesland, The Netherlands	52.959	5.919	43	Q1061677	It Hearrenfean
+Ait Ourir	Marrakesh-Safi, Morocco	31.565	-7.662	43	Q260908	Ait Urir
+Idar	Gujarat, India	23.841	73.001	42	Q1755548
+Kyathampalle	Telangana, India	19.668	78.529	42	Q2233371	کیاتھمپالے
+Itarema	Ceará, Brazil	-2.92	-39.915	42
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Qonayev
+Canning	West Bengal, India	22.314	88.665	42	Q4886236	کیننگ، جنوبی 24 پرگنہ
+Iten	Elegeyo-Marakwet, Kenya	0.67	35.508	42
+Kekri	Rajasthan, India	25.971	75.15	42	Q2138432	کیکری
+Rajgir	Bihar, India	25.028	85.421	42	Q863683	راجگیر
+Ramganj Mandi	Rajasthan, India	24.646	75.943	41	Q2718708	رامجانج مندی
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	Qoussaïr|Qosair
+Itoigawa	Niigata, Japan	37.033	137.85	41	Q857208	Itoikawa
+Itabaianinha	Sergipe, Brazil	-11.274	-37.79	41	Q22042630	Itabayanninha
+Ravar	Kerman, Iran	31.266	56.805	40	Q2628801	راور
+Imzouren	Tanger-Tetouan-Al Hoceima, Morocco	35.146	-3.851	40		Aïn Zorèn
+Minawa	Kanagawa, Japan	35.523	139.319	40		Aikawa
+Kish	Hormozgan, Iran	26.558	54.019	40	Q10321288	کیش
+Tamba-Sasayama	Hyogo, Japan	35.073	135.218	40		丹波篠山市
+Radhanpur	Gujarat, India	23.832	71.605	40	Q2068178	رادہانپور
+Itápolis	São Paulo, Brazil	-21.596	-48.813	39	Q22064701
+Asaita	Afar, Ethiopia	11.568	41.439	39	Q720557	Aisaita|Āysa’īta
+Iwase	Ibaraki, Japan	36.35	140.1	39	Q11475420	岩瀬町
+Rahuri	Maharashtra, India	19.391	74.65	39	Q2544979	راہوری
+Rajula	Gujarat, India	21.039	71.443	38	Q2734999	راجولا
+Kilakarai	Tamil Nadu, India	9.232	78.785	38	Q2135478	کیلاکرئی
+Itaitinga	Ceará, Brazil	-3.969	-38.528	38	Q22021089
+Iturama	Minas Gerais, Brazil	-19.728	-50.196	38	Q22042857
+’Aïn Azel	Sétif, Algeria	35.818	5.511	38
+‘Izbat al Burj	Dakahlia, Egypt	31.508	31.841	38	Q1010823	عزبة البرج
+Pedro II	Piauí, Brazil	-4.425	-41.459	38	Q22015325	Itamaraty
+Kampung Ayer Keroh	Melaka, Malaysia	2.265	102.28	38	Q2802663	Ayer Keroh|Air Keruh
+Ituverava	São Paulo, Brazil	-20.339	-47.781	38	Q22042858
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	ડુંગરગઢ
+Aïn el Bya	Oran, Algeria	35.804	-0.302	37	Q23826440	’Aïn el Bia
+Ratia	Haryana, India	29.69	75.577	37	Q2557870	راتیا
+Qorof	Somali, Ethiopia	6.582	46.433	37		Qorrof
+Elixku	Xinjiang, China	38.709	77.371	37		Ai-li-hsi-hu
+Itambé	Pernambuco, Brazil	-7.41	-35.113	37
+Hang Hau	Sai Kung, Hong Kong	22.318	114.27	37	Q5647810	坑口
+Airdrie	Scotland, United Kingdom	55.866	-3.98	36	Q408536
+Itu	Akwa Ibom State, Nigeria	5.201	7.984	36	Q49277619
+’Aïn el Turk	Oran, Algeria	35.744	-0.769	36	Q740498	Aïn-et-Turk|Aïne et Turk
+’Aïn Deheb	Tiaret, Algeria	34.842	1.547	36	Q1649496
+Quneitra	Syria	33.126	35.825	36	Q576368	Qouneitra
+Rifu	Miyagi, Japan	38.331	140.977	36	Q1202986	利府|利府町
+Ramsar	Mazandaran, Iran	36.918	50.648	36	Q951051	رامسر
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922	Äyteke Bī
+Itaqui	Rio Grande do Sul, Brazil	-29.125	-56.553	36	Q22042803	Itaquy
+Uravakonda	Andhra Pradesh, India	14.943	77.255	36	Q736330	உரவகொண்டா|ఉరవకొండ
+Rajpipla	Gujarat, India	21.867	73.5	35	Q1816866	راجپیپلا
+Yakami	Tokushima, Japan	34.139	134.502	35		Aizumi
+Rawatsar	Rajasthan, India	29.267	74.403	35	Q667224	راواتسار
+A Yun Pa	Gia Lai, Vietnam	13.4	108.435	35		Ayun Pa
+Itapemirim	Espírito Santo, Brazil	-21.011	-40.834	35	Q22042761
+Aymanam	Kerala, India	9.607	76.501	34	Q4831479	Aimanam
+’Aïn Merane	Chlef, Algeria	36.163	0.97	34	Q374598	Aïne Merane
+Itaporanga d'Ajuda	Sergipe, Brazil	-10.998	-37.311	34
+Ranipur	Sindh, Pakistan	27.287	68.506	34	Q7293069	راڻيپور، سنڌ|رانی پور، سندھ
+Atami	Shizuoka, Japan	35.088	139.053	34	Q653364	熱海市|熱海
+Aykel	Amhara, Ethiopia	12.55	37.067	34	Q4831256	Ayikel
+Itaíba	Pernambuco, Brazil	-8.947	-37.423	34	Q22021081
+Itiúba	Bahia, Brazil	-10.692	-39.854	34
+Azzaba	Skikda, Algeria	36.739	7.105	34	Q23823384	عزابة
+Aïn Taya	Algiers, Algeria	36.793	3.287	34	Q2876387	Aïne Taya
+Ayagoz	Abai Region, Kazakhstan	47.964	80.434	33	Q2391391	Ayaköz|Ayaguz
+Idangansalai	Tamil Nadu, India	11.627	77.989	33
+Aya Nagar	Delhi, India	28.472	77.133	33
+Itzehoe	Schleswig-Holstein, Germany	53.921	9.515	33
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Qorasuw
+Itamarandiba	Minas Gerais, Brazil	-17.857	-42.859	33	Q22042722	Itamarandyba
+’Aïn el Melh	M'Sila, Algeria	34.841	4.164	33	Q1649756	Aïne Melah|Ain Mellah|Aïn Melah|Aïn Melh
+Oyim	Andijan Region, Uzbekistan	40.82	72.742	33		Aim
+Itatiaia	Rio de Janeiro, Brazil	-22.496	-44.563	33	Q22042814
+Aïn Bessem	Bouira, Algeria	36.293	3.673	33	Q2876271
+Itapicuru	Bahia, Brazil	-11.317	-38.233	32	Q22042776
+Aïn Smara	Constantine, Algeria	36.267	6.501	32	Q2876376	Aïne Smara
+Qutur	Gharbia, Egypt	30.972	30.956	32	Q23938961	Qotur
+Halvad	Gujarat, India	23.015	71.18	32	Q1707007	हलवद|ಹಲ್ವಾದ್|హల్వాడ్
+Itampolo	Atsimo-Andrefana, Madagascar	-24.683	43.95	32	Q1979254
+’Aïn el Bell	Djelfa, Algeria	34.344	3.225	32	Q599887	Aïn el Ibel
+Ayabe	Kyoto, Japan	35.3	135.25	32	Q694370
+Raiwind	Punjab, Pakistan	31.249	74.215	32	Q4688896	رائے ونڈ
+Rahatgarh	Madhya Pradesh, India	23.79	78.395	32	Q632752	راحت گڑھ
+Airmadidi	North Sulawesi, Indonesia	1.428	124.978	31		Ayermadidi|Airmodidi
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	Aīwān
+’Aïn Benian	Algiers, Algeria	36.803	2.922	31	Q2876264	Ain Berrian
+Iteya	Oromiya, Ethiopia	8.133	39.233	31	Q3155920	Ītaya|Itiya
+Tianfu	Chongqing, China	29.874	106.498	31	Q10939566	天府|天府镇
+Aïn Taoujdat	Fes-Meknes, Morocco	33.936	-5.213	31	Q2828136	Aïn Taoudjad|Aïn Taoujat|Aïn Taoudjat|Aït Taoujdate
+Ithaca	New York, United States	42.441	-76.497	31	Q217346
+Aiken	South Carolina, United States	33.56	-81.72	31	Q404887
+Aïn Kercha	Oum el Bouaghi, Algeria	35.925	6.695	31	Q593739	Aïne Kercha|Aïn Kercka
+Uran	Maharashtra, India	18.878	72.939	30	Q1113891	উরান|उरण|ઉરાન|உரண்
+Rais Hamidou	Algiers, Algeria	36.817	3.013	30		رايس حميدو
+Rajgarh	Madhya Pradesh, India	24.008	76.733	30	Q2468221	راجگڑھ، مدھیہ پردیش
+Itapissuma	Pernambuco, Brazil	-7.776	-34.892	30	Q22021124	Itapiçuma
+Rajura	Maharashtra, India	19.779	79.365	30	Q2570708	راجورا
+Raisinghnagar	Rajasthan, India	29.536	73.449	30	Q2551329	رایسینگھنگر
+Reddipalaiyam	Tamil Nadu, India	13.108	80.121	30		Ayappakkam
+Rajaori	Jammu and Kashmir, India	33.375	74.309	29	Q1949395	راجوری
+’Aïn Abid	Constantine, Algeria	36.232	6.943	29	Q2876252	Aïne Abid
+Idar-Oberstein	Rheinland-Pfalz, Germany	49.714	7.308	29	Q32061466
+Selçuk	İzmir Province, Turkey	37.951	27.368	29	Q876176	Ayasoluk
+Itaperuçu	Paraná, Brazil	-25.22	-49.348	29	Q22042763
+Ituberá	Bahia, Brazil	-13.735	-39.148	29	Q22060589
+Ain el Hadjel	M'Sila, Algeria	35.67	3.882	29	Q1649776	Aïne el Hadjel
+Itacaré	Bahia, Brazil	-14.279	-38.996	29	Q22042650
+Aioi	Hyogo, Japan	34.804	134.468	28	Q406318
+Aiud	Alba County, Romania	46.31	23.721	28	Q16897929
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	Aïoun el Atrouss|Aioun|‘Ayūn al ‘Atrūs
+Itabela	Bahia, Brazil	-16.575	-39.553	28
+Hangal	Karnataka, India	14.765	75.125	28	Q1707624	હંગલ|हंगल
+’Aïn el Hammam	Tizi Ouzou, Algeria	36.565	4.306	28	Q276935	Aïn-el-Hamam|Aïne el Hammam|Aïn El Hamman
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	হূবিনা হড়গলি|હૂવિના હડાગલી|ಹೂವಿನ ಹಡಗಲಿ|హూవిన హడగాలి
+Raipur	Uttarakhand, India	30.311	78.09	28	Q3929684	رائے پور، اتراکھنڈ
+Aix-les-Bains	Auvergne-Rhône-Alpes, France	45.692	5.909	28	Q181955
+Itako	Ibaraki, Japan	35.933	140.55	28	Q840598	Idako
+Aïn Attig	Rabat-Salé-Kénitra, Morocco	33.888	-6.968	27
+Siburan	Sarawak, Malaysia	1.367	110.4	27	Q7507309	17th Mile Bazaar
+Ayakudi	Tamil Nadu, India	10.45	77.552	27	Q589926	Ayakkudi
+Rajgarh	Alwar, Rajasthan, India	27.237	76.622	27	Q3813222	راجگڑھ، الوار
+Arida	Wakayama, Japan	34.081	135.119	27	Q657843	有田
+Kemri	Uttar Pradesh, India	28.807	79.205	27	Q303932	کیمری
+Kara Suu	Osh Region, Kyrgyzstan	40.705	72.867	27	Q1023290	Qora-Suu
+Agía Varvára	Attica, Greece	37.989	23.66	27	Q1996519	Ayía Varvára
+Ayancheri	Kerala, India	11.626	75.674	26
+Ayorou	Tillabéri Region, Niger	14.731	0.917	26	Q793407
+Rampur Maniharan	Uttar Pradesh, India	29.806	77.453	26	Q2543456	رامپور منی ہرن
+Itapuranga	Goiás, Brazil	-15.562	-49.949	26	Q22042799
+Chellalat el Adhaouara	Medea, Algeria	35.94	3.416	26	Q2962199	Aïn Chellala|Aïn Chellala des Adaouras
+Conde	Bahia, Brazil	-11.814	-37.611	26	Q22046331	Itapicuru de Baixo
+Qo‘rg‘ontepa	Andijan Region, Uzbekistan	40.732	72.762	26	Q609368
+Formosa do Rio Preto	Bahia, Brazil	-11.048	-45.193	26	Q22045279	Itajuí
+Idstein	Hesse, Germany	50.218	8.267	26
+Yoshida-kasugacho	Niigata, Japan	37.683	138.883	26	Q49371474	吉田春日町
+Ayutuxtepeque	San Salvador Department, El Salvador	13.735	-89.202	25	Q793367	Ayutuxtepegue
+Idaga Hamus	Tigray, Ethiopia	14.187	39.564	25	Q3147774	Idagaamus
+Ituporanga	Santa Catarina, Brazil	-27.414	-49.602	25
+Aïn Arnat	Sétif, Algeria	36.187	5.313	25	Q2876253	Aïne Arnat
+Aimorés	Minas Gerais, Brazil	-19.496	-41.064	25	Q22050086	Aymorés
+Itogawa	Wakayama, Japan	34.026	135.253	25
+Itaí	São Paulo, Brazil	-23.418	-49.091	25	Q22064711	Itahy
+Rajgurunagar	Maharashtra, India	18.867	73.9	25	Q2719101	راج گرونگر (کھیڑ)
+Ramshir	Khuzestan, Iran	30.893	49.408	25	Q862341	رامشیر
+San Andrés Itzapa	Chimaltenango, Guatemala	14.622	-90.843	25	Q25175673	Itzapa
+Itsukaichi	Tokyo, Japan	35.725	139.218	25	Q852005
+Itaporanga	Paraíba, Brazil	-7.304	-38.15	25	Q22021126
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751	Qosseir|Qosier
+Keshoraipatan	Rajasthan, India	25.293	75.939	25	Q2120381	کیشورایپاتان
+Itabaiana	Paraíba, Brazil	-7.329	-35.333	24	Q22021070	Itabayanna
+Ayanavelikulangara Vadakku	Kerala, India	9.043	76.523	24		Ayanivelikulangara
+Kaithoon	Rajasthan, India	25.124	75.972	24	Q2442050	کیتھون
+Haliyal	Karnataka, India	15.329	74.756	24	Q1708060	हलियाल|હલિયાલ|హలియాల్
+Itaporã	Mato Grosso do Sul, Brazil	-22.079	-54.789	24
+Itigi	Singida, Tanzania	-5.7	34.483	24	Q13123112
+Yufengshan	Chongqing, China	29.72	106.723	24	Q13676736	玉峰山|玉峰山镇
+Itsoseng	North West, South Africa	-26.082	25.881	24	Q6094912
+Kaikalapettai	Tamil Nadu, India	13.022	80.121	24		Ayyappanthangal
+Ituango	Antioquia, Colombia	7.171	-75.764	24	Q23689219
+Itaocara	Rio de Janeiro, Brazil	-21.669	-42.076	24	Q22042746	Itacoára
+Ying’awati	Xinjiang, China	37.299	79.83	24		英阿瓦提
+Shoham	Central, Israel	31.999	34.946	24	Q304448	שהם
+San José Iturbide	Guanajuato, Mexico	21	-100.386	23	Q2651304	Iturbide
+Itapaci	Goiás, Brazil	-14.951	-49.549	23	Q22042747
+Ramtek	Maharashtra, India	21.396	79.327	23	Q2545077	رامٹیک
+Iroopara	Kerala, India	8.607	76.915	23		Ayiroopara
+Akre	Nineveh, Iraq	36.76	43.894	23	Q421302	عقرة
+İdil	Şırnak, Turkey	37.335	41.889	23	Q4595546
+Ṟuwandiz	Erbil, Iraq	36.611	44.522	23	Q579438	راوندوز
+Zhuxi	Chongqing, China	31.124	108.291	23	Q13702986	竹溪|竹溪镇
+Itambé	Bahia, Brazil	-15.245	-40.624	23	Q22042728
+Takinomiya	Kagawa, Japan	34.246	133.923	23		Ayagawa
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Ayii Saranda
+Rajmahal	Jharkhand, India	25.053	87.83	23	Q2355927	راج محل
+Itinga do Maranhão	Maranhão, Brazil	-4.45	-47.526	23
+Karakul’	Bukhara, Uzbekistan	39.533	63.833	22	Q609840	Qorakŭl
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	راس کنیاکماری
+Itezhi-Tezhi	Southern Province, Zambia	-15.737	26.042	22	Q1675276	Itezhitezhi
+Rahata	Maharashtra, India	19.717	74.481	22	Q7283322	راہاتا
+Ayaviri	Puno, Peru	-14.886	-70.589	22	Q3344141
+Itaiópolis	Santa Catarina, Brazil	-26.336	-49.906	22		Itayopolis
+'Ayn al Kurum	Hama, Syria	35.353	36.264	22		Aïn el Kroûm
+Ayana	Oromiya, Ethiopia	9.883	36.617	22
+Dum Duma	Assam, India	27.569	95.557	22	Q1387064	ডুমডুমা
+Sahline	Monastir Governorate, Tunisia	35.752	10.711	22	Q49364945	Ain Sahalin
+Moularès	Gafsa, Tunisia	34.489	8.269	21	Q642846	Aïn Moularès
+Eysines	New Aquitaine, France	44.884	-0.651	21	Q467370	Aisinas
+Itapoá	Santa Catarina, Brazil	-26.117	-48.616	21
+Teofilândia	Bahia, Brazil	-11.483	-38.997	21		Itapiru
+Itapecerica	Minas Gerais, Brazil	-20.473	-45.126	21	Q22042756
+Aichach	Bavaria, Germany	48.458	11.134	21	Q31872780	Aicha
+Itambacuri	Minas Gerais, Brazil	-18.031	-41.685	21	Q22042726	Itambacury
+Aytos	Burgas, Bulgaria	42.703	27.255	21	Q275178	Aitos
+Rajpur	Madhya Pradesh, India	21.94	75.136	21	Q9298598	راجپور
+Echigawa	Shiga, Japan	35.167	136.2	21		Aishō
+Ayamonte	Andalusia, Spain	37.213	-7.408	21	Q24013510
+Kaikalur	Andhra Pradesh, India	16.552	81.214	21	Q3430290	کیکالورو
+Itupeva	São Paulo, Brazil	-23.153	-47.058	21	Q22064693
+Itapiúna	Ceará, Brazil	-4.564	-38.922	21
+Itatira	Ceará, Brazil	-4.529	-39.622	20	Q10304249
+Aigio	West Greece, Greece	38.249	22.082	20	Q212686	Aíyion|Aighion
+Itajuípe	Bahia, Brazil	-14.678	-39.375	20	Q22042719
+Itororó	Bahia, Brazil	-15.117	-40.07	20	Q22042843	Itapuí
+Iisalmi	North Savo, Finland	63.559	27.191	20	Q120835050	Idensalmi
+Raya	Uttar Pradesh, India	27.556	77.79	20	Q1925374	رایا، اترپردیش
+Novo Airão	Amazonas, Brazil	-2.621	-60.944	20		Ayrão|Airão
+Ranikhet	Uttarakhand, India	29.641	79.432	20	Q1923840	رانیخیت
+Itarantim	Bahia, Brazil	-15.66	-40.066	20	Q22042808
+Lirang	Chongqing, China	30.685	107.631	20	Q13694248	老营场
+Itaparica	Bahia, Brazil	-12.888	-38.679	20	Q22042751
+Ayla Patakata	Barisal Division, Bangladesh	22.217	90.21	20	Q4831337
+Mishohirajo	Ehime, Japan	32.964	132.566	20		Ainan
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Idzhevan
+Aistala	West Bengal, India	23.18	88.58	19	Q585675
+Itaquiraí	Mato Grosso do Sul, Brazil	-23.474	-54.185	19
+Berrahal	Annaba, Algeria	36.835	7.453	19	Q1649131	Aïn Mokra|Aïne Mokra
+Shchigry	Kursk Oblast, Russia	51.876	36.905	19	Q146013	Щигры|Щигры балһсн
+Izalco	Sonsonate Department, El Salvador	13.745	-89.673	19	Q682226	Yzalco
+Itaobim	Minas Gerais, Brazil	-16.562	-41.503	19
+Itatinga	São Paulo, Brazil	-23.102	-48.616	19	Q22064696
+Aizu-misato Machi	Fukushima, Japan	37.409	139.813	19	Q1205357	Aizumisato-machi|Aizumisato
+Arita	Saga, Japan	33.183	129.9	19		有田町
+Ayacucho	Buenos Aires, Argentina	-37.153	-58.488	19~	Q1962422
+Eyl	Nugaal, Somalia	7.98	49.816	19	Q1019060	Ayl
+Itapororoca	Paraíba, Brazil	-6.83	-35.247	19
+Ranipur	Uttar Pradesh, India	25.25	79.062	19	Q2231200	رانی پور، اتر پردیش
+Altônia	Paraná, Brazil	-23.874	-53.902	19	Q22050222	Itônia
+Raybag	Karnataka, India	16.492	74.774	19	Q2340181	رایباج
+Idhna	West Bank, Palestinian Territory	31.559	34.974	19	Q2919205	Idnā|Idnah
+Haldaur	Uttar Pradesh, India	29.29	78.284	19	Q1707597	हल्दौर
+Itá	Central Department, Paraguay	-25.501	-57.367	18	Q1093448
+Ramjibanpur	West Bengal, India	22.828	87.609	18	Q2016742	رام جیبن پور
+Yono	Osaka, Japan	34.922	135.495	18		余野
+Nea Makri	Attica, Greece	38.087	23.976	18	Q2292363	Áyios Konstandínos
+Itaberá	São Paulo, Brazil	-23.862	-49.137	18	Q22064712
+Rio Claro	Rio de Janeiro, Brazil	-22.723	-44.136	18	Q22034331	Itaverá
+Ituaçu	Bahia, Brazil	-13.813	-41.297	18	Q22042848	Ituassú
+Handia	Uttar Pradesh, India	25.364	82.187	18	Q1707590	हंडिया|హండియా
+Itanhém	Bahia, Brazil	-17.166	-40.33	18	Q22042742
+Qo’shko’pir	Xorazm Region, Uzbekistan	41.533	60.347	18	Q650339
+Aïn Beni Mathar	Oriental, Morocco	34.01	-2.032	18
+Bad Aibling	Bavaria, Germany	47.864	12.011	18		Aibling
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Ayas
+Gobu	Abşeron, Azerbaijan	40.405	49.713	18	Q4120862	Qobu
+Al 'Ayzariyah	West Bank, Palestinian Territory	31.771	35.269	17	Q2181579	Aizaria
+Aileu	Timor Leste	-8.728	125.566	17	Q405087
+Idylwood	Virginia, United States	38.895	-77.212	17	Q1377040	Idlywood|Idlewood
+Itacarambi	Minas Gerais, Brazil	-15.102	-44.092	17	Q22042648	Itacaramby
+Kochkor-Ata	Jalal-Abad Region, Kyrgyzstan	41.037	72.483	17	Q2224040	Qo‘chqor-Ota
+Itaquitinga	Pernambuco, Brazil	-7.668	-35.102	17	Q22021137
+Rajgarh	Dhar, Madhya Pradesh, India	22.678	74.945	17	Q3813162	راجگڑھ، دھر
+Ayyalur	Tamil Nadu, India	10.482	78.156	17
+Itajobi	São Paulo, Brazil	-21.318	-49.054	17	Q22064710	Itajuby|Itajoby
+Ayer Itam	Penang, Malaysia	5.402	100.278	17	Q407381	Air Itam
+Puerto Aysén	Aysén, Chile	-45.403	-72.692	17	Q1909281	Aisén
+Altınova	Balıkesir, Turkey	39.217	26.79	17	Q6920871	Ayazment|Ayazmand|Ayazma|Ayazmant|Ayazına|Ayazmend
+Qormi	Malta	35.876	14.472	17	Q20924992
+Liangping	Chongqing, China	31.121	109.969	17	Q10871360	花栗树
+Itapiranga	Santa Catarina, Brazil	-27.169	-53.712	17
+Aimogasta	La Rioja, Argentina	-28.56	-66.807	17	Q1821525
+’Aïn el Berd	Sidi Bel Abbès, Algeria	35.364	-0.513	17	Q1648951
+Vienna	Virginia, United States	38.901	-77.265	17~	Q1002926	Ayr Hill
+Ayyampettai	Tamil Nadu, India	10.901	79.18	16	Q3631399
+GJai Loc	Da Nang City, Vietnam	15.882	108.121	16		Ái Nghĩa
+Ít Ong	Sơn La Province, Vietnam	21.517	104.027	16
+Itirapina	São Paulo, Brazil	-22.253	-47.823	16	Q22064695	Ityrapina
+Itaeté	Bahia, Brazil	-12.986	-40.972	16
+Ayang-ni	South Hwanghae, North Korea	38.247	125.795	16	Q27245803
+Dumra	Bihar, India	26.567	85.52	16	Q1387444	डुमरा
+Rahon	Punjab, India	31.053	76.119	16	Q2545885	راہوں
+'Uyun al Jiwa'	Al-Qassim Region, Saudi Arabia	26.498	43.631	16		’Ayūn
+Govlar	Tovuz, Azerbaijan	40.946	45.732	16	Q4140877	Qovlar
+Ait Yazza	Souss-Massa, Morocco	30.502	-8.799	16		Aït Lazza
+Itariri	São Paulo, Brazil	-24.289	-47.174	16		Itariry
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	رایراخول
+Ayutla de los Libres	Guerrero, Mexico	16.965	-99.098	15	Q957478	Ayutla
+Aykhal	Sakha, Russia	65.934	111.483	15	Q403537	Aikhal
+Itanhandu	Minas Gerais, Brazil	-22.296	-44.935	15	Q22042739
+Ayikudi	Tamil Nadu, India	9.003	77.345	15		Aygudi
+Bange	Fukushima, Japan	37.564	139.822	15		Aizubange
+Quepem	Goa, India	15.213	74.077	15	Q2561452	کیوپیم
+Rajasansi	Punjab, India	31.72	74.801	14	Q387676	راجہ سانسی
+Razole	Andhra Pradesh, India	16.476	81.839	14	Q3425896	رازول
+Kyelang	Himachal Pradesh, India	32.572	77.024	14	Q932399	کیلانگ
+Haldibari	West Bengal, India	26.339	88.782	14	Q919568	হলদিবাড়ি|हल्दीबाड़ी
+Rajim	Chhattisgarh, India	20.964	81.88	14	Q7286150	راجم
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452	کیراکٹ
+Rajapur	Uttar Pradesh, India	25.389	81.145	14	Q3630964	راجاپور، اترپردیش
+Rabupura	Uttar Pradesh, India	28.252	77.603	14	Q2551301	رابوپورا
+Ramkola	Uttar Pradesh, India	26.902	83.838	14	Q729633	رامکولا
+Handwara	Jammu and Kashmir, India	34.397	74.281	14	Q720828	हंदवाड़ा
+Ramnagar	Bara Banki, Uttar Pradesh, India	27.085	81.406	13	Q1748733	رام نگر، بارہ بنکی
+Ayyampalaiyam	Tamil Nadu, India	10.225	77.748	12
+Rajur	Maharashtra, India	20.111	78.893	12	Q2719488	راجور
+Ramanujganj	Chhattisgarh, India	23.806	83.7	12	Q2561381	رامانوگنج
+Ayodhyapattanam	Tamil Nadu, India	11.675	78.241	12		Ayothiapattinam
+Rampura	Uttar Pradesh, India	26.35	79.182	11	Q3929948	رامپور، جلاؤں
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	Idiaki|Idikki
+Kesabpur	West Bengal, India	22.968	88.263	11	Q2733584	کیساب پور، انڈیا
+Rajapur	Maharashtra, India	16.657	73.517	11	Q963674	راجاپور، مہاراشٹر
+Itamati	Odisha, India	20.138	85.152	10	Q6093938
+Hampi	Karnataka, India	15.335	76.46	10	Q48727106	ಹಂಪೆ|हंपी|ഹംപി|హంపి|హంపి (పట్టణం)
+Halwara	Punjab, India	30.725	75.643	9.8	Q5643784	हलवारा|ਹਲਵਾਰਾ
+Uri	Jammu and Kashmir, India	34.086	74.032	9.4~	Q2226434	উরি|उरी|உரி|ఉరి|ਉਰੀ
+Ayakod	Tamil Nadu, India	8.346	77.299	8.9		Ayacode
+Idigarai	Tamil Nadu, India	11.118	76.969	8.7
+Ramsin	Rajasthan, India	25.005	72.547	8.4	Q7290294	رام سین
+Ramnagar	Jammu and Kashmir, India	32.807	75.311	8.2	Q3929900	رام نگر، ادھم پور
+Iduvay	Tamil Nadu, India	11.079	77.285	8.0		Iduvai
+Airavadanallur	Tamil Nadu, India	9.906	78.155	7.4
+Ramban	Jammu and Kashmir, India	33.243	75.235	7.3	Q2731777	رامبان تھصیل
+Ayyanur Teppakkuttai	Tamil Nadu, India	11.596	77.984	7.0
+Itaunja	Uttar Pradesh, India	27.083	80.897	6.7	Q1756056
+Aish Maqam	Jammu and Kashmir, India	33.865	75.284	6.5		Aish Mugām|Aishmuquam
+Radha Kund	Uttar Pradesh, India	27.524	77.491	6.4	Q2037248	رادھا کنڈ
+Ramdass	Punjab, India	31.967	74.909	6.4	Q2719367	رام داس
+Rampur Bushahr	Himachal Pradesh, India	31.449	77.631	6.2	Q2566469	رام پور، ہماچل پردیش
+Dungarpur	Bhavnagar, Gujarat, India	21.288	71.756	6.1	Q15121079	ડુંગરપુર (તા. પાલીતાણા)

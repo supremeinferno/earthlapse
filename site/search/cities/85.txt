@@ -1,0 +1,669 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Karachi	Sindh, Pakistan	24.861	67.01	11624	Q8660	کراچی|کراچۍ
+Delhi	India	28.652	77.231	11035	Q1353	ഡെൽഹി
+Seoul	South Korea	37.566	126.978	10349	Q8684	서울특별시|서울|서울시
+New York City	New York, United States	40.714	-74.006	8804	Q60
+Los Angeles	California, United States	34.052	-118.244	3821	Q65
+Yokohama	Kanagawa, Japan	35.433	139.65	3777	Q38283
+Casablanca	Casablanca-Settat, Morocco	33.588	-7.611	3666	Q7903	Anfa|Anafi
+Ankara	Turkey	39.92	32.854	3517	Q3640	Ankura|Ankyra|Anguriyah|Anqara
+Anshan	Liaoning, China	41.124	122.99	3325	Q74957	An-shan-shih
+Gaziantep	Turkey	37.059	37.383	2222	Q93338	Antep
+Adana	Turkey	36.986	35.325	1817	Q38545	Antioch on Sarus
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848	An-ta|An-ta-shih
+San Antonio	Texas, United States	29.424	-98.494	1527	Q975
+Yekaterinburg	Sverdlovsk Oblast, Russia	56.857	60.615	1495	Q887	Свердловск
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	کرج
+Antananarivo	Analamanga, Madagascar	-18.914	47.536	1350	Q3915	Antananarivu
+Antalya	Turkey	36.908	30.696	1335	Q6487	Antaliyah|Antayla
+Anyang	Henan, China	36.096	114.383	1147	Q324293	An-yang-hsien
+Yulin	Guangxi, China	22.631	110.147	1057	Q571918	Yo-ling|Yoglinz
+Yongzhou	Hunan, China	26.424	111.613	1021	Q266014
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Сталинград
+Hanzhong	Shaanxi, China	33.075	107.022	1007	Q515573	汉中|汉中市
+Yueyang	Hunan, China	29.375	113.095	991	Q151958	Yochow|Yochau|Youchow
+Laiwu	Shandong, China	36.193	117.657	990	Q373234	莱芜市
+Eskişehir	Turkey	39.777	30.521	922	Q168866	Əskişəhər
+Seongnam-si	Gyeonggi-do, South Korea	37.439	127.138	915	Q42108	성남시|성남
+Antipolo City	Calabarzon, Philippines	14.626	121.123	914	Q1636	Antipolo
+Odesa	Ukraine	46.486	30.744	907	Q1874	Столица Юмора
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Сталино|Сталіне|Сталіно
+Ankang	Shaanxi, China	32.68	109.017	870	Q515846	An-k’ang-hsien
+Dandong	Liaoning, China	40.129	124.395	816	Q75110	Antung|An-tung-hsien|An-tung-shih
+Anqing	Anhui, China	30.514	117.047	804	Q360374	An-ch’ing-shih|An-ch’ing|Anking|An-ch’ing-ch’eng
+Erzurum	Turkey	39.909	41.277	768	Q122803	Anastasiopolis
+Anshun	Guizhou, China	26.25	105.933	765	Q486149	An-shun-shih|An-shun-hsien-ch’eng|An-shun-hsien
+Andijon	Andijan Region, Uzbekistan	40.783	72.351	748	Q487656	Andizhan|Andijan|Andidzhan
+Tolyatti	Samara Oblast, Russia	53.53	49.346	703	Q1341	Ставрополь
+Yuncheng	Shanxi, China	35.023	110.993	680	Q73073	An-i-hsien|Anyihsien|Anyi
+Zagreb	Croatia	45.814	15.978	664	Q1435	Andautonia
+Ansan-si	Gyeonggi-do, South Korea	37.324	126.822	623	Q42117	Ansan
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	کرمانشاه
+Anyang-si	Gyeonggi-do, South Korea	37.392	126.927	596	Q42120
+Kerman	Iran	30.283	57.079	578	Q171714	کرمان
+Nasiriyah	Dhi Qar, Iraq	31.058	46.257	558	Q38811	An Nāsirīya
+Novokuznetsk	Kuzbass, Russia	53.758	87.136	540	Q93910	Сталинск
+Ananindeua	Pará, Brazil	-1.366	-48.372	536	Q485887
+Antwerp	Flanders, Belgium	51.22	4.4	529	Q12892	Anvers
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	డెహ్రాడూన్|ഡെറാഡൂൺ
+Angeles City	Central Luzon, Philippines	15.15	120.583	483	Q55741	Angeles
+Najaf	Iraq	32.026	44.346	483	Q168193	An Najaf al Ashraf|An Najaf
+Pereira	Risaralda Department, Colombia	4.814	-75.695	467	Q51111	Antigua Cartago
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	کرنول
+Yola	Adamawa, Nigeria	9.208	12.481	460	Q994114
+Tartus	Syria	34.889	35.887	458	Q174916	Antaradus
+Yongji	Shanxi, China	34.866	110.44	452	Q950944
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Antiochia
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	Yongding|Yongding Qu
+Zhongxiang	Hubei, China	31.166	112.583	439	Q197919	Anlufu|An-lu
+Stavropol	Stavropol Kray, Russia	45.034	41.964	434	Q5206	Ставрополь|Ставропол
+Sham Shui Po	Hong Kong	22.33	114.159	431	Q1185317	深水埗區
+Ciudad Bolívar	Bolívar, Venezuela	8.124	-63.547	413	Q26906	Angostura
+Yokosuka	Kanagawa, Japan	35.284	139.667	409	Q200578
+Antofagasta	Chile	-23.651	-70.398	401	Q3612
+Antakya	Hatay, Turkey	36.207	36.157	399	Q80561	Antiokheia|Antakiya|Antākiyyah|Anţākiyah
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568
+Anqiu	Shandong, China	36.434	119.192	364	Q568514	An-ch’iu|An-kiu|Ankiuhsien|An-ch’iu-hsien
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	Anorourou
+Anaheim	California, United States	33.835	-117.915	351	Q49247
+Tarsus	Mersin, Turkey	36.918	34.893	351	Q134287	Antiochia ad Cydnum
+Annaba	Algeria	36.9	7.767	343	Q45942
+Santa Ana	California, United States	33.746	-117.868	310	Q49244
+Yokkaichi	Mie, Japan	34.967	136.617	305	Q26410	Yokkaiti
+Karnal	Haryana, India	29.692	76.984	302	Q256194	کرنال
+Newcastle upon Tyne	England, United Kingdom	54.973	-1.614	300	Q1425428	An Caisteal Nuadh
+Murmansk	Russia	68.968	33.099	295	Q1763	столица Заполярья|столица Арктики
+Karimnagar	Telangana, India	18.439	79.129	290	Q16039783	کریم نگر
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Angits
+Sinuiju	P'yŏngan-bukto, North Korea	40.101	124.398	288	Q156243	신의주시|신의주
+Newark	New Jersey, United States	40.736	-74.172	282	Q25395	Youngs Point
+Yeosu	Jeollanam-do, South Korea	34.761	127.662	269	Q42125	Yŏch’ŏn|Yŏsu
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449
+Sterlitamak	Bashkortostan Republic, Russia	53.638	55.953	267	Q196489	Стерлитамак|Стәрлетамаҡ|Стәрлетамак|Стерлитамак балһсн
+Anantapur	Andhra Pradesh, India	14.678	77.608	267	Q760144	Ananthapuram
+Antsirabe	Vakinankaratra, Madagascar	-19.866	47.033	261	Q583184
+Angarsk	Irkutsk Oblast, Russia	52.56	103.914	243	Q103565
+Rewa	Madhya Pradesh, India	24.533	81.292	236	Q1000495	ریوا
+Karur	Tamil Nadu, India	10.958	78.081	234	Q817218	کرور
+Yongkang	Taiwan	23.024	120.256	234	Q706511
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967	হোশূর
+Stary Oskol	Belgorod Oblast, Russia	51.303	37.846	227	Q196486	Старый Оскол
+Rybinsk	Yaroslavl Oblast, Russia	58.046	38.838	217	Q193413	Andropov
+Anand	Gujarat, India	22.553	72.955	209	Q1798750	Anaud
+Hosapete	Karnataka, India	15.27	76.387	206	Q33414	হোসপেত|হোসপেট
+Sumbe	Kwanza Sul, Angola	-11.206	13.844	206	Q780534	Angungescapolo
+Little Rock	Arkansas, United States	34.746	-92.29	203	Q33405	Anilco
+Yonkers	New York, United States	40.93	-73.898	201	Q128114	Yonckers
+Hetauda	Bagmati Province, Nepal	27.428	85.032	196	Q11285	हेटौंडा उपमहानगरपालिका
+Angren	Tashkent Region, Uzbekistan	41.017	70.144	191	Q542966
+Anjo	Aichi, Japan	34.958	137.081	189	Q270806	Anziyan
+Le Havre	Normandy, France	49.493	0.108	186	Q42810	An Havr Nevez
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	ܩܡܫܠܐ
+Karaikudi	Tamil Nadu, India	10.066	78.768	182	Q1023693	کرایکودی
+Shulin	Taipei, Taiwan	24.991	121.422	180	Q570493	樹林區
+Santa Ana	Santa Ana Department, El Salvador	13.988	-89.557	177	Q739664
+East New York	New York, United States	40.667	-73.882	173	Q3294366
+Vila Andrade	São Paulo, Brazil	-23.626	-46.728	169	Q10390600
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	ହୋଶିଆରପୁର|ஹோஷியார்பூர்|হোশিয়ারপুর
+Yopal	Casanare Department, Colombia	5.336	-72.394	168	Q13591
+Angers	Pays de la Loire, France	47.472	-0.552	168	Q38380	Angieus|Añje
+Bushehr	Iran	28.969	50.837	165	Q158928	Antiocheia in Persis
+Thenali	Andhra Pradesh, India	16.243	80.64	165	Q1929712	Andhra Paris
+Anbu	Guangdong, China	23.449	116.681	163	Q11063515	An-pu
+Anderlecht	Brussels Capital, Belgium	50.836	4.315	161	Q12886
+Ang Mo Kio New Town	Singapore	1.38	103.84	159	Q4761845	Ang Mo Kio
+York	England, United Kingdom	53.958	-1.083	156	Q42462
+Viranşehir	Şanlıurfa, Turkey	37.223	39.755	154	Q497731	Antoninopolis
+Hazaribagh	Jharkhand, India	23.992	85.362	154	Q1024667	ہزاری باغ
+Andong	Gyeongsangbuk-do, South Korea	36.568	128.73	153	Q42116	Antō|Andang
+Sinp’o	South Hamgyong, North Korea	40.04	128.194	153	Q511352	신포
+Strogino	Moscow, Russia	55.818	37.412	152	Q2625675	Строгино
+Anantnag	Jammu and Kashmir, India	33.731	75.154	151	Q11360899
+Kỳ Anh	Hà Tĩnh Province, Vietnam	18.062	106.298	150	Q141267107
+Yonago	Tottori, Japan	35.433	133.333	149	Q320964
+Krishnanagar	West Bengal, India	23.406	88.491	146	Q1006338	کرشنا نگر
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044
+Rewari	Haryana, India	28.199	76.618	143	Q1949364	ریواڑی
+Sant Andreu	Catalonia, Spain	41.435	2.19	143	Q1650230
+Tobruk	Al Butnan, Libya	32.09	23.954	141	Q182092	Antipyrgos|Antipyrgus
+Anaco	Anzoátegui, Venezuela	9.43	-64.464	139	Q1897488
+Antsiranana	Diana, Madagascar	-12.317	49.292	137	Q218928	Antsirana|Antsirane|Antseranana
+Andimeshk	Khuzestan, Iran	32.462	48.354	135	Q371112	Andīmeshg|Andīmīshk|Andremeshl
+Angono	Calabarzon, Philippines	14.527	121.154	135	Q106758
+Anyama	Abidjan Autonomous, Ivory Coast	5.495	-4.052	134	Q613795	Aniama
+Novomoskovsk	Tula Oblast, Russia	54.011	38.291	131	Q175161	Сталиногорск
+Aley	Mount Lebanon, Lebanon	33.805	35.6	130	Q26338	عاليه|عالية
+Acilia-Castel Fusano-Ostia Antica	Lazio, Italy	41.763	12.331	129	Q3604570
+East Los Angeles	California, United States	34.024	-118.172	126	Q690991
+Iizuka	Fukuoka, Japan	33.637	130.687	126	Q328605
+Los Ángeles	Biobio, Chile	-37.47	-72.354	125	Q16910	Angeles
+Stara Zagora	Bulgaria	42.432	25.643	122	Q170415	Стара Загора
+Nabatiye et Tahta	Nabatieh, Lebanon	33.379	35.484	120	Q26134	An Nabaţīyah at Taḩtā
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	عادل آباد
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	ஹோஷங்காபாத்
+Longjing	Jilin, China	42.771	129.423	117	Q713327	Yonjontsuon
+Ann Arbor	Michigan, United States	42.278	-83.741	117	Q485172
+Barnala	Punjab, India	30.375	75.549	116	Q711996	Anāhadgarh
+Andisheh	Tehran, Iran	35.747	51.277	116	Q2672649
+Shahre Jadide Andisheh	Tehran, Iran	35.68	51.019	116	Q2672649
+Anliu	Guangdong, China	23.698	115.68	116	Q10946960	An-liu-hsü
+Youkaichi	Shiga, Japan	35.116	136.198	113	Q1042410	Yōkaichichō|Yōkaichi-shi
+Atbara	River Nile, Sudan	17.702	33.986	112	Q753906	عطبرة
+Yeoju	Gyeonggi-do, South Korea	37.296	127.634	112	Q50257	Yŏju|Yŏju-si
+Antioch	California, United States	38.005	-121.806	111	Q495357
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604	ഡെൽഹി കന്റോൺ മെന്റ് ബോർഡ്
+An Nu'maniyah	Wasit, Iraq	32.556	45.413	110	Q2349664
+Santo Antônio de Jesus	Bahia, Brazil	-12.969	-39.261	110	Q1764163
+An Nuhud	West Kordofan, Sudan	12.7	28.433	108	Q287343	An Nahūd
+Anning	Yunnan, China	24.923	102.485	107	Q6540098
+Angoche	Nampula, Mozambique	-16.233	39.909	105	Q541656	Antonio Engs|Antonio Ennes|António Enes
+Qurayyat	Al Jawf Region, Saudi Arabia	31.332	37.343	103	Q97290671	An Nabk Abu Nakhlah
+Yono	Saitama, Japan	35.883	139.633	102	Q976945
+Iida	Nagano, Japan	35.52	137.821	102	Q841129
+Renala Khurd	Punjab, Pakistan	30.879	73.599	100	Q3321405	رینالہ خورد
+Yotsukaido	Chiba, Japan	35.65	140.167	95	Q429373
+Novoural'sk	Sverdlovsk Oblast, Russia	57.255	60.091	94	Q175393	Свердловск-44
+Ankleshwar	Gujarat, India	21.632	72.99	89	Q588924	Anklesvar
+Yoff	Dakar, Senegal	14.747	-17.49	89	Q3098136	Yof
+Yozgat	Turkey	39.82	34.804	88	Q210292	Yozgad|Yozqat
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Yotqo *|Yoo'to
+Anjar	Gujarat, India	23.113	70.027	87	Q1945434
+Anakapalle	Andhra Pradesh, India	17.691	83.004	87	Q589133
+Yeongju	Gyeongsangbuk-do, South Korea	36.822	128.631	85	Q42126	Yŏngju
+Areka	South Ethiopia Regional State, Ethiopia	7.067	37.7	84	Q4788771	Ancheto
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	仙女
+Sinwŏn-ŭp	South Hwanghae, North Korea	38.235	125.762	83	Q705099	신원읍
+Anzhero-Sudzhensk	Kuzbass, Russia	56.076	86.024	83	Q103620	Anshero-Sudshensk|Anzhero-Sudzhenka|Anzhero-Sujensk|Anzherka
+An Khê	Gia Lai, Vietnam	13.95	108.655	82	Q1851789	An Túc|An Kahe
+Karwar	Karnataka, India	14.814	74.13	77	Q2727978	کروار
+Antibes	Provence-Alpes-Côte d'Azur, France	43.581	7.125	76	Q126898	Antíbol
+Seosan	Chungcheongnam-do, South Korea	36.782	126.452	74	Q42105	서산시|서산
+Youssoufia	Marrakesh-Safi, Morocco	32.246	-8.529	74	Q2627209
+Yoshikawa	Saitama, Japan	35.892	139.842	73	Q873546
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Стаханов
+Marousi	Attica, Greece	38.05	23.8	72	Q992348	Αμαρούσιον
+Antalaha	Sava, Madagascar	-14.9	50.279	72	Q570816
+Krishnagiri	Tamil Nadu, India	12.519	78.214	71	Q1020681	کرشناگری
+Anlu	Hubei, China	31.258	113.678	71	Q557934	An-lu-hsien
+Yongfeng	Hunan, China	27.455	112.169	71	Q11130939
+Antanifotsy	Vakinankaratra, Madagascar	-19.65	47.317	71	Q571099
+Anan	Tokushima, Japan	33.917	134.65	70	Q485583
+Châu Đốc	An Giang, Vietnam	10.7	105.117	70	Q373214	Angiang
+Anseong	Gyeonggi-do, South Korea	37.011	127.27	69	Q42119	Ansŏng
+Yorba Linda	California, United States	33.889	-117.813	68	Q493518
+Angat	Central Luzon, Philippines	14.928	121.03	68	Q54551
+Youngstown	Ohio, United States	41.1	-80.65	65	Q216820	Youngs Town
+Agnibilékrou	Comoé, Ivory Coast	7.131	-3.204	63	Q3544378	Anibelekru
+Dovzhansk	Luhansk, Ukraine	48.076	39.647	63	Q572366	Свердловск|Свердловськ
+Renukoot	Uttar Pradesh, India	24.216	83.036	62	Q2566510	رینوکوت
+Angyalföld	Budapest, Hungary	47.548	19.08	62	Q716098	Angyalfoeld
+Svetlogorsk	Homyel’ Voblasc’, Belarus	52.633	29.739	62	Q955359	Светлогорск|Светлагорск
+Yongning	Guangxi, China	22.761	108.484	62	Q7259786
+Faqirwali	Punjab, Pakistan	29.468	73.035	62	Q5434470	فقیروالی
+Stryi	Lviv, Ukraine	49.261	23.848	61	Q158923	Стрий|Стрый
+Svobodnyy	Amur Oblast, Russia	51.375	128.14	61	Q193636	Свободный
+Stupino	Moscow Oblast, Russia	54.897	38.068	61	Q196498	Ступино|Ступино балһсн
+Anuradhapura	North Central Province, Sri Lanka	8.312	80.413	61	Q5724	Aneuradhapura|Anuradhapur
+Kiratpur	Uttar Pradesh, India	29.507	78.206	60	Q779417	کرت پور
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	ٱلْفَحْم
+Juan-les-Pins	Provence-Alpes-Côte d'Azur, France	43.569	7.113	60	Q1026520	Antibes Juan-les-Pins
+Néma	Hodh Ech Chargi, Mauritania	16.617	-7.256	60	Q752257	An Na‘mah
+Sviblovo	Moscow, Russia	55.85	37.633	60	Q577065	Свиблово
+Antony	Île-de-France, France	48.753	2.297	60	Q205592
+Avan	Yerevan, Armenia	40.214	44.578	59	Q1822949	Ավան|Ավան վարչական շրջան
+Woodland	California, United States	38.679	-121.773	59	Q837129	Yolo City
+Antsalova	Melaky, Madagascar	-18.667	44.617	58	Q1089614
+Lorient	Brittany, France	47.748	-3.372	58	Q71724	An Oriant
+Anamur	Mersin, Turkey	36.075	32.837	57	Q485575	Anemurium|Anemur
+Annaka	Gunma, Japan	36.33	138.896	57	Q564234
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186	হোসকোটে
+Anlong Veaeng	Ŏtâr Méanchey, Cambodia	14.232	104.081	57	Q557911	Anlung Vêng|Ânlóng Vêng
+Sribhumi	Assam, India	24.869	92.355	57	Q1729385	کریم گنج
+Ankeny	Iowa, United States	41.73	-93.606	57	Q556989	Ankenny
+Anjangaon	Maharashtra, India	21.165	77.309	56	Q583982
+Karad	Maharashtra, India	17.289	74.182	56	Q2445542	کراڈ
+Anderson	Indiana, United States	40.105	-85.68	55	Q491461
+Jelgava	Latvia	56.65	23.713	55	Q179830	Iyelgava
+Anapa	Krasnodar Krai, Russia	44.895	37.316	54	Q15758
+Hell-Ville	Diana, Madagascar	-13.397	48.267	53	Q492217	Andoany
+Antratsyt	Luhansk, Ukraine	48.116	39.089	52	Q609028	Antratsit|Antracyt
+Repalle	Andhra Pradesh, India	16.018	80.83	51	Q2483836	ریپالی
+Anju	South Pyongan, North Korea	39.618	125.665	50	Q196236	Ansyū Yū|Ansyū|Anshū|An-dschu
+Hodal	Haryana, India	27.892	77.367	50	Q616583	হোদাল
+An Hải	Da Nang City, Vietnam	16.067	108.233	50
+An Nhơn	Gia Lai, Vietnam	13.886	109.108	50
+Anaiyur	Tamil Nadu, India	9.962	78.112	50
+Ancona	The Marches, Italy	43.607	13.51	50	Q3415	Ancône
+Anda	Heilongjiang, China	46.449	125.302	50	Q10947224	An-ta-shih|An-ta-hsien|An-ta-chan|An-ta-chen|An-ta
+Andradas	Minas Gerais, Brazil	-22.068	-46.569	50	Q22050284
+Andradina	São Paulo, Brazil	-20.896	-51.379	50	Q22064870
+Andria	Apulia, Italy	41.231	16.298	50	Q49280460
+Andulo	Bíe, Angola	-11.487	16.697	50
+Angra dos Reis	Rio de Janeiro, Brazil	-23.007	-44.318	50	Q31857702	Angra
+Anguo	Jiangsu, China	34.831	116.819	50
+Anhanguera	São Paulo, Brazil	-23.431	-46.793	50
+Anjiang	Hunan, China	27.319	110.103	50	Q28804342	An-chiang-chen|Ankiang|An-chiang
+Anlong	Guizhou, China	25.1	105.517	50		An-lung-hsien|An-lung-pu-i-tsu-miao-tsu-tzu-chih-hsien|An-lung
+Ann Town	Rakhine, Myanmar	19.795	94.048	50	Q4766164	Ann
+Antu	Jilin, China	43.102	128.908	50	Q11087959	An-t’u-hsien|An-t’u
+Anusawari	Bangkok, Thailand	13.895	100.614	50
+Anwen	Zhejiang, China	29.06	120.438	50	Q10946863	An-wen-chen
+Anápolis	Goiás, Brazil	-16.327	-48.953	50	Q31857741
+Busto Arsizio	Lombardy, Italy	45.611	8.849	50	Q30023274	Ansizio
+Changning	Sichuan, China	28.578	104.921	50		An-ning-chiao|An-ning-chen|An-ning|An-ning-p’u
+Dingxi	Gansu, China	35.571	104.623	50	Q31853829	An’din|An-ting
+Eisen	Gyeongsangbuk-do, South Korea	35.968	128.931	50	Q27264551	Yŏngch’ŏn
+Fendou	Heilongjiang, China	46.641	124.863	50	Q31847031	让胡路|让胡路区
+Hanjia	Chongqing, China	29.295	108.161	50		汉葭|汉葭镇
+Hanyuan	Shaanxi, China	32.834	106.25	50		宁强|宁强县
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		Yŏngan-ŭp
+Joensuu	North Karelia, Finland	62.601	29.763	50	Q97202915	Yoensu
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713	กบินทร์บุรี
+Langfang	Hebei, China	39.521	116.715	50	Q28794536	Anci|An-tz’u
+Ongjin	South Hwanghae, North Korea	37.935	125.362	50	Q27244824	Yōshin
+Shenliu	Hunan, China	29.414	112.164	50	Q28804350	An-hsiang-hsien|An-hsiang|Ansiang|Ansiang-hsien|Anxiang Chengguanzhen
+Siheungdong	Seoul, South Korea	37.452	126.911	50		시흥동
+Sinan	Jeollanam-do, South Korea	34.826	126.109	50	Q27300225	신안|신안군
+Sinch’ŏn-ŭp	South Hwanghae, North Korea	38.353	125.484	50		신천읍
+Stare misto	Crimea, Ukraine	44.947	34.109	50		Старе місто|Старый город
+Svetlanovskiy	Leningradskaya Oblast', Russia	60.003	30.331	50	Q3506322	Светлановское|Светлановский
+Svyatoshyn	Kyiv City, Ukraine	50.463	30.346	50		Святошин|Святошинський район
+Wayaobu	Shaanxi, China	37.136	109.66	50		An-ting|An-ting-hsien
+Yanghe	Ningxia, China	38.279	106.248	50	Q31852306	Yongning Xian
+Yeonggwang	Jeollanam-do, South Korea	35.278	126.512	50	Q27264586	Yŏnggwang
+Yokkaichi	Oita, Japan	33.535	131.328	50
+Yokota	Tokyo, Japan	35.75	139.383	50
+Yokote	Akita, Japan	39.317	140.55	50	Q49371440
+Yonezawa	Yamagata, Japan	37.91	140.117	50	Q49371458
+Yongbei	Yunnan, China	26.646	100.781	50		Yongsheng
+Yongchuan	Chongqing, China	29.354	105.894	50	Q28795620	Yongchang
+Yongjian	Yunnan, China	25.425	100.212	50
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458
+Yotsuya	Tokyo, Japan	35.69	139.716	50
+Youhao	Heilongjiang, China	47.853	128.836	50	Q28805213
+Yousuo	Yunnan, China	26.025	100.068	50
+Youxi	Chongqing, China	29.209	106.144	50	Q11142671
+Zhongduo	Chongqing, China	28.847	108.764	50		Youyang Tujiazu Miaozu Zizhixian
+Yongxin	Chongqing, China	28.967	106.533	50	Q11132145
+Angoulême	New Aquitaine, France	45.65	0.153	49	Q134346	Angulema
+An Nabk	Rif-dimashq, Syria	34.024	36.728	49	Q2317068
+Jinjiang	Jiangxi, China	28.401	116.9	49		Anjenhsien|An-jen
+Annecy	Auvergne-Rhône-Alpes, France	45.909	6.126	49	Q50189	Anecí
+São Gonçalo do Amarante	Ceará, Brazil	-3.607	-38.968	49	Q22016568	Anacetaba
+Kibre Mengist	Oromiya, Ethiopia	5.883	38.983	48	Q3196325	Angedi
+Aného	Maritime, Togo	6.228	1.592	48	Q1018574	Anécho|Anekho|Anerho|Anɩhɔ
+Yŏch’im-dong	Chagang, North Korea	40.362	126.659	47
+Stepnogorsk	Aqmola, Kazakhstan	52.351	71.882	47	Q2030615	Степногорск|Степногор
+Staryy Malgobek	Ingushetiya Republic, Russia	43.544	44.596	46	Q4441092	Старый Малгобек
+Borgerhout	Flanders, Belgium	51.21	4.435	46	Q834850	Antwerpen (Borgerhout)
+Antigua Guatemala	Sacatepéquez, Guatemala	14.556	-90.733	46	Q25181942	Antigua
+Antelope	California, United States	38.708	-121.33	46	Q3470866
+Anzio	Lazio, Italy	41.453	12.622	45	Q30022260	Antium
+Antequera	Andalusia, Spain	37.019	-4.561	45	Q24012632	Anteguera
+Angol	Araucania, Chile	-37.795	-72.716	45	Q3608
+Strezhevoy	Tomsk Oblast, Russia	60.733	77.589	45	Q180082	Стрежевой
+Merksem	Flanders, Belgium	51.246	4.449	44	Q2543761	Antwerpen (Merksem)
+Phumĭ Yoŭl Toŭng	Takeo, Cambodia	11.282	104.738	44		Yol Tong
+Angul	Odisha, India	20.841	85.102	44	Q518237	Anugul
+Youting	Chongqing, China	29.431	105.738	44	Q13675239
+Anekal	Karnataka, India	12.711	77.696	44	Q588701
+York	Pennsylvania, United States	39.963	-76.728	44	Q821105
+Caijia	Chongqing, China	28.909	106.34	44	Q13683266	蔡家|蔡家镇
+Yeongdong	North Chungcheong, South Korea	36.175	127.776	44	Q27264569	Yŏng-dong
+Berchem	Flanders, Belgium	51.19	4.433	44	Q818804	Antwerpen (Berchem)
+Svitlovodsk	Kirovohrad, Ukraine	49.063	33.246	43	Q1011435	Светловодск|Світловодськ
+Seodong	Jeju-do, South Korea	33.484	126.493	43		서동
+Famagusta	Ammochostos, Cyprus	35.125	33.941	43	Q193190	Αμμόχωστος
+Andover	England, United Kingdom	51.211	-1.494	42	Q492805
+Sijung	Chagang, North Korea	41.079	126.375	42		시중
+Wilrijk	Flanders, Belgium	51.167	4.395	41	Q2687417	Antwerpen (Wilrijk)
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Anino|Annenfel’d|Annino
+Yomitan	Okinawa, Japan	26.402	127.745	41
+Annandale	Virginia, United States	38.83	-77.196	41	Q1375477
+Anyuan	Gansu, China	34.881	105.276	41		An-yüan-chen|An-yüan-tschön
+Ancud	Los Lagos Region, Chile	-41.871	-73.816	41	Q3597
+Annapolis	Maryland, United States	38.979	-76.492	41	Q28271	Anne Arundel Towne|Anne Arundel Town|Anne Arundell Towne|Anne Arundell Town
+Anglet	New Aquitaine, France	43.489	-1.519	41	Q191765	Angelu
+Ancaster	Ontario, Canada	43.218	-79.987	41	Q488909
+Antsohihy	Sofia, Madagascar	-14.88	47.988	41	Q609567	Antsohihi
+Yuntai	Chongqing, China	30.139	107.205	40	Q10881150	云台|云台镇
+Anfu	Chongqing, China	29.359	105.467	40		An-fu-chen|Anbei
+Kord Kuy	Golestan, Iran	36.793	54.112	40		کرد کوی
+Svetlograd	Stavropol Kray, Russia	45.327	42.856	40	Q193604	Светлоград|Светлоград балһсн
+Anandpur	Odisha, India	21.214	86.125	40
+Andilamena	Alaotra Mangoro, Madagascar	-17.01	48.573	39	Q1099525
+Yesan	Chungcheongnam-do, South Korea	36.678	126.843	39	Q50307	Yŏsan
+Yew Tee	Singapore	1.397	103.747	39	Q2285411	Yow Toe
+Yasugicho	Shimane, Japan	35.421	133.242	39	Q851114	安来町
+Yoshinogawa	Tokushima, Japan	34.039	134.292	39
+Anxiang	Henan, China	38.383	114.54	38
+Andkhoy	Faryab, Afghanistan	36.953	65.124	38	Q1054127	Andkhvoy|Ankhoi|Andkhūi|Andkhoi
+Yŏnsa-ŭp	North Hamgyong, North Korea	41.908	129.011	38		Yŏnsa
+Yolöten	Mary, Turkmenistan	37.299	62.36	38	Q2985985	Yolotan|Yoloeten
+Anié	Plateaux, Togo	7.75	1.2	37		Ana
+Struga	North Macedonia	41.178	20.679	37	Q156858	Струга
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	ಡೊಂಗಾರ್ಗರ್
+Andújar	Andalusia, Spain	38.039	-4.051	37	Q24013291
+Hojai	Assam, India	26.003	92.856	37	Q640538	হোজাই
+Andapa	Sava, Madagascar	-14.65	49.65	37	Q2526503
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Iyanli|Andalyp
+Kanie	Aichi, Japan	35.133	136.8	36	Q1203992	蟹江町
+Airdrie	Scotland, United Kingdom	55.866	-3.98	36	Q408536	An Àrd Ruigh
+An Nusayrat	Gaza Strip, Palestinian Territory	31.449	34.392	36	Q2918829
+Ban Ang Sila	Chon Buri, Thailand	13.34	100.93	36		Anghila|Ang Sila|Anghin
+Caijiagang	Chongqing, China	29.742	106.475	36	Q13670580	蔡家岗镇|蔡家场|蔡家岗
+Yongjing	Taiwan	23.921	120.546	35
+Falkirk	Scotland, United Kingdom	56.002	-3.785	35	Q623687	An Eaglais Bhreac
+Iyo	Ehime, Japan	33.751	132.701	35	Q838678
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	ریرنگپور
+Hebbagodi	Karnataka, India	12.826	77.681	35	Q1707218	हेब्बगोडी|হেব্বগোড়ি
+Yeonil	Gyeongsangbuk-do, South Korea	36.004	129.319	35	Q27264619	Yŏnil
+Karjat	Maharashtra, India	18.911	73.324	35	Q2283155	کرجت
+Hoboken	Flanders, Belgium	51.176	4.348	34	Q267663	Antwerp (Hoboken)
+Angamaly	Kerala, India	10.191	76.388	34	Q530464	Angamally|Angamāli
+Staraya Russa	Novgorod Oblast, Russia	57.996	31.36	34	Q196479	Старая Русса
+Starokostyantyniv	Khmelnytskyi, Ukraine	49.755	27.212	34	Q997429	Старокостянтинів|Староконстантинов
+Risod	Maharashtra, India	19.977	76.788	34	Q2545016	ریسوڑ
+Anloga	Volta, Ghana	5.795	0.897	34	Q557912
+Auderghem	Brussels Capital, Belgium	50.817	4.433	34	Q272228	Anderghen
+Navan	Leinster, Ireland	53.653	-6.681	34	Q217845	An Uaimh
+Kandoeng	Takeo, Cambodia	11.292	104.841	34		Youd
+Strumica	North Macedonia	41.438	22.643	34	Q48814	Струмица
+Antiguo Cuscatlán	La Libertad Department, El Salvador	13.665	-89.253	34	Q575756
+Hailakandi	Assam, India	24.684	92.561	34	Q914156	ஹேலாக்கண்டி
+Áno Liósia	Attica, Greece	38.083	23.7	34	Q2088514
+Anupgarh	Rajasthan, India	29.191	73.209	33	Q583742
+Anserma	Risaralda Department, Colombia	5.333	-75.791	33	Q23696897
+Yokadouma	East, Cameroon	3.517	15.05	33	Q2708630	Youkadouma
+Yorii	Saitama, Japan	36.116	139.194	33	Q961604
+Yokaichiba	Chiba, Japan	35.7	140.55	33	Q2611155
+Yongxing	Chongqing, China	28.99	106.176	33	Q11131214
+Anta	Rajasthan, India	25.15	76.3	32	Q585836
+Andover	Minnesota, United States	45.233	-93.291	32	Q492833
+Paris 03 Temple	Île-de-France, France	48.864	2.361	32	Q223140	IIIe
+Anfu	Gansu, China	34.973	105.63	32
+Antsohimbondrona	Diana, Madagascar	-13.083	48.85	32	Q2857656
+Anbyŏn-ŭp	Kangwŏn-do, North Korea	39.042	127.524	32	Q27245793	Anbyŏn|Anhen|Anpen
+Ansbach	Bavaria, Germany	49.305	10.593	32	Q117751859
+Angri	Campania, Italy	40.738	14.571	32	Q30022233
+Youri Kourtéré	Tillabéri Region, Niger	13.334	2.248	32	Q2543792	Youri
+Anlan	Chongqing, China	29.247	106.594	32
+Ancien-Prozi	Sassandra-Marahoue, Ivory Coast	7.669	-6.969	31
+Rutherglen	Scotland, United Kingdom	55.829	-4.214	31	Q2287588	An Ruadh-Ghleann
+Bayanhongor	Bayankhongor, Mongolia	46.194	100.718	31	Q804117	Youth City
+Reino de Antula	Bissau, Guinea-Bissau	11.9	-15.583	31		Antula
+Anwen	Chongqing, China	28.68	106.757	31	Q10947149
+Takehara	Hiroshima, Japan	34.338	132.917	31	Q200500	竹原市|竹原
+Starominskaya	Krasnodar Krai, Russia	46.531	39.052	30	Q1011327	Староминская
+Andernach	Rheinland-Pfalz, Germany	50.431	7.404	30	Q31880667
+Karjan	Gujarat, India	22.047	73.118	30	Q2295886	کرجان
+Rehli	Madhya Pradesh, India	23.637	79.063	30	Q2548659	ریہلی
+Svishtov	Veliko Tarnovo, Bulgaria	43.619	25.35	30	Q193082	Свищов
+Anchieta	Espírito Santo, Brazil	-20.806	-40.646	30
+Holenarasipura	Karnataka, India	12.786	76.243	30	Q1708089	হোলেনরসীপুর
+Anhua	Gansu, China	33.505	105.048	30	Q10946424
+Anyinam	Eastern, Ghana	6.382	-0.549	30
+Atronie	Bono, Ghana	7.153	-2.405	30	Q109400161	Antronie
+Karahrud	Markazi, Iran	34.061	49.645	30	Q2624781	کرهرود
+Anajás	Pará, Brazil	-0.987	-49.94	30		Anajaz
+Yau Ma Tei	Yau Tsim Mong, Hong Kong	22.314	114.169	30		Youmadi
+Gürpınar	Istanbul, Turkey	40.992	28.603	29	Q6688967	Anarşa
+Atimonan	Calabarzon, Philippines	14.003	121.921	29		Antimonan
+Seonghwan	Chungcheongnam-do, South Korea	36.916	127.131	29	Q27267410	성환
+Inkhil	Daraa, Syria	33.018	36.128	29	Q4119742	Ankhel
+Uthamapalayam	Tamil Nadu, India	9.807	77.327	29	Q2715956	ઉથામપલાયમ|ಉಥಾಮಪಾಲಯಂ|ఉథమపాలయం
+Layka	Xinjiang, China	37.077	79.732	29	Q11076859	拉依喀|拉依喀乡
+Ballymena	Northern Ireland, United Kingdom	54.864	-6.276	29	Q805451	An Baile Meánach
+Sumiyoshi	Shizuoka, Japan	34.75	138.25	29		Yoshida
+Yoshioka	Miyagi, Japan	38.441	140.876	29
+Agawam	Massachusetts, United States	42.07	-72.615	29	Q577215	Anguum|Angoum|Angawom
+Karera	Madhya Pradesh, India	25.458	78.136	29	Q2313234	کریرا
+Änew	Ahal, Turkmenistan	37.888	58.516	29	Q844968	Anau|Annau|Anev
+Anapu	Pará, Brazil	-3.472	-51.198	29	Q56887253
+Hammamet	Tébessa, Algeria	35.449	7.952	29	Q3126511	Youks-les-Banins|Youks-les-Bains
+Sandanski	Blagoevgrad, Bulgaria	41.567	23.283	29	Q331566	Свети Врач
+Ankazobe	Analamanga, Madagascar	-18.317	47.117	28	Q2850305
+An Trach	Ca Mau, Vietnam	9.069	105.396	28
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	হোসদুর্গ|ஹோசதுர்கா
+Annemasse	Auvergne-Rhône-Alpes, France	46.194	6.238	28	Q212901	Anemâsse
+Annigeri	Karnataka, India	15.425	75.433	28	Q589122
+Newry	Northern Ireland, United Kingdom	54.178	-6.337	28	Q269980	An tïúr
+Anderson	South Carolina, United States	34.503	-82.65	27	Q1150893
+Sŏnbong	Rason, North Korea	42.351	130.383	27	Q1149302	선봉
+Unggi	Rason, North Korea	42.342	130.411	27		선봉구역
+Ans	Wallonia, Belgium	50.662	5.52	27	Q31466969
+Andipatti	Tamil Nadu, India	9.998	77.621	27	Q591467	Āndippatti
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	உக்ருல்
+Yong Peng	Johor, Malaysia	2.014	103.066	27	Q2680825
+‘Anah	Anbar, Iraq	34.369	41.982	27	Q2627750	‘Annah al Jadīdah|‘Annah
+'Amuda	Al-Hasakah, Syria	37.104	40.93	27	Q481427	عامودة|عامودا
+Kartarpur	Punjab, India	31.443	75.498	27	Q3813164	کرتارپور، بھارت
+Karhal	Uttar Pradesh, India	27.001	78.939	27	Q2441548	کرہل
+Jonava	Kaunas, Lithuania	55.08	24.275	26	Q743218	Yonava
+Terdal	Karnataka, India	16.494	75.047	26	Q2552503	ریتدال
+Yong’an	Chongqing, China	30.353	107.513	26
+Anjad	Madhya Pradesh, India	22.042	75.055	26	Q585729
+Sangzhe	Chongqing, China	29.278	108.398	26	Q11113073	桑柘|桑柘镇
+Anuppanadi	Tamil Nadu, India	9.904	78.143	26
+Renigunta	Andhra Pradesh, India	13.651	79.513	26	Q720932	رینی گنٹا
+Lawas	Sarawak, Malaysia	4.86	115.409	26	Q6503576	老越
+Didim	Aydın, Turkey	37.385	27.256	26	Q958144	Yoran
+Ankazoabo	Atsimo-Andrefana, Madagascar	-22.283	44.517	26	Q2850301	Ankazoabe
+Krishnarajapet	Karnataka, India	12.666	76.488	26	Q2238940	کریشناراجپیت
+Karkala	Karnataka, India	13.214	74.992	26	Q2284508	کرکالا
+Anaime	Tolima Department, Colombia	4.396	-75.445	26
+Yoshii	Gunma, Japan	36.25	138.983	26
+Anjozorobe	Analamanga, Madagascar	-18.4	47.867	26	Q2850269
+Andipalayam	Tamil Nadu, India	11.092	77.312	26	Q582384
+Yoshida-kasugacho	Niigata, Japan	37.683	138.883	26	Q49371474	Yoshida
+Neietsu	Gangwon-do, South Korea	37.184	128.468	25	Q27264604	Yŏngwŏl
+Anajatuba	Maranhão, Brazil	-3.264	-44.62	25	Q22026824
+Anupshahr	Uttar Pradesh, India	28.357	78.269	25	Q585153
+Yŏnmu	Chungcheongnam-do, South Korea	36.129	127.1	25	Q27290158
+Yokneam Illit	Northern, Israel	32.647	35.092	25	Q167582	Yoqne‘am ‘Illit
+En Nâqoûra	South Governorate, Lebanon	33.118	35.14	25	Q748504	An Nāqūrah
+Anklesvar INA	Gujarat, India	21.617	73.028	25
+Anping	Chongqing, China	30.964	109.345	25	Q10946507
+Yengitam	Xinjiang, China	43.746	81.657	25	Q14139087	英塔木|英塔木乡
+Andol	Telangana, India	17.815	78.077	25	Q3424024
+Angatuba	São Paulo, Brazil	-23.49	-48.413	25	Q22064869
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	డెంకనికొట్టాయ్
+An Nimas	'Asir Region, Saudi Arabia	19.145	42.12	24	Q4703017
+Anastácio	Mato Grosso do Sul, Brazil	-20.484	-55.807	24	Q1805835
+Andenne	Wallonia, Belgium	50.489	5.095	24	Q21770066
+Anaka	Northern Region, Uganda	2.601	31.947	24	Q4750961
+Lesnoy	Sverdlovsk Oblast, Russia	58.639	59.79	24	Q157523	Свердловск-45
+Reoti	Uttar Pradesh, India	25.851	84.378	24	Q2718686	ریوتی
+Ekeren	Flanders, Belgium	51.281	4.418	23	Q1797837	Antwerpen (Ekeren)
+An Nubariyah	Beheira, Egypt	30.669	30.074	23		An-Nūbāriyyah
+Ängelholm	Skåne, Sweden	56.243	12.862	23	Q54755
+Karmala	Maharashtra, India	18.408	75.194	23	Q2283149	کرملا
+'Ali Shahr	Bushehr, Iran	28.931	51.066	23	Q3441110	عالی شهر
+Kudachi	Karnataka, India	16.628	74.854	23	Q2235245	کڑچی
+Kurduvadi	Maharashtra, India	18.093	75.416	23	Q2238903	کرودوواڑی
+Annaberg-Buchholz	Saxony, Germany	50.58	13.006	23	Q31881415
+Ancharakandy	Kerala, India	11.884	75.485	23
+Anak Bukit	Singapore	1.341	103.773	23
+Karanjia	Odisha, India	21.763	85.973	23	Q2563358	کرنجیا
+An Muileann gCearr	Leinster, Ireland	53.525	-7.338	23	Q55308
+Yŏnan-ŭp	South Hwanghae, North Korea	37.909	126.161	23	Q27243564	Yŏnan
+Kahuta	Punjab, Pakistan	33.592	73.387	23	Q988103	کہوٹہ
+An Nasiriyah	Asyut, Egypt	27.206	31.196	22
+Yongle	Chongqing, China	31.01	109.505	22	Q11131042
+Yongjia	Chongqing, China	29.572	106.001	22	Q11131387
+Kurundwad	Maharashtra, India	16.683	74.589	22	Q2234384	کرنتواڑ
+Anniston	Alabama, United States	33.66	-85.832	22	Q79474	Annies Town
+Ankola	Karnataka, India	14.66	74.305	22	Q583926
+Svetlyy	Kaliningrad Oblast, Russia	54.675	20.135	22	Q5665	Светлый
+Staraya Kupavna	Moscow Oblast, Russia	55.808	38.181	22	Q196476	Старая Купавна
+Yongxing	Gansu, China	34.208	105.329	22
+Yokoshiba	Chiba, Japan	35.65	140.483	22	Q5120369
+Andrychów	Lesser Poland, Poland	49.855	19.338	22	Q984857
+Yŏnggwang-ŭp	South Hamgyong, North Korea	40.018	127.455	22	Q27247979	Yŏngwang
+Anagé	Bahia, Brazil	-14.612	-41.136	22	Q22050265	Anaje
+Karanpur	Rajasthan, India	29.84	73.455	22	Q2441948	کرانپور
+Annecy-le-Vieux	Auvergne-Rhône-Alpes, France	45.92	6.144	22	Q565982
+Anthiyur	Tamil Nadu, India	11.575	77.59	21	Q585742	Andiyūr
+Omagh	Northern Ireland, United Kingdom	54.6	-7.3	21	Q510513	An Oghmagh
+Kiraoli	Uttar Pradesh, India	27.138	77.785	21	Q747765	کراؤلی
+Anklav	Gujarat, India	22.377	73.001	21
+Anju	Chongqing, China	29.991	106.032	21	Q10946631	An-chü-chen|安居|安居镇
+Yongning	Yunnan, China	27.833	100.667	21
+Naas	Leinster, Ireland	53.216	-6.667	21	Q216038	An Nás
+Ancón	Panamá, Panama	8.96	-79.551	21	Q2143655
+An Nasiriyah	Al Jafarah, Libya	32.633	12.874	21		An Nasariya
+Jenzan	Gyeongsangbuk-do, South Korea	36.241	128.298	21	Q16172711	선산
+Andorra la Vella	Andorra	42.508	1.521	20	Q1863
+Iisalmi	North Savo, Finland	63.559	27.191	20	Q120835050
+Anatuya	Santiago del Estero, Argentina	-28.46	-62.834	20	Q794668
+Stebnyk	Lviv, Ukraine	49.301	23.552	20	Q110668	Стебник
+Iiyama	Nagano, Japan	36.85	138.367	20	Q851097	Iyama
+Yotsutsuji	Kyoto, Japan	35.533	135.1	20		Yotsuji|Yosano
+Annur	Tamil Nadu, India	11.236	77.105	20	Q585798
+‘Inak	Eastern Province, Saudi Arabia	26.52	50.027	20		Anik|Anek|‘Ank
+Andreyevskoye	Moscow Oblast, Russia	55.555	37.926	20	Q4065766	Andreyevka|Andreyevskaya
+Anak	North Hwanghae, North Korea	38.511	125.494	20	Q27245789	Angaku|Anag-ŭp
+Nu‘ayjah	Baladiyat ad Dawhah, Qatar	25.246	51.532	20	Q7067764	An Nu‘ayiah
+Anuppur	Madhya Pradesh, India	23.103	81.691	20	Q588944
+Andirá	Paraná, Brazil	-23.051	-50.229	20
+Paris 02 Bourse	Île-de-France, France	48.865	2.343	20	Q209549	IIe
+İskilip	Çorum, Turkey	40.735	34.474	20	Q344093	Andrapa
+Yorito	Yoro Department, Honduras	15.067	-87.283	20	Q25267224
+Chinna Andankovil	Tamil Nadu, India	10.951	78.068	20		Andankoil East
+Yomra	Trabzon, Turkey	40.953	39.855	20	Q2179932
+An-Najaylah	Matruh, Egypt	31.407	26.583	20
+Yonabaru	Okinawa, Japan	26.204	127.753	20		Yonawa|Yonahara
+Antrim	Northern Ireland, United Kingdom	54.718	-6.211	20	Q609235
+Richha	Uttar Pradesh, India	28.695	79.523	19	Q2718149	ریچھا
+Angleton	Texas, United States	29.169	-95.432	19	Q162489
+Carlos Casares	Buenos Aires, Argentina	-35.622	-61.365	19	Q3287283	Antonio Maya
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Andreyevsk
+Engaru	Hokkaido, Japan	44.048	143.545	19		向遠軽
+Novoanninskiy	Volgograd Oblast, Russia	50.528	42.675	19	Q173925	Annenskiy
+Straseni	Moldova	47.142	28.608	19	Q2006102	Страшены
+Anna	Voronezh Oblast, Russia	51.49	40.422	19	Q559317
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	হোনাবার
+Kirandul	Chhattisgarh, India	18.636	81.258	19	Q720820	کرندول
+Anshing	Maharashtra, India	20.041	77.315	19	Q26791820	Ansing (Shrungarushi Maharaj)|Ansing
+Yoichi	Hokkaido, Japan	43.204	140.77	19	Q1348748	Yoiti
+Iijima	Fukui, Japan	36.09	136.36	19
+Antonina	Paraná, Brazil	-25.429	-48.712	19	Q22050399
+Vilar de Andorinho	Porto, Portugal	41.106	-8.586	19	Q2229479	Andorinho
+Ansonia	Connecticut, United States	41.346	-73.079	19	Q570044
+Staroshcherbinovskaya	Krasnodar Krai, Russia	46.63	38.664	19	Q541541	Старощербиновская
+Andéranboukan	Ménaka, Mali	15.428	3.018	19	Q2418721	Anderamboukan|Andéramboukane|Anderabukani|Anderanbukani
+Sinmak	North Hwanghae, North Korea	38.417	126.233	19	Q27244153	신막
+Stroitel	Belgorod Oblast, Russia	50.788	36.478	19	Q59831	Строитель
+Agryz	Tatarstan Republic, Russia	56.523	52.994	19	Q102746	Әгерҗе
+Starodub	Bryansk Oblast, Russia	52.585	32.763	19	Q196483	Стародуб|Стародуб балһсн
+Anicuns	Goiás, Brazil	-16.461	-49.962	19	Q546484
+Yorkville	Illinois, United States	41.641	-88.447	18	Q574900
+Annonay	Auvergne-Rhône-Alpes, France	45.24	4.671	18	Q238366	Anonai
+Yongping	Gansu, China	34.29	105.272	18
+Yono	Osaka, Japan	34.922	135.495	18
+Studenicani	Studenichani, North Macedonia	41.922	21.535	18	Q3044227	Студеничани
+Ogushi	Saitama, Japan	36.022	139.466	18		Yoshimi
+'Anbarabad	Kerman, Iran	28.476	57.848	18
+Andalucía	Valle del Cauca Department, Colombia	4.17	-76.167	18	Q23696863
+Anacortes	Washington, United States	48.513	-122.613	18	Q483595
+Anori	Amazonas, Brazil	-3.773	-61.644	18	Q22055737	Anory|Annory
+Hang Dong	Chiang Mai, Thailand	18.687	98.919	18	Q28721653	แขวงแม่ท่าช้าง
+Honnāli	Karnataka, India	14.24	75.645	18	Q386529	হোন্নালি
+Anamizu	Ishikawa, Japan	37.233	136.9	18		Anmizu
+Youchou	Chongqing, China	28.963	109.141	18	Q13713599
+Svobody	Stavropol Kray, Russia	44.026	43.05	18	Q2373384	Свободы
+Yongcheng	Chongqing, China	29.021	106.82	18
+‘Anjarah	Ajloun, Jordan	32.307	35.754	18	Q6049649	‘Anjara
+Altai	Govi-Altai Province, Mongolia	46.372	96.258	18~	Q433861	Yösönbulag
+Stowbtsy	Minsk, Belarus	53.48	26.735	18	Q201421	Столбцы|Стоўбцы
+Yondó	Antioquia, Colombia	7.006	-73.91	18	Q23680925
+Anadia	Alagoas, Brazil	-9.684	-36.304	18	Q22026819
+Karukh	Herat, Afghanistan	34.481	62.586	17	Q6373621	کرخ
+Depalpur	Madhya Pradesh, India	22.851	75.542	17	Q2446961	డెపల్పూర్
+Yovon	Khatlon Province, Tajikistan	38.314	69.038	17	Q3375469	Yovan
+Yorosso	Sikasso, Mali	12.358	-4.777	17	Q1031835
+Andahuaylas	Apurímac Department, Peru	-13.656	-73.387	17	Q489660	Andahuavlas|Andahuailas|Antawaylla
+Anoka	Minnesota, United States	45.198	-93.387	17	Q567530
+Iyesi	Ogun State, Nigeria	6.661	3.18	17
+Anaimalai	Tamil Nadu, India	10.583	76.934	17	Q584411	Anamalai|Anamalais
+Svalyava	Zakarpattia, Ukraine	48.547	22.987	17	Q146551	Свалява
+Amaliáda	West Greece, Greece	37.798	21.351	17	Q162933	Αμαλιάς|Αμαλιάδα
+Young	Río Negro Department, Uruguay	-32.698	-57.627	17	Q1005607
+Andada	Gujarat, India	21.656	73.022	17
+Anáhuac	Nuevo León, Mexico	27.241	-100.133	17	Q20199402
+Añisoc	Wele-Nzas, Equatorial Guinea	1.866	10.769	17	Q2720938	Añisok
+Yujing	Taiwan	23.125	120.461	17	Q49371521	玉井
+Anak Bukit	Kedah, Malaysia	6.184	100.378	17
+Phum Ânlŭng Vĭl	Battambang, Cambodia	13.083	103.235	16	Q4766146	Ânlŭng Vĭl|Ânlóng Vĭl
+Andes	Antioquia, Colombia	5.656	-75.88	16	Q23696864
+Yorkton	Saskatchewan, Canada	51.217	-102.468	16	Q1639696
+Andé	Comoé, Ivory Coast	6.782	-4.085	16	Q4761537
+Ishinari	Saga, Japan	33.362	130.405	16		Yoshinogari
+Bykhov	Mogilev, Belarus	53.521	30.231	16	Q954948	Стары Быхаў
+Annamalai Nagar	Tamil Nadu, India	11.4	79.733	16	Q582822	Anamalainagar|Annamalai|Annāmalainagar
+Anandpur	Punjab, India	31.239	76.503	16	Q589664
+Stara Pazova	Vojvodina, Serbia	44.985	20.161	16	Q584694	Стара Пазова
+Svyatopetrivske	Kyiv Oblast, Ukraine	50.382	30.323	16		Святопетрівське
+Qingyang	Chongqing, China	29.527	107.201	16	Q31854100	An-chen|Anzhenba
+Bačka Topola	Vojvodina, Serbia	45.815	19.632	16	Q597513	Andrásföldje
+Svatove	Luhansk, Ukraine	49.409	38.155	16	Q2414524	Сватово|Сватове
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	Qtaïfé
+Ângk Tasaôm	Takeo, Cambodia	11.013	104.673	16		Âng Tasaôm|Angtassom|Angtasom|Antassom
+Ankazondandy	Analamanga, Madagascar	-18.7	47.783	16	Q4766001
+Starobilsk	Luhansk, Ukraine	49.279	38.907	16	Q987345	Старобельск|Старобільськ
+Bar	Montenegro	42.094	19.098	16	Q115276	Antivari
+Holalkere	Karnataka, India	14.043	76.185	16	Q1122103	হোলালকেরে|ஹோலால்கிரே
+Yoro	Yoro Department, Honduras	15.138	-87.128	16	Q25267226
+Fort William	Scotland, United Kingdom	56.816	-5.112	16	Q848909	An Gearasdan
+Svetogorsk	Leningradskaya Oblast', Russia	61.112	28.863	16	Q15306	Светогорск
+Sinanju	South Pyongan, North Korea	39.598	125.61	16	Q6124985	신안주
+Anadyr	Chukotka, Russia	64.734	177.51	16	Q7978	Anado
+Anchau	Kaduna State, Nigeria	10.962	8.392	16	Q49277174
+Anar	Kerman, Iran	30.871	55.27	16	Q2778889
+Strunino	Vladimir Oblast, Russia	56.373	38.583	15	Q196497	Струнино
+Bilicenii Vechi	Sîngerei, Moldova	47.656	28.047	15	Q2448288	Старые Биличены
+Angermünde	Brandenburg, Germany	53.015	13.999	15		Angermuende
+Yongxi	Chongqing, China	29.739	105.979	15	Q13675009	Youfangpo
+Andorinha	Bahia, Brazil	-10.345	-39.836	15
+Bình Long	Dong Nai, Vietnam	11.647	106.606	15	Q1760239	An Lôc
+Sintansin	Daejeon, South Korea	36.454	127.431	15	Q27267862	신탄진
+Karari	Uttar Pradesh, India	25.452	81.427	14	Q2441465	کراری
+Heggadadevankote	Karnataka, India	12.088	76.33	14	Q1707117	ഹഗ്ഗദദേവന കോട്ടെ|হেগ্গড়দেবনকোট|હેગાડાદેવના કોટ|हेग्गडदेवनकोटे
+Anandanagar	Tripura, India	23.809	91.313	14
+Anuppankulam	Tamil Nadu, India	9.419	77.843	14
+Anandpar	Gujarat, India	22.322	70.846	13
+Uklanamandi	Haryana, India	29.511	75.878	13	Q2735016	উক্লানামান্দি|उकलाना मण्डी
+Yol Cantonment	Himachal Pradesh, India	32.184	76.382	12
+Devipattinam	Tamil Nadu, India	9.478	78.896	12	Q2679071	ഡെവിപട്ടണം
+Yol	Himachal Pradesh, India	32.164	76.196	11	Q126673494
+Antarjal	Gujarat, India	23.054	70.083	11
+Anandnagar	Uttar Pradesh, India	27.101	83.272	11	Q581106
+Andrott	Lakshadweep, India	10.812	73.674	11	Q3595479
+Annal Agraharam	Tamil Nadu, India	10.949	79.368	11
+Anjugramam	Tamil Nadu, India	8.154	77.578	11	Q582661
+Anjur	Kerala, India	10.592	76.154	11	Q4765929
+Revadanda	Maharashtra, India	18.554	72.926	10	Q7317762	ریودانڈا
+Antri	Madhya Pradesh, India	26.058	78.21	9.9	Q4777323	Antari
+Anthicad	Kerala, India	10.458	76.121	9.8
+Anjuna	Goa, India	15.58	73.745	9.6	Q4765908
+Anantabati	West Bengal, India	22.637	88.146	9.2
+Annavasal	Tamil Nadu, India	10.461	78.7	8.9	Q589776
+Andro	Manipur, India	24.749	94.043	8.7
+Antu	Uttar Pradesh, India	26.057	81.903	8.3	Q584960
+Reodhar	Rajasthan, India	24.62	72.526	8.1	Q7313864	ریودار
+Reasi	Jammu and Kashmir, India	33.081	74.832	8.1	Q2483900	ریاسی
+Ant	Uttar Pradesh, India	27.443	80.469	7.4
+Ukwa	Madhya Pradesh, India	21.971	80.466	7.4	Q2720304	उकवा|উকওয়া
+Krishnapur	West Bengal, India	22.67	88.269	7.3	Q3817017	کرشنا پور، مغربی بنگال
+Angar	Bihar, India	25.805	85.907	7.0
+Antaliya	Gujarat, India	20.765	72.991	6.9
+Anantapuram	Tamil Nadu, India	12.119	79.382	6.9
+Anwaram	Telangana, India	17.633	78.38	6.8
+Antagarh	Chhattisgarh, India	20.093	81.159	6.8
+Anwari	Bihar, India	25.153	83.623	6.7
+Anjira	Odisha, India	20.826	86.034	6.6
+Hesla	Jharkhand, India	24.063	85.879	6.3	Q1707332	हेसला
+Anantpur	Maharashtra, India	19.933	75.012	6.2
+Hosanagara	Karnataka, India	13.914	75.065	5.8	Q1706414	হোসানগর|ஹோசனகரா
+Anjani Budruk	Maharashtra, India	20.172	76.648	5.5	Q110351160

@@ -1,0 +1,288 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Wuhan	Hubei, China	30.583	114.267	13739	Q11746	武漢
+Kunming	Yunnan, China	25.039	102.718	5951	Q182852	昆明|昆明市
+Handan	Hebei, China	36.61	114.488	1358	Q58570	خەندەن شەھىرى
+Jining	Shandong, China	35.405	116.581	1241	Q372791	济宁市|济宁
+Columbus	Ohio, United States	39.961	-82.999	913	Q16567	Franklinton
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Олександрівка
+Bishkek	Kyrgyzstan	42.87	74.59	900	Q9361	Frunze
+San Francisco	California, United States	37.775	-122.419	828	Q62
+Freetown	Western Area, Sierra Leone	8.487	-13.236	803	Q3780
+Zaporizhzhya	Zaporizhzhia, Ukraine	47.852	35.117	710	Q157835	Олекса́ндрівськ
+Nashville	Tennessee, United States	36.166	-86.784	689	Q23197	French Lick
+Puyang	Henan, China	35.756	115.044	656	Q404484	濮陽
+Frankfurt am Main	Hesse, Germany	50.116	8.684	650	Q1794	Frankfurt|Frankford-on-Main|Frankfort on the Main|Frankfurt/Main|Franckfurt
+Fresno	California, United States	36.748	-119.772	542	Q43301
+Khamis Mushait	'Asir Region, Saudi Arabia	18.3	42.733	388	Q759381	خميس مشيط
+Tanzhou	Guangdong, China	22.255	113.467	382	Q10928810	坦洲|坦洲镇
+6th of October City	Giza, Egypt	29.817	31.05	369	Q335708	6 October City
+Franca	São Paulo, Brazil	-20.539	-47.401	365	Q504587
+Mathura	Uttar Pradesh, India	27.503	77.672	331	Q200311	മഥുര|मथुरा|ମଥୁରା|మథుర|મથુરા|ಮಥುರಾ|মথুরা|ਮਥੁਰਾ|মথুৰা
+San Francisco Coacalco	México, Mexico	19.63	-99.104	278	Q14920600
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	خمینی شهر
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Frenchtown
+Ambarnath	Maharashtra, India	19.2	73.167	253	Q584008	আম্বরনাথ
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404	Freidorf
+Mau	Uttar Pradesh, India	25.942	83.561	246	Q138315	मवु
+Cabo Frio	Rio de Janeiro, Brazil	-22.887	-42.026	238	Q735025
+Ivano-Frankivsk	Ukraine	48.923	24.712	238	Q156726
+Freiburg	Baden-Wurttemberg, Germany	47.996	7.852	237	Q2833
+Fremont	California, United States	37.548	-121.989	232	Q49220
+Jerez de la Frontera	Andalusia, Spain	36.686	-6.136	213	Q12303
+Nandyal	Andhra Pradesh, India	15.478	78.484	211	Q1772751	نندیال
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	چھاپرا
+Maharagama	Western Province, Sri Lanka	6.848	79.927	195	Q6733191	மகரகம
+Ambala	Haryana, India	30.361	76.798	195	Q456624	আম্বালা
+Mahabubnagar	Telangana, India	16.744	77.986	190	Q2768192	மகபூப்நகர்
+Nova Friburgo	Rio de Janeiro, Brazil	-22.282	-42.531	190	Q468563
+Santa Rosa	California, United States	38.44	-122.714	178	Q212991	Franklin Town
+Amroha	Uttar Pradesh, India	28.903	78.47	176	Q584515	আমরোহা|ଆମ୍ରୋହା
+Frisco	Texas, United States	33.151	-96.824	154	Q128269
+Teixeira de Freitas	Bahia, Brazil	-17.535	-39.742	145	Q282335
+Fresnillo	Zacatecas, Mexico	23.175	-102.868	143	Q1816543
+Chhatarpur	Madhya Pradesh, India	24.918	79.589	142	Q1071519	چھاتارپور
+Nor Nork	Yerevan, Armenia	40.197	44.567	137	Q1823206	Նոր Նորք|Նոր Նորք վարչական շրջան
+Freguesia do Ó	São Paulo, Brazil	-23.499	-46.7	137	Q10285869
+Olmaliq	Tashkent Region, Uzbekistan	40.845	69.598	133	Q986429	Олмалиқ
+Franceville	Haut-Ogooué, Gabon	-1.633	13.584	133	Q459369
+Nankana Sahib	Punjab, Pakistan	31.45	73.707	130	Q2353077	ننکانہ صاحب
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689	Жалал-Абад шаары|Жалал-Абад
+Offenbach	Hesse, Germany	50.101	8.766	119	Q3042	Frankfurt-Offenbach
+Amreli	Gujarat, India	21.6	71.212	118	Q589163	ଆମ୍ରେଲି|আমরেলি
+Friedrichshain	State of Berlin, Germany	52.516	13.455	118	Q317056
+Ilebo	Kasai, Democratic Republic of the Congo	-4.331	20.586	117	Q848403	Franqui
+Carlsbad	California, United States	33.158	-117.351	115	Q491099	Frazier's Station
+Ambur	Tamil Nadu, India	12.792	78.716	115	Q584854	ஆம்பூர்|आम्बूर
+Nandurbar	Maharashtra, India	21.367	74.241	111	Q2087583	نندوربار
+Zhanaozen	Mangystau, Kazakhstan	43.341	52.862	104	Q1000852	Жанаозен|Жаңаөзен
+Francistown	City of Francistown, Botswana	-21.17	27.508	103	Q165422
+Pasrur	Punjab, Pakistan	32.263	74.663	103	Q3246361	پسرور
+Francisco Beltrão	Paraná, Brazil	-26.081	-53.055	102	Q985577
+Morón	Buenos Aires, Argentina	-34.651	-58.622	99	Q967746	6 de Septiembre
+Amalner	Maharashtra, India	21.04	75.059	97	Q589095	আমালনের
+Frederiksberg	Capital Region, Denmark	55.679	12.535	95	Q30096
+Makrana	Rajasthan, India	27.044	74.724	94	Q2650203	மக்ரானா
+Mahoba	Uttar Pradesh, India	25.291	79.875	89	Q1814470	மகோபா
+Khemis Miliana	Aïn Defla, Algeria	36.261	2.22	81	Q954285	خميس مليانة
+Khomeyn	Markazi, Iran	33.639	50.08	77	Q720750	خمين
+Mungyeong	Gyeongsangbuk-do, South Korea	36.595	128.199	77	Q42095	문경|문경시
+Mawana	Uttar Pradesh, India	29.103	77.922	77	Q2544268	मवाना|ಮವಾನಾ|మవాన
+Oleksandriya	Kirovohrad, Ukraine	48.675	33.118	76	Q156734	Олександрія
+Ambajogai	Maharashtra, India	18.733	76.386	74	Q584032	আম্বেজোগাই
+Franklin	Tennessee, United States	35.925	-86.869	73	Q984264
+Frederick	Maryland, United States	39.414	-77.411	69	Q472675	Friedrichtown|Frederic Town
+Frontera	Coahuila, Mexico	26.928	-101.452	69	Q1997138
+Framingham	Massachusetts, United States	42.279	-71.416	68	Q988568
+Khatauli	Uttar Pradesh, India	29.278	77.733	65	Q2120516	खतौली
+Fria	Boké Region, Guinea	10.367	-13.583	64	Q1456064
+Fredericton	New Brunswick, Canada	45.945	-66.666	63	Q2138
+Frankfurt (Oder)	Brandenburg, Germany	52.347	14.551	57	Q4024	Frankfort on the Oder|Frankfurt an der Oder|Frankfurt|Frankfordt
+Chhibramau	Uttar Pradesh, India	27.149	79.501	57	Q985000	چھبراماؤ
+Friedrichsfelde	State of Berlin, Germany	52.506	13.508	55	Q563588
+Mahasamund	Chhattisgarh, India	21.107	82.095	54	Q2237531	மகாசமுந்து
+Frýdek-Místek	Moravian-Silesian Region, Czechia	49.683	18.35	54	Q48194	Frýdek|Friedeck|Friedek
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Олексіївка|Олексієве-Леонове
+Amalapuram	Andhra Pradesh, India	16.579	82.006	53	Q588625	আমলাপুরাম|ଆମଲାପୁରମ
+Fréjus	Provence-Alpes-Côte d'Azur, France	43.433	6.736	53	Q215155
+Fryazino	Moscow Oblast, Russia	55.961	38.046	52	Q197386	Frjasino
+Fraijanes	Guatemala	14.465	-90.441	50	Q25180035
+Framingham Center	Massachusetts, United States	42.297	-71.437	50	Q49350460	Framingham Centre
+Francisco Morato	São Paulo, Brazil	-23.282	-46.745	50
+Franco da Rocha	São Paulo, Brazil	-23.322	-46.727	50		Francisco da Rocha
+Frechen	North Rhine-Westphalia, Germany	50.915	6.812	50	Q32016973
+Fredrikstad	Østfold, Norway	59.218	10.93	50	Q10498783	Frederikstad
+Friedrichshafen	Baden-Wurttemberg, Germany	47.657	9.476	50
+Frutal	Minas Gerais, Brazil	-20.025	-48.941	50	Q22045383	Fructal
+Fryazevo	Moscow Oblast, Russia	55.733	38.465	50	Q4493170
+Klinteby Frihed	Zealand, Denmark	55.197	11.596	50		Frihed|Friheden
+Lidu	Chongqing, China	29.739	107.295	50		李渡|李渡镇
+Lucas do Rio Verde	Mato Grosso, Brazil	-13.071	-55.915	50		Francisco Lucas
+Okinawa	Japan	26.336	127.801	50	Q49358857	沖縄市|沖縄
+Oleksandrivskyi	Donetsk, Ukraine	47.968	37.803	50		Олександрівський район|Олександрівський|Олександрівка|Олександривский
+Oleksiyivka	Kharkiv, Ukraine	50.045	36.193	50	Q4061843	Олексіївка
+Songnan	Shanghai, China	31.35	121.482	50		淞南
+Yatou	Shandong, China	37.157	122.438	50	Q49279615	崖头|崖头街道
+Chahar Dangeh	Tehran, Iran	35.603	51.31	50	Q1772344	چَهار دانگِه
+Xebat	Erbil, Iraq	36.278	43.671	49		خەبات
+Frenda	Tiaret, Algeria	35.065	1.049	49	Q2215495
+Karviná	Moravian-Silesian Region, Czechia	49.854	18.542	49	Q3502481	Frysztat|Freistadt|Fryštát
+Puerto Francisco de Orellana	Orellana Province, Ecuador	-0.45	-76.997	48	Q1014564	Francisco de Orellana
+West Orange	New Jersey, United States	40.799	-74.239	48	Q932601	Freemantown
+Frankenthal	Rheinland-Pfalz, Germany	49.534	8.354	47
+Ambah	Madhya Pradesh, India	26.704	78.227	47	Q583837	আম্বা
+Chhatarpur	Delhi, India	28.498	77.183	47	Q5094801	چھتر پور میٹرو اسٹیشن
+Mahmudabad	Uttar Pradesh, India	27.292	81.118	46	Q1925034	மகமுதாபாத்து
+Enfield	Connecticut, United States	41.976	-72.592	45	Q2323139	Freshwater
+Frosinone	Lazio, Italy	41.64	13.341	45	Q49280565
+Freiberg	Saxony, Germany	50.911	13.339	44	Q32017434
+Pasni	Balochistan, Pakistan	25.263	63.469	43	Q715199	پسنی
+Freeport	New York, United States	40.658	-73.583	43~	Q1323073
+Mahabubabad	Telangana, India	17.597	80.002	43	Q6732721	மகபூபாபாத்
+Freising	Bavaria, Germany	48.404	11.749	43	Q32017625	Freysing
+Amancio	Las Tunas Province, Cuba	20.829	-77.579	42	Q108743928	Francisco
+Fredericia	South Denmark, Denmark	55.566	9.753	41	Q21181
+Frolovo	Volgograd Oblast, Russia	49.769	43.654	41	Q197385
+Chak	Sindh, Pakistan	27.858	68.834	40	Q34791333	چَڪ
+Amadalavalasa	Andhra Pradesh, India	18.41	83.903	40	Q582993	ఆముదాలవలస|ఆమదాలవలస|आमुदालवलसा|ಆಮದಾಲವಲಸ
+Mörön	Khövsgöl Province, Mongolia	49.634	100.162	39	Q572951	ᠮᠥᠷᠡᠨ
+Freital	Saxony, Germany	51.002	13.649	39	Q32017643	Freithal
+Friendswood	Texas, United States	29.529	-95.201	39	Q476497
+Fribourg	Switzerland	46.802	7.151	38	Q22578688	Friborgo|Freiburg im Üechtland|Friburgo|Friburg
+Oqtosh	Samarqand Region, Uzbekistan	39.921	65.925	38	Q510617	Оқтош
+Nandigama	Andhra Pradesh, India	16.772	80.286	38	Q3428280	نندیگاما
+Reynoldsburg	Ohio, United States	39.955	-82.812	37	Q1007924	Frenchtown
+Fraiburgo	Santa Catarina, Brazil	-27.026	-50.921	37
+Franklin	Wisconsin, United States	42.889	-88.038	36	Q1445183
+Ambasamudram	Tamil Nadu, India	8.711	77.452	36	Q590143	আম্বাসামুদ্রাম
+Fraccionamiento Real Palmas	Nuevo León, Mexico	25.904	-100.16	35	Q20139314
+Frankston East	Victoria, Australia	-38.133	145.133	34	Q21911373
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416	Жаркент
+Franconville	Île-de-France, France	48.983	2.233	34
+Zhangatas	Zhambyl, Kazakhstan	43.563	69.732	33	Q1046268	Жаңатас|Жанатас
+Shetan	Chongqing, China	29.989	107.615	33	Q13697229	社坛|社坛镇
+Cibolo	Texas, United States	29.562	-98.227	33	Q980190	Fromme's Store
+Francavilla Fontana	Apulia, Italy	40.531	17.585	33	Q30025868
+Amli	Dadra and Nagar Haveli and Daman and Diu, India	20.283	73.017	33	Q367624	আমলি|आमली|ஆம்லி
+Yubileyny	Moscow Oblast, Russia	55.933	37.833	33	Q198759	Юбилейный|Юбилейнай
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797	چھابرا
+Manamadurai	Tamil Nadu, India	9.673	78.471	32	Q2444092	മക്കടരൂയ്
+Fenhe	Chongqing, China	31.137	109.522	32	Q11137540	汾河|汾河镇
+Tatau	Sarawak, Malaysia	2.883	112.85	32	Q1101555	达岛
+Palmeiras de Goiás	Goiás, Brazil	-16.805	-49.926	32	Q22037124	Freire Alemão
+Ambad	Maharashtra, India	19.613	75.789	32	Q583887	আম্বাদ
+Frederico Westphalen	Rio Grande do Sul, Brazil	-27.359	-53.394	31	Q22045367
+Frankfort	Free State, South Africa	-27.279	28.497	31	Q31916410
+Shrigonda	Maharashtra, India	18.615	74.699	31	Q2566494	ಶರಿಗೊಂಡಾ
+Freha	Tizi Ouzou, Algeria	36.752	4.316	31	Q1895391	Freda
+Franklin	Massachusetts, United States	42.083	-71.397	31	Q942254
+Amla	Madhya Pradesh, India	21.925	78.128	30	Q583603	আমলা|आमला|ஆம்லா
+Friedberg	Bavaria, Germany	48.357	10.985	30
+Frattamaggiore	Campania, Italy	40.941	14.276	30	Q30025892
+Kent	Ohio, United States	41.154	-81.358	30	Q989949	Franklin Mills
+Escárcega	Campeche, Mexico	18.609	-90.745	29	Q2312727	Francisco Escárcega
+Fruit Cove	Florida, United States	30.111	-81.642	29	Q949709
+Franklin Square	New York, United States	40.707	-73.676	29	Q3452120
+Fray Bernardino de Sahagún	Hidalgo, Mexico	19.773	-98.582	29	Q4448363
+Frankfort	Kentucky, United States	38.201	-84.873	28	Q28603
+Mavelikkara	Kerala, India	9.259	76.556	28	Q2283384	మవేలిక్కర
+Benicia	California, United States	38.049	-122.159	28	Q817301	Francisca
+Fredericksburg	Virginia, United States	38.303	-77.461	28	Q492342	Fredricksburg
+Fridley	Minnesota, United States	45.086	-93.263	28	Q985235
+Nutley	New Jersey, United States	40.822	-74.16	28	Q1088133	Franklintown|Franklinville
+Friedberg	Hesse, Germany	50.337	8.756	27		Friedburg
+Madang	Madang Province, Papua New Guinea	-5.222	145.787	27	Q586673	Friedrich Wilhelms Harbour|Friedrich-Wilhelmshafen
+Winchester	Virginia, United States	39.186	-78.163	27	Q492355	Frederick Town|Fredericktown
+Freeport	Bahamas	26.533	-78.7	27	Q21713981
+MacPherson	Singapore	1.327	103.884	27		மக்பெர்சொன்
+Francisco I. Madero	Coahuila, Mexico	25.773	-103.271	27		Francisco Madero
+Fremont	Nebraska, United States	41.433	-96.498	26	Q653613
+Miyawaka	Fukuoka, Japan	33.717	130.641	26		宮若
+Fray Bentos	Río Negro Department, Uruguay	-33.117	-58.311	26	Q849835
+Anjad	Madhya Pradesh, India	22.042	75.055	26	Q585729	আঞ্জাদ
+Frome	England, United Kingdom	51.228	-2.322	26	Q1242441
+Chhota Udepur	Gujarat, India	22.304	74.016	26	Q612721	چھوٹا اودے پور
+Frauenfeld	Thurgau, Switzerland	47.558	8.899	26	Q68120
+Fresnes	Île-de-France, France	48.756	2.322	25
+Oleshky	Kherson, Ukraine	46.626	32.724	25	Q207105	Олешки
+Franklin	Indiana, United States	39.481	-86.055	25	Q983769
+Freeport	Illinois, United States	42.297	-89.621	24~	Q202828
+Friedrichsdorf	Hesse, Germany	50.25	8.643	24
+Searcy	Arkansas, United States	35.251	-91.736	24	Q79709	Frankford
+Mhaswad	Maharashtra, India	17.634	74.788	24	Q2445514	மகஸ்வத்
+Jalolquduq	Andijan Region, Uzbekistan	40.689	72.609	24		Жалақудуқ
+Freudenstadt	Baden-Wurttemberg, Germany	48.467	8.414	24	Q32018022
+Olenegorsk	Murmansk, Russia	68.143	33.253	24	Q176364	Оленегорск
+Maghar	Northern, Israel	32.889	35.408	23	Q930847	מַעָ'אר
+Francisco Sá	Minas Gerais, Brazil	-16.476	-43.488	23	Q22045362
+Shishgarh	Uttar Pradesh, India	28.729	79.315	23	Q2717725	शीशगढ़
+Świebodzice	Lower Silesia, Poland	50.86	16.32	23	Q387449	Freiburg in Schlesien|Frybork
+Ma'alot-Tarshiha	Northern, Israel	33.017	35.267	23	Q152385	מַעֲלוֹת-תַּרְשִׁיחָא
+Dokuchayevsk	Donetsk, Ukraine	47.752	37.678	23	Q2416554	Оленівські кар'єри
+Frontera	Tabasco, Mexico	18.535	-92.646	23	Q2448297
+Frederikshavn	North Denmark, Denmark	57.441	10.537	23	Q27452
+Avon	Ohio, United States	41.452	-82.035	23	Q791271	French Creek
+Freire	Araucania, Chile	-38.953	-72.627	22	Q23644561
+Frontignan	Occitanie, France	43.448	3.755	22	Q216280	Frontinhan
+Foggy Bottom	of Columbia, United States	38.899	-77.053	22	Q2019662	Froggy Bottom
+Alliance	Ohio, United States	40.915	-81.106	22	Q985230	Freedom
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	چھترپور
+Halden	Østfold, Norway	59.125	11.388	22	Q11494262	Fredrikshald
+Musan-ŭp	North Hamgyong, North Korea	42.226	129.208	22	Q27247907	무산읍
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	Froonābād
+Fronan	Vallée du Bandama, Ivory Coast	8.215	-5.125	22
+Zhangaqorghan	Kyzylorda, Kazakhstan	43.907	67.246	21	Q4741801	Жаңақорған|Жанакорган
+Chhata	Uttar Pradesh, India	27.724	77.508	21	Q888816	چھتہ (قصبہ)
+Francavilla al Mare	Abruzzo, Italy	42.422	14.282	21	Q30025862
+Freguesia do Ribeirao da Ilha	Santa Catarina, Brazil	-27.718	-48.563	21	Q22072138
+Khomam	Gilan Province, Iran	37.39	49.658	21	Q1753975	خمام
+Frameries	Wallonia, Belgium	50.406	3.896	21	Q25634670
+Fröndenberg	North Rhine-Westphalia, Germany	51.476	7.769	21	Q33437311	Froendenberg
+French Rocks	Karnataka, India	12.501	76.674	20	Q2449488
+Friesoythe	Lower Saxony, Germany	53.02	7.859	20	Q32018896
+Frontino	Antioquia, Colombia	6.771	-76.133	20	Q23691526
+Mau	Madhya Pradesh, India	26.266	78.671	20	Q493091	மவூ
+Maksi	Madhya Pradesh, India	23.26	76.146	20	Q2446473	मक्सी
+Frascati	Lazio, Italy	41.809	12.679	20	Q30025877
+Franschhoek	Western Cape, South Africa	-33.911	19.12	20	Q1025086	French Hoek
+Le François	Martinique	14.615	-60.903	20	Q282944	François
+Freguesia	Rio de Janeiro, Brazil	-22.79	-43.172	19	Q3752983	Freguezia
+Hamina	Kymenlaakso, Finland	60.57	27.198	19	Q97206296	Fredrikshamn
+Chhaprauli	Uttar Pradesh, India	29.21	77.175	19	Q888805	چھپرولی
+Altus	Oklahoma, United States	34.638	-99.334	19	Q446314	Frazier
+Fresno	Texas, United States	29.539	-95.447	19	Q74394
+Amlagora	West Bengal, India	22.846	87.336	19	Q26791803	আমলাগোরা|आमलागोरा
+Gavar	Gegharkunik, Armenia	40.354	45.124	19	Q39565	Նոր Բայազեդ, Նոր Բայազեթ, Նոր Բայազետ, Նոր Պայազիտ
+Fredonia	Antioquia, Colombia	5.926	-75.671	19	Q23707292
+Amod	Gujarat, India	21.993	72.87	19	Q2724262	আমোদ|આમોદ|आमोद
+Frederickson	Washington, United States	47.096	-122.359	19	Q1502544
+Frontera Comalapa	Chiapas, Mexico	15.66	-92.142	19	Q538031
+Choghadak	Bushehr, Iran	28.986	51.036	19	Q862356	چَگبَدَك
+Frankfort	Illinois, United States	41.496	-87.849	19	Q2384761
+Freudenberg	North Rhine-Westphalia, Germany	50.897	7.874	19	Q10946
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	چھاوٹی صدری
+Franklin Park	Illinois, United States	41.935	-87.866	18	Q2671244
+Franconia	Virginia, United States	38.782	-77.146	18	Q1374404
+Jaguaretama	Ceará, Brazil	-5.613	-38.767	18		Frade
+Khasab	Musandam Governorate, Oman	26.18	56.248	18	Q426646	خصب|خصب، عمان
+Fresno	Tolima Department, Colombia	5.153	-75.036	18	Q23691511
+Frankenberg	Hesse, Germany	51.059	8.801	18
+Wo Che	Sha Tin, Hong Kong	22.39	114.192	18		禾輋
+Nichlaul	Uttar Pradesh, India	27.312	83.725	18	Q691786	نچلول
+Amet	Rajasthan, India	25.306	73.926	17	Q583756	आमेट|আমেত
+Friern Barnet	England, United Kingdom	51.613	-0.159	17	Q149662
+Zaslawye	Minsk, Belarus	54.011	27.27	17	Q200917	Жаслаўль
+Wakaf Baharu	Kelantan, Malaysia	6.117	102.2	17	Q7960758	华卡峇鲁
+Miyazu	Kyoto, Japan	35.536	135.199	17	Q846351	宮津市|宮津
+Huwei	Chongqing, China	29.906	107.639	17	Q13697170	虎威|虎威镇
+Frinton-on-Sea	England, United Kingdom	51.831	1.244	17	Q1464942	Frinton
+Frederikssund	Capital Region, Denmark	55.84	12.069	17	Q3223801	Frederiksund
+Amta	West Bengal, India	22.583	88.01	17	Q25247439	আমতা
+Fremont	Ohio, United States	41.35	-83.122	16	Q934308	Freemont
+Ambassa	Tripura, India	23.936	91.854	16	Q582186	আমবাসা
+Frischgewaagd	KwaZulu-Natal, South Africa	-27.39	30.955	16
+Fraccionamiento Ciudad Olmeca	Veracruz, Mexico	18.151	-94.552	16	Q20138891
+Frankfort	Indiana, United States	40.279	-86.511	16	Q2018193
+Freilassing	Bavaria, Germany	47.841	12.981	16	Q32017562
+Khatima	Uttarakhand, India	28.921	79.971	16	Q940388	ಖತಿಮಾ
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789	దపోలి
+Zengfu	Chongqing, China	29.511	106.986	16	Q10931250	增福|增福乡
+Frattaminore	Campania, Italy	40.956	14.272	15	Q30025893
+Majd el Kurum	Northern, Israel	32.921	35.254	15		מַגְ'ד אל-כֻּרוּם
+Kushalnagara	Karnataka, India	12.458	75.959	15	Q254885	Fraserpet
+Freiberg am Neckar	Baden-Wurttemberg, Germany	48.932	9.202	15	Q32017439
+Front Royal	Virginia, United States	38.918	-78.194	15	Q508358
+Frutillar	Los Lagos Region, Chile	-41.122	-73.058	15	Q13058
+Ząbkowice Śląskie	Lower Silesia, Poland	50.59	16.812	15	Q246693	Frankenstein in Schlesien|Frankenstein
+Amloh	Punjab, India	30.608	76.232	15	Q582278	আমলোহ|ಆಮ್ಲೋಹ್
+Amanganj	Madhya Pradesh, India	24.427	80.036	14	Q583720	আমানগঞ্জ
+Amethi	Uttar Pradesh, India	26.157	81.805	14	Q588636	আমেঠি
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	दपोरिजो|দপোরিজো|ଦପୋରିଜୋ
+Freelandgunj	Gujarat, India	22.838	74.236	12
+Chhutmalpur	Uttar Pradesh, India	30.032	77.753	11	Q1105774	چھٹمل پور
+McLeod Ganj	Himachal Pradesh, India	32.24	76.325	11	Q3072050	मकलोड गंज|ਮਕਲੌਡ ਗੰਜ
+Mahagama	Jharkhand, India	25.034	87.319	11	Q6732805	மகாகமா சட்டமன்றத் தொகுதி
+Ambagarh Chowki	Chhattisgarh, India	20.776	80.746	9.9	Q590056	আম্বাগড় চৌকি
+Mahaban	Uttar Pradesh, India	27.433	77.743	9.5	Q544790	மகாபன்
+Amingaon	Assam, India	26.185	91.679	8.9	Q4746415	आमिनगाँव|আমিনগাঁও
+Amguri	Assam, India	26.815	94.526	8.5	Q585858	আমগুৰি|আমগুড়ি|आमगुड़ी
+Prisal	Jammu and Kashmir, India	33.756	75.042	5.1		Frisal

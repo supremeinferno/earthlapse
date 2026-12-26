@@ -1,0 +1,265 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	北京|北京市
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	Ouroumtchi
+Ouagadougou	Centre, Burkina Faso	12.366	-1.534	2415	Q3777	Ouagadouga
+Warsaw	Mazovia, Poland	52.23	21.012	1702	Q270	W-wa
+Fukuoka	Japan	33.6	130.417	1612	Q26600	福岡市|福岡
+Wuhu	Anhui, China	31.353	118.429	1598	Q359990	Ouhu
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164	肇庆|肇庆市|肇慶
+Tripoli	Libya	32.887	13.187	1303	Q3579	Oea
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	டோம்பிவலி
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	ग़ाज़ियाबाद|ਗ਼ਾਜ਼ਿਆਬਾਦ
+Ufa	Bashkortostan Republic, Russia	54.743	55.968	1121	Q911	Oufa|Ouffa
+Guwahati	Assam, India	26.184	91.746	962	Q199605	గౌహతి
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Ourga
+Oran	Algeria	35.699	-0.636	803	Q131818	Ouahran
+Itabashi	Tokyo, Japan	35.749	139.715	584	Q232635	板橋
+Banqiao	Taipei, Taiwan	25.014	121.467	551	Q570090	板橋|板橋區
+Oujda	Oriental, Morocco	34.681	-1.909	540	Q193802	Ouja|Oudja|Oudjda
+Fukuyama	Hiroshima, Japan	34.483	133.367	469	Q661038	福山市|福山
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Ourfa
+Nam GJinh	Ninh Binh, Vietnam	20.434	106.177	448	Q33682
+Gauriganj	Uttar Pradesh, India	26.208	81.693	390	Q15207942	गौरीगंज|ಗೌರಿಗಂಜ್|ગૌરીગંજ|गौरीगञ्ज|గౌరీగంజ్
+Dhule	Maharashtra, India	20.901	74.777	376	Q773603	ధూలే
+Uşak	Turkey	38.674	29.406	369	Q189134	Ouchak
+Oskemen	East Kazakhstan, Kazakhstan	49.971	82.606	319	Q162548	OEskemen
+Haifa	Israel	32.813	34.999	285	Q41621	חפה
+Bedok New Town	Singapore	1.326	103.942	277	Q4879339	勿洛
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Зиновьевск
+Oulu	North Ostrobothnia, Finland	65.012	25.468	216	Q47048
+El Oued	Algeria	33.356	6.863	187	Q1642636	Oued Souf
+Jizzax	Jizzakh Region, Uzbekistan	40.134	67.83	179	Q572380	Ҷизоқ
+Ungaran	Central Java, Indonesia	-7.14	110.405	171	Q3183016	Oengaran
+Ouargla	Algeria	31.949	5.325	170	Q852469
+Đồng Xoài	Dong Nai, Vietnam	11.535	106.883	168	Q136433063	Gjong Xoai
+Oyama	Tochigi, Japan	36.3	139.8	168	Q374511	小山市|小山
+'s-Hertogenbosch	North Brabant, The Netherlands	51.699	5.304	161	Q2766547	Oeteldonk
+Örebro	Sweden	59.274	15.207	156	Q25732	OErebro
+Kukichuo	Saitama, Japan	36.067	139.675	151	Q47535	クキチュウオウ
+Tobruk	Al Butnan, Libya	32.09	23.954	141	Q182092	طبرق
+Dong Hoi	Quang Tri, Vietnam	17.469	106.622	134	Q1877	GJong Hoi
+Kentron	Yerevan, Armenia	40.178	44.513	133	Q2573437	Կենտրոն վարչական շրջան|Կենտրոն
+Nantou	Zhongshan Prefecture, Guangdong, China	22.722	113.293	130	Q10907343	南头|南头镇
+Ouahigouya	Nord, Burkina Faso	13.577	-2.418	125	Q569904
+Ubon Ratchathani	Thailand	15.238	104.849	123	Q132179	Oubon
+Lianhe	Heilongjiang, China	47.133	129.274	121	Q2043360	南岔|南岔区
+Tuz Khurmatu	Salah ad Din, Iraq	34.888	44.633	121	Q1023334	طوزخورماتو|طوز|طوز خورماتو
+Araxá	Minas Gerais, Brazil	-19.593	-46.941	119	Q586057	Ouro Minas Araxá
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Կյումայրի|Կյումրի
+Ourense	Galicia, Spain	42.337	-7.864	105	Q99151
+Tizi Ouzou	Algeria	36.712	4.046	104	Q277201
+Oued Zem	Beni Mellal-Khenifra, Morocco	32.863	-6.574	104	Q1724990
+Ghazipur	Uttar Pradesh, India	25.583	83.585	103	Q1006321	ग़ाज़ीपुर|ਗ਼ਾਜ਼ੀਪੁਰ
+Pushkino	Moscow Oblast, Russia	55.995	37.829	103	Q184322	Пушкино
+Kanoya	Kagoshima, Japan	31.383	130.85	101	Q819578	鹿屋市|鹿屋
+Oulad Teïma	Souss-Massa, Morocco	30.395	-9.209	98	Q785945	Ouled Teima
+Gjakova	Kosovo	42.38	20.431	94	Q474651	Gjakovë
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Пушкин
+Ouarzazate	Drâa-Tafilalet, Morocco	30.919	-6.893	78	Q505208	Ouorzazate|Ouarzazte|Ouarzazat
+Ünye	Ordu, Turkey	41.14	37.289	78	Q334985	Oenoe
+Dhulian	West Bengal, India	24.681	87.954	77	Q1265617	ଧୂଳିଆନ
+Tezpur	Assam, India	26.633	92.8	76	Q1021162	டேஸ்ப்பூர்
+Ubud	Bali, Indonesia	-8.51	115.265	75	Q210654	Oeboed
+Oudtshoorn	Western Cape, South Africa	-33.6	22.2	74	Q951049
+Thenkasi	Tamil Nadu, India	8.96	77.315	71	Q259749	টেঙ্কাসি
+Dhenkanal	Odisha, India	20.657	85.597	67	Q1931717	டேங்கானாள்
+Oum el Bouaghi	Algeria	35.875	7.114	67	Q5478122	Oum-el-Bouachi
+Ödemiş	İzmir Province, Turkey	38.228	27.97	67	Q293927	OEdemis
+Kashima-shi	Ibaraki, Japan	35.965	140.645	67	Q467471	鹿嶋市|鹿嶋
+Oued Lill	Manouba, Tunisia	36.834	10.041	66	Q3100315	Oued Ellil
+Kitamoto	Saitama, Japan	36.033	139.538	66	Q857285	北本
+Ouezzane	Tanger-Tetouan-Al Hoceima, Morocco	34.796	-5.578	65	Q602426	Ouazzane
+Tohana	Haryana, India	29.713	75.904	64	Q527194	டோஹானா
+Užice	Central Serbia, Serbia	43.859	19.849	64	Q59473	Oujiste
+Hasuda	Saitama, Japan	35.971	139.649	62	Q857256	ハスダ
+Dhone	Andhra Pradesh, India	15.395	77.871	59	Q5269732	டோனே
+Oumé	Goh-Djiboua, Ivory Coast	6.383	-5.418	59	Q1102546
+Ouled Djellal	Algeria	34.43	5.061	58	Q4118338	Oulad Djellal
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	Outaradit
+Chornomors’k	Odesa, Ukraine	46.299	30.655	58	Q889530	Чорноморськ
+Hashtgerd	Alborz Province, Iran	35.962	50.68	56	Q720668	هَشتجِرد
+Oued Rhiou	Relizane, Algeria	35.961	0.919	55	Q1571443	Oued Riou
+Dhuri	Punjab, India	30.368	75.868	55	Q1259563	धूरी|ਧੂਰੀ
+Zouérat	Tiris Zemmour, Mauritania	22.735	-12.471	55	Q227072	ازويرات
+Eqbaliyeh	Qazvin Province, Iran	36.231	49.925	55	Q2421098	اقبالیه
+Idappadi	Tamil Nadu, India	11.586	77.839	55	Q9904	एडप्पाडी
+Ayodhya	Uttar Pradesh, India	26.799	82.205	53	Q186040	Oudh
+Tukh	Qalyubia, Egypt	30.355	31.201	53	Q23934694	طوخ
+Pula	Istria, Croatia	44.868	13.848	52	Q4656	Пула
+Tiberias	Northern, Israel	32.794	35.532	52	Q151920	طبرية|طبريا
+Gjilan	Kosovo	42.46	21.47	52	Q739808
+Đố Sơn	Hai Phong, Vietnam	20.714	106.789	51	Q1068284	GJo Son
+Gajraula	Uttar Pradesh, India	28.846	78.24	50	Q1524653	गजरौला
+Canoinhas	Santa Catarina, Brazil	-26.177	-50.39	50	Q22047233	Ouro Verde
+Chofu	Tokyo, Japan	35.659	139.548	50	Q49005780	調布ヶ丘
+Chokolivka	Kyiv City, Ukraine	50.424	30.447	50		Чоколівка|Чоколовка
+Chongzuo	Guangxi, China	22.382	107.368	50		崇左
+GJien Ban	Da Nang City, Vietnam	15.889	108.254	50
+GJinh Cong	Hanoi, Vietnam	20.984	105.827	50
+GJong Ngac	Hanoi, Vietnam	21.081	105.774	50
+GJuc Trong	Lam Dong, Vietnam	11.736	108.373	50	Q32059305
+Koganei	Tokyo, Japan	35.7	139.511	50	Q242874	小金井
+Ogori	Fukuoka, Japan	33.387	130.549	50		小郡
+Ouislane	Fes-Meknes, Morocco	33.914	-5.49	50
+Ouricuri	Pernambuco, Brazil	-7.883	-40.082	50	Q22016917	Ouricury
+Ourinhos	São Paulo, Brazil	-22.979	-49.871	50	Q32134435
+Ouro Preto	Minas Gerais, Brazil	-20.395	-43.505	50	Q22062325
+Preaek Prasab	Kratie, Cambodia	12.354	106.036	50		ភូមិ ព្រែកប្រសប់
+Qingyang	Shandong, China	37.496	121.258	50	Q14759586	福山|福山区
+Đống Đa	Hanoi, Vietnam	21.013	105.825	50		GJong GJa
+Đức Phổ	Quang Ngai, Vietnam	14.814	108.959	50		GJuc Pho
+Tabas	Yazd Province, Iran	33.596	56.924	50	Q767820	طبس
+Dhampur	Uttar Pradesh, India	29.309	78.511	50	Q1259747	ಧಂಪುರ್
+Östersund	Jämtland, Sweden	63.179	14.636	50	Q26515	OEstersund
+Ouangolodougou	Savanes, Ivory Coast	9.968	-5.149	49	Q3302129
+Oamishirasato	Chiba, Japan	35.512	140.353	48		大網白里
+Quimistán	Santa Bárbara Department, Honduras	15.348	-88.405	48	Q25268620	Ouimistan
+Ouidah	Atlantique, Benin	6.363	2.085	48	Q850031
+Azna	Lorestan Province, Iran	33.456	49.456	47	Q604576	ازنا
+Azna	Lorestan Province, Iran	33.609	48.931	47	Q4832799	ازنا
+Ouenza	Tébessa, Algeria	35.953	8.129	47	Q2215410
+Hokuto	Yamanashi, Japan	35.835	138.396	47		北杜市|北杜
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Чойбалсан
+Oued Fodda	Chlef, Algeria	36.185	1.533	45	Q3358021
+Eqlid	Fars, Iran	30.899	52.697	44	Q720415	اقلید
+Tulkarm	West Bank, Palestinian Territory	32.312	35.027	44	Q985531	طولكرم
+Bavet	Svay Rieng, Cambodia	11.063	106.136	44	Q1385809	ភូមិ បាវិត
+Warin Chamrap	Ubon Ratchathani, Thailand	15.193	104.863	43	Q13025393	วารินชำราบ|วาริน
+Idar	Gujarat, India	23.841	73.001	42	Q1755548	ইদার
+Teboulba	Monastir Governorate, Tunisia	35.64	10.967	42	Q2400416	طبلبة
+Pugachev	Saratov Oblast, Russia	52.017	48.799	41	Q184220	Пугачёв
+Dhupguri	West Bengal, India	26.589	89.007	41	Q1259697	ধূপগুড়ি
+Talcher	Odisha, India	20.949	85.234	41	Q2352219	ટેલચેર
+Ouled Moussa	Boumerdes, Algeria	36.684	3.367	41	Q3055250
+Ouesso	Sangha, Republic of the Congo	1.614	16.052	41	Q627885
+Ozu	Ehime, Japan	33.5	132.55	41	Q386655	大洲市|大洲
+Ţubarjal	Al Jawf Region, Saudi Arabia	30.5	38.216	40	Q7672929	طبرجل
+GJan Phuong	Hanoi, Vietnam	21.089	105.662	40
+Omagari	Akita, Japan	39.45	140.483	39	Q1044019	大曲|大曲市
+Ouro Branco	Minas Gerais, Brazil	-20.523	-43.695	39	Q22038763
+Kuroishi	Aomori, Japan	40.646	140.584	39	Q496412	クロイシ
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	ગૌરીબિદાનુર|गौरीबिदनूर|ಗೌರಿಬಿದನೂರು|గౌరిబిదనూరు
+Umm Hajar	Batha, Chad	13.295	19.697	38	Q2656174	Oum Hadjer
+Dongargarh	Chhattisgarh, India	21.189	80.755	37	Q1387087	டோங்கர்கட்
+Péhonko	Atakora, Benin	10.227	2.002	37	Q60180998	Ouassa-Pehunco
+Oeiras	Piauí, Brazil	-7.025	-42.131	37	Q22016824
+Tokar	Red Sea, Sudan	18.425	37.729	37	Q1010754	طوكر
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	ਗੜਮੁਕਤੇਸ਼ਵਰ
+Oleśnica	Lower Silesia, Poland	51.213	17.39	37	Q138229	Oels
+Biyang	Anhui, China	29.929	117.946	37		黟县
+Eqbaliyeh	Tehran, Iran	35.302	51.536	37	Q26902685	اقباليّه
+Owando	Cuvette, Republic of the Congo	-0.482	15.9	36	Q1201732	Ouando
+Ouro Preto do Oeste	Rondônia, Brazil	-10.748	-62.216	35	Q22056994
+Oeiras	Lisbon, Portugal	38.691	-9.311	35	Q134021690
+Đông Phú	Da Nang City, Vietnam	15.674	108.22	34	Q2193420	GJong Phu
+Auderghem	Brussels Capital, Belgium	50.817	4.433	34	Q272228	Oudergem
+Tai Kok Tsui	Yau Tsim Mong, Hong Kong	22.321	114.163	34		大角咀
+Ourilândia do Norte	Pará, Brazil	-6.755	-51.084	33
+Zima	Irkutsk Oblast, Russia	53.92	102.044	33	Q140012	Зима
+Oeiras do Pará	Pará, Brazil	-2.003	-49.854	33	Q22016826
+Jiulongshan	Chongqing, China	31.194	108.251	33	Q10879655	广佛寺
+Edapal	Kerala, India	10.783	76.008	33	Q5335694	एडप्पाल
+Nagato	Yamaguchi, Japan	34.383	131.2	33	Q390812	長門市|長門
+Örnsköldsvik	Västernorrland, Sweden	63.291	18.715	32	Q28327	OErnskoeldsvik
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584	ધંધુકા|धंधुका|ಧಂಧುಕ
+Gajendragarh	Karnataka, India	15.736	75.97	32	Q1525274	গজেন্দ্রগড়|गजेंद्रगढ़|ಗಜೇಂದ್ರಗಡ|గజేంద్రగఢ్
+Ouro Fino	Minas Gerais, Brazil	-22.283	-46.369	32
+Oudenaarde	Flanders, Belgium	50.852	3.609	32	Q31824126	Oudenaerde
+Tud	Luxor, Egypt	25.583	32.533	31	Q287731	طود
+Tongjing	Chongqing, China	29.857	106.845	31	Q13676957	统景|统景镇
+Oued Sly	Chlef, Algeria	36.101	1.199	31	Q1649555	Oued Sli
+Oer-Erkenschwick	North Rhine-Westphalia, Germany	51.642	7.265	30	Q32205038
+Tebourba	Manouba, Tunisia	36.829	9.839	30	Q3099155	طبربة
+Waegwan	Gyeongsangbuk-do, South Korea	35.993	128.398	30	Q27266966	Oegwan
+Oelde	North Rhine-Westphalia, Germany	51.829	8.147	29
+Ouled Haddaj	Boumerdes, Algeria	36.715	3.342	29		Ouled Haddadj
+Sumiyoshi	Shizuoka, Japan	34.75	138.25	29		住吉
+Gagarin	Smolensk Oblast, Russia	55.553	34.997	29	Q134318	Gzhatsk
+Utan	Jakarta, Indonesia	-6.177	106.947	29		Oetan
+Boukadir	Chlef, Algeria	36.066	1.126	29	Q1648911	Oued Ben Kader
+Tekkali	Andhra Pradesh, India	18.606	84.235	29	Q58871127	टेक्कली
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	OElgii
+Chortkiv	Ternopil, Ukraine	49.017	25.798	28	Q148473	Чортків|Чортков
+Ouda-yamaguchi	Nara, Japan	34.459	135.954	28	Q863747
+Ouled Slama Fouaga	Blida, Algeria	36.548	3.11	28		Ouled Slama Fouaka
+Xiaodu	Chongqing, China	29.962	105.887	27	Q10959550	小渡|小渡镇
+Oued Zenati	Guelma, Algeria	36.316	7.164	27	Q2215467
+Wilmette	Illinois, United States	42.072	-87.723	27	Q578301	Ouilmette Reservation
+Ouro Sogui	Matam, Senegal	15.606	-13.322	27	Q2472697	Ourossogui|Ouri Sogui|Ouro Soghy
+Oulad Barhil	Souss-Massa, Morocco	30.64	-8.469	27		Oulad Ber Rehil|Oulad Barrehil|Oulad Abbou
+Tekkalakote	Karnataka, India	15.534	76.877	26	Q429171	टेक्कलकोटे
+Oulad Ayad	Beni Mellal-Khenifra, Morocco	32.2	-6.8	26
+Taman OUG	Kuala Lumpur, Malaysia	3.073	101.676	26		OUG
+Amizour	Béjaïa, Algeria	36.64	4.901	26	Q2214578	Oued Amizour
+Gueznaia	Tanger-Tetouan-Al Hoceima, Morocco	35.702	-5.89	26		Gzanaïa|Gzennaïa
+Melouza	M'Sila, Algeria	35.98	4.187	26	Q23802689	Ouan Ougha
+Oullins	Auvergne-Rhône-Alpes, France	45.714	4.808	26	Q8358
+Ouled Mimoun	Tlemcen, Algeria	34.905	-1.034	25	Q2110236
+Nantou	Shenzhen, Guangdong, China	22.536	113.916	25	Q10907342	南头街道
+Gauripur	Assam, India	26.083	89.961	25	Q279871	गौरीपुर
+Longcheng	Gansu, China	35.001	105.973	25		陇城
+Muang Xay	Oudômxai, Laos	20.692	101.984	25	Q1026957	Oudomsay|Oudomxay,
+Gajwel	Telangana, India	17.848	78.683	25	Q5517641	गजवेल|గజ్వేల్ మండలం
+Oyanomachi-noboritate	Kumamoto, Japan	32.596	130.434	25		大矢野町登立
+Dataganj	Uttar Pradesh, India	28.025	79.408	25	Q1192215	டேட்டாகஞ்சு
+Jiagao	Chongqing, China	30.889	109.176	24	Q13707225	万家嘴
+Haitang	Chongqing, China	30.172	107.23	24	Q11150899	海棠|海棠镇
+Oupoyo	Bas-Sassandra, Ivory Coast	5.561	-6.59	24
+Ouerdanine	Monastir Governorate, Tunisia	35.69	10.676	24	Q612392
+Oupeye	Wallonia, Belgium	50.712	5.647	24	Q31824127
+Oud-Beijerland	South Holland, The Netherlands	51.824	4.412	24	Q33470376	Oud Beierland
+Todaraisingh	Rajasthan, India	26.024	75.482	24	Q2719131	টোদারায়সিং
+Ogori-shimogo	Yamaguchi, Japan	34.1	131.4	24	Q49358813	小郡下郷
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Gjinokastra|Gjinokastrer|Gjinokastre|Gjinokastër|Gjirokastrë|Gjirokastra
+Eravur Town	Eastern Province, Sri Lanka	7.778	81.604	23	Q3533116	ஏறாவூர்
+Todabhim	Rajasthan, India	26.917	76.817	23	Q2719210	টোদাভিম
+Oued el Abtal	Mascara, Algeria	35.456	0.688	23	Q3358012
+Lordelo do Ouro	Porto, Portugal	41.151	-8.648	22	Q1825945	Ouro
+Oegstgeest	South Holland, The Netherlands	52.18	4.469	21	Q94747	Oestgeest
+Oued el Alleug	Blida, Algeria	36.555	2.79	21	Q941199	Oued el Alleng|Oued Alleug
+Gevgelija	North Macedonia	41.143	22.501	21	Q157061	Gjevgjelia
+Daguan	Chongqing, China	29.255	106.977	21		大观镇|大观
+Tufanganj	West Bengal, India	26.317	89.665	20	Q2560618	طوفان گنج
+Sebt Gzoula	Marrakesh-Safi, Morocco	32.108	-9.084	20		Gzoula
+Pushchino	Moscow Oblast, Russia	54.834	37.611	20	Q184346	Пущино|Пущино балһсн
+Telavi	Kakheti, Georgia	41.92	45.47	20	Q209009	თელავი
+Tabarka	Jendouba Governorate, Tunisia	36.954	8.758	20	Q986213	طبرقة
+Green Haven	Maryland, United States	39.14	-76.548	19	Q755842	Outing Park
+Ourolândia	Bahia, Brazil	-10.971	-41.08	19
+Oulmes	Rabat-Salé-Kénitra, Morocco	33.426	-6.001	19
+Mengman	Yunnan, China	22.322	100.888	19		大荒坝
+Oyama	Sunto-gun, Shizuoka, Japan	35.357	138.998	19		小山|小山町
+Ouardenine	Monastir Governorate, Tunisia	35.709	10.674	18	Q49344084	Ouadenine|Ouardanine
+Ogushi	Saitama, Japan	36.022	139.466	18		大串
+Pushkino	Bilasuvar, Azerbaijan	39.458	48.545	18	Q2043938	Пушкино
+Gaurela	Chhattisgarh, India	22.754	81.901	18	Q1656742	गौरेला|గౌరెల్లా
+Ourém	Pará, Brazil	-1.552	-47.114	18	Q22060240
+Outat Oulad Al Haj	Fes-Meknes, Morocco	33.345	-3.704	18		Outat Oulad el Hajj|Outat el Hadj|Outat el Haj|Outat el Hajj
+Nishinoomote	Kagoshima, Japan	30.733	131	18	Q847602	西之表市|西之表
+Zimovniki	Rostov, Russia	47.146	42.47	18	Q1000856	Зимовники
+Gjøvik	Innlandet, Norway	60.796	10.692	18	Q5420717
+Oerlinghausen	North Rhine-Westphalia, Germany	51.955	8.662	17	Q32205160
+Ouaké	Donga, Benin	9.662	1.385	17
+Ouinhi	Zou, Benin	7.084	2.483	17
+Teonthar	Madhya Pradesh, India	24.982	81.642	17	Q2546511	టేన్తర్
+Garhshankar	Punjab, India	31.215	76.141	17	Q1655903	ਗੜ੍ਹਸ਼ੰਕਰ
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961	GJakovo
+’Aïn el Berd	Sidi Bel Abbès, Algeria	35.364	-0.513	17	Q1648951	Oued Imbert
+Phum Ânlŭng Vĭl	Battambang, Cambodia	13.083	103.235	16	Q4766146	ភូមិ អន្លង់វិល
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Oulia-Sontai
+GJai Loc	Da Nang City, Vietnam	15.882	108.121	16
+Yeang	Siem Reap, Cambodia	13.55	103.609	16		ភូមិ យាង
+Đinh Văn	Lam Dong, Vietnam	11.786	108.243	16	Q10840152	GJinh Van
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Чочин-Юрт
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Տիլի
+Warichaphum	Sakon Nakhon, Thailand	17.294	103.638	16		Ouarit Poum|วาริชภูมิ
+Ouessé	Collines, Benin	8.486	2.429	16	Q1133661	Ouécé
+Outreau	Hauts-de-France, France	50.705	1.59	16
+Tubas	West Bank, Palestinian Territory	32.321	35.37	16	Q275919	طوباس
+Oulad Tayeb	Fes-Meknes, Morocco	33.946	-4.995	15	Q27513606
+Ou Bei Choan	Banteay Meanchey, Cambodia	13.774	102.737	15		Ou Beichoan
+Tekanpur	Madhya Pradesh, India	25.994	78.283	14	Q2552125	टेकनपुर
+Yercaud	Tamil Nadu, India	11.776	78.209	12	Q9878	ஏற்காடு
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	ইদুক্কি শহরাঞ্চল
+Tori-Fatehpur	Uttar Pradesh, India	25.455	79.114	10	Q11952191	টোড়ি ফতেপুর রাজ্য|ଟୋରି ଫତେହପୁର
+Outabgarh	Delhi, India	28.801	76.962	7.6

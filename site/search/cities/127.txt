@@ -1,0 +1,937 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	Shang-hai-shih|Sheung Hoi
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Shengcheng
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	Sham Chun Hu|Shen-ch'üan-chen|Shumchün|Shen-chun|Shen-ch'üan-hsü|Shiem Chun|Shen-chen|Shen-ch'üan|Shenzen|Sham Chan|Sham Chun
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	Shen-yang-hsien|Shen-yang-shih|Shengking
+Shijiazhuang	Hebei, China	38.041	114.479	5758	Q58401	Shih-chia-chuang-shih|Shih-chia-chuang|Shitszyachzhuan|Shih-men|Shihkiachwang|Shih-chuang-shih|Shihkiachwan|Shihjiazhuang|Shih-men-shih
+Xiamen	Fujian, China	24.48	118.082	4617	Q68744	Shamen
+Shantou	Guangdong, China	23.355	116.679	3839	Q59100	Shantow|Shan-t’ou-shih
+Faisalabad	Punjab, Pakistan	31.416	73.09	3800	Q173985	Shah Faisalabad
+Shiyan	Hubei, China	32.648	110.778	3460	Q71227	Shih-yen|Shih-yen-shih|Shih-yen-chen
+Xining	Qinghai, China	36.626	101.757	2468	Q69060	Shining shehiri
+Shaoxing	Zhejiang, China	30.002	120.579	2300	Q42666	Shao-hsing|Shaohing|Shaohingfu|Shawshin shehiri
+Shangqiu	Henan, China	34.414	115.656	1860	Q404817	Shang-ch’iu-hsien|Shang-ch’in|Shang-ch’iu|Shangkiu|Shangkiuhsien
+Nanchong	Sichuan, China	30.795	106.085	1859	Q426996	Shun’tsin|Shun-ch’ing|Shunking
+Santa Cruz de la Sierra	Santa Cruz Department, Bolivia	-17.786	-63.181	1831	Q170688
+Sharjah	United Arab Emirates	25.334	55.412	1800	Q289693	Sharga|Shārijah|Shāriqah|Shārja
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848	Sha-erh-t’u
+Quetta	Balochistan, Pakistan	30.184	67.001	1566	Q185458	Shālkot
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164	Shiuhingfu|Shiuhing|Shiu Hing
+Zhangjiagang	Jiangsu, China	31.865	120.539	1432	Q197377	Shazhou|Sha-chou
+Lianjiang	Guangdong, China	21.647	110.282	1363	Q1374728	Shih-ch’eng
+Shiraz	Fars, Iran	29.61	52.531	1250	Q6397066
+Shubra al Khaymah	Qalyubia, Egypt	30.125	31.251	1240	Q269960	Shubra el-Kheima|Shubra al-Khayma
+Karbala	Iraq	32.616	44.025	1219	Q199909	Shathi'ul-Furat
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	سِری نَگَر
+Shymkent	Kazakhstan	42.31	69.6	1200	Q485496
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	Shang-jao-hsien|Shang-jao-shih|Shang-jao
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	Shao-kuan|Shao-chou|Shiuchow|Shaokwan|Shiukuan
+Changwon	Gyeongsangnam-do, South Korea	35.228	128.681	1026	Q243327	Shōgen
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	Sholāpur
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Shakhtarska stolytsya|Shakhtarska stolytsia
+Shangyu	Zhejiang, China	30.016	120.871	840	Q1023800
+Krakow	Lesser Poland, Poland	50.061	19.937	817	Q31487	Cracovia|Cracovie|Cracow
+Dandong	Liaoning, China	40.129	124.395	816	Q75110	Sha-ho-ch’en|Sha-ho-tzu
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Shunteh|Shun’de|Shun-te|Shuntehfu
+Vinh	Nghe An Province, Vietnam	18.673	105.692	790	Q33428	荣市
+Shaoyang	Hunan, China	27.238	111.462	753	Q194531	Shao-yang-hsien|Shao-yang-ch’eng|Shao-yang-shih
+Shah Alam	Selangor, Malaysia	3.085	101.533	741	Q500033
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	Shi-hu-yao|Shihpao|Shihhweiyao|Shi hui yao|Shikhoyya
+Sanmenxia	Henan, China	34.781	111.193	669	Q404636	Shan-hsien
+Boston	Massachusetts, United States	42.358	-71.06	654	Q100	Shawmut|Shawnnut|Shawmutt
+Shuangyashan	Heilongjiang, China	46.677	131.133	600	Q349973	Shuang-ya-shan-shih
+Shekhupura	Punjab, Pakistan	31.713	73.986	591	Q972756	Sheikhupura
+Herat	Afghanistan	34.348	62.2	574	Q45313	Shahr-e Herāt
+Shihezi	Xinjiang, China	44.302	86.037	573	Q848680	Shikhedzy|Shih-yen-tzu|Shih-ho-tzu|Shikhedze|Shixenze
+Cho Lon	Ho Chi Minh City (HCMC), Vietnam	10.753	106.659	561	Q2405555	Sholon
+Kemerovo	Kuzbass, Russia	55.354	86.104	559	Q6066	Shcheglovsk
+Sheffield	England, United Kingdom	53.383	-1.466	556	Q42448
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	佳木斯市|佳木斯
+Korla	Xinjiang, China	41.761	86.152	549	Q837425	库尔勒|库尔勒市
+Shangluo	Shaanxi, China	33.867	109.931	532	Q515983	Shangchow|Shansyan|Shang|Shangxian|Shang-hsien|Shanchzhou|Shangzhou
+Kandahar	Afghanistan	31.613	65.71	523	Q45604	كندهار
+Mazar-e Sharif	Balkh, Afghanistan	36.709	67.111	523	Q130469
+Al Fayyum	Faiyum, Egypt	29.31	30.842	519	Q203299	Crocodilopolis|Shedit
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	Shiliguri
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Shu-fu
+Zhoukou	Henan, China	33.615	114.65	505	Q198061	Shang-shui-hsien
+Shanwei	Guangdong, China	22.782	115.347	492	Q59189
+Port Sudan	Red Sea, Sudan	19.617	37.216	490	Q208718	Shaikh Barghūth|Sheikh Barghūth|Shaykh Burghūth
+Skopje	Grad Skopje, North Macedonia	41.996	21.431	475	Q384	Shkup|Shkupi
+Shouguang	Shandong, China	36.88	118.737	474	Q1357984	Shou-kuang|Shou-kuang-hsien|Showkwang
+Longshan	Jilin, China	42.885	125.137	465	Q92311	Shian
+Heyuan	Guangdong, China	23.733	114.683	464	Q59205	河源|河源市
+Eslamshahr	Tehran, Iran	35.552	51.235	450	Q862519	Shadshahr
+Shyamnagar	West Bengal, India	22.833	88.367	442	Q5285403	Shamnagar|Shamnagore
+Shuozhou	Shanxi, China	39.316	112.422	434	Q73020	Shuo|Shou-hsien|Shuoxian|Shohchow|Shuo-hsien|Shosyan’|Shohsien
+Sham Shui Po	Hong Kong	22.33	114.159	431	Q1185317	Shan Shin Po|Shamshuipo
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	肃州
+Shinagawa	Ehime, Japan	33.636	133.006	422	Q233495
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	Shuang Xi Wu Rong
+Puerto Cruz	Anzoátegui, Venezuela	10.214	-64.633	370	Q379509
+Hrodna	Grodnenskaya, Belarus	53.676	23.829	364	Q181376	Гродно|Гродна|Гародня
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404	Crescent City
+Shinjuku	Tokyo, Japan	35.691	139.709	349	Q179645
+Sanandaj	Kurdistan Province, Iran	35.315	46.999	349	Q272093	سِنَّ|سِنِّه
+Laixi	Shandong, China	36.859	120.527	341	Q1198038	Shui-chi|Shui-kou-t’ou|Shuiji|Shuikowtow
+Kaesong	North Korea	37.971	126.554	338	Q109079	Shōto
+Shivamogga	Karnataka, India	13.932	75.568	323	Q281796	Shimogga|Shimoga|Shivamoggi
+Shahjahanpur	Uttar Pradesh, India	27.882	79.909	320	Q2078241	Shāhjānpur
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	Shariin
+Shahriar	Tehran, Iran	35.659	51.058	310	Q2663243	Shahriyār|Shahreyār
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	Shahrak-e Qods|Shahr-e Qods
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144	Shinshū
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Грозный|г. Грозный
+San Cristóbal	Táchira, Venezuela	7.766	-72.236	290~	Q820235
+Anchorage	Alaska, United States	61.218	-149.9	290	Q39450	Ship Creek
+Sinuiju	P'yŏngan-bukto, North Korea	40.101	124.398	288	Q156243	Shingishū
+Tin Shui Wai	Yuen Long, Hong Kong	22.457	114.002	286	Q3135371
+Chuncheon	Gangwon-do, South Korea	37.883	127.729	285	Q42148	Shunsen|Shusen
+Enshi	Hubei, China	30.3	109.483	279	Q1028110	Shih-nan|Shihnanfu
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001
+Shibin al Kawm	Monufia, Egypt	30.553	31.009	268	Q31350	Shabin al-Kum|Shibîn el-Kôm|Shebin al-Kom
+Sengkang New Town	Singapore	1.392	103.894	268	Q7450577	Shèng Gǎng
+Sterlitamak	Bashkortostan Republic, Russia	53.638	55.953	267	Q196489	Çтерлĕ
+Shimonoseki	Yamaguchi, Japan	33.955	130.937	266	Q203308
+Fukui-shi	Fukui, Japan	36.064	136.223	262	Q201618
+Zhytomyr	Zhytomyr Oblast, Ukraine	50.262	28.679	262	Q156713	Shitomir
+North Shore	Auckland, New Zealand	-36.8	174.75	259	Q868671
+Shiqi	Guangdong, China	22.517	113.385	257	Q7498162	Shekki|Shih-ch’i|Shih-ch’i-chen
+Sari	Mazandaran, Iran	36.563	53.06	255	Q168843	Shari-i-Tajan|Shahr-i-Tajan
+Shijie	Guangdong, China	23.095	113.792	247	Q7496512
+Shahkot	Punjab, Pakistan	31.571	73.485	245	Q3243491	Shāh kot
+Jiyuan	Henan, China	35.089	112.588	242	Q997623	Shuangqiao|Shuangqiao Jiedao
+Xiulin	Hubei, China	29.717	112.4	240	Q1359319	Shishou|Shih-shou|Shih-shou-hsien|Shih-show-hsien|Shi-shau|Shishow
+Golestan	Tehran, Iran	35.518	51.182	240~	Q2629477	Shahrak-e Golestān
+Osan	Gyeonggi-do, South Korea	37.152	127.071	239	Q42129	오산|오산시
+Krefeld	North Rhine-Westphalia, Germany	51.336	6.554	238	Q2805	Crefeld
+Craiova	Dolj, Romania	44.317	23.8	234	Q168057	Croiova
+Shibuya	Tokyo, Japan	35.659	139.707	231	Q193638
+Croix-des-Bouquets	Ouest, Haiti	18.577	-72.226	229	Q18149661
+Criciúma	Santa Catarina, Brazil	-28.677	-49.37	227	Q1439157	Cresciúma|Creciúna
+Richmond	Virginia, United States	37.554	-77.46	227	Q43421	Shoccoe's|Shockoe
+Tongchuanshi	Shaanxi, China	35.075	109.085	224	Q514608	Shilipu|Shih-li-p’u
+Jiexiu	Shanxi, China	37.024	111.912	222	Q1362530	介休|介休市
+Shakhty	Rostov, Russia	47.719	40.216	221	Q198206	Shakhti
+Shevchenkivskyi	Kyiv City, Ukraine	50.464	30.466	220	Q1817299
+Rybinsk	Yaroslavl Oblast, Russia	58.046	38.838	217	Q193413	Shcherbakov
+San Cristóbal de las Casas	Chiapas, Mexico	16.73	-92.638	216	Q524894
+Santa Cruz de Tenerife	Canary Islands, Spain	28.468	-16.255	211	Q14328
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	Shun-te-hsien|Shuntak|Shun-te|Shunde
+New Belgrade	Central Serbia, Serbia	44.806	20.424	210	Q252098	Градска општина Нови Београд
+Shashamane	Oromiya, Ethiopia	7.2	38.6	208	Q731020	Shashamanna|Shashamana|Shashamanni|Shāshamani|Shashemenē
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882
+Qa'em Shahr	Mazandaran, Iran	36.467	52.868	205	Q720937
+Shikarpur	Sindh, Pakistan	27.956	68.638	205	Q1250069
+Fayetteville	North Carolina, United States	35.053	-78.878	202	Q331104	Cross Creek
+Nasim Shahr	Tehran, Iran	35.565	51.163	200	Q2629444
+Kafr ash Shaykh	Kafr el-Sheikh, Egypt	31.112	30.94	195	Q328176
+Ezhou	Huanggang Shi, Hubei, China	30.4	114.833	194	Q122504	Shou-ch’ang
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	Sharasume|Shara-Sumu
+Tottori-shi	Tottori, Japan	35.5	134.233	188	Q200731
+Shreveport	Louisiana, United States	32.525	-93.75	188	Q80517	Shreves Landing|Shreve Town
+Ash Shaţrah	Dhi Qar, Iraq	31.409	46.173	182	Q2669841	Shatra|Shatreh|Shatret el Muntefiq|Shatrat al Muntafiq|Shattrah el Muntifik|Shattra
+Shulin	Taipei, Taiwan	24.991	121.422	180	Q570493	Shu-lin
+Shivpuri	Madhya Pradesh, India	25.424	77.662	180	Q2036966
+Bet Shemesh	Jerusalem, Israel	31.731	34.993	177	Q152449
+Jiutai	Jilin, China	44.151	125.83	175	Q1015907	Shāchūtai
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	छिंदवाडा|ছিন্দওয়াড়া|છિન્દવાડા|छिंदवाड़ा
+Shimla	Himachal Pradesh, India	31.104	77.167	174	Q83786
+Shahin Shahr	Isfahan, Iran	32.858	51.553	173	Q862105
+Croydon	England, United Kingdom	51.383	-0.1	173	Q2213391
+Shahrud	Semnan, Iran	36.418	54.976	165	Q605002	Shārūd
+Kunduz	Afghanistan	36.729	68.857	162	Q108155	Shahr-e Qondoz|كندز
+Uzhhorod	Zakarpattia, Ukraine	48.624	22.295	160	Q156711	Ужгород
+Aberdeen	Southern, Hong Kong	22.248	114.153	157	Q24437	Shekpaiwan
+Al Miqdadiyah	Diyala, Iraq	33.979	44.937	156	Q2353893	Shahrābān|Shahroban
+Xai-Xai	Gaza Province, Mozambique	-25.052	33.644	154	Q318299	Shai-Shai
+San Cristobal	Dominican Republic	18.417	-70.107	154	Q373759
+Sinp’o	South Hamgyong, North Korea	40.04	128.194	153	Q511352	Shinho|Shimpo
+Songnim-ni	North Hwanghae, North Korea	38.763	125.641	152	Q505930	Shōrin
+Shujaabad	Punjab, Pakistan	29.881	71.293	151	Q7504795	Shujabad
+Santipur	West Bengal, India	23.247	88.433	150	Q2035284	Shāntipur
+Shunan	Yamaguchi, Japan	34.081	131.826	150	Q643929
+Xinji	Hebei, China	37.926	115.219	146	Q8044604	Shu-lu-hsien|Shulu
+Shillong	Meghalaya, India	25.569	91.883	143	Q207752
+Shahrisabz	Qashqadaryo, Uzbekistan	39.058	66.834	143	Q569766	Shakhrisabzs|Shakhrisabz|Shakhrisyabz|Shahri-i-Sabz
+Jieshou	Anhui, China	33.263	115.361	142	Q1018527	Shou-t'ai
+Ghazni	Afghanistan	33.554	68.421	141	Q173731	Shahr-e Ghaznī
+Shengavit	Yerevan, Armenia	40.156	44.478	141	Q1822938
+Shuizhai	Guangdong, China	23.93	115.765	140	Q11129815	Shui-chai-hsü|Shui-chai-chen|Shui-chai
+Shanhaiguan	Hebei, China	40.001	119.754	140	Q1152171	Shan-hai-kuan|Shanhaikwan
+Shinyanga	Tanzania	-3.664	33.421	140	Q818765
+Crato	Ceará, Brazil	-7.234	-39.409	139	Q1004897
+Sarh	Moyen-Chari, Chad	9.146	18.383	139	Q337530	Shar
+Santa Cruz do Sul	Rio Grande do Sul, Brazil	-29.718	-52.426	138	Q781510
+Shiqiao	Guangdong, China	22.946	113.358	135	Q7498163	Shih-ch’iao-chen|Shekkiu|Shih-ch’iao|Shikiu
+Shahreza	Isfahan, Iran	32.009	51.864	135	Q765571	Shahriza
+Shangzhi	Heilongjiang, China	45.206	128.002	131	Q1015925	Shang-chih|Shang-chih-chen
+Shuangcheng	Heilongjiang, China	45.38	126.307	131	Q1000142	Shuang-ch’eng-hsien|Shwangcheng|Shuang-ch’eng-chen|Shuang-ch’eng-pao
+Nablus	West Bank, Palestinian Territory	32.221	35.254	130	Q214178	Shechem|Shekhem
+Dongxing	Guangxi, China	21.55	107.967	130	Q1241481	Shih-wan-shan
+Sherbrooke	Quebec, Canada	45.4	-71.899	129	Q139473
+Shahr-e Kord	Chaharmahal and Bakhtiari, Iran	32.326	50.857	129	Q386649	Shahr Kord|Shahr Kurd|Shahrekord
+Satkhira	Khulna Division, Bangladesh	22.708	89.072	129	Q478066	Shatkhira
+Shache	Xinjiang, China	38.417	77.241	128	Q857618
+Pulong Santa Cruz	Calabarzon, Philippines	14.273	121.076	127	Q75938
+Shakargarh	Punjab, Pakistan	32.264	75.16	127	Q3251369	Shakargarr
+Santa Cruz	National Capital Region, Philippines	14.6	120.983	127~	Q3545567
+Kashihara-shi	Nara, Japan	34.509	135.793	125	Q496319
+Crawley	England, United Kingdom	51.113	-0.183	124	Q844908
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692	ほんまち
+Shahr-e Sadra	Fars, Iran	29.8	52.502	122	Q4521363	Shahre sadra|Shahre Jadide Sadra
+Shahdad Kot	Sindh, Pakistan	27.847	67.907	121	Q3050819	Shāhdādkot
+Moḩammad Shahr	Alborz Province, Iran	35.763	50.917	119	Q2430900
+Shaoshan	Hunan, China	27.917	112.517	118	Q838542
+Saanich	British Columbia, Canada	48.55	-123.369	118	Q179553	Sha ni zhi
+Čačak	Central Serbia, Serbia	43.891	20.35	117	Q208038	Градац
+Serangoon New Town	Singapore	1.351	103.871	117	Q10861231	Shilonggang
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	Shih-k’o-ya
+Shahre Jadide Andisheh	Tehran, Iran	35.68	51.019	116	Q2672649	Shahrak-e Andīsheh
+Shahdadpur	Sindh, Pakistan	25.925	68.623	113	Q3248111
+Shchyolkovo	Moscow Oblast, Russia	55.925	37.972	113	Q198369	Shchelkovo
+Shaowu	Fujian, China	27.341	117.483	113	Q1025451	Shao-wu-hsien
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Shelltown|Shelleyville|Shellytown
+Shilong	Guangdong, China	23.114	113.847	110	Q836034	Shehlung|Shih-lung|Sheklung
+Sherpur	Mymensingh Division, Bangladesh	25.019	90.018	107	Q4523190
+Robat Karim	Tehran, Iran	35.485	51.083	105	Q967688	Shahryār
+Santa Cruz do Capibaribe	Pernambuco, Brazil	-7.957	-36.205	105	Q2082237
+Chikushino-shi	Fukuoka, Japan	33.496	130.516	103	Q844140
+Shahzadpur	Rajshahi Division, Bangladesh	24.177	89.599	102	Q78914028
+Shabqadar	Khyber Pakhtunkhwa, Pakistan	34.216	71.555	102	Q4519132	Shabkadar|Shabgadar Fort|Shapqadar
+Shchukino	Moscow, Russia	55.8	37.45	102	Q598088
+Shushtar	Khuzestan, Iran	32.05	48.848	102	Q643386	Shooshtar|Shūstar
+Las Cruces	New Mexico, United States	32.312	-106.778	102	Q33264
+Sangju	Gyeongsangbuk-do, South Korea	36.415	128.161	101	Q42163	Shōshū
+Albany	New York, United States	42.653	-73.756	101	Q24861	Shaw-na-taw-ty
+São Cristóvão	Sergipe, Brazil	-11.015	-37.206	101	Q839003
+Inda Silase	Tigray, Ethiopia	14.103	38.283	100	Q743859	Shirē Inda Silasē
+P’yŏngsŏng	South Pyongan, North Korea	39.246	125.872	100	Q514136	Shaninjō|Shajinjō|Shajimjō
+Shahrak-e Pardisan	Qom Province, Iran	34.557	50.802	100	Q5684957	Shahrak-e Elāhīyeh
+Shikohabad	Uttar Pradesh, India	27.108	78.587	100	Q2717915
+Šiauliai	Lithuania	55.933	23.317	99	Q134712	Shyaulyay|Shavli|Shaulyay
+Xingcheng	Liaoning, China	40.617	120.717	99	Q1375638	Shinchon
+Shamli	Uttar Pradesh, India	29.45	77.31	98	Q2450994
+Parand	Tehran, Iran	35.472	50.975	97	Q7135454	Shahr-e Jadīd-e Parand
+Shibata	Niigata, Japan	37.95	139.333	96	Q601950
+Shimada	Shizuoka, Japan	34.817	138.183	96	Q605256
+Shkoder	Shkodër County, Albania	42.068	19.513	96	Q131638	Shkodra
+Yotsukaido	Chiba, Japan	35.65	140.167	95	Q429373	四街道市|四街道
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Shagadam
+Eslamabad-e Gharb	Kermanshah Province, Iran	34.109	46.53	91	Q720689	Shāhābād-e Gharb
+Gatchina	Leningradskaya Oblast', Russia	59.576	30.128	90	Q7436	Гатчина
+Shahdol	Madhya Pradesh, India	23.294	81.362	89	Q2484025
+Shwebo	Sagaing Region, Myanmar	22.569	95.698	89	Q27405
+Jhumri Telaiya	Jharkhand, India	24.435	85.53	88	Q2355907	Shikhar
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Гарачухур
+Mehestan	Alborz Province, Iran	35.989	50.745	85	Q1026053	Shahr-e Jadid-e Mehestan
+Créteil	Île-de-France, France	48.793	2.466	85	Q46135
+Darhan	Darhan Uul, Mongolia	49.487	105.923	84	Q235571	ᠳᠠᠷᠬᠠᠨ
+South Shields	England, United Kingdom	54.999	-1.432	84	Q279000	Shields
+Shirvan	North Khorasan, Iran	37.397	57.93	83~	Q10881114
+Shiwan	Guangdong, China	23.001	113.077	82	Q2184398	Shih-wan
+Warwick	Rhode Island, United States	41.7	-71.416	82~	Q49195	Shawomet
+Salmas	West Azerbaijan, Iran	38.197	44.765	82	Q765806	Shapur|Shahpoor
+Cranston	Rhode Island, United States	41.78	-71.437	81	Q49197
+Sha Tin Wai	Sha Tin, Hong Kong	22.378	114.198	80	Q7459890	Shatian|Shatianwei
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	Sh’i-ka-tse|Shigatse|Shigatze
+Shadrinsk	Kurgan Oblast, Russia	56.086	63.638	79	Q198155
+Langarud	Gilan Province, Iran	37.195	50.153	79	Q721125	Shahr-e Langarūd
+Springdale	Arkansas, United States	36.187	-94.129	78	Q79724	Shiloh
+Shulan	Jilin, China	44.411	126.948	77	Q1205127	Shu-lan-chen|Shu-lan-chieh
+Shush	Khuzestan, Iran	32.194	48.244	77	Q4168823	Shoosh
+Shirpur	Maharashtra, India	21.348	74.88	77	Q7498967
+Shrewsbury	England, United Kingdom	52.71	-2.752	77	Q201970
+Shiki	Saitama, Japan	35.833	139.583	76	Q877202
+Crewe	England, United Kingdom	53.098	-2.442	76	Q648810
+Baytown	Texas, United States	29.735	-94.977	76	Q812646	Creek
+Shirbin	Dakahlia, Egypt	31.197	31.524	76	Q1524502	Sharbīn|Sherbin
+Shangmei	Hunan, China	27.743	111.296	75	Q10867524
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	She Xian|She-hsien|She|She-hsin
+Shelby	Michigan, United States	42.671	-83.033	74	Q2298823
+Shibin al Qanatir	Qalyubia, Egypt	30.313	31.32	74	Q2663513	Shabīn al Qanātir|Shibîn el-Qanâṭir|Shabir al-Kanatir
+Shahabad	Hardoi, Uttar Pradesh, India	27.643	79.94	74	Q1748735
+Shostka	Sumy, Ukraine	51.864	33.473	73	Q1000454
+Sitrah	Manama, Bahrain	26.155	50.621	73	Q1416753	سِتْرَة
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Shikho|Shixu
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Shumla
+Sheopur	Madhya Pradesh, India	25.665	76.696	72	Q2287224
+Shakhtarsk	Donetsk, Ukraine	48.057	38.438	72	Q29756	Shakhtërsk
+Shahrixon	Andijan Region, Uzbekistan	40.713	72.057	71	Q1659154	Shakhrikhan|Shahrikhon
+Jimo	Shandong, China	36.39	120.462	71	Q713349	即墨市|即墨
+Sherwood Park	Alberta, Canada	53.517	-113.319	71	Q3476253
+Shiguai	Inner Mongolia, China	40.706	110.286	70	Q1201630	Shih-kuai-tzu|Shih-kuai-kou|Shihkuaitsun|Shih-kuai-kou-kung-ch’ü|Shih-kuai|Shih-kuai-chen|Shih-kuai-tzw
+Shajapur	Madhya Pradesh, India	23.426	76.278	69	Q2349914
+Lys'va	Perm Krai, Russia	58.107	57.811	69	Q157771	Лысьва
+Sheki	Shaki City, Azerbaijan	41.192	47.171	68	Q234783
+Şırnak	Turkey	37.514	42.454	68	Q131495	Shirnak
+Omidiyeh	Khuzestan, Iran	30.763	49.702	67	Q719776	Sherkat-e Naft
+Beruniy	Karakalpakstan, Uzbekistan	41.691	60.752	66	Q18242285	Shabbaz|Shchabbaz|Sheikh Abaz Vali
+Craigieburn	Victoria, Australia	-37.6	144.95	65	Q5181698
+Shawnee	Kansas, United States	39.042	-94.72	65	Q986627
+Cricklewood	England, United Kingdom	51.557	-0.215	65	Q149830
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Sheptytskyy
+Shendi	River Nile, Sudan	16.692	33.434	64	Q997838	Shandi|Shindî
+Shimodate	Ibaraki, Japan	36.3	139.983	64	Q7496952
+Užice	Central Serbia, Serbia	43.859	19.849	64	Q59473	Ужице
+Sheikhpura	Bihar, India	25.14	85.841	63	Q2341756	Shaikhpura
+Lar	Fars, Iran	27.683	54.342	62	Q721029	Shahr-e Qadīm-e Lār
+Svetlogorsk	Homyel’ Voblasc’, Belarus	52.633	29.739	62	Q955359	Shatilki|Shatsilki
+Shahada	Maharashtra, India	21.545	74.471	61	Q1383573
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662	Shunja|Shionja
+Shuya	Ivanovo Oblast, Russia	56.849	41.387	61	Q198358
+Shchëkino	Tula Oblast, Russia	54.007	37.506	61	Q198364	Shehekino|Shchyokino
+Shimotsuke	Tochigi, Japan	36.413	139.866	60	Q851804
+Kodungallur	Kerala, India	10.233	76.195	60	Q1006282	Crānganūr|Cranganore|Shinkli
+Bandar-e Kangan	Bushehr, Iran	27.834	52.063	60	Q862332	كنگان
+Zvishavane	Masvingo Province, Zimbabwe	-20.327	30.066	60	Q231399	Shabani|Shavani
+Shegaon	Maharashtra, India	20.793	76.699	60	Q2566517
+Craigavon	Northern Ireland, United Kingdom	54.447	-6.387	59	Q1004085	Creag Abhann
+Mikhaylovsk	Stavropol Kray, Russia	45.131	42.027	59	Q159112	Shpakovskoye
+Golpayegan	Isfahan, Iran	33.454	50.288	59	Q720421	Shahr-e Golpāyegān
+Shwegu	Kachin State, Myanmar	24.227	96.791	59	Q7505843
+Sira	Karnataka, India	13.742	76.904	58	Q2625412	سِرا
+Ash Shamiyah	Al-Qadisiyah, Iraq	31.963	44.601	58	Q1030076	Shamiya
+Sherkot	Uttar Pradesh, India	29.327	78.574	57	Q2717652
+Cristo Rey	Nacional, Dominican Republic	18.5	-69.933	57	Q5186441
+Chhibramau	Uttar Pradesh, India	27.149	79.501	57	Q985000	છિબ્રામઉં|छिबरामऊ|ಛಿಬ್ರಮಾವ್
+Shibirghan	Jowzjan, Afghanistan	36.668	65.753	56	Q838954	Shibarghān|Shahr-e Sheberghān|Shefrogan|Shibergan|Shayurgan|Sheberkhan|Sheberghān|Shoburgon
+Shoreline	Washington, United States	47.756	-122.342	55	Q983657
+Kaga-Bandoro	Nana-Grébizi, Central African Republic	6.99	19.187	55	Q1210015	Crampel
+Luang Prabang	Luang Prabang Province, Laos	19.893	102.153	55	Q190165	ຫລວງພະບາງ
+Sihor	Gujarat, India	21.711	71.962	55	Q2572958	Shihor
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	ଓତ୍ତାପଲମ
+Shahpur	Karnataka, India	16.696	76.842	53	Q3958999
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583	Shri Dungargarh
+Shahabad	Karnataka, India	17.131	76.944	53	Q2738743
+Sherman Oaks	California, United States	34.151	-118.449	53	Q1015874
+Shiogama	Miyagi, Japan	38.317	141.033	53	Q496448
+Shahr-e Babak	Kerman, Iran	30.116	55.119	52	Q2159862	Shahr-i-Bābak|Shahr Bābak
+Ksar Chellala	Tiaret, Algeria	35.212	2.319	51	Q1648944	Shelala
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	Shoratur
+Shujalpur	Madhya Pradesh, India	23.407	76.71	51	Q2720813
+Krujë	Durrës County, Albania	41.509	19.793	51	Q194164	Croia|Cruja
+Lytkarino	Moscow Oblast, Russia	55.577	37.912	51	Q157779	Лыткарино|Лыткарино балһсн
+Nanao	Ishikawa, Japan	37.048	136.968	50	Q695892	七尾市|七尾
+Aisai	Aichi, Japan	35.163	136.732	50		愛西|愛西市
+Ash Sharqat	Salah ad Din, Iraq	35.517	43.228	50		Sharqāt
+Ash-Shaykh Zayid	Giza, Egypt	30.02	31	50		Sheikh Zayed City
+Changzhi	Yuncheng Shi, Shanxi, China	35.209	111.739	50	Q28804534	Shih-t’ou-ko-t’a|Shitougeta
+Chóngfú	Zhejiang, China	30.531	120.431	50	Q11053146	Shih-men
+Crateús	Ceará, Brazil	-5.178	-40.669	50	Q22024593	Cratheús
+Cremona	Lombardy, Italy	45.133	10.021	50		Crémone
+Cristalina	Goiás, Brazil	-16.768	-47.615	50	Q22044342	Cristalino|Crystallina
+Crotone	Calabria, Italy	39.081	17.128	50	Q49280534	Crotona
+Cruz Alta	Rio Grande do Sul, Brazil	-28.644	-53.606	50	Q22067061
+Cruz das Almas	Bahia, Brazil	-12.67	-39.102	50	Q22044367
+Cruzeiro	São Paulo, Brazil	-22.573	-44.971	50
+Cruzeiro do Sul	Acre, Brazil	-7.628	-72.678	50	Q98110217
+Danjiangkou	Hubei, China	32.543	111.509	50	Q28799760	Shatoin|Sha-t’o-ying
+Dawukou	Ningxia, China	39.042	106.396	50	Q28798357	Shih-tsui-shan
+Dongying	Shandong, China	37.463	118.492	50	Q14748782	Shengli|Shengli Jiedao
+Grazhdanka	St. Petersburg, Russia	60.017	30.417	50	Q4147488	Гражданка
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589	Sheyang
+Hruzkyi	Donetsk, Ukraine	48.065	37.936	50		Грузький район|Грузький
+Huaidian	Henan, China	33.433	115.033	50	Q11120620	Shenqiu|Shen-ch’iu
+Lak Si	Bangkok, Thailand	13.887	100.579	50		หลักสี่
+Lanxi	Heilongjiang, China	46.258	126.281	50	Q10893722	Shuang-miao-tzu
+Lhoka	Tibet, China	29.243	91.772	50	Q665203	Shannan
+Minato	Wakayama, Japan	34.215	135.15	50	Q35730158	Shinkōmachi|Shimminatochō
+Minhang	Shanghai, China	31.109	121.375	50		Shang-hai
+Mohammadiyeh	Qazvin Province, Iran	36.224	50.182	50		Shahrak-e Moḩammadīyeh
+Nanbin	Chongqing, China	29.999	108.109	50		Shizhu Tujiazu Zizhixian|Shih-chu|Shih-chu-hsien
+Okcheon	North Chungcheong, South Korea	36.301	127.568	50	Q27273049	옥천|옥천군
+Ongjin	South Hwanghae, North Korea	37.935	125.362	50	Q27244824	옹진
+Panshan	Liaoning, China	41.188	122.049	50	Q28804890	Shuang-t’ai-tzu
+Salehieh	Tehran, Iran	35.505	51.191	50		Shahrak-e Şāleḩābād
+Sha Tin	Hong Kong	22.383	114.183	50	Q855463	Shatin
+Shagamu	Ogun State, Nigeria	6.848	3.646	50	Q49278195
+Shahecheng	Hebei, China	36.938	114.506	50	Q28795045	Shahhsien|Sha-ho-hsien|Sha-ho-ch’eng-kuan|Sha-ho|Shakhe
+Shahuwadi	Maharashtra, India	16.91	73.947	50
+Shajing	Guangdong, China	22.746	113.819	50	Q11139505	Shatsing|Sha-ching
+Shajing Town	Guangdong, China	22.738	113.808	50
+Shancheng	Shandong, China	34.795	116.082	50	Q28795048	Shan-hsien|Shan|Shanxian
+Shangkou	Shandong, China	36.966	118.883	50		Shang-k’ou-chieh
+Shangri-La	Yunnan, China	27.825	99.708	50	Q28826703	Shangelila
+Shangsi	Guangxi, China	22.156	107.98	50		Shang-ssu-hsien|Shangsze-hsien|Shang-ssu|Shangsze
+Shanhecun	Heilongjiang, China	45.711	128.58	50	Q29635619	Shan-ho-t’un|Shanhetun
+Shanji	Jiangsu, China	34.205	117.596	50		Shan-chi
+Shankou	Guangxi, China	21.6	109.717	50		Shan-k’ou-hsü|Shanhow-hu|Shanhau|Shan-how
+Shanting	Shandong, China	35.075	117.458	50	Q29635628
+Shanwang	Shandong, China	36.545	118.711	50
+Shaozhuang	Shandong, China	36.747	118.317	50
+Shap Pat Heung	Yuen Long, Hong Kong	22.425	114.036	50
+Shaping	Guangdong, China	22.77	112.958	50	Q11139739	Sha-p’ing|Sha-p’ing-hsü|Sha-p’ing-chen
+Sharifabad	Punjab, Pakistan	33.434	73.363	50
+Sheepshead Bay	New York, United States	40.591	-73.945	50
+Sheladiz	Duhok, Iraq	37.033	43.776	50
+Shella	Meghalaya, India	25.179	91.64	50
+Shenglilu	Chongqing, China	29.35	105.877	50	Q31856051
+Shenjiamen	Zhejiang, China	29.958	122.298	50	Q11138177	Shen-chia-men-chen|Shenkiamen|Shen-chia-men
+Shenliu	Hunan, China	29.414	112.164	50	Q28804350
+Shenzhen City Centre	Guangdong, China	22.536	114.077	50
+Shevchenkivskyi	Luhansk, Ukraine	48.563	39.332	50
+Shevchenko	Poltava, Ukraine	49.565	34.539	50		Shevchenkivskyi district|Shevchenkivskyi rayon
+Shibganj	Bogra, Rajshahi Division, Bangladesh	25.001	89.323	50
+Shibukawa	Gunma, Japan	36.483	139	50	Q49367597
+Shibuzi	Shandong, China	36.124	119.103	50		Shih-pu-tzu
+Shijonawate	Osaka, Japan	34.733	135.683	50
+Shikang	Guangxi, China	21.767	109.317	50		Shekkong|Shih-k’ang|Shih-k’ang-hsü
+Shikokuchuo	Ehime, Japan	33.975	133.549	50	Q838666
+Shilin	Yunnan, China	24.819	103.332	50	Q38839215
+Shima	Fujian, China	24.446	117.812	50	Q14427320	Shih-ma|Shih-ma-chen
+Shima	Chongqing, China	28.988	105.924	50	Q13682808
+Shimotoda	Saitama, Japan	35.815	139.685	50	Q21653267
+Shiojiri	Nagano, Japan	36.1	137.967	50	Q49367641
+Shiqiaozi	Shandong, China	36.162	119.263	50		Shih-ch’iao-tzu|Shihchiaotze|Shih-ch’iao
+Shiquan	Shaanxi, China	33.041	108.236	50		Shitsyuan|Shih-ch’üan-hsien|Shih-ch’üan
+Shirakawa	Fukushima, Japan	37.12	140.262	50
+Shiraoka	Saitama, Japan	36.018	139.66	50	Q49367658
+Shiroi	Chiba, Japan	35.8	140.067	50	Q49367664
+Shitanjing	Ningxia, China	39.234	106.344	50	Q29635751	Shih-t’an-ching
+Shivaji Nagar	Pune Division, Maharashtra, India	18.53	73.853	50	Q26793755
+Shixing	Guangdong, China	24.948	114.066	50	Q28809858
+Shizhai	Jiangsu, China	34.806	116.639	50
+Shizilu	Shandong, China	35.171	118.829	50	Q49367674	Shih-tzu-lu
+Shizuishan	Ningxia, China	38.981	106.389	50
+Shizuoka	Japan	34.983	138.383	50	Q49295336
+Shomolu	Lagos, Nigeria	6.539	3.374	50
+Shorkot	Khyber Pakhtunkhwa, Pakistan	31.91	70.878	50	Q33484310	Shorko
+Shouxian	Jiangsu, China	34.846	116.459	50		Shou-hsien-chi
+Shrirampur	Maharashtra, India	19.622	74.657	50	Q2465688
+Shuangfengqiao	Chongqing, China	29.719	106.627	50
+Shuangliao	Jilin, China	43.511	123.501	50	Q13863021
+Shuanglonghu	Chongqing, China	29.716	106.607	50
+Shuangyang	Jilin, China	43.523	125.659	50	Q28804994	Shwangyang|Shuang-yang-ho|Shuang-yang-chen|Shuang-yang-hsien
+Shubarsu	Turkistan, Kazakhstan	42.486	69.409	50
+Shuifu	Yunnan, China	28.632	104.408	50	Q2598093
+Shuijiang	Chongqing, China	29.248	107.284	50	Q11130051	Shui-chiang|Shui-chiang-shih
+Shuikou	Guangdong, China	23.984	115.896	50		Shui-k’ou-hsü
+Shulyavka	Kyiv City, Ukraine	50.454	30.453	50		Shuliavka
+Shunyi	Beijing, China	40.122	116.648	50	Q28804998	Shun-i|Shun-i-hsien|Shun-i-ch’ü
+Sinch’ŏn-ŭp	South Hwanghae, North Korea	38.353	125.484	50		Shinsen
+Tome	Miyagi, Japan	38.709	141.156	50		登米
+Wangkui	Heilongjiang, China	46.832	126.477	50	Q11092399	Shuang-lung
+Xindi	Hubei, China	29.817	113.467	50	Q11082066	Shin-ti
+Yanta	Shandong, China	36.241	115.667	50	Q28795569	Shen-hsien|Shenxian
+Yotsuya	Tokyo, Japan	35.69	139.716	50		四谷
+Zhudong	Taiwan	24.732	121.091	50	Q713780	Shu-ch’i-lin
+gorod Solnetchnogorsk	Moscow Oblast, Russia	56.186	36.976	50		г. Солнечногорск
+Kanash	Chuvash Republic, Russia	55.51	47.491	50	Q144234	Shikhrany
+Chachoengsao	Thailand	13.688	101.072	50	Q1026368	Shajeungdhrao|Shacheungzao|Shajeungzao|Shajeungdrao
+Shuanghe	Chongqing, China	29.321	105.569	49		Shuang-ho-ch’ang
+Cha-am	Phetchaburi, Thailand	12.8	99.967	49	Q927810	Sha-am
+Sh'iariah	Eastern Darfur, Sudan	12.439	25.581	49
+Sheboygan	Wisconsin, United States	43.751	-87.715	49	Q984834	Sheboyegan
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092	Shahr-e Qeshlāq
+Shtip	North Macedonia	41.746	22.196	48	Q147243
+Shiyan	Chongqing, China	30.083	107.172	48	Q13681789
+Gabrovo	Bulgaria	42.874	25.318	48	Q180131	Габрово
+Shinas	Al Batinah North, Oman	24.743	56.467	48	Q3482179
+Shuangfu	Chongqing, China	29.414	106.27	48		Shuanghechang
+Shima	Mie, Japan	34.333	136.833	48	Q338009
+Ishigaki	Okinawa, Japan	24.345	124.157	48		Shika
+Azadshahr	Golestan, Iran	37.086	55.172	48	Q2630350	Shāh Pasand
+Shakiso	Oromiya, Ethiopia	5.765	38.91	48	Q3481278
+Shelekhov	Irkutsk Oblast, Russia	52.216	104.099	47	Q41993	Shelikhov
+Gryazi	Lipetsk Oblast, Russia	52.495	39.94	47	Q134663	Грязи
+Shunhe	Jiangsu, China	34.842	116.557	47		Shun-ho|Shun-ho-chi
+Shchuchinsk	Aqmola, Kazakhstan	52.936	70.189	47	Q2030552	Shchuch’ye
+Shido	Kagawa, Japan	34.323	134.173	47	Q11490891
+Shaji	Jiangsu, China	33.9	118.133	47		Sha-chi
+Shijiao	Chongqing, China	28.924	106.756	46	Q13672279	Shih-chiao
+Paotana Hat	Rangpur Division, Bangladesh	25.665	89.503	46		Shibdeb
+Shuanggou	Jiangsu, China	34.035	117.578	46		Shuang-kou|Shuang-kou-chen
+Shertallai	Kerala, India	9.686	76.34	45		Shertally|Shertalla
+Shebekino	Belgorod Oblast, Russia	50.413	36.925	45	Q59828
+Koysinceq	Erbil, Iraq	36.083	44.629	45	Q1778824	كۆيە|كۆيسنجەق
+Shangyun	Yunnan, China	23.052	99.828	45
+Shinden	Saitama, Japan	36	139.625	45
+Shuitu	Chongqing, China	29.782	106.497	45	Q11129709	Shui-t’u-t’o|Shui-t’u-chen
+Shinshiro	Aichi, Japan	34.9	137.5	44	Q694923
+Eqlid	Fars, Iran	30.899	52.697	44	Q720415	Shahrestān-e Eqlīd
+Songhwa	South Hwanghae, North Korea	38.36	125.137	44		Shōka
+Shuanglong	Sichuan, China	28.452	104.345	44
+Cradock	Eastern Cape, South Africa	-32.164	25.619	44	Q1138465
+Cyangugu	Western Province, Rwanda	-2.485	28.907	44	Q782857	Shangugu
+Shefar‘am	Northern, Israel	32.806	35.169	44		Shfar’am|Shafa ‘Amr|Shefa-'Amr
+Shyorongi	Northern Province, Rwanda	-1.854	29.962	44	Q7506026
+Shihao	Chongqing, China	28.541	106.681	44
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784
+Shimabara	Nagasaki, Japan	32.783	130.367	43	Q847594
+Kronstadt	St. Petersburg, Russia	59.992	29.776	43	Q155863	Cronstadt
+Kundian	Punjab, Pakistan	32.458	71.479	43	Q951628	كندياں
+Sharypovo	Krasnoyarsk Krai, Russia	55.54	89.201	43	Q198173	Sharypovskoye
+Shahbad	Haryana, India	30.168	76.87	43	Q2557974
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475	Shamshamāl
+Shimo-tsuma	Ibaraki, Japan	36.183	139.967	43		Shimotsuma
+Qa'en	South Khorasan Province, Iran	33.727	59.184	42	Q720028	Shahr-e Qāyen
+Shone	Central Ethiopia Regional State, Ethiopia	7.133	37.95	42	Q48724387	Shenē
+Shadegan	Khuzestan, Iran	30.649	48.665	42	Q778162	Shādgān
+Dasht-e Qal'ah	Takhar, Afghanistan	37.154	69.444	42		Shahr-e Dasht-e Qal‘eh
+Shiji	Jiangsu, China	34.2	118.483	42
+Gay	Orenburg Oblast, Russia	51.473	58.452	42	Q134371	Гай
+Shakhtinsk	Karaganda, Kazakhstan	49.707	72.593	42	Q1019377
+Woonsocket	Rhode Island, United States	42.003	-71.515	41	Q54276	CrossRoads
+Shahin Dezh	West Azerbaijan, Iran	36.679	46.567	41	Q862551
+Shirone	Niigata, Japan	37.764	139.022	41	Q17216875
+Shamkhir	Şǝmkir, Azerbaijan	40.83	46.018	41	Q390783	Shamkhor
+Shelton	Connecticut, United States	41.316	-73.093	41	Q594109
+Shubrakhit	Beheira, Egypt	31.028	30.715	41	Q5600888	Shubra Khêt|Shubrā Khīt
+Shinjo	Yamagata, Japan	38.759	140.301	41	Q840603
+Annapolis	Maryland, United States	38.979	-76.492	41	Q28271	Crabtown
+Shepetivka	Khmelnytskyi, Ukraine	50.181	27.065	41	Q161965
+Hondomachi-hondo	Kumamoto, Japan	32.46	130.167	41	Q27920233	ほんどまちほんど
+Sherman	Texas, United States	33.636	-96.609	41	Q982379
+Sherghati	Bihar, India	24.559	84.792	41	Q2560001
+Crystal Lake	Illinois, United States	42.241	-88.316	40	Q577478	Crystallake
+Shiwan	Guangxi, China	21.75	109.2	40
+Shamakhi	Şamaxı, Azerbaijan	40.631	48.641	40	Q388224	Shamakhy|Shemakha
+Shwenatha	Yangon, Myanmar	16.988	96.162	40		Shwe Nant Thar
+Shakopee	Minnesota, United States	44.798	-93.527	40	Q729470
+Shuanghuai	Chongqing, China	30.184	106.556	40	Q10912141
+Billerica	Massachusetts, United States	42.558	-71.269	40	Q403428	Shawshine
+Sŭngho 1-tong	Pyongyang, North Korea	38.991	125.978	40	Q27243863	Shōko-ri
+Shu	Zhambyl, Kazakhstan	43.605	73.762	40	Q145802
+Shepherds Bush	England, United Kingdom	51.505	-0.221	40	Q1026182	Shephers Bush
+Montclair	New Jersey, United States	40.826	-74.209	40	Q678437	Cranetown
+Qal'at Salih	Maysan, Iraq	31.528	47.294	40	Q43966851	Shatrat al ‘Amāra|Shatret el ‘Amareh|Shatra el Amara
+Shichuan	Chongqing, China	29.766	106.823	40	Q13677659	Shih-ch’uan
+Robit	Amhara, Ethiopia	9.995	39.897	40	Q3482001	Shewa Robi
+Pacifica	California, United States	37.614	-122.487	39	Q925925	Sharp Park
+Shili	Gansu, China	33.952	105.292	39
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Sharm esh Sheikh|Sharm al Shaikh|Sherm el Sheikh|Sherm el Shekh|Sherm el Sheik|Sharm ash Shaykh
+Shinshicho	Central Ethiopia Regional State, Ethiopia	7.206	37.778	38	Q3482296
+Sinjar	Nineveh, Iraq	36.321	41.877	38	Q955690	Shengal|Shingal
+Shawinigan	Quebec, Canada	46.567	-72.749	38	Q141980
+Shahbazpur	Bihar, India	26.305	87.289	38	Q10984940
+Kranj	Urban Municipality of Kranj, Slovenia	46.239	14.356	38	Q1021	Cragni
+Yŏnsa-ŭp	North Hamgyong, North Korea	41.908	129.011	38		Shishihei|Shishihyŏ|Shishi-dō
+Shahe	Guangdong, China	22.552	113.979	38
+Tonekabon	Mazandaran, Iran	36.816	50.874	38	Q765561	Shahsavār|Shahsawār
+Sderot	Southern, Israel	31.525	34.597	37	Q123196	Shederot
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000
+Golbahar	Razavi Khorasan, Iran	36.57	59.19	37	Q29396461	Shahrak-e Golbahār
+Clifton Park	New York, United States	42.866	-73.771	37	Q3709610	Shenondehowa|Shanandhoi|Shanandhot
+Shetou	Taiwan	23.898	120.588	37		She-t’ou
+Qiamdasht	Tehran, Iran	35.524	51.651	36		Shahīn Dasht|Shahrak-e Qīāmdasht
+Estahban	Fars, Iran	29.127	54.042	36	Q888711	Shahr-e Eşţahbānāt
+Sheyban	Khuzestan, Iran	31.408	48.795	36	Q2421271
+Prijedor	Srpska, Bosnia and Herzegovina	44.98	16.714	36	Q323986	Град Приједор
+Sheraro	Tigray, Ethiopia	14.401	37.934	36
+Shikaripura	Karnataka, India	14.27	75.356	36	Q583911	Shikaripur
+Shirdi	Maharashtra, India	19.766	74.477	36	Q1949112
+Nishishinminato	Toyama, Japan	36.78	137.076	36	Q49358008	Shinminato|Shimminato
+Shibganj	Chapai Nababganj, Rajshahi Division, Bangladesh	24.685	88.156	36	Q4523584
+Manhattan Beach	California, United States	33.885	-118.411	36	Q568610	Shore Acres
+Crailsheim	Baden-Wurttemberg, Germany	49.134	10.072	36	Q31940717
+Shimen	Chongqing, China	29.1	106.033	36	Q13682750	Shih-men|石门|石门镇
+Shiso	Hyogo, Japan	34.981	134.564	36
+Kyŏngsŏng	North Hamgyong, North Korea	41.588	129.606	36	Q27247838	Shuotsuonjō|Shuotsu
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817
+Shidui	Shandong, China	36.393	119.309	35
+Shumerlya	Chuvash Republic, Russia	55.501	46.413	35	Q198349
+Dragash	Prizren, Kosovo	42.026	20.653	35	Q59074	Sharr|Sharri
+Shtime	Ferizaj, Kosovo	42.433	21.04	35	Q994737
+Shu'fat	West Bank, Palestinian Territory	31.817	35.227	35
+Shahabad	Rampur, Uttar Pradesh, India	28.567	79.01	35	Q3958993
+Sirkazhi	Tamil Nadu, India	11.237	79.736	35	Q1278427	Shīyali
+Shikarpur	Uttar Pradesh, India	28.281	78.014	35	Q3959470
+Salgótarján	Nógrád, Hungary	48.099	19.803	35	Q189769	Shalgo Tar'yan
+Jangheung	Jeollanam-do, South Korea	34.682	126.907	35	Q50322	Shoko
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Kmuthasai
+Cherchell	Tipaza, Algeria	36.605	2.191	34		Shershel|Shershell
+Shahpura	Jaipur, Rajasthan, India	27.391	75.96	34	Q3823232
+Shrewsbury	Massachusetts, United States	42.296	-71.713	34	Q2559909
+Dalton	Georgia, United States	34.77	-84.97	34	Q996830	Cross Plains
+Shuangjiang	Chongqing, China	30.218	105.745	34	Q10912169	Shuang-chiang-chen|Shuantszyanchzhen’|Shuang-chiang
+Shuanghekou	Chongqing, China	30.754	108.37	34	Q10912205
+Northbrook	Illinois, United States	42.128	-87.829	34	Q570986	Shermerville
+Shobara	Hiroshima, Japan	34.85	133.017	34	Q857234
+West Fargo	North Dakota, United States	46.875	-96.9	34	Q1001721	Sheyenne Stockyards
+Chamran	Khuzestan, Iran	30.708	49.163	34		Shahrak-e Shahīd Chamrān
+Shetan	Chongqing, China	29.989	107.615	33	Q13697229
+Shiroishi	Miyagi, Japan	38.003	140.618	33	Q823489
+Shuangfeng	Chongqing, China	30.023	106.43	33	Q10911794
+Cravinhos	São Paulo, Brazil	-21.34	-47.729	33	Q22064787
+Cramlington	England, United Kingdom	55.087	-1.586	33	Q918787
+Shawei	Guangdong, China	22.52	114.034	33
+Shingu	Fukuoka, Japan	33.714	130.431	33	Q179185
+Shimoda	Kochi, Japan	32.946	132.986	33		Shimanto
+Shaqlawah	Erbil, Iraq	36.404	44.326	33	Q2231235	Shaglāwa|Shaklawa|Shaqlāwa|Sheqławe|Shaqlwah
+Shamshabad	Telangana, India	17.252	78.418	33	Q7487753
+Shimada	Kumamoto, Japan	32.757	130.79	33
+Shaodian	Jiangsu, China	34.133	118.433	32		Shao-tien
+Florence	Kentucky, United States	38.999	-84.627	32	Q985560	Crossroads
+Shaqra	Riyadh Region, Saudi Arabia	25.24	45.251	32	Q27473	Shagra
+Hizume	Iwate, Japan	39.55	141.167	32		Shiwa
+Helena	Montana, United States	46.593	-112.036	32	Q38733	Crabtown
+Shunzhou	Yunnan, China	26.621	100.554	32
+Shepparton	Victoria, Australia	-36.38	145.399	32	Q707030
+Shafi Pur Ranhola	Delhi, India	28.657	77.04	32
+Creil	Hauts-de-France, France	49.257	2.485	32
+Sharqpur Sharif	Punjab, Pakistan	31.461	74.101	32	Q33484038	Sharakpur|Shargpur|Sharqpur
+Shek Lei	Kwai Tsing, Hong Kong	22.366	114.14	32		石梨
+Crema	Lombardy, Italy	45.363	9.682	31	Q30025258
+Shawnee	Oklahoma, United States	35.327	-96.925	31	Q843999
+Songbai	Hubei, China	31.757	110.673	31		Shen-nung-chia|Shennongjia
+Hirado	Nagasaki, Japan	33.369	129.552	31	Q328601	平戸|平戸市
+Shrigonda	Maharashtra, India	18.615	74.699	31	Q2566494
+Shambu	Oromiya, Ethiopia	9.567	37.1	31	Q3481302	Shambo|Shembo|Shembu
+Shamsabad	Agra, Uttar Pradesh, India	27.017	78.124	31	Q1748608
+Shuangtang	Jiangsu, China	34.365	118.475	31
+Yaese	Okinawa, Japan	26.127	127.743	31	Q1206647	八重瀬
+Shaping	Chongqing, China	30.475	107.436	31	Q11139750	Sha-p’ing-kuan
+Minase	Osaka, Japan	34.877	135.665	31		Shimamoto
+Sholinghur	Tamil Nadu, India	13.118	79.42	31	Q2229686
+Shagang	Guangxi, China	21.667	109.033	31
+Sherwood	Arkansas, United States	34.815	-92.224	31	Q79681
+Shibushi	Kagoshima, Japan	31.476	131.101	30	Q49367598
+Shangpa	Yunnan, China	26.919	98.952	30		Shang-p’a-chieh|Shang-p’a-ts’un|Shang-p’a|Shang-p’a-hsing-cheng-shu|Shangba
+Shatura	Moscow Oblast, Russia	55.573	39.534	30	Q198190
+Chato	Geita, Tanzania	-2.638	31.767	30	Q34792171	Shato
+Chmistâr	Baalbek-Hermel Governorate, Lebanon	33.965	36.017	30	Q5103255	Shmisţār
+Shurash	Sulaymaniyah, Iraq	35.516	44.843	30		Shorsh
+Sesheke	Western Province, Zambia	-17.476	24.297	30	Q1756357	Shesheke
+Haji Zeynalabdin	Sumqayit, Azerbaijan	40.623	49.559	30	Q4120954	Гаджи-Зейналабдин
+Shiyeli	Kyzylorda, Kazakhstan	44.171	66.734	30	Q4523710	Shīeli
+Shar'ya	Kostroma Oblast, Russia	58.368	45.516	30	Q198182
+Shahbazpur Town	Chittagong, Bangladesh	24.053	91.172	30	Q7461493
+Yunlong	Chongqing, China	30.523	107.642	30	Q10881398	Shayachang
+Shindand	Herat, Afghanistan	33.303	62.147	29	Q2497882
+Shahpura	Bhilwara, Rajasthan, India	25.621	74.925	29	Q3959004
+Shuanglong	Chongqing, China	29.96	107.204	29		Shuang-lung
+Shahhat	Al Jabal al Akhdar, Libya	32.804	21.866	29	Q2217718
+Shizhi	Chongqing, China	30.053	107.794	29	Q10904673
+Shiqiao	Gansu, China	34.154	105.13	29
+Shelek	Almaty Region, Kazakhstan	43.596	78.257	29	Q3403059
+Crevillente	Valencia, Spain	38.25	-0.81	29	Q23987103	Crevillent
+Crown Point	Indiana, United States	41.417	-87.365	29	Q957934	Crownpoint
+Gagarin	Smolensk Oblast, Russia	55.553	34.997	29	Q134318	Гагарин
+Ridgecrest	California, United States	35.622	-117.671	29	Q862704	Crumville
+Shwe Lin Ban	Yangon, Myanmar	16.897	96.068	29		Shwelinban
+Gerede	Bolu, Turkey	40.801	32.197	29	Q290634	Crateia Flaviopolis
+Shipley	England, United Kingdom	53.833	-1.767	29	Q1421532
+Honcho	Hokkaido, Japan	41.894	140.694	29	Q1354276	ほんちょう
+Chamblee	Georgia, United States	33.892	-84.299	28	Q2527605	Cross Keys
+Millville	New Jersey, United States	39.402	-75.039	28	Q1088806	Shingle Landing
+Shiggaon	Karnataka, India	14.991	75.225	28	Q1122693	Shigaon
+Cruz del Eje	Cordoba, Argentina	-30.726	-64.804	28	Q1016873
+Longsha	Chongqing, China	30.64	108.237	28		Shabaozi
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944
+Cranberry Township	Pennsylvania, United States	40.685	-80.107	28	Q5181916
+Shcherbinka	Moscow, Russia	55.498	37.558	28	Q198388	Shcherbinki
+Shangi	Western Province, Rwanda	-2.404	29.006	28
+Sheoganj	Rajasthan, India	25.139	73.068	28	Q2228878
+Vestal	New York, United States	42.085	-76.054	28	Q3709158	Crane's Ferry
+Shanwa	Simiyu, Tanzania	-3.167	33.767	28
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	כַּפְר קָאסִם
+Shirley	New York, United States	40.801	-72.868	28	Q2671223
+Shaker Heights	Ohio, United States	41.474	-81.537	28	Q1065497	Shaker Village
+Shakhtarske	Dnipropetrovsk, Ukraine	48.348	36.396	28	Q604607
+Sankrail	West Bengal, India	22.55	88.225	28	Q26780570	Shankrail
+Shingu	Wakayama, Japan	33.733	135.983	27	Q823526
+Shalqar	Aktobe, Kazakhstan	47.832	59.619	27	Q2374447
+Crofton	Maryland, United States	39.002	-76.687	27	Q755950
+Shakaskraal	KwaZulu-Natal, South Africa	-29.449	31.215	27	Q3643009
+Buzhake	Xinjiang, China	37.066	79.8	27		布扎克
+Shalkar	Atyrau Oblisi, Kazakhstan	48.033	48.9	27	Q27348185
+Shovot	Xorazm Region, Uzbekistan	41.658	60.295	27	Q650384	Shavat|Shakh-abad|Showot
+Hiragi	Kagawa, Japan	34.271	134.131	27		平木
+Shuikou	Guizhou, China	25.913	109.314	27		Shuikow|Shui-k’ou-fen-hsien
+Shenkottai	Tamil Nadu, India	8.977	77.246	27	Q2674690
+Ash Shaykh Zuwayd	North Sinai, Egypt	31.216	34.111	27		Sheikh Zuwâyid|Sheikh Zuweiyid
+Shuanglu	Chongqing, China	29.485	105.763	27	Q10912557	Shuangqiao Qu
+Shofirkon Shahri	Bukhara, Uzbekistan	40.12	64.501	27	Q722941	Shafrikent|Shafirkan|Shafrikan
+Shahganj	Uttar Pradesh, India	26.05	82.684	27	Q2717661
+Shoreview	Minnesota, United States	45.079	-93.147	26	Q989471
+Shituo	Chongqing, China	29.716	107.136	26	Q13659911
+Craíbas	Alagoas, Brazil	-9.618	-36.768	26
+Junnar	Maharashtra, India	19.208	73.875	26	Q2445461	Shivner
+Shaykh Miskin	Daraa, Syria	32.827	36.161	26	Q4703238	Sheikh Miskīn|Shaykh Maskīn
+Sham Tseng	Tsuen Wan, Hong Kong	22.367	114.05	26	Q1305649	Shan Tseng|Shenjing
+Shimo-furano	Hokkaido, Japan	43.35	142.383	26	Q49367628
+Fokino	Primorye, Russia	42.971	132.41	26	Q197383	Shkotovo-17
+Shahrak-e Taleqani	Khuzestan, Iran	30.835	50.199	26
+Cruzeiro	Federal, Brazil	-15.791	-47.937	26		Cruziero
+Haysyn	Vinnytsia, Ukraine	48.813	29.379	26	Q574553	Гайсин
+Shanghuang	Chongqing, China	31.32	109.484	26	Q10868191
+Qilian	Qinghai, China	38.181	100.24	26	Q10892108	八宝
+Shek Kip Mei Estate	Sham Shui Po, Hong Kong	22.334	114.165	26
+Shahedshahr	Tehran, Iran	35.573	51.085	26	Q4371417
+Crowthorne	England, United Kingdom	51.37	-0.792	26	Q1833112
+Utena	Lithuania	55.498	25.605	25	Q189157	Уцяны
+Showţ	West Azerbaijan, Iran	39.219	44.77	25	Q2575075	Shoţ|Shut
+Shardara	Turkistan, Kazakhstan	41.258	67.97	25	Q1047741
+Shamsabad	Ferrukhabad, Uttar Pradesh, India	27.537	79.438	25	Q2231184
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988	Shrīrangapattana
+Xianglong	Chongqing, China	30.261	106.576	25	Q13685311	Shih-lung
+Daliyat al Karmel	Haifa, Israel	32.694	35.047	25	Q1026821	דלית אל כרמל|דליית אל כרמל
+Shali	Chechnya, Russia	43.148	45.902	25	Q198163	Shak
+Shiraguppi	Maharashtra, India	16.619	74.709	25	Q7498229
+Sho‘rchi	Surxondaryo Region, Uzbekistan	37.999	67.787	25	Q891639	Shŭrchi
+Três de Maio	Rio Grande do Sul, Brazil	-27.773	-54.24	25	Q22033726	3 do Maio|3 de Maio
+Shahe	Chongqing, China	30.828	108.35	25		Sha-ho-tzu|Sha-ho-chen
+Gar	Tibet, China	32.501	80.098	25	Q2279283	Shiquanhe
+Cruces	Cienfuegos Province, Cuba	22.343	-80.271	25	Q23797248	Crues
+Gagarin Shahri	Jizzakh Region, Uzbekistan	40.665	68.168	25	Q769370	Гагарин
+Kosan	Kangwŏn-do, North Korea	38.856	127.418	25	Q27245301	Shinkō-san|Shinkōzan
+Shelui	Singida, Tanzania	-4.367	34.2	25	Q7494040
+Short Pump	Virginia, United States	37.65	-77.612	25	Q1374763
+Siraha	Madhesh, Nepal	26.654	86.208	25	Q1930452	Shirha
+Shamgarh	Madhya Pradesh, India	24.188	75.639	25	Q2546410
+Zheleznovodsk	Stavropol Kray, Russia	44.143	43.005	25	Q135829	Shelesnowodsk
+Shwegyin	Bago Region, Myanmar	17.921	96.877	25	Q13074760
+Bereket	Balkan, Turkmenistan	39.245	55.515	24	Q2578541	Газанджык
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	Shemona Kiryat
+Laitan	Chongqing, China	30.176	106.486	24	Q11151858	Shanglaitan
+Shuangshi	Chongqing, China	29.4	105.838	24	Q10912420	Shuang-shih-ch’iao
+Hitokawame	Aomori, Japan	40.636	141.445	24		Shitokawame
+Shandan	Gansu, China	34.751	104.831	24	Q11044475
+Gotvand	Khuzestan, Iran	32.246	48.813	24	Q2639110	Shahrestān-e Gotvand
+Yufengshan	Chongqing, China	29.72	106.723	24	Q13676736	Shiping
+Shendi	Ethiopia	10.641	36.947	24
+Cruzeiro do Oeste	Paraná, Brazil	-23.785	-53.073	24	Q22081229	Cruzeiro do Norte
+Sbeitla	Kasserine Governorate, Tunisia	35.232	9.123	24	Q6471038	Sheitla
+Shoham	Central, Israel	31.999	34.946	24	Q304448
+Lyskovo	Nizhny Novgorod Oblast, Russia	56.029	45.042	24	Q157764	Лысково
+Shivpur Charcha	Chhattisgarh, India	23.329	82.528	24
+Hadyach	Poltava, Ukraine	50.369	33.997	23	Q268638	Гадяч
+Shishgarh	Uttar Pradesh, India	28.729	79.315	23	Q2717725
+Shirahama	Wakayama, Japan	33.683	135.35	23		Shuzenji-chō
+Shurugwi	Midlands Province, Zimbabwe	-19.67	30.006	23	Q1188217
+Crestview	Florida, United States	30.762	-86.571	23	Q2153124
+Shirahamacho-usazakiminami	Hyogo, Japan	34.783	134.717	23	Q49367655	Shirahama-ku
+Jurm	Badakhshan, Afghanistan	36.865	70.834	23	Q10308323	Shahr-e Jorm
+Tochio-honcho	Niigata, Japan	37.476	138.995	23	Q49369170	栃尾本町
+Crystal	Minnesota, United States	45.033	-93.36	23	Q948360
+Shahriston	Sughd, Tajikistan	39.774	68.809	23	Q7462245	Shakhristan|Shakhrislan
+Sheno	Oromiya, Ethiopia	9.329	39.293	23		Shano
+Pelham	Alabama, United States	33.286	-86.81	23	Q79479	Shelby Courthouse
+Shima	Chongqing, China	29.631	105.831	23	Q13674673	Shih-ma
+Marysville	Ohio, United States	40.236	-83.367	23	Q990973	Shady City|Shaded City
+Nahiyat ash Shinafiyah	Al-Qadisiyah, Iraq	31.584	44.647	23	Q4533372	Shinafiyeh|Shannafiuah|Shināfiya|Shenāfiya|Shinafie
+Cranford	New Jersey, United States	40.658	-74.3	23	Q1089095
+Shibao	Gansu, China	34.108	105.316	23
+Sholavandan	Tamil Nadu, India	10.022	77.961	23	Q2543146
+Meng’a	Yunnan, China	22.199	100.417	23		猛阿
+Shuen Wan	Tai Po, Hong Kong	22.468	114.208	22
+Shizunai-furukawacho	Hokkaido, Japan	42.334	142.367	22	Q49367680	Shimo geho|Shimo-kehō|Shimo-kebō|Shizunai
+Shakhun'ya	Nizhny Novgorod Oblast, Russia	57.676	46.612	22	Q198210
+Chebba	Mahdia Governorate, Tunisia	35.237	11.115	22	Q516356	Sheba
+Shabestar	East Azerbaijan, Iran	38.18	45.703	22	Q765501	Shabistar|Shabiastar
+Shobu	Saitama, Japan	36.067	139.6	22	Q996464
+Wangyin	Gansu, China	34.834	105.762	22		王尹
+Fo Tan	Sha Tin, Hong Kong	22.398	114.193	22	Q8425382	火炭
+Shigang	Chongqing, China	31.136	109.364	22	Q31855096
+Mahmudabad Nemuneh	Qazvin Province, Iran	36.29	49.901	22	Q2423640	Shārīs
+Khansar	Isfahan, Iran	33.221	50.315	22	Q2718227	Shahr-e Khvonsār
+Shendurjana	Maharashtra, India	21.525	78.284	22
+Shibetsu	Shibetsu-gun, Hokkaido, Japan	43.659	145.132	22	Q49367595
+Crowborough	England, United Kingdom	51.061	0.163	22	Q179259
+Ferunabad	Tehran, Iran	35.516	51.623	22	Q5445603	Shahrak-e Ferūnābād
+G‘azalkent	Tashkent Region, Uzbekistan	41.558	69.771	22	Q891863	Газалкент
+Shahrak-e 'Ala'in	Tehran, Iran	35.582	51.456	22
+Shawan	Gansu, China	33.627	104.564	22	Q11140447
+Renxian	Chongqing, China	30.661	107.679	21	Q10883892	Shahepu
+Shimanovsk	Amur Oblast, Russia	52.003	127.676	21	Q198311
+Shahpur Chakar	Sindh, Pakistan	26.154	68.65	21	Q7461859	Shāhpur Chaka|Shahpur Chaker
+Shangchong	Guizhou, China	26.253	108.658	21
+Shimoda	Shizuoka, Japan	34.677	138.945	21	Q653402
+Eldama Ravine	Baringo, Kenya	0.052	35.727	21	Q1009186	Shimoni
+Croix	Hauts-de-France, France	50.678	3.149	21
+Shelbyville	Tennessee, United States	35.483	-86.46	21	Q1969316
+Sheksna	Vologda Oblast, Russia	59.21	38.511	21	Q2094501
+Shazand	Markazi, Iran	33.931	49.406	21	Q888678	Shah Zand
+Crisópolis	Bahia, Brazil	-11.511	-38.15	21
+Crest Hill	Illinois, United States	41.555	-88.099	21	Q121943
+Furano	Hokkaido, Japan	43.35	142.383	21	Q654738	Shima-furano
+Kafr Qari‘	Haifa, Israel	32.505	35.052	21	Q1721086	כַּפְר קַרִע
+Gazojak	Lebap, Turkmenistan	41.187	61.404	21	Q4131635	Газаджак
+Shin’ichi	Hiroshima, Japan	34.555	133.273	21	Q11502125
+Shuren	Chongqing, China	29.987	107.739	21	Q11110433
+Shigu	Yunnan, China	26.869	99.956	21		Shih-ku-chieh|Shih-ku
+Shama Junction	Western, Ghana	5.018	-1.664	21	Q24696344	Shama
+Shonai	Yamagata, Japan	38.848	139.903	21
+Showa	Yamanashi, Japan	35.628	138.535	21
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Газах
+Shisui	Chiba, Japan	35.717	140.267	21	Q782157	Shusui
+Shek O	Southern, Hong Kong	22.233	114.251	21	Q25263779	Shi’ao Cun
+Shanghe	Chongqing, China	30.16	105.934	21	Q10867260
+Sheung Shui	North, Hong Kong	22.517	114.117	21		Shangshui
+Arbutus	Maryland, United States	39.255	-76.7	20	Q630838	Crowdentown
+Shilong	Chongqing, China	29.282	106.898	20	Q13679427
+Sharifabad	Qazvin Province, Iran	36.212	50.15	20		Sharīfīyeh
+Mahd adh Dhahab	Medina Region, Saudi Arabia	23.5	40.884	20	Q97316502	Cradle of Gold
+Shelby	North Carolina, United States	35.292	-81.536	20	Q2029222
+Shiozawa	Niigata, Japan	37.038	138.849	20	Q797959
+Millburn	New Jersey, United States	40.725	-74.304	20	Q14705747	Croton
+Shemonaikha	East Kazakhstan, Kazakhstan	50.629	81.911	20	Q1047824
+Shilongba	Yunnan, China	26.579	101.363	20
+Croulebarbe	Île-de-France, France	48.81	2.354	20
+Shimosuwa	Nagano, Japan	36.071	138.082	20
+Rensha	Chongqing, China	30.053	107.594	20		Shatanchang
+Cranbrook	British Columbia, Canada	49.5	-115.769	20	Q1138837
+Cranendonck	North Brabant, The Netherlands	51.304	5.589	20	Q2523177
+Norwood	Ohio, United States	39.156	-84.46	20	Q740980	Sharpsburg
+Onsŏng	North Hamgyong, North Korea	42.957	129.993	20	Q27247975	온성
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942	Shenbebazar
+Seminyih	Selangor, Malaysia	2.948	101.847	20		Shi Mao Yue
+Shahpur	Burhanpur, Madhya Pradesh, India	21.237	76.226	20	Q3959001
+Shui Chuen O	Sha Tin, Hong Kong	22.372	114.198	20
+Heyan	Chongqing, China	31.356	108.67	20	Q11141988	河堰|河堰镇
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Իստիբուլաղ
+Shusha	Azerbaijan	39.76	46.75	19	Q158903	Shoushi|Shushi|Shushe
+Şabat	Turkmenistan	41.833	60.129	19	Q13638193	Shabat
+Shitan	Chongqing, China	30.069	106.503	19	Q13685048
+Cran-Gevrier	Auvergne-Rhône-Alpes, France	45.9	6.1	19	Q642409
+Sherwood	Oregon, United States	45.357	-122.84	19	Q2639776
+Shchigry	Kursk Oblast, Russia	51.876	36.905	19	Q146013	Shchigary
+Shehera	Gujarat, India	22.951	73.631	19
+Shoreham-by-Sea	England, United Kingdom	50.834	-0.274	19	Q770599	Shoreham
+Shaoyun	Chongqing, China	29.985	105.984	19	Q11036061
+White Oak	Ohio, United States	39.213	-84.599	19	Q2462602	Creedville
+Shelbyville	Indiana, United States	39.521	-85.777	19	Q608120	Shelly
+Ashibetsu	Hokkaido, Japan	43.51	142.186	19	Q725311	Shimo-ashibetsu
+Saco	Maine, United States	43.501	-70.443	19	Q1001891	Shawacotoc|Shawakotock|Shawocotuck
+Al Khawr	Al Khor, Qatar	25.684	51.506	19	Q311717	Shakik
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632
+Shirati	Mara, Tanzania	-1.133	33.983	19	Q7498304
+Shahpur	Uttar Pradesh, India	29.35	77.552	19	Q3959003
+Shushenskoye	Krasnoyarsk Krai, Russia	53.324	91.936	19	Q2143176	Shushinskoe
+Julana	Haryana, India	29.124	76.405	19	Q3811046	Shādīpur Julāna
+Oswestry	England, United Kingdom	52.862	-3.055	19	Q1009221	Croesoswallt
+Cruz Machado	Paraná, Brazil	-26.017	-51.347	19		Cruz Muchado
+Shekou	Guangdong, China	22.494	113.916	19	Q14340660
+Sinmak	North Hwanghae, North Korea	38.417	126.233	19	Q27244153	Shinbaku|Shimmaku|Shimbaku
+Shuanglong	Chongqing, China	31.195	109.881	19
+Oshima	Ishikawa, Japan	36.987	136.772	19		Shika
+Galich	Kostroma Oblast, Russia	58.379	42.346	19	Q134375	Галич
+Szamotuły	Greater Poland, Poland	52.612	16.578	19	Q51427	Shamotuly
+Kokyar	Xinjiang, China	36.819	81.633	19	Q1584688	كۆكيار
+Shumikha	Kurgan Oblast, Russia	55.229	63.286	18	Q145993
+Haibara-akanedai	Nara, Japan	34.533	135.95	18	Q49353241	榛原あかね台
+Shenandoah	Louisiana, United States	30.401	-91.001	18	Q2200116
+Shafter	California, United States	35.501	-119.272	18	Q985258
+Shaoyu	Gansu, China	34.064	105.365	18
+Crespo	Entre Rios, Argentina	-32.031	-60.306	18	Q2486561
+Sherrelwood	Colorado, United States	39.838	-105.001	18	Q1729611
+Creve Coeur	Missouri, United States	38.661	-90.423	18	Q612541
+Crimmitschau	Saxony, Germany	50.816	12.39	18	Q20070	Crimmitshau
+Shimoigusa	Tokyo, Japan	35.721	139.622	18
+Baruun-Urt	Sühbaatar, Mongolia	46.681	113.279	18	Q809657	Sharga Sume
+Croatá	Ceará, Brazil	-4.416	-40.905	18
+Shobudahama	Miyagi, Japan	38.284	141.062	18		Shōbutahama|Shichigahama
+Anacortes	Washington, United States	48.513	-122.613	18	Q483595	Ship Harbor
+Ishitsuka	Ibaraki, Japan	36.483	140.383	18		Shirosato
+Shek Kip Mei	Sham Shui Po, Hong Kong	22.331	114.168	18	Q762797	Shek Kip Mi Resettlement Area|Shep Kip Mei|Shek Kip Mi Village
+Cristinápolis	Sergipe, Brazil	-11.476	-37.755	18	Q22044346	Cristina|Cristianópolis
+Sheridan	Wyoming, United States	44.797	-106.956	18	Q1017214
+Shibetsu	Shibetsu Shi, Hokkaido, Japan	44.171	142.395	18	Q766942	Shi-betsu
+Shahpur	Bihar, India	25.603	84.404	18	Q1925497
+Shiraoi	Hokkaido, Japan	42.55	141.35	18	Q1348760
+Liulin	Gansu, China	34.59	103.504	18		卓尼|卓尼县
+Kronberg	Hesse, Germany	50.181	8.513	18		Cronberg in Taunus
+Shaw	of Columbia, United States	38.912	-77.021	18	Q2277455
+Shirhatti	Karnataka, India	15.234	75.58	18	Q2571876	Shirahatti
+Kamigoto	Nagasaki, Japan	32.983	129.083	18		Shinkamigotō
+Cruz do Espírito Santo	Paraíba, Brazil	-7.14	-35.086	17	Q22024638
+Shioiri	Kagawa, Japan	34.156	133.851	17
+Gavrilov-Yam	Yaroslavl Oblast, Russia	57.303	39.853	17	Q134315	Гаврилов-Ям
+Lom Sak	Phetchabun, Thailand	16.78	101.242	17	Q15980695	หล่มสัก
+Gribanovskiy	Voronezh Oblast, Russia	51.45	41.962	17	Q1546203	Грибановский
+Shaktinagar	Karnataka, India	16.365	77.359	17
+Crixás	Goiás, Brazil	-14.549	-49.969	17	Q22044349	Crichas
+Shenzhenwan	China	22.487	113.94	17
+Druzhba	Xorazm Region, Uzbekistan	41.222	61.307	17	Q3661389	Sharlauk
+Shuangjiang	Guizhou, China	25.967	108.924	17	Q29635808	Shuang-chiang
+Shorewood	Illinois, United States	41.52	-88.202	17	Q2308441
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019	Shaqeib es Salam|Shaqib al-Salam|Shqeb al-Salam
+Shimobuchi	Nara, Japan	34.386	135.787	17
+Danville	Kentucky, United States	37.646	-84.772	17	Q988923	Crows Station
+Poronaysk	Sakhalin Oblast, Russia	49.22	143.091	17	Q183093	Shikuka|Shikika|Shisuka
+Shpola	Cherkasy, Ukraine	49.013	31.393	17	Q145957
+Shintomi	Miyazaki, Japan	32.063	131.487	17	Q1206753
+Hitoto	Ishikawa, Japan	36.986	136.903	17		Shitoto
+Snuol	Kratie, Cambodia	12.072	106.421	16		Shuol|Shoul
+El Crucero	Managua Department, Nicaragua	11.99	-86.31	16	Q31576199	Crucero
+Gargždai	Klaipėda County, Lithuania	55.71	21.394	16		Гаргждай
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	Shupiyon|Shupīyan
+Shuzenji	Shizuoka, Japan	34.97	138.922	16		Shusenji
+Shahgarh	Madhya Pradesh, India	24.314	79.118	16	Q2720736
+Fremont	Ohio, United States	41.35	-83.122	16	Q934308	Croghanville
+Shizukuishi	Iwate, Japan	39.694	140.984	16	Q1348478
+Shahr Sultan	Punjab, Pakistan	29.575	71.022	16	Q33483938
+Shilovo	Ryazan Oblast, Russia	54.32	40.88	16	Q1147452
+Lang Suan	Chumphon, Thailand	9.946	99.078	16	Q6485624	หลังสวน
+Gryazovets	Vologda Oblast, Russia	58.88	40.252	16	Q134667	Грязовец
+Shahrak-e Mohandesi-ye Zera'i	Alborz Province, Iran	35.772	50.956	16
+Shiwan	Chongqing, China	29.615	105.895	16
+Shahi	Uttar Pradesh, India	28.55	79.318	16	Q3958997
+Crawfordsville	Indiana, United States	40.041	-86.874	16	Q986629
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Shakhrak|Sharak|Shāhrag
+Shan Chaung	Yangon, Myanmar	16.86	96.09	16		Shangyaung
+Burlington	Kentucky, United States	39.028	-84.724	16	Q1016628	Craigs Camp
+Gračanica	Federation of B&H, Bosnia and Herzegovina	44.703	18.31	16	Q1017952	Грачаница
+Shively	Kentucky, United States	38.2	-85.823	16	Q2018823
+Crépy-en-Valois	Hauts-de-France, France	49.234	2.888	16	Q182287	Crépy
+Sinanju	South Pyongan, North Korea	39.598	125.61	16	Q6124985	Shin-anshū
+Tieshan	Chongqing, China	29.689	105.501	16	Q31854229	Shuanghechang
+Gradačac	Federation of B&H, Bosnia and Herzegovina	44.879	18.428	16	Q994196	Градачац
+Zelenogradsk	Kaliningrad Oblast, Russia	54.959	20.477	16	Q5584	Cranz
+Uzhur	Krasnoyarsk Krai, Russia	55.318	89.831	16	Q196803	Ужур
+Shimo’ochiai	Tokyo, Japan	35.72	139.702	16		Shimo-ochiai
+Shushary	St. Petersburg, Russia	59.809	30.382	16	Q2667658
+City One	Sha Tin, Hong Kong	22.387	114.203	15		Sha Tin City One|Shatin City One
+Cruzília	Minas Gerais, Brazil	-21.839	-44.808	15	Q22062611	Cruzilha
+Shal	Qazvin Province, Iran	35.898	49.769	15	Q2421115	Shahr-e Shāl
+Shrivardhan	Raigarh, Maharashtra, India	18.046	73.016	15	Q2566453	Shriwardham
+Shelbyville	Kentucky, United States	38.212	-85.224	15	Q2262385
+Shihui	Chongqing, China	29.572	108.61	15	Q13679881	Shih-hui
+Crucecita	Oaxaca, Mexico	15.769	-96.135	15	Q20262542
+Shchuchyn	Grodnenskaya, Belarus	53.601	24.747	15	Q431779	Shchuchin
+Shrivardhan	Maharashtra, India	18.053	73.001	15
+Shadwell	England, United Kingdom	51.511	-0.057	15	Q122584
+Shanto	South Ethiopia Regional State, Ethiopia	7.024	37.861	15	Q108303756
+Shokat as-Sufi	Gaza Strip, Palestinian Territory	31.259	34.282	15	Q59769	Shoka
+Sintansin	Daejeon, South Korea	36.454	127.431	15	Q27267862	Shinnanri|Shintanshin
+Shelar	Maharashtra, India	19.322	73.068	15
+Samsikapuram	Tamil Nadu, India	9.416	77.592	15		Shamsherkhānpuram
+Shahkot	Punjab, India	31.082	75.337	14	Q2545272
+Shankargarh	Uttar Pradesh, India	25.182	81.618	14	Q2717353
+Shergarh	Uttar Pradesh, India	28.651	79.368	14	Q2717323
+Shivaji Nagar	Chandrapur, Maharashtra, India	20.126	79.034	14
+Sivni	Maharashtra, India	20.688	77.049	14		Shivani
+Shahpura	Madhya Pradesh, India	23.137	79.664	14	Q3959005
+Shahpur	Jharkhand, India	24.031	84.054	14		Shah Pur
+Shaktinagar	Gujarat, India	22.2	69.659	13
+Shi Yomi	Arunachal Pradesh, India	28.53	94.373	13
+Shahpur	Sagar, Madhya Pradesh, India	23.894	79.051	13	Q3959002
+Shahpur	Gujarat, India	22.156	70.771	13	Q2773838	Shapur
+Shirwal	Maharashtra, India	18.151	73.978	13	Q2544718	Shirval
+Shitab Diara	Bihar, India	25.756	84.613	12
+Shahapur	Maharashtra, India	19.452	73.326	12	Q589527
+Shamsabad	Madhya Pradesh, India	23.815	77.496	11
+Shivatkar	Maharashtra, India	18.102	74.214	11
+Shekhpura	Bihar, India	26.144	85.391	10
+Shahjahanpur	Rajasthan, India	27.997	76.449	9.8
+Sholur	Tamil Nadu, India	11.485	76.656	9.7
+Shivrinarayan	Chhattisgarh, India	21.721	82.593	9.7	Q2734545
+Shahpur	Dindori, Madhya Pradesh, India	23.024	81.004	9.4	Q26780604
+Shamshi	Himachal Pradesh, India	31.866	77.147	8.9
+Shirud	Maharashtra, India	20.735	74.892	8.5	Q7498993
+Shangus	Jammu and Kashmir, India	33.697	75.284	7.9
+Shiravagilu	Kerala, India	12.549	74.988	7.6		Shiribagilu
+Shivrajpur	Gujarat, India	22.423	73.609	6.7	Q2773956
+Sheragada	Odisha, India	19.513	84.604	6.7
+Shivnandanpur	Chhattisgarh, India	23.19	82.953	6.6
+Shravanabelagola	Karnataka, India	12.857	76.489	6.5	Q1026193	Shravan Belgola
+Sivunipalli	Telangana, India	17.844	79.382	6.2		Shivunipalle
+Shankrampet	Telangana, India	18.049	77.914	6.2		Shankarampet A
+Sivar	Maharashtra, India	20.692	77.051	6.0		Shivar
+Shirgaon	Maharashtra, India	19.696	72.715	6.0	Q7498566
+Sherpura	Gujarat, India	21.714	72.972	5.7
+Shankar	Punjab, India	31.148	75.532	5.6
+Shiriya	Kerala, India	12.633	74.931	5.3
+Shuganu	Manipur, India	24.295	93.874	5.1

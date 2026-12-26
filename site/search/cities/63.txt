@@ -1,0 +1,1027 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Kuang-chou|Kuang-chou-shih
+Istanbul	Turkey	41.014	28.95	15702	Q406	Kustantiniyah
+Karachi	Sindh, Pakistan	24.861	67.01	11624	Q8660	Kurrachee|Kurrachi
+Hanoi	Vietnam	21.024	105.841	8054	Q1858	Keicho|Kecho|Kẻ Chợ
+Kunming	Yunnan, China	25.039	102.718	5951	Q182852	K’un-ming-shih|K’un-ming-hsien
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	K’ua-ch’eng-tzu
+Surat	Gujarat, India	21.196	72.83	4591	Q4629	سورت
+Guiyang	Guizhou, China	26.583	106.717	4506	Q192271	Kuei-yang|Kuei-yang-shih|Kuei-chu
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	Kubha
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Kuei-sui-hsien|Kuei-sui-shih|Kuei-hua|Kuku-khoto|Kuei-sui
+Surabaya	East Java, Indonesia	-7.249	112.751	3018	Q11462	Kutha Surabaya
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	Kuei-shan
+Bekasi	West Java, Indonesia	-6.235	106.99	2648	Q10392	Kutha Bekasi
+Kumasi	Ashanti, Ghana	6.688	-1.624	2545	Q182059	Kumase|Kumassi
+Bandung	West Java, Indonesia	-6.922	107.607	2528	Q10389	Kutha Bandhung
+Medan	North Sumatra, Indonesia	3.583	98.667	2486	Q5972	Kutha Medan
+Kunshan	Jiangsu, China	31.378	120.954	2092	Q42773	K’un-shan-hsien|K’un-shan-ch’eng
+Lianyungang	Jiangsu, China	34.598	119.216	2001	Q57756	連雲港
+Tangerang	Banten, Indonesia	-6.178	106.63	1928	Q10127	Kutha Tangerang
+Shangqiu	Henan, China	34.414	115.656	1860	Q404817	Kuei-te
+Palembang	South Sumatra, Indonesia	-2.917	104.746	1801	Q8131	Kutha Palembang
+Semarang	Central Java, Indonesia	-6.993	110.421	1695	Q11025	Kutha Semarang
+Guilin	Guangxi, China	25.28	110.296	1572	Q189633	Kuei-lin|Kuei-lin-shih
+Isfahan	Iran	32.652	51.675	1547	Q42053	Spahan
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865	Kuala Lumpor
+Kaifeng	Henan, China	34.799	114.307	1452	Q208471	Keyféng shehiri|開封
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	Keredi|Kerec
+Konya	Turkey	37.871	32.485	1434	Q79857	Kuniyah
+Qujing	Yunnan, China	25.483	103.783	1408	Q496405	Kü-tsing-fu|Kütsing|Kutsinghsien
+Gwangju	South Korea	35.155	126.916	1401	Q41283	Kuangju
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	湛江|湛江市
+Batam	Riau, Indonesia	1.149	104.025	1297	Q10103	Kutha Batam
+Karbala	Iraq	32.616	44.025	1219	Q199909	Kerbela|Kerbala
+Hiroshima	Japan	34.4	132.45	1201	Q34664	広島市|広島
+Pekanbaru	Riau, Indonesia	0.517	101.442	1168	Q7786	Kutha Pekanbaru
+Samara	Samara Oblast, Russia	53.208	50.136	1163	Q894	Kuibyshev|Kuibyschew
+Copenhagen	Capital Region, Denmark	55.676	12.566	1154	Q1748	Keypmannahavn
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	Kuanghsin
+Sendai	Miyagi, Japan	38.267	140.867	1097	Q46747	センダイ|センダイシ
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	Kuei|Kuei-hsien
+Bogor	West Java, Indonesia	-6.594	106.789	1078	Q10393	Kutha Bogor
+Kirkuk	Iraq	35.468	44.392	1031	Q173310	Kerkuk|Kerkouk
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	Kükong-hsien|Kükong|Kükiang
+Solapur	Maharashtra, India	17.672	75.91	997	Q237847	سولہ پور
+Kennedy	Bogota D.C., Colombia	4.617	-74.146	980	Q605317
+Padang	West Sumatra, Indonesia	-0.949	100.354	943	Q7253	Kutha Padang
+Malang	East Java, Indonesia	-7.98	112.63	889	Q11445	Kutha Malang
+Samarinda	East Kalimantan, Indonesia	-0.492	117.146	865	Q14499	Kutha Samarinda
+Guang’an	Sichuan, China	30.474	106.637	858	Q427367	Kuang-an-hsien|Kuang-an
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	K'u-lun
+Cochabamba	Bolivia	-17.382	-66.16	841	Q183124	Kuchawampa
+Kumamoto	Japan	32.806	130.692	739	Q199889
+Suez	Egypt	29.974	32.526	700	Q134514	سويس
+Balikpapan	East Kalimantan, Indonesia	-1.268	116.829	695	Q14492	Kutha Balikpapan
+Pontianak	West Kalimantan, Indonesia	-0.032	109.325	686	Q14168	Kutha Pontianak
+Denpasar	Bali, Indonesia	-8.65	115.217	670	Q11506	Kutha Denpasar
+Macau	Macao	22.201	113.546	649	Q14773	澳门
+Comilla	Chittagong, Bangladesh	23.462	91.185	635	Q1006296	Kumillā
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	Kuchi Bandar
+Ansan-si	Gyeonggi-do, South Korea	37.324	126.822	623	Q42117	안산시|안산
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Kermânsâh
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	Kuei-ch’ih|Kuei-ch’ih-hsien
+Anyang-si	Gyeonggi-do, South Korea	37.392	126.927	596	Q42120	안양시|안양
+Al Maḩallah al Kubrá	Gharbia, Egypt	30.971	31.167	593	Q312723
+Kerman	Iran	30.283	57.079	578	Q171714
+Kemerovo	Kuzbass, Russia	55.354	86.104	559	Q6066
+Korla	Xinjiang, China	41.761	86.152	549	Q837425	K’u-erh-lo-chen|K’u-erh-lo-hsien|Kuerhli|Kuriya|Kurla|Kuerhlei|Kurlya|K’u-erh-lo-she-chih-chü|K’u-erh-le|K’u-erh-lo|Ku’erle Shi|Ku’erle
+Kuantan	Pahang, Malaysia	3.808	103.326	548	Q817578	Kuala Kuantan|Kuala Kuatan
+Kota Kuala Muda	Kedah, Malaysia	5.588	100.371	545	Q6433806
+Koto	Kumamoto, Japan	32.779	130.745	544	Q215175	コトウ
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	Kulbarga
+Novokuznetsk	Kuzbass, Russia	53.758	87.136	540	Q93910	Kuznetsk-Sibirskiy|Kuvnetsk
+Gimhae	Gyeongsangnam-do, South Korea	35.234	128.881	532	Q42082	Kŭmhae
+Surakarta	Central Java, Indonesia	-7.556	110.832	527	Q4803	Kutha Surakarta
+Guangyuan	Sichuan, China	32.442	105.823	516	Q426237	Kuan-yüan|Kuang-yüan-hsien|Kuang-yüan
+Kurashiki	Okayama, Japan	34.583	133.767	484	Q467487	Kurasiki
+East London	Eastern Cape, South Africa	-33.015	27.912	479	Q209537	KuGompo City
+Kaliningrad	Kaliningrad Oblast, Russia	54.706	20.511	475	Q1829	Kënisberg
+Kupang	East Nusa Tenggara, Indonesia	-10.171	123.607	475	Q14155	Kutha Kupang
+The Hague	South Holland, The Netherlands	52.077	4.299	474	Q36600	's-Gravenhage
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	Kurmul
+Manado	North Sulawesi, Indonesia	1.482	124.849	459	Q15847	Kutha Manado
+Colorado Springs	Colorado, United States	38.834	-104.821	457	Q49258
+Kursk	Kursk Oblast, Russia	51.727	36.185	449	Q3159
+Mataram	West Nusa Tenggara, Indonesia	-8.583	116.117	441	Q14126	Kutha Mataram
+Sandakan	Sabah, Malaysia	5.84	118.118	439	Q137203	ซันดากัน
+Kuala Terengganu	Terengganu, Malaysia	5.33	103.141	426	Q846502	Kuala Trengganu
+Guyuan	Ningxia, China	36.007	106.281	412	Q604625	Ku-yüan|Ku-yüan-hsien
+Ardabil	Ardabil Province, Iran	38.25	48.293	411	Q180103	Keravil
+Kom Ombo	Aswan, Egypt	24.477	32.946	409	Q138833	Kum Ombu
+Kuching	Sarawak, Malaysia	1.55	110.333	403	Q220445
+Luhansk	Ukraine	48.568	39.306	398	Q134279	Луганск|Луганськ
+Bengkulu	Indonesia	-3.8	102.266	397	Q8042	Kutha Bengkulu
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568	Special Region of Yogyakarta|Kutha Ngayogyakarta
+Bakersfield	California, United States	35.373	-119.019	374	Q49256	Kern Island
+Kollam	Kerala, India	8.881	76.585	367	Q321475	Kullamalai
+Sukabumi	West Java, Indonesia	-6.918	106.927	366	Q10397	Kutha Sukabumi
+Keelung	Taiwan	25.131	121.741	362	Q249996	Ke-lâng-chhī
+Cuito	Bíe, Angola	-12.383	16.933	355	Q843980	Kuito
+Kendari	Southeast Sulawesi, Indonesia	-3.978	122.515	351	Q15379	Kutha Kendhari
+Ambon	Maluku, Indonesia	-3.696	128.183	347	Q18970	Kutha Ambon
+Kosti	White Nile, Sudan	13.163	32.663	345	Q587715	Kūstī
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	Kurpah
+Cirebon	West Java, Indonesia	-6.706	108.557	345	Q10395	Kutha Cirebon
+Kukatpally	Telangana, India	17.485	78.414	342	Q2237435	Kūkatpalli
+Kwai Chung	Kwai Tsing, Hong Kong	22.368	114.139	332	Q591960	Kuichong
+Pavlodar	Pavlodar Region, Kazakhstan	52.276	76.969	329	Q486282	Kerekū
+Kluang	Johor, Malaysia	2.03	103.317	324	Q1200738	Keluang
+Constanţa	Constanța County, Romania	44.181	28.634	318	Q79808	Küstenja|Kustenji|Kustenje
+Al-Kut	Wasit, Iraq	32.513	45.818	315	Q328030	Kūt|Kūt-al-Imārah|Kut al Imāra|Kut al Amara|Kut al Amarah
+Qods	Tehran, Iran	35.721	51.109	310	Q766974	كَرَج
+Kurgan	Kurgan Oblast, Russia	55.449	65.343	309	Q13379
+Kulti	West Bengal, India	23.732	86.844	305	Q256409
+Sumbawanga	Rukwa, Tanzania	-7.967	31.617	304	Q115323	سومباوانجا
+Kurume	Fukuoka, Japan	33.317	130.517	304	Q320934
+Changyi	Shandong, China	36.854	119.391	302	Q1062186	Kuiju
+Kediri	East Java, Indonesia	-7.817	112.017	301	Q11443	Kutha Kedhiri
+Tegal	Central Java, Indonesia	-6.869	109.14	297	Q11027	Kutha Tegal
+Sonipat	Haryana, India	28.995	77.019	289	Q41561	سونی پت
+Gunpo	Gyeonggi-do, South Korea	37.367	126.947	286	Q42075	Kunp’o
+Songea	Ruvuma, Tanzania	-10.683	35.65	286	Q794813	سونجيا
+Chernihiv	Chernihiv Oblast, Ukraine	51.505	31.287	283	Q157053	Czernihów
+Xinyuan	Xinjiang, China	43.426	83.25	283	Q575600	Künes|Künəs
+Kushinagar	Uttar Pradesh, India	26.741	83.887	274	Q825673
+Cherkasy	Ukraine	49.445	32.057	270	Q157055	Czerkasy
+Banda Aceh	Aceh, Indonesia	5.542	95.333	268	Q5779	Kuta Raja|Kutaradja|Kutha Banda Acèh
+Sengkang New Town	Singapore	1.392	103.894	268	Q7450577	盛港
+Sohag	Egypt	26.557	31.695	267	Q388108	سوهاج
+Gunsan	Jeollabuk-do, South Korea	35.979	126.711	265	Q42074	Kunzan|Kunsan|Kunsanpo
+Chernivtsi	Ukraine	48.29	25.932	264	Q157725	Czerniowce
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	Kelamayi|克拉瑪依|克拉玛依市
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	Ke’erqin Qu
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Kekionga
+Shiqi	Guangdong, China	22.517	113.385	257	Q7498162	石岐|石岐街道
+Milton Keynes	England, United Kingdom	52.042	-0.756	256	Q204234
+Tarakan	North Kalimantan, Indonesia	3.313	117.592	255	Q14501	Kutha Tarakan
+Kenema	Eastern Province, Sierra Leone	7.877	-11.19	255	Q634698
+Qina	Qena, Egypt	26.164	32.727	253	Q336661	Keneh|Kena
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404	Kendetelep
+Kelar	Sulaymaniyah, Iraq	34.628	45.319	250	Q2625872
+Częstochowa	Silesia, Poland	50.796	19.124	248	Q103217
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Kumul
+Gyeongju	Gyeongsangbuk-do, South Korea	35.843	129.212	245	Q42097	Keisyū|Keishū
+Sabzevar	Razavi Khorasan, Iran	36.213	57.682	244	Q765553	سبزوار
+Laohekou	Hubei, China	32.386	111.668	241	Q1359204	Kuang-hua
+Klang	Selangor, Malaysia	3.037	101.443	240	Q856003	Kelang
+Kasukabe	Saitama, Japan	35.983	139.75	230	Q376023	かすかべ
+Spokane	Washington, United States	47.66	-117.429	229	Q187805
+Kumba	South-West, Cameroon	4.636	9.447	225	Q997047
+Sousse	Sousse Governorate, Tunisia	35.825	10.637	222	Q180717	سوسة
+Wuxue	Hubei, China	29.851	115.552	221	Q1367949	Kuang-chi-hsien|Kuang-chi
+Koutiala	Sikasso, Mali	12.387	-5.465	218	Q281000	Kutiala|Kucala
+Lutsk	Volyn, Ukraine	50.758	25.35	216	Q7550	Луцк|Луцьк
+Kŭlob	Khatlon Province, Tajikistan	37.915	69.785	215	Q132043	Kulab|Kulyab
+Kure	Hiroshima, Japan	34.232	132.567	215	Q223439
+Kostanay	Kazakhstan	53.214	63.625	210	Q488990	Kustanaisk|Kustanay|Kustanai
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	Kenghung|Kuilung-kiang
+Kumagaya	Saitama, Japan	36.135	139.39	195	Q41106	Kumagai
+Guri-si	Gyeonggi-do, South Korea	37.599	127.139	195	Q42071	Kuri-si|Kuri
+Kumarapalayam	Tamil Nadu, India	11.445	77.711	195	Q2236175
+Kuala Kubu Baharu	Selangor, Malaysia	3.564	101.658	194	Q684062	Kuala Kubu Bahru|Kuala Kubu Bharu|Kuala Kubu
+Hyesan	Yanggang-do, North Korea	41.402	128.178	193	Q489829	Keisanchin|Keizan|Keizantin|Keizanchin
+Kielce	Świętokrzyskie, Poland	50.87	20.628	192	Q102317	Kel'tsy
+Springs	Gauteng, South Africa	-26.25	28.4	186	Q761408
+Kütahya	Turkey	39.424	29.983	185	Q188894	Kutaia|Kutaya|Kutahiyah|Kuetahya
+Sujangarh	Rajasthan, India	27.7	74.467	184	Q2248468	سوجان گڑھ
+Gongzhuling	Jilin, China	43.501	124.82	181	Q1207108	Kung-chu-ling-chen|Kung-chu-ling
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278	سوریندرنگر دودھریج
+Spring Valley	Nevada, United States	36.108	-115.245	178	Q992507
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	Kūdalūr
+Isparta	Turkey	37.764	30.552	172	Q171031	Spartē
+Keng Tung	Shan State, Myanmar	21.631	99.927	172	Q1027111
+Kulim	Kedah, Malaysia	5.365	100.562	171	Q2272953
+Springfield	Missouri, United States	37.215	-93.298	170	Q135615
+Kushiro	Hokkaido, Japan	42.975	144.375	168	Q271917	Kusiro|Kushira
+Kumbakonam	Tamil Nadu, India	10.962	79.391	167	Q913399	Kudanthai|Kudanthaiyan
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	S.A.S. Nagar
+Kunduz	Afghanistan	36.729	68.857	162	Q108155
+'s-Hertogenbosch	North Brabant, The Netherlands	51.699	5.304	161	Q2766547
+Koudougou	Centre-Ouest, Burkina Faso	12.252	-2.367	160	Q460697	Kudugu
+Springfield	Massachusetts, United States	42.101	-72.59	154	Q49158
+Souk Ahras	Algeria	36.286	7.951	153	Q402992	سوق أهراس
+Andong	Gyeongsangbuk-do, South Korea	36.568	128.73	153	Q42116	안동시|안동
+Songnim-ni	North Hwanghae, North Korea	38.763	125.641	152	Q505930	Kenjiho|Kenjiko|Kenniho|Kenziho
+Beining	Liaoning, China	41.596	121.793	152	Q814966	Kuang-ning|Kuang-ning-chen
+Kukichuo	Saitama, Japan	36.067	139.675	151	Q47535	Kuki
+Gimcheon	Gyeongsangbuk-do, South Korea	36.122	128.12	150	Q42078	Kŭmch'ŏn-si
+Split	Split-Dalmatia, Croatia	43.509	16.439	150	Q1663	Spljet
+Sabha	Libya	27.038	14.428	149	Q208389	سبها|سبهة
+Kerch	Crimea, Ukraine	45.357	36.475	149	Q157065	Kercz|Kercs
+Yonago	Tottori, Japan	35.433	133.333	149	Q320964	米子市|米子
+Kuntsevo	Moscow, Russia	55.742	37.402	147	Q155102	Kunzewo
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	Kesnezan-î Îsma‘îl|Kesnezan Teḧsîn
+Spanish Town	Saint Catherine Parish, Jamaica	17.991	-76.957	145	Q846939
+Kelowna	British Columbia, Canada	49.883	-119.486	145	Q232226
+Yong’an	Chongqing, China	31.019	109.459	144	Q1362044	K’uei-chou
+Navoiy	Navoiy Region, Uzbekistan	40.084	65.379	144	Q763015	Kermine|Kermene
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Ken-tue-ho-ne
+Kusatsu	Shiga, Japan	35.017	135.967	144	Q386677	Kusatu
+Huadian	Jilin, China	42.972	126.741	139	Q1020350	K’uang-kai|Kuan-chieh
+Kousséri	Far North, Cameroon	12.077	15.031	139	Q697662	Kusseri
+Ksar El Kebir	Tanger-Tetouan-Al Hoceima, Morocco	35	-5.904	138	Q52603
+Kerdasa	Giza, Egypt	30.031	31.111	138	Q4165253
+Hampton	Virginia, United States	37.03	-76.345	137	Q342043	Kecoughtan
+Jiagedaqi	Inner Mongolia, China	50.417	124.117	137	Q1283517	K’u-erh-ch’i|K’u-lu-ch’i|Kurchi
+Gejiu	Yunnan, China	23.361	103.154	136	Q1016730	Ku-chiu
+Tasek Glugor	Penang, Malaysia	5.48	100.498	136	Q7687128	打昔牛汝莪
+Kushtia	Khulna Division, Bangladesh	23.903	89.119	136	Q1897952
+Kutaisi	Imereti, Georgia	42.268	42.695	135	Q172415	Kutaissi|Kutaisk|Kutais
+Kentron	Yerevan, Armenia	40.178	44.513	133	Q2573437
+Manokwari	West Papua, Indonesia	-0.863	134.064	132	Q848672	Kutha Manokwari
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Cjalanjtunj
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	Kembolcha
+Kembangan	Singapore	1.322	103.911	130	Q6386869
+Seri Kembangan	Selangor, Malaysia	3.033	101.717	130	Q7454632
+Coral Springs	Florida, United States	26.271	-80.271	129	Q505557
+Guelmim	Guelmim-Oued Noun, Morocco	28.987	-10.057	129	Q842806	Kulmīm
+Magelang	Central Java, Indonesia	-7.471	110.218	129	Q11017	Kutha Magelang
+Kent	Washington, United States	47.381	-122.235	127	Q844008
+Giresun	Turkey	40.917	38.387	126	Q201095	Kerasunt|Kerasunda|Kerassunde
+Kuopio	North Savo, Finland	62.892	27.677	125	Q162279
+Kumbo	North-West, Cameroon	6.2	10.667	125	Q2533580
+Sultan Kudarat	Autonomous Region in Muslim Mindanao, Philippines	7.229	124.258	125	Q212791
+Yushu	Jilin, China	44.828	126.541	125	Q1022251	Ku-yü-shu
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	سويدية
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	سوائی مادہوپور
+Bukittinggi	West Sumatra, Indonesia	-0.309	100.371	121	Q7248	Kutha Bukittinggi
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	K’en-mu-pi-ch’i-erh
+Andisheh	Tehran, Iran	35.747	51.277	116	Q2672649	Kesht Ejbārī
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Kumayri|Kümri
+Springfield	Illinois, United States	39.802	-89.644	114	Q28515
+Budapest XIII. kerület	Budapest, Hungary	47.53	19.081	114	Q851023
+Youkaichi	Shiga, Japan	35.116	136.198	113	Q1042410	八日市市
+Kuningan	West Java, Indonesia	-6.976	108.483	112	Q879867
+Suryapet	Telangana, India	17.141	79.62	112	Q2573090	سوریہ پیٹ
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567	Kurgan-Tyube
+Kresek	West Java, Indonesia	-6.131	106.38	110	Q3174920	Keresek
+Kufa	Najaf, Iraq	32.051	44.44	110	Q186234
+Kecskemét	Bács-Kiskun, Hungary	46.906	19.691	110	Q171357
+Leninsk-Kuznetsky	Kuzbass, Russia	54.657	86.174	109	Q157482
+Birnin Kebbi	Kebbi, Nigeria	12.454	4.197	108	Q865828
+Koszalin	West Pomerania, Poland	54.194	16.172	107	Q62868	Kezlin
+Berdyansk	Zaporizhzhia, Ukraine	46.756	36.788	106	Q33292	Kutur-Ogly
+Sandy Springs	Georgia, United States	33.924	-84.379	105	Q914884
+Kuala Krai	Kelantan, Malaysia	5.531	102.199	105	Q2181394	Kuala Lebir|Kuala Kerai
+Soibugh	Jammu and Kashmir, India	34.077	74.706	104	Q26791999	سوئی بوغ
+Roorkee	Uttarakhand, India	29.866	77.891	104	Q1020718	ଋଡ଼କୀ
+Xincheng	Xinjiang, China	41.715	82.932	103	Q1328546	K’u-ch’e-chen|Kuchel|Kuchar|Kucha|Kuchi|Kuchu|K’u-ch’e|K’u-ch’e-hsien|Kuga|Kuqa|Kuche|Kuche Xian
+Kenosha	Wisconsin, United States	42.585	-87.821	100	Q462161
+Kfar Saba	Central, Israel	32.175	34.907	99	Q152436	Kefár Saba|Kefar Sava
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	كھبھات
+Spring Hill	Florida, United States	28.477	-82.525	99	Q2321558
+Asan	Chungcheongnam-do, South Korea	36.784	127.004	98~	Q42114	아산시|아산
+Kuje	FCT, Nigeria	8.88	7.228	97	Q6442341
+Quvasoy	Fergana, Uzbekistan	40.297	71.98	97	Q650660	Kuwassai|Kubasay|Kuvasa|Kuvasay
+Ventura	California, United States	34.278	-119.293	97	Q490434	S B Ventura
+Khurarianwala	Punjab, Pakistan	31.499	73.268	97	Q6403122	Kurrianwala
+Sparks	Nevada, United States	39.535	-119.753	96	Q211629
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Keniworth
+Spokane Valley	Washington, United States	47.673	-117.239	95	Q988065
+West Albany	New York, United States	42.683	-73.778	94	Q7984286	Spencerville
+Ratchaburi	Thailand	13.537	99.817	92	Q1207138	ราชบุรี
+Kudus	Central Java, Indonesia	-6.805	110.841	92	Q10620
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	سوران
+Kunjah	Punjab, Pakistan	32.53	73.975	91	Q6444811
+Kuznetsk	Penza Oblast, Russia	53.117	46.6	90	Q155947
+Cubal	Benguela, Angola	-13.039	14.245	90	Q1142891	Kubal
+Cela	Kwanza Sul, Angola	-11.422	15.123	90	Q695397	Kela
+Kuhdasht	Lorestan Province, Iran	33.533	47.61	89	Q720059	Kūh-ī-Dasht
+Qufu	Shandong, China	35.597	116.991	85	Q210287	Küfow
+Kelo	Tandjilé, Chad	9.309	15.807	83	Q1011669
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Kumań
+Kendall	Florida, United States	25.679	-80.317	80	Q2361035
+Qŭnghirot	Karakalpakstan, Uzbekistan	43.043	58.839	80	Q1657994	Kungrad|Kungirot
+Kennewick	Washington, United States	46.211	-119.137	79	Q844033
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	Kuch Bihār
+Bloomington	Illinois, United States	40.484	-88.994	78	Q577802	Keg Grove
+Al Ḩayy	Wasit, Iraq	32.174	46.043	78	Q2350519	Kut al Hai
+Kuacjok	Warrap, South Sudan	8.303	27.98	78	Q1010287	Kuajok
+Springdale	Arkansas, United States	36.187	-94.129	78	Q79724
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	Kengingan
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552
+Kundla	Gujarat, India	21.342	71.306	77	Q2734216
+Fazilka	Punjab, India	30.402	74.028	76	Q1525269	ફઝીલ્કા|ಫಝಿಲ್ಕಾ
+Keshod	Gujarat, India	21.303	70.249	76	Q599414	Kesod
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367	Spicers
+Kumanovo	North Macedonia	42.133	21.716	75	Q54452	Kumanovë|Kumanova
+Keren	Anseba, Eritrea	15.778	38.451	75	Q534409	كَرَن
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331	Kuei-ch’i|Kuei-ch’i-hsien-ch’eng|Kuei-ch’i-hsien|Kuei-hsi
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	Ken-ho
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	K’u-erh-k’o-la-wu-su
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Kung-ch’en|Kung-ch’en-ch’eng|Kurgash
+Sopur	Jammu and Kashmir, India	34.287	74.472	71	Q2321929	سوپور
+Guiping	Guangxi, China	23.395	110.074	71	Q963782	Kuei-p’ing-hsien|Kuei-p’ing
+Kuandian	Liaoning, China	40.729	124.785	71	Q1367572	K’uan-tien|K’uan-tien-chen|K’uan-tien-hsien
+Suratgarh	Rajasthan, India	29.322	73.9	71	Q2566526	سورت گڑھ
+Shiguai	Inner Mongolia, China	40.706	110.286	70	Q1201630	石拐|石拐街道|石拐矿区|石拐区
+Kungsholmen	Stockholm, Sweden	59.332	18.041	69	Q666729
+Anseong	Gyeonggi-do, South Korea	37.011	127.27	69	Q42119	안성시|안성
+Sunam	Punjab, India	30.129	75.799	69	Q512825	سونام
+Belogorsk	Amur Oblast, Russia	50.912	128.512	68	Q104735	Kuibyshevka|Kuybyshevka|Kuybyshevka-Vostochnaya
+Kesklinn	Harjumaa, Estonia	59.435	24.757	68	Q1230929
+Xaçmaz	Azerbaijan	41.464	48.806	68	Q1018160	Këgna Khachmas|Kekhna-Khachmaz
+Kenner	Louisiana, United States	29.994	-90.242	67	Q991464
+Kurihara	Miyagi, Japan	38.75	141	67	Q469189
+Kungur	Perm Krai, Russia	57.414	56.972	66	Q155974
+Quwaysina	Monufia, Egypt	30.565	31.158	66	Q7273033	Kuesnah
+Kędzierzyn-Koźle	Opole Voivodeship, Poland	50.35	18.226	66	Q605483	Kędzierzyn
+Korba	Nabeul Governorate, Tunisia	36.579	10.859	66	Q1343921	Kurba
+San Clemente	California, United States	33.427	-117.612	66	Q675070	Spanish Village
+Kumertau	Bashkortostan Republic, Russia	52.765	55.788	65	Q155968
+Siuri	West Bengal, India	23.908	87.528	65	Q2667851	سوری
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Czerwonohrad|Czerwonogród
+Koulikoro	Mali	12.863	-7.56	64	Q740974	Kulikɔrɔ|Kulukɔrɔ
+Sibi	Balochistan, Pakistan	29.543	67.877	64	Q2364754	سبی|سبي
+Kunnamkulam	Kerala, India	10.647	76.067	64	Q2234522	Kunamkulam
+Quimper	Brittany, France	47.996	-4.098	64	Q342	Kemper
+Kulai	Johor, Malaysia	1.656	103.603	64	Q12492866	Kuli
+Kenge	Bas-Congo, Democratic Republic of the Congo	-5.765	13.657	63	Q6389174
+Kelaa Kebira	Sousse Governorate, Tunisia	35.873	10.537	63	Q2718742
+Kuşadası	Aydın, Turkey	37.86	27.257	63	Q211952	Kush Adası|Kushadassi
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Kuryát
+Kelibia	Nabeul Governorate, Tunisia	36.848	11.094	63	Q27241
+Qiryat Ata	Haifa, Israel	32.811	35.113	63	Q152602	Kufritta|Kefr Ata|Kefar ‘Aṭṭa|Kefar ‘Atah
+Kempas	Johor, Malaysia	1.549	103.697	62	Q6387036
+Kuchaman City	Rajasthan, India	27.147	74.857	62	Q2241376	Kuchāwan|Kuchāman
+Kuroiso	Tochigi, Japan	36.967	140.05	61	Q1042238
+Kesennuma	Miyagi, Japan	38.901	141.577	61	Q235746
+Springfield	Oregon, United States	44.046	-123.022	61	Q40268
+Keonjhargarh	Odisha, India	21.632	85.597	61	Q2142272	Keonjhar|Kendujhar
+Kuwait City	Al Asimah, Kuwait	29.367	47.974	60	Q35178	Kuweit|Kuwayt
+Springfield	Ohio, United States	39.924	-83.809	60	Q40325
+Juye	Shandong, China	35.387	116.072	58	Q1198228	Kuyehhsien
+Yavné	Central, Israel	31.878	34.74	58	Q167677	Kefar Yavne
+Kentau	Turkistan, Kazakhstan	43.517	68.505	57	Q1315249
+Dehdasht	Kohgiluyeh and Boyer-Ahmad, Iran	30.793	50.565	57	Q888365	Kuhgiluyeh
+Kettering	England, United Kingdom	52.398	-0.726	57	Q984613
+Kendale Lakes	Florida, United States	25.708	-80.407	56	Q2443471
+Obra	Uttar Pradesh, India	24.419	82.988	56	Q1008248	ओबरा|ଓବ୍ରା
+Kutu	Mai-Ndombe, Democratic Republic of the Congo	-2.725	18.148	56	Q3200706
+Kuala Selangor	Selangor, Malaysia	3.35	101.25	56	Q3267302
+Kudamatsu	Yamaguchi, Japan	34.01	131.866	56	Q841316
+Kettering	Ohio, United States	39.69	-84.169	56	Q866307
+Ksar Hellal	Monastir Governorate, Tunisia	35.648	10.89	55	Q3174782	Kesser el Hal
+Kavanur	Tamil Nadu, India	12.996	80.075	55	Q6379109	Kundrathur
+Spring	Texas, United States	30.08	-95.417	54	Q981346
+Kupchino	St. Petersburg, Russia	59.859	30.388	54	Q4247651	Kupchi
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155	Kef
+Kelenföld	Budapest, Hungary	47.466	19.031	53	Q770025	Kelenfoeld
+Thái Bình	Hưng Yên Province, Vietnam	20.45	106.34	53	Q36497	Kua Loc
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	Kūnch
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	Kenâreh
+Kyaiklat	Ayeyarwady, Myanmar	16.445	95.724	52	Q6450659	Keiklat
+Susangerd	Khuzestan, Iran	31.564	48.19	51	Q888309	سوسنگرد
+Kentwood	Michigan, United States	42.869	-85.645	51	Q1362669
+Ozar	Maharashtra, India	20.095	73.928	51	Q2719433	ওজার|ଓଜାର
+Qulsary	Atyrau Oblisi, Kazakhstan	46.953	54.02	51	Q1268163	Kul'sary|Kul'sari
+Anju	South Pyongan, North Korea	39.618	125.665	50	Q196236	안주
+Keighley	England, United Kingdom	53.868	-1.907	50	Q990168
+Akihabara	Tokyo, Japan	35.698	139.773	50	Q418096	秋葉原
+Bonan	Yunnan, China	25.463	99.528	50		Kuting
+El Kelaa des Srarhna	Marrakesh-Safi, Morocco	32.051	-7.411	50		Kelaa Des Srarhna|Kelaa
+Flatlands	New York, United States	40.621	-73.935	50	Q5457933	Keskachauge
+Gongchangling	Liaoning, China	41.117	123.45	50	Q28809438	Kung-ch’ang-ling
+Gongguan	Guangxi, China	21.8	109.6	50		Kung-kuan-hsü|Kung-kuan|Kungkun
+Gongyi	Henan, China	34.755	113.011	50	Q49279703	Kung-hsien
+Guangshui	Hubei, China	31.62	113.998	50	Q11062290	Kuang-shui|Kuang-shui-chen|Kuang-shui-shih
+Guanhu	Jiangsu, China	34.425	117.995	50		Kuan-hu|Kuan-hu-chen
+Guanyin	Sichuan, China	29.099	104.394	50		Kuan-yin-chen
+Guanzhuang	Shandong, China	36.263	119.194	50		Kuan-chuang|Kung-chuang
+Gucheng Chengguanzhen	Hubei, China	32.266	111.635	50	Q10929532	Ku-ch’eng|Ku-ch’eng-hsien
+Gucun	Shanghai, China	31.349	121.393	50		Ku-chia-chen
+Guiren	Jiangsu, China	33.67	118.189	50	Q28798547	Kuei-jen|Kuei-jen-chi
+Gulin	Sichuan, China	28.042	105.81	50		Ku-lin|Ku-lin-hsien
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Kuo-chen
+Gusong	Sichuan, China	28.313	105.238	50	Q10913251	Ku-sung-hsien|Ku-sung
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	Kuang-chou
+Jiawang	Jiangsu, China	34.433	117.442	50		Kuwang
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507	平地泉镇
+Junlian	Sichuan, China	28.171	104.512	50		Kunlien|Künlien-hsien
+Kahror Pakka	Punjab, Pakistan	29.624	71.914	50	Q35698055	Kehror Pakka Town
+Kebomas	East Java, Indonesia	-7.167	112.633	50	Q24882829
+Kedungwaru	East Java, Indonesia	-8.067	111.917	50	Q24882876
+Kedungwuni	Central Java, Indonesia	-6.97	109.648	50	Q12490406	Kedoengwoeni
+Keffi	Nasarawa State, Nigeria	8.847	7.874	50	Q49277694
+Kempten (Allgäu)	Bavaria, Germany	47.727	10.314	50	Q130542858	Kempten|Kempten (Allgaeu)
+Kepanjen	East Java, Indonesia	-8.13	112.573	50	Q12490914	Kepandjen
+Kepong	Kuala Lumpur, Malaysia	3.214	101.64	50	Q6393223
+Kericho	Kericho County, Kenya	-0.368	35.283	50	Q49280627
+Kerpen	North Rhine-Westphalia, Germany	50.87	6.697	50	Q33451476
+Kertosono	East Java, Indonesia	-7.583	112.1	50	Q24895479
+Keur Médoune	Diourbel Region, Senegal	14.758	-15.904	50		KeurMedoune
+Komae	Tokyo, Japan	35.634	139.575	50	Q86536	狛江
+Konosu	Saitama, Japan	36.069	139.517	50		鴻巣
+Kuala Nerus	Terengganu, Malaysia	5.373	103.021	50
+Kuchai Lama	Kuala Lumpur, Malaysia	3.085	101.691	50		Kuchai
+Kuchlagh	Balochistan, Pakistan	30.352	66.94	50		Kuchlak
+Kunitachi	Tokyo, Japan	35.683	139.438	50	Q330007
+Kuniyamuttur	Tamil Nadu, India	10.964	76.953	50
+Kunri	Sindh, Pakistan	25.179	69.566	50	Q35705305
+Kunyang	Zhejiang, China	27.666	120.566	50	Q28794524
+Kurichchi	Tamil Nadu, India	10.961	76.974	50		Kurichi
+Kurihama	Kanagawa, Japan	35.228	139.702	50
+Kurkali Sindh Pakistan	Sindh, Pakistan	25.941	68.818	50		Kurkali
+Kurortnyy	Leningradskaya Oblast', Russia	60.166	29.908	50
+Kut-e 'Abdollah	Khuzestan, Iran	31.239	48.656	50		Kūt ‘Abdollāh|Kūt-e-‘Abd Allāh|Kūt Abdullah
+Kutloanong	Free State, South Africa	-27.833	26.75	50	Q31936566
+Kuwana	Mie, Japan	35.052	136.67	50
+Kuz’minki	Moscow, Russia	55.7	37.8	50	Q4245413
+Kwangyang	Jeollanam-do, South Korea	34.975	127.589	50		Kuwagyan
+Kérou	Atakora, Benin	10.826	2.105	50	Q31891858
+Küçükçekmece	Istanbul, Turkey	40.991	28.771	50		Kuchuk Chekmejeh|Kuecuekcekmece
+La Spezia	Liguria, Italy	44.103	9.824	50	Q49280645	Spezia
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709	Kung-lai
+Mikkeli	South Savo, Finland	61.689	27.272	50		S:t Michel
+Naka	Ibaraki, Japan	36.05	140.167	50	Q11362758	那珂市
+Okcheon	North Chungcheong, South Korea	36.301	127.568	50	Q27273049	Kumgu-ri
+Paju	Gyeonggi-do, South Korea	37.761	126.773	50		Kŭm-ch’on|Kŭmch’on-ni
+Pathum Wan	Bangkok, Thailand	13.737	100.523	50		ปทุมวัน
+Rat Burana	Bangkok, Thailand	13.682	100.506	50		ราษฎร์บูรณะ
+Ratchathewi	Bangkok, Thailand	13.759	100.534	50		ราชเทวี
+Sabt Alalayah	'Asir Region, Saudi Arabia	19.577	41.964	50		سبت العلايا
+San Sebastián de los Reyes	Madrid, Spain	40.556	-3.627	50	Q24012689	S.S. de los Reyes
+Smolyanskyi	Donetsk, Ukraine	48.014	37.736	50		Kuybyshevskyi rayon|Kuybyshev District|Kuybyshevskyi|Kuybyshevskyi District
+Speyer	Rheinland-Pfalz, Germany	49.321	8.431	50	Q49278241	Spires
+Spijkenisse	South Holland, The Netherlands	51.845	4.329	50
+Sragen	Central Java, Indonesia	-7.426	111.022	50	Q24831073	Spagen
+Sumayl	Duhok, Iraq	36.858	42.848	50		سومێل
+Tahe	Heilongjiang, China	52.321	124.698	50	Q10930882	Ku-ch’i-ku
+Tanjung Pinang	Riau Islands, Indonesia	0.917	104.458	50	Q26761486	Kutha Tanjungpinang
+Taozhou	Anhui, China	30.906	119.409	50	Q11112274	Kuang-te-hsien|Kuang-te|桃州|桃州镇
+Tianfu	Shandong, China	37.264	122.052	50	Q49279428	K’un-yü
+Xujiang	Jiangxi, China	26.839	116.32	50	Q11087165	Kuang-ch’ang-hsien|Kuang-ch’ang
+Zhaoyuan	Heilongjiang, China	45.52	125.076	50	Q28805238	Kuo-erh-lo-ssu-hou-ch’i|Kuo-hou-ch’i
+Zhengding	Hebei, China	38.145	114.566	50		正定
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702	Kuang-hsi
+Zitong	Chongqing, China	30.178	105.83	50		梓潼|梓潼街道
+Kerkrade	Limburg, The Netherlands	50.866	6.062	50	Q28914824
+Keskin	Kırıkkale, Turkey	39.673	33.614	50	Q596731
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525	Kung-k'a|Kungga
+Guangshun	Chongqing, China	29.375	105.527	49	Q11062593	Kuang-shun-ch’ang
+Xebat	Erbil, Iraq	36.278	43.671	49		Kellek|Kelek|Kelleck
+Koupela	Centre-Est, Burkina Faso	12.179	-0.351	49	Q116524	Kupela
+Puryŏng-ŭp	North Hamgyong, North Korea	42.062	129.705	49	Q27247325	Kuŭm-nodongjagu|Kuŭp-nodongjagu|Kuŭp-rodongjagu
+Gupi	Jiangsu, China	34.114	117.883	49		Ku-p’ei|Ku-p’ei-chen|Ku-p’ei-chou
+Kurayoshi	Tottori, Japan	35.433	133.817	49	Q642006
+Kutno	Łódź Voivodeship, Poland	52.231	19.364	48	Q202160
+Kuybyshev	Novosibirsk Oblast, Russia	55.448	78.319	48	Q155955	Kuibyshev
+Kefamenanu	East Nusa Tenggara, Indonesia	-9.447	124.478	48	Q2848591	Kefannanu|Kefannau|Kefannanoe
+Shiyan	Chongqing, China	30.083	107.172	48	Q13681789	石堰|石堰镇
+Kurganinsk	Krasnodar Krai, Russia	44.884	40.589	48	Q16982	Kurgannaya|Kurgannaja
+Montana	Bulgaria	43.413	23.222	47	Q220121	Kutlovica|Kutlu Viçe
+Kunnamangalam	Kerala, India	11.305	75.878	47	Q6444914
+Kifisia	Attica, Greece	38.074	23.811	47	Q769709	Kēfissia|Kephissia
+Diaoyucheng	Chongqing, China	29.999	106.266	47	Q195821	钓鱼城|钓鱼城街道
+Kongtan	Sichuan, China	29.144	104.675	47		K’ung-t’an
+Kulu	Konya, Turkey	39.095	33.08	47	Q1948486
+Kendrapara	Odisha, India	20.502	86.422	47	Q2082443	Kendrāparha
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	Kung-ho|Kung-ho-hsien
+Kyustendil	Bulgaria	42.283	22.692	47	Q189305	Küstendil|Keustendil
+Kuils River	Western Cape, South Africa	-33.942	18.707	47		Kuilsrivier
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	Kun-ha-la
+Kurchatov	Kursk Oblast, Russia	51.654	35.687	47	Q72380
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634
+Quva	Fergana, Uzbekistan	40.522	72.073	46	Q867152	Kuva
+Kol'chugino	Vladimir Oblast, Russia	56.304	39.377	46	Q154747	Kellerovo
+Kebri Dahar	Somali, Ethiopia	6.74	44.278	46	Q614650	Kebri Dekhar|K’ebrī Dehar
+Keller	Texas, United States	32.935	-97.252	46	Q26485
+Kafranbel	Idlib, Syria	35.614	36.564	46	Q6346193	Kufer Nabel
+Gudong	Yunnan, China	25.342	98.483	46		Ku-tung|Ku-tung-kai|Ku-tung-chieh
+Spassk-Dal'niy	Primorye, Russia	44.601	132.82	45	Q196446	Speasskdalniy|Spassk Dal’ni|Spassk
+Koysinceq	Erbil, Iraq	36.083	44.629	45	Q1778824	Kūysinjaq|Kuwaysinjaq|Kūyah|Kuysanjaq
+Kimje	Jeollabuk-do, South Korea	35.802	126.889	45	Q42077	Kum|Kŭmje
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Kerulen|Kerulen Urgo|Kerulun|Kerulyun|Kurulun
+Keşan	Edirne, Turkey	40.855	26.633	45	Q951495
+Lubny	Poltava, Ukraine	50.014	33	45	Q269517	Лубни|Лубны
+Guxian	Shandong, China	36.734	120.226	45		Ku-hsien|Ku-ch’eng
+Lukavac	Federation of B&H, Bosnia and Herzegovina	44.542	18.526	45	Q1017976	Лукавац
+Ketanggungan	Central Java, Indonesia	-6.938	108.891	44	Q24884274	Ketanggoengan
+Tulkarm	West Bank, Palestinian Territory	32.312	35.027	44	Q985531	Keram
+Kabeya-Kamwanga	East Kasai, Democratic Republic of the Congo	-5.999	23.254	44	Q3191648	Kenankuna
+Kenol	Murang'A, Kenya	-0.937	37.123	44
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Kŭrdzhale|Kudjaly|Kerjali|Kerdzhali|Kŭrdžali|Kŭrdzhalii|Kŭrdzhali
+Kemise	Amhara, Ethiopia	10.717	39.87	44	Q3194987	Kemsē|Kemissie
+Okubo-naka	Osaka, Japan	34.404	135.341	44		Kumatori
+Sabang	Aceh, Indonesia	5.89	95.316	44	Q5787	Kutha Sabang
+Kumi	Eastern Region, Uganda	1.461	33.936	44	Q49277777
+Konarak	Sistan and Baluchestan, Iran	25.36	60.4	43	Q2112791	Kunārak|Kenārak|Kūmārak|Kunark
+Al Bukayriyah	Al-Qassim Region, Saudi Arabia	26.139	43.658	43	Q20397010	Keriya
+Kuiya	Xinjiang, China	37.296	79.636	43
+Kencong	East Java, Indonesia	-8.283	113.367	43	Q24883639	Ketjong|Kentjong
+Sojat	Rajasthan, India	25.925	73.666	43	Q2726340	سوجات
+Kundian	Punjab, Pakistan	32.458	71.479	43	Q951628
+Guandu	Chongqing, China	30.956	109.847	43		Kuan-tu
+Suakin	Red Sea, Sudan	19.106	37.332	42	Q571215	سواكن
+Kabkabiyah	Northern Darfur, Sudan	13.65	24.083	42	Q60855670	Kebkābiya
+Konakovo	Tver Oblast, Russia	56.702	36.773	42	Q155095	Kuznetsova|Kuznetsovo
+Kenscoff	Ouest, Haiti	18.448	-72.284	42	Q26226064	Kenskoff|Kenskòf
+Kearny	New Jersey, United States	40.768	-74.145	42	Q776648
+Varash	Rivne Oblast, Ukraine	51.34	25.855	42	Q997541	Kuznetsovs’k
+Kekri	Rajasthan, India	25.971	75.15	42	Q2138432
+Cuímba	Zaire, Angola	-6.121	14.621	42	Q1620763	Kuimbo
+Westfield	Massachusetts, United States	42.125	-72.75	42	Q1055854	Kee
+Kudappanakkunnu	Kerala, India	8.551	76.961	42
+Kurobe-shi	Toyama, Japan	36.901	137.45	42	Q753864	Kurobe|Kurobeshin
+Guye	Hebei, China	39.741	118.451	41	Q10913082	Ku-yeh
+Gebre Guracha	Oromiya, Ethiopia	9.8	38.4	41	Q3100037	Kuyu
+Al Quşayr	Homs, Syria	34.508	36.58	41	Q195410	Kuseir
+Kulathummal	Kerala, India	8.507	77.081	40
+Sabalgarh	Madhya Pradesh, India	26.249	77.408	40	Q2548310	سبلگاڑھ
+Solan	Himachal Pradesh, India	30.909	77.109	40	Q462766	سولن
+Nadapuram Gramapanchayat	Kerala, India	11.685	75.655	40	Q13112854	Kummankod
+Luga	Leningradskaya Oblast', Russia	58.739	29.848	40	Q15322	Луга
+Kasumigaura	Ibaraki, Japan	36.153	140.246	40	Q772817	かすみがうら|かすみがうら市
+Corfu	Ionian Islands, Greece	39.624	19.92	40	Q205832	Kérkyra
+Chrzanów	Lesser Poland, Poland	50.135	19.402	40	Q93323	Keshanov
+Kord Kuy	Golestan, Iran	36.793	54.112	40		Kurd Kūi
+Montclair	New Jersey, United States	40.826	-74.209	40	Q678437	Speertown
+Kétou	Plateau, Benin	7.363	2.6	40	Q21788239	Ketu
+Kehl	Baden-Wurttemberg, Germany	48.573	7.815	40	Q32064482
+Kurinjipadi	Tamil Nadu, India	11.55	79.591	40	Q2242726	Kurinjippādi
+Keat Hong Village	Singapore	1.378	103.744	39		Keat Hong
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	Kuala Kangsa
+Spruce Grove	Alberta, Canada	53.533	-113.919	39	Q1013456
+Klebang Besar	Melaka, Malaysia	2.219	102.2	39	Q33452026	Kelebang Besar
+Kuroishi	Aomori, Japan	40.646	140.584	39	Q496412
+Krian	East Java, Indonesia	-7.41	112.579	39	Q24886719	Kerian
+Kerava	Uusimaa, Finland	60.403	25.105	39	Q65237193	Kervo
+Keru	Rajasthan, India	26.192	73.044	38		Kuri Bhagtasani
+Kumhari	Chhattisgarh, India	21.267	81.517	38	Q2234421
+Sullurpeta	Andhra Pradesh, India	13.7	80.017	38	Q3316919	سولورپیٹا
+Kennedy Town	Central and Western, Hong Kong	22.283	114.13	38	Q3497036
+Spanish Fork	Utah, United States	40.115	-111.655	38	Q482552
+Keizer	Oregon, United States	44.99	-123.026	38	Q1762871
+Spartanburg	South Carolina, United States	34.95	-81.932	38	Q773325
+Ohangaron	Tashkent Region, Uzbekistan	40.906	69.638	38	Q769537	Kurama
+Kulebaki	Nizhny Novgorod Oblast, Russia	55.413	42.532	38	Q155963
+Kahrizak	Tehran, Iran	35.346	51.844	38		كَهريزَك|كَهريزَكِ مَندِكان
+Santos Lugares	Buenos Aires, Argentina	-34.603	-58.541	37	Q2606380	S. Lugares
+Köneürgenç	Dasoguz, Turkmenistan	42.326	59.153	37	Q48472	Kunya-Urgench|Kunya-Urgen|Kuhna Gurgānj
+Kepez	Canakkale, Turkey	40.094	26.395	37
+Kumta	Karnataka, India	14.429	74.419	37	Q2238911	Kumpta
+Kaarina	Southwest Finland, Finland	60.407	22.369	37		S:t Karins
+Kouango	Ouaka, Central African Republic	4.993	19.962	37	Q1772378	Kuango
+Hang Hau	Sai Kung, Hong Kong	22.318	114.27	37	Q5647810	Kengkou
+Curuzu Cuatia	Corrientes, Argentina	-29.791	-58.05	36	Q2364886	Kurusu Kuatia
+Kouroussa	Kankan Region, Guinea	10.65	-9.883	36	Q731232	Kurussa
+Kamunting	Perak, Malaysia	4.883	100.733	36	Q6359857	Kemunting
+Kestel	Bursa Province, Turkey	40.198	29.212	36	Q49277707
+Kendall West	Florida, United States	25.706	-80.439	36	Q2443542
+Quneitra	Syria	33.126	35.825	36	Q576368	Kuneïtra
+Kukës	Kukës County, Albania	42.077	20.422	36	Q210197	Kuks|Kukus|Kukuch|Kuksi
+Spring Hill	Tennessee, United States	35.751	-86.93	36	Q1495814	Springhill
+Kep	Cambodia	10.483	104.317	36	Q14204826
+Cegléd	Pest County, Hungary	47.173	19.8	36	Q214948	Czegled
+Kearns	Utah, United States	40.66	-111.996	36	Q3306750
+Kumo	Gombe State, Nigeria	10.048	11.211	36	Q49277778
+Kualakapuas	Central Kalimantan, Indonesia	-3.009	114.388	36	Q12492716
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	Kuchaiburi
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	Keydar-Peygambar
+Torrington	Connecticut, United States	41.801	-73.121	35	Q755151	Spruce Swamp
+Spišská Nová Ves	Košice Region, Slovakia	48.945	20.562	35	Q462840	Spišská
+Rishton	Fergana, Uzbekistan	40.357	71.285	35	Q250276	Kuybyshevo|Kuybyshe|Kuybishewo|Kuibyshev
+Dungun	Terengganu, Malaysia	4.775	103.416	35	Q5256508	Kuala Dungun
+Czechowice-Dziedzice	Silesia, Poland	49.913	19.005	35	Q263684	Czchowice|Czechowice
+Kutum	Northern Darfur, Sudan	14.2	24.667	35	Q3317346
+Guxi	Chongqing, China	30.33	105.872	35	Q10913468	Ku-hsi
+Kuji	Iwate, Japan	40.188	141.769	34	Q695911	Kuzi|Kudschi
+Czeladź	Silesia, Poland	50.315	19.078	34	Q49282188
+Kunwi	Gyeongsangbuk-do, South Korea	36.235	128.573	34	Q27278254
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	아오지리|아오지|아오지동
+Kuruvattur	Kerala, India	11.336	75.835	34
+Kunigal	Karnataka, India	13.023	77.025	34	Q255432
+Kempen	North Rhine-Westphalia, Germany	51.364	6.419	34	Q32064602
+Kushva	Sverdlovsk Oblast, Russia	58.287	59.748	34	Q156284
+Kuala Tungkal	Jambi, Indonesia	-0.816	103.461	34	Q24886844	Kualatungkal
+Kennesaw	Georgia, United States	34.023	-84.615	34	Q1001316
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934
+Sao Lazaro	Guangdong, China	22.2	113.549	33~		望德堂區
+Kearney	Nebraska, United States	40.699	-99.081	33	Q846044
+Pápa	Veszprém, Hungary	47.33	17.467	33	Q214945	Kéttornyúlak
+Kurumbapet	Puducherry, India	11.94	79.771	33
+Guofu	Chongqing, China	28.85	106.601	33	Q28798553	Kuo-fu
+Yokaichiba	Chiba, Japan	35.7	140.55	33	Q2611155	八日市場市
+Spring Valley	New York, United States	41.113	-74.044	33	Q795401
+Kuroda	Aichi, Japan	35.35	136.783	33	Q35705520
+Ken Caryl	Colorado, United States	39.576	-105.112	32	Q1680702
+Kudat	Sabah, Malaysia	6.887	116.824	32	Q23041
+Bangor	Maine, United States	44.799	-68.773	32	Q327012	Kenduskeag Plantation
+Lukhovitsy	Moscow Oblast, Russia	54.977	39.044	32	Q157757	Луховицы|Луховицы балһсн
+Springville	Utah, United States	40.165	-111.611	32	Q482879
+Kumru	Ordu, Turkey	40.874	37.264	32	Q2228273
+Kurtalan	Siirt, Turkey	37.925	41.685	32	Q49277781
+Barbacha	Béjaïa, Algeria	36.567	4.967	32	Q2214633	سوق الثلاثاء
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Kurashar’
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	Kuriatein|Kuryatein
+Dursh Khela	Khyber Pakhtunkhwa, Pakistan	35	72.452	32		Kuza Drushkela|Kuz Durshkela
+Kudymkar	Perm Krai, Russia	59.015	54.653	32	Q155936
+Kutoarjo	Central Java, Indonesia	-7.717	109.913	31	Q24881868	Kutoardjo
+Lumding Railway Colony	Assam, India	25.749	93.17	31	Q2244284	Kumding
+Kuala Belait	Belait, Brunei	4.584	114.231	31	Q588045
+Kicevo	Kichevo, North Macedonia	41.513	20.959	31	Q158079	Kërçova
+Kula	Manisa, Turkey	38.547	28.65	31	Q64831
+Kucove	Berat County, Albania	40.8	19.917	31	Q18774	Kuçova
+Kuala Kurau	Perak, Malaysia	5.018	100.428	31		Kuala Kura
+Kurali	Punjab, India	30.834	76.577	31	Q2237445
+Kesabpur	Khulna Division, Bangladesh	22.907	89.22	31	Q21747980	Keshabpur
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	Kuisŏng|Kusŏng-ŭp|Kusŏng
+Gumdag	Balkan, Turkmenistan	39.202	54.587	31	Q2661229	Kum-Dag
+Nok Kundi	Balochistan, Pakistan	28.827	62.75	31	Q4327118	Kundi
+Spalding	England, United Kingdom	52.787	-0.151	31	Q1185203
+Springfield	Virginia, United States	38.789	-77.187	30	Q926559
+Kundapura	Karnataka, India	13.631	74.69	30	Q721359	Kundapur
+Kemalpaşa	İzmir Province, Turkey	38.426	27.417	30	Q1014125
+Kessel-Lo	Flanders, Belgium	50.885	4.737	30	Q951571
+Kuah	Kedah, Malaysia	6.326	99.843	30	Q1790824	Kuan
+Kifri	Diyala, Iraq	34.69	44.961	30	Q2626532	Kufrī
+Kedougou	Senegal	12.556	-12.181	30	Q586498
+Kerugoya	Kirinyaga County, Kenya	-0.499	37.28	30	Q1021572	Keruguya
+Kuta	Bali, Indonesia	-8.723	115.172	30	Q994499
+Kudrovo	Leningradskaya Oblast', Russia	59.903	30.511	30
+Kurye	Jeollanam-do, South Korea	35.209	127.464	30	Q27278265
+Nagqu	Tibet, China	31.477	92.057	30	Q1012460	那曲|那曲镇
+Kushchyovskaya	Krasnodar Krai, Russia	46.56	39.632	30	Q1006076	Kuschewskaja|Kuschtschewskaja|Kushchëvskaya
+Springe	Lower Saxony, Germany	52.208	9.554	30	Q33492147
+Kfar Yona	Central, Israel	32.315	34.936	30	Q2640074	Kefar Yonah|Kefar Yona
+Kent	Ohio, United States	41.154	-81.358	30	Q989949
+Kuttuparamba	Kerala, India	11.828	75.566	30
+Rahway	New Jersey, United States	40.608	-74.278	30	Q1003082	Spanktown
+Qahderijan	Isfahan, Iran	32.577	51.454	29	Q2614246	Kedargūn
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		Kumpawapi|Kumphawapi
+Kumbalam	Kerala, India	9.906	76.311	29	Q6443705
+Kendal	England, United Kingdom	54.327	-2.748	29	Q994575
+Ipatovo	Stavropol Kray, Russia	45.718	42.906	29	Q143052	Spatowo
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469	سوار، اترپردیش
+Kelaniya	Western Province, Sri Lanka	6.955	79.922	29	Q3522428	Kelanai
+Czerwionka-Leszczyny	Silesia, Poland	50.15	18.678	29	Q1005538	Czerwionka
+Kuvandyk	Orenburg Oblast, Russia	51.485	57.358	29	Q155912
+Soron	Uttar Pradesh, India	27.891	78.746	29	Q2717515	سورون
+Kaman	Kırşehir, Turkey	39.358	33.724	29	Q1074968	Keman
+Kurunegala	North Western Province, Sri Lanka	7.484	80.368	29	Q776887	Kurunegald
+Chortkiv	Ternopil, Ukraine	49.017	25.798	28	Q148473	Czortków
+Kungyangon	Yangon, Myanmar	16.443	96.019	28
+Sonamukhi	West Bengal, India	23.305	87.413	28	Q2560660	سونا مکھی
+Kukshi	Madhya Pradesh, India	22.207	74.758	28	Q2241499
+Spring Valley	California, United States	32.745	-116.999	28	Q590828
+Kelkheim	Hesse, Germany	50.137	8.45	28
+Hiratacho	Shimane, Japan	35.433	132.817	28	Q49353831	平田町
+Kevelaer	North Rhine-Westphalia, Germany	51.582	6.246	28	Q32064823
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	Kufr Qāsim|Kefar Qesem|Kufur Kassem
+Kintinian	Kankan Region, Guinea	11.6	-9.383	28	Q6414384	Kentinian
+Kulittalai	Tamil Nadu, India	10.935	78.413	28	Q2243995	Kulithalai
+Kofele	Oromiya, Ethiopia	7.067	38.783	28	Q934205	Kefole
+Tapah Road	Perak, Malaysia	4.167	101.2	28	Q7684410	打巴路
+Kuangshi	Hebei, China	38.072	114.046	28
+Kurihashi	Saitama, Japan	36.133	139.7	28	Q1002916
+Nutley	New Jersey, United States	40.822	-74.16	28	Q1088133	Spring Garden
+Kulmbach	Bavaria, Germany	50.101	11.45	28	Q117035312
+Kętrzyn	Warmia-Masuria, Poland	54.077	21.375	27	Q319397	Ketzyn
+Kuanchuan	Gansu, China	34.166	105.541	27
+Kullattur	Tamil Nadu, India	12.942	80.195	27
+Spanaway	Washington, United States	47.104	-122.435	27	Q1515461
+Kundarkhi	Uttar Pradesh, India	28.683	78.786	27	Q2236973	Kundarki
+Kubang Semang	Penang, Malaysia	5.404	100.457	27
+Kerkera	Skikda, Algeria	36.929	6.586	27	Q1649432
+Kupyansk	Kharkiv, Ukraine	49.71	37.616	27	Q889555	Kupjansk|Kup”yans’k|Kupiansk|Kupenko|Kupchinka|Kupchynka|Kupetskiy|Kupetsky|Kupetskyi|Kupetskyy|Kupensk
+Kekem	West, Cameroon	5.157	10.02	27	Q3194813
+Kérouané	Kankan Region, Guinea	9.267	-9.017	27	Q1152900
+Nur	Mazandaran, Iran	36.572	52.015	27	Q1553458	سولِهدِه|سولدِه
+Kumarapuram	Kerala, India	9.271	76.433	27
+Kulasekarapuram	Kerala, India	9.091	76.53	27
+Culemborg	Gelderland, The Netherlands	51.955	5.228	27	Q816699	Kuilenburg
+Kemri	Uttar Pradesh, India	28.807	79.205	27	Q303932
+Ash Shaykh Zuwayd	North Sinai, Egypt	31.216	34.111	27		Kurūm ash Shaykh
+Kalat	Balochistan, Pakistan	29.027	66.594	27	Q49277644	Kelat
+Kyrenia	Keryneia, Cyprus	35.336	33.317	27	Q206760	Kérynia
+Kudligi	Karnataka, India	14.905	76.385	27	Q794818
+Cobija	Pando, Bolivia	-11.027	-68.769	27	Q34995	Kuwixa|Kuwiha
+Kulp	Diyarbakır Province, Turkey	38.498	41.007	27	Q955561
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	سونجادہ
+Sprockhövel	North Rhine-Westphalia, Germany	51.347	7.243	26	Q33492175	Sprockhoevel
+Iwŏn-ŭp	South Hamgyong, North Korea	40.323	128.655	26	Q27248114	Kunsen|Kunsŏn
+Kuoyiqi	Xinjiang, China	37.355	79.721	26
+Bay Shore	New York, United States	40.725	-73.245	26	Q384692	Keith
+Kebili	Kebili Governorate, Tunisia	33.704	8.969	26	Q27157
+Kudlu	Kerala, India	12.53	74.979	26
+Kinana	Sennar, Sudan	14.036	33.171	26	Q35696450	Kenana
+Kunisaki	Oita, Japan	33.555	131.728	26
+Kubinka	Moscow Oblast, Russia	55.58	36.704	26	Q155902
+Kuttikkattur	Kerala, India	11.263	75.88	26		Kuttikkattoor
+Qo‘rg‘ontepa	Andijan Region, Uzbekistan	40.732	72.762	26	Q609368	Kurgantepa|Kurgan Tyube|Kurgan-Tepe
+Key West	Florida, United States	24.555	-81.782	26	Q485186	Keywest
+Kuttippuram	Kerala, India	10.842	76.031	26	Q6448601	Kutipuram
+Kushikino	Kagoshima, Japan	31.717	130.267	26	Q857624	Kusiki-no|Kushigino
+Tchamba	Centrale, Togo	9.033	1.417	26	Q2711981	Kuboni
+Kelishad va Sudarjan	Isfahan, Iran	32.551	51.528	26	Q2614223	Kelīshād-e Soflá|Kelīshād
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	Kefar Yehud
+Subaykhan	Deir ez-Zor, Syria	34.853	40.6	26	Q12219781	سبيخان
+Kuttampuzha	Kerala, India	10.15	76.735	25	Q6448567
+Koothanallur	Tamil Nadu, India	10.72	79.516	25	Q2235726	Kūttānallūr
+Elmadağ	Ankara, Turkey	39.921	33.231	25	Q2900989	Küçükyozgat
+Kinzan	Chungcheongnam-do, South Korea	36.103	127.489	25	Q50216	Kŭmzan|Kŭmsan
+Springfield	Delaware County, Pennsylvania, United States	39.928	-75.336	25	Q1185930
+Sho‘rchi	Surxondaryo Region, Uzbekistan	37.999	67.787	25	Q891639	Kul’-Tepe
+Kutkai	Shan State, Myanmar	23.458	97.938	25	Q6448467
+Kunda	Uttar Pradesh, India	25.717	81.514	25	Q2413194
+Guandu	Chongqing, China	30.081	106.429	25		Kuan-tu
+Keirao Bitra	Manipur, India	24.711	93.975	25
+Kushtagi	Karnataka, India	15.756	76.191	25	Q2230846
+Northport	Alabama, United States	33.229	-87.577	25	Q79870	Kentuck
+Cugir	Alba County, Romania	45.837	23.37	25	Q16898077	Kudzsir
+Kut Chap	Udon Thani, Thailand	17.426	102.567	25	Q28727267
+Keshoraipatan	Rajasthan, India	25.293	75.939	25	Q2120381	Keshorai Pātan
+Pathum Thani	Thailand	14.013	100.53	25	Q1365723	ปทุมธานี
+Kulachi	Khyber Pakhtunkhwa, Pakistan	31.931	70.46	24	Q6442723
+Kertih	Terengganu, Malaysia	4.514	103.448	24	Q2460772	Kuala Kerteh|Kerteh
+Spinaceto	Lazio, Italy	41.779	12.442	24	Q3493502
+Kuala Penyu	Sabah, Malaysia	5.571	115.598	24	Q118534	Kuala Peyu
+Kungälv	Västra Götaland, Sweden	57.871	11.981	24	Q27455	Kungahälla|Kungaelv
+Keystone	Florida, United States	28.156	-82.621	24	Q2463935
+Hisor	Republican Subordination, Tajikistan	38.525	68.551	24	Q655771	Гиссар|Ҳисор
+Kelkit	Gümüşhane Province, Turkey	40.127	39.434	24	Q1003919
+Sawantwadi	Maharashtra, India	15.904	73.822	24	Q1130165	سونت واڑی
+Kernersville	North Carolina, United States	36.12	-80.074	24	Q2028144	Kerners Crossroads
+Sbeitla	Kasserine Governorate, Tunisia	35.232	9.123	24	Q6471038	سبيطلة
+Spinea-Orgnano	Veneto, Italy	45.491	12.155	24	Q3885759	Spinea
+Kutiatodu	Kerala, India	9.8	76.333	24	Q6448434	Kuthiathode|Kuthiathode Grama Panchayat
+Kulgam	Jammu and Kashmir, India	33.645	75.019	24	Q83661
+Kumher	Rajasthan, India	27.317	77.371	24	Q1791992
+Al Kiswah	Rif-dimashq, Syria	33.358	36.242	24	Q2915767	Kesweh
+Kuchera	Rajasthan, India	26.987	73.971	23	Q2232971
+Luninyets	Brest, Belarus	52.249	26.801	23	Q956132	Лунинец|Лунінец
+Springfield	Delaware County, Pennsylvania, United States	39.931	-75.32	23	Q49368248
+Keene	New Hampshire, United States	42.934	-72.278	23	Q767364	Keen
+Kerkandi	Tamil Nadu, India	11.368	76.746	23		Kethi
+Kudachi	Karnataka, India	16.628	74.854	23	Q2235245	Kudchi
+Kerrville	Texas, United States	30.047	-99.14	23	Q525007
+Kurduvadi	Maharashtra, India	18.093	75.416	23	Q2238903
+Kele	Oromiya, Ethiopia	6.083	38.033	23		Kelie
+Keetmanshoop	Karas Region, Namibia	-26.577	18.134	23	Q160884
+Kouri	Sikasso, Mali	12.184	-4.803	23	Q1767994	Kuri
+Kunnatnad	Kerala, India	10.043	76.424	23		Kunnathunad
+Kumano	Hiroshima, Japan	34.333	132.57	23
+Kėdainiai	Kaunas, Lithuania	55.288	23.973	23	Q735138	Kedaynyai|Kedainių|Keidany|Kedayny|Kedaynyay|Keydany
+Čadca	Žilina Region, Slovakia	49.435	18.789	23		Czaca
+Qir Moav	Ma’an, Jordan	31.182	35.7	23	Q27125240	Kerak
+Kurikuppi	Karnataka, India	15.218	76.649	23		Kurekuppa
+Yuli	Xinjiang, China	41.337	86.257	22		K’ung-ch’i
+Kenilworth	England, United Kingdom	52.35	-1.583	22	Q2281103
+Quba	Azerbaijan	41.361	48.513	22	Q647982	Kuba|Kuwa
+Kurundwad	Maharashtra, India	16.683	74.589	22	Q2234384	Kurandvād
+Kafr Manda	Northern, Israel	32.811	35.261	22	Q2915534	Kefar Mandi
+Kihancha	Migori County, Kenya	-1.193	34.62	22	Q5243392	Kehancha
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Kuo-chi-lo|K’uo-chi-ko-erh
+Kushima	Miyazaki, Japan	31.486	131.242	22	Q845800
+Staraya Kupavna	Moscow Oblast, Russia	55.808	38.181	22	Q196476	Kupavna
+Kurono	Gifu, Japan	35.467	136.633	22
+Kenmore	Washington, United States	47.757	-122.244	22	Q588640
+Kuri Dulal	Punjab, Pakistan	33.384	73.264	22	Q6445954	Kuri Dolal
+Kuppam	Andhra Pradesh, India	12.749	78.342	22	Q587868
+Luchegorsk	Primorye, Russia	46.445	134.293	22	Q1020039	Лучегорск
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	Kefrlehe|Kufer Laha
+Kutná Hora	Central Bohemia, Czechia	49.948	15.268	22	Q155975
+Kebonarun	Central Java, Indonesia	-7.7	110.563	22	Q24882832	Kebonarum
+Karak	Jordan	31.164	35.762	22	Q27125481	Kerak
+Kundli	Haryana, India	28.869	77.121	22
+Marang	Terengganu, Malaysia	5.206	103.206	21	Q2500063	Kuala Marang|Kualla Merang
+Speke	England, United Kingdom	53.341	-2.841	21	Q3492981	Spike
+Judian	Yunnan, China	27.306	99.649	21		Kutien
+Kuju	Jharkhand, India	23.725	85.51	21	Q1925136
+Kuzhithurai	Tamil Nadu, India	8.318	77.192	21	Q2230820	Kuzhittura|Kuzhithura
+Kuang	Selangor, Malaysia	3.259	101.554	21	Q2499720
+Kuyera	Oromiya, Ethiopia	7.3	38.65	21
+Kuseifa	Southern, Israel	31.245	35.093	21		Kuseife
+Kurchaloy	Chechnya, Russia	43.205	46.088	21	Q1794350	Kurçula|Kurçaloyn-Əvla|Kurçala|Kurçaloy|Kurçaloyn-Evla|Kurçloy-Evl|Kurşloy|Kurčaloj|Kurçaloy-Ġala
+Kumakura	Fukushima, Japan	37.153	140.168	21		Kumagura
+Dargeçit	Mardin, Turkey	37.546	41.717	21	Q49277371	Kerboran|Kerburan|Kerburun
+Sonepur	Odisha, India	20.833	83.917	21	Q1026366	سونپور، اڑیسہ|سونپور
+Kuchinarai	Kalasin, Thailand	16.541	104.05	21
+Kercha	Oromiya, Ethiopia	5.78	38.409	20
+Keevallur	Kerala, India	11.897	75.531	20		Keezhallur
+Surajpur	Chhattisgarh, India	23.213	82.868	20	Q2559270	سورج پور
+Braine-le-Comte	Wallonia, Belgium	50.61	4.147	20	Q31511408	's-Gravenbrakel
+Kürten	North Rhine-Westphalia, Germany	51.05	7.267	20
+Târgu Secuiesc	Covasna County, Romania	46	26.133	20	Q16898224	Kèzdivásàrhely|Kèzoi-Vasarmely
+Kempston Hardwick	England, United Kingdom	52.09	-0.499	20	Q1519557
+Surian	Fars, Iran	30.455	53.651	20	Q888754	سوریان
+Kunkujang	Western, Gambia	13.39	-16.673	20
+Anak	North Hwanghae, North Korea	38.511	125.494	20	Q27245789	안악
+Sullya	Karnataka, India	12.561	75.387	20	Q2571896	سولیا
+Kébémer	Louga, Senegal	15.365	-16.434	20	Q3201090
+Kempston	England, United Kingdom	52.116	-0.5	20	Q165486
+Kulu	Himachal Pradesh, India	31.958	77.108	20	Q83442	Kullu
+Kusa	Chelyabinsk, Russia	55.345	59.44	20	Q156261
+Sonari	Assam, India	27.025	95.016	20	Q2737021	سوناری
+Minamishibetsucho	Hokkaido, Japan	44.154	142.373	20		士別市
+Fuyun	Xinjiang, China	46.992	89.521	20		Ku'e'erqisi
+Kerura	Karnataka, India	16.014	75.546	20	Q2135572	Kerūr
+Sparta	New Jersey, United States	41.033	-74.638	20
+Kumbhraj	Madhya Pradesh, India	24.373	77.048	20	Q2239879
+Keszthely	Zala County, Hungary	46.768	17.243	20	Q526335
+Spanish Lake	Missouri, United States	38.788	-90.216	20	Q956099
+Keynsham	England, United Kingdom	51.414	-2.498	20	Q691761
+Kuraymah	Northern State, Sudan	18.55	31.85	20	Q1729372
+Kujang-ŭp	P'yŏngan-bukto, North Korea	39.867	126.03	20	Q16256237	Kujang|Kujang-dong|Kuchung
+Kuala Pilah	Negeri Sembilan, Malaysia	2.739	102.249	20	Q2929940
+Kurikka	South Ostrobothnia, Finland	62.617	22.417	19	Q31845198
+Sojitra	Gujarat, India	22.539	72.72	19	Q7555023	سوجیترا
+Kemi	Lapland, Finland	65.736	24.564	19	Q97203077
+Karabulak	Zhetysu Region, Kazakhstan	44.909	78.49	19	Q2121436	Kerbulaq
+Spoleto	Umbria, Italy	42.741	12.739	19	Q30030891	Spolète
+Kęty	Lesser Poland, Poland	49.882	19.223	19	Q773227
+Kesinga	Odisha, India	20.188	83.219	19	Q2135894
+Kuala Kedah	Kedah, Malaysia	6.1	100.3	19	Q1078157	Kedah Port
+Bandar-e Kong	Hormozgan, Iran	26.598	54.937	19	Q2986542	Kung
+Kuala Ketil	Kedah, Malaysia	5.6	100.65	19	Q6440978
+'s-Gravenzande	South Holland, The Netherlands	52.002	4.165	19	Q425786
+Tumwater	Washington, United States	47.007	-122.909	19	Q1507493	Spa-kwatl
+Kurovskoye	Moscow Oblast, Russia	55.582	38.92	19	Q156066	Kuovskaya|Kurovskaya
+Qabatiyah	West Bank, Palestinian Territory	32.41	35.281	19	Q1899332	Kubatie|Kubatiya
+Kyurdarmir	Kurdamir, Azerbaijan	40.343	48.156	19	Q1851063	Kürdǝmir|Kürdəmir|Kürdemir
+Kui Buri	Prachuap Khiri Khan, Thailand	12.083	99.854	19	Q28731273	Kui Kao|Kui Nua|Kui|Kuwi
+Kesariya	Bihar, India	26.35	84.871	19		Kesaria
+Kulpahar	Uttar Pradesh, India	25.32	79.639	19	Q1393339
+Kunnimangalam	Puducherry, India	12.074	75.241	19
+Maliuzui	Chongqing, China	29.693	106.944	19	Q11175725	麻柳嘴|麻柳嘴镇
+Rakkiyapalaiyam	Tamil Nadu, India	11.106	76.943	19		Kurudampalayam
+Kundgol	Karnataka, India	15.256	75.247	19	Q2240854
+Keng Hau	Sha Tin, Hong Kong	22.365	114.175	19
+Kungsbacka	Halland, Sweden	57.487	12.076	19	Q28374
+Kurumathur	Kerala, India	12.04	75.411	19
+Kokyar	Xinjiang, China	36.819	81.633	19	Q1584688	Kɵkyar
+Yinping	Chongqing, China	30.542	107.575	19	Q13694851	麻柳场
+Kelaat Mgouna	Drâa-Tafilalet, Morocco	31.246	-6.133	19	Q1018286
+Honjo	Miyazaki, Japan	31.983	131.333	18		Kunitomi
+Tsukawaki	Oita, Japan	33.277	131.156	18	Q49369525	Kusu
+Chhoti Sadri	Rajasthan, India	24.381	74.701	18	Q986875	ছোটি সাদ্রি
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Kexholm|Keksholm|Keksgol’m
+Kurakhove	Donetsk, Ukraine	47.985	37.281	18	Q1023513	Kurakhovstroy|Kurakhovo|Kurachowe
+Springboro	Ohio, United States	39.552	-84.233	18	Q1004734	Springsboro
+Keta	Volta, Ghana	5.918	0.988	18	Q1471408
+Carquefou	Pays de la Loire, France	47.297	-1.492	18	Q540940	Kerc'hfaou
+Huntington	New York, United States	40.868	-73.426	18	Q3776128	Ke-te-wo-moke
+Kunnummal	Kerala, India	11.683	75.711	18
+Kegalle	Sabaragamuwa Province, Sri Lanka	7.252	80.344	18	Q1968268	Keballa|Kegalla
+Kurtamysh	Kurgan Oblast, Russia	54.91	64.432	18	Q156209
+Goulmima	Drâa-Tafilalet, Morocco	31.692	-4.953	18		Kulmīma
+Sovetsk	Kirov Oblast, Russia	57.589	48.955	18	Q196369	Kukarka
+Shibetsu	Shibetsu Shi, Hokkaido, Japan	44.171	142.395	18	Q766942	士別
+Kurayyimah	Irbid, Jordan	32.276	35.599	18	Q27122897	Kureiyima|Kuraiyima|Kereime|Kureima
+Kulattuppalaiyam	Tamil Nadu, India	10.761	77.584	18
+Spennymoor	England, United Kingdom	54.699	-1.602	18	Q2219517
+Kedrovka	Kuzbass, Russia	55.521	86.095	18	Q28667540
+Maliu	Chongqing, China	31.434	108.245	17	Q11175722	麻柳|麻柳乡
+Keezhkulam	Tamil Nadu, India	8.231	77.186	17
+Kemer	Antalya, Turkey	36.598	30.561	17	Q49356458
+Kulasegaram	Tamil Nadu, India	8.363	77.298	17		Kulasekharam
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	Kelley Town
+Gongtan	Chongqing, China	28.908	108.349	17	Q11181964	Kung-t’an|Kung-t’an-hsün
+Kuna	Idaho, United States	43.492	-116.42	17	Q1515177
+Kepala Batas	Penang, Malaysia	5.517	100.427	17	Q2340155
+Xiulin	Taiwan	24.12	121.626	17		K’uo-lo-she
+Lutuhyne	Luhansk, Ukraine	48.404	39.213	17	Q2415989	Лутугино|Лутугине
+Conglin	Chongqing, China	29.03	106.97	17	Q10869315	丛林|丛林镇
+Kusum Pur	Delhi, India	28.555	77.157	17
+Kudepsta	Krasnodar Krai, Russia	43.495	39.893	17	Q4244415
+Nikshahr	Sistan and Baluchestan, Iran	26.226	60.214	17	Q2422655	Keh
+Kushk	Herat, Afghanistan	33.296	61.952	17	Q21751918	Kus̄k
+Kutiyana	Gujarat, India	21.624	69.985	17	Q2238993	Kuntiyāna|Kurtiyana
+Springfield	New Jersey, United States	40.699	-74.326	17	Q1086154
+Bouguenais	Pays de la Loire, France	47.179	-1.625	17	Q291197	Kervegon
+Springfield	Tennessee, United States	36.509	-86.885	17	Q185323
+Kukmor	Tatarstan Republic, Russia	56.186	50.894	17	Q1274263	Kukmara
+Lemont	Illinois, United States	41.674	-88.002	17	Q1589523	Keepatau
+Kwun Tong	Hong Kong	22.312	114.222	17		Kun Tong|Kung Tong|Kuan T’ang
+Kumla	Örebro, Sweden	59.128	15.143	17	Q725826
+Kumagunnam	Yobe State, Nigeria	13.155	10.635	17	Q33453268	Kumagunam|Kumaganum
+Susner	Madhya Pradesh, India	23.947	76.088	16	Q426442	سوسنیر
+Kuoshi'airike	Xinjiang, China	38.623	77.279	16
+Kupino	Novosibirsk Oblast, Russia	54.367	77.307	16	Q155990
+Kushimoto	Wakayama, Japan	33.468	135.779	16		Kusimoto
+Sparta	Peloponnese, Greece	37.074	22.43	16	Q5690	Spárti|Spartē
+Kumano	Mie, Japan	33.904	136.122	16	Q819672
+Kuliouou - Kalani Iki	Hawaii, United States	21.297	-157.745	16
+Kuthalam	Tamil Nadu, India	11.074	79.562	16	Q2232430
+Künzell	Hesse, Germany	50.544	9.718	16
+Al Quţayfah	Rif-dimashq, Syria	33.738	36.601	16	Q2920217	Kutayfa|Kuteife
+Kuda	Nagaland, India	25.891	93.739	16
+Ayang-ni	South Hwanghae, North Korea	38.247	125.795	16	Q27245803	아양리
+Kukawa	Borno State, Nigeria	12.925	13.566	16	Q128665
+Kedia	Jharkhand, India	23.795	85.587	16		Kedla
+Qusar	Azerbaijan	41.428	48.43	16	Q145715	Kusary
+Kudal	Maharashtra, India	16.011	73.689	16	Q2239036
+San Giovanni Valdarno	Tuscany, Italy	43.568	11.53	16	Q30029961	S. Giovanni Valdarno
+Sodhri	Punjab, Pakistan	32.462	74.182	16	Q7553268	سوہدرہ
+Kunda dya Baze	Malanje, Angola	-8.908	17.053	16	Q1621589	Kunda-riá-Baza|Kunda-dia-Baze
+Oyamazaki	Kyoto, Japan	34.894	135.685	16		下山
+Koge	Tottori, Japan	35.41	134.255	16		Kunoji
+Keflavik	Southern Peninsula, Iceland	64.005	-22.562	16	Q170693
+Kutchan	Hokkaido, Japan	42.901	140.741	16		Kutchian|Kuchian|Kuttyan
+Ké-Macina	Ségou, Mali	13.964	-5.358	16	Q2464832	Ke-Masino|Ke Machine|Ke-Masina|Ké Massina
+Kelheim	Bavaria, Germany	48.917	11.886	16	Q32064540
+La Grange	Illinois, United States	41.805	-87.869	16	Q968621	Kensington|Kensington Heights
+Kumarapalaiyam	Tamil Nadu, India	11.502	77.256	16
+Ban Kèngkok	Savannakhet Province, Laos	16.444	105.198	16		Keng Kok
+Spenge	North Rhine-Westphalia, Germany	52.14	8.485	16	Q2309061
+Maval	Maharashtra, India	18.755	73.444	16		Kusgaon Budruk
+Kuchinda	Odisha, India	21.744	84.348	16	Q2241549
+Kellabine	Sfax Governorate, Tunisia	34.709	11.215	16
+Kurwai	Madhya Pradesh, India	24.117	78.038	15
+Kosigi	Andhra Pradesh, India	15.855	77.245	15	Q6433178	Kesigi
+Kuala Lipis	Pahang, Malaysia	4.184	102.047	15	Q2240800
+Kestel	Antalya, Turkey	36.509	32.083	15
+Eden	North Carolina, United States	36.488	-79.767	15	Q1283521	Spray
+Kulunda	Altai Krai, Russia	52.565	78.939	15	Q913181
+Kushalnagara	Karnataka, India	12.458	75.959	15	Q254885	Kushālnagar
+Kežmarok	Prešov Region, Slovakia	49.136	20.434	15	Q327977	Késmárk
+Kennedy Street	of Columbia, United States	38.956	-77.018	15
+Sayama	Kyoto, Japan	34.875	135.75	15		Kumiyama
+Kudali	Kerala, India	11.92	75.472	15
+Kilattingal	Kerala, India	8.693	76.793	15		Keezhattingal
+Giaginskaya	Adygeya Republic, Russia	44.862	40.072	15	Q1522211	Гиагинская|Гиагински
+Kenmore	New York, United States	42.966	-78.87	15	Q3452755
+Kenda	West Bengal, India	23.196	86.515	15	Q2138474
+Kizhariyur	Kerala, India	11.498	75.681	15		Keezhariyur
+Kenora	Ontario, Canada	49.767	-94.49	15	Q993714
+Inokura	Fukuoka, Japan	33.801	130.684	15		Kurate
+Künzelsau	Baden-Wurttemberg, Germany	49.282	9.684	15	Q32596757	Kuenzelsau
+Spanish Springs	Nevada, United States	39.649	-119.707	15	Q376269
+Cuchi	Cubango, Angola	-14.65	16.899	15	Q2944829	Kuchi
+Kebisoni	Western Region, Uganda	-0.921	30.037	15
+Kunnumma	Kerala, India	9.357	76.413	15	Q6444946
+Kunjanpalaiyam	Tamil Nadu, India	11.586	77.801	15
+Obra	Bihar, India	24.891	84.374	15	Q7075320	ओबरा
+Kundalwadi	Maharashtra, India	18.807	77.77	15	Q2241450
+Kumarapuram	Tamil Nadu, India	8.292	77.321	15
+Kupwara	Jammu and Kashmir, India	34.031	74.264	15	Q1949085
+Kodavasal	Tamil Nadu, India	10.862	79.48	15	Q2236517	Kudavāsal|Kudavāsa
+Kurumpilavu	Kerala, India	10.411	76.168	14
+Kerakat	Uttar Pradesh, India	25.637	82.916	14	Q2138452
+Kesrisinghpur	Rajasthan, India	29.948	73.621	14
+Kunkuri	Chhattisgarh, India	22.742	83.951	14	Q6444847
+Kurud	Chhattisgarh, India	20.831	81.722	14	Q591621
+Tola Rampurwa Motalke Kurwa Mathia	Bihar, India	26.866	84.528	14		Kurwa Mathia
+Kumaralingam	Tamil Nadu, India	10.489	77.35	14	Q2236779
+Kunjatturu	Kerala, India	12.747	74.888	14		Kunjathur
+Kureekkad	Kerala, India	9.93	76.375	13
+Kumaragiri	Tamil Nadu, India	8.745	78.052	13
+Kelamangalam	Tamil Nadu, India	12.603	77.852	13	Q2125834	Kelamnagalam
+Kuttyattur	Kerala, India	11.97	75.488	13		Kuttiattoor
+Kumarghat	Tripura, India	24.16	92.033	13	Q2239080
+Khallikot	Odisha, India	19.609	85.086	13	Q2119974	Kullikota
+Kulattur	Salem, Tamil Nadu, India	11.849	77.751	13
+Kurara	Uttar Pradesh, India	25.98	79.99	13	Q2236466
+Kurumbalur	Tamil Nadu, India	11.236	78.801	12
+Kuttur	Kerala, India	10.559	76.2	12		Kuttoor
+Saurikh	Uttar Pradesh, India	27.031	79.488	12	Q2717561	سورکھ
+Kukdeshwar	Madhya Pradesh, India	24.483	75.268	12
+Kurattissery	Kerala, India	9.319	76.528	12
+Kuhalur	Tamil Nadu, India	11.434	77.496	12
+Kelwa	Rajasthan, India	25.152	73.843	12
+Keeranur	Pudukkottai, Tamil Nadu, India	10.57	78.787	12	Q2125840
+Kudwa	Maharashtra, India	21.478	80.186	12
+Kuttali	Kerala, India	11.585	75.767	11
+Sorab	Karnataka, India	14.381	75.092	11	Q2738723	سورابا
+Sonamura	Tripura, India	23.475	91.266	11	Q2733123	سونامورا
+Keskal	Chhattisgarh, India	20.084	81.587	11	Q6395091
+Kempanayakkanpalaiyam	Tamil Nadu, India	11.531	77.301	11		Kembainaickenpalayam
+Kulattur	Tiruchirappalli, Tamil Nadu, India	10.705	78.551	11
+Kesabpur	West Bengal, India	22.968	88.263	11	Q2733584	Keshabpur
+Kushalgarh	Rajasthan, India	23.199	74.451	11	Q2234705
+Kulathur	Tamil Nadu, India	9.003	78.193	11	Q6442842
+Keerikkad	Kerala, India	9.177	76.486	10
+Kusavampatti	Tamil Nadu, India	11.219	78.181	10
+Kirippatti	Tamil Nadu, India	11.536	78.49	10		Keeripatti
+Kumbalgod	Karnataka, India	12.879	77.446	10		Kumbalagodu
+Kurthaur	Bihar, India	25.562	85.122	9.9
+Kikana	Kerala, India	12.383	75.056	9.7		Keekan
+Keolari	Madhya Pradesh, India	22.37	79.906	9.7	Q6393039
+Sulibele	Karnataka, India	13.184	77.801	9.6	Q7636252	سولیبیلے
+Kumbi	Manipur, India	24.433	93.813	9.5	Q2238768
+Keeramangalam	Tamil Nadu, India	10.286	79.099	9.4
+Kumarmunda	Odisha, India	22.3	84.783	9.0		Kuānrmunda
+Kenduadih	Jharkhand, India	23.736	86.374	9.0	Q2138555
+Kelhauri	Madhya Pradesh, India	23.187	81.631	8.8
+Kunnattur	Tiruppur, Tamil Nadu, India	11.273	77.411	8.8
+Kurgunta	Karnataka, India	17.193	77.358	8.7	Q720834
+Katpur	Gujarat, India	21.059	71.795	8.7	Q2564861	Kutpur
+Kurmur	Odisha, India	18.755	82.938	8.5		Kurumuli
+Kumar Kaibarta Gaon	Assam, India	26.751	94.236	8.1
+Kurpania	Jharkhand, India	23.792	85.932	7.8
+Kulappuram	Tamil Nadu, India	8.322	77.149	7.7
+Kumaranellur	Kerala, India	10.67	76.248	7.6
+Kegaon	Maharashtra, India	18.896	72.913	7.5
+Kuruppanayakkanpalaiyam	Tamil Nadu, India	11.464	77.694	7.5		Kuruppanaickenpalayam
+Kusmi	Chhattisgarh, India	23.284	83.908	7.4
+Kurkhera	Maharashtra, India	20.618	80.209	7.4		Kurkheda
+Kukkudakhandi	Odisha, India	19.394	84.755	7.4		Kukkudakhandy
+Kunnattur	Krishnagiri, Tamil Nadu, India	12.348	78.51	7.3	Q26786308	Kunnatur
+Swamimalai	Tamil Nadu, India	10.957	79.329	7.3	Q771388	سوامی ملائی
+Somwarpet	Karnataka, India	12.597	75.85	7.2	Q2738785	سوموارپیت
+Kudus	Maharashtra, India	19.534	73.101	7.2
+Kumarpur	Jharkhand, India	24.681	87.841	7.2
+Sabroom	Tripura, India	23.002	91.724	7.1	Q2733025	سبروم
+Kurgahalli	Karnataka, India	12.355	76.577	7.1
+Kuvettu	Karnataka, India	12.981	75.254	7.0
+Kujjanur	Tamil Nadu, India	9.874	77.375	7.0		Kuchanur
+Daspalla	Odisha, India	20.34	84.847	6.9	Q2238734	Kunjabangarh|Kunjaban
+Kevadiya	Gujarat, India	21.886	73.702	6.8
+Surankot	Jammu and Kashmir, India	33.627	74.275	6.7		سورنکوٹ
+Sabathu	Himachal Pradesh, India	30.975	76.991	6.7	Q514228	سبتھ
+Kumbhkot	Rajasthan, India	24.618	76.001	6.6	Q2234570
+Kewas Nizamat	Bihar, India	25.826	85.861	6.6
+S. Rayavaram	Andhra Pradesh, India	17.455	82.806	6.6	Q10971266
+Kokernag	Jammu and Kashmir, India	33.578	75.318	6.6		Kukernag|Kukarnag
+Kuwarbav	Maharashtra, India	16.994	73.356	6.5
+Keeranur	Dindigul, Tamil Nadu, India	10.594	77.503	6.5	Q2125585
+Kumsi	Karnataka, India	14.055	75.4	6.5	Q6444052
+Jagadapatnam	Tamil Nadu, India	9.968	79.19	6.3		Keelamanjakudi
+Minakshinayakkanpatti	Tamil Nadu, India	10.376	77.957	6.2		Kurumbapatti
+Kullada	Odisha, India	19.969	84.633	5.6
+Kullursandai	Tamil Nadu, India	9.543	77.981	5.4
+Kenjaru	Karnataka, India	12.963	74.859	5.3		Kenjar
+Kuttankuli	Tamil Nadu, India	8.217	77.781	5.1		Kuthankuzhi
+Kurukkuppatti	Tamil Nadu, India	11.694	77.981	5.0

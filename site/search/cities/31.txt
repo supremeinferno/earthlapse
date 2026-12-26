@@ -1,0 +1,1503 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shanghai	China	31.222	121.458	24874	Q8686	Ka Ting
+Karachi	Sindh, Pakistan	24.861	67.01	11624	Q8660	Karanchi
+Shenyang	Liaoning, China	41.792	123.433	9070	Q11720	瀋陽
+New York City	New York, United States	40.714	-74.006	8804	Q60	Kanón:no|Kanono
+Kano	Kano State, Nigeria	12	8.517	4910	Q182984
+Cape Town	Western Cape, South Africa	-33.926	18.423	4773	Q5465	Kaapstad
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	Kalikātā
+Kabul	Afghanistan	34.528	69.172	4435	Q5838	Kābol|Kaboul|Kabura
+Lanzhou	Gansu, China	36.057	103.84	4359	Q183584	Kao-lan-hsien|Kaolan
+Kanpur	Uttar Pradesh, India	26.465	80.35	2823	Q66568	Kānpwr
+Kaohsiung	Takao, Taiwan	22.616	120.313	2738	Q181557	Kao-hsiung-shih|Kao-hsiung
+Daegu	South Korea	35.871	128.601	2366	Q20927	대구광역시|대구시|대구
+Kunshan	Jiangsu, China	31.378	120.954	2092	Q42773	Kan-shan
+Ganzhou	Jiangxi, China	25.847	114.933	1977	Q363166	Kanchow|Kan-chou|Kan|Kan-hsien|Kan-chou-shih
+Kakamega	Kakamega County, Kenya	0.284	34.752	1868	Q302912
+Kaduna	Kaduna State, Nigeria	10.526	7.439	1850	Q208318
+Caloocan	National Capital Region, Philippines	14.65	120.968	1713	Q1478	Kalookan
+Kampala	Central Region, Uganda	0.316	32.582	1681	Q3894
+Zhaoqing	Guangdong, China	23.049	112.461	1553	Q59164	Kao-yao-hsien|Kao-yao
+Kawasaki	Kanagawa, Japan	35.521	139.717	1538	Q164234
+Can Tho	Can Tho City, Vietnam	10.037	105.788	1507	Q216075	Kan Tho
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Kaisarije|Kaisaria|Kaisarie|Kaīzarie|Kaïsserieh
+Kaifeng	Henan, China	34.799	114.307	1452	Q208471	K’ai-feng-shih|Kai-fêng Fu|K’ai-feng-hsien
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	Karadj|Karej|Karadje
+Kathmandu	Bagmati Province, Nepal	27.702	85.321	1442	Q3037	Kantipura|Kantipur|Katmandu
+Daejeon	South Korea	36.35	127.385	1441	Q20921	대전광역시|대전|대전시
+Luoyang	Henan, China	34.673	112.437	1391	Q187136	洛阳市|洛阳
+Kananga	Kasai-Central, Democratic Republic of the Congo	-5.896	22.417	1272	Q205327
+Kalyan	Maharashtra, India	19.244	73.136	1262	Q366754
+Maputo	Maputo City, Mozambique	-25.966	32.583	1255	Q3889	Kapfumo
+Dombivali	Maharashtra, India	19.217	73.083	1247	Q3034709	Kalyan-Dombivli
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Kasan
+Callao	Peru	-12.052	-77.135	1226	Q105037	Kallaw|Kallao
+Karbala	Iraq	32.616	44.025	1219	Q199909	Karbila
+Jiaxing	Zhejiang, China	30.752	120.75	1180	Q58178	Kashing|Ka-shing-fu|Kashing-hsien
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	Kāsi|Kashi
+Kirkuk	Iraq	35.468	44.392	1031	Q173310	Karkūk|Karkh Slukh
+Shaoguan	Guangdong, China	24.8	113.583	1028	Q59107	Kakong
+Meizhou	Guangdong, China	24.289	116.118	992	Q59184	Kaying
+Dnipro	Dnipropetrovsk, Ukraine	48.467	35.041	975	Q48256	Katerynoslav
+Salé	Rabat-Salé-Kénitra, Morocco	34.053	-6.798	972	Q466046	Sla|سلا
+Blantyre	Southern Region, Malawi	-15.785	35.009	903	Q188693	Kapeni
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Kalok|Kalhorod
+Malang	East Java, Indonesia	-7.98	112.63	889	Q11445	Kabupaten Malang
+Sulaymaniyah	Iraq	35.565	45.433	878	Q191204	Slēmānī
+San Francisco	California, United States	37.775	-122.419	828	Q62	Kapalakiko
+Zarqa	Jordan	32.073	36.088	793	Q148062	Kalaat el Zerka
+Erzurum	Turkey	39.909	41.277	768	Q122803	Kalikala|Karin
+Ma’anshan	Anhui, China	31.686	118.51	742	Q360235	Kai-yuan
+Serang	Banten, Indonesia	-6.115	106.154	736	Q10126	Kabupaten Serang
+Katsina	Katsina State, Nigeria	12.991	7.602	670	Q937487
+Calumbo	Bengo, Angola	-9.147	13.419	652	Q9674755	Kalumbo
+Kermanshah	Kermanshah Province, Iran	34.314	47.065	621	Q180078	Kampanda
+Kawaguchi	Saitama, Japan	35.805	139.711	607	Q387136
+Kagoshima	Japan	31.567	130.55	595	Q15674	Kagosima
+Pelentong	Johor, Malaysia	1.524	103.824	584	Q7204554	Kangkar Plintong
+Nha Trang	Khanh Hoa, Vietnam	12.245	109.194	579	Q19491	Kanh-Hoa
+Hamhung	South Hamgyong, North Korea	39.918	127.536	559	Q109356	Kankō
+Kozhikode	Kerala, India	11.248	75.78	550	Q28729	Kalicut
+Cabinda	Angola	-5.562	12.195	550	Q459360	Kabenda
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	Kalburgi|Kalaburgi
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059	Kachek|Katchek
+Sacramento	California, United States	38.582	-121.494	525	Q18013	Kakalameko
+Kandahar	Afghanistan	31.613	65.71	523	Q45604	Kandhar|Kandagar
+Siliguri	West Bengal, India	26.71	88.429	516	Q5087	سلی گوڑی
+Carrefour	Ouest, Haiti	18.533	-72.4	511	Q986207	Kafou
+Kasur	Punjab, Pakistan	31.119	74.45	511	Q989283	Kansūr
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	Kanchow|Kan-chou
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	Kaschgar|Kashi Shi|Kaxgar|K’a-shih|Kashi
+Karol Bagh	Delhi, India	28.651	77.191	505	Q13641055
+Pingliang	Gansu, China	35.539	106.686	505	Q533985	平涼
+Karaganda	Kazakhstan	49.802	73.102	498	Q484706	Karagandi|Karagandy
+Karabağlar	İzmir Province, Turkey	38.382	27.132	479	Q3123584
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394	Kath
+Kansas City	Missouri, United States	39.1	-94.579	475	Q41819
+Kaliningrad	Kaliningrad Oblast, Russia	54.706	20.511	475	Q1829
+Kanazawa	Ishikawa, Japan	36.6	136.617	466	Q191130
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	Karnūlu|Kandenavolu
+Kahama	Shinyanga, Tanzania	-3.833	32.6	454	Q6346798
+Kashiwa	Chiba, Japan	35.862	139.977	433	Q319743
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342	Kau Lung Sheng
+Kampung Kangkar Teberau	Johor, Malaysia	1.532	103.755	412	Q24939584	Kangkai Tebrau|Kangkar Teberau
+Kom Ombo	Aswan, Egypt	24.477	32.946	409	Q138833	Kawm Ombo|Kawm Umbū
+Kassala	Sudan	15.451	36.4	401	Q686813	Kasala
+Tallinn	Harjumaa, Estonia	59.437	24.754	394	Q1770	Kallinn
+Gaomi	Shandong, China	36.383	119.753	392	Q651101	Kao-mi-hsien|Kao-mi
+Palu	Central Sulawesi, Indonesia	-0.908	119.871	390	Q15826	Kabupaten Poso
+Abomey-Calavi	Atlantique, Benin	6.449	2.356	386	Q2473939	Kalavi
+Kahramanmaraş	Turkey	37.585	36.926	385	Q134703
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018
+Las Palmas de Gran Canaria	Canary Islands, Spain	28.102	-15.416	384	Q11974	Kanaria Handiko Las Palmas
+Fengshan	Takao, Taiwan	22.627	120.361	356	Q633500	Kao-hsiung|Kao-hsiung-hsien
+Kawagoe	Saitama, Japan	35.909	139.485	355	Q319740
+Kalemyo	Sagaing Region, Myanmar	23.19	94.064	349	Q3129405	Kalaymyo|Kalay|Kale
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651
+Temara	Rabat-Salé-Kénitra, Morocco	33.929	-6.907	342	Q1635606	Kasba Temara
+Kaluga	Kaluga Oblast, Russia	54.531	36.27	341	Q2837	Kalyga
+Karşıyaka	İzmir Province, Turkey	38.458	27.114	340	Q2670720
+Kaesong	North Korea	37.971	126.554	338	Q109079	Kaijō|Kaizyō|Kaisong|Kai-seng
+Qazvin	Qazvin Province, Iran	36.269	50.004	334	Q181578	Kazvin
+Kamarhati	West Bengal, India	22.671	88.375	333	Q68953	Kamarhatty
+Kaech’ŏn	South Pyongan, North Korea	39.701	125.893	320	Q716127	Kaisen
+Karawang	West Java, Indonesia	-6.305	107.32	308	Q12489610
+Kashan	Isfahan, Iran	33.982	51.428	304	Q240475	Kâšân
+Karnal	Haryana, India	29.692	76.984	302	Q256194
+Kaolack	Senegal	14.152	-16.073	299	Q847677	Kaolac|Kaolak
+Gaozhou	Guangdong, China	21.92	110.857	292	Q1209135	Kaochow|Kao-chou
+Kamoke	Punjab, Pakistan	31.975	74.223	292	Q1260929	Kāmoki
+Kariega	Eastern Cape, South Africa	-33.756	25.401	291	Q1020192
+Karimnagar	Telangana, India	18.439	79.129	290	Q16039783
+Kaunas	Lithuania	54.902	23.909	289	Q4115712	Kauno|Kauen
+Kabwe	Central Province, Zambia	-14.447	28.446	289	Q216902
+Katowice	Silesia, Poland	50.26	19.022	287	Q588	Kattowitz
+Karlsruhe	Baden-Wurttemberg, Germany	49.009	8.404	284	Q1040
+Quảng Ngãi	Vietnam	15.12	108.792	278	Q33994	Kang Ngei
+Qarshi	Qashqadaryo, Uzbekistan	38.861	65.789	278	Q644008	Karaki|Karshi
+Kasangati	Central Region, Uganda	0.438	32.602	278	Q6374005
+Kaili	Guizhou, China	26.586	107.98	276	Q1359251
+Kakogawacho-honmachi	Hyogo, Japan	34.769	134.829	272	Q750569	Kakogawa
+Ha Long	Quảng Ninh, Vietnam	20.95	107.073	270	Q36077	下龍市
+Kapar	Selangor, Malaysia	3.133	101.383	270	Q6366466
+Shibin al Kawm	Monufia, Egypt	30.553	31.009	268	Q31350
+Kibaha	Pwani, Tanzania	-6.767	38.917	265	Q195492	كيبها
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	Karamai
+Afyonkarahisar	Afyonkarahisar Province, Turkey	38.757	30.543	252	Q166824	Kara Hissar Sahib|Karahısarısahıp
+Kelar	Sulaymaniyah, Iraq	34.628	45.319	250	Q2625872	Kallār|Kalār
+Mzuzu	Northern Region, Malawi	-11.466	34.021	250	Q502216	Kaningina
+Chemnitz	Saxony, Germany	50.836	12.929	247	Q2795	Karl-Marx-Stadt
+Hami	Xinjiang, China	42.834	93.506	246	Q650585	Kamil|Қумул
+Katihar	Bihar, India	25.539	87.57	241	Q172903
+Kasulu	Kigoma, Tanzania	-4.577	30.102	238	Q15554012	Kassulo|Kasulo
+Balıkesir	Turkey	39.649	27.886	238	Q199723	Karassi
+Kajang	Selangor, Malaysia	2.994	101.789	236	Q1946482
+Karur	Tamil Nadu, India	10.958	78.081	234	Q817218
+Kigoma	Tanzania	-4.877	29.627	232	Q244509	كيغوما
+Kasukabe	Saitama, Japan	35.983	139.75	230	Q376023	カスカベ
+Kamyanske	Dnipropetrovsk, Ukraine	48.517	34.606	227	Q156719	Kamieńskie|Kamjanszke
+Ca Mau	Vietnam	9.177	105.152	226	Q25262	Kamao
+Košice	Košice Region, Slovakia	48.714	21.258	225	Q25409	Kassa|Kaschau
+Haeju	South Hwanghae, North Korea	38.041	125.715	222	Q714865	Kaishū
+Katni	Madhya Pradesh, India	23.838	80.394	222	Q172581
+Kanchipuram	Tamil Nadu, India	12.835	79.7	222	Q212332	Kanjippuram|Kancheepuram|Kānchi
+Kankan	Kankan Region, Guinea	10.385	-9.306	221	Q874317
+Kabinda	Lomami, Democratic Republic of the Congo	-6.138	24.482	219	Q3191660
+Trondheim	Trøndelag, Norway	63.43	10.395	217	Q25804	Kaupangen
+San Bernardino	California, United States	34.108	-117.29	216	Q486168	Kaampu`u
+Konibodom	Sughd, Tajikistan	40.294	70.431	211	Q1015752	Kanibadam
+Kabankalan	Western Visayas, Philippines	9.984	122.814	211	Q1026445
+Kanggye	Chagang, North Korea	40.969	126.585	210	Q489825	Kakai|Kang-ge
+Gangneung	Gangwon-do, South Korea	37.753	128.872	208	Q42056	Kang-neung|Kaguun|Kangnŭng
+Cajamarca	Cajamarca Department, Peru	-7.164	-78.5	201	Q205119	Kashamarka
+Petropavl	North Kazakhstan, Kazakhstan	54.873	69.151	201	Q488379	Kazakh
+Kamina	Haut-Lomami, Democratic Republic of the Congo	-8.735	24.998	200	Q581179
+Capiatá	Central Department, Paraguay	-25.355	-57.445	199	Q723811	Kapiatã
+Kaiyuan	Yunnan, China	23.698	103.304	198	Q1359454	K’ai-yüan-hsien
+Kassel	Hesse, Germany	51.317	9.5	197	Q2865
+Kayes	Mali	14.448	-11.444	195	Q325164	Káyì
+Kafr ash Shaykh	Kafr el-Sheikh, Egypt	31.112	30.94	195	Q328176	Kafr al-Sheikh|Kafr-Sheikh
+Karuri	Murang'A, Kenya	-0.7	37.183	194	Q6373732
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101
+Al Qamishli	Al-Hasakah, Syria	37.052	41.231	184	Q212757	Kamishli|Kamichlieh|Kamechlie
+Kamensk-Uralsky	Sverdlovsk Oblast, Russia	56.406	61.933	182	Q105444	Kamensk|Kamenisk|Kamensk-Ural’skiy
+Karaikudi	Tamil Nadu, India	10.066	78.768	182	Q1023693	Kāraikkudi
+Petropavlovsk-Kamchatsky	Kamchatka, Russia	53.064	158.628	181	Q7951
+Kasama	Northern Province, Zambia	-10.213	31.181	180	Q600893
+Karaman	Turkey	37.181	33.215	175	Q262579
+Khanaqin	Diyala, Iraq	34.348	45.391	175	Q1004283	Kanaqin
+Cianjur	West Java, Indonesia	-6.822	107.139	175	Q10367	Kabupatèn Cianjur
+Kamakura	Kanagawa, Japan	35.311	139.547	173	Q200267
+Yuen Long Kau Hui	Yuen Long, Hong Kong	22.448	114.032	170	Q8060290
+Kamalia	Punjab, Pakistan	30.727	72.646	167	Q2573596
+Slough	England, United Kingdom	51.509	-0.595	165	Q211907
+Nazran	Ingushetiya Republic, Russia	43.226	44.773	164	Q163935	Kazran
+Salalah	Dhofar, Oman	17.015	54.092	163	Q1294439	سلالہ
+Kalemie	Tanganyika, Democratic Republic of the Congo	-5.947	29.195	161	Q732801	Kalemi
+Skudai	Johor, Malaysia	1.537	103.658	160	Q5254191	Kangkar Skudai|Kampong Skudai
+Qalyub	Qalyubia, Egypt	30.179	31.206	156	Q336724	Kalyûb
+Kawanishi	Hyogo, Japan	34.817	135.417	155	Q609350
+Kajansi	Central Region, Uganda	0.215	32.535	155	Q6349017
+Abu Kabir	Sharqia, Egypt	30.725	31.671	154	Q335716	Kafr Abu Kebîr|Kafr Abū Kabīr
+Kariya	Aichi, Japan	34.983	136.983	154	Q389515
+Kansas City	Kansas, United States	39.114	-94.627	153	Q486472
+Gonbad-e Kavus	Golestan, Iran	37.25	55.167	152	Q1975291
+Kalaban-Koro	Bamako, Mali	12.566	-8.018	148	Q1862075	Kalaba|Kalabancoro|Kalabankɔrɔ
+Kamsar	Boké Region, Guinea	10.65	-14.617	148	Q1723411	Kakandé
+Cacuaco	Luanda, Angola	-8.78	13.375	147	Q1005770	Kakuako
+Khasnahzan	Erbil, Iraq	36.201	44.142	147	Q23731282	Kasnazān|Kasnazān Ismā‘īl|Kasnazan Asmaail|Kasnazān Sīn Ismā‘īl|Kastrān Sitī Ismā‘īl|Kasnazan Tahsin
+Ruda Śląska	Silesia, Poland	50.258	18.856	146	Q108679
+Kaithal	Haryana, India	29.802	76.4	145	Q1949385
+Kakamigahara	Gifu, Japan	35.417	136.867	145	Q641491	Kagamigahara|Kagamihara
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440
+Syracuse	New York, United States	43.048	-76.147	144	Q128069	Kah-ya-hoo-neh
+Çanakkale	Turkey	40.156	26.413	144	Q199712	Kale-Sultanie
+Masai	Johor, Malaysia	1.491	103.879	142	Q6782396	Kangkar Masai
+Kamalshahr	Alborz Province, Iran	35.862	50.874	142	Q2430914	Kamālābād|Kamāl Shahr
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Kai-ku-to
+Kampung Sungai Ara	Penang, Malaysia	5.327	100.273	141	Q2330218	Kampong Sungai Ara
+Kairouan	Tunisia	35.678	10.096	139	Q179570	Kairwan
+Kanchrapara	West Bengal, India	22.96	88.428	137	Q2088474	Kāchrāpāra|Kancharapara|Kanchrapura
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835	Kap Ayisyen
+Kalol	Gandhinagar, Gujarat, India	23.247	72.495	134	Q2558704
+Kombolcha	Amhara, Ethiopia	11.082	39.743	132	Q222420	Kambolchā
+Kadoma	Osaka, Japan	34.738	135.574	132	Q496080
+Kashmar	Razavi Khorasan, Iran	35.238	58.466	132	Q720403
+Jiazi	Guangdong, China	22.879	116.073	130	Q6191985	Kapohi|Kapchi
+Kati	Koulikoro, Mali	12.741	-8.068	130	Q771251
+Caála	Huambo, Angola	-12.852	15.561	130	Q1052090	Kaala
+Kamyshin	Volgograd Oblast, Russia	50.089	45.413	129	Q144170	Kamyschin
+Kafr ad Dawwar	Beheira, Egypt	31.134	30.13	129	Q335769	Kafr ed-Dauwâr|Kafr el Dawdar|Kafr el-Dauwâr|Kafr al-Dawar
+Södermalm	Stockholm, Sweden	59.313	18.076	127	Q740149	Katarina-Sofia
+Neftekamsk	Bashkortostan Republic, Russia	56.089	54.264	127	Q172601	Kasevo|Kaseyevo
+Jombang	East Java, Indonesia	-7.546	112.233	126	Q7780218	Kabupaten Jombang
+Savannakhet	Savannakhet Province, Laos	16.57	104.762	126	Q750443	Kaysone Phomvihane
+Kastamonu	Turkey	41.378	33.775	126	Q155915	Kastamuni|Kastambul|Kastamuniyah|Kastamouni
+Kanhangad	Kerala, India	12.308	75.106	126	Q720627	Kānnangād
+Karabük	Karabük Province, Turkey	41.205	32.628	125	Q189697	Karabuek
+Kashihara-shi	Nara, Japan	34.509	135.793	125	Q496319
+Ağrı	Turkey	39.715	43.04	124	Q199575	Karakilise|Karaköse
+Lumajang	East Java, Indonesia	-8.133	113.225	124	Q11087	Kabupaten Lumajang
+Kaya	Centre-Nord, Burkina Faso	13.088	-1.084	122	Q766464
+Catchiungo	Huambo, Angola	-12.566	16.226	121	Q1619881	Katchiungo
+Uppal Kalan	Telangana, India	17.406	78.559	118	Q2734079
+Kakegawa	Shizuoka, Japan	34.767	138.017	118	Q823988
+Wushan	Chongqing, China	31.077	109.876	118	Q1262713	巫峡|巫峡镇|巫山县
+Karatsu	Saga, Japan	33.443	129.97	118	Q738275	Karatu Si|Karatu
+Kadoma	Mashonaland West, Zimbabwe	-18.333	29.915	117	Q381560	Katoma
+Kasese	Western Region, Uganda	0.183	30.083	115	Q1232016
+Khon Kaen	Thailand	16.447	102.833	114	Q876526	Kawn Ken
+Kazo	Saitama, Japan	36.117	139.6	113	Q851680
+Kazerun	Fars, Iran	29.619	51.654	112	Q721060	Kāzarūn|Kazeroun|Kasrun
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135	ওসমানাবাদ|ଓସ୍ମାନାବାଦ
+Kandy	Central Province, Sri Lanka	7.291	80.634	112	Q203197
+Ashoknagar Kalyangarh	West Bengal, India	22.864	88.637	111	Q583568
+Maran	Pahang, Malaysia	3.586	102.773	111	Q6754759	Kampong Maran
+Kasuga	Fukuoka, Japan	33.526	130.461	111	Q47084
+Bokhtar	Khatlon Province, Tajikistan	37.837	68.778	111	Q648567	Қӯрғонтеппа
+Sultanpur	Uttar Pradesh, India	26.258	82.073	110	Q1021406	سلطان پور
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	Kābis
+Arsuz	Hatay, Turkey	36.413	35.89	110	Q705180	Kapevli|Kabevli
+Kamyanets-Podilskyi	Khmelnytskyi, Ukraine	48.679	26.585	109	Q193965	Kamieniec Podolski|Kamianets-Podilskyi
+Kalisz	Greater Poland, Poland	51.761	18.091	109	Q52842	Kalisch
+Katumba	Mbeya, Tanzania	-9.233	33.617	109	Q6378427	Kabumba
+Kanpur Cantonment	Uttar Pradesh, India	26.459	80.375	109	Q6364351	Kanpur Cantt
+Robat Karim	Tehran, Iran	35.485	51.083	105	Q967688
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Slov'iansk
+Kamloops	British Columbia, Canada	50.666	-120.319	104	Q473209
+Kara	Togo	9.551	1.186	104	Q303284
+Kafue	Lusaka Province, Zambia	-15.769	28.181	104	Q1022290
+Kalulushi	Copperbelt, Zambia	-12.842	28.095	104	Q1014130	Kalulshi
+Turgutlu	Manisa, Turkey	38.495	27.7	103	Q17396881	Kasaba
+Kashipur	Uttarakhand, India	29.214	78.957	103	Q1026180
+Piatra Neamt	Neamț County, Romania	46.917	26.333	103	Q187945	Karácsonkő
+Ukhta	Komi, Russia	63.569	53.691	102	Q197018	Уква
+Kani	Gifu, Japan	35.404	137.056	102	Q853805
+Sidi Slimane	Rabat-Salé-Kénitra, Morocco	34.265	-5.926	102	Q2359952
+Kansk	Krasnoyarsk Krai, Russia	56.202	95.718	102	Q144345
+Isulan	Soccsksargen, Philippines	6.629	124.605	101	Q173428	Kalawag
+Kallang	Singapore	1.333	103.867	101	Q4216846	Kalang|Ka-léng
+Albany	New York, United States	42.653	-73.756	101	Q24861	Kaishtinic
+Tokuyama	Yamaguchi, Japan	34.05	131.817	101	Q1131980	Kakuyama
+Kanoya	Kagoshima, Japan	31.383	130.85	101	Q819578
+Kallithea	Attica, Greece	37.95	23.7	101	Q478518
+Kalmunai	Eastern Province, Sri Lanka	7.409	81.835	100	Q1101382	Kalmunē
+Kangding	Sichuan, China	30.002	101.957	100	Q1013814	K'ang-ting|K'ang-ting-hsien|K'an-ting
+Kasganj	Uttar Pradesh, India	27.809	78.646	99	Q2019118
+Kfar Saba	Central, Israel	32.175	34.907	99	Q152436	Kafr Saba
+Khambhat	Gujarat, India	22.317	72.619	99	Q1740527	Kambay
+Kandhkot	Sindh, Pakistan	28.246	69.18	99	Q3695624
+Kapurthala Town	Punjab, India	31.38	75.381	99	Q781354	Kapūrthala
+Słupsk	Pomerania, Poland	54.464	17.029	99	Q105048
+Serov	Sverdlovsk Oblast, Russia	59.597	60.586	98	Q189295	Kabakovsk
+Kâhta	Adıyaman Province, Turkey	37.786	38.624	98	Q375432
+Kars	Kars Province, Turkey	40.598	43.085	97	Q127063	Kapc
+Gafsa	Tunisia	34.425	8.784	95	Q466006	Kafsa
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	Kasdu'yi
+Catumbela	Benguela, Angola	-12.43	13.547	95	Q1051360	Katumbela
+Kanuma	Tochigi, Japan	36.55	139.733	95	Q390792	Kamima
+As Salamiyah	Hama, Syria	35.011	37.053	95	Q75621	سلمية
+Yilan	Taiwan	24.757	121.753	94	Q680842	Ka-ma-lan
+Kalibo	Western Visayas, Philippines	11.709	122.365	93	Q7206210
+Kalyani	West Bengal, India	22.976	88.434	93	Q2734589
+Kalaw	Shan State, Myanmar	20.635	96.565	93	Q6351676
+Rajpura	Punjab, India	30.479	76.593	92	Q2546585	Kajpura
+Kabirwala	Punjab, Pakistan	30.405	71.863	92	Q5491590
+Kilosa	Morogoro, Tanzania	-6.833	36.983	92	Q6408133	كيلوزا
+Kalamaria	Central Macedonia, Greece	40.583	22.95	92	Q737468
+Gaoyou	Jiangsu, China	32.789	119.442	91	Q1253949	Kaoyuchow|Kao-yu-hsien|Kao-yu-ch’eng|Kao-yu
+Kattaqo’rg’on Shahri	Samarqand Region, Uzbekistan	39.905	66.266	91	Q422197	Kattakurgan|Kattaqŭrghon|Kattaqo‘rg‘on
+Çankırı	Turkey	40.6	33.615	91	Q209925	Kangırı
+Kadayanallur	Tamil Nadu, India	9.073	77.342	90	Q2445990	Kadaiyanallūr
+Kavali	Andhra Pradesh, India	14.916	79.994	90	Q2138686
+Kanata	Ontario, Canada	45.3	-75.916	90	Q1723642
+Kadiri	Andhra Pradesh, India	14.112	78.16	89	Q2351757
+Katwa	North Kivu, Democratic Republic of the Congo	0.089	29.309	89	Q114608027
+Lankaran	Lənkəran, Azerbaijan	38.754	48.851	89	Q228811	Лянкяран
+Ereğli	Zonguldak Province, Turkey	41.283	31.418	89	Q302511	Karadenizereğlisi
+Suffolk	Virginia, United States	36.728	-76.585	88	Q342428	Sleepy Hole
+Kadugli	Southern Kordofan, Sudan	11.011	29.718	88	Q1011819	Kāduqlī
+Qaraçuxur	Baki, Azerbaijan	40.397	49.974	87	Q685398	Kaganovicha|Karachekhur|Kaganovich|Karachukhur
+Kongolo	Tanganyika, Democratic Republic of the Congo	-5.385	27	87	Q3088094	Kangolo
+Karaikal	Puducherry, India	10.917	79.833	87	Q277258	Kārikāl
+Kamptee	Maharashtra, India	21.216	79.197	87	Q2283184	Kāmtha|kampti|Kāmthi
+Kasoa	Central, Ghana	5.534	-0.417	87	Q656652
+Kasihan	Yogyakarta, Indonesia	-7.827	110.329	86	Q4199176
+Ílion	Attica, Greece	38.033	23.7	85	Q556471	Káto Liósia
+Katunayaka	Western Province, Sri Lanka	7.17	79.888	85	Q2887547	Katunayake
+Kasserine	Kasserine Governorate, Tunisia	35.168	8.837	84	Q852735	Kasserin
+Karakol	Issyk-Kul, Kyrgyzstan	42.49	78.392	84	Q194452
+Sliven	Bulgaria	42.686	26.326	84	Q178385	Sliwen|Slivno
+Kafr az Zayyat	Gharbia, Egypt	30.825	30.818	83	Q951867	Kafraz Zayyt|Kafr el-Zaiyât|Kafr az Zayāt|Kafr el-Zayat|Kafr ez Zaiyat
+Kapiri Mposhi	Central Province, Zambia	-13.971	28.67	83	Q985822	Kapiri Imposhi
+Karauli	Rajasthan, India	26.498	77.028	83	Q378646
+Kaspiysk	Dagestan, Russia	42.882	47.639	82	Q145507
+Kasongo	Maniema, Democratic Republic of the Congo	-4.427	26.667	82	Q587152	Kazongo
+Salmas	West Azerbaijan, Iran	38.197	44.765	82	Q765806	سلماس
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Kalinvár|Kalynwar|Kalynvar|Kalynhorod|Kalingorod
+Kadi	Gujarat, India	23.299	72.334	81	Q2726621
+Kabalo	Tanganyika, Democratic Republic of the Congo	-6.053	26.914	81	Q2471469
+Doğubayazıt	Ağrı, Turkey	39.547	44.084	81	Q849535	Karaköse
+Kairana	Uttar Pradesh, India	29.395	77.205	80	Q2450872
+Kamareddy	Telangana, India	18.32	78.342	80	Q2564921	Kamaredi|Kamareddipet|Kāmāreddi
+Kanyama	Haut-Lomami, Democratic Republic of the Congo	-7.517	24.174	80	Q3192765	Kamiama|Kaniama
+Kidapawan	Soccsksargen, Philippines	7.008	125.089	80	Q583137	Kadapawan
+Kafanchan	Kaduna State, Nigeria	9.581	8.293	80	Q6346073	Kajanchan|Kafachan
+Kahna Nau	Punjab, Pakistan	31.367	74.369	79	Q10313603	Kāhna
+Kaambooni	Lower Juba, Somalia	-1.638	41.587	79	Q1719488	Kamboni
+Katwa	West Bengal, India	23.646	88.133	78	Q2138465	Kātoya
+Putatan	Sabah, Malaysia	5.926	116.061	78	Q1011949	Kampong Putatan
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Karakhs|Karaklis|Karakilis
+Kuacjok	Warrap, South Sudan	8.303	27.98	78	Q1010287	Kajok
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	Kaningow
+Kambar	Sindh, Pakistan	27.588	68.001	77	Q921577
+Kanasín	Yucatán, Mexico	20.935	-89.558	77	Q613003	Kanacín|Kanazin
+Karwar	Karnataka, India	14.814	74.13	77	Q2727978	Kawar
+Scranton	Pennsylvania, United States	41.409	-75.665	77	Q271395	Slocum Hollow
+Kagoro	Kaduna State, Nigeria	9.608	8.39	77	Q6346637
+Auburn	Washington, United States	47.307	-122.228	77	Q661595	Slaughter
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	Kanauj
+Camden	New Jersey, United States	39.926	-75.12	76	Q138367	Kaighnton
+Kalamazoo	Michigan, United States	42.292	-85.587	76	Q167155
+Kamensk-Shakhtinsky	Rostov, Russia	48.318	40.259	76	Q144017	Kamenskaya|Kamensk|Kamensk-Shakhtinskiy
+Kanaker-Zeytun	Yerevan, Armenia	40.22	44.538	76	Q1823735	K'anak'err-Zeyt'un varch'akan shrjan
+Kampong Chhnang	Cambodia	12.25	104.667	75	Q1048147	Kampong Chnang
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Kaşībah
+Kabanjahe	North Sumatra, Indonesia	3.1	98.491	74	Q138784438	Kabandjahe
+Cao Bang	Cao Bằng Province, Vietnam	22.666	106.258	74	Q1034096	Kao Bang|Kao banh
+Kadiyivka	Luhansk, Ukraine	48.568	38.644	73	Q837093	Kadijewka|Kadiivka|Kadyivka
+Kawit	Calabarzon, Philippines	14.444	120.902	73	Q62755
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	Kampong Somville|Kampong Semville|Kâmpóng Saôm|Kampong Som
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	Kathum Baen
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Sleptsovskaya|Slyeptsovskaya
+Shakhtarsk	Donetsk, Ukraine	48.057	38.438	72	Q29756	Katyk
+Yawata	Kyoto, Japan	34.87	135.703	72	Q260923	八幡市|八幡
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Kalasu
+Kalamassery	Kerala, India	10.061	76.326	71	Q2475675
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	Kappal
+Kadirli	Osmaniye, Turkey	37.374	36.096	70	Q1012824	Karszülkadriye
+Kaura Namoda	Zamfara State, Nigeria	12.594	6.586	70	Q6378876
+Khash	Sistan and Baluchestan, Iran	28.221	61.216	70	Q2112778	Kavash
+Karonga	Northern Region, Malawi	-9.933	33.933	69	Q1022512
+Kampung Baru Balakong	Selangor, Malaysia	3.029	101.747	69	Q279392	Kampong Baharu Balakong
+Koson	Qashqadaryo, Uzbekistan	39.038	65.585	69	Q722982	Kassan|Kasan
+Kayamkulam	Kerala, India	9.182	76.501	69	Q672672	Kayangulam|Kāyankulam
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Kaffa
+Cumbum	Tamil Nadu, India	9.736	77.285	68	Q2282438	Kambam
+Budyonnovsk	Stavropol Kray, Russia	44.784	44.166	68	Q132832	Karabagly
+Karanja Lad	Maharashtra, India	20.483	77.489	68	Q2317517	Kāranja Bibi|Kāranja
+Kamuli	Eastern Region, Uganda	0.947	33.12	68	Q3088116
+Kaga	Ishikawa, Japan	36.3	136.333	68	Q120103
+Kashima-shi	Ibaraki, Japan	35.965	140.645	67	Q467471
+Karlskrona	Blekinge, Sweden	56.162	15.587	67	Q25789
+Qaraqash	Xinjiang, China	37.272	79.734	67	Q1207811	K’a-la-k’a-shih|Kara-kasch|Kara kash|Karakax|Kalakashi|Kalakashi Zhen
+Kasungu	Central Region, Malawi	-13.033	33.483	66	Q195309
+Calapan	Mimaropa, Philippines	13.412	121.18	66	Q107624	Kalapan
+Kędzierzyn-Koźle	Opole Voivodeship, Poland	50.35	18.226	66	Q605483	Kandrzin|Kandrzin Pogorzelletz
+Skhirate	Rabat-Salé-Kénitra, Morocco	33.853	-7.032	65	Q1333077	Kasba Skira
+Capelle aan den IJssel	South Holland, The Netherlands	51.929	4.578	65	Q734860	Kapelle
+Slavyansk-na-Kubani	Krasnodar Krai, Russia	45.251	38.121	65	Q195662	Slawjanskaja|Slavyanskaya|Slavanskaya
+Kalush	Ivano-Frankivsk, Ukraine	49.024	24.372	65	Q146453	Kałusz
+Ganda	Benguela, Angola	-13.016	14.635	65	Q1024050	Kakenda
+Koboko	Northern Region, Uganda	3.414	30.96	64	Q2391998	Kaboko
+Kaposvár	Somogy County, Hungary	46.367	17.8	64	Q184998	Kaposszentjakab|Kaposfüred
+Kangar	Perlis, Malaysia	6.441	100.199	64	Q921155
+Kanchanaburi	Thailand	14.004	99.548	64	Q239121	Kanburi|Kanchana|Kanpuri
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	หนองคาย
+Kelaa Kebira	Sousse Governorate, Tunisia	35.873	10.537	63	Q2718742	Kalaa Kebira|Kalaa K’bira|Kalaa Kebma
+Tetovo	North Macedonia	42.01	20.971	63	Q157024	Kalkandelen
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	Karyat al Kabira
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	Kanoor
+Council Bluffs	Iowa, United States	41.262	-95.861	63	Q695565	Kanesville
+Kogon	Bukhara, Uzbekistan	39.727	64.555	62	Q1658752	Kagan
+Kiffa	Assaba, Mauritania	16.621	-11.402	62	Q492778	كيفة
+Bamyan	Afghanistan	34.822	67.827	62	Q214495	Kala Sarkari
+Kampong Cham	Cambodia	11.993	105.463	62	Q855724
+Yangiyŭl	Tashkent Region, Uzbekistan	41.112	69.047	62	Q384774	Kaunchi
+Karlstad	Värmland, Sweden	59.379	13.504	61	Q25457
+Fort Portal	Western Region, Uganda	0.662	30.275	61	Q500107	Kabarole
+Bandar-e Kangan	Bushehr, Iran	27.834	52.063	60	Q862332	Kangun|Kangān
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901
+Katiola	Vallée du Bandama, Ivory Coast	8.137	-5.101	60	Q2409805
+Itanagar	Arunachal Pradesh, India	27.087	93.61	59	Q41128	Kalyanpur
+Gannan	Heilongjiang, China	47.92	123.5	59	Q562234	Kan-nan-hsien|Kan-ching-tzu|Kan-nan-chen|Kan-nan
+Slutsk	Minsk, Belarus	53.015	27.542	59	Q201243	Sluzk|Sluck|Slutzk
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	Kam Baeng Bejr|Kambheng Bhej
+Kayes	Bouenza, Republic of the Congo	-4.205	13.286	59~	Q6271177	Kaye
+Sillod	Maharashtra, India	20.303	75.653	58	Q2450958	سلوڑ
+Kawthoung	Tanintharyi Region, Myanmar	9.982	98.55	58	Q978611	Kawthaung|Kawsong|Kau Saung|Kawsung
+Kaghaznagar	Telangana, India	19.332	79.466	58	Q2290801	Kagaznāgār
+Katras	Jharkhand, India	23.798	86.298	57	Q2120741
+Kaffrine	Senegal	14.106	-15.551	57	Q2623649
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821
+Mafraq	Jordan	32.343	36.208	57	Q276747	Kalat el Mafrak
+Kamyaran	Kurdistan Province, Iran	34.795	46.937	57	Q720616
+Veszprém	Hungary	47.093	17.911	57	Q146317	Kádárta
+Caacupe	Cordillera Department, Paraguay	-25.386	-57.142	57	Q135959	Kaakupe
+Sribhumi	Assam, India	24.869	92.355	57	Q1729385	Karīmganj
+Kaédi	Gorgol, Mauritania	16.151	-13.506	56	Q524984	كيهيدي|Kayhaydī|Kayhīdī
+Sleman	Yogyakarta, Indonesia	-7.716	110.356	56	Q2343135
+Kandi	Alibori, Benin	11.134	2.939	56	Q845666
+Kapenguria	West Pokot County, Kenya	1.239	35.112	56	Q3239214	Kap-Nguria
+Karad	Maharashtra, India	17.289	74.182	56	Q2445542
+Kampung Bukit Baharu	Melaka, Malaysia	2.215	102.285	56	Q8253543	Kampong Bukit Baru
+Kawm Hamadah	Beheira, Egypt	30.761	30.7	56	Q5601247
+Ksar Hellal	Monastir Governorate, Tunisia	35.648	10.89	55	Q3174782	Kassar el Hal
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Kalasim
+Eqbaliyeh	Qazvin Province, Iran	36.231	49.925	55	Q2421098	سلطان آباد اقبالیه
+Kaga-Bandoro	Nana-Grébizi, Central African Republic	6.99	19.187	55	Q1210015
+Caxito	Bengo, Angola	-8.578	13.664	55	Q956745	Kashito|Kaxito
+Kavanur	Tamil Nadu, India	12.996	80.075	55	Q6379109
+Kandi	West Bengal, India	23.959	88.04	55	Q1464395
+Kasaragod	Kerala, India	12.498	74.99	54	Q317217
+Kalamata	Peloponnese, Greece	37.039	22.113	54	Q167895	Kalmata|Kalamato|Kalámai|Kalamae
+Kavala	East Macedonia and Thrace, Greece	40.94	24.407	54	Q187352	Kaballa|Kaválla
+Kanakapura	Karnataka, India	12.547	77.42	54	Q2019137	Kanakpura|Kānkānhalli
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Sloboda Alekseevka
+Katerini	Central Macedonia, Greece	40.27	22.506	53	Q210470	Katerina
+Kabale	Western Region, Uganda	-1.249	29.99	53	Q588930
+Kamifukuoka	Saitama, Japan	35.873	139.514	52	Q1349094
+Kalamansig	Soccsksargen, Philippines	6.552	124.051	52	Q173438
+Kakata	Margibi County, Liberia	6.531	-10.354	52	Q426891
+Cangandala	Malanje, Angola	-9.783	16.433	52	Q1621362	Kangandala
+Kariya	Hyogo, Japan	34.751	134.387	52	Q424813
+Kaliyaganj	West Bengal, India	25.634	88.327	52	Q2330594	Kaliaganj|Kāliyāgan
+Kasba Tadla	Beni Mellal-Khenifra, Morocco	32.598	-6.268	52	Q1734833	Kasbah Tadla
+Kangavar	Kermanshah Province, Iran	34.504	47.965	51	Q720604
+Kapchorwa	Eastern Region, Uganda	1.401	34.45	51	Q2203142
+Kayna	North Kivu, Democratic Republic of the Congo	-0.609	29.172	51	Q114608039	Kaïna
+Kosonsoy	Namangan, Uzbekistan	41.249	71.547	51	Q609892	Kassan-Sai|Kasansay|Kassansay
+Kasaoka	Okayama, Japan	34.506	133.504	50	Q863739
+Aonla	Uttar Pradesh, India	28.274	79.165	50	Q581791	ઓન્લા
+Alba Iulia	Alba County, Romania	46.067	23.583	50	Q16897566	Karlsburg
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Kavite
+Changsha	Guangdong, China	22.381	112.685	50	Q14372478	K’ai-p’ing-hsien|Kaiping
+Ezhva	Komi, Russia	61.813	50.728	50	Q3926683	Sloboda
+Gangu Chengguanzhen	Gansu, China	34.736	105.326	50	Q31853714	Kan-ku-hsien|Kan-ku
+Ganshui	Chongqing, China	28.742	106.711	50	Q7210094	Kan-shui|Kan-shui-ch’ang
+Gaogou	Jiangsu, China	34.017	119.189	50	Q10566798	Kao-kou-chen|Kao-kou|Kao-chia-kou
+Gapyeong	Gyeonggi-do, South Korea	37.831	127.511	50		Kahei-gun|Kap'yŏng-gun
+Hanfeng	Chongqing, China	31.169	108.403	50		K’ai-hsien|Kai Xian
+Heshan	Hunan, China	28.569	112.347	50	Q28798915	赫山|赫山区
+Huai Khwang	Bangkok, Thailand	13.777	100.579	50		ห้วยขวาง
+Hwadae	North Hamgyong, North Korea	40.838	129.497	50		Kadai-dō
+Ijok	Selangor, Malaysia	3.317	101.4	50		Kampung Ijok|Kampong Ijok
+Kabal	Khyber Pakhtunkhwa, Pakistan	34.792	72.285	50
+Kabbasin	Aleppo, Syria	36.433	37.569	50
+Kabin Buri	Prachin Buri, Thailand	13.951	101.717	50	Q15980713
+Kafrul	Dhaka Division, Bangladesh	23.788	90.374	50
+Kageleke	Xinjiang, China	37.301	79.601	50		Kargilik
+Kahnuj	Kerman, Iran	27.94	57.7	50
+Kahror Pakka	Punjab, Pakistan	29.624	71.914	50	Q35698055	Kahror
+Kai	Yamanashi, Japan	35.685	138.51	50
+Kaihua	Yunnan, China	23.369	104.277	50	Q11065681	Kaihwafu|Kaihwa
+Kaiserslautern	Rheinland-Pfalz, Germany	49.443	7.772	50	Q32063664	Kaiserlautern|Kaiserslantern
+Kaitong	Jilin, China	44.809	123.081	50	Q49279067	K’ai-t’ung-hsien|Kaitun|Kaibung|K’ai-t’ung-chen|K’ai-t’ung
+Kaiyuan	Liaoning, China	42.533	124.04	50	Q28809604	K’ai-yüan-chen
+Kaizuka	Osaka, Japan	34.45	135.35	50	Q49355792	Kaitsuka
+Kaliakair	Dhaka Division, Bangladesh	24.07	90.222	50
+Kalima	Tanganyika, Democratic Republic of the Congo	-5.485	28.216	50
+Kalininskiy	St. Petersburg, Russia	59.997	30.39	50
+Kallakurichi	Tamil Nadu, India	11.734	78.959	50
+Kalynivskyi	Donetsk, Ukraine	48.007	37.854	50		Kalininskyi Rayon|Kalininskyi|Kalininskyi District|Kalinin District|Kalynivka District
+Kamagaya	Chiba, Japan	35.77	140.002	50	Q387365
+Kambove	Haut-Katanga, Democratic Republic of the Congo	-10.874	26.597	50	Q22519221
+Kameoka	Kyoto, Japan	35	135.583	50	Q49355872
+Kamiennaja Horka	Minsk City, Belarus	53.922	27.429	50		Kamennaya Gorka
+Kamigyo-ku	Kyoto, Japan	35.03	135.757	50	Q49295450
+Kamirenjaku	Tokyo, Japan	35.694	139.555	50	Q11360191	Kami-renjaku
+Kamisu	Ibaraki, Japan	35.897	140.667	50	Q840595
+Kampong Baharu Cheras Batu Sebelas	Selangor, Malaysia	3.05	101.767	50		Kampong Baharu Cheras Batu Sa-Belas
+Kampong Dungun	Perak, Malaysia	3.217	101.317	50	Q33450241	Kampong Dungan
+Kampong Sidam	Kedah, Malaysia	5.533	100.567	50
+Kampung Baru Subang	Selangor, Malaysia	3.15	101.533	50	Q33450445
+Kampung Larkin Lama	Johor, Malaysia	1.502	103.744	50
+Kampung Manjoi	Perak, Malaysia	4.619	101.069	50
+Kampung Pasir Gudang Baru	Johor, Malaysia	1.473	103.878	50	Q33450674	Kampung Pasir Gudang
+Kampung Sungai Glugur	Penang, Malaysia	5.37	100.314	50		Kampong Glugor|Kampong Sungai Gelugor
+Kampung Sungai Kajang	Selangor, Malaysia	3.416	101.173	50		Kampong Sungai Kajang
+Kan'onjicho	Kagawa, Japan	34.128	133.646	50	Q11630630	Kannonji|Kanonji-chō|Kannonzi|Kanonji
+Kanayannur	Kerala, India	9.967	76.267	50
+Kanbe	Yangon, Myanmar	16.707	96.002	50	Q27699593	Kanhe
+Kangnyŏng	South Hwanghae, North Korea	37.907	125.51	50		Kangyŏng-ni|Kannyon
+Kangsŏn	South Pyongan, North Korea	38.936	125.581	50
+Kanjia	Shandong, China	36.372	119.582	50
+Kapas Herd	Delhi, India	28.526	77.084	50
+Karangsembung	West Java, Indonesia	-6.849	108.642	50	Q24899104	Karangsemboeng
+Karawalnagar	Delhi, India	28.727	77.27	50
+Karnaphuli	Chittagong, Bangladesh	22.691	92.235	50
+Kartasura	Central Java, Indonesia	-7.552	110.738	50	Q11242179
+Karuri	Kiambu County, Kenya	-1.176	36.756	50
+Kas	Southern Darfur, Sudan	12.51	24.285	50	Q25414862
+Kasama	Ibaraki, Japan	36.383	140.267	50	Q49356263
+Kashan	Isfahan, Iran	34.002	51.439	50		Kachan
+Kashiba	Nara, Japan	34.535	135.709	50
+Kashihara	Osaka, Japan	34.583	135.617	50	Q49356268	Kashiwabara
+Kashiwara	Nara, Japan	34.45	135.767	50		Kashiwabara
+Kashiwazaki	Niigata, Japan	37.367	138.55	50	Q49356271
+Kasibugga	Andhra Pradesh, India	18.759	84.416	50
+Kasipalaiyam	Erode, Tamil Nadu, India	11.32	77.71	50		Kasipalayam (E)
+Kasipur	Dhaka Division, Bangladesh	23.612	90.483	50
+Kasugai	Aichi, Japan	35.248	136.972	50	Q49356282
+Katabi	Central Region, Uganda	0.084	32.47	50
+Katanawa	Fukuoka, Japan	33.521	130.424	50
+Katano	Osaka, Japan	34.793	135.686	50	Q819646
+Katori-shi	Chiba, Japan	35.898	140.499	50	Q49356304	Katori
+Katoro	Geita, Tanzania	-3	31.933	50	Q49356306
+Katsushika	Tokyo, Japan	35.733	139.85	50
+Katsuta	Ibaraki, Japan	36.383	140.533	50	Q10901400
+Kavaklı	Istanbul, Turkey	41.093	28.332	50	Q49356317
+Kawachi-Nagano	Osaka, Japan	34.441	135.583	50		Kawachinagano
+Kawalu	West Java, Indonesia	-7.382	108.208	50	Q24897220	Kawaloe
+Kindrativskyi	Donetsk, Ukraine	48.303	38.055	50		Kalininskyi District|Kalininskyi Rayon|Kalinin District|Kalininskyi
+Klaten	Central Java, Indonesia	-7.706	110.606	50	Q13094346	Kabupaten Klaten
+Liping	Guizhou, China	26.231	109.131	50		K’ai-t’ai
+Longquan	Yunnan, China	24.672	102.161	50	Q11181414	易门|易门县
+Luoyang	Fujian, China	24.959	118.683	50	Q8611056	洛阳
+Nanfeng	Guangdong, China	23.727	111.797	50	Q10906555	K’ai-chien-hsien|K’ai-chien
+Nong Chok	Bangkok, Thailand	13.856	100.862	50		หนองจอก
+Nong Khaem	Bangkok, Thailand	13.706	100.349	50		หนองแขม
+Nong Prue	Kanchanaburi, Thailand	14.608	99.458	50		หนองปรือ
+Pendang	Kedah, Malaysia	5.995	100.479	50		Kampong Pendang
+Prachantakham	Prachin Buri, Thailand	14.064	101.516	50		ประจันตคาม
+Puyang Chengguanzhen	Henan, China	35.706	115.028	50	Q10929498	K’ai-chou|Kaichow
+Shaping	Guangdong, China	22.77	112.958	50	Q11139739	Kao-hao|Kao-ho
+Shibukawa	Gunma, Japan	36.483	139	50	Q49367597	渋川|渋川市
+Slatina	Olt, Romania	44.433	24.367	50	Q16898452
+Slawi	Central Java, Indonesia	-6.982	109.141	50		Slawj
+Toli-Toli	Central Sulawesi, Indonesia	1.04	120.818	50		Kampoengbaroe|Kampungbaru
+Wenjiang	Sichuan, China	28.388	104.563	50		Kao|Kao-hsien
+Xiuyan	Liaoning, China	40.293	123.274	50	Q28805165	岫岩
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649	Kalgan
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		Kaigan|Kaigan-dō
+Kanash	Chuvash Republic, Russia	55.51	47.491	50	Q144234
+Kabba	Kogi State, Nigeria	7.827	6.075	50	Q6343978
+Kameyama	Mie, Japan	34.85	136.45	50	Q646858
+Karapınar	Konya, Turkey	37.716	33.551	50	Q49277666
+Skarżysko-Kamienna	Świętokrzyskie, Poland	51.113	20.872	49	Q644002	Kamienna-Skarzhisko|Kamenna-Skarzhisko
+Xebat	Erbil, Iraq	36.278	43.671	49		Kalak
+An Nabk	Rif-dimashq, Syria	34.024	36.728	49	Q2317068	Kalamom
+Sillanwali	Punjab, Pakistan	31.825	72.541	49	Q3694879	سلانوالي|سلانوالی
+Kapadvanj	Gujarat, India	23.023	73.071	49	Q2341421	Kapadranj
+Gao’an	Chongqing, China	30.29	107.462	49	Q13698953	Kao-an
+Qayroqqum	Sughd, Tajikistan	40.266	69.796	49	Q615274	Kayrakkum|Kaikak Kum|Kayrakum
+Kanuru	Krishna, Andhra Pradesh, India	16.499	80.691	49
+Kampen	Overijssel, The Netherlands	52.555	5.911	49	Q10014
+Suwa	Nagano, Japan	36.038	138.113	49	Q846338	Kamisuwa
+Niah	Sarawak, Malaysia	3.862	113.715	49		Kampong Niah
+Karviná	Moravian-Silesian Region, Czechia	49.854	18.542	49	Q3502481
+Gaoliu	Jiangsu, China	34.317	118.517	48		Kao-liu-chen|Kao-liu
+Kawkareik	Kayin State, Myanmar	16.555	98.237	48	Q6380013	Kawkareit|Kawkayeik
+Slonim	Grodnenskaya, Belarus	53.088	25.317	48	Q863576
+Kainan	Wakayama, Japan	34.152	135.214	48	Q841309
+Kokkola	Central Ostrobothnia, Finland	63.838	23.131	48	Q97203207	Karleby
+Kuybyshev	Novosibirsk Oblast, Russia	55.448	78.319	48	Q155955	Kainsk
+Kara-Balta	Chuy Region, Kyrgyzstan	42.814	73.848	48	Q2015760	Kara-Balty|Karabaltö
+Wakasugi	Fukuoka, Japan	33.609	130.526	48		Kasuya
+Kanye	Ngwaketsi, Botswana	-24.967	25.333	48	Q170730
+Vagharshapat	Armavir, Armenia	40.166	44.295	48	Q183394	Kaynepolis|Kayrak’aghak’
+Karmi’el	Northern, Israel	32.91	35.298	48	Q152418
+Kazanlak	Stara Zagora, Bulgaria	42.617	25.4	48	Q192926	Kasanlăk|Kazanlk|Kazanlik|Kazanlek|Kazanlŭk
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Karahisar-ı Şarki
+Pran Buri	Prachuap Khiri Khan, Thailand	12.385	99.902	47	Q28731267	ปราณบุรี
+Kafr al Battikh	Damietta, Egypt	31.404	31.738	47	Q6839370	Kafr el-Baṭṭîkh
+Karanganom	Central Java, Indonesia	-7.649	110.625	47	Q25080832
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	K’a-pu-k’a|Kaba Talen|K’a-pai-t’a-la|Kaba-tala
+Charleston	West Virginia, United States	38.35	-81.633	47	Q44564	Kanawha Court House|Kanawha
+Kawardha	Chhattisgarh, India	22.009	81.231	47	Q1929610
+Kurseong	West Bengal, India	26.883	88.277	46	Q1025634	Kārsiyāng
+Kannapolis	North Carolina, United States	35.487	-80.622	46	Q2029146
+Kamen	North Rhine-Westphalia, Germany	51.592	7.664	46
+Kebri Dahar	Somali, Ethiopia	6.74	44.278	46	Q614650	K’abradaharē|Kabri Dar
+Kamra	Attock, Punjab, Pakistan	33.855	72.394	46	Q2657696
+Kafranbel	Idlib, Syria	35.614	36.564	46	Q6346193	Kafr nabel|Kafr Nubul|Kafr Nubl|Kafr Nabl|Kafr Anbel
+Kaliganj	Khulna Division, Bangladesh	23.41	89.138	46	Q4209346
+As Salahat	Dakahlia, Egypt	31.002	31.626	46		Kafr el Salâhât|Kafr el-Ṣalabat|Kafr aş Şalāḩāt|Kafr aş Şalḩāt
+Gudong	Yunnan, China	25.342	98.483	46		Ka-Tung-Chieh
+Karlovy Vary	Carlsbad Region, Czechia	50.233	12.871	46	Q384544	Karlsbad|Karl Vary|Karlove Vary
+Katete	Eastern Province, Zambia	-14.05	32.083	45	Q1735857
+Kasangulu	Bas-Congo, Democratic Republic of the Congo	-4.583	15.166	45	Q3193663
+Kanevskaya	Krasnodar Krai, Russia	46.095	38.977	45	Q1002706	Kanewskaja
+Bangi	Selangor, Malaysia	2.9	101.783	45	Q1755453	Kampong Bangi
+Slavonski Brod	Brod-Posavina, Croatia	45.162	18.016	45	Q49280780	Slawonisch Brod
+Kanganpur	Punjab, Pakistan	30.765	74.123	45	Q6362466
+Koysinceq	Erbil, Iraq	36.083	44.629	45	Q1778824	Kawīyah
+Kampung Perak	Pahang, Malaysia	3.868	102.586	45
+Kafr al Kurdi	Dakahlia, Egypt	31.168	31.765	45		Kafr el Kurdi
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Karulen
+Kamen'-na-Obi	Altai Krai, Russia	53.789	81.332	45	Q144057
+Kafr Şaqr	Sharqia, Egypt	30.793	31.626	45	Q4165658
+Koesan	North Chungcheong, South Korea	36.811	127.795	44	Q50213	Kaisan|Kaizan
+Kandiaro	Sindh, Pakistan	27.059	68.21	44	Q6361499
+Kalpi	Uttar Pradesh, India	26.117	79.733	44	Q2281643
+Karacabey	Bursa Province, Turkey	40.213	28.361	44	Q130539
+Kalaa Srira	Sousse Governorate, Tunisia	35.822	10.557	44		Kalaa-Sghira|Kalâa Seghira
+Kanyobagonga	North Kivu, Democratic Republic of the Congo	-0.7	29.172	44	Q6365782	Kanyabayungu|Kanyabayonga|Kanyabayongo
+Kabeya-Kamwanga	East Kasai, Democratic Republic of the Congo	-5.999	23.254	44	Q3191648	Kabeya
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Kardshali
+Calulo	Kwanza Sul, Angola	-10.001	14.895	44		Kalulo
+Xonobod	Andijan Region, Uzbekistan	40.803	72.975	44		Karabagish
+Kachkanar	Sverdlovsk Oblast, Russia	58.7	59.484	44	Q145583
+Gaojia	Chongqing, China	30.02	107.86	44	Q13697599	Kao-chia-chen|Kaokiachen|Kaokaichen|Kao-chia
+Hoeryŏng	North Hamgyong, North Korea	42.441	129.746	44	Q48888	Kaeryŏng|Kainei|Kainei-yŭ
+Kemise	Amhara, Ethiopia	10.717	39.87	44	Q3194987	Kassebie
+Kamra	Rawalpindi, Punjab, Pakistan	33.747	73.512	44	Q35706680	Kamara
+Kanuru	Krishna, Andhra Pradesh, India	16.286	81.255	44	Q2564832
+Gaozuo	Jiangsu, China	33.903	118.04	43		Kao-tso
+Kandhla	Uttar Pradesh, India	29.321	77.271	43	Q2309869
+Katol	Maharashtra, India	21.274	78.586	43	Q2445558
+Qalqilyah	West Bank, Palestinian Territory	32.19	34.971	43	Q623159	Kalkilieh|Kal Kiliya
+Kamaishi	Iwate, Japan	39.277	141.868	43	Q329790	Kamaischi
+Kamal Pur Majra Burari	Delhi, India	28.747	77.193	43
+Kalimpong	West Bengal, India	27.035	88.631	43	Q500877	Kālimpang
+Khashm al Qirbah	Al Qadarif, Sudan	14.967	35.917	43	Q2345160	Kashm el Girba
+Kakkodi	Kerala, India	11.32	75.801	43
+Kakira	Eastern Region, Uganda	0.508	33.288	43	Q6349469
+Kasai	Hyogo, Japan	34.926	134.845	43~	Q851155
+Kai Tak	Kowloon City, Hong Kong	22.324	114.197	43
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952	洛布穷孜
+Kaufbeuren	Bavaria, Germany	47.882	10.622	43	Q131676361
+Kabkabiyah	Northern Darfur, Sudan	13.65	24.083	42	Q60855670	Kabkabiyya
+Kasanje	Central Region, Uganda	0.153	32.401	42
+Konayev	Almaty Region, Kazakhstan	43.867	77.063	42	Q1816833	Kapchagay
+Kaarst	North Rhine-Westphalia, Germany	51.229	6.619	42
+Katanda	North Kivu, Democratic Republic of the Congo	-0.825	29.365	42		Katenda
+Kamikoizumi	Gunma, Japan	36.264	139.429	42		Kami-koizumi
+Kannad	Maharashtra, India	20.257	75.138	42	Q2340084
+Kapsabet	Nandi, Kenya	0.201	35.098	42	Q1323405
+Karlovac	Croatia	45.492	15.55	42	Q3617
+Alimos	Attica, Greece	37.91	23.724	42	Q21597769	Kalamáki|Kalamákion
+Slobozia	Ialomița County, Romania	44.565	27.363	42	Q16898336
+Kannamangalam	Kerala, India	11.075	75.985	41
+Nong Khae	Saraburi, Thailand	14.34	100.867	41	Q13025286	หนองแค
+Sengkurong	Brunei-Muara, Brunei	4.883	114.833	41		Kampong Sengkurong
+Ka'ersai	Xinjiang, China	37.484	79.596	41
+Kalliyoor	Kerala, India	8.431	77.013	41
+Kannabecho-yahiro	Hiroshima, Japan	34.558	133.418	41	Q49356043	Kannabe
+Kansanshi	North-Western, Zambia	-12.095	26.427	41	Q1636203	Kansenshi
+Bouznika	Casablanca-Settat, Morocco	33.789	-7.16	41	Q27536112	Kasba bou Znika
+Kato	Hyogo, Japan	34.924	135.026	41
+Kayalpattinam	Tamil Nadu, India	8.571	78.12	41	Q603704	Kayalpatuam|Kāyalpatnam
+Kalia	Khulna Division, Bangladesh	23.043	89.631	40	Q4210036
+Kallakkurichchi	Tamil Nadu, India	11.74	78.959	40	Q2308206	Kallakirichi
+Kanegusuku	Okinawa, Japan	26.197	127.726	40		Kanigusuku
+Kayan	Yangon, Myanmar	16.908	96.56	40	Q27699683
+Kattipparutti	Kerala, India	10.874	76.053	40		Kattipparuthi
+Kasumigaura	Ibaraki, Japan	36.153	140.246	40	Q772817
+Kashira	Moscow Oblast, Russia	54.848	38.182	40	Q145638
+Káto Lakatámeia	Nicosia, Cyprus	35.118	33.325	40	Q349503	Kato Lakatamya|Káto Lakkatámia|Kato Lakatamia
+Kagano	Western Province, Rwanda	-2.343	29.091	40
+Kampong Pangkal Kalong	Kelantan, Malaysia	5.917	102.217	40	Q33450330
+Qal'at Salih	Maysan, Iraq	31.528	47.294	40	Q43966851	Kale Sale|Kala Salih|Kalaat Saleh
+Kadungalur	Kerala, India	10.095	76.321	40		Kadungalloor
+Kalappatti	Tamil Nadu, India	11.079	77.037	40
+Boldumsaz	Dasoguz, Turkmenistan	42.128	59.672	40	Q938252	Kalinin
+Karasu Mahallesi	Sakarya, Turkey	41.071	30.785	40	Q6632853
+Kamp-Lintfort	North Rhine-Westphalia, Germany	51.505	6.546	39	Q32063860
+Kuala Kangsar	Perak, Malaysia	4.767	100.933	39	Q1790832	Kangsar
+Mentiri	Brunei-Muara, Brunei	4.971	115.021	39	Q2365615	Kampong Mentiri|Kampung Mentiri
+Kampli	Karnataka, India	15.406	76.6	39	Q2316852
+Karo	Jharkhand, India	23.785	85.978	39
+Cacuso	Malanje, Angola	-9.421	15.747	39	Q383610	Kakuso
+Karakkad	Kerala, India	10.588	76.039	39
+Kamar Mushani	Punjab, Pakistan	32.843	71.362	39	Q15233153
+Kaseda-shirakame	Kagoshima, Japan	31.417	130.317	39	Q1156670	Kaseda
+Kampung Setia	Selangor, Malaysia	3.242	101.533	39
+Katpadi	Tamil Nadu, India	12.97	79.146	39	Q2445403
+Kavadarci	North Macedonia	41.433	22.012	39	Q158088	Kavadar|Kavadari
+Kailua	Hawaii, United States	21.402	-157.741	39	Q532459
+Kampung Baharu Nilai	Negeri Sembilan, Malaysia	2.803	101.797	39	Q33450412	Kampong Nilai|Kampong Bahru Nilai|Kampong Baharu Nilai|Kampung Bharu Nilai
+Kandalaksha	Murmansk, Russia	67.151	32.413	38	Q144264	Kantalahti|Kandalakscha|Kandalakša|Kannanlahti|Kandalaska
+Kalmar	Sweden	56.662	16.362	38	Q26345
+Hetoudian	Shandong, China	37.018	120.574	38	Q11142003	河头店|河头店镇
+Lyantor	Khanty-Mansia, Russia	61.619	72.155	38	Q157850	Лянтор
+Kampung Alor Mengkudu	Kedah, Malaysia	6.088	100.392	38
+Kadiolo	Sikasso, Mali	10.55	-5.767	38	Q2183135	Kajolo
+Kabnur	Maharashtra, India	16.702	74.44	38
+Kamiiso	Hokkaido, Japan	41.82	140.645	38	Q1000075
+Kaman	Rajasthan, India	27.658	77.269	38	Q8104138
+Karatau	Zhambyl, Kazakhstan	43.18	70.459	38	Q1850973
+Kampung Ayer Keroh	Melaka, Malaysia	2.265	102.28	38	Q2802663
+Kanda	Fukuoka, Japan	33.783	130.983	38	Q49356013	Karita
+Kawanoecho	Ehime, Japan	34.017	133.578	38	Q1132104	Kawanoe|Kawanoe-shi
+Karoi	Mashonaland West, Zimbabwe	-16.81	29.692	38	Q994419	Karoyi
+Kalba	Sharjah, United Arab Emirates	25.051	56.354	38	Q2204078
+Kahrizak	Tehran, Iran	35.346	51.844	38
+Kahrizak	Tehran, Iran	35.517	51.361	38	Q2450850
+Kanker	Chhattisgarh, India	20.272	81.492	37	Q609848
+Kanigiri U	Andhra Pradesh, India	15.406	79.507	37
+Karangnongko	Central Java, Indonesia	-7.796	110.587	37	Q4089260
+Katsuragi	Nara, Japan	34.486	135.697	37	Q659672
+Kanekomachi	Gunma, Japan	36.411	138.996	37	Q11646599	Kaneko
+Kalutara	Western Province, Sri Lanka	6.583	79.959	37	Q1295530
+Kabare	South Kivu, Democratic Republic of the Congo	-2.497	28.791	37	Q22494089
+Kampene	Maniema, Democratic Republic of the Congo	-3.597	26.667	37	Q19706774
+Kassambya	Kagera, Tanzania	-1.2	31.45	37
+Hanawa	Akita, Japan	40.184	140.787	37	Q496499	Kazuno
+Pylaia	Central Macedonia, Greece	40.599	22.986	37	Q1637671	Kapoutsídhes
+Kamizawa	Shizuoka, Japan	35.102	138.954	37		Kannami
+Katsina-Ala	Benue State, Nigeria	7.169	9.285	37	Q49277681	Katsena Ala
+Kalinkovichi	Homyel’ Voblasc’, Belarus	52.132	29.326	37	Q937344	Kalinkowitschi|Kalinkavichy
+Kaarina	Southwest Finland, Finland	60.407	22.369	37
+Kantharalak	Si Sa Ket, Thailand	14.641	104.65	37	Q11980393	Kanthanalak
+Kathivakkam	Tamil Nadu, India	13.217	80.317	37	Q658886	Kattivākkam
+Kanie	Aichi, Japan	35.133	136.8	36	Q1203992
+Kajaani	Kainuu, Finland	64.227	27.728	36	Q97202976	Kajana|Kajauni|Kayani
+Kamunting	Perak, Malaysia	4.883	100.733	36	Q6359857
+Slantsy	Leningradskaya Oblast', Russia	59.118	28.088	36	Q15311
+Ben Ahmed	Casablanca-Settat, Morocco	33.066	-7.242	36		Kasba Ben Ahmed
+Kep	Cambodia	10.483	104.317	36	Q14204826	Kaeb
+Kakhovka	Kherson, Ukraine	46.816	33.479	36	Q995152
+Karala	Delhi, India	28.735	77.035	36
+Kakrala	Uttar Pradesh, India	27.893	79.195	36	Q2441509
+Kaputa	Northern Province, Zambia	-8.469	29.662	36	Q770286
+Karlova Ves	Bratislava Region, Slovakia	48.153	17.055	36	Q1012707
+Kaipamangalam	Kerala, India	10.335	76.139	36
+Kaminoyama	Yamagata, Japan	38.154	140.274	36	Q49355966
+Kangle	Chongqing, China	31.113	109.43	36	Q11063564
+Kalalé	Borgou, Benin	10.293	3.384	36	Q3192088	Kalelé
+Kami	Fukuoka, Japan	33.529	130.765	35		Kama
+Kasimov	Ryazan Oblast, Russia	54.944	41.403	35	Q145457
+Karamsad	Gujarat, India	22.542	72.904	35	Q2349890
+Karamadai	Tamil Nadu, India	11.241	76.96	35	Q2308150
+Tunceli	Turkey	39.099	39.544	35	Q202195	Kalan
+Slavuta	Khmelnytskyi, Ukraine	50.296	26.866	35	Q856018	Sławuta
+Karumattampatti	Tamil Nadu, India	11.109	77.182	35
+Marijampolė	Marijampolė County, Lithuania	54.558	23.35	35	Q1351046	Kapsukas
+Kaizu	Gifu, Japan	35.202	136.635	35
+Kahoku	Ishikawa, Japan	36.758	136.712	35	Q846335
+Kathu	Phuket, Thailand	7.918	98.333	35	Q15629541	Katu
+Kaneohe	Hawaii, United States	21.4	-157.799	35	Q1484530
+Karjat	Maharashtra, India	18.911	73.324	35	Q2283155
+Karabulak	Ingushetiya Republic, Russia	43.305	44.899	35	Q144969
+Cahul	Moldova	45.905	28.195	34	Q503469	Kagul|Kahul
+Nong Bua Lamphu	Thailand	17.204	102.441	34	Q1207017	Kamouttasai|หนองบัวลำภู
+Kaoma	Western Province, Zambia	-14.783	24.8	34	Q1728285
+Kangasala	Pirkanmaa, Finland	61.464	24.076	34
+Katsuren-haebaru	Okinawa, Japan	26.333	127.874	34	Q49356313
+Kadur	Karnataka, India	13.553	76.012	34	Q2340166
+Slavgorod	Altai Krai, Russia	53	78.647	34	Q194693
+Kalka	Himachal Pradesh, India	30.84	76.941	34	Q1026888
+Kagal	Maharashtra, India	16.577	74.315	34	Q2442675
+Cazombo	Moxico, Angola	-11.899	22.902	34	Q17122629	Kazombu|Kazombo
+Kandoeng	Takeo, Cambodia	11.292	104.841	34
+Kashmor	Sindh, Pakistan	28.433	69.584	34	Q2625917
+Colgong	Bihar, India	25.263	87.233	34	Q1190209	Kahalgaon
+Kalaleh	Golestan, Iran	37.379	55.493	34	Q942587	Kalālah
+Kayanza	Burundi	-2.922	29.629	34	Q2305839
+Katima Mulilo	Zambezi Region, Namibia	-17.505	24.276	34	Q864100	Katima Molilo
+Prachuap Khiri Khan	Thailand	11.821	99.784	34	Q373340	ประจวบคีรีขันธ์
+Kandana	Western Province, Sri Lanka	7.048	79.894	33	Q6361287
+Kaka	Ahal, Turkmenistan	37.348	59.614	33	Q782190	Kaakhka|Kaakcha
+Kampong Speu	Kampong Speu Province, Cambodia	11.453	104.521	33	Q2344811	Kâmpóng Spœ
+Kakuda	Miyagi, Japan	37.975	140.772	33	Q696425
+Koh Kong	Cambodia	11.615	102.984	33	Q1375645	Kaôh Kŏng
+Năvodari	Constanța County, Romania	44.317	28.6	33	Q16898214	Karakoium
+Kamenka	Penza Oblast, Russia	53.181	44.049	33	Q143839
+Kapit	Sarawak, Malaysia	1.995	112.933	33	Q2219731
+Qorasuv	Andijan Region, Uzbekistan	40.728	72.886	33	Q2121778	Kara-Su|Kara-Soo|Kara-Sui
+Kahin	Montagnes, Ivory Coast	6.914	-7.631	33		Kahen
+Ronglong	Chongqing, China	29.436	105.449	33	Q13692930	荣隆|荣隆镇
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Kafan|Kafin|Katan
+Kaimganj	Uttar Pradesh, India	27.554	79.335	33	Q2543754
+Kaélé	Far North, Cameroon	10.109	14.451	33	Q23674041
+Karditsa	Thessaly, Greece	39.365	21.922	33	Q214212	Kardhítsa
+Şarkîkaraağaç	Isparta, Turkey	38.079	31.366	33	Q388528	Karaağaç
+Kameda-honcho	Niigata, Japan	37.872	139.11	33	Q17226643	Kameda
+Kaïs	Khenchela, Algeria	35.495	6.925	33	Q3191996
+Prachin Buri	Thailand	14.05	101.369	33	Q1365804	ปราจีนบุรี|ปราจิณ
+Karengera	Western Province, Rwanda	-2.517	29.033	33
+Kazincbarcika	Borsod-Abaúj-Zemplén, Hungary	48.25	20.633	32	Q214942
+Slobodskoy	Kirov Oblast, Russia	58.731	50.171	32	Q195683	Slovodskoi
+Kalyandurg	Andhra Pradesh, India	14.545	77.106	32	Q2738467	Kalyāndrug|Kalyanadurgam
+Kawasan Penempatan Ulu Benut Lima	Johor, Malaysia	1.744	103.321	32
+Kawasan Penempatan Ulu Benut Tiga	Johor, Malaysia	1.75	103.277	32
+Kawasan Penempatan Ulu Sungai Benut	Johor, Malaysia	1.754	103.28	32
+Kumru	Ordu, Turkey	40.874	37.264	32	Q2228273	Karacalı
+Kangayam	Tamil Nadu, India	11.006	77.561	32	Q2308140	Kangeyam
+Kakching	Manipur, India	24.498	93.981	32	Q2466061
+Kamogawa	Chiba, Japan	35.097	140.1	32	Q49356326
+Akçakale	Şanlıurfa, Turkey	36.711	38.947	32	Q424700	Kaniya Xezalan
+Yawatahama	Ehime, Japan	33.457	132.433	32		八幡浜
+Kampung Kerubong	Melaka, Malaysia	2.296	102.254	32		Kampong Krubong|Kampong Kerubong
+Katobu	Southeast Sulawesi, Indonesia	-4.83	122.726	32	Q24895049	Kahoboe|Kataboe
+Znamensk	Astrakhan Oblast, Russia	48.584	45.734	32	Q141290	Kapustin Yar-1
+Slagelse	Zealand, Denmark	55.403	11.355	32	Q3414556
+Amlapura	Kabupaten Karang Asem, Bali, Indonesia	-8.45	115.617	32	Q24899042	Karangasem Amlapura|Karangasem
+Amlapura	Kabupaten Karang Asem, Bali, Indonesia	-8.449	115.606	32		Karangasem
+Karłowice-Różanka	Lower Silesia, Poland	51.137	17.043	32
+Al Qanţarah	Ismailia, Egypt	30.857	32.312	32	Q1324574	Kantara East|Kantara
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Kara-schahr|K’a-la-sha-erh|Karashahr|Karashar|Karachahr|K̩araxəh̨ər
+Kabacan	Soccsksargen, Philippines	7.107	124.829	32	Q315164	Kabakan
+Al Qaryatayn	Homs, Syria	34.23	37.241	32	Q4703079	Kariatein|Karyatein|Kariateine
+Katagami	Akita, Japan	39.879	139.998	32	Q646780
+Kavar	Fars, Iran	29.205	52.69	32	Q888418	Kaval
+Salqin	Idlib, Syria	36.139	36.452	32	Q1498128	سلقين
+Kalpatta	Kerala, India	11.609	76.083	32	Q911025	Kalpetta
+Kalisizo	Central Region, Uganda	-0.536	31.621	31	Q6353141	Katisizo
+Siliana	Siliana Governorate, Tunisia	36.085	9.371	31	Q27216	سليانة
+Kaminokawa	Tochigi, Japan	36.433	139.917	31	Q1345604
+Karangampel	West Java, Indonesia	-6.462	108.452	31	Q24899022
+Kawambwa	Luapula Province, Zambia	-9.791	29.079	31	Q1737290	Kawamowa
+Kalliyassheri	Kerala, India	11.975	75.365	31		Kalliasseri
+Daocheng	Jiangsu, China	29.038	100.297	31		道成
+Kannanendal	Tamil Nadu, India	9.965	78.142	31
+Katirur	Kerala, India	11.785	75.53	31
+Kanzakimachi-kanzaki	Saga, Japan	33.309	130.374	31	Q990392	Kanzaki
+Mimarsinan	Istanbul, Turkey	41.015	28.561	31	Q6073377	Kalikratya
+Kafr Shukr	Monufia, Egypt	30.55	31.244	31	Q5607284
+Kalakkad	Tamil Nadu, India	8.514	77.549	31	Q2283418	Kalakad
+Kachia	Kaduna State, Nigeria	9.873	7.954	31	Q49277634
+Kalomo	Southern Province, Zambia	-17.026	26.484	31	Q1022164
+Karasu	Sakarya, Turkey	41.104	30.697	31	Q1012874
+Kaij	Maharashtra, India	18.714	76.067	31	Q6347714
+Kallamchavadi	Tamil Nadu, India	12.953	80.131	31
+Karamürsel	Kocaeli, Turkey	40.691	29.616	31	Q2248693	Karamusal|Karamuersel
+Kaysville	Utah, United States	41.035	-111.939	30	Q482516	Kays Creek
+Kasba	Bihar, India	25.856	87.538	30	Q2231019
+Kemalpaşa	İzmir Province, Turkey	38.426	27.417	30	Q1014125	Karabel
+Karjan	Gujarat, India	22.047	73.118	30	Q2295886
+Ishigami	Saitama, Japan	36.25	139.15	30		Kamisato
+Karlovo	Plovdiv, Bulgaria	42.633	24.8	30	Q316841	Karlowo|Karlıova
+Kaeng Khoi	Saraburi, Thailand	14.586	100.998	30	Q15225134
+Aspropyrgos	Attica, Greece	38.061	23.59	30	Q2087513	Kalívia Khasiás|Kalívia
+Kade	Eastern, Ghana	6.094	-0.836	30	Q109395866
+Kashima	Saga, Japan	33.106	130.091	30	Q684494	Kasima
+Kakkalapalle	Andhra Pradesh, India	14.642	77.567	30
+Karpinsk	Sverdlovsk Oblast, Russia	59.768	60.006	30	Q145406
+Ptolemaida	West Macedonia, Greece	40.515	21.679	30	Q573182	Kaïlária|Kailar
+Kavajë	Tirana, Albania	41.186	19.557	30	Q46702	Kavaïa|Kavaj|Kavaja
+Kayunga	Central Region, Uganda	0.703	32.889	30	Q995221
+Kareli	Madhya Pradesh, India	22.915	79.064	30	Q2548603
+Karumalur	Kerala, India	10.133	76.28	30		Karumalloor
+Karakoçan	Elazığ, Turkey	38.952	40.027	30	Q990305
+Karambi	Western Province, Rwanda	-2.317	29.244	30
+Karahrud	Markazi, Iran	34.061	49.645	30	Q2624781	Kararūt|Karehrūd
+Kawasi	North Maluku, Indonesia	-1.591	127.407	30		Kawass|Kawassi
+Kaitaichi	Hiroshima, Japan	34.367	132.533	30		Kaidaichi|Kaita
+Katra	Shajahanpur, Uttar Pradesh, India	28.03	79.668	30	Q1981885
+Kidarakulam	Kerala, India	8.567	76.991	30		Karakulam
+Isawa	Yamanashi, Japan	35.65	138.633	30	Q360795	石和町
+Dzyarzhynsk	Minsk, Belarus	53.685	27.132	30	Q200891	Kaydanovo|Kaiden
+Betong	Yala, Thailand	5.774	101.072	30	Q2900126	Kampong Betong
+Kalur Kot	Punjab, Pakistan	32.155	71.266	30	Q49355861	Kallur Kot Town
+Kalavoor	Kerala, India	9.57	76.328	30	Q3530107
+Nagar Karnul	Telangana, India	16.482	78.325	29	Q2355868	Karnūl
+Bela	Balochistan, Pakistan	26.227	66.312	29	Q815082	Karabel|Kambakia
+Mapun	Mimaropa, Philippines	6.975	118.514	29	Q155241	Kagayan|Kagayan de Tawi-Tawi
+Kampong Masjid Tanah	Melaka, Malaysia	2.35	102.117	29	Q1981796
+Kamaterón	Attica, Greece	38.056	23.705	29	Q2087488	Kamateró
+Mahendragarh	Haryana, India	28.269	76.153	29	Q2249788	Kānaud
+Kalgoorlie-Boulder	Western Australia, Australia	-30.746	121.474	29	Q329503	Kalgoorlie
+Kaeng Khro	Chaiyaphum, Thailand	16.109	102.258	29	Q15260331	Kaeng Khlo
+Kasaali	Central Region, Uganda	-0.617	31.55	29		Kasali
+Kangdong-ŭp	Pyongyang, North Korea	39.142	126.096	29	Q27245163	Kangdong|Kandong
+Kasempa	North-Western, Zambia	-13.458	25.834	29	Q1734917
+Catabola	Bíe, Angola	-12.15	17.283	29		Katabola
+Karera	Madhya Pradesh, India	25.458	78.136	29	Q2313234
+Kaman	Kırşehir, Turkey	39.358	33.724	29	Q1074968
+Karaippudur	Tamil Nadu, India	11.057	77.306	29
+Foça	İzmir Province, Turkey	38.67	26.757	29	Q1921294	Karafoça|Karaca Foka
+Karasuk	Novosibirsk Oblast, Russia	53.74	78.044	29	Q145012
+Kartaly	Chelyabinsk, Russia	53.06	60.641	29	Q145426
+Kansad	Gujarat, India	21.075	72.879	28
+Mytilene	North Aegean, Greece	39.108	26.555	28	Q189059	Kastro
+Kalavad	Gujarat, India	22.208	70.383	28	Q2251785
+Kandyagash	Aktobe, Kazakhstan	49.469	57.419	28	Q2374438	Kandagash|Kandagach
+Kakiri	Central Region, Uganda	0.42	32.391	28	Q6349478
+Kalwakurti	Telangana, India	16.664	78.491	28		Kalvakurti|Kalwakurthy
+Kamyshlov	Sverdlovsk Oblast, Russia	56.847	62.712	28	Q144209
+Kagadi	Western Region, Uganda	0.938	30.809	28	Q6346322
+Kafr Qasim	Central, Israel	32.114	34.976	28	Q152659	Kasim|Kafer-Kassim|Kafar Qāsem|Kafr Qassem|Kafar Kassem
+Byaroza	Brest, Belarus	52.531	24.978	28	Q879406	Kartuz-Bereza
+Camiri	Santa Cruz Department, Bolivia	-20.041	-63.524	28	Q1026256	Kamiri
+Slidell	Louisiana, United States	30.275	-89.781	28	Q988156
+Nong Phai	Phetchabun, Thailand	15.99	101.062	28	Q20680206	หนองไผ่
+Kasamwa	Geita, Tanzania	-2.85	32.433	28	Q49356267
+Kariba	Mashonaland West, Zimbabwe	-16.517	28.8	28	Q1025799
+Kalach-na-Donu	Volgograd Oblast, Russia	48.691	43.526	28	Q102435	Kalatsch
+Caransebeş	Caraș-Severin County, Romania	45.417	22.217	28	Q16898167	Karánsebes
+Karlskoga	Örebro, Sweden	59.327	14.524	27	Q54732	Kariskoga
+Kalanwali	Haryana, India	29.836	74.972	27	Q2452176
+Kadodara	Gujarat, India	21.162	72.962	27	Q2564910
+Kayyerkan	Krasnoyarsk Krai, Russia	69.379	87.744	27	Q1020918	Kayerkan|Kajerkam
+Kattumannarkoil	Tamil Nadu, India	11.276	79.558	27	Q2138458
+Kalamb	Maharashtra, India	19.044	73.956	27	Q55640187
+Hayang	Gyeongsangbuk-do, South Korea	35.913	128.82	27	Q27283674	Kayō
+Kerkera	Skikda, Algeria	36.929	6.586	27	Q1649432	Karkira
+Katsuyama	Fukui, Japan	36.062	136.501	27	Q847543
+Kayonza	Eastern Province, Rwanda	-1.951	30.52	27	Q3566641
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	K’ang-hsien|K’ang|K’ang-hsien-ku-chih|Kangxian
+Kotovo	Volgograd Oblast, Russia	50.316	44.81	27	Q155470	Katovo
+Sungai Besar	Selangor, Malaysia	3.675	100.987	27	Q2318761	Kampong Sungei Besar
+Kara-Kul’	Jalal-Abad Region, Kyrgyzstan	41.628	72.67	27	Q1554994	Kara-Köl|Kara-Kël’
+Katha	Sagaing Region, Myanmar	24.175	96.341	27
+Kalat	Balochistan, Pakistan	29.027	66.594	27	Q49277644
+Kartarpur	Punjab, India	31.443	75.498	27	Q3813164
+Karhal	Uttar Pradesh, India	27.001	78.939	27	Q2441548
+Kankakee	Illinois, United States	41.12	-87.861	27	Q578351
+Kara Suu	Osh Region, Kyrgyzstan	40.705	72.867	27	Q1023290	Kara-Su
+Stevens Point	Wisconsin, United States	44.524	-89.575	27	Q991209	Kah-kag-e-winch-e-min-it-e-gong
+Echemmaia Est	Marrakesh-Safi, Morocco	32.081	-8.625	27		Kasba el Chemaïa
+Kapellen	Flanders, Belgium	51.314	4.435	26	Q31824040
+Kallidaikurichi	Tamil Nadu, India	8.686	77.466	26	Q6353795	Kailidaikorichchi|Kallidaikurichchi
+Kakunyu	Kagera, Tanzania	-1.006	30.941	26
+Kahone	Kaolack, Senegal	14.158	-16.036	26	Q377696
+Lundu	Sarawak, Malaysia	1.674	109.852	26	Q6704167	Kampong Lundu
+Kaisarianí	Attica, Greece	37.963	23.765	26	Q933566
+Kahului	Hawaii, United States	20.889	-156.473	26	Q1012975
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	كير ذيريك
+Kaouara	Savanes, Ivory Coast	10.091	-5.195	26	Q3192832	Kaoura|Kaura|Kawara|Kawara Camp
+Malazgirt	Muş, Turkey	39.147	42.535	26	Q746811	Kale
+Khoni	Maharashtra, India	19.317	73.06	26	Q2248426	Katai
+Kamo	Niigata, Japan	37.664	139.035	26	Q857293
+Kalol	Panch Mahals, Gujarat, India	22.608	73.463	26	Q2724740
+Kailaras	Madhya Pradesh, India	26.305	77.616	26	Q2313276
+Kaltan	Kuzbass, Russia	53.528	87.276	26	Q143722
+Kaladi	Kerala, India	10.819	76.006	26		Kalady
+Kandla	Gujarat, India	23.033	70.217	26	Q581480
+Karkala	Karnataka, India	13.214	74.992	26	Q2284508	Karaka|Kārkāl
+Kallam	Maharashtra, India	18.575	76.022	26		Kalam
+Silao	Bihar, India	25.084	85.428	26	Q2288094	سلاؤ، نالندا
+Kelishad va Sudarjan	Isfahan, Iran	32.551	51.528	26	Q2614223	Kalūshād
+Karor	Punjab, Pakistan	31.225	70.952	26	Q49356198
+Malinau	North Kalimantan, Indonesia	3.589	116.624	26	Q20455246	Kabiran
+'Atarut	West Bank, Palestinian Territory	31.867	35.217	26	Q94800	Kalandia
+Kheda	Gujarat, India	22.752	72.685	26	Q775759	Kaira
+Kamba	Kebbi, Nigeria	11.852	3.655	26	Q49277646	Kambo
+Kamalapura	Karnataka, India	15.304	76.476	26	Q3812660
+Kakkanad	Kerala, India	10.016	76.342	26	Q1606027
+Karuva	Kerala, India	8.95	76.599	25
+Kamimaruko	Nagano, Japan	36.319	138.273	25	Q49355963
+Kamaqhekeza	Mpumalanga, South Africa	-25.67	31.863	25
+Kadakkavoor	Kerala, India	8.679	76.767	25	Q26812620
+Karungappalli	Kerala, India	9.104	76.537	25		Karunāgapalli|Karunagappally
+Kallur Vadakummuri	Kerala, India	10.253	76.328	25
+Gelibolu	Canakkale, Turkey	40.408	26.672	25	Q216907	Kallipolis
+Kamaruddinnagar	Delhi, India	28.677	77.054	25
+Fuzuli	Azerbaijan	39.601	47.145	25	Q1996181	Karjagino|Karyagino
+Hachimantai	Iwate, Japan	39.9	141.13	25	Q765884	八幡平|八幡平市
+Mangrol	Rajasthan, India	25.331	76.51	25	Q674716	Kāzitori|Kāiztori
+Kantai	Bihar, India	26.214	85.297	25	Q720116	Kanti
+Kanigiri	Andhra Pradesh, India	15.406	79.507	25	Q12992748
+Kanbalu	Sagaing Region, Myanmar	23.203	95.517	25	Q6360922	Kanbala
+Kanth	Uttar Pradesh, India	29.059	78.63	25	Q2725679
+Kandahar	Maharashtra, India	18.873	77.192	25~
+Calahorra	La Rioja, Spain	42.305	-1.965	25	Q52555450	Kalagorria
+Kalamnuri	Maharashtra, India	19.674	77.311	25	Q2442616
+Kabrai	Uttar Pradesh, India	25.403	80	25	Q2441646	Kabral
+Kampung Jelutong Tengah	Johor, Malaysia	1.471	103.567	25
+Kanowit	Sarawak, Malaysia	2.1	112.15	25	Q333774
+Kakonko	Kigoma, Tanzania	-3.283	30.964	25	Q13123200
+Kajiado	Kajiado County, Kenya	-1.852	36.777	25	Q2349480
+Kabarnet	Baringo, Kenya	0.492	35.743	25	Q166916
+Oyanomachi-noboritate	Kumamoto, Japan	32.596	130.434	25		Kamiamakusa
+Qarawul	Kunduz, Afghanistan	37.22	68.78	25	Q21748632	Karaul
+Bereket	Balkan, Turkmenistan	39.245	55.515	24	Q2578541	Kasandshik|Kazandzhik|Kazanjik
+Kasozi	Western Region, Uganda	0.02	30.499	24
+Slavutych	Kyiv Oblast, Ukraine	51.523	30.718	24	Q70231	Sławutycz
+Kant	Uttar Pradesh, India	27.81	79.792	24	Q1748620
+Tbeng Meanchey	Preah Vihear, Cambodia	13.807	104.98	24	Q2428308	Kampong Preng
+Kamojimacho-jogejima	Tokushima, Japan	34.068	134.35	24	Q28689595	Kamoshima|Kamojima
+Al Qassasin	Sharqia, Egypt	30.564	31.934	24	Q5601921	Kassassin
+Kaithoon	Rajasthan, India	25.124	75.972	24	Q2442050
+Schleswig	Schleswig-Holstein, Germany	54.52	9.568	24	Q32285799	Sliesthorp
+Kalachinsk	Omsk Oblast, Russia	55.052	74.579	24	Q143614	Kalatschinek|Kalanchinsk
+Chak One Hundred Twenty Nine Left	Punjab, Pakistan	30.429	73.045	24	Q49356004	Kamīr
+Gantang	Huaihua Prefecture, Hunan, China	26.716	109.769	24		Kan-t’ang
+Caazapa	Paraguay	-26.197	-56.368	24	Q135939	Kaasapa
+Chios	North Aegean, Greece	38.369	26.137	24	Q748832	Kastron|Kástro
+Kaikalapettai	Tamil Nadu, India	13.022	80.121	24		Kattupakkam
+Kamwenge	Western Region, Uganda	0.187	30.454	24	Q2431771
+Kalianget	East Java, Indonesia	-7.054	113.942	24	Q24911151
+Kahramankazan	Ankara, Turkey	40.232	32.684	24	Q2738332
+Karumandi Chellipalaiyam	Tamil Nadu, India	11.302	77.586	24
+Sliedrecht	South Holland, The Netherlands	51.821	4.776	24	Q33489260
+Castricum	North Holland, The Netherlands	52.548	4.669	24	Q33429472	Kastrikum
+Qadian	Punjab, India	31.822	75.377	24	Q1026436	Kādiān
+Kayar	Thies, Senegal	14.919	-17.12	24	Q3194399
+Katheru	Andhra Pradesh, India	17.038	81.776	24	Q18126661
+Karatina	Nyeri County, Kenya	-0.484	37.127	24	Q6368789
+Kax	Xinjiang, China	43.641	81.87	24	Q10923311	Kashen|Kashen Xiang|Kashi
+Kaniv	Cherkasy, Ukraine	49.752	31.47	24	Q925340	Kaniów
+Kabanovo	Moscow Oblast, Russia	55.748	38.935	23	Q17333543	Kabanova
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770
+Kalanaur	Haryana, India	28.828	76.395	23	Q368353
+Chitrakoot Dham	Uttar Pradesh, India	25.215	80.916	23	Q2341590	Karwi
+Katrineholm	Södermanland, Sweden	58.996	16.207	23	Q54758
+Schoemansdal	Mpumalanga, South Africa	-25.709	31.51	23		KaMatsamo
+Kato Polemidia	Limassol, Cyprus	34.697	32.993	23	Q2423938	Kato Polemidya|Kato Polemidhia
+Karmala	Maharashtra, India	18.408	75.194	23	Q2283149
+Taesal-li	Chungcheongnam-do, South Korea	36.971	126.454	23	Q27267165	대산리
+Hacıqabul	Azerbaijan	40.039	48.943	23	Q2191437	Kazi Mahomed|Kazi-Magomet|Kasi-Mahomed|Kazi-Magomed
+Kampung Tanjung Minyak	Melaka, Malaysia	2.267	102.2	23		Kampong Tanjong Minyak
+Kajiki	Kagoshima, Japan	31.733	130.667	23	Q1044286
+Kakuma	Turkana County, Kenya	3.714	34.857	23	Q1186085
+Motomachi	Hokkaido, Japan	43.826	144.096	23	Q1355074	元町
+Hwacheon	Gangwon-do, South Korea	38.107	127.706	23	Q50346	Kasen
+Kanhan	Maharashtra, India	21.229	79.24	23
+Dafni	Attica, Greece	37.95	23.734	23	Q2338667	Katsipódhion
+Kachisi	Oromiya, Ethiopia	9.6	37.833	23	Q3106713	Kaccisi
+Karhula	Kymenlaakso, Finland	60.522	26.931	23	Q2392663
+Karanjia	Odisha, India	21.763	85.973	23	Q2563358
+Shima	Chongqing, China	29.631	105.831	23	Q13674673	石马|石马镇
+Kanmaki	Nara, Japan	34.564	135.706	23
+Artashat	Ararat, Armenia	39.955	44.549	23	Q39560	Kamarl|Kamarlu|Kamarlyu
+Imi-n-Tanout	Marrakesh-Safi, Morocco	31.172	-8.847	23		Kasba Kahira
+Kafr Kanna	Northern, Israel	32.747	35.342	23	Q2633158	Kafr Qanah
+Kasrawad	Madhya Pradesh, India	22.127	75.611	23	Q2313249
+Kadiganpalli	Tamil Nadu, India	12.523	78.209	23		Kattiganapalli
+Kapellen	North Rhine-Westphalia, Germany	51.571	6.367	23	Q878667
+Kampot	Cambodia	10.61	104.181	23	Q876549	Kamput|Kampat
+Katghora	Chhattisgarh, India	22.502	82.543	23	Q2317239
+Kirovgrad	Sverdlovsk Oblast, Russia	57.431	60.062	23	Q153549	Kalata
+Kadima Zoran	Central, Israel	32.278	34.919	23	Q2670398	Kadima-Tzoran
+Cumbum	Andhra Pradesh, India	15.582	79.111	23	Q10997530	Kambhamu
+Kant	Chuy Region, Kyrgyzstan	42.891	74.851	23	Q1026291
+Sliema	Malta	35.912	14.502	23	Q20922948
+Kahuta	Punjab, Pakistan	33.592	73.387	23	Q988103
+Kampung Sedenak	Johor, Malaysia	1.711	103.528	23
+Kamal	East Java, Indonesia	-7.168	112.719	23	Q24911367	Kama
+Kaminoma	Aichi, Japan	34.808	136.864	22
+Karakul’	Bukhara, Uzbekistan	39.533	63.833	22	Q609840	Kara Kal
+Yuli	Xinjiang, China	41.337	86.257	22		Kara-kum|Kara-kum Yangi-shahr
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	Kanyakumari|Kanniakumari|Kanniyākumar
+Kafr Takharim	Idlib, Syria	36.117	36.515	22	Q4120373	Kafar Takharim|Kafer Tkherim|Kafer Harut|Kafer Takhârim|Kafr Taḩārīm|Kafer Tahârim
+Kailashahar	Tripura, India	24.332	92.004	22	Q2576072	Kailasahar
+Karcag	Jász-Nagykun-Szolnok, Hungary	47.317	20.933	22	Q756273
+Tanjung Sepat	Selangor, Malaysia	2.658	101.563	22	Q7683441	Kampong Tanjong Sepat
+Krnov	Moravian-Silesian Region, Czechia	50.09	17.704	22	Q1789604	Karníow
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		Kamara|Kamala Beach|Kamala
+Kasamatsucho	Gifu, Japan	35.367	136.767	22	Q1203551	Kasamatsu
+Kafr Manda	Northern, Israel	32.811	35.261	22	Q2915534	Kafar Manda|Kafer-Manda
+Koprivnica	Koprivnica-Križevci, Croatia	46.164	16.83	22	Q5640	Kaproncza
+Kathhara	Jharkhand, India	23.764	85.885	22
+Kathlal	Gujarat, India	22.898	72.993	22
+Kalispell	Montana, United States	48.196	-114.313	22	Q853175	Kalispel|Kalispelm
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183
+Karuvanthuruthy	Kerala, India	11.172	75.823	22
+Artémida	Attica, Greece	37.967	23.997	22	Q706587	Λούτσα
+Kampung Batu Empat	Johor, Malaysia	1.776	103.874	22		Kampong Batu Ampat|Kampong Batu Empat
+Kaiama	Kwara State, Nigeria	9.605	3.941	22	Q49277639	Kaima
+Kam Tin	Yuen Long, Hong Kong	22.441	114.06	22		Kamtinhu
+Kafr Zayta	Hama, Syria	35.374	36.603	22	Q6346221	Kafer ez Zaïta|Kafr Zīta|Kafer Zaïta|Kafer Zita|Kaferzita
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	Kafer Lâha
+Kantabanjhi	Odisha, India	20.467	82.92	22	Q1723964	Kantābānji
+Camabatela	Cuanza Norte, Angola	-8.188	15.375	22	Q1619833	Kamabatela
+Kamienna Góra	Lower Silesia, Poland	50.783	16.03	22	Q219110
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Kal Khaz
+Kalleribhagam	Kerala, India	9.054	76.558	22		Kallelibhagom
+Căuşeni	Moldova	46.637	29.411	22	Q657744	Kaushany|Kaushani-Noui|Kaushani
+El Mansouria	Casablanca-Settat, Morocco	33.746	-7.302	22		Kasba Mansouriah
+Karak	Jordan	31.164	35.762	22	Q27125481
+Kağızman	Kars Province, Turkey	40.157	43.134	22	Q990201
+Kadayal	Tamil Nadu, India	8.408	77.266	22
+Karben	Hesse, Germany	50.23	8.772	22
+Karanpur	Rajasthan, India	29.84	73.455	22	Q2441948
+Kampung Teluk Kumbar	Penang, Malaysia	5.289	100.247	21
+Katesh	Manyara, Tanzania	-4.525	35.385	21	Q14220376
+Kafr Qari‘	Haifa, Israel	32.505	35.052	21	Q1721086	Kafr Qara‘
+Paka	Terengganu, Malaysia	4.637	103.437	21	Q1923195	Kampong Paka
+Kataragama	Uva Province, Sri Lanka	6.413	81.335	21	Q302558	Katirkrāmam
+Kapasan	Rajasthan, India	24.889	74.317	21	Q2308523	Kapāsin
+Kamiichi	Toyama, Japan	36.7	137.367	21	Q1204302
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Kazakh|Kasachisee|Kasach
+Kaikalur	Andhra Pradesh, India	16.552	81.214	21	Q3430290
+Kapren	Rajasthan, India	25.405	76.074	21	Q2442096	Kaprain
+Katalem va Sadat Shahr	Mazandaran, Iran	36.889	50.696	21
+Qarah	Rif-dimashq, Syria	34.156	36.743	21	Q3412425	Karra
+Kalihi Valley	Hawaii, United States	21.364	-157.843	21
+Sligo	Connacht, Ireland	54.27	-8.469	21	Q190002	Sligeach
+Kaliro	Eastern Region, Uganda	0.894	33.499	20	Q3526895
+Karia Ba Mohamed	Fes-Meknes, Morocco	34.371	-5.214	20		Karia Ba Mohammed
+Karaçoban	Erzurum, Turkey	39.344	42.099	20	Q1004621
+Kalach	Voronezh Oblast, Russia	50.425	41.016	20	Q143557	Kalatsch
+Jarajus	Qena, Egypt	25.872	32.756	20	Q11984971	Karakos
+Kapsan-ŭp	Yanggang-do, North Korea	41.09	128.293	20	Q27247702	Kapsan
+Kaynaşlı	Düzce, Turkey	40.769	31.322	20
+Kanaya	Shizuoka, Japan	34.82	138.128	20	Q6360837
+Karachayevsk	Karachayevo-Cherkesiya Republic, Russia	43.772	41.914	20	Q145073
+Kataiya	Bihar, India	26.568	84.083	20
+Kaimori	Madhya Pradesh, India	23.385	79.744	20	Q2234399
+Ukmerge	Vilnius, Lithuania	55.25	24.75	20	Q213127	Укмерге|Укмярге
+Karlshamn	Blekinge, Sweden	56.171	14.862	20	Q54769
+Yotsutsuji	Kyoto, Japan	35.533	135.1	20		四辻
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Karmakchi
+Kasongo-Lunda	Kwango, Democratic Republic of the Congo	-6.478	16.817	20	Q3193717
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Kamurghia
+Karuizawa	Nagano, Japan	36.35	138.633	20		Karuisawa
+Katwijk aan Zee	South Holland, The Netherlands	52.203	4.399	20	Q2921491	Katwyk Aan Zee|Katijk aan Zee
+Batang Berjuntai	Selangor, Malaysia	3.383	101.417	20	Q2998743	八丁燕带
+Kampung Hutan Arau	Perlis, Malaysia	6.429	100.282	20
+Kampung Selang	Johor, Malaysia	2.35	102.876	20		Kampong Selang
+Kiratu	Arusha, Tanzania	-3.333	35.667	20	Q35696494	Karatu
+Sueyoshicho-ninokata	Kagoshima, Japan	31.65	131.017	20	Q49368420	末吉町二之方
+Kampong Thom	Cambodia	12.711	104.889	20	Q976223	Kampong Thun|Kâmpóng Thum
+Kandalloor	Kerala, India	9.176	76.471	20
+Qaryat Suluq	Banghazi, Libya	31.668	20.252	20	Q36060	سلوق
+Thambon Na Mueang	Prachin Buri, Thailand	14.056	101.372	20		หน้าเมือง|หน้าเมืองปราจีน|หน้าเมืองปราจีนบุรี
+Kanjiramkulam	Kerala, India	8.36	77.053	20
+Wushan	Chongqing, China	30.937	107.947	20		巫山|巫山乡
+Kalinjur	Tamil Nadu, India	12.953	79.134	20
+Slovyansk	Donetsk, Ukraine	48.85	37.597	20	Q33581	Slawjansk|Slavyansk|Slov”yans'k|Słowiańsk|Sloviansk
+Kannankurichchi	Tamil Nadu, India	11.697	78.179	20		Kannankurichi
+Kattanam	Kerala, India	9.176	76.563	20	Q6378302
+Karachev	Bryansk Oblast, Russia	53.123	34.985	20	Q145115	Karatschew
+Kaltenkirchen	Schleswig-Holstein, Germany	53.832	9.96	20	Q32063766
+Karnobat	Burgas, Bulgaria	42.65	26.983	20	Q406227	Karnabat
+Kuraymah	Northern State, Sudan	18.55	31.85	20	Q1729372	Karima|Karêmah|Kareima
+Kalmeshwar	Maharashtra, India	21.232	78.92	20	Q2317479	Kalameshwar
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Karavan Savan|Karavansarai|K’aravansaray|K’arvansara
+Teminabuan	Southwest Papua, Indonesia	-1.442	132.014	19	Q2578893	Kampoeng Taminaboean
+Kabanga	Kagera, Tanzania	-2.639	30.468	19	Q49355746
+Igusa	Saitama, Japan	35.967	139.467	19		Kawajima
+Kampung Minyak Beku	Johor, Malaysia	1.795	102.897	19	Q6359479	Kampong Minyak Beku
+Kampung Teluk Air Tawar	Penang, Malaysia	5.483	100.383	19		Kampung Teluk Ayer Tawar
+Kakdwip	West Bengal, India	21.879	88.191	19	Q6349333
+Kaimur	Madhya Pradesh, India	24.054	80.614	19
+Katav-Ivanovsk	Chelyabinsk, Russia	54.753	58.201	19	Q145552
+Karabulak	Zhetysu Region, Kazakhstan	44.909	78.49	19	Q2121436	Kara-Bulakskiy|Karov
+Qandala	Bari, Somalia	11.472	49.873	19	Q1668870	Kandala
+Kajiya	Hyogo, Japan	35.067	134.917	19
+Kampong Kadok	Kelantan, Malaysia	6	102.25	19	Q33450270
+Kabudarahang	Hamadan Province, Iran	35.209	48.723	19	Q2639152	Kabūtarāhang|Kabūd Rāhang|Kaboodrahang
+Kalabahi	East Nusa Tenggara, Indonesia	-8.215	124.546	19	Q277062	Kalaoahi|Kalabaki|Kalooahi
+Popasna	Luhansk, Ukraine	48.632	38.371	19	Q2350804	Kaganovich|Kaganowitsch
+Karlebo	Capital Region, Denmark	55.919	12.41	19	Q12321405
+Kampung Cheng	Melaka, Malaysia	2.264	102.218	19		Kampong Cheng
+Kadikkad	Kerala, India	10.671	75.98	19	Q6345509
+Kallukuttam	Tamil Nadu, India	8.189	77.288	19
+Kampar	Perak, Malaysia	4.3	101.15	19	Q6359147
+Katangi	Jabalpur, Madhya Pradesh, India	23.441	79.796	19	Q4155302
+Karthikappally	Kerala, India	9.257	76.449	19
+Kadachira	Kerala, India	11.837	75.449	19
+Kansapur	Haryana, India	30.145	77.266	19		Kansepur
+Kampung Baru Ulu Melaka	Kedah, Malaysia	6.352	99.788	19
+Bang Krathum	Phitsanulok, Thailand	16.578	100.3	19	Q28732635	Kathum
+Kowloon Tong	Kowloon City, Hong Kong	22.333	114.18	19		Kau Lung Tong
+Kampung Kupang	Kedah, Malaysia	5.636	100.845	19
+Kari	Bauchi, Nigeria	11.247	10.561	19	Q33450988
+Slyudyanka	Irkutsk Oblast, Russia	51.662	103.71	19	Q181550	Slyadyanka|Sladyanka|Sludyanka
+Kaqun	Xinjiang, China	37.978	76.867	19		K’a-ch’ün
+Kammivapettai	Tamil Nadu, India	11.753	79.746	19
+Dongjia	Chongqing, China	30.224	107.706	19	Q31855956	董家|董家镇
+Kalininsk	Saratov Oblast, Russia	51.498	44.477	19	Q143697
+Kardhan	Haryana, India	30.318	76.866	19
+Kalayat	Haryana, India	29.677	76.256	19	Q2452265	Kalait
+Merlimau	Melaka, Malaysia	2.145	102.425	19	Q12697724	Kampong Telok Merlimau
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254	Kalen Potok
+İncirliova	Aydın, Turkey	37.852	27.724	19	Q343949	Karahisar
+Kaset Wisai	Roi Et, Thailand	15.656	103.584	19	Q28732540
+Serasa	Brunei-Muara, Brunei	5.018	115.058	19	Q20460361	Kampong Serasa|Kampung Serasa
+Qatana	Rif-dimashq, Syria	33.438	36.079	19	Q1280049	Katana
+Kalynivka	Vinnytsia, Ukraine	49.461	28.515	18	Q1020122	Kalinówka
+Karasuyama	Tochigi, Japan	36.65	140.15	18	Q6368658
+Kalabo	Western Province, Zambia	-14.993	22.679	18	Q1015056
+Kherameh	Fars, Iran	29.499	53.312	18	Q888794	Karameh
+Kolkhozobod	Khatlon Province, Tajikistan	37.588	68.659	18	Q1935682	Kaganowtschab|Kaganovichabad
+Kannapuram	Kerala, India	11.984	75.304	18
+Khali Kachigam	Dadra and Nagar Haveli and Daman and Diu, India	20.383	72.867	18		Kachigam
+Katerero	Kagera, Tanzania	-1.4	31.733	18	Q13123273
+Kamogatacho-kamogata	Okayama, Japan	34.537	133.59	18	Q6358946	Kamokata|Kamogata
+Monsey	New York, United States	41.111	-74.068	18	Q2917470	Kakiat
+Kaitang	Guizhou, China	26.72	108.13	18
+Kadipur	Delhi, India	28.774	77.163	18
+Kakori	Uttar Pradesh, India	26.868	80.786	18	Q2450968
+Kanaishima	Kanagawa, Japan	35.344	139.117	18		Kaisei
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Käkisalmi
+Kalocsa	Bács-Kiskun, Hungary	46.53	18.973	18	Q679249
+Galaat el Andeless	Ariana Governorate, Tunisia	37.063	10.118	18	Q3051293	Kalaat-El-Andaleus|Kalaat-el-Andleus
+Katoke	Western Region, Uganda	0.758	30.683	18
+Kariapatti	Tamil Nadu, India	9.675	78.1	18	Q2441061	Kariyapattinam|Kāriyāpatti
+Kafr Sa‘d	Damietta, Egypt	31.356	31.685	18	Q4118025
+Kadaň	Ústí nad Labem Region, Czechia	50.383	13.267	18	Q158274
+Eslam Qaleh	Herat, Afghanistan	34.667	61.067	18	Q4115284	Kafir Kala|Kāfar Qal‘eh|Kafir Qala
+Tamallalt	Marrakesh-Safi, Morocco	31.819	-7.514	18		Kasba Tamlalt el Djedid
+Sátoraljaújhely	Borsod-Abaúj-Zemplén, Hungary	48.395	21.659	18	Q116417	Károlyfalva
+Kattur	Kerala, India	10.373	76.167	18
+Kahandhale	Somali, Ethiopia	5.753	45.646	18		Kaxandhaale|Kahandhaale
+Kabala	Northern Province, Sierra Leone	9.589	-11.553	18	Q930789	Kaballa
+Kawage	Mie, Japan	34.804	136.546	18	Q6379486
+Karlsfeld	Bavaria, Germany	48.227	11.476	18	Q32063945
+Kasli	Chelyabinsk, Russia	55.888	60.755	18	Q145476
+Kanjari	Gujarat, India	22.612	72.921	18
+Kurayyimah	Irbid, Jordan	32.276	35.599	18	Q27122897	Kareime
+Seyah Cheshmeh	West Azerbaijan, Iran	39.065	44.384	18	Q10296798	Kara Aineh
+Kasterlee	Flanders, Belgium	51.241	4.967	18	Q21767175
+Kannod	Madhya Pradesh, India	22.668	76.743	18	Q2447720
+Kampung Jeli	Kelantan, Malaysia	5.7	101.833	18
+Słubice	Lubusz, Poland	52.351	14.561	18	Q200709
+Kanke	Jharkhand, India	23.435	85.321	18	Q660473
+Kampung Simpang Renggam	Johor, Malaysia	1.828	103.3	18	Q33450731	Kampong Simpang Rengam
+Kadogawa	Miyazaki, Japan	32.471	131.655	18	Q1205839
+Kamigoto	Nagasaki, Japan	32.983	129.083	18
+Kalmthout	Flanders, Belgium	51.384	4.476	17	Q21767145
+Karukh	Herat, Afghanistan	34.481	62.586	17	Q6373621	Karokh|Karrukh
+Kallur Tekkumuri	Kerala, India	10.24	76.324	17
+Kavisuryanagar	Odisha, India	19.581	84.76	17
+Kadoorie	Kowloon City, Hong Kong	22.322	114.176	17
+Kantyshevo	Ingushetiya Republic, Russia	43.228	44.633	17	Q1010935
+Sleaford	England, United Kingdom	52.998	-0.409	17	Q1891939
+Kawasaki	Fukuoka, Japan	33.6	130.815	17	Q49356328
+Kattatturai	Tamil Nadu, India	8.285	77.276	17
+Slaný	Central Bohemia, Czechia	50.23	14.087	17	Q1013909
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	Kampong Chehe
+Kangaba	Koulikoro, Mali	11.933	-8.417	17	Q1031919	Kangara|Kaba
+Simin Shahr	Golestan, Iran	37.014	54.23	17		كتوك|Katūk
+Laem Ngop	Trat, Thailand	12.171	102.395	17		Kau Chang
+Kanifing	Banjul, Gambia	13.446	-16.674	17	Q45207025
+Kepala Batas	Penang, Malaysia	5.517	100.427	17	Q2340155	Kapala Batas
+Kampung Bertam Ulu	Melaka, Malaysia	2.29	102.193	17
+Kaouéni	Mamoudzou, Mayotte	-12.771	45.224	17
+Karratha	Western Australia, Australia	-20.738	116.846	17	Q1309107	Karatha
+Kalodzishchy	Minsk, Belarus	53.944	27.782	17	Q4228181
+Kasanda	Central Region, Uganda	0.557	31.802	17		Kassanda
+Kaset Sombun	Chaiyaphum, Thailand	16.281	101.954	17	Q28732564
+Hilvan	Şanlıurfa, Turkey	37.587	38.955	17	Q990319	Karacorun|Karaçürun|Karacurum
+Katerynivka	Luhansk, Ukraine	48.556	39.183	17
+Kavalerovo	Primorye, Russia	44.272	135.051	17	Q1737281	Kavaletovo
+Katsuura	Chiba, Japan	35.146	140.315	17	Q696418
+Kamenz	Saxony, Germany	51.268	14.094	17	Q32063812
+Kalghatgi	Karnataka, India	15.183	74.971	17	Q2452207	Kalaghatagi
+Qalansuwa	Central, Israel	32.285	34.981	17	Q168152	Kalansuva
+Sultanpur	Punjab, India	31.215	75.196	17	Q2545249	سلطان پور لودھی
+Požega	Požega-Slavonia, Croatia	45.34	17.685	17	Q273114	Slavonska Požega
+Ra-ngae	Narathiwat, Thailand	6.297	101.728	17	Q28729420	Kampong Bangae|Kampong Bangek
+Konark	Odisha, India	19.89	86.098	17	Q749189	Kanarak
+Liang	Belait, Brunei	4.677	114.496	17	Q12689046	Kampung Sungai Liang|Kampong Sungai Liang
+Kamakshyanagar	Odisha, India	20.934	85.545	17	Q2480576	Kāmākhyānagar
+Kadod	Gujarat, India	21.217	73.22	17	Q2726639
+Kam Ying	Sha Tin, Hong Kong	22.423	114.237	17
+Karingal	Tamil Nadu, India	8.236	77.243	17
+Kampung Teluk Kemang	Negeri Sembilan, Malaysia	2.461	101.86	17		Kampong Telok Kemang
+Kanungu	Western Region, Uganda	-0.958	29.79	17	Q2470025	Kanangu
+Kashin	Tver Oblast, Russia	57.359	37.608	17	Q145621	Kaschin
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663	ห้วยยอด
+Anak Bukit	Kedah, Malaysia	6.184	100.378	17		Kampong Anak Bukit|Kampung Anak Bukit
+Sundakkampalaiyam	Tamil Nadu, India	10.567	77.214	16		Kanakkampalayam
+Bilohirsk	Crimea, Ukraine	45.057	34.604	16	Q863330	Karassu Basar|Karassubazar|Karasubozar|Karasubazar
+Kankauli	Maharashtra, India	16.266	73.712	16	Q2549200	Kankavli|Kankavali
+Kampung Tanjung Karang	Selangor, Malaysia	3.424	101.185	16	Q33450789
+Kamuhanda / Ruyenzi	Southern Province, Rwanda	-1.966	29.985	16
+Kaleke Mandi	Punjab, Pakistan	31.976	73.6	16	Q35706664
+Kandari	Maharashtra, India	21.061	75.81	16
+Kargil	Ladakh, India	34.558	76.126	16	Q2088176
+Pantai Remis	Perak, Malaysia	4.456	100.629	16	Q3196683	Kampong Pantai Remis
+Kadamakudi	Kerala, India	10.064	76.246	16		Kadamakkudy
+Kabo	Ouham-Fafa, Central African Republic	7.699	18.629	16	Q2428075
+Kandıra	Kocaeli, Turkey	41.07	30.153	16	Q1022149
+Kamalganj	Uttar Pradesh, India	27.262	79.631	16	Q2441528
+Kalundborg	Zealand, Denmark	55.68	11.089	16	Q204957	Kallundborg
+Kamyzyak	Astrakhan Oblast, Russia	46.105	48.078	16	Q144123	Kamysjak
+Kamabi	Boké Region, Guinea	12.4	-13.417	16
+Katy	Texas, United States	29.786	-95.824	16	Q981796
+Kamayakkavundanpatti	Tamil Nadu, India	9.739	77.32	16		Kamayagoundanpatti
+Katir	Balochistan, Pakistan	30.342	66.922	16
+Kasumi	Hyogo, Japan	35.633	134.633	16
+Kandamkunnu	Kerala, India	11.869	75.581	16
+Kafia Kingi	Western Bahr al Ghazal, South Sudan	9.273	24.417	16	Q844262	Kafiya Kinji
+Kampung Machap Baru	Melaka, Malaysia	2.383	102.331	16		Kampong Machap Baharu
+Karimabad	Gilgit-Baltistan, Pakistan	36.327	74.661	16	Q607186
+Kappiyara	Tamil Nadu, India	8.247	77.262	16
+Kalabagh	Punjab, Pakistan	32.962	71.546	16	Q1542553
+Shahrak	Ghowr, Afghanistan	34.107	64.305	16	Q7461922	Kala Shahrak|Kala Shahārak
+Gurun	Kedah, Malaysia	5.817	100.474	16	Q33441934	Kampung Gurun
+Karusi	Gitega, Burundi	-3.101	30.163	16	Q684152	Karuzi
+Kakumiro	Western Region, Uganda	0.781	31.324	16
+Kazo	Western Region, Uganda	-0.074	30.785	16
+Karnapara	Dhaka Division, Bangladesh	23.827	90.255	16
+Kannampalaiyam	Tamil Nadu, India	10.995	77.099	16
+Kaukauna	Wisconsin, United States	44.278	-88.272	16	Q1570157	Kakaling
+Unhel	Madhya Pradesh, India	23.338	75.559	16	Q2546487	Kayampur
+Slobozhanske	Kharkiv, Ukraine	49.591	36.522	16	Q4230273	Słobożanśke
+Kallar Kahar	Punjab, Pakistan	32.78	72.698	16	Q797139	Kalar Kahar
+Kamiigusa	Tokyo, Japan	35.723	139.606	16
+Kamachumu	Kagera, Tanzania	-1.619	31.62	16	Q49355863
+Kasambya	Central Region, Uganda	0.433	31.233	16
+Kabilpor	Gujarat, India	20.951	72.958	16
+Kano	Osaka, Japan	34.493	135.639	16		Kanan
+Karabash	Chelyabinsk, Russia	55.49	60.209	16	Q144844
+Kamatgi	Maharashtra, India	16.078	75.813	16	Q6356167
+Kataysk	Kurgan Oblast, Russia	56.289	62.581	16	Q145567
+Kara-Kulja	Osh Region, Kyrgyzstan	40.632	73.592	16	Q3541451	Kara-Kul’dzha|Kara Kuldja
+Karabanovo	Vladimir Oblast, Russia	56.311	38.703	16	Q133819
+Kasara	Maharashtra, India	19.645	73.474	16	Q2390873
+Calumpang	National Capital Region, Philippines	14.623	121.09	16	Q5024112	Kalumpang
+Shimo’ochiai	Tokyo, Japan	35.72	139.702	16		下落合
+Kanegasaki	Iwate, Japan	39.2	141.117	16	Q1205722
+Kalher	Maharashtra, India	19.247	73.015	16
+Złotoryja	Lower Silesia, Poland	51.126	15.92	16	Q161899	Słotoryja
+Kampung Ayer Molek	Melaka, Malaysia	2.214	102.328	15	Q33450386	Kampong Ayer Molek
+Pengerang	Johor, Malaysia	1.365	104.112	15	Q7162711	Kampong Pengerang
+Karankasso	Hauts-Bassins, Burkina Faso	11.222	-4.644	15		Karangasso
+Kamigori	Hyogo, Japan	34.875	134.362	15	Q1155179
+Capua	Campania, Italy	41.105	14.213	15	Q30023700	Kapua
+Kalugumalai	Tamil Nadu, India	9.149	77.706	15	Q2443878	Kalugumali
+Kapolei Villages	Hawaii, United States	21.336	-158.067	15
+Magtymguly	Balkan, Turkmenistan	38.436	56.284	15	Q4139824	Kara-Kala
+Kachhwa	Uttar Pradesh, India	25.206	82.714	15	Q2441584
+Karori	Wellington Region, New Zealand	-41.284	174.741	15	Q15233920
+Kamenjane	Bogovinje, North Macedonia	41.946	20.929	15	Q3039686	Kamenjan
+Kawaminami	Miyazaki, Japan	32.183	131.517	15	Q964194	Kawanami
+Slobozia	Transnistria, Moldova	46.729	29.704	15	Q603400	Slobodzeya|Slobodzeya Moldavanskaya
+Kanhirode	Kerala, India	11.918	75.465	15
+Kanchanpur	Tripura, India	24.036	92.2	15
+Kampong Loyang	Singapore	1.378	103.959	15		Kampong Loya
+Katangi	Balaghat, Madhya Pradesh, India	21.774	79.805	15	Q2311273
+Kathor	Gujarat, India	21.289	72.941	15	Q2726550
+Kadınhanı	Konya, Turkey	38.24	32.211	15	Q2313597
+Baonli	Rajasthan, India	26.326	76.228	15		Kasba Bonli
+Karlstadt	Bavaria, Germany	49.96	9.772	15	Q35934562
+Kežmarok	Prešov Region, Slovakia	49.136	20.434	15	Q327977	Käsmark
+Kanel	Matam, Senegal	15.492	-13.176	15	Q3192625	Karel
+Asso	Wakayama, Japan	33.7	135.417	15		Kamitonda
+Merrifield	Virginia, United States	38.874	-77.227	15	Q408162	Slabtown
+Kapolei	Hawaii, United States	21.336	-158.058	15	Q3110254
+Kangeyanallur	Tamil Nadu, India	12.951	79.151	15
+Karamuck	Kerala, India	10.484	76.104	15
+Kozan	Hiroshima, Japan	34.583	133.05	15		Kayama
+Markaz-e Woluswali-ye Achin	Nangarhar, Afghanistan	34.126	70.708	15	Q21815785	Kahi
+Kabompo	North-Western, Zambia	-13.593	24.201	15	Q1001226
+Kauhava	South Ostrobothnia, Finland	63.103	23.071	15	Q20254946	Kaukhava
+Qarqin	Jowzjan, Afghanistan	37.419	66.044	15	Q5199398	Karkin|Karkin Bazar
+Kaveripattinam	Tamil Nadu, India	12.422	78.219	15	Q3535883	Kāveripatnam|Kāverippattanam
+Kartuzy	Pomerania, Poland	54.334	18.197	15	Q640355
+Caconda	Huíla, Angola	-13.736	15.062	15	Q21415181	Kakonda
+Lyasny	Minsk, Belarus	54.007	27.696	15	Q3919901	Лясны
+Kalas	Maharashtra, India	18.172	74.79	15	Q26788263
+Kamuthi	Tamil Nadu, India	9.407	78.373	15	Q2443802	Kamuti|Kaumuri|Kamudi
+Kamalapuram	Andhra Pradesh, India	14.598	78.669	15	Q2673715
+Kandanissheri	Kerala, India	10.598	76.076	15		Kandanassery
+Karambakkudi	Tamil Nadu, India	10.459	79.141	15	Q2443975	Karambakuduy
+Kankipadu	Andhra Pradesh, India	16.435	80.767	15	Q3428285	Kankipad
+Kaveripak	Tamil Nadu, India	12.909	79.462	15
+Kakalur	Tamil Nadu, India	13.139	79.929	15		Kaklūr
+Raya	Punjab, India	31.542	75.236	15		Kalān
+Karmeta	Madhya Pradesh, India	23.207	79.896	14
+Karari	Uttar Pradesh, India	25.452	81.427	14	Q2441465
+Salon	Uttar Pradesh, India	26.029	81.454	14	Q1925383	سلون، بھارت
+Aliyabad	Tamil Nadu, India	12.632	79.216	14	Q2543874	Kalambur
+Kasdol	Chhattisgarh, India	21.619	82.425	14
+Karuppur	Tamil Nadu, India	11.717	78.092	14
+Kakti	Karnataka, India	15.932	74.526	14		Kakati
+Kadaura	Uttar Pradesh, India	25.985	79.838	14	Q2441694
+Kannadiparamba	Kerala, India	11.937	75.403	14	Q2323485
+Kalanaur	Punjab, India	32.012	75.151	14	Q2625405
+Karikad	Kerala, India	10.701	76.068	14
+Karimangalam	Tamil Nadu, India	12.309	78.203	14
+Karuvellur	Kerala, India	12.176	75.193	13
+Kalagarh Project Colony	Uttarakhand, India	29.478	78.784	13	Q26788255	Kālāgarh
+Kanor	Rajasthan, India	24.434	74.265	13	Q1928835
+Kaniyarakod-Kizhakumuri	Kerala, India	10.744	76.434	13		Kaniyarkode
+Khallikot	Odisha, India	19.609	85.086	13	Q2119974	Kallikota
+Kanina khas	Haryana, India	28.331	76.311	13	Q1320976	Kanina|Kalīna Khās
+Kadavallur Grama Panchayat	Kerala, India	10.717	76.07	13	Q13564448	Katavallūr
+Karivali	Maharashtra, India	19.292	73.038	13
+Kadaiya	Dadra and Nagar Haveli and Daman and Diu, India	20.465	72.854	13
+Karunguli	Tamil Nadu, India	12.533	79.904	12		Karanguli|Karunguzhi
+Kankon	Goa, India	15.027	74.046	12
+Kanodar	Gujarat, India	24.089	72.394	12	Q2564896
+Kariho	Bihar, India	26.121	86.649	12
+Captainganj	Uttar Pradesh, India	26.926	83.713	12	Q2544447	Kaptānganj
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	Kaintarāgarh|Kaintragarh
+Kambainallur	Tamil Nadu, India	12.207	78.317	12	Q2441082
+Karukkalvadi	Tamil Nadu, India	11.671	78.013	12
+Kati	Maharashtra, India	17.961	75.889	12	Q26787464
+Kaniyur	Tamil Nadu, India	11.093	77.156	12
+Karumbakkam	Tamil Nadu, India	12.702	80.091	12	Q26787451	Karumbakham
+Kattakampala	Kerala, India	10.694	76.034	12
+Kallakkudi	Tamil Nadu, India	10.977	78.951	12
+Kamalapuram	Telangana, India	18.268	80.489	11
+Kadiyampatti	Tamil Nadu, India	11.872	78.096	11
+Kadattur	Tamil Nadu, India	12.086	78.293	11		Kadatur
+Kakching Khunou	Manipur, India	24.405	93.9	11	Q2453274
+Kanjikkovil	Tamil Nadu, India	11.369	77.596	11		Kanjikoil
+Karnawad	Madhya Pradesh, India	22.736	76.244	11
+Kanota	Rajasthan, India	26.871	75.948	11		Kānauta
+Kadambuttur	Tamil Nadu, India	13.098	79.862	11		Kadambatur|Kadambattūr
+Kavaratti	Lakshadweep, India	10.567	72.642	11	Q271287
+Kattuputhur	Tamil Nadu, India	10.994	78.219	11	Q2138603	Katuputur|Kāttupputtūr|Kāttuputtūr
+Kamalpur	Tripura, India	24.196	91.834	11	Q2564042
+Kargal	Karnataka, India	14.188	74.813	11	Q15233673
+Kalappanayakkanpatti	Tamil Nadu, India	11.328	78.244	11		Kalappanaickenpatti
+Kallupatti	Tamil Nadu, India	9.717	77.867	11	Q2229715
+Kalinagar	Uttar Pradesh, India	28.62	80.082	11	Q2441455
+Kathanian	Punjab, India	31.637	74.757	11
+Karrapur	Madhya Pradesh, India	23.949	78.866	11	Q2447696
+Kandri	Nagpur Division, Maharashtra, India	21.243	79.239	11
+Kangarali-budrukh	Karnataka, India	15.905	74.511	10		Kangrali (BK)
+Kanar	Madhya Pradesh, India	23.672	76.171	10	Q2722308	Kanad
+Kadannappalli	Kerala, India	12.1	75.276	10
+Kari	Madhya Pradesh, India	24.837	78.867	10
+Kantaphor	Madhya Pradesh, India	22.577	76.56	10
+Kayatharu	Tamil Nadu, India	8.948	77.774	10	Q2125845	Kayatar|Kayattār
+Kampur Town	Assam, India	26.16	92.659	10
+Kannivadi	Tamil Nadu, India	10.379	77.83	10
+Kanjhawala	Delhi, India	28.737	77.005	10
+Kamalnagar	Karnataka, India	18.231	77.179	10		Kamainagar
+Kab	Bihar, India	25.389	84.789	10
+Kalombe	Maharashtra, India	16.663	74.212	10		Kalambe Turf Thane
+Kamalabaria N.C.	Assam, India	26.768	94.193	10
+Kalavai	Tamil Nadu, India	12.77	79.42	10	Q2443833	Kalaval
+Kargahia Purab	Bihar, India	26.789	84.53	10.0
+Kansbahal	Odisha, India	22.216	84.663	9.9	Q6365203
+Kahi Kuchi	Assam, India	26.101	91.599	9.9
+Kakosi	Gujarat, India	24.004	72.303	9.7		Kakoski
+Kasinagar	Odisha, India	18.857	83.881	9.7
+Kaniyambadi	Tamil Nadu, India	12.812	79.134	9.6
+Kadaparai	Tamil Nadu, India	10.999	78.082	9.6
+Karimpur	West Bengal, India	23.976	88.619	9.6	Q2330631
+Kawant	Gujarat, India	22.093	74.051	9.6	Q18011653	Kavant
+Kaikaram	Andhra Pradesh, India	16.811	81.366	9.5	Q6347766
+Kangra	Himachal Pradesh, India	32.091	76.263	9.5	Q662868
+Kanakpur Part-II	Assam, India	24.8	92.804	9.5
+Kawai	Rajasthan, India	24.756	76.735	9.5
+Kailasagiri	Tamil Nadu, India	12.836	78.712	9.4
+Kampil	Uttar Pradesh, India	27.613	79.277	9.2	Q2544221
+Kavundanpalaiyam	Tamil Nadu, India	11.162	77.262	9.2
+Kantilo	Odisha, India	20.362	85.192	9.2	Q2549190
+Katra	Jammu and Kashmir, India	32.992	74.932	9.1	Q2668323
+Kasipalaiyam	Erode, Tamil Nadu, India	11.456	77.331	9.1		Kasipalayam (G)
+Khandpara	Odisha, India	20.264	85.177	9.0		Kandaparha
+Kannavam	Kerala, India	11.845	75.663	8.9	Q6364007
+Kadipikonda	Telangana, India	17.964	79.51	8.7
+Katpur	Gujarat, India	21.059	71.795	8.7	Q2564861	Kadpur|Katpar
+Kattimancode	Tamil Nadu, India	8.191	77.353	8.5
+Kavundaneri	Tamil Nadu, India	11.574	77.98	8.5
+Kakarati	Madhya Pradesh, India	24.564	80.266	8.5
+Kandri	Nagpur Division, Maharashtra, India	21.42	79.277	8.3	Q3812740
+Kangarali-khurd	Karnataka, India	15.895	74.499	8.2		Kangrali (KH)
+Kandra	Jharkhand, India	22.852	86.052	8.2	Q2558144
+Kalundre	Maharashtra, India	18.98	73.127	8.1	Q2442587	Kālundri
+Karbala Tea Garden	West Bengal, India	26.794	89.07	8.0
+Kanwat	Rajasthan, India	27.589	75.699	7.9
+Kannanur	Tamil Nadu, India	8.279	77.292	7.7		Kannanoor
+Kawnpur	Mizoram, India	24.048	92.676	7.7
+Kandanur	Tamil Nadu, India	10.104	78.825	7.7	Q2441073
+Kattrivedu	Tamil Nadu, India	13.138	80.204	7.6		Kadhirvedu
+Kangpokpi	Manipur, India	25.153	93.972	7.5	Q6362853
+Kadipur	Uttar Pradesh, India	26.168	82.37	7.5	Q2308537
+Kandanvilai	Tamil Nadu, India	8.207	77.328	7.4
+Kannamangalam	Tamil Nadu, India	12.752	79.148	7.4
+Kanisail Pt I	Assam, India	24.855	92.37	7.4
+Kainoor	Kerala, India	10.499	76.279	7.3
+Karadipatti	Tamil Nadu, India	9.918	78.024	7.3
+Kaiparamba	Kerala, India	10.608	76.139	7.2
+Karachiya	Gujarat, India	22.379	73.133	7.1
+Kallettumkara	Kerala, India	10.344	76.268	7.1
+Kabri	Haryana, India	29.428	76.94	7.0
+Katra	Shrawasti, Uttar Pradesh, India	27.509	82.026	6.9	Q1748834
+Kaladungi	Uttarakhand, India	29.284	79.351	6.8	Q2449425	Kaladhungi
+Kantabamsuguda	Andhra Pradesh, India	18.323	82.883	6.7
+Kandasar	Odisha, India	20.842	85.143	6.7
+Kambe	Maharashtra, India	19.312	73.036	6.6
+Kadiganahalli	Karnataka, India	13.169	77.628	6.6
+S. Rayavaram	Andhra Pradesh, India	17.455	82.806	6.6	Q10971266	س۔ریاوارم
+Katangi	Maharashtra, India	21.485	80.203	6.4
+Kadakola	Karnataka, India	12.192	76.666	6.4	Q6344981
+Karmatanr	Jharkhand, India	23.823	86.524	6.4
+Kariyannur	Kerala, India	10.681	76.163	6.4
+Karugampattur	Tamil Nadu, India	12.926	79.105	6.3
+Kawlet	Karnataka, India	14.522	75.775	6.3		Kawalettu
+Kanakpur I	Assam, India	24.795	92.806	6.2
+Katirail T.E.	Assam, India	24.909	92.58	6.2
+Kanapaka	Andhra Pradesh, India	18.115	83.374	6.0
+Karma Tanr	Jharkhand, India	23.919	86.718	5.9
+Kairangala	Karnataka, India	12.797	74.947	5.8
+Kauranwali	Punjab, India	30.384	74.064	5.8
+Karma	Jharkhand, India	24.454	85.551	5.8
+Karvad	Gujarat, India	20.356	72.955	5.7
+Karaivalimadappur	Tamil Nadu, India	11.068	77.159	5.6
+Kakaya	Assam, India	26.364	91.343	5.5
+Kandragadia	Odisha, India	21.007	85.737	5.5		Kalarangiata
+Kadaiyam	Tamil Nadu, India	8.82	77.373	5.4	Q6345266	Kadayam
+Kadmat	Lakshadweep, India	11.225	72.775	5.4	Q3631656
+Kachrauli	Haryana, India	29.458	76.949	5.4
+Kanadukattan	Tamil Nadu, India	10.172	78.779	5.3	Q981017	Kānātu|Kānātukāttān|Kanadukathan
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036
+Kasipet	Telangana, India	19.027	79.438	5.1	Q2893051
+Kalaigaon	Assam, India	26.574	91.976	5.1	Q6350176
+Kalparapatti	Tamil Nadu, India	11.585	78.027	5.0
+Kaliapani	Odisha, India	21.052	85.777	5.0
+Kanwala	Haryana, India	30.348	76.794	5.0		Kanwla

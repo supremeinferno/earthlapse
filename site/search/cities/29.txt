@@ -1,0 +1,468 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Bangkok	Thailand	13.754	100.501	5104	Q1861	กรุงเทพมหานคร|กรุงเทพ|กรุงเทพฯ
+Ibadan	Oyo State, Nigeria	7.378	3.906	3649	Q183298
+Erbil	Iraq	36.191	44.009	1613	Q132754	Irbīl
+Agra	Uttar Pradesh, India	27.183	78.017	1430	Q42941
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Թբիլիսի
+Belgrade	Central Serbia, Serbia	44.804	20.465	1274	Q3711	Београд
+Suwon	Gyeonggi-do, South Korea	37.278	127.032	1235	Q20714	수원시|수원
+Mandalay	Mandalay Region, Myanmar	21.975	96.084	1208	Q185518	မန္တလေးမြို့
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Iravan
+Gqeberha	Eastern Cape, South Africa	-33.961	25.615	1050	Q125434	Ibhayi
+Sanya	Hainan, China	18.254	109.509	1031	Q319804	三亞
+Jerusalem	Israel	31.769	35.216	972	Q1218	Ir Ha-Qodesh|Ir Ha-Qdoosha|Ir David
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	叙府
+Ibb	Ibb Governorate, Yemen	13.967	44.183	772	Q99648
+Aguascalientes	Mexico	21.883	-102.284	722	Q200805
+Agadir	Souss-Massa, Morocco	30.42	-9.598	698	Q170525	Irhir|Agadair
+Irkutsk	Irkutsk Oblast, Russia	52.296	104.291	624	Q6576
+Sanming	Fujian, China	26.249	117.619	602	Q68614	三明市|三明
+Suginami	Ibaraki, Japan	36.201	140.284	588	Q232631	杉並
+Irbid	Jordan	32.556	35.85	569	Q194165
+Bloemfontein	Free State, South Africa	-29.121	26.214	557	Q37701	IBloemfontein
+Ebute Ikorodu	Lagos, Nigeria	6.601	3.488	536	Q1658159	Awja-Ikoradu
+Ibague	Tolima Department, Colombia	4.436	-75.203	530	Q222755
+Pohang	Gyeongsangbuk-do, South Korea	36.029	129.365	492	Q42157	포항
+Awasa	Sidama Region, Ethiopia	7.062	38.476	422	Q755765	Awassa
+Jixi	Heilongjiang, China	45.293	130.962	404	Q28979	鸡西|鸡西市
+Agartala	Tripura, India	23.836	91.279	400	Q170454
+Ojo de Agua	México, Mexico	19.68	-99.01	386	Q1030019
+Suita	Osaka, Japan	34.761	135.516	386	Q653510	吹田市|吹田
+Irapuato	Guanajuato, Mexico	20.671	-101.356	381	Q816845	Iraputa
+Brest	Belarus	52.109	23.717	347	Q140147	Берасьце|Берасць
+Belgorod	Belgorod Oblast, Russia	50.603	36.581	345	Q3323	Белгород|Белгород балһсн
+Iksan	Jeollabuk-do, South Korea	35.944	126.954	307	Q42137	Iri
+Ibaraki	Osaka, Japan	34.816	135.568	288~	Q502403	Ibaragi
+Suncheon	Jeollanam-do, South Korea	34.95	127.488	276	Q42112	순천
+Irvine	California, United States	33.669	-117.823	257	Q49219
+Águas Lindas de Goiás	Goiás, Brazil	-15.762	-48.282	245	Q249830
+Syktyvkar	Komi, Russia	61.664	50.816	245	Q2143	Сыктывкар|Сыктывкар балһсн
+Laohekou	Hubei, China	32.386	111.668	241	Q1359204	老河口
+Irving	Texas, United States	32.814	-96.949	237	Q51690
+Paris 15 Vaugirard	Île-de-France, France	48.841	2.3	230	Q191066	15e Arrondissement|15ème Arr
+Ibarra	Imbabura, Ecuador	0.349	-78.125	221	Q3656069
+Pamplona	Navarre, Spain	42.817	-1.643	208	Q10282	Iruña|Iruñea|Iruinea
+Bila Tserkva	Kyiv Oblast, Ukraine	49.799	30.116	207	Q33342	Белая Церковь
+Iringa	Tanzania	-7.767	35.7	202	Q735609
+Jinshanlu	Xinjiang, China	47.85	88.133	190	Q434924	金山路
+Syzran	Samara Oblast, Russia	53.158	48.468	189	Q2219	Сызрань
+Anjo	Aichi, Japan	34.958	137.081	189	Q270806	安城市|安城
+Haridwar	Uttarakhand, India	29.948	78.16	186	Q273030	हरिद्वार|હરદ્વાર|ହରିଦ୍ଵାର|ਹਰਿਦੁਆਰ|हरिद्वारम्|ಹರಿದ್ವಾರ|ഹരിദ്വാർ|హరిద్వార్|হরিদ্বার|হৰিদ্বাৰ
+Ibirité	Minas Gerais, Brazil	-20.022	-44.059	180	Q1751207
+Ramat Gan	Tel Aviv, Israel	32.082	34.811	172	Q192807	رمات غان
+Berezniki	Perm Krai, Russia	59.409	56.82	168	Q105002	Березники
+Awka	Anambra, Nigeria	6.213	7.072	168	Q791766
+Tonk	Rajasthan, India	26.166	75.788	165	Q1000511	ٹونک، بھارت
+'Ibri	Ad Dhahirah, Oman	23.226	56.516	163	Q225376
+Sayama	Saitama, Japan	35.853	139.412	161	Q824009	Irumagawa
+Springfield	Massachusetts, United States	42.101	-72.59	154	Q49158	Agawome
+Agadez	Niger	16.973	7.991	150	Q320049	Agades
+Nusantara	East Kalimantan, Indonesia	-0.973	116.709	147	Q110601629	Ibu Kota Negara Nusantara
+Iruma	Saitama, Japan	35.818	139.368	147	Q696925
+Dibrugarh	Assam, India	27.48	94.908	145	Q1266637	डिब्रूगढ़|ডিব্ৰুগড়|डिब्रुगर-नगरम्|ডিব্রুগড়|डिब्रूगढ जिला|ಡಿಬ್ರುಘರ್|ਡਿਬਰੂਗੜ੍ਹ|డిబ్రూగర్
+Al'met'yevsk	Tatarstan Republic, Russia	54.904	52.318	140	Q103483	Əlmət
+Irewe	Lagos, Nigeria	6.417	3.141	139	Q25052892
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	翁牛特旗
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Iráklion|Iraclion
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	ডিমাপুৰ|ডিমাপুর
+Ajdabiya	Al Wahat, Libya	30.755	20.226	132	Q202991	Agedabia
+Iranshahr	Sistan and Baluchestan, Iran	27.202	60.685	131	Q643687
+Al Ajaylat	An Nuqat al Khams, Libya	32.757	12.376	131	Q1051137	Agelát
+Nakhon Ratchasima	Thailand	14.971	102.102	126	Q633036	นครราชสีมา
+Bălţi	Moldova	47.763	27.929	125	Q37801	Бельцы
+Ağrı	Turkey	39.715	43.04	124	Q199575	Agıri
+Hardoi	Uttar Pradesh, India	27.395	80.132	123	Q1708143	হরদোই|હરદૌઈ|हरदोई|ಹರ್ದೋಯಿ|हरडोई|ହରଦୋଇ|హర్రోయి
+Nakhon Pathom	Thailand	13.82	100.044	118	Q520338	นครปฐม
+Ibanda	Western Region, Uganda	-0.134	30.496	118	Q3459039
+Iriga City	Bicol Region, Philippines	13.432	123.412	115	Q2205	Iriga
+Vlorë	Vlorë County, Albania	40.47	19.484	115	Q159610	Αυλώνας
+Lower Hutt	Wellington Region, New Zealand	-41.217	174.917	114	Q1015681	Awakairangi
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618	ಡೀಸಾ
+Bender	Bender Municipality, Moldova	46.832	29.477	110	Q192176	Бендеры
+Tieli	Heilongjiang, China	46.975	128.048	108	Q1344820	铁力|铁力镇|铁力市
+Berdyansk	Zaporizhzhia, Ukraine	46.756	36.788	106	Q33292	Бердянск|Бердянськ
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Слов'янськ
+Nakhon Si Thammarat	Thailand	8.433	99.967	102	Q1012424	นครศรีธรรมราช
+Hagere Hiywet	Oromiya, Ethiopia	8.983	37.85	100	Q1266796	Agere Hiywet
+Bekobod	Tashkent Region, Uzbekistan	40.221	69.27	97	Q815053	Бекобод|Бекабад
+Beshariq	Fergana, Uzbekistan	40.436	70.61	97	Q891824	Бешарыкского
+Makhanda	Eastern Cape, South Africa	-33.304	26.533	92	Q951161	IRhini
+Berdsk	Novosibirsk Oblast, Russia	54.754	83.096	90	Q104991	Бердск
+Gotemba	Shizuoka, Japan	35.319	138.943	87	Q735175	御殿場
+Ibshaway	Faiyum, Egypt	29.359	30.681	86	Q2612130	Ibshawai
+Jinxiang	Zhejiang, China	27.433	120.606	84	Q14051435	金乡
+Sliven	Bulgaria	42.686	26.326	84	Q178385	Сливен
+Harihar	Karnataka, India	14.513	75.807	83	Q1708108	হরিহর|ಹರಿಹರ|હરિહર|हरिहर|ஹரிஹர்|హరిహర
+Nakhon Sawan	Thailand	15.705	100.137	82	Q1012434	นครสวรรค์
+Agboville	Lagunes, Ivory Coast	5.928	-4.213	82	Q2080938
+Yirga ‘Alem	Sidama Region, Ethiopia	6.75	38.417	82	Q2189137	Irgalem|Agraria
+Zrenjanin	Vojvodina, Serbia	45.384	20.382	80	Q201125	Бечкерек
+Agulu	Anambra, Nigeria	6.1	7.061	79	Q4694574
+Keningau	Sabah, Malaysia	5.338	116.16	78	Q1299852	根地咬
+Inowrocław	Kujawsko-Pomorskie, Poland	52.799	18.264	78	Q378821	Irownoclaw
+Agua Prieta	Sonora, Mexico	31.322	-109.543	77	Q397759
+Fenghua	Zhejiang, China	29.656	121.406	77	Q713372	奉化市|奉化
+Belovo	Kuzbass, Russia	54.421	86.299	76	Q104717	Белово
+Kpalimé	Plateaux, Togo	6.9	0.633	75	Q995413	Agomé-Palimé
+Bilecik	Turkey	40.142	29.979	74	Q208006	Agrilium
+Harda	Madhya Pradesh, India	22.344	77.095	74	Q1707802	હરદા|हरदा|ஹரடா|హర్డా
+Berdychiv	Zhytomyr Oblast, Ukraine	49.894	28.582	73	Q158799	Бердичев|Бердичів
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	กระทุ่มแบน
+Abancay	Apurímac Department, Peru	-13.634	-72.884	72	Q215238	Awankay
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Слепцовская
+Agios Dimitrios	Attica, Greece	37.933	23.733	71	Q204361
+Beloretsk	Bashkortostan Republic, Russia	53.962	58.4	70	Q104778	Белорецк|Белорет|Белорецк балһсн
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Əli Bayramlı
+Belogorsk	Amur Oblast, Russia	50.912	128.512	68	Q104735	Белогорск
+Tamano	Okayama, Japan	34.517	133.946	68	Q850335	玉野市|玉野
+Agbor	Delta, Nigeria	6.254	6.194	68	Q3848215
+Beruniy	Karakalpakstan, Uzbekistan	41.691	60.752	66	Q18242285	Беруний
+Slavyansk-na-Kubani	Krasnodar Krai, Russia	45.251	38.121	65	Q195662	Славянск-на-Кубани
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Irpen’|Irpień
+Sibi	Balochistan, Pakistan	29.543	67.877	64	Q2364754	Ibis
+Tohana	Haryana, India	29.713	75.904	64	Q527194	ٹوہانہ
+Agnibilékrou	Comoé, Ivory Coast	7.131	-3.204	63	Q3544378
+Semporna	Sabah, Malaysia	4.482	118.611	63	Q2140804	仙本那
+Belebey	Bashkortostan Republic, Russia	54.108	54.117	63	Q104703	Белебей
+Diphu	Assam, India	25.843	93.431	62	Q1227167	ডিফু|ಡಿಪ್ಹು
+Irvington	New Jersey, United States	40.732	-74.235	61	Q1086276
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901	کتھوا
+Agía Paraskeví	Attica, Greece	38.017	23.833	60	Q393594
+Slutsk	Minsk, Belarus	53.015	27.542	59	Q201243	Слуцк
+Kamphaeng Phet	Thailand	16.483	99.522	59	Q2960445	กำแพงเพชร
+Hagere Maryam	Oromiya, Ethiopia	5.634	38.236	58	Q3125692	Aghere Mariam|Agere Mariam|Āgere Maryam
+Minbu	Magway, Myanmar	20.181	94.876	57	Q3826997	မင်းဘူးမြို့
+Unjha	Gujarat, India	23.804	72.391	57	Q767916	உஞ்சா
+Berëzovskiy	Kuzbass, Russia	55.67	86.275	55	Q105010	Берёзовский
+Belorechensk	Krasnodar Krai, Russia	44.77	39.872	55	Q15774	Белореченск
+Swedru	Central, Ghana	5.537	-0.7	54	Q395265	Agona|Agona Swedru
+Umred	Maharashtra, India	20.854	79.325	54	Q2544787	उमरेड़|উমরেড|ಉಮ್ರೆಡ್|उमरेड|உமரேட்|ઉમરેડ
+Iwade	Wakayama, Japan	34.25	135.317	54	Q579623	岩出
+Al Ibrahimiyah	Sharqia, Egypt	30.719	31.563	54	Q12201321	Ibrâhîmîya|Ibrahimiyyah
+Tingo María	Huánuco Department, Peru	-9.295	-75.996	53	Q1974467	Aguytia
+Agaro	Oromiya, Ethiopia	7.85	36.65	53	Q1110037	Aggarò
+Irondequoit	New York, United States	43.213	-77.58	52	Q3452472
+St Croix	Saint Croix Island, U.S. Virgin Islands	17.728	-64.747	51	Q642481	Agay
+Aarsâl	Baalbek-Hermel Governorate, Lebanon	34.179	36.421	50		‘Irsāl
+Agege	Lagos, Nigeria	6.616	3.333	50
+Ageo	Saitama, Japan	35.971	139.614	50	Q49343997
+Agua Rasa	São Paulo, Brazil	-23.567	-46.572	50
+Aguachica	Cesar Department, Colombia	8.308	-73.617	50	Q23697165
+Agustin Codazzi	Cesar Department, Colombia	10.037	-73.236	50	Q23697254
+Anda	Heilongjiang, China	46.449	125.302	50	Q10947224	安达|安达镇|安达市
+Antu	Jilin, China	43.102	128.908	50	Q11087959	安图
+Awsim	Giza, Egypt	30.123	31.136	50	Q10423667
+Berestovskyi	Donetsk, Ukraine	48.044	37.877	50		Берестовський район|Берестовський
+Cajamar	São Paulo, Brazil	-23.356	-46.877	50	Q22046979	Água Fria
+Duzhou	Chongqing, China	29.878	107.078	50		渡舟|渡舟镇
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		Irhyang-dong
+Ibbenbueren	North Rhine-Westphalia, Germany	52.28	7.715	50		Ibbenbüren
+Ibiporã	Paraná, Brazil	-23.269	-51.048	50	Q22042363
+Ibitinga	São Paulo, Brazil	-21.758	-48.829	50	Q22064730
+Ibiúna	São Paulo, Brazil	-23.656	-47.222	50	Q22064729
+Irati	Paraná, Brazil	-25.467	-50.651	50	Q22042610	Iraty
+Irecê	Bahia, Brazil	-11.304	-41.856	50	Q22042613
+Irun	Basque Country, Spain	43.339	-1.789	50	Q23999366
+Irving Park	Illinois, United States	41.953	-87.736	50	Q3154615
+Jinshan	Shanghai, China	30.836	121.294	50		金山|金山区
+Liangping	Chongqing, China	30.661	107.766	50		梁平
+Longfeng	Hubei, China	30.388	109.507	50		龙凤坝|龙凤坝镇
+Longfeng	Heilongjiang, China	46.532	125.104	50	Q11180893	龙凤|龙凤街道|龙凤区
+Longshui	Chongqing, China	29.566	105.762	50	Q11181327	龙水|龙水镇
+Ode	Ondo State, Nigeria	7.79	5.712	50	Q33468722	Awde
+Sanyoonoda	Yamaguchi, Japan	34.032	131.16	50		山陽小野田
+Talagang	Punjab, Pakistan	33.073	71.932	50		Awan Mahal
+Umm Al Quwain City	Umm Al Quwain, United Arab Emirates	25.565	55.555	50	Q49278591	उम्म अल क़ुवैन
+Vacaria	Rio Grande do Sul, Brazil	-28.512	-50.934	50	Q22030786	Ibia'é
+Água Rasa	Minas Gerais, Brazil	-20.433	-45.167	50	Q10395646	Agua Rosa
+Águas Claras	Federal, Brazil	-15.84	-48.027	50
+Ibiza Town	Balearic Islands, Spain	38.909	1.433	50	Q31917011	Ibiza
+Irakleio	Attica, Greece	38.053	23.765	50	Q1021614	Iráklion
+Iranduba	Amazonas, Brazil	-3.285	-60.186	49	Q22055591
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016	ᱡᱷᱟᱡᱽᱡᱟᱨ
+Slonim	Grodnenskaya, Belarus	53.088	25.317	48	Q863576	Слонім|Слоним
+Iriba	Wadi Fira, Chad	15.117	22.25	48	Q3154351
+Ramat HaSharon	Tel Aviv, Israel	32.146	34.839	48	Q845866	‘Ir Shalom
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Белгород-Днестровский
+Belaya Kalitva	Rostov, Russia	48.179	40.779	48	Q104658	Белая Калитва|Белая Калитва балһсн
+Umarkhed	Maharashtra, India	19.601	77.689	47	Q2718792	উমরখেদ|ઉમરખેડ|उमरखेड|ಉಮರ್ಖೇಡ್|உமர்கஹெட்
+Şebin Karahisar	Giresun, Turkey	40.288	38.424	47	Q388662	Aghavnadzor
+Harpanahalli	Karnataka, India	14.788	75.989	47	Q1707612	হরপনহাল্লি|હરપનાહલ્લી|ಹರಪನಹಳ್ಳಿ|హర్పనహళ్లి|हर्पनहल्ली
+Aga	Dakahlia, Egypt	30.942	31.29	47	Q10961074
+Beryozovsky	Sverdlovsk Oblast, Russia	56.908	60.802	47	Q105023	Берёзовский
+Agrinio	West Greece, Greece	38.621	21.408	47	Q396807
+Agogo	Ashanti, Ghana	6.8	-1.082	46	Q395201
+Mbulu	Manyara, Tanzania	-3.85	35.533	45	Q17472898	Iraku
+Slavonski Brod	Brod-Posavina, Croatia	45.162	18.016	45	Q49280780	Славонски Брод
+Digras	Maharashtra, India	20.104	77.718	45	Q1259725	ડિગ્રાસ|ಡಿಗ್ರಾಸ್|డిగ్రాస్
+Águas Belas	Pernambuco, Brazil	-9.111	-37.123	44	Q22026679	Aguas Bellas
+Awaji	Hyogo, Japan	34.478	134.931	43
+Pu’an	Sichuan, China	32.037	105.467	43		剑阁县
+`Irbin	Rif-dimashq, Syria	33.537	36.366	42	Q250663
+State College	Pennsylvania, United States	40.793	-77.86	42	Q1187041	Agricultural College
+Nueve de Julio	Buenos Aires, Argentina	-35.444	-60.885	42	Q579199	9 de Julio
+Irbit	Sverdlovsk Oblast, Russia	57.669	63.071	42	Q143079
+Ibara	Okayama, Japan	34.6	133.467	41	Q863754
+Aghjabadi	Ağcabǝdi, Azerbaijan	40.05	47.459	41	Q1983875	Agdzhabedy|Agdzhabedi|Ağcabədi|Ağcabedi
+Agano	Niigata, Japan	37.836	139.223	41
+Yirga Ch'efe	South Ethiopia Regional State, Ethiopia	6.167	38.2	41	Q2600425	Irriga Shafi
+Nibong Tebal	Penang, Malaysia	5.166	100.478	40	Q848853	นิบง เตบาล
+Büzmeýin	Ashgabat, Turkmenistan	38.054	58.197	39	Q304522	Безмеин
+Ibusuki	Kagoshima, Japan	31.233	130.65	39	Q19712
+Yoshinogawa	Tokushima, Japan	34.039	134.292	39		吉野川
+Aweil	Northern Bahr al Ghazal, South Sudan	8.762	27.392	39	Q791685	Awel
+Sharm el Sheikh	South Sinai, Egypt	27.916	34.33	38	Q644	Awfīr
+Agar	Madhya Pradesh, India	23.712	76.016	38	Q489236
+Dibai	Uttar Pradesh, India	28.208	78.262	38	Q592554	डिबाई
+Aghdam	Ağdam, Azerbaijan	39.991	46.927	38	Q540844
+Agudos	São Paulo, Brazil	-22.469	-48.987	38	Q22050077
+Sunan	Pyongyang, North Korea	39.203	125.693	37	Q196307	순안
+Awash	Afar, Ethiopia	8.994	40.166	36	Q791636
+Longxing	Chongqing, China	29.702	106.791	36	Q11180865	龙兴|龙兴镇
+Slantsy	Leningradskaya Oblast', Russia	59.118	28.088	36	Q15311	Сланцы
+Agua Dulce	Veracruz, Mexico	18.139	-94.145	36	Q20025223
+Avdiyivka	Donetsk, Ukraine	48.14	37.75	36	Q791673	Awdijiwka
+Beslan	North Ossetia–Alania, Russia	43.193	44.533	36	Q105035	Беслан|Берса-Йурт|Берса-Юрт
+Umarga	Maharashtra, India	17.838	76.623	35	Q1109355	उमरगा|উমরগা|ಉಮರ್ಗಾ|உமர்கா|ઉમરગા
+Slavuta	Khmelnytskyi, Ukraine	50.296	26.866	35	Q856018	Славута
+Awa	Tokushima, Japan	34.092	134.285	35
+Nakhon Phanom	Thailand	17.411	104.779	35	Q777162	นครพนม
+Itaporanga d'Ajuda	Sergipe, Brazil	-10.998	-37.311	34		Irapiranga
+Agen	New Aquitaine, France	44.202	0.621	34
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	Agochi|Agochi-dŏ|Agoji-dŏ
+Ágioi Anárgyroi	Attica, Greece	38.03	23.724	34	Q393693
+Águilas	Murcia, Spain	37.406	-1.583	34	Q24012557	Agudas
+Slavgorod	Altai Krai, Russia	53	78.647	34	Q194693	Славгород
+Irvine	Scotland, United Kingdom	55.619	-4.655	34	Q1774629	Irbhinn
+Anloga	Volta, Ghana	5.795	0.897	34	Q557912	Awunaga
+Longfeng	Chongqing, China	29.815	106.429	34		龙凤|龙凤街道
+Iramallur	Kerala, India	10.062	76.572	34
+Umreth	Gujarat, India	22.699	73.116	34	Q2724380	ઉમરેઠ|उमरेठ
+Sakhnin	Northern, Israel	32.865	35.298	34	Q168330	סח’נין|סַחְ'נִין
+Ubari	Wadi al Hayat, Libya	26.59	12.775	34	Q1424460	Awbārī
+Umaria	Madhya Pradesh, India	23.525	80.837	33	Q2483919	উমারিয়া|ઉમરિયા|उमरिया|ఉమరియా
+Aguaí	São Paulo, Brazil	-22.059	-46.979	33	Q49344002
+Awlad Saqr	Sharqia, Egypt	30.931	31.699	33
+Gudermes	Chechnya, Russia	43.351	46.101	33	Q134693	Белая|Белка
+Irituia	Pará, Brazil	-1.771	-47.438	33	Q22021059
+Agrigento	Sicily, Italy	37.311	13.577	33	Q13678	Agrigent|Agrigente
+Aguilares	Tucuman, Argentina	-27.431	-65.615	32	Q398365
+Awoshi	Greater Accra, Ghana	5.584	-0.278	32	Q4830125
+Slobodskoy	Kirov Oblast, Russia	58.731	50.171	32	Q195683	Слободской
+Ibaté	São Paulo, Brazil	-21.955	-47.997	32	Q22064733	Ibaeté
+Ibaiti	Paraná, Brazil	-23.849	-50.188	32	Q22042348
+Bektemir	Tashkent, Uzbekistan	41.21	69.334	31	Q12819576	Бектемир
+Krabi	Thailand	8.073	98.911	31	Q1000353	กระบี่
+Tabuleiro do Norte	Ceará, Brazil	-5.247	-38.131	31		Ibicuipeba
+New Iberia	Louisiana, United States	30.004	-91.819	31	Q991355	Iberia
+Aglipay	Cagayan Valley, Philippines	16.489	121.645	31
+Irimbiliyam	Kerala, India	10.862	76.092	31	Q101199003
+Hirakud	Odisha, India	21.525	83.873	30	Q1620116	હીરાકુડ બંધ|हीराकुद|ହୀରାକୁଦ
+Araklı	Trabzon, Turkey	40.939	40.058	30	Q49277185	Iraklia
+Yunlong	Chongqing, China	30.523	107.642	30	Q10881398	云龙|云龙镇
+Katra	Shajahanpur, Uttar Pradesh, India	28.03	79.668	30	Q1981885	کترا، شاہ جہاں پور
+Abalak	Tahoua Region, Niger	15.451	6.279	30	Q305203	Ibeka
+Ibrahimpatnam	Andhra Pradesh, India	16.583	80.514	29
+East Haven	Connecticut, United States	41.276	-72.868	29	Q755413	Iron Works Village
+Irinjalakuda	Kerala, India	10.342	76.211	29	Q1754141
+Selçuk	İzmir Province, Turkey	37.951	27.368	29	Q876176	Agios Theologos
+Umarkot	Chhattisgarh, India	19.665	82.206	29	Q2480586	ଉମରକୋଟ|উমরকোট|उमरकोट
+Agoo	Ilocos, Philippines	16.083	120.1	29	Q31462316
+Agüimes	Canary Islands, Spain	27.905	-15.446	29	Q23990990
+Ibimirim	Pernambuco, Brazil	-8.541	-37.69	29	Q22020873
+Sirdaryo	Sirdaryo Region, Uzbekistan	40.844	68.662	29	Q500666	Сырдарьинская|Сырдарья
+Agawam	Massachusetts, United States	42.07	-72.615	29	Q577215	Agissawamg|Agawomes|Agawome|Agawom|Aguwom|Agawaam|Agowaun|Aggawom *|Aggawom|Agowaymam|Aggawam
+Bezhetsk	Tver Oblast, Russia	57.784	36.701	28	Q104654	Бежецк
+Irará	Bahia, Brazil	-12.05	-38.767	28	Q22042608
+Byaroza	Brest, Belarus	52.531	24.978	28	Q879406	Берёза
+Águas Santas	Porto, Portugal	41.21	-8.576	28	Q97064052
+Água Azul do Norte	Pará, Brazil	-6.791	-50.467	28
+Horyuji	Nara, Japan	34.612	135.738	28		斑鳩町
+Awara	Fukui, Japan	36.223	136.192	28	Q538623
+Agua Caliente	California, United States	38.324	-122.488	27
+Ibotirama	Bahia, Brazil	-12.185	-43.221	27	Q22042380
+Ibnat	Amhara, Ethiopia	12.133	38.05	27
+Água Preta	Pernambuco, Brazil	-8.707	-35.531	27	Q22026676
+Iba	Central Luzon, Philippines	15.328	119.978	27	Q56566
+Agía Varvára	Attica, Greece	37.989	23.66	27	Q1996519
+Azazga	Tizi Ouzou, Algeria	36.745	4.372	27	Q2875118	Agagza|Agazza
+Rumoi	Hokkaido, Japan	43.934	141.643	26	Q714628	留萌市|留萌
+Onyar	Xinjiang, China	43.85	81.783	26		温亚尔
+Ayorou	Tillabéri Region, Niger	14.731	0.917	26	Q793407	Agorou
+Al 'Awwamiyah	Eastern Province, Saudi Arabia	26.591	49.98	26	Q288287	’Awāmīyah|Awamiya
+Água Boa	Mato Grosso, Brazil	-14.05	-52.159	26	Q1988205
+Iradan	Batken, Kyrgyzstan	40.267	72.1	26	Q15228786
+Fukagawa	Hokkaido, Japan	43.708	142.039	26	Q817268	深川市|深川
+Aksu	Turkistan, Kazakhstan	42.422	69.827	26	Q2509316	Белые Воды
+Iringal	Kerala, India	11.559	75.617	26	Q6070005
+Toyo	Tokyo, Japan	35.67	139.815	26		東陽
+Ureshinomachi-shimojuku	Saga, Japan	33.114	130.003	26	Q634130	嬉野町下宿
+Bečej	Vojvodina, Serbia	45.616	20.033	26	Q477142	Бечеј
+Irugur	Tamil Nadu, India	11.018	77.063	26	Q1753744
+Yehud	Central, Israel	32.032	34.888	26	Q1000887	Yhud
+Harur	Tamil Nadu, India	12.053	78.48	25	Q1707447	હરુર|ಹರೂರ್|హరూర్
+Ibatiba	Espírito Santo, Brazil	-20.234	-41.511	25	Q22042349
+Ibra'	Northeastern Governorate, Oman	22.691	58.533	25
+Kithor	Uttar Pradesh, India	28.867	77.939	25	Q2234640	کتھور
+Awati	Xinjiang, China	38.608	77.396	25
+Rampachodavaram	Andhra Pradesh, India	17.441	81.776	25	Q58658337	رمپاچوڑاورم
+Rumah	Riyadh Region, Saudi Arabia	25.564	47.164	25		رماح
+Gimja Bet Maryam	Amhara, Ethiopia	10.85	36.883	25		Āgew Gimja Bēt
+Brasil Novo	Pará, Brazil	-3.307	-52.539	25		Agrópolis Brasil Novo
+Agrestina	Pernambuco, Brazil	-8.458	-35.945	25	Q22026647
+Slavutych	Kyiv Oblast, Ukraine	51.523	30.718	24	Q70231	Славутич
+Três Coroas	Rio Grande do Sul, Brazil	-29.517	-50.778	24	Q22033724	Ibicacú
+Irauçuba	Ceará, Brazil	-3.746	-39.783	24	Q22021045
+Ibi	Valencia, Spain	38.625	-0.572	24	Q24008508
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	ಡಿಯು|డయ్యూ
+Ibiapina	Ceará, Brazil	-3.923	-40.889	24	Q22020872
+Arhribs	Tizi Ouzou, Algeria	36.794	4.312	24	Q1648638	Aghribs
+Abdanan	Ilam Province, Iran	32.993	47.42	24	Q862554	Awdanan
+Iraquara	Bahia, Brazil	-12.249	-41.619	24	Q22042606
+Agats	South Papua, Indonesia	-5.545	138.135	24	Q7476081	Agatz
+Bezenchuk	Samara Oblast, Russia	52.981	49.432	24	Q829797	Безенчук
+Aguada de Pasajeros	Cienfuegos Province, Cuba	22.385	-80.848	24	Q23806041
+Aguié	Maradi Region, Niger	13.506	7.779	24	Q398480	Agyé
+Ağdaş	Azerbaijan	40.647	47.474	24	Q1983932	Aghdash
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Agirocastro
+Ibirapitanga	Bahia, Brazil	-14.164	-39.374	23	Q22042368	Ibirapitinga
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	กระมาลาไสย
+Berehove	Zakarpattia, Ukraine	48.205	22.645	23	Q146497	Берегово|Берегове
+Tata	Komárom-Esztergom, Hungary	47.653	18.318	23	Q329768	Ágostyán
+Awgu	Enugu State, Nigeria	6.073	7.477	23	Q49277211
+Iroopara	Kerala, India	8.607	76.915	23
+Belovodskoye	Chuy Region, Kyrgyzstan	42.829	74.108	23	Q816163	Беловодское
+Agde	Occitanie, France	43.311	3.476	23	Q191396
+Ibi	Taraba State, Nigeria	8.181	9.744	23	Q49277588
+Nefta	Tozeur Governorate, Tunisia	33.873	7.878	23	Q1026298	Aggarset Nepte
+Sarandë	Vlorë County, Albania	39.875	20.005	23	Q193226	Agioi
+Murayama	Yamagata, Japan	38.47	140.414	23	Q858008	村山
+Tabligbo	Maritime, Togo	6.583	1.5	22	Q2528080	Awési
+Aghsu	Agsu, Azerbaijan	40.57	48.401	22	Q1983868
+Ibiá	Minas Gerais, Brazil	-19.478	-46.539	22	Q22042351
+Iracemápolis	São Paulo, Brazil	-22.581	-47.519	22	Q32129714	Iracemopolis
+Sysert'	Sverdlovsk Oblast, Russia	56.502	60.82	22	Q196531	Сысерть
+Dashu	Chongqing, China	31.211	109.322	22	Q31855867	三洞河
+Aghajari	Khuzestan, Iran	30.701	49.831	22	Q889045	Āghā Jārī
+Digboi	Assam, India	27.393	95.618	22	Q1267577	ഡിഗ്ബോയ്|ডিগবৈ|ডিগবয়|डिगबोई
+Amersham	England, United Kingdom	51.667	-0.617	22	Q470188	Agmonsdesham
+Ibirubá	Rio Grande do Sul, Brazil	-28.628	-53.09	22	Q22042373
+Aglantzia	Nicosia, Cyprus	35.154	33.396	22	Q2542169
+Aguilares	San Salvador Department, El Salvador	13.957	-89.19	21	Q2289978
+Berestyn	Kharkiv, Ukraine	49.378	35.445	21	Q1104739	Берестин
+Ibicaraí	Bahia, Brazil	-14.865	-39.587	21	Q22042353
+Bilohorodka	Kyiv Oblast, Ukraine	50.39	30.227	21		Белогородка
+Dindori	Madhya Pradesh, India	22.941	81.08	21	Q2483998	ડિંડોરી|डिण्डौरी
+Nakhon Nayok	Thailand	14.205	101.213	21	Q595853	นครนายก
+Iriona	Colón Department, Honduras	15.968	-85.093	21
+Agoura Hills	California, United States	34.136	-118.775	21	Q395793
+Berëzovka	Krasnoyarsk Krai, Russia	56.037	93.127	21	Q820749	Берёзовка
+Gazakh	Qazax, Azerbaijan	41.092	45.366	21	Q586758	Agkëynak
+Irosin	Bicol Region, Philippines	12.7	124.032	21	Q174215
+Aguadas	Caldas Department, Colombia	5.612	-75.456	21	Q23697182
+São João Batista	Maranhão, Brazil	-2.955	-44.807	21	Q22013884	Ibipeuara
+Arroyo Seco	Santa Fe, Argentina	-33.154	-60.512	21	Q974987	Aguirre
+Agoura	California, United States	34.143	-118.738	21	Q9588470
+Longfeng	Chongqing, China	30.268	106.023	20	Q11180903	龙凤|龙凤镇
+Harij	Gujarat, India	23.694	71.907	20	Q1708423	ಹರಿಜ್|ஹரிஜ்
+Shiozawa	Niigata, Japan	37.038	138.849	20	Q797959	塩沢|塩沢町
+Beloyarskiy	Khanty-Mansia, Russia	63.712	66.672	20	Q104957	Белоярский
+Iryango	Western Region, Uganda	-0.967	30.6	20
+Ibirama	Santa Catarina, Brazil	-27.057	-49.518	20	Q22063915
+Ibicoara	Bahia, Brazil	-13.413	-41.286	20		Ibiquara
+Slovyansk	Donetsk, Ukraine	48.85	37.597	20	Q33581	Славянск|Слов'янськ
+Água Branca	Alagoas, Brazil	-9.261	-37.936	20	Q22081318
+Ibi	Gifu, Japan	35.483	136.567	20
+Irlam	England, United Kingdom	53.443	-2.423	19	Q2249195
+Longkong	Chongqing, China	30.045	107.915	19		龙孔|龙孔乡
+Agidel	Bashkortostan Republic, Russia	55.909	53.934	19	Q102737
+Hirekerur	Karnataka, India	14.455	75.395	19	Q1706912	হীরেকেরুর
+Beshkent	Qashqadaryo, Uzbekistan	38.821	65.653	19	Q892026	Бешкент
+Otegen Batyra	Almaty Region, Kazakhstan	43.418	77.022	19	Q4163271	Өтеген Батыр
+Slyudyanka	Irkutsk Oblast, Russia	51.662	103.71	19	Q181550	Слюдянка
+Agryz	Tatarstan Republic, Russia	56.523	52.994	19	Q102746	Agrys
+Harpalpur	Madhya Pradesh, India	25.288	79.333	19	Q1709670	हरपालपुर
+Águas Formosas	Minas Gerais, Brazil	-17.082	-40.936	18	Q22050047	Aguas Bellas
+Ibipeba	Bahia, Brazil	-11.641	-42.011	18	Q22042362
+Aguaytía	Ucayali, Peru	-9.038	-75.509	18	Q2723604
+Danzi	Chongqing, China	30.857	108.006	18	Q11069354	弹子|弹子镇
+Beloozyorsky	Moscow Oblast, Russia	55.46	38.444	18	Q633664	Белоозерский
+Águas de Lindóia	São Paulo, Brazil	-22.476	-46.633	18	Q22064877
+Agouraï	Fes-Meknes, Morocco	33.63	-5.58	18	Q2827113
+Belaya Glina	Krasnodar Krai, Russia	46.081	40.874	18	Q815245	Белая Глина
+Berezhany	Ternopil, Ukraine	49.446	24.937	18	Q793424	Бережаны|Бережани
+Yumurtalık	Adana, Turkey	36.769	35.789	18	Q939243	Ağkale
+Kotsyubynske	Kyiv Oblast, Ukraine	50.488	30.33	18	Q2026969	Берковець
+Ashtarak	Aragatsotn, Armenia	40.298	44.362	18	Q39510	Աշտարակ
+Água Branca	Piauí, Brazil	-5.892	-42.636	18	Q22026661
+Aginskoye	Zabaykalskiy (Transbaikal) Kray, Russia	51.108	114.542	17	Q393898	Aginskoe
+Ilongero	Singida, Tanzania	-4.667	34.867	17	Q13123070	Irongero
+Tonj	Warrap, South Sudan	7.274	28.677	17	Q1371016	Ibba
+Agropoli	Campania, Italy	40.349	14.991	17	Q30022020
+Iriveri	Kerala, India	11.856	75.474	17
+Laem Ngop	Trat, Thailand	12.171	102.395	17		แหลมงอบ
+Longshe	Chongqing, China	29.531	108.211	17	Q11181104	龙射|龙射镇
+Ibititá	Bahia, Brazil	-11.547	-41.977	17
+Bicholim	Goa, India	15.593	73.946	17	Q796819	डिचोली
+Awendo	Migori County, Kenya	-0.907	34.529	17
+Awendo	Homa Bay County, Kenya	-0.5	34.4	17	Q2159019
+Belyy Yar	Khanty-Mansia, Russia	61.265	73.241	17		Белый Яр
+Água Clara	Mato Grosso do Sul, Brazil	-20.448	-52.878	17
+Segev Shalom	Southern, Israel	31.199	34.84	17	Q2633019	שגב שלום
+Bilohirsk	Crimea, Ukraine	45.057	34.604	16	Q863330	Белогорск
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	Iren|Iren Dabasu
+Ilinden	North Macedonia	41.993	21.581	16	Q3044844	Белимбегово
+Ibitiara	Bahia, Brazil	-12.652	-42.218	16
+Ibicuí	Bahia, Brazil	-14.842	-39.987	16	Q22042355
+Berezan	Kyiv Oblast, Ukraine	50.311	31.468	16	Q760555	Березань
+Shahrak-e Mohandesi-ye Zera'i	Alborz Province, Iran	35.772	50.956	16		Agricultural Engineering Town
+Belidzhi	Dagestan, Russia	41.892	48.412	16	Q1975641	Белиджи
+Aguadilla	Puerto Rico	18.427	-67.154	16	Q31870753
+Laem Sing	Chanthaburi, Thailand	12.482	102.074	16	Q28732570	แหลมสิงห์
+Agudo	Rio Grande do Sul, Brazil	-29.645	-53.24	16	Q31843668
+Slobozhanske	Kharkiv, Ukraine	49.591	36.522	16	Q4230273	Слобожанское|Слобожанське
+Aguazul	Casanare Department, Colombia	5.173	-72.547	16	Q23697243	Agua Azul
+Agaram	Tamil Nadu, India	10.443	77.948	16
+Bilopillia	Sumy, Ukraine	51.147	34.311	16	Q591896	Белополье
+Beylagan	Beyləqan, Azerbaijan	39.776	47.619	16	Q642164	Бейлаган
+Haripad	Kerala, India	9.284	76.455	16	Q500806	ഹരിപ്പാട്|হরিপাড়|હરિપાદ|हरिप्पाड|ಹರಿಪಾಡ್|ਹਰਿੱਪਾਡ|ஹரிப்பாடு|హరిపాద్
+Kanegasaki	Iwate, Japan	39.2	141.117	16	Q1205722	金ケ崎町
+Ibeto	Niger State, Nigeria	10.485	5.145	16	Q33447526
+Aguelmous	Beni Mellal-Khenifra, Morocco	33.161	-5.846	15	Q120686298
+Awuliya	Xinjiang, China	43.93	81.693	15
+Agios Ioannis Rentis	Attica, Greece	37.965	23.665	15	Q614441
+Slobozia	Transnistria, Moldova	46.729	29.704	15	Q603400	Слободзея
+Ovruch	Zhytomyr Oblast, Ukraine	51.327	28.802	15	Q27039	Беручій
+Belëv	Tula Oblast, Russia	53.812	36.133	15	Q104707	Белёв
+Guamaré	Rio Grande do Norte, Brazil	-5.107	-36.32	15		Aguamare|Agua Mare
+Paris 01 Louvre	Île-de-France, France	48.859	2.342	15	Q161741	1er Arr|1er arrondissement
+Soledade	Paraíba, Brazil	-7.057	-36.363	15	Q22014241	Ibiapinópolis
+Ighram	Béjaïa, Algeria	36.463	4.505	15	Q2215840	Irhram
+Berkovitsa	Montana, Bulgaria	43.237	23.125	15	Q407314	Берковица
+Nakhon Luang	Phra Nakhon Si Ayutthaya, Thailand	14.463	100.609	15	Q28737728	นครหลวง
+Ebaye	Kwajalein Atoll, Marshall Islands	8.775	167.739	15	Q27577775	Ibae
+Irikkur	Kerala, India	11.987	75.55	14	Q13110440
+Awantipur	Jammu and Kashmir, India	33.92	75.015	13	Q584971	Awantipora
+Ibrahimpatan	Telangana, India	17.196	78.651	12
+Iringappuram	Kerala, India	10.61	76.052	12		Iringaprom
+Harduaganj	Uttar Pradesh, India	27.944	78.158	12	Q1707052	हरदुआगंज
+Umrala	Gujarat, India	21.844	71.803	12	Q2725836	ઉમરાળા
+Harji	Rajasthan, India	25.292	72.86	11	Q5658069	ਹਰਜੀ
+Harrai	Madhya Pradesh, India	22.614	79.222	11	Q1706431	हर्रई
+Ibrahimpur	Delhi, India	28.776	77.178	11		Ibrahim Pur
+Agrahara Samakkulam	Tamil Nadu, India	11.153	77.011	10
+Agastiswaram	Tamil Nadu, India	8.1	77.522	9.7		Agastheeswaram
+Haringhata	West Bengal, India	22.965	88.575	9.7	Q15223039	হরিণঘাটা|हरिणघाटा
+Harbatpur	Uttarakhand, India	30.439	77.741	9.5	Q1707100	हरबर्टपुर
+Hiranagar	Jammu and Kashmir, India	32.455	75.272	9.4	Q1707549	हीरानगर
+Haraiya	Uttar Pradesh, India	26.795	82.464	9.0	Q1708550	হরিয়া|हर्रैया|ಹರರಿಯಾ|హర్రైయ
+Hariana	Punjab, India	31.635	75.839	8.9	Q1706366	হরিয়ানা|ਹਰਿਆਣਾ|हरिआना
+Agatti	Lakshadweep, India	10.835	72.182	7.7	Q2370885
+Irongmara	Assam, India	24.689	92.742	7.7
+Airavadanallur	Tamil Nadu, India	9.906	78.155	7.4		Iravadanallur
+Haripur	West Bengal, India	22.936	88.232	7.3	Q26792213	হরিপুর
+Harnai	Maharashtra, India	17.813	73.097	7.1	Q24950170	ಹರ್ನಾಯಿ|हर्णे
+Hiramandalam	Andhra Pradesh, India	18.671	83.951	6.6	Q3422508	హీరమండలం మండలం
+Agastinuagan	Odisha, India	19.37	85.034	6.4
+Hirapur	Maharashtra, India	21.555	79.786	6.1	Q1707583	हीरापुर
+Irba	Jharkhand, India	23.455	85.44	5.2

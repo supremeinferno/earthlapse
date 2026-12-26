@@ -1,0 +1,281 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Baotou	Inner Mongolia, China	40.652	109.844	2762	Q569907	包头|包头市
+Kowloon	Hong Kong	22.317	114.183	2232	Q239143	九龍
+Sanaa	Amanat Alasimah, Yemen	15.355	44.206	1937	Q2471	صنعاء
+Jieyang	Guangdong, China	23.542	116.366	1899	Q26323	揭阳市
+Vadodara	Gujarat, India	22.299	73.208	1822	Q11909	वदोदरा
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	भोपाल|भोपाळ|భోపాల్|ભોપાલ|ਭੋਪਾਲ
+Damascus	Damascus Governorate, Syria	33.51	36.291	1569	Q3766	ܕܪܡܣܘܩ
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Нұр-Сұлтан
+Kyoto	Japan	35.021	135.754	1464	Q34600	きょうとし
+Meerut	Uttar Pradesh, India	28.98	77.706	1223	Q200237	میرٹھ
+Zhongwei	Ningxia, China	37.511	105.191	1175	Q197922	中卫|中卫市|中衛市
+Bijie	Guizhou, China	27.302	105.286	1137	Q486319	毕节|毕节市
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	میسور
+Ahvaz	Khuzestan, Iran	31.319	48.684	841	Q170366	Ehvaz
+Yangquan	Shanxi, China	37.858	113.563	731	Q72907	陽泉
+Zanzibar	Zanzibar Urban/West, Tanzania	-6.164	39.198	710	Q2222874	Unguja
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	McWilliamstown
+Kochi	Kerala, India	9.94	76.26	634~	Q1800	కొచ్చి
+Kolhapur	Maharashtra, India	16.696	74.232	549	Q209698	కొల్హాపూర్
+Zhangye	Gansu, China	38.934	100.452	507	Q197402	張掖
+Vellore	Tamil Nadu, India	12.918	79.133	485	Q300577	വെല്ലൂർ|ವೆಲ್ಲೋರ್|వెల్లూర్
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	張家界
+Kowloon City	Hong Kong	22.33	114.192	419	Q1189342	九龍城
+Kollam	Kerala, India	8.881	76.585	367	Q321475	కొల్లాం
+Mingora	Khyber Pakhtunkhwa, Pakistan	34.779	72.363	361	Q31356	مینگورہ
+Pu'er	Yunnan, China	22.789	100.975	297	Q773926	思茅|思茅镇
+Khmelnytskyi	Ukraine	49.418	26.979	274	Q156717	Хмельницкий|Хмельницький
+Mirpur Khas	Sindh, Pakistan	25.528	69.013	268	Q1020490	میرپور خاص|میر پور خاص
+Begusarai	Bihar, India	25.419	86.134	252	Q598985	ᱵᱮᱜᱩᱥᱚᱨᱟᱭ
+Yuen Long	Hong Kong	22.445	114.026	200	Q847174	Un long hui|Un Long
+Almería	Andalusia, Spain	36.838	-2.46	197	Q10400	Unci
+Ungaran	Central Java, Indonesia	-7.14	110.405	171	Q3183016	Unggaran
+Veraval	Gujarat, India	20.908	70.368	171	Q518791	ವೆರಾವಲ್|వెరావల్
+McKinney	Texas, United States	33.198	-96.615	163	Q51697
+Unnao	Uttar Pradesh, India	26.547	80.488	162	Q939610	Unao
+Uzhhorod	Zakarpattia, Ukraine	48.624	22.295	160	Q156711	Ungvár
+Kukichuo	Saitama, Japan	36.067	139.675	151	Q47535	久喜中央|久喜
+Kampong Pasir Ris	Singapore	1.378	103.932	144	Q4259440	白沙
+McAllen	Texas, United States	26.203	-98.23	140	Q51698
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	ᱥᱨᱤᱠᱟᱠᱩᱞᱟᱢ
+Miandoab	West Azerbaijan, Iran	36.967	46.11	134	Q605033	میاندوآب
+M'Sila	Algeria	35.709	4.537	133	Q402825
+Bettiah	Bihar, India	26.802	84.503	132	Q759222	ᱵᱮᱛᱤᱭᱟᱦ
+Exeter	England, United Kingdom	50.724	-3.528	131	Q134672
+Newcastle under Lyme	England, United Kingdom	53	-2.233	128	Q868642
+Mailsi	Punjab, Pakistan	29.801	72.174	125	Q3695872	میلسی
+Adilabad	Telangana, India	19.672	78.536	119	Q494281	அதிலாபாத்
+Shaowu	Fujian, China	27.341	117.483	113	Q1025451	邵武
+Baghlan	Afghanistan	36.131	68.708	108	Q732879	صناعتی
+Mianeh	East Azerbaijan, Iran	37.421	47.715	106	Q720392	میانه
+Universal City	California, United States	34.139	-118.353	105	Q1376480
+Kapurthala Town	Punjab, India	31.38	75.381	99	Q781354	कपूरथला|कपुर्थला|കപൂർത്തല|କପୂରଥଲା|ಕಪುರ್ತಲಾ|कपुरथला|கபுர்த்தலா|કપૂરથલા|ਕਪੂਰਥਲਾ|కపుర్తల
+Mainpuri	Uttar Pradesh, India	27.229	79.029	95	Q2287173	مین پوری
+Msaken	Sousse Governorate, Tunisia	35.729	10.581	90	Q1014928	Msaker
+Mayiladuthurai	Tamil Nadu, India	11.104	79.655	87	Q339986	میئیلاڈوتھورائے
+Kothagudem	Telangana, India	17.551	80.618	80	Q2238988	కొత్తగూడెం
+Ünye	Ordu, Turkey	41.14	37.289	78	Q334985	Unie|Unieh|Ünia
+Tsubame	Niigata, Japan	37.664	138.925	77	Q571051	燕市
+Maymana	Faryab, Afghanistan	35.921	64.784	76	Q309345	میمنه
+Union City	California, United States	37.596	-122.019	74	Q846402
+Afikpo	Ebonyi State, Nigeria	5.893	7.935	72	Q4689247	Ehugbo
+Eha Amufu	Enugu State, Nigeria	6.659	7.76	71	Q5348559
+Koppal	Karnataka, India	15.345	76.155	71	Q1119991	కొప్పల్
+Mettupalayam	Coimbatore, Tamil Nadu, India	11.3	76.935	69	Q198131	میتتوپالایام
+Union City	New Jersey, United States	40.78	-74.024	69	Q588834
+Attili	Andhra Pradesh, India	16.7	81.6	68	Q4818468	அத்திலி|అత్తిలి
+Baoqing	Heilongjiang, China	46.325	132.19	63	Q807075	宝清
+Attur	Salem, Tamil Nadu, India	11.594	78.601	62	Q282637	अत्तुर|અત્તુર|అత్తూరు
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Unungagages
+Fairfield	Connecticut, United States	41.141	-73.264	59	Q754635	Uncoa
+Bartlett	Tennessee, United States	35.205	-89.874	59	Q809451	Union Depot
+Una	Gujarat, India	20.823	71.038	59	Q1622928
+Kollegal	Karnataka, India	12.154	77.111	57	Q2238928	కొల్లేగల్
+Unjha	Gujarat, India	23.804	72.391	57	Q767916
+Union	New Jersey, United States	40.698	-74.263	57	Q7885326
+Mettur	Tamil Nadu, India	11.788	77.801	57	Q2725572	میتتور
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	కొట్టాయం
+Hidaka	Saitama, Japan	35.917	139.362	55	Q905721	日高|日高市
+Cypress Hills	New York, United States	40.677	-73.891	55	Q2617203	Union Place
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	ವೊಖ
+Bhongir	Telangana, India	17.515	78.886	53	Q797132	भोंगीर
+University of Texas	Texas, United States	30.286	-97.739	53	Q49213
+Konch	Uttar Pradesh, India	25.995	79.151	53	Q2240864	కొంచ్
+Venkatagiri	Andhra Pradesh, India	13.96	79.58	53	Q719838	వెంకటగిరి|ವೆಂಕಟಗಿರಿ
+Baisha	Chongqing, China	29.062	106.119	50		白沙|白沙镇
+Extrema	Minas Gerais, Brazil	-22.855	-46.318	50	Q22045021
+Extremoz	Rio Grande do Norte, Brazil	-5.706	-35.307	50	Q22025034	Extremós
+Hamura	Tokyo, Japan	35.762	139.32	50	Q270465	羽村
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	Ung Kung
+Kurihama	Kanagawa, Japan	35.228	139.702	50		久里浜
+Lqoliaa	Souss-Massa, Morocco	30.298	-9.466	50		ⵍⵇⵍⵉⵄⴰ
+Maduravoyal	Tamil Nadu, India	13.068	80.163	50	Q2236279	میڈوراوویال
+Msalatah	Al Marqab, Libya	32.583	14.036	50		Msallata
+Settsu	Osaka, Japan	34.778	135.595	50		攝津
+Unaizah	Al-Qassim Region, Saudi Arabia	26.1	44	50
+Unaí	Minas Gerais, Brazil	-16.358	-46.906	50	Q22030717	Unahy
+Ungsang	Gyeongsangnam-do, South Korea	35.406	129.169	50	Q12609208
+University Heights	Saskatchewan, Canada	52.144	-106.579	50
+Universitäts- und Hansestadt Greifswald	Mecklenburg-Vorpommern, Germany	54.089	13.402	50
+União da Vitória	Paraná, Brazil	-26.23	-51.086	50	Q22030725	União da Victoria
+União dos Palmares	Alagoas, Brazil	-9.163	-36.032	50	Q22014882
+Unna	North Rhine-Westphalia, Germany	51.538	7.69	50
+Untolovo	Leningradskaya Oblast', Russia	60.012	30.209	50	Q4534670
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458	清水县
+Zhangjiakou	Hebei, China	40.783	114.871	50	Q49371649	張家口
+Ŭllyul	South Hwanghae, North Korea	38.514	125.19	50		Ŭnnyul
+Ŭnch’ŏn-ŭp	South Hwanghae, North Korea	38.566	125.427	50		Ŭnch’ŏn
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		Ŭndŏg-ŭp
+Kapadvanj	Gujarat, India	23.023	73.071	49	Q2341421	કપડવંજ|कपड़वंज|ಕಪದ್ವಾನ್ಜ್|कपडवंज|କପଡ଼ଗଞ୍ଜ|கபாட்வாஞ்|కపడ్వంజ్
+West Orange	New Jersey, United States	40.799	-74.239	48	Q932601	McLellan
+McLean	Virginia, United States	38.934	-77.177	48	Q963138
+Athani	Karnataka, India	16.726	75.064	48	Q583995	அத்தாணி
+Atrauli	Uttar Pradesh, India	28.03	78.286	48	Q585063	अतरौली
+Medak	Telangana, India	18.045	78.261	47	Q2330577	میڈک
+Atarra	Uttar Pradesh, India	25.286	80.572	46	Q585869	अतर्रा
+União	Piauí, Brazil	-4.586	-42.864	46	Q22014881
+Merta	Rajasthan, India	26.649	74.034	46	Q2544240	میرتا سٹی
+Takikawa	Hokkaido, Japan	43.553	141.906	45	Q49368744	滝川
+Memari	West Bengal, India	23.176	88.097	44	Q2563886	میماری
+Angul	Odisha, India	20.841	85.102	44	Q518237	Ungul
+Yangiyer	Sirdaryo Region, Uzbekistan	40.275	68.823	44	Q1658420	Ungi-Yere
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Exrdzhali
+Unnan	Shimane, Japan	35.243	132.9	43
+Oke Kan	Yangon, Myanmar	16.853	96.066	42		ဥက္ကံ
+Kodinar	Gujarat, India	20.794	70.702	41	Q2239007	కొడినార్
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	Хьалха-Марта
+Shirone	Niigata, Japan	37.764	139.022	41	Q17216875	白根|白根市
+Vaijapur	Maharashtra, India	19.927	74.728	41	Q2451016	వైజాపూర్|ವೈಜಾಪುರ
+University	Florida, United States	28.074	-82.439	41	Q2463874
+Unzen	Nagasaki, Japan	32.771	130.248	41
+Kovvur	Andhra Pradesh, India	17.016	81.729	40	Q2235664	కొవ్వూరు
+Maihar	Madhya Pradesh, India	24.266	80.761	40	Q747140	میہر
+Melur	Tamil Nadu, India	10.032	78.339	40	Q2554919	میلور
+Kotamangalam	Kerala, India	10.064	76.628	39	Q2244227	కొత్తమంగళం
+Kondapalle	Andhra Pradesh, India	16.62	80.542	39	Q6428948	కొండపల్లి
+Hegeng	Chongqing, China	29.137	105.87	38	Q10886094	何埂|何埂镇
+Attingal	Kerala, India	8.696	76.815	37	Q534444	অত্তিঙ্গল
+Vettoor	Kerala, India	8.717	76.726	37	Q7923829	വെട്ടൂർ|வெட்டூர்
+Kodaikanal	Tamil Nadu, India	10.239	77.489	37	Q253851	కొడైకెనాల్
+Exmouth	England, United Kingdom	50.617	-3.402	36	Q1007093
+Madipakkam	Tamil Nadu, India	12.962	80.199	36	Q2231394	میڈیپاکام
+Shiso	Hyogo, Japan	34.981	134.564	36		宍粟
+Medchal	Telangana, India	17.63	78.481	36	Q3430279	میڑچل
+University City	Missouri, United States	38.656	-90.309	35	Q959885
+Ungheni	Moldova	47.21	27.8	34	Q858713	Ungen’ Tyrg|Ungeni|Ungen|Ungeny
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	कॊक्राझार्
+McMinnville	Oregon, United States	45.21	-123.199	34	Q852693
+Unión de Reyes	Matanzas Province, Cuba	22.795	-81.537	34	Q20600096	Union Reyes
+Madikeri	Karnataka, India	12.426	75.738	34	Q298416	میڈیکیری
+Exu	Pernambuco, Brazil	-7.512	-39.724	33	Q22025043
+Baocheng	Hainan, China	18.64	109.699	33	Q10887575	保亭黎族苗族自治县
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919	भोकर|ભોકર|భోకార్
+University Place	Washington, United States	47.236	-122.55	33	Q1514808
+Georgetown	Kentucky, United States	38.21	-84.559	32	Q877247	McClellans Station
+Ahwiaa	Kwabre, Ashanti, Ghana	6.761	-1.594	32		Ehwiaa|Ehwia
+Thuraiyur	Tiruchirappalli, Tamil Nadu, India	11.15	78.599	32	Q2541448	થરૂઇયુર
+Mchinji	Central Region, Malawi	-13.798	32.88	32	Q1188150
+Unchagao	Maharashtra, India	16.697	74.273	31		Unchagoa
+Adirampattinam	Tamil Nadu, India	10.341	79.379	31	Q490694	அதிராம்பட்டினம்
+Tsuru	Yamanashi, Japan	35.547	138.91	31	Q747362	都留
+Saratoga	California, United States	37.264	-122.023	31	Q927163	McCarthysville
+Kondagaon	Chhattisgarh, India	19.591	81.664	31	Q2234676	కొండగావ్
+Maduranthakam	Tamil Nadu, India	12.512	79.885	31	Q2242785	میڈورانٹہاکام
+Un	Gujarat, India	23.887	71.77	31	Q2725833
+Azhiyur Grama Panchayat	Kerala, India	11.693	75.56	30	Q16135476	അഴിയൂര് ഗ്രാമ പഞ്ചായത്ത്
+Taman Universiti	Johor, Malaysia	1.533	103.615	30	Q7680667	University Town
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949	ભોનગાંવ|भोगाँव|భోంగావ్
+Unamaucheri	Tamil Nadu, India	12.861	80.107	29
+Unecha	Bryansk Oblast, Russia	52.843	32.688	29	Q196827	Unetscha|Uncha
+Maddur	Karnataka, India	12.583	77.043	29	Q591656	میڈور، مانڈیا
+Milak	Uttar Pradesh, India	28.61	79.17	29	Q670604	میلک|میٖلَک
+Unterschleissheim	Bavaria, Germany	48.28	11.577	28	Q33510649	Unterschleisshem
+Migdal Ha‘Emeq	Northern, Israel	32.678	35.242	28	Q168337	مجدال هعيمق
+American Fork	Utah, United States	40.377	-111.796	28	Q464598	McArthurville
+Tharad	Gujarat, India	24.396	71.626	28	Q2557742	থরদ|થરાદ|थराद
+Ehingen	Baden-Wurttemberg, Germany	48.283	9.727	28	Q32475796
+Khmilnyk	Vinnytsia, Ukraine	49.558	27.957	28	Q1011310	Хмельник|Хмільник
+Aix-les-Bains	Auvergne-Rhône-Alpes, France	45.692	5.909	28	Q181955	Èx-los-Bens
+Eibar	Basque Country, Spain	43.185	-2.472	27	Q24001901	Ehibar
+Sŏnbong	Rason, North Korea	42.351	130.383	27	Q1149302	Unggi-yu|Unggi-up
+Unggi	Rason, North Korea	42.342	130.411	27
+Kotdwar	Uttarakhand, India	29.746	78.522	27	Q2087739	కొట్ద్వార్
+Milton	Massachusetts, United States	42.25	-71.066	27	Q739428	Uncataquisset|Uncataquissett|Unquety
+University Park	Florida, United States	25.746	-80.368	27	Q2331187
+McHenry	Illinois, United States	42.333	-88.267	27	Q575578
+Universidade Rural	Rio de Janeiro, Brazil	-22.766	-43.691	26
+Mirganj	Bihar, India	26.373	84.335	26	Q1924859	میر گنج
+Xenia	Ohio, United States	39.685	-83.93	26	Q1915576	Exenia
+Aş Şanamayn	Daraa, Syria	33.072	36.183	26	Q2561767	صنمين
+Mehdawal	Uttar Pradesh, India	26.976	83.11	25	Q2544297	میہڈول
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	Mshiz
+Kolasib	Mizoram, India	24.224	92.679	25	Q1112188	కొలాసిబ్
+Uniondale	New York, United States	40.7	-73.593	25	Q985341	Union Dale
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	भोकरदन
+La Unión	Buenos Aires, Argentina	-34.876	-58.542	24~		Unión Ferroviaria
+Mayang Imphal	Manipur, India	24.61	93.889	24	Q2564021	میانگ امپھال
+Hastinapur	Uttar Pradesh, India	29.16	78.008	24	Q459714	அத்தினாபுரம்
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	ವೈಪಿನ್
+Unnamalaikadai	Tamil Nadu, India	8.3	77.241	24
+McDonough	Georgia, United States	33.447	-84.147	23	Q2075251
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	వైకోం|ವೈಕೊಂ
+Tharangambadi	Tamil Nadu, India	11.028	79.854	23	Q732594	থরঙ্গামবদি|ਥਰੰਗਾਮਬਦੀ
+Mojtame'-e Maskuni-ye Namju	Tehran, Iran	35.472	51.724	23		مجتمع مسکونی نامجو
+Undurkhaan	Hentiy, Mongolia	47.319	110.656	23	Q297632	Under-Khan|Undurhan|Undur Khan
+Mehgaon	Madhya Pradesh, India	26.495	78.616	21	Q736251	میہجاون
+Kapasan	Rajasthan, India	24.889	74.317	21	Q2308523	કપાસન|कपासन|ಕಪಸನ್|கபாசன்|కపసన్
+Unterhaching	Bavaria, Germany	48.066	11.616	21	Q49292092
+Union City	Georgia, United States	33.587	-84.542	21	Q3261692
+Attibele	Karnataka, India	12.778	77.773	21	Q4657925	अतिबेले|ಅತ್ತಿಬೆಲೆ|அத்திப்பள்ளி
+Ashland	Ohio, United States	40.869	-82.318	20	Q725573	Uniontown
+Anatuya	Santiago del Estero, Argentina	-28.46	-62.834	20	Q794668	Uñatuya
+Wellington	Tamil Nadu, India	11.366	76.784	20	Q1749236	വെല്ലിംഗ്ടൺ|வெல்லிங்டன்
+Universal City	Texas, United States	29.548	-98.291	20	Q979770
+Náousa	Central Macedonia, Greece	40.629	22.068	20	Q567755	Νάουσα
+Kolaras	Madhya Pradesh, India	25.219	77.612	20	Q509592	కొలారస్
+McKeesport	Pennsylvania, United States	40.348	-79.864	19	Q949739
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188	வெய்ர்
+Kothakota	Telangana, India	16.38	77.94	19	Q3424142	కొత్తకోట
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462	भोर|ભોર|భోర్
+Kowloon Tong	Kowloon City, Hong Kong	22.333	114.18	19		九龍塘
+Union Hill-Novelty Hill	Washington, United States	47.679	-122.028	19	Q1514861
+Una	Himachal Pradesh, India	31.465	76.269	19	Q2317314
+Un Chau Estate	Sham Shui Po, Hong Kong	22.336	114.156	19
+Una	Bahia, Brazil	-15.293	-39.075	19	Q22033902
+Unchahra	Madhya Pradesh, India	24.383	80.781	18
+McAlester	Oklahoma, United States	34.933	-95.77	18	Q1994656
+Bhogpur	Punjab, India	31.554	75.643	18	Q796770	भोगपुर|ભોગપુર|ਭੋਗਪੁਰ
+Msowero	Morogoro, Tanzania	-6.533	37.2	18	Q35735324
+Arcata	California, United States	40.867	-124.083	18	Q631752	Uniontown|Union Town
+Ejea de los Caballeros	Aragon, Spain	42.126	-1.137	17	Q24019979	Exea|Exeya dos Cavallers
+Athagad	Odisha, India	20.52	85.63	17	Q583798	அதாகாட்
+Mendarda	Gujarat, India	21.321	70.441	17	Q2768932	مینداردا
+Madambakkam	Tamil Nadu, India	12.852	80.047	17	Q2230752	میڈامباکام
+Undera	Gujarat, India	22.348	73.133	17
+Ehen Hudag	Inner Mongolia, China	39.211	101.669	17
+Dyersburg	Tennessee, United States	36.035	-89.386	17	Q1268670	McIvers Bluff
+Madukkur	Tamil Nadu, India	10.481	79.399	16	Q2236038	میڈوکور
+Unhel	Madhya Pradesh, India	23.338	75.559	16	Q2546487
+Ashland	Massachusetts, United States	42.261	-71.463	16	Q1362736	Unionville
+Wilkinsburg	Pennsylvania, United States	40.442	-79.882	16	Q1184857	McNairsville
+Kasara	Maharashtra, India	19.645	73.474	16	Q2390873	கசரா
+Nakanojo	Gunma, Japan	36.587	138.841	16	Q967920	中之条町
+Hanover	Pennsylvania, United States	39.801	-76.983	15~	Q1182166	McAllisters Folly|McAllister|McAllisters Town
+Majd el Kurum	Northern, Israel	32.921	35.254	15		مجد الكروم‎
+Unquillo	Cordoba, Argentina	-31.237	-64.312	15	Q3120316
+Mirganj	Uttar Pradesh, India	28.54	79.208	15	Q1748364	میر گنج، اترپردیش
+Koratagere	Karnataka, India	13.522	77.237	15	Q2237163	కొరటగేరి
+Asso	Wakayama, Japan	33.7	135.417	15		朝来
+McKinleyville	California, United States	40.947	-124.101	15	Q1915277
+Un	Uttar Pradesh, India	29.585	77.255	15	Q1637459
+Mehnagar	Uttar Pradesh, India	25.879	83.116	15	Q1122593	میہ نگر
+Thiruvidaimaruthur	Tamil Nadu, India	10.999	79.452	15	Q2715676	થીરુવિદઈમરુદુર
+Meethari Marwar	Rajasthan, India	27.576	74.687	15	Q11021587	میٹھڑی مارواڑ
+Madugula	Andhra Pradesh, India	17.916	82.816	15	Q3420577	میڈوگولا
+Majitha	Punjab, India	31.757	74.959	15	Q584810	مجیٹھیا
+Unguturu	Andhra Pradesh, India	16.822	81.424	14
+Mailani	Uttar Pradesh, India	28.291	80.344	14	Q2606817	میلانی
+Uniara	Tonk, Rajasthan, India	25.915	76.026	13	Q2718786
+Vengurla	Maharashtra, India	15.861	73.632	12	Q2445434	ವೆಂಗುರ್ಲಾ|வென்குர்லா|వెంగుర్ల
+Vedasandur	Tamil Nadu, India	10.531	77.95	12	Q2541116	ವೇದಾಸಂದೂರ್|వెడసందూర్
+Maindargi	Maharashtra, India	17.457	76.293	12	Q2546729	میندارگی
+Captainganj	Uttar Pradesh, India	26.926	83.713	12	Q2544447	कप्तानगंज
+Athmallik	Odisha, India	20.721	84.535	12	Q588668	அத்மாலிக்|అత్మలిక్
+Atraulia	Uttar Pradesh, India	26.333	82.947	12	Q526685	अतरौलिया
+Uniara	Tonk, Rajasthan, India	26.153	75.215	11	Q26778861	Uniyāra Khurd
+Meghraj	Gujarat, India	23.498	73.514	11	Q2673443	میگھراج
+McLeod Ganj	Himachal Pradesh, India	32.24	76.325	11	Q3072050	Mcleodganj
+Mirik	West Bengal, India	26.888	88.19	10	Q2733296	میرک
+Kottapalli	Telangana, India	18.495	79.094	9.9	Q12994384	కొత్తపల్లి (హవేలి)
+Kolayat	Rajasthan, India	27.838	72.96	9.7	Q12454658	కొలాయాత్
+Mettupalayam	Tiruchirappalli, Tamil Nadu, India	11.168	78.449	9.6	Q1321125	میٹوپالایم، تیروچیراپلی ضلع
+Bhojudih	Jharkhand, India	23.64	86.441	9.1	Q795805	भोजूडीह
+Uncha Sawana	Haryana, India	29.621	76.999	8.9
+Alawalpur	Punjab, India	31.432	75.656	7.8	Q583873	அழவல்பூர்
+Ateli Mandi	Haryana, India	28.101	76.26	7.6	Q590003	অতেলি
+Madkai	Goa, India	15.414	73.94	6.2	Q6728253	میڈکای
+Vellanur	Tamil Nadu, India	13.158	80.106	6.1	Q7919141	வெள்ளனூர்|വെല്ലാനൂർ
+Miao	Arunachal Pradesh, India	27.493	96.181	5.8	Q6827718	میاؤ، اروناچل پردیش
+Kasauli	Himachal Pradesh, India	30.899	76.966	5.2	Q2287036	கசவுலி
+Koppa	Karnataka, India	13.53	75.363	5.1	Q738998	కొప్ప

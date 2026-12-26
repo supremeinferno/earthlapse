@@ -1,0 +1,370 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Guangzhou	Guangdong, China	23.117	113.25	18677	Q16572	Gwong Zau
+Nanning	Guangxi, China	22.817	108.317	5977	Q179608	南宁
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	福州市|福州
+Ordos	Inner Mongolia, China	39.609	109.782	2154	Q570937
+Gwangju	South Korea	35.155	126.916	1401	Q41283
+Tbilisi	Georgia	41.691	44.834	1331	Q994	თბილისი
+Gwalior	Madhya Pradesh, India	26.23	78.173	1054	Q158467
+Jerusalem	Israel	31.769	35.216	972	Q1218	أُورشَليم
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Örgöö
+Oran	Algeria	35.699	-0.636	803	Q131818
+Cagayan de Oro	Northern Mindanao, Philippines	8.482	124.647	742	Q1645
+Álvaro Obregón	Mexico City, Mexico	19.359	-99.203	727	Q14906254	Obergen Villa|Obrogen Villa
+Warangal	Telangana, India	18	79.583	705	Q25563103	Orugallu
+Suizhou	Hubei, China	31.711	113.363	619	Q71401	随州市
+Orumiyeh	West Azerbaijan, Iran	37.553	45.076	577	Q179665	Orumieh
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337
+Pristina	Kosovo	42.673	21.167	550	Q25270	Приштина
+Gonder	Amhara, Ethiopia	12.6	37.467	466	Q218861	Gwonder|Gwender
+Udaipur	Rajasthan, India	24.586	73.713	451	Q200340	ادے پور
+Sanliurfa	Turkey	37.167	38.794	450	Q133118	Orfa
+Agartala	Tripura, India	23.836	91.279	400	Q170454	اگرتلا
+Deira	Dubai, United Arab Emirates	25.271	55.302	400	Q3021334	ديرة
+El Obeid	North Kordofan, Sudan	13.184	30.217	393	Q309475
+New Orleans	Louisiana, United States	29.955	-90.075	363	Q34404
+Gwangmyeong	Gyeonggi-do, South Korea	37.477	126.866	358	Q42066
+Tapachula de Córdova y Ordóñez	Chiapas, Mexico	14.911	-92.265	354	Q988225
+Gwagwalada	FCT, Nigeria	8.943	7.082	346	Q2285343	Gwagwaldda
+Obalende	Lagos, Nigeria	6.447	3.415	342	Q7074598
+Orlando	Florida, United States	28.538	-81.379	335	Q49233
+Oral	West Kazakhstan, Kazakhstan	51.246	51.426	330	Q487439
+Ciudad Obregón	Sonora, Mexico	27.486	-109.941	329	Q681340	Obregon
+Pavlodar	Pavlodar Region, Kazakhstan	52.276	76.969	329	Q486282	Павлодар
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Ordzhonikidve|Orjonikidze|Ordshonikidse|Ordzhonikidze
+Orel	Oryol oblast, Russia	52.969	36.079	304	Q3118	Oriol|Oryol
+Deir ez-Zor	Syria	35.336	40.141	272	Q239097	دير الزور
+Brasov	Brașov County, Romania	45.649	25.606	253	Q82174	Oraşul Stalin|Oraşu Stalin
+Orsk	Orenburg Oblast, Russia	51.232	58.488	247	Q47166
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	Oromoc|Ormco
+Ordu	Turkey	40.978	37.89	229	Q184539
+Oberhausen	North Rhine-Westphalia, Germany	51.478	6.862	219	Q2838
+Prokop'yevsk	Kuzbass, Russia	53.915	86.719	219	Q184147	Прокопьевск
+Zelenograd	Moscow, Russia	55.983	37.181	216	Q207695	Зеленоград
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162	大良|大良街道
+Oruro	Bolivia	-17.972	-67.093	209	Q35246
+Aberdeen	Scotland, United Kingdom	57.144	-2.098	199	Q36405	Obar Dheathain
+El Oued	Algeria	33.356	6.863	187	Q1642636	اﻟﻮادى
+Adoni	Andhra Pradesh, India	15.628	77.275	185	Q490906	ادونی
+Oradea	Bihor County, Romania	47.046	21.918	183	Q93358	Oradia
+Obuase	Ashanti, Ghana	6.202	-1.668	180	Q1020901	Oboase|Obuassi|Obuasi
+Ila Orangun	Osun State, Nigeria	8.017	4.904	179	Q3498903
+Chlef	Algeria	36.165	1.335	179	Q849561	Orléansville
+Prizren	Kosovo	42.214	20.74	171	Q200061	Призрен
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Orodinum
+Obihiro	Hokkaido, Japan	42.917	143.204	167	Q177149	Obibiro
+Zenica	Federation of B&H, Bosnia and Herzegovina	44.202	17.904	164	Q184046	Зеница
+Orai	Uttar Pradesh, India	25.99	79.453	158	Q640646
+Gweru	Midlands Province, Zimbabwe	-19.45	29.817	158	Q399316	Gwelo
+Örebro	Sweden	59.274	15.207	156	Q25732
+Zemun	Central Serbia, Serbia	44.846	20.401	156	Q189419	Земун
+Gwangyang	Jeollanam-do, South Korea	34.941	127.696	154	Q42067
+Zheleznodorozhnyy	Moscow Oblast, Russia	55.744	38.017	142	Q136023	Obiralovka
+Orange	California, United States	33.788	-117.853	141	Q491350
+Paris 14 Observatoire	Île-de-France, France	48.833	2.326	136	Q187153	Observatoire
+Hinthada	Ayeyarwady, Myanmar	17.649	95.457	135	Q1185131	ဟင်္သာတမြို့
+Omuta	Fukuoka, Japan	33.033	130.45	132	Q385623	大牟田市|大牟田
+Orekhovo-Borisovo Severnoye	Moscow, Russia	55.617	37.683	128	Q1962775	Orekhovo
+Orléans	Ontario, Canada	45.457	-75.504	126	Q3356503
+Óbuda-Békásmegyer	Budapest, Hungary	47.542	19.045	124	Q580770
+Orizaba	Veracruz, Mexico	18.852	-97.1	123	Q993904
+Presnenskiy	Moscow, Russia	55.759	37.558	122	Q2320761	Пресненский
+Gangapur City	Rajasthan, India	26.472	76.717	120	Q12422879	গঙ্গাপুর সিটি
+Orekhovo-Zuyevo	Moscow Oblast, Russia	55.812	38.992	120	Q176636	Orekhovo|Orjechowo Sujewo|Orekhovo-Zuevo|Oryekhovo|Orechowo-Sujewo
+Orléans	Centre-Val de Loire, France	47.902	1.904	116	Q6548
+Gangavati	Karnataka, India	15.431	76.529	115	Q1656906	গঙ্গাবতী
+Orkney	North West, South Africa	-26.98	26.673	110	Q1788096
+Habikino	Osaka, Japan	34.553	135.591	109	Q694308	はびきの
+Komatsu	Ishikawa, Japan	36.403	136.451	109	Q646898	小松市|小松
+Obninsk	Kaluga Oblast, Russia	55.11	36.612	107	Q175651
+Ourense	Galicia, Spain	42.337	-7.864	105	Q99151	Orense|Orance
+Udgir	Maharashtra, India	18.393	77.118	104	Q934153	ادگیر
+Dayrut	Asyut, Egypt	27.556	30.811	103	Q951804	ديروط
+Orsha	Vitebsk, Belarus	54.514	30.404	102	Q208609	Orša
+Pavlohrad	Dnipropetrovsk, Ukraine	48.532	35.869	101	Q237206	Павлоград
+Orihuela	Valencia, Spain	38.085	-0.944	101	Q487786	Oriola
+Tima	Sohag, Egypt	26.908	31.435	101	Q2511670	طما
+Gangtok	Sikkim, India	27.326	88.612	100	Q186141	ഗങ്ങ്ടോക്ക്|गङ्गटोक्
+Yanjia	Chongqing, China	29.828	106.997	100	Q11089440	晏家|晏家街道
+Dipalpur	Punjab, Pakistan	30.67	73.653	100	Q2985681	ديپالپور
+Zelenodolsk	Tatarstan Republic, Russia	55.844	48.518	100	Q139743	Зеленодольск
+Orem	Utah, United States	40.297	-111.695	94	Q52468
+Obu	Aichi, Japan	35.018	136.949	93	Q384809
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	ديانا|ديانە
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658	ديوبند
+Orán	Salta, Argentina	-23.137	-64.324	87~	Q1755283
+Panevezys	Lithuania	55.732	24.36	86	Q1719466	Паневежис|Панявежис
+Karakol	Issyk-Kul, Kyrgyzstan	42.49	78.392	84	Q194452	Пржевальск
+Udhampur	Jammu and Kashmir, India	32.924	75.136	84	Q1938135	ادھم پور
+Gwangju	Gyeonggi-do, South Korea	37.41	127.257	82~	Q42069
+Diyarb Najm	Sharqia, Egypt	30.754	31.44	81	Q6411560	ديرب نجم
+Yenakiyeve	Donetsk, Ukraine	48.239	38.204	77	Q1686835	Ordzhonikidze|Ordshonikidse
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Панчево
+Prilep	North Macedonia	41.346	21.554	74	Q157032	Прилеп
+Sunzha	Ingushetiya Republic, Russia	43.321	45.049	72	Q2029443	Ordshonikidsewskaja|Ordzhonikidzevskaya|Ordzhonikidzevskoye
+Oroquieta	Northern Mindanao, Philippines	8.486	123.805	71	Q1067897	Oroguieta
+Zelenogorsk	Krasnoyarsk Krai, Russia	56.109	94.587	71	Q59704	Зеленогорск
+Gwadar	Balochistan, Pakistan	25.122	62.325	71	Q580533	Gwadur
+Gangarampur	West Bengal, India	25.401	88.53	65	Q1656762	গঙ্গারামপুর|ଗଙ୍ଗାରାମପୁର
+Pavlovo	Nizhny Novgorod Oblast, Russia	55.969	43.091	63	Q177839	Павлово
+Orion	Central Luzon, Philippines	14.621	120.582	63	Q54463
+Kesennuma	Miyagi, Japan	38.901	141.577	61	Q235746	気仙沼
+Dayr Mawas	Minya, Egypt	27.641	30.85	61	Q3652748	دير مواس
+Prokhladnyy	Kabardino-Balkariya Republic, Russia	43.757	44.03	61	Q184200	Прохладный|Прохладнэ
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	أُمَّ ٱلْفَحْم
+Parkent	Tashkent Region, Uzbekistan	41.294	69.676	60	Q771447	Паркент
+Pavlovskiy Posad	Moscow Oblast, Russia	55.782	38.65	60	Q177908	Павловский Посад
+Gangoh	Uttar Pradesh, India	29.78	77.263	60	Q1654816	গঙ্গোহ
+Dayr al Balaḩ	Gaza Strip, Palestinian Territory	31.418	34.349	60	Q557383	دير البلح
+Orland Park	Illinois, United States	41.63	-87.854	59	Q1013520	Orland
+Obera	Misiones, Argentina	-27.487	-55.12	57	Q55377
+Obra	Uttar Pradesh, India	24.419	82.988	56	Q1008248
+Pazardzhik	Bulgaria	42.199	24.333	55	Q186576	Пазарджик
+Orhangazi	Bursa Province, Turkey	40.489	29.309	52	Q1012836
+The Villages	Florida, United States	28.934	-81.96	51	Q279537	Orange Blossom Gardens
+Midori	Gunma, Japan	36.445	139.284	50	Q576556	みどり|みどり市
+Chumakivskyi	Donetsk, Ukraine	47.957	37.942	50		Пролетарський район|Пролетарський
+Deqing	Zhejiang, China	30.545	119.96	50	Q28798381	德清|德清县
+Fuding	Fujian, China	27.327	120.214	50	Q28794390	福鼎
+Gwa	Rakhine, Myanmar	17.594	94.58	50
+Jiudian	Shandong, China	36.992	120.204	50		旧店
+Kurihama	Kanagawa, Japan	35.228	139.702	50		クリハマ
+Kwangyang	Jeollanam-do, South Korea	34.975	127.589	50		Gwang-yang
+Livyi Bereh	Donetsk, Ukraine	47.109	37.643	50		Ordzhonikidzevskyi rayon|Ordzhonikidzevskyi|Ordzhonikidzevskyi District
+Minato City	Tokyo, Japan	35.658	139.751	50		港区
+Mito	Ibaraki, Japan	36.35	140.45	50	Q49295294	みとし|みと
+Miyoshi	Aichi, Japan	35.09	137.09	50		みよし
+Nancun	Shandong, China	36.533	120.134	50		南村
+Obando	Central Luzon, Philippines	14.71	120.936	50
+Obolon	Kyiv City, Ukraine	50.513	30.506	50
+Obonoma	Rivers State, Nigeria	4.711	6.791	50	Q33468685	Obonema
+Obruchevo	Moscow, Russia	55.659	37.523	50
+Orekhovo-Borisovo	Moscow, Russia	55.613	37.726	50	Q37903400
+Orita-Eruwa	Oyo State, Nigeria	7.556	3.441	50	Q33469762
+Orito	Putumayo Department, Colombia	0.667	-76.873	50	Q23730107
+Oriximiná	Pará, Brazil	-1.766	-55.866	50	Q22016908
+Oroqen Zizhiqi	Inner Mongolia, China	50.567	123.717	50	Q14230874
+Parnas	Leningradskaya Oblast', Russia	60.07	30.349	50	Q4345617	Парнас
+Pingjin	Chongqing, China	30.612	107.545	50	Q11042998	屏锦|屏锦镇
+Pravyi Bereh	Donetsk, Ukraine	47.115	37.585	50		Правий Берег
+Pryluky	Chernihiv Oblast, Ukraine	50.595	32.384	50	Q1000404	Прилуки
+Vannes	Brittany, France	47.657	-2.762	50	Q49277117	Gwened
+Ávila	Castille and León, Spain	40.657	-4.7	50	Q55695431	Obila
+Óbidos	Pará, Brazil	-1.917	-55.518	50	Q22016821
+Ŏrang	North Hamgyong, North Korea	41.448	129.656	50
+Gangakhed	Maharashtra, India	18.97	76.749	50	Q1657013	গঙ্গাখেদ
+Ruzayevka	Mordoviya Republic, Russia	54.06	44.949	49	Q193403	Orozay
+Salekhard	Yamalo-Nenets, Russia	66.534	66.61	49	Q6494	Obdorsr
+Omitama	Ibaraki, Japan	36.254	140.38	49		小美玉|小美玉市
+Dalu	Chongqing, China	29.73	106.218	48	Q10938101	大路|大路镇
+Paris 07 Palais-Bourbon	Île-de-France, France	48.856	2.321	48	Q259463	7e Arrondissement|7ème Arr
+Ono	Hyogo, Japan	34.85	134.933	48	Q911717	小野市|小野
+Damoujia	Shandong, China	36.544	119.813	48		大牟家
+Gwynn Oak	Maryland, United States	39.333	-76.693	47	Q5623873
+Oberursel	Hesse, Germany	50.207	8.577	47
+Vahdat	Republican Subordination, Tajikistan	38.556	69.014	46	Q1018025	Orjonikidzeobod|Ordhonikidzeabad|Orjonikidzeabad|Ordzhonikidzeabad
+Obala	Centre, Cameroon	4.167	11.533	45	Q2604706
+Oro Valley	Arizona, United States	32.391	-110.966	45	Q986523
+Obita	Nagasaki, Japan	32.817	129.883	45	Q683858
+Orani	Central Luzon, Philippines	14.801	120.537	45	Q54462
+Yuzawa	Akita, Japan	39.167	140.5	44	Q633272	湯沢市|湯沢
+Ogi	Saga, Japan	33.28	130.195	44		小城
+Lomonosov	St. Petersburg, Russia	59.906	29.773	43	Q157688	Oranienbaum|Oraniyenbaum
+Partizansk	Primorye, Russia	43.12	133.123	42	Q178090	Партизанск
+Orange	New South Wales, Australia	-33.284	149.1	42	Q580973
+La Orotava	Canary Islands, Spain	28.391	-16.523	42	Q24014653	Orotava
+Zelenokumsk	Stavropol Kray, Russia	44.41	43.88	41	Q139794	Зеленокумск|Зеленокумск балһсн
+Or Yehuda	Tel Aviv, Israel	32.029	34.853	41	Q950347
+Ormond Beach	Florida, United States	29.286	-81.056	41	Q985167	Ormond
+Oranienburg	Brandenburg, Germany	52.748	13.252	41	Q32208356
+Agano	Niigata, Japan	37.836	139.223	41		阿賀野
+Dimona	Southern, Israel	31.071	35.033	40	Q152396	ديمونا
+Umm Ghuwaylinah	Al-Shahaniya, Qatar	25.587	51.15	39		أُمّ غُوَيْلِينَة
+Errenteria	Basque Country, Spain	43.312	-1.902	39	Q23992941	Orereta
+Miyoshidai	Saitama, Japan	35.833	139.544	38		みよし台
+Orlândia	São Paulo, Brazil	-20.72	-47.887	38	Q22038705
+Indi	Karnataka, India	17.177	75.953	38	Q1629848	ইণ্ডি|இண்டி
+Agar	Madhya Pradesh, India	23.712	76.016	38	Q489236	اگر
+Pokrov	Dnipropetrovsk, Ukraine	47.654	34.115	37	Q639476	Ordzhonikidze
+Protvino	Moscow Oblast, Russia	54.868	37.216	37	Q184193	Протвино|Протвино балһсн
+Tamra	Northern, Israel	32.853	35.199	37	Q168176	طمرة
+Zhiping	Chongqing, China	29.258	106.359	37		支坪
+Komatsushimacho	Tokushima, Japan	34	134.583	36	Q823493	小松島町|小松島
+Oregon City	Oregon, United States	45.357	-122.607	36	Q849596
+Panjakent	Sughd, Tajikistan	39.495	67.609	35	Q630805	Панҷакент
+Aurillac	Auvergne-Rhône-Alpes, France	44.925	2.44	35	Q174234	Orlhac
+Orange	New Jersey, United States	40.771	-74.233	34	Q1087121
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416	Панфилов
+Divandarreh	Kurdistan Province, Iran	35.914	47.024	34		ديواندره
+Orangevale	California, United States	38.679	-121.226	34	Q2028231	Orange Vale|Orange Vale Colony
+Orodara	Hauts-Bassins, Burkina Faso	10.981	-4.919	33	Q143892
+La Oroya	Junin, Peru	-11.519	-75.899	33	Q1759360	Oroya
+Primorsko-Akhtarsk	Krasnodar Krai, Russia	46.048	38.179	33	Q184095	Приморско-Ахтарск|Приморско-Ахтарск балһсн
+Englewood	Colorado, United States	39.648	-104.988	33	Q991177	Orchard Place
+Udaipur	Tripura, India	23.533	91.483	33	Q2248438	ادے پور، تریپورہ
+Oiso	Kanagawa, Japan	35.316	139.316	33	Q385023	大磯
+Örnsköldsvik	Västernorrland, Sweden	63.291	18.715	32	Q28327
+Al-`Ula	Medina Region, Saudi Arabia	26.609	37.923	32	Q27242	ديدان
+Puerto de la Cruz	Canary Islands, Spain	28.417	-16.551	32	Q24014652	Orotava
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	ديره حرير
+Privolzhskiy	Saratov Oblast, Russia	51.409	46.048	32	Q2111215	Приволжский
+Pekan	Pahang, Malaysia	3.484	103.4	32	Q3235637	北根
+Oristano	Sardinia, Italy	39.904	8.593	32	Q49280709	Oristany
+Obukhiv	Kyiv Oblast, Ukraine	50.116	30.633	32	Q1011303	Obukhov|Obuhiv|Obuhov|Obuchów
+Orosháza	Bekes County, Hungary	46.567	20.667	31	Q390796	Orosházi
+Orillia	Ontario, Canada	44.609	-79.421	31	Q2373358
+Ortaköy	Aksaray, Turkey	38.737	34.039	31	Q1434794	Ortakoey
+Pavlovskaya	Krasnodar Krai, Russia	46.139	39.786	31	Q918470	Павловская
+Orangeville	Ontario, Canada	43.917	-80.1	31	Q2470087
+Orange	Provence-Alpes-Côte d'Azur, France	44.138	4.81	31	Q187796
+Udaipur	Jhunjhunu, Rajasthan, India	27.723	75.472	30	Q2718797	ادے پوروتی
+Oranjestad	Aruba	12.524	-70.027	30	Q131243
+Laplace	Louisiana, United States	30.067	-90.481	30	Q2279189	Ory
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	大长山岛|大长山岛镇
+Adoor	Kerala, India	9.156	76.732	30	Q490941	ادور
+Obama	Fukui, Japan	35.496	135.746	29	Q41773
+Arvayheer	Övörhangay, Mongolia	46.264	102.775	29	Q123694513	Öbör Khangai|Obör Hangayin
+Umm Salal Muhammad	Umm Salal, Qatar	25.415	51.406	29	Q3298627	أُمّ صَلاَل مُحَمَّد
+Zernograd	Rostov, Russia	46.849	40.312	29	Q139840	Зерноград|Зерноград балһсн
+Dayr Hafir	Aleppo, Syria	36.157	37.708	29	Q5243296	دير حافر
+Orcutt	California, United States	34.865	-120.436	29	Q1636815
+Oba	Antalya, Turkey	36.55	32.06	29	Q6975381
+Addanki	Andhra Pradesh, India	15.811	79.973	29	Q65665421	ادنکی
+Argun	Chechnya, Russia	43.293	45.867	28	Q103703	Orga
+Gangapur	Maharashtra, India	19.697	75.01	28	Q2546805	গঙ্গাপুর
+Prokuplje	Central Serbia, Serbia	43.234	21.588	28	Q49278083	Прокупље
+Orlová	Moravian-Silesian Region, Czechia	49.845	18.43	27	Q386026	Orłowa|Orlau
+Zeya	Amur Oblast, Russia	53.736	127.256	27	Q139867	Зея
+Sungai Besar	Selangor, Malaysia	3.675	100.987	27	Q2318761	大港
+Gwanda	Matabeleland South Province, Zimbabwe	-20.936	29.007	27	Q1557796
+Pavlovsk	Voronezh Oblast, Russia	50.454	40.124	27	Q177867	Павловск|Павловск балһсн
+Nantuo	Chongqing, China	29.855	107.528	26	Q10908313	南沱|南沱镇
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	ديريك
+Szczytno	Warmia-Masuria, Poland	53.563	20.987	26	Q953181	Ortel’sberg|Ortelsburg
+Poytug‘	Andijan Region, Uzbekistan	40.898	72.245	26	Q769908	Пайтуг
+Or Akiva	Haifa, Israel	32.506	34.921	26	Q1814658	Or ‘Aqīvāh|Or ‘Aqiba|Or ‘Aqiva
+Bečej	Vojvodina, Serbia	45.616	20.033	26	Q477142	Óbecse
+Tecax	Yucatán, Mexico	20.205	-89.285	26	Q1880859	Obregon
+Owa	Gunma, Japan	36.199	139.495	26		Ōra
+Orvault	Pays de la Loire, France	47.271	-1.624	25	Q271407	Orvez
+Obertshausen	Hesse, Germany	50.071	8.851	25
+Citong	Taiwan	23.758	120.5	25		莿桐
+Orhei	Moldova	47.385	28.825	25	Q423258	Orgeyev|Orkhey
+Payshamba Shahri	Samarqand Region, Uzbekistan	40.011	66.231	25	Q6067717	Пайшанба
+Orta di Atella	Campania, Italy	40.964	14.269	25	Q30028406
+Coronel Brandsen	Buenos Aires, Argentina	-35.168	-58.237	24	Q3287314	Oberst Brandsen
+Ob'	Novosibirsk Oblast, Russia	54.989	82.713	24	Q175727
+Gotvand	Khuzestan, Iran	32.246	48.813	24	Q2639110	گتوند
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	دير
+Ormskirk	England, United Kingdom	53.567	-2.882	24	Q1020958
+Gherla	Cluj County, Romania	47.033	23.917	24	Q16898195	Örményváros
+Orleans	Santa Catarina, Brazil	-28.359	-49.291	24	Q22038706
+Arbroath	Scotland, United Kingdom	56.563	-2.587	24	Q630668	Obar Bhrothaig
+Vertou	Pays de la Loire, France	47.169	-1.473	23	Q328077	Gwerzhav
+Ubaidullahganj	Madhya Pradesh, India	22.998	77.586	23		Obedullaganj
+Koz'modem'yansk	Mariy-El Republic, Russia	56.332	46.561	23	Q154682	Чыкма
+Orobó	Pernambuco, Brazil	-7.745	-35.602	22	Q22016909
+Orahovac	Gjakova, Kosovo	42.399	20.655	22	Q733155
+Łaziska Górne	Silesia, Poland	50.15	18.842	22	Q345293	Oberlasisk
+Ortigueira	Paraná, Brazil	-24.208	-50.949	22	Q22038710	Ortigeira
+Yŏnggwang-ŭp	South Hamgyong, North Korea	40.018	127.455	22	Q27247979	Oro|Oro-ri|Oro-ŭp
+Orbassano	Piedmont, Italy	45.005	7.538	22	Q30028368
+Dattapur Dhamangaon	Maharashtra, India	20.781	78.141	22	Q1192152	دتہ پور دھامن گاؤں
+Perrysburg	Ohio, United States	41.557	-83.627	21	Q998647	Orleans of the North
+Orós	Ceará, Brazil	-6.244	-38.914	21	Q22059539
+Zelenchukskaya	Karachayevo-Cherkesiya Republic, Russia	43.855	41.59	21	Q2268181	Зеленчукская
+Shuren	Chongqing, China	29.987	107.739	21	Q11110433	大柏树
+Botevgrad	Sofia, Bulgaria	42.908	23.793	21	Q405426	Orhanje|Orchanie|Orhanie|Orkhanie
+Oraiokastro	Central Macedonia, Greece	40.731	22.917	21	Q2274820	Oreorastron
+Priyutovo	Bashkortostan Republic, Russia	53.9	53.933	21	Q685452	Приютово
+Dhing	Assam, India	26.468	92.473	21	Q1259385	धिंग|ধিং|धिङ्ग शहर
+Obanazawa	Yamagata, Japan	38.603	140.402	21	Q846342	Obanasawa
+Orăştie	Hunedoara County, Romania	45.833	23.2	21	Q16898317
+Orly	Île-de-France, France	48.748	2.393	21	Q236058
+Oberkirch	Baden-Wurttemberg, Germany	48.532	8.079	20	Q104717513
+Oroszlány	Komárom-Esztergom, Hungary	47.487	18.312	20	Q843028
+Kwale	Delta, Nigeria	5.708	6.434	20	Q49277794	Obetim
+Ohara	Chiba, Japan	35.248	140.393	20	Q8081483	大原
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Зестафони
+Oregon	Ohio, United States	41.644	-83.487	20~	Q615294
+Ortaca	Muğla, Turkey	36.839	28.765	20	Q988116
+Udangudi	Tamil Nadu, India	8.429	78.03	20	Q2229709	ادنگدی
+Obudu	Cross River State, Nigeria	6.668	9.165	20	Q49277970
+Orchards	Washington, United States	45.667	-122.561	20	Q949185
+Proletarsk	Rostov, Russia	46.702	41.725	19	Q184185	Пролетарск|Пролетарск балһсн
+Panagyurishte	Pazardzhik, Bulgaria	42.495	24.19	19	Q406222	Панагюрище
+Orange	Texas, United States	30.093	-93.737	19	Q982388
+Orlovskiy	Rostov, Russia	46.874	42.052	19	Q2031171	Orlovskaya|Orlovka
+Orinda	California, United States	37.877	-122.18	19	Q206464
+Asagaya-minami	Tokyo, Japan	35.702	139.637	19	Q720383	阿佐ヶ谷|阿佐谷南
+Pruzhany	Brest, Belarus	52.555	24.455	19	Q956159	Пружаны
+Yoichi	Hokkaido, Japan	43.204	140.77	19	Q1348748	港町
+Gangapur	Rajasthan, India	25.22	74.26	19	Q1655885	গঙ্গাপুর
+Galappo	Manyara, Tanzania	-4.267	35.85	19	Q49350802	Gwanzave
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Палієве|Палієве Озеро
+Pastavy	Vitebsk, Belarus	55.117	26.833	18	Q539012	Паставы
+Orzesze	Silesia, Poland	50.156	18.779	18	Q1001207
+Kitagata	Gifu, Japan	35.433	136.683	18		北方|北方町
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Приозерск
+Udaipura	Madhya Pradesh, India	23.074	78.511	18	Q2546414	ادے پورہ
+Palanga	Klaipėda County, Lithuania	55.917	21.069	18	Q2047414	Паланга
+Oborniki	Greater Poland, Poland	52.647	16.814	18	Q639212	Obornik
+Privolzhsk	Ivanovo Oblast, Russia	57.384	41.292	18	Q183208	Приволжск
+Oria	Basque Country, Spain	43.255	-2.019	18	Q23994144
+Orsay	Île-de-France, France	48.696	2.187	18	Q372281
+Ovrin	Tehran, Iran	35.548	51.128	18	Q7114206	Orīn|اُرين
+Gwadabawa	Sokoto, Nigeria	13.358	5.238	17	Q5623224
+Obispos	Barinas, Venezuela	8.607	-70.105	17
+Padegan-e Manjil	Gilan Province, Iran	36.742	49.416	17	Q113466853	Ordūgāh-e Nez̧āmī Manjīl
+Oberasbach	Bavaria, Germany	49.423	10.958	17
+South Orange	New Jersey, United States	40.749	-74.261	17	Q656185	Orange Dale
+Vitré	Brittany, France	48.123	-1.21	17	Q49370263	Gwitreg
+Promyshlennaya	Kuzbass, Russia	54.914	85.64	17	Q773103	Промышленная|Промышленни
+Pallasovka	Volgograd Oblast, Russia	50.049	46.886	17	Q177920	Палласовка|Палласовка балһсн
+Minaminagareyama	Chiba, Japan	35.84	139.899	17		南流山
+Pridonskoy	Voronezh Oblast, Russia	51.683	39.068	17	Q1718256	Придонской
+Obrenovac	Central Serbia, Serbia	44.655	20.2	17	Q714650	Палеж
+Orta Nova	Apulia, Italy	41.329	15.71	17	Q30028407
+Xigaoshan	Gansu, China	33.735	105.388	17		西高山
+Guérande	Pays de la Loire, France	47.328	-2.429	17	Q501971	Gwenrann
+Proletar	Sughd, Tajikistan	40.167	69.502	16	Q4122081	Пролетар
+Gwarzo	Kano State, Nigeria	11.916	7.934	16	Q49277518
+Oroville	California, United States	39.514	-121.558	16	Q850972
+Orestiáda	East Macedonia and Thrace, Greece	41.503	26.53	16	Q992228	Orestiás
+Pavlovsk	St. Petersburg, Russia	59.683	30.435	16	Q177888	Павловск
+Ora-dong	Jeju-do, South Korea	33.482	126.506	16
+Ahal	Turkmenistan	38.22	58.016	16		Orta-Yaylya
+Gwaram	Jigawa State, Nigeria	11.277	9.884	16	Q49277517
+Orient Heights	Massachusetts, United States	42.388	-71.004	16	Q4163495
+Orizona	Goiás, Brazil	-17.031	-48.296	16	Q22038703
+Zelenogradsk	Kaliningrad Oblast, Russia	54.959	20.477	16	Q5584	Зеленоградск
+Orimattila	Paijat-Hame, Finland	60.805	25.73	16
+Fengping	Chongqing, China	30.835	109.505	15	Q10895287	冯坪|冯坪乡
+Obock	Djibouti	11.967	43.288	15	Q860179	Obok
+Ober-Ramstadt	Hesse, Germany	49.831	8.749	15
+Orange Walk	Belize	18.081	-88.563	15	Q882964
+Orpington	England, United Kingdom	51.375	0.098	15	Q123977
+Gwoza	Borno State, Nigeria	11.083	13.696	15	Q49277520
+Trbovlje	Municipality of Trbovlje, Slovenia	46.154	15.052	15	Q8011202	Občina Trbovlje
+Pantai Cenang	Kedah, Malaysia	6.294	99.728	15		Пантай Ченанг|Пантай-Тенгах
+Obra	Bihar, India	24.891	84.374	15	Q7075320
+Orumanayur	Kerala, India	10.57	76.029	14
+Iglas	Uttar Pradesh, India	27.711	77.94	14	Q1755803	இஃலாஸ்|اگلاس
+Udala	Odisha, India	21.578	86.567	13	Q2228865	ادالا
+Orikkai	Tamil Nadu, India	12.802	79.711	13
+Gohpur	Assam, India	26.882	93.616	12	Q1708616	গহপুৰ|গহপুর
+Adalaj	Gujarat, India	23.165	72.581	12	Q2350169	ادالاج
+Ilampillai	Tamil Nadu, India	11.607	78.007	12	Q1753768	இளம்பிள்ளை
+Uppala	Kerala, India	12.684	74.901	12	Q316209	اُپالا
+Orchha	Madhya Pradesh, India	25.352	78.64	12	Q201631
+Orathanadu	Tamil Nadu, India	10.623	79.255	10	Q2228527	Orattanad|Orattanādu
+Khamaria	Madhya Pradesh, India	23.213	80.031	9.8		Ordnance Factory Khamaria
+Dhilwan	Punjab, India	31.514	75.346	8.4	Q1258759	ধিলওয়ান|धिलवान
+Ordnance Factory Itarsi	Madhya Pradesh, India	22.573	77.865	7.9
+Gangadharpur	West Bengal, India	22.76	88.22	7.9	Q19891544	গঙ্গাধরপুর
+Agatti	Lakshadweep, India	10.835	72.182	7.7	Q2370885	اگیتی جزیرہ
+Elayirampannai	Tamil Nadu, India	9.27	77.825	6.8	Q1525566	ഇളയിരമ്പണ്ണൈ
+Oran	Uttar Pradesh, India	25.369	80.742	6.5~	Q1748417
+Guhala	Rajasthan, India	27.691	75.636	6.3		Gwāla
+Orla	Jharkhand, India	23.723	85.489	5.8
+Orvad	Gujarat, India	20.453	72.92	5.4

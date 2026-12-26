@@ -1,0 +1,805 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854
+Karachi	Sindh, Pakistan	24.861	67.01	11624	Q8660	ਕਰਾਚੀ
+Cairo	Egypt	30.063	31.25	9607	Q85	Misr
+Fuzhou	Fujian, China	26.061	119.306	4094	Q68481	Min-hou|Minhow|Min Hsien|Minhow-hsien|Min-hou-hsien|Min-hou-hsien-ch’eng
+Zhongshan	Guangdong, China	22.523	113.379	3842	Q59223	中山|中山市
+Ankara	Turkey	39.92	32.854	3517	Q3640	Engüri|Enqere
+Mogadishu	Banaadir, Somalia	2.037	45.344	2587	Q2449	مقديشو|مقديشيو
+Minsk	Minsk City, Belarus	53.9	27.567	1742~	Q2280	Myenyesk|Myensk
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Mill City
+Lu'an	Anhui, China	31.736	116.517	1644	Q360702	六安|六安市
+Mianyang	Sichuan, China	31.468	104.682	1550	Q426130	Mien-yang-hsien|Myan’yan|Mien-chou|Mien-yang|Mienchow
+Makassar	South Sulawesi, Indonesia	-5.149	119.432	1474	Q14634	Udjung Pandang
+Milan	Lombardy, Italy	45.464	9.19	1371	Q490
+Yangjiang	Guangdong, China	21.856	111.963	1293	Q59209	陽江
+Enugu	Enugu State, Nigeria	6.441	7.499	950	Q465022	Enuga|Enúgwu
+Mysuru	Karnataka, India	12.298	76.639	921	Q10086	Mysore|Mysooru
+Laibin	Guangxi, China	23.747	109.222	910	Q572140	来宾市|来宾
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Misto milyona troyand|Misto miliona troiand
+Bhubaneswar	Odisha, India	20.272	85.834	885	Q171771	ভুবনেশ্বর|भुवनेश्वर|ഭുവനേശ്വർ|ଭୁବନେଶ୍ୱର|ભુવનેશ્વર|ಭುವನೇಶ್ವರ|ਭੁਬਨੇਸ਼ਵਰ|భుబనేశ్వర్
+Bhayandar	Maharashtra, India	19.302	72.851	809	Q4901615	Mira-Bhayandar
+Zhaotong	Yunnan, China	27.317	103.717	788	Q197519	En-an|En-an-hsien
+Denver	Colorado, United States	39.739	-104.985	729	Q16554	Mile-High City
+Mississauga	Ontario, Canada	43.579	-79.658	718	Q50816
+Mingguang	Anhui, China	32.78	117.964	645	Q1334907	Mingkwang|Ming-kuang-chen|Ming-kuang
+Kawaguchi	Saitama, Japan	35.805	139.711	607	Q387136	川口市|川口
+Milwaukee	Wisconsin, United States	43.039	-87.906	564	Q37836	Milo-aki|Milioke|Milwahkie|Minnawack|Milouakik|Milouagui|Milwarik|Millicki|Milwalky|Milwarck|Mil-wah-kie|Milwaucki|Milwalka|Milwacky|Milowages|Miniaki|Millewacki|Minewaki
+San Miguel de Tucumán	Tucuman, Argentina	-26.816	-65.211	549	Q44255
+Selayang Baru Utara	Selangor, Malaysia	3.255	101.667	542	Q2578179
+Mazar-e Sharif	Balkh, Afghanistan	36.709	67.111	523	Q130469	مزار شریف
+Karol Bagh	Delhi, India	28.651	77.191	505	Q13641055	കരോൾ ബാഗ്|করোল বাগ|करोल बाग|கரோல் பாக்
+Zhucheng	Shandong, China	35.995	119.397	499	Q198184	Mizhou
+Miami	Florida, United States	25.774	-80.194	487	Q8652
+Kenitra	Rabat-Salé-Kénitra, Morocco	34.261	-6.58	471	Q478207	Mina Hassan Tani
+Mykolayiv	Mykolaiv, Ukraine	46.976	31.993	470	Q41572	Mikołajów
+Mixco	Guatemala	14.631	-90.607	466	Q948953
+Kurnool	Andhra Pradesh, India	15.829	78.036	460	Q3635276	கர்னூல்|కర్నూలు|ಕರ್ನೂಲು|कर्नूलु|কর্নুল
+Udaipur	Rajasthan, India	24.586	73.713	451	Q200340
+Ensenada	Baja California, Mexico	31.871	-116.601	444	Q656189
+Minna	Niger State, Nigeria	9.615	6.548	425	Q994105
+Minneapolis	Minnesota, United States	44.98	-93.264	411	Q36091	Mineápolis|Mineapoli
+Heliopolis	Cairo, Egypt	30.109	31.379	387	Q2739389	Mişr al Jadīdah|Miṣr el-Gedîda
+Utrecht	The Netherlands	52.091	5.122	376	Q803	Utert
+Mingora	Khyber Pakhtunkhwa, Pakistan	34.779	72.363	361	Q31356	Mingāora
+Misratah	Libya	32.375	15.093	356	Q131323	Misurata
+Lincang	Yunnan, China	23.88	100.095	324	Q496837	Mien-ning-hsien|Mien-ning|Mienningting
+San Miguelito	Panamá, Panama	9.05	-79.471	322	Q932699
+Karnal	Haryana, India	29.692	76.984	302	Q256194	ਕਰਨਾਲ|கர்னால்|కర్నాల్|કરનાલ|करनाल|ಕರ್ನಾಲ್
+Hamburg-Mitte	Hamburg, Germany	53.55	10.017	301	Q1626
+Miri	Sarawak, Malaysia	4.399	113.992	301	Q986803
+Karimnagar	Telangana, India	18.439	79.129	290	Q16039783	కరీంనగర్|করিমনগর|କରିମନଗର|ਕਰੀਮਨਗਰ|கரீம்நகர்|करीमनगर
+Henderson	Nevada, United States	36.04	-114.982	286	Q49267	Midway City
+Minya	Egypt	28.092	30.758	284	Q310117	Minia|Minieh
+Enshi	Hubei, China	30.3	109.483	279	Q1028110	En-shih-hsien|En-shih
+Kaili	Guizhou, China	26.586	107.98	276	Q1359251	Miao-tsu-tzu-chih-ch’ü
+Mỹ Tho	Dong Thap, Vietnam	10.36	106.36	271	Q33425	Mitho
+Mirpur Khas	Sindh, Pakistan	25.528	69.013	268	Q1020490
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Miami Town
+Milton Keynes	England, United Kingdom	52.042	-0.756	256	Q204234
+İskenderun	Hatay, Turkey	36.587	36.173	252	Q174341	Myriandrus
+San Miguel	San Miguel Department, El Salvador	13.483	-88.182	247	Q672458
+Al 'Ashir min Ramadan	Sharqia, Egypt	30.296	31.746	246	Q337539
+Xiantao	Hubei, China	30.371	113.443	239	Q71455	Mien-yang|Mien-yang Hsien
+Karur	Tamil Nadu, India	10.958	78.081	234	Q817218	करुर|கரூர்|करूर|કરુર|കരൂർ|ಕರೂರ್|करूरु|కరూర్
+Yongkang	Taiwan	23.024	120.256	234	Q706511	Éng-khong-khu
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	Udakamandalam|Udhagamandalam|Udagamandalām|Udhagai
+Fremont	California, United States	37.548	-121.989	232	Q49220	Mission San Jose
+Mymensingh	Mymensingh Division, Bangladesh	24.756	90.406	225	Q1006303	Mymensing
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908	Mirzarpur
+Kharagpur	West Bengal, India	22.34	87.325	220	Q588477	கரக்பூர்
+Arba Minch	South Ethiopia Regional State, Ethiopia	6.033	37.55	201	Q626861	Minghi
+Middelburg	Mpumalanga, South Africa	-25.775	29.465	196	Q1931836	Middelberg
+Engels	Saratov Oblast, Russia	51.484	46.105	196	Q198748	Энгельс
+Khairpur Mir’s	Sindh, Pakistan	27.529	68.759	191	Q1179634
+Hino	Tokyo, Japan	35.673	139.4	190	Q236197	日野市|日野
+Bhusawal	Maharashtra, India	21.044	75.785	187	Q796650	ভুসাওয়াল|ભુસાવળ|भुसावल|ಭುಸಾವಾಲ್|भुसावळ|భుసావాల్
+Karaikudi	Tamil Nadu, India	10.066	78.768	182	Q1023693	કરાઇકુડી|कराईकुड़ी|ਕਰਾਈਕੁੜੀ|కరైకుడి
+San Miguel de Allende	Guanajuato, Mexico	20.915	-100.744	175	Q753891
+Myeik	Tanintharyi Region, Myanmar	12.44	98.6	173	Q1018163
+Malda	West Bengal, India	25.004	88.146	170	Q1525057	English Bazar
+Arad	Arad County, Romania	46.183	21.317	169	Q1177009	Mikelaka|Micălaca
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	भड़ौच
+San Miguel	Buenos Aires, Argentina	-34.543	-58.712	169	Q1967802
+Miass	Chelyabinsk, Russia	55.046	60.108	168	Q105455
+Ashkelon	Southern, Israel	31.669	34.571	167	Q60956	Migdal Ascalon|Migdal Gad|Migdal Ashqelon
+Udupi	Karnataka, India	13.335	74.746	165	Q584295	Udipi
+Musoma	Mara, Tanzania	-1.5	33.8	164	Q847315	Misoma
+Envigado	Antioquia, Colombia	6.176	-75.592	163	Q1447266
+Miyakonojo	Miyazaki, Japan	31.733	131.067	161	Q638301	Miyakonozyō
+Mytishchi	Moscow Oblast, Russia	55.911	37.73	161	Q23185	Mytishi|Mytischtschi
+San Miguel del Padrón	Havana, Cuba	23.095	-82.327	159	Q2234391
+Enfield	England, United Kingdom	51.651	-0.085	157	Q544939
+Al Miqdadiyah	Diyala, Iraq	33.979	44.937	156	Q2353893
+Vidisha	Madhya Pradesh, India	23.526	77.811	156	Q1637471	ᱵᱤᱫᱤᱥᱟ
+Sunnyvale	California, United States	37.369	-122.036	156	Q208459	Encinal
+Miskolc	Borsod-Abaúj-Zemplén, Hungary	48.103	20.778	155	Q102397	Miskole
+Mit Ghamr	Dakahlia, Egypt	30.715	31.259	154	Q337123
+Enschede	Overijssel, The Netherlands	52.218	6.896	154	Q10002	Enskede
+Medinipur	West Bengal, India	22.421	87.323	153	Q12447537	Midnapore|Midnapur
+Wazirabad	Punjab, Pakistan	32.443	74.12	153	Q1026613	ਵਜ਼ੀਰਾਬਾਦ
+Bhuj	Gujarat, India	23.254	69.669	149	Q798382	ભુજ|भुज|ಭುಜ್|భుజ్|ਭੁਜ
+Abohar	Punjab, India	30.145	74.196	145	Q490878	அபோஹர்
+Middlesbrough	England, United Kingdom	54.576	-1.235	143	Q171866	Middlesborough|Middlebrough
+Myingyan	Mandalay Region, Myanmar	21.46	95.388	142	Q974965	Myingan
+Mtwara	Tanzania	-10.267	40.183	141	Q646684	Mikindani
+Mian Channun	Punjab, Pakistan	30.441	72.357	140	Q4311575	Mian Channu
+Miramar	Florida, United States	25.987	-80.232	137	Q745168
+Minoh	Osaka, Japan	34.827	135.471	137	Q665097	Mino-shi
+Mingaladon	Yangon, Myanmar	16.924	96.098	136	Q4392136
+Miandoab	West Azerbaijan, Iran	36.967	46.11	134	Q605033	Miyāndūāb|Mīāndūāb|Mīāndow Āb|Mīyāndoāb|Mīāndowāb
+Milagro	Guayas, Ecuador	-2.134	-79.593	134	Q773238
+Milton	Ontario, Canada	43.517	-79.883	133	Q425057
+Midland	Texas, United States	31.997	-102.078	133	Q128321
+Udon Thani	Thailand	17.416	102.786	131	Q816331	Udorndhani|Udornthani|Udorn|Udon|Udaun Thani
+Mianwali	Punjab, Pakistan	32.578	71.528	130	Q3307925
+Topeka	Kansas, United States	39.048	-95.678	126	Q41057	Mid-Continent
+Munuf	Monufia, Egypt	30.466	30.932	126	Q951268	MINŪF
+New Mirpur City	Azad Kashmir, Pakistan	33.148	73.752	124	Q2579925
+Ise	Mie, Japan	34.483	136.7	124	Q328067	Udiyamada
+Jiaohe	Jilin, China	43.721	127.335	123	Q1014635	Minzhu
+Wuda	Inner Mongolia, China	39.499	106.712	123	Q1341562	Ud
+Ekibastuz	Pavlodar Region, Kazakhstan	51.724	75.323	121	Q496442	Energograd
+Miramar	Tamaulipas, Mexico	22.361	-97.9	119	Q2877380
+Bandar-e Anzali	Gilan Province, Iran	37.473	49.458	119	Q210885	Enceli|Enzeli
+Midsayap	Soccsksargen, Philippines	7.191	124.53	117	Q315283
+Khargone	Madhya Pradesh, India	21.823	75.614	116	Q1949134	கர்கோன்
+Ezeiza	Buenos Aires, Argentina	-34.854	-58.525	115	Q1385982	Ministro Pistarini
+Phool Nagar	Punjab, Pakistan	31.202	73.949	115	Q7187342	Miān-ki-Maur|Mianke Mor|Miānwāla
+Elmhurst	New York, United States	40.736	-73.878	113	Q2180242	Middeburgh|Middelburgh
+Miami Gardens	Florida, United States	25.942	-80.246	113	Q721455
+Oshu	Iwate, Japan	39.139	141.168	113	Q386052	奥州市|奥州
+Petržalka	Bratislava Region, Slovakia	48.123	17.129	112	Q1013328	Engerau
+Achalpur	Maharashtra, India	21.257	77.51	112	Q490886	অচলপুর|अचलपूर|அச்சல்பூர்|अचलपुर|ಅಚಲಪುರ್|અચલપુર|అచల్పూర్
+Minatitlán	Veracruz, Mexico	18	-94.557	112	Q991006
+Encheng	Guangdong, China	22.187	112.304	111	Q1343673	En-p’ing-hsien|En-p’ing-chen|Enping
+Cambridge	Massachusetts, United States	42.375	-71.106	110	Q49111	Mishawum
+Enterprise	Nevada, United States	36.025	-115.242	108	Q1344696
+An Nuhud	West Kordofan, Sudan	12.7	28.433	108	Q287343	En Nahūd
+Mishima	Shizuoka, Japan	35.117	138.917	108	Q653478
+Mitrovicë	Mitrovica, Kosovo	42.883	20.867	107	Q178168
+Mianeh	East Azerbaijan, Iran	37.421	47.715	106	Q720392	Mīyaneh|Miane
+Mingachevir	Mingacevir City, Azerbaijan	40.764	47.062	106	Q230932	Mingelchaur|Mingechaur|Mingechaurges|Mingəçevir|Mingǝçevir
+Mityana	Central Region, Uganda	0.417	32.023	105	Q2267729	Mitiyana
+Nikopol	Dnipropetrovsk, Ukraine	47.568	34.391	105	Q156760	Mykytyn Rih|Mykytynska Sich|Mykopil
+Miryalaguda	Telangana, India	16.872	79.562	105	Q15528101	Miryalguda|Miriyalguda|Miriālgūda
+Udgir	Maharashtra, India	18.393	77.118	104	Q934153
+Entebbe	Central Region, Uganda	0.056	32.479	103	Q211970
+Mitte	State of Berlin, Germany	52.52	13.405	102	Q2013767
+Khanty-Mansiysk	Khanty-Mansia, Russia	61.002	69.027	101	Q6329	Ёмвош
+Udine	Friuli Venezia Giulia, Italy	46.069	13.237	100	Q2790	Udène|Utine
+Inda Silase	Tigray, Ethiopia	14.103	38.283	100	Q743859	Enda Sellassie|Enda Selassye|Enda Selassie|Enda Salassie|Endā Selāsē
+Manbij	Aleppo, Syria	36.528	37.955	99	Q1146939	Minbej
+Minab	Hormozgan, Iran	27.131	57.087	98	Q691052
+Mission Viejo	California, United States	33.6	-117.672	97	Q506428
+Ventura	California, United States	34.278	-119.293	97	Q490434	Mishkanakan|Mitskanakan
+Michurinsk	Tambov Oblast, Russia	52.908	40.482	93	Q159124	Mitschurnisk|Mitschurinsk
+Flatbush	New York, United States	40.652	-73.959	93	Q840381	Middelwout|Middewout
+Ozamiz City	Northern Mindanao, Philippines	8.148	123.841	93	Q263837	Misamis
+Miami Beach	Florida, United States	25.791	-80.13	92	Q201516
+Meshgin Shahr	Ardabil Province, Iran	38.399	47.682	91	Q720048	Mishgin
+Myitkyina	Kachin State, Myanmar	25.383	97.396	91	Q1062370	Myitkyin
+Mihara	Hiroshima, Japan	34.4	133.083	91	Q820760	Mihama
+Guliston	Sirdaryo Region, Uzbekistan	40.495	68.775	90	Q609649	Mirzachul’
+Trenton	New Jersey, United States	40.217	-74.743	90	Q25330	Mill Hill
+Yingge	Taipei, Taiwan	24.956	121.351	88	Q516297	Eng-ko-khu
+Midrand	Gauteng, South Africa	-25.976	28.118	87	Q639518
+Ende	East Nusa Tenggara, Indonesia	-8.843	121.662	87	Q1340301
+Karaikal	Puducherry, India	10.917	79.833	87	Q277258	করাইকাল|કરૈકાલ|करैकाल|करैकल|కరైకల్
+Miaoli	Taiwan	24.564	120.824	86	Q701651	Miao-li-chieh|Miao-li-hsien|Miao-li-shih|Miao-li
+Udhampur	Jammu and Kashmir, India	32.924	75.136	84	Q1938135
+Paris 10 Entrepôt	Île-de-France, France	48.871	2.356	84	Q163948	Enclos-Saint-Laurent
+Mission	Texas, United States	26.216	-98.325	83	Q239877
+Karauli	Rajasthan, India	26.498	77.028	83	Q378646	કરૌલી|करौली|கரௌலி|కరౌలి
+Ashoknagar	Madhya Pradesh, India	24.576	77.731	82	Q589108	அசோக் நகர்
+Mijas	Andalusia, Spain	36.596	-4.637	81	Q6845457
+Miabi	East Kasai, Democratic Republic of the Congo	-6.221	23.393	80	Q2601120
+Milpitas	California, United States	37.428	-121.907	78	Q927510
+Nazareth	Northern, Israel	32.701	35.297	77	Q430776	En Nāsira
+Karwar	Karnataka, India	14.814	74.13	77	Q2727978	करवर
+Nabari	Mie, Japan	34.617	136.083	77	Q166183	名張市|名張
+Kannauj	Uttar Pradesh, India	27.055	79.919	77	Q614890	ਕੰਨੌਜ
+Mineralnye Vody	Stavropol Kray, Russia	44.21	43.135	76	Q158936	Mineralnyje Wody|Mineral'nyye Vody|Mineral Waters
+Midyat	Mardin, Turkey	37.419	41.339	76	Q743601	Mityat|Midyad
+Maymana	Faryab, Afghanistan	35.921	64.784	76	Q309345	Mimana
+Miki	Hyogo, Japan	34.8	134.983	75	Q31238
+Encarnación	Itapúa, Paraguay	-27.332	-55.867	75	Q47138
+Mirpur Mathelo	Sindh, Pakistan	28.021	69.549	75	Q3306408
+Kharar	Punjab, India	30.746	76.647	74	Q2722011	கரார்
+Missouri City	Texas, United States	29.619	-95.538	74	Q980055
+Fort Myers	Florida, United States	26.622	-81.841	74	Q506451	Myers
+Minusinsk	Krasnoyarsk Krai, Russia	53.701	91.708	73	Q158990	Minusinka
+Mysłowice	Silesia, Poland	50.207	19.167	72	Q161595
+Migori	Migori County, Kenya	-1.063	34.473	72	Q1932505
+Missoula	Montana, United States	46.872	-113.994	71	Q189602
+Flagstaff	Arizona, United States	35.198	-111.651	70	Q79842	Milltown
+Mira Mesa	California, United States	32.916	-117.144	70	Q9033543
+Mindelo	São Vicente, Cabo Verde	16.89	-24.98	69	Q495547	Mihdelo|Mindello
+Minggang	Henan, China	32.459	114.049	68	Q6864717	Ming-chiang|Ming-kang|Mingkiang|Mintszyan
+Karanja Lad	Maharashtra, India	20.483	77.489	68	Q2317517	કરંજા લાદ|கரஞ்சா  லாட்
+Glen Burnie	Maryland, United States	39.163	-76.625	68	Q754452	Myrtle
+Minchinabad	Punjab, Pakistan	30.164	73.569	67	Q3695838	Minchianabad
+Silvan	Diyarbakır Province, Turkey	38.137	41.008	66	Q945404	Miyafarkin|Miepherkeim
+Middletown	New Jersey, United States	40.394	-74.117	65	Q105339619
+Skhirate	Rabat-Salé-Kénitra, Morocco	33.853	-7.032	65	Q1333077	Minaret de Skhirat
+Enrique B. Magalona	Western Visayas, Philippines	10.879	122.977	64	Q195304
+Ensenada	Buenos Aires, Argentina	-34.861	-57.912	64	Q3331353
+Nong Khai	Thailand	17.878	102.742	64	Q1026138	Michai
+Mitcham	England, United Kingdom	51.403	-0.168	63	Q687798
+Mila	Algeria	36.45	6.264	63	Q335676
+Encinitas	California, United States	33.037	-117.292	63	Q532711	Encenitos|Encinitos|Ensinitas
+Kannur	Kerala, India	11.868	75.358	63	Q4789666	ਕੰਣੂਰ
+Council Bluffs	Iowa, United States	41.262	-95.861	63	Q695565	Miller's Hollow
+Millcreek	Utah, United States	40.687	-111.875	62	Q1829357
+Minglanilla	Central Visayas, Philippines	10.245	123.796	62	Q316146
+Mizan Teferi	South West Ethiopia Peoples' Region, Ethiopia	6.999	35.589	62	Q3317332	Mizon Teferi|Mizan|Mizan Tafari|Mizan-Aman|Mizan Tefere
+Mizusawa	Iwate, Japan	39.133	141.133	61	Q1133151	Mizuzawa
+Udumalaippettai	Tamil Nadu, India	10.588	77.248	61	Q2548014	Udamalpet|Udumalaipettai
+Utica	New York, United States	43.101	-75.233	61	Q2495519
+Bristol	Connecticut, United States	41.672	-72.949	60	Q755149	Mixville Brook
+Midelt	Beni Mellal-Khenifra, Morocco	32.685	-4.745	60	Q2501809
+Grand Junction	Colorado, United States	39.064	-108.551	60	Q989903	Ute
+Mirdif	Dubai, United Arab Emirates	25.224	55.414	60	Q645561
+Néma	Hodh Ech Chargi, Mauritania	16.617	-7.256	60	Q752257	En Na‘ma
+Kathua	Jammu and Kashmir, India	32.369	75.525	60	Q2597901	કઠુઆ|कठुआ|कठुवा
+Mielec	Subcarpathia, Poland	50.287	21.424	60	Q658861
+Esfarayen	North Khorasan, Iran	37.076	57.51	59	Q42284	Mīyānābād|Mīānābād
+Mikhaylovsk	Stavropol Kray, Russia	45.131	42.027	59	Q159112
+Minami-Soma	Fukushima, Japan	37.629	140.979	59	Q642094
+Mikhaylovka	Volgograd Oblast, Russia	50.062	43.233	59	Q159081	Mikhailovka|Michalowka
+Uttaradit	Thailand	17.626	100.094	58	Q1359241	Utaraditra|Uttradit|Utaradit
+Myaungmya	Ayeyarwady, Myanmar	16.599	94.921	58	Q3056690	Myoungmya
+Medford	Massachusetts, United States	42.418	-71.106	57	Q54145	Mistic|Mystic
+Myaydo	Magway, Myanmar	19.368	95.215	57	Q6947282
+Minbu	Magway, Myanmar	20.181	94.876	57	Q3826997
+Midwest City	Oklahoma, United States	35.45	-97.397	57	Q985298
+New Brunswick	New Jersey, United States	40.486	-74.452	57~	Q138338	Middlesex
+Minokamo	Gifu, Japan	35.482	137.022	57	Q857305
+Sribhumi	Assam, India	24.869	92.355	57	Q1729385	করিমগঞ্জ|কৰিমগঞ্জ|करीमगंज|କରିମଗଞ୍ଜ|કરીમગંજ|ಕರೀಮ್ಗಂಜ್|కరీంగంజ్
+Karad	Maharashtra, India	17.289	74.182	56	Q2445542	કરાડ|कराड|ಕರಾಡ್|कर् हाड|కరద్
+Abu Road	Rajasthan, India	24.48	72.782	56	Q490659	அபு சாலை
+Jelgava	Latvia	56.65	23.713	55	Q179830	Mitava|Mitau
+Miyoshi	Hiroshima, Japan	34.8	132.85	54	Q840591	Miyosi
+Bhongir	Telangana, India	17.515	78.886	53	Q797132	ভুবনাগিরি|ભુવાનાગિરિ|ಭುವನಗಿರಿ|भुवनगिरी|భువనగిరి
+Miryang	Gyeongsangnam-do, South Korea	35.493	128.749	53	Q42096	Mitsuyō|Milyang|Milbeol
+Enerhodar	Zaporizhzhia, Ukraine	47.49	34.662	53	Q760617	Энергодар
+Milford	Connecticut, United States	41.222	-73.056	53	Q755798	Millfort
+Mithi	Sindh, Pakistan	24.737	69.797	52	Q3246442	Mitti
+Enid	Oklahoma, United States	36.396	-97.878	52	Q984361
+Minnetonka	Minnesota, United States	44.913	-93.503	52	Q923384
+Maha Sarakham	Thailand	16.185	103.301	52	Q1210731	Uthai Sarakham
+Miura	Kanagawa, Japan	35.14	139.619	51	Q823886
+Miyako	Iwate, Japan	39.647	141.941	51	Q502981
+Midori	Gunma, Japan	36.445	139.284	50	Q576556
+Mellit	Northern Darfur, Sudan	14.133	25.55	50	Q12245024	Millit
+Antu	Jilin, China	43.102	128.908	50	Q11087959	Mingyuegou|Ming-yüeh-kou-chen|Ming-yüeh-chen|Ming-yüeh-kou|Mingyue
+En Nedjma	Oran, Algeria	35.648	-0.57	50
+Encanto	Arizona, United States	33.479	-112.078	50
+Enchanted Hills	New Mexico, United States	35.337	-106.593	50	Q49349716
+Eniwa	Hokkaido, Japan	42.894	141.576	50
+Enugu-Ukwu	Anambra, Nigeria	6.171	7.005	50	Q33435401	Enugwu-Ukwu
+Hafar Al-Batin	Eastern Province, Saudi Arabia	28.433	45.971	50	Q97290550	حفر الباطن‎
+Hwasŏng	North Hamgyong, North Korea	41.256	129.493	50		Myŏnggan-ŭp
+Kamirenjaku	Tokyo, Japan	35.694	139.555	50	Q11360191	Mitaka-machi|Mitaka-mura|Mitaka
+Klaeng	Rayong, Thailand	12.78	101.649	50	Q15980715	ต.แกลง
+Melilla	Spain	35.294	-2.938	50	Q23984135	Millela
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		Miskinābād
+Mianyang	Shaanxi, China	33.157	106.694	50		Mien|Mien-hsien|Mianxian
+Mianzhu, Deyang, Sichuan	Sichuan, China	31.338	104.221	50
+Miaohang	Shanghai, China	31.325	121.44	50
+Miaojie	Yunnan, China	25.312	100.28	50
+Micheng	Yunnan, China	25.343	100.487	50		Mi-tu-chen|Mi-tu-chieh|Mi-ch’eng-chen|Mi-tu-hsien|Mi-tu|Midu
+Mid-City	California, United States	34.041	-118.361	50
+Miguel Hidalgo	Mexico City, Mexico	19.434	-99.2	50
+Mikkeli	South Savo, Finland	61.689	27.272	50
+Minami-Alps	Yamanashi, Japan	35.616	138.463	50
+Minamiarupusu	Yamanashi, Japan	35.609	138.465	50
+Minamirinkan	Kanagawa, Japan	35.495	139.443	50	Q24887671	Minami Rinkan Yamato|Minami-rinkan
+Minamiuonuma	Niigata, Japan	37.083	138.874	50
+Minato	Wakayama, Japan	34.215	135.15	50	Q35730158
+Minato City	Tokyo, Japan	35.658	139.751	50
+Minden	North Rhine-Westphalia, Germany	52.29	8.915	50
+Mineiros	Goiás, Brazil	-17.569	-52.551	50	Q22038093
+Mingala Tangnyunt	Yangon, Myanmar	16.789	96.172	50
+Mingcun	Shandong, China	36.754	119.641	50
+Mingshui	Shandong, China	36.717	117.5	50	Q14612367	Ming-shui-chen
+Mingshui	Heilongjiang, China	47.179	125.903	50	Q28804844	Ming-shui-hsien|Ming-shui-chen
+Minhang	Shanghai, China	31.109	121.375	50		Ming-hang|Min-hang-chen
+Minnetonka Mills	Minnesota, United States	44.941	-93.442	50	Q33462728
+Minya al Qamh	Sharqia, Egypt	30.516	31.346	50		Minin el Kombo|Minyet el-Qamḥ|Minya el-Qamḥ
+Minyat an Naşr	Dakahlia, Egypt	31.126	31.643	50	Q950786	Minyet el-Naṣr
+Miraflores	Lima region, Peru	-12.113	-77.033	50
+Miragoâne	Nippes, Haiti	18.446	-73.09	50	Q26225530
+Mirassol	São Paulo, Brazil	-20.819	-49.521	50	Q22064648	Mira Sol|Mirazol
+Mirpur Model Thana	Dhaka Division, Bangladesh	23.809	90.361	50
+Misato, Saitama	Saitama, Japan	35.844	139.883	50		Misato
+Mishan	Heilongjiang, China	45.55	131.883	50	Q28804847	Mi-shan-chen
+Mithepur	Delhi, India	28.497	77.319	50
+Mito	Ibaraki, Japan	36.35	140.45	50	Q49295294
+Mitoyo	Kagawa, Japan	34.211	133.675	50
+Miyakojima	Okinawa, Japan	24.79	125.311	50
+Miyang	Yunnan, China	24.404	103.443	50	Q11067843	Mi-lo|Mi-lo-hsien|Mi-lo-hsien-i-tsu-tzu-chih-ch’ü|Mile Xian
+Miyazaki	Japan	31.917	131.417	50	Q49295295
+Miyoshi	Aichi, Japan	35.09	137.09	50
+Mizuho	Gifu, Japan	35.394	136.669	50
+Moa	Holguín Province, Cuba	20.658	-74.951	50	Q12894491	Minas de Hierro Moa
+My Drarga	Souss-Massa, Morocco	30.377	-9.473	50
+My Hao	Hưng Yên Province, Vietnam	20.917	106.083	50
+Mykilska Borshchahivka	Kyiv City, Ukraine	50.426	30.374	50
+Mykytivskyi	Donetsk, Ukraine	48.314	38.004	50		Mykytivka|Mykytivka District
+Myŏngch’ŏn	North Hamgyong, North Korea	41.071	129.429	50
+Myŏnggan-dong	North Hamgyong, North Korea	41.137	129.495	50		Myeonggandong
+North Hills	California, United States	34.236	-118.485	50	Q7055628	Mission Acres
+Qingxichang	Chongqing, China	28.404	108.904	50	Q13712366	清溪场|清溪场镇
+Tsushima	Aichi, Japan	35.167	136.717	50	Q49278341	津島
+Utengule	Mbeya, Tanzania	-8.9	33.333	50		Utenguli
+Utrera	Andalusia, Spain	37.185	-5.781	50	Q24014323
+Utsunomiya	Tochigi, Japan	36.567	139.883	50	Q49295349
+Xiangcheng	Yunnan, China	25.467	100.562	50		祥城
+Zhaogezhuang	Hebei, China	39.765	118.412	50	Q12011200	赵各庄
+Mihe	Shandong, China	36.621	118.529	50
+Angoulême	New Aquitaine, France	45.65	0.153	49	Q134346	Engoleime
+Minot	North Dakota, United States	48.233	-101.296	49	Q487201
+An Nabk	Rif-dimashq, Syria	34.024	36.728	49	Q2317068	En Nebk
+Annecy	Auvergne-Rhône-Alpes, France	45.909	6.126	49	Q50189	Èneci
+Ena	Gifu, Japan	35.447	137.383	49	Q819653
+Middletown	Ohio, United States	39.515	-84.398	49	Q985515	Middle Town
+Uttar Char Fasson	Khulna Division, Bangladesh	22.226	90.713	48	Q21747725
+Asunción Mita	Jutiapa, Guatemala	14.334	-89.711	48	Q25181955	Mita
+Wheaton	Maryland, United States	39.04	-77.055	48	Q7991947	Mitchell's Crossroads|Mitchells Cross Roads
+Mishawaka	Indiana, United States	41.662	-86.159	48	Q990691	Mishewaka
+Mit Salsil	Dakahlia, Egypt	31.168	31.801	48
+Takua Pa	Phang Nga, Thailand	8.87	98.344	48		ตะกั่วป่า
+Mtsensk	Oryol oblast, Russia	53.279	36.58	48	Q162698	Misensk
+Injibara	Amhara, Ethiopia	11	36.917	48	Q1110016	Enjabārā|Engiabara
+Montana	Bulgaria	43.413	23.222	47	Q220121	Mikhailovgrad|Mikhaylovgrad
+Nagykanizsa	Zala County, Hungary	46.453	16.991	47	Q14424	Miklósfa
+Middletown	Connecticut, United States	41.562	-72.651	47	Q49192
+Middelburg	Zeeland, The Netherlands	51.5	3.614	46	Q52101	Middelburch
+Mislata	Valencia, Spain	39.475	-0.418	46
+Myrnohrad	Donetsk, Ukraine	48.31	37.265	46	Q45872
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	ಥೋವ್ಬಲ್
+Milavittan	Tamil Nadu, India	8.819	78.091	46
+Middleton	England, United Kingdom	53.55	-2.2	46	Q2560244
+Misterbianco	Sicily, Italy	37.518	15.009	46	Q30027581
+Minamiawaji	Hyogo, Japan	34.274	134.775	45
+Chittaranjan	West Bengal, India	23.857	86.903	45	Q277935	Mihijan|Mihijām
+Enfield	Connecticut, United States	41.976	-72.592	45	Q2323139
+Myawaddy	Kayin State, Myanmar	16.689	98.509	45	Q615821	Myawadi
+Kirtipur	Bagmati Province, Nepal	27.679	85.276	45	Q1517030	कीर्तिपुर नगरपालिका
+Karacabey	Bursa Province, Turkey	40.213	28.361	44	Q130539	Mihaliç|Miletopolis
+Myski	Kuzbass, Russia	53.716	87.797	44	Q105503
+Mieres	Asturias, Spain	43.25	-5.767	44	Q23995118
+Miliana	Aïn Defla, Algeria	36.306	2.225	43	Q48468
+Miranda	Cauca Department, Colombia	3.25	-76.228	43~	Q23686535
+Varkala	Kerala, India	8.733	76.717	43	Q1012951	വർക്കല
+Milas	Muğla, Turkey	37.316	27.784	43	Q924252	Mylasa
+Mitsuke	Niigata, Japan	37.533	138.933	43	Q649650
+Misawa	Aomori, Japan	40.687	141.39	43	Q496401
+Wakema	Ayeyarwady, Myanmar	16.603	95.183	43	Q7961116	ဝါးခယ်မမြို့
+Minamishimabara	Nagasaki, Japan	32.673	130.267	42
+Myanaung	Ayeyarwady, Myanmar	18.287	95.32	42	Q6946728
+Midland	Michigan, United States	43.616	-84.247	42	Q1005953
+Njoro	Nakuru County, Kenya	-0.33	35.944	42	Q7042495	Enchorro|Enjoro
+Missérété	Ouémé, Benin	6.559	2.591	42
+Mission	British Columbia, Canada	49.133	-122.303	42	Q557643
+Woonsocket	Rhode Island, United States	42.003	-71.515	41	Q54276	Miswosakit
+Mitsukaido	Ibaraki, Japan	36.017	139.983	41	Q851149	Mizukaidō
+Mirzapur	Dhaka Division, Bangladesh	24.103	90.098	41	Q4295603
+Minamiashigara	Kanagawa, Japan	35.319	139.11	41	Q651742
+Mirny	Sakha, Russia	62.535	113.961	40	Q105477
+Mingguang	Yunnan, China	25.493	98.542	40
+Mingshan	Chongqing, China	29.878	107.699	40
+Minawa	Kanagawa, Japan	35.523	139.319	40
+Myrhorod	Poltava, Ukraine	49.965	33.609	40	Q161961	Mirgorod
+Mibu	Tochigi, Japan	36.417	139.8	39	Q1354910
+Miranda de Ebro	Castille and León, Spain	42.687	-2.947	39	Q24010459	Miranda del Ebro|Miranda Ebro
+Sremska Mitrovica	Vojvodina, Serbia	44.976	19.612	39	Q242733	Mitrovicz|Mitrovitza|Mitrowitz|Mitrovicza|Mitrovic|Mitraja
+Araioses	Maranhão, Brazil	-2.89	-41.903	39	Q22026960	Enjeitado
+Metlaoui	Gafsa, Tunisia	34.321	8.402	39	Q983673	Mitlawi
+Minakuchicho-matoba	Shiga, Japan	34.967	136.167	39	Q35730126	Minakuchi
+Mikołów	Silesia, Poland	50.171	18.904	39	Q659905
+Minas	Lavalleja, Uruguay	-34.376	-55.238	39	Q868205
+Millerovo	Rostov, Russia	48.925	40.4	39	Q158872	Millerowo
+Mirriah	Zinder Region, Niger	13.707	9.15	38	Q984536	Myrria|Mirria|Mirya|Miria
+Miyoshidai	Saitama, Japan	35.833	139.544	38
+Kilakarai	Tamil Nadu, India	9.232	78.785	38	Q2135478	கீழக்கரை|कीलकरई
+Miaozi	Shandong, China	36.639	118.231	38
+Entre Rios	Bahia, Brazil	-11.942	-38.084	38~	Q22044837
+Songwŏn-ŭp	Chagang, North Korea	40.373	126.308	38		Myŏngmun-ni|Myŏngmun-dong|Myonmunton
+Mizunami	Gifu, Japan	35.367	137.25	38	Q853821
+Milton	Georgia, United States	34.132	-84.301	38	Q3260721
+Uto	Kumamoto, Japan	32.683	130.667	37	Q861262	Udo
+Harasta	Rif-dimashq, Syria	33.559	36.365	37	Q2013262	حرستا
+Bhadgaon	Maharashtra, India	20.669	75.229	37	Q2766664	ભડગાંવ|भडगाँव|भडगांव
+Mińsk Mazowiecki	Mazovia, Poland	52.179	21.573	37	Q648071	Minsk-Mazovetskiy
+Guojia	Gansu, China	34.973	105.558	37		郭嘉镇|郭嘉
+Akbarpur	Ambedkar Nagar, Uttar Pradesh, India	26.43	82.534	37	Q416835	Mīrānpur Akbarpur
+Missão Velha	Ceará, Brazil	-7.25	-39.143	37	Q22018248
+Mission Bend	Texas, United States	29.694	-95.665	37	Q977838
+Mim	Ahafo, Ghana	6.904	-2.561	36
+Mrauk U	Rakhine, Myanmar	20.59	93.191	36	Q1951490	Myonaung|Myohaung
+Weituo	Chongqing, China	30.04	106.147	36	Q13685775	渭沱|渭沱镇
+Michalovce	Košice Region, Slovakia	48.754	21.919	36	Q460925
+Miyama	Fukuoka, Japan	33.121	130.5	36
+Minamiboso	Chiba, Japan	35.031	139.927	36
+Misungwi	Mwanza, Tanzania	-2.85	33.083	36	Q6880637	Missungwi
+Ponte Vedra Beach	Florida, United States	30.24	-81.386	35	Q2056505	Mineral City
+Karamsad	Gujarat, India	22.542	72.904	35	Q2349890	કરમસદ|करमसद
+Milange	Zambezia Province, Mozambique	-16.099	35.77	35
+Miaoyu	Chongqing, China	30.869	109.646	35	Q11063182
+Uddevalla	Västra Götaland, Sweden	58.348	11.942	35	Q27447
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	Engannim
+Mirabel	Quebec, Canada	45.65	-74.083	35	Q141921
+Uden	North Brabant, The Netherlands	51.661	5.619	35	Q528819
+Mildura	Victoria, Australia	-34.186	142.163	35	Q705829
+Yeonil	Gyeongsangbuk-do, South Korea	36.004	129.319	35	Q27264619	Enjitsu
+Nakamura	Kochi, Japan	32.983	132.933	35	Q35798633	中村市
+Karjat	Maharashtra, India	18.911	73.324	35	Q2283155	कर्जत|கர்ஜத்
+Miercurea-Ciuc	Harghita County, Romania	46.35	25.8	34	Q16898293
+Minas de Matahambre	Pinar del Río, Cuba	22.587	-83.946	34	Q12894454
+Miramar	Buenos Aires, Argentina	-38.272	-57.839	34	Q2152435
+Utmanzai	Khyber Pakhtunkhwa, Pakistan	34.188	71.763	34	Q33510940	Uttmanzai|Uttamanza
+Katsuren-haebaru	Okinawa, Japan	26.333	127.874	34	Q49356313	勝連南風原
+Miguel Alves	Piauí, Brazil	-4.166	-42.895	34	Q22018192
+Mie	Oita, Japan	32.967	131.583	34~
+Al Mithnab	Al-Qassim Region, Saudi Arabia	25.86	44.222	33	Q31875194	Midhnib
+Myszków	Silesia, Poland	50.575	19.325	33	Q731079
+Biarritz	New Aquitaine, France	43.481	-1.557	33	Q132790	Miarritze
+Englewood	Colorado, United States	39.648	-104.988	33	Q991177
+Minamikyushu	Kagoshima, Japan	31.347	130.456	33
+Miranda	Carabobo, Venezuela	10.151	-68.393	33~	Q1938002
+Minamisatsuma	Kagoshima, Japan	31.39	130.283	33
+Mira Taglio	Veneto, Italy	45.435	12.129	33	Q3858689	Mira
+Udaipur	Tripura, India	23.533	91.483	33	Q2248438
+Midvale	Utah, United States	40.611	-111.9	33	Q482518
+Ennepetal	North Rhine-Westphalia, Germany	51.298	7.363	33	Q31996216
+Mixia	Xinjiang, China	38.454	77.249	32
+Udomlya	Tver Oblast, Russia	57.876	35.007	32	Q196798
+Xóm Mỹ Xuân	Ho Chi Minh City (HCMC), Vietnam	10.617	107.067	32	Q3211921	My Xuan
+Masyaf	Hama, Syria	35.065	36.341	32	Q825818	Misiaf
+Itapicuru	Bahia, Brazil	-11.317	-38.233	32	Q22042776	Missão
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	حرير
+Kurtalan	Siirt, Turkey	37.925	41.685	32	Q49277781	Misirdic|Mısrıç
+Midoun	Medenine Governorate, Tunisia	33.808	10.992	32	Q687088	Mīdūn
+Milazzo	Sicily, Italy	38.22	15.24	32	Q30027529
+Michigan City	Indiana, United States	41.708	-86.895	31	Q989282
+Pindaré-Mirim	Maranhão, Brazil	-3.608	-45.343	31	Q22015476	Engenho Central
+Myrtle Beach	South Carolina, United States	33.689	-78.887	31	Q839805
+Mimarsinan	Istanbul, Turkey	41.015	28.561	31	Q6073377
+Miami Lakes	Florida, United States	25.909	-80.309	31	Q995006
+Minase	Osaka, Japan	34.877	135.665	31
+Miguel Alemán (La Doce)	Sonora, Mexico	28.84	-111.478	31	Q20252359	Miguel Alemán
+Inseno	Central Ethiopia Regional State, Ethiopia	8.067	38.467	30		Enseno
+Mizque	Cochabamba, Bolivia	-17.941	-65.34	30	Q1896917	Misk'i llaqta
+Karjan	Gujarat, India	22.047	73.118	30	Q2295886	કરજણ|करजण|ಕರ್ಜನ್ ನಗರ|கர்ஜனை சிட்டி|కర్జన్ సిటి
+Myoko	Niigata, Japan	37.025	138.256	30
+Texarkana	Arkansas, United States	33.442	-94.038	30	Q79438	Miller Court House
+Udaipur	Jhunjhunu, Rajasthan, India	27.723	75.472	30	Q2718797
+Minudasht	Golestan, Iran	37.23	55.372	30	Q2718241
+Kareli	Madhya Pradesh, India	22.915	79.064	30	Q2548603	करेली
+Mitú	Vaupés, Colombia	1.257	-70.236	30	Q23730062
+Yemanzhelinsk	Chelyabinsk, Russia	54.755	61.321	30	Q135665	Еманжелинский|Еманжелинск|Еманжелинка
+Minad	Kerala, India	8.85	76.695	30
+Micolene	Nampula, Mozambique	-16.733	39.233	30
+Katra	Shajahanpur, Uttar Pradesh, India	28.03	79.668	30	Q1981885	Mīrānpur Katra
+Mekla	Tizi Ouzou, Algeria	36.682	4.264	30	Q1649145	مقلع
+Minamata	Kumamoto, Japan	32.217	130.4	29	Q386110	Mizumata
+Draa Ben Khedda	Tizi Ouzou, Algeria	36.734	3.962	29	Q5306152	Mirabeau
+Qingxi	Chongqing, China	29.797	107.458	29	Q13659643	清溪|清溪镇
+East Haven	Connecticut, United States	41.276	-72.868	29	Q755413	Mioonkh-tuk
+Udaipurwati	Rajasthan, India	27.73	75.472	29	Q2718797
+Inkhil	Daraa, Syria	33.018	36.128	29	Q4119742	Ennkhel|Enn Nakhl|Enkhel
+Mioveni	Arges, Romania	44.959	24.942	29	Q16898101
+Uthamapalayam	Tamil Nadu, India	9.807	77.327	29	Q2715956	Uttamapalaiyam
+Milford Mill	Maryland, United States	39.348	-76.77	29	Q753988
+Humberto de Campos	Maranhão, Brazil	-2.598	-43.461	29	Q22020864	Miritiba|Miritiba de São José de Piriá
+Ibimirim	Pernambuco, Brazil	-8.541	-37.69	29	Q22020873	Mirim
+Minaçu	Goiás, Brazil	-13.533	-48.22	29
+Utan	Jakarta, Indonesia	-6.177	106.947	29
+Karera	Madhya Pradesh, India	25.458	78.136	29	Q2313234	કરેરા|करेरा|ಕರೇರ|கரேரா|కరేర
+Änew	Ahal, Turkmenistan	37.888	58.516	29	Q844968	Enev
+Englewood	New Jersey, United States	40.893	-73.973	29	Q986210
+Milak	Uttar Pradesh, India	28.61	79.17	29	Q670604
+Utraula	Uttar Pradesh, India	27.319	82.419	28	Q2717708
+Uithoorn	North Holland, The Netherlands	52.237	4.826	28	Q33510004	Uthoarn
+Migdal Ha‘Emeq	Northern, Israel	32.678	35.242	28	Q168337	Migdal Hameq|Migdal Ha‘Emek
+Miracema	Rio de Janeiro, Brazil	-21.412	-42.197	28	Q22038096
+Hutan Melintang	Perak, Malaysia	3.877	100.933	28	Q5950522	Utan Melintang
+Minjur	Tamil Nadu, India	13.28	80.258	28	Q2554830
+Mytilene	North Aegean, Greece	39.108	26.555	28	Q189059	Mitilíni|Mitylene|Mytilíni
+Millville	New Jersey, United States	39.402	-75.039	28	Q1088806
+Miranda	Mato Grosso do Sul, Brazil	-20.241	-56.378	28~	Q22038103
+Miguel Pereira	Rio de Janeiro, Brazil	-22.454	-43.469	28	Q22038069
+Ouda-yamaguchi	Nara, Japan	34.459	135.954	28	Q863747	Uda
+Miyaodai	Fukuoka, Japan	33.847	130.713	28		Mizumaki
+Mima	Tokushima, Japan	34.055	134.14	28
+’Aïn el Hammam	Tizi Ouzou, Algeria	36.565	4.306	28	Q276935	Michelet
+Mirnyy	Arkhangelskaya, Russia	62.764	40.339	28	Q105465
+Melrose	Massachusetts, United States	42.458	-71.066	28	Q54143	Mystic Side
+Mirandópolis	São Paulo, Brazil	-21.134	-51.102	28	Q22064650
+Enterprise	Alabama, United States	31.315	-85.855	28	Q79260
+Missour	Fes-Meknes, Morocco	33.049	-3.989	28	Q2540367	Misour
+Ennis	Munster, Ireland	52.844	-8.986	28	Q209128
+Middletown	New York, United States	41.446	-74.423	28	Q304801
+Mi'eso	Oromiya, Ethiopia	9.235	40.756	28	Q3312796	Miesso
+Mililani Town	Hawaii, United States	21.45	-158.015	28	Q2003096	Mililani
+Mirassol d'Oeste	Mato Grosso, Brazil	-15.676	-58.09	28
+Malkara	Tekirdağ, Turkey	40.891	26.902	27	Q937499	Migalogora
+Miranpur	Uttar Pradesh, India	29.29	77.949	27	Q2544316
+Zhongshan	Gansu, China	34.938	105.877	27		中山
+Assandh	Haryana, India	29.521	76.606	27	Q583672	அசந்த்
+Afzalpur	Karnataka, India	17.2	76.36	27	Q490654	அபிசல்பூர்
+Milton	Massachusetts, United States	42.25	-71.066	27	Q739428
+Miandrarivo	Vakinankaratra, Madagascar	-19.433	46.75	27	Q3307890
+Misantla	Veracruz, Mexico	19.93	-96.852	27	Q2346154
+Kartarpur	Punjab, India	31.443	75.498	27	Q3813164	ਕਰਤਾਰਪੁਰ|करतारपुर|கர்தார்பூர்
+Karhal	Uttar Pradesh, India	27.001	78.939	27	Q2441548	करहल|કરહાલ|ಕರ್ಹಾಲ್|కర్హల్
+Mitha Tiwana	Punjab, Pakistan	32.245	72.106	26	Q6881574
+Miyawaka	Fukuoka, Japan	33.717	130.641	26
+Mirganj	Bihar, India	26.373	84.335	26	Q1924859
+Weinstadt-Endersbach	Baden-Wurttemberg, Germany	48.813	9.364	26	Q21162566	Endersbach
+Encrucijada	Villa Clara Province, Cuba	22.618	-79.865	26	Q23796952
+Encontrados	Zulia, Venezuela	9.06	-72.235	26	Q5832423
+Encruzilhada do Sul	Rio Grande do Sul, Brazil	-30.544	-52.522	26	Q22044780
+Hayashino	Okayama, Japan	35	134.15	26		Mimasaka
+Milagres	Ceará, Brazil	-7.313	-38.946	26	Q22018193
+Miguel Calmon	Bahia, Brazil	-11.429	-40.595	26	Q22038067
+Suşehri	Sivas, Turkey	40.16	38.084	26	Q1004566	Endires|Endiryas
+Karkala	Karnataka, India	13.214	74.992	26	Q2284508	করকাল|કર્કાલા|కర్కల
+Mint Hill	North Carolina, United States	35.18	-80.647	26	Q2030900
+Mochibaru	Miyazaki, Japan	31.755	131.13	26		Mimata
+Nakatsukuma	Saga, Japan	33.324	130.442	26	Q119157278	Miyaki
+Mixquiahuala de Juárez	Hidalgo, Mexico	20.23	-99.214	26	Q20149465	Mixquiahuala
+Colonelganj	Uttar Pradesh, India	27.134	81.699	26	Q1193537	कर्नलगंज
+Utena	Lithuania	55.498	25.605	25	Q189157	Utenos|Utyana
+Uttiramerur	Tamil Nadu, India	12.614	79.757	25	Q17075659	Uttaramerūr
+Middle River	Maryland, United States	39.334	-76.439	25	Q754852
+Enzan	Yamanashi, Japan	35.7	138.733	25	Q1345990
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	صیحہ
+Milford	Massachusetts, United States	42.14	-71.516	25	Q3857885
+Encarnación de Díaz	Jalisco, Mexico	21.526	-102.24	25	Q20134678
+Maplewood	New Jersey, United States	40.731	-74.273	25	Q32525	Middleville
+Mian Sahib	Sindh, Pakistan	28.153	68.642	25
+Midstream	Gauteng, South Africa	-25.918	28.199	25	Q31955273
+Muang Xay	Oudômxai, Laos	20.692	101.984	25	Q1026957	Udomxai
+Kinoshita	Nagano, Japan	35.901	137.988	25		Minowa
+Aburaj	Rajasthan, India	24.594	72.718	25	Q695221	அபு மலை
+En Nâqoûra	South Governorate, Lebanon	33.118	35.14	25	Q748504	Enn Nâqoura|En Nakura|En Nāqūra
+Itaporanga	Paraíba, Brazil	-7.304	-38.15	25	Q22021126	Misericórdia
+Minning	Ningxia, China	38.249	105.971	25
+Koregaon	Satara Division, Maharashtra, India	17.699	74.163	25	Q2729341	করেগাও
+Junction City	Kansas, United States	39.029	-96.831	25	Q1781699	Millard
+Mimoso do Sul	Espírito Santo, Brazil	-21.064	-41.366	24	Q22038085	Mimoso
+Staunton	Virginia, United States	38.15	-79.073	24	Q502250	Mill Place
+Minas Novas	Minas Gerais, Brazil	-17.219	-42.59	24	Q22038090
+Midland	Ontario, Canada	44.75	-79.883	24	Q1931996
+Miramas	Provence-Alpes-Côte d'Azur, France	43.585	5.003	24	Q235865
+Baldwin	New York, United States	40.656	-73.609	24	Q607108	Milburn Corners
+Kogota-ekimae	Miyagi, Japan	38.533	141.067	24		Misato
+My Lai	Quang Ngai, Vietnam	15.188	108.889	24	Q10823351	My Khe Tay
+Mỹ Khê	Quang Ngai, Vietnam	15.15	108.9	24
+Khashuri	Shida Kartli, Georgia	41.997	43.599	24	Q932901	Mikhaylovo|Mikhailovo
+Miahuatlán de Porfirio Díaz	Oaxaca, Mexico	16.329	-96.596	24	Q27768603	Miahuatlan
+Miano	Campania, Italy	40.888	14.253	24	Q1058685
+Miranda do Norte	Maranhão, Brazil	-3.565	-44.58	24
+Nova Zagora	Sliven, Bulgaria	42.483	26.017	24	Q405317	Eni Zagra
+Mikuni	Fukui, Japan	36.215	136.148	23	Q6850274
+Millau	Occitanie, France	44.1	3.078	23	Q203278	Millan|Milhau
+Mine	Yamaguchi, Japan	34.187	131.216	23
+Karmala	Maharashtra, India	18.408	75.194	23	Q2283149	करमाला|करमाळा|கர்மாலா
+Mudanya	Bursa Province, Turkey	40.375	28.884	23	Q856171	Myrlea Apamea
+Middleborough	Massachusetts, United States	41.893	-70.911	23	Q2536810	Middleboro
+Massawa	Northern Red Sea, Eritrea	15.608	39.475	23	Q275635	Mitsewa|Mits’iwa|Mitsiwa’e|Mĭts’ĭwwa
+Enna	Sicily, Italy	37.566	14.274	23
+Encantado	Rio Grande do Sul, Brazil	-29.236	-51.87	23	Q22044770
+Karanjia	Odisha, India	21.763	85.973	23	Q2563358	କରଞ୍ଜିଆ|करंजिया
+Millbrae	California, United States	37.599	-122.387	23	Q1011108
+Mingda	Chongqing, China	30.726	107.657	23	Q11088202
+Yŏnan-ŭp	South Hwanghae, North Korea	37.909	126.161	23	Q27243564	Enan
+Farmington	Utah, United States	40.98	-111.887	23	Q483000	Millers Settlement
+Enköping	Uppsala, Sweden	59.636	17.078	23	Q21167	Enkoeping
+Munsha'at Abu 'Umar	Sharqia, Egypt	30.907	32.023	23		Minshât Abu ‘Omar|Minshāt Abū ‘Umar
+Kanniyakumari	Tamil Nadu, India	8.09	77.538	22	Q222267	ਕੰਨਿਆਕੁਮਾਰੀ
+Middelburg	Eastern Cape, South Africa	-31.493	25.006	22	Q1002188
+Midlothian	Texas, United States	32.482	-96.994	22	Q750795
+Uthai Thani	Thailand	15.379	100.025	22	Q1332721	Udhaidhani
+Bhuban	Odisha, India	20.882	85.833	22	Q796742	भुबन|ଭୁବନ|ভুবন
+Bhuvanagiri	Tamil Nadu, India	11.442	79.648	22	Q1320456	भुवनगिरि|ഭുവനഗിരി
+Mira Loma	California, United States	33.993	-117.516	22	Q1928372
+Taphan Hin	Phichit, Thailand	16.221	100.42	22	Q15980698	ตะพานหิน
+Intich’o	Tigray, Ethiopia	14.279	39.15	22	Q3055088	Enticcio|Ent’ech’o|Entichew|Enticho
+Mile	Afar, Ethiopia	11.422	40.763	22	Q3314275	Mille
+El Mansouria	Casablanca-Settat, Morocco	33.746	-7.302	22		Minaret de Mansuria
+Miandrivazo	Menabe, Madagascar	-19.529	45.456	22	Q2573754
+Karanpur	Rajasthan, India	29.84	73.455	22	Q2441948	করনপুর|કરનપુર|ಕರ್ಣಪುರ್|ਕਰਨਪੁਰ|கரான்பூர்|కరన్పూర్
+Michle	Prague, Czechia	50.048	14.462	21	Q2623877
+Indabaguna	Tigray, Ethiopia	13.949	38.184	21	Q120823251	Enda Baguina|Enda Abaguna
+Bansalan	Davao Region, Philippines	6.786	125.213	21	Q314778	Miral
+Hino	Shiga, Japan	35	136.25	21	Q1208020	日野町
+Mililani Mauka	Hawaii, United States	21.478	-157.995	21
+Mirador	Maranhão, Brazil	-6.371	-44.363	21	Q22018222
+Abrama	Gujarat, India	20.859	72.906	21	Q490916	அப்ராமா
+Mindouli	Likouala, Republic of the Congo	3.103	18.511	21	Q137410503
+Minas	Camagüey, Cuba	21.488	-77.609	21	Q108679945
+Milwaukie	Oregon, United States	45.446	-122.639	21	Q968392	Milwaukee City
+Engelskirchen	North Rhine-Westphalia, Germany	50.989	7.414	21	Q31995977
+Capulhuac de Mirafuentes	México, Mexico	19.193	-99.465	21	Q20275232	Mirafuentes
+Mino	Gifu, Japan	35.533	136.917	21	Q853835
+Ennigerloh	North Rhine-Westphalia, Germany	51.838	8.031	21	Q31996270
+Ensley	Florida, United States	30.519	-87.273	21	Q538738
+Michelena	Táchira, Venezuela	7.956	-72.242	21	Q3134431
+Achhnera	Uttar Pradesh, India	27.178	77.757	21	Q490739	அச்னேரா
+Zhongshan	Chongqing, China	28.855	106.336	21		中山
+Égkomi	Ammochostos, Cyprus	35.163	33.883	21	Q1343280	Enkomi|Engomi
+Mit Abu Ghalib	Damietta, Egypt	31.288	31.677	20	Q12246436
+Miyata	Fukuoka, Japan	33.708	130.653	20	Q943887	Miyada
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Mirbäshir|Mir Bashir|Mirbəşir
+Charlestown	Massachusetts, United States	42.378	-71.062	20	Q1756813	Mishawum
+Middletown	Delaware, United States	39.45	-75.716	20	Q756141	Middle Town
+Yende Millimou	Faranah, Guinea	8.887	-10.172	20		Millimou
+Karachayevsk	Karachayevo-Cherkesiya Republic, Russia	43.772	41.914	20	Q145073	Mikopi Shakhar|Mikojan-Schachar|Mikoyan-Shakhar
+Millburn	New Jersey, United States	40.725	-74.304	20	Q14705747	Milburn
+Mill Creek	Washington, United States	47.86	-122.204	20	Q1508016
+Miamisburg	Ohio, United States	39.643	-84.287	20	Q993897	Miamis Berg
+Mikumi	Morogoro, Tanzania	-7.404	36.983	20	Q6850269
+Ciudad Miguel Alemán	Tamaulipas, Mexico	26.398	-99.029	20	Q5124159	Miguel Alemán
+Bhusawar	Rajasthan, India	27.039	77.048	20	Q796779	ভুসাওয়ার|भुसावर
+Yeniseysk	Krasnoyarsk Krai, Russia	58.451	92.172	20	Q135686	Eniseisk
+Entroncamento	Santarém, Portugal	39.467	-8.467	20	Q49282875	Entrocamento
+Enger	North Rhine-Westphalia, Germany	52.141	8.558	20	Q1342250
+Minamishibetsucho	Hokkaido, Japan	44.154	142.373	20
+Udangudi	Tamil Nadu, India	8.429	78.03	20	Q2229709	Udankudi
+Miracatu	São Paulo, Brazil	-24.281	-47.46	20	Q22064652
+Mishohirajo	Ehime, Japan	32.964	132.566	20
+Engenheiro Coelho	São Paulo, Brazil	-22.491	-47.212	20
+Tunis	Sohag, Egypt	26.612	31.687	19		Mi‘eifin
+Miguelópolis	São Paulo, Brazil	-20.179	-48.032	19	Q22064654
+Kampung Minyak Beku	Johor, Malaysia	1.795	102.897	19	Q6359479	Minyak Beku
+Wazirganj	Uttar Pradesh, India	28.211	79.057	19	Q2542626	वज़ीरगंज
+Utinga	Bahia, Brazil	-12.082	-41.094	19
+Engaru	Hokkaido, Japan	44.048	143.545	19
+Misilmeri	Sicily, Italy	38.032	13.448	19	Q30027574
+Mineola	New York, United States	40.749	-73.641	19	Q2349502
+Encruzilhada	Bahia, Brazil	-15.531	-40.909	19	Q22044778
+Mir Pur Turk	Delhi, India	28.705	77.264	19
+Bashanet	Manyara, Tanzania	-4.233	35.417	19	Q49345495	Endalaghranid|Endalaghanet
+Ennis	Texas, United States	32.329	-96.625	19	Q982629
+Yoichi	Hokkaido, Japan	43.204	140.77	19	Q1348748	Minatomachi
+Enugu-Ezike	Enugu State, Nigeria	6.983	7.455	19	Q27963435
+Middleton	Wisconsin, United States	43.097	-89.504	19	Q1570640
+Milledgeville	Georgia, United States	33.08	-83.232	19	Q1885071
+Twinsburg	Ohio, United States	41.313	-81.44	19	Q431254	Millsville
+Otegen Batyra	Almaty Region, Kazakhstan	43.418	77.022	19	Q4163271	Energetīcheskīy|Энергетический
+Miyako	Fukuoka, Japan	33.699	130.92	19
+Mirfield	England, United Kingdom	53.673	-1.696	19	Q1301336
+Enkhuizen	North Holland, The Netherlands	52.703	5.292	19	Q9918
+Mission Hill	Massachusetts, United States	42.334	-71.108	19	Q1939043
+Utazu	Kagawa, Japan	34.3	133.817	19	Q1156290
+Międzyrzecz	Lubusz, Poland	52.445	15.578	19	Q639241
+Kim	Gujarat, India	21.401	72.927	19	Q65062740	कीम
+Myenigon	Yangon, Myanmar	16.806	96.135	19		Myaynigone
+Hinche	Centre, Haiti	19.141	-72.012	19	Q26226866	Ench
+Mitry-Mory	Île-de-France, France	48.983	2.617	19	Q917734
+Bhoom	Maharashtra, India	18.459	75.659	19	Q796520	ভুম|ભુમ
+Mirangaba	Bahia, Brazil	-10.954	-40.576	18
+Uttangarai	Tamil Nadu, India	12.267	78.538	18		Uttangaral
+Myyrmäki	Uusimaa, Finland	60.267	24.847	18	Q3736737	Myrbacka|Myyrmaeki
+Minakami	Gunma, Japan	36.688	138.986	18	Q7850086
+Mitake	Gifu, Japan	35.417	137.133	18	Q640925
+Midlothian	Virginia, United States	37.506	-77.649	18	Q3312697
+Milpa Alta	Mexico City, Mexico	19.193	-99.023	18	Q17374449
+Mitras Poniente	Nuevo León, Mexico	25.776	-100.426	18	Q20234896
+Udaipura	Madhya Pradesh, India	23.074	78.511	18	Q2546414
+Steubenville	Ohio, United States	40.37	-80.634	18	Q986432	Mingo Town
+Kariapatti	Tamil Nadu, India	9.675	78.1	18	Q2441061	കരിയാപ്പട്ടി
+Mignouré	Sassandra-Marahoue, Ivory Coast	7.487	-6.788	18		Miniouré|Minyouré
+Mililani Mauka / Launani Valley	Hawaii, United States	21.479	-157.988	18
+Miracema do Tocantins	Tocantins, Brazil	-9.567	-48.392	18		Miracema do Norte
+Westerly	Rhode Island, United States	41.378	-71.827	18	Q1028023	Misquamacuck
+Uetersen	Schleswig-Holstein, Germany	53.689	9.662	18		Ütersen
+Middelkerke	Flanders, Belgium	51.185	2.821	18	Q21765816
+Myślenice	Lesser Poland, Poland	49.834	19.938	18	Q325550
+Utebo	Aragon, Spain	41.708	-0.999	18	Q24019805
+Enem	Adygeya Republic, Russia	44.926	38.906	18	Q1341134	Энем
+Middelharnis	South Holland, The Netherlands	51.758	4.165	18	Q848898
+Miramichi	New Brunswick, Canada	47.029	-65.502	18	Q1348913
+Miharu	Fukushima, Japan	37.433	140.483	17	Q1348269
+Mirandola	Emilia-Romagna, Italy	44.885	11.069	17	Q30027563
+Mehtar Lam	Laghman, Afghanistan	34.671	70.209	17	Q1982155	Miterlam|Mīr Talām Şāḩeb Zīārat
+Middletown	Rhode Island, United States	41.546	-71.291	17	Q1013038
+Michelstadt	Hesse, Germany	49.676	9.004	17
+Kretinga	Klaipėda County, Lithuania	55.889	21.244	17	Q1788115	Myasto Kretinga
+Międzyrzec Podlaski	Lublin, Poland	51.986	22.782	17	Q34267	Międzyrzec
+Uttarkashi	Uttarakhand, India	30.73	78.443	17	Q1949097
+Minaminagareyama	Chiba, Japan	35.84	139.899	17
+Mémót	Tboung Khmum, Cambodia	11.829	106.182	17	Q2221903	Mimot
+Miyazu	Kyoto, Japan	35.536	135.199	17	Q846351
+Mihona	Madhya Pradesh, India	26.284	78.98	17	Q2548623
+Mifune	Kumamoto, Japan	32.717	130.822	17
+Menzelinsk	Tatarstan Republic, Russia	55.728	53.102	17	Q158830	Minzələ
+Mwandiga	Kigoma, Tanzania	-4.83	29.658	17	Q20621755	Miwandica
+Baitu	Chongqing, China	30.597	108.811	17	Q13658903	白土|白土镇
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108	Ensawacosa|Miamis Fort|Miami Fort
+Mizdah	Jabal al Gharbi, Libya	31.449	12.985	17	Q1474013	Mizda|Misdah|مزدة
+Cuncolim	Goa, India	15.177	73.994	17	Q1190666	ਕੰਕੋਲਿਮ
+Mittweida	Saxony, Germany	50.986	12.975	17	Q32138683
+Minamichita	Aichi, Japan	34.676	137.005	17
+Uthal	Balochistan, Pakistan	25.807	66.622	16	Q2581505	Utal
+Enfield Lock	England, United Kingdom	51.671	-0.027	16	Q5377308
+Yemva	Komi, Russia	62.588	50.863	16	Q135675	Емва
+Midar	Oriental, Morocco	34.94	-3.533	16	Q2152433
+Curti	Goa, India	15.417	74.017	16	Q12420204	கர்டி
+Uttukuli	Tamil Nadu, India	10.652	76.978	16
+Kargil	Ladakh, India	34.558	76.126	16	Q2088176	करगिल
+Mazkeret Batya	Central, Israel	31.854	34.846	16	Q1914736	مزكيرت باتيا
+Al Munayzilah	Eastern Province, Saudi Arabia	25.383	49.667	16	Q31875344	Minazla
+Middelfart	South Denmark, Denmark	55.506	9.731	16	Q613441
+Minturno	Lazio, Italy	41.263	13.746	16	Q30027551
+Midway	Florida, United States	30.406	-87.006	16	Q6843231
+Utnur	Telangana, India	19.368	78.776	16
+Udalguri	Assam, India	26.754	92.102	16	Q2726152
+Mirante do Paranapanema	São Paulo, Brazil	-22.292	-51.906	16	Q22064649
+Myrtle Grove	Florida, United States	30.421	-87.307	16	Q1898719
+Abhayapuri	Assam, India	26.323	90.685	16	Q490701	அபயபுரி
+Rutland	Vermont, United States	43.611	-72.973	16	Q25893	Mill Village
+Minamiminowa	Nagano, Japan	35.873	137.975	16
+Milanówek	Mazovia, Poland	52.119	20.672	16	Q422283
+Ujar	Ucar, Azerbaijan	40.519	47.654	16	Q646809	Udzhar|Udzhara|Udzhary|Udshary
+Svetogorsk	Leningradskaya Oblast', Russia	61.112	28.863	16	Q15306	Enso
+Mill Creek East	Washington, United States	47.836	-122.188	16	Q6016471
+Middleburg Heights	Ohio, United States	41.361	-81.813	16	Q538688	Middleburgh Heights
+Ushitsu	Ishikawa, Japan	37.308	137.152	16		Udetsu
+Mitchell	South Dakota, United States	43.709	-98.03	16	Q1988986
+Miyota	Nagano, Japan	36.337	138.513	16
+Mizil	Prahova, Romania	45.017	26.45	16	Q16898484
+Fengping	Chongqing, China	30.835	109.505	15	Q10895287	Miaoba
+Mile 91	Northern Province, Sierra Leone	8.466	-12.215	15
+Minas de Marcona	Ica, Peru	-15.212	-75.11	15	Q33462619	Mina Marcona
+Mid Levels	Central and Western, Hong Kong	22.284	114.15	15	Q2918627
+Mikuriya	Tottori, Japan	35.512	133.497	15
+Mirganj	Uttar Pradesh, India	28.54	79.208	15	Q1748364
+Miguelturra	Castille-La Mancha, Spain	38.964	-3.89	15	Q24011777
+Millbrook	Alabama, United States	32.48	-86.362	15	Q79673
+Kathor	Gujarat, India	21.289	72.941	15	Q2726550	કઠોર (કામરેજ)
+Mardakan	Baki, Azerbaijan	40.492	50.143	15	Q1026043	Mərdəkan
+Udachny	Sakha, Russia	66.43	112.402	15	Q196792	Udachnaya|Udachnoye
+Mijdrecht	Utrecht, The Netherlands	52.207	4.862	15	Q666498
+Merrifield	Virginia, United States	38.874	-77.227	15	Q408162	Mills Cross Roads
+Gyomaendrőd	Bekes County, Hungary	46.933	20.833	15	Q732300	Endrőd
+McKinleyville	California, United States	40.947	-124.101	15	Q1915277	Minorsville|Minorville
+Mirano	Veneto, Italy	45.495	12.108	15	Q30027565
+Williamsburg	Virginia, United States	37.271	-76.707	15	Q492346	Middle Plantation
+Engkilili	Sarawak, Malaysia	1.139	111.667	15	Q5377943	Engkelili
+Misrikh	Uttar Pradesh, India	27.431	80.532	15	Q2544307
+Utran	Gujarat, India	21.233	72.867	15	Q2231121
+Karambakkudi	Tamil Nadu, India	10.459	79.141	15	Q2443975	करम्बक्कुडी|கரம்பக்குடி
+Karari	Uttar Pradesh, India	25.452	81.427	14	Q2441465	करारी
+Kyelang	Himachal Pradesh, India	32.572	77.024	14	Q932399	कीलाँग
+Udayendram	Tamil Nadu, India	12.696	78.623	14		Uthayendram
+Guntur	Telangana, India	17.996	79.644	13		Enumamula
+Udala	Odisha, India	21.578	86.567	13	Q2228865
+Uthukkottai	Tamil Nadu, India	13.336	79.89	13	Q2715069	Uttukotai|Ūttukkottai|Uthukottai
+Udaiyarpalaiyam	Tamil Nadu, India	11.187	79.293	13		Udayarpalayam
+Udiyavara	Karnataka, India	13.302	74.739	12		Udayavara
+Keeranur	Pudukkottai, Tamil Nadu, India	10.57	78.787	12	Q2125840	கீரனூர்|कीरनूर
+Utekhol	Maharashtra, India	18.244	73.287	11
+Uttar Champamura	Tripura, India	23.831	91.34	11
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	Udaigiri
+Bhulath Gharbi	Punjab, India	31.543	75.508	11	Q796509	ভুলাথ|भुलत्थ|ਭੁਲੱਥ
+Karrapur	Madhya Pradesh, India	23.949	78.866	11	Q2447696	कर्रापुर
+Gariaband	Chhattisgarh, India	20.633	82.062	11	Q5523278	கரியாபந்து
+Mithapur	Gujarat, India	22.414	69.009	11
+Minicoy	Lakshadweep, India	8.289	73.062	10	Q7195866
+Kharod	Chhattisgarh, India	21.744	82.579	10	Q2120445	கரோத்
+Uthukuli	Tamil Nadu, India	11.169	77.454	10	Q683249	Ūttukkuli
+Mirik	West Bengal, India	26.888	88.19	10	Q2733296
+Mayiladi	Tamil Nadu, India	8.155	77.506	10		Mylaudy
+Udpura	Rajasthan, India	24.734	75.975	10	Q2718780
+Enkakad	Kerala, India	10.658	76.256	9.6
+Karimpur	West Bengal, India	23.976	88.619	9.6	Q2330631	করিমপুর|करीमपुर|ਕਰੀਮਪੁਰ|கரீம்பூர்
+Garautha	Uttar Pradesh, India	25.572	79.298	9.5	Q1654825	கரௌதா
+Minnampalli	Tamil Nadu, India	11.001	78.118	9.0
+Odugathur	Tamil Nadu, India	12.768	78.883	9.0	Q2716972	Udugattūr
+Utai	Chhattisgarh, India	21.117	81.383	8.8
+Midalam	Tamil Nadu, India	8.222	77.262	8.6
+Kilvelur	Tamil Nadu, India	10.767	79.742	8.3	Q2236200	कीलवेलूर|கீழ்வேளூர்
+Abiramam	Tamil Nadu, India	9.442	78.44	8.1	Q490715	அபிராமம்
+Milattur	Tamil Nadu, India	10.858	79.239	8.1
+Uduma	Kerala, India	12.436	75.018	8.1		Udma
+Minakshipuram	Tamil Nadu, India	9.991	77.371	7.8
+Thenzawl	Mizoram, India	23.317	92.75	7.3	Q2726305	ಥೆನ್‍ಜ಼ಾಲ್
+Mirjhapar	Gujarat, India	23.219	69.634	7.1
+Uttar Krishnapur Part-I	Assam, India	24.791	92.793	7.0
+Mitraon	Delhi, India	28.606	76.946	6.5
+Keeranur	Dindigul, Tamil Nadu, India	10.594	77.503	6.5	Q2125585	कीरनूर|கீரனூர்|കീരനൂർ
+Apra	Punjab, India	31.086	75.879	6.3	Q21484418	अपरा|അപ്ര
+Minakshinayakkanpatti	Tamil Nadu, India	10.376	77.957	6.2
+Minalur	Kerala, India	10.625	76.221	6.1
+Uttar Athiabari	Assam, India	26.523	90.962	6.1
+Mirpur	Punjab, India	30.612	76.853	6.0
+Mirchi	Bihar, India	25.555	85.214	5.9
+Miao	Arunachal Pradesh, India	27.493	96.181	5.8	Q6827718
+Bhowali	Uttarakhand, India	29.39	79.505	5.7	Q796801	ભુવાલી|भुवाली
+Kadmat	Lakshadweep, India	11.225	72.775	5.4	Q3631656	कठमठ
+Uttar Krishnapur Pt III	Assam, India	24.776	92.792	5.2

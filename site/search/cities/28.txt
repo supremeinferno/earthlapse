@@ -1,0 +1,757 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Delhi	India	28.652	77.231	11035	Q1353	Dehlī
+Moscow	Russia	55.752	37.618	10381	Q649	Москох|Москва
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	L.A.
+Dubai	United Arab Emirates	25.077	55.309	3790	Q612	Dubayy|Dubay
+Durban	KwaZulu-Natal, South Africa	-29.858	31.029	3338	Q5468
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916	لکھنؤ
+Depok	West Java, Indonesia	-6.4	106.819	2164	Q10396
+Iztapalapa	Mexico City, Mexico	19.355	-99.062	1835	Q741771	Delegación Iztapalapa
+Vienna	Austria	48.208	16.372	1691	Q1741	Dunaj
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	జంషెడ్‌పూర్|ജംഷദ്‌പൂര്‍
+Douala	Littoral, Cameroon	4.048	9.704	1338	Q132830	Duala
+Anyang	Henan, China	36.096	114.383	1147	Q324293	Dengtalu
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878	جبل پور
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019	جودھ پور
+Dublin	Leinster, Ireland	53.333	-6.249	1024	Q1761
+Perm	Perm Krai, Russia	58.01	56.25	982	Q915	Молотов
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	ஜலந்தர்|ജലന്ധർ|ਜਲੰਧਰ|জলন্ধর|जलंधर|ಜಲಂಧರ್|જલંધર|జలంధర్
+Duque de Caxias	Rio de Janeiro, Brazil	-22.786	-43.312	866	Q193021
+Thiruvananthapuram	Kerala, India	8.486	76.949	788	Q167715	ତ୍ରିବେନ୍ଦ୍ରମ
+Dera Ismail Khan	Khyber Pakhtunkhwa, Pakistan	31.831	70.902	763	Q1249888
+Deyang	Sichuan, China	31.13	104.382	735	Q425996	Deyan
+Denver	Colorado, United States	39.739	-104.985	729	Q16554
+Dezhou	Shandong, China	37.447	116.367	680	Q162880
+Dushanbe	Tajikistan	38.536	68.779	679	Q9365	Dushambe|Душанбе
+Denpasar	Bali, Indonesia	-8.65	115.217	670	Q11506
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439
+Duesseldorf	North Rhine-Westphalia, Germany	51.223	6.779	619	Q1718	Düsseldorf
+Tlalpan	Mexico City, Mexico	19.295	-99.162	575	Q408187	Delegación Tlalpan
+Dongsheng	Inner Mongolia, China	39.816	109.978	574	Q1241464	Dunshen
+Albuquerque	New Mexico, United States	35.084	-106.651	565	Q34804	Duke City
+Zahedan	Sistan and Baluchestan, Iran	29.496	60.863	552	Q140561	Duzdāb|Duzdāp
+Jebel Ali	Dubai, United Arab Emirates	25.003	55.108	541	Q665502	جبل علي
+Thủ Đức	Ho Chi Minh City (HCMC), Vietnam	10.849	106.772	525	Q1884726
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	Dehra|Dehra Dūn
+Durgapur	West Bengal, India	23.516	87.308	519	Q5088
+Victoria de Durango	Durango, Mexico	24.02	-104.658	519	Q112813	Durango City
+Edinburgh	Scotland, United Kingdom	55.952	-3.196	515	Q23436	Dùn Èideann
+Florianópolis	Santa Catarina, Brazil	-27.597	-48.549	509	Q132997	Desterro|Destero
+Jalalpur Pirwala	Punjab, Pakistan	29.505	71.222	500	Q3695832	ਜਲਾਲਪੁਰ ਪੀਰਵਾਲਾ
+Dera Ghazi Khan	Punjab, Pakistan	30.046	70.64	494	Q999076	Deri-Ghazi Khan|Dera Ghoz Khan
+The Hague	South Holland, The Netherlands	52.077	4.299	474	Q36600	Den Haag|De Haach
+Jalgaon	Maharashtra, India	21.003	75.566	460	Q30951	જલગાંવ|जलगाँव|জলগাঁও|ಜಲ್ಗಾನ್|ജല്ഗാഒന്|ஜல்கான்
+Amagasaki	Hyogo, Japan	34.717	135.417	460	Q213318	尼崎市|尼崎
+Xochimilco	Mexico City, Mexico	19.255	-99.104	442	Q643026	Delegación Xochimilco
+Davangere	Karnataka, India	14.467	75.927	435	Q519486	Devangere
+Tirana	Albania	41.327	19.819	418	Q19689	Τίρανα
+Deira	Dubai, United Arab Emirates	25.271	55.302	400	Q3021334
+Desna	Kyiv City, Ukraine	50.522	30.682	368	Q1577772	Desnyanskyi District|Desnyanskyi Rayon|Desznai kerület
+Kollam	Kerala, India	8.881	76.585	367	Q321475	Desinganadu
+Mahilioŭ	Mogilev, Belarus	53.909	30.34	353	Q154835	Могилёв
+Dumai	Riau, Indonesia	1.667	101.443	349	Q7782
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	Duhuk
+Junagadh	Gujarat, India	21.52	70.46	319	Q11864	जूनागढ़|ਜੂਨਾਗੜ੍ਹ|ஜூனாகத்|جونا گڑھ
+New Delhi	Delhi, India	28.621	77.215	318	Q987
+Thrissur	Kerala, India	10.517	76.217	316	Q163798	ত্রিশূর|ತ್ರಿಸ್ಸುರ್|త్రిస్సూర్
+Eloy Alfaro	Guayas, Ecuador	-2.169	-79.84	316	Q1120810	Durán
+Denizli	Turkey	37.774	29.087	313	Q170967	Denisli|Denislü|Denizlu
+Damietta	Egypt	31.416	31.813	306	Q189383	Dumyāţ|Dumiat|Dumqat
+South Dublin	Leinster, Ireland	53.29	-6.342	301	Q822865	Dublin South
+Dewas	Madhya Pradesh, India	22.966	76.055	290	Q1266413
+Jalna	Maharashtra, India	19.841	75.886	286	Q30771	ಜಲ್ನಾ|ஜல்னா
+Dengzhou	Henan, China	32.683	112.089	285	Q13916333	Dengxian
+Demra	Dhaka Division, Bangladesh	23.71	90.482	278	Q5256412
+Deir ez-Zor	Syria	35.336	40.141	272	Q239097	Deir Zzor|Deir ez Zoar|Der Ezzor|Deir Azzor|Դեր Զոր|Դեյր-էլ-Զոր|Deir al-Zour|Dêrezor
+Derby	England, United Kingdom	52.923	-1.477	270	Q43475
+Dessie	Amhara, Ethiopia	11.133	39.633	270	Q755752	Dessa|Dessi|Dessye|Desē
+Durg	Chhattisgarh, India	21.191	81.276	269	Q956602
+Dezful	Khuzestan, Iran	32.381	48.406	265	Q605142
+Jurong Town	Singapore	1.334	103.723	263	Q14439130	ஜூரோங்
+Lal Bahadur Nagar	Telangana, India	17.348	78.558	262	Q2244063	L.B.Nagar
+Buffalo	New York, United States	42.886	-78.878	258	Q40435	De-o-tro-weh|De-ose-lole
+Durham	North Carolina, United States	35.994	-78.899	258	Q49229
+Colonia del Valle	Mexico City, Mexico	19.386	-99.162	250	Q984797	del Valle
+Hải Dương	Hai Phong, Vietnam	20.941	106.333	241	Q36354
+Garland	Texas, United States	32.913	-96.639	237	Q49274	Duck Creek
+Georgetown	Demerara-Mahaica, Guyana	6.804	-58.155	235	Q10717	Demerara
+Tacoma	Washington, United States	47.253	-122.444	223	Q199797	T'kope|T'kopt
+Dehiwala-Mount Lavinia	Western Province, Sri Lanka	6.84	79.871	220	Q24462	Dehiwala-Galkissa|Dehivala-Galkissa
+Sa Dec	Dong Thap, Vietnam	10.291	105.756	215	Q10830564
+Des Moines	Iowa, United States	41.601	-93.609	214	Q39709
+Lijiang	Yunnan, China	26.869	100.221	211	Q205914	لىجياڭ شەھىرى
+Bishoftu	Oromiya, Ethiopia	8.752	38.978	207	Q740499	Debre Zeyt|Debre Zeit|Debra Zeit|Debre Zeyit
+Deoghar	Jharkhand, India	24.49	86.699	203	Q1192453
+Debrecen	Hajdú-Bihar, Hungary	47.532	21.624	202	Q79880	Debreczin|Debreczen
+Dudley	England, United Kingdom	52.5	-2.083	199	Q213832
+Duyun	Guizhou, China	26.267	107.517	199	Q1207027
+Durrës	Durrës County, Albania	41.324	19.455	196	Q83285	Durz|Dures|Durësi|Durazzo|Durts|Durrsi
+Düzce	Turkey	40.839	31.164	194	Q206885	Duzdje|Dusje|Duezce
+Grand Prairie	Texas, United States	32.746	-96.998	188	Q51694	Deckman
+Dunhuang	Gansu, China	40.167	94.683	186	Q319114	Dünxuang Shehiri
+Cidade Dutra	São Paulo, Brazil	-23.726	-46.702	182	Q18465913
+Dubréka	Kindia, Guinea	9.791	-13.523	182	Q985362	Debreeka
+Dessalines	Artibonite, Haiti	19.262	-72.516	182	Q1200898	Desalin
+Desnyanskyi	Chernihiv Oblast, Ukraine	51.506	31.317	180	Q4159218	Desnianskyi|Desnianskyi raion|Desnianskyi District
+Dundo	Luanda Norte, Angola	-7.366	20.816	178	Q2425651	Dundu
+Gulu	Northern Region, Uganda	2.775	32.299	177	Q581379	جولو
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	جونپور، اترپردیش
+Deoli	Delhi, India	28.503	77.231	169	Q2735418
+Jabalya	Gaza Strip, Palestinian Territory	31.527	34.483	169	Q1015472	جباليا
+Deer Valley	Arizona, United States	33.684	-112.135	166	Q28228088
+'s-Hertogenbosch	North Brabant, The Netherlands	51.699	5.304	161	Q2766547	De Bosk|Den Bosch
+Saint-Denis	Reunion	-20.882	55.45	155	Q47045
+Disuq	Kafr el-Sheikh, Egypt	31.133	30.648	149	Q395863	Dessouk
+Dunhua	Jilin, China	43.37	128.229	149	Q713307
+Dundee	Scotland, United Kingdom	56.469	-2.975	148	Q123709	Dùn Dèagh|Dùn Dè
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	बैरकपुर|ਬੈਰਕਪੁਰ
+Ciudad Delicias	Chihuahua, Mexico	28.19	-105.47	148	Q1962715
+Debre Birhan	Amhara, Ethiopia	9.68	39.533	147	Q1181637	Debra Brehan|Debra Birhan|Debra Berhan|Debra Berham|Debre Berhan
+Qianjiang	Chongqing, China	29.533	108.775	144	Q713946	黔江区
+Basirhat City	West Bengal, India	22.661	88.855	143	Q712515	বসিরহাট|બસિરહાટ|बसीरहाट|ಬಸಿರ್ಹತ್|బసీర్హట్
+Debre Mark’os	Amhara, Ethiopia	10.35	37.733	141	Q1024659	Debre Marcos|Debra Markos|Debra Marcos
+Lakhimpur	Uttar Pradesh, India	27.948	80.779	140	Q8584167	لکھیم پور، اترپردیش
+Marivan	Kurdistan Province, Iran	35.518	46.183	137	Q631517	Dezh Shapoor|Dezh Shāhpūr
+Dunedin	Otago, New Zealand	-45.874	170.504	133	Q133073
+Denton	Texas, United States	33.215	-97.133	131	Q128306
+Dongxing	Guangxi, China	21.55	107.967	130	Q1241481	Dunghhingh
+Deoria	Uttar Pradesh, India	26.502	83.779	130	Q1023685
+Seto	Aichi, Japan	35.233	137.1	128	Q499493	瀬戸市|瀬戸
+Jorhat	Assam, India	26.758	94.203	127	Q1937201	جورحات ، عصام
+San Carlos del Zulia	Zulia, Venezuela	9.001	-71.927	126	Q1005022	Del Zulia
+Derince	Kocaeli, Turkey	40.757	29.815	125	Q2000455	Derinji
+Debre Tabor	Amhara, Ethiopia	11.85	38.017	125	Q163619	Debra Tabor
+Dam Dam	West Bengal, India	22.633	88.423	123	Q649955	Dum Dum
+Dorud	Lorestan Province, Iran	33.492	49.062	122	Q238375	Dūrūd
+Dubai Marina	Dubai, United Arab Emirates	25.085	55.146	120	Q1135647
+Duekoué	Montagnes, Ivory Coast	6.742	-7.349	117	Q1268139
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	یلہانکا
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	喜桂图旗
+Baidyabati	West Bengal, India	22.785	88.326	116	Q625394	বৈদ্যবাটী|बैद्यबाटी
+Basti	Uttar Pradesh, India	26.788	82.716	115	Q2574579	બસ્તી જિલ્લો|बस्ती|ಬಸ್ತಿ|బస్తి
+Dumaguete	Central Visayas, Philippines	9.306	123.308	114	Q873377	Dumageute|Dumaguette
+Wuzhishan	Hainan, China	18.782	109.501	112	Q1001424	五指山市
+Lomas de Zamora	Buenos Aires, Argentina	-34.757	-58.403	112	Q642057	L. de Zamora
+Duma	Rif-dimashq, Syria	33.572	36.403	112	Q403446
+Bangaon	West Bengal, India	23.046	88.831	112	Q622612	বনগাঁ|बनगाँव
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618
+Delicias	Aragon, Spain	41.649	-0.908	111	Q8560730
+Delhi Cantonment	Delhi, India	28.6	77.133	110	Q1192604
+Manchester	New Hampshire, United States	42.996	-71.455	110~	Q48370	Derryfield
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663
+Dehui	Jilin, China	44.537	125.694	109	Q1022278
+Jalpaiguri	West Bengal, India	26.517	88.733	108	Q1949125	জলপাইগুড়ি|జల్పైగురి|જલપાઈગુડી|जलपाईगुड़ी|जलपाइगुडी|ਜਲਪਾਈਗੁੜੀ|ஜல்பைகுரி
+Dera Murad Jamali	Balochistan, Pakistan	28.547	68.223	107	Q2580077
+Derbent	Dagestan, Russia	42.066	48.288	106	Q131416
+Mostar	Federation of B&H, Bosnia and Herzegovina	43.343	17.808	105	Q93347	Мостар
+Mazyr	Homyel’ Voblasc’, Belarus	52.042	29.216	105	Q386487	Мозырь
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	बैतूल|बैतुल
+Darnah	Libya	32.767	22.637	103	Q211866	Dérna
+Dayrut	Asyut, Egypt	27.556	30.811	103	Q951804	Deirout|Deirut
+Delta	British Columbia, Canada	49.089	-123.053	102~	Q851838
+Dikirnis	Dakahlia, Egypt	31.089	31.595	101	Q2900613	Dekernes
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308	ಬನ್ಸ್ವಾರಾ|బన్స్వారా
+Red Deer	Alberta, Canada	52.267	-113.802	101	Q23025
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	لکھی سارائے
+Daraa	Syria	32.619	36.102	98	Q238217	Deraâ
+Dogonbadan	Kohgiluyeh and Boyer-Ahmad, Iran	30.359	50.798	97	Q719982	Du Gunbadān
+Muroran	Hokkaido, Japan	42.317	140.988	96	Q496667	室蘭|室蘭市
+Dearborn	Michigan, United States	42.322	-83.176	95	Q430464
+Delft	South Holland, The Netherlands	52.007	4.356	95	Q690
+Gudiyatham	Tamil Nadu, India	12.946	78.874	94	Q1707438	جودیاتھم
+Zheleznogorsk	Krasnoyarsk Krai, Russia	56.251	93.531	94	Q135869	Devyatka
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Detskoye Selo
+Delmas	Mpumalanga, South Africa	-26.147	28.683	92	Q1184513
+Tartu	Estonia	58.381	26.725	91	Q13972	Derpt
+Gengqing	Sichuan, China	31.817	98.581	89	Q1641960	Dêqê|Derge|Dege Gonchen
+Deltona	Florida, United States	28.901	-81.264	88	Q1898798
+Deoband	Uttar Pradesh, India	29.695	77.68	88	Q1017658
+Maladzyechna	Minsk, Belarus	54.317	26.854	87	Q201203	Молодечно
+Ad Douiem	White Nile, Sudan	14.001	32.312	87	Q2501279	Dueim|Dewaim
+Ad Dawadimi	Riyadh Region, Saudi Arabia	24.508	44.392	87	Q97290974	Duwādimi|Duwadami
+Dunkirk	Hauts-de-France, France	51.034	2.377	86	Q45797	Dunkerque|Dukark|Dunquèrca
+Duluth	Minnesota, United States	46.783	-92.107	86	Q485708
+Dengzhou	Shandong, China	37.808	120.759	85	Q14763425
+Dundee	KwaZulu-Natal, South Africa	-28.167	30.234	84	Q1265538
+Londonderry	Northern Ireland, United Kingdom	54.998	-7.309	84	Q163584	Derry City
+Al Qanatir al Khayriyah	Qalyubia, Egypt	30.193	31.137	84	Q7266461	Delta Barrage Station|Delta-Barrage
+Ratodero	Sindh, Pakistan	27.802	68.289	82	Q3246396	Dero
+Dushan	Guizhou, China	25.833	107.533	80	Q1200404
+Deerfield Beach	Florida, United States	26.318	-80.1	80	Q584849
+Kennewick	Washington, United States	46.211	-119.137	79	Q844033	Dell Haven
+Deurne	Flanders, Belgium	51.221	4.466	79	Q1201672
+Denov	Surxondaryo Region, Uzbekistan	38.267	67.899	78	Q1189758	Deynau|Denow|Dehnan|Denan|Denau|Dehnav
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Dünaburg
+Scranton	Pennsylvania, United States	41.409	-75.665	77	Q271395	Deep Hollow
+Arlington Heights	Illinois, United States	42.088	-87.981	76	Q997132	Dunton
+Kanaker-Zeytun	Yerevan, Armenia	40.22	44.538	76	Q1823735	Քանաքեռ-Զեյթուն վարչական շրջան|Քանաքեռ-Զեյթուն
+Jaora	Madhya Pradesh, India	23.638	75.127	75	Q1287117	جوڑا
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Dulaym al Ḩusaybah
+Decatur	Illinois, United States	39.84	-88.955	73	Q506325
+Darayya	Rif-dimashq, Syria	33.458	36.233	72	Q1033066	Deraya
+Delgado	San Salvador Department, El Salvador	13.722	-89.169	72	Q723792
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521	बसवकल्याण|बसवकल्याणम्|ಬಸವಕಲ್ಯಾಣ|બસાવાકલ્યાણ|ਬਸਵਕਲਿਆਣ|బసవకళ్యాణ్|बसव कल्याण
+Xininglu	Xinjiang, China	44.34	84.904	69	Q1023118	Dushanzi|Dushanzi Qu
+Ad Dilinjat	Beheira, Egypt	30.828	30.536	69	Q7174045	Delingat
+Basmat	Maharashtra, India	19.329	77.157	69	Q648370	ಬಸ್ಮಾತ್
+Knysna	Western Cape, South Africa	-34.036	23.047	69	Q251137	De Nysna
+Dessau	Saxony-Anhalt, Germany	51.839	12.246	68	Q487070
+Banepa	Bagmati Province, Nepal	27.633	85.522	68	Q1760422	बनेपा नगरपालिका
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013	ஜலவர்
+North Little Rock	Arkansas, United States	34.77	-92.267	67	Q79902	De Cantillon|De Cantillion
+Delray Beach	Florida, United States	26.461	-80.073	66	Q824100
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	جبلة
+Durame	Central Ethiopia Regional State, Ethiopia	7.233	37.883	66	Q3041503
+Dishna	Qena, Egypt	26.122	32.467	65	Q6025025	Dechna|Deshna
+Dédougou	Boucle du Mouhoun, Burkina Faso	12.464	-3.461	64	Q934436	Dedugu
+Dundalk	Maryland, United States	39.251	-76.521	64	Q754390
+Dhubri	Assam, India	26.019	89.986	63	Q1266586	Dubri
+Ad Dir'iyah	Riyadh Region, Saudi Arabia	24.752	46.539	62	Q277505	Deraya
+Dembi Dolo	Oromiya, Ethiopia	8.533	34.8	61	Q2563156	Dembilollo|Dembidollo|Dembi Doilo
+Dewsbury	England, United Kingdom	53.691	-1.629	61	Q525508
+Dayr Mawas	Minya, Egypt	27.641	30.85	61	Q3652748	Deir Mawās
+Dubna	Moscow Oblast, Russia	56.74	37.186	61	Q135466	Дубна|Дубна балһсн
+Bangaon	Bihar, India	25.867	86.512	60	Q5266882	बनगाँव
+Dayr al Balaḩ	Gaza Strip, Palestinian Territory	31.418	34.349	60	Q557383	Deir el-Balah|Der el Bela
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618	جوہاد
+Dubuque	Iowa, United States	42.501	-90.665	59	Q493794
+Des Plaines	Illinois, United States	42.033	-87.883	59	Q386961	Desplaines Station
+Dublin	California, United States	37.702	-121.936	58	Q837109
+Dehdasht	Kohgiluyeh and Boyer-Ahmad, Iran	30.793	50.565	57	Q888365	Dehdast
+Sukuta	Western, Gambia	13.41	-16.708	56	Q1013940	Dembadu
+Dongola	Northern State, Sudan	19.182	30.477	56	Q821321	Dunkula|Dunqulah|Dunqulā
+Dearborn Heights	Michigan, United States	42.337	-83.273	56	Q1010360
+Dangila	Amhara, Ethiopia	11.267	36.833	56	Q3013542	Dungoler
+Decatur	Alabama, United States	34.606	-86.983	55	Q79750
+Dorbod	Heilongjiang, China	46.861	124.442	55	Q7676013	Duerbotetsi|Durvet|Du’erbote|Du’erbote Mengguzu Zizhixian
+Jalaun	Uttar Pradesh, India	26.145	79.337	55	Q2016904	ಜಲಾನ್|జలాన్
+Ain Defla	Algeria	36.264	1.968	55	Q168846	Duperré
+Dunfermline	Scotland, United Kingdom	56.072	-3.459	55	Q211950	Dùn Phàrlain
+Derbendîxan	Sulaymaniyah, Iraq	35.112	45.687	55	Q2353110	Debendi Khan|Derbend Khan
+Deglur	Maharashtra, India	18.548	77.577	54	Q1192446
+Durbanville	Western Cape, South Africa	-33.831	18.649	54	Q3041548
+Dullewala	Punjab, Pakistan	31.834	71.436	54	Q3694406	Dull-wali|Dulliwala|Dullewali
+Jalor	Rajasthan, India	25.346	72.616	54	Q1025468	ಜಲೋರ್|ஜலோரே|జలోరే
+Deolali	Nashik Division, Maharashtra, India	19.944	73.834	54	Q958334
+Dumraon	Bihar, India	25.553	84.151	54	Q1524667
+Laxmangarh	Rajasthan, India	27.823	75.028	53	Q2237414	لکشمن گڑھ
+Dungargarh	Rajasthan, India	28.096	74.009	53	Q1525583
+Delano	California, United States	35.769	-119.247	53	Q775868
+DeSoto	Texas, United States	32.59	-96.857	52	Q981771	De Soto
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	જંગાંવ|ಜಂಗಾನ್
+Ad Darwa	Casablanca-Settat, Morocco	33.375	-7.536	52	Q3023962	Deroua|Derroua
+Dunstable	England, United Kingdom	51.886	-0.523	52	Q919778
+Devakottai	Tamil Nadu, India	9.947	78.823	52	Q1260517
+Deçan	Gjakova, Kosovo	42.54	20.288	50	Q939112
+Dunaújváros	Fejér, Hungary	46.965	18.94	50	Q187812	Dunapentele|Duna Pentele
+Wiener Neustadt	Lower Austria, Austria	47.805	16.232	50	Q131612	Dunajsko Novo mesto
+Alexandroupoli	East Macedonia and Thrace, Greece	40.85	25.876	50	Q190847	Dedéagach|Dedeagatch
+Degan	Chongqing, China	29.278	106.232	50	Q11071679
+Delegación Cuajimalpa de Morelos	Mexico City, Mexico	19.369	-99.291	50	Q20136808
+Delmas	Ouest, Haiti	18.545	-72.3	50	Q26227082	Dèlma
+Delmenhorst	Lower Saxony, Germany	53.051	8.631	50	Q32067896
+Delmiro Gouveia	Alagoas, Brazil	-9.389	-37.999	50	Q22024822	Delmiro
+Den Helder	North Holland, The Netherlands	52.96	4.759	50	Q33432868	Der Helder|De Helder
+Dengbu	Jiangxi, China	28.208	116.817	50	Q14547545
+Depok	Yogyakarta, Indonesia	-7.763	110.432	50	Q24976272
+Deqing	Zhejiang, China	30.545	119.96	50	Q28798381
+Detmold	North Rhine-Westphalia, Germany	51.939	8.873	50	Q31951448
+Deva	Hunedoara County, Romania	45.883	22.9	50	Q16898307
+Deventer	Overijssel, The Netherlands	52.255	6.164	50	Q26296883
+Dubai Festival City	Dubai, United Arab Emirates	25.222	55.357	50
+Dubai Investments Park	Dubai, United Arab Emirates	25.008	55.157	50
+Dubai Silicon Oasis	Dubai, United Arab Emirates	25.12	55.387	50
+Ducheng	Guangdong, China	23.242	111.528	50	Q14454194
+Duisburg	North Rhine-Westphalia, Germany	51.432	6.765	50	Q31976906
+Duitama	Boyacá, Colombia	5.824	-73.034	50	Q23692890
+Dukuhturi	Central Java, Indonesia	-6.9	109.083	50	Q24977271
+Dumyat al Jadidah	Damietta, Egypt	31.435	31.675	50
+Dunhou	Jiangxi, China	27.05	114.9	50
+Duoba	Qinghai, China	36.658	101.534	50	Q31853774
+Duobao	Hubei, China	30.67	112.69	50	Q10932569
+Duong Noi	Hanoi, Vietnam	20.977	105.754	50
+Dusit	Bangkok, Thailand	13.777	100.52	50
+Duyên Hải	Vinh Long, Vietnam	9.635	106.492	50
+Duzhou	Chongqing, China	29.878	107.078	50
+Déressia	Tandjilé, Chad	9.76	16.27	50		Dérésia
+Dêqên	Tibet, China	29.962	90.719	50	Q11071666
+Düren	North Rhine-Westphalia, Germany	50.804	6.493	50		Dueren
+Emin	Xinjiang, China	46.526	83.634	50	Q14144540	Dɵrbiljin
+Fujiidera	Osaka, Japan	34.568	135.597	50	Q634011	藤井寺
+GJuc Trong	Lam Dong, Vietnam	11.736	108.373	50	Q32059305	Đưc Trọng
+Gustavo Adolfo Madero	Mexico City, Mexico	19.494	-99.111	50	Q20144006	Delegación Gustavo A. Madero
+Huguo	Sichuan, China	28.586	105.367	50		护国
+Hulunbuir	Inner Mongolia, China	49.211	119.756	50		呼伦贝尔
+International City	Dubai, United Arab Emirates	25.164	55.41	50		Dubai International City
+Iztacalco	Mexico City, Mexico	19.395	-99.098	50	Q20237037	Delegación de Ixtacalco
+Javanrud	Kermanshah Province, Iran	34.807	46.491	50		جوانرود
+Jounieh	Mount Lebanon, Lebanon	33.981	35.618	50	Q21568020	جونيه
+Karawalnagar	Delhi, India	28.727	77.27	50		Dehroti
+Khan Na Yao	Bangkok, Thailand	13.826	100.677	50		คันนายาว
+Licha	Shandong, China	36.057	119.783	50		里岔
+Linping	Zhejiang, China	30.422	120.297	50	Q10877062	临平|临平镇
+Liping	Guizhou, China	26.231	109.131	50		Defeng Zhen|Defeng
+Loushanguan	Guizhou, China	28.137	106.822	50	Q10943812	娄山关|娄山关镇
+Miguel Hidalgo	Mexico City, Mexico	19.434	-99.2	50		Delegación Miguel Hidalgo
+Mishan	Heilongjiang, China	45.55	131.883	50	Q28804847	Dunan
+Moldavanka	Odesa, Ukraine	46.475	30.716	50		Молдаванка
+Nihommatsu	Fukushima, Japan	37.583	140.433	50	Q49357980	二本松
+Quan GJuc Thinh	Vietnam	10.31	105.739	50		Đức Thịnh Sa Đéc
+Raipur	Chittagong, Bangladesh	23.039	90.768	50	Q4389164	Deyānatpur
+Shuangfengqiao	Chongqing, China	29.719	106.627	50		双凤桥|双凤桥街道
+Shuikou	Guangdong, China	23.984	115.896	50		水口|水口镇
+Songyang	Henan, China	34.455	113.032	50	Q49279393	Dengfeng
+Tláhuac	Mexico City, Mexico	19.287	-99.005	50	Q6119569	Delegación Tláhuac
+Wakayama	Japan	34.233	135.167	50	Q49295350	和歌山市|和歌山
+Đức Phổ	Quang Ngai, Vietnam	14.814	108.959	50
+Monchegorsk	Murmansk, Russia	67.94	32.874	50	Q159217	Мончегорск
+Keskin	Kırıkkale, Turkey	39.673	33.614	50	Q596731	Denekmadeni|Denek
+Labuhan Deli	North Sumatra, Indonesia	3.879	98.633	50	Q12493359	Deli
+Gudalur	Nilgiris, Tamil Nadu, India	11.521	76.481	50	Q2407283	جودالور
+Bail-Hongal	Karnataka, India	15.814	74.859	49	Q636552	বৈলহোঙ্গল
+Poprad	Prešov Region, Slovakia	49.061	20.298	49	Q26393	Deutschendorf
+Dehu Road	Maharashtra, India	18.682	73.732	49
+Impfondo	Likouala, Republic of the Congo	1.618	18.06	49	Q1142926	Desbordesville
+Dunwoody	Georgia, United States	33.946	-84.335	49	Q1208436
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	جودا|ᱜᱚᱰᱰᱟ
+Durham	England, United Kingdom	54.777	-1.576	48	Q179815
+Dungarpur	Rajasthan, India	23.843	73.715	48	Q741991
+Dumka	Jharkhand, India	24.268	87.249	48	Q1389472
+Dülmen	North Rhine-Westphalia, Germany	51.831	7.281	47		Duelmen
+Montana	Bulgaria	43.413	23.222	47	Q220121	Монтана
+Dębica	Subcarpathia, Poland	50.051	21.411	47	Q947404	Dembitsa|Dembitz|Debitsa|Dembica|Dembits|Dembiza
+Mozhga	Udmurtiya Republic, Russia	56.446	52.216	47	Q159149	Можга
+Degeh Bur	Somali, Ethiopia	8.221	43.557	47	Q1182807	Degh Bur|Degahabur|Degabur|Deghabour|Degahbur|Degekh Bur|Degehabur
+Jawhar	Middle Shabele, Somalia	2.781	45.5	47	Q646574	جوهر
+Debark’	Amhara, Ethiopia	13.156	37.898	47	Q1067464	Debarec|Debarech|Debarek|Devark
+Dumfries	Scotland, United Kingdom	55.07	-3.611	46	Q652035	Dùn Phrìs
+Děčín	Ústí nad Labem Region, Czechia	50.782	14.215	46	Q146307
+Ganj Dundawara	Uttar Pradesh, India	27.733	78.941	46	Q1654851	Dundwārāganj
+Dehloran	Ilam Province, Iran	32.694	47.268	46	Q862457	Deh Lūrān|Deh Lovān
+Dendermonde	Flanders, Belgium	51.029	4.101	46	Q31565231
+Porangatu	Goiás, Brazil	-13.441	-49.149	46	Q22036513	Descoberto
+Dublin	Ohio, United States	40.099	-83.114	45	Q988937
+Devinuwara	Southern Province, Sri Lanka	5.928	80.589	45		Dewundara|Dewinuwara
+Deeg	Rajasthan, India	27.472	77.326	45	Q1192807
+Dededo Village	Dededo, Guam	13.518	144.839	45	Q25186810	Dedidu
+Azarshahr	East Azerbaijan, Iran	37.759	45.978	45	Q793611	Dehkhvāreqān
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	ᠴᠣᠶᠢᠪᠠᠯᠰᠠᠩ
+Dêrelûk Devera Nihêliya	Duhok, Iraq	37.056	43.652	44	Q10950935	Derelok Devera Niheliya|Deralok Davara Nihele
+Yellandu	Telangana, India	17.591	80.321	44	Q721480	یلندو
+Dubbo	New South Wales, Australia	-32.243	148.605	44	Q706105
+Jambusar	Gujarat, India	22.052	72.801	43	Q2013301	જંબુસર|ಜಂಬುಸರ್|జంబుసర్
+Morshansk	Tambov Oblast, Russia	53.443	41.811	43	Q159230	Моршанск
+DeKalb	Illinois, United States	41.929	-88.75	43	Q580478	De Kalb
+Dundalk	Leinster, Ireland	54	-6.417	43	Q204956	Dún Dealgan
+Bairgania	Bihar, India	26.741	85.273	43	Q622827	बैरगनिया
+Dunkwa	Central, Ghana	5.96	-1.778	43	Q5315398
+Dahegam	Gujarat, India	23.169	72.822	43	Q582485	Dehgām
+Dunakeszi	Pest County, Hungary	47.636	19.139	42	Q547479
+Durian Tunggal	Melaka, Malaysia	2.312	102.281	42	Q4449161
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	جوورا
+Golaghat	Assam, India	26.512	93.96	42	Q1708160	جولاگھات
+Desio	Lombardy, Italy	45.618	9.202	42	Q30025419
+Denia	Valencia, Spain	38.841	0.106	42	Q24008519
+Dunyapur	Punjab, Pakistan	29.803	71.743	42	Q47541884
+Dungu	Mai-Ndombe, Democratic Republic of the Congo	-3.624	18.849	41		Dunge
+Mozdok	North Ossetia–Alania, Russia	43.74	44.652	41	Q46639	Моздок|Моздок балһсн
+Durazno	Durazno Department, Uruguay	-33.381	-56.523	40	Q855645	Duranzo
+Dumila	Morogoro, Tanzania	-6.384	37.343	40
+Bansi	Uttar Pradesh, India	27.177	82.934	40	Q637722	ಬನ್ಸಿ|బన్సి
+Duncanville	Texas, United States	32.652	-96.908	40	Q981394
+Duaca	Lara, Venezuela	10.286	-69.162	40
+Despatch	Eastern Cape, South Africa	-33.802	25.463	40	Q3024549
+Jalalabad	Punjab, India	30.606	74.257	40	Q2016781	જલાલાબાદ|ಜಲಾಲಾಬಾದ್|ਜਲਾਲਾਬਾਦ|ஜலாலாபாத்|జలాలాబాద్|जलालाबाद
+Cape Girardeau	Missouri, United States	37.306	-89.518	39	Q866294	Decatur - in-part
+Jogbani	Bihar, India	26.399	87.265	39	Q2286929	جوگبانی
+Minakuchicho-matoba	Shiga, Japan	34.967	136.167	39	Q35730126	水口町的場
+Jalesar	Uttar Pradesh, India	27.473	78.303	39	Q2007607	জলেশ্বর|जलेसर|ಜಲೇಸರ್|ஜலேஸர்|జలేసర్
+Cauquenes	Maule Region, Chile	-35.967	-72.322	39	Q141557545	De Cauquenes
+Dej	Cluj County, Romania	47.15	23.867	38	Q16898193	Dés
+Delaware	Ohio, United States	40.299	-83.068	38~	Q986183
+Dukuria	Dhaka Division, Bangladesh	23.711	90.374	38
+Jhalrapatan	Rajasthan, India	24.542	76.172	38	Q925884	ಜಲರಾಪಟನ್|జల్రపటన్
+Del Pilar	Central Luzon, Philippines	15.036	120.699	37	Q31564695
+Dubno	Rivne Oblast, Ukraine	50.408	25.762	37	Q932184	Дубно
+Douentza	Mopti, Mali	15.006	-2.952	37	Q2358526	Dúwanzà
+Dunhao	Chongqing, China	31.333	108.358	37	Q11079347
+Debila	El Oued, Algeria	33.517	6.95	37	Q3020835
+Lakshmeshwar	Karnataka, India	15.127	75.469	37	Q2237516	لکشمی شوارا
+Dunedin	Florida, United States	28.02	-82.773	36	Q990918
+Del Rio	Texas, United States	29.363	-100.897	36	Q970792	Delrio
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	Deh Bāriz|Deh Dāriz|Deh Bārez|Dehbārez
+Dubti	Afar, Ethiopia	11.733	41.082	36	Q5311156	Dufty|Duftī
+Setouchi	Okayama, Japan	34.659	134.142	36		瀬戸内
+Dhabad	Galguduud, Somalia	6.432	46.462	36		Debet
+Dương Minh Châu	Tay Ninh, Vietnam	11.384	106.231	36
+Develi	Kayseri, Turkey	38.391	35.492	36	Q1012921
+Det Udom	Ubon Ratchathani, Thailand	14.906	105.078	36	Q15310409	Det Udon|Det
+Isumi	Chiba, Japan	35.23	140.405	36	Q840834	いすみ|いすみ市
+Dúbravka	Bratislava Region, Slovakia	48.189	17.035	36	Q616170
+Dubrajpur	West Bengal, India	23.79	87.376	35	Q656516
+Denai Alam	Selangor, Malaysia	3.16	101.515	35
+Dedza	Central Region, Malawi	-14.378	34.333	35	Q1182266
+Dungun	Terengganu, Malaysia	4.775	103.416	35	Q5256508
+Dupnitsa	Kyustendil, Bulgaria	42.265	23.117	35	Q405279	Dupnica|Dupnitza|Dubnica|Dupniza|Дупница
+Derry Village	New Hampshire, United States	42.892	-71.312	35	Q34725824
+Elmina	Central, Ghana	5.085	-1.351	34	Q968662	Dena
+Douz	Kebili Governorate, Tunisia	33.466	9.02	34	Q1009268	Dūz
+Deer Park	Texas, United States	29.705	-95.124	34	Q969319	Deerpark
+Delijan	Markazi, Iran	33.99	50.684	34	Q888740
+Dupax Del Norte	Cagayan Valley, Philippines	16.308	121.106	33	Q51483	Dupax
+Shuangfeng	Chongqing, China	30.023	106.43	33	Q10911794	双凤|双凤镇
+Vahidiyeh	Tehran, Iran	35.714	51.471	33		Dūshā
+Basavan Bagewadi	Karnataka, India	16.573	75.973	33	Q712019	বসবন বাগেবাডি|બસાવાણ બગેવાડી|बसवन्ना बागेवाड़ी|ಬಸವನ ಬಾಗೇವಾಡಿ|బసవన్ బాగేవాడి
+Juybar	Mazandaran, Iran	36.641	52.912	33	Q945447	جويبار
+Janjgir	Chhattisgarh, India	22.009	82.578	33	Q3634114	જંજગીર|ಜಂಜೀರ್|जंजगिर
+Mazeikiai	Telsiai, Lithuania	56.317	22.333	32	Q203675	Можейки
+Desnogorsk	Smolensk Oblast, Russia	54.151	33.282	32	Q135161
+Al-`Ula	Medina Region, Saudi Arabia	26.609	37.923	32	Q27242	Dedan
+Dagzê	Tibet, China	29.673	91.345	32		Dechhen Dzong|Dechin Dzong|Dechen|Dechhen Ling|Dechen Dzong
+De Aar	Northern Cape, South Africa	-30.65	24.012	32	Q743069
+Demnate	Beni Mellal-Khenifra, Morocco	31.734	-7.005	32	Q2540234	Demnot|Demnat
+Deeside	Wales, United Kingdom	53.201	-3.038	32	Q3405926
+Descalvado	São Paulo, Brazil	-21.904	-47.619	32	Q22064782
+Dursh Khela	Khyber Pakhtunkhwa, Pakistan	35	72.452	32		Durshkhela|Durushkhela
+Mozhaysk	Moscow Oblast, Russia	55.502	36.027	32	Q159139	Можайск|Можайскай
+Jalalpur	Uttar Pradesh, India	26.312	82.739	31	Q2016869	जलालपुर|ஜலால்பூர்
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	جوی زَر
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	ಜಂಜರ್ಪುರ|జంజర్ పూర్
+Dún Laoghaire	Leinster, Ireland	53.294	-6.136	31	Q745989	Dunleary|Dún Laoire
+Des Moines	Washington, United States	47.402	-122.324	31	Q163325	DesMoines
+Likino-Dulevo	Moscow Oblast, Russia	55.708	38.954	31	Q157590	Dulevo
+Deggendorf	Bavaria, Germany	48.841	12.961	31	Q34283818	Deckendorf
+Deolali	Ahmadnagar, Maharashtra, India	19.474	74.621	31		Devlali Pravra
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	बैरसिया
+Goré	Logone Oriental, Chad	8.65	16.517	31		جوري
+Deal	England, United Kingdom	51.223	1.403	31	Q1011096
+Jubayt	Red Sea, Sudan	18.953	36.834	31	Q6301728	جبيت
+Deulgaon Raja	Maharashtra, India	20.018	76.038	31	Q1189972
+Dera	Oromiya, Ethiopia	8.4	38.85	31
+Mohyliv-Podilskyy	Vinnytsia, Ukraine	48.443	27.8	31	Q997469	Могилёв-Подольский|Могилів-Подільський
+Dulce Nombre de Culmí	Olancho Department, Honduras	15.1	-85.533	31	Q25280661	Ducle Nombre|Dulce Nombre Culmí|Dulce Nombre
+DeLand	Florida, United States	29.028	-81.303	30	Q988934
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949	বনগাঁও
+Delbrück	North Rhine-Westphalia, Germany	51.765	8.562	30	Q33432754	Delbrueck
+Deinze	Flanders, Belgium	50.982	3.531	30	Q31564462	Deynze
+Dembech’a	Amhara, Ethiopia	10.55	37.483	30	Q5255116	Denbecha|Dembeccia|Dembechia
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Dund-Us
+Devarkonda	Telangana, India	16.692	78.921	30	Q1254798	Devarakonda
+Tongxi	Chongqing, China	30	106.13	30	Q13684915	铜溪|铜溪镇
+Lakheri	Rajasthan, India	25.672	76.177	30	Q2234659	لکھیری
+Bačka Palanka	Vojvodina, Serbia	45.25	19.397	29	Q477170	Deutsch-Palanka
+Minamata	Kumamoto, Japan	32.217	130.4	29	Q386110	水俣市|水俣
+Port Huron	Michigan, United States	42.971	-82.425	29	Q1000222	Desmond
+Morozovsk	Rostov, Russia	48.351	41.829	29	Q159222	Морозовск|Морозовск балһсн
+Jandiala Guru	Punjab, India	31.562	75.028	29	Q3806985	जंडियाला गुरु
+Duluth	Georgia, United States	34.003	-84.145	29	Q285751
+Damavand	Tehran, Iran	35.718	52.07	29	Q745055	Demāvend
+Devadurga	Karnataka, India	16.423	76.936	29	Q2558263
+Dayr Hafir	Aleppo, Syria	36.157	37.708	29	Q5243296	Deir Hâfero|Deïr Hâfer|Deir Hâfir
+Gunupur	Odisha, India	19.08	83.809	29	Q1707762	جونوپور
+Desaiganj	Maharashtra, India	20.624	79.965	29
+Delfzijl	Groningen, The Netherlands	53.33	6.918	29	Q322986	Delfzyl
+Duliajan	Assam, India	27.36	95.318	29	Q1387076	Duliāgaon
+Duliajan Oil Town	Assam, India	27.358	95.314	29
+Baikunthpur	Chhattisgarh, India	23.262	82.561	28	Q623920	বৈকুণ্ঠপুর|बैकुंठपुर
+Jowai	Meghalaya, India	25.436	92.191	28	Q2070576	جووے
+Banswada	Telangana, India	18.377	77.88	28	Q3428196	ಬನ್ಸ್ವಾಡಾ
+Desert Hot Springs	California, United States	33.962	-116.504	28	Q573096
+Jalgaon Jamod	Maharashtra, India	21.052	76.535	28	Q2016803	जलगाँव जामोद
+Durango	Basque Country, Spain	43.171	-2.634	28~	Q24001885
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	لعيون
+Gundlupet	Karnataka, India	11.81	76.69	28	Q1708600	جوندلوپیت
+Devanahalli	Karnataka, India	13.247	77.712	28	Q2087756	Devanhalli
+Deli Tua	North Sumatra, Indonesia	3.508	98.684	28	Q4191486	Delitoea
+Deer Park	New York, United States	40.762	-73.329	28	Q1182481	Deerpark
+West Scarborough	Maine, United States	43.57	-70.388	28	Q7986437	Dunstan's Corner|Dunstan|Dunstan Village|Dunstan Corner
+Az Zahiriyah	West Bank, Palestinian Territory	31.41	34.973	28	Q600680	Debir|Devīr
+Denton	England, United Kingdom	53.457	-2.118	27	Q2023476
+Leandro N. Alem	Misiones, Argentina	-27.604	-55.324	27	Q3113061	L.H. Alem Leandro
+Elamanchili	Andhra Pradesh, India	17.549	82.857	27	Q3415001	یلامنچلی
+Demak	Central Java, Indonesia	-6.891	110.64	27	Q13092649	Demark
+Dedovsk	Moscow Oblast, Russia	55.869	37.122	27	Q134786	Dedovo
+Safashahr	Fars, Iran	30.613	53.195	27	Q888080	Deh Bīd
+Dubrovnik	Dubrovnik-Neretva, Croatia	42.641	18.109	27	Q1722	Дубровник
+Easton	Pennsylvania, United States	40.688	-75.221	27	Q1056542	Dutchtown
+Deder	Oromiya, Ethiopia	9.312	41.443	27	Q5249768
+Douglas	Munster, Ireland	51.874	-8.435	27~	Q2669536	Dúglas|Dúbhglas
+Dushi	Chongqing, China	29.15	106.533	27	Q11098971
+Banmankhi	Bihar, India	25.889	87.194	27	Q4856831	बनमनखी
+Ceeldheer	Galguduud, Somalia	3.849	47.181	27	Q1325602	Degmada Ceel Dheer
+Gurbete	Amhara, Ethiopia	11.356	36.954	26		Durbete
+Dhrol	Gujarat, India	22.567	70.418	26	Q927778	த்ரோல்
+Dellys	Boumerdes, Algeria	36.917	3.913	26	Q3021755	Delis
+Ad Dujayl	Salah ad Din, Iraq	33.847	44.234	26	Q988430	Dujail|Dujayl
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	Derik|Deïrîk
+Durleşti	Chișinău Municipality, Moldova	47.022	28.763	26		Durleshty|Dudeşti|Durlesht’|Дурлешты
+At'aye	Amhara, Ethiopia	10.35	39.936	26		Debra Ghelele
+Basi	Ajitgarh, Punjab, India	30.588	76.845	26	Q1191548	Dera Basi|Dera Bassi
+Wasco	California, United States	35.594	-119.341	26	Q985255	Dewey|Deweyville
+Devonport	Tasmania, Australia	-41.177	146.352	26	Q705705	Devenport
+El Hadjar	Annaba, Algeria	36.804	7.737	26	Q3043115	Duzerville
+Basi	Rajasthan, India	26.831	76.049	26	Q4868132	बस्सी
+Junnar	Maharashtra, India	19.208	73.875	26	Q2445461	ஜூன்னார்|જૂનાર
+Wałcz	West Pomerania, Poland	53.278	16.471	26	Q935744	Deutsch Krone
+Delitzsch	Saxony, Germany	51.525	12.343	26	Q31949594
+Dunga Bunga	Punjab, Pakistan	29.75	73.243	26	Q1985683
+Jaleshwar	Odisha, India	21.802	87.222	26	Q2008618	জলেশ্বর|जलेश्वर
+Bandar-e Deylam	Bushehr, Iran	30.054	50.159	26	Q720292	Deilam|Deylam
+Zavodoukovsk	Tyumen Oblast, Russia	56.503	66.547	26	Q136471	Derevnya Ukovskaya
+Deori	Madhya Pradesh, India	23.39	79.016	26	Q1649811	Deore
+Jandiala	Punjab, India	31.159	75.618	26	Q532365	જંડીયાલા
+Duiven	Gelderland, The Netherlands	51.947	6.014	25	Q2416369
+Bannur	Karnataka, India	12.333	76.862	25	Q622613	बन्नूर
+Banganapalle	Andhra Pradesh, India	15.318	78.227	25	Q1553292	బనగానపల్లి
+Jalalabad	Uttar Pradesh, India	29.619	77.439	25	Q1981913	जलालाबाद
+Mostovskoy	Krasnodar Krai, Russia	44.411	40.793	25	Q1949551	Мостовской
+Bardsir	Kerman, Iran	29.923	56.574	25	Q2159871	Deh-e Now-e Mashīz
+Devarshola	Tamil Nadu, India	11.544	76.44	25
+Dedham	Massachusetts, United States	42.242	-71.166	25	Q1758615
+De Pere	Wisconsin, United States	44.449	-88.06	25	Q1569619	Depere|Depierre
+Décines-Charpieu	Auvergne-Rhône-Alpes, France	45.769	4.959	25	Q1056120	Décines
+Duiwelskloof	Limpopo, South Africa	-23.693	30.14	25	Q2302331	Duweiskloof|Duivelskloof
+Devrek	Zonguldak Province, Turkey	41.219	31.956	25	Q1207056
+Vi Thanh	Can Tho City, Vietnam	9.784	105.47	24	Q36114	Đức Long
+Delanggu	Central Java, Indonesia	-7.617	110.683	24	Q24976154	Delangu|Delanggoe
+Pasadena	Maryland, United States	39.119	-76.571	24	Q755602	Dena
+Denkanikota	Tamil Nadu, India	12.53	77.789	24	Q1190831	Denkanikottai
+Debaltseve	Donetsk, Ukraine	48.336	38.403	24	Q2371760	Debalzewo|Debal’tsevo
+Batangafo	Ouham-Fafa, Central African Republic	7.301	18.283	24	Q2626276	Dévo
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	Deyr
+Setakamachi-takayanagi	Fukuoka, Japan	33.149	130.465	24	Q2274632	瀬高町高柳
+Dunaharaszti	Pest County, Hungary	47.355	19.098	24	Q854933
+Dudinka	Krasnoyarsk Krai, Russia	69.406	86.178	24	Q135482	Dudinskoe|Дудинка
+Ağdaş	Azerbaijan	40.647	47.474	24	Q1983932	Քաղբերդ
+Derby	Kansas, United States	37.546	-97.269	24	Q137775
+Douako	Kankan Region, Guinea	9.733	-10.183	23	Q5299542	Duako
+Dejvice	Prague, Czechia	50.101	14.391	23	Q2580968	Dejwitz
+Havlíčkův Brod	Vysocina, Czechia	49.607	15.579	23	Q954596	Deutsch Brod
+Deneysville	Free State, South Africa	-26.891	28.097	23	Q1956442	Denysville
+Ixtlán del Río	Nayarit, Mexico	21.035	-104.369	23	Q20148129	Dei Rio Ixtlan
+Dubăsari	Transnistria, Moldova	47.266	29.167	23~	Q688654	Dubossary|Dubosari|Дубэсарь|Дубоссары
+Duncan	Oklahoma, United States	34.502	-97.958	23	Q3041247
+Denison	Texas, United States	33.756	-96.537	23	Q534669	Dennison
+Dooru Verinag	Jammu and Kashmir, India	33.559	75.232	23		Duru Verinag
+Duderstadt	Lower Saxony, Germany	51.513	10.26	23	Q31976703
+Dugda	Jharkhand, India	23.745	86.172	23	Q1387263
+Dunajská Streda	Trnava Region, Slovakia	47.993	17.612	23	Q646393	Duna-Szerdahely|Dunaszerdahely
+Desenzano del Garda	Lombardy, Italy	45.471	10.536	23	Q30025417	Desenzano sul Lago|Desenzano
+Otamanivka	Luhansk, Ukraine	48.346	39.652	22	Q2238005	Молодогвардейск|Молодогвардейское|Молодогвардійськ
+Dambai	Oti, Ghana	8.066	0.179	22	Q5212077	Dumbai
+Deogarh	Odisha, India	21.538	84.733	22	Q1193197	Debagarh
+Demba	Kasai-Central, Democratic Republic of the Congo	-5.496	22.27	22	Q3022059
+Duncan	British Columbia, Canada	48.783	-123.703	22	Q1265347
+Bhanvad	Gujarat, India	21.931	69.781	22	Q720917	বনভাদ|బన్వాడ్
+De Meern	Utrecht, The Netherlands	52.082	5.036	22	Q3020221
+Moskovskiy	Khatlon Province, Tajikistan	37.609	68.581	22		Московский
+Deoli	Rajasthan, India	25.757	75.38	22	Q3299159	Devli
+Dutsen Wai	Kaduna State, Nigeria	10.85	8.199	22	Q33433885	Dutsan Wai
+Del City	Oklahoma, United States	35.442	-97.441	22	Q2888698	Dell City
+Derry	New Hampshire, United States	42.881	-71.327	22	Q48834155
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444
+Duarte	California, United States	34.139	-117.977	22	Q927189
+Decatur	Georgia, United States	33.775	-84.296	22	Q986200
+Dubnica nad Váhom	Trenčín Region, Slovakia	48.96	18.166	22	Q481528
+Dum Duma	Assam, India	27.569	95.557	22	Q1387064
+Banat	Uttar Pradesh, India	29.464	77.355	22	Q1320445	बनत
+Damboa	Borno State, Nigeria	11.155	12.756	22	Q5212096	Dumboa
+Deuil-la-Barre	Île-de-France, France	48.977	2.327	22	Q271654	Deuil
+Ad Darbasiyah	Al-Hasakah, Syria	37.073	40.652	21	Q2419911	Derbisīye|Derbassiye
+Bansdih	Uttar Pradesh, India	25.884	84.218	21	Q637106	ಬನ್ಸ್ಡಿಹ್|బన్స్దిహ్
+Denain	Hauts-de-France, France	50.329	3.394	21
+Indabaguna	Tigray, Ethiopia	13.949	38.184	21	Q120823251	Dembegwinà|Dembeguina
+Demirci	Manisa, Turkey	39.046	28.659	21	Q1011968
+Dibate	Binshangul Gumuz, Ethiopia	10.65	36.217	21	Q3026483	Debatie
+Dupax del Sur	Cagayan Valley, Philippines	16.284	121.09	21	Q51484
+Dukinfield	England, United Kingdom	53.475	-2.088	21	Q1976179
+Devgadh Bariya	Gujarat, India	22.705	73.909	21	Q1263667	Devgad Bāria
+Dugulubgey	Kabardino-Balkariya Republic, Russia	43.663	43.537	21	Q5318620	Дугулубгей
+Dura	West Bank, Palestinian Territory	31.508	35.029	21	Q2435966
+Dargeçit	Mardin, Turkey	37.546	41.717	21	Q49277371	Deregeçit
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	جبيل|جبيل بيبلوس
+Paks	Tolna County, Hungary	46.622	18.856	21	Q740800	Dunakömlőd
+Lockport	New York, United States	43.171	-78.69	21	Q1077109	De-o-do-sote
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	یلپر، کرناٹکا
+Tartar	Azerbaijan	40.342	46.932	20	Q2268790	Միր Բաշիր
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293	ബൈന്ദൂർ
+Dalap-Uliga-Dorrit	Majuro Atoll, Marshall Islands	7.087	171.377	20		Delap-Uliga-Djarrit
+Basi	Fatehgarh Sahib, Punjab, India	30.689	76.401	20	Q708589	बस्सी पठानाँ|ਬਸੀ ਪਠਾਣਾ
+Elmwood Park	New Jersey, United States	40.904	-74.118	20	Q576499	Dundee Lake
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Duhayd
+Dean Funes	Cordoba, Argentina	-30.425	-64.353	20	Q525817
+Dergaon	Assam, India	26.7	93.967	20	Q1189812
+Desa Petaling	Kuala Lumpur, Malaysia	3.084	101.709	20
+DeBary	Florida, United States	28.883	-81.309	20	Q2153615
+Dumbarton	Scotland, United Kingdom	55.944	-4.571	20	Q34779	Dùn Breatann
+L.A.Sagaram	Andhra Pradesh, India	13.903	79.891	20
+Dübendorf	Zurich, Switzerland	47.397	8.619	20	Q22608376	Duebendorf
+Monino	Moscow Oblast, Russia	55.842	38.194	20	Q1944828	Монино
+Deoranian	Uttar Pradesh, India	28.63	79.476	20	Q1190738	Deorania
+Junagarh	Chhattisgarh, India	19.86	82.934	20	Q1937526	जूनागढ़
+Leek	Groningen, The Netherlands	53.163	6.376	20	Q26212170	De Leek|De Like
+Dekoa	Kémo, Central African Republic	6.322	19.079	20	Q1771468	Dékoua
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Քարավանսարա|Քարավանսարայ|Քարվանսարա|Քարվանսերա
+Dumbéa	South Province, New Caledonia	-22.158	166.457	19	Q33433791
+Deoli	Maharashtra, India	20.649	78.48	19	Q2429122
+Devadanapatti	Tamil Nadu, India	10.147	77.644	19	Q1260462	Devadānappatti
+East Dereham	England, United Kingdom	52.683	0.933	19	Q302893	Dereham
+Degema Hulk	Rivers State, Nigeria	4.761	6.75	19	Q5251767	Degema
+Tumwater	Washington, United States	47.007	-122.909	19	Q1507493	Des Chutes
+Deerfield	Illinois, United States	42.171	-87.845	19	Q287895
+Den'enchofu	Tokyo, Japan	35.595	139.665	19		Denyenchofu|Den-en-chofu
+Gummidipundi	Tamil Nadu, India	13.408	80.109	19	Q12423923	جوممودیپوندی
+Troy	Alabama, United States	31.809	-85.97	19	Q79862	Deer Stand Hill
+Banaur	Punjab, India	30.554	76.719	19	Q629171	ਬਨੌਰ|बनौर
+Bad Dürkheim	Rheinland-Pfalz, Germany	49.462	8.172	19	Q49277227	Dürkheim
+Durgapur	Maharashtra, India	20.005	79.303	19	Q3716506
+Deshnoke	Rajasthan, India	27.798	73.343	18	Q1190784	Deshnok
+Gubbi	Karnataka, India	13.312	76.941	18	Q559413	جوببی
+Do’stlik Shahri	Jizzakh Region, Uzbekistan	40.529	68.032	18	Q892038	Dŭstlik
+Jalali	Uttar Pradesh, India	27.867	78.253	18	Q2544386	जलाली
+Dera Bugti	Balochistan, Pakistan	29.036	69.158	18	Q2989478	Dera Bagti
+Debar	North Macedonia	41.523	20.522	18	Q689820	Debre
+Dudelange	Esch-sur-Alzette, Luxembourg	49.481	6.088	18	Q16014	Dudelingen
+Durango	Colorado, United States	37.275	-107.88	18~	Q1012665
+Dumont	New Jersey, United States	40.941	-73.997	18	Q1087474
+Delta del Tigre	San José Department, Uruguay	-34.765	-56.364	18	Q1184943
+Dumjor	West Bengal, India	22.62	88.246	18	Q677375
+Dehaqan	Isfahan, Iran	31.94	51.647	18	Q2630618
+Del Remedio	Calabarzon, Philippines	14.087	121.312	18
+Tral tehsil	Jammu and Kashmir, India	33.927	75.116	18	Q123256412	त्राल
+Dęblin	Lublin, Poland	51.559	21.848	18	Q983732	Demblin
+Deba	Gombe State, Nigeria	10.212	11.387	18	Q5247803
+São Miguel do Tapuio	Piauí, Brazil	-5.504	-41.323	18	Q22013986	Deliciosa
+Devgarh	Rajasthan, India	25.525	73.908	18	Q1007981
+Dunbage	Xinjiang, China	38.857	77.505	18
+Dursunbey	Balıkesir, Turkey	39.586	28.626	18	Q49277418
+Denizciler	Hatay, Turkey	36.641	36.214	17	Q3233246
+Depalpur	Madhya Pradesh, India	22.851	75.542	17	Q2446961
+Delcevo	Delchevo, North Macedonia	41.967	22.769	17	Q157738
+Deux-Montagnes	Quebec, Canada	45.535	-73.902	17	Q141943
+Ducos	Martinique	14.575	-60.975	17	Q27729601
+Detroit-Shoreway	Ohio, United States	41.478	-81.73	17	Q5265832
+Jalalpore	Gujarat, India	20.949	72.898	17	Q2013180	જલાલપોર|जलालपोर|ஜலால்போர்
+LAKHNADON	Madhya Pradesh, India	22.6	79.601	17	Q2234278	لکھناڈون
+Durant	Oklahoma, United States	33.994	-96.371	17	Q974953
+Deori	Bilaspur, Chhattisgarh, India	22.099	82.266	17
+Devínska Nová Ves	Bratislava Region, Slovakia	48.207	16.979	17	Q970325	Devinskanova Vesmlyl|Dévényújfalu
+Derhachi	Kharkiv, Ukraine	50.108	36.121	17	Q1106109	Dergachi|Dergatschi|Derhachy|Dergacze
+Dutse	Jigawa State, Nigeria	11.756	9.339	17	Q1023713	Dutsi
+Jawad	Madhya Pradesh, India	24.599	74.863	17	Q2314365	جواد، انڈیا
+Teonthar	Madhya Pradesh, India	24.982	81.642	17	Q2546511	त्योंथर
+Den Chai	Phrae, Thailand	17.984	100.052	17	Q28727709
+Duayaw-Nkwanta	Ahafo, Ghana	7.175	-2.1	17	Q5310449
+Denderleeuw	Flanders, Belgium	50.885	4.076	17	Q21768627
+Dukku	Gombe State, Nigeria	10.824	10.772	17	Q5313235	Duku
+Mostyska	Lviv, Ukraine	49.795	23.151	17	Q1020108	Мостиска|Мостиська
+Dukli	Tripura, India	23.798	91.296	17
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961	Deakovár
+Destelbergen	Flanders, Belgium	51.06	3.799	17	Q21768651
+Devizes	England, United Kingdom	51.351	-1.994	17	Q1026699
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108
+Puerto Deseado	Santa Cruz, Argentina	-47.751	-65.897	17	Q923541	Deseado
+Dera Mandi	Delhi, India	28.436	77.176	17
+Linhe	Ningxia, China	38.321	106.368	17		临河
+Isogo	Kanagawa, Japan	35.408	139.619	17	Q11587957	イソゴ
+Denville	New Jersey, United States	40.892	-74.477	17	Q122567478
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392	बैहर|બૈહાર
+Desa Parkcity	Kuala Lumpur, Malaysia	3.186	101.629	16
+Wu'erqi	Xinjiang, China	37.32	79.559	16		乌尔其
+Demerval Lobão	Piauí, Brazil	-5.358	-42.676	16	Q22024824	Dermeval Lobão
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Deutsch-Bogschan|Deutsch-Bokschan
+Johi	Sindh, Pakistan	26.692	67.614	16	Q25652787	جوھي|جوہی
+Dublin	Georgia, United States	32.54	-82.904	16	Q2671021
+Jalakandapuram	Tamil Nadu, India	11.698	77.873	16	Q2008545	जलकण्डापुरम|ஜலகண்டாபுரம்|ജലകരൻമ
+Duffel	Flanders, Belgium	51.096	4.509	16	Q21768707
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Delizhan|Delishan|Դելիժան|Դելիջան
+Dera Colliery Township	Odisha, India	20.953	85.172	16
+Dumra	Bihar, India	26.567	85.52	16	Q1387444
+Dunayivtsi	Khmelnytskyi, Ukraine	48.887	26.848	16	Q219767	Дунаївці|Дунаевцы|Dunajowce
+Dureji	Balochistan, Pakistan	25.884	67.303	16	Q5316345
+Désarmes	Artibonite, Haiti	18.993	-72.391	16	Q11693976
+Lithia Springs	Georgia, United States	33.794	-84.66	15	Q3130627	Deer Lick
+Moskovskiy	Moscow, Russia	55.599	37.355	15	Q159261	Московский
+Dänew	Lebap, Turkmenistan	39.263	63.184	15	Q5320159	Deinach|Deynau|Deinau
+Seoni Chhapara	Madhya Pradesh, India	22.394	79.542	15		Dungaria Chhapāra
+Degtyarsk	Sverdlovsk Oblast, Russia	56.704	60.088	15	Q105425	Degtyarka
+Dure	Xinjiang, China	46.512	88.534	15	Q11099280
+Dubovka	Volgograd Oblast, Russia	49.056	44.829	15	Q135473	Дубовка|Дубовка балһсн
+Depew	New York, United States	42.904	-78.692	15	Q3452462
+Dologon	Northern Mindanao, Philippines	7.841	125.044	15	Q31569516	Dulogan|Dulugon
+Domalanoan	Ilocos, Philippines	16.003	120.212	15	Q31569750	Dumalandan
+Duxbury	Massachusetts, United States	42.042	-70.672	15	Q2429627
+Baeiapur	Uttar Pradesh, India	26.473	83.863	15		बैयपुर
+Jabal Saraj	Parwan, Afghanistan	35.118	69.238	15	Q21754950	جبل السراج
+Batavia	New York, United States	42.998	-78.188	15	Q1380988	De-o-on-go-wa
+Dumas	Texas, United States	35.866	-101.973	15	Q975768
+Duuban	Somali, Ethiopia	6.68	46.066	15
+Dương Đông	An Giang, Vietnam	10.217	103.959	15	Q3277075	Duong GJong
+Diyodar	Gujarat, India	24.109	71.774	15	Q20850173	Deodar
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	یلبرگہ
+Deori	Maharashtra, India	21.068	80.367	15
+Deolimet	Maharashtra, India	21.158	78.968	15
+Dewa	Uttar Pradesh, India	27.036	81.167	14	Q1253622
+Bansgaon	Uttar Pradesh, India	26.55	83.345	14	Q625687	ಬನ್ಸ್ಗಾಂವ್|బన్స్గావ్
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	ಬನ್ಸ್ಡಾ
+Dundigal	Telangana, India	17.608	78.415	13
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	Deparijo|Deparizo
+Lakhipur	Cachar, Assam, India	24.793	93.009	13	Q12450962	لکھیپور
+Bandora	Goa, India	15.408	73.981	13	Q720252	बैण्डोरा
+Devendranagar	Madhya Pradesh, India	24.617	80.379	13	Q1263981
+Dudhi	Uttar Pradesh, India	24.214	83.241	13	Q1387427
+Dudhani	Maharashtra, India	17.358	76.367	13	Q1387098	Dudhni
+Devrukh	Maharashtra, India	17.067	73.615	13	Q5267962
+Dunetha	Dadra and Nagar Haveli and Daman and Diu, India	20.429	72.851	12
+Deori	Baloda Bazar, Chhattisgarh, India	21.45	82.617	12	Q26790307
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504	جوہر (شہر)
+Trimbak	Maharashtra, India	19.933	73.529	12	Q2719283	त्रिम्बक|ત્ર્યંબકેશ્વર|త్రయంబక్|ত্র্যম্বক
+Jobat	Madhya Pradesh, India	22.416	74.568	12	Q2314355	جوبات
+Delwada	Gujarat, India	20.775	71.046	12	Q16999192	Delvāda
+Hosakote	Karnataka, India	14.276	77.168	12	Q8045728	ی۔ن۔ ہوسکوتے
+Devipattinam	Tamil Nadu, India	9.478	78.896	12	Q2679071	Devipattana|Devipattanam|Devipatam
+Dumarkunda	Jharkhand, India	23.715	86.794	11	Q1387410
+Lakhna	Uttar Pradesh, India	26.648	79.148	11	Q2234647	لکھنا
+Lakshettipet	Telangana, India	18.867	79.217	11	Q6706382	لکشیٹی پیٹ
+Dever Inder Bug	Jammu and Kashmir, India	34.456	74.451	11
+Betul-Bazar	Madhya Pradesh, India	21.856	77.929	11	Q2314399	बैतूल-बाज़ार
+Devsar	Gujarat, India	20.785	72.984	10
+Basna	Chhattisgarh, India	21.279	82.827	10	Q708834	बसना|বসনা
+Baikunthpur	Madhya Pradesh, India	24.728	81.41	10	Q629147	बैकुंठपुर|বৈকুণ্ঠপুর
+Deodora	Madhya Pradesh, India	22.615	80.362	10
+Devikapuram	Tamil Nadu, India	12.498	79.253	9.8	Q5267053	Devakāpuram
+Deohra	Madhya Pradesh, India	23.143	81.596	9.7
+Devapur	Telangana, India	19.044	79.35	9.7
+Debipur	West Bengal, India	24.25	88.618	9.6	Q26791191
+Dumar Kachhar	Madhya Pradesh, India	23.169	82.111	9.5
+Durga Nagar Part-V	Assam, India	24.881	92.882	9.1
+Dediapada Taluka	Gujarat, India	21.628	73.59	9.0	Q2759486	Dediāpāda
+Jorethang	Sikkim, India	27.107	88.323	9.0	Q2342106	جورتھانگ
+Yelandur	Karnataka, India	12.046	77.03	8.9	Q2475035	یلاندور
+Dharmaragar	Tripura, India	24.349	92.131	8.8		Dewanpasa
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510	جوجوندا
+Dehri	Madhya Pradesh, India	22.668	75.52	8.6
+Dahi	Madhya Pradesh, India	22.112	74.588	8.5		Dehi
+Desamangalam	Kerala, India	10.755	76.232	8.4
+Deogiri	Maharashtra, India	20.319	77.796	8.3
+Dekan	Madhya Pradesh, India	24.706	75.104	8.0
+Dehari	Gujarat, India	20.153	72.741	7.9
+Dera Baba Nanak	Punjab, India	32.037	75.028	7.5	Q1190222	Derā Nānak
+Desula	Rajasthan, India	27.532	76.679	7.3		Desoola
+Banbasa	Uttar Pradesh, India	28.991	80.076	7.1	Q637818	बनबसा
+Bambolim	Goa, India	15.464	73.853	6.9	Q627037	ਬੈਮਬੋਲਿਮ
+Dumra	Jharkhand, India	23.796	86.214	6.8
+Deomali	Arunachal Pradesh, India	27.193	95.467	6.6
+Deokar	Chhattisgarh, India	21.567	81.317	6.4		Devkar
+Dumari urf Damodarpur Shahjahan	Bihar, India	26.105	85.358	6.3
+Dungamal	Odisha, India	19.68	85.182	6.3
+Dehu	Maharashtra, India	18.719	73.766	6.1	Q1192430
+Dungarpur	Bhavnagar, Gujarat, India	21.288	71.756	6.1	Q15121079
+Durena	Chhattisgarh, India	22.382	82.586	5.9
+Jalgaon	Ratnagiri, Maharashtra, India	17.74	73.191	5.8	Q2008342	जलगाँव
+Dusi	Tamil Nadu, India	12.776	79.679	5.6	Q2541621
+Jawalamukhi	Himachal Pradesh, India	31.875	76.32	5.4	Q2286867	جوالامکھی
+Jogindarnagar	Himachal Pradesh, India	31.987	76.789	5.3	Q2087722	جوجیندیرنگر
+Desur	Tamil Nadu, India	12.437	79.481	5.3	Q1190753
+Dudpatil I	Assam, India	24.911	92.79	5.1		Dudhpatil PT I
+Dungarpur	Junagadh, Gujarat, India	21.445	70.494	5.0

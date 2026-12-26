@@ -1,0 +1,298 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Shenzhen	Guangdong, China	22.546	114.068	17494	Q15174	Tschhimtschun
+Bengaluru	Karnataka, India	12.972	77.594	8495	Q1355	ਬੰਗਲੌਰ
+Jinan	Shandong, China	36.668	116.997	8353	Q170247	Tsi-nan-fu|Tsinah|Tsinan
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322	Tsingtao
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	جېڭجۇ شەھىرى
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	Tsingkiangpo|Tsinkiangpu
+Zaozhuang	Shandong, China	34.865	117.554	3856	Q147187	Tsao-chuang|Tsaochwang|Tsao-chuang-shih|Tssaochwang
+Busan	South Korea	35.102	129.03	3285	Q16520	Tsau-liang-hai
+Baoding	Hebei, China	38.873	115.462	2740	Q58584	Tsingyuan|Tsingyüan-hsien
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926	Tshwane
+Zunyi	Guizhou, China	27.687	106.907	2038	Q28994	Tsun-i-ch’eng|Tsun-i|Tsunyi|Tsun-i-shih|Tsunyi-hsien|Tsun-i-hsien
+Minsk	Minsk City, Belarus	53.9	27.567	1742~	Q2280	Мінск
+Qingyuan	Guangdong, China	23.7	113.033	1738	Q59213	Tsingyüan|Tsingyün|Tsingyünhsien
+Philadelphia	Pennsylvania, United States	39.952	-75.164	1574	Q1345	Tsi wahswèn:to Tekahsó:ken
+Astana	Kazakhstan	51.18	71.446	1544	Q1520	Tselinograd
+Quanzhou	Fujian, China	24.914	118.586	1469	Q68695	Tsinkiang|Tsin-chiang|Tsingkianghsien
+Zhanjiang	Guangdong, China	21.234	110.387	1401	Q59144	Tsamkong
+Heze	Shandong, China	35.239	115.474	1347	Q332753	Ts’ao-chou|Ts’aochow|Tsaochowfu
+Jining	Shandong, China	35.405	116.581	1241	Q372791	Tsining|Tsi-ning-hsien
+Chelyabinsk	Russia	55.161	61.429	1202	Q906	Tscheljabinsk|Tcheliabinsk
+Zoucheng	Shandong, China	35.401	116.966	1117	Q227034	Tsou-hsien|Tsowhsien|Tsou
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878	ஜபல்பூர்
+Volgograd	Volgograd Oblast, Russia	48.714	44.498	1014	Q914	Tsaritsyn
+Jerusalem	Israel	31.769	35.216	972	Q1218	הַקֹּדֶשׁ
+Zhenjiang	Jiangsu, China	32.211	119.455	951	Q57958	جېنجياڭ شەھىرى
+Chengde	Hebei, China	40.952	117.959	920	Q58675	Tschongto
+Ziyang	Sichuan, China	30.121	104.648	906	Q207030	Tszöyan
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Місто мільйона троянд
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Tsitsihar
+Lhasa	Tibet, China	29.65	91.1	868	Q5869	Lhassa
+Jiaozuo	Henan, China	35.239	113.239	865	Q404429	Tsiaotso|Tszyaotszochzhen
+Wuzhou	Guangxi, China	23.481	111.288	762	Q571652	Ts’ang-wu-hsien|Ts’ang-wu
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026	बरैली|બરેલી|बरेली|ಬರೇಲಿ|బరేలి
+Detroit	Michigan, United States	42.331	-83.046	646	Q12439	Tsi kiohsahrón:ta
+Bikaner	Rajasthan, India	28.018	73.315	644	Q200718	बीकानेर|ਬੀਕਾਨੇਰ
+Jeonju	Jeollabuk-do, South Korea	35.825	127.148	638	Q42140	Tsiuentcheou|Tschön-dschu
+Tshikapa	Kasai, Democratic Republic of the Congo	-6.416	20.8	635	Q277966
+Chizhou	Anhui, China	30.661	117.478	615	Q360870	Tche Tcheou
+Orenburg	Orenburg Oblast, Russia	51.767	55.099	565	Q5337	Tschkalow
+Chuxiong	Yunnan, China	25.036	101.546	555	Q1090087	Tsu-yung-fu|Tsuyung|T’su-hsiung-fu|Tsuyung-hsien
+Bilimora	Gujarat, India	20.77	72.961	511	Q862141	બીલીમોરા
+Cheboksary	Chuvash Republic, Russia	56.132	47.246	492	Q5470	Tscheboksary
+Jeju City	Jeju-do, South Korea	33.51	126.522	489	Q42142	Tse-tsiu|Tsitcheou|Tsche-dschu
+Zaoyang	Hubei, China	32.127	112.754	481	Q147171	Tsao-yang-hsien|Tsao-yang
+Jincheng	Shanxi, China	35.502	112.833	477	Q72990	Tse-chou|Tsehchow|Tsinchenghsien|Tsincheng|Tseh-chow-fu
+Huangshan	Anhui, China	29.711	118.312	461	Q180470	黄山|黄山市
+Namp’o	North Korea	38.737	125.408	455	Q109386	Tschin-nam-p-ho
+Jiuquan	Gansu, China	39.743	98.517	428	Q533432	Tsin-tsuan-tsiun
+Tseung Kwan O	Sai Kung, Hong Kong	22.328	114.25	413	Q7849588
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210	బరంపురం|બર્હમ્પુર
+Chita	Zabaykalskiy (Transbaikal) Kray, Russia	52.043	113.492	349	Q53139	Tchita
+Makiyivka	Donetsk, Ukraine	48.048	37.926	339	Q157134	Dmitriyevsk
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	बीजापुर|ਬੀਜਾਪੁਰ|బీజాపూర్
+Chongjin	North Hamgyong, North Korea	41.796	129.776	327	Q109336	Tschiün-tschan
+Tsuen Wan	Hong Kong	22.371	114.113	319	Q1758914	Tsun Wan|Tsun Wan Wai
+Chinju	Gyeongsangnam-do, South Korea	35.193	128.085	307	Q42144	Tschin-dschu
+Bardhaman	West Bengal, India	23.256	87.857	302	Q709267	বর্ধমান|బర్ధమాన్|बर्धमान|ಬರ್ಧಮನ್
+Barasat	West Bengal, India	22.722	88.482	298	Q685315	ಬರ್ಸಾತ್
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343	బీహార్ షరీఫ్
+Bathinda	Punjab, India	30.207	74.939	286	Q709319	बठिण्डा|ਬਠਿੰਡਾ|बठिंडा|ബഠിംഡാ
+Chuncheon	Gangwon-do, South Korea	37.883	127.729	285	Q42148	Tsch-hun-tsch-hŏn
+Chernihiv	Chernihiv Oblast, Ukraine	51.505	31.287	283	Q157053	Tschernigow
+Tsu	Mie, Japan	34.733	136.517	275	Q203027
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449	Tsarevokokshaysk
+Baranagar	West Bengal, India	22.641	88.377	260	Q712504	বরাহনগর|বরানগর|बरानगर
+Buffalo	New York, United States	42.886	-78.878	258	Q40435	Tsistekeriia'kón:ke
+L'Hospitalet de Llobregat	Catalonia, Spain	41.36	2.1	257	Q15470	l'Hospitalet
+Częstochowa	Silesia, Poland	50.796	19.124	248	Q103217	Tschenstochau
+Jiyuan	Henan, China	35.089	112.588	242	Q997623	Tsiyuanhsien
+Tsukuba	Ibaraki, Japan	36.083	140.117	242	Q273863
+Qingzhou	Shandong, China	36.697	118.48	236	Q1360781	Tsingchow|Tsingchowfu
+Jiayuguan	Gansu, China	39.811	98.286	232	Q532560	Tseyasyuyguan’
+Changhua	Taiwan	24.069	120.551	227	Q195215	Tsiong-huà-tshī
+Bidar	Karnataka, India	17.908	77.515	216	Q461922	बीदर|ബീദർ|బీదర్
+Zhubei	Taiwan	24.838	121.008	213	Q29624	Tsuk-pet-sṳ
+Burhanpur	Madhya Pradesh, India	21.309	76.23	211	Q593193	बर्हाणपूर|బరహన్పూర్
+Chungju	North Chungcheong, South Korea	36.977	127.929	209	Q31094	Tsch-hung
+Bila Tserkva	Kyiv Oblast, Ukraine	49.799	30.116	207	Q33342
+Barishal	Barisal Division, Bangladesh	22.705	90.37	202	Q747840	বরিশাল
+Lhokseumawe	Aceh, Indonesia	5.18	97.151	201	Q5784	Lho’seumawe|Lhoksumawe
+Tsing Yi	Kwai Tsing, Hong Kong	22.35	114.1	182	Q1469595
+Qianjiang	Hubei, China	30.421	112.892	179	Q71489	Tsienkiang
+Veraval	Gujarat, India	20.908	70.368	171	Q518791	বীরবল
+Chirchiq	Tashkent Region, Uzbekistan	41.469	69.582	163	Q913406	Tschirtschik
+Tacheng	Xinjiang, China	46.745	82.958	161	Q648696	Tchougoutchak|Tchuruchak
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	બીવર|బీవర్
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	ಬರ್ರಾಕ್ಪೋರ್|బరక్పూర్
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	બીડ|बीड|ବୀଡ଼|బీడ్
+Fujieda	Shizuoka, Japan	34.867	138.267	145	Q734432	藤枝市|藤枝
+Kakamigahara	Gifu, Japan	35.417	136.867	145	Q641491	各務原市|各務原
+Lleida	Catalonia, Spain	41.617	0.622	141	Q15090	Lhèida
+Zhalantun	Inner Mongolia, China	48.009	122.737	132	Q145015	Tsa-lan-t’un
+Tsuruoka	Yamagata, Japan	38.722	139.822	125	Q734416
+Tsaritsyno	Moscow, Russia	55.625	37.65	123	Q147994	Tsartino
+Wuda	Inner Mongolia, China	39.499	106.712	123	Q1341562	巴音赛
+Cherkessk	Karachayevo-Cherkesiya Republic, Russia	44.224	42.046	122	Q5326	Tscherkessk
+Barshi	Maharashtra, India	18.235	75.693	119	Q708645	બર્શી
+Baran	Rajasthan, India	25.1	76.517	118	Q1816726	बरान|బరన్
+Barnala	Punjab, India	30.375	75.549	116	Q711996	ਬਰਨਾਲਾ|बरनाला|बर्नाला|బర్నాలా
+Didao	Heilongjiang, China	45.347	130.837	110	Q1210448	滴道|滴道区
+Dehui	Jilin, China	44.537	125.694	109	Q1022278	Tszhantszyavan’
+Tsuyama	Okayama, Japan	35.052	133.999	102	Q841125
+Chust	Namangan, Uzbekistan	41.003	71.238	100	Q1090050	Tschust
+Dschang	West, Cameroon	5.444	10.053	100	Q289267	Tchang
+Barmer	Rajasthan, India	25.746	71.392	96	Q808365	బర్మేర్
+Pushkin	St. Petersburg, Russia	59.714	30.396	93	Q7947	Tsarskoye Selo
+Barauni	Begusarai, Bihar, India	25.475	85.968	85	Q4858518	बरौनी
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	ବରଗଡ଼|బర్గఢ్|बरगढ़|बरागढ
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073	Tsisia
+Tsubame	Niigata, Japan	37.664	138.925	77	Q571051
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	ಬರಾಮುಲ್ಲಾ
+Furukawa	Miyagi, Japan	38.572	140.956	76	Q446566	古川市
+Caidian	Hubei, China	30.583	114.033	72	Q1025837	Ts’ai-tien|Ts’ai-tien-chen|Tsaitien
+Jimo	Shandong, China	36.39	120.462	71	Q713349	Tsimo|Tsimohsien
+Chapayevsk	Samara Oblast, Russia	52.977	49.709	70	Q197677	Tschapajewsk
+Tsurugashima	Saitama, Japan	35.96	139.403	70	Q869027
+Bisalpur	Uttar Pradesh, India	28.293	79.805	68	Q858297	बीसलपुर
+Ji’an	Jilin, China	41.128	126.195	68	Q1016720	Tsian
+Jidd Ḩafş	Manama, Bahrain	26.219	50.548	67	Q248302	جِدّ حَفْص
+Qionghu	Hunan, China	28.841	112.355	66	Q14267854	琼湖
+Tshela	Bas-Congo, Democratic Republic of the Congo	-4.997	12.948	64	Q3090648
+Trikala	Thessaly, Greece	39.555	21.768	62	Q207467	Τρίκαλα
+Dmitrov	Moscow Oblast, Russia	56.345	37.52	62	Q102334
+Barh	Bihar, India	25.483	85.709	61	Q709313	ಬರ್ಹ್|బర్హ
+Tianchang	Hebei, China	37.998	114.016	61	Q7800165	Tsingsinghsien
+Bardoli	Gujarat, India	21.123	73.112	61	Q712003	ಬರ್ಡೋಲಿ|బర్దోలి
+Chaiyaphum	Thailand	15.81	102.029	58	Q997062	Tchaiapoum
+Laharpur	Uttar Pradesh, India	27.708	80.903	56	Q2236872	لہرپور
+Tsévié	Maritime, Togo	6.426	1.213	56	Q2060202	Tsévyé
+Barwani	Madhya Pradesh, India	22.032	74.9	56	Q809660	బర్వాని|બરવાની|ಬರ್ವಾನಿ
+Bina-Etawa	Madhya Pradesh, India	24.184	78.203	55	Q858501	बीना
+Chystyakove	Donetsk, Ukraine	48.039	38.597	53	Q162084	Tschistjakowa|Tschistjakowo
+Baruipur	West Bengal, India	22.365	88.433	53	Q708616	બરુઇપુર|ಬರುಯಿಪುರ್|బరుయిపూర్
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070	Tsehpu|Tse-p’u-hsien|Tse-p’u
+Dahanu	Maharashtra, India	19.968	72.713	50	Q1190226	தகானு
+Bashan	Jiangxi, China	27.768	116.05	50		Ts’un-jen|Tsungjen
+Bayan Hot	Inner Mongolia, China	38.839	105.669	50		Tszökhushechzhitszyuy
+Bayiji	Jiangsu, China	34.267	117.683	50		Ts’ao-pa-chi
+Bianzhuang	Shandong, China	34.849	118.045	50	Q28804460	Ts’ang-shan
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494	Tsangchow|T’sang-chou-shih|Tsang|Ts’ang-chou|Ts’ang-hsien|Tsan’syan’|Ts’ang-chen
+Caohe	Hubei, China	30.23	115.433	50	Q10396799	Ts’ao-ho-cheng|Ts’ao-ho|Ts’ao-ho-chen|Ts’ao-ho-chien|Ts’ao-chia-ho
+Caoqiao	Jiangsu, China	34.34	118.11	50		Ts’ao-ch’iao Ch’e-chan|Ts’ao-ch’iao
+Caotun	Taiwan	23.977	120.688	50		Ts’ao-t’un-chuang|Ts’ao-t’un
+Chaihe	Heilongjiang, China	44.76	129.678	50	Q11110173	柴河|柴河镇
+Chaohu	Anhui, China	31.6	117.867	50	Q28804536	Ts’ao-chen
+Chenghua	Guangdong, China	23.461	116.77	50	Q28804547	Tsai-ch’eng-chen
+Chengqiao	Shanghai, China	31.631	121.393	50		Tsungming|Tsungnanghsien
+Chongming	Shanghai, China	31.619	121.696	50		Tsungming
+Chóngfú	Zhejiang, China	30.531	120.431	50	Q11053146	Tsungteh
+Jining	Inner Mongolia, China	41.028	113.106	50	Q49355507	Tsining|Tszinin
+Jinjiang	Hainan, China	19.738	110.009	50	Q14587689	Tsingmai-hsien|Tsingmai
+Jinshi	Hunan, China	29.605	111.87	50	Q28794463	Tsingshih
+Jinzhou	Dalian Shi, Liaoning, China	39.1	121.717	50	Q28794470	Tschintschou
+Kyotanabe	Kyoto, Japan	34.804	135.767	50		京田辺
+Lhoka	Tibet, China	29.243	91.772	50	Q665203
+Lhünzhub	Tibet, China	29.893	91.262	50		Lhuenzhub
+Licheng	Guangdong, China	23.295	113.825	50	Q49279111	Tseng-ch’eng-hsien|Tsengching|Tsengshing|Tseng-ch’eng
+Linqiong	Sichuan, China	30.416	103.461	50	Q49395709	Tsyunlay|临邛
+Pailou	Chongqing, China	30.796	108.386	50	Q13657181	牌楼|牌楼街道
+Qinggang	Heilongjiang, China	46.698	126.092	50	Q8836938	Tso-shu-kang|Tsingkang
+Qingpu	Shanghai, China	31.154	121.114	50		Tsingpu|Tsingpu hsien|Tsingpi hsien
+Qingshuping	Hunan, China	27.381	112.021	50		Tsingshuping
+Tczew	Pomerania, Poland	54.092	18.778	50	Q49295164	Tchev
+Tsentralno-Miskyi	Donetsk Raion, Donetsk, Ukraine	48.062	37.972	50
+Tsentralno-Miskyi	Horlivskyi Raion, Donetsk, Ukraine	48.302	38.032	50
+Tshilenge	Lualaba, Democratic Republic of the Congo	-10.967	22.9	50
+Tsuchiura	Ibaraki, Japan	36.09	140.21	50
+Tsuruga	Fukui, Japan	35.653	136.063	50	Q49369529
+Tsurusaki	Oita, Japan	33.245	131.692	50	Q11675988
+Tsushima	Aichi, Japan	35.167	136.717	50	Q49278341
+Xingguo	Gansu, China	34.859	105.669	50	Q49279544	Tsin’an’|Tsinanhsien
+Xuantan	Sichuan, China	29.209	105.57	50		玄滩
+Xucheng	Guangdong, China	20.33	110.166	50	Q11070407	Tsuimen
+Yebaishou	Liaoning, China	41.398	119.641	50	Q49371348	Tszyan’pin
+Yongqing	Gansu, China	34.748	106.127	50	Q11132458	Tsinshuy
+Tsukubamirai	Ibaraki, Japan	35.984	140.009	50	Q877254
+Barpeta	Assam, India	26.323	91.006	49	Q4128071	বৰপেটা
+Cuijiaji	Shandong, China	36.625	119.713	48		Ts’ui-chia-chi
+Mtsensk	Oryol oblast, Russia	53.279	36.58	48	Q162698	Мценск|Мценск балһсн
+Tsiroanomandidy	Bongolava, Madagascar	-18.77	46.047	47	Q1649287
+Ciechanów	Mazovia, Poland	52.881	20.62	46	Q745051	Tsekhanov
+Kitakata	Fukushima, Japan	37.65	139.867	46	Q496506	喜多方市|喜多方
+Thoubal	Manipur, India	24.639	93.996	46	Q2299080	தவுபல்
+Caijia	Chongqing, China	28.909	106.34	44	Q13683266	Ts’ai-chia-kang|Ts’ai-chia-ch’ang
+Tchaourou	Borgou, Benin	8.886	2.598	44	Q21786442
+Barwala	Haryana, India	29.367	75.908	43	Q4865947	बरवाला
+Pu’an	Sichuan, China	32.037	105.467	43		Tszyan’ge
+Barauli	Bihar, India	26.381	84.586	42	Q12440787	বরৌলি|बरौली
+Bar Bigha	Bihar, India	25.219	85.733	42	Q712433	बरबीघा
+Poti	Samegrelo and Zemo Svaneti, Georgia	42.143	41.674	41	Q185345	ფოთი
+Cheorwon	Gangwon-do, South Korea	38.209	127.218	41		Tsch-hŏl-wŏn
+Lordegan	Chaharmahal and Bakhtiari, Iran	31.513	50.827	41	Q888694	لردگان
+Kanegusuku	Okinawa, Japan	26.197	127.726	40		兼城
+Talas	Talas Region, Kyrgyzstan	42.523	72.242	40	Q643955	Dmitriyevka|Dmitriyevskoye
+Thakurdwara	Uttar Pradesh, India	29.192	78.861	40	Q2716924	தகுர்ட்வரா
+Çatalca	Istanbul, Turkey	41.141	28.46	40	Q272681	Tschataldja|Tchataldja
+Changyŏn	South Hwanghae, North Korea	38.251	125.096	39	Q27245881	Tschang-jön
+Safed	Northern, Israel	32.965	35.496	39	Q188336	Tsefat
+Zwedru	Grand Gedeh County, Liberia	6.068	-8.136	38	Q231884	Tchien
+Celje	Urban Municipality of Celje, Slovenia	46.231	15.26	38	Q1012	Tsel'e
+Tsubata	Ishikawa, Japan	36.67	136.74	38	Q432014
+Leh	Ladakh, India	34.165	77.584	37	Q230818	لہہ
+Tsz Wan Shan	Wong Tai Sin, Hong Kong	22.352	114.2	37
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		جېلىليۈزى
+Chuhuyiv	Kharkiv, Ukraine	49.835	36.687	37	Q889618	Tschugujew
+Tchibanga	Nyanga, Gabon	-2.933	10.982	36	Q690421
+Chernushka	Perm Krai, Russia	56.507	56.077	36	Q105548	Tschernuschka
+Bidasar	Rajasthan, India	27.836	74.318	36	Q2544509	बीदासर
+Barpeta Road	Assam, India	26.503	90.969	36	Q712460	बरपेटा रोड|বৰপেটা ৰোড
+Tchéboa	North, Cameroon	9.029	13.185	35		Tscheboa
+Bareli	Madhya Pradesh, India	23.004	78.23	35	Q708564	बरेली|বরাইলি|ಬರೇಲಿ|બરેલી|బరేలి
+Tsuma	Miyazaki, Japan	32.1	131.4	34	Q49369528
+Zhelou	Guizhou, China	24.967	105.817	34		Ts’e-heng-pu-i-tsu-tzu-chih-hsien|Ts’e-heng|Ts’e-heng-hsien
+Birmitrapur	Odisha, India	22.4	84.767	33	Q629911	ବୀରମିତ୍ରପୁର|বীরমিত্রপুর|बीरमित्रपुर
+Kizilyurt	Dagestan, Russia	43.203	46.866	33	Q145799	Tschir-jurt
+Ts'khinvali	Shida Kartli, Georgia	42.228	43.969	32	Q79863	Tskhinval
+Tsuru	Yamanashi, Japan	35.547	138.91	31	Q747362
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	બરાસિયા
+Tsugaru	Aomori, Japan	40.804	140.403	31	Q372517
+Ichikikushikino	Kagoshima, Japan	31.729	130.293	31		いちき串木野
+Lewe	Nay Pyi Taw, Myanmar	19.636	96.11	30	Q6536109	လယ်ဝေးမြို့
+Birpara	West Bengal, India	26.704	89.145	30	Q4916936	বীরপাড়া|बीरपाड़ा
+Tsiombe	Androy, Madagascar	-25.3	45.483	30	Q3541560	Tsihombe
+L'Haÿ-les-Roses	Île-de-France, France	48.779	2.337	30		L'Hay
+Arvayheer	Övörhangay, Mongolia	46.264	102.775	29	Q123694513	Ts’ai-ku-na Ya-men|Ts’ai-ku-na Miao
+Tsushima	Nagasaki, Japan	34.206	129.291	29	Q991032
+Kpandu	Volta, Ghana	6.995	0.293	28	Q1785891	Tsakpe
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	Tsui-t’ai-tzu
+Dushi	Chongqing, China	29.15	106.533	27	Q11098971	杜市|杜市镇
+Tripoli	Peloponnese, Greece	37.51	22.379	27~	Q193409	Τρίπολη Αρκαδίας|Τρίπολη
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	বরওয়াহ|ಬರ್ವಾಹ|బర్వాహ
+Tsaratanana	Betsiboka, Madagascar	-16.797	47.652	26	Q2638514
+Tchamba	Centrale, Togo	9.033	1.417	26	Q2711981
+Oleshky	Kherson, Ukraine	46.626	32.724	25	Q207105	Tsyurupynsk
+Tsim Sha Tsui	Kowloon City, Hong Kong	22.3	114.167	25	Q15022	Tsimshatsui
+Chinobod	Andijan Region, Uzbekistan	40.877	71.973	24		Tschinabad
+Zhuojiacun	Our Lady of Carmo, Macao	22.161	113.556	24	Q113131921	Tcheok-La-Tchin|Ts’ao-chia-ts’un|Tcheok-Ka-Tchin
+Chinoz	Tashkent Region, Uzbekistan	40.936	68.761	24	Q770553	Tschin
+Birur	Karnataka, India	13.597	75.972	23	Q861119	বীরুর|बीरूर
+Divichibazar	Shabran, Azerbaijan	41.201	48.987	23	Q387971	Dǝvǝçi
+Tcholliré	North, Cameroon	8.402	14.17	23	Q549251	Tscholere|Tcholéré|Tcholiré
+Tsumeb	Oshikoto Region, Namibia	-19.248	17.713	23	Q639467
+Undurkhaan	Hentiy, Mongolia	47.319	110.656	23	Q297632	Tsetsen Khan|Tsetsen Khan’s Palace
+Tsirang	Bhutan	27.022	90.123	22
+Pali	Madhya Pradesh, India	23.365	81.044	22	Q3786790	बीरसिंहपुर पाली
+Svetlyy	Kaliningrad Oblast, Russia	54.675	20.135	22	Q5665	Tsimmerbude
+Tsurugi-asahimachi	Ishikawa, Japan	36.45	136.633	22	Q49369531	Tsurugi
+Tsz Ching Estate	Wong Tai Sin, Hong Kong	22.351	114.201	22
+Tongjiaxi	Chongqing, China	29.685	106.444	22	Q13670657	同兴场
+Tsukumiura	Oita, Japan	33.075	131.869	22	Q840580	Tsukumi
+Tsetserleg	Arkhangai Province, Mongolia	47.475	101.454	22	Q529834	Tsetserlig|Tsetserlig-khoto|Tsetserlik|Tsetserurigu
+Bayi	Tibet, China	29.658	94.359	21	Q812546	Lhabagar
+Banga	Punjab, India	31.189	75.995	21	Q3634124	ਬੰਗਾ
+Barapali	Odisha, India	21.19	83.587	21	Q712508	ବରପାଲି|बरपाली
+Tchin Tabaradèn	Tahoua Region, Niger	15.897	5.798	21	Q976600	Tchin-terbaradin|Tchintabaraden|Tchintabaradene
+Bijawar	Madhya Pradesh, India	24.624	79.49	21	Q797222	બીજાવર
+Tsuruda	Kagoshima, Japan	31.95	130.483	20		Tsuruta
+Huangshan	Yunnan, China	26.826	100.219	20		黄山
+Takhatpur	Chhattisgarh, India	22.129	81.87	20	Q2734491	தகாட்புர்
+Birpur	Bihar, India	26.508	87.012	20	Q858315	బీర్పూర్|বীরপুর|बीरपुर|ಬರ್ಪುರ್|ਬੀਰਪੁਰ
+Jiangluo	Gansu, China	33.901	105.822	19	Q11134675	Tszyanlanba
+Tshitereke	Limpopo, South Africa	-22.884	30.494	19
+Qiemo	Xinjiang, China	38.134	85.53	19	Q3360588	Tschertschen|Tchertchen
+Cernavodă	Constanța County, Romania	44.34	28.033	19	Q16898211	Tcherna Voda
+Barkakana	Jharkhand, India	23.621	85.467	18	Q712388	बरकाकाना
+Minakami	Gunma, Japan	36.688	138.986	18	Q7850086	Tsukiyono|Tsukiyono-machi
+Tsukawaki	Oita, Japan	33.277	131.156	18	Q49369525
+Tsuha	Okinawa, Japan	26.658	128.094	18		Tsunami|Tsuhuwa|Tsuwa
+Tshiame	Free State, South Africa	-28.331	28.991	18
+Chudovo	Novgorod Oblast, Russia	59.122	31.681	17	Q198135	Tschudowo
+Tsuiki	Fukuoka, Japan	33.673	131.038	17	Q7850022
+Fudong	Yunnan, China	23.123	100	17		富东
+Baihar	Madhya Pradesh, India	22.101	80.55	17	Q625392	బీహార్
+Bargur	Tamil Nadu, India	12.543	78.357	16	Q712499	बरगूर
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	बीजापुर|బీజాపూర్
+Tsotsin-Yurt	Chechnya, Russia	43.242	46	16	Q227092	Tsatsan-Yurt
+Jisr ez Zarqa	Haifa, Israel	32.537	34.913	16		جِسْر الزَّرْقَاء
+Tsimlyansk	Rostov, Russia	47.648	42.093	15	Q197637	Tsymlyanskaya
+Chernyanka	Belgorod Oblast, Russia	50.938	37.815	15	Q918845	Tschernjanka
+Chirpan	Stara Zagora, Bulgaria	42.2	25.333	15	Q407340	Tschirpan|Tchirpan
+Cēsis	Cēsis Municipality, Latvia	57.312	25.275	15	Q107582	Tsesis
+Bariarpur	Bihar, India	25.288	86.576	15	Q15662903	बरियारपुर गाँव
+Bijolia	Rajasthan, India	25.161	75.323	14	Q757846	বীজলিয়া কলন
+Barhi	Madhya Pradesh, India	23.903	80.815	14	Q709090	बरही
+Bikapur	Uttar Pradesh, India	26.595	82.133	13	Q795718	बीकापुर
+Barela	Madhya Pradesh, India	23.097	80.051	13	Q637110	बरेला|বরেলা
+Barharwa	Jharkhand, India	24.857	87.779	13	Q15196744	बरहरवा
+Barghat	Madhya Pradesh, India	22.031	79.733	12	Q613463	बरघाट|ବରଘାଟ
+Charari Sharief	Jammu and Kashmir, India	33.863	74.765	12	Q886556	Tsrār Sharīf
+Barkhera	Uttar Pradesh, India	28.452	79.807	11	Q712381	बरखेड़ा
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	તવાંગ|तवांग|ತವಾಂಗ್ ಟೌನ್|ਤਵਾਂਗ|తవాంగ్
+Barsana	Uttar Pradesh, India	27.648	77.376	9.8	Q712494	बरसाना|ಬರ್ಸಾನಾ|বৰসনা
+Yairipok	Manipur, India	24.678	94.048	9.6	Q2563956	ییریپوک
+Bibinagar	Telangana, India	17.473	78.796	8.3	Q4903058	బీబీనగర్ (నల్గొండ జిల్లా) మండలం
+Barwadih	Jharkhand, India	23.848	84.11	7.9	Q712480	बरवाडीह
+Bighapur	Uttar Pradesh, India	26.347	80.657	6.4	Q796734	बीघापुर
+Tseminyu	Nagaland, India	25.925	94.216	6.3

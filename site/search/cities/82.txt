@@ -1,0 +1,195 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Tehran	Iran	35.694	51.422	7153	Q3616	تِهران
+Faridabad	Haryana, India	28.411	77.313	1414	Q200663	பரிதாபாது
+Fushun	Liaoning, China	41.887	123.944	1401	Q75026	抚顺市
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Тбилиси
+Jiaojiang	Zhejiang, China	28.698	121.473	826	Q513077	椒江村
+Bareilly	Uttar Pradesh, India	28.367	79.432	745	Q213026	பரேலி
+Suining	Sichuan, China	30.508	105.573	657	Q426644	遂宁|遂宁市
+Jhang Sadr	Punjab, Pakistan	31.27	72.317	607	Q6190853	Jhang Marghiānā|Jhang Sadar|Jhang-Maghiāna
+Vladivostok	Primorye, Russia	43.106	131.874	605	Q959	Владивосток|Владик
+Kota Bharu	Kelantan, Malaysia	6.124	102.243	569	Q651131	โกตาบารู
+Loni	Uttar Pradesh, India	28.751	77.29	516	Q61436	लोनी
+Karol Bagh	Delhi, India	28.651	77.191	505	Q13641055	قرول باغ
+Jhansi	Uttar Pradesh, India	25.459	78.58	413	Q242995
+Chak Jhumra	Punjab, Pakistan	31.568	73.183	385	Q3321415	Jhumra
+Seremban	Negeri Sembilan, Malaysia	2.73	101.938	373	Q847610	สเรมบัน
+Vladimir	Vladimir Oblast, Russia	56.139	40.4	357	Q2684	Владимир
+Parbhani	Maharashtra, India	19.269	76.771	307	Q1920284	परभणी|পরভানি|પરભણી|ಪರ್ಭಾನಿ|பர்பாணி|పర్బాని
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Владикавказ|Владикавказ балһсн
+Barasat	West Bengal, India	22.722	88.482	298	Q685315	பர்ஸாட்
+Bihar Sharif	Bihar, India	25.201	85.524	297	Q2308343	பீகார் ஷாரிஃ
+Baranagar	West Bengal, India	22.641	88.377	260	Q712504	பராநகர்
+Qarchak	Tehran, Iran	35.429	51.578	252	Q2537446	قرچك
+Bole	Xinjiang, China	44.893	82.07	236	Q894256	博樂
+Chang-hua	Taiwan	24.073	120.563	227	Q195215	Jhanghua
+Ota	Gunma, Japan	36.3	139.367	224	Q386179	太田市|太田
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Кіровоград|Кірово
+Bidar	Karnataka, India	17.908	77.515	216	Q461922	பீதர்
+Vykhino-Zhulebino	Moscow, Russia	55.702	37.812	216	Q533860	Выхино-Жулебино
+Zhubei	Taiwan	24.838	121.008	213	Q29624	Jhubei
+Panchkula	Haryana, India	30.695	76.85	211	Q882172	ਪੰਚਕੁਲਾ
+Chhapra	Bihar, India	25.78	84.747	202	Q1755440	சப்ரா
+Jhelum	Punjab, Pakistan	32.934	73.731	190	Q121551
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	पठानकोट|पठाणकोट|ಪಠಾನ್‍ಕೋಟ್|પઠાણકોટ|పఠాన్‌కోట్|ਪਠਾਨਕੋਟ
+Bharuch	Gujarat, India	21.695	72.981	169	Q760153	பரூச்
+Beed	Maharashtra, India	18.989	75.756	147	Q814033	பீடு
+Pilibhit	Uttar Pradesh, India	28.631	79.804	131	Q1197824	पीलीभीत
+Al Bayda'	Al Jabal al Akhdar, Libya	32.763	21.755	129~	Q35784	قرية البيضاء
+Pithampur	Madhya Pradesh, India	22.602	75.696	126	Q2548346	पीथमपुर|பீதாம்பூர்
+Gereida	Southern Darfur, Sudan	11.275	25.14	120	Q15615482	قريضة
+Jhunjhunu	Rajasthan, India	28.126	75.398	118	Q1006350
+Baran	Rajasthan, India	25.1	76.517	118	Q1816726	பரான்
+Baripada	Odisha, India	21.935	86.729	117	Q712356	பரிபடா
+Barnala	Punjab, India	30.375	75.549	116	Q711996	பர்னாலா
+Jharsuguda	Odisha, India	21.855	84.007	98	Q2088489	Jharsguda|Jharsogra|Jharsugude|Jhārsugra|Jharsaguda
+Paramagudi	Tamil Nadu, India	9.546	78.591	96	Q2719694	परमाकुदी|பரமக்குடி|പരമകുടി
+Gafsa	Tunisia	34.425	8.784	95	Q466006	قفصة
+Parli	Maharashtra, India	18.851	76.532	95	Q3785959	परली वैजनाथ|పర్లి వైజనాథ్
+Soran	Erbil, Iraq	36.656	44.542	92	Q1529881	قرية ديانا
+Point Pedro	Northern Province, Sri Lanka	9.817	80.233	90	Q2307889	பருத்தித்துறை
+Qorveh	Kurdistan Province, Iran	35.166	47.806	88	Q765594	قروه
+Jhumri Telaiya	Jharkhand, India	24.435	85.53	88	Q2355907	Jhumri Tellaya
+Faridkot	Punjab, India	30.674	74.756	88	Q1780350	பரித்கோட்
+Jharia	Jharkhand, India	23.741	86.415	87	Q12429699
+Barauni	Begusarai, Bihar, India	25.475	85.968	85	Q4858518	பரவுனி
+Bargarh	Odisha, India	21.333	83.619	81	Q712361	பர்கஃட்
+Vyborg	Leningradskaya Oblast', Russia	60.708	28.753	79	Q14657	Выборг|Выборг ош|Выборге
+Dazaifu	Fukuoka, Japan	33.513	130.524	73	Q728218	太宰府市|太宰府
+Jhalawar	Rajasthan, India	24.596	76.165	67	Q538013
+Qurayyat	Muscat, Oman	23.263	58.92	63	Q3414795	قريات
+Rzhev	Tver Oblast, Russia	56.263	34.329	62	Q191465	Rshew
+Vyksa	Nizhny Novgorod Oblast, Russia	55.321	42.174	62	Q134163	Выкса
+Lonavla	Maharashtra, India	18.753	73.406	59	Q1929511	લોનાવાલા|लोनावला|लोणावळा|లోనావాలా
+Jhargram	West Bengal, India	22.454	86.995	58	Q2287060	Jhāragrām
+Lohardaga	Jharkhand, India	23.433	84.68	57	Q920947	લોહરદગ્ગા|लोहरदग्गा|लोहारडागा|లోహార్డాగ
+Bando	Ibaraki, Japan	36.07	139.867	57	Q583931	坂東
+Barbil	Kendujhar, Odisha, India	22.112	85.387	57	Q708828	பர்பில்
+Barwani	Madhya Pradesh, India	22.032	74.9	56	Q809660	பர்வானி
+Bheemunipatnam	Andhra Pradesh, India	17.89	83.452	55	Q2483868	பீமுனிபட்டணம்
+Pithapuram	Andhra Pradesh, India	17.117	82.253	55	Q2563530	પીઠાપુરમ
+Baramati	Maharashtra, India	18.152	74.578	54	Q712015	பரமத்தி
+Vyshniy Volochëk	Tver Oblast, Russia	57.589	34.569	54	Q134181	Вышний Волочек|Вышный Волочёк
+Ottapalam	Kerala, India	10.774	76.378	54	Q2568304	ಒಟ್ಟಪಾಲಂ|ఒట్టపాలెం
+Laxmangarh	Rajasthan, India	27.823	75.028	53	Q2237414	লছমনগড়
+Baruipur	West Bengal, India	22.365	88.433	53	Q708616	பருய்ப்பூர்
+Ageo	Saitama, Japan	35.971	139.614	50	Q49343997	あげおしも
+Date	Fukushima, Japan	37.817	140.5	50		伊達
+Hruzkyi	Donetsk, Ukraine	48.065	37.936	50		Кіровський район|Кіровський
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	潢川
+Kindrativskyi	Donetsk, Ukraine	48.303	38.055	50		Кіндратівський район|Кіндратівський
+Narashino	Chiba, Japan	35.682	140.042	50		習志野
+Paralakhemundi	Odisha, India	18.776	84.095	50		పర్లాకిమిడి
+Rutchenkivskyi	Donetsk, Ukraine	47.976	37.697	50		Кіровський район|Кіровський
+Saphan Sung	Bangkok, Thailand	13.77	100.685	50		สะพานสูง
+Yokota	Tokyo, Japan	35.75	139.383	50		横田
+Zhudong	Taiwan	24.732	121.091	50	Q713780	Jhudong
+Barpeta	Assam, India	26.323	91.006	49	Q4128071	பரப்பிட
+Jhajjar	Haryana, India	28.606	76.656	48	Q2304016
+Sadao	Songkhla, Thailand	6.639	100.423	46	Q13025392	สะเดา
+Zhushan	Taiwan	23.756	120.682	44		Jhushan
+Nonsan	Chungcheongnam-do, South Korea	36.204	127.085	44	Q42088	논산시
+Parasia	Madhya Pradesh, India	22.191	78.759	43	Q1390016	परासिया
+Jhingergacha	Khulna Division, Bangladesh	23.111	89.091	42	Q4160678	Jhikargāchha|Jhikargacha|Jhinkargacha|Jhikergacha
+Barda	Azerbaijan	40.376	47.126	42	Q842869	Bǝrdǝ
+Pileru	Andhra Pradesh, India	13.656	78.939	41	Q14229374	பீலேர்|పీలేరు
+Jhajha	Bihar, India	24.771	86.379	41	Q2287048	Jhā-Jhā
+Sabalgarh	Madhya Pradesh, India	26.249	77.408	40	Q2548310	சபல்கர்
+Paravur	Kerala, India	8.795	76.668	39	Q1939468	പരവൂർ|परवूर|பரவுர்|పరవూర్|ಪರವೂರು
+Volodymyr	Volyn, Ukraine	50.85	24.321	38	Q33544	Владимир-Волынский|Владимир
+Parola	Maharashtra, India	20.881	75.119	38	Q2764242	ಪರೋಲ|పరోల
+Jhalrapatan	Rajasthan, India	24.542	76.172	38	Q925884	Jhalrapatna City
+Pilibangan	Rajasthan, India	29.45	74.101	37	Q2718833	पीलीबंगा|ਪੀਲੀਬੰਗਾ
+Piparcity	Rajasthan, India	26.384	73.544	37	Q2718727	पीपाड़ सिटी
+Partur	Maharashtra, India	19.599	76.215	36	Q2719414	परतूर
+Jhabua	Madhya Pradesh, India	22.768	74.591	36	Q1922267
+Znojmo	South Moravian, Czechia	48.855	16.049	35	Q214956	Znain
+Parashurampuri	Uttar Pradesh, India	27.726	79.655	35	Q2016760	பரசுராம்புரி|परशुरामपुरी
+Date	Hokkaido, Japan	42.468	140.868	35	Q693178	伊達市|伊達
+Bareli	Madhya Pradesh, India	23.004	78.23	35	Q708564	பரைலி
+Piro	Bihar, India	25.332	84.405	34	Q2228653	पीरो
+Lakhyabad	West Bengal, India	23.667	86.667	33	Q2238975	लोयाबाद
+Vyshhorod	Kyiv Oblast, Ukraine	50.583	30.486	33	Q1004257	Вышгород|Вышгородского
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	تېۋىلغا
+Bisauli	Uttar Pradesh, India	28.308	78.937	32	Q862048	பீஸுலி
+Znamensk	Astrakhan Oblast, Russia	48.584	45.734	32	Q141290
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709
+Sovetskaya Gavan'	Khabarovsk, Russia	48.972	140.289	30	Q196374	Znamenskoye
+Jhalod	Gujarat, India	23.101	74.155	29	Q3808247
+Losal	Rajasthan, India	27.4	74.917	29	Q2233448	लोसल
+Hutan Melintang	Perak, Malaysia	3.877	100.933	28	Q5950522	ஊத்தான் மெலிந்தாங்
+Jhadeshwar	Gujarat, India	21.714	73.032	28
+Rhennouch	Gabès Governorate, Tunisia	33.941	10.064	28		غنوش
+Jhawarian	Punjab, Pakistan	32.362	72.623	28	Q49355459
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758	Кіровське
+Pathardi	Maharashtra, India	19.173	75.174	27	Q368499	પઠેરડી
+Qarah Zia' od Din	West Azerbaijan, Iran	38.892	45.026	27	Q862549	قره ضیاء الدین
+Holubivka	Luhansk, Ukraine	48.638	38.643	27	Q2234599	Кіровськ
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295	পরী
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	பரவாஹா
+Zhongxing New Village	Taiwan	23.959	120.685	26	Q197930	Jhongsing
+Parangipettai	Tamil Nadu, India	11.491	79.761	26	Q2542786	பரங்கிப்பேட்டை
+Velur	Tamil Nadu, India	11.108	78.001	25	Q2541007	परमती वेलूर|பரமத்தி-வேலூர்
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627	சபிபுர்
+Qarawul	Kunduz, Afghanistan	37.22	68.78	25	Q21748632	قراول
+Tbilisskaya	Krasnodar Krai, Russia	45.365	40.197	24	Q984417	Тбилисская
+Qifţ	Qena, Egypt	25.998	32.818	24	Q935454	قفط
+Longowal	Punjab, India	30.198	75.682	24	Q2241519	लोंगोवाल
+Jhinjhak	Uttar Pradesh, India	26.561	79.734	23	Q269511
+Lonar	Maharashtra, India	19.985	76.52	23	Q606819	लोणार|લોનાર|లోనార్|लोनार
+BungoTakada	Oita, Japan	33.557	131.445	23	Q857281	豊後高田市|豊後高田
+Jharoda Mazra Burari	Delhi, India	28.73	77.209	23
+Znamyanka	Kirovohrad, Ukraine	48.721	32.658	22	Q592145	Znamianka
+Toyohama	Aichi, Japan	34.709	136.934	22	Q11633933	豊浜
+Chotila	Gujarat, India	22.423	71.196	21	Q2723942	చొటిల
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	લોન્ગતલાઇ
+Sheung Shui	North, Hong Kong	22.517	114.117	21		上水
+Jhalu	Uttar Pradesh, India	29.336	78.226	20	Q2441614
+Qaryat Suluq	Banghazi, Libya	31.668	20.252	20	Q36060	قرية سلوق
+Kivsharivka	Kharkiv, Ukraine	49.63	37.678	20	Q4225908	Ківшарівка
+Jhinjhana	Uttar Pradesh, India	29.521	77.225	20	Q2441593
+Jharoda Kalan	Delhi, India	28.653	76.952	20	Q15229557
+Kiliya	Odesa, Ukraine	45.444	29.264	20	Q889966	Кілія
+Jhol	Sindh, Pakistan	25.955	68.889	19	Q25054157
+Asagaya-minami	Tokyo, Japan	35.702	139.637	19	Q720383	アサガヤミナミ
+Saratok	Sarawak, Malaysia	1.733	111.333	19	Q10818265	砂拉卓
+Parikshitgarh	Uttar Pradesh, India	28.978	77.934	19	Q2717366	परीक्षितगढ़
+Vyselki	Krasnodar Krai, Russia	45.581	39.657	19	Q993797	Выселки
+Turar Ryskulov	Turkistan, Kazakhstan	42.533	70.35	18	Q4736474	Тұрар Рысқұлов
+Jhalda	West Bengal, India	23.365	85.976	18	Q971904	Jhalidā
+Jhusi	Uttar Pradesh, India	25.437	81.906	17	Q2308530
+Bargur	Tamil Nadu, India	12.543	78.357	16	Q712499	பருகூர்
+Bhikangaon	Madhya Pradesh, India	21.868	75.964	16	Q2314441	பீக்கங்கான்
+Udalguri	Assam, India	26.754	92.102	16	Q2726152	ஒடல்குறி
+Parvatsar	Rajasthan, India	26.886	74.766	15	Q2718760	পর্বতসর|પરબતસર|परबतसर|ಪರ್ಬತ್ಸರ್|పర్బాత్సర
+Ichhawar	Madhya Pradesh, India	23.028	77.017	15	Q1753922	பீச்சவார்
+Lormi	Chhattisgarh, India	22.274	81.702	15	Q303819	लोरमी
+Qarqin	Jowzjan, Afghanistan	37.419	66.044	15	Q5199398	قرقین
+Loharu	Haryana, India	28.43	75.808	14	Q2240876	લોહારુ|लोहारु|లోహరు
+Lohogaon	Maharashtra, India	18.599	73.927	14	Q4991869	लोहगाव
+Farrukhnagar	Haryana, India	28.447	76.824	14	Q1525392	பரூக்நகர்
+Jhinkpani	Jharkhand, India	22.422	85.746	13
+Pirawa	Rajasthan, India	24.155	76.027	13	Q2228786	પીરાવા
+Uthukkottai	Tamil Nadu, India	13.336	79.89	13	Q2715069	ऊतुकोट्टई|ஊத்துக்கோட்டை
+Partapur	Rajasthan, India	23.593	74.174	11	Q2228748	परतापुर
+Parsadepur	Uttar Pradesh, India	26.074	81.492	11	Q2717677	परशदेपुर
+Uthukuli	Tamil Nadu, India	11.169	77.454	10	Q683249	ऊतुकुली|ஊத்துக்குளி
+Lodhikheda	Madhya Pradesh, India	21.582	78.859	10.0	Q2230836	लोधीखेड़ा
+Barsana	Uttar Pradesh, India	27.648	77.376	9.8	Q712494	பர்சானா
+Jhundpura	Madhya Pradesh, India	26.347	77.501	9.8
+Loharda	Madhya Pradesh, India	22.592	76.596	9.2	Q2238757	लोहारदा
+Odugathur	Tamil Nadu, India	12.768	78.883	9.0	Q2716972	ஒடுகத்தூர்|ഒടുഗത്തൂർ
+Jhagra Pt.III	Assam, India	26.04	89.959	8.8
+Parwanoo	Himachal Pradesh, India	30.837	76.961	8.8	Q2558662	परवाणू|পরওয়ানো|ਪਰਵਾਣੂ|பர்வானூ
+Jhulasan	Gujarat, India	23.329	72.473	8.0	Q2758980
+Jhakal Mandi	Haryana, India	29.808	75.825	7.8
+Pipodara	Gujarat, India	21.361	72.96	7.8		પીપોદરા
+Barkot	Uttarakhand, India	30.809	78.206	7.7	Q2552248	பர்க்கோட்
+Jhagrakhand	Chhattisgarh, India	23.194	82.198	7.7
+Lohaghat	Uttarakhand, India	29.404	80.09	6.8	Q2236959	लोहाघाट
+Sabathu	Himachal Pradesh, India	30.975	76.991	6.7	Q514228	சபாத்து
+Loisinga	Odisha, India	20.867	83.517	6.2	Q15242630	लोईसिंहा
+Londa	Karnataka, India	15.469	74.519	6.1	Q13770162	लोंडा
+Jhompra	Odisha, India	21.825	85.568	6.1		Jhumpura
+Jhagarwas	Rajasthan, India	26.915	74.314	5.7
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166	परनेम|પર્નેમ|పర్నం

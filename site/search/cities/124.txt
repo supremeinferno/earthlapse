@@ -1,0 +1,677 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	Dai Dou
+Dhaka	Dhaka Division, Bangladesh	23.71	90.407	10356	Q1354	Dacca|Dakah
+Dongguan	Guangdong, China	23.018	113.749	9645	Q59218	东莞|东莞市
+London	England, United Kingdom	51.509	-0.126	8962	Q84	Llundain
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	Dairen|Dal’niy|Dalny
+Singapore	Asia	1.29	103.85	5639	Q334	Dānmǎxī
+Dar es Salaam	Dar es Salaam Region, Tanzania	-6.823	39.27	5384	Q1960	Dār es Salām
+Taiyuan	Shanxi, China	37.869	112.56	5305	Q72778	Daiyienz
+Yangon	Myanmar	16.805	96.156	4478	Q37995	Dagon
+Lanzhou	Gansu, China	36.057	103.84	4359	Q183584	لەنجۇ شەھىرى
+Dubai	United Arab Emirates	25.077	55.309	3790	Q612	Dabei
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	呼市
+Datong	Shanxi, China	40.094	113.291	3106	Q72877	Dagu
+Dakar	Senegal	14.694	-17.444	2647	Q3718
+Daegu	South Korea	35.871	128.601	2366	Q20927	Daikyū
+Davao City	Davao Region, Philippines	7.073	125.613	1849	Q1473	Dakbayan sa Davao|Davao Lakanbalen|Davao
+Daqing	Heilongjiang, China	46.583	125	1604	Q304848
+Manila	National Capital Region, Philippines	14.604	120.982	1600	Q1461	Dakbayan sa Manila
+Dazhou	Sichuan, China	31.211	107.463	1589	Q427488	Daxian|Dasyan’
+Damascus	Damascus Governorate, Syria	33.51	36.291	1569	Q3766	Dammeseq|Damas|Damaskus|Դամասկոս
+Daejeon	South Korea	36.35	127.385	1441	Q20921	Daiden
+San Diego	California, United States	32.716	-117.165	1404	Q16552	Davis' Folly
+Jamshedpur	Jharkhand, India	22.803	86.185	1339	Q200054	जमशेदपुर|जमशेदपूर|ஜம்சேத்பூர்|ಜಮ್ಶೆಡ್‌ಪುರ|জামশেদপুর|જમશેદપુર|ଜାମସେଦପୁର|ਜਮਸ਼ੇਦਪੁਰ
+Dallas	Texas, United States	32.783	-96.807	1326	Q16557
+Yixing	Jiangsu, China	31.361	119.82	1286	Q1015788	宜城|宜城街道
+Da Nang	Da Nang City, Vietnam	16.068	108.221	1276	Q25282
+Dammam	Eastern Province, Saudi Arabia	26.434	50.103	1253	Q160320	Damman
+Dhanbad	Jharkhand, India	23.798	86.43	1196	Q244159	தன்பாத்
+Guigang	Guangxi, China	23.116	109.595	1086	Q571808	貴港
+Jabalpur	Madhya Pradesh, India	23.167	79.95	1082	Q200878	ଜାବାଲପୁର
+Zamboanga	Zamboanga Peninsula, Philippines	6.91	122.074	1019	Q1629	Dakbayan sa Zamboanga
+Cebu City	Central Visayas, Philippines	10.317	123.891	965	Q1467	Dakbayan sa Sugbo
+Daye	Hubei, China	30.083	114.95	871	Q1179105
+Jalandhar	Punjab, India	31.326	75.579	869	Q33377	जालंदर|जालन्धर
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Da Hüryee|Da Khure|Da-Kure
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	宜宾|宜宾市
+Dandong	Liaoning, China	40.129	124.395	816	Q75110
+Cagayan de Oro	Northern Mindanao, Philippines	8.482	124.647	742	Q1645	Dakbayan sa Cagayan de Oro
+General Santos	Soccsksargen, Philippines	6.113	125.172	722	Q594275	Dadiangas|Dakbayan sa General Santos
+Hlaingthaya	Yangon, Myanmar	16.85	96.067	688	Q5873484	လှိုင်သာယာ မြို့နယ်
+Jajmau	Uttar Pradesh, India	26.43	80.409	653	Q6124373	जाजमऊ
+Hebi	Henan, China	35.732	114.286	635	Q404301	鹤壁市|鹤壁
+Jamnagar	Gujarat, India	22.473	70.067	601	Q1154	जामनगर|জামনগর|जामनगरम्|ଜାମନଗର ଜିଲ୍ଲା|ಜಾಮ್ನಗರ್|ஜாம்நகர்|જામનગર|జామ్నగర్
+Jammu	Jammu and Kashmir, India	32.735	74.862	576	Q255455	जम्मू|ജമ്മു|জম্মু|જમ્મુ|ಜಮ್ಮು|జమ్మూ
+Ulanqab	Inner Mongolia, China	40.993	113.133	550	Q571219	乌兰察布市
+Jalalpur Pirwala	Punjab, Pakistan	29.505	71.222	500	Q3695832	جلالپور پیروالا
+Kota Damansara	Selangor, Malaysia	3.155	101.58	500	Q6433791
+Gdansk	Pomerania, Poland	54.352	18.649	487	Q1792	Danzig|Danceke
+Jalgaon	Maharashtra, India	21.003	75.566	460	Q30951	জালগাঁও|جلگاؤں|జాల్గావ్
+Bacolod City	Western Visayas, Philippines	10.667	122.95	455	Q5217	Dakbayan sa Bacolod
+Zhangjiajie	Hunan, China	29.129	110.478	442	Q197379	Dayong
+Davangere	Karnataka, India	14.467	75.927	435	Q519486	Davangeri|Davanagiri|Davanagere
+Daloa	Sassandra-Marahoue, Ivory Coast	6.877	-6.45	422	Q860304
+Tver	Tver Oblast, Russia	56.858	35.901	420	Q2288	Twer
+Jhansi	Uttar Pradesh, India	25.459	78.58	413	Q242995	ஜான்சி
+Gumi	Gyeongsangbuk-do, South Korea	36.114	128.336	405	Q42073	龜尾市
+Deira	Dubai, United Arab Emirates	25.271	55.302	400	Q3021334	Dairah|Daira|Dayrah
+Cotabato	Autonomous Region in Muslim Mindanao, Philippines	7.224	124.246	383	Q726993	Dakbayan sa Cotabato
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568	Daerah Istimewa Yogyakarta
+Thu Dau Mot	Ho Chi Minh City (HCMC), Vietnam	10.98	106.652	373	Q2186928
+Bahir Dar	Amhara, Ethiopia	11.594	37.391	350	Q464699
+Doha	Baladiyat ad Dawhah, Qatar	25.285	51.531	345	Q3861	Dawḩat al Qaţar
+Darnytsya	Kyiv City, Ukraine	50.416	30.695	343	Q1970473	Darnytsia|Darnytskyi Rayon|Darnytskyy Rayon|Darnytskyi Raion|Darnytskyy Raion|Darnytsia Rayon|Darnytsia Raion|Darnytsia District|Darnickiji kerület
+Dire Dawa	Ethiopia	9.593	41.866	343	Q193486	Daredawa
+Iligan	Northern Mindanao, Philippines	8.229	124.243	343	Q285488	Dakbayan sa Iligan
+Dihok	Duhok, Iraq	36.866	42.988	341	Q152831	Dahuk
+Mandaue City	Central Visayas, Philippines	10.324	123.922	331	Q1889017	Dakbayan sa Mandaue
+Damanhur	Beheira, Egypt	31.034	30.468	318	Q328153	Damanhour
+Damietta	Egypt	31.416	31.813	306	Q189383	Damiette|Damiata
+Fergana	Uzbekistan	40.384	71.784	299	Q486329	Фергана
+Darbhanga	Bihar, India	26.152	85.897	296	Q1136189
+Jalna	Maharashtra, India	19.841	75.886	286	Q30771	জালনা|જાલના|जालना|ਜਾਲਨਾ|జాల్నా
+Linxia Chengguanzhen	Gansu, China	35.6	103.206	274	Q653608	临夏城关镇|临夏市
+Baguio	Cordillera, Philippines	16.416	120.593	273	Q1822	Dakbayan sa Baguio
+Jalalabad	Nangarhar, Afghanistan	34.426	70.452	272	Q183303	جلال‌آباد|جلال آباد
+Deir ez-Zor	Syria	35.336	40.141	272	Q239097	Dayr az Zūr|Dayr al-Zor|Dayr az Zawr|Dayr al-Zawr
+Dessie	Amhara, Ethiopia	11.133	39.633	270	Q755752	Dasē
+Malolos	Central Luzon, Philippines	14.844	120.81	270	Q2180	Dakbayan sa Malolos
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	乌兰浩特|乌兰浩特市
+El Daein	Eastern Darfur, Sudan	11.462	26.126	265	Q288196
+Fort Wayne	Indiana, United States	41.131	-85.129	260	Q49268	Twightwee Village
+Marawi City	Autonomous Region in Muslim Mindanao, Philippines	8.003	124.284	260	Q592338	Dansalan City|Dansalan
+Tacloban	Eastern Visayas, Philippines	11.243	125.005	259	Q40626	Dakuban|Dakbayan sa Tacloban
+Da Lat	Lam Dong, Vietnam	11.946	108.442	258	Q25281
+L'Hospitalet de Llobregat	Catalonia, Spain	41.36	2.1	257	Q15470
+Nada	Hainan, China	19.521	109.579	257	Q1015132	Danxian|Danzhou|Danzhou Shi
+San Fernando	Central Luzon, Philippines	15.034	120.684	251~	Q55740	Dakbayan sa San Fernando
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	Dakbayan sa Ormoc
+Dali	Yunnan, China	25.585	100.212	235	Q855228
+Danlí	El Paraíso Department, Honduras	14.033	-86.583	234	Q1958679
+Lucena	Calabarzon, Philippines	13.931	121.617	229	Q104125	Dakbayan sa Lucena
+NIA Valencia	Northern Mindanao, Philippines	7.906	125.094	224	Q2158	Dakbayan sa Valencia
+Puerto Princesa	Mimaropa, Philippines	9.739	118.735	223	Q111739	Dakbayan sa Puerto Princesa
+Olongapo	Central Luzon, Philippines	14.829	120.283	221	Q56759	Dakbayan sa Olongapo
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Єлизаветград|Єлисавет
+Huntsville	Alabama, United States	34.73	-86.586	215	Q79860	Twickenham
+Daliang	Guangdong, China	22.841	113.25	210	Q4865162
+Toledo	Central Visayas, Philippines	10.377	123.639	207~	Q316527	Dakbayan sa Talisay|Dakbayan sa Toledo
+Daşoguz	Turkmenistan	41.836	59.967	201	Q487672	Dashhowuz|Dashkhovuz|Dashoguz
+Dadu	Sindh, Pakistan	26.73	67.777	201	Q1081635
+Suzuka	Mie, Japan	34.883	136.583	196	Q207311	鈴鹿市|鈴鹿
+Bago City	Western Visayas, Philippines	10.533	122.833	193	Q628297	Dakbanwa/Syudad sang Bago
+Danshui	Taipei, Taiwan	25.172	121.443	189	Q570509	Danshuei
+Ad-Damazin	Blue Nile, Sudan	11.789	34.359	186	Q311307	Damazin
+Naga	Bicol Region, Philippines	13.619	123.181	175	Q2207	Dakbayan sa Naga
+Daule	Guayas, Ecuador	-1.86	-79.977	174	Q1014430
+Dagupan	Ilocos, Philippines	16.043	120.333	171	Q875070	Dakbayan sa Dagupan
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	ಜಾನ್ಪುರ್|జాన్పూర్
+Jamalpur	Mymensingh Division, Bangladesh	24.92	89.948	168	Q4159797	জামালপুর
+Darmstadt	Hesse, Germany	49.872	8.65	167	Q2973	Darmundestadt
+N'dalatando	Cuanza Norte, Angola	-9.298	14.912	162	Q985803	Dalatando
+Jamuria	West Bengal, India	23.705	87.079	160	Q2286850	জামুরিয়া|जामुरिया
+Dhamar	Yemen	14.543	44.405	160	Q955523	Damar
+George Town	Penang, Malaysia	5.411	100.335	158~	Q61092	ஜார்ஜ் டவுன்|乔治市|ਜਾਰਜ ਟਾਊਨ
+Yizhou	Guangxi, China	24.5	108.667	156	Q7267874	宜州
+Dinapore	Bihar, India	25.637	85.048	153	Q1022305	Dānāpur
+Gonbad-e Kavus	Golestan, Iran	37.25	55.167	152	Q1975291	Dashte Gorgan
+Disuq	Kafr el-Sheikh, Egypt	31.133	30.648	149	Q395863	Dasūq
+Debre Birhan	Amhara, Ethiopia	9.68	39.533	147	Q1181637	Dabra-Berhān|Dabra Berham
+Çanakkale	Turkey	40.156	26.413	144	Q199712	Dardanelles
+Limoges	New Aquitaine, France	45.834	1.248	141	Q45656	Llemotges
+Lleida	Catalonia, Spain	41.617	0.622	141	Q15090
+Debre Mark’os	Amhara, Ethiopia	10.35	37.733	141	Q1024659	Dabra-7ārqos|Dabra Mārko’s
+Darwin	Northern Territory, Australia	-12.461	130.842	140	Q11568
+Damoh	Madhya Pradesh, India	23.833	79.442	140	Q1192231
+Gingoog	Northern Mindanao, Philippines	8.828	125.1	139	Q1525029	Dakbayan sa Gingoog
+Dabou	Lagunes, Ivory Coast	5.326	-4.377	138	Q1588249	Dabu
+Dawei	Tanintharyi Region, Myanmar	14.082	98.192	137	Q1018167
+Dimapur	Nagaland, India	25.912	93.722	136	Q867111	Dampur
+Dayton	Ohio, United States	39.759	-84.192	136	Q34739
+Tokat	Tokat Province, Turkey	40.314	36.554	130	Q183651	Dazimon
+Kafr ad Dawwar	Beheira, Egypt	31.134	30.13	129	Q335769
+Daska	Punjab, Pakistan	32.324	74.35	127	Q2374990
+Bayawan	Central Visayas, Philippines	9.365	122.804	127	Q812113	Dakbayan sa Bayawan
+Danshui	Guangdong, China	22.798	114.467	127	Q614902
+Debre Tabor	Amhara, Ethiopia	11.85	38.017	125	Q163619	Dabra-Tābor
+Sakiet ed Daier	Sfax Governorate, Tunisia	34.794	10.806	125	Q3107356
+Jagadhri	Haryana, India	30.167	77.304	125	Q2016879	জাগাধ্রি
+León	Castille and León, Spain	42.6	-5.57	125	Q15699	Lleó
+Darjeeling	West Bengal, India	27.033	88.267	124	Q169997	Dārjiling
+Dam Dam	West Bengal, India	22.633	88.423	123	Q649955
+Daito	Osaka, Japan	34.714	135.62	119	Q386668
+Dohad	Gujarat, India	22.833	74.26	119	Q1262380	Dāhod
+Dąbrowa Górnicza	Silesia, Poland	50.334	19.205	117	Q108672
+Dasha	Guangdong, China	23.11	113.442	116	Q16774811
+Laoag	Ilocos, Philippines	18.198	120.596	112	Q39738	Dakbayan sa Laoag
+Taipa	Our Lady of Carmo, Macao	22.156	113.557	112	Q1073822	Dangzai
+Bayugan	Caraga, Philippines	8.756	125.767	110	Q1694	Dakbayan sa Bayugan
+Pandit Deen Dayal Upadhyaya Nagar	Uttar Pradesh, India	25.283	83.12	110	Q967663
+Talisay	Western Visayas, Philippines	10.738	122.967	109	Q1027120	Dakbanwa sang Talisay|Dakbayan sa Talisay
+Dagenham	England, United Kingdom	51.55	0.167	108	Q1075299
+Jalpaiguri	West Bengal, India	26.517	88.733	108	Q1949125	جلپیگری
+Jalai Nur	Inner Mongolia, China	49.45	117.7	108	Q11075879	Dalaynur|Dalainur
+Daly City	California, United States	37.706	-122.462	107	Q370925
+Dakhla	Western Sahara	23.685	-15.958	106	Q345204
+Lahad Datu	Sabah, Malaysia	5.023	118.329	106	Q1018501
+Jamalpur	Bihar, India	25.313	86.489	105	Q2734136	জামালপুর|जमालपुर|ଜମାଲପୁର|ஜமால்பூர்
+Al-Damir	River Nile, Sudan	17.599	33.972	104	Q311312
+Jagtial	Telangana, India	18.795	78.917	104	Q2016650	জাগতিল
+Davenport	Iowa, United States	41.524	-90.578	103	Q26887
+Darnah	Libya	32.767	22.637	103	Q211866	Darnis
+Dayrut	Asyut, Egypt	27.556	30.811	103	Q951804	Dairût el Maḥaṭṭa|Dairût
+Dartmouth	Nova Scotia, Canada	44.671	-63.577	101	Q497373
+Daoukro	Lacs, Ivory Coast	7.059	-3.963	101	Q3015844	Daukro
+Davie	Florida, United States	26.063	-80.233	101	Q985438
+Twifu Praso	Central, Ghana	5.614	-1.55	101	Q7857921
+Datia	Madhya Pradesh, India	25.673	78.459	100	Q1192238
+Ginowan	Okinawa, Japan	26.263	127.761	100	Q592065	宜野湾市|宜野湾
+Kangding	Sichuan, China	30.002	101.957	100	Q1013814	Dardo
+Bislig	Caraga, Philippines	8.215	126.316	100	Q866414	Dakbayan sa Bislig
+Dhahran	Eastern Province, Saudi Arabia	26.289	50.114	100	Q268915	Dahahron
+Daraa	Syria	32.619	36.102	98	Q238217	Դառաա
+Jharsuguda	Odisha, India	21.855	84.007	98	Q2088489	ஜார்சுகுடா
+Daanbantayan	Central Visayas, Philippines	11.247	124.015	95	Q315981
+Daxi	Taiwan	24.884	121.29	94	Q706455	Dasi
+Gjakova	Kosovo	42.38	20.431	94	Q474651	Đakovica
+Dipolog	Zamboanga Peninsula, Philippines	8.567	123.335	94	Q432169	Dakbayan sa Dipolog
+Darlington	England, United Kingdom	54.524	-1.55	92	Q213181
+Daisen	Akita, Japan	39.441	140.49	91	Q695920
+Dapitan	Zamboanga Peninsula, Philippines	8.656	123.423	88	Q1014775	Dakbayan sa Dapitan
+Jamui	Bihar, India	24.926	86.225	87	Q385987	জমুই|જામુઇ|जमुई|ಜಮುಯಿ|ଜାମୁଇ|ஜமுய்|జముయి
+Jharia	Jharkhand, India	23.741	86.415	87	Q12429699	ஜாரியா
+Victorias	Western Visayas, Philippines	10.902	123.07	87	Q1026021	Dakbayan sa Victorias
+Gyoda	Saitama, Japan	36.141	139.46	86	Q860659	行田|行田市
+Dausa	Rajasthan, India	26.89	76.336	86	Q1949356	Daosa
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	Twamizawa
+Danbury	Connecticut, United States	41.395	-73.454	85	Q49198
+Tanjay	Central Visayas, Philippines	9.516	123.158	85	Q1020705	Dakbayan sa Tanjay
+Darhan	Darhan Uul, Mongolia	49.487	105.923	84	Q235571	Darkhan
+David	Chiriquí Province, Panama	8.427	-82.431	83	Q279009
+Jangipur	West Bengal, India	24.47	88.077	83	Q2576052	जांगीपुर|ஜாங்கிபூர்
+Yirga ‘Alem	Sidama Region, Ethiopia	6.75	38.417	82	Q2189137	Dalle
+Zhuangyuan	Shandong, China	37.306	120.827	79	Q1359073	庄园
+Danané	Montagnes, Ivory Coast	7.26	-8.155	79	Q15212705
+Medininagar	Jharkhand, India	24.04	84.066	78	Q936464	Daltonganj|Dāltenganj
+Daet	Bicol Region, Philippines	14.112	122.955	78	Q356655
+Daugavpils	Latvia	55.883	26.533	78	Q80021	Daugawpils|Daugpilis
+Huangmei	Hubei, China	30.192	116.025	78	Q1337631	黄梅
+Fenghua	Zhejiang, China	29.656	121.406	77	Q713372	Daqiao|Daqiaozhen
+Tezpur	Assam, India	26.633	92.8	76	Q1021162	Darrang
+Jaora	Madhya Pradesh, India	23.638	75.127	75	Q1287117	जावरा|জাওরা|ಜಾರೋ|જારા|జారో
+Dazaifu	Fukuoka, Japan	33.513	130.524	73	Q728218
+Dachnoye	St. Petersburg, Russia	59.842	30.256	73	Q3020311
+Daytona Beach	Florida, United States	29.211	-81.023	73	Q490595	Daytona
+Darayya	Rif-dimashq, Syria	33.458	36.233	72	Q1033066	Dāreiya|Dâraiya|Daraya|Daraye
+Dadri	Uttar Pradesh, India	28.553	77.554	71	Q1192802	தன்றி
+Darab	Fars, Iran	28.752	54.541	70	Q719977	Darius-town
+Dainava (Kaunas)	Kaunas, Lithuania	54.915	23.968	70	Q5209478
+Linjiang	Jilin, China	41.807	126.908	69	Q594843	临江
+Jamkhandi	Karnataka, India	16.505	75.291	69	Q2018128	জামখণ্ডী|જામાખંડી|जमखंडी|ಜಮಖಂಡಿ|ஜமகண்டி|జమఖండి
+Darya Khan	Punjab, Pakistan	31.784	71.102	69	Q3321393	Darva Khān
+Feodosiya	Crimea, Ukraine	45.032	35.382	69	Q158491	Феодосия|Феодосія
+Calbayog City	Eastern Visayas, Philippines	12.067	124.596	68	Q577336	Dakbayan sa Calbayog
+Damghan	Semnan, Iran	36.168	54.343	68	Q720053
+Davis	California, United States	38.545	-121.741	68	Q668546	Davies
+Dambulla	Central Province, Sri Lanka	7.86	80.652	67	Q377343	Dambul
+Calapan	Mimaropa, Philippines	13.412	121.18	66	Q107624	Dakbayan sa Calapan
+Dale City	Virginia, United States	38.637	-77.311	66	Q976180
+Dashitou	Jilin, China	43.307	128.511	66	Q10937080
+Dar Kulayb	Southern Governorate, Bahrain	26.069	50.504	65	Q5221908	Dār Kulaib|Dar Chulaib
+Jagraon	Punjab, India	30.788	75.474	65	Q2016667	জাগরাৱন|ଜାଗ୍ରାଓଁ|જાગરાંન
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Dachi Irpen’|Dachi Irpin
+Dishna	Qena, Egypt	26.122	32.467	65	Q6025025	Dashnā
+Fujioka	Gunma, Japan	36.246	139.072	65	Q596486	藤岡|藤岡市
+Jatani	Odisha, India	20.16	85.707	64	Q2352196	জাতানি
+Mandi Dabwali	Sirsa, Haryana, India	29.949	74.738	62	Q2558283	Dabwāli
+Daraw	Aswan, Egypt	24.408	32.923	62	Q6000830
+Ad Dir'iyah	Riyadh Region, Saudi Arabia	24.752	46.539	62	Q277505	Dara’īyah
+Dabra	Madhya Pradesh, India	25.886	78.332	61	Q1190879
+Dembi Dolo	Oromiya, Ethiopia	8.533	34.8	61	Q2563156	Dambidollo|Dambidolo
+Utica	New York, United States	43.101	-75.233	61	Q2495519	Twa-dah-ah-lo-dah-que
+Dayr Mawas	Minya, Egypt	27.641	30.85	61	Q3652748
+Dayr al Balaḩ	Gaza Strip, Palestinian Territory	31.418	34.349	60	Q557383
+Ferizaj	Kosovo	42.371	21.155	60	Q738901	Феризовић
+Dapaong	Savanes, Togo	10.862	0.208	58	Q970904	Dapango|Dapong
+Bhatapara	Chhattisgarh, India	21.735	81.947	58	Q757847	బతపర
+Jamrud	Khyber Pakhtunkhwa, Pakistan	34.002	71.38	57	Q142571	ਜਮਰੌਦ
+Talegaon Dabhade	Maharashtra, India	18.735	73.676	56	Q2719127	Dabhade
+Dabhoi	Gujarat, India	22.183	73.433	56	Q1156554
+Dangila	Amhara, Ethiopia	11.267	36.833	56	Q3013542	Danghila|Danghilla|Danghela|Dānglā
+Jalaun	Uttar Pradesh, India	26.145	79.337	55	Q2016904	জালাউন|જાલૌન|जालौन|ஜாலான்|جلان
+Derbendîxan	Sulaymaniyah, Iraq	35.112	45.687	55	Q2353110	Darbandikhān|Darbandekhan
+Jalor	Rajasthan, India	25.346	72.616	54	Q1025468	जालौर|জালোর|જાલોર|जालोर|ਜਾਲੌਰ|جلورے
+Dabhel	Dadra and Nagar Haveli and Daman and Diu, India	20.41	72.883	53	Q5207473	Dabel|Dadhel
+Jangaon	Telangana, India	17.726	79.152	52	Q2483796	জানগাও
+Daudnagar	Bihar, India	25.035	84.401	52	Q1191619
+Dandeli	Karnataka, India	15.267	74.617	52	Q721378
+Davtashen	Yerevan, Armenia	40.216	44.481	52	Q1823813	Davidashen|Davitashen|Դավթաշեն|Դավթաշեն վարչական շրջան
+Susangerd	Khuzestan, Iran	31.564	48.19	51	Q888309	Dashte’ Mishan|Dasht-i-Mishān|Dasht-e Āzādegān
+Dartford	England, United Kingdom	51.447	0.214	51	Q858775
+Havertown	Pennsylvania, United States	39.981	-75.309	50	Q5683883	Llanereh
+Dahanu	Maharashtra, India	19.968	72.713	50	Q1190226
+Baixi	Sichuan, China	28.7	104.549	50		宜宾县
+Banan	Chongqing, China	29.379	106.54	50	Q11181469	巴南区
+Barra do Dande	Bengo, Angola	-8.472	13.37	50		Dande
+Butuan	Caraga, Philippines	8.949	125.544	50		Dakbayan sa Butuan
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Dakbayan sa Cavite
+Dachang	Shanghai, China	31.309	121.415	50
+Dacheng	Hainan, China	19.509	109.393	50	Q10935485
+Daharki	Sindh, Pakistan	28.054	69.702	50	Q5208782
+Dai Mo	Hanoi, Vietnam	20.988	105.767	50
+Dajal	Punjab, Pakistan	29.558	70.376	50	Q49349067
+Dakhla	Souss-Massa, Morocco	30.411	-9.553	50	Q27538945	Dajla
+Dalai	Jilin, China	45.5	124.3	50	Q10938070	Dalaysyan’
+Dali Old Town	Yunnan, China	25.689	100.159	50
+Dalianwan	Liaoning, China	39.029	121.695	50	Q28804608
+Dalupura	Delhi, India	28.606	77.319	50		Dallo Pura
+Damansara Damai	Selangor, Malaysia	3.199	101.592	50
+Damiao	Jiangsu, China	34.264	117.364	50
+Danao	Province of Cebu, Central Visayas, Philippines	10.521	124.027	50
+Dancheng	Henan, China	33.644	115.182	50	Q11081988
+Dangkao	Phnom Penh, Cambodia	11.509	104.891	50
+Danjiangkou	Hubei, China	32.543	111.509	50	Q28799760
+Daokou	Henan, China	35.569	114.516	50	Q49278777
+Daotian	Shandong, China	36.834	118.898	50
+Dapeng	Jiangsu, China	34.284	117.075	50
+Dar Bouazza	Casablanca-Settat, Morocco	33.515	-7.817	50
+Dar Naim	Nouakchott North, Mauritania	18.108	-15.927	50
+Darnytskyi Masyv	Kyiv City, Ukraine	50.443	30.628	50		Darnytskyy Masyv
+Dashahe	Jiangsu, China	34.538	116.625	50
+Dashi	Chongqing, China	30.094	106.222	50
+Dashiqiao	Liaoning, China	40.637	122.503	50	Q28809346
+Dasmariñas	Calabarzon, Philippines	14.329	120.937	50	Q63139	Dasmarines
+Date	Fukushima, Japan	37.817	140.5	50
+Datong	Chongqing, China	28.596	106.667	50	Q11075969
+Datong	Anhui, China	32.621	117.063	50	Q28831804
+Datun	Jiangsu, China	34.809	116.902	50
+Daur	Sindh, Pakistan	26.455	68.318	50	Q34800660
+Daura	Yobe State, Nigeria	11.554	11.406	50	Q33432292
+Dawbon	Ayeyarwady, Myanmar	16.516	95.603	50
+Dawukou	Ningxia, China	39.042	106.396	50	Q28798357
+Daxing	Yunnan, China	27.264	100.864	50
+Daxing	Beijing, China	39.74	116.327	50	Q28798359	Dasin
+Daxing’anling	Heilongjiang, China	52.334	124.712	50
+Daxu	Jiangsu, China	34.282	117.553	50
+Dazeshan	Shandong, China	36.989	119.922	50
+Dazhong	Jiangsu, China	33.2	120.458	50	Q10933398	Dafeng
+Doilungdêqên	Tibet, China	29.655	90.992	50		东嘎
+Gushu	Anhui, China	31.561	118.481	50	Q10943184	Dangtu
+High Peak	England, United Kingdom	53.368	-1.845	50		Dark Peak
+Honjo	Saitama, Japan	36.238	139.19	50	Q873565	本庄|本庄市
+La Carlota	Western Visayas, Philippines	10.424	122.921	50	Q1789908	Dakbanwa sang La Carlota|Dakbayan sa La Carlota
+Lapu-Lapu City	Central Visayas, Philippines	10.31	123.949	50		Dakbayan sa Lapu-Lapu
+Linghai	Liaoning, China	41.165	121.367	50	Q28809657	Dalinghe
+Linjiang	Chongqing, China	31.1	108.22	50		临江|临江镇
+Longgang	Chongqing, China	29.697	105.714	50	Q11181170	Dazu
+Lorca	Murcia, Spain	37.671	-1.702	50	Q24012545	Llorca
+Malaybalay	Northern Mindanao, Philippines	8.158	125.128	50		Dakbayan sa Malaybalay
+Nanchuan	Chongqing, China	29.152	107.103	50	Q10869906	东城
+Qiaotou	Qinghai, China	36.935	101.674	50	Q11113457	Datong Huizu Tuzu Zizhixian
+Qinggang	Chongqing, China	29.468	106.236	50	Q13693154	Dazihao
+Ramna Maidan	Dhaka Division, Bangladesh	23.733	90.4	50		Dacca Ramna
+San Fernando	Ilocos, Philippines	16.616	120.317	50~	Q40584	Dakbayan sa San Fernando
+Shanji	Jiangsu, China	34.205	117.596	50		Danji
+Shuijiang	Chongqing, China	29.248	107.284	50	Q11130051	水江|水江镇
+Somaroboro	Mpumalanga, South Africa	-25.346	28.834	50		Tweefontein
+Surigao	Caraga, Philippines	9.789	125.495	50		Dakbayan sa Surigao
+Tagbilaran City	Central Visayas, Philippines	9.656	123.852	50	Q1826	Dakbayan sa Tagbilaran
+Tangxiang	Chongqing, China	29.702	105.724	50		Dazu Xian
+Tarut	Eastern Province, Saudi Arabia	26.573	50.04	50	Q6139119	Darin Fort
+Thi Tran GJai Tu	Thai Nguyen, Vietnam	21.634	105.638	50		Đại Từ
+Tondabayashicho	Osaka, Japan	34.501	135.602	50	Q49369203	富田林市|富田林町|富田林
+Cerritos	California, United States	33.858	-118.065	50	Q575316	Dairy Valley
+Llanelli	Wales, United Kingdom	51.682	-4.162	50	Q990125	Llanelly
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003
+Vigan	Ilocos, Philippines	17.575	120.387	49	Q235004	Dakbayan sa Vigan
+Jasdan	Gujarat, India	22.037	71.208	48	Q1714838	ಜಾಸ್ದನ್|ஜாஸ்டான்
+Da’an	Chongqing, China	29.383	106.015	48
+Uttar Char Fasson	Khulna Division, Bangladesh	22.226	90.713	48	Q21747725	Dakshin Char Fasson
+Dome	Greater Accra, Ghana	5.65	-0.236	48	Q1236987	Dam
+Dalu	Chongqing, China	29.73	106.218	48	Q10938101
+Damxung	Tibet, China	30.478	91.106	48	Q5212956
+Damoujia	Shandong, China	36.544	119.813	48
+Twin Falls	Idaho, United States	42.563	-114.461	47	Q548384
+Degeh Bur	Somali, Ethiopia	8.221	43.557	47	Q1182807	Dagahabur|Dasgahbur|Dagabur
+Thi Tran GJam Ha	Quảng Ninh, Vietnam	21.353	107.597	47		Đầm Hà
+Hattiesburg	Mississippi, United States	31.327	-89.29	47	Q384464	Twin Forks
+Debark’	Amhara, Ethiopia	13.156	37.898	47	Q1067464	Dabārk’|Davark|Dabārq
+Twante	Yangon, Myanmar	16.708	95.934	47	Q27695830
+Jammalamadugu	Andhra Pradesh, India	14.847	78.383	46	Q2010440	ജമ്മലമഡുഗു|জাম্মালামাদুগু|જમાલામાદુગુ|जममलमडुगु|ಜಮ್ಮಲಮಡಗು|ଜାମ୍ମାଲାମାଦୁଗୁ|ஜம்மாளமடுகு|జమ్మలమడుగు
+Damaturu	Yobe State, Nigeria	11.747	11.961	46	Q1023722
+Dara	Louga, Senegal	15.348	-15.48	46	Q3012013	Dahra
+Dangjiang	Guangxi, China	21.65	109.117	45
+Damyang	Jeollanam-do, South Korea	35.319	126.984	45
+Dahuangshan	Jiangsu, China	34.293	117.344	45
+Shuitu	Chongqing, China	29.782	106.497	45	Q11129709	水土|水土镇
+Danville	California, United States	37.822	-122	44	Q846586
+Dalli Rajhara	Chhattisgarh, India	20.586	81.075	44	Q1190684
+Daman	Dadra and Nagar Haveli and Daman and Diu, India	20.414	72.832	44	Q463252	Damao|Damaun
+Llefià	Catalonia, Spain	41.438	2.22	44	Q9023235
+Jambusar	Gujarat, India	22.052	72.801	43	Q2013301	জাম্বুসার|जम्बुसर|ஜம்புசார்
+Limbdi	Gujarat, India	22.565	71.811	43	Q715228	لمباڈی
+Dahegam	Gujarat, India	23.169	72.822	43	Q582485	தஹிகம்
+Daizhuang	Jiangsu, China	34.514	117.853	42
+Bucha	Kyiv Oblast, Ukraine	50.547	30.209	42	Q1013474	Dachi Bucha
+Durian Tunggal	Melaka, Malaysia	2.312	102.281	42	Q4449161	榴梿洞葛
+Jajpur	Odisha, India	20.849	86.337	42	Q2008623	જાજપુર|जाजपुर|ಜಾಜ್ಪುರ್|ஜாஜபூர்|జాజ్పూర్
+Dar Chabanne	Nabeul Governorate, Tunisia	36.468	10.752	42	Q2478232	Dar-Chaabane-el-Fehri|Dar Chabane|Dar-Chaabane|Dār Sha‘bān
+Danville	Virginia, United States	36.586	-79.395	42	Q511922
+Jamkhambhaliya	Gujarat, India	22.207	69.65	42	Q2120093	જામખંભાળિયા|जामखंभालिया
+Dasht-e Qal'ah	Takhar, Afghanistan	37.154	69.444	42		Dashti-Kala|Ḏas̄t-i-Qal’a|Ḏas̄te Qal‘a|Dasht Qala|Dasht-e Qal‘eh|Dasht-e Qal'a
+Daxing	Chongqing, China	29.556	106.16	40	Q31854234
+GJan Phuong	Hanoi, Vietnam	21.089	105.662	40		Đan Phượng
+Shuanghuai	Chongqing, China	30.184	106.556	40	Q10912141	双槐|双槐镇
+Dachau	Bavaria, Germany	48.26	11.434	40	Q7077
+Dakoro	Maradi Region, Niger	14.511	6.765	40	Q1157748
+Jalalabad	Punjab, India	30.606	74.257	40	Q2016781	জালালাবাদ|جلال آباد، فضلکا
+Hlegu	Yangon, Myanmar	17.096	96.221	39	Q1621427	လှည်းကူးမြို့
+Jalesar	Uttar Pradesh, India	27.473	78.303	39	Q2007607	જાલેસર|جلسر
+Daik-u	Bago Region, Myanmar	17.795	96.67	38
+Dalnegorsk	Primorye, Russia	44.557	135.621	38	Q7054
+Dar as Salam	Sohag, Egypt	26.278	32.056	38	Q4166337
+Damaia	Lisbon, Portugal	38.751	-9.212	38	Q135650914
+Dorcheh Piaz	Isfahan, Iran	32.615	51.556	37	Q2614242	Darcheh Pīāz
+Lloret de Mar	Catalonia, Spain	41.7	2.846	37	Q23995225
+Dar el Beïda	Algiers, Algeria	36.713	3.212	37	Q59419	Dar El Baida
+Aïn el Bya	Oran, Algeria	35.804	-0.302	37	Q23826440	Damesme
+Dargaz	Razavi Khorasan, Iran	37.444	59.108	37	Q719986	Darreh Gaz
+Dadamtu	Xinjiang, China	43.98	81.314	37	Q14138460	Dadamutu|Dadamutu Xiang
+Dashtobod	Jizzakh Region, Uzbekistan	40.127	68.494	36	Q3560309
+Sarankhola	Khulna Division, Bangladesh	22.31	89.791	36	Q4408333	Dakshin Rājāpur
+Daryapur	Maharashtra, India	20.925	77.326	36	Q1190791
+Datteln	North Rhine-Westphalia, Germany	51.656	7.345	36	Q31945232
+Dachang	Chongqing, China	31.269	109.802	36	Q10935610
+Llucmajor	Balearic Islands, Spain	39.491	2.891	36	Q23984668
+Dharangaon	Maharashtra, India	21.012	75.274	35	Q1264596	Darangaon
+Briton Ferry	Wales, United Kingdom	51.631	-3.819	35	Q1858117	Llansawel
+Parashurampuri	Uttar Pradesh, India	27.726	79.655	35	Q2016760	جلال آباد، شاہجہانپور
+Dragash	Prizren, Kosovo	42.026	20.653	35	Q59074	Dagash
+Date	Hokkaido, Japan	42.468	140.868	35	Q693178
+Jamadoba	Jharkhand, India	23.717	86.4	35	Q2008058	জামাডোবা|जमाडोबा
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	Dangsan
+Dana Point	California, United States	33.467	-117.698	34	Q852638
+Jamkhed	Maharashtra, India	18.735	75.313	34	Q510832	জামখেদ|જામખેડ|ಜಾಮ್ಖೇಡ್|ജാംകേദ്|जामखेड|ஜம்க்ஹெட்|జామ్ ఖేడ్|जामखेड तहसील
+Fatehpur	Bara Banki, Uttar Pradesh, India	27.173	81.211	34	Q1524065	तहसील फ़तेहपुर
+Dakota Ridge	Colorado, United States	39.616	-105.139	34
+Dalton	Georgia, United States	34.77	-84.97	34	Q996830
+Tai Kok Tsui	Yau Tsim Mong, Hong Kong	22.321	114.163	34		Dajiaozui
+Panadura	Western Province, Sri Lanka	6.713	79.903	34	Q7129771	පානදුර
+Delijan	Markazi, Iran	33.99	50.684	34	Q888740	Dalijān
+Darsi	Andhra Pradesh, India	15.77	79.679	33	Q3298990
+Zaidpur	Uttar Pradesh, India	26.831	81.329	33	Q2543268	জায়েদপুর
+Yorii	Saitama, Japan	36.116	139.194	33	Q961604	寄居
+Janjgir	Chhattisgarh, India	22.009	82.578	33	Q3634114	জাঞ্জগির|जांजगीर|జాంజ్గిర్
+Dikhil	Djibouti	11.105	42.37	33	Q620625	Dakhīl
+Darwen	England, United Kingdom	53.698	-2.465	33	Q1166842
+Danderyd	Stockholm, Sweden	59.404	18.024	32
+Al-`Ula	Medina Region, Saudi Arabia	26.609	37.923	32	Q27242	Dadan
+Dagzê	Tibet, China	29.673	91.345	32
+Dajin	Chongqing, China	31.51	108.446	32	Q10938130
+Ja Ela	Western Province, Sri Lanka	7.074	79.892	32	Q6109487	ஜா-எல
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	Dayrah Ḩarīr
+Danville	Illinois, United States	40.124	-87.63	32	Q577334
+Zamania	Uttar Pradesh, India	25.42	83.558	32	Q919920	জামানিয়া|ಜಮಾನಿಯಾ|జమానియా
+Tanai	Kachin State, Myanmar	26.359	96.72	32		Danai
+Tanchang Chengguanzhen	Gansu, China	34.045	104.395	32		Danchanchzhen’|Dangchang Chengguanzhen|Dangchang|Dangchang Xian
+Dasheng	Shandong, China	36.32	118.855	32
+Lloydminster	Alberta, Canada	53.272	-110.023	32	Q985674
+Dade	Chongqing, China	31.213	108.34	32
+Dania Beach	Florida, United States	26.052	-80.144	31	Q986191	Dania
+Jalalpur	Uttar Pradesh, India	26.312	82.739	31	Q2016869	جلالپور
+Lumding Railway Colony	Assam, India	25.749	93.17	31	Q2244284	لمڈنگ
+Jhanjharpur	Bihar, India	26.265	86.28	31	Q607709	જાંઝરપુર
+Daocheng	Jiangsu, China	29.038	100.297	31
+Daye	Oromiya, Ethiopia	9.883	38.267	31
+Dahmani	Kef Governorate, Tunisia	35.944	8.828	31
+Pau dos Ferros	Rio Grande do Norte, Brazil	-6.109	-38.204	30		Dao Dos Ferros
+Dalung	Bali, Indonesia	-8.626	115.17	30
+Dembech’a	Amhara, Ethiopia	10.55	37.483	30	Q5255116	Dambach’ā
+Dachang Shandao	Liaoning, China	39.276	122.6	30	Q10938339	Dachangshan
+Dhanera	Gujarat, India	24.51	72.023	30	Q1266017	தனீரா
+Dassa-Zoume	Collines, Benin	7.75	2.183	29	Q2609335	Dassa Zume
+Dabola	Faranah, Guinea	10.743	-11.108	29	Q1100543
+Jamtara	Jharkhand, India	23.963	86.803	29	Q2594860	জামতাড়া|જામતાડા જિલ્લો|जामताड़ा|ಜಮ್ತಾರಾ|जामताडा|ਜਾਮਤਾੜਾ|ஜம்தாரா|జామ్తాడా
+Da'il	Daraa, Syria	32.754	36.131	29		Dâail|Daél|Daal
+Jandiala Guru	Punjab, India	31.562	75.028	29	Q3806985	জান্দিয়ালা গুরু
+Damavand	Tehran, Iran	35.718	52.07	29	Q745055
+Tandag	Caraga, Philippines	9.078	126.199	29	Q155674	Dakbayan sa Tandag
+Dayr Hafir	Aleppo, Syria	36.157	37.708	29	Q5243296
+Jashpur Nagar	Chhattisgarh, India	22.888	84.139	28	Q2413246	જાશપુર નગર|జాష్పూర్ నగర్|جشپور نگار
+Dabat	Amhara, Ethiopia	12.984	37.765	28	Q5207434	Dahat
+Dalnerechensk	Primorye, Russia	45.931	133.739	28	Q134760
+Jalgaon Jamod	Maharashtra, India	21.052	76.535	28	Q2016803	জালগাঁও|جلگاؤں جامود
+Glen Ellyn	Illinois, United States	41.878	-88.067	28	Q1530761	Danby
+Daventry	England, United Kingdom	52.257	-1.161	28	Q641756
+Dabajuro	Falcón, Venezuela	11.023	-70.678	28	Q985991
+Llallagua	Potosí Department, Bolivia	-18.425	-66.578	28	Q283043	Llallawa
+Dasna	Uttar Pradesh, India	28.677	77.523	28	Q1190804
+Dagestanskiye Ogni	Dagestan, Russia	42.116	48.192	28	Q125172	Dagestanskije Ogni
+Dashi	Gansu, China	34.898	105.186	27
+Amba Giorgis	Amhara, Ethiopia	12.769	37.624	27		Dabat (1)
+Dhamas	Gedo, Somalia	3.153	41.336	27		Damassa
+Deder	Oromiya, Ethiopia	9.312	41.443	27	Q5249768	Dadar
+Dar Chioukh	Djelfa, Algeria	34.896	3.485	27	Q3015935
+Dalfsen	Overijssel, The Netherlands	52.512	6.257	27	Q15644904
+Danvers	Massachusetts, United States	42.575	-70.93	26	Q1066487
+Dafengdong	Guizhou, China	26.712	107.811	26
+Daud Khel	Punjab, Pakistan	32.875	71.571	26	Q49349071
+Dibba Al-Hisn	Fujairah, United Arab Emirates	25.62	56.273	26	Q6742405	Dabā|Dabā al-Ḥiṣn
+Al Malikiyah	Al-Hasakah, Syria	37.177	42.14	26	Q2603127	Darik|Dayrīk
+Dar el Haj Taïeb	Sfax Governorate, Tunisia	34.784	10.744	26		Dar el Hadj Taïeb
+Ḑamad	Jazan Region, Saudi Arabia	17.104	42.782	26
+Dardoq	Andijan Region, Uzbekistan	40.816	72.832	26		Dardak|Dartak
+Twentynine Palms	California, United States	34.136	-116.054	26	Q846582
+Dano	Sud-Ouest, Burkina Faso	11.146	-3.058	26	Q1164836
+Jamul	Chhattisgarh, India	21.25	81.4	26	Q3806843	जामुल
+Darwha	Maharashtra, India	20.31	77.773	26	Q1190716
+Jaleshwar	Odisha, India	21.802	87.222	26	Q2008618	جلسور
+Linjiang	Chongqing, China	29.245	105.957	26		临江|临江镇
+Jais	Uttar Pradesh, India	26.265	81.549	26	Q608760	जायस
+Dakor	Gujarat, India	22.753	73.15	26	Q1192377
+Jandiala	Punjab, India	31.159	75.618	26	Q532365	জান্দিয়ালা
+Ninohe	Iwate, Japan	40.291	141.313	26	Q695907	二戸
+Showţ	West Azerbaijan, Iran	39.219	44.77	25	Q2575075	شُط
+Jalalabad	Uttar Pradesh, India	29.619	77.439	25	Q1981913	جلال آباد، مزففرنگر
+Daura	Katsina State, Nigeria	13.033	8.324	25	Q1173023
+Douar Dahmani	Bizerte Governorate, Tunisia	37.096	9.807	25		Dawwār ad Dahmānī
+Dasuya	Punjab, India	31.817	75.653	25	Q1190082	Dasūa
+Daliyat al Karmel	Haifa, Israel	32.694	35.047	25	Q1026821	Daliyat at Karmil|Daliyat ad-Druz|Daliyat al-Karmil|Daliyah|Dāliyat el Karmil|Dalyat el Karmel|Daliat al karmel
+Dyat'kovo	Bryansk Oblast, Russia	53.598	34.338	25	Q135559	Дятьково
+Darreh Shahr	Ilam Province, Iran	33.144	47.38	25	Q862604	Darreh-ye Shahr
+Daphne	Alabama, United States	30.604	-87.904	25	Q79461
+Dalandzadgad	Ömnögovĭ, Mongolia	43.571	104.425	25	Q822808	Dalan Dsadagad|Dalan Dzadagad|Dalan Tszadagad|Dalan Tzadagad|Dalan-Zadagad|Daranzagatai
+Damua	Madhya Pradesh, India	22.193	78.467	25
+Dataganj	Uttar Pradesh, India	28.025	79.408	25	Q1192215
+Bandar-e Deyr	Bushehr, Iran	27.84	51.938	24	Q862479	Dayer|Daiyir|Dayyer|Dayir
+Kogota-ekimae	Miyagi, Japan	38.533	141.067	24		藤ケ崎
+Davlekanovo	Bashkortostan Republic, Russia	54.218	55.031	24	Q134740	Davlekaovo|Davlekanova|Dawlekanowo
+Dalsingh Sarai	Bihar, India	25.668	85.836	24	Q1192126	Dalsingh-Sari|Dalsinghsarai
+Dok Kham Tai	Phayao, Thailand	19.162	99.993	24	Q15272853	Dauk Kham Tai
+Dalyoni Bolo	Sughd, Tajikistan	39.749	68.996	24	Q5211799	Dal’yan Bolo
+Daruba	North Maluku, Indonesia	2.05	128.294	24
+Damongo	Savannah, Ghana	9.083	-1.819	24	Q1158732
+Fedorovskiy	Khanty-Mansia, Russia	61.606	73.714	23		Федоровский
+Damnoen Saduak	Ratchaburi, Thailand	13.518	99.955	23	Q16022987	ดำเนินสะดวก
+Divichibazar	Shabran, Azerbaijan	41.201	48.987	23	Q387971	Dävächi
+Dolton	Illinois, United States	41.639	-87.607	23	Q1236465	Daltons Station|Dalton Station
+Kiên Hải	An Giang, Vietnam	9.973	104.847	23		Đặc khu Kiên Hải
+Dampit	East Java, Indonesia	-8.212	112.749	23	Q24982839
+Llíria	Valencia, Spain	39.629	-0.598	23	Q23984648
+Dafni	Attica, Greece	37.95	23.734	23	Q2338667	Daphni
+Dankov	Lipetsk Oblast, Russia	53.25	39.144	23	Q134776
+Dar	Tboung Khmum, Cambodia	11.789	106.093	23
+Dalmine	Lombardy, Italy	45.649	9.606	23	Q30025375
+Danghara	Khatlon Province, Tajikistan	38.096	69.34	23	Q3815320	Dangara|Dangar
+Dabeiba	Antioquia, Colombia	7	-76.269	23	Q23692755	Dabelba
+Llaillay	Valparaiso, Chile	-32.84	-70.956	23	Q23660203	Llaillai|Llay-Llay
+Jamai	Madhya Pradesh, India	22.196	78.592	23	Q2446421	জমাই|जामई
+Genç	Bingöl, Turkey	38.748	40.553	22	Q203630	Darahini
+Dawan	Chongqing, China	30.02	106.82	22
+Dambai	Oti, Ghana	8.066	0.179	22	Q5212077	Danbae|Dangbae|Dambaé
+Dax	New Aquitaine, France	43.71	-1.054	22	Q49272196
+Darien	Illinois, United States	41.752	-87.974	22~	Q578758
+Dasnapur	Telangana, India	19.654	78.512	22	Q1193652
+Ivatsevichi	Brest, Belarus	52.708	25.335	22	Q587173	Twacewicze
+Dagbao I	Bas-Sassandra, Ivory Coast	5.56	-6.021	22		Dagbohio|Dagbouyo|Dagbo|Dabouyo
+Duba	Tabuk Region, Saudi Arabia	27.351	35.69	22	Q32117444	Ḑabā
+Ad Dana	Idlib, Syria	36.213	36.77	22	Q4702330	Dānā
+Dasheng	Chongqing, China	29.89	106.897	22	Q10936995
+Dayang	Gansu, China	34.99	106.072	22
+Damboya	Central Ethiopia Regional State, Ethiopia	7.348	37.951	22
+Dashu	Chongqing, China	31.211	109.322	22	Q31855867
+Dattapur Dhamangaon	Maharashtra, India	20.781	78.141	22	Q1192152	Dattāpur
+Dagana	Saint-Louis, Senegal	16.477	-15.6	22~	Q608073
+Damboa	Borno State, Nigeria	11.155	12.756	22	Q5212096
+Ad Darbasiyah	Al-Hasakah, Syria	37.073	40.652	21	Q2419911	Darbāsīyah
+Bansalan	Davao Region, Philippines	6.786	125.213	21	Q314778	Dansalan
+Darton	England, United Kingdom	53.587	-1.527	21	Q1617106
+Dagadji	Bas-Sassandra, Ivory Coast	5.126	-6.815	21
+Dalat	Sarawak, Malaysia	2.667	112.083	21
+Dammarie-les-Lys	Île-de-France, France	48.517	2.65	21	Q245095	Dammarie
+Shuren	Chongqing, China	29.987	107.739	21	Q11110433	Dabaishu
+Dailekh	Karnali Pradesh, Nepal	28.844	81.71	21	Q2073493
+Oraiokastro	Central Macedonia, Greece	40.731	22.917	21	Q2274820	Daütbalí
+Tai Wo Hau	Kwai Tsing, Hong Kong	22.367	114.123	21		Dawokoucun
+Douar Toulal	Fes-Meknes, Morocco	33.885	-5.597	21		Dar Toulal
+Dargeçit	Mardin, Turkey	37.546	41.717	21	Q49277371
+Darien	Connecticut, United States	41.079	-73.469	21~	Q165613
+Chek Chue	Southern, Hong Kong	22.218	114.212	21	Q770689	赤柱
+Dayal Pur	Delhi, India	28.718	77.265	21
+Jahazpur	Rajasthan, India	25.62	75.276	21	Q2007612	জাহাজপুর
+Daguan	Chongqing, China	29.255	106.977	21
+Suibara	Niigata, Japan	37.846	139.23	20	Q11548345	水原
+Darende	Malatya, Turkey	38.546	37.506	20	Q1003964
+Dalap-Uliga-Dorrit	Majuro Atoll, Marshall Islands	7.087	171.377	20
+Danao	Bohol, Central Visayas, Philippines	9.554	123.756	20	Q31561035
+Adh Dhayd	Sharjah, United Arab Emirates	25.288	55.882	20	Q3492826	Ḑayd
+Daran	Isfahan, Iran	32.987	50.411	20	Q2407798	Dārūn
+Dagomys	Krasnodar Krai, Russia	43.67	39.669	20	Q990176
+Saynshand	East Gobi Aymag, Mongolia	44.882	110.116	20		Dalai Sain Shanda|Dalay Sayn Shanda|Darai Sain Shanda
+Dareda	Manyara, Tanzania	-4.217	35.55	20	Q5222492
+Llazicë	Prizren, Kosovo	42.555	20.763	20	Q16508693	Llozicë
+Daro	Sarawak, Malaysia	2.517	111.43	19	Q5224157
+Jansath	Uttar Pradesh, India	29.325	77.85	19	Q2441565	जानसठ|ஜான்சத்
+Dalaman	Muğla, Turkey	36.766	28.803	19	Q847295
+Amargadhi	Sudurpashchim Pradesh, Nepal	29.299	80.583	19	Q1750388	Dandelhura|Dandeldhura|Dadeldhurā
+Aoulouz	Souss-Massa, Morocco	30.673	-8.181	19	Q2858000	Dar Caïd
+Nghèn	Hà Tĩnh Province, Vietnam	18.451	105.78	19		Đại Lộc
+Mengman	Yunnan, China	22.322	100.888	19		Dahuangba
+Twinsburg	Ohio, United States	41.313	-81.44	19	Q431254
+Dashun	Chongqing, China	29.57	107.045	19
+Douar Tindja	Bizerte Governorate, Tunisia	37.167	9.75	19	Q34800806	Dawwār Tīnjah
+Daimiel	Castille-La Mancha, Spain	39.07	-3.615	19	Q24011798
+Lali	Khuzestan, Iran	32.33	49.093	18	Q585002	Dasht-e Lati|Dasht-e Lālī
+Darazo	Bauchi, Nigeria	10.999	10.411	18	Q49277367
+Fujioka	Tochigi, Japan	36.25	139.65	18	Q851769	藤岡町
+Dabakala	Vallée du Bandama, Ivory Coast	8.363	-4.429	18	Q6571316	Dabakla
+Danzi	Chongqing, China	30.857	108.006	18	Q11069354
+Darchula	Sudurpashchim Pradesh, Nepal	29.83	80.55	18	Q33434243
+Laudio / Llodio	Basque Country, Spain	43.143	-2.962	18	Q16572595	Llodio
+Daboh	Madhya Pradesh, India	26.002	78.877	18	Q385237
+Jalali	Uttar Pradesh, India	27.867	78.253	18	Q2544386	جلالی، بھارت
+Dalserf	Scotland, United Kingdom	55.733	-3.917	18	Q5211630
+Kishaba	Okinawa, Japan	26.303	127.794	18		喜舎場
+Dabas	Pest County, Hungary	47.186	19.311	18	Q854940
+Dastgerd	Isfahan, Iran	32.802	51.664	18	Q2613871	Dastgird|Dastjerd
+Damnagar	Gujarat, India	21.692	71.517	18	Q1189805
+Kampung Jeli	Kelantan, Malaysia	5.7	101.833	18		جلي
+Tai Shui Hang	Sha Tin, Hong Kong	22.406	114.224	18		Dashuikeng
+Ararat	Armenia	39.855	44.695	18	Q39504	Davalinskiy Tsemzavod
+Ad Dasmah	Al Asimah, Kuwait	29.365	48.001	18	Q4703721	Dasmah|Dasma
+Słubice	Lubusz, Poland	52.351	14.561	18	Q200709	Damm-Vorstadt
+Tai Mei Tuk	Tai Po, Hong Kong	22.474	114.235	18		Dameidu
+Jalalpore	Gujarat, India	20.949	72.898	17	Q2013180	جلالپورے
+Dadhar	Balochistan, Pakistan	29.475	67.652	17	Q254504
+Jawad	Madhya Pradesh, India	24.599	74.863	17	Q2314365	জাওয়াদ|जावद
+Huwei	Chongqing, China	29.906	107.639	17	Q13697170	Dachi
+Dalain Hob	Inner Mongolia, China	41.965	101.064	17		Dalankebu|Dalai Hob Zhen|Dalai Hob|Dalaihubu Zhen|Dalaihubu
+Bad Reichenhall	Bavaria, Germany	47.729	12.878	17		Datreiche Hall
+Tanakpur	Uttarakhand, India	29.074	80.111	17	Q2317343	தனக்பூர்
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961
+Bua Yai	Nakhon Ratchasima, Thailand	15.586	102.426	17	Q13025363	Dan Nok
+Danilov	Yaroslavl Oblast, Russia	58.191	40.171	17	Q134770	Danilow
+Defiance	Ohio, United States	41.284	-84.356	17	Q651108	Twendiawie
+Danville	Kentucky, United States	37.646	-84.772	17	Q988923
+Jiangjia	Chongqing, China	29.393	106.819	17		姜家
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	乌兰|乌兰街道
+Dajabon	Dominican Republic	19.548	-71.708	16	Q23776215
+Calhoun	Georgia, United States	34.503	-84.951	16	Q1022996	Dawsonville
+Damiao	Chongqing, China	29.644	106.07	16	Q10935381
+Llanquihue	Los Lagos Region, Chile	-41.256	-73.006	16
+GJai Loc	Da Nang City, Vietnam	15.882	108.121	16		Đại Lộc
+Jalakandapuram	Tamil Nadu, India	11.698	77.873	16	Q2008545	جلاکندپرام
+Dazhuang	Gansu, China	34.959	105.336	16
+Driouch	Oriental, Morocco	34.977	-3.379	16	Q1259122	Dar Driuch|Dar Drius
+Damme	Lower Saxony, Germany	52.521	8.198	16	Q31943588
+Dashan	Yunnan, China	23.002	100.115	16
+La Palma	California, United States	33.846	-118.047	16	Q595175	Dairyland
+Daggakraal	Mpumalanga, South Africa	-27.132	29.976	16
+Darien	Valle del Cauca Department, Colombia	3.931	-76.485	16~
+Daigo	Ibaraki, Japan	36.767	140.35	16	Q1346817
+Dapoli	Maharashtra, India	17.759	73.188	16	Q5221789
+Dureji	Balochistan, Pakistan	25.884	67.303	16	Q5316345	Dareji
+Mvurwi	Mashonaland Central, Zimbabwe	-17.033	30.85	16	Q6944595	Dawsons
+Danta	Rajasthan, India	27.296	75.187	16
+Dan Khun Thot	Nakhon Ratchasima, Thailand	15.209	101.771	16	Q13025204
+Daxie	Chongqing, China	30.073	108.11	15
+Dänew	Lebap, Turkmenistan	39.263	63.184	15	Q5320159	Дянев|Daenew
+Djambala	Plateaux, Republic of the Congo	-2.545	14.753	15	Q2490824	Dambala
+Llandudno	Wales, United Kingdom	53.325	-3.831	15	Q996492
+Davorlim	Goa, India	15.272	73.992	15	Q1192143
+The Dalles	Oregon, United States	45.595	-121.179	15	Q985271	Dalles City|Dalles
+Ribnitz-Damgarten	Mecklenburg-Vorpommern, Germany	54.242	12.457	15		Damgarten
+Darasuram	Tamil Nadu, India	10.95	79.356	15
+Dalkola	West Bengal, India	25.876	87.84	15	Q1193793	Dalkhola
+Dallas	Oregon, United States	44.919	-123.317	15	Q630985
+Damascus	Maryland, United States	39.288	-77.204	15	Q754122
+Daru	Western Province, Papua New Guinea	-9.078	143.209	15	Q499375	Dagwa
+Domalanoan	Ilocos, Philippines	16.003	120.212	15	Q31569750	Damaloguen
+Larkhall	Scotland, United Kingdom	55.733	-3.967	15	Q1012019	Darkhall
+Walajabad	Tamil Nadu, India	12.79	79.824	15	Q2541273	Dandei Sīvaram
+Deolimet	Maharashtra, India	21.158	78.968	15		Davlameti
+Dariya	Chandigarh, India	30.699	76.818	14		Daria
+Damodarpur	Bihar, India	26.14	85.351	14
+Dantewara	Chhattisgarh, India	18.889	81.351	14		Dantevara
+Daporijo	Arunachal Pradesh, India	27.991	94.23	13	Q1189964	Daparijo|Daparizo
+Dadra	Dadra and Nagar Haveli and Daman and Diu, India	20.325	72.966	13		Dadará
+Dankaur	Uttar Pradesh, India	28.351	77.555	13	Q1190816
+Daulatpur	Punjab, India	32.267	75.633	13	Q3702998
+Jawhar	Maharashtra, India	19.912	73.227	12	Q2317504	ஜாவார்
+Dayapar	Gujarat, India	23.634	68.902	12	Q15242758
+Dalmau	Uttar Pradesh, India	26.065	81.03	11	Q1189794
+Lakhna	Uttar Pradesh, India	26.648	79.148	11	Q2234647	Dakhnā
+Dariawad	Rajasthan, India	24.101	74.443	11
+Daurala	Uttar Pradesh, India	29.113	77.705	11	Q1190900
+Baldev	Uttar Pradesh, India	27.407	77.822	11	Q637824	Dāūji
+Daheli	Gujarat, India	20.27	72.879	10
+Daulatabad	Maharashtra, India	19.936	75.221	10	Q2249594
+Dasiripuram	Tamil Nadu, India	13.124	80.03	9.3
+Dabhol	Maharashtra, India	17.59	73.18	9.1	Q5207479
+Dandi	Maharashtra, India	19.798	72.765	8.9
+Damonojodi	Odisha, India	18.763	82.919	8.9		Damanjodi
+Dahi	Madhya Pradesh, India	22.112	74.588	8.5
+Darapur	Jammu and Kashmir, India	34.512	74.414	8.5		Dara Pora
+Dahali	Assam, India	26.097	91.498	8.4
+Dabra	Chhattisgarh, India	21.78	83.082	7.9		Dabhra
+Dandedih	Jharkhand, India	24.163	86.327	7.8		Dandidih
+Dalavaipatti	Tamil Nadu, India	11.661	78.083	7.7		Dalavaypattanam|Dalavoipatnam
+Jamwa Ramgarh	Rajasthan, India	27.02	76.011	7.7	Q6148345	জামবা রামগড়|જામ્વા રામગઢ|जमवारामगढ़|ಜಮ್ವಾ ರಾಮ್ಗಢ್|ஜம்பவா ராம்கரஹ்|జమ్వా రామ్ ఘర్
+Daulatpur	West Bengal, India	25.326	88.33	7.6	Q26791187
+Dalhousie	Himachal Pradesh, India	32.552	75.947	7.6	Q1925180
+Jakhal Mandi	Haryana, India	29.796	75.824	7.4	Q2016886	জাখাল মান্দি|जाखल मंडी|ਜਾਖਲ ਮੰਡੀ
+Daringbadi	Odisha, India	19.907	84.124	7.0	Q5222803	Daringabadi|Dāringbārhi
+Daspalla	Odisha, India	20.34	84.847	6.9	Q2238734
+Dabolim	Goa, India	15.399	73.856	6.7	Q5207532
+Dari	Jharkhand, India	23.722	85.384	6.4
+Daryapur Kalan	Delhi, India	28.814	77.011	6.3		Darya Pur Kalan
+Daundi Lohara	Chhattisgarh, India	20.791	81.056	6.0
+Dappar	Punjab, India	30.521	76.816	5.9		Daper
+Dasinayakkanpatti	Tamil Nadu, India	11.609	78.144	5.9		Dasanaickenpatti
+Jalgaon	Ratnagiri, Maharashtra, India	17.74	73.191	5.8	Q2008342	جلگاؤں، رتناگیری
+Dalavaypuram	Tamil Nadu, India	9.392	77.498	5.5
+Davrapada	Maharashtra, India	18.796	73.078	5.4		Dadar
+Damalerimuttur	Tamil Nadu, India	12.536	78.567	5.2
+Joshipur	Odisha, India	21.963	86.075	5.1	Q6161445	جشیپور
+Dadhapatna	Odisha, India	20.411	85.827	5.0

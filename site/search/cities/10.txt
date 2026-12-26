@@ -1,0 +1,419 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Johannesburg	Gauteng, South Africa	-26.202	28.044	9418	Q34647	Jo'anna|Joburg
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Jogkarta
+Tehran	Iran	35.694	51.422	7153	Q3616	تهران
+Peshawar	Khyber Pakhtunkhwa, Pakistan	34.008	71.578	4759	Q1113311	ਪੇਸ਼ਾਵਰ
+Zhongshan	Guangdong, China	22.523	113.379	3842	Q59223	Jongshen shehiri
+Tangshan	Hebei, China	39.644	118.183	3372	Q58422	تاڭشەن شەھىرى
+Gazipur	Dhaka Division, Bangladesh	23.998	90.422	2675	Q2460416	Joydeypur|Joydebpur
+Zunyi	Guizhou, China	27.687	106.907	2038	Q28994
+Bhopal	Madhya Pradesh, India	23.255	77.403	1798	Q80989	போபால்|போப்பால்
+Ludhiana	Punjab, India	30.912	75.854	1619	Q200123	லூதியானா
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019
+Jos	Plateau State, Nigeria	9.928	8.892	1040	Q321079
+San Jose	California, United States	37.339	-121.895	997~	Q16553
+Chengde	Hebei, China	40.952	117.959	920	Q58675	Jo-ho
+Johor Bahru	Johor, Malaysia	1.466	103.758	858	Q231318	Johore|Johore Bharu|Johore Bahru|Johore Baru|Johor Baharu
+João Pessoa	Paraíba, Brazil	-7.115	-34.863	818	Q167436
+Zarqa	Jordan	32.073	36.088	793	Q148062	Zerka
+Homs	Syria	34.724	36.726	775	Q131301	ܚܡܨ
+São José dos Campos	São Paulo, Brazil	-23.179	-45.887	727	Q191642
+Joinville	Santa Catarina, Brazil	-26.304	-48.846	664	Q156819
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	போரிவலி
+Baltimore	Maryland, United States	39.29	-76.612	586	Q5092	Jones Town|Jonas Town|Jonestown
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	போகாரோ
+Ryazan'	Ryazan Oblast, Russia	54.627	39.704	539	Q2746	Rjasan
+Mersin	Turkey	36.812	34.639	538	Q134291	Zephyrium
+Mesa	Arizona, United States	33.422	-111.823	472	Q49261	Zenos
+Tétouan	Tanger-Tetouan-Al Hoceima, Morocco	35.578	-5.368	416	Q185157	تطوان
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568	Jogjakarta|Jogyakarta|Jokyakarta|Jokjakarta
+San Jose del Monte	Central Luzon, Philippines	14.814	121.045	358	Q2193
+Zanjan	Iran	36.676	48.496	357	Q146699	Zenjān
+São José dos Pinhais	Paraná, Brazil	-25.53	-49.208	350	Q478818
+San José	Costa Rica	9.934	-84.085	335	Q3070
+Naha	Okinawa, Japan	26.213	127.679	318	Q181966	なはし|なは
+Tabora	Tanzania	-5.016	32.827	309	Q643112	تابورا
+Juazeiro do Norte	Ceará, Brazil	-7.213	-39.315	306	Q817227	Joazeiro
+Sumbawanga	Rukwa, Tanzania	-7.967	31.617	304	Q115323	Zumbayanga|Zumbawanga
+Aomori	Japan	40.817	140.733	298	Q146790	青森市|青森
+São José	Santa Catarina, Brazil	-27.615	-48.627	296	Q173849
+Zumpango	México, Mexico	19.797	-99.099	280	Q2105593
+Turpan	Xinjiang, China	42.948	89.179	273	Q192564	تۇرپان
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449	Joschkar-Ola
+São José de Ribamar	Maranhão, Brazil	-2.556	-44.06	259	Q1006367
+Juazeiro	Bahia, Brazil	-9.412	-40.499	256	Q753044	Joazeiro
+Begusarai	Bihar, India	25.419	86.134	252	Q598985	பேகூசராய்
+Timişoara	Timiș County, Romania	45.754	21.226	251	Q83404	Jósefvárosa|Josephs-Stadt
+Jose C. Paz	Buenos Aires, Argentina	-34.515	-58.768	230	Q2224587
+Zelenograd	Moscow, Russia	55.983	37.181	216	Q207695
+Debrecen	Hajdú-Bihar, Hungary	47.532	21.624	202	Q79880	Józsa
+Rzeszów	Subcarpathia, Poland	50.041	21.999	198	Q598
+Joetsu	Niigata, Japan	37.148	138.236	189	Q582289
+Choa Chu Kang New Town	Singapore	1.383	103.75	188	Q1069101	சுவா சூ காங்
+Surendranagar	Gujarat, India	22.727	71.649	180	Q304278	சுரேந்திரநகர்
+Tambaram	Tamil Nadu, India	12.925	80.127	175	Q2229754	تامبرم
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	চুদ্দালোর
+Zenica	Federation of B&H, Bosnia and Herzegovina	44.202	17.904	164	Q184046
+Jomvu	Mombasa County, Kenya	-3.986	39.608	163	Q15229711
+Taza	Fes-Meknes, Morocco	34.21	-4.01	162	Q574469	تازة
+Tiraspol	Transnistria, Moldova	46.843	29.628	157	Q132572	Тираспол|Тирасполь
+Zemun	Central Serbia, Serbia	44.846	20.401	156	Q189419	Zemlén
+Xai-Xai	Gaza Province, Mozambique	-25.052	33.644	154	Q318299	Joa Belo|João Belo
+Porbandar	Gujarat, India	21.642	69.609	153	Q6419912	পোরবন্দর|പോർബന്തർ|ପୋରବନ୍ଦର|போர்பந்தர்
+Joliet	Illinois, United States	41.525	-88.083	148	Q40345
+Amsterdam-Zuid	North Holland, The Netherlands	52.347	4.877	144	Q478636
+San Jose	Mimaropa, Philippines	12.353	121.068	143~	Q107511
+Chas	Jharkhand, India	23.636	86.167	142	Q886561	ᱪᱟᱥ
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065	Bt Panjang
+San José del Cabo	Baja California Sur, Mexico	23.054	-109.704	136	Q2088134
+Gejiu	Yunnan, China	23.361	103.154	136	Q1016730	个旧市
+Inazawa	Aichi, Japan	35.25	136.783	135	Q389562	稲沢市|稲沢
+Bettiah	Bihar, India	26.802	84.503	132	Q759222	பேட்டிஆஹ்
+Botad	Gujarat, India	22.169	71.667	130	Q858162	போடாட்
+Zugló	Budapest, Hungary	47.518	19.105	130	Q228445
+Jorhat	Assam, India	26.758	94.203	127	Q1937201
+Lalitpur	Uttar Pradesh, India	24.69	78.419	126	Q1025286	લલિતપુર|ललितपुर|ललितपूर|ललितपुरम्|லலித்பூர்|ললিতপুর|ಲಲಿತ್ಪುರ್|లలిత్ పూర్
+Jombang	East Java, Indonesia	-7.546	112.233	126	Q7780218
+San Carlos del Zulia	Zulia, Venezuela	9.001	-71.927	126	Q1005022
+Samandağ	Hatay, Turkey	36.08	35.976	123	Q840957	Zeugma
+Az Zubayr	Basra, Iraq	30.392	47.702	123	Q227509	Zubair
+Churu	Rajasthan, India	28.304	74.967	120	Q1192416	চুরু|ચુરુ|ಚುರು|चुरू|சுரு|చురు
+Orekhovo-Zuyevo	Moscow Oblast, Russia	55.812	38.992	120	Q176636
+Ezeiza	Buenos Aires, Argentina	-34.854	-58.525	115	Q1385982	José María Ezeiza
+Jauharabad	Punjab, Pakistan	32.29	72.282	113	Q3075413	Joharabad
+Jönköping	Sweden	57.781	14.156	113	Q25415	Joenkoeping
+Tadepalligudem	Andhra Pradesh, India	16.815	81.527	113	Q2235626	تاڈےپلی گوڈیم
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	পোর্ট ব্লেয়ার|போர்ட் பிளேர்|പോർട്ട് ബ്ലെയർ|ପୋର୍ଟ ବ୍ଲେୟର
+West Jordan	Utah, United States	40.61	-111.939	112	Q52466
+Quchan	Razavi Khorasan, Iran	37.106	58.51	112	Q765793	قوچان
+Zefta	Gharbia, Egypt	30.714	31.244	112	Q2392142
+St. John's	Newfoundland and Labrador, Canada	47.565	-52.709	111	Q2082
+Sultanpur	Uttar Pradesh, India	26.258	82.073	110	Q1021406	சுல்தான்பூர்
+Bender	Bender Municipality, Moldova	46.832	29.477	110	Q192176	Тигина
+Tadpatri	Andhra Pradesh, India	14.908	78.01	108	Q2336339	تاڈی پتری
+Butterworth	Penang, Malaysia	5.399	100.364	108	Q1018159	บัตเตอร์เวิร์ท
+Ponnani	Kerala, India	10.767	75.925	106	Q2568315	পোন্নানি|ପୋନ୍ନାନି
+Oued Zem	Beni Mellal-Khenifra, Morocco	32.863	-6.574	104	Q1724990
+Betul	Madhya Pradesh, India	21.901	77.902	103	Q2087749	பேதுல்
+Zonguldak	Zonguldak Province, Turkey	41.451	31.793	102	Q187895	Zunguldak
+Phagwara	Punjab, India	31.225	75.774	100	Q338696	పగ్వాడ
+Subotica	Vojvodina, Serbia	46.1	19.667	100	Q170287	Zubotica
+Zelenodolsk	Tatarstan Republic, Russia	55.844	48.518	100	Q139743	Zelendol’sk
+Zerakpur	Punjab, India	30.656	76.821	96	Q2317411
+Pollachi	Tamil Nadu, India	10.658	77.008	90	Q298780	ପୋଲ୍ଲାଚି|পোল্লাচি
+Taroudant	Souss-Massa, Morocco	30.47	-8.877	88	Q762727	تارودانت
+Qus	Qena, Egypt	25.915	32.763	84	Q1816589	قوص
+Johns Creek	Georgia, United States	34.029	-84.199	83	Q1191460
+Tamanghasset	Tamanrasset, Algeria	22.785	5.523	82	Q205792	تامنراست|تامنغست
+Bodhan	Telangana, India	18.662	77.886	78	Q859167	போதன்
+Bodinayakkanur	Tamil Nadu, India	10.012	77.35	76	Q859153	போடிநாயக்கனூர்
+Jonesboro	Arkansas, United States	35.842	-90.704	74	Q61455
+Joypur Hat	Rajshahi Division, Bangladesh	25.101	89.027	73	Q4159735	Joypurhat
+Taliparamba	Kerala, India	12.042	75.359	72	Q2568358	تالیپارامبا
+Takestan	Qazvin Province, Iran	36.071	49.696	71	Q655078	تاكستان
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	قورغاس
+Zelenogorsk	Krasnoyarsk Krai, Russia	56.109	94.587	71	Q59704
+Bolpur	West Bengal, India	23.663	87.697	71	Q858304	போல்பூர்
+Beypore	Kerala, India	11.172	75.806	71	Q759539	பேப்பூர்
+Sirvan	Shirvan, Azerbaijan	39.938	48.929	70	Q241116	Zubovka
+Sunam	Punjab, India	30.129	75.799	69	Q512825	சுணம்
+Northridge	California, United States	34.228	-118.537	68	Q2050326	Zelzah
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	போங்கைகாவொன்
+Tataouine	Tunisia	32.93	10.452	67	Q817149	تطاوين
+Johnson City	Tennessee, United States	36.313	-82.353	66	Q770571	Johnsons Depot|Johnsons Tank
+Johor Jaya	Johor, Malaysia	1.539	103.809	66	Q7680631
+Quwaysina	Monufia, Egypt	30.565	31.158	66	Q7273033	قويسنا
+Supaul	Bihar, India	26.115	86.595	65	Q2341909	சுபௌல்
+Tandur	Telangana, India	17.248	77.577	65	Q720922	تانڈور
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	تاشقرغان
+Afula	Northern, Israel	32.609	35.289	64	Q152462	עפולה
+Tikhoretsk	Krasnodar Krai, Russia	45.853	40.119	64	Q196658	Тихорецк|Тихорецк балһсн
+Taloqan	Takhar, Afghanistan	36.736	69.535	64	Q477238	تالقان
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	போர்சட்
+Rzhev	Tver Oblast, Russia	56.263	34.329	62	Q191465
+Asaka	Andijan Region, Uzbekistan	40.642	72.239	62	Q378393	Zelensk
+Tikhvin	Leningradskaya Oblast', Russia	59.639	33.526	62	Q15336	Тихвин
+Songkhla	Thailand	7.199	100.595	62	Q795595	สงขลา
+Zeist	Utrecht, The Netherlands	52.09	5.233	61	Q33527010
+Zushi	Kanagawa, Japan	35.295	139.578	60	Q230843
+Juan-les-Pins	Provence-Alpes-Côte d'Azur, France	43.569	7.113	60	Q1026520	Joan dei Pins
+Ponnur	Andhra Pradesh, India	16.071	80.549	60	Q720891	ପୋନ୍ନୁର
+Goz Beida	Sila, Chad	12.226	21.41	59	Q3112862	قوز بيضة|قوز ألبيض|قوز بيدا|قوزبيضة
+Lunglei	Mizoram, India	22.892	92.742	57	Q2182763	లంగ్లై
+Petlad	Gujarat, India	22.477	72.8	55	Q2734226	পেটলাদ|પેટલાદ|पेटलाद|ପେଟ୍ଲାଦ|பேட்லட்
+Jonquière	Quebec, Canada	48.416	-71.249	55	Q2593109
+Zehlendorf	State of Berlin, Germany	52.433	13.25	54	Q324402
+Zürich (Kreis 11)	Zurich, Switzerland	47.423	8.522	54	Q870098	Zuerich (Kreis 11)
+Timashyovsk	Krasnodar Krai, Russia	45.617	38.945	54	Q196654	Тимашёвск
+Sultanganj	Bihar, India	25.238	86.736	53	Q721917	சுல்தான்கஞ்ச்
+Zabid	Al Hudaydah, Yemen	14.195	43.315	53	Q138986	Zebid
+Hannan	Osaka, Japan	34.333	135.25	52	Q819670	阪南
+Joplin	Missouri, United States	37.084	-94.513	52	Q317865
+Mahdia	Mahdia Governorate, Tunisia	35.505	11.062	52	Q466054	Zella
+Zepu	Xinjiang, China	38.189	77.271	52	Q1023070
+Pernampattu	Tamil Nadu, India	12.934	78.719	51	Q2716638	ପେରନାମପାଟ୍ଟୁ|பேரணாம்பட்டு|പേരമ്പാട്ട്
+Arao	Kumamoto, Japan	32.979	130.446	50		荒尾
+Heshan	Hunan, China	28.569	112.347	50	Q28798915	益阳|益阳市
+Joensuu	North Karelia, Finland	62.601	29.763	50	Q97202915
+Jolo	Autonomous Region in Muslim Mindanao, Philippines	6.052	121.002	50
+Jose Bonifacio	São Paulo, Brazil	-23.567	-46.433	50
+Jose Rizal	Mimaropa, Philippines	8.877	117.504	50		Jose P. Rizal
+Joso	Ibaraki, Japan	36.036	139.961	50
+Jounieh	Mount Lebanon, Lebanon	33.981	35.618	50	Q21568020	Joünié
+Joyo	Kyoto, Japan	34.844	135.806	50
+João Monlevade	Minas Gerais, Brazil	-19.81	-43.174	50	Q22039937	João
+Juhaynah	Sohag, Egypt	26.674	31.497	50	Q23949850	Johaynah
+Józsefváros	Budapest, Hungary	47.489	19.073	50	Q597182
+Kabbasin	Aleppo, Syria	36.433	37.569	50		قباسين
+Licheng	Guangdong, China	23.295	113.825	50	Q49279111	Zengcheng
+Sakado	Saitama, Japan	35.957	139.389	50	Q49366727	坂戸市|坂戸
+Santa Isabel do Pará	Pará, Brazil	-1.299	-48.161	50		João-Coelho
+Suan Luang	Bangkok, Thailand	13.73	100.651	50		สวนหลวง
+Tarut	Eastern Province, Saudi Arabia	26.573	50.04	50	Q6139119	تاروت
+Villa Poeta José Gálvez Barrenechea	Lima region, Peru	-12.213	-76.905	50		José Gálvez Barrenechea|José Gálvez
+Yokote	Akita, Japan	39.317	140.55	50	Q49371440	Jokote
+Zalău	Sălaj County, Romania	47.2	23.05	50	Q16898508	Zelau
+Zeytinburnu	Istanbul, Turkey	40.994	28.904	50	Q49371639
+Zurich	Switzerland	47.367	8.55	50		Zurigo|Zuerich
+Perintalmanna	Kerala, India	10.977	76.225	50	Q720812	पेरिंतलमन्ना|পেরিন্তালমন্না
+Perambalur	Tamil Nadu, India	11.233	78.883	50	Q1025402	ପେରାମ୍ବାଲୁର|पेरम्बलूरु|পেরামবালুর|પેરામ્બલુર|पेरम्बलूर|पेराम्बलुर
+Istgah-e Rah Ahan-e Garmsar	Semnan, Iran	35.235	52.309	49	Q26872060	يستگاهِ راهاهَنِ گَرمسار|يستگاهِ راه آهَن گَرمسار|يستگاهِ گَرمسار
+Peddapuram	Andhra Pradesh, India	17.077	82.138	49	Q25562337	पेद्दापुरम|ପେଦ୍ଦାପୁରମ
+Jobabo	Las Tunas Province, Cuba	20.91	-77.285	49	Q600105
+Churachandpur	Manipur, India	24.334	93.67	48	Q11680729	ચુરાચાંદપુર|चुराचांदपुर|चुराचांदपूर|చురచంద్పూర్|சுராசாந்த்பூர்
+Jodhpur	Gujarat, India	21.902	70.033	47	Q1609645
+Jovellanos	Matanzas Province, Cuba	22.805	-81.192	47	Q23795187	Jovallanos
+Jawhar	Middle Shabele, Somalia	2.781	45.5	47	Q646574	Johar|Joher|Joowhar|Jōwhar
+João Pinheiro	Minas Gerais, Brazil	-17.742	-46.172	47	Q22039940
+Porur	Tamil Nadu, India	13.036	80.158	47	Q2229484	போரூர்|পোরূর|പോരൂർ
+Joda	Odisha, India	22.017	85.422	47	Q2480567
+Joal	Thies, Senegal	14.173	-16.849	46	Q1340331
+Sundergarh	Odisha, India	22.117	84.033	45	Q2352156	சுண்டர்கர்ஹ்
+Zuénoula	Sassandra-Marahoue, Ivory Coast	7.43	-6.051	44	Q23090991	Zénoula
+Polavaram	Andhra Pradesh, India	17.248	81.644	44	Q3420642	போலவரம்|পোলাবারাম
+Periyakulam	Tamil Nadu, India	10.123	77.544	43	Q2543104	পেরিয়াকুলাম|પેરિયાકુલમ|पेरियकुलम
+Joint Base Pearl Harbor Hickam	Hawaii, United States	21.349	-157.947	42	Q5669602
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	Joura
+Catonsville	Maryland, United States	39.272	-76.732	42	Q755075	Johnnycake|Johnny Cake
+Jordan	Yau Tsim Mong, Hong Kong	22.305	114.17	42~
+Paithan	Maharashtra, India	19.475	75.386	42	Q2445534	પેથીન
+Zelenokumsk	Stavropol Kray, Russia	44.41	43.88	41	Q139794
+Peddapalli	Telangana, India	18.614	79.374	41	Q7159046	पेद्दापल्ली|पेद्दपल्ली
+Jolarpettai	Tamil Nadu, India	12.57	78.573	41	Q2308195
+Talcher	Odisha, India	20.949	85.234	41	Q2352219	تالچیر
+Zé Doca	Maranhão, Brazil	-3.275	-45.658	41
+Juwana	Central Java, Indonesia	-6.715	111.151	40	Q24920716	Joana
+Taki	West Bengal, India	22.589	88.933	40	Q3980318	تاکی
+Zugdidi	Samegrelo and Zemo Svaneti, Georgia	42.508	41.868	40	Q185336
+Porsa	Madhya Pradesh, India	26.674	78.371	40	Q2548362	ପୋର୍ସା|পোরসা
+José de Freitas	Piauí, Brazil	-4.756	-42.576	39	Q22021465
+Jogbani	Bihar, India	26.399	87.265	39	Q2286929
+Pehowa	Haryana, India	29.979	76.582	39	Q2451134	পেহওয়া|ପେହୋୱା|பேஹோவா|પેહોવા
+Safed	Northern, Israel	32.965	35.496	39	Q188336	Ẕefat
+Tandlianwala	Punjab, Pakistan	31.034	73.133	38	Q3695292	تاندليانوالا|تاندلیانوالہ
+Pen	Maharashtra, India	18.737	73.096	38	Q1382194	পেন|પેન|पेण|ପେନ|பேன்
+Tarikere	Karnataka, India	13.71	75.814	38	Q2552592	تاریکیرے
+Taybad	Razavi Khorasan, Iran	34.74	60.776	38	Q217067	تايباد|تایب‌آباد
+Joué-lès-Tours	Centre-Val de Loire, France	47.349	0.665	37	Q269364	Joué
+Zeghanghane	Oriental, Morocco	35.156	-3.002	37	Q184459
+Lunavada	Gujarat, India	23.128	73.61	37	Q2240915	லூனாவடா
+José Bonifácio	São Paulo, Brazil	-21.053	-49.688	37	Q58330719
+Chunar	Uttar Pradesh, India	25.128	82.882	36	Q1192683	চুনার|ચુનાર|चुनार|ಚುನಾರ್|ਚੁਨਾਰ|சுனார்|చునార్
+Zutphen	Gelderland, The Netherlands	52.138	6.201	36	Q109535
+Surandai	Tamil Nadu, India	8.976	77.419	35	Q2715986	சுரண்டை
+Joliette	Quebec, Canada	46.016	-73.424	35	Q141760
+Tadif	Aleppo, Syria	36.348	37.531	35	Q7694134	تادف
+Begamganj	Madhya Pradesh, India	23.599	78.341	34	Q760167	பேகம்கஞ்
+Zuwarah	An Nuqat al Khams, Libya	32.931	12.082	34	Q231167	Zuára|Zuáva|Zuwara
+João Câmara	Rio Grande do Norte, Brazil	-5.537	-35.82	33	Q22021433
+Villa Bisonó	Santiago Province, Dominican Republic	19.564	-70.876	33	Q23756782	José E. Bisonó|José Eliás Bisonó
+Bhokar	Maharashtra, India	19.219	77.67	33	Q4901919	போகர்
+Sungkai	Perak, Malaysia	4	101.317	33	Q12710067	சுங்கை நகரம்
+Taranagar	Rajasthan, India	28.669	75.032	33	Q2248494	تارانگر
+Jujuvadi	Tamil Nadu, India	12.768	77.792	32		Zuzuvadi
+Jora Khurd	Madhya Pradesh, India	26.489	77.976	32
+Talikota	Karnataka, India	16.473	76.311	32	Q1026891	تالیکوٹا
+Zentsujichó	Kagawa, Japan	34.227	133.778	32		Zentsuji
+Zégoua	Sikasso, Mali	10.488	-5.649	32	Q1767732	Zegua|Zékoua|Zeguwa
+Souk et Tnine Jorf el Mellah	Rabat-Salé-Kénitra, Morocco	34.492	-5.508	31		Jorf-el-Melha
+Ponneri	Tamil Nadu, India	13.339	80.195	31	Q2715009	ପୋନ୍ନେରି
+Berasia	Madhya Pradesh, India	23.631	77.434	31	Q2281620	பேராசியா
+Pedana	Andhra Pradesh, India	16.256	81.144	31	Q2563472	पेडना|ପେଦାନା|ਪੇਡਨਾ
+Zug	Switzerland	47.172	8.517	31
+Tarakeswar	West Bengal, India	22.886	88.014	30	Q2453287	تاراکیشور
+Joaçaba	Santa Catarina, Brazil	-27.178	-51.505	30	Q22039914
+Kifri	Diyala, Iraq	34.69	44.961	30	Q2626532	Zeng Ābād
+Talaja	Gujarat, India	21.353	72.035	30	Q766933	تالاجا
+Bhongaon	Uttar Pradesh, India	27.255	79.181	30	Q4901949	போங்களின்
+El Idrissia	Djelfa, Algeria	34.445	2.527	30	Q1884792	Zenina
+Az Zabadani	Rif-dimashq, Syria	33.725	36.1	30	Q374768	Zebdāni|Zebedani
+Rahway	New Jersey, United States	40.608	-74.278	30	Q1003082	Rjawau. Spanktown
+Zunheboto	Nagaland, India	25.967	94.517	29	Q2484053
+Zernograd	Rostov, Russia	46.849	40.312	29	Q139840	Zernovol|Zernovoy
+Johnston	Rhode Island, United States	41.822	-71.507	29
+Hussainabad	Jharkhand, India	24.528	84	29	Q976908	Jopla
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469	চুৱাৰ|சுஆர்
+Jowai	Meghalaya, India	25.436	92.191	28	Q2070576
+Zeitz	Saxony-Anhalt, Germany	51.05	12.137	28	Q33728196
+Polur	Tamil Nadu, India	12.512	79.124	28	Q745163	പോലൂർ|পোলুর|ପୋଲୁର|போளூர்
+Jogonalan	Central Java, Indonesia	-7.704	110.536	28	Q24920614
+Perumbavoor	Kerala, India	10.107	76.474	28	Q2737591	পেরুম্বৱূর|ପେରୁମ୍ବାଭୁର|পেরুম্বাভুর|પેરૂમ્બાવૂર|पेरुम्बावूर
+João Alfredo	Pernambuco, Brazil	-7.856	-35.588	28	Q22021429
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429
+Zeya	Amur Oblast, Russia	53.736	127.256	27	Q139867
+Sungai Besar	Selangor, Malaysia	3.675	100.987	27	Q2318761	சுங்கை பெசார்
+Jonava	Kaunas, Lithuania	55.08	24.275	26	Q743218	Jonavos Miestelis
+Moutsamoudou	Anjouan, Comoros	-12.167	44.399	26	Q691016	Johanna Town
+Kebili	Kebili Governorate, Tunisia	33.704	8.969	26	Q27157	قبلي
+Zevenaar	Gelderland, The Netherlands	51.93	6.071	26	Q15884208
+Sungai Udang	Melaka, Malaysia	2.269	102.143	26	Q2253266	சுங்கை ஊடாங்
+Xenia	Ohio, United States	39.685	-83.93	26	Q1915576	Zenea
+Periyanayakkanpalaiyam	Tamil Nadu, India	11.153	76.952	26	Q2716607	पेरियनायकेनपालयम
+Jaynagar Majilpur	West Bengal, India	22.175	88.42	26	Q2330643	Joynagar|Joynagar Majilpur|Joynagar Mazilpur|Joynagar Mojilpur|Joynagar Mozilpur
+Fokino	Primorye, Russia	42.971	132.41	26	Q197383	Тихоокеанский
+Żagań	Lubusz, Poland	51.618	15.315	26	Q158459	Zegań
+Luzilândia	Piauí, Brazil	-3.458	-42.37	26	Q22017597	Joaquim Távora
+Zelino	Zhelino, North Macedonia	41.98	21.064	25	Q2740572	Željino
+Sundarnagar	Himachal Pradesh, India	31.535	76.905	25	Q972593	சுந்தர்  நகர்
+Zee Kone	Yangon, Myanmar	16.95	96.102	25
+Perundurai	Tamil Nadu, India	11.276	77.588	25	Q329934	পেরুন্দুরাই|પેરૂન્દુરાઈ|पेरुनदुरई
+Yokneam Illit	Northern, Israel	32.647	35.092	25	Q167582	Jokneam Illit
+Zarnesti	Brașov County, Romania	45.561	25.318	25	Q16898150	Zernest|Zernesch
+Martinópolis	São Paulo, Brazil	-22.146	-51.171	25	Q22040871	José Theodoro|José Teodoro
+João Dourado	Bahia, Brazil	-11.345	-41.663	25
+Zumpango del Río	Guerrero, Mexico	17.654	-99.527	25	Q229727
+João Lisboa	Maranhão, Brazil	-5.448	-47.401	25
+Beohari	Madhya Pradesh, India	24.024	81.378	25	Q2314377	பேயஹரி
+Zungeru	Niger State, Nigeria	9.807	6.152	24	Q8075286
+Bhokardan	Maharashtra, India	20.258	75.77	24	Q796505	போகார்தான்
+Zuru	Kebbi, Nigeria	11.435	5.235	24	Q49278487
+Watertown	Wisconsin, United States	43.195	-88.729	24	Q1207479	Johnsons Rapids
+Penugonda	Andhra Pradesh, India	16.654	81.746	24	Q7165343	पेनुगोंडा
+Pokaran	Rajasthan, India	26.92	71.916	24	Q1779576	পোখরান|ପୋଖରାନ
+Selouane	Oriental, Morocco	35.073	-2.942	24	Q280853	Zelouan|Zeluán|Zelouane|Zelaun
+Tcholliré	North, Cameroon	8.402	14.17	23	Q549251	Jolere
+Zeribet el Oued	Biskra, Algeria	34.683	6.511	23	Q3575264
+Polasara	Odisha, India	19.694	84.814	23	Q954271	ପୋଲସରା|পোলাসারা
+Jurm	Badakhshan, Afghanistan	36.865	70.834	23	Q10308323	Jorm
+Lerma de Villada	México, Mexico	19.286	-99.511	23	Q27769377	Zerma de Villada
+Ponda	Goa, India	15.403	74.015	23	Q2287007	পোন্ডা|போண்டா
+Zekeriya	Istanbul, Turkey	41.198	29.03	23	Q4821955
+Belur	Karnataka, India	13.166	75.865	22	Q760603	பேளூர்
+Peravurani	Tamil Nadu, India	10.29	79.202	22	Q2716752	পেরাভুরানি|પેરાવુરાની|पेरावूरणी|ପେରାବୁରାନି|பேராவூரணி
+Kurono	Gifu, Japan	35.467	136.633	22		黒野
+Zedelgem	Flanders, Belgium	51.142	3.137	22	Q31596396	Zedelghem
+Tazah Khurmatu	Kirkuk, Iraq	35.302	44.326	22	Q7690384	تازة خورماتو|تازە خورماتوو
+Zemoura	Relizane, Algeria	35.723	0.755	22	Q3324824	Zemmora
+Anagé	Bahia, Brazil	-14.612	-41.136	22	Q22050265	Joanópolis
+Bedi	Gujarat, India	22.501	70.044	21	Q516587	பேடி
+Jose Pañganiban	Bicol Region, Philippines	14.291	122.692	21	Q356681
+São José da Laje	Alagoas, Brazil	-9.01	-36.058	21	Q22013937	José da Lage
+Zerbst	Saxony-Anhalt, Germany	51.966	12.085	21	Q33527295
+Zelenchukskaya	Karachayevo-Cherkesiya Republic, Russia	43.855	41.59	21	Q2268181	Zelenchugskaya
+Zemst	Flanders, Belgium	50.983	4.461	21	Q31596500
+Az Zuwaytinah	Al Wahat, Libya	30.952	20.12	21	Q3645598	Zueitina|Zuetina
+Johnston	Iowa, United States	41.673	-93.698	21	Q1911175
+Lawngtlai	Mizoram, India	22.533	92.899	21	Q3828120	লংগতলাই
+Namioka	Aomori, Japan	40.711	140.59	21	Q284665	なみおか
+Codlea	Brașov County, Romania	45.7	25.45	21	Q16898140	Zeiden
+Senta	Vojvodina, Serbia	45.928	20.077	20	Q571136	Zenta
+Zele	Flanders, Belgium	51.066	4.04	20	Q31596471
+Penukonda	Andhra Pradesh, India	14.083	77.595	20	Q2572975	পেনুকোন্ডা|પેનુકોન્ડા|पेनुकोंडा
+Zulpich	North Rhine-Westphalia, Germany	50.694	6.654	20		Zuelpich
+Surajpur	Chhattisgarh, India	23.213	82.868	20	Q2559270	சுராஜ்புர்
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Zestafoni|Zetaponi
+Schroeder	Santa Catarina, Brazil	-26.413	-49.073	20	Q22032767	Joaquim Wolf|Joaquim Wolff
+Powai	Maharashtra, India	19.116	72.905	20	Q13118508	পেয়ে
+Johnstown	Pennsylvania, United States	40.327	-78.922	20	Q1070763
+Sullya	Karnataka, India	12.561	75.387	20	Q2571896	சுள்ளியா
+Sawankhalok	Sukhothai, Thailand	17.316	99.832	20	Q1013447	สวรรคโลก
+Vera	Santa Fe, Argentina	-29.46	-60.213	20	Q2540770	Jobson
+Bordj Zemoura	Bordj Bou Arréridj, Algeria	36.275	4.857	20	Q1648662	Zemmoura|Zemours|Zemmours
+Zinguédéssé	Centre, Burkina Faso	12.247	-1.584	20		Zéguédessé
+Tadjoura	Tadjourah, Djibouti	11.788	42.882	20	Q820972	تاجورة
+Pennadam	Tamil Nadu, India	11.404	79.242	19	Q2716691	पेन्नाडम
+Tamenglong	Manipur, India	25.016	93.485	19	Q633446	تامینجلونج
+Pisz	Warmia-Masuria, Poland	53.627	21.813	19	Q985005	Johannisburg
+Joaquín V. González	Salta, Argentina	-25.114	-64.126	19	Q1014965
+Zeerust	North West, South Africa	-25.537	26.075	19	Q184412
+Qabatiyah	West Bank, Palestinian Territory	32.41	35.281	19	Q1899332	قباطية
+José Cardel	Veracruz, Mexico	19.368	-96.37	19
+Jouy-le-Moutier	Île-de-France, France	49.011	2.04	19	Q1458468	Jouy
+Zeewolde	Flevoland, The Netherlands	52.33	5.542	19	Q184454
+Zubia	Andalusia, Spain	37.119	-3.584	19	Q24011298
+Bhor	Maharashtra, India	18.149	73.843	19	Q797462	போர்
+Jojutla	Morelos, Mexico	18.615	-99.18	19	Q20236046
+Troy	Alabama, United States	31.809	-85.97	19	Q79862	Zebulon
+Jocotepec	Jalisco, Mexico	20.286	-103.429	19	Q20149456
+Pocinhos	Paraíba, Brazil	-7.077	-36.061	19	Q22015625	Jóffily
+Saylac	Awdal, Somalia	11.354	43.473	19	Q157800	Zeylac|Zeyla|Zeila
+Balta	Odesa, Ukraine	47.936	29.622	19	Q805554	Józefgród
+Jorat	Sumqayit, Azerbaijan	40.572	49.705	18	Q4120953
+Jogipet	Telangana, India	17.836	78.068	18	Q6214813	Joqipet
+Joinville-le-Pont	Île-de-France, France	48.825	2.475	18	Q609134
+Sulechów	Lubusz, Poland	52.084	15.625	18	Q457865	Züllichau|Zulichowo
+Kegalle	Sabaragamuwa Province, Sri Lanka	7.252	80.344	18	Q1968268	කෑගල්ල
+Jocotenango	Sacatepéquez, Guatemala	14.578	-90.738	18	Q25180253
+Józefów	Mazovia, Poland	52.137	21.236	18	Q985534
+Zuhres	Donetsk, Ukraine	48.014	38.266	18	Q669778	Zugres
+Zemio	Haut-Mbomou, Central African Republic	5.031	25.136	18	Q1771417
+Jobabo	Holguín Province, Cuba	20.969	-76.299	18	Q20598287
+Liulin	Gansu, China	34.59	103.504	18		Jonê
+Jona	Saint Gallen, Switzerland	47.23	8.839	18	Q669350
+Paipu	Hainan, China	19.64	109.159	18	Q11078038	排浦|排浦镇
+Chon Daen	Phetchabun, Thailand	16.19	100.86	18	Q28732638	Jondēn
+Zeralda	Algiers, Algeria	36.712	2.842	18	Q2215424
+Pennagaram	Tamil Nadu, India	12.134	77.895	17	Q2716664	পেন্নাগরম|પેનાગરમ|पेन्नागरम
+Joaquim Gomes	Alagoas, Brazil	-9.133	-35.748	17
+Taxkowrük	Xinjiang, China	43.893	81.306	17		تاشكۆۋرۈك
+Dzuunmod	Central Aimak, Mongolia	47.707	106.953	17	Q917690	Zun-Mod
+Zuunmod	Central Aimak, Mongolia	47.707	106.953	17	Q27728453
+Zé	Atlantique, Benin	6.783	2.3	17	Q2256918
+Sultanpur	Punjab, India	31.215	75.196	17	Q2545249	சுல்தான்பூர் லோதி
+Bua Yai	Nakhon Ratchasima, Thailand	15.586	102.426	17	Q13025363	บัวใหญ่
+Sawang Daen Din	Sakon Nakhon, Thailand	17.475	103.458	17	Q28726658	สว่างแดนดิน
+Zeramedine	Monastir Governorate, Tunisia	35.575	10.735	17		Zeramdine
+Kwun Tong	Hong Kong	22.312	114.222	17		观塘
+Danville	Kentucky, United States	37.646	-84.772	17	Q988923	John Crows Station
+Susner	Madhya Pradesh, India	23.947	76.088	16	Q426442	சுசன்னேர்
+Jutou	Gansu, China	34.821	105.034	16		Zuitou
+Johi	Sindh, Pakistan	26.692	67.614	16	Q25652787
+Zumarraga	Eastern Visayas, Philippines	11.639	124.842	16	Q229664
+Johnstone	Scotland, United Kingdom	55.829	-4.516	16	Q2240072
+Zéaglo	Montagnes, Ivory Coast	6.563	-7.817	16
+Jodiya Bandar	Gujarat, India	22.717	70.283	16	Q2758600	Jodiya|Jodia
+Zeulenroda-Triebes	Thuringia, Germany	50.65	11.984	16	Q33728586
+Zelenogradsk	Kaliningrad Oblast, Russia	54.959	20.477	16	Q5584
+Zengfu	Chongqing, China	29.511	106.986	16	Q10931250
+Zigon	Bago Region, Myanmar	18.336	95.621	15	Q13065889	Zugon
+Petlawad	Madhya Pradesh, India	23.011	74.798	15	Q2720761	পেতলাওয়াদ|પેટલાવાડ|पेटलावद
+Batavia	New York, United States	42.998	-78.188	15	Q1380988	Jo-a-i-ka
+Churhat	Madhya Pradesh, India	24.427	81.669	15	Q1191532	चुरहट|চুরহাত
+Lanja	Maharashtra, India	16.861	73.55	14	Q2237794	ಲಂಜಾ|లంజా
+Pendra	Chhattisgarh, India	22.775	81.96	14	Q2558897	পেন্দ্রা|પેન્દ્રા|पेन्ड्रा
+Ziro	Arunachal Pradesh, India	27.595	93.839	14	Q663062	Zero
+Joshimath	Uttarakhand, India	30.555	79.564	14	Q1026878	Joshinath
+Pennathur	Tiruvannamalai, Tamil Nadu, India	12.247	79.226	14	Q2716197	पेन्नातूर
+Suchindram	Tamil Nadu, India	8.154	77.467	13	Q2548004	சுசீந்திரம்
+Perya	Kerala, India	11.833	75.854	13	Q7168944	പേരിയ
+Pansemal	Madhya Pradesh, India	21.66	74.699	12	Q2720790	પેન્સેમલ
+Jobat	Madhya Pradesh, India	22.416	74.568	12	Q2314355
+Jobner	Rajasthan, India	26.973	75.388	11	Q2442024
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	تاوانج
+Kargal	Karnataka, India	14.188	74.813	11	Q15233673	Jog Kargal
+Periyapatti	Tiruppur, Tamil Nadu, India	10.758	77.271	11	Q2716679	पेरियपट्टी
+Jona Pur	Delhi, India	28.466	77.154	11
+Peraiyur	Tamil Nadu, India	9.736	77.79	10	Q2716592	पेरईयूर|பேரையூர்|പേരയൂർ
+Joka	West Bengal, India	22.453	88.302	9.3
+Pahalgam	Jammu and Kashmir, India	34.016	75.319	9.3	Q2085326	পেহেলগাম
+Jorethang	Sikkim, India	27.107	88.323	9.0	Q2342106
+Perur	Tamil Nadu, India	10.975	76.913	8.3	Q2716122	പേരൂർ|பேரூர்|पेरुर
+Periyanegamam	Tamil Nadu, India	10.743	77.103	7.9	Q2716525	पेरिय नेगमम
+Tarapur	Maharashtra, India	19.865	72.684	7.5	Q993332	تاراپور، مہاراشٹر
+Swamimalai	Tamil Nadu, India	10.957	79.329	7.3	Q771388	சுவாமிமலை
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863	చుఖాదన్
+Peranamallur	Tamil Nadu, India	12.571	79.433	5.8	Q638124	पेरनमल्लूर|പേരനമല്ലൂർ
+Pernem	Goa, India	15.723	73.795	5.6	Q2736166	পেরেনেম|पेर्नेम|பேர்னெம்
+Jogindarnagar	Himachal Pradesh, India	31.987	76.789	5.3	Q2087722	Joginder Nagar|Jogindernagar
+Joshipur	Odisha, India	21.963	86.075	5.1	Q6161445
+Subulia	Odisha, India	20.896	84.169	5.1	Q7630726	சுபாலயா

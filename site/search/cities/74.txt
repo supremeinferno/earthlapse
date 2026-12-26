@@ -1,0 +1,335 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Qingdao	Shandong, China	36.065	120.38	7172	Q170322	青島
+Taiyuan	Shanxi, China	37.869	112.56	5305	Q72778	太原|太原市
+Taichung	Taiwan	24.147	120.684	2850	Q245023	臺中市
+Tashkent	Uzbekistan	41.265	69.216	1978	Q269	Ташкент
+Pimpri-Chinchwad	Maharashtra, India	18.619	73.804	1728	Q119219	পিম্পরি চিঞ্চওয়াড়|पिंपरी-चिंचवड|பிம்பிரி-சிஞ்ச்வடு|પિંપરી-ચિંચવડ|ಪಿಂಪ್ರಿ-ಚಿಂಚ್ವಾಡ್|ପିମ୍ପ୍ରି-ଚିଞ୍ଚୱଡ଼|ਪਿੰਪਰੀ ਚਿੰਚਵੜ|పింప్రి-చించ్వాడ్
+Patna	Bihar, India	25.594	85.136	1684	Q80484	पटना|பட்னா|ಪಟ್ನಾ|પટના|പട്ന|ਪਟਨਾ|ପଟନା
+Pimpri	Maharashtra, India	18.623	73.807	1285	Q11941642	पिंपरी|பிம்பிரி
+Blantyre	Southern Region, Malawi	-15.785	35.009	903	Q188693
+Bhiwandi	Maharashtra, India	19.3	73.059	874	Q645725	பிவான்டி
+Okayama	Japan	34.65	133.933	725	Q200078	おかやまし|おかやま
+Colombo	Western Province, Sri Lanka	6.935	79.849	648	Q35381	කොළඹ
+Bikaner	Rajasthan, India	28.018	73.315	644	Q200718	பிகானேர்
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144	பிலாய்
+Kemerovo	Kuzbass, Russia	55.354	86.104	559	Q6066	Кемерово|Кемĕр
+Bloemfontein	Free State, South Africa	-29.121	26.214	557	Q37701
+Pindi Bhattian	Punjab, Pakistan	31.898	73.273	493	Q7195018	ਪਿੰਡੀ ਭੱਟੀਆਂ
+Bhatpara	West Bengal, India	22.866	88.401	483	Q854914	பட்பாரா
+Patiala	Punjab, India	30.336	76.392	446	Q208162	પટિયાલા|पटियाला|ಪಟಿಯಾಲ|ପଟିଆଲା|ਪਟਿਆਲਾ|பட்டியாலா|పటియాల|പട്ട്യാല
+Nagasaki	Japan	32.75	129.883	409	Q38234	ナガサキ|ナガサキシ
+Tallinn	Harjumaa, Estonia	59.437	24.754	394	Q1770	Таллин|Таллинн
+Toyohashi	Aichi, Japan	34.767	137.383	377	Q336431	豊橋市|豊橋
+Bilaspur	Chhattisgarh, India	22.08	82.155	366	Q860452	பிலாசுப்பூர்
+Blumenau	Santa Catarina, Brazil	-26.919	-49.066	361	Q155557
+Bhilwara	Rajasthan, India	25.347	74.641	359	Q760146	பில்வாரா
+Taraz	Zhambyl, Kazakhstan	42.898	71.373	358	Q486545	Тараз
+Nakano	Tokyo, Japan	35.704	139.669	345	Q234087	ナカノ
+Blida	Algeria	36.47	2.828	332	Q216990
+Vijayapura	Bijapur, Karnataka, India	16.824	75.715	327	Q3636023	பிஜாப்பூர்
+Firozabad	Uttar Pradesh, India	27.151	78.398	306	Q1452991	பிரோசாபாத்
+Bahía Blanca	Buenos Aires, Argentina	-38.718	-62.265	299	Q54108
+Tambov	Tambov Oblast, Russia	52.736	41.441	294	Q3544	Тамбов
+Bathinda	Punjab, India	30.207	74.939	286	Q709319	பட்டிண்டா
+Taganrog	Rostov, Russia	47.236	38.905	279	Q170513	Таганрог
+Bedok New Town	Singapore	1.326	103.942	277	Q4879339	பிடோக்
+Vyhurivshchyna-Troyeshchyna	Kyiv City, Ukraine	50.511	30.603	240	Q62226	Троєщина|Троещина
+Blagoveshchensk	Amur Oblast, Russia	50.276	127.526	225	Q6934	Blagovyeshchensk|Blagowjeschtschensk
+Bukit Mertajam	Penang, Malaysia	5.363	100.467	212	Q2158697	บูกิต เมอร์ตาจาม
+Bhind	Madhya Pradesh, India	26.567	78.787	198	Q796501	பிண்டு
+Bhiwani	Haryana, India	28.793	76.14	196	Q796669	பிவானி
+Chhindwara	Madhya Pradesh, India	22.057	78.94	175	Q986135	சஹிந்துவாரா
+Pathankot	Punjab, India	32.275	75.653	174	Q1647167	பட்டான்கோட்
+Bao Loc	Lam Dong, Vietnam	11.548	107.808	171	Q35620	Blao
+Blitar	East Java, Indonesia	-8.098	112.168	161	Q11441
+Batala	Punjab, India	31.809	75.203	159	Q709254	பட்டாலா
+San Blas-Canillejas	Madrid, Spain	40.439	-3.615	157	Q2001937
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	பியாவர்
+Borough Park	New York, United States	40.634	-73.997	149	Q2911280	Blythebourne
+Kerch	Crimea, Ukraine	45.357	36.475	149	Q157065	Керчь|Керч
+Tama	Tokyo, Japan	35.644	139.468	148	Q213263	多摩|多摩市
+Blackburn	England, United Kingdom	53.75	-2.483	147	Q188313
+Blackpool	England, United Kingdom	53.817	-3.05	145	Q170377
+Chhatarpur	Madhya Pradesh, India	24.918	79.589	142	Q1071519	ᱪᱷᱚᱛᱚᱨᱯᱩᱨ
+Patan	Gujarat, India	23.851	72.13	134	Q579702	పటాన్
+Pilibhit	Uttar Pradesh, India	28.631	79.804	131	Q1197824	ಪಿಲಿಭಿತ್|पिलीभीत|ପିଲିଭିତ|பிலிபித்|పిలిభిత్|পিলিভিত|પિલીભીત
+Pithampur	Madhya Pradesh, India	22.602	75.696	126	Q2548346	পিথমপুর|ପିଥାମପୁର
+Taldykorgan	Zhetysu Region, Kazakhstan	45.016	78.374	117	Q491102	Талдықорған|Талдыкорган
+Taganskiy	Moscow, Russia	55.733	37.667	116	Q942798	Таганский
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476
+Tuscaloosa	Alabama, United States	33.21	-87.569	111	Q79580	Black Warrior Town
+Bhiwadi	Rajasthan, India	28.21	76.861	105	Q796761	பிவாடி
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	红塔区|红塔
+Renton	Washington, United States	47.483	-122.217	100	Q679952	Black River Bridge
+Tartu	Estonia	58.381	26.725	91	Q13972	Тарту
+Gatchina	Leningradskaya Oblast', Russia	59.576	30.128	90	Q7436	Троцк
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	சங்குரூர்
+Bloomington	Minnesota, United States	44.841	-93.298	86	Q490737
+Bijnor	Uttar Pradesh, India	29.373	78.136	85	Q796664	பிஜ்னோர்
+Bloomington	Indiana, United States	39.165	-86.526	84	Q490385
+Troitsk	Chelyabinsk, Russia	54.092	61.568	82	Q196694	Троицк
+Bloomington	Illinois, United States	40.484	-88.994	78	Q577802	Blooming Grove
+Blue Mountains	New South Wales, Australia	-33.713	150.331	78	Q667529
+Keratsini	Attica, Greece	37.962	23.62	77	Q1001552	Κερατσίνιον|Κερατσίνι
+Budge Budge	West Bengal, India	22.483	88.182	77	Q858488	பட்ஜ் பட்ஜ்
+Turbat	Balochistan, Pakistan	26.001	63.048	76	Q2977093	تُربت
+Pilkhua	Uttar Pradesh, India	28.713	77.656	74	Q2718583	पिलखुवा|ପିଲଖୁୱା
+Bela	Uttar Pradesh, India	25.921	81.996	74	Q1027118	பிரதாப்கர்
+Pattukkottai	Tamil Nadu, India	10.424	79.319	73	Q2716570	பட்டுக்கோட்டை|पट्टुक्कोटै|ಪಟ್ಟುಕೋಟೈ|પટ્ટુકોટ્ટાઈ|పట్టుకోట్టై|പട്ടുക്കോട്ടായി
+Sangareddy	Telangana, India	17.625	78.087	72	Q59061593	சங்காரெட்டி
+Payyanur	Kerala, India	12.094	75.202	72	Q539909	പയ്യന്നൂർ|पय्यन्नूर|ಪಯ್ಯನೂರು
+Channapatna	Karnataka, India	12.651	77.207	72	Q721354	சன்னப்பட்டனா
+Pittsburg	California, United States	38.028	-121.885	69	Q281248	Black Diamond
+Bisalpur	Uttar Pradesh, India	28.293	79.805	68	Q858297	பிசல்பூர்
+Ina	Nagano, Japan	35.828	137.954	68	Q840888	伊那市|伊那
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277
+Kesklinn	Harjumaa, Estonia	59.435	24.757	68	Q1230929	Кесклинн
+Sangamner	Maharashtra, India	19.568	74.212	67	Q2466083	சங்கம்நேர்
+Johnson City	Tennessee, United States	36.313	-82.353	66	Q770571	Blue Plum Station
+Janesville	Wisconsin, United States	42.683	-89.019	64	Q257536	Black Hawk
+Lorain	Ohio, United States	41.453	-82.182	64	Q609698	Blackriver|Black River Settlement
+Piduguralla	Andhra Pradesh, India	16.479	79.886	63	Q10989700	पिडुगुराला|పిడుగురాళ్ల
+Blaine	Minnesota, United States	45.161	-93.235	62	Q881140
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953	சஹாஸ்வான்
+Vrindavan	Uttar Pradesh, India	27.581	77.697	60	Q688281	பிருந்தாவனம்
+Talnakh	Krasnoyarsk Krai, Russia	69.487	88.397	59	Q1010995	Талнах
+Kentau	Turkistan, Kazakhstan	43.517	68.505	57	Q1315249	Кентау
+Chhibramau	Uttar Pradesh, India	27.149	79.501	57	Q985000	சஹீப்ரமௌ
+Xam Nua	Houaphan, Laos	20.416	104.045	57	Q14842846	ຊຳເໜືອ
+Bina-Etawa	Madhya Pradesh, India	24.184	78.203	55	Q858501	பினா
+Pithapuram	Andhra Pradesh, India	17.117	82.253	55	Q2563530	পিঠাপুরাম|पिठापुरम|ಪಿಥಪುರಂ|ପିଠାପୁରାମ|பிதாபுரம்|పిఠాపురం
+Swedru	Central, Ghana	5.537	-0.7	54	Q395265	Jwewuhu
+Blue Springs	Missouri, United States	39.017	-94.282	54	Q379010
+Puttur	Andhra Pradesh, India	13.442	79.553	54	Q1945739	પટ્ટુર
+Blois	Centre-Val de Loire, France	47.594	1.329	54	Q160927	Bleaz|Bles
+Biswan	Uttar Pradesh, India	27.496	80.996	53	Q858291	பிஸ்வான்
+Changanassery	Kerala, India	9.442	76.536	51	Q889300	ചങ്ങനാശ്ശേരി|চঙ্গনাসেরি|சங்கனாச்சேரி
+Tadmur	Homs, Syria	34.562	38.284	51	Q5747	تدمر
+Tuyserkan	Hamadan Province, Iran	34.551	48.444	50	Q765739	تُّيسِركَن
+Bletchley	England, United Kingdom	51.993	-0.735	50	Q127159
+Ban I Chang	Ratchaburi, Thailand	13.711	99.896	50		บ้านอีจาง
+Ban Khoan	Bokeo, Laos	20.35	100.09	50		​ບ້ານ​ກວານ
+Ban Ko Sire	Phuket, Thailand	7.887	98.426	50		บ้านเกาะสิเหร่
+Ban Lak Song	Bangkok, Thailand	13.689	100.398	50		บ้านหลักสอง
+Ban Mai	Songkhla, Thailand	7.204	100.545	50		บ้านใหม่
+Ban Pong	Ratchaburi, Thailand	13.816	99.877	50		บ้านโป่ง
+Ban Samae Dam	Bangkok, Thailand	13.59	100.387	50		บ้านแสมดำ
+Ban Tha Kham	Bangkok, Thailand	13.637	100.441	50		บ้านท่าข้าม
+Blora	Central Java, Indonesia	-6.97	111.419	50	Q24997064
+Bueng Kum	Bangkok, Thailand	13.785	100.67	50		บ้านบึงกุ่ม|บ้านกุ่ม
+Donghe	Sichuan, China	32.233	106.301	50		旺苍县|旺苍
+Hirakata	Osaka, Japan	34.814	135.649	50	Q49353827	枚方市|枚方
+Imabari	Ehime, Japan	34.07	133	50	Q461020	今治
+Kamirenjaku	Tokyo, Japan	35.694	139.555	50	Q11360191	上連雀
+Laem Chabang	Chon Buri, Thailand	13.088	100.884	50		บ้านแหลมฉบัง
+Nagano	Japan	36.65	138.183	50	Q49295298	ナガノ|ナガノシ
+Qingpu	Shanghai, China	31.154	121.114	50		青浦
+Taifu	Sichuan, China	28.982	105.637	50		太伏
+Tomigusuku	Okinawa, Japan	26.186	127.682	50	Q49369193	豊見城
+Xiayang	Shanghai, China	31.15	121.116	50		青浦区
+Bloomfield	New Jersey, United States	40.807	-74.185	49	Q648622
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769	பியாஒரே
+Trstenik	Central Serbia, Serbia	43.617	21.003	49	Q49291815	Трстеник
+Garmsar	Semnan, Iran	35.218	52.341	49	Q795092	قِشلاق
+Bhinmal	Rajasthan, India	24.999	72.271	48	Q797437	பின்மால்
+Pithoragarh	Uttarakhand, India	29.583	80.209	48	Q2249870	പിത്തോഡഗഡ്|পিথোরাগড়|પિથૌરગઢ|पिथौरागढ़|ಪಿಥೋರಘರ್|पिथोरागढ|ਪਿਥੌਰਾਗੜ੍ਹ|பிதோராகர்|పితోరాఘర్
+Padrauna	Uttar Pradesh, India	26.904	83.981	47	Q2341393	பட்ருனா
+Patancheru	Telangana, India	17.533	78.264	47	Q720824	പടാൻചെറു|పటాన్ చెరువు
+Padra	Gujarat, India	22.24	73.085	47	Q2247454	பட்றா
+Blainville	Quebec, Canada	45.667	-73.882	46	Q139568
+Bluefields	South Caribbean Coast, Nicaragua	12.013	-83.764	44	Q115471966	Blewfield
+Thatta	Sindh, Pakistan	24.747	67.924	44	Q27212	ٺٽو
+Blacksburg	Virginia, United States	37.23	-80.414	44	Q285816
+Balulang	Northern Mindanao, Philippines	8.445	124.631	42		Block 9, Lot 10, gold city village
+Talghar	Almaty Region, Kazakhstan	43.302	77.238	42	Q2302162	Талғар|Талгар
+Pratapgarh	Rajasthan, India	24.032	74.782	42	Q1636939	பிரதாப்கர்ஹ்
+Ban Phaeo	Samut Sakhon, Thailand	13.591	100.107	42		บ้านแพ้ว
+Bloléquin	Montagnes, Ivory Coast	6.569	-8.003	42	Q951727	Blolékin
+Bilara	Rajasthan, India	26.181	73.706	42	Q796497	பிலரா
+Bang Bua Thong	Nonthaburi, Thailand	13.918	100.424	42	Q15199201	บ้านบางบัวทอง
+Pileru	Andhra Pradesh, India	13.656	78.939	41	Q14229374	पिलेरू
+Patti	Punjab, India	31.281	74.858	41	Q942642	पट्टी|પટ્ટી|ಪಟ್ಟಿ|పట్టి
+Quincy	Illinois, United States	39.936	-91.41	41	Q575750	Bluffs
+Channarayapatna	Karnataka, India	12.906	76.388	40	Q886632	சன்னராயப்பட்டன
+Talas	Talas Region, Kyrgyzstan	42.523	72.242	40	Q643955	Талас
+Ban Na	Sukhothai, Thailand	17.017	99.733	40		บ้านนา
+Blanes	Catalonia, Spain	41.674	2.79	40
+Corfu	Ionian Islands, Greece	39.624	19.92	40	Q205832	Κέρκυρα
+Bloxwich	England, United Kingdom	52.618	-2.004	40	Q2571140
+Bilaspur	Rampur, Uttar Pradesh, India	28.887	79.27	40	Q795800	பிலாஸ்பூர்
+Tavda	Sverdlovsk Oblast, Russia	58.042	65.272	39	Q196537	Тавда
+Pehowa	Haryana, India	29.979	76.582	39	Q2451134	पिहोवा
+Khwaeng Bang Khae	Bangkok, Thailand	13.692	100.404	39		บ้านคลองบางโคลัด
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932	சங்கரிய
+Bayana	Rajasthan, India	26.908	77.29	39	Q760257	பயனா
+Ban Sang	Prachin Buri, Thailand	13.996	101.221	38		บ้านสร้าง
+Tayshet	Irkutsk Oblast, Russia	55.933	97.99	38	Q196594	Тайшет
+Troitsk	Moscow, Russia	55.485	37.307	38	Q196691	Троицк|Троицкай
+Blyth	England, United Kingdom	55.127	-1.509	37	Q886899
+Pilibangan	Rajasthan, India	29.45	74.101	37	Q2718833	পিলিবঙ্গা|પિલિબંગા|ಪಿಲಿಬಂಗಾ|ପିଲିବାଙ୍ଗା|பிலிபான்க|పిలిబంగా
+Beloit	Wisconsin, United States	42.508	-89.032	37	Q816137	Blodgett Settlement
+Piparcity	Rajasthan, India	26.384	73.544	37	Q2718727	পিপারসিটি|ପିପରସିଟି
+Pattamundai	Odisha, India	20.578	86.561	37	Q2563308	पट्टामुंडाइ|ପଟ୍ଟାମୁଣ୍ଡାଇ|பட்டாமுண்டை
+Bindki	Uttar Pradesh, India	26.036	80.576	36	Q858148	பிந்துகி
+Ban Ang Sila	Chon Buri, Thailand	13.34	100.93	36		บ้านอ่างศิลา
+Blagodarnyy	Stavropol Kray, Russia	45.098	43.436	36	Q105208	Blagodarnoye|Blagodarnoe|Blagodatnoye|Blagodarnoje
+Pinjaur	Haryana, India	30.799	76.918	36	Q2557889	পিঞ্জরে|पिंजौर|ಪಿಂಜೋರ್|ପିଞ୍ଜୋର|பிஞ்சூர்
+Ban Phai	Khon Kaen, Thailand	16.06	102.731	36		บ้านไผ่
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	قِيدار پِيغامبَر|قِيدار
+Sankeshwar	Karnataka, India	16.256	74.482	35	Q721843	சங்கேசுவர்
+Trëkhgornyy	Chelyabinsk, Russia	54.817	58.448	34	Q196686	Трёхгорный
+Sangole	Maharashtra, India	17.439	75.194	34	Q2544948	சங்கோலே
+Blagoveshchensk	Bashkortostan Republic, Russia	55.035	55.977	34	Q105179	Blagoweschtschenski
+Piro	Bihar, India	25.332	84.405	34	Q2228653	পির|ପିରୋ
+Bla	Ségou, Mali	12.951	-5.756	34	Q497300
+Ban Ratsada	Phuket, Thailand	7.91	98.402	34		บ้านรัษฎา
+Bloemhof	North West, South Africa	-27.647	25.607	33	Q2633575
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934	Керки
+Trebinje	Srpska, Bosnia and Herzegovina	42.712	18.344	33	Q690052	Требиње
+Sanchore	Rajasthan, India	24.754	71.773	33	Q2566539	சன்சோரே
+Chhabra	Rajasthan, India	24.665	76.844	32	Q888797	சஹாப்ரா
+Komagane	Nagano, Japan	35.717	137.937	32	Q838684	駒ヶ根|駒ヶ根市
+Yamoto	Miyagi, Japan	38.427	141.215	32	Q11584136	矢本
+Bhatkal	Karnataka, India	13.985	74.555	32	Q759255	பட்கல்
+Ban Khlong Bang Sao Thong	Samut Prakan, Thailand	13.642	100.833	31		บ้านคลองบางเสาธง
+Travnik	Federation of B&H, Bosnia and Herzegovina	44.226	17.666	31	Q159818	Травник
+Nahiyat Ghammas	Al-Qadisiyah, Iraq	31.743	44.62	31	Q4133105	غماس
+Ban Aranyik	Phitsanulok, Thailand	16.826	100.285	31		บ้านอรัญญิก
+Pihani	Uttar Pradesh, India	27.62	80.203	30	Q2718692	पिहानी|ಪಿಹಾನಿ|ପିହାନି
+Chicago Heights	Illinois, United States	41.506	-87.636	30	Q578277	Bloom
+Blauwput	Flanders, Belgium	50.886	4.724	30
+Byadagi	Karnataka, India	14.673	75.487	30	Q858385	பியாதாகி
+Baddi	Himachal Pradesh, India	30.958	76.791	30	Q462577	பட்டி
+Blenheim	Marlborough, New Zealand	-41.516	173.953	30	Q883831
+Pilani	Rajasthan, India	28.367	75.604	30	Q1936947	পিলানি|पिलानी|பிலானி|పిలాని
+Bilari	Uttar Pradesh, India	28.621	78.804	30	Q796749	பிளாரி
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	சங்ககிரி
+Ban Phan Don	Udon Thani, Thailand	17.143	102.973	29		บ้านพันดอน
+Blankenfelde-Mahlow	Brandenburg, Germany	52.336	13.413	29
+Ogawamachi	Saitama, Japan	36.053	139.266	29	Q935037	おがわまち|おがわ
+Avinashi	Tamil Nadu, India	11.193	77.269	29	Q278847	పితోర ఘర్
+Pattambi	Kerala, India	10.8	76.184	29	Q3370142	पट्टाम्बी|പട്ടാമ്പി|ಪಟ್ಟಾಂಬಿ|பட்டாம்பி|পট্টাম্বি
+Truskavets	Lviv, Ukraine	49.281	23.504	28	Q157440	Трускавец|Трускавець
+Piravam	Kerala, India	9.867	76.5	28	Q12065916	പിറവം|पिरवोम
+Ban Chang	Rayong, Thailand	12.725	101.055	28		บ้านฉาง
+Blangwa	Far North, Cameroon	12.775	14.553	27	Q4925100	Blangoua
+Bilgram	Uttar Pradesh, India	27.175	80.032	27	Q795814	பில்க்ராம்
+Bidhuna	Uttar Pradesh, India	26.802	79.508	27	Q796775	பிதூன
+Tara	Omsk Oblast, Russia	56.896	74.369	27	Q196607	Тара
+Kyrenia	Keryneia, Cyprus	35.336	33.317	27	Q206760	Κερύνεια
+Ban Talat Bueng	Chon Buri, Thailand	13.071	101.003	26		บ้านตลาดบึง
+Paonta Sahib	Himachal Pradesh, India	30.437	77.625	25	Q2734471	பயந்தா சாஹிப்
+Tatarsk	Novosibirsk Oblast, Russia	55.221	75.982	25	Q196622	Татарск
+Blackheath	England, United Kingdom	51.465	0.008	25	Q880861
+Phillaur	Punjab, India	31.019	75.791	25	Q2719352	பிள்ளையூர்
+Bijbehara	Jammu and Kashmir, India	33.794	75.107	25	Q796566	பிஜ்பெஹாரா
+Pindwara	Rajasthan, India	24.797	73.055	24	Q2718702	পিনদুওয়ারা|પિંદવાડા|पिन्डवाडा|ಪಿಂದ್ವಾರಾ|ପିନ୍ଦୱାରା|பிந்துவாரா|పింద్వార
+Tayga	Kuzbass, Russia	56.065	85.622	24	Q196592	Тайга
+Blagnac	Occitanie, France	43.637	1.39	24	Q271068	Blanhac
+Blangpidie	Aceh, Indonesia	3.74	96.836	24	Q4925113	Blangpidi|Blang Pidie
+Ban Khlong Bang Bon	Bangkok, Thailand	13.636	100.377	24		บ้านคลองบางบอน
+Bloomington	California, United States	34.07	-117.396	24	Q885396
+Troitskaya	Ingushetiya Republic, Russia	43.307	44.984	24	Q651412	Троицкая
+Blue Island	Illinois, United States	41.657	-87.68	24	Q577829
+Tash-Kumyr	Jalal-Abad Region, Kyrgyzstan	41.346	72.217	24	Q2283488	Таш-Кумыр
+Ban Bueng	Chon Buri, Thailand	13.312	101.113	24	Q13025368	บ้านบึง
+Motomachi	Hokkaido, Japan	43.826	144.096	23	Q1355074	もとまち
+Tashtagol	Kuzbass, Russia	52.768	87.888	23	Q196629	Таштагол
+Bloomingdale	Florida, United States	27.891	-82.254	23	Q885388
+Kėdainiai	Kaunas, Lithuania	55.288	23.973	23	Q735138	Кедайняй
+Ban Kamala	Phuket, Thailand	7.955	98.283	22		บ้านกมลา
+Bloomingdale	Illinois, United States	41.958	-88.081	22	Q212086
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	ᱪᱷᱚᱛᱨᱚᱯᱩᱨ|சஹட்ராப்பூர்
+Bhinga	Uttar Pradesh, India	27.703	81.934	22	Q795811	பிங்கா
+Bhuvanagiri	Tamil Nadu, India	11.442	79.648	22	Q1320456	Bliuvanagiri
+Ban Na San	Surat Thani, Thailand	8.8	99.364	22		บ้านนาสาร
+Sangod	Rajasthan, India	24.927	76.286	22	Q2718817	சங்கோட்
+Bloomfield	Connecticut, United States	41.826	-72.73	22	Q542675
+Channagiri	Karnataka, India	14.024	75.926	21	Q885604	சன்னகிரி
+Taurage	Tauragė County, Lithuania	55.252	22.29	21	Q193787	Таураге|Тауроген
+Troyan	Lovech, Bulgaria	42.894	24.716	21	Q851855	Троян
+Patnagarh	Odisha, India	20.708	83.133	21	Q2038554	பட்னாகர்ஹ்|పట్నాఘర్
+Zaghouan	Zaghouan Governorate, Tunisia	36.403	10.143	21	Q12912434	زغوان
+Bijawar	Madhya Pradesh, India	24.624	79.49	21	Q797222	பிஜாவார்
+Pataudi	Haryana, India	28.325	76.779	20	Q1025646	पटौदी|பட்டோடி|ಪಟೌಡಿ|પટૌડી|పటౌడి
+Blaj	Alba County, Romania	46.175	23.916	20	Q16897960	Blasendorf
+Blieskastel	Saarland, Germany	49.237	7.256	20
+Rrashbull	Durrës County, Albania	41.323	19.51	20	Q13045161
+Birpur	Bihar, India	26.508	87.012	20	Q858315	பிர்பூர்
+Blansko	South Moravian, Czechia	49.363	16.644	20	Q850676
+Zinjibar	Abyan Governorate, Yemen	13.129	45.381	20	Q204391	Zmjibar
+Bléniméouin	Montagnes, Ivory Coast	7.133	-7.183	20	Q2907444
+Trostyanets	Sumy, Ukraine	50.485	34.966	20	Q606706	Тростянец|Тростянець
+Pattan	Jammu and Kashmir, India	34.161	74.556	20	Q2228603	பட்டான்
+Pinahat	Uttar Pradesh, India	26.885	78.376	20	Q2718289	पिनाहट
+Ban Dung	Udon Thani, Thailand	17.699	103.26	19		บ้านดุง
+Phak Hai	Phra Nakhon Si Ayutthaya, Thailand	14.457	100.37	19	Q28737739	บ้านผักไห่
+Bilhaur	Uttar Pradesh, India	26.843	80.064	19	Q858170	பில்ஹாவுர்
+Blythe	California, United States	33.61	-114.596	19	Q886915
+Koropí	Attica, Greece	37.899	23.872	19	Q2670586	Κεκρωπία
+Biswanath Chariali	Assam, India	26.726	93.147	19	Q859133	பிஸ்வநாத் சார்யாலி
+Tal'menka	Altai Krai, Russia	53.821	83.571	19	Q201979	Тальменка
+Jwaneng	Botswana	-24.602	24.728	19	Q165954
+Talitsa	Sverdlovsk Oblast, Russia	57.011	63.733	19	Q196603	Талица
+Saylac	Awdal, Somalia	11.354	43.473	19	Q157800	زيلع
+Tarko-Sale	Yamalo-Nenets, Russia	64.916	77.775	19	Q196611	Тарко-Сале
+Ban Bang Bamru	Bangkok, Thailand	13.783	100.483	19		บ้านบางบำหรุ
+Trudovoye	Primorye, Russia	43.303	132.079	18	Q1810079	Трудовое
+Padampur	Rajasthan, India	29.709	73.625	18	Q2544326	படம்பூர்
+Ban Tak	Tak, Thailand	17.043	99.081	18		บ้านตาก
+Priozersk	Leningradskaya Oblast', Russia	61.04	30.139	18	Q7977	Кексгольм
+Chalong	Phuket, Thailand	7.845	98.339	18		บ้านฉลอง
+Bhattiprolu	Andhra Pradesh, India	16.103	80.781	18	Q3429099	பட்டிபிரோலு
+Blankenberge	Flanders, Belgium	51.313	3.132	18	Q328104	Blankenberghe
+Bilgi	Karnataka, India	16.347	75.618	18	Q796485	பிலாகி
+Kedrovka	Kuzbass, Russia	55.521	86.095	18	Q28667540	Кедровка
+Pipili	Odisha, India	20.114	85.831	18	Q2471613	पिपिली|ପିପିଲି|পিপলি
+Istiqlol	Sughd, Tajikistan	40.57	69.642	18	Q2391218	Табошар
+Hongguang Qidui	Ningxia, China	38.733	106.287	17		洪广七队
+Poplar Bluff	Missouri, United States	36.757	-90.393	17	Q955462	Bluff City
+Gongtan	Chongqing, China	28.908	108.349	17	Q11181964	龚滩|龚滩镇
+Blomberg	North Rhine-Westphalia, Germany	51.943	9.091	17	Q31916122
+Blantyre	Scotland, United Kingdom	55.796	-4.095	17	Q881708
+Bicholim	Goa, India	15.593	73.946	17	Q796819	பிச்சோலிம்
+Bluffton	South Carolina, United States	32.237	-80.86	17	Q3243593
+Piriyapatna	Karnataka, India	12.335	76.101	17	Q2738759	ಪಿರಿಯಾಪಟ್ಟಣ|পিরিয়াপত্তন|પિરીયાપટના|ପିରିୟାପାଟଣା|பிரியபட்னா|పిరియపట్న|पिरियापटना
+Blanquefort	New Aquitaine, France	44.911	-0.638	17	Q49346409
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663	บ้านน้ำพราย
+Blanchardstown	Leinster, Ireland	53.388	-6.376	17	Q496387	Blachardstown
+Tasbuget	Kyzylorda, Kazakhstan	44.77	65.555	16	Q4452304	Тасбогет|Тасбөгет|Тасбугет
+Omalur	Tamil Nadu, India	11.741	78.046	16	Q9986	ಒಮಲೂರ್|ఒమలూర్
+Zir Ab	Mazandaran, Iran	36.18	52.973	16	Q2007480	زير آب
+Bijapur	Chhattisgarh, India	18.794	80.816	16	Q3639888	பிஜாப்பூர்
+Nagasu	Kumamoto, Japan	32.933	130.443	16	Q1156411	ナガス
+Trubchevsk	Bryansk Oblast, Russia	52.58	33.766	16	Q196700	Трубчевск
+Blankenburg	Saxony-Anhalt, Germany	51.79	10.955	16	Q31915858
+Ban Mo	Saraburi, Thailand	14.616	100.726	16		บ้านหมอ
+Pipraich	Uttar Pradesh, India	26.827	83.526	16	Q2718126	पिपराइच
+Blerick	Limburg, The Netherlands	51.372	6.149	16	Q883862	Blerik
+Bilsanda	Uttar Pradesh, India	28.243	79.951	16	Q861856	பில்சந்தா
+Bilicenii Vechi	Sîngerei, Moldova	47.656	28.047	15	Q2448288	Bliceni
+Blackwood	Wales, United Kingdom	51.668	-3.208	15	Q880986
+Ban Phra	Prachin Buri, Thailand	14.095	101.389	15		บ้านพระ
+Budgam	Jammu and Kashmir, India	34.015	74.721	15	Q2577678	பட்காம்
+Damascus	Maryland, United States	39.288	-77.204	15	Q754122	Black Ankle
+Blaydon-on-Tyne	England, United Kingdom	54.965	-1.714	15	Q933113	Blaydon
+Phek	Manipur, India	25.667	94.5	15	Q2726376	பிஹெக்
+Biloli	Maharashtra, India	18.774	77.725	15	Q861330	பிலோலி
+Bijolia	Rajasthan, India	25.161	75.323	14	Q757846	பிஜோலியா
+Bilaspur	Himachal Pradesh, India	31.33	76.757	14	Q860424	பிலாசுப்பூர் (இமாசலப் பிரதேசம்)
+Patan	Maharashtra, India	17.375	73.901	14	Q3788531	పటాన్
+Patiyali	Uttar Pradesh, India	27.691	78.998	14	Q2718589	पटियाली
+Bikapur	Uttar Pradesh, India	26.595	82.133	13	Q795718	பிகாபூர்
+Pirawa	Rajasthan, India	24.155	76.027	13	Q2228786	পিরাওয়া|पिड़ावा|ಪಿರಾವಾ|பிறவா|పిరావ
+B. Mallapuram	Tamil Nadu, India	11.982	78.248	13	Q590223	பி. மல்லாபுரம்
+Pinangwan	Haryana, India	27.896	77.102	13	Q7194825	पिनगवां हरियाणा
+Bishnah	Jammu and Kashmir, India	32.611	74.856	12	Q861136	பிஷ்னா
+Bithoor	Uttar Pradesh, India	26.607	80.271	11	Q861837	பித்தூர்
+Patti	Uttar Pradesh, India	25.922	82.2	9.7	Q3873181	पट्टी
+Pippara	Andhra Pradesh, India	16.717	81.55	8.6	Q7197480	పిప్పర
+Pithora	Chhattisgarh, India	21.25	82.517	8.4	Q745401	পিথোরা|पिथोरा|பிதோரா
+Piploda	Ujjain, Madhya Pradesh, India	23.35	75.433	7.7	Q2720099	पिपलोदा|পিপলোদা
+Chhuikhadan	Chhattisgarh, India	21.523	80.998	7.1	Q1105863	சஹுய்க்ஹாடன்
+Bilaigarh	Chhattisgarh, India	21.638	82.724	5.5	Q12441885	பிளாக்கர்
+Jawalamukhi	Himachal Pradesh, India	31.875	76.32	5.4	Q2286867	Jwalamukhi
+Sanvordem	Goa, India	15.263	74.12	5.1	Q720846	சன்வோர்டம்

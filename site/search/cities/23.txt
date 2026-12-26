@@ -1,0 +1,413 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Los Angeles	California, United States	34.052	-118.244	3821	Q65	Cuidad De Los Angelos
+Curitiba	Paraná, Brazil	-25.428	-49.273	1949	Q4361	Curityba|Curytiba
+Novosibirsk	Novosibirsk Oblast, Russia	55.023	82.932	1613	Q883	Çĕн Çĕпĕр
+Kayseri	Turkey	38.732	35.485	1452	Q48338	Césarée|Céarée
+Yueyang	Hunan, China	29.375	113.095	991	Q151958	岳阳市
+Chiba	Japan	35.6	140.117	980	Q170616	千葉市|千葉
+Chandigarh	India	30.736	76.788	971	Q43433	ఛండీగఢ్
+Cebu City	Central Visayas, Philippines	10.317	123.891	965	Q1467
+Culiacán	Sinaloa, Mexico	24.802	-107.394	808	Q211760	Cuilacan
+Niigata	Japan	37.923	139.041	798	Q179691	ニイガタ|ニイガタシ
+Cúcuta	Norte de Santander Department, Colombia	7.907	-72.505	777	Q216847
+Cuenca	Azuay, Ecuador	-2.895	-78.996	637	Q1014957
+Cuiabá	Mato Grosso, Brazil	-15.596	-56.097	618	Q170762	Cuyabá|Culaba
+Cuttack	Odisha, India	20.465	85.879	610	Q207324
+Santiago de Cuba	Santiago de Cuba Province, Cuba	20.023	-75.822	556	Q117040
+Cuautitlán Izcalli	México, Mexico	19.644	-99.216	555	Q1321216
+Üsküdar	Istanbul, Turkey	41.023	29.014	524	Q326339	Skutari
+Skopje	Grad Skopje, North Macedonia	41.996	21.431	475	Q384	Skopie|Skoplie|Skoplje|Skopeia
+Basuo	Hainan, China	19.103	108.666	444	Q174123	八所|八所镇
+Macheng	Hubei, China	31.18	115.022	435	Q1016939	麻城
+Cusco	Cuzco Department, Peru	-13.532	-71.967	428	Q5582862	Cuzco
+Cumaná	Sucre, Venezuela	10.464	-64.179	406	Q319476
+Cuito	Bíe, Angola	-12.383	16.933	355	Q843980
+Bahir Dar	Amhara, Ethiopia	11.594	37.391	350	Q464699	ባሕር-ዳር
+Kadapa	Andhra Pradesh, India	14.48	78.823	345	Q30651	Cuddapah
+Celaya	Guanajuato, Mexico	20.522	-100.814	340	Q580649
+Cuernavaca	Morelos, Mexico	18.926	-99.231	339	Q204245
+Fergana	Uzbekistan	40.384	71.784	299	Q486329	Skobelev|Skobelevo
+Ceilândia	Federal, Brazil	-15.809	-48.131	287	Q1002818
+Chernivtsi	Ukraine	48.29	25.932	264	Q157725	Cernăuţi
+Skardu	Gilgit-Baltistan, Pakistan	35.298	75.634	260	Q976955
+Cotia	São Paulo, Brazil	-23.604	-46.919	254	Q669305	Cutia
+Centurion	Gauteng, South Africa	-25.859	28.186	237	Q1054450
+Ca Mau	Vietnam	9.177	105.152	226	Q25262	Cu Mau
+La Ceiba	Atlántida Department, Honduras	15.76	-86.782	222	Q916536
+Mirzapur-cum-Vindhyachal	Uttar Pradesh, India	25.145	82.565	220	Q888908
+La Ceiba	Atlántida Department, Honduras	15.767	-86.833	216	Q916536
+Centralniy	St. Petersburg, Russia	59.931	30.361	215	Q14207874
+Osmaniye	Turkey	37.074	36.248	203	Q181379	Cebelibereket
+Curug	Banten, Indonesia	-6.266	106.556	191	Q3007853
+Pak Kret	Nonthaburi, Thailand	13.912	100.498	190	Q3360716	ปากเกร็ด
+Cergy-Pontoise	Île-de-France, France	49.039	2.078	183	Q18681428
+Skikda	Algeria	36.876	6.909	183	Q2292517	سكيكدة
+Cúa	Miranda, Venezuela	10.162	-66.882	183	Q770309
+Cuautitlán	México, Mexico	19.665	-99.179	179	Q2202119
+Rancho Cucamonga	California, United States	34.106	-117.593	175	Q495365
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951
+Lyublino	Moscow, Russia	55.677	37.76	172	Q2551405	Люблино
+Cuauhtémoc	Chihuahua, Mexico	28.406	-106.867	168	Q147955	Cuahtemoc
+Niiza	Saitama, Japan	35.821	139.558	166	Q386691	ニイザ
+Sukrah	Ariana Governorate, Tunisia	36.877	10.247	160	Q678697	سكرة
+Skudai	Johor, Malaysia	1.537	103.658	160	Q5254191
+Centro Habana	Havana, Cuba	23.135	-82.369	158	Q1054312
+Cuautla	Morelos, Mexico	18.813	-98.955	157	Q939959
+Río Cuarto	Cordoba, Argentina	-33.13	-64.353	157	Q983451
+Lyubertsy	Moscow Oblast, Russia	55.677	37.893	155	Q141358	Люберцы
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	ഫൈസാബാദ്|ફૈઝાબાદ|फैझाबाद
+Madrid City Center	Madrid, Spain	40.418	-3.703	150	Q1763376
+Sasaram	Bihar, India	24.949	84.016	147	Q1949410	سسرام
+Ishinomaki	Miyagi, Japan	38.417	141.3	140	Q270814	石巻市|石巻
+Cerro	Havana, Cuba	23.108	-82.384	132	Q1055715
+Cedar Rapids	Iowa, United States	42.008	-91.644	130	Q486439
+Bingoel	Bingöl, Turkey	38.885	40.494	129	Q208472	Çevlik
+Novocheboksarsk	Chuvash Republic, Russia	56.111	47.478	128	Q175433	Çĕнĕ Шупашкар
+Sakakah	Al Jawf Region, Saudi Arabia	29.97	40.206	128	Q27469	Skâka|سكاكا
+Athens	Georgia, United States	33.961	-83.378	127	Q203263	Cedar Shoals
+Giresun	Turkey	40.917	38.387	126	Q201095	Cerasus
+Cubatão	São Paulo, Brazil	-23.895	-46.425	115	Q817954
+Nova Serrana	Minas Gerais, Brazil	-19.876	-44.984	115	Q1790206	Cercado
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Գյումրի
+Centennial	Colorado, United States	39.579	-104.877	110	Q387322
+Santa Maria	California, United States	34.953	-120.436	105	Q643953	Central Valley
+Cursino	São Paulo, Brazil	-23.631	-46.621	103	Q10262437
+Curicó	Maule Region, Chile	-34.983	-71.239	102	Q13030
+Albany	New York, United States	42.653	-73.756	101	Q24861	Skaneghtada|Ska-neh-ta-de|Skenectadea|Skaghnetade
+Klagenfurt am Wörthersee	Carinthia, Austria	46.625	14.305	100	Q41753	Celovec|Celovac|Celovec na Vrbskem jezeru
+Al Qusiyah	Asyut, Egypt	27.44	30.817	100	Q310844	Cusae
+Ceyhan	Adana, Turkey	37.025	35.818	96	Q185346
+České Budějovice	South Bohemian Region, Czechia	48.974	14.474	93	Q16506
+Cuamba	Niassa Province, Mozambique	-14.803	36.537	92	Q1142811	Cuanda
+Guliston	Sirdaryo Region, Uzbekistan	40.495	68.775	90	Q609649	Гулистан|Гулистон
+Cubal	Benguela, Angola	-13.039	14.245	90	Q1142891
+Cela	Kwanza Sul, Angola	-11.422	15.123	90	Q695397
+Al-Tabqa	Raqqa, Syria	35.838	38.548	88	Q1822804	ثورة
+Gubkin	Belgorod Oblast, Russia	51.284	37.535	87	Q134679	Губкин
+Çerkezköy	Tekirdağ, Turkey	41.286	27.999	84	Q272800	Cerkezkoey
+Cukai	Terengganu, Malaysia	4.25	103.417	82	Q2546441
+Curepipe	Plaines Wilhems, Mauritius	-20.316	57.526	79	Q1002525
+Pakse	Champasak Province, Laos	15.12	105.799	78	Q383622	ປາກເຊ
+Sakon Nakhon	Thailand	17.161	104.147	76	Q1012639	Skol Nakon
+Schiedam	South Holland, The Netherlands	51.919	4.389	75	Q204709	Skiedam
+Kpalimé	Plateaux, Togo	6.9	0.633	75	Q995413
+Borås	Västra Götaland, Sweden	57.721	12.94	72	Q26040	Celfsborg
+Centreville	Virginia, United States	38.84	-77.429	71	Q1374678
+Flagstaff	Arizona, United States	35.198	-111.651	70	Q79842	Skylight City
+Cumbum	Tamil Nadu, India	9.736	77.285	68	Q2282438
+Gukovo	Rostov, Russia	48.051	39.93	66	Q134699	Гуково
+Cedar Park	Texas, United States	30.505	-97.82	66	Q980040	Cedarpark
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	Ceblê
+Korba	Nabeul Governorate, Tunisia	36.579	10.859	66	Q1343921	Curubis
+Schenectady	New York, United States	42.814	-73.94	65	Q331380	Skanéhtati
+Skhirate	Rabat-Salé-Kénitra, Morocco	33.853	-7.032	65	Q1333077	Skhirat
+Skokie	Illinois, United States	42.033	-87.733	65	Q985536
+Celina	Texas, United States	33.325	-96.784	64	Q620310
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Cervonohrad
+Kuşadası	Aydın, Turkey	37.86	27.257	63	Q211952	Skalanova|Skala Nuova
+Gus'-Khrustal'nyy	Vladimir Oblast, Russia	55.612	40.65	63	Q134735	Гусь-Хрустальный
+Çubuk	Ankara, Turkey	40.239	33.032	63	Q2868524
+Lobnya	Moscow Oblast, Russia	56.027	37.468	62	Q157666	Лобня
+Cupertino	California, United States	37.323	-122.032	61	Q189471
+Cerro de Pasco	Pasco, Peru	-10.666	-76.253	59	Q674320
+Volzhsk	Mariy-El Republic, Russia	55.867	48.359	58	Q133293	Лопатино
+Cergy	Île-de-France, France	49.036	2.076	58	Q193903
+Tsévié	Maritime, Togo	6.426	1.213	56	Q2060202	Ceviye
+Cuango-Luzamba	Luanda Norte, Angola	-9.146	18.045	55	Q1620710	Cuango
+Lozova	Kharkiv, Ukraine	48.891	36.314	54	Q889630	Лозовая|Лозова
+Stratford	Connecticut, United States	41.185	-73.133	51	Q755140	Cupheag
+Mandvi	Kutch, Gujarat, India	22.833	69.352	51	Q2570689	Cutch-Mandvi|Cutch Mandi
+Gurlan	Xorazm Region, Uzbekistan	41.841	60.393	51	Q3779859	Гурлан
+Skien	Telemark, Norway	59.21	9.609	51	Q12375138
+Cumbernauld	Scotland, United Kingdom	55.947	-3.991	51	Q996616
+Boli	Heilongjiang, China	45.753	130.585	50	Q10901115	勃利县|勃利
+Ceará-Mirim	Rio Grande do Norte, Brazil	-5.634	-35.426	50	Q22024239
+Celle	Lower Saxony, Germany	52.623	10.08	50	Q31929716
+Center City	Pennsylvania, United States	39.951	-75.159	50	Q2739353	Centro de Filadelfia
+Central City	Arizona, United States	33.44	-112.058	50
+Central Coast	New South Wales, Australia	-33.43	151.371	50
+Centro	Canary Islands, Spain	28.127	-15.431	50
+Cepu	Central Java, Indonesia	-7.147	111.591	50	Q24989736
+Cerdanyola del Vallès	Catalonia, Spain	41.491	2.141	50	Q23992550	Cerdanyola
+Cereté	Córdoba, Colombia	8.885	-75.791	50	Q23695588
+Cerignola	Apulia, Italy	41.265	15.896	50	Q30024567
+Cesena	Emilia-Romagna, Italy	44.139	12.243	50	Q30024628	Césène
+Ceuta	Spain	35.889	-5.32	50	Q24019776
+Coruripe	Alagoas, Brazil	-10.126	-36.176	50	Q22044264	Cururipe
+Cuauhtémoc	Mexico City, Mexico	19.445	-99.146	50	Q20236988
+Cuenca	Castille-La Mancha, Spain	40.067	-2.133	50	Q24011583
+Cuneo	Piedmont, Italy	44.391	7.548	50
+Cung Kiem	Bac Ninh, Vietnam	21.187	106.161	50	Q31909187
+Cupang	National Capital Region, Philippines	14.434	121.036	50
+Curvelo	Minas Gerais, Brazil	-18.756	-44.431	50	Q22044454	Curvello
+Cuxhaven	Lower Saxony, Germany	53.868	8.699	50	Q31942767
+Củ Chi	Ho Chi Minh City (HCMC), Vietnam	10.973	106.493	50	Q10752739
+Cửa Nam	Hanoi, Vietnam	21.021	105.852	50
+Delegación Cuajimalpa de Morelos	Mexico City, Mexico	19.369	-99.291	50	Q20136808	Cuajimalpa de Morelos|Cuajimalpa
+Euclides da Cunha	Bahia, Brazil	-10.508	-39.016	50	Q22045013	Cumbe
+Kaiserslautern	Rheinland-Pfalz, Germany	49.443	7.772	50	Q32063664	K-Town
+Kan'onjicho	Kagawa, Japan	34.128	133.646	50	Q11630630	観音寺町
+Küçükçekmece	Istanbul, Turkey	40.991	28.771	50		Cekmece
+Msalatah	Al Marqab, Libya	32.583	14.036	50		Cussabat
+Quartu Sant'Elena	Sardinia, Italy	39.229	9.25	50	Q30029233	Cuartu Santa Alèni
+Skanes	Monastir Governorate, Tunisia	35.775	10.795	50	Q21095801
+Skhidni Kvartaly	Luhansk, Ukraine	48.566	39.383	50		Skhid
+Tacarigua	Carabobo, Venezuela	10.086	-67.92	50	Q32026586	Central Tacariqua|Central Tacarigua
+Cerritos	California, United States	33.858	-118.065	50	Q575316
+Coelho Neto	Maranhão, Brazil	-4.257	-43.013	50	Q22024395	Curralzinho
+Skarżysko-Kamienna	Świętokrzyskie, Poland	51.113	20.872	49	Q644002	Skarzysko
+Cuyahoga Falls	Ohio, United States	41.134	-81.485	49	Q531958
+Skierniewice	Łódź Voivodeship, Poland	51.955	20.158	49	Q2734	Skieniewice|Skernevitsy
+Pak Chong	Nakhon Ratchasima, Thailand	14.708	101.416	49	Q13025371	ปากช่อง
+Cedar Hill	Texas, United States	32.588	-96.956	49	Q976904	Cedarhill
+Xánthi	East Macedonia and Thrace, Greece	41.135	24.888	48	Q210296	Skecha
+Centenario	Neuquen, Argentina	-38.83	-68.132	48	Q2233683
+Ceres	California, United States	37.595	-120.958	48	Q594171
+Cuijiaji	Shandong, China	36.625	119.713	48
+Centenario	Ancash, Peru	-9.517	-77.53	48	Q131323654
+Cutral-Có	Neuquen, Argentina	-38.934	-69.231	47	Q970536	Cutrai-Có
+Curup	Bengkulu, Indonesia	-3.47	102.521	46	Q24982694
+Çumra	Konya, Turkey	37.573	32.774	46	Q1922408
+Contumo	Bissau, Guinea-Bissau	11.85	-15.617	45		Cuntum
+Cutler Bay	Florida, United States	25.578	-80.338	45	Q1986600
+Centar Zupa	Centar Zhupa, North Macedonia	41.478	20.559	45	Q1053477
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Černjahovsk
+Presidente Dutra	Maranhão, Brazil	-5.29	-44.49	45	Q22015812	Curador
+Hekou	Yunnan, China	22.539	104.011	45		河口
+Currais Novos	Rio Grande do Norte, Brazil	-6.261	-36.518	45	Q22024748	Curraes Novos
+Damyang	Jeollanam-do, South Korea	35.319	126.984	45		담양
+Cerquilho	São Paulo, Brazil	-23.165	-47.744	45	Q22064794
+Cuscatancingo	San Salvador Department, El Salvador	13.727	-89.182	44	Q1003783
+Jamjamal	Sulaymaniyah, Iraq	35.534	44.834	43	Q870475	Çemçemal
+Lomonosov	St. Petersburg, Russia	59.906	29.773	43	Q157688	Ломоносов
+Burlington	Vermont, United States	44.476	-73.212	42	Q31058	Skanentgraksenge
+State College	Pennsylvania, United States	40.793	-77.86	42	Q1187041	Centre Furnace
+Cuímba	Zaire, Angola	-6.121	14.621	42	Q1620763	Cuimbo
+Ceres	Western Cape, South Africa	-33.369	19.311	42	Q2038408
+Lyudinovo	Kaluga Oblast, Russia	53.866	34.448	41	Q157841	Людиново
+Cuilapa	Santa Rosa Department, Guatemala	14.275	-90.299	41	Q25179626	Cuajiniquilapa
+Curuçá	Pará, Brazil	-0.729	-47.848	41	Q22024777
+Cedar Falls	Iowa, United States	42.528	-92.445	41	Q582212
+Gebre Guracha	Oromiya, Ethiopia	9.8	38.4	41	Q3100037	Cuyu
+Sesimbra	Setúbal, Portugal	38.445	-9.101	41	Q49367436	Cezimbra
+Curitibanos	Santa Catarina, Brazil	-27.283	-50.584	40	Q22044422	Curitybanos
+Custódia	Pernambuco, Brazil	-8.088	-37.643	40	Q22024809
+Woburn	Massachusetts, United States	42.479	-71.152	40	Q54174	Central Village
+Chhatak	Sylhet Division, Bangladesh	25.039	91.67	39	Q4518434	Cehatak
+Skelmersdale	England, United Kingdom	53.55	-2.773	39	Q668237
+Cumanayagua	Cienfuegos Province, Cuba	22.152	-80.204	39	Q20587345
+El Cerrito	Valle del Cauca Department, Colombia	3.685	-76.312	38	Q23692057	Cerrito
+Celje	Urban Municipality of Celje, Slovenia	46.231	15.26	38	Q1012
+San José de los Cerrillos	Salta, Argentina	-24.897	-65.484	38	Q1055688	Cerrillos
+Cesano Maderno	Lombardy, Italy	45.629	9.152	37	Q30024624	Cesano
+Skövde	Västra Götaland, Sweden	58.391	13.845	37	Q21166	Skövd|Sköfde|Skoevde
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Гурбансолтан-Эдже
+Curuzu Cuatia	Corrientes, Argentina	-29.791	-58.05	36	Q2364886
+Česká Lípa	Liberec Region, Czechia	50.686	14.538	36	Q740863
+Kukës	Kukës County, Albania	42.077	20.422	36	Q210197	Cucus
+Cegléd	Pest County, Hungary	47.173	19.8	36	Q214948
+Skellefteå	Västerbotten, Sweden	64.751	20.953	36	Q54344
+Chur	Grisons, Switzerland	46.85	9.533	35	Q69007	Cuira|Cuera
+Dinar	Afyonkarahisar Province, Turkey	38.065	30.166	35	Q1163924	Celaenae
+Shumerlya	Chuvash Republic, Russia	55.501	46.413	35	Q198349	Çĕмĕрле
+Curralinho	Pará, Brazil	-1.814	-49.795	35
+Gul'kevichi	Krasnodar Krai, Russia	45.354	40.695	35	Q16969	Гулькевичи
+Cumberland	Rhode Island, United States	41.967	-71.433	35	Q1143667
+Curumaní	Cesar Department, Colombia	9.2	-73.543	35	Q23692704
+Kaneohe	Hawaii, United States	21.4	-157.799	35	Q1484530	K-Town
+Curridabat	San José, Costa Rica	9.914	-84.036	35	Q2569193
+Central Islip	New York, United States	40.791	-73.202	34	Q3459283
+Zhelou	Guizhou, China	24.967	105.817	34		Ceheng
+Aoji-ri	North Hamgyong, North Korea	42.522	130.396	34	Q27251167	당산
+Curaçá	Bahia, Brazil	-8.99	-39.909	34	Q22024719
+Cullinan	Gauteng, South Africa	-25.671	28.524	34	Q2450605
+Aykel	Amhara, Ethiopia	12.55	37.067	34	Q4831256	Celga
+Ceerigaabo	Sanaag, Somalia	10.616	47.368	34	Q1017183	Cerigaabo
+La Sebala du Mornag	Ben Arous Governorate, Tunisia	36.679	10.292	33	Q1153888	Cebala-du-Mornag
+Çeşme	İzmir Province, Turkey	38.326	26.306	33	Q217720
+Douglasville	Georgia, United States	33.752	-84.748	33	Q2856147	Skin Chestnut|Skint Chestnut
+Tangjin	Chungcheongnam-do, South Korea	36.894	126.63	33	Q42089	당진|당진시
+Gudermes	Chechnya, Russia	43.351	46.101	33	Q134693	Гудермес|Гумс|Гуьмсе|Гуьмсех|Гудермес балһсн
+Cendajuru	Cankuzo, Burundi	-3.289	30.601	32
+Curtea de Argeş	Arges, Romania	45.134	24.674	32	Q16898098	Curt de-Argeş
+Centro Familiar la Soledad	Guanajuato, Mexico	21.135	-101.75	32	Q20205738
+Curanilahue	Biobio, Chile	-37.478	-73.345	32	Q23660281
+Puerto Cumarebo	Falcón, Venezuela	11.486	-69.353	32	Q1007242	Cumarebo
+Centereach	New York, United States	40.858	-73.1	32	Q3459299
+Cururupu	Maranhão, Brazil	-1.828	-44.868	32	Q22024803
+Vitorino Freire	Maranhão, Brazil	-4.288	-45.246	32	Q22011435	Centro dos Boas
+Ceylanpınar	Şanlıurfa, Turkey	36.847	40.05	31	Q917838
+’Aïn Benian	Algiers, Algeria	36.803	2.922	31	Q2876264	Cuyotville
+Gumdag	Balkan, Turkmenistan	39.202	54.587	31	Q2661229	Гумдаге
+Lokbatan	Baki, Azerbaijan	40.326	49.734	31	Q2027140	Локбатан
+Manchester	Connecticut, United States	41.776	-72.521	31~	Q753909	Central Manchester
+Dulce Nombre de Culmí	Olancho Department, Honduras	15.1	-85.533	31	Q25280661	Culmí
+Chemor	Perak, Malaysia	4.721	101.119	30	Q3524227	Cemur
+Voluntari	Ilfov, Romania	44.49	26.173	30	Q16898376	Cetatea Voluntărească
+Culleredo	Galicia, Spain	43.288	-8.389	30	Q24011668
+Cedar City	Utah, United States	37.677	-113.062	30	Q487212
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Center
+Divnogorsk	Krasnoyarsk Krai, Russia	55.957	92.378	30	Q135213	Skit
+Cernusco sul Naviglio	Lombardy, Italy	45.525	9.333	29	Q30024577	Cernusco
+Cervia	Emilia-Romagna, Italy	44.262	12.348	29	Q30024611
+Gusev	Kaliningrad Oblast, Russia	54.592	22.2	29	Q5663	Гусев
+Ceper	Central Java, Indonesia	-7.674	110.679	29	Q24989720
+Kpandu	Volta, Ghana	6.995	0.293	28	Q1785891	Kpando
+Central	Louisiana, United States	30.554	-91.037	28~	Q3887802
+Elmira	New York, United States	42.09	-76.808	28	Q934135	Skwedowa
+Lovech	Bulgaria	43.132	24.718	28	Q189328	Ловеч
+Paragould	Arkansas, United States	36.058	-90.497	28	Q79386	Center Hill
+Kulmbach	Bavaria, Germany	50.101	11.45	28	Q117035312	Culmbach
+Ch’ench’a	South Ethiopia Regional State, Ethiopia	6.25	37.567	28	Q2962633	Cencia|Cengia
+Abasolo	Guanajuato, Mexico	20.45	-101.53	27	Q2991444	Cuitzeo de Abasolo|Cuitzeo de Hidalgo
+Carlow	Leinster, Ireland	52.841	-6.926	27	Q211703	Ceatharlach
+Hıdırbey	Hatay, Turkey	36.208	36.128	27	Q6479485	Çekmece
+Baraúna	Rio Grande do Norte, Brazil	-5.08	-37.617	27	Q22027278	Currais Baraúna
+Canindé de São Francisco	Sergipe, Brazil	-9.66	-37.789	27	Q22023803	Curituba
+Cutler Ridge	Florida, United States	25.581	-80.347	27	Q17400769
+Culemborg	Gelderland, The Netherlands	51.955	5.228	27	Q816699
+Kpozoun	Zou, Benin	7.229	2.213	27	Q1149155
+Gubakha	Perm Krai, Russia	58.839	57.553	27	Q134670	Губаха
+Faizpur	Maharashtra, India	21.168	75.86	27	Q1523144	फैजपुर|फैजपूर (जळगाव जिल्हा)
+Cuilo	Luanda Norte, Angola	-8.236	19.526	27
+Ceeldheer	Galguduud, Somalia	3.849	47.181	27	Q1325602
+Cueto	Holguín Province, Cuba	20.649	-75.93	27	Q12889312
+Central 14th Street / Spring Road	of Columbia, United States	38.937	-77.033	26
+Cumanacoa	Sucre, Venezuela	10.251	-63.919	26	Q3007503
+Güroymak	Bitlis, Turkey	38.576	42.016	26	Q1023310	Çukur
+Český Těšín	Moravian-Silesian Region, Czechia	49.746	18.626	26	Q278877
+Coleraine	Northern Ireland, United Kingdom	55.133	-6.667	26	Q1108185	Cúil Raithin
+Quart de Poblet	Valencia, Spain	39.481	-0.439	25	Q23987137	Cuart de Poblet
+Cuautlancingo	Puebla, Mexico	19.09	-98.273	25	Q20229516
+Pak Phanang	Nakhon Si Thammarat, Thailand	8.351	100.202	25	Q13025378	ปากพนัง
+Gur'yevsk	Kuzbass, Russia	54.284	85.948	25	Q134717	Гурьевск
+Ishige	Ibaraki, Japan	36.117	139.967	25	Q11584779	石下町
+Skegness	England, United Kingdom	53.144	0.336	25	Q977991
+South Salt Lake	Utah, United States	40.719	-111.888	25	Q482869	Centrral Park
+Cugir	Alba County, Romania	45.837	23.37	25	Q16898077
+G‘uzor	Qashqadaryo, Uzbekistan	38.621	66.252	24	Q2631365	Гузор|Гузар
+Skopin	Ryazan Oblast, Russia	53.825	39.553	24	Q194670
+Cudahy	California, United States	33.961	-118.185	24	Q953506
+Cupira	Pernambuco, Brazil	-8.617	-35.95	24	Q22024712	Cupyra
+Cullera	Valencia, Spain	39.167	-0.25	24	Q24017189
+Gusinoozyorsk	Buryatiya Republic, Russia	51.283	106.5	24	Q134732	Гусиноозёрск
+Cumaribo	Vichada Department, Colombia	4.446	-69.799	24	Q23694039
+Centerville	Ohio, United States	39.628	-84.159	24	Q2375175
+Skawina	Lesser Poland, Poland	49.975	19.829	24	Q301924
+Cesano Boscone	Lombardy, Italy	45.442	9.094	23	Q30024622
+Culion	Mimaropa, Philippines	11.89	120.022	23
+Cessnock	New South Wales, Australia	-32.832	151.356	23	Q606357
+El Bahay	Somali, Ethiopia	6.347	45.478	23		Ceel Baxay|Ceel Bahay
+Scheveningen	South Holland, The Netherlands	52.105	4.276	23		Skeveningen
+Curchorem	Goa, India	15.263	74.109	23	Q1190690	Curchurem
+Ceadîr-Lunga	Gagauzia, Moldova	46.062	28.831	23	Q1012924	Ceadâr-Lunga
+Cumbum	Andhra Pradesh, India	15.582	79.111	23	Q10997530
+Černý Most	Prague, Czechia	50.105	14.58	22	Q628212
+Quba	Azerbaijan	41.361	48.513	22	Q647982	Губа
+Cenon	New Aquitaine, France	44.856	-0.534	22	Q1053472
+Cumaru do Norte	Pará, Brazil	-7.825	-50.773	22
+Cedro	Ceará, Brazil	-6.607	-39.062	22	Q22024242
+Cerro Azul	Veracruz, Mexico	21.192	-97.741	22	Q2447236
+Lodeynoye Pole	Leningradskaya Oblast', Russia	60.726	33.561	22	Q15275	Лодейное Поле
+Losino-Petrovskiy	Moscow Oblast, Russia	55.87	38.193	22	Q157723	Лосино-Петровский
+Cunha	São Paulo, Brazil	-23.074	-44.96	22	Q22064783
+Ceres	Goiás, Brazil	-15.308	-49.598	22	Q22045965
+Cecina	Tuscany, Italy	43.306	10.517	22
+Menderes	İzmir Province, Turkey	38.25	27.134	22	Q2996335	Cumaovası
+Ucuma	Huambo, Angola	-12.961	15.06	22	Q2351378	Cuma
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413	Ҳулбук
+Guapiaçu	São Paulo, Brazil	-20.795	-49.22	22	Q22064747	Cuapiaçu
+Tsetserleg	Arkhangai Province, Mongolia	47.475	101.454	22	Q529834	Cecerleg
+Cuenca	Calabarzon, Philippines	13.902	121.052	22	Q59287
+Cerqueira César	São Paulo, Brazil	-23.036	-49.166	21	Q22064795	Cerqueira Cezar
+Bayi	Tibet, China	29.658	94.359	21	Q812546	八一镇|八一
+Mandan	North Dakota, United States	46.827	-100.89	21	Q28419	Cushman
+Çermik	Diyarbakır Province, Turkey	38.135	39.445	21	Q1911118	Çemik|Çêrmûg
+Çubuklu	Istanbul, Turkey	41.104	29.083	21
+Ćuprija	Central Serbia, Serbia	43.928	21.37	21	Q336475
+Gubkinskiy	Yamalo-Nenets, Russia	64.434	76.503	20	Q134686	Губкинский
+Cuité	Paraíba, Brazil	-6.484	-36.154	20	Q22024656
+Celbridge	Leinster, Ireland	53.342	-6.544	20	Q629881
+Bet She'an	Northern, Israel	32.497	35.496	20	Q152368	Skythopolis
+Skive	Central Jutland, Denmark	56.567	9.027	20	Q1019470
+Cumberland	Maryland, United States	39.653	-78.763	20	Q754868
+Schagen	North Holland, The Netherlands	52.788	4.799	20	Q465833	Skagen
+Liubotyn	Kharkiv, Ukraine	49.947	35.929	20	Q889542	Люботин
+Cuemba	Bíe, Angola	-12.15	18.083	20	Q931987
+Siswa Bazar	Uttar Pradesh, India	27.147	83.758	20	Q2231220	سسوا بازار
+Cunduacán	Tabasco, Mexico	18.066	-93.173	20	Q4247181
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Գյոյգյոլ
+Loznica	Central Serbia, Serbia	44.531	19.243	20	Q648489	Лозница
+Custoias	Guarda, Portugal	41.105	-7.321	19	Q34798089
+Central Falls	Rhode Island, United States	41.891	-71.392	19	Q54273
+Peterhead	Scotland, United Kingdom	57.505	-1.784	19	Q1016944	Ceann Phàdraig
+Cesário Lange	São Paulo, Brazil	-23.227	-47.953	19	Q22064793
+Cesenatico	Emilia-Romagna, Italy	44.2	12.399	19	Q30024629
+Cusano	Lombardy, Italy	45.552	9.184	19	Q30025353
+Eyl	Nugaal, Somalia	7.98	49.816	19	Q1019060	Ceel
+Augusta	Maine, United States	44.311	-69.779	19	Q28206	Cushnoc|Cusinock
+Skhodnya	Moscow Oblast, Russia	55.948	37.298	19	Q2362296
+Cuautepec	Hidalgo, Mexico	20.036	-98.31	19	Q20241694
+São Benedito do Rio Preto	Maranhão, Brazil	-3.334	-43.528	19	Q22016480	Curuzu
+Cuiyun	Chongqing, China	29.688	106.589	19
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254	Лом
+Cernavodă	Constanța County, Romania	44.34	28.033	19	Q16898211
+Cubal do Lumbo	Benguela, Angola	-12.313	14.127	18
+Curacaví	Santiago Metropolitan, Chile	-33.398	-71.127	18
+Cudahy	Wisconsin, United States	42.96	-87.861	18	Q1569290
+Codru	Chișinău Municipality, Moldova	46.976	28.819	18	Q642008	Skinosa
+Cento	Emilia-Romagna, Italy	44.731	11.287	18	Q30024522
+Lop	Xinjiang, China	37.079	80.182	18	Q929803	Лоп
+Cutler	Florida, United States	25.615	-80.311	18	Q1872769
+Cestas	New Aquitaine, France	44.745	-0.682	18	Q326520
+Central Point	Oregon, United States	42.376	-122.916	18	Q588999
+Skadovsk	Kherson, Ukraine	46.113	32.91	18	Q669688
+Barrhead	Scotland, United Kingdom	55.799	-4.393	18	Q2598252	Ceann a Bhàirr
+Curionópolis	Pará, Brazil	-6.102	-49.598	18
+Cerro Azul	Paraná, Brazil	-24.824	-49.261	18
+Cercola	Campania, Italy	40.86	14.357	18	Q30024551
+Nima	Gansu, China	34.001	102.071	18		玛曲|玛曲县
+Çerkeş	Çankırı, Turkey	40.812	32.894	18	Q2248795
+Centre de Flacq	Flacq, Mauritius	-20.19	57.714	18	Q1054191	Centre of Flacq
+Belém	Paraíba, Brazil	-6.692	-35.533	18	Q22061532	Curimataú
+Culpeper	Virginia, United States	38.473	-77.997	18	Q990985
+Tallmadge	Ohio, United States	41.101	-81.442	18	Q1018302	Center
+Liuyin	Chongqing, China	29.962	106.61	18	Q11110026	柳荫|柳荫镇
+Skvyra	Kyiv Oblast, Ukraine	49.734	29.664	17	Q70598	Skvira|Skwyra
+Radford	Virginia, United States	37.132	-80.576	17	Q586070	Central Depot
+Central Saanich	British Columbia, Canada	48.566	-123.419	17	Q1053984
+Gubadag	Dasoguz, Turkmenistan	42.079	59.95	17	Q4243466	Губадаг
+Katsuura	Chiba, Japan	35.146	140.315	17	Q696418	かつうら
+Centerville	Utah, United States	40.918	-111.872	17	Q483235
+Centralia	Washington, United States	46.716	-122.954	17	Q868700	Skookumchuck
+Barra de Santo Antônio	Alagoas, Brazil	-9.405	-35.507	17	Q22027309	Cupê
+Cucuyagua	Copán Department, Honduras	14.648	-88.874	17	Q25280568
+Center Point	Alabama, United States	33.646	-86.684	17	Q80092
+Cuncolim	Goa, India	15.177	73.994	17	Q1190666
+Konstancin-Jeziorna	Mazovia, Poland	52.094	21.118	17	Q985687	Skolimów-Konstancin
+Ceglie Messapica	Apulia, Italy	40.646	17.517	17	Q30024480
+Hidalgo	Nuevo León, Mexico	25.972	-100.452	17~	Q3311595	Cementos Hidalgo
+Bethpage	New York, United States	40.744	-73.482	16	Q1144537	Central Park
+Curti	Goa, India	15.417	74.017	16	Q12420204
+Curundú	Panamá, Panama	8.971	-79.546	16
+Central	Bahia, Brazil	-11.136	-42.113	16~
+Centro Novo do Maranhão	Maranhão, Brazil	-2.141	-46.124	16
+Cumaru	Pernambuco, Brazil	-8.006	-35.697	16	Q22024667
+Cesson-Sévigné	Brittany, France	48.121	-1.603	16	Q227795
+Kunda dya Baze	Malanje, Angola	-8.908	17.053	16	Q1621589	Cunda Rio-Baza|Cunda diá Baze|Cunda Ria-Baza
+Cerejeiras	Rondônia, Brazil	-13.189	-60.812	16
+Cerveteri	Lazio, Italy	41.991	12.091	16	Q2914373	Cerveleri
+Cunco	Araucania, Chile	-38.932	-72.032	16
+Logoysk	Minsk, Belarus	54.206	27.851	16	Q200968	Логойск
+Skalica	Trnava Region, Slovakia	48.845	17.226	15	Q649076
+Coremas	Paraíba, Brazil	-7.014	-37.946	15	Q22024515	Curema
+Cugnaux	Occitanie, France	43.536	1.344	15	Q632107	Cunhaus
+Cullman	Alabama, United States	34.175	-86.844	15	Q79484
+Glória	Bahia, Brazil	-9.338	-38.255	15		Curral dos Bois
+Cetinje	Montenegro	42.391	18.914	15	Q173338	Cettinge|Cetina
+Cehegín	Murcia, Spain	38.092	-1.798	15	Q24012549
+Cēsis	Cēsis Municipality, Latvia	57.312	25.275	15	Q107582	Cėsys
+Cuchi	Cubango, Angola	-14.65	16.899	15	Q2944829	Cuche
+Curtorim	Goa, India	15.276	74.022	13	Q5196020
+Swamimalai	Tamil Nadu, India	10.957	79.329	7.3	Q771388	Cuvaimalai
+Karaivalimadappur	Tamil Nadu, India	11.068	77.159	5.6		K.Madapur

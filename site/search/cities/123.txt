@@ -1,0 +1,860 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Wuhan	Hubei, China	30.583	114.267	13739	Q11746	Wu-han-shih
+Weifang	Shandong, China	36.71	119.102	9387	Q217698	Wei|Wei-hsien|Wei-fang-shih
+Wuzhong	Ningxia, China	37.987	106.201	7203	Q604517	Wu-chung-p’u|Wu-chung-pao|Wu-chung|Wu-chung-shih
+Suzhou	Jiangsu, China	31.304	120.595	6716	Q42622	Wu-hsien|苏州|苏州市
+Changchun	Jilin, China	43.88	125.323	5691	Q92161	長春
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Питер
+Wuxi	Jiangsu, China	31.569	120.289	4397	Q42651	Wu-hsi|Wusih-hsien|Wu-hsi-hsien|Wusihsien|Wu-hsi-shih|Wusih
+Ürümqi	Xinjiang, China	43.801	87.6	4054	Q16959	Wu-lu-mu-ch’i-shih|Wurumch’ih|Wu-lu-mu-ch’i|Wulumuqi
+Changzhou	Jiangsu, China	31.774	119.954	3291	Q57970	Wujin|Wu-chin|Wutsin|Wu-chin-hsien
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	Weichow
+Wenzhou	Zhejiang, China	27.999	120.667	2650	Q42635	Wenchow|Wen-chou|Wenchow-fu|Wen-chou-shih|Wénju shehiri
+Indore	Madhya Pradesh, India	22.718	75.833	1994	Q66616	ഇൻ‌ഡോർ|ഇൻ ഡോർ
+Khartoum	Sudan	15.552	32.532	1975	Q1963	ااالخرطوم
+Jiangyin	Jiangsu, China	31.911	120.263	1780	Q1015823	江阴市
+Wuhu	Anhui, China	31.353	118.429	1598	Q359990	Wu-hu-shih|Wu-hu-hsien
+Goiânia	Goiás, Brazil	-16.679	-49.254	1536	Q83189	Goyania
+Handan	Hebei, China	36.61	114.488	1358	Q58570	邯鄲
+Nizhniy Novgorod	Nizhny Novgorod Oblast, Russia	56.329	44.002	1259	Q891	Gorkey|Gorkii|Gor'kiy|Gorki|Gorky
+Neijiang	Sichuan, China	29.584	105.062	1251	Q426756	內江
+Weinan	Shaanxi, China	34.504	109.509	1199	Q126995	Wei-nan-hsien
+Wuchang	Hubei, China	30.543	114.301	1102	Q1014420	Wu-ch’ang-sheng|Wu-ch’ang-shih
+Goyang-si	Gyeonggi-do, South Korea	37.656	126.835	1062	Q42061	Goyang|Goyang city
+Huzhou	Zhejiang, China	30.87	120.093	1016	Q42664	Wuhing|Wu-hsing-hsien|Wuxing Qu|Wuxing|Wu-hsing-hsien-ch’eng|Wu-hsing
+Wuwei	Gansu, China	37.927	102.632	1010	Q249007	Wu-wei-hsien
+Guwahati	Assam, India	26.184	91.746	962	Q199605	गुवाहाटी|গুৱাহাটী|गुवहाटी|ਗੁਹਾਟੀ|ഗുവഹാത്തി|ಗುವಾಹಾಟಿ|ગુવાહાટી|গুয়াহাটি|ଗୁଆହାଟୀ
+Wuchuan	Guangdong, China	21.457	110.766	907	Q690255
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Gorod milliona roz
+Qom	Qom Province, Iran	34.64	50.876	900	Q170573	Gōymān
+Gurugram	Haryana, India	28.46	77.026	887	Q238508	गुरगांव|গুরুগ্রাম|ಗುರಗಾಂವ್|ഗുഡ്‌ഗാവ്|ଗୁରୁଗ୍ରାମ|ਗੁੜਗਾਵਾਂ|गुडगांव|गुरुग्राम|गुड़गांव|ગુડગાંવ|గుర్‌గావ్
+Weihai	Shandong, China	37.509	122.114	844	Q373023	Wei-hai-shih|Wei-hai-wei-shih|Wei-hai-wei
+Ahvaz	Khuzestan, Iran	31.319	48.684	841	Q170366	اهواز
+Vientiane	Vientiane Prefecture, Laos	17.967	102.6	841~	Q9326	Wei-t’ien
+Wuzhou	Guangxi, China	23.481	111.288	762	Q571652	Wu-chou|Wu-chou-shih|Wuchow
+Kumamoto	Japan	32.806	130.692	739	Q199889	くまもとし
+Deyang	Sichuan, China	31.13	104.382	735	Q425996	德陽
+Gorakhpur	Uttar Pradesh, India	26.766	83.369	674	Q5584396	Goruckpur
+Guntur	Andhra Pradesh, India	16.3	80.457	670	Q3120966	గుంటూరు|గుంటూర్|गुंटूर|ഗുണ്ടൂർ|গুণ্টুর|गुण्टूरुमण्डलम्|ଗୁଣ୍ଟୁର|ಗುಂಟೂರು|ગુન્ટુર|ਗੁੰਟੂਰ
+Las Vegas	Nevada, United States	36.175	-115.137	642	Q23768	Westside
+Gold Coast	Queensland, Australia	-28	153.431	641	Q140075	Gold
+Gothenburg	Västra Götaland, Sweden	57.707	11.967	608	Q25287	Goeteborg|Goteburg|Gottenborg|Göteborg
+Kagoshima	Japan	31.567	130.55	595	Q15674	鹿児島市|鹿児島
+Wenchang	Hainan, China	19.552	110.803	561	Q997767	Wen-chiang|Wen-ch’ang-hsien|Wencheng|Wen-ch’eng-chen|Wencheng Zhen
+Gombe	Gombe State, Nigeria	10.29	11.167	560	Q591598
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	గుల్బర్గా|ഗുൽബർഗ|गुलबर्गा|गुल्बर्गा|গুলবার্গ|ગુલબર્ગ|गुलबर्ग|ಗುಲ್ಬರ್ಗ|ଗୁଲବର୍ଗା
+Aparecida de Goiânia	Goiás, Brazil	-16.823	-49.244	528	Q459711
+Homyel	Homyel’ Voblasc’, Belarus	52.434	30.975	501	Q2678	Gomel
+Gdansk	Pomerania, Poland	54.352	18.649	487	Q1792	Gothiscandza
+Campos dos Goytacazes	Rio de Janeiro, Brazil	-21.752	-41.33	484	Q689868
+Gonder	Amhara, Ethiopia	12.6	37.467	466	Q218861	Gondar
+Huangshan	Anhui, China	29.711	118.312	461	Q180470	屯溪区|屯溪
+Wenshan City	Yunnan, China	23.363	104.25	450	Q1201048	Wenshan
+Welkom	Free State, South Africa	-27.977	26.735	432	Q1015631
+West Jerusalem	Jerusalem, Israel	31.782	35.22	400	Q2213440
+Ojo de Agua	México, Mexico	19.68	-99.01	386	Q1030019
+Kakinada	Andhra Pradesh, India	16.96	82.238	384	Q59018	Godavari
+Wellington	Wellington Region, New Zealand	-41.287	174.776	382	Q23661
+Wuppertal	North Rhine-Westphalia, Germany	51.256	7.148	361	Q2107
+Bandar Abbas	Hormozgan, Iran	27.186	56.281	352	Q154814	Gombroon
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	Wu-lan-ha-ta
+Wonsan	Kangwŏn-do, North Korea	39.153	127.444	329	Q109374	Wensen
+Stockton	California, United States	37.958	-121.291	306	Q49240	Weberville
+Gundupalaiyam	Puducherry, India	11.941	79.803	300	Q277708	Ozhukarai
+Murmansk	Russia	68.968	33.099	295	Q1763	Gorod Murmansk
+Fukushima	Japan	37.75	140.467	294	Q161176	福島市|福島
+São Gonçalo	Rio de Janeiro, Brazil	-22.827	-43.054	285	Q83114
+Haifa	Israel	32.813	34.999	285	Q41621	חיפה
+Governador Valadares	Minas Gerais, Brazil	-18.851	-41.949	267	Q462218	Gov. Valadares
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Wu-lan-hao-t’e|Wu-lan-hao-t’e-shih|Wulanhaote Shi
+Dezful	Khuzestan, Iran	32.381	48.406	265	Q605142	دزفول
+Gómez Palacio	Durango, Mexico	25.569	-103.5	257	Q1775128
+Gdynia	Pomerania, Poland	54.519	18.532	257	Q385	Gotenhafen|Gothenhafen
+Woodlands	Singapore	1.438	103.789	254	Q3267838	WuLan
+Jurong West	Singapore	1.35	103.723	254	Q6315392
+Godomè	Atlantique, Benin	6.389	2.346	253	Q2757920
+Suihua	Heilongjiang, China	46.648	126.967	252	Q349985	綏化
+City of Westminster	England, United Kingdom	51.498	-0.136	248	Q189960
+Águas Lindas de Goiás	Goiás, Brazil	-15.762	-48.282	245	Q249830
+Gorgan	Golestan, Iran	36.843	54.444	245	Q188155
+Ciudad Ojeda	Zulia, Venezuela	10.202	-71.315	240	Q953490
+Golestan	Tehran, Iran	35.518	51.182	240~	Q2629477
+Horlivka	Donetsk, Ukraine	48.3	38.017	240	Q157260	Gorlowka|Gorlovka
+Tripoli	North Lebanon, Lebanon	34.434	35.844	229~	Q168954	Տրիպոլի
+Upper West Side	New York, United States	40.787	-73.975	227	Q429687
+Somerset West	Western Cape, South Africa	-34.084	18.821	225	Q1290313
+Wuxue	Hubei, China	29.851	115.552	221	Q1367949	Wu-hsüeh|Wusueh|Wu-hsüeh-chen|Wuhiutsun
+Wuhai	Inner Mongolia, China	39.684	106.816	218	Q570768	Wu-hai-shih
+Valparaíso de Goiás	Goiás, Brazil	-16.066	-47.979	218	Q983480
+Eluru	Andhra Pradesh, India	16.713	81.104	218	Q1003496	West Godāvari
+Gojra	Punjab, Pakistan	31.149	72.683	214	Q1250076
+Yunjinghong	Yunnan, China	22.015	100.798	206	Q1012620	景洪市|景洪
+Gorontalo	Indonesia	0.537	123.062	205	Q14525
+Ezhou	Huanggang Shi, Hubei, China	30.4	114.833	194	Q122504	Wuchanghsien
+Benfica	Luanda, Angola	-8.944	13.164	192	Q9654308	Gomes e Irmão
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	Weichanglu|Weichanglu Jiedao
+Paris 13 Gobelins	Île-de-France, France	48.832	2.356	181	Q175129	Gobelins
+Guna	Madhya Pradesh, India	24.647	77.311	181	Q2038816	गुना|গুনা|ಗುನಾ|ଗୁନା|गुणा|ગુના|గుణ
+Gongzhuling	Jilin, China	43.501	124.82	181	Q1207108
+Cuddalore	Tamil Nadu, India	11.756	79.767	174	Q279951	Gondelour
+Gadag-Betageri	Karnataka, India	15.417	75.617	173	Q522115	ગડગ|गडग
+Gisenyi	Western Province, Rwanda	-1.703	29.256	172	Q830631	Gosenyi
+Kushiro	Hokkaido, Japan	42.975	144.375	168	Q271917	釧路市|釧路
+Gölbaşı	Ankara, Turkey	39.79	32.809	165	Q1020643	Goelbasi
+Gol’yanovo	Moscow, Russia	55.823	37.813	158	Q2365753
+Westonaria	Gauteng, South Africa	-26.319	27.649	157	Q2671197
+Wujiaqu	Xinjiang, China	44.163	87.522	154	Q787317
+Gonbad-e Kavus	Golestan, Iran	37.25	55.167	152	Q1975291	Gonbad-e Qābūs|Gonbad Qābūs|Gonbad Qavoos
+Amsterdam Nieuw-West	North Holland, The Netherlands	52.356	4.806	152	Q478593
+Amsterdam-West	North Holland, The Netherlands	52.378	4.866	144	Q478621
+Godhra	Gujarat, India	22.775	73.615	144	Q1708114	Godhr
+Bondoukou	Zanzan, Ivory Coast	8.04	-2.8	142	Q892276	Gontoukou
+Shengavit	Yerevan, Armenia	40.156	44.478	141	Q1822938	Շենգավիթ|Շենգավիթ վարչական շրջան
+Shuizhai	Guangdong, China	23.93	115.765	140	Q11129815	Wuhua
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	Wu-tan|Weng-niu-t’e-ch’i|Wu-tan-ch’eng|Wengniute Qi
+Bukit Panjang New Town	Singapore	1.38	103.765	138	Q2224065	Wǔjíbānràng
+Wuyishan	Fujian, China	27.76	118.031	137	Q94945
+Gunungsitoli	North Sumatra, Indonesia	1.289	97.614	137	Q5967	Goenoengsitoli|Goenoensitoli
+West Valley City	Utah, United States	40.692	-112.001	136	Q52465	West Valley
+Gonda	Uttar Pradesh, India	27.132	81.953	134	Q2428556
+Dhaulpur	Rajasthan, India	26.693	77.88	133	Q1264412	ധോൽപൂർ
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857
+Wugang	Hunan, China	26.728	110.632	132	Q1344873	Wu-kang-hsien-ch’eng|Wukangchow|Wu-kang-hsien|Wu-kang
+Shangzhi	Heilongjiang, China	45.206	128.002	131	Q1015925	Wu-chi-mi-ho|Wu-chu-ho|Wukimiho|Wukimichan
+Dongyang	Zhejiang, China	29.268	120.225	130	Q1023774	Wuning
+Guelmim	Guelmim-Oued Noun, Morocco	28.987	-10.057	129	Q842806	Goulimine
+Bento Gonçalves	Rio Grande do Sul, Brazil	-29.171	-51.519	128	Q548652
+Iizuka	Fukuoka, Japan	33.637	130.687	126	Q328605	飯塚|飯塚市
+Guntakal	Andhra Pradesh, India	15.171	77.362	126	Q586397	गुंटकल|గుంతకల్లు|ಗುಂಟಕಲ್|ଗୁନ୍ଥାକାଲ
+Topeka	Kansas, United States	39.048	-95.678	126	Q41057	Google
+Pinsk	Brest, Belarus	52.122	26.067	123	Q204150	Пинск
+Wuda	Inner Mongolia, China	39.499	106.712	123	Q1341562	Wu-ta|Wu-ta-shih
+Göttingen	Lower Saxony, Germany	51.534	9.932	122	Q3033	Goettingen
+West Palm Beach	Florida, United States	26.715	-80.053	121	Q163749
+Ghotki	Sindh, Pakistan	28.004	69.316	120	Q2592625	Gotki
+Bremerhaven	Bremen, Germany	53.554	8.576	119	Q2706	Wesermünde
+Zielona Góra	Lubusz, Poland	51.935	15.506	118	Q104720
+Gudivada	Andhra Pradesh, India	16.435	80.996	118	Q2350125	గుడివాడ|গুড়িভাদা|ગુડીવાડા|गुडीवाडा|ಗುಡಿವಾಡ|ଗୁଦିଭଡ଼ା|ਗੁਡੀਵਾੜਾ
+Wushan	Chongqing, China	31.077	109.876	118	Q1262713
+Dąbrowa Górnicza	Silesia, Poland	50.334	19.205	117	Q108672
+Yelahanka	Karnataka, India	13.101	77.596	116	Q720231	ಯಲಹಂಕ
+Westminster	Colorado, United States	39.837	-105.037	116	Q948129
+Gorzów Wielkopolski	Lubusz, Poland	52.734	15.225	115	Q104731
+Costa Mesa	California, United States	33.641	-117.919	113	Q499196	Goat Hill
+Wuzhishan	Hainan, China	18.782	109.501	112	Q1001424
+Gondal	Gujarat, India	21.961	70.803	112	Q1536978
+West Jordan	Utah, United States	40.61	-111.939	112	Q52466
+Quchan	Razavi Khorasan, Iran	37.106	58.51	112	Q765793	Gochan
+Bataysk	Rostov, Russia	47.137	39.757	110	Q104649	Gorodovikovsk
+Corona	New York, United States	40.747	-73.86	110	Q5172108	West Flushing
+West Covina	California, United States	34.069	-117.939	108	Q494728
+Weldiya	Amhara, Ethiopia	11.828	39.592	104	Q2429241	Weldia|Weldya|Wubete
+Velikiye Luki	Pskov Oblast, Russia	56.341	30.544	103	Q101825	Welikije Luki
+West Bromwich	England, United Kingdom	52.519	-1.994	103	Q212826
+Huacheng	Guangdong, China	24.067	115.613	101	Q5924961	Wu-hua
+Ahar	East Azerbaijan, Iran	38.477	47.07	101	Q911727	اهر
+Chust	Namangan, Uzbekistan	41.003	71.238	100	Q1090050	Чуст
+Udine	Friuli Venezia Giulia, Italy	46.069	13.237	100	Q2790	Weiden in Friaul
+Gò Công	Dong Thap, Vietnam	10.367	106.667	98	Q5626082
+Asheville	North Carolina, United States	35.601	-82.554	95	Q648501	West Asheville
+Ozerki	St. Petersburg, Russia	60.039	30.311	95	Q4332035
+Wuchang	Heilongjiang, China	44.928	127.16	95	Q10881778	Wu-ch’ang-chen|Wu-ch’ang-t’ing|Wutschangting|Wu-ch’ang-hsien
+Gudiyatham	Tamil Nadu, India	12.946	78.874	94	Q1707438	গুডিয়াথাম|ગુડીયાથામ|गुडियाट्टम|ಗುಡಿಯಾಥಮ್|గుడియాతం
+West Albany	New York, United States	42.683	-73.778	94	Q7984286
+Ozamiz City	Northern Mindanao, Philippines	8.148	123.841	93	Q263837	Ozamis City|Ozamiz|Ozamis
+Wukari	Taraba State, Nigeria	7.871	9.778	93	Q3509190
+Westminster	California, United States	33.759	-118.007	92	Q838759	Westminister
+Guliston	Sirdaryo Region, Uzbekistan	40.495	68.775	90	Q609649	Golodnaya Step’
+Wembley	England, United Kingdom	51.552	-0.297	90	Q146858
+Maitland	New South Wales, Australia	-32.733	151.557	90	Q606900	West Maitland
+Gengqing	Sichuan, China	31.817	98.581	89	Q1641960	Goinqên
+Gotemba	Shizuoka, Japan	35.319	138.943	87	Q735175	Gotenba
+West Town	Illinois, United States	41.894	-87.675	86	Q3567449
+Clifton	New Jersey, United States	40.858	-74.164	86	Q254428	Weasel
+Champaign	Illinois, United States	40.116	-88.243	86	Q577964	West Urbana
+Wedding	State of Berlin, Germany	52.547	13.356	85	Q675187
+Dhoraji	Gujarat, India	21.734	70.45	85	Q1259573	ধোরাজি|ଧୋରାଜି
+Wensu	Xinjiang, China	41.275	80.236	83	Q1023165	Wen-su-hsien|Wen-su-lao-ch’eng
+Weston-super-Mare	England, United Kingdom	51.346	-2.977	83	Q845623
+Westland	Michigan, United States	42.324	-83.4	82	Q969300
+Gosport	England, United Kingdom	50.795	-1.129	82	Q936263
+Ozersk	Chelyabinsk, Russia	55.756	60.703	81	Q175802	Ozyorsk
+Gokak	Karnataka, India	16.169	74.824	79	Q1708149
+Goodyear	Arizona, United States	33.435	-112.358	79	Q79457
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Welso|Welīso
+Goma	North Kivu, Democratic Republic of the Congo	-1.674	29.228	78	Q204381
+Gurdaspur	Punjab, India	32.039	75.403	78	Q1707629	गुरदासपुर|গুরুদাসপুর|गुरुदासपुरम्|ഗുർദാസ്പൂർ|ଗୁରଦାସପୁର|ಗುರುದಾಸ್ಪುರ್|ગુરદાસપુર|ਗੁਰਦਾਸਪੁਰ|గురుదాస్ పూర్
+Songling	Jiangsu, China	31.193	120.718	78	Q3024147	Wukiang|Wu-chiang
+Welk'it'e	Central Ethiopia Regional State, Ethiopia	8.283	37.783	78	Q1110026
+Gudur	Andhra Pradesh, India	14.151	79.852	75	Q1708134	গুদুর|ગુડુર|गुडुर|ଗୁଡୁର
+Gobernador Gálvez	Santa Fe, Argentina	-33.03	-60.64	75	Q2280502
+Ozubulu	Anambra, Nigeria	5.958	6.853	74	Q15043594
+Warner Robins	Georgia, United States	32.616	-83.627	73	Q2003323	Wellston
+Zlín	Czechia	49.226	17.671	73	Q171018	Gottwaldov|Gottvoldov|Gottwald
+Wusu	Xinjiang, China	44.431	84.676	73	Q1023067	Wu-su|Wu-su-hsien|Wu-su-chen
+Hekinan	Aichi, Japan	34.883	136.983	72	Q495802	碧南市|碧南
+Gongju	Chungcheongnam-do, South Korea	36.456	127.125	72	Q42062
+West Ridge	Illinois, United States	42	-87.693	72	Q2746759
+K'olito	Central Ethiopia Regional State, Ethiopia	7.317	38.083	72	Q2829449	Golito|Goluto
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Gorgos
+Goya	Corrientes, Argentina	-29.14	-59.263	70	Q55862
+Weston	Florida, United States	26.1	-80.4	70	Q990644
+Gujar Khan	Punjab, Pakistan	33.254	73.304	69	Q3049021	ਗੁੱਜਰ ਖ਼ਾਨ
+Soja	Okayama, Japan	34.675	133.751	69	Q873536	総社
+Gode	Somali, Ethiopia	5.951	43.552	68	Q744673	Godi
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277	Gorna Džumaja|Gorna Dzhumaya|Gorna Djumaya|Gorna Dshumaja|Gorna Djoumaia
+Xo‘jayli Shahri	Karakalpakstan, Uzbekistan	42.409	59.445	68	Q1400173	Gorod Khodzheyli
+Wenling	Zhejiang, China	28.375	121.384	67	Q524250	Wen-ling-hsien-ch’eng|Wen-ling-hsien|Wenlin
+Dhenkanal	Odisha, India	20.657	85.597	67	Q1931717	ધેંકનાલ|ధేన్కనల్
+Gopalganj	Bihar, India	26.467	84.44	67	Q720133
+Goba	Oromiya, Ethiopia	7.017	39.983	66	Q745871	Gobbà
+Gairkata	West Bengal, India	26.7	89.026	66	Q1525244	Goyerkāta
+Saint Cloud	Minnesota, United States	45.561	-94.162	66	Q736834	Ozaagiiziibiing
+Gohana	Haryana, India	29.138	76.702	66	Q12424844
+Wufeng	Taiwan	24.064	120.698	66	Q569763	Wufong|Wu-feng
+Aran Bidgol	Isfahan, Iran	34.058	51.483	65	Q2431335	Gol Ārā
+Urgut Shahri	Samarqand Region, Uzbekistan	39.419	67.261	65	Q263808	Gorod Urgut
+Irpin	Kyiv Oblast, Ukraine	50.522	30.24	65	Q71727	Пилипів Потік
+West Bloomfield Township	Michigan, United States	42.569	-83.384	65	Q1851708	West Bloomfield
+West Des Moines	Iowa, United States	41.577	-93.711	64	Q923861
+Wik’ro	Tigray, Ethiopia	13.795	39.603	64	Q978759	Wukro
+West Hartford	Connecticut, United States	41.762	-72.742	63	Q49140	West Division
+Gorno-Altaysk	Altai, Russia	51.961	85.919	63	Q6025	Gornyy Altaysk
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905	Gorod Zhodino
+Wellington	Florida, United States	26.659	-80.241	63	Q992652
+Bin Xian	Heilongjiang, China	45.743	127.461	62	Q863489	Wei-tzu-kou
+West Hollywood	Florida, United States	26.021	-80.184	61	Q7985407
+West Allis	Wisconsin, United States	43.017	-88.007	61	Q389483
+Wuzhen	Zhejiang, China	30.745	120.485	60	Q1371343	Wu-chen
+Gobichettipalayam	Tamil Nadu, India	11.455	77.442	60	Q254244	Gobichettipalaiyam|Gobichettipalyam|Gopichettipālaiyam
+Wenshang	Shandong, China	35.727	116.496	59	Q1198224	Wen-shang-hsien
+Wendo	Sidama Region, Ethiopia	6.6	38.417	59	Q2832862
+Gola Gokarannath	Uttar Pradesh, India	28.078	80.471	59	Q12424722	Gola
+Goz Beida	Sila, Chad	12.226	21.41	59	Q3112862
+Gohad	Madhya Pradesh, India	26.433	78.442	59	Q1707618
+Golpayegan	Isfahan, Iran	33.454	50.288	59	Q720421	Golpāyagān
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341	Wūn
+Korçë	Korçë County, Albania	40.619	20.781	58	Q116341	Gorica|Goritsa
+Clay	New York, United States	43.186	-76.172	58	Q684627	West Cicero
+Wellingborough	England, United Kingdom	52.303	-0.694	57	Q913499
+Gölcük	Kocaeli, Turkey	40.715	29.818	56	Q27162	Goelcuek
+Wellington	Western Cape, South Africa	-33.64	19.011	56	Q1534385
+West Haven	Connecticut, United States	41.271	-72.947	55	Q54219
+Weymouth	Massachusetts, United States	42.221	-70.94	54	Q54195	Wessagussett|Wessagusset
+Ozone Park	New York, United States	40.677	-73.844	54	Q59030
+Gaddi Annaram	Telangana, India	17.367	78.524	54	Q1523012	गड्डी अन्नारम
+Goshogawara	Aomori, Japan	40.804	140.441	54	Q496702
+Goalpara	Assam, India	26.177	90.626	53	Q579832
+Weymouth	England, United Kingdom	50.614	-2.46	53	Q661619
+West New York	New Jersey, United States	40.788	-74.014	53	Q950205
+Milford	Connecticut, United States	41.222	-73.056	53	Q755798	Wepowaug
+Bandar-e Genaveh	Bushehr, Iran	29.579	50.517	53	Q720298	Gonāveh
+West Sacramento	California, United States	38.58	-121.53	53	Q983600
+Welland	Ontario, Canada	42.983	-79.25	52	Q424773
+Welwyn Garden City	England, United Kingdom	51.802	-0.207	52	Q19789	Welwyn Garden
+Horsham	England, United Kingdom	51.063	-0.328	51	Q177544	West Horsham
+Ozar	Maharashtra, India	20.095	73.928	51	Q2719433	Ojhai|Ojhar
+Gumla	Jharkhand, India	23.043	84.544	51	Q1708042	গুমলা|ગુમલા|गुमला|ಗುಂಲ|గుమ్ల
+Gostivar	North Macedonia	41.796	20.908	51	Q157058
+Chusovoy	Perm Krai, Russia	58.289	57.813	50	Q198143	Чусовой
+Werribee	Victoria, Australia	-37.9	144.667	50	Q2563357
+Akademgorodok	Novosibirsk Oblast, Russia	54.852	83.106	50	Q83627	Gorod Nauki
+Antu	Jilin, China	43.102	128.908	50	Q11087959	Weng-sheng-la-tzu
+Chengxiang	Chongqing, China	31.398	109.571	50		Wuxi Xian
+Chumakivskyi	Donetsk, Ukraine	47.957	37.942	50		Чумаківський район|Чумаківський|Чумакове
+Congonhas	Minas Gerais, Brazil	-20.505	-43.859	50	Q31936579	Gongonhas
+Fuji	Sichuan, China	29.148	105.374	50		福集
+Go Vap	Ho Chi Minh City (HCMC), Vietnam	10.817	106.683	50
+Gobindgarh	Punjab, India	30.671	76.302	50
+Godean	Yogyakarta, Indonesia	-7.77	110.294	50	Q24959493	Godejan
+Goiana	Pernambuco, Brazil	-7.561	-35.002	50	Q22020517	Goyanna
+Goianésia	Goiás, Brazil	-15.318	-49.117	50	Q22041939
+Gokalpur	Delhi, India	28.703	77.29	50		Gokal Pur
+Golfe	Luanda, Angola	-8.866	13.262	50
+Gombong	Central Java, Indonesia	-7.607	109.514	50
+Gonaïves	Artibonite, Haiti	19.448	-72.689	50	Q26226700	Gonayiv
+Gongchangling	Liaoning, China	41.117	123.45	50	Q28809438
+Gongguan	Guangxi, China	21.8	109.6	50
+Gongheyong	Guangdong, China	22.759	113.795	50
+Gongyi	Henan, China	34.755	113.011	50	Q49279703
+Gopalganj	Dhaka Division, Bangladesh	23.223	90.06	50
+Gouda	South Holland, The Netherlands	52.017	4.708	50	Q33439340
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	Gochzhen
+Göppingen	Baden-Wurttemberg, Germany	48.704	9.652	50	Q32517934	Goeppingen
+Görlitz	Saxony, Germany	51.155	14.989	50	Q32518011	Goerlitz
+Hanting	Shandong, China	36.771	119.211	50	Q28798583	Wei Xian|Wei-hsien
+Huilong	Jiangsu, China	31.811	121.655	50	Q11133079	Weidong|Wei-tung-chen
+Idaiyarpalaiyam	Tamil Nadu, India	11.039	76.924	50		Goundampalayam
+Jingzhi	Shandong, China	36.31	119.388	50		Wei-an
+Kaihua	Yunnan, China	23.369	104.277	50	Q11065681	Wenshan|Wen-shan-hsien
+Kashiwazaki	Niigata, Japan	37.367	138.55	50	Q49356271	柏崎市|柏崎
+Langxiang	Heilongjiang, China	46.95	128.868	50	Q11092296	朗乡|朗乡镇
+Maqin County	Qinghai, China	34.474	100.245	50		Golog
+Miyazaki	Japan	31.917	131.417	50	Q49295295	ミヤザキ|ミヤザキシ
+Myŏngch’ŏn	North Hamgyong, North Korea	41.071	129.429	50		Ŏjŏn-ni|Ŏjŏn-dong
+Nagakute	Aichi, Japan	35.173	137.057	50		長久手
+Ojima	Tokyo, Japan	35.689	139.833	50
+Qinggang	Chongqing, China	29.468	106.236	50	Q13693154	大字号
+Ritto	Shiga, Japan	35.027	136	50	Q857310	栗東
+Shiraoka	Saitama, Japan	36.018	139.66	50	Q49367658	しらおか
+Shizuoka	Japan	34.983	138.383	50	Q49295336	しずおかし|しずおか
+Shubarsu	Turkistan, Kazakhstan	42.486	69.409	50		Чубарсу
+Tatsuno	Hyogo, Japan	34.832	134.543	50		たつの
+Tianfu	Shandong, China	37.264	122.052	50	Q49279428	Wen-teng-hsien|Wen-teng|Wencheng|Wen-teng-ch’eng|Wendeng|Wendeng Shi|文登|文登市
+Tongling	Anhui, China	30.95	117.783	50	Q14341998	Wusong
+Uji	Kyoto, Japan	34.89	135.803	50	Q49369643	宇治市|宇治
+Wansheng	Chongqing, China	28.963	106.928	50	Q10865130	万盛|万盛区
+Wedi	Central Java, Indonesia	-7.743	110.579	50	Q24825832	Wed
+Weimar	Thuringia, Germany	50.98	11.329	50	Q32067990
+Weimiao	Jiangsu, China	34.583	117.067	50
+Weining	Guizhou, China	26.85	104.233	50	Q28805093	Wei-ning-hsien-i-tsu-hui-tsu-miao-tsu- tzu-chih-ch’ü|Wei-ning-hsien|Wei-ning-i-tsu-hui-ysu-miao-tsu-tzu-chih-hsien
+Weleri	Central Java, Indonesia	-6.971	110.067	50	Q24825841
+Wenjiang	Sichuan, China	28.388	104.563	50
+Wenxing	Hunan, China	28.682	112.879	50	Q49279471
+Weru	West Java, Indonesia	-6.711	108.504	50	Q24825866
+Wesel	North Rhine-Westphalia, Germany	51.667	6.62	50	Q49278421
+West Coon Rapids	Minnesota, United States	45.16	-93.35	50	Q33515086
+West Gulfport	Mississippi, United States	30.404	-89.094	50	Q49370666
+West Lynchburg	Virginia, United States	37.403	-79.178	50	Q49370678
+West Raleigh	North Carolina, United States	35.787	-78.664	50	Q49006128
+Wetzlar	Hesse, Germany	50.561	8.505	50
+Wucheng	Anhui, China	29.601	118.175	50	Q10881647
+Wujing	Shandong, China	36.45	118.4	50		Wu-ching-chi|Wu-ching
+Wulingyuan	Hunan, China	29.349	110.544	50
+Wulong	Chongqing, China	29.324	107.761	50
+Wushan	Gansu, China	34.721	104.886	50		Wu-shan-hsien
+Wuxi	Hunan, China	26.584	111.859	50	Q11149479	浯溪|浯溪镇
+Wuyang	Anhui, China	31.992	116.247	50	Q28832798	Wu-yang-chi
+Würzburg	Bavaria, Germany	49.794	9.951	50	Q118464900	Wuerzburg
+Xiazhen	Shandong, China	34.802	117.112	50	Q28795444	Weishan
+Yangcun	Tianjin, China	39.364	117.06	50	Q49371222	Wuqing|Wu-ch’ing|Wu-ch’ing-hsien
+Zhaoyuan	Heilongjiang, China	45.52	125.076	50	Q28805238	Gokhoutsi
+Zhenping	Henan, China	33.035	112.228	50		镇平城关镇|镇平
+gorod Solnetchnogorsk	Moscow Oblast, Russia	56.186	36.976	50
+Tabas	Yazd Province, Iran	33.596	56.924	50	Q767820	Golshan
+Sayanogorsk	Khakasiya Republic, Russia	53.1	91.407	50	Q193580	Oznachennoye|Oznachennaya
+Gudalur	Nilgiris, Tamil Nadu, India	11.521	76.481	50	Q2407283	গুডালুর|ગુડાલુર|गुडालूर|ಗುದಲೂರ್|గుదలుర్
+Maizhokunggar	Tibet, China	29.838	91.729	50	Q6444525	Gongka
+Uzgen	Osh Region, Kyrgyzstan	40.77	73.301	49	Q765887	Özgön|Oʻzgan
+Weert	Limburg, The Netherlands	51.252	5.707	49	Q12344051	Weerd
+Gooty	Andhra Pradesh, India	15.118	77.638	49	Q950921	ଗୁଟି|గుత్తి|गुत्ती|ഗുത്തി|ਗੁੱਤੀ
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379
+Gosen	Niigata, Japan	37.733	139.167	48	Q858364
+Gumia	Jharkhand, India	23.797	85.825	48	Q1707401	Gomia|ଗୁମିଆ
+West Orange	New Jersey, United States	40.799	-74.239	48	Q932601
+Weiji	Jiangsu, China	34.033	117.95	48		Wei-chi
+Werota	Amhara, Ethiopia	11.917	37.7	48	Q3567308	Wereta|Wereta (2)
+Shima	Mie, Japan	34.333	136.833	48	Q338009	志摩|志摩市
+Montana	Bulgaria	43.413	23.222	47	Q220121	Golyama Kutlovitsa
+Gudalur	Theni, Tamil Nadu, India	9.678	77.25	47	Q1708408	ഗുഡാലു
+Gongqingcheng	Jiangxi, China	29.249	115.81	47
+Qabqa	Qinghai, China	36.281	100.613	47	Q11073110	Gonghe|Gonghe Xian
+Wejherowo	Pomerania, Poland	54.606	18.236	47	Q672949	Weiherowo
+Hattiesburg	Mississippi, United States	31.327	-89.29	47	Q384464	Gordonville
+Gulaothi	Uttar Pradesh, India	28.589	77.793	47	Q1707543	गुलावठी
+Gotha	Thuringia, Germany	50.948	10.702	47	Q32038418
+Wankyi	Bono, Ghana	7.739	-2.104	46	Q2236059	Wenchi
+La Goulette	Tunis Governorate, Tunisia	36.819	10.306	46	Q798445	Goulette
+West Lafayette	Indiana, United States	40.426	-86.908	46	Q166481
+West Vancouver	British Columbia, Canada	49.329	-123.16	45	Q991329
+Goianira	Goiás, Brazil	-16.496	-49.426	45	Q22041940
+West Seneca	New York, United States	42.85	-78.8	45	Q3300204
+Gogrial	Warrap, South Sudan	8.533	28.1	45	Q1534350
+Magdanly	Lebap, Turkmenistan	37.807	66.057	45	Q1023619	Gowurdak
+Koesan	North Chungcheong, South Korea	36.811	127.795	44	Q50213	Goesan
+Guduvancheri	Tamil Nadu, India	12.845	80.061	44	Q5382099	गुडुवंचेरी|ഗഡുവഞ്ചേരി
+Wesley Chapel	Florida, United States	28.24	-82.328	44	Q1916993
+Gobardanga	West Bengal, India	22.877	88.755	44	Q1707370
+Goslar	Lower Saxony, Germany	51.904	10.428	44	Q32038334
+Gonabad	Razavi Khorasan, Iran	34.353	58.684	43	Q721046
+Weinheim	Baden-Wurttemberg, Germany	49.549	8.667	43	Q32753443
+Pittsfield	Massachusetts, United States	42.45	-73.245	43	Q49184	Wendells Town
+West Babylon	New York, United States	40.718	-73.354	43	Q3452101
+Webuye	Bungoma County, Kenya	0.6	34.771	43	Q185340
+Wesselsbron	Free State, South Africa	-27.855	26.366	43	Q2234104
+Weiden	Bavaria, Germany	49.677	12.156	43	Q117803910	Weyden
+Göyçay	Azerbaijan	40.651	47.742	42	Q1822209	Göychay|Goeycay
+Wum	North-West, Cameroon	6.383	10.067	42	Q2034978
+Golaghat	Assam, India	26.512	93.96	42	Q1708160
+Gori	Shida Kartli, Georgia	41.985	44.113	42	Q19583
+Wuduan	Jiangsu, China	34.574	117.095	42		Wu-tuan
+Westfield	Massachusetts, United States	42.125	-72.75	42	Q1055854
+Welisara	Western Province, Sri Lanka	7.028	79.901	41	Q27438993
+Wunstorf	Lower Saxony, Germany	52.424	9.438	41	Q32764966
+Goianésia do Pará	Pará, Brazil	-3.842	-49.097	41
+Welling	England, United Kingdom	51.462	0.108	41	Q146779
+Gönen	Balıkesir, Turkey	40.105	27.654	41	Q2046382	Gönan|Goenen
+Pirot	Central Serbia, Serbia	43.153	22.586	41	Q309343	Пирот
+Goose Creek	South Carolina, United States	32.981	-80.033	41	Q1537768
+Ozu	Ehime, Japan	33.5	132.55	41	Q386655
+Gaurnadi	Barisal Division, Bangladesh	22.974	90.224	41	Q4134241	Gournadi
+Hickory	North Carolina, United States	35.733	-81.341	40	Q2028564	West Hickory
+Gursahaiganj	Uttar Pradesh, India	27.115	79.732	40	Q1707142	गुरसहायगंज
+Gourcy	Nord, Burkina Faso	13.208	-2.359	40	Q1540219	Goursi
+Uchqŭrghon Shahri	Namangan, Uzbekistan	41.114	72.079	40	Q609406	Gorod Uchkurgan
+Shuanghuai	Chongqing, China	30.184	106.556	40	Q10912141	Weixichang
+Shu	Zhambyl, Kazakhstan	43.605	73.762	40	Q145802	Чу
+Montclair	New Jersey, United States	40.826	-74.209	40	Q678437	West Bloomfield
+Gorod Shebekino	Belgorod Oblast, Russia	50.417	36.917	40
+Weslaco	Texas, United States	26.16	-97.991	39	Q976553
+Wenquan	Chongqing, China	31.359	108.522	39	Q7982935	Wen-ch’üan
+Gondola	Manica, Mozambique	-19.088	33.649	39
+Chhagalnaiya	Chittagong, Bangladesh	23.025	91.511	39	Q4518421	West Chhagal Naiya|West Chhagalnaia
+Kampung Setia	Selangor, Malaysia	3.242	101.533	39		Gombak Setia
+Gongping	Chongqing, China	31.127	109.197	39	Q10892901
+Westerville	Ohio, United States	40.126	-82.929	38	Q2233932	Westervelt
+Weixinghu	Chongqing, China	29.244	105.88	38
+Gauribidanur	Karnataka, India	13.611	77.517	38	Q920387	Goribidnūr
+Weißenfels	Saxony-Anhalt, Germany	51.201	11.968	38
+Gogri Jamalpur	Bihar, India	25.411	86.659	38
+Qorof	Somali, Ethiopia	6.582	46.433	37		Gorrof|Gorof
+Würselen	North Rhine-Westphalia, Germany	50.818	6.135	37	Q33522058	Wuerselen
+Garhmuktesar	Uttar Pradesh, India	28.787	78.102	37	Q1654883	গড়মুক্তেশ্বর
+Calumet City	Illinois, United States	41.616	-87.529	37	Q577862	West Hammond
+Goes	Zeeland, The Netherlands	51.504	3.889	37	Q81220
+Golbahar	Razavi Khorasan, Iran	36.57	59.19	37	Q29396461
+Wermelskirchen	North Rhine-Westphalia, Germany	51.14	7.216	37
+Westfield	Indiana, United States	40.043	-86.127	37	Q1012128	Westville
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258	Gorbansoltan Eje adyndaky|Gorbansoltan
+Médina Gounas	Kolda, Senegal	13.136	-13.756	37		Gonasse
+Chuhuyiv	Kharkiv, Ukraine	49.835	36.687	37	Q889618	Чугуев|Чугуїв
+Haomen	Qinghai, China	37.376	101.622	37	Q11149193	Wei-yüan-hui-tsu-tzu-chih-hsien|Weyyuan|Wei-yüan|Wei-yüan-hsien
+West Bridgford	England, United Kingdom	52.93	-1.125	36	Q2079944	West Bridgeford
+Vršac	Vojvodina, Serbia	45.117	21.304	36	Q209329	Werschitz|Werschetz
+Hövsan	Baki, Azerbaijan	40.374	50.085	36	Q3294097	Gousany|Gousan|Goussan|Govsan
+Weituo	Chongqing, China	30.04	106.147	36	Q13685775	Wei-t’e|Wei-t’o
+West Torrington	Connecticut, United States	41.818	-73.144	36	Q31812906
+Nishishinminato	Toyama, Japan	36.78	137.076	36	Q49358008	西新湊
+Wete	Pemba North, Tanzania	-5.056	39.729	36	Q1023718	Weti
+Görükle	Bursa Province, Turkey	40.231	28.84	36	Q5626673	Goeruekle
+Goldsboro	North Carolina, United States	35.385	-77.993	36	Q367400
+Wesseling	North Rhine-Westphalia, Germany	50.827	6.975	36	Q33515018
+Wentzville	Missouri, United States	38.811	-90.853	36	Q80859
+Goya	Montagnes, Ivory Coast	6.565	-7.427	35
+Ozu	Kumamoto, Japan	32.88	130.872	35	Q1156406
+Goryachevodskiy	Stavropol Kray, Russia	44.024	43.092	35	Q843017	Goryachevodskaya
+Kaizu	Gifu, Japan	35.202	136.635	35		海津
+Wedel	Schleswig-Holstein, Germany	53.584	9.698	35	Q33514263
+Gorinchem	South Holland, The Netherlands	51.837	4.972	35	Q33439227	Gorkum
+Ojiya	Niigata, Japan	37.3	138.8	35	Q49358839
+West Little River	Florida, United States	25.857	-80.237	35	Q2428840
+Wujia	Chongqing, China	29.635	105.391	35	Q31852543	Wukiapu|Wu-chia-p’u
+Wuying	Gansu, China	35.015	105.899	35	Q10882126
+Gorizia	Friuli Venezia Giulia, Italy	45.941	13.622	34	Q49280576	Gorica|Görz
+Goto	Nagasaki, Japan	32.684	128.807	34
+Gojo	Nara, Japan	34.35	135.7	34	Q49351611	Goiō
+Rubidoux	California, United States	33.996	-117.406	34	Q2104941	West Riverside
+Göksun	Kahramanmaraş, Turkey	38.021	36.497	34	Q16005686	Goeksun
+Goiatuba	Goiás, Brazil	-18.012	-49.355	34	Q22041942
+West Lake Sammamish	Washington, United States	47.578	-122.101	34	Q1502687
+Wushan	Shandong, China	36.247	118.838	34
+Guledagudda	Karnataka, India	16.05	75.79	34	Q1706521	গুলেদগুড্ডা|गुलेदगुड्डा|ಗುಳೇದಗುಡ್ಡ
+Wembesi	KwaZulu-Natal, South Africa	-29.049	29.782	34
+Guskhara	West Bengal, India	23.493	87.735	34	Q1706592	গুসকরা|गुसकरा
+Goch	North Rhine-Westphalia, Germany	51.679	6.159	34	Q32035325
+Krasnoznamensk	Moscow Oblast, Russia	55.595	37.052	34	Q155615	Golitsyno-2
+Wenatchee	Washington, United States	47.423	-120.31	34	Q958596	Wenache|Wenatche
+West Fargo	North Dakota, United States	46.875	-96.9	34	Q1001721
+Wednesfield	England, United Kingdom	52.596	-2.085	34	Q2260198
+Gökdepe	Ahal, Turkmenistan	38.159	57.961	33	Q1873660	Goekdepe
+Golden Glades	Florida, United States	25.912	-80.2	33	Q1817096
+Gokwe	Midlands Province, Zimbabwe	-18.205	28.935	33	Q1534487
+Goshen	Indiana, United States	41.582	-85.834	33	Q1778812
+Wuhe	Yunnan, China	24.859	98.668	33
+Gorna Oryahovitsa	Veliko Tarnovo, Bulgaria	43.128	25.702	33	Q115998	Gorno Oryakhovitsa|Gorna-Oryekhovitsa|Gorna Oryakhovitsa|Gorna Orjechovica|Gorna Oriahovica|Gorna Orekhovitsa|Gorna Oréhovitza|Gorna Orehovitsa|Gorna Orehovica|Gorna-Orechowiza
+Ventspils	Latvia	57.395	21.561	33		Wentspils
+Wundwin	Mandalay Region, Myanmar	21.094	96.028	33	Q8039250
+Westlake	Ohio, United States	41.455	-81.918	32	Q140006	West Lake
+Gödöllő	Pest County, Hungary	47.597	19.355	32	Q209988	Gödölö|Goedoello
+Wenquan	Inner Mongolia, China	47.176	119.948	32	Q717743
+Weil am Rhein	Baden-Wurttemberg, Germany	47.593	7.621	32	Q61909
+Wernigerode	Saxony-Anhalt, Germany	51.837	10.782	32	Q32753806
+Werl	North Rhine-Westphalia, Germany	51.555	7.914	32	Q33514862
+Guolemude	Qinghai, China	36.429	94.825	32		Golmud Town|Golmud
+Znamensk	Astrakhan Oblast, Russia	48.584	45.734	32	Q141290	Знаменск|Знаменск балһсн
+Westmont	California, United States	33.941	-118.302	32	Q1898611
+Gorodets	Nizhny Novgorod Oblast, Russia	56.655	43.473	32	Q134506
+West Bend	Wisconsin, United States	43.425	-88.183	32	Q989459	Westbend
+Nantan	Kyoto, Japan	35.11	135.492	32		南丹
+Dade	Chongqing, China	31.213	108.34	32		大德|大德乡
+Wudalike	Xinjiang, China	38.362	77.13	32		Wudaleke
+Welench'iti	Oromiya, Ethiopia	8.667	39.433	32	Q3567161
+Jiuxian	Chongqing, China	29.862	106.203	31	Q11086938	旧县|旧县镇
+Gomoh	Jharkhand, India	23.874	86.152	31	Q1707276
+Wenxian Chengguanzhen	Gansu, China	32.947	104.681	31		Wen-hsien|Wen|Wenxian
+Wenfeng	Chongqing, China	31.405	109.235	31	Q11079796
+Nagai	Yamagata, Japan	38.104	140.035	31	Q847557	長井市|長井
+Wevelgem	Flanders, Belgium	50.8	3.167	31	Q31584391	Wevelghem
+Goleta	California, United States	34.436	-119.828	31	Q983840	Goélette
+Goré	Logone Oriental, Chad	8.65	16.517	31
+Werne	North Rhine-Westphalia, Germany	51.664	7.634	31	Q33514886
+Westfield	New Jersey, United States	40.659	-74.347	31	Q287382
+West Roxbury	Massachusetts, United States	42.279	-71.15	30	Q2516663
+Görele	Giresun, Turkey	41.031	39.003	30	Q1921314	Goerele
+West Warwick	Rhode Island, United States	41.697	-71.522	30
+Ulaangom	Uvs Province, Mongolia	49.981	92.067	30	Q822815	Wu-lan-ku-mu
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558
+Goussainville	Île-de-France, France	49.014	2.466	30
+Ozezebiri	Bayelsa State, Nigeria	4.773	6.199	30		Ozezibiri
+Westchester	Florida, United States	25.755	-80.327	30	Q1362680
+Gounou Gaya	Mayo-Kebbi Est, Chad	9.629	15.513	30	Q3111678	Gounou|Gounou Foursoum
+Nawapara	Chhattisgarh, India	20.972	81.859	29		Gobra Nawapara
+West Falls Church	Virginia, United States	38.865	-77.188	29
+Wutan	Chongqing, China	29.257	106.063	29	Q10297141
+Wonji	Oromiya, Ethiopia	8.454	39.218	29		Wenji Gefersa
+Wetter	North Rhine-Westphalia, Germany	51.387	7.393	29	Q33515366
+Gorai	Maharashtra, India	19.25	72.783	29	Q4932603
+Gunupur	Odisha, India	19.08	83.809	29	Q1707762	গুনুপুর|ଗୁଣପୁର|गुनुपुर|ಗುನಪುರ್|గునాపూర్
+West Kelowna	British Columbia, Canada	49.862	-119.583	29	Q5958093
+Gobernador Virasoro	Corrientes, Argentina	-28.05	-56.033	29	Q2100648	Gobernador Ingeniero Valentín Virasoro|Gobernador Virasora
+Weatherford	Texas, United States	32.759	-97.797	29	Q970527
+West Elkridge	Maryland, United States	39.207	-76.727	29	Q49370658
+Le Gosier	Guadeloupe	16.206	-61.493	29	Q918874	Gozier|Gosier
+Horki	Mogilev, Belarus	54.286	30.986	29	Q954812	Gorki
+Gorlice	Lesser Poland, Poland	49.656	21.16	29	Q947521
+San Felipe	Guanajuato, Mexico	21.479	-101.216	28	Q2651377	Gonzales
+Goioerê	Paraná, Brazil	-24.185	-53.028	28
+West Islip	New York, United States	40.706	-73.306	28	Q3459327
+Ouda-yamaguchi	Nara, Japan	34.459	135.954	28	Q863747	大宇陀山口
+Gundlupet	Karnataka, India	11.81	76.69	28	Q1708600	ഗുണ്ടൽപേട്ട്|গুণ্ডলুপেট|ગુંડલુપેટ|गुंदलुपेट|ಗುಂಡ್ಲುಪೇಟೆ|गुंडलुपेट|గుండ్లుపేట్
+Wegberg	North Rhine-Westphalia, Germany	51.142	6.284	28	Q33514280
+Goryachiy Klyuch	Krasnodar Krai, Russia	44.634	39.136	28	Q134531	Gorjatschi-Kljutsch|Goyyachi Klyuch
+Gölbaşı	Adıyaman Province, Turkey	37.784	37.637	28	Q519859	Goelbasi
+Gotegaon	Madhya Pradesh, India	23.029	79.482	28
+Ojinaga	Chihuahua, Mexico	29.567	-104.545	28
+Hojo	Ehime, Japan	33.977	132.778	28	Q94789	北条市
+Wellesley	Massachusetts, United States	42.296	-71.293	28	Q533317	West Needham
+West Springfield	Massachusetts, United States	42.107	-72.62	28	Q2003303
+Welingara	Western, Gambia	13.404	-16.674	28	Q2557769	Wellingara
+Chongkan	Chongqing, China	30.156	105.612	28	Q11053218	崇龛|崇龛镇
+West Scarborough	Maine, United States	43.57	-70.388	28	Q7986437	West Scarboro
+Gondomar	Porto, Portugal	41.145	-8.532	28	Q134981920
+Wheeling	West Virginia, United States	40.064	-80.721	28	Q838112	Weeling
+West Chicago	Illinois, United States	41.885	-88.204	27	Q580487
+Gaur	Madhesh, Nepal	26.764	85.277	27	Q740050	Gour
+Gulabpura	Rajasthan, India	25.904	74.66	27	Q1709684	গুলাবপুরা|ગુલાબપુરા|गुलाबपुरा|ಗುಲಾಬ್ಪುರಾ|గులాబ్ పుర
+Gadhinglaj	Maharashtra, India	16.223	74.35	27	Q1523294	গড়হিংলাজ|गडहिंग्लज
+Gobindpur	Saraikela, Jharkhand, India	22.634	86.072	27	Q110078836
+West Milford	New Jersey, United States	41.131	-74.367	27	Q375252
+Weidian	Gansu, China	35.102	105.566	27	Q13897989
+Görogly	Dasoguz, Turkmenistan	41.65	59.916	27	Q2977840	Goerogly
+Gonesse	Île-de-France, France	48.987	2.449	27
+Goianinha	Rio Grande do Norte, Brazil	-6.266	-35.21	27	Q22020521	Goyanninha
+Goseong	Gyeongsangnam-do, South Korea	34.976	128.324	27	Q50208
+Wethersfield	Connecticut, United States	41.714	-72.653	27	Q755202
+Holubivka	Luhansk, Ukraine	48.638	38.643	27	Q2234599	Golubovka
+Al Wajh	Tabuk Region, Saudi Arabia	26.231	36.465	27	Q27251	Wejh|Wej
+West Linn	Oregon, United States	45.366	-122.612	27	Q932097
+Weiterstadt	Hesse, Germany	49.904	8.589	27
+Gose	Nara, Japan	34.45	135.733	27	Q847334	Goze|Gosho
+Pauri	Uttarakhand, India	30.153	78.777	27	Q2249295	ᱯᱚᱣᱲᱤ
+Westport	Connecticut, United States	41.141	-73.358	26	Q586762
+Onyar	Xinjiang, China	43.85	81.783	26		Wenya'er
+Westhoughton	England, United Kingdom	53.549	-2.525	26	Q686319
+Weinstadt-Endersbach	Baden-Wurttemberg, Germany	48.813	9.364	26	Q21162566
+Welahan	Central Java, Indonesia	-6.8	110.717	26	Q24825839
+Guépaouo	Goh-Djiboua, Ivory Coast	6.473	-5.706	26		Gouépaouo
+Guadalupe	San José, Costa Rica	9.948	-84.057	26	Q3778059	Goicoechea
+Wuma	Chongqing, China	30.854	109.376	26	Q10882352
+Vrbas	Vojvodina, Serbia	45.571	19.641	26	Q511216	Weidenheim
+Ozëry	Moscow Oblast, Russia	54.86	38.551	26	Q176264	Ozeri|Ozyory
+Gokarna	Karnataka, India	14.55	74.317	26	Q1025271
+Krasnoarmeysk	Saratov Oblast, Russia	51.023	45.697	26	Q155553	Golyy Karamysh
+Güroymak	Bitlis, Turkey	38.576	42.016	26	Q1023310	Göroymak
+Wexford	Pennsylvania, United States	40.626	-80.056	26	Q7990240
+West Whittier-Los Nietos	California, United States	33.976	-118.069	26	Q1898652
+Zanesville	Ohio, United States	39.94	-82.013	25	Q146811	Westbourne
+Worabe	Central Ethiopia Regional State, Ethiopia	7.853	38.185	25	Q3569881	Werabe
+Goldasht	Isfahan, Iran	32.628	51.439	25
+Gursarai	Uttar Pradesh, India	25.617	79.181	25	Q1707577	गुरसराय|ਗੁਰਸਰਾਏ
+Wendou Borou	Boké Region, Guinea	11.433	-13.883	25
+West Memphis	Arkansas, United States	35.146	-90.185	25	Q80050
+Westmont	Illinois, United States	41.796	-87.976	25	Q1812554
+Hakha	Chin State, Myanmar	22.645	93.611	25		ဟားခါးမြို့
+Wertheim	Baden-Wurttemberg, Germany	49.759	9.509	25	Q21405656
+Gonaté	Sassandra-Marahoue, Ivory Coast	6.904	-6.243	25
+Gohyakkoku	Toyama, Japan	36.664	137.317	25		Gohyakkoko
+Wetzikon	Zurich, Switzerland	47.326	8.798	25	Q68305
+Gouré	Zinder Region, Niger	13.983	10.27	25	Q986061
+Vincentown	New Jersey, United States	39.934	-74.748	25	Q7932185	Weepink
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448	Gottorp
+Wuling	Chongqing, China	30.506	108.259	25	Q11125034	Wu-ling-chen
+Gorantla	Andhra Pradesh, India	13.984	77.772	25	Q3415057
+Goulburn	New South Wales, Australia	-34.752	149.721	25	Q605235
+Wenceslau Guimarães	Bahia, Brazil	-13.686	-39.478	24
+Gaz-e Borkhar	Isfahan, Iran	32.805	51.621	24	Q80825	گز
+Gotvand	Khuzestan, Iran	32.246	48.813	24	Q2639110
+Golborne	England, United Kingdom	53.477	-2.597	24	Q1615957
+Gotsucho	Shimane, Japan	35.009	132.226	24	Q11551240	Gōzu|Gōtu|Gōtsu
+Gornji Milanovac	Central Serbia, Serbia	44.026	20.462	24	Q714668
+Gosforth	England, United Kingdom	55	-1.617	24	Q2388452
+Golden Gate	Florida, United States	26.188	-81.695	24	Q578972
+Weingarten	Baden-Wurttemberg, Germany	47.81	9.639	24	Q572427
+Gonubie	Eastern Cape, South Africa	-32.944	28.015	24	Q5582119
+Fujia	Gansu, China	33.819	105.954	24	Q10885272	伏家|伏家镇
+Wondelgem	Flanders, Belgium	51.087	3.709	24	Q2332648	Wendelghem
+Wu Kai Sha	Sha Tin, Hong Kong	22.43	114.242	24
+Harappa	Punjab, Pakistan	30.633	72.87	24	Q185562	هړپه
+Gobo	Wakayama, Japan	33.882	135.17	23	Q847572
+Sakran	Balochistan, Pakistan	25.064	66.958	23		Goth Bachu Khān
+Weilheim	Bavaria, Germany	47.841	11.155	23
+Hodonín	South Moravian, Czechia	48.849	17.132	23	Q321778	Göding
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	دزيرة
+Gobesa	Oromiya, Ethiopia	7.617	39.5	23	Q3109609
+Wegeda	Amhara, Ethiopia	11.216	38.365	23
+Webster Groves	Missouri, United States	38.593	-90.357	23	Q943352	Webster
+Governador Nunes Freire	Maranhão, Brazil	-2.126	-45.885	23
+Gongmen	Gansu, China	34.941	106.296	23
+Wudil	Kano State, Nigeria	11.809	8.844	23	Q49278432
+Gopavaram	Andhra Pradesh, India	14.784	78.573	23
+Wetteren	Flanders, Belgium	51.005	3.883	23	Q31584348	Wetteran
+Wellington	England, United Kingdom	52.7	-2.517	23	Q1898698
+Wenago	South Ethiopia Regional State, Ethiopia	6.317	38.267	23	Q3567215
+West Odessa	Texas, United States	31.842	-102.499	23	Q976770
+Godalming	England, United Kingdom	51.186	-0.615	23	Q909146
+Goirle	North Brabant, The Netherlands	51.521	5.067	23	Q4681121	Goorle
+Gobabis	Omaheke Region, Namibia	-22.453	18.972	23	Q1000609
+West Puente Valley	California, United States	34.052	-117.968	23	Q1719317
+Westerlo	Flanders, Belgium	51.09	4.915	23	Q26235476	Westel
+Ozoir-la-Ferrière	Île-de-France, France	48.767	2.669	23	Q274588	Ozoir
+Godoli	Maharashtra, India	17.672	74.013	23
+Goleniów	West Pomerania, Poland	53.564	14.829	23	Q329597	Gollnow
+Yuli	Xinjiang, China	41.337	86.257	22		Wei-li|Wei-li-hsien
+Gongdanglegi Kulon	East Java, Indonesia	-8.175	112.636	22	Q24966852	Gondangtegi|Gondanglegi
+West Springfield	Virginia, United States	38.773	-77.221	22	Q1377064
+Znamyanka	Kirovohrad, Ukraine	48.721	32.658	22	Q592145	Знаменка|Знам’янка
+Werder	Brandenburg, Germany	52.379	12.934	22
+Goiás	Brazil	-15.934	-50.14	22	Q22067194	Goyaz|Goiaz|Goaiz
+Weligama	Southern Province, Sri Lanka	5.975	80.43	22	Q3534843
+Pikalyovo	Leningradskaya Oblast', Russia	59.518	34.166	22	Q15235	Пикалево
+Derry	New Hampshire, United States	42.881	-71.327	22	Q48834155	West Derry
+Wekiwa Springs	Florida, United States	28.699	-81.426	22	Q2635000	Wekiva Springs
+West and East Lealman	Florida, United States	27.82	-82.689	22	Q2463088
+Westerstede	Lower Saxony, Germany	53.257	7.927	22	Q49278424
+Toguchin	Novosibirsk Oblast, Russia	55.238	84.403	22	Q196660	Goguchin
+Yŏnggwang-ŭp	South Hamgyong, North Korea	40.018	127.455	22	Q27247979	Gorō-ri
+Göd	Pest County, Hungary	47.683	19.134	22	Q604258	Goed
+Gohouo	Montagnes, Ivory Coast	7.054	-7.44	22
+Goaso	Ahafo, Ghana	6.804	-2.517	22	Q5575256	Gooso
+Gorongosa	Sofala, Mozambique	-18.676	34.073	22	Q14216746
+Westchase	Florida, United States	28.055	-82.61	22	Q2464007	West Chase
+West Carson	California, United States	33.822	-118.293	22	Q655926
+Wieluń	Łódź Voivodeship, Poland	51.221	18.57	22	Q101530	Weilun
+Gorbitz	Saxony, Germany	51.045	13.661	22	Q8915
+Westford	Massachusetts, United States	42.579	-71.438	22	Q542640
+Wexford	Leinster, Ireland	52.334	-6.457	22	Q209126
+Guruvayur	Kerala, India	10.594	76.041	21	Q720084	ഗുരുവായൂര്|গুরুভায়ুর|गुरुवायुर|ಗುರುವಾಯೂರು|गुरुवायूर|గురువాయూరు
+West Pensacola	Florida, United States	30.427	-87.28	21	Q2375845
+Golden Valley	Minnesota, United States	45.01	-93.349	21	Q868848
+Cowes	England, United Kingdom	50.763	-1.298	21	Q587996	West Cowes
+Goodlands	Rivière du Rempart, Mauritius	-20.038	57.651	21	Q3110720
+West Lake Stevens	Washington, United States	47.993	-122.102	21	Q1502959
+Gunnaur	Uttar Pradesh, India	28.24	78.44	21	Q1708842	গুন্নর|ગુનૌર|गुन्नौर|ಗುನ್ನೌರ್|గున్నోర్
+Goa	Bicol Region, Philippines	13.698	123.489	21~	Q208782
+Gormi	Madhya Pradesh, India	26.6	78.512	21	Q590674
+Goole	England, United Kingdom	53.703	-0.877	21	Q1000740
+Gostyń	Greater Poland, Poland	51.882	17.012	21	Q422286	Gostingen
+Wuelfrath	North Rhine-Westphalia, Germany	51.282	7.038	21	Q33522032	Wülfrath
+West Melbourne	Florida, United States	28.072	-80.653	21	Q530067
+Wuqiao	Chongqing, China	30.78	108.455	21	Q10881913
+Gurmitkal	Karnataka, India	16.868	77.391	21	Q1706530	गुरमठकल|ಗುರುಮಠಕಲ್|গুরুমঠকল
+Ozorków	Łódź Voivodeship, Poland	51.963	19.291	21	Q628460	Ozorkov
+Governador Mangabeira	Bahia, Brazil	-12.6	-39.042	21
+Were Ilu	Amhara, Ethiopia	10.59	39.438	21	Q3567301	Wereyilu
+Gorseinon	Wales, United Kingdom	51.669	-4.042	21	Q2741540
+Wenheng	Fujian, China	25.667	116.754	21	Q11079521
+Gotse Delchev	Blagoevgrad, Bulgaria	41.567	23.733	21	Q457141	Gotze Deltchev|Gotsi Delchev
+Werdau	Saxony, Germany	50.736	12.375	21	Q32753768
+Wutongshu	Ningxia, China	38.183	106.283	21
+Westmount	Quebec, Canada	45.483	-73.599	20	Q139497
+Yellapura	Karnataka, India	14.964	74.709	20	Q2340055	ಯಲ್ಲಾಪುರ
+Werdohl	North Rhine-Westphalia, Germany	51.26	7.766	20	Q33514844
+Gardner	Massachusetts, United States	42.575	-71.998	20	Q1829193	West Gardner
+Golden	Colorado, United States	39.756	-105.221	20	Q983543
+Wednesbury	England, United Kingdom	52.551	-2.024	20	Q501023
+Wellington	Tamil Nadu, India	11.366	76.784	20	Q1749236
+Glen Avon	California, United States	34.012	-117.485	20	Q385395	West Riverside
+West Mifflin	Pennsylvania, United States	40.363	-79.866	20	Q1180880
+Govardhan	Uttar Pradesh, India	27.497	77.463	20	Q1707255	Gobardhan
+Rolla	Missouri, United States	37.951	-91.771	20	Q955386	Weber
+Brøndbyvester	Capital Region, Denmark	55.645	12.41	20	Q979259	West Bröndby
+Golwayn	Somali, Ethiopia	6.507	45.835	20		Golwane|Golweyn|Goluen
+Wesoła	Mazovia, Poland	52.255	21.224	20	Q1801709
+Golungo Alto	Cuanza Norte, Angola	-9.133	14.767	20	Q1619507
+Wujian	Chongqing, China	29.182	105.834	20	Q10882318
+West Chester	Pennsylvania, United States	39.961	-75.608	20	Q1010244
+Wushan	Chongqing, China	30.937	107.947	20
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631
+Gombi	Adamawa, Nigeria	10.168	12.737	20	Q5608733
+Chubek	Khatlon Province, Tajikistan	37.615	69.705	20	Q34794008	Чубек
+West Saint Paul	Minnesota, United States	44.916	-93.102	20	Q2036838
+Gorodishche	Volgograd Oblast, Russia	48.803	44.475	20	Q1538386
+Weybridge	England, United Kingdom	51.372	-0.46	19	Q1754096
+Weirton Heights	West Virginia, United States	40.408	-80.539	19	Q7980365
+Goundam	Tombouctou, Mali	16.415	-3.671	19	Q976923
+Wenceslau Braz	Paraná, Brazil	-23.874	-49.803	19	Q22030920
+Weir	Rajasthan, India	27.019	77.176	19	Q1623188
+Nishitawara	Hyogo, Japan	34.956	134.768	19		西田原
+Godo	Gifu, Japan	35.417	136.6	19	Q1203575
+Weil der Stadt	Baden-Wurttemberg, Germany	48.75	8.872	19		Weil
+Gombe	Bengo, Angola	-8.124	14.291	19
+Silverdale	Washington, United States	47.645	-122.695	19	Q1515408	Goldendale
+Gomishan	Golestan, Iran	37.072	54.077	19	Q2159878	Gomīsh Tappeh Jīk|Gomesh Tappeh|Gomīsh Tappeh
+Weirton	West Virginia, United States	40.419	-80.59	19	Q1873442
+Ozark	Missouri, United States	37.021	-93.206	19	Q968766
+Hawthorne	New Jersey, United States	40.949	-74.154	19	Q1086688	Goffle
+Jirkov	Ústí nad Labem Region, Czechia	50.5	13.448	19	Q149097	Görkau
+Gorgonzola	Lombardy, Italy	45.531	9.405	19	Q30026159
+Gostynin	Mazovia, Poland	52.429	19.462	19	Q983735
+Gummidipundi	Tamil Nadu, India	13.408	80.109	19	Q12423923	গুম্মুদিপন্ডি|ગુમુદીપૂન્ડી|गुम्मिडिपूंडी|ಗುಮ್ಮುಡಿಪೂಂಡಿ|గుమ్మడిపోండు|ഗുമ്മുടിപൂണ്ടി
+West Hempstead	New York, United States	40.705	-73.65	19	Q2879489
+Golders Green	England, United Kingdom	51.576	-0.2	19	Q149684
+Shekou	Guangdong, China	22.494	113.916	19	Q14340660	蛇口|蛇口街道
+Westminster	Maryland, United States	39.575	-76.996	19	Q755018
+Weiwu'eryuqiwen	Xinjiang, China	43.756	81.861	19
+Morristown	New Jersey, United States	40.797	-74.482	19	Q962499	West Hanover
+Gautier	Mississippi, United States	30.386	-88.612	19	Q1778760	West Pascagoula
+Goodings Grove	Illinois, United States	41.629	-87.931	19	Q578556
+West Molesey	England, United Kingdom	51.4	-0.38	19	Q24636671
+Goroka	Eastern Highlands Province, Papua New Guinea	-6.085	145.387	19	Q498192
+Hostomel	Kyiv Oblast, Ukraine	50.568	30.265	18	Q357038	Gostomel
+Gubbi	Karnataka, India	13.312	76.941	18	Q559413	गुबबि|গুব্বি|ಗುಬ್ಬಿ|ગુબ્બી|గుబ్బి
+Governador Edison Lobão	Maranhão, Brazil	-5.745	-47.364	18
+Wushipai	Guangdong, China	22.524	113.91	18
+Weißenburg in Bayern	Bavaria, Germany	49.031	10.972	18	Q117751653
+Wenquan	Gansu, China	34.652	105.054	18
+Goudomp	Sédhiou, Senegal	12.578	-15.872	18	Q3111582	Goudonp
+Wewak	East Sepik Province, Papua New Guinea	-3.55	143.632	18	Q1017763
+Wettingen	Aargau, Switzerland	47.466	8.327	18	Q22601617
+Wels	Upper Austria, Austria	48.167	14.033	18	Q178582
+Ojus	Florida, United States	25.948	-80.151	18	Q2103743
+Westbrook	Maine, United States	43.677	-70.371	18	Q663724
+Westerly	Rhode Island, United States	41.378	-71.827	18	Q1028023
+Goulmima	Drâa-Tafilalet, Morocco	31.692	-4.953	18		Goulmina
+Arcata	California, United States	40.867	-124.083	18	Q631752	Goad-La-Nah
+Weesp	North Holland, The Netherlands	52.307	5.042	18	Q9974
+Godfrey	Illinois, United States	38.956	-90.187	18	Q1533793
+Willimantic	Connecticut, United States	41.711	-72.208	18	Q754078	We-am-man-tuck|Wewemantick
+Gotan	Rajasthan, India	26.656	73.737	18		Gothan
+Golden Triangle	of Columbia, United States	38.905	-77.044	18
+Goražde	Federation of B&H, Bosnia and Herzegovina	43.668	18.976	18	Q504058
+Gobu	Abşeron, Azerbaijan	40.405	49.713	18	Q4120862
+Goris	Syunik, Armenia	39.511	46.342	18	Q319735
+Hopkins	Minnesota, United States	44.925	-93.463	18	Q1992894	West Minneapolis
+Chudovo	Novgorod Oblast, Russia	59.122	31.681	17	Q198135	Чудово
+Wervik	Flanders, Belgium	50.781	3.039	17	Q21760253	Wervicq
+Gongtan	Chongqing, China	28.908	108.349	17	Q11181964
+Massapequa Park	New York, United States	40.68	-73.455	17	Q3451927	Wurtemberg
+Guru Har Sahai	Punjab, India	30.709	74.404	17	Q1706501	গুরু হর শাহি|गुरु हर सहाय|ਗੁਰੂਹਰਸਹਾਏ
+Wudong	Chongqing, China	30.21	107.341	17	Q10881959	Wu-tung
+Bristol	Virginia, United States	36.596	-82.188	17	Q503366	Goodson
+Wenji	Oromiya, Ethiopia	8.45	39.283	17	Q3567274
+Visé	Wallonia, Belgium	50.738	5.699	17	Q21760086	Wezet
+Gossau	Saint Gallen, Switzerland	47.416	9.255	17	Q22382609
+Goodlettsville	Tennessee, United States	36.323	-86.713	17	Q2273185
+Westbury	England, United Kingdom	51.26	-2.188	17	Q1234797
+Garhshankar	Punjab, India	31.215	76.141	17	Q1655903	গড়শানকের
+Gothara	Rajasthan, India	28.066	75.818	17		Gothra
+Governador Celso Ramos	Santa Catarina, Brazil	-27.315	-48.559	17
+Clarksdale	Mississippi, United States	34.2	-90.571	17	Q990145	Golden Buckle of the Cotton Belt
+Druzhba	Xorazm Region, Uzbekistan	41.222	61.307	17	Q3661389	Питнак
+Goth Radhan	Sindh, Pakistan	27.198	67.953	17	Q33477390
+Ferndale	Maryland, United States	39.183	-76.64	17	Q755132	Wellhams
+Westchester	Illinois, United States	41.851	-87.882	17	Q595299
+Ozumba de Alzate	México, Mexico	19.037	-98.795	17	Q20239466	Ozumba
+Gadouan	Sassandra-Marahoue, Ivory Coast	6.656	-6.166	17		Godouan
+Thap Than	Uthai Thani, Thailand	15.461	99.892	17	Q28727763	ทัพทัน
+Gombe	Central Region, Uganda	0.203	32.088	17	Q5581118
+Goraya	Punjab, India	31.124	75.772	16
+Wendelstein	Bavaria, Germany	49.352	11.151	16	Q33514703
+Gargždai	Klaipėda County, Lithuania	55.71	21.394	16		Gorzdy
+Erenhot	Inner Mongolia, China	43.648	111.977	16	Q1001036	Wulan|Wulan Jiedao
+Wu'erqi	Xinjiang, China	37.32	79.559	16
+Gokavaram	Andhra Pradesh, India	17.258	81.85	16	Q5578050	Gokaram
+Bocşa	Caraș-Severin County, Romania	45.373	21.709	16	Q16898174	Werk-Bogschan
+Weilerswist	North Rhine-Westphalia, Germany	50.753	6.846	16
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Wu-li-ya-su-t’ai|Wu-lu-ya-su-t’ai
+Chunskiy	Irkutsk Oblast, Russia	56.092	99.636	16	Q909079	Чунский
+San Francisco	Morazan, El Salvador	13.694	-88.104	16	Q969396	Gotera
+West Columbia	South Carolina, United States	33.993	-81.074	16	Q2374047
+Golitsyno	Moscow Oblast, Russia	55.609	36.982	16	Q134446	Golitsino|Golytsyno
+Horodok	Lviv, Ukraine	49.785	23.648	16	Q930449	Gorodok-Yagellonskiy
+Gaoulou	Bas-Sassandra, Ivory Coast	5.033	-6.151	16	Q141197764	Gooulou
+Oarai	Ibaraki, Japan	36.314	140.584	16	Q1349185	大洗町
+Wendlingen am Neckar	Baden-Wurttemberg, Germany	48.671	9.376	16	Q32753707	Wendlingen
+La Grange	Illinois, United States	41.805	-87.869	16	Q968621	West Lyons
+Weener	Lower Saxony, Germany	53.165	7.35	16	Q32753108
+Gornyak	Altai Krai, Russia	50.995	81.467	16	Q134493
+Ouessé	Collines, Benin	8.486	2.429	16	Q1133661	Wessi|Wesse
+Gossas Village	Fatick, Senegal	14.484	-16.114	16		Gossas
+Govlar	Tovuz, Azerbaijan	40.946	45.732	16	Q4140877
+Złotoryja	Lower Silesia, Poland	51.126	15.92	16	Q161899	Goldberg|Goldberg in Schlesien
+West Ham	England, United Kingdom	51.533	0.017	16	Q939617
+Wujia	Guangxi, China	21.767	109.033	16		Wu-chia
+Thap Khlo	Phichit, Thailand	16.16	100.597	16	Q28735724	ทับคล้อ
+Daxie	Chongqing, China	30.073	108.11	15		大歇|大歇乡
+Condado	Pernambuco, Brazil	-7.586	-35.106	15	Q22024467	Goyanninha
+Westbury	New York, United States	40.756	-73.588	15	Q282747
+Gomboussougou	Centre-Sud, Burkina Faso	11.426	-0.773	15
+West Bay	Cayman Islands	19.382	-81.393	15	Q7984402
+Wurzen	Saxony, Germany	51.371	12.739	15	Q32765179
+Ichhawar	Madhya Pradesh, India	23.028	77.017	15	Q1753922	इछावर
+Wanmu	Chongqing, China	28.633	108.5	15	Q10865085	屯上
+Goniana Mandi	Punjab, India	30.317	74.913	15		Goniana
+Ahram	Bushehr, Iran	28.883	51.275	15	Q968057	اهرم
+West Ealing	England, United Kingdom	51.514	-0.323	15	Q83295
+Gorji-ye Sofla	Razavi Khorasan, Iran	36.356	59.66	15		Gorjī-ye Pā’īn|Gorjī Soflá|Gorjī Pā'īn
+West Park	Florida, United States	25.985	-80.199	15	Q2155989
+Weston	Wisconsin, United States	44.891	-89.548	15	Q2322945
+Weißwasser	Saxony, Germany	51.504	14.64	15	Q32753606
+Wuustwezel	Flanders, Belgium	51.392	4.595	15	Q21760336	Wuestwezel
+Yelbarga	Karnataka, India	15.615	76.012	15	Q2552616	ಯಲಬುರ್ಗಾ
+Gurh	Madhya Pradesh, India	24.503	81.5	15	Q1706610	Goorha|ਗੁੜ|गुढ़
+Goshaingaon	Assam, India	26.439	89.963	14	Q1707386	Gossaigaon
+Gopamau	Uttar Pradesh, India	27.535	80.285	14	Q734556
+Goshainganj	Uttar Pradesh, India	26.571	82.381	13	Q1707229
+Gorrakunta	Telangana, India	17.976	79.645	13
+Gorakhpur	Haryana, India	29.448	75.672	13	Q26789481
+Dhemaji	Assam, India	27.483	94.583	13	Q1264822	ধেমাজি|ધેમાજી|धेमाजी जिला|धेमाजी|ਧੇਮਾਜੀ|ధేమాజి
+Gua	Jharkhand, India	22.214	85.388	13	Q2738419	ଗୁଆ|गुआ
+Uniara	Tonk, Rajasthan, India	25.915	76.026	13	Q2718786	யூனியரா
+Gohpur	Assam, India	26.882	93.616	12	Q1708616
+Ghogha	Gujarat, India	21.688	72.276	12	Q1707463	Gogha
+Gobindapur	Assam, India	26.163	90.593	12
+Gobindapur	West Bengal, India	22.593	88.091	12	Q26792207
+Gokunda	Maharashtra, India	19.607	78.201	12
+Govindgarh	Rajasthan, India	27.504	76.999	12	Q26789484
+Gobindpur	Dhanbad, Jharkhand, India	23.836	86.519	11	Q1706442
+Guntupalle	Andhra Pradesh, India	16.568	80.548	11	Q5619488	గుంటుపల్లి (ఇబ్రహీంపట్నం)
+Ghogaon	Madhya Pradesh, India	21.916	75.747	11		Gogaon
+Gola Bazar	Uttar Pradesh, India	26.345	83.353	11	Q1925043
+Gudlavalleru	Andhra Pradesh, India	16.35	81.05	11	Q3418920	ગુડલાવલ્લેરુ|గుడ్లవల్లేరు
+Gopalasamudram	Tamil Nadu, India	8.675	77.638	11
+Chandarun	Rajasthan, India	26.927	74.336	11		Goredi Chancha
+Govindgarh	Madhya Pradesh, India	24.378	81.296	11	Q2228620
+Golaghatia Basti	Assam, India	25.992	92.864	9.8
+Gosainganj	Uttar Pradesh, India	26.768	81.108	9.5	Q1707530
+Gudibanda	Karnataka, India	13.671	77.704	9.4	Q1706818	గుదిబండ|গুড়িবণ্ডে|ગુડીબાંદા|गुडिबंडे|ಗುಡಿಬಂಡೆ|ഗുഡിബൻഡെ
+Gogunda	Rajasthan, India	24.758	73.53	8.8	Q5577510
+Gokul Shirgaon	Maharashtra, India	16.643	74.274	8.6
+Gond Pipri	Maharashtra, India	19.715	79.686	8.5
+Gonikoppal	Karnataka, India	12.183	75.929	8.3	Q1706804
+Golakganj	Assam, India	26.102	89.823	8.2	Q1707247	Golakgans|Golokganj
+Gokak Falls	Karnataka, India	16.188	74.778	8.1
+Ghumarwin	Himachal Pradesh, India	31.442	76.715	7.9	Q1707166	గుమార్విన్
+Gogapur	Madhya Pradesh, India	23.557	75.517	7.6	Q1706788
+Gogipeth	Karnataka, India	16.735	76.744	7.5
+Gotamara	Odisha, India	20.858	85.203	7.4
+Gohand	Uttar Pradesh, India	25.699	79.546	7.3	Q1707176
+Gopalpur	Odisha, India	19.259	84.905	7.2	Q1747725
+Goregaon	Maharashtra, India	18.155	73.291	7.2	Q3773513
+Guirim	Goa, India	15.576	73.807	7.1	Q1708211	গুইরিম|ગુઈરિમ|गुइरिम
+Gudari	Odisha, India	19.348	83.781	6.9	Q1320157	গুদারি|गुडारी|ଗୁଡାରି
+Gopalpur	West Bengal, India	22.618	88.751	6.9	Q26792200
+Got	Uttar Pradesh, India	28.851	78.836	6.6
+Gorur	Karnataka, India	12.823	76.065	6.2	Q10762502
+Godiputamatiapara	Odisha, India	20.139	85.703	6.0
+Goyali	Rajasthan, India	24.899	72.83	5.7		Goelli|Goyli
+Goa Velha	Goa, India	15.444	73.886	5.7	Q1707675
+Golkhera	Madhya Pradesh, India	22.438	75.66	5.4
+Gopinathpur	Jharkhand, India	22.663	86.075	5.3	Q26789478

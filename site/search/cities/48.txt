@@ -1,0 +1,675 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	Hua-yang
+Hefei	Anhui, China	31.864	117.281	9466	Q185684
+Hong Kong	Asia	22.278	114.175	7396	Q8646	Heung Gong
+Huai'an	Jiangsu, China	33.589	119.019	4556	Q57818	Huai-yin-ch’eng|Huai-yin|Huai-yin-hsien|Huai-yin-shih|Huaiyin
+Addis Ababa	Ethiopia	9.025	38.747	3860	Q3624	አዲስ አበባ
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Huhehot|Hu-ho-hao-t’e|Hu-ho-hao-t’e-shih|Huhe Hoter|Huhehaote
+Pyongyang	North Korea	39.034	125.754	3222	Q18808	Heijō|Heizyō|P-hjöng-jang|Heizyō Hu|Heijō-fu
+Huainan	Anhui, China	32.626	116.997	3034	Q360178
+Haikou	Hainan, China	20.034	110.347	3002	Q189823	Heihow
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	Hui-chou-chen|Huichou-fu|Hui-chou|Hui-yang|Hui-chou-ch’eng
+Zhuhai	Guangdong, China	22.277	113.568	2207	Q59095	Huengchow|Heung chau
+Aleppo	Syria	36.201	37.161	2098	Q41183	Heleb
+Puebla	Mexico	19.048	-98.207	1692	Q125293	Heróica Puebla de Zaragoza
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Hellings Mill
+Erbil	Iraq	36.191	44.009	1613	Q132754	Hewlêr
+Fukuoka	Japan	33.6	130.417	1612	Q26600	Hukuoka
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161	Hu-shan-so-ch’eng|Hu-shan-chen|Hushan
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	Heredi
+Huế	Thừa Thiên Huế Province, Vietnam	16.462	107.595	1380	Q36167
+Heze	Shandong, China	35.239	115.474	1347	Q332753	Hê-tse
+Rostov-on-Don	Rostov, Russia	47.22	39.708	1130	Q908	Ростов-на-Дону|Ростов|Ростов-Тан-çинчи|Ростов-на-Дону балһсн
+Huaibei	Anhui, China	33.974	116.792	1113	Q360268	Huai-pei-shih|Huai-pei
+Xianyang	Shaanxi, China	34.338	108.703	1034	Q497341	咸阳|咸阳市
+Ashgabat	Turkmenistan	37.95	58.383	1030	Q23438	Ашхабад
+Huzhou	Zhejiang, China	30.87	120.093	1016	Q42664	Huchow|Hu-chou|Huhinghsien|Huchowfu|Hu-chou-shih
+Khartoum North	Khartoum, Sudan	15.649	32.535	1012	Q310114	بحري
+Hezhou	Guangxi, China	24.404	111.567	1005	Q572014	賀州
+Huludao	Liaoning, China	40.752	120.836	944	Q75379	Hu-lu-tao-hsien|Hu-lu-tao
+Hubballi	Karnataka, India	15.348	75.134	944	Q33412	Hubli|Hubli City
+Donetsk	Ukraine	48.023	37.802	902	Q43070	Hughesovka
+Hermosillo	Sonora, Mexico	29.089	-110.967	812	Q189138
+Anqing	Anhui, China	30.514	117.047	804	Q360374	Huai-ning|Huai-ning-hsien
+Homs	Syria	34.724	36.726	775	Q131301	Hums
+Benghazi	Banghazi, Libya	32.115	20.069	757	Q40816	Hesperides
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982
+Al Hudaydah	Yemen	14.798	42.955	735	Q270041	Ḩudaydah|Hudaida
+General Santos	Soccsksargen, Philippines	6.113	125.172	722	Q594275	Heneral Santos
+Huangshi	Hubei, China	30.247	115.048	688	Q71204	Huan-shih|Huang-shih|Huan-shi|Huang-shih-shih
+Binzhou	Shandong, China	37.367	118.017	683	Q373687	Hui-min
+Sanmenxia	Henan, China	34.781	111.193	669	Q404636	Hui-hsing
+Helsinki	Uusimaa, Finland	60.17	24.935	659	Q1757	Helsingfors
+Huangpu	Shanghai, China	31.238	121.478	656	Q660185
+Portland	Oregon, United States	45.523	-122.676	653	Q6106	P-town
+Honcho	Chiba, Japan	35.701	139.986	645	Q271417	Hunabasi
+Hebi	Henan, China	35.732	114.286	635	Q404301
+Huambo	Angola	-12.776	15.739	595	Q207322	Huamdo
+Herat	Afghanistan	34.348	62.2	574	Q45313
+Huaihua	Hunan, China	27.563	110.004	553	Q416922	怀化市
+Jiamusi	Heilongjiang, China	46.797	130.311	550	Q29003	Hua-chuan|Hua-ch’uan-hsien
+Korla	Xinjiang, China	41.761	86.152	549	Q837425	萨依巴格
+Hengshui	Hebei, China	37.739	115.683	522	Q58724	Heng-shui-ch’eng-kuan|Heng-shui-hsien
+Erode	Tamil Nadu, India	11.343	77.727	522	Q9824	ഈറോഡ്
+Heroica Matamoros	Tamaulipas, Mexico	25.88	-97.504	511	Q738353
+Hecun	Hebei, China	36.533	114.111	494	Q5697034
+Hongjiang	Hunan, China	27.11	109.996	476	Q762724	Hung-chiang|Hungkiang|Hung-chiang-chen|Hung-chiang-shih
+Fukuyama	Hiroshima, Japan	34.483	133.367	469	Q661038	Hukuyama
+Heyuan	Guangdong, China	23.733	114.683	464	Q59205
+Huangshan	Anhui, China	29.711	118.312	461	Q180470
+Huancayo	Junin, Peru	-12.069	-75.21	456	Q468782	Huancaya
+Veracruz	Mexico	19.181	-96.143	428	Q173270	Heroica Veracruz
+Al-Hasakah	Syria	36.502	40.748	422	Q311321	Heseke|Hesîçe
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Hetian|Hetianshi Gujiang Bage Jiedao
+Gifu	Japan	35.423	136.76	403	Q45798	岐阜市|岐阜
+Saurimo	Lunda Sul, Angola	-9.661	20.392	393	Q635017	Henrique de Carvalho
+Heliopolis	Cairo, Egypt	30.109	31.379	387	Q2739389
+Hechuan	Chongqing, China	29.992	106.265	377	Q714045	Heyang
+Huanggang	Hubei, China	30.451	114.87	367	Q71355
+Huocheng	Xinjiang, China	44.053	80.872	360	Q1023079
+Hŭngnam	South Hamgyong, North Korea	39.842	127.632	346	Q224982	Hŭngdŏki-dong|Hŭngdŏgil-tong|Hŭngbong-ni|Hŭngdŏk-tong|Hŭngdŏgi-dong|Hŭngdŏk-2-dong|Hŭngdong-ni|Hungyam
+Xingyi	Guizhou, China	25.096	104.906	323	Q1359367	Huangcaoba|Huang-ts’ao-pa
+Damanhur	Beheira, Egypt	31.034	30.468	318	Q328153	Hermupolis Parva|Hermopolis Parva
+New Delhi	Delhi, India	28.621	77.215	318	Q987	ന്യൂ ഡെൽഹി|న్యూ ఢిల్లీ
+Kingston upon Hull	England, United Kingdom	53.745	-0.335	314	Q128147
+Murmansk	Russia	68.968	33.099	295	Q1763	Романов-на-Мурмане|Романов
+Fukushima	Japan	37.75	140.467	294	Q161176	Hukusima
+Aizawl	Mizoram, India	23.729	92.718	293	Q192379	ऐजोल|ఐజ్‌వాల్
+Hofuf	Eastern Province, Saudi Arabia	25.365	49.588	293	Q27136	Hufūf
+Adıyaman	Adıyaman Province, Turkey	37.764	38.276	291	Q168197	Hüsnümansur|Husnimansur
+Henderson	Nevada, United States	36.04	-114.982	286	Q49267
+Haifa	Israel	32.813	34.999	285	Q41621	H̱efa|Heifā
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Huai-yuän-chen
+Hulan Ergi	Heilongjiang, China	47.204	123.633	265	Q34761
+Nogales	Sonora, Mexico	31.309	-110.942	265	Q990001	Heroica Nogales
+Huayin	Shaanxi, China	34.565	110.066	263	Q785966	Hua-yin-hsien-ch’eng|Hua-yin-hsien
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	Hei-yu-shan
+Shiqi	Guangdong, China	22.517	113.385	257	Q7498162	Heungshan|Heungschan
+Juliaca	Puno, Peru	-15.5	-70.133	246	Q696074	Hullaqa
+Rivne	Rivne Oblast, Ukraine	50.62	26.237	244	Q156739	Ровно
+Halwan	Cairo, Egypt	29.841	31.301	230	Q771345	Hélouan-les-Bains|Helouan|Helwan Les Bains|Ḥelwân|Ḩulwān
+Huanren	Liaoning, China	41.265	125.367	230	Q1331781	Huan-jen|Huai-jen|Huan-jen-hsien|Huan-jen-chen
+Netanya	Central, Israel	32.333	34.859	228	Q192225	נתניה
+Chang-hua	Taiwan	24.073	120.563	227	Q195215
+Heihe	Heilongjiang, China	50.244	127.49	224	Q349983	Hei-ho|Hei-ho-chen|Hei-ho-t’un
+Huntsville	Alabama, United States	34.73	-86.586	215	Q79860	Hunts Spring
+Zhubei	Taiwan	24.838	121.008	213	Q29624	Hung-mao
+Hailar	Inner Mongolia, China	49.2	119.7	211	Q986724	Hu-lun
+Hurghada	Red Sea, Egypt	27.257	33.813	207	Q187284
+Huntington Beach	California, United States	33.66	-117.999	202	Q5917
+Yuen Long San Hui	Yuen Long, Hong Kong	22.433	114.033	200	Q3849453
+Huánuco	Huánuco Department, Peru	-9.929	-76.24	197	Q504394
+Hetauda	Bagmati Province, Nepal	27.428	85.032	196	Q11285	Hetaura|Hetaunda
+Alcalá de Henares	Madrid, Spain	40.482	-3.36	194	Q46940
+Hepu	Guangxi, China	21.659	109.2	193	Q1268277
+Hyesan	Yanggang-do, North Korea	41.402	128.178	193	Q489829	Hesanjin
+Humen	Guangdong, China	22.819	113.673	192	Q1637048	Hu-men-chai|Hu-nien
+Baishan	Jilin, China	41.939	126.42	184	Q92348	Hun-chiang-shih|Hun-chiang|Hunjiang
+St Helens	England, United Kingdom	53.45	-2.733	183	Q153647
+Gongzhuling	Jilin, China	43.501	124.82	181	Q1207108	Huai-to-hsien|Huaide|Huai-te
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772
+Herne	North Rhine-Westphalia, Germany	51.539	7.226	172	Q2904
+East Helsinki	Uusimaa, Finland	60.21	25.083	171	Q3784748
+Yuen Long Kau Hui	Yuen Long, Hong Kong	22.448	114.032	170	Q8060290
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	Hushiarpur
+Aydin	Turkey	37.845	27.84	163	Q170457	Айдын
+'s-Hertogenbosch	North Brabant, The Netherlands	51.699	5.304	161	Q2766547	Hertogenbosch
+Hebron	West Bank, Palestinian Territory	31.529	35.094	160	Q168225	Hevrōn
+Aberdeen	Southern, Hong Kong	22.248	114.153	157	Q24437	Heung Kong Tsai
+Ereğli	Konya, Turkey	37.513	34.047	156	Q996056	Heraclea
+Washington Heights	New York, United States	40.85	-73.935	153	Q1370292
+Huddersfield	England, United Kingdom	53.649	-1.784	149	Q201812
+Huelva	Andalusia, Spain	37.266	-6.94	144	Q12246
+Heidelberg	Baden-Wurttemberg, Germany	49.408	8.691	143	Q2966	Heidelburg
+Torbat-e Heydariyeh	Razavi Khorasan, Iran	35.274	59.219	140	Q765528
+Huadian	Jilin, China	42.972	126.741	139	Q1020350	Hua-tien|Hua-tien-hsien|Huen-tien|Hua-tien-chen
+Negombo	Western Province, Sri Lanka	7.208	79.836	137	Q668616	මීගමුව
+Irákleion	Crete, Greece	35.328	25.143	137	Q160544	Heracleum|Herákleion|Heraklion
+Hinthada	Ayeyarwady, Myanmar	17.649	95.457	135	Q1185131	Henzada
+Sterling Heights	Michigan, United States	42.58	-83.03	132	Q927243
+Jardim Helena	São Paulo, Brazil	-23.484	-46.413	129	Q10305714
+Danshui	Guangdong, China	22.798	114.467	127	Q614902	Huiyang Qu|Huiyangshi
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576
+Dos Hermanas	Andalusia, Spain	37.283	-5.921	123	Q489205
+Phasi Charoen	Bangkok, Thailand	13.715	100.437	122	Q1019590	ภาษีเจริญ
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	সওয়াই মাধোপুর
+Heilbronn	Baden-Wurttemberg, Germany	49.14	9.221	121	Q715
+Huaraz	Ancash, Peru	-9.526	-77.529	119	Q793809	Huaras
+Hung Yen	Hưng Yên Province, Vietnam	20.646	106.051	119	Q36485
+Guaymas	Sonora, Mexico	27.92	-110.899	117	Q985521	Heroica Guaymas
+Anliu	Guangdong, China	23.698	115.68	116	Q10946960	Heng-liu-tu
+Lower Hutt	Wellington Region, New Zealand	-41.217	174.917	114	Q1015681
+Pingshan	Guangdong, China	22.994	114.713	114	Q424854	Hui-tung|Huidong
+Herzliya	Tel Aviv, Israel	32.166	34.825	111	Q152491	Hertsliyah|Hervlia|Herseliya|Herzlia B|Hervlia B|Herẕliyya|Hertsliyya
+Kecskemét	Bács-Kiskun, Hungary	46.906	19.691	110	Q171357	Hetény|Hetényegyháza
+Hadera	Haifa, Israel	32.442	34.904	108	Q471886	Hedora|Hudeira
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	Huranten
+Helsingborg	Skåne, Sweden	56.047	12.694	104	Q25411
+Huacheng	Guangdong, China	24.067	115.613	101	Q5924961
+Chanthaburi	Thailand	12.61	102.104	100	Q1015899	จันทบุรี
+Hualien City	Taiwan	23.977	121.604	99	Q713310	Hua-lien|Hua-lien-shih|Hua Lien Kang|Hua-lien-hsien|Hualian|Hua-lien-chiang|Hualien
+Penzing	Vienna, Austria	48.2	16.267	98	Q1423660	Hütteldorf
+General Trias	Calabarzon, Philippines	14.387	120.882	96	Q62723	Heneral Trias
+Hemel Hempstead	England, United Kingdom	51.754	-0.45	96	Q3532	Hemel
+Wuchang	Heilongjiang, China	44.928	127.16	95	Q10881778	Huan-hsi-ling
+Hesperia	California, United States	34.426	-117.301	93	Q773516
+Heho	Shan State, Myanmar	20.723	96.823	93	Q4497421	He-ha
+Huazhou	Guangdong, China	21.633	110.583	92	Q1374792	Hua-chou|Hua-hsien|Hua
+Huddinge	Stockholm, Sweden	59.237	17.982	90	Q9294706
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	Humk-Suk|Humt-Suk
+Ereğli	Zonguldak Province, Turkey	41.283	31.418	89	Q302511	Heraklea|Heraclea Pontica|Heraclea
+Hastings	Hawke's Bay Region, New Zealand	-39.638	176.849	88	Q1015690	Heretaunga
+Heroica Ciudad de Juchitán de Zaragoza	Oaxaca, Mexico	16.434	-95.022	88	Q1710837
+Santa Fe	New Mexico, United States	35.687	-105.938	88~	Q38555	Hulpana *
+Houndé	Hauts-Bassins, Burkina Faso	11.5	-3.517	87	Q999435	Hunde
+Heidelberg	Gauteng, South Africa	-26.505	28.359	86	Q1594009	Heidelburg
+Helong	Jilin, China	42.54	128.997	86	Q699125
+Moriyama	Shiga, Japan	35.067	135.983	85	Q857225	守山
+Dien Bien Phu	GJien Bien Province, Vietnam	21.386	103.023	85	Q36027	奠邊府
+Heróica Zitácuaro	Michoacán, Mexico	19.437	-100.356	84	Q1962272
+Hellersdorf	State of Berlin, Germany	52.533	13.609	84	Q821089
+Hemet	California, United States	33.748	-116.973	84	Q948188	Hemicia
+Hengelo	Overijssel, The Netherlands	52.266	6.793	82	Q10006	Hemgelo
+Huaiyang	Hebei, China	37.761	114.517	82	Q11120671
+Uman	Cherkasy, Ukraine	48.75	30.219	82	Q208499	Humań
+Armant	Qena, Egypt	25.62	32.543	79	Q679056	Hermōnthis
+Huangmei	Hubei, China	30.192	116.025	78	Q1337631	Huang-mei-hsien
+Fukuchiyama	Kyoto, Japan	35.3	135.117	77	Q3355306	Hukutiyama
+Hunchun	Jilin, China	42.867	130.357	77	Q128674	Hun-ch’un-chen|Hungtschung|Hui-ch’un|Hun-ch’ung|Hun-ch’un-hsien
+Pančevo	Vojvodina, Serbia	44.872	20.642	77	Q205432	Hertelendyfalva
+Hujra Shah Muqim	Punjab, Pakistan	30.742	73.823	76	Q3776565	Hujra
+Furukawa	Miyagi, Japan	38.572	140.956	76	Q446566	Hurukawa
+Hihya	Sharqia, Egypt	30.671	31.588	75	Q4165655	Hehia
+Helmond	North Brabant, The Netherlands	51.482	5.661	75	Q9844
+Huicheng	Anhui, China	29.869	118.434	74	Q1636122	Hui-ch’eng-chen|Hui-chou
+Al Qa'im	Anbar, Iraq	34.393	40.989	74	Q4994771	Ḩuşaybah
+Huayuan	Jiangxi, China	28.286	117.207	74	Q1335331
+Genhe	Inner Mongolia, China	50.783	121.517	74	Q1354108	Hexi Jiedao|Hexi
+Hekinan	Aichi, Japan	34.883	136.983	72	Q495802
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Huo-ch’eng|Huo-erh-kuo-ssu|Huo’er Guosi
+Ihnasya al Madinah	Beni Suweif, Egypt	29.09	30.943	69	Q249480	Hērakleouspolis Megalé|Heracleopolis Magna
+Mount Vernon	New York, United States	40.913	-73.837	69	Q835831	Hutchinson's
+Nabha	Punjab, India	30.376	76.153	68	Q1023691	ನಭಾ|నభ
+Changwat Sara Buri	Saraburi, Thailand	14.533	100.917	68	Q686387	จังหวัดสระบุรี
+Rockville	Maryland, United States	39.084	-77.153	67	Q327022	Hungerfords|Hungerford's Tavern
+North Little Rock	Arkansas, United States	34.77	-92.267	67	Q79902	Hunterville
+Huinan	Jilin, China	42.623	126.261	66	Q926818	Hui-nan-chen|Hui-nan-hsien
+Kherson	Ukraine	46.637	32.615	66	Q156732	Herszon
+Kędzierzyn-Koźle	Opole Voivodeship, Poland	50.35	18.226	66	Q605483	Heydebreck
+Cheyenne	Wyoming, United States	41.14	-104.82	65	Q39042	Hell on Wheels
+Rossosh	Voronezh Oblast, Russia	51.121	38.512	64	Q16692697	Россошь
+Raghogarh-Vijaypur	Madhya Pradesh, India	24.443	77.198	64	Q583739	রঘুগড়-বিজয়পুর
+Huaral	Lima region, Peru	-11.495	-77.208	62	Q723677
+Rossosh’	Voronezh Oblast, Russia	50.196	39.566	62	Q193333	Россошь
+Hereford	England, United Kingdom	52.057	-2.715	60	Q204720	Henffordd
+Hurlingham	Buenos Aires, Argentina	-34.59	-58.629	60	Q2713588
+Heroica Caborca	Sonora, Mexico	30.718	-112.158	60	Q1024929
+North Lakhimpur	Assam, India	27.235	94.104	60	Q2088889	ᱠᱚᱧᱮ ᱞᱚᱠᱷᱤᱢᱯᱩᱨ
+Huntington Park	California, United States	33.982	-118.225	59	Q851027
+Gannan	Heilongjiang, China	47.92	123.5	59	Q562234	甘南|甘南镇|甘南县
+Hezuo	Gansu, China	34.986	102.909	59	Q1364651	Hu-yen-k’eng-erh|Hei-ts’o
+Suozhen	Shandong, China	36.954	118.105	59	Q633692	Huantai
+Hongqiao	Hunan, China	26.768	112.108	58	Q4144384	Hung-ch’iao-chen|Hung-ch’iao-shih|Hung-ch’iao|Hungkiao
+Bowie	Maryland, United States	38.943	-76.73	58	Q755142	Huntington City
+Huangpi	Hubei, China	30.885	114.378	58	Q325432	Huang-p’o|Huang-pei-hsien|Huang-pei
+Halabja	Iraq	35.178	45.986	57	Q605544	Helebce
+Roslavl'	Smolensk Oblast, Russia	53.954	32.864	57	Q193328	Рославль
+Budapest XII. kerület	Budapest, Hungary	47.492	19.015	57	Q974038	Hegyvidék
+Hutang	Jiangsu, China	31.534	119.49	56	Q5950517
+Huauchinango	Puebla, Mexico	20.174	-98.055	56	Q20145539
+Hermanus	Western Cape, South Africa	-34.419	19.234	56	Q1613480
+Netivot	Southern, Israel	31.423	34.589	56	Q167649	נתיבות
+Hendersonville	Tennessee, United States	36.305	-86.62	56	Q335955
+Hempstead	New York, United States	40.706	-73.619	56	Q1583289	Hemsted
+Kottayam	Kerala, India	9.587	76.521	55	Q659887	ᱠᱚᱴᱴᱟᱭᱟᱢ
+Satte	Saitama, Japan	36.073	139.726	55	Q868971	幸手
+Huyton	England, United Kingdom	53.411	-2.839	55	Q1639484
+Huacho	Lima region, Peru	-11.117	-77.606	55	Q1002052
+Hell-Ville	Diana, Madagascar	-13.397	48.267	53	Q492217	Helville
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	सण्डीला
+Ciudad de Huajuapan de León	Oaxaca, Mexico	17.808	-97.78	53	Q1005759	Huajuápam|Huajuapan|Huajuápam de León|Huajuapan de León|Heroica Ciudad de Huajuapan de León
+Huntersville	North Carolina, United States	35.411	-80.843	53	Q2028183
+Harrisonburg	Virginia, United States	38.45	-78.869	53	Q511935	Hub of the Valley
+Hervey Bay	Queensland, Australia	-25.288	152.769	52	Q606324
+Erbaa	Tokat Province, Turkey	40.669	36.568	52	Q650569	Herek
+Huamantla	Tlaxcala, Mexico	19.315	-97.925	52	Q576636	Heroica Huamantla
+Khalkhal	Ardabil Province, Iran	37.618	48.529	51	Q10967863	Herauabad|Herow|Heroābād|Herau|Herowābād
+Hunsur	Karnataka, India	12.304	76.293	51	Q1755397
+Phetchabun	Thailand	16.419	101.161	51	Q1211346	เพชรบูรณ์
+Herning	Central Jutland, Denmark	56.136	8.977	51	Q27393
+Rasipuram	Tamil Nadu, India	11.46	78.186	50	Q2229745	രസിപുരം
+Al Husayniyah	Sharqia, Egypt	30.862	31.918	50		Husseiniya|Huseinîya
+Babu	Guangxi, China	24.417	111.517	50	Q28804356	Hexian
+Baharkah	Erbil, Iraq	36.316	44.035	50		بحركة
+Baidi	Chongqing, China	31.058	109.591	50	Q803707	Huanhuaxi
+Bashan	Jiangxi, China	27.768	116.05	50		Hung-ch’i-chen
+Daokou	Henan, China	35.569	114.516	50	Q49278777	Hua-hsien|Huaxian
+Daxing	Beijing, China	39.74	116.327	50	Q28798359	Huangcun|Huang-ts’un|Huang-ts’un-chen
+Den Helder	North Holland, The Netherlands	52.96	4.759	50	Q33432868	Helder
+Gangu Chengguanzhen	Gansu, China	34.736	105.326	50	Q31853714	甘谷县
+Gaogou	Jiangsu, China	34.017	119.189	50	Q10566798	高沟|高沟镇
+Hechi	Guangxi, China	24.693	108.084	50
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589
+Hedong	Guangdong, China	23.92	115.78	50
+Heerlen	Limburg, The Netherlands	50.884	5.982	50	Q33444227
+Heguan	Shandong, China	36.89	118.574	50
+Heidenheim an der Brenz	Baden-Wurttemberg, Germany	48.678	10.152	50	Q32055426	Heidenheim in Württemberg|Heidenheim
+Heishan	Liaoning, China	41.689	122.113	50	Q28809476	Hei-shan-hsien|Hei-shan-chen|He Shan
+Hejiang	Sichuan, China	28.812	105.834	50
+Hendala	Western Province, Sri Lanka	6.991	79.883	50	Q27441770
+Hengbei	Guangdong, China	23.88	115.725	50		Heng-p’o-hsü|Heng-pei-hsü|Heng-p’o|Heng-pei
+Hengshan	Heilongjiang, China	45.208	130.898	50	Q10942322
+Hengyang	Hunan, China	26.889	112.619	50	Q28798606	Heng-nan|Hengchowfu|Heng-yang-ch’eng|Heng-nan-hsien|Heng-chou|Henchow|Hengchow|Heng-yang-shih
+Hepingjie	Jilin, China	42.06	126.916	50	Q13873524
+Hepo	Guangdong, China	23.431	115.83	50	Q6488355
+Herford	North Rhine-Westphalia, Germany	52.115	8.673	50
+Hernals	Vienna, Austria	48.225	16.309	50	Q1613671
+Herten	North Rhine-Westphalia, Germany	51.596	7.144	50	Q32057484
+Heshan	Hunan, China	28.569	112.347	50	Q28798915
+Hongkou	Shanghai, China	31.25	121.489	50		Hung-k’ou|Hung-k’ou-ch’ü
+Huai Khwang	Bangkok, Thailand	13.777	100.579	50
+Huaicheng	Guangdong, China	23.92	112.176	50	Q11072456	Huai-ch’eng-chen|Huai-chi-hsien|Huaiji|Huai-chi
+Huaidian	Henan, China	33.433	115.033	50	Q11120620	Huai-tien|Huai-tien-chen
+Huaiyuan Chengguanzhen	Anhui, China	32.959	117.166	50	Q10929441	Huai-yüan-hsien|Huaiyuan
+Huajing	Shanghai, China	31.122	121.449	50
+Hualong	Shandong, China	36.946	118.589	50
+Hualpén	Biobio, Chile	-36.789	-73.102	50	Q81530175
+Huamak	Bangkok, Thailand	13.758	100.647	50
+Huanan	Heilongjiang, China	46.236	130.546	50	Q11113570	Hua-ch’uan-chen|Hu-nan-ying|Hua-nan-chen|Hu-nan-ying-chen|Hua-ch’uan
+Huangchuan	Henan, China	32.139	115.043	50	Q10948528	Huang-ch’uan-hsien|Huang-chou
+Huanggang	Guangdong, China	23.677	117	50	Q11177095	Huang-kang-chen|Huang-kang|Huang-kang-ch’eng
+Huanghua	Shandong, China	35.889	119.458	50		Huang-hua-tien|Huang-hua-lien
+Huanglou	Shandong, China	36.647	118.606	50
+Huangnihe	Jilin, China	43.558	128.024	50	Q28809518	Huang-ni-ho|Huang-ni-ho-tzu
+Huangzhou	Hubei, China	30.45	114.8	50	Q28798681	Huang-kang-hsien|Huang-kang-ku-chih|Huang-chou|Huang-kang|Huang-chou-fu|Huang-chou-chen
+Huankou	Jiangsu, China	34.87	116.67	50
+Huashan	Jiangsu, China	34.63	116.736	50
+Hub	Balochistan, Pakistan	25.026	66.885	50
+Huehuetenango	Guatemala	15.321	-91.47	50	Q25180157
+Huesca	Aragon, Spain	42.136	-0.409	50	Q31916975
+Huguo	Sichuan, China	28.586	105.367	50		Hu-kuo-chen
+Huicheng	Guangdong, China	23.038	116.29	50	Q11073352	Hui-ch’eng-chen|Huilai|Hui-lai-hsien
+Huilong	Jiangsu, China	31.811	121.655	50	Q11133079
+Huinong	Ningxia, China	39.233	106.769	50	Q49367677
+Huiqu	Shandong, China	36.271	119.049	50
+Huixing	Chongqing, China	29.684	106.615	50	Q10925450	Huanggeping
+Huixquilucan	México, Mexico	19.36	-99.35	50	Q20146689
+Hulan	Heilongjiang, China	45.893	126.578	50	Q28809530	Hu-lan-hsien|Hu-lan-chen|Hu-lang-ch’eng
+Hull	Quebec, Canada	45.428	-75.711	50
+Hulu Langat	Selangor, Malaysia	3.114	101.814	50
+Hulunbuir	Inner Mongolia, China	49.211	119.756	50
+Humaitá	Amazonas, Brazil	-7.517	-63.031	50	Q22054186	Humaytá
+Hunedoara	Hunedoara County, Romania	45.75	22.9	50	Q16898315
+Huoqiu Chengguanzhen	Anhui, China	32.355	116.294	50	Q10929548	Huo-ch’iu|Huoqiu
+Hushitai	Liaoning, China	41.942	123.503	50	Q28809540	Hu-shih-t’ai
+Huyen Lam Ha	Lam Dong, Vietnam	11.816	108.214	50	Q6480651
+Hürth	North Rhine-Westphalia, Germany	50.871	6.868	50		Huerth
+Hương Thủy	Thừa Thiên Huế Province, Vietnam	16.422	107.64	50
+Hương Trà	Thừa Thiên Huế Province, Vietnam	16.525	107.475	50
+Imbituba	Santa Catarina, Brazil	-28.24	-48.67	50	Q49354379	Henrique Laje|Henrique Lage
+Kaihua	Yunnan, China	23.369	104.277	50	Q11065681	开化
+Lushar	Qinghai, China	36.484	101.563	50	Q31853162	Huangzhong|Huang-chung|Huang-chung-hsien|Huangzhong Xian
+Nanjin	Chongqing, China	29.985	106.265	50	Q49279225	Hechuan Qu
+Pyeongtaek-si	Gyeonggi-do, South Korea	36.995	127.089	50		Heitaku|Heitaku-ri
+Samara	Afar, Ethiopia	11.793	41.006	50	Q2750619	ሰመራ
+Val Dor	Penang, Malaysia	5.252	100.49	50		Hua Du Cun
+Xigang	Ningxia, China	38.553	106.348	50	Q10879735	Helan|Helan Xian
+Xindi	Hubei, China	29.817	113.467	50	Q11082066	Hung-hu
+Yangcheng	Chongqing, China	30	106.256	50		Heyangcheng
+Zhongxin	Yunnan, China	26.617	101.272	50		Hua-p’ing-hsien|Hua-p’ing-ku-chih|Hua-p’ing-chiu-chih|Huaping
+Huancavelica	Peru	-12.787	-74.973	50	Q1000333
+Hrazdan	Kotayk, Armenia	40.517	44.756	50	Q31610	Հրազդան
+Huntington	West Virginia, United States	38.419	-82.445	49	Q241808
+Bikramganj	Bihar, India	25.211	84.255	48	Q796526	وکرم گنج
+Hennef (Sieg)	North Rhine-Westphalia, Germany	50.776	7.283	48	Q32056717	Hennef
+Heerhugowaard	North Holland, The Netherlands	52.671	4.849	48	Q9930
+Herzogenrath	North Rhine-Westphalia, Germany	50.869	6.093	47
+Hekou	Jiangsu, China	34.578	116.814	47
+Vikramasingapuram	Tamil Nadu, India	8.715	77.39	47	Q2541292	وکرماسینگاپورم
+Hedensted	Central Jutland, Denmark	55.77	9.701	47	Q3500912
+San Jacinto	California, United States	33.784	-116.959	47	Q985265	Hewitt Town
+Hattiesburg	Mississippi, United States	31.327	-89.29	47	Q384464	Hub City
+Phetchaburi	Thailand	13.112	99.945	47	Q641383	เพชรบุรี
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972
+Jacobo Hunter	Arequipa, Peru	-16.441	-71.553	46	Q131412528	Hunter
+Rovenky	Luhansk, Ukraine	48.083	39.377	46	Q1012631	Ровеньки
+Akçaabat	Trabzon, Turkey	41.021	39.571	45	Q424661	Hermyse|Hermonassus
+Hekou	Yunnan, China	22.539	104.011	45
+Choibalsan	East Aimak, Mongolia	48.073	114.533	45	Q318245	Herelen
+Dahuangshan	Jiangsu, China	34.293	117.344	45		Huang-shan-chi
+Hegou	Jiangsu, China	34.408	118.122	45
+Humnabad	Karnataka, India	17.771	77.125	44	Q1708205
+Raisen	Madhya Pradesh, India	23.33	77.781	44	Q2350113	ரைசென்
+Freeport	New York, United States	40.658	-73.583	43~	Q1323073	Hempstead South
+DeKalb	Illinois, United States	41.929	-88.75	43	Q580478	Huntleys Grove
+Heerenveen	Friesland, The Netherlands	52.959	5.919	43	Q1061677
+Huangji	Jiangsu, China	34.433	116.983	43		Huang-chi
+Henrietta	New York, United States	43.059	-77.612	43	Q3098591
+Hutchinson	Kansas, United States	38.061	-97.93	42	Q958555
+Heinsberg	North Rhine-Westphalia, Germany	51.064	6.1	42	Q32055985	Heinsburg
+Shelton	Connecticut, United States	41.316	-73.093	41	Q594109	Huntington Landing
+Huizen	North Holland, The Netherlands	52.299	5.242	41	Q9939
+Huntsville	Texas, United States	30.724	-95.551	41	Q864885
+Pontian Besar	Johor, Malaysia	1.506	103.382	41		笨珍
+Héliopolis	Guelma, Algeria	36.504	7.443	40	Q3144664
+Huejutla de Reyes	Hidalgo, Mexico	21.14	-98.419	40	Q1633919	Huejutla
+Ofaqim	Southern, Israel	31.314	34.62	40	Q167632	אפקים
+Hückelhoven	North Rhine-Westphalia, Germany	51.056	6.227	40	Q33447383	Hueckelhoven
+Huaquillas	El Oro, Ecuador	-3.475	-80.231	40	Q3322678
+Huixian Chengguanzhen	Gansu, China	33.768	106.081	40		Hui|Hui-hsien|Hui-ch’eng|Hui-hsien-ch’eng|Huixian
+Heemskerk	North Holland, The Netherlands	52.511	4.672	39	Q9926
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016	ঘোষী
+Hurst	Texas, United States	32.823	-97.171	39	Q26497
+Hưng Mỹ	Ca Mau, Vietnam	8.9	104.983	39	Q5965296
+Santa Helena de Goiás	Goiás, Brazil	-17.814	-50.597	38	Q22034715	Helena de Goiás
+Hetoudian	Shandong, China	37.018	120.574	38	Q11142003
+Romny	Sumy, Ukraine	50.74	33.495	38	Q161994	Ромны|Ромни
+Huber Heights	Ohio, United States	39.844	-84.125	38	Q2033307
+Hegeng	Chongqing, China	29.137	105.87	38	Q10886094
+Heist-op-den-Berg	Flanders, Belgium	51.075	4.728	38	Q31824028	Heyst-op-den-Berg
+Hermitage	Tennessee, United States	36.196	-86.623	38	Q5741770
+Niwai	Rajasthan, India	26.361	75.918	38	Q2544247	ન્યૂવાઈ|ನ್ಯೂವೈ|న్యూవై
+Juanjuí	San Martín Department, Peru	-7.177	-76.728	38	Q2671983	Huwanhuy
+Brighton	Colorado, United States	39.985	-104.821	38	Q252949	Hughes Junction|Hughes
+Hemer	North Rhine-Westphalia, Germany	51.387	7.77	38
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	সণ্ডুর
+Heston	England, United Kingdom	51.484	-0.376	37	Q2571386
+Herstal	Wallonia, Belgium	50.664	5.623	37	Q31824031
+Rome	Georgia, United States	34.257	-85.165	36	Q6580	Head of Coosa
+Betong	Sarawak, Malaysia	1.4	111.517	36	Q4898172	木中
+Adis Zemen	Amhara, Ethiopia	12.117	37.783	36	Q2472273	አዲስ ዘመን
+Vršac	Vojvodina, Serbia	45.117	21.304	36	Q209329	Hennemannstadt
+Kamunting	Perak, Malaysia	4.883	100.733	36	Q6359857	甘文丁
+Heunghae	Gyeongsangbuk-do, South Korea	36.109	129.345	36	Q27264645	Heung-hai|Hŭnghae
+Humbe	Cunene, Angola	-16.686	14.903	36
+Novokazalinsk	Kyzylorda, Kazakhstan	45.848	62.153	36	Q2380922	Айтеке-Би
+Skellefteå	Västerbotten, Sweden	64.751	20.953	36	Q54344	Heletti
+Hendek	Sakarya, Turkey	40.799	30.748	35	Q49277570
+Shumerlya	Chuvash Republic, Russia	55.501	46.413	35	Q198349	Шөмерле
+Heqiao	Jiangsu, China	34.453	116.9	35
+Elsinore	Capital Region, Denmark	56.036	12.614	35	Q26881	Helsingør
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	ரைரங்ப்பூர்
+Hebbagodi	Karnataka, India	12.826	77.681	35	Q1707218
+Humansdorp	Eastern Cape, South Africa	-34.029	24.769	35	Q2119634
+Huangdi	Xinjiang, China	38.809	77.449	35
+Herrenberg	Baden-Wurttemberg, Germany	48.595	8.866	34	Q16100
+Kokrajhar	Assam, India	26.401	90.273	34	Q2728994	ᱠᱚᱠᱲᱟᱡᱷᱟᱲ
+Hermosa	Central Luzon, Philippines	14.831	120.508	34	Q54458
+Calpulalpan	Tlaxcala, Mexico	19.589	-98.57	33	Q1997497	Heroica Ciudad de Calpulalpan
+Huntington Station	New York, United States	40.853	-73.412	33	Q3452350
+Asha	Chelyabinsk, Russia	55	57.255	33	Q104262	Аша
+Jukui	Chongqing, China	30.636	107.596	33	Q13694723	Huangtukan
+Heilbron	Free State, South Africa	-27.281	27.971	33	Q1233509
+Oyim	Andijan Region, Uzbekistan	40.82	72.742	33		Аим
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Heshuo|Heshuo Xian
+Heba	Gansu, China	33.936	105.216	33
+Saybag	Xinjiang, China	37.15	79.658	32		萨依巴格
+Huzhai	Jiangsu, China	34.669	117.008	32
+Ḩarir	Erbil, Iraq	36.551	44.353	32	Q4122022	Herîr
+Coxim	Mato Grosso do Sul, Brazil	-18.507	-54.76	32	Q22044311	Herculânia|Herculânea
+Kamogawa	Chiba, Japan	35.097	140.1	32	Q49356326	鴨川
+Akçakale	Şanlıurfa, Turkey	36.711	38.947	32	Q424700	Hêniyê Ğezalan
+Helena	Montana, United States	46.593	-112.036	32	Q38733
+Huilong	Chongqing, China	30.53	107.481	32
+Huixtla	Chiapas, Mexico	15.138	-92.466	32	Q27769236
+Rasra	Uttar Pradesh, India	25.858	83.855	32	Q2718120	रसड़ा|రస్ర
+Cananea	Sonora, Mexico	30.984	-110.298	32	Q176924	Heroica Ciudad de Cananea
+Rahachow	Homyel’ Voblasc’, Belarus	53.093	30.049	31	Q955468	Рогачев|Рогачëв
+Guojia	Chongqing, China	31.295	108.481	31	Q13702637	Huapingba
+Huatusco	Veracruz, Mexico	19.149	-96.968	31	Q20751460
+Krabi	Thailand	8.073	98.911	31	Q1000353	จังหวัดกระบี่
+Rostov Veliky	Yaroslavl Oblast, Russia	57.191	39.413	31	Q193342	Ростов|Ростов Великий
+Heusden	Flanders, Belgium	51.037	5.28	31	Q1966966
+Hellín	Castille-La Mancha, Spain	38.511	-1.701	31	Q23986458
+Herriman	Utah, United States	40.514	-112.033	31	Q129935	Heriman
+Bad Hersfeld	Hesse, Germany	50.872	9.709	31		Hersfeld
+Huatabampo	Sonora, Mexico	26.826	-109.642	30	Q1632892
+Humenné	Prešov Region, Slovakia	48.937	21.916	30	Q502264
+Hufeng	Chongqing, China	29.715	106.111	30	Q13691609	Hu-feng-chen
+Helchteren	Flanders, Belgium	51.056	5.382	30	Q3129578
+Nagqu	Tibet, China	31.477	92.057	30	Q1012460	Hei-ho|Hei-ho-chen
+Săcele	Brașov County, Romania	45.617	25.711	30	Q16898142	Hetfalu
+Huyanghe	Xinjiang, China	44.698	84.834	30
+Hucknall	England, United Kingdom	53.033	-1.2	30	Q1633759
+Hengchun	Taiwan	22.004	120.744	30	Q710268	Heng-ch’un|Hèn-tshûn-tsṳ́n|Hêng-chhun-tìn
+Raisinghnagar	Rajasthan, India	29.536	73.449	30	Q2551329	ரைஸிங்நகர்
+Kozluk	Batman, Turkey	38.191	41.478	30	Q477171	Hezo
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	ਸਣਕਾਂਗੀਰੀ
+Hussainabad	Jharkhand, India	24.528	84	29	Q976908	Husainābād
+Huşi	Vaslui County, Romania	46.674	28.059	29	Q16898619
+Heswall	England, United Kingdom	53.327	-3.096	29	Q674669
+Hendijan	Khuzestan, Iran	30.236	49.712	29	Q888705	Hendeyān|Hendīān|Hendījār
+Hupari	Maharashtra, India	16.617	74.404	29
+Humberto de Campos	Maranhão, Brazil	-2.598	-43.461	29	Q22020864
+Henderson	Kentucky, United States	37.836	-87.59	29	Q734134
+Heshan	Shandong, China	35.523	119.51	29
+Ambikapuram	Kerala, India	10.794	76.653	29		Hemambikanagar
+Khust	Zakarpattia, Ukraine	48.172	23.298	28	Q146469	Huszt
+Hutan Melintang	Perak, Malaysia	3.877	100.933	28	Q5950522
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	Huvvmahadagalli|Huvinabadgalli
+Heiligenhaus	North Rhine-Westphalia, Germany	51.327	6.971	28
+Rodniki	Ivanovo Oblast, Russia	57.105	41.736	28	Q193318	Родники
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	న్యూ తెహ్రీ
+Hebao	Chongqing, China	29.566	105.543	28	Q11141265
+Yunji	Chongqing, China	29.919	107.34	28	Q31856031	Huazhongcun
+Huruta	Oromiya, Ethiopia	8.15	39.35	28	Q3143438	Hurruta
+Eibar	Basque Country, Spain	43.185	-2.472	27	Q24001901	Heybar|Heivar
+Huimanguillo	Tabasco, Mexico	17.835	-93.389	27	Q3942968
+Hendrina	Mpumalanga, South Africa	-26.159	29.715	27	Q2753004
+Ukhrul	Manipur, India	25.12	94.364	27	Q1025291	Hungphun
+Alaca	Çorum, Turkey	40.168	34.843	27	Q1012817	Hüseynabat|Hüseyinabat|Hüseyinbat
+Huatugou	Qinghai, China	38.255	90.868	27
+Hualmay	Lima region, Peru	-11.096	-77.614	27	Q49277581
+Fukuecho	Nagasaki, Japan	32.697	128.846	27	Q27920379	Hukae|Hukue
+Hennaya	Tlemcen, Algeria	34.951	-1.368	27	Q3130297
+Smithtown	New York, United States	40.856	-73.201	26	Q1594054	Head of the River
+Dibba Al-Hisn	Fujairah, United Arab Emirates	25.62	56.273	26	Q6742405	Husn Dibba
+Wah Fu	Southern, Hong Kong	22.255	114.136	26	Q15043769	Huafu Cun
+Fukagawa	Hokkaido, Japan	43.708	142.039	26	Q817268	Hukagawa
+Hennigsdorf	Brandenburg, Germany	52.636	13.204	26	Q32056741
+Huntley	Illinois, United States	42.168	-88.428	26	Q2255383
+Kamo	Niigata, Japan	37.664	139.035	26	Q857293	加茂
+Herentals	Flanders, Belgium	51.177	4.832	26	Q31824030	Herenthals
+Hertford	England, United Kingdom	51.796	-0.079	26	Q9681
+Huolu	Chongqing, China	29.394	107.873	26	Q13699888
+Huejotzingo	Puebla, Mexico	19.159	-98.408	26	Q20204317
+Ḩaql	Al Jawf Region, Saudi Arabia	29.286	34.947	26	Q2759519	Ḩegl
+Herdecke	North Rhine-Westphalia, Germany	51.4	7.436	26
+Heemstede	North Holland, The Netherlands	52.35	4.623	26	Q9928
+Helmstedt	Lower Saxony, Germany	52.228	11.01	26	Q32056406	Helmstädt
+Heppenheim an der Bergstrasse	Hesse, Germany	49.641	8.632	25		Heppenheim|Heppenheim (Bergstraße)
+Ossining	New York, United States	41.163	-73.862	25	Q2001670	Hunters Landing
+Hŭkkyo-ri	North Hwanghae, North Korea	38.799	125.792	25	Q27245624
+Hénin-Beaumont	Hauts-de-France, France	50.414	2.965	25	Q240858	Hénin-Liétard
+Hercules	California, United States	38.017	-122.289	25	Q948140
+Herblay-sur-Seine	Île-de-France, France	48.99	2.17	25	Q318078	Herblay
+Pottaneri Nallakavundanpatti	Tamil Nadu, India	11.804	77.857	25		P. N. Patti
+Hunucmá	Yucatán, Mexico	21.016	-89.877	25	Q5838711
+Herne Bay	England, United Kingdom	51.373	1.129	25	Q929286
+Ghoti Budrukh	Maharashtra, India	19.716	73.628	25	Q1706839	ঘোটি বুদ্রুক
+Hehua	Yunnan, China	24.97	98.394	25
+Kodarma	Jharkhand, India	24.468	85.594	25	Q2087687	ᱠᱚᱰᱟᱨᱢᱟ
+Herndon	Virginia, United States	38.97	-77.386	25	Q1373962
+Hudkeshwar Buzurg	Maharashtra, India	21.082	79.127	24		Hudkeshwar bk.
+Hucheng	Chongqing, China	30.815	107.542	24	Q13695092
+Hun	Al Jufrah, Libya	29.127	15.948	24	Q1991249
+Hualqui	Biobio, Chile	-36.973	-72.936	24
+Ajim	Medenine Governorate, Tunisia	33.726	10.757	24	Q979167	Humt-Ajim
+Hérouville-Saint-Clair	Normandy, France	49.211	-0.307	24	Q234361	Hérouville
+Herzogenaurach	Bavaria, Germany	49.568	10.886	24	Q32057602
+Heiloo	North Holland, The Netherlands	52.603	4.688	24	Q9932	Heilo
+Huntingdon	England, United Kingdom	52.33	-0.187	24	Q685640
+Hunt Valley	Maryland, United States	39.5	-76.641	24	Q5944006
+Halfaya	Hama, Syria	35.26	36.606	23	Q1704164	Helfeya
+Heverlee	Flanders, Belgium	50.864	4.696	23	Q764369	Heverle
+Alvarado	Veracruz, Mexico	18.771	-95.762	23	Q448370	Heroica Alvarado
+Heanor	England, United Kingdom	53.014	-1.354	23	Q1981105
+Hura	Southern, Israel	31.301	34.936	23	Q1638374
+Huimin	Chongqing, China	29.462	106.705	23
+Copiague	New York, United States	40.681	-73.4	23	Q3452286	Huntington South
+Hukeri	Karnataka, India	16.231	74.602	23	Q1755404
+Hwacheon	Gangwon-do, South Korea	38.107	127.706	23	Q50346	Huachon
+Helao Nafidi	Ohangwena Region, Namibia	-17.393	15.891	23
+İdil	Şırnak, Turkey	37.335	41.889	23	Q4595546	Hezek|Hezex
+Hennenman	Free State, South Africa	-27.977	27.024	23	Q3642568
+Raghunathpur	West Bengal, India	23.539	86.674	23	Q3929423	রঘুনাথপুর|रघुनाथपुर
+Hutto	Texas, United States	30.543	-97.547	23	Q969349
+Kampot	Cambodia	10.61	104.181	23	Q876549	កំពត
+Hudson	Ohio, United States	41.24	-81.441	22	Q579848
+Port Hueneme	California, United States	34.148	-119.195	22	Q983853	Hueneme
+El Hermel	Baalbek-Hermel Governorate, Lebanon	34.394	36.385	22	Q26117	Hermil|Hurmal|Hermel
+Fo Tan	Sha Tin, Hong Kong	22.398	114.193	22	Q8425382	Huotan
+Igra	Udmurtiya Republic, Russia	57.555	53.054	22	Q1414257	Игра
+Hoxtolgay	Xinjiang, China	46.519	86.002	22	Q5922700	Heshituoluogai|Heshituoluogai Zhen
+Roshal'	Moscow Oblast, Russia	55.669	39.875	22	Q193363	Рошаль
+Heredia	Heredia Province, Costa Rica	9.999	-84.116	22	Q30616	Heridia
+Hellevoetsluis	South Holland, The Netherlands	51.833	4.133	22	Q33444372
+Huetamo de Núñez	Michoacán, Mexico	18.626	-100.9	22	Q20239039	Huetamo|Huetamo de Múñez
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	Hula
+Huamachuco	La Libertad, Peru	-7.8	-78.067	22	Q1632770
+Hulbuk	Khatlon Province, Tajikistan	37.805	69.645	22	Q49278413
+Herval d'Oeste	Santa Catarina, Brazil	-27.194	-51.495	22
+Honglu	Chongqing, China	29.352	105.727	22	Q13686988	Hung-lu
+Polkowice	Lower Silesia, Poland	51.504	16.073	22	Q246685	Heerwegen
+Bozova	Şanlıurfa, Turkey	37.362	38.527	22	Q896199	Hüvek
+Huskvarna	Jönköping, Sweden	57.786	14.302	22	Q263877
+Hoogezand	Groningen, The Netherlands	53.162	6.761	21	Q1627411	Hegesân
+Hafshejan	Chaharmahal and Bakhtiari, Iran	32.227	50.793	21	Q2614231	Hushegūn
+Hebburn	England, United Kingdom	54.973	-1.515	21	Q984308
+Hongzhou	Guizhou, China	26.126	109.409	21	Q28832056	Hung-chou
+Furano	Hokkaido, Japan	43.35	142.383	21	Q654738	Hurano
+Phayao	Thailand	19.192	99.879	21	Q1207122	จังหวัดพะเยา
+Caohui	Chongqing, China	30.397	107.47	21		Huilongchang
+Hendrik-Ido-Ambacht	South Holland, The Netherlands	51.844	4.639	21	Q538725
+Hedaru	Kilimanjaro, Tanzania	-4.5	37.9	21	Q49353613
+Aytos	Burgas, Bulgaria	42.703	27.255	21	Q275178	Айтос
+Heli Mandi	Haryana, India	28.345	76.757	21
+Hungund	Karnataka, India	16.062	76.059	21	Q46643	Hunagunda
+Husum	Schleswig-Holstein, Germany	54.486	9.052	21
+Heqing	Hainan, China	19.528	109.633	21	Q10921559
+Huaura	Lima region, Peru	-11.07	-77.599	21	Q16576408
+Heqian	Chongqing, China	31.415	108.47	21	Q10921683
+Heide	Schleswig-Holstein, Germany	54.196	9.097	21
+Herborn	Hesse, Germany	50.681	8.304	20
+Humacao	Puerto Rico	18.15	-65.827	20	Q2347962
+Hulu Yam Lama	Selangor, Malaysia	3.454	101.641	20	Q7880756
+Ervália	Minas Gerais, Brazil	-20.84	-42.657	20		Herval
+Hernani	Basque Country, Spain	43.266	-1.976	20	Q23999193
+Huangshan	Yunnan, China	26.826	100.219	20
+Hessisch Oldendorf	Lower Saxony, Germany	52.173	9.249	20	Q24841365
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Humurgân
+Hebian	Chongqing, China	29.657	106.197	20	Q11142419
+Heusweiler	Saarland, Germany	49.336	6.93	20	Q32057983
+Charlotte Amalie	Saint Thomas Island, U.S. Virgin Islands	18.342	-64.931	20	Q51681	Het Dorp
+Huy	Wallonia, Belgium	50.519	5.233	20	Q18542624
+Hermosa Beach	California, United States	33.862	-118.4	20	Q828712
+Ho Man Tin	Kowloon City, Hong Kong	22.316	114.182	20	Q3051185	Hewentian
+Huntsville	Ontario, Canada	45.333	-79.216	20	Q1024091
+Xambabazar	Xinjiang, China	36.886	81.51	20	Q10889942	Шәнбәбазар
+Huissen	Gelderland, The Netherlands	51.938	5.933	20	Q73084	Huisen
+Hem	Hauts-de-France, France	50.653	3.187	20
+Heyan	Chongqing, China	31.356	108.67	20	Q11141988
+Herceg Novi	Montenegro	42.453	18.538	20	Q193103
+Henichesk	Kherson, Ukraine	46.168	34.809	20	Q761130
+Hoveyzeh	Khuzestan, Iran	31.462	48.074	19	Q888725	Hūzgān
+Hechingen	Baden-Wurttemberg, Germany	48.351	8.963	19	Q32054927
+Helin	Chongqing, China	30.581	107.681	19	Q10921577
+Herent	Flanders, Belgium	50.909	4.671	19	Q31824029
+Heusenstamm	Hesse, Germany	50.056	8.801	19
+Harmanli	Haskovo, Bulgaria	41.932	25.902	19	Q406239	Hermanli
+Augusta	Maine, United States	44.311	-69.779	19	Q28206	Herringtown
+Changloon	Kedah, Malaysia	6.434	100.431	19	Q4921700	จังลุน
+Humberstone	England, United Kingdom	52.647	-1.086	19	Q23035959
+Hellerup	Capital Region, Denmark	55.732	12.571	19	Q1544563
+Huby	Lower Silesia, Poland	51.089	17.041	19
+Fukura	Hyogo, Japan	34.258	134.715	19	Q17209185	Hukura
+Niles	Ohio, United States	41.183	-80.765	19	Q548790	Heatons Furnace
+Huanta	Ayacucho, Peru	-12.933	-74.25	19	Q2158344
+Hudiyuzi	Xinjiang, China	43.926	81.412	19
+Hemmingen	Lower Saxony, Germany	52.314	9.724	18	Q32056548
+Erémankono	Goh-Djiboua, Ivory Coast	5.928	-5.023	18		Hermankono-Garo|Hérémankono Diès|Heremankono-Garo|Hermankono
+Hutagalli	Karnataka, India	12.342	76.586	18	Q48725648
+Helena	Alabama, United States	33.296	-86.844	18	Q79499
+Heckmondwike	England, United Kingdom	53.706	-1.677	18	Q768654
+Baohe	Chongqing, China	30.061	107.702	18		Hejiachang
+Humanes de Madrid	Madrid, Spain	40.25	-3.831	18	Q24012732
+Huntington	New York, United States	40.868	-73.426	18	Q3776128
+Fuki	Nara, Japan	34.63	135.696	18		Heguri
+Hedge End	England, United Kingdom	50.912	-1.301	18	Q2972103
+Heng Fa Chuen	Eastern, Hong Kong	22.277	114.241	18
+Hedehusene	Capital Region, Denmark	55.65	12.198	18	Q2248624
+Rozdilna	Odesa, Ukraine	46.855	30.071	18	Q737634	Роздільна
+Heinola	Paijat-Hame, Finland	61.206	26.038	18
+Huercal-Overa	Andalusia, Spain	37.389	-1.943	18	Q24009329
+Heroica Ciudad de Tlaxiaco	Oaxaca, Mexico	17.269	-97.68	18	Q2652096
+Ciudad de Huitzuco	Guerrero, Mexico	18.306	-99.334	17	Q4448365	Huizuco|Huitzuco|Huitzuco de los Figueroa
+Huilango	México, Mexico	19.681	-99.256	17	Q20238517
+Huoshilafu	Xinjiang, China	37.866	76.696	17
+Huimin	Yunnan, China	22.261	100.083	17
+Zolder	Flanders, Belgium	51.025	5.31	17	Q172868	Heusden-Zolder (Zolder)
+Heilbad Heiligenstadt	Thuringia, Germany	51.378	10.137	17	Q32055572	Heiligenstadt
+Hermiston	Oregon, United States	45.84	-119.289	17	Q1922555
+Ngerengere	Morogoro, Tanzania	-6.75	38.117	17	Q3875760	Heerengere
+Heishui	Chongqing, China	29.056	108.796	17	Q11179234	Heshuiba
+Hexing	Chongqing, China	30.745	107.82	17	Q10916768
+Huntington	Indiana, United States	40.883	-85.497	17	Q747545
+Wakaf Baharu	Kelantan, Malaysia	6.117	102.2	17	Q7960758	Huaka Balu
+Heysham	England, United Kingdom	54.044	-2.893	17	Q1617039
+Hukumpeta	Andhra Pradesh, India	16.989	81.802	17
+Huwei	Chongqing, China	29.906	107.639	17	Q13697170
+Oshmyany	Grodnenskaya, Belarus	54.418	25.937	17	Q722836	Ашмяны|Ашмена
+Liangping	Chongqing, China	31.121	109.969	17	Q10871360	Hualishu
+Laurel	Virginia, United States	37.643	-77.509	17	Q1376144	Hungary Station
+Heidenau	Saxony, Germany	50.972	13.867	17	Q32055397
+Huai Yot	Trang, Thailand	7.789	99.635	17	Q15980663
+Seymour	Connecticut, United States	41.397	-73.076	17	Q2275932	Humphreyville|Humphreysville
+Herve	Wallonia, Belgium	50.641	5.794	17	Q21767807
+Lidzbark Warmiński	Warmia-Masuria, Poland	54.126	20.58	17	Q751123	Heilsburg
+Herzele	Flanders, Belgium	50.887	3.89	17	Q21767811
+Hückeswagen	North Rhine-Westphalia, Germany	51.15	7.345	16	Q33447409	Hueckeswagen
+Hünfeld	Hesse, Germany	50.68	9.767	16		Huenfeld
+Hatti	Karnataka, India	16.198	76.66	16	Q582009	Hutti
+Huarmey	Ancash, Peru	-10.068	-78.152	16	Q430862	Huarmei
+Hualin	Gansu, China	34.826	104.752	16	Q11113578
+Hudiksvall	Gävleborg, Sweden	61.727	17.106	16	Q642964
+Hermitage	Pennsylvania, United States	41.233	-80.449	16	Q1186376
+Karimabad	Gilgit-Baltistan, Pakistan	36.327	74.661	16	Q607186	Hunza
+Hettstedt	Saxony-Anhalt, Germany	51.65	11.511	16	Q50883
+Elkton	Maryland, United States	39.607	-75.833	16	Q754338	Head of Elk
+Herisau	Appenzell Ausserrhoden, Switzerland	47.386	9.279	16		Herisan
+Hueytown	Alabama, United States	33.451	-86.997	16	Q79257	Huey
+Humble	Texas, United States	29.999	-95.262	16	Q974345
+Husainpur	Punjab, India	31.312	75.322	16
+Hude	Lower Saxony, Germany	53.107	8.468	16	Q32060689
+Hernando	Mississippi, United States	34.824	-89.994	16	Q2273128
+Hurricane	Utah, United States	37.175	-113.29	16	Q482646
+Huanuni	Oruro, Bolivia	-18.289	-66.836	15	Q1632857
+Heusy	Wallonia, Belgium	50.575	5.866	15	Q2230185
+San Mateo Huitzilzingo	México, Mexico	19.228	-98.926	15	Q6119376	Huitzilzingo
+Rairakhol	Odisha, India	21.074	84.341	15	Q2006708	रैड़ाखोल|ரைரக்ஹோல்
+Henderson	North Carolina, United States	36.33	-78.399	15	Q12891494
+Aykhal	Sakha, Russia	65.934	111.483	15	Q403537	Айхал
+Coscomatepec de Bravo	Veracruz, Mexico	19.073	-97.047	15	Q5789868	Heroica Coscomatepec de Bravo
+Phu Loc	Can Tho City, Vietnam	9.428	105.741	15		Huyện Thạnh Trị
+Front Royal	Virginia, United States	38.918	-78.194	15	Q508358	Helltown|Hell Town
+Cisnădie	Sibiu County, Romania	45.717	24.15	15	Q16898526	Heltau
+Tamaru	Mie, Japan	34.483	136.633	15		田丸
+Hereford	Texas, United States	34.815	-102.399	15	Q981218	Herefoid
+Heggadadevankote	Karnataka, India	12.088	76.33	14	Q1707117	Heggaddevankote|Heggadadevana kote
+Huliyar	Karnataka, India	13.584	76.542	14	Q5935710
+Razole	Andhra Pradesh, India	16.476	81.839	14	Q3425896	huzaifa ibn yamani
+Hunasamaranahalli	Karnataka, India	13.144	77.617	13	Q1755419
+Hulikal	Tamil Nadu, India	11.321	76.773	13
+Raghudebbati	West Bengal, India	22.526	88.196	13	Q593506	রঘুদেববাটী|रघुदेबबाटी
+Idukki	Kerala, India	9.85	76.967	11	Q1756169	ઈડુક્કી
+Vubatalai	Tamil Nadu, India	11.36	76.765	11		Hubbathala
+Nyamati	Karnataka, India	14.149	75.576	10	Q7070840	ನ್ಯಾಮತಿ
+Ahirkheri	Madhya Pradesh, India	22.68	75.805	10		Hukmakhedi
+Harbatpur	Uttarakhand, India	30.439	77.741	9.5	Q1707100	Herbertpur
+Mettuppalaiyam	Tamil Nadu, India	11.45	77.568	9.1		P. Mettupalayam
+P. J. Cholapuram	Tamil Nadu, India	10.906	78.279	7.5
+Harnai	Maharashtra, India	17.813	73.097	7.1	Q24950170	Herni
+Buna Hir	Jammu and Kashmir, India	34.524	74.203	6.3		Heri
+Hesla	Jharkhand, India	24.063	85.879	6.3	Q1707332
+Heingang	Manipur, India	24.857	93.947	6.1
+Hesabettu	Kerala, India	12.719	74.887	5.2

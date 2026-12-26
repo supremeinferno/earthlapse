@@ -1,0 +1,401 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Beijing	China	39.907	116.397	18961	Q956	Yin Ging
+Istanbul	Turkey	41.014	28.95	15702	Q406	Istambul|Istamboul
+Dongguan	Guangdong, China	23.018	113.749	9645	Q59218	東莞
+Ahmedabad	Gujarat, India	23.026	72.587	6358	Q1070	Ahmadābād
+Alexandria	Egypt	31.202	29.916	5264	Q87	Iskindirîya
+Faisalabad	Punjab, Pakistan	31.416	73.09	3800	Q173985	فیصل آباد
+Ningbo	Zhejiang, China	29.878	121.549	3731	Q42780	Yin-hsien
+Izmir	İzmir Province, Turkey	38.413	27.138	2938	Q35997	Ismir
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	Yin-ch’uan-shih|Yinzconh
+Linyi	Shandong, China	35.063	118.343	2744	Q373346	Yichow|Ichow|Ichowfu
+Fuyang	Anhui, China	32.9	115.817	1769	Q360584	Yingchow|Ying-chou|Yingchow-fu
+Isfahan	Iran	32.652	51.675	1547	Q42053	Îsfehan
+Yiwu	Zhejiang, China	29.315	120.077	1481	Q1011138
+Konya	Turkey	37.871	32.485	1434	Q79857	Iconium
+Yichang	Hubei, China	30.714	111.285	1350	Q71266	Ichang
+Yixing	Jiangsu, China	31.361	119.82	1286	Q1015788	Yicheng Jiedao
+Kazan	Tatarstan Republic, Russia	55.789	49.122	1244	Q900	Ҡазан
+Hong Kong Island	Hong Kong	22.263	114.184	1196	Q19483
+Anyang	Henan, China	36.096	114.383	1147	Q324293	Ahn Yang
+Yichun	Jiangxi, China	27.833	114.4	1046	Q363326
+Yishui	Shandong, China	35.785	118.628	1007	Q1198349
+Jerusalem	Israel	31.769	35.216	972	Q1218	Yirushalāyim
+Hubballi	Karnataka, India	15.348	75.134	944	Q33412	ಹುಬ್ಬಳ್ಳಿ|ഹുബ്ലി|হুব্বাল্লি|હુબલી|हुबली|हुबळी|ହୁବଳି|హుబ్లీ
+Ahvaz	Khuzestan, Iran	31.319	48.684	841	Q170366	Ahwāz
+Yibin	Sichuan, China	28.759	104.64	836	Q427265
+Dandong	Liaoning, China	40.129	124.395	816	Q75110	丹東
+Xingtai	Hebei, China	37.062	114.493	799	Q58576	Yingtaihsien
+Dera Ismail Khan	Khyber Pakhtunkhwa, Pakistan	31.831	70.902	763	Q1249888
+Warangal	Telangana, India	18	79.583	705	Q25563103	ୱାରଙ୍ଗଲ
+Binzhou	Shandong, China	37.367	118.017	683	Q373687	濱州
+Izhevsk	Udmurtiya Republic, Russia	56.852	53.199	648	Q5426	Ishewsk
+Al Ahmadi	Kuwait	29.077	48.084	637	Q980396	Ahmadi|Ahmad|Ahmedi
+Bhilai	Chhattisgarh, India	21.209	81.428	628	Q242144	ہیلائی
+Islamabad	Pakistan	33.721	73.043	602	Q1362	Islamahbad
+Yingkou	Liaoning, China	40.665	122.232	591	Q75150	Yingkow|Ying-k’ou-shih|Ying-k’ou-hsien
+Iskandar Puteri	Johor, Malaysia	1.393	103.623	576	Q4650216	Yisiganda
+Mersin	Turkey	36.812	34.639	538	Q134291	İçel
+Qionghai	Hainan, China	19.242	110.464	528	Q1005059	嘉积
+Yazd	Yazd Province, Iran	31.897	54.367	478	Q182394	Isatis
+Staten Island	New York, United States	40.562	-74.14	469	Q18432
+Kanazawa	Ishikawa, Japan	36.6	136.617	466	Q191130	金沢市|金沢
+Esna	Qena, Egypt	25.293	32.554	463	Q626031	Isnā
+Zhongxiang	Hubei, China	31.166	112.583	439	Q197919	Yingzhong
+Ismailia	Egypt	30.604	32.272	429	Q217156	Ismailieh|Ismailiyah|Ismailîya|Ismalia
+Ichinomiya	Aichi, Japan	35.3	136.8	380	Q270810
+Ahilyanagar	Maharashtra, India	19.095	74.738	367	Q223517	Ahmednagar
+Iseyin	Oyo State, Nigeria	7.97	3.596	365	Q1673881
+Smolensk	Smolensk Oblast, Russia	54.778	32.051	330	Q2337	Смоленск|Смоленскай|Смулен
+Islington	England, United Kingdom	51.536	-0.103	319	Q125163
+Firozabad	Uttar Pradesh, India	27.151	78.398	306	Q1452991	فیروزآباد
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	Aho Chia Chuan
+Ichalkaranji	Maharashtra, India	16.691	74.461	287	Q583818
+Ica	Peru	-14.075	-75.734	282	Q840712
+Isfara	Sughd, Tajikistan	40.126	70.625	274	Q695330
+Istaravshan	Sughd, Tajikistan	39.914	69.003	274	Q936510
+Chengzhong	Hubei, China	30.945	113.553	266	Q5091392	Ying-ch’eng-hsien|Yingcheng
+Marawi City	Autonomous Region in Muslim Mindanao, Philippines	8.003	124.284	260	Q592338	Islamic City of Marawi
+Tampines New Town	Singapore	1.349	103.95	260	Q5110386	淡滨尼
+Isiro	Haut-Uele, Democratic Republic of the Congo	2.774	27.616	255	Q899873	Isirio
+İskenderun	Hatay, Turkey	36.587	36.173	252	Q174341	Iskanderun|İskenderon|Iskandariyah
+Tsukuba	Ibaraki, Japan	36.083	140.117	242	Q273863	筑波
+Qingzhou	Shandong, China	36.697	118.48	236	Q1360781	Yitu
+Ooty	Tamil Nadu, India	11.413	76.695	233	Q9888	উটি|ଉଟି
+Yishun New Town	Singapore	1.433	103.831	229	Q8053844	Yishun
+Yingtan	Jiangxi, China	28.233	117	214	Q363076	Ying-t’an-chen
+Bila Tserkva	Kyiv Oblast, Ukraine	49.799	30.116	207	Q33342	Біла Церква
+Zliten	Misratah, Libya	32.467	14.569	204	Q207259	Islīten
+Ahmadpur East	Punjab, Pakistan	29.143	71.258	197	Q1250201	Ahmedpur East Municipality|Ahmedpur East
+İzmit	Kocaeli, Turkey	40.765	29.929	197	Q209349	Ismit|Ismid|Isnimid
+Ise-Ekiti	Ekiti State, Nigeria	7.465	5.423	190	Q3140630
+Laizhou	Shandong, China	37.181	119.942	188	Q666700	Yixian
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772	হুগলি-চুঁচুড়া|હુગલી ચુચુરા|हुगली-चुचुरा|ହୁଗୁଳି-ଚିନସୁରା|హుగ్లీ-చుచురా
+Zhenzhou	Jiangsu, China	32.28	119.17	176	Q13964388	Yizheng Shi|Icheng Ku
+Isparta	Turkey	37.764	30.552	172	Q171031	Isbarta
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349	ਹੁਸ਼ਿਆਰਪੁਰ
+Udupi	Karnataka, India	13.335	74.746	165	Q584295	உடுப்பி
+Paris 16 Passy	Île-de-France, France	48.864	2.277	159	Q194420	16e Arrondissement|16ème Arr|16ème arrondissement
+Yizhou	Guangxi, China	24.5	108.667	156	Q7267874
+Yichun	Heilongjiang, China	47.721	128.875	156	Q349976
+Souk Ahras	Algeria	36.286	7.951	153	Q402992
+Faizabad	Uttar Pradesh, India	26.775	82.15	153	Q842411	فیض آباد
+Arar	Northern Borders Region, Saudi Arabia	30.975	41.038	149	Q626199	عرعر
+Yima	Henan, China	34.738	111.884	148	Q1311267
+Ishinomaki	Miyagi, Japan	38.417	141.3	140	Q270814	Ishinomachi|Isinomaki
+Isahaya	Nagasaki, Japan	32.841	130.043	136	Q596469	Isahara
+Ahuntsic-Cartierville	Quebec, Canada	45.567	-73.667	135	Q2827732	Ahuntsic
+Isidro Casanova	Buenos Aires, Argentina	-34.7	-58.587	132	Q2700395
+Baidoa	Bay, Somalia	3.114	43.65	130	Q506578	Isha Baydhaba|Isha Baydhabo|Isha Baydabo|Iscia Baidoa
+Shache	Xinjiang, China	38.417	77.241	128	Q857618	Yəkən
+Ise	Mie, Japan	34.483	136.7	124	Q328067
+Fujairah	United Arab Emirates	25.116	56.341	119	Q4045	فجيرة|فجیرہ|فجیره
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	हुशंगाबाद
+Longjing	Jilin, China	42.771	129.423	117	Q713327	龙井
+Ichinoseki	Iwate, Japan	38.917	141.133	114	Q390817
+Deesa	Gujarat, India	24.256	72.179	111	Q1192618	ડીસા|डीसा|ଡୀସା
+Encheng	Guangdong, China	22.187	112.304	111	Q1343673	Yin Ping|恩平
+Firozpur	Punjab, India	30.926	74.613	110	Q652098	فیروزپور
+Iwatsuki	Saitama, Japan	35.965	139.696	109	Q3156410	岩槻
+Hindaun	Rajasthan, India	26.734	77.035	105	Q1709662	ہینداون
+Udgir	Maharashtra, India	18.393	77.118	104	Q934153	உட்கிர்
+Isehara	Kanagawa, Japan	35.399	139.31	103	Q734520
+Isulan	Soccsksargen, Philippines	6.629	124.605	101	Q173428
+Ahar	East Azerbaijan, Iran	38.477	47.07	101	Q911727
+Nahiyat al Iskandariyah	Babil, Iraq	32.887	44.346	101	Q1029787	Iskanderiyeh|Iskenderie|Iskandarīya
+Aksum	Tigray, Ethiopia	14.121	38.723	94	Q5832	Axum
+Yilan	Taiwan	24.757	121.753	94	Q680842
+Mihara	Hiroshima, Japan	34.4	133.083	91	Q820760	三原市|三原
+Isieke	Ebonyi State, Nigeria	6.382	8.037	90	Q6081059
+Yingge	Taipei, Taiwan	24.956	121.351	88	Q516297	Ying-ko-chen|Ying-ko|Yîn-kô-khî
+Yeysk	Krasnodar Krai, Russia	46.693	38.279	88	Q135616	Yiesk
+Usol'ye-Sibirskoye	Irkutsk Oblast, Russia	52.752	103.645	86	Q196925	Isol’ye-Sibirskoye
+Iwamizawa	Hokkaido, Japan	43.2	141.76	85	Q693264	岩見沢|岩見沢市
+Akhisar	Manisa, Turkey	38.919	27.84	85	Q209905	Axari
+Sliven	Bulgaria	42.686	26.326	84	Q178385	Islimiye|Islimje
+Yirga ‘Alem	Sidama Region, Ethiopia	6.75	38.417	82	Q2189137	Yirgalem
+Himatnagar	Gujarat, India	23.599	72.966	81	Q1708155	Ahmednagar|Ahmadnagar|ہیماتنگر
+Yingjiang	Yunnan, China	24.71	97.937	80	Q1200800	Ying-chiang|Ying-chiang-hsien
+Isiolo	Isiolo County, Kenya	0.355	37.582	79	Q1020292
+Ishioka	Ibaraki, Japan	36.183	140.267	73	Q819658	Isioka
+Yilan	Heilongjiang, China	46.322	129.561	71	Q8053588
+Ishimbay	Bashkortostan Republic, Russia	53.448	56.039	70	Q143376
+Izmayil	Odesa, Ukraine	45.351	28.838	70	Q147739	Сміл
+Issia	Sassandra-Marahoue, Ivory Coast	6.492	-6.586	68	Q2414060
+Stróvolos	Nicosia, Cyprus	35.149	33.334	68	Q668370	İstrovolos|İstrovulo
+Ishim	Tyumen Oblast, Russia	56.113	69.487	68	Q143334
+City of Isabela	Autonomous Region in Muslim Mindanao, Philippines	6.704	121.971	67	Q1710	Isabel|Isabela City
+Smila	Cherkasy, Ukraine	49.233	31.884	66	Q219595	Сміла|Смела
+Napier	Hawke's Bay Region, New Zealand	-39.493	176.912	66	Q203380	Ahuriri
+Firuzabad	Fars, Iran	28.845	52.572	65	Q720952	فیروز آباد
+Ahlat	Bitlis, Turkey	38.749	42.48	65	Q400362
+Smederevo	Central Serbia, Serbia	44.664	20.928	62	Q190774	Смедерево
+Iskitim	Novosibirsk Oblast, Russia	54.643	83.304	62	Q143274
+Korosten	Zhytomyr Oblast, Ukraine	50.951	28.639	61	Q158904	Iskorosten|Iszkoroszteny
+Issy-les-Moulineaux	Île-de-France, France	48.821	2.277	61	Q135265	Issy|Issy-les-Moulineau
+Udumalaippettai	Tamil Nadu, India	10.588	77.248	61	Q2548014	ഉടുമലൈപേട്ടൈ|உடுமலைப்பேட்டை
+Itoman	Okinawa, Japan	26.126	127.669	61	Q860662	Ichuman
+Towada	Aomori, Japan	40.62	141.211	61	Q646818	十和田|十和田市
+Zhujiajiao	Shanghai, China	31.108	121.057	60	Q198220	朱家角|朱家角镇
+Hiriyur	Karnataka, India	13.945	76.617	56	Q1708067	ہیریور
+Islampur	Uttar Dinajpur, West Bengal, India	26.265	88.19	56	Q1753900
+Didwana	Rajasthan, India	27.401	74.575	54	Q1264589	डीडवाना
+Kingsport	Tennessee, United States	36.548	-82.562	53	Q241814	Island Flats
+Shiogama	Miyagi, Japan	38.317	141.033	53	Q496448	塩竃
+Levittown	New York, United States	40.726	-73.514	52	Q3452134	Island Trees
+Susono	Shizuoka, Japan	35.174	138.907	51	Q847577	すそのし
+Hunsur	Karnataka, India	12.304	76.293	51	Q1755397	হুণশূর|હુન્સુર|हुनसूर|ಹುಣಸೂರು
+Ma'an	Jordan	30.196	35.734	50	Q31616	Ahamant
+Aarsâl	Baalbek-Hermel Governorate, Lebanon	34.179	36.421	50		عرسال
+Ahlen	North Rhine-Westphalia, Germany	51.763	7.889	50
+Ahu	Jiangsu, China	34.377	118.603	50
+Ahwatukee Foothills	Arizona, United States	33.342	-111.984	50	Q4696446	Ahwatukee
+Baixi	Sichuan, China	28.7	104.549	50		Yibin Xian
+Fenggang	Jiangxi, China	27.546	116.215	50	Q31853754	Yihuang|Yihuang Xian
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375	Yili|Yili Hasake Zizhizhou|Yining|Yining Shi
+Heshan	Hunan, China	28.569	112.347	50	Q28798915	Yiyang-hsien|Yiyang|Yiyang Shi
+Higashi-Matsuyama	Saitama, Japan	36.033	139.417	50		東松山
+Icheon-si	Gyeonggi-do, South Korea	37.279	127.442	50	Q27283855	Icheon
+Ichihara	Chiba, Japan	35.517	140.083	50	Q49354328
+Ichikawa	Chiba, Japan	35.734	139.906	50
+Icó	Ceará, Brazil	-6.401	-38.862	50	Q22020877
+Iserlohn	North Rhine-Westphalia, Germany	51.375	7.703	50
+Isesaki	Gunma, Japan	36.317	139.2	50	Q49354520	Isezaki
+Ishikari	Hokkaido, Japan	43.24	141.354	50	Q49354525	Isikari
+Ishwardi	Rajshahi Division, Bangladesh	24.129	89.066	50	Q7624766
+Izumiotsu	Osaka, Japan	34.5	135.4	50	Q49354665	泉大津
+Içara	Santa Catarina, Brazil	-28.713	-49.3	50	Q22042382
+Jiehu	Shandong, China	35.543	118.455	50	Q28798757	Yinan
+Longquan	Yunnan, China	24.672	102.161	50	Q11181414	Yimen|Yimen Xian
+Nanma	Shandong, China	36.185	118.155	50	Q10909361	Yiyuan
+Sennan	Osaka, Japan	34.348	135.268	50		泉南
+Shajing	Guangdong, China	22.746	113.819	50	Q11139505	沙井|沙井街道
+Smolyanskyi	Donetsk, Ukraine	48.014	37.736	50		Смолянський район|Смолянський|Смолянский
+Songyang	Henan, China	34.455	113.032	50	Q49279393	嵩阳
+Yicheng	Hubei, China	31.705	112.256	50	Q14096000
+Yidu	Shandong, China	36.771	118.425	50
+Yigou	Henan, China	35.811	114.317	50	Q28795594
+Yingli	Shandong, China	37.065	118.81	50
+Yingqiu	Shandong, China	36.527	118.993	50
+Yingshang Chengguanzhen	Anhui, China	32.629	116.27	50	Q11074077	Ying-shang-hsien|Yin-shang|Yingshang
+Yinma	Shandong, China	36.661	119.463	50
+Yintai	Shaanxi, China	35.115	109.097	50
+Yinzhu	Shandong, China	35.879	119.975	50	Q14721165
+Yishan	Shandong, China	36.221	118.697	50
+Yuzhou	Henan, China	34.155	113.468	50	Q49279625	Yingchuan
+‘Ayn al ‘Arab	Aleppo, Syria	36.891	38.353	50	Q126415	عرب بينار
+Istgah-e Rah Ahan-e Garmsar	Semnan, Iran	35.235	52.309	49	Q26872060	Īstgāh-e Rāh Āhan Garmsār|Īstgāh-e Garmsār
+`Afrin	Aleppo, Syria	36.512	36.87	49	Q302268	عفرين
+Apopka	Florida, United States	28.676	-81.512	48	Q619686	Ahahpopka
+Shtip	North Macedonia	41.746	22.196	48	Q147243	Ishtib|İştip
+Bilhorod-Dnistrovskyi	Odesa, Ukraine	46.195	30.348	48	Q672990	Білгород-Дністровський
+Ishigaki	Okinawa, Japan	24.345	124.157	48		Isigaki|Ishigachi
+Ranyah	'Asir Region, Saudi Arabia	21.25	42.848	46		رنية
+Deeg	Rajasthan, India	27.472	77.326	45	Q1192807	डीग|డీగ్
+Humnabad	Karnataka, India	17.771	77.125	44	Q1708205	হুমনাবাদ|हुमनाबाद|ಹುಮ್ನಾಬಾದ್|హుమ్నాబాద్
+Fayzabad	Badakhshan, Afghanistan	37.117	70.58	44	Q156558	فیض آباد
+Sugito	Saitama, Japan	36.031	139.726	44	Q1345351	すぎと
+Istres	Provence-Alpes-Côte d'Azur, France	43.513	4.987	44	Q203759	Istre
+Caojie	Chongqing, China	29.998	106.39	44		草街
+Ahmadpur	Maharashtra, India	18.706	76.937	44	Q590521	Ahmedpur
+`Irbin	Rif-dimashq, Syria	33.537	36.366	42	Q250663	عربين
+Yinggen	Hainan, China	19.038	109.84	42	Q8053707	Ying-ken-chen|Ying-ken|Ying-ken-p’u
+Istalif	Kabul, Afghanistan	34.833	69.078	41	Q1674831	Istālef|Istilif
+Vasto	Abruzzo, Italy	42.111	14.706	41	Q30031570	Istonio
+Xunsi	Sichuan, China	28.101	104.561	41		巡司
+Ishaka	Western Region, Uganda	-0.543	30.137	41	Q3802457
+Icchannur	Kerala, India	11.361	75.778	41
+Yirga Ch'efe	South Ethiopia Regional State, Ethiopia	6.167	38.2	41	Q2600425
+Hilton Head Island	South Carolina, United States	32.194	-80.738	41	Q1001134	Isle De Tranches|Isla De Los Osos
+Bilychi	Kyiv City, Ukraine	50.465	30.347	40		Біличі
+Istok	Pec, Kosovo	42.781	20.488	40	Q991332	Istog|Istogu
+Sanjiang	Chongqing, China	28.945	106.711	40		三江|三江镇
+Higashimatsushima	Miyagi, Japan	38.409	141.179	39	Q511872	東松島
+Shili	Gansu, China	33.952	105.292	39		十里
+Ahaus	North Rhine-Westphalia, Germany	52.079	7.013	38
+Madinat `Isa	Southern Governorate, Bahrain	26.174	50.548	38	Q1017673	Isa Town
+Yingpan	Yunnan, China	26.45	99.15	37		Yinpangkai|Ying-p’an-chieh
+Yihe	Chongqing, China	29.737	107.219	37
+Domaa-Ahenkro	Bono, Ghana	7.274	-2.873	37	Q5298059	Ahinkrom
+Sderot	Southern, Israel	31.525	34.597	37	Q123196	שדרות
+Jelilyüzi	Xinjiang, China	43.975	81.536	37		Yining Xian
+Biyang	Anhui, China	29.929	117.946	37		Yi Xian
+Vuyyuru	Andhra Pradesh, India	16.363	80.844	37	Q3418817	ఉయ్యూరు|உய்யூர்
+Yylanly	Dasoguz, Turkmenistan	41.833	59.65	37	Q4152258
+Ichchapuram	Andhra Pradesh, India	19.114	84.687	36	Q952228	Ichekapuram|Ichchapur|Ichapuram
+Estahban	Fars, Iran	29.127	54.042	36	Q888711	Istehbānāt
+Quneitra	Syria	33.126	35.825	36	Q576368	Qnaïtra|Qnayţra
+Issaquah	Washington, United States	47.53	-122.033	36	Q40251	Issquah|Isquowh|Isquah
+Islampur	Bihar, India	25.141	85.206	36	Q1747221
+Isumi	Chiba, Japan	35.23	140.405	36	Q840834
+‘Afak	Al-Qadisiyah, Iraq	32.064	45.247	36	Q1029650	عفك
+Misungwi	Mwanza, Tanzania	-2.85	33.083	36	Q6880637	Isungwi
+Esim	Western, Ghana	4.866	-2.242	35	Q792509	Axim
+Smarhoń	Grodnenskaya, Belarus	54.48	26.396	35	Q958617	Сморгонь|Смаргонь
+Yizhuang	Jiangsu, China	34.157	117.594	35
+Longqiao	Chongqing, China	29.71	107.294	35		龙桥
+Isingiro	Western Region, Uganda	-0.869	30.83	34	Q6081116
+Razzakov	Batken, Kyrgyzstan	39.839	69.528	34	Q1647776	Isfana|Isfina
+Ahuachapan	El Salvador	13.924	-89.843	34	Q186935
+Titlagarh	Odisha, India	20.29	83.152	34	Q1411490	ٹٹلاگڑھ
+Ahouanou	Lagunes, Ivory Coast	5.506	-4.859	34	Q2827714
+Higashinozoe	Hyogo, Japan	34.718	134.882	34		東野添
+Istra	Moscow Oblast, Russia	55.92	36.869	33	Q143297
+Esik	Almaty Region, Kazakhstan	43.355	77.452	33	Q1688290	Issök|Issyk
+Ahwiaa	Kwabre, Ashanti, Ghana	6.761	-1.594	32
+Yanqi	Xinjiang, China	42.063	86.572	32	Q1156662	Yinki
+Isoka	Muchinga, Zambia	-10.161	32.634	32	Q1674448
+Ahmedgarh	Punjab, India	30.677	75.826	31
+Yengisar	Xinjiang, China	38.926	76.171	31	Q1023063	Yingkisha|Ying-chi-sha-chen|Ying-chi-ho-sha-erh|Ying-chi-sha|Ying-chi-sha-erh|Ying-chi-sha-hsien|Yīngjíshā
+Smolyan	Bulgaria	41.574	24.712	31	Q192888	Смолян
+Ichikikushikino	Kagoshima, Japan	31.729	130.293	31
+Ishigami	Saitama, Japan	36.25	139.15	30		Ishikami|Ishikaki
+Ahrensburg	Schleswig-Holstein, Germany	53.677	10.237	30
+Eshtehard	Alborz Province, Iran	35.725	50.366	30	Q2625453	Īshtahard|Īshtahābād
+Yishikuli	Xinjiang, China	38.489	77.201	30
+Huyanghe	Xinjiang, China	44.698	84.834	30		胡杨河
+Ahmed Bel Hadj	Annaba, Algeria	36.801	7.608	30		Ahmet Bel Hadj|Ahmed el Hadj
+Isawa	Yamanashi, Japan	35.65	138.633	30	Q360795
+Hussainabad	Jharkhand, India	24.528	84	29	Q976908	हुसैनाबाद
+Islamnagar	Uttar Pradesh, India	28.329	78.725	29	Q2725852
+Hajira	Azad Kashmir, Pakistan	33.774	73.894	29	Q13430389	ہجیرہ
+Isakogorka	Arkhangelskaya, Russia	64.446	40.653	29	Q3920430
+Yio Chu Kang	Singapore	1.391	103.851	28
+Amirdzhan	Baki, Azerbaijan	40.426	49.984	28	Q3131176	Əmircan
+Longsha	Chongqing, China	30.64	108.237	28		沙包子
+Shangi	Western Province, Rwanda	-2.404	29.006	28		Ishangi
+Yinqiao Zhen	Yunnan, China	25.754	100.123	28
+Yitang	Jiangsu, China	34.258	117.889	28
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	हुविना हडगली
+Giannitsá	Central Macedonia, Greece	40.792	22.407	28	Q929022	Yiannitsá
+Iskandar	Tashkent Region, Uzbekistan	41.554	69.701	28	Q4203822	Iskander
+Ismayilli	Azerbaijan	40.785	48.151	28	Q2148072	Ismailly|Ismayylly|Ismaily|Ismanlli|Ismoylly
+Hadgaon	Maharashtra, India	19.496	77.659	27	Q1708363	ಹಡ್ಗಾವ್|హడ్గావ్
+Icatu	Maranhão, Brazil	-2.776	-44.066	27	Q22020876
+Yigai'erqi	Xinjiang, China	38.341	77.469	27		Yigaiqi
+Smederevska Palanka	Central Serbia, Serbia	44.365	20.959	27	Q715716	Смедеревска Паланка
+Faizpur	Maharashtra, India	21.168	75.86	27	Q1523144	فیض پور
+Gose	Nara, Japan	34.45	135.733	27	Q847334	御所市|御所
+Izegem	Flanders, Belgium	50.914	3.214	26	Q31811524	Iseghem
+Yihe	Chongqing, China	31.157	108.083	26
+Isla	Veracruz, Mexico	18.028	-95.529	26	Q4204016
+Ishqoshim	Gorno-Badakhshan, Tajikistan	36.725	71.613	26	Q913494	Ishkāshīm Post|Ishkashim
+Uttiramerur	Tamil Nadu, India	12.614	79.757	25	Q17075659	ಉಟ್ಟಿರಮೇರುರ್
+Yamazakicho-nakabirose	Hyogo, Japan	35	134.55	25	Q49371209	山崎町中広瀬
+Ahraura	Uttar Pradesh, India	25.016	83.033	25	Q587150
+Ishii	Tokushima, Japan	34.068	134.442	25	Q1205943
+Isleworth	England, United Kingdom	51.475	-0.342	25	Q2432955
+Ishige	Ibaraki, Japan	36.117	139.967	25	Q11584779
+Ar'ara	Haifa, Israel	32.496	35.093	25	Q2915935	عرعرة‎
+Ahmadpur Sial	Punjab, Pakistan	30.678	71.743	25	Q49344008
+Yengitam	Xinjiang, China	43.746	81.657	25	Q14139087	Yingtamu|Yingtamu Xiang
+Ferozepur Jhirka	Haryana, India	27.789	76.945	25	Q1523132	فیروزیپور جہیرکا
+Isnos	Huila Department, Colombia	1.936	-76.241	25	Q23683898
+Isa	Kagoshima, Japan	32.067	130.612	24
+Smaliavičy	Minsk, Belarus	54.025	28.089	24	Q201265	Смолевичи
+Icod de los Vinos	Canary Islands, Spain	28.372	-16.712	24	Q23984816	Icod
+Diu	Dadra and Nagar Haveli and Daman and Diu, India	20.714	70.982	24	Q631849	ଡୀଉ
+Ishiki	Aichi, Japan	34.8	137.017	24	Q1154666	Isshiki
+Isebania	Migori County, Kenya	-1.225	34.464	24
+Ying’awati	Xinjiang, China	37.299	79.83	24
+Asia	Western Visayas, Philippines	9.551	122.516	24	Q31469572	Isio
+Santa Rosa de Viterbo	São Paulo, Brazil	-21.473	-47.363	23	Q22064455	Icaturama
+Ah Lel	Yangon, Myanmar	16.922	96.063	23
+Isla Vista	California, United States	34.413	-119.861	23	Q1674054
+Hukeri	Karnataka, India	16.231	74.602	23	Q1755404	হুকেরী|ಹುಕ್ಕೇರಿ|हुक्केरी तालुका|हुक्केरी|હુકેરી|ஹுக்கேறி|హుకేరి
+Tenno	Akita, Japan	39.9	139.967	23	Q7700527	天王
+Isernhagen Farster Bauerschaft	Lower Saxony, Germany	52.471	9.842	23	Q1397170
+Ishikawa	Okinawa, Japan	26.423	127.821	22~	Q1044032	Ishiza|Ishicha|Ishija
+İznik	Bursa Province, Turkey	40.429	29.721	22	Q217125	Isnik
+Mena	Oromiya, Ethiopia	6.417	39.85	22	Q113656987	Isak Gilo
+Shibetsu	Shibetsu-gun, Hokkaido, Japan	43.659	145.132	22	Q49367595	標津
+Ahfir	Oriental, Morocco	34.954	-2.1	21	Q2544620
+Icapuí	Ceará, Brazil	-4.713	-37.355	21
+Bilohorodka	Kyiv Oblast, Ukraine	50.39	30.227	21		Білгород-Київський|Білогородка
+Isla Cristina	Andalusia, Spain	37.2	-7.317	21	Q24013487
+Sugita	Kanagawa, Japan	35.376	139.617	21		すぎた
+‘Ar‘ara BaNegev	Southern, Israel	31.16	35.023	21		عرعرة‎
+Isaka	Shinyanga, Tanzania	-3.9	32.933	21	Q49354513
+Shuren	Chongqing, China	29.987	107.739	21	Q11110433	树人|树人镇
+Hungund	Karnataka, India	16.062	76.059	21	Q46643	হুণগুন্দ|હુનાગુંડા|हुनागुन्दा|ಹುನಗುಂದ|ஹுணகுண்டா|హునగుండా
+Yigo Village	Yigo, Guam	13.536	144.889	21	Q25185555	Yigu
+Korkuteli	Antalya, Turkey	37.065	30.196	20	Q1004462	İstanos
+Ahiwara	Chhattisgarh, India	21.358	81.418	20
+Iisalmi	North Savo, Finland	63.559	27.191	20	Q120835050	Isal'mi
+Nogales	Arizona, United States	31.34	-110.934	20	Q79783	Isaactown|Isaacson
+Ajiki	Chiba, Japan	35.833	140.233	20		安食
+Isil'kul'	Omsk Oblast, Russia	54.912	71.272	20	Q143247	Isil Kol
+İskilip	Çorum, Turkey	40.735	34.474	20	Q344093	Iskelib
+Yisilamu'awati	Xinjiang, China	37.585	80.184	20
+Jericho	West Bank, Palestinian Territory	31.867	35.45	20	Q5687	Yirīḩū
+Udangudi	Tamil Nadu, India	8.429	78.03	20	Q2229709	உடன்குடி|ഉടങ്കുടി
+Ahwiaa	Offinso Municipal, Ashanti, Ghana	6.903	-1.652	20
+Rezvanshahr	Gilan Province, Iran	37.549	49.137	20	Q2630688	رضوانده|رضوانشهر
+Ijevan	Tavush, Armenia	40.88	45.148	20	Q62367	Istibulagh
+Ishøj	Capital Region, Denmark	55.615	12.352	19	Q3196979
+Ahigbé Koffikro	Comoé, Ivory Coast	5.408	-3.38	19
+Discovery Bay	Islands, Hong Kong	22.3	114.017	19	Q2161278	愉景灣
+Hirekerur	Karnataka, India	14.455	75.395	19	Q1706912	ہیریکیرور
+Longjing	Chongqing, China	31.089	109.887	19	Q31855858	龙井|龙井乡
+Yatağan	Muğla, Turkey	37.34	28.143	19	Q49278448	Ahiköy
+Ishikawa	Fukushima, Japan	37.15	140.45	19~	Q1205335
+Iselin	New Jersey, United States	40.575	-74.322	19	Q585438
+Islip	New York, United States	40.73	-73.21	19	Q3826325
+Yinping	Chongqing, China	30.542	107.575	19	Q13694851
+Ischia	Campania, Italy	40.738	13.949	19	Q30026361	Iscla
+Isle of Lewis	Scotland, United Kingdom	58.219	-6.388	18
+Udaipura	Madhya Pradesh, India	23.074	78.511	18	Q2546414	உடைபுரா
+Nookat	Osh Region, Kyrgyzstan	40.266	72.618	18		Iski-Naukat
+Ischia Porto	Campania, Italy	40.739	13.951	18	Q18436956
+Ishitsuka	Ibaraki, Japan	36.483	140.383	18		Ishizuka
+Eslam Qaleh	Herat, Afghanistan	34.667	61.067	18	Q4115284	Islām Kala|Islām Qala|Islam Killa|Islām Qal‘ah
+Izazi	Iringa, Tanzania	-7.2	35.733	18	Q6101781	Isasi
+Wisconsin Rapids	Wisconsin, United States	44.384	-89.817	18	Q1003702	Ah-dah-wa-gam
+Istiqlol	Sughd, Tajikistan	40.57	69.642	18	Q2391218
+Axochiapan	Morelos, Mexico	18.502	-98.753	18	Q2651949	Axochiapa
+Arta	Djibouti	11.526	42.852	17	Q705884	عرتا
+Phirangipuram	Andhra Pradesh, India	16.291	80.262	17	Q3430158	فیرانگی پورم
+Ahmedbeyli	Saatlı, Azerbaijan	39.881	48.392	17	Q8083751	Ahmadbayli
+Yirka	Northern, Israel	32.954	35.212	17	Q2640151
+Banaz	Uşak, Turkey	38.737	29.752	17	Q669172	İslamköy
+L'Isle-sur-la-Sorgue	Provence-Alpes-Côte d'Azur, France	43.92	5.051	17	Q504204	Isle sur Sorgue|Isle sur la Sorgue
+Isernia	Molise, Italy	41.596	14.234	17
+Ahor	Rajasthan, India	25.369	72.78	17	Q4696287
+Isogo	Kanagawa, Japan	35.408	139.619	17	Q11587957
+Islamgarh	Azad Kashmir, Pakistan	33.19	73.838	17
+Bilohirsk	Crimea, Ukraine	45.057	34.604	16	Q863330	Білогірськ
+Ishinari	Saga, Japan	33.362	130.405	16
+Ahal	Turkmenistan	38.22	58.016	16
+Issoire	Auvergne-Rhône-Alpes, France	45.544	3.249	16	Q133824
+Isabela	Western Visayas, Philippines	10.205	122.989	16~	Q195373	Isabella
+Bilopillia	Sumy, Ukraine	51.147	34.311	16	Q591896	Білопілля
+Ahualulco de Mercado	Jalisco, Mexico	20.701	-103.975	16	Q20241191	Ahualulco
+Ichhawar	Madhya Pradesh, India	23.028	77.017	15	Q1753922
+Ahram	Bushehr, Iran	28.883	51.275	15	Q968057	Ahrom
+Isanlu-Itedoijowa	Kogi State, Nigeria	8.273	5.835	15	Q33448494
+Yiu Tung Estate	Eastern, Hong Kong	22.278	114.223	15
+Ahwa	Gujarat, India	20.757	73.686	15	Q1964214
+Fayroz Koh	Ghowr, Afghanistan	34.52	65.251	15	Q958621	فیروز کوه|فیروز کوہ
+Ahiri	Maharashtra, India	19.414	80.004	15	Q3606967	Aheri
+Heggadadevankote	Karnataka, India	12.088	76.33	14	Q1707117	ہیججادادیوانا کوطے
+Huliyar	Karnataka, India	13.584	76.542	14	Q5935710	ಹುಳಿಯಾರ್
+Ismailabad	Haryana, India	30.117	76.669	14
+Tikri	Uttar Pradesh, India	29.229	77.355	14	Q656788	ٹکری، اترپردیش
+Hunasamaranahalli	Karnataka, India	13.144	77.617	13	Q1755419	हुणसमारनहल्ली|ಹುಣಸ ಮಾರನ ಹಳ್ಳಿ|হুণসমারনহাল্লি
+Udala	Odisha, India	21.578	86.567	13	Q2228865	உடலா
+Isagarh	Madhya Pradesh, India	24.839	77.883	13	Q1753790
+Ichora	Telangana, India	19.43	78.453	12		Ichoda
+Ichchhapor	Gujarat, India	21.193	72.737	12
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	رنگپو
+Islampur	Rajasthan, India	28.15	75.54	10
+Ahirkheri	Madhya Pradesh, India	22.68	75.805	10
+Isri	Jharkhand, India	23.987	86.029	9.7
+Hiranagar	Jammu and Kashmir, India	32.455	75.272	9.4	Q1707549	ہیرا نگر
+Isapur	Maharashtra, India	19.884	79.326	9.4
+Ahmadpur	West Bengal, India	23.83	87.687	8.9	Q584907	Ahmedpur
+Isnapuram	Telangana, India	17.542	78.199	8.3		Isnapur
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	ৱালাপট্টন্নম নদী
+Islampur	Haora, West Bengal, India	22.574	88.058	7.8
+Ahmadabad Cantonment	Gujarat, India	23.048	72.61	7.6
+Yechagam	Jammu and Kashmir, India	33.987	74.752	7.5		Ichgam
+Yingkiong	Arunachal Pradesh, India	28.61	95.048	6.5	Q4022768

@@ -1,0 +1,285 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Delhi	India	28.652	77.231	11035	Q1353	नई दिल्ली
+Harbin	Heilongjiang, China	45.75	126.65	10010	Q42956	哈尔滨
+Changzhou	Jiangsu, China	31.774	119.954	3291	Q57970	常州市|常州
+Pyongyang	North Korea	39.034	125.754	3222	Q18808	Hpyeng-yang
+Kaifeng	Henan, China	34.799	114.307	1452	Q208471	开封市|开封
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	সম্ভাজিনগর
+Visakhapatnam	Andhra Pradesh, India	17.68	83.202	1063	Q200016	وشاکھاپٹنم|وشاکھ پٹنم
+Yongzhou	Hunan, China	26.424	111.613	1021	Q266014	永州|永州市
+Salem	Tamil Nadu, India	11.654	78.155	917	Q9863	সালেম
+Oran	Algeria	35.699	-0.636	803	Q131818	ولاية وهران
+Port Said	Egypt	31.265	32.302	781	Q134509	بورسعيد|بور سعيد
+Borivli	Maharashtra, India	19.235	72.86	610	Q4945504	بوری والی
+Sangli	Maharashtra, India	16.854	74.564	601	Q429215	সাংলি|સાંગલી|सांगली|ಸಾಂಗಲಿ|ସାଙ୍ଗଲି|సాంగ్లి
+Borama	Awdal, Somalia	9.936	43.183	598	Q893092	بوراما‎|بورمة
+Bokaro	Jharkhand, India	23.669	86.152	564	Q1926941	بوکارو
+Sahiwal	Punjab, Pakistan	30.666	73.102	538	Q523778	ਸਾਹੀਵਾਲ
+Astrakhan	Astrakhan Oblast, Russia	46.35	48.041	534	Q3927	Аçтăрхан
+Dehradun	Uttarakhand, India	30.324	78.034	522	Q199528	ڈیرہ دون
+Dera Ghazi Khan	Punjab, Pakistan	30.046	70.64	494	Q999076	ڈیرہ غازی خان
+Port Sudan	Red Sea, Sudan	19.617	37.216	490	Q208718	بورتسودان|بور سودان
+Saharanpur	Uttar Pradesh, India	29.968	77.545	485	Q242895	সাহারানপুর
+Yongji	Shanxi, China	34.866	110.44	452	Q950944	永济|永济市
+Toyama	Japan	36.7	137.217	416	Q204266	トヤマ|トヤマシ
+Bawshar	Muscat, Oman	23.578	58.4	383	Q2892151	بوشر
+Savar	Dhaka Division, Bangladesh	23.849	90.25	379	Q1027100	সাভার উপজেলা
+New Delhi	Delhi, India	28.621	77.215	318	Q987	नई दिल्ली
+Batna	Algeria	35.556	6.174	290	Q338844	ولاية باتنة
+Ibaraki	Osaka, Japan	34.816	135.568	288~	Q502403	茨木市|茨木
+Satna	Madhya Pradesh, India	24.577	80.827	283	Q58794	সাতনা|ସାତନା
+Saugor	Madhya Pradesh, India	23.839	78.739	275	Q1006355	सागर|সাগর|સાગર|सागर शहर|ಸಾಗರ್|ସାଗର|సాగర్
+Yoshkar-Ola	Mariy-El Republic, Russia	56.639	47.891	268	Q5449	Йошкaр-Ола|Йошкар-Ола
+Djelfa	Algeria	34.673	3.263	266	Q2794758	ولاية الجلفة
+Rishon LeTsiyyon	Central, Israel	31.971	34.789	259	Q201051	ראשון לציון
+Naihati	West Bengal, India	22.894	88.415	253	Q68593	নৈহাটি|नैहाटी|নৈহাটী
+Sétif	Algeria	36.191	5.414	252	Q244004	ولاية سطيف
+Borujerd	Lorestan Province, Iran	33.897	48.752	252	Q605454	بوروجيرد
+Uluberiya	West Bengal, India	22.476	88.099	235	Q2318927	ولوبیریا
+Paris 15 Vaugirard	Île-de-France, France	48.841	2.3	230	Q191066	XVe
+Nandyal	Andhra Pradesh, India	15.478	78.484	211	Q1772751	நந்தியால்
+Sidi Bel Abbes	Algeria	35.19	-0.631	210	Q852276	ولاية سيدي بلعباس
+Kanggye	Chagang, North Korea	40.969	126.585	210	Q489825	강계시|강계
+Gangneung	Gangwon-do, South Korea	37.753	128.872	208	Q42056	강릉시|강릉
+Biskra	Algeria	34.85	5.728	205	Q312759	ولاية بسكرة
+Gaoping	Sichuan, China	30.776	106.103	204	Q1200060	高坪
+Arba Minch	South Ethiopia Regional State, Ethiopia	6.033	37.55	201	Q626861	አርባ ምንጭ
+Sambhal	Uttar Pradesh, India	28.585	78.57	196	Q247248	ସମ୍ଭାଲ|সাম্বাল
+Bukan	West Azerbaijan, Iran	36.521	46.209	194	Q606564	بوکان
+Sambalpur	Odisha, India	21.465	83.976	189	Q876483	সাম্বালপুর|ସମ୍ବଲପୁର|সম্বলপুর
+Paris 18 Buttes-Montmartre	Île-de-France, France	48.892	2.344	183	Q186115	XVIIIe
+Skikda	Algeria	36.876	6.909	183	Q2292517	ولاية سعيدة
+Bushehr	Iran	28.969	50.837	165	Q158928	بوشِهر|بوشهر
+Paris 16 Passy	Île-de-France, France	48.864	2.277	159	Q194420	XVIe
+Paris 17 Batignolles-Monceau	Île-de-France, France	48.883	2.322	159	Q575565	XVIIe
+Saharsa	Bihar, India	25.875	86.596	157	Q1949422	ସାହାର୍ସା
+Sasaram	Bihar, India	24.949	84.016	147	Q1949410	সাসারাম|સાસારામ|सासाराम|ସାସାରାମ|ਸਾਸਾਰਾਮ|సాసరం
+Bukoba	Kagera, Tanzania	-1.332	31.812	145	Q654259	بوكوبا
+Ghardaïa	Algeria	32.491	3.673	143	Q622841	ولاية غرداية
+Valsad	Gujarat, India	20.61	72.934	140	Q302654	ولساڈ
+Botad	Gujarat, India	22.169	71.667	130	Q858162	بوتاد
+Nankana Sahib	Punjab, Pakistan	31.45	73.707	130	Q2353077	ਨਨਕਾਣਾ ਸਾਹਿਬ
+Relizane	Algeria	35.737	0.556	123	Q402738	ولاية غليزان
+Sawai Madhopur	Rajasthan, India	26.023	76.344	121	Q946827	ସାୱାଇ ମାଧୋପୁର
+Satara	Maharashtra, India	17.686	73.993	120	Q581562	सातारा|সাতারা|સાતારા|ସାତାରା
+Mengmao	Yunnan, China	24.001	97.865	113	Q1355911	勐卯
+Bou Saâda	M'Sila, Algeria	35.209	4.174	112	Q401741	بوسعادة|بو سعادة|بوابة الصحراء
+Nandurbar	Maharashtra, India	21.367	74.241	111	Q2087583	নন্দুরবার|नन्दुरबार|நந்தூர்பர்
+Gabès	Gabès Governorate, Tunisia	33.881	10.098	110	Q215661	ولاية قابس
+Kiryu	Gunma, Japan	36.4	139.333	109	Q634022	桐生市|桐生
+Sohar	Al Batinah North, Oman	24.347	56.709	108	Q943270	ولاية صحار
+Bundi	Rajasthan, India	25.439	75.637	105	Q862612	بوندی
+Aïn Oussera	Djelfa, Algeria	35.451	2.906	98	Q651497	بول كازيل
+Dijkot	Punjab, Pakistan	31.217	72.996	97	Q5276491	ڈجکوٹ
+Sahebganj	Jharkhand, India	25.244	87.635	96	Q2341439	সাহেবগঞ্জ|સાહિબગંજ|साहिबगंज|ಸಾಹೇಬಂಜ್|ସାହିବଗଞ୍ଜ|సాహెబ్ గంజ్
+Sanand	Gujarat, India	22.992	72.382	96	Q2228906	সানন্দ|સાણંદ|सानंद|ସାଣନ୍ଦ
+Biba	Beni Suweif, Egypt	28.924	30.985	95	Q4902946	ببا
+Aksum	Tigray, Ethiopia	14.121	38.723	94	Q5832	አክሱም
+Dinga	Punjab, Pakistan	32.641	73.72	90	Q5278157	ڈینگا
+Sangrur	Punjab, India	30.245	75.845	89	Q2441398	সাংরুর
+El Bayadh	Algeria	33.683	1.019	86	Q648784	ولاية البيض
+Bumahen	Tehran, Iran	35.73	51.869	79	Q2438632	بومِ هِن|بوم هِند|بومهن
+Rosh Ha‘Ayin	Central, Israel	32.095	34.954	79	Q168202	ראש העין
+Bodhan	Telangana, India	18.662	77.886	78	Q859167	بودھن
+Kundla	Gujarat, India	21.342	71.306	77	Q2734216	સાવરકુંડલા|सावरकुंडला|ସାବରକୁଣ୍ଡଲା
+Visnagar	Gujarat, India	23.699	72.552	77	Q2452712	وشناگر
+Keren	Anseba, Eritrea	15.778	38.451	75	Q534409	ከረን
+Bosaso	Bari, Somalia	11.284	49.182	74	Q331556	بوصاصو
+Sangareddy	Telangana, India	17.625	78.087	72	Q59061593	સાંગરેડ્ડી|ସାଙ୍ଗାରେଡ୍ଡି
+Sur	Southeastern Governorate, Oman	22.567	59.529	71	Q737270	ولاية صور
+Bolpur	West Bengal, India	23.663	87.697	71	Q858304	بول پور
+Ranaghat	West Bengal, India	23.176	88.567	71	Q2036954	ರಣಘಾಟ್|రణఘాట్
+Samastipur	Bihar, India	25.862	85.78	68	Q1925191	समस्तीपूर|ସମସ୍ତିପୁର|సమస్తిపూర్|সমস্তিপুর|સમસ્તીપુર|समस्तीपुर
+Buldhana	Maharashtra, India	20.529	76.185	67	Q47934	بولدہانا
+Bongaigaon	Assam, India	26.477	90.558	67	Q3429538	بونگائی گاؤں
+Saiki	Oita, Japan	32.95	131.9	67	Q847546	佐伯市|佐伯
+Borsad	Gujarat, India	22.408	72.898	63	Q858219	بورساد
+Revda	Sverdlovsk Oblast, Russia	56.802	59.938	62	Q193277	Рәүде
+Sahaswan	Uttar Pradesh, India	28.072	78.751	61	Q2717953	ସାହାସ୍ୱାନ
+Hezuo	Gansu, China	34.986	102.909	59	Q1364651	合作|合作市|合作镇
+Kawthoung	Tanintharyi Region, Myanmar	9.982	98.55	58	Q978611	ကော့သောင်းမြို့
+Samarlakota	Andhra Pradesh, India	17.057	82.176	57	Q2563400	સામર્લકોટ|सामलकोट|ସାମରଲାକୋଟା|ਸਾਮਲਕੋਟ|సామర్లకోట
+Bobbili	Andhra Pradesh, India	18.574	83.359	57	Q861841	بوبلی
+Sattenapalle	Andhra Pradesh, India	16.394	80.152	57	Q3445011	ସାତ୍ତେନାପଲ୍ଲି
+Boudouaou	Boumerdes, Algeria	36.727	3.41	56	Q311984	بودواو
+Boghni	Tizi Ouzou, Algeria	36.542	3.953	55	Q1649016	بوغني
+Sagara	Karnataka, India	14.165	75.029	55	Q1648262	सागर|ಸಾಗರ|ସାଗର|সাগর|సాగర
+Samana	Punjab, India	30.154	76.199	54~	Q520197	समाना|ਸਮਾਣਾ|সামানা|સમાના|ಸಮನಾ|ସମାନା|సమాన
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	સાન્દિલા|ସାଣ୍ଡିଲା
+Nasirabad	Rajasthan, India	26.305	74.734	52	Q3870501	నసీరాబాద్|નસીરાબાદ|नसीराबाद
+Bulaq Abu al 'Ila	Cairo, Egypt	30.06	31.231	52	Q1003523	بولاق أبو العلا|بولاق
+Bol	Lac, Chad	13.467	14.714	51	Q891241	بول
+Pèlèngana	Ségou, Mali	13.427	-6.222	51	Q2425903	Pɛ̀linŋana
+Saluru	Andhra Pradesh, India	18.517	83.205	50	Q2563482	సాలూరు|সালুর|સાલુર|सालूर|ସାଲୁର|ಸಾಲೂರು
+Babila	Rif-dimashq, Syria	33.471	36.331	50		ببيلا
+Bur Fu'ad	Port Said, Egypt	31.244	32.32	50		بور فؤاد
+Gapyeong	Gyeonggi-do, South Korea	37.831	127.511	50		가평|가평군
+Hpa-An	Kayin State, Myanmar	16.89	97.635	50	Q1209404
+Hpakan	Kachin State, Myanmar	25.614	96.315	50
+Itoshima	Fukuoka, Japan	33.542	130.184	50		糸島
+Kameoka	Kyoto, Japan	35	135.583	50	Q49355872	亀岡市|亀岡
+Kangnyŏng	South Hwanghae, North Korea	37.907	125.51	50		강령
+Katori-shi	Chiba, Japan	35.898	140.499	50	Q49356304	佐原市
+Tangping	Guangdong, China	22.032	111.935	50	Q10931003	塘坪镇
+Xinhe	Shandong, China	36.925	119.593	50		新河
+Xuhui	Shanghai, China	31.196	121.447	50		徐汇
+Sardhana	Uttar Pradesh, India	29.146	77.614	50	Q2307984	সার্ধানা|ସାର୍ଧାନା
+Kameyama	Mie, Japan	34.85	136.45	50	Q646858	亀山
+Kawkareik	Kayin State, Myanmar	16.555	98.237	48	Q6380013	ကော့ကရိတ်မြို့
+Sadasivpet	Telangana, India	17.619	77.953	48	Q2229196	ସାଦାସିବପେଟ
+Sawara	Chiba, Japan	35.883	140.5	47	Q1203453	佐原市
+Selu	Maharashtra, India	19.455	76.441	47	Q2718737	সাইলু|ସାଇଲୁ
+Ranavav	Gujarat, India	21.687	69.745	46	Q2570700	ರಣವವ್|రణవవ్
+Naẕerat ‘Illit	Northern, Israel	32.708	35.325	46	Q167659	נוף הגליל|נוֹף הַגָּלִיל
+Nandi Kotkur	Andhra Pradesh, India	15.857	78.266	45	Q6963320	নন্দিকোটকুর|நந்திகோட்கூர்
+Deeg	Rajasthan, India	27.472	77.326	45	Q1192807	ڈیگ
+Maruobara	Shizuoka, Japan	34.739	138.143	44		丸尾原
+Luntai	Xinjiang, China	41.78	84.27	43	Q1023121	بۈگۈر
+Sainthia	West Bengal, India	23.948	87.68	43	Q740450	সাঁইথিয়া|साँइथिया
+Boujdour	Western Sahara	26.131	-14.485	43		بوجدور
+Nainital	Uttarakhand, India	29.397	79.447	42	Q773213	नैनिताल|নৈনিতাল|નૈનિતાલ|नैनीताल|ਨੈਨੀਤਾਲ|நைனித்தால்|നൈനിത്താൾ
+Tiancheng	Chongqing, China	30.868	108.37	42	Q10939275	塘坊场
+Aghjabadi	Ağcabǝdi, Azerbaijan	40.05	47.459	41	Q1983875	Агджабеди
+Savanur	Karnataka, India	14.973	75.337	41	Q1026882	সাবানুর|સાવાનુર|ସାବାନୁର|సావనూర్
+Nannambra	Kerala, India	10.992	75.908	41	Q16134922	നന്നമ്പ്ര ഗ്രാമ പഞ്ചായത്ത്
+Sabalgarh	Madhya Pradesh, India	26.249	77.408	40	Q2548310	ସାବଲଗଡ଼
+Nibong Tebal	Penang, Malaysia	5.166	100.478	40	Q848853	高渊
+Samalkha	Haryana, India	29.236	77.013	40	Q2557930	সামালখা|समालखा|ସାମାଲଖା
+Sanawad	Madhya Pradesh, India	22.174	76.07	39	Q2465668	সানাওয়াদ|ସାନାୱାଦ
+Sangaria	Hanumangarh, Rajasthan, India	29.799	74.467	39	Q1320932	সাঙ্গারিয়া|ସାଙ୍ଗାରିଅା
+Bodh Gaya	Bihar, India	24.698	84.987	38	Q176767	بودھ گیا
+Nandigama	Andhra Pradesh, India	16.772	80.286	38	Q3428280	নন্দীগামা|நந்திகமா
+Shahbazpur	Bihar, India	26.305	87.289	38	Q10984940	ஸாஹ்பாஷ்பூர்
+Sathyamangalam	Tamil Nadu, India	11.505	77.238	38	Q242563	ସାଥ୍ୟମଙ୍ଗାଲମ
+Yolöten	Mary, Turkmenistan	37.299	62.36	38	Q2985985	Иолотань
+Satana	Maharashtra, India	20.595	74.203	38	Q2247428	సాతన|সাতানা
+Aghdam	Ağdam, Azerbaijan	39.991	46.927	38	Q540844	Агдам
+Sarangpur	Madhya Pradesh, India	23.567	76.473	37	Q2548329	સારંગપુર|सारंगपुर|ಸಾರಂಗ್ಪುರ್|ସାରଙ୍ଗପୁର|సారంగ్ పూర్
+Sanduru	Karnataka, India	15.086	76.547	37	Q1698292	સાંદુરું|ସାଣ୍ଡୁରୁ
+Boisar	Maharashtra, India	19.804	72.756	36	Q858592	بوئسر
+Sadabad	Uttar Pradesh, India	27.438	78.038	36	Q2543436	सादाबाद|ସାଦାବାଦ
+Babina	Uttar Pradesh, India	25.239	78.47	36	Q585789	ببینا
+Budhana	Uttar Pradesh, India	29.288	77.475	35	Q861968	بڈھانہ
+Safidon	Haryana, India	29.406	76.67	35	Q2557947	સાફિડોન|ସାଫିଦୋନ
+Sankeshwar	Karnataka, India	16.256	74.482	35	Q721843	ସାଙ୍କେଶ୍ଵର
+Sangole	Maharashtra, India	17.439	75.194	34	Q2544948	সানগোলে|સાંગોલ|सांगोले|ಸಾಂಗೋಲೆ|सांगोला|ସାଙ୍ଗୋଲେ
+Salaya	Gujarat, India	22.31	69.604	33	Q2734222	ସାଲୟା
+Sanchore	Rajasthan, India	24.754	71.773	33	Q2566539	সান্চোরে|સાંચોર|सांचोर|ସାଞ୍ଚୋର
+Vallabh Vidyanagar	Gujarat, India	22.533	72.9	33	Q2234110	ولبھ ودیا نگر
+Saoner	Maharashtra, India	21.385	78.922	32	Q2544743	सावनेर|সাওনের|ସାୱନେର|ಸಾವನೇರ್|সাওম
+Sattur	Tamil Nadu, India	9.356	77.925	32	Q2229604	সাত্তুর|સાતુર|सात्तूर|ସାତ୍ତୁର
+Saswad	Maharashtra, India	18.344	74.031	32	Q2544796	সাসওয়াদ|સાસવાડ|ಸಾಸ್ವಾಡ್|सासवड|ସାସବାଦ
+Jam	Bushehr, Iran	27.83	52.325	31	Q862336	ولایت
+Naspur	Telangana, India	18.846	79.462	31	Q2563445	नसपुर|ਨਸਪੁਰ|నస్పూర్
+Kusŏng-si	P'yŏngan-bukto, North Korea	39.98	125.253	31	Q27244995	귀성
+Narimasu	Tokyo, Japan	35.784	139.632	30		成増
+Rais Hamidou	Algiers, Algeria	36.817	3.013	30		بوانت بسكاد
+Sankagiri	Tamil Nadu, India	11.476	77.866	29	Q9847	ସାଙ୍କରି
+Sagwara	Rajasthan, India	23.68	74.02	29	Q2718968	সাগওয়ারা|સાગવારા|सागवाड़ा|ସାଗୱାରା
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	بومرداس|بو مرداس
+Boukadir	Chlef, Algeria	36.066	1.126	29	Q1648911	بوقادير
+Tehri	Uttarakhand, India	30.391	78.48	28	Q2249856	नई टिहरी
+Sankrail	West Bengal, India	22.55	88.225	28	Q26780570	সাঁকরাইল
+Sausar	Madhya Pradesh, India	21.656	78.797	27	Q2546577	সাউসার|ସାଉସାର
+Sadri	Rajasthan, India	25.186	73.453	27	Q2551307	সাদরি|सादडी|ସାଦ୍ରି
+Samba	Jammu and Kashmir, India	32.562	75.12	27	Q2731787	सांबा|ਸਾਂਬਾ
+Songadh	Gujarat, India	21.17	73.564	27	Q2734240	ಸಾಂಗ್ಧಡ್
+Jonava	Kaunas, Lithuania	55.08	24.275	26	Q743218	Ионава
+Bokoro	Hadjer-Lamis, Chad	12.378	17.059	26	Q2909258	بوكورو
+Ganghwa-gun	Incheon, South Korea	37.747	126.486	26	Q27283999	강화군
+Saiha	Mizoram, India	22.492	92.981	25	Q2576192	সাইহা|ಸಾಯ್ಹ|ସାଇହା
+Sandi	Uttar Pradesh, India	27.289	79.952	25	Q2717539	सांडी|ସାଣ୍ଡି
+Sakleshpur	Karnataka, India	12.941	75.785	25	Q2475072	સાકલેશપુર
+Nainpur	Madhya Pradesh, India	22.43	80.106	25	Q2446391	नैनपुर|நைன்பூர்
+Safipur	Uttar Pradesh, India	26.738	80.344	25	Q2717627	साफीपुर|ସାଫିପୁର
+Sahaspur	Uttar Pradesh, India	29.121	78.623	24	Q2717638	ସାହାସପୁର
+Nandgaon	Maharashtra, India	20.307	74.655	24	Q1931382	நந்தகான்|নন্দগাঁও|ନନ୍ଦଗାଓଁ
+Pawgan	Yangon, Myanmar	16.908	96.098	24		Hpawt Kan|Hpawt Kan Ward
+Sawantwadi	Maharashtra, India	15.904	73.822	24	Q1130165	సావంత్వాడి|সাওয়ান্তওয়াদি|सावंतवाड़ी|ಸಾವಂತ್ವಾಡಿ|सावंतवाडी|ସାୱନ୍ତବାଡ଼ି
+Sadalgi	Karnataka, India	16.559	74.532	24	Q385985	সাডলগি
+Bhairunda	Madhya Pradesh, India	22.684	77.271	24	Q2446380	નસૃલગંજ|ನಸರುಲ್ಲಾಗಂಜ್|நஸ்ருல்லாகஞ்|నసరుల్లాగంజ్
+Lanyang	Hainan, China	19.461	109.66	24	Q10893685	兰洋|兰洋镇
+Ağdaş	Azerbaijan	40.647	47.474	24	Q1983932	Агдаш
+Saidpur	Ghazipur, Uttar Pradesh, India	25.537	83.224	23	Q3944927	ସାଇଦପୁର
+Sambhar	Rajasthan, India	26.908	75.191	23	Q1925370	সাম্ভার|साँभर|ସାମ୍ଭାର
+Takabo	Tokushima, Japan	34.128	134.534	23		高坊
+Sahawar	Uttar Pradesh, India	27.796	78.834	22	Q2717629	સાહવાર|ସାହାୱାର
+Sancoale	Goa, India	15.378	73.904	22	Q2573142	सांकवाल|सांकोले|সানকোল
+Sangod	Rajasthan, India	24.927	76.286	22	Q2718817	সানগোদ|सांगोद
+Sakri	Maharashtra, India	20.991	74.315	22	Q13121881	साक्री|ಸಾಕ್ರಿ|સાક્રી|సాక్రి|സാക്രി|સાક્રી (મહારાષ્ટ્ર)
+Samthar	Uttar Pradesh, India	25.843	78.907	22	Q2543468	समथर|ସାମଥାର
+H Street NE	of Columbia, United States	38.9	-76.996	21
+Sanaur	Punjab, India	30.302	76.458	21	Q2545523	সানাউর
+Bu'in Zahra	Qazvin Province, Iran	35.767	50.058	21		بوئین زهرا
+Savda	Maharashtra, India	21.151	75.889	21	Q3238579	সাওয়াদা|सावदा
+Kapsan-ŭp	Yanggang-do, North Korea	41.09	128.293	20	Q27247702	갑산읍
+Bogué	Brakna, Mauritania	16.592	-14.263	20	Q890721	بوغي|بوكى|بوكي
+Saraipali	Chhattisgarh, India	21.315	83.006	20	Q2559019	సారాయిపాళి
+Sawar	Rajasthan, India	25.756	75.223	20	Q2544188	सावर|সারওয়ার
+Surian	Fars, Iran	30.455	53.651	20	Q888754	بوانات
+Samrala	Punjab, India	30.836	76.193	20	Q2545261	সামরালা|સમરાલા|समराला|ಸಮ್ರಾಲ|ਸਮਰਾਲਾ|సామర్ల
+Samuyuzi	Xinjiang, China	43.719	81.864	20		萨木于孜
+Nainwa	Rajasthan, India	25.771	75.85	19	Q2544256	नैनवा|நைனவா|નૈનવા
+Sardulgarh	Punjab, India	29.692	75.236	19	Q2546476	সার্দুলগড়
+Agidel	Bashkortostan Republic, Russia	55.909	53.934	19	Q102737	Агидель
+Oulmes	Rabat-Salé-Kénitra, Morocco	33.426	-6.001	19		ولماس
+Vallabhi	Gujarat, India	21.889	71.879	19	Q2772307	ولابھی
+Agryz	Tatarstan Republic, Russia	56.523	52.994	19	Q102746	Агрыз
+Savli	Gujarat, India	22.562	73.223	18	Q7428379	সাভলি|સાવલી|ಸಾವ್ಲಿ
+Minakami	Gunma, Japan	36.688	138.986	18	Q7850086	月夜野|月夜野町
+Samdari	Rajasthan, India	25.813	72.579	18	Q7409136	समदड़ी
+Khasab	Musandam Governorate, Oman	26.18	56.248	18	Q426646	ولاية خصب
+Yongcheng	Chongqing, China	29.021	106.82	18		永城镇|永城
+Jiayi	Xinjiang, China	36.855	81.635	18		加依
+Aginskoye	Zabaykalskiy (Transbaikal) Kray, Russia	51.108	114.542	17	Q393898	Агинское|Ага
+Bu'aale	Middle Juba, Somalia	1.083	42.583	17	Q997314	بؤال
+Tangfang	Chongqing, China	31.393	109.309	17		塘坊|塘坊乡
+Takatsukadai	Nara, Japan	34.583	135.726	17		高塚台
+Tin Wan	Southern, Hong Kong	22.251	114.147	17		田灣
+Bousso	Chari-Baguirmi, Chad	10.485	16.711	17	Q658168	بوسو
+Babrala	Uttar Pradesh, India	28.264	78.406	17	Q589819	ببرالا
+Salumbar	Rajasthan, India	24.135	74.044	17	Q2544199	সালুম্বার
+Sawer	Madhya Pradesh, India	22.974	75.827	16	Q2571707	सांवेर|সাওের|સાવેર|ಸಾಯರ್
+Dilijan	Tavush, Armenia	40.74	44.863	16	Q39569	Հին Դիլիջան
+Kano	Osaka, Japan	34.493	135.639	16		加納
+Sayla	Gujarat, India	22.549	71.483	15	Q2775259	সায়লা|સાયલા|ಸಾಯಲಾ
+Budgam	Jammu and Kashmir, India	34.015	74.721	15	Q2577678	بڈگام
+Sayan	Gujarat, India	21.32	72.882	15		सायन|সায়ান|સાયણ
+Sarangarh	Chhattisgarh, India	21.586	83.079	15	Q2317301	সারণগড়|સારંગગઢ|सारंगढ़|ಸಾರಂಘರ್|సారన్గఢ్
+Sayalgudi	Tamil Nadu, India	9.169	78.447	15	Q2716110	सायलगुड़ी
+Sakharkherda	Maharashtra, India	20.206	76.398	15		साखरखेर्डा
+Sakoli	Maharashtra, India	21.087	79.991	15	Q7403046	সাকোলী|સાકોલી|साकोली
+Gautampura	Madhya Pradesh, India	22.987	75.519	15	Q2546430	रणजी गौतमपुरा
+Bodri	Madhya Pradesh, India	23.165	81.433	14	Q858405	بوڈری
+Salon	Uttar Pradesh, India	26.029	81.454	14	Q1925383	সালোন
+Sathankulam	Tamil Nadu, India	8.442	77.913	14	Q2715680	সাথাঙ্কুলাম|सातांकुलम
+Olpad	Gujarat, India	21.336	72.752	14	Q2726258	ولپاد
+Sanquelim	Goa, India	15.564	74.008	14	Q720140	सांकेलिम|साखळी|সাংকেলিম
+Sasni	Uttar Pradesh, India	27.703	78.083	13	Q2717855	सासनी
+Sambra	Karnataka, India	15.87	74.611	13	Q7409088	ಸಾಂಬ್ರ
+Sawyerpuram	Tamil Nadu, India	8.682	78.027	13	Q7428745	सायरपुरम|സമുദ്രപുരം
+Nannilam	Tamil Nadu, India	10.879	79.611	13	Q632960	નનિલામ|नन्निलम|ನನ್ನಿಲಂ|నన్నిలం
+Sapatgram	Assam, India	26.337	90.124	12	Q2732976	সাপটগ্ৰাম|সাপটগ্রাম|सापटग्राम
+Sailana	Madhya Pradesh, India	23.462	74.923	12	Q2548299	সাইলানা
+Sadat	Uttar Pradesh, India	25.671	83.303	11	Q1925358	सादात
+Saitual	Mamit, Mizoram, India	23.972	92.575	11	Q2726255	সাইতুয়াল
+Sampla	Rohtak, Haryana, India	28.778	76.776	11	Q26792647	सांपला
+Naliya	Gujarat, India	23.261	68.827	11	Q6960925	নৈল্য
+Nandgaon	Uttar Pradesh, India	27.711	77.387	10	Q2627110	নন্দগাঁও|நந்தகோன்
+Nai Garhi	Madhya Pradesh, India	24.787	81.779	10	Q2552156	नईगढ़ी
+Santokhgarh	Himachal Pradesh, India	31.352	76.318	9.4	Q2558670	সান্তখগ্রহ
+Samayanallur	Tamil Nadu, India	9.979	78.036	9.2	Q7408927	समयनल्लूर|സമയാസൂർ
+Sanchi Town	Madhya Pradesh, India	23.486	77.738	8.4	Q16899727	સાંચી|साँची|सांची|సాంచి
+Bomdila	Arunachal Pradesh, India	27.265	92.425	8.4	Q859141	بومدیلا
+Borim	Goa, India	15.367	74	8.3	Q4945134	بورم
+Sahapur	West Bengal, India	22.524	88.167	7.9	Q2733967	সাহাপুর|साहापुर
+Sakit	Uttar Pradesh, India	27.435	78.779	7.8	Q2717655	സാകിത്
+Dera Baba Nanak	Punjab, India	32.037	75.028	7.5	Q1190222	ڈیرہ بابا نانک
+Sathamba	Gujarat, India	23.171	73.328	7.2	Q7426123	સાઠંબા
+Sabroom	Tripura, India	23.002	91.724	7.1	Q2733025	সাব্রুম
+Ghansor	Madhya Pradesh, India	22.66	79.95	7.1	Q2313263	घंसौर
+Sanoor	Karnataka, India	13.175	74.992	6.9	Q7418891	सानूर
+Sanguem	Goa, India	15.229	74.151	6.4	Q614055	সাঙ্গুয়েম|సాన్జియం
+Saligao	Goa, India	15.554	73.79	6.3	Q2734462	সালিগাও|સાલીગાવ|सालगाँव
+Sairang	Mizoram, India	23.81	92.652	6.0	Q2726267	সাইরাং
+Sanvordem	Goa, India	15.263	74.12	5.1	Q720846	सांवर्डे|সানভোরদেম

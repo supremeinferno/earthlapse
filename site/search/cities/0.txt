@@ -1,0 +1,622 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	Hô Chi Minh Ville
+Hefei	Anhui, China	31.864	117.281	9466	Q185684	Ho-fei-hsien|Ho-fei-shih|Ho-fei|Hozfeiz
+Weifang	Shandong, China	36.71	119.102	9387	Q217698	濰坊
+Hong Kong	Asia	22.278	114.175	7396	Q8646
+Hohhot	Inner Mongolia, China	40.811	111.652	3446	Q535534	Hou-ho
+Haikou	Hainan, China	20.034	110.347	3002	Q189823	Hoihau|Hoihow|Hoi Hao|Xeyko shehir
+Huizhou	Guangdong, China	23.111	114.415	2900	Q59173	Xuyjo shehiri
+Yinchuan	Ningxia, China	38.468	106.273	2859	Q211243	Ho-lan
+Baotou	Inner Mongolia, China	40.652	109.844	2762	Q569907	باۋتۇ شەھىر
+Belo Horizonte	Minas Gerais, Brazil	-19.921	-43.938	2722	Q42800
+Houston	Texas, United States	29.763	-95.363	2314	Q16555
+Cixi	Zhejiang, China	30.176	121.246	1458	Q706161	Xushan|Xushan Jiedao
+Luoyang	Henan, China	34.673	112.437	1391	Q187136	Honanfu|Honan
+Heze	Shandong, China	35.239	115.474	1347	Q332753	Ho-tse-shih|Ho-tse|Hotseh-hsien|Hotseh
+Bien Hoa	Dong Nai, Vietnam	10.945	106.824	1272	Q19316
+Xuchang	Henan, China	34.032	113.863	1266	Q404529
+Xuzhou	Jiangsu, China	34.204	117.284	1254	Q57719
+Srinagar	Jammu and Kashmir, India	34.086	74.806	1206	Q170115	ਸ੍ਰੀਨਗਰ
+Hong Kong Island	Hong Kong	22.263	114.184	1196	Q19483
+Shangrao	Jiangxi, China	28.452	117.943	1116	Q363479	Xuri
+Xianyang	Shaanxi, China	34.338	108.703	1034	Q497341	咸陽
+Rangpur	Rangpur Division, Bangladesh	25.747	89.252	1031	Q994514	রংপুর
+Howrah	West Bengal, India	22.577	88.319	1028	Q205697
+Hezhou	Guangxi, China	24.404	111.567	1005	Q572014	Hohcouh
+Thanh Hóa	Thanh Hóa Province, Vietnam	19.8	105.767	850	Q36175
+Yibin	Sichuan, China	28.759	104.64	836	Q427265	Xufu|Xuzhou Cheng
+Petaling Jaya	Selangor, Malaysia	3.107	101.607	808	Q864965	PJ
+Hondlon	Inner Mongolia, China	40.648	109.794	788	Q1201692
+Homs	Syria	34.724	36.726	775	Q131301	Houmousse
+Xuancheng	Anhui, China	30.953	118.755	774	Q360942	Xuanzhou
+Hegang	Heilongjiang, China	47.347	130.29	743	Q349982	Ho-kang
+Riga	Latvia	56.946	24.106	743	Q1773	Рига
+Al Hudaydah	Yemen	14.798	42.955	735	Q270041	Hodeida|Hodaidah
+Honcho	Chiba, Japan	35.701	139.986	645	Q271417
+Hebi	Henan, China	35.732	114.286	635	Q404301	Ho-pi|Ho-pi-shih|Hopitsi
+Balbala	Djibouti	11.562	43.107	554	Q804669	بالبالا
+Nellore	Andhra Pradesh, India	14.45	79.987	548	Q61434	नेल्लौर|नेल्लोर|ନେଲ୍ଲୋର|नेल्लूरु-नगरम्|નેલ્લોર|নেল্লোর
+Hanover	Lower Saxony, Germany	52.371	9.733	515~	Q5963	Honovere
+Kashgar	Xinjiang, China	39.467	75.987	507	Q170521	喀什|喀什市
+Homyel	Homyel’ Voblasc’, Belarus	52.434	30.975	501	Q2678	Homel|Homieĺ
+Hecun	Hebei, China	36.533	114.111	494	Q5697034	Ho-ts’un-chen|Ho-ts’un-ch’ien|Ho-ts’un
+Cheboksary	Chuvash Republic, Russia	56.132	47.246	492	Q5470	Шупашкар
+Pohang	Gyeongsangbuk-do, South Korea	36.029	129.365	492	Q42157	Hokō-dō|Hoko
+Hongjiang	Hunan, China	27.11	109.996	476	Q762724
+Heyuan	Guangdong, China	23.733	114.683	464	Q59205	Hoyün|Hoyunhsien|Ho-yüan|Ho-yüan-hsien
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Hollandia
+Gujangbagh	Xinjiang, China	37.109	79.934	409	Q235389	Ho-t’ien-chen|Ho-t’ien|Ho-tien-hsien|Hotan|Hotən
+Al Hoceima	Tanger-Tetouan-Al Hoceima, Morocco	35.252	-3.937	396	Q310350
+Hechuan	Chongqing, China	29.992	106.265	377	Q714045	Hochwan-hsien|Hochow|Ho-ch’uan-hsien|Ho-chou|Ho-ch’uan-shih|Hochwan|Ho-ch’uan
+Fengshan	Takao, Taiwan	22.627	120.361	356	Q633500	Hōng-soaⁿ-khu
+Honolulu	Hawaii, United States	21.307	-157.858	351	Q18094	Honoloulou|Honoruru
+Chifeng	Inner Mongolia, China	42.268	118.964	347	Q570829	Hongshan Qu
+Hoa Lư	Ninh Binh, Vietnam	20.258	105.98	319	Q131417547
+Holguín	Holguín Province, Cuba	20.887	-76.263	319	Q244154	Holquin
+Sariwŏn-si	North Hwanghae, North Korea	38.507	125.756	310	Q505807	Hozan
+Xinyi	Jiangsu, China	34.384	118.346	301	Q1344902	新沂
+Barasat	West Bengal, India	22.722	88.482	298	Q685315	باراسات
+Bally	West Bengal, India	22.649	88.341	297	Q601897	بالی، ہاوڑہ
+Baiyin	Gansu, China	36.547	104.17	294	Q532981	Ho-chia-ch’uan
+Noida	Uttar Pradesh, India	28.58	77.33	294	Q278204	നോയ്ഡ|ନୋଏଡ଼ା
+Hofuf	Eastern Province, Saudi Arabia	25.365	49.588	293	Q27136
+Atyrau	Atyrau Oblisi, Kazakhstan	47.105	51.884	291	Q486913	Атырау
+Batna	Algeria	35.556	6.174	290	Q338844	باتنة
+Long Xuyen	An Giang, Vietnam	10.386	105.435	286	Q1816394
+Artux	Xinjiang, China	39.708	76.18	285	Q668353	Атуш
+Khomeyni Shahr	Isfahan, Iran	32.686	51.536	277	Q720001	Homayoon Shahr|Homāyūnshahr
+Hakodate	Hokkaido, Japan	41.776	140.737	276	Q26418	Hokodate
+Bab Ezzouar	Algiers, Algeria	36.726	3.183	276	Q59579	باب الزوار
+Linxia Chengguanzhen	Gansu, China	35.6	103.206	274	Q653608	Ho-chou
+Rourkela	Odisha, India	22.225	84.864	273	Q1012706	ರೂರ್ಕೆಲಾ|ரூர்கேலா|రూర్కెలా
+Kakogawacho-honmachi	Hyogo, Japan	34.769	134.829	272	Q750569
+Ha Long	Quảng Ninh, Vietnam	20.95	107.073	270	Q36077	Hồng Gai|Hon Goi|Honggay|Hon Gay|Hon Gai|Hon Cay
+Ulanhot	Inner Mongolia, China	46.083	122.083	266	Q1000383	Horqin Youyi Qianqi
+Tongliao	Inner Mongolia, China	43.612	122.265	261	Q570884	Horqin Qu
+Baranagar	West Bengal, India	22.641	88.377	260	Q712504	بارا نگر
+L'Hospitalet de Llobregat	Catalonia, Spain	41.36	2.1	257	Q15470	Hospitalet de Llobregat
+Hobart	Tasmania, Australia	-42.879	147.329	255	Q40191
+Laohekou	Hubei, China	32.386	111.668	241	Q1359204	Ho-k’ou-chen
+Horlivka	Donetsk, Ukraine	48.3	38.017	240	Q157260
+Sri Ganganagar	Rajasthan, India	29.92	73.875	238	Q490883	ஸ்ரீ கங்காநகர்
+Hortolândia	São Paulo, Brazil	-22.858	-47.22	237	Q952617
+Ninh Hòa	Khanh Hoa, Vietnam	12.492	109.125	231	Q10801338
+Hosur	Tamil Nadu, India	12.736	77.833	230	Q297967
+Hougang New Town	Singapore	1.357	103.891	228	Q10860944	Hougang
+Serampore	West Bengal, India	22.753	88.342	226	Q1815367	ஸ்ரீராம்பூர்
+Nagercoil	Tamil Nadu, India	8.179	77.432	225	Q847606	नगरकोइल
+Xilin Hot	Inner Mongolia, China	43.967	116.033	213	Q1009416
+Jerez de la Frontera	Andalusia, Spain	36.686	-6.136	213	Q12303	Xerès
+Sepang	Selangor, Malaysia	2.693	101.75	212	Q20460195	Xuě bāng
+Nishi-Tokyo-shi	Tokyo, Japan	35.725	139.538	207	Q242882	Hoya-shi|Hoya
+Hosapete	Karnataka, India	15.27	76.387	206	Q33414	Hospet
+Babol	Mazandaran, Iran	36.551	52.679	203	Q605157	بابل
+Hepu	Guangxi, China	21.659	109.2	193	Q1268277	Ho-p’u-hsien|Hoppohsien|Hoppo|Ho-p’u
+Holon	Tel Aviv, Israel	32.012	34.778	192	Q192213
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Hodjent
+Hosa’ina	Central Ethiopia Regional State, Ethiopia	7.55	37.854	188	Q2754082	Hosana|Hosseina|Hosāenā|Hosanna|Hossana
+Getafe	Madrid, Spain	40.306	-3.733	188	Q8802	Xetafe
+Raebareli	Uttar Pradesh, India	26.231	81.233	186	Q1000485	ᱨᱟᱭᱵᱚᱨᱮᱞᱤ
+Neyveli	Tamil Nadu, India	11.609	79.499	179	Q2326755	ନେଭେଲି|नेयवेली
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772	Hooghly|Hooghly-Chinsura|Hooghly-Chinsurah
+Hoshiarpur	Punjab, India	31.537	75.913	169	Q928349
+Horta-Guinardó	Catalonia, Spain	41.418	2.168	168	Q1771488
+Hollywood	California, United States	34.098	-118.327	168	Q34006
+Hortaleza	Madrid, Spain	40.474	-3.641	162	Q1928529
+Tuy Hoa	Dak Lak, Vietnam	13.095	109.321	156	Q35747
+Balurghat	West Bengal, India	25.221	88.777	153	Q633291	بالور گھاٹ
+Banda	Uttar Pradesh, India	25.478	80.335	152	Q2575623	باندہ
+Raigarh	Chhattisgarh, India	21.898	83.397	150	Q1922254	ᱨᱟᱭ ᱜᱟᱲ
+Hollywood	Florida, United States	26.011	-80.149	150	Q234453
+Gainesville	Florida, United States	29.652	-82.325	145	Q487999	Hog Town
+Balasore	Odisha, India	21.493	86.933	144	Q641098	بالاسور
+Basirhat City	West Bengal, India	22.661	88.855	143	Q712515	باسیرہات
+Pyatigorsk	Stavropol Kray, Russia	44.05	43.05	143	Q41970	Pjatigorsk
+Alto Hospicio	Tarapacá, Chile	-20.269	-70.105	142	Q2217
+Srikakulam	Andhra Pradesh, India	18.299	83.898	138	Q671757	ஸ்ரீகாகுளம்
+Jiagedaqi	Inner Mongolia, China	50.417	124.117	137	Q1283517	加格达奇区|加格達奇區
+Bankura	West Bengal, India	23.232	87.072	134	Q1949030	بانکڑا
+Barysaw	Minsk, Belarus	54.228	28.505	134	Q19313	Horad Barysaw
+Dong Hoi	Quang Tri, Vietnam	17.469	106.622	134	Q1877
+Hoofddorp	North Holland, The Netherlands	52.303	4.689	133	Q995911
+Ho	Volta, Ghana	6.601	0.471	131	Q615006
+Bat Yam	Tel Aviv, Israel	32.018	34.75	129	Q208725	بات يام
+Haimen	Guangdong, China	23.193	116.612	125	Q5639331	Hoimoon
+Lecheng	Guangdong, China	25.128	113.35	124	Q1023909	乐城|乐城街道
+Honmachi	Kumamoto, Japan	32.504	130.6	123	Q11520692
+Hoima	Western Region, Uganda	1.433	31.352	123	Q1624192
+Behbahan	Khuzestan, Iran	30.596	50.242	123	Q643207	بهبهان
+Barshi	Maharashtra, India	18.235	75.693	119	Q708645	بارشی
+Hung Yen	Hưng Yên Province, Vietnam	20.646	106.051	119	Q36485	Hong-Yen
+Baran	Rajasthan, India	25.1	76.517	118	Q1816726	باراں
+Narmadapuram	Madhya Pradesh, India	22.747	77.727	118	Q620804	Hoshangābād
+Sano	Tochigi, Japan	36.317	139.583	118	Q646912	佐野市|佐野
+Pudukkottai	Tamil Nadu, India	10.381	78.821	118	Q921719	pపుదుక్కోటై
+Hofu	Yamaguchi, Japan	34.05	131.567	117	Q502209
+Baripada	Odisha, India	21.935	86.729	117	Q712356	باریپادا
+Muktsar	Punjab, India	30.474	74.517	117	Q2087676	ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ|ஸ்ரீ முஃட்சர் சாஹிப்
+Yakeshi	Inner Mongolia, China	49.283	120.733	116	Q1010264	Xuguit Qi
+Baidyabati	West Bengal, India	22.785	88.326	116	Q625394	بائدیاباتی
+Bagaha	Pashchim Champaran, Bihar, India	27.099	84.09	113	Q590593	باگاہا
+Port Blair	Andaman and Nicobar, India	11.666	92.746	112	Q203476	ஸ்ரீவிசயபுரம்
+Bagalkot	Karnataka, India	16.187	75.696	112	Q520858	باگلکوٹ
+Baneh	Kurdistan Province, Iran	35.998	45.885	110	Q643430	بانه
+Bansberia	West Bengal, India	22.954	88.401	108	Q622607	بانس بیریا
+Baghlan	Afghanistan	36.131	68.708	108	Q732879	باغلان
+Rijeka	Primorje-Gorski Kotar, Croatia	45.327	14.442	108	Q1647	Ријека
+Baharestan	Isfahan, Iran	32.488	51.773	106	Q430773	بهارستان
+Hòa Bình	Phu Tho, Vietnam	20.817	105.338	105	Q130324	Hoa Bin
+Nagaur	Rajasthan, India	27.202	73.734	105	Q2299130	ನಗೌರ್|నగౌర్
+Pulandian	Liaoning, China	39.395	121.967	104	Q1362420	Hou-lung-fang
+Roorkee	Uttarakhand, India	29.866	77.891	104	Q1020718	रूरकी|ரூர்க்கி|రూర్కీ|রূড়কী|ರೂರ್ಕಿ|રૂડકી
+Yuxi	Yunnan, China	24.355	102.542	104	Q496496	Hongta Qu|Hongta
+Nagda	Madhya Pradesh, India	23.458	75.418	104	Q1026190	নগদা
+Hong Ngu	Dong Thap, Vietnam	10.8	105.35	101	Q136783317
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308	بانسوارا
+Seri Manjung	Perak, Malaysia	4.199	100.67	100	Q7454636	ஸ்ரீ மஞ்சோங்
+Xinshi	Hubei, China	31.047	113.141	98	Q11082530	新市
+Balangir	Odisha, India	20.704	83.49	98	Q632816	بالنگیر
+Barmer	Rajasthan, India	25.746	71.392	96	Q808365	بارمیر
+Behshahr	Mazandaran, Iran	36.692	53.553	95	Q814594	بهشهر
+Hohoe	Volta, Ghana	7.152	0.474	92	Q1017008
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	Houmet Es Souk|Houmt Souq|Houmet Essouk|Houmt El Souk
+Hongseong	Chungcheongnam-do, South Korea	36.602	126.661	89	Q50343	Hongsŏng|Hongsung
+Habiganj	Sylhet Division, Bangladesh	24.38	91.413	89	Q478377	Hobiganj
+Neyyattinkara	Kerala, India	8.399	77.086	88	Q2569280	নেইয়াত্তিঙ্করা|નેયાટીંકારા|नेय्याट्टिनकरा|ନେୟାଟ୍ଟିଙ୍କାରା
+Qiongshan	Hainan, China	20.009	110.354	88	Q1022262	Hoihow
+Houndé	Hauts-Bassins, Burkina Faso	11.5	-3.517	87	Q999435
+Helong	Jilin, China	42.54	128.997	86	Q699125	Ho-lung-chen|Ho-lung
+Hoover	Alabama, United States	33.405	-86.811	85	Q79950
+Paris 10 Entrepôt	Île-de-France, France	48.871	2.356	84	Q163948	Xe
+Hawsh 'Isa	Beheira, Egypt	30.913	30.29	83	Q4165211	Ḥôsh ‘Îsa
+Bagamoyo	Pwani, Tanzania	-6.442	38.904	82	Q799843	باجامويو
+Tatebayashi	Gunma, Japan	36.25	139.533	81	Q858016	館林市|館林
+Homestead	Florida, United States	25.469	-80.478	81	Q280557
+Tangjiazhuang	Hebei, China	39.743	118.451	79	Q6514710	唐家庄
+Netrakona	Mymensingh Division, Bangladesh	24.884	90.729	79	Q4317947	নেত্রকোণা
+Hammond	Indiana, United States	41.583	-87.5	78	Q856860	Hohman
+Inowrocław	Kujawsko-Pomorskie, Poland	52.799	18.264	78	Q378821	Hohensalza
+Baramulla	Jammu and Kashmir, India	34.209	74.343	77	Q712644	بارہ مولہ
+Nagina	Uttar Pradesh, India	29.444	78.436	77	Q2441847	नगीना|નગિના|నగిన
+Hove	England, United Kingdom	50.831	-0.167	75	Q989616
+Bhalwal	Punjab, Pakistan	32.266	72.898	75	Q2791141	بالوال
+Shumen	Bulgaria	43.271	26.923	72	Q181830	Шумен
+Le Bardo	Tunis Governorate, Tunisia	36.811	10.135	72	Q27263	باردو
+Qarasu	Xinjiang, China	44.203	80.416	71	Q10565907	Ho-ch’eng|Ho-erh-kuo-ssu|Horgos|Hoerkwosze|Ho-ch’eng-chen|Ho-ch’eng-hsien
+Bapatla	Andhra Pradesh, India	15.904	80.467	71	Q633274	باپاتلا
+Pala	Mayo-Kebbi Ouest, Chad	9.365	14.907	71	Q1774419	بالا
+Badvel	Andhra Pradesh, India	14.745	79.063	71	Q3412838	بادویل
+Basavakalyan	Karnataka, India	17.874	76.95	70	Q712521	باساواکالیان
+Saldanha	Western Cape, South Africa	-33.012	17.944	68	Q1643816	Hoedjesbaai|Hoetjes Bay|Hoedjes Bay
+Nahariyya	Northern, Israel	33.009	35.098	68	Q167749	נהריה
+Babati	Manyara, Tanzania	-4.217	35.75	67	Q276746	بابتي
+Hod HaSharon	Central, Israel	32.159	34.893	66	Q152379
+Hounslow	England, United Kingdom	51.468	-0.361	66	Q2022317
+Baqershahr	Tehran, Iran	35.532	51.405	65	Q1776179	باقِرابادِ باقِرُف|باقِر آباد|باقر آباد باقراف|باقرشهر
+Bazarak	Panjshir, Afghanistan	35.313	69.515	65	Q1982148	بازارك|بازارک|بازاراک
+Khulm	Balkh, Afghanistan	36.697	67.698	65	Q1014375	بازار خلم
+Horad Zhodzina	Minsk, Belarus	54.099	28.333	63	Q200905
+Nokha	Rajasthan, India	27.562	73.471	63	Q1749714	নোখা|ନୋଖା|நோகா
+Nagari	Andhra Pradesh, India	13.321	79.586	62	Q3869911	नगरि|ਨਗਰੀ|నగరి
+Bamyan	Afghanistan	34.822	67.827	62	Q214495	باميان|بامیان
+Beja	Béja Governorate, Tunisia	36.726	9.182	62~	Q814982	باجة
+Barh	Bihar, India	25.483	85.709	61	Q709313	باڑھ، بھارت
+Horsens	Central Jutland, Denmark	55.861	9.85	61	Q190235
+Bardoli	Gujarat, India	21.123	73.112	61	Q712003	باردولی
+Shuya	Ivanovo Oblast, Russia	56.849	41.387	61	Q198358	Шуя
+Umm el Fahm	Haifa, Israel	32.518	35.154	60	Q168245	بأم النور
+Nedumangad	Kerala, India	8.603	77.001	60	Q932690	নেড়ুমঙ্ঘাট|નેદુમાનગડ|नेडुमंगाड|ନେଦୁମାନଗଡ଼
+Nerkunram	Tamil Nadu, India	13.062	80.209	60	Q2541166	नेरकुन्रम
+Hezuo	Gansu, China	34.986	102.909	59	Q1364651	Ho-tso
+Hongqiao	Hunan, China	26.768	112.108	58	Q4144384
+Hoskote	Karnataka, India	13.071	77.798	57	Q1708186
+Honiara	Solomon Islands	-9.433	159.95	56	Q40921
+Ropar	Punjab, India	30.969	76.527	56	Q2341875	രൂപാർ|রূপনগর|रूपनगर|ರೂಪ್ನಗರ್|ରୂପନଗର|ਰੂਪਨਗਰ|ரூப்நகர்|రూప్నగర్
+Barwani	Madhya Pradesh, India	22.032	74.9	56	Q809660	باروانی
+Baramati	Maharashtra, India	18.152	74.578	54	Q712015	بارامتی
+Bahla'	Ad Dakhiliyah, Oman	22.979	57.305	54	Q1408909	بهلاء
+Hoboken	New Jersey, United States	40.744	-74.032	54	Q138578	Hobocan|Hoebuck
+Sandila	Uttar Pradesh, India	27.07	80.515	53	Q2717875	স্যান্ডিলা|ಸ್ಯಾಂಡೈಲ್
+Baruipur	West Bengal, India	22.365	88.433	53	Q708616	باروئی پور
+Ridder	East Kazakhstan, Kazakhstan	50.345	83.516	53	Q986100	Риддер
+Hoffman Estates	Illinois, United States	42.043	-88.08	52	Q1012388
+Horsham	England, United Kingdom	51.063	-0.328	51	Q177544
+Yuki	Ibaraki, Japan	36.3	139.883	51	Q847569	結城市|結城
+Hodal	Haryana, India	27.892	77.367	50	Q616583
+Babila	Rif-dimashq, Syria	33.471	36.331	50		باب بيلا
+Babu	Guangxi, China	24.417	111.517	50	Q28804356	Ho-hsien
+Bad Homburg vor der Höhe	Hesse, Germany	50.227	8.618	50		Homburg vor der Höhe
+Baharkah	Erbil, Iraq	36.316	44.035	50		بهركة
+Guozhen	Shaanxi, China	34.366	107.359	50	Q15954481	陈仓区
+Hawr al ‘Anz	Dubai, United Arab Emirates	25.277	55.337	50		Hor al Anz
+Hede	Jiangsu, China	33.772	120.262	50	Q28798589	Ho-te|Ho-te-chen|Ho-te-kung-ssu
+Hejiang	Sichuan, China	28.812	105.834	50		Ho-chiang|Hokiang|Hokianghsien|Ho-chiang-hsien
+Hengyang	Hunan, China	26.889	112.619	50	Q28798606	Xéngyang shehiri
+Hepo	Guangdong, China	23.431	115.83	50	Q6488355	Ho-p’o|Ho-p’o-hsü
+Hoang Liet	Hanoi, Vietnam	20.964	105.841	50
+Hoji ya Henda	Luanda, Angola	-8.805	13.29	50
+Holosiyiv	Kyiv City, Ukraine	50.344	30.552	50		Holosiiv|Holosiivskyi Rayon|Holosiivskyi District|Holoszijivszkij kerület
+Hongch’ŏn	Gangwon-do, South Korea	37.692	127.886	50	Q27283701
+Honggang	Heilongjiang, China	46.397	124.884	50	Q13942063
+Honghe	Shandong, China	36.403	118.918	50
+Hongkou	Shanghai, China	31.25	121.489	50		Hongkew
+Hongwŏn	South Hamgyong, North Korea	40.025	127.956	50	Q27248046
+Honjo	Saitama, Japan	36.238	139.19	50	Q873565
+Hoorn	North Holland, The Netherlands	52.642	5.06	50	Q33445973	Hoarn
+Horizonte	Ceará, Brazil	-4.098	-38.486	50	Q22020854
+Houzhen	Shandong, China	36.991	118.966	50		Hou-chen|Howchen|Hou
+Hoàn Kiếm	Hanoi, Vietnam	21.029	105.851	50
+Hoàng Mai	Nghe An Province, Vietnam	19.268	105.716	50
+Huoqiu Chengguanzhen	Anhui, China	32.355	116.294	50	Q10929548	Ho-ch’iu|Ho-ch’iu-hsien
+Hòa Cường	Da Nang City, Vietnam	16.043	108.182	50
+Hòa Thành	Tay Ninh, Vietnam	11.287	106.129	50
+Inhulets	Dnipropetrovsk, Ukraine	47.73	33.252	50		Ингулець
+Kwail-ŭp	South Hwanghae, North Korea	38.446	125.019	50		Hōzan|Hōsen
+Nagar Naluakot	Dhaka Division, Bangladesh	24.156	90.773	50		নগর নলুয়াকোট
+Nanfeng	Guangdong, China	23.727	111.797	50	Q10906555	Hoikin|Hoikin-hsien
+Panlong	Chongqing, China	29.5	105.371	50		盘龙|盘龙镇
+Qingquan	Hubei, China	30.451	115.256	50	Q49279299	浠水县
+Shubarsu	Turkistan, Kazakhstan	42.486	69.409	50		Шубарсу
+Shulyavka	Kyiv City, Ukraine	50.454	30.453	50		Шулявка
+Srikalahasti	Andhra Pradesh, India	13.755	79.701	50	Q1772763	ஸ்ரீகாளஹஸ்தி
+Tangping	Guangdong, China	22.032	111.935	50	Q10931003	Ho-t’ang
+Tokushima	Japan	34.067	134.567	50	Q49295344	とくしまし|とくしま
+Xigang	Ningxia, China	38.553	106.348	50	Q10879735	Ho-lan-hsien|Ho-lan
+Xinqing	Heilongjiang, China	48.287	129.523	50	Q11084527	新青
+Xuan Loc	Dong Nai, Vietnam	10.933	107.233	50
+Xuanhua	Hebei, China	40.612	115.065	50	Q28805234
+Xuantan	Sichuan, China	29.209	105.57	50
+Xucheng	Guangdong, China	20.33	110.166	50	Q11070407	Xuwen
+Xuhui	Shanghai, China	31.196	121.447	50
+Xujiang	Jiangxi, China	26.839	116.32	50	Q11087165
+Xunchang	Sichuan, China	28.454	104.715	50	Q11056274
+Xunyang	Shaanxi, China	32.824	109.365	50
+Xuyong	Sichuan, China	28.17	105.435	50
+Xuzhuang	Jiangsu, China	34.296	117.458	50
+Yancheng	Jiangsu, China	33.358	120.157	50	Q49631287	盐城
+Yecheon	Gyeongsangbuk-do, South Korea	36.657	128.455	50		Hosen
+Yongchuan	Chongqing, China	29.354	105.894	50	Q28795620	永川|永川区
+Zhangfeng	Yunnan, China	24.191	97.802	50		章凤
+Ŭndŏk	North Hamgyong, North Korea	42.519	130.335	50		Hoeam|Hoeam-dong
+Horishni Plavni	Poltava, Ukraine	49.008	33.629	50	Q998227	Horisnyi Plavnyi
+Nohar	Rajasthan, India	29.183	74.771	50	Q2544415	নোহার|ନୋହର|நோஹர்
+Xebat	Erbil, Iraq	36.278	43.671	49
+Hof	Bavaria, Germany	50.313	11.913	49	Q117045289
+Gao’an	Chongqing, China	30.29	107.462	49	Q13698953	高安|高安镇
+Naugachhia	Bihar, India	25.388	87.099	49	Q2453298	নৌগাছিয়া
+Barpeta	Assam, India	26.323	91.006	49	Q4128071	بارپیتا
+Huntington	West Virginia, United States	38.419	-82.445	49	Q241808	Holderbys Landing
+Nihtaur	Uttar Pradesh, India	29.324	78.387	48	Q2542663	ନେହତାଉର
+Genet	Oromiya, Ethiopia	9.067	38.5	48	Q3139315	Holata|Holetta|Holeta|Hollatta|Holotā
+Bajil	Al Hudaydah, Yemen	15.059	43.287	48	Q5668451	باجل
+Babolsar	Mazandaran, Iran	36.699	52.65	48	Q643187	بابلسر
+Hørsholm	Capital Region, Denmark	55.881	12.501	48	Q20835
+Bihta	Bihar, India	25.559	84.871	48	Q4907125	بهٹا، پٹنہ
+Hokuto	Yamanashi, Japan	35.835	138.396	47
+Chefchaouen	Tanger-Tetouan-Al Hoceima, Morocco	35.169	-5.264	47	Q676778	Xexauen
+Nellikkuppam	Tamil Nadu, India	11.776	79.67	47	Q2541207	नेल्लिकुप्पम|ନେଲ୍ଲିକୁପମ
+Hejing	Xinjiang, China	42.311	86.391	47	Q31851972	Ho-ching-cheng|Ho-ching|Xéjing
+Seohara	Uttar Pradesh, India	29.209	78.588	47	Q2717525	स्योहारा
+Hokuto	Hokkaido, Japan	41.816	140.635	46	Q842301
+Banka	Bihar, India	24.881	86.923	46	Q1609246	بانکا
+Hokota	Ibaraki, Japan	36.15	140.517	46	Q857297
+Bauta	Artemisa, Cuba	22.982	-82.548	46	Q23804723	Hoyo Colorado
+Bafq	Yazd Province, Iran	31.604	55.402	45	Q799795	بافق
+Chernyakhovsk	Kaliningrad Oblast, Russia	54.633	21.816	45	Q5655	Инстенбург
+Hekou	Yunnan, China	22.539	104.011	45		Hokow-hsien|Ho-k’ou-shih|Hokow|Ho-k’ou|Ho-k’ou-hsien|Ho-k’ou-yao-tsu-miao-tsu-tzu-chih-hsien|Ho-k’ou-yao-tsu-tzu-chih-hsien
+Homa Bay	Homa Bay County, Kenya	-0.527	34.457	45	Q1009161	Homa
+Bangarapet	Karnataka, India	12.991	78.178	45	Q637792	بانجاراپیت
+Homburg	Saarland, Germany	49.326	7.339	45	Q7040
+Balapur	Maharashtra, India	20.666	76.774	45	Q2315612	بالاپور
+Humnabad	Karnataka, India	17.771	77.125	44	Q1708205	Hominabad|Homnābād
+Hódmezővásárhely	Csongrád, Hungary	46.417	20.333	44	Q124375
+Hoeryŏng	North Hamgyong, North Korea	42.441	129.746	44	Q48888	Hoenyŏng|Hoeryeong
+Hoàn Lão	Quang Tri, Vietnam	17.584	106.534	44
+Lakhdaria	Bouira, Algeria	36.565	3.593	43	Q2522066	باليسترو
+Guandu	Chongqing, China	30.956	109.847	43		官渡|官渡镇
+Nainital	Uttarakhand, India	29.397	79.447	42	Q773213	ନୈନୀତାଲ
+Baghpat	Uttar Pradesh, India	28.945	77.219	42	Q624402	باغپت
+Xunsi	Sichuan, China	28.101	104.561	41
+Hondomachi-hondo	Kumamoto, Japan	32.46	130.167	41	Q27920233	Hondo
+Holyoke	Massachusetts, United States	42.204	-72.616	41	Q1637790
+Bantwal	Karnataka, India	12.89	75.035	40	Q633136	بانتوال
+Shu	Zhambyl, Kazakhstan	43.605	73.762	40	Q145802	Шу
+Balasinor	Gujarat, India	22.957	73.335	39	Q624405	بالاسینور
+Baniyas	Tartus, Syria	35.182	35.949	39	Q263922	بانياس
+Hoogeveen	Drenthe, The Netherlands	52.722	6.476	39	Q18691547
+Hobbs	New Mexico, United States	32.703	-103.136	38	Q1010782
+Hetoudian	Shandong, China	37.018	120.574	38	Q11142003	Ho-t’ou-tien
+Hofheim am Taunus	Hesse, Germany	50.09	8.449	38		Hofheim|Hofheim in Taunus
+Holešovice	Prague, Czechia	50.105	14.449	38	Q1624461
+Jincheng	Fujian, Taiwan	24.434	118.317	38	Q706539	Hou-p’u
+Hollister	California, United States	36.852	-121.402	37	Q936919
+Nelamangala	Karnataka, India	13.1	77.394	37	Q2340194	নেলমঙ্গলা|નેલમંગલા|नेलमंगला|ନେଲାମଙ୍ଗଲ
+Bandipura	Jammu and Kashmir, India	34.417	74.643	37	Q625761	بانڈی پورہ
+Hồng Lĩnh	Hà Tĩnh Province, Vietnam	18.529	105.706	37
+Hojai	Assam, India	26.003	92.856	37	Q640538	Hōjāl
+Houghton-Le-Spring	England, United Kingdom	54.84	-1.464	37	Q2326854
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Атомодар
+Barnagar	Madhya Pradesh, India	23.049	75.378	36	Q590758	بادنگر
+Hövsan	Baki, Azerbaijan	40.374	50.085	36	Q3294097
+Rudan	Hormozgan, Iran	27.442	57.192	36	Q888682	بالا شَهر|بالا شَهرِ دِه بارِز
+Avdiyivka	Donetsk, Ukraine	48.14	37.75	36	Q791673	Авдіївка|Авдеевка
+Hot Springs	Arkansas, United States	34.504	-93.055	36	Q79924
+Badessa	South Ethiopia Regional State, Ethiopia	6.877	37.936	35	Q91353166	በዴሳ
+Shumerlya	Chuvash Republic, Russia	55.501	46.413	35	Q198349	Шумерля
+Hoddesdon	England, United Kingdom	51.761	-0.011	35	Q1477061
+Hoogvliet	South Holland, The Netherlands	51.863	4.362	35	Q2103147
+Rairangpur	Odisha, India	22.267	86.174	35	Q2726074	ᱨᱟᱭᱨᱚᱝᱯᱩᱨ
+Rishton	Fergana, Uzbekistan	40.357	71.285	35	Q250276	Риштан
+Atbasar	Aqmola, Kazakhstan	51.809	68.358	35	Q612144	Атбасар
+Homagama	Western Province, Sri Lanka	6.844	80.002	35	Q17069010
+Bareli	Madhya Pradesh, India	23.004	78.23	35	Q708564	بارایلی
+Haitou	Hainan, China	19.506	108.951	35	Q11150509	Hoitow|Hoita|Hoitou
+Baft	Kerman, Iran	29.233	56.602	35	Q1799624	بافت
+Hoboken	Flanders, Belgium	51.176	4.348	34	Q267663
+Houma	Louisiana, United States	29.596	-90.72	34	Q388503
+Holland	Michigan, United States	42.788	-86.109	34	Q1001742
+Kerki	Lebap, Turkmenistan	37.841	65.206	33	Q2357934	Атамырат
+Hotaka	Nagano, Japan	36.34	137.883	33	Q5910929
+Kameda-honcho	Niigata, Japan	37.872	139.11	33	Q17226643	亀田本町
+Hoi An	Da Nang City, Vietnam	15.879	108.335	33	Q36160
+Höxter	North Rhine-Westphalia, Germany	51.775	9.382	33		Hoexter
+Ghugus	Maharashtra, India	19.938	79.112	33	Q1706933	ঘুগুস|घुग्घुस|घुघुस
+Nepanagar	Madhya Pradesh, India	21.454	76.393	33	Q2446357	নেপানগর|नेपानगर|ନେପାନଗର
+Baharak	Badakhshan, Afghanistan	37.003	70.907	33	Q4842442	بهارک
+Tewulike	Xinjiang, China	42.259	86.857	33	Q1025041	Ho-shuo|Ho-shih-ch’eng|Ho-shih|Hoxud|Hoxut
+Howick	KwaZulu-Natal, South Africa	-29.478	30.231	32	Q1503458
+Hopkinsville	Kentucky, United States	36.866	-87.491	32	Q845461	Hoptown
+Tirat Karmel	Haifa, Israel	32.76	34.969	32	Q168215	טירת כרמל
+Inta	Komi, Russia	66.032	60.166	32	Q142996	Инта|Инта балһсн
+Holstebro	Central Jutland, Denmark	56.36	8.616	32	Q27678
+Holly Springs	North Carolina, United States	35.651	-78.834	31	Q2030155
+Sri Madhopur	Rajasthan, India	27.466	75.597	31	Q967961	ਸ੍ਰੀ ਮਾਧੋਪੁਰ|ஸ்ரீ மடோபுர்
+Eyvan	Ilam Province, Iran	33.827	46.31	31	Q368958	باغِ شاه
+Baqa el Gharbiya	Haifa, Israel	32.421	35.043	31	Q2916599	باقة الغربية‎,
+Shrigonda	Maharashtra, India	18.615	74.699	31	Q2566494	ஸ்ரீகோன்டா
+Houilles	Île-de-France, France	48.922	2.193	31	Q273930
+Badami	Karnataka, India	15.915	75.677	31	Q590751	بادامی
+Ganning	Chongqing, China	30.669	108.281	31	Q13658143	甘宁|甘宁镇
+Holladay	Utah, United States	40.669	-111.825	31	Q482520
+Cholargós	Attica, Greece	38	23.8	31	Q1247513	Holargos
+Hoyerswerda	Saxony, Germany	51.438	14.235	31	Q14904
+Humenné	Prešov Region, Slovakia	48.937	21.916	30	Q502264	Homonna
+Honghu	Chongqing, China	30	106.952	30	Q11147165
+Ózd	Borsod-Abaúj-Zemplén, Hungary	48.217	20.3	30	Q293558	Hodoscsépány
+Helchteren	Flanders, Belgium	51.056	5.382	30	Q3129578	Houthalen-Helchteren (Helchteren)
+Houthalen	Flanders, Belgium	51.034	5.374	30	Q2115016	Houthaelenberg|Houthaelen
+Holenarasipura	Karnataka, India	12.786	76.243	30	Q1708089	Hole Narsipur
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Hobdo|Hobdo Gol
+Nedumbassery	Kerala, India	10.156	76.402	30	Q6986357	नेदुम्बासेरी|নেডুম্বাছেৰী|নেদুম্বাসেরি
+Armavir	Armenia	40.156	44.039	30	Q15771	Hoktemberyan
+Holbæk	Zealand, Denmark	55.718	11.713	30	Q28042	Hollbæk
+Nagar Karnul	Telangana, India	16.482	78.325	29	Q2355868	नगरकुरनूल|ନଗରକୁର୍ନୁଲ୍
+Hoshakuji	Tochigi, Japan	36.633	139.983	29
+Duluth	Georgia, United States	34.003	-84.145	29	Q285751	Howells Crossroad
+Suar	Uttar Pradesh, India	29.028	79.057	29	Q3976469	स्वार
+Inozemtsevo	Stavropol Kray, Russia	44.093	43.091	29	Q1407133	Иноземцево
+Nongstoin	Meghalaya, India	25.517	91.265	29	Q2341832	ନୋଙ୍ଗଷ୍ଟୋଇନ
+Bahar	Hamadan Province, Iran	34.907	48.441	29	Q888201	بهار
+Horki	Mogilev, Belarus	54.286	30.986	29	Q954812
+Honcho	Hokkaido, Japan	41.894	140.694	29	Q1354276
+Hobart	Indiana, United States	41.532	-87.255	28	Q1999235
+Banswada	Telangana, India	18.377	77.88	28	Q3428196	بانسوادا
+Hosadurga	Karnataka, India	13.796	76.284	28	Q1708080	Hosdurga
+Honda	Tolima Department, Colombia	5.209	-74.736	28	Q23689029
+Batifa	Duhok, Iraq	37.175	43.012	28	Q3666300	باطوفة|باتوفە|باتيفا|باتوفا|باتیفا
+Hojo	Ehime, Japan	33.977	132.778	28	Q94789
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	Hoovina Hadagalli|Hoovina Hadagali
+Houqiao	Yunnan, China	25.324	98.278	28		Hou-ch’iao
+Rangia	Assam, India	26.449	91.614	28	Q2475022	रंगिया
+Takahagi	Ibaraki, Japan	36.717	140.717	28	Q520428	高萩市|高萩
+Tirah	Central, Israel	32.234	34.95	28	Q167594	טירה
+Horyuji	Nara, Japan	34.612	135.738	28		Hofuriuji
+Atkarsk	Saratov Oblast, Russia	51.881	45.006	28	Q104143	Аткарск|Аткар|Аткарск балһсн
+Paris 04 Hôtel-de-Ville	Île-de-France, France	48.86	2.351	27	Q1469337	Hôtel-de-Ville
+Nokha	Bihar, India	25.105	84.116	27	Q3726176	ନୋଖା
+Holbrook	New York, United States	40.812	-73.078	27	Q3459180
+Horten	Vestfold, Norway	59.417	10.483	27	Q12715526
+Zuitai	Gansu, China	33.331	105.605	27	Q10929429	咀台|咀台镇
+Bagepalli	Karnataka, India	13.783	77.797	27	Q633164	باجیپالی
+Horn Lake	Mississippi, United States	34.955	-90.035	27	Q600761
+Holubivka	Luhansk, Ukraine	48.638	38.643	27	Q2234599
+Barwaha	Madhya Pradesh, India	22.254	76.039	26	Q708880	بارواہا
+Bagh-e Malek	Khuzestan, Iran	31.524	49.886	26	Q2620725	باغ ملک
+Xenia	Ohio, United States	39.685	-83.93	26	Q1915576
+Hammam Bou Hadjar	Aïn Témouchent, Algeria	35.379	-0.968	26	Q887319	Hommam Bou Hadjar
+Homewood	Alabama, United States	33.472	-86.801	26	Q79700
+Horb am Neckar	Baden-Wurttemberg, Germany	48.444	8.691	26	Q32060322	Horb
+Nagar	Rajasthan, India	27.424	77.099	26	Q1925183	नगर|নগর|‌‌ନଗର|ನಗರ್|નગર|నగర్
+Batabo	Aleppo, Syria	36.134	36.74	26		باتبو
+Bad Honnef	North Rhine-Westphalia, Germany	50.643	7.228	25	Q12434	Honnef
+Babra	Gujarat, India	21.846	71.305	25	Q8239185	بابرہ
+Bagha Purana	Punjab, India	30.688	75.098	25	Q625714	باگھا پرانا
+Ban Xénô	Savannakhet Province, Laos	16.676	104.988	25		Xénô
+Xuân Mai	Hanoi, Vietnam	20.9	105.583	25
+Rampachodavaram	Andhra Pradesh, India	17.441	81.776	25	Q58658337	రంపచోడవరం
+Srirangapatna	Karnataka, India	12.423	76.684	25	Q653988	ஸ்ரீரங்கப்பட்டணம்
+Moscow	Idaho, United States	46.732	-117	25~	Q499927	Hog Heaven
+West Memphis	Arkansas, United States	35.146	-90.185	25	Q80050	Hopeville
+Hoensbroek	Limburg, The Netherlands	50.924	5.925	25	Q783094	Hoensbrock
+Nainpur	Madhya Pradesh, India	22.43	80.106	25	Q2446391	ନୈନପୁର
+Guandu	Chongqing, China	30.081	106.429	25		官渡|官渡镇
+Zumpango del Río	Guerrero, Mexico	17.654	-99.527	25	Q229727	Xumpango
+Tuwaite	Xinjiang, China	37.345	79.768	25		吐外特
+Hobaramachi	Fukushima, Japan	37.817	140.55	25	Q5874645	Hobara|Hobara-machi
+Indjija	Vojvodina, Serbia	45.048	20.082	24	Q309341	Инђија
+Hun	Al Jufrah, Libya	29.127	15.948	24	Q1991249	Hon
+Smaliavičy	Minsk, Belarus	54.025	28.089	24	Q201265	Horad Smalyavichy
+Homer Glen	Illinois, United States	41.6	-87.938	24	Q2668429
+Srisailam	Andhra Pradesh, India	16.072	78.868	24	Q2269015	ஸ்ரீசைலம்
+Holt	Michigan, United States	42.641	-84.515	24	Q2369392
+Kax	Xinjiang, China	43.641	81.87	24	Q10923311	喀什|喀什乡
+Hopin	Kachin State, Myanmar	24.991	96.527	23	Q3140374	Hobin
+Hodonín	South Moravian, Czechia	48.849	17.132	23	Q321778
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	باسكال
+Balarampur	West Bengal, India	23.097	86.223	23	Q3633212	بالارام پور، پرولیا
+Hollola	Paijat-Hame, Finland	61	25.5	23
+Horgen	Zurich, Switzerland	47.26	8.598	23	Q68286
+Nagod	Madhya Pradesh, India	24.569	80.588	23	Q2007857	नगोद
+Avon	Ohio, United States	41.452	-82.035	23	Q791271	Xeuma
+Hornsby	New South Wales, Australia	-33.702	151.099	22	Q1007874
+Holiday	Florida, United States	28.188	-82.74	22	Q2126669
+Hopewell	Virginia, United States	37.304	-77.287	22	Q502235
+Ấp Hô Phòng	Ca Mau, Vietnam	9.226	105.419	22	Q13637134	Hô Phòng
+Baraki Barak	Logar, Afghanistan	33.967	68.949	22	Q807234	باراکی باراک
+Bohu	Xinjiang, China	41.979	86.632	22	Q10909519	باغراش
+Chapchal	Xinjiang, China	43.836	81.148	22	Q997577	Ho-nan
+Hoxtolgay	Xinjiang, China	46.519	86.002	22	Q5922700	Ho-shih-t’o-lo-kai|Hosh Tologoy|Ho-feng|Ho-ssu-t’o-lo-kai|Ho-feng-hsien
+Hohen Neuendorf	Brandenburg, Germany	52.677	13.279	22	Q32059729
+Kafr Laha	Homs, Syria	34.895	36.496	22	Q3079261	Houla
+Balachaur	Punjab, India	31.061	76.302	22	Q632824	بالاچوہار
+Honglu	Chongqing, China	29.352	105.727	22	Q13686988
+Xinshi	Chongqing, China	29.96	107.104	22	Q11082544	新市|新市镇
+Bozova	Şanlıurfa, Turkey	37.362	38.527	22	Q896199	Hövenk
+Hoogezand	Groningen, The Netherlands	53.162	6.761	21	Q1627411
+Bansdih	Uttar Pradesh, India	25.884	84.218	21	Q637106	بانس دہ
+Hafshejan	Chaharmahal and Bakhtiari, Iran	32.227	50.793	21	Q2614231	Hosheh Gūn
+Hongzhou	Guizhou, China	26.126	109.409	21	Q28832056
+Horley	England, United Kingdom	51.174	-0.159	21	Q2280939
+Hoeyang	Kangwŏn-do, North Korea	38.71	127.598	21	Q27245615
+Shin’ichi	Hiroshima, Japan	34.555	133.273	21	Q11502125	新市
+Bagula	West Bengal, India	23.337	88.641	21	Q4842168	باگولا
+Holzminden	Lower Saxony, Germany	51.828	9.445	21	Q32060177
+Badnawar	Madhya Pradesh, India	23.022	75.233	21	Q584989	بادناوار
+Hola	Tana River County, Kenya	-1.483	40.033	21	Q2738432
+Banga	Punjab, India	31.189	75.995	21	Q3634124	بانگا، بھارت
+Hauppauge	New York, United States	40.826	-73.203	21	Q3476502	Hoppogue
+Hongbao	Gansu, China	34.752	106.06	21
+Šuto Orizare	Grad Skopje, North Macedonia	42.04	21.425	21		Шуто Оризари
+Hockenheim	Baden-Wurttemberg, Germany	49.323	8.552	21	Q32059421
+Nellimarla	Andhra Pradesh, India	18.156	83.447	20	Q2563493	नेल्लिमार्ला
+Wainuiomata	Wellington Region, New Zealand	-41.267	174.95	20	Q7960201	Homedale
+Pittsburg	Kansas, United States	37.411	-94.705	20	Q1913953	Hopefield
+Hong Lok Yuen	Tai Po, Hong Kong	22.463	114.155	20
+Thi Tran Nuoc Hai	Cao Bằng Province, Vietnam	22.737	106.152	20		Hoa An
+Burqin	Xinjiang, China	47.703	86.864	20	Q1016896	بۇرچىن
+Hongqiao	Yunnan, China	27.43	100.797	20
+Sürmene	Trabzon, Turkey	40.906	40.128	20	Q49278277	Homurgan
+Hebian	Chongqing, China	29.657	106.197	20	Q11142419	Ho-pien
+Miamisburg	Ohio, United States	39.643	-84.287	20	Q993897	Holes Station
+Abrisham	Isfahan, Iran	32.556	51.573	20	Q2614216	باغ ابریشم
+Huy	Wallonia, Belgium	50.519	5.233	20	Q18542624	Hoei
+Hörstel	North Rhine-Westphalia, Germany	52.298	7.585	20	Q52159678	Hoerstel
+Bali	Rajasthan, India	25.197	73.291	20~	Q632862	بالی
+Ho Man Tin	Kowloon City, Hong Kong	22.316	114.182	20	Q3051185
+Inza	Ulyanovsk, Russia	53.853	46.351	20	Q141814	Инза|Инзей ош
+Holtsville	New York, United States	40.815	-73.045	20	Q3468992
+Hoveyzeh	Khuzestan, Iran	31.462	48.074	19	Q888725	Hovayzeh|Hovayze
+Shusha	Azerbaijan	39.76	46.75	19	Q158903	Шуша
+Horizontina	Rio Grande do Sul, Brazil	-27.626	-54.308	19	Q32060347
+Homewood	Illinois, United States	41.557	-87.666	19	Q2134249
+Baddomalhi	Punjab, Pakistan	31.99	74.664	19	Q4840703	بادومالہی
+Horsforth	England, United Kingdom	53.843	-1.638	19	Q747807
+Horizon City	Texas, United States	31.693	-106.207	19	Q979346
+Helin	Chongqing, China	30.581	107.681	19	Q10921577	Ho-lin-chen
+Howard	Wisconsin, United States	44.544	-88.088	19	Q2671497
+Baytokay	Xinjiang, China	43.682	81.789	19		بايتوقاي
+Hoopstad	Free State, South Africa	-27.833	25.908	19	Q1993670
+Honnavar	Karnataka, India	14.281	74.445	19	Q1708098	Honore|Honawar|Honāvar
+Hawthorne	New Jersey, United States	40.949	-74.154	19	Q1086688	Hopperstown
+Hook	England, United Kingdom	51.368	-0.306	19	Q15224991
+Den'enchofu	Tokyo, Japan	35.595	139.665	19		田園調布
+Horizon Hills	Johor, Malaysia	1.458	103.646	19
+Shushenskoye	Krasnoyarsk Krai, Russia	53.324	91.936	19	Q2143176	Шушенское|Шушенски
+Rangapara	Assam, India	26.838	92.669	19	Q2732997	रंगापाड़ा|രംഗപര
+Horwich	England, United Kingdom	53.601	-2.55	19	Q1630298
+Hoogstraten	Flanders, Belgium	51.4	4.76	19	Q31824034	Hoogstraeten
+Hoang Cau	Hanoi, Vietnam	21.017	105.833	18
+Shumikha	Kurgan Oblast, Russia	55.229	63.286	18	Q145993	Шумиха
+Hostomel	Kyiv Oblast, Ukraine	50.568	30.265	18	Q357038
+Babor	Sétif, Algeria	36.49	5.539	18	Q23835648	بابور
+Neral	Maharashtra, India	19.025	73.317	18	Q2247572	নেরাল|નેરલ|नेरल|नेरळ
+Honjo	Miyazaki, Japan	31.983	131.333	18
+Szigethalom	Pest County, Hungary	47.322	19.003	18	Q784229	Horthyliget
+Avtury	Chechnya, Russia	43.163	46.002	18	Q791816	Автуры
+Howli	Assam, India	26.422	90.98	18	Q1707538
+Hong’an	Chongqing, China	28.502	109.267	18	Q11146765
+Pyatykhatky	Dnipropetrovsk, Ukraine	48.408	33.709	18	Q640661	Pjatychatky
+Hok Yuen	Kowloon City, Hong Kong	22.31	114.188	18
+Huntington	New York, United States	40.868	-73.426	18	Q3776128	Hontingeton|Hontingtowne
+Miracema do Tocantins	Tocantins, Brazil	-9.567	-48.392	18		Xerente
+Honnāli	Karnataka, India	14.24	75.645	18	Q386529
+Masal	Gilan Province, Iran	37.363	49.133	18	Q2715420	بازار ماسال
+Holzwickede	North Rhine-Westphalia, Germany	51.5	7.633	18	Q32060194
+Colonia	New Jersey, United States	40.575	-74.302	18~	Q978569	Houtenville
+Hohenems	Vorarlberg, Austria	47.361	9.687	18	Q21881821
+Hopkins	Minnesota, United States	44.925	-93.463	18	Q1992894
+Banki	Odisha, India	20.379	85.53	18	Q2563333	بانكی
+Hopa	Artvin, Turkey	41.39	41.42	18	Q657127
+Akhaltsikhe	Samtskhe-Javakheti, Georgia	41.64	42.986	17	Q212546	ახალციხე
+Hongguang Qidui	Ningxia, China	38.733	106.287	17
+Bagdogra	West Bengal, India	26.699	88.312	17	Q4841529	باگڈوگرا
+Houba	Chongqing, China	31.205	108.506	17
+Hokmali	Abşeron, Azerbaijan	40.431	49.737	17	Q4120925	Hökməli
+Horasan	Erzurum, Turkey	40.039	42.164	17	Q374068
+Hochheim am Main	Hesse, Germany	50.014	8.352	17		Hochheim
+Holden	Massachusetts, United States	42.352	-71.863	17	Q2559867
+Nevel'sk	Sakhalin Oblast, Russia	46.68	141.856	17	Q165790	Honto
+Horsham	Victoria, Australia	-36.711	142.2	17	Q1629019
+Bawal	Haryana, India	28.072	76.583	17	Q759164	باوال
+Holzkirchen	Bavaria, Germany	47.877	11.702	17	Q32060169
+Kwun Tong	Hong Kong	22.312	114.222	17		觀塘
+Makhan Nagar	Madhya Pradesh, India	22.703	77.935	17	Q765367	بابای
+Hohenstein-Ernstthal	Saxony, Germany	50.801	12.713	17	Q32059889
+Hondarribia	Basque Country, Spain	43.369	-1.796	16	Q24000962	Hondarribi
+Hofgeismar	Hesse, Germany	51.496	9.385	16
+Hough	Ohio, United States	41.512	-81.637	16	Q14716463
+Moi‘s Bridge	Uasin Gishu County, Kenya	0.872	35.122	16	Q6894532	Hoeys Bridge
+Sunnyside	Washington, United States	46.324	-120.009	16	Q1044814	Holy City
+Hopatcong Hills	New Jersey, United States	40.944	-74.671	16	Q49353960
+Zir Ab	Mazandaran, Iran	36.18	52.973	16	Q2007480	بالا زيراب
+Hope Mills	North Carolina, United States	34.97	-78.945	16	Q2028013
+Hoi Lai Estate	Sham Shui Po, Hong Kong	22.332	114.147	16
+Horodok	Khmelnytskyi, Ukraine	49.172	26.564	16	Q219856
+Juchitepec de Mariano Rivapalacio	México, Mexico	19.102	-98.881	16	Q20285035	Xuchitepec
+Horodok	Lviv, Ukraine	49.785	23.648	16	Q930449
+Hövelhof	North Rhine-Westphalia, Germany	51.817	8.65	16
+Rura	Uttar Pradesh, India	26.49	79.901	16	Q2717615	रूरा
+Barentu	Gash-Barka, Eritrea	15.106	37.591	16	Q808100	بارنتو
+Hoyland Nether	England, United Kingdom	53.5	-1.45	16	Q3787287	Hoyland
+Aurora	Ohio, United States	41.318	-81.345	16	Q777153	Howardville|Howardsville
+Holalkere	Karnataka, India	14.043	76.185	16	Q1122103
+Elkton	Maryland, United States	39.607	-75.833	16	Q754338	Hollingsworth
+Baberu	Uttar Pradesh, India	25.547	80.704	16	Q590070	بابیرو
+Badshahpur	Haryana, India	28.393	77.049	16	Q4841149	بادشاہ پور، گورداسپور
+Boulder City	Nevada, United States	35.979	-114.832	16	Q858801	Hoover City
+Shushary	St. Petersburg, Russia	59.809	30.382	16	Q2667658	Шушары
+Bah	Uttar Pradesh, India	26.869	78.594	15	Q633132	باہ|باہ (شہر)
+Houshan	Chongqing, China	30.826	108.029	15	Q10917896
+Houhai	Guangdong, China	22.512	113.925	15
+Bantva	Gujarat, India	21.488	70.076	15	Q625718	بانتوا
+Taşucu	Mersin, Turkey	36.321	33.882	15	Q287715	Holmi
+Holambra	São Paulo, Brazil	-22.633	-47.056	15
+Bình Long	Dong Nai, Vietnam	11.647	106.606	15	Q1760239	Hớn Quản
+Bansgaon	Uttar Pradesh, India	26.55	83.345	14	Q625687	بانس گاؤں
+Bakewar	Uttar Pradesh, India	26.662	79.176	14	Q622609	باکے وار
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	بانسدا
+Srimushnam	Tamil Nadu, India	11.401	79.404	14	Q2716515	ஸ்ரீமுஷ்ணம்
+Nagrota	Jammu and Kashmir, India	32.801	74.913	14	Q1973853	नगरोटा
+Nagri	Chhattisgarh, India	20.346	81.96	13	Q2444465	नगरी|নগরি
+Balichak	West Bengal, India	22.365	87.553	13	Q627043	بالی چک
+Hosakote	Karnataka, India	14.276	77.168	12	Q8045728
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	ଘୁ. ଉଦୟଗିରି
+Bagli	Madhya Pradesh, India	22.641	76.349	11	Q2719910	باجلی
+Baldev	Uttar Pradesh, India	27.407	77.822	11	Q637824	بال دیو
+Rangpo	Sikkim, India	27.177	88.534	10	Q2726240	रंगपो
+Basna	Chhattisgarh, India	21.279	82.827	10	Q708834	باسنا
+Khonsa	Arunachal Pradesh, India	27.017	95.567	10	Q2231406	Horu Khunma
+Nagram	Uttar Pradesh, India	26.619	81.14	9.9	Q2542873	नगराम
+Bagh	Madhya Pradesh, India	22.359	74.791	9.3	Q1924964	باغ، دہر
+Baba Bakala	Punjab, India	31.555	75.264	8.9	Q4074110	بابا بکالا
+Bageshwar	Uttarakhand, India	29.837	79.772	8.7	Q638649	باگیشور
+Ghumarwin	Himachal Pradesh, India	31.442	76.715	7.9	Q1707166	ঘুমারওয়িন|ઘુમારવિન|घुमारवीं|ಘುಮಾರ್ವಿನ್
+Banavara	Karnataka, India	13.41	76.163	7.8	Q4853983	باناوارا
+Parol	Jammu and Kashmir, India	32.346	75.434	7.8	Q3896351	नगरी परोल
+Xeldem	Goa, India	15.25	74.083	7.4
+Swamimalai	Tamil Nadu, India	10.957	79.329	7.3	Q771388	स्वामीमलई|స్వామిమలై|സ്വാമിമലൈ
+Banbasa	Uttar Pradesh, India	28.991	80.076	7.1	Q637818	بانباسا
+Nagrota	Himachal Pradesh, India	32.057	76.091	6.1	Q6958583	नगरोटा सूरियाँ
+Hosanagara	Karnataka, India	13.914	75.065	5.8	Q1706414
+Howraghat	Assam, India	26.109	93.033	5.4
+Hesabettu	Kerala, India	12.719	74.887	5.2		Hosabettu

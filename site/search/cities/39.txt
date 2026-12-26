@@ -1,0 +1,276 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Chengdu	Sichuan, China	30.667	104.067	20938	Q30002	Cwngzduh
+Zhengzhou	Henan, China	34.758	113.649	6651	Q30340	Cwngcouh
+Bangkok	Thailand	13.754	100.501	5104	Q1861	Krungdeb|Krung Thep|Krung Thep Maha Nakhon
+Yangon	Myanmar	16.805	96.156	4478	Q37995	ရန်ကုန်မြို့|ရန်ကုန်
+Izmir	İzmir Province, Turkey	38.413	27.138	2938	Q35997	Smyrne|Smirne
+Phoenix	Arizona, United States	33.448	-112.074	1650	Q16556	Smith Station Phenix|Smith Station|Smiths Station
+Phnom Penh	Cambodia	11.562	104.916	1574	Q1850	Krong Chaktomuk
+Aurangabad	Maharashtra, India	19.878	75.342	1175	Q200713	छत्रपती संभाजीनगर|છત્રપતિ સંભાજીનગર
+Samara	Samara Oblast, Russia	53.208	50.136	1163	Q894	Һамар
+Ulsan	South Korea	35.539	129.312	1098	Q41278	울산광역시|울산시|울산
+Krasnoyarsk	Krasnoyarsk Krai, Russia	56.037	92.931	1091	Q919
+Oslo	Norway	59.913	10.746	1083	Q585	Kristiania
+Krasnodar	Krasnodar Krai, Russia	45.045	38.982	900	Q3646
+Saratov	Saratov Oblast, Russia	51.54	45.99	845	Q5332	Һарытау
+Ulan Bator	Ulaanbaatar, Mongolia	47.908	106.883	845	Q23430	Улаанбаатар|Улан-Батор
+Krakow	Lesser Poland, Poland	50.061	19.937	817	Q31487	Krakov|Krakau
+Ulyanovsk	Russia	54.328	48.387	627	Q5627	Ульяновск|Ульянонь ош|Ульск
+Kryvyy Rih	Dnipropetrovsk, Ukraine	47.906	33.394	604	Q157137	Kryvyi Rih|Krivij Rih|Krzywy Róg
+Kanazawa	Ishikawa, Japan	36.6	136.617	466	Q191130	カナザワ|カナザワシ
+Samut Prakan	Thailand	13.598	100.597	389	Q13139252	Smutprakan
+Krugersdorp	Gauteng, South Africa	-26.086	27.775	379	Q644506
+Vladimir	Vladimir Oblast, Russia	56.139	40.4	357	Q2684	Улатимĕр
+Kaesong	North Korea	37.971	126.554	338	Q109079	開城
+Krasnogvargeisky	St. Petersburg, Russia	59.973	30.476	337	Q1142579
+Smolensk	Smolensk Oblast, Russia	54.778	32.051	330	Q2337
+Karawang	West Java, Indonesia	-6.305	107.32	308	Q12489610	Krawang
+Aachen	North Rhine-Westphalia, Germany	50.777	6.083	265	Q1017	Kreisfreie Stadt Aachen
+Karamay	Xinjiang, China	45.585	84.887	261	Q658240	Kramaj
+Nada	Hainan, China	19.521	109.579	257	Q1015132	儋州市
+Brasov	Brașov County, Romania	45.649	25.606	253	Q82174	Kronstant
+Krefeld	North Rhine-Westphalia, Germany	51.336	6.554	238	Q2805
+Kremenchuk	Poltava, Ukraine	49.063	33.405	225	Q156724	Krzemieńczuk|Kremencsuk|Kremenchug|Kreminchuk
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Kropywnycki
+Ongole	Andhra Pradesh, India	15.504	80.045	208	Q1920249	ஓங்கோல்|ଓଙ୍ଗୋଲେ|ओङ्गोल्|ওঙ্গোল|ഓങ്‌ഗോൾ
+Machilipatnam	Andhra Pradesh, India	16.187	81.139	193	Q845662	Krishna
+Pak Kret	Nonthaburi, Thailand	13.912	100.498	190	Q3360716
+Sambalpur	Odisha, India	21.465	83.976	189	Q876483	سمبلپور
+Yangchun	Guangdong, China	22.167	111.783	154	Q1023923	阳春
+Kreuzberg	State of Berlin, Germany	52.5	13.403	153	Q308928
+Kragujevac	Central Serbia, Serbia	44.017	20.917	147	Q167394	Krabujevac|Kragiyevac
+Krishnanagar	West Bengal, India	23.406	88.491	146	Q1006338	Krishnagar|Krishnigar|Krishnagar City
+Chhatarpur	Madhya Pradesh, India	24.918	79.589	142	Q1071519	छतरपुर|ছত্তরপুর|छतरपुरम्|ଛତରପୁର ରାଜ୍ୟ|छत्रपूर|છત્રપુર
+Samalut	Minya, Egypt	28.312	30.71	142	Q950924	سمالوط
+Semnan	Iran	35.577	53.392	125	Q203045	سمنان
+Presnenskiy	Moscow, Russia	55.759	37.558	122	Q2320761	Krasnaya Presnya
+Zhaoyuan	Shandong, China	37.365	120.41	120	Q197524	招远市
+Sambrial	Punjab, Pakistan	32.478	74.353	120	Q3246527	سمبڙيال|سمبڑیال
+Bremerhaven	Bremen, Germany	53.554	8.576	119	Q2706	Kreisfreie Stadt Bremerhaven
+Kristiansand	Agder, Norway	58.147	7.996	117	Q26772254
+Kroonstad	Free State, South Africa	-27.65	27.235	117	Q264014
+Kyzyl	Republic of Tyva, Russia	51.711	94.438	117	Q6049	Krasnij|Krasnyy|Krasni|Krasny
+Lasnamäe	Harjumaa, Estonia	59.434	24.86	115	Q1017526	Ласнамяэ
+Khenchela	Algeria	35.436	7.143	114	Q1649570	Krenchela
+Chorzów	Silesia, Poland	50.306	18.974	113	Q104302	Królewska Huta
+Antioch	California, United States	38.005	-121.806	111	Q495357	Smith's Landing
+Kresek	West Java, Indonesia	-6.131	106.38	110	Q3174920
+Kuala Krai	Kelantan, Malaysia	5.531	102.199	105	Q2181394
+Lyon 03	Auvergne-Rhône-Alpes, France	45.761	4.852	103	Q3348	3ème
+Renqiu	Hebei, China	38.709	116.101	99	Q425804	任丘市|任丘
+Zheleznogorsk	Krasnoyarsk Krai, Russia	56.251	93.531	94	Q135869	Krasnoyarsk-9|Krasnoyarsk-26
+Kribi	South, Cameroon	2.937	9.908	93	Q997121
+Krasnogorsk	Moscow Oblast, Russia	55.819	37.33	93	Q155569
+Türkmenbaşy	Balkan, Turkmenistan	40.022	52.955	92	Q488987	Krasnovodsk|Krassnowodsk|Krasnowodsk
+El Khroub	Constantine, Algeria	36.263	6.694	90	Q391129	Kroubs
+Gatchina	Leningradskaya Oblast', Russia	59.576	30.128	90	Q7436	Krasnogvardeysk
+Sarov	Nizhny Novgorod Oblast, Russia	54.948	43.315	88	Q193522	Kremlëv
+Samannud	Gharbia, Egypt	30.962	31.241	88	Q1243772	سمنود
+Kraljevo	Central Serbia, Serbia	43.726	20.689	83	Q206317
+Sama'il	Ad Dakhiliyah, Oman	23.298	57.953	81	Q3470608	سمائل
+Kropotkin	Krasnodar Krai, Russia	45.437	40.57	80	Q16973	Krapotkin
+Khrustalnyi	Luhansk, Ukraine	48.142	38.924	80	Q612773	Krassntjlutsch|Krasnyi Luch|Krasnyy Luch|Krasznij Lucs|Krasny Luch|Krasniluch
+Seyid Sadiq	Sulaymaniyah, Iraq	35.353	45.867	77	Q25630332	سەيد صادق|سەيد سادق
+Kruševac	Central Serbia, Serbia	43.58	21.334	75	Q201442
+Sihanoukville	Preah Sihanouk, Cambodia	10.609	103.53	73	Q18207676	Krŏng Preăh Seihanŭ|Krŏng Preăh Sihanouk
+Krathum Baen	Samut Sakhon, Thailand	13.653	100.26	73	Q15216155	Krathumban|Krathu Baen
+Georgiyevsk	Stavropol Kray, Russia	44.149	43.47	73	Q105413	Георгиевск
+Zelenogorsk	Krasnoyarsk Krai, Russia	56.109	94.587	71	Q59704	Krasnoyarsk-45
+Krishnagiri	Tamil Nadu, India	12.519	78.214	71	Q1020681
+Sheki	Shaki City, Azerbaijan	41.192	47.171	68	Q234783	Şǝki
+Samastipur	Bihar, India	25.862	85.78	68	Q1925191	سمستیپور
+Smila	Cherkasy, Ukraine	49.233	31.884	66	Q219595
+Yanagawa	Fukuoka, Japan	33.167	130.4	64	Q585630	柳川市|柳川
+Sheptytskyi	Lviv, Ukraine	50.394	24.239	64	Q156825	Kristinopol’|Krystynopol|Krasnipali|Krisnipolye|Krvstonopol
+Samut Sakhon	Thailand	13.548	100.274	63	Q1359220	Smutsakhon
+Gorno-Altaysk	Altai, Russia	51.961	85.919	63	Q6025	Улала
+Krasnoturinsk	Sverdlovsk Oblast, Russia	59.767	60.209	63	Q155767
+Smederevo	Central Serbia, Serbia	44.664	20.928	62	Q190774	Smedere
+Labinsk	Krasnodar Krai, Russia	44.636	40.736	62	Q16985	Лабинск|Лабинск балһсн
+Lobnya	Moscow Oblast, Russia	56.027	37.468	62	Q157666	Krasnaya Polyana
+Shimotsuke	Tochigi, Japan	36.413	139.866	60	Q851804	下野|下野市
+Pokrovsk	Donetsk, Ukraine	48.28	37.177	60	Q1000446	Krasnoarmeyskoye|Krassnoarmeiskoje|Krasnoarmiys'k|Krasnoarmiisk
+Kraaifontein	Western Cape, South Africa	-33.848	18.717	58	Q5200520
+Krymsk	Krasnodar Krai, Russia	44.926	37.99	58	Q16978	Krimskaja|Krimskaya|Krymasko
+Smyrna	Georgia, United States	33.884	-84.514	56	Q958676
+Liski	Voronezh Oblast, Russia	50.982	39.504	56	Q157622	Георгиу-Деж
+Kudamatsu	Yamaguchi, Japan	34.01	131.866	56	Q841316	下松
+Greenwood	Indiana, United States	39.614	-86.107	56	Q1778780	Smockton
+Krasnokamensk	Zabaykalskiy (Transbaikal) Kray, Russia	50.093	118.032	54	Q155624
+Samana	Punjab, India	30.154	76.199	54~	Q520197	سمانا
+Wokha	Nagaland, India	26.097	94.258	54	Q783836	ওহকা
+Chania	Crete, Greece	35.511	24.029	54	Q182299	Kreta
+Smethwick	England, United Kingdom	52.493	-1.967	54	Q1018565
+Krasnokamsk	Perm Krai, Russia	58.079	55.756	53	Q155632
+Krujë	Durrës County, Albania	41.509	19.793	51	Q194164	Krueja|Kroïa|Krue|Kruja|Kroja|Krna
+Phra Nakhon Si Ayutthaya	Thailand	14.352	100.577	51	Q203370	Krung Kao
+Gelendzhik	Krasnodar Krai, Russia	44.58	38.066	51	Q15775	Геленджик
+Biryulëvo Zapadnoye	Moscow, Russia	55.587	37.646	50	Q4239618	Krasny Stroitel’|Krasnyy Stroitel’
+Kawachi-Nagano	Osaka, Japan	34.441	135.583	50		河内長野
+Krasnaya Glinka	Orenburg Oblast, Russia	53.738	52.939	50
+Le Kram	Tunis Governorate, Tunisia	36.836	10.316	50		Kram
+Muling	Heilongjiang, China	44.916	130.517	50	Q49278706	八面通
+Smolyanskyi	Donetsk, Ukraine	48.014	37.736	50		Smolyanskyy rayon|Smolianskyy rayon|Smolianskyi rayon|Smolianskyi raion|Smolianskyy raion|Smolyanskyy raion|Smolianskyi District|Smolianskyy District|Smolyanskyy District|Smolianskyi|Smolianskyy|Smolyanskyy
+Sumayl	Duhok, Iraq	36.858	42.848	50		سميل
+Sumusta al Waqf	Beni Suweif, Egypt	28.921	30.854	50		سمسطا الوقف
+Ulan-Ude	Buryatiya Republic, Russia	51.826	107.6	50	Q6816	Улан-Удэ|Улаан-Үдэ
+Vinhomes Smart City	Hanoi, Vietnam	21.005	105.74	50		Smart City
+Sorokyne	Luhansk, Ukraine	48.293	39.733	49	Q158053	Krassnodon|Krasnodon
+Královské Vinohrady	Prague, Czechia	50.074	14.444	49	Q662985
+Cwmbran	Wales, United Kingdom	51.654	-3.023	49	Q990153	Cwm-brân
+Aibak	Samangan, Afghanistan	36.265	68.016	48	Q1020649	سمنگان
+Krosno	Subcarpathia, Poland	49.689	21.771	48	Q826068
+Mozhga	Udmurtiya Republic, Russia	56.446	52.216	47	Q159149	Krasnyy
+Chhatarpur	Delhi, India	28.498	77.183	47	Q5094801	ছতরপুর মেট্রো স্টেশন|छत्तरपुर|ഛത്തർപൂർ മെട്രോ സ്റ്റേഷൻ
+Smyrna	Tennessee, United States	35.983	-86.519	47	Q996433
+Krasnyy Sulin	Rostov, Russia	47.892	40.072	44	Q155829	Krassnyj Ssulin|Krasny-Sulin
+Kardzhali	Bulgaria	41.645	25.366	44	Q192875	Krdjali
+Bad Kreuznach	Rheinland-Pfalz, Germany	49.841	7.867	43	Q31897342	Kreuznach
+Krasnoufimsk	Sverdlovsk Oblast, Russia	56.614	57.769	43	Q155785	Krasnoutimsk
+Kronstadt	St. Petersburg, Russia	59.992	29.776	43	Q155863	Kronshtadt
+Göyçay	Azerbaijan	40.651	47.742	42	Q1822209	Геокчай
+Alatyr'	Chuvash Republic, Russia	54.842	46.581	42	Q103255	Улатăр
+Smara	Laayoune-Sakia El Hamra, Morocco	26.738	-11.672	42	Q842810	Smar
+Coburg	Bavaria, Germany	50.259	10.964	42	Q118396558	Kreisfreie Stadt Coburg
+Urus-Martan	Chechnya, Russia	43.131	45.538	41	Q196845	Krasnoarmeyskoye|Krasnoarmejskoe
+Langepas	Khanty-Mansia, Russia	61.254	75.212	40	Q157395	Лангепас
+Chrzanów	Lesser Poland, Poland	50.135	19.402	40	Q93323	Krenau|Kreshanov
+Kristianstad	Skåne, Sweden	56.031	14.152	40	Q26937
+Pirmam	Erbil, Iraq	36.385	44.197	39		سەلاحەدين
+Krian	East Java, Indonesia	-7.41	112.579	39	Q24886719	Krijan
+Kranj	Urban Municipality of Kranj, Slovenia	46.239	14.356	38	Q1021	Krainburg
+Los Banos	California, United States	37.058	-120.85	37	Q590932	Kreyenhagen's
+Kep	Cambodia	10.483	104.317	36	Q14204826	Krŏng Kêp|Krŏng Kêb
+Richmond	Indiana, United States	39.829	-84.89	36	Q548664	Smithville
+Kraśnik	Lublin, Poland	50.924	22.227	36	Q983723
+Krishnarajasagara	Karnataka, India	12.44	76.383	36	Q2235615
+Smarhoń	Grodnenskaya, Belarus	54.48	26.396	35	Q958617	Smorgone|Smorgonie|Smorgon’
+Samut Songkhram	Thailand	13.415	100.003	35	Q1361155	Smut Songkhram
+Smíchov	Prague, Czechia	50.072	14.404	35	Q942842
+Kramatorsk	Donetsk, Ukraine	48.731	37.568	34	Q33613	Kramatorszk
+Krasnoznamensk	Moscow Oblast, Russia	55.595	37.052	34	Q155615
+Gökdepe	Ahal, Turkmenistan	38.159	57.961	33	Q1873660	Геок-Тепе|Гёкдепе
+Koh Kong	Cambodia	11.615	102.984	33	Q1375645	Krŏng Khémôreăh Phumĭnt|Krong Khemarak Phoumin|Krong Kao Kong|Krong Koh Kong|Krŏng Kaôh Kŏng
+Paris 03 Temple	Île-de-France, France	48.864	2.361	32	Q223140	3e Arrondissement|3ème Arr
+Kampung Kerubong	Melaka, Malaysia	2.296	102.254	32		Krubong
+Kreuztal	North Rhine-Westphalia, Germany	50.968	7.988	32	Q32068136	Kreuzthal
+Krabi	Thailand	8.073	98.911	31	Q1000353
+Hirakawa	Aomori, Japan	40.587	140.571	31	Q695930	平川|平川市
+Yany Kapu	Crimea, Ukraine	45.955	33.793	31	Q161987	Krasnoperekopsk|Krasno-Perekopsk
+Smolyan	Bulgaria	41.574	24.712	31	Q192888	Smoljan|Smolian
+Ulaangom	Uvs Province, Mongolia	49.981	92.067	30	Q822815	Улаангом|Улангом
+Lazarevskoye	Krasnodar Krai, Russia	43.909	39.331	30	Q3220035	Лазаревское|Лазаревка
+Gerakas	Attica, Greece	38.023	23.858	30	Q2472801	Γέρακας
+Smach Mean Chey	Koh Kong, Cambodia	11.547	103.036	29	Q27220311
+Krotoszyn	Greater Poland, Poland	51.699	17.437	29	Q984538	Krotoshin
+Bulung’ur Shahri	Samarqand Region, Uzbekistan	39.76	67.274	29	Q798042	Krasnogvardeysk|Krasnogvardeyskaya|Krasnogvardskiy|Krasnogvardeiskoye
+Layka	Xinjiang, China	37.077	79.732	29	Q11076859	Лайқа
+Krimpen aan den IJssel	South Holland, The Netherlands	51.917	4.603	29	Q739449	Krimpen|Krimpen a/d IJssel|Krimpen aan de Yssel|Krimpen a/d Yssel|Krimpen aan den Yssel
+Krasnoarmeyskaya	Krasnodar Krai, Russia	45.366	38.212	29	Q1021749	Krasnoarmeyskoye
+Tiaoshi	Chongqing, China	29.277	106.642	29		圣灯山
+Ölgii	Bayan-Ölgii Province, Mongolia	48.968	89.963	28	Q297060	Улгий
+Kraksaan	East Java, Indonesia	-7.758	113.396	28	Q24886515	Kraksahan|Kraksan
+Dobropillia	Donetsk, Ukraine	48.467	37.086	28	Q2415973	Krasnoarmeyskiy Rudnik
+Kroměříž	Zlín, Czechia	49.298	17.393	28	Q158239
+Le Kremlin-Bicêtre	Île-de-France, France	48.815	2.361	28		Kremlin-Bicêtre
+Samungli	Balochistan, Pakistan	30.244	66.918	28		Smungli
+Hebao	Chongqing, China	29.566	105.543	28	Q11141265	河包|河包镇
+Khrestivka	Donetsk, Ukraine	48.15	38.359	27	Q2496758	Krestovka
+Krč	Prague, Czechia	50.042	14.446	27	Q868618
+Unggi	Rason, North Korea	42.342	130.411	27		웅기
+Krasnoural'sk	Sverdlovsk Oblast, Russia	58.364	60.041	27	Q155774
+Labytnangi	Yamalo-Nenets, Russia	66.657	66.418	27	Q156602	Лабытнанги
+Smederevska Palanka	Central Serbia, Serbia	44.365	20.959	27	Q715716
+Semirom	Isfahan, Iran	31.417	51.567	27	Q26879172	سمیرم
+Sankt Wendel	Saarland, Germany	49.466	7.168	27		Kreisstadt Sankt Wendel
+Krishnapuram	Kerala, India	9.152	76.523	27
+Smithtown	New York, United States	40.856	-73.201	26	Q1594054
+Tirmitine	Tizi Ouzou, Algeria	36.654	3.981	26	Q3529393	ثيرميثين|ثيرميثين أوفلا
+Kluczbork	Opole Voivodeship, Poland	50.973	18.218	26	Q79322	Kreuzburg
+Krishnarajapet	Karnataka, India	12.666	76.488	26	Q2238940	Krishnarājpet
+Krasnoarmeysk	Saratov Oblast, Russia	51.023	45.697	26	Q155553
+Krasnoarmeysk	Moscow Oblast, Russia	56.1	38.133	26	Q155541
+Noborito	Kanagawa, Japan	35.622	139.561	26	Q3815602	登戸
+Moscow	Idaho, United States	46.732	-117	25~	Q499927	S'maqw'l
+Kriens	Lucerne, Switzerland	47.031	8.285	25	Q22557938	Krienz
+Smaliavičy	Minsk, Belarus	54.025	28.089	24	Q201265	Smolevichi|Smolewitsch|Smalyavichy
+Královo Pole	South Moravian, Czechia	49.225	16.59	24	Q599929
+Krolevets	Sumy, Ukraine	51.552	33.38	24	Q2235501	Krolovets
+Kristiansund	Møre og Romsdal, Norway	63.11	7.728	24	Q3362082
+Guanba	Chongqing, China	28.802	106.806	24	Q10893886	关坝|关坝镇
+Lazarevac	Central Serbia, Serbia	44.385	20.256	24	Q714606	Лазаревац
+Chhatapur Vidhan Sabha constituency	Bihar, India	26.22	87.005	23	Q5094790	ఛతాపూర్ శాసనసభ నియోజకవర్గం
+Kamalasai	Kalasin, Thailand	16.338	103.576	23	Q28736770	Kramalasai
+Chok Chai	Nakhon Ratchasima, Thailand	14.728	102.165	23	Q15861673	Kra Thok
+Kroya	Central Java, Indonesia	-7.633	109.246	23	Q24886761	Kroja
+Krychaw	Mogilev, Belarus	53.719	31.714	23	Q954914	Krytchev|Krichev|Kryčaŭ
+Anak Bukit	Singapore	1.341	103.773	23		Small Hill
+Kampot	Cambodia	10.61	104.181	23	Q876549	Krŏng Kâmpôt
+Ladyzhyn	Vinnytsia, Ukraine	48.684	29.236	22	Q1020083	Ладижин|Ладыжин
+Ishikawa	Okinawa, Japan	26.423	127.821	22~	Q1044032	石川|石川市
+Krnov	Moravian-Silesian Region, Czechia	50.09	17.704	22	Q1789604
+Kalbatau	Abai Region, Kazakhstan	49.33	81.573	22	Q4209183	Георгиевка
+Chhatrapur	Odisha, India	19.356	84.984	22	Q656584	छत्रपुर|ଛତ୍ରପୁର|ಛತ್ರಪುರ|છત્રપુર
+Kreuzlingen	Thurgau, Switzerland	47.651	9.175	22	Q22557867
+Roshal'	Moscow Oblast, Russia	55.669	39.875	22	Q193363	Krestov Brod
+Smithfield	Rhode Island, United States	41.922	-71.55	22	Q1027898
+Trat	Thailand	12.244	102.515	22	Q1025964	Krat
+Samthar	Uttar Pradesh, India	25.843	78.907	22	Q2543468	سمتھر
+Berestyn	Kharkiv, Ukraine	49.378	35.445	21	Q1104739	Krasnohrad|Krasnograd
+Kovylkino	Mordoviya Republic, Russia	54.037	43.919	21	Q153787	Лашма
+Krzyki-Partynice	Lower Silesia, Poland	51.064	17.002	21	Q11749039
+Kremenets	Ternopil, Ukraine	50.099	25.728	21	Q849116	Krzemieniec
+East Ridge	Tennessee, United States	35.014	-85.252	21	Q2360439	Smokey Row
+Kriva Palanka	North Macedonia	42.202	22.334	21	Q578396
+Pleasantville	New Jersey, United States	39.39	-74.524	21	Q1084372	Smith's Landing
+Gevgelija	North Macedonia	41.143	22.501	21	Q157061	Гевгелија
+Lyman	Donetsk, Ukraine	48.99	37.808	20	Q2234641	Krasny Liman|Krasniy Liman|Krasnyy Liman|Krasnyy Lyman
+Kratie	Cambodia	12.488	106.019	20	Q261892	Krati|Krâchéh
+Goygol	Goygol Rayon, Azerbaijan	40.586	46.319	20	Q1026631	Гёйгёль
+Krasnystaw	Lublin, Poland	50.985	23.174	20	Q155088	Krasnostav
+Henichesk	Kherson, Ukraine	46.168	34.809	20	Q761130	Геніч|Геническ|Генічеськ
+Hawthorne	New Jersey, United States	40.949	-74.154	19	Q1086688	Small Lots
+Kruisfontein	Eastern Cape, South Africa	-34.003	24.731	19	Q31935880
+Krasyliv	Khmelnytskyi, Ukraine	49.654	26.972	19	Q1020096	Krasiłów
+Ishikawa	Fukushima, Japan	37.15	140.45	19~	Q1205335	石川町
+Kristinehamn	Värmland, Sweden	59.31	14.108	19	Q215832
+Krapkowice	Opole Voivodeship, Poland	50.475	17.965	18	Q983729	Krappitz
+Kriel	Mpumalanga, South Africa	-26.25	29.26	18	Q1870711
+Kronach	Bavaria, Germany	50.24	11.333	18	Q32068232
+Krasnovishersk	Perm Krai, Russia	60.407	57.083	18	Q155560
+Gämi	Ahal, Turkmenistan	37.907	58.47	18	Q5625912	Геами
+Kreminna	Luhansk, Ukraine	49.048	38.216	18	Q2350295	Kremennaya
+Yasnogorsk	Tula Oblast, Russia	54.481	37.698	18	Q199016	Лаптево
+Krämpfervorstadt	Thuringia, Germany	50.985	11.058	18		Kraempfervorstadt
+Kronberg	Hesse, Germany	50.181	8.513	18
+Kronberg Tal	Hesse, Germany	50.179	8.504	18
+Kralupy nad Vltavou	Central Bohemia, Czechia	50.241	14.311	17	Q987496	Kralupy|Kralup
+Germasogeia	Limassol, Cyprus	34.721	33.084	17		Γερμασόγεια
+Hokmali	Abşeron, Azerbaijan	40.431	49.737	17	Q4120925	Геокмалы
+Kretinga	Klaipėda County, Lithuania	55.889	21.244	17	Q1788115	Kretynga|Kretingos|Krottingen|Kratinga
+Krommenie	North Holland, The Netherlands	52.499	4.763	17	Q2429243
+Banlung	Ratanakiri, Cambodia	13.739	106.987	17	Q1350362	Krong Ban Lung
+Trzcianka	Greater Poland, Poland	53.041	16.456	17	Q934785	Kreisstadt Schönlanke
+Krasnoobsk	Novosibirsk Oblast, Russia	54.92	82.991	17	Q1669077
+Lakinsk	Vladimir Oblast, Russia	56.019	39.948	17	Q152906	Лакинск
+Kranzadougou	Montagnes, Ivory Coast	6.485	-7.201	17
+Langru	Xinjiang, China	36.893	79.621	17		Лаңру
+Avon	Indiana, United States	39.763	-86.4	16	Q791269	Smootsdell
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Улиастай
+Krasnogvardeyskoye	Stavropol Kray, Russia	45.845	41.517	16	Q3462820
+Simga	Chhattisgarh, India	21.628	81.704	16	Q2734480	سمگا
+Yakumo	Hokkaido, Japan	42.254	140.269	16		八雲町
+Rakovski	Plovdiv, Bulgaria	42.288	24.968	16	Q167953	Генерал Николаево
+Zelenogradsk	Kaliningrad Oblast, Russia	54.959	20.477	16	Q5584	Kranz|Krants
+Kbombole	Thies, Senegal	14.767	-16.7	16
+Logoysk	Minsk, Belarus	54.206	27.851	16	Q200968	Лагойск
+Dickson	Tennessee, United States	36.077	-87.388	15	Q2354539	Smeedville
+Voznesenivka	Luhansk, Ukraine	48.078	39.787	15	Q664445	Krasnopartizansk|Krasnopartizanskiy
+Bosanska Krupa	Federation of B&H, Bosnia and Herzegovina	44.883	16.151	15	Q841411	Krupa|Krupa na Uni
+Krems an der Donau	Lower Austria, Austria	48.409	15.614	15		Krems
+Vilniansk	Zaporizhzhia, Ukraine	47.948	35.44	15	Q713225	Krasnoarmiyske
+Kralapur	Jammu and Kashmir, India	34	74.813	14		Kral Pora
+Krishnasamudram	Tamil Nadu, India	10.786	78.8	13
+Krishnarayapuram	Tamil Nadu, India	10.956	78.283	11	Q2236764
+Krushnanandapur	Odisha, India	20.359	86.261	9.0
+Krishnapur	West Bengal, India	22.67	88.269	7.3	Q3817017

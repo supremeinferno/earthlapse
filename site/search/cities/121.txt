@@ -1,0 +1,225 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Kolkata	West Bengal, India	22.563	88.363	4631	Q1348	কলকাতা|କଲିକତା
+Mashhad	Razavi Khorasan, Iran	36.298	59.606	2307	Q121157	مشهد
+Pretoria	Gauteng, South Africa	-25.745	28.188	2113	Q3926	E-Pitoli
+Abu Dhabi	United Arab Emirates	24.451	54.397	1807	Q1519	अबू धाबी
+Qingyuan	Guangdong, China	23.7	113.033	1738	Q59213	清远|清远市
+Kalyan	Maharashtra, India	19.244	73.136	1262	Q366754	കല്യാൺ|कल्याण|கல்யாண்|কল্যান|કલ્યાણ|ಕಲ್ಯಾಣ್|କଲ୍ୟାଣ|ਕਲਿਆਣ
+Varanasi	Uttar Pradesh, India	25.317	83.01	1164	Q79980	वाराणसी|வாரணாசி|വാരാണസി|ਵਾਰਾਣਸੀ|વારાણસી|ವಾರಾಣಸಿ
+Yerevan	Armenia	40.178	44.513	1145	Q1953	Երեւան|Երևան|Երվանդավան
+Ufa	Bashkortostan Republic, Russia	54.743	55.968	1121	Q911	Uffa
+Warangal	Telangana, India	18	79.583	705	Q25563103	வாரங்கல்|વારંગલ|വാറങ്കൽ|वारंगल|वारंगळ
+Kalaburagi	Karnataka, India	17.336	76.838	543	Q37112	ಕಲಬುರಗಿ|কলবুরগি|कल्बुर्गि
+Ajmer	Rajasthan, India	26.452	74.639	542	Q200049	अजमेर|அஜ்மீர்|అజ్మీర్|અજમેર|അജ്മീർ|ਅਜਮੇਰ|অজমের|ಅಜ್ಮೇರ್
+Ajman	United Arab Emirates	25.402	55.479	490	Q530171	अजमान
+Morogoro	Tanzania	-6.821	37.661	471	Q243319	Mkoa wa Morogoro
+Hamah	Hama, Syria	35.132	36.758	461	Q173545	Epiphania|Epiphaneia
+Chaoyang	Liaoning, China	41.57	120.459	410	Q75336	朝陽市
+Uvira	South Kivu, Democratic Republic of the Congo	-3.395	29.138	407	Q923687
+Kukatpally	Telangana, India	17.485	78.414	342	Q2237435	కూకట్ పల్లి
+Jurong Town	Singapore	1.334	103.723	263	Q14439130	裕廊
+Jurong West	Singapore	1.35	103.723	254	Q6315392	裕廊西
+Bago	Bago Region, Myanmar	17.335	96.481	244	Q800122	ပဲခူးမြို့
+Longgang	Guangdong, China	22.723	114.263	215	Q1001406	龍崗區
+Mallawi	Minya, Egypt	27.733	30.841	213	Q393498	ملوي
+Epworth	Harare, Zimbabwe	-17.89	31.148	206	Q2084814
+Bandundu Province	Kwilu, Democratic Republic of the Congo	-3.317	17.381	203	Q736061	Mkoa wa Bandundu
+Phra Pradaeng	Samut Prakan, Thailand	13.659	100.534	196	Q15176892	อำเภอพระประแดง
+Durrës	Durrës County, Albania	41.324	19.455	196	Q83285	Epidamnos
+Baishan	Jilin, China	41.939	126.42	184	Q92348	白山|白山市
+Hugli	West Bengal, India	22.909	88.397	177	Q20099772	கூக்ளி-சூச்சுரா
+Malayer	Hamadan Province, Iran	34.302	48.822	170	Q605209	ملایر
+Mohali	Punjab, India	30.68	76.722	167	Q1949069	अजीतगढ़
+Vapi	Gujarat, India	20.372	72.905	164	Q2087696	વાપી|वापी|வாப்பி
+Sidon	South Governorate, Lebanon	33.558	35.371	164	Q163490	Սայդա
+Thanesar	Haryana, India	29.973	76.832	155	Q2088448	థనేసార్
+Malkajgiri	Telangana, India	17.448	78.526	150	Q640210	ملکاجگیری
+Abohar	Punjab, India	30.145	74.196	145	Q490878	अबोहर|ਅਬੋਹਰ|અબોહર|ಅಬಹರ್|అబోహార్
+Sabah Al Salem	Mubarak al Kabir, Kuwait	29.257	48.057	139	Q3495478	صَبَاح اَلسَّالِم
+Minoh	Osaka, Japan	34.827	135.471	137	Q665097	箕面市|箕面
+Kalol	Gandhinagar, Gujarat, India	23.247	72.495	134	Q2558704	કલોલ|कलोल|கலோல்
+Hua Hin	Prachuap Khiri Khan, Thailand	12.571	99.959	126	Q667576	อำเภอหัวหิน
+Azamgarh	Uttar Pradesh, India	26.068	83.184	117	Q526757	ಅಜಮ್ ಘರ್|అజంఘర్
+Wardha	Maharashtra, India	20.739	78.598	114	Q1772819	ವಾರ್ಧಾ|వార్ధా
+Nkpor	Anambra, Nigeria	6.15	6.83	104	Q7042639	Mkpor
+Malappuram	Kerala, India	11.042	76.082	101	Q956893	ملاپورم
+Banswara	Rajasthan, India	23.541	74.442	101	Q633308	વાંસવાડા
+Vasco da Gama	Goa, India	15.396	73.816	100	Q978780	वास्को द गामा|വാസ്കോ ഡ ഗാമ|वास्को दा गामा|ਵਾਸਕੋ|வாஸ்கோட காமா|వాస్కోడగామా
+Kalmunai	Eastern Province, Sri Lanka	7.409	81.835	100	Q1101382	கல்முனை
+Vaniyambadi	Tamil Nadu, India	12.682	78.62	95	Q282212	வாணியம்பாடி|વાણીયામબાદી|वाणीयमबाड़ी|ವಾನಿಯಂಬಾಡಿ
+Kalyani	West Bengal, India	22.976	88.434	93	Q2734589	கல்யாணி|কল্যাণী|कल्याणी
+Sendai	Kagoshima, Japan	31.817	130.3	92	Q15720	川内市|川内
+Meshgin Shahr	Ardabil Province, Iran	38.399	47.682	91	Q720048	مشگين شهر
+Valparai	Tamil Nadu, India	10.327	76.951	90	Q282137	വാൽപ്പാറ|வால்பாறை|वालपारै
+Nikaia	Attica, Greece	37.967	23.65	89	Q985462	Νίκαια
+Epe	Lagos, Nigeria	6.584	3.983	85	Q1023707
+Piet Retief	Mpumalanga, South Africa	-27.007	30.813	84	Q1395427	Mkhondo
+Kimitsu	Chiba, Japan	35.35	139.87	83	Q637928	きみつ
+Prešov	Prešov Region, Slovakia	48.999	21.235	83	Q26119	Eperjes
+Malout	Punjab, India	30.211	74.482	81	Q2349902	ملوٹ
+Xigazê	Tibet, China	29.25	88.883	80	Q1211183	日喀则|日喀则市
+Cooch Behar	West Bengal, India	26.325	89.445	79	Q313640	ಕೂಚ್ ಬೆಹಾರ್|कूच बिहार|ਕੂਚ ਬਿਹਾਰ|కూచ్ బేహార్|કૂચબિહાર
+Washim	Maharashtra, India	20.111	77.133	78	Q2299018	વાશીમ|वाशिम|ವಾಶಿಮ್|வாஷிம்|వాషిం
+Jurong East	Singapore	1.329	103.74	73	Q1714023	裕廊东
+Kalamassery	Kerala, India	10.061	76.326	71	Q2475675	কলমশেরী|कलमस्सेरी
+Maebaru-chuo	Fukuoka, Japan	33.559	130.201	70	Q990362	前原中央
+Cumbum	Tamil Nadu, India	9.736	77.285	68	Q2282438	కంబమ్
+Malkapur	Buldhana, Maharashtra, India	20.886	76.199	68	Q2631025	ملکاپور، بلڈانہ
+Xiaolingwei	Jiangsu, China	32.032	118.854	66	Q8044278	孝陵卫|孝陵卫街道
+Kitamoto	Saitama, Japan	36.033	139.538	66	Q857285	きたもと
+Hita	Oita, Japan	33.321	130.941	65	Q386968	日田市|日田
+Janesville	Wisconsin, United States	42.683	-89.019	64	Q257536	E-nee-poro-poro
+Wanparti	Telangana, India	16.367	78.069	61	Q2563513	વાણાપાર્થી|वानपर्ति|ವಾನಪರ್ತಿ|வானபார்த்தி
+Wani	Maharashtra, India	20.055	78.953	59	Q1748341	ವಾಣಿ|વાણી|వాణి
+Hasanpur	Uttar Pradesh, India	28.722	78.284	57	Q12460079	حسن پور
+Mulbagal	Karnataka, India	13.164	78.393	57	Q2558254	ملباگل
+Kandukur	Andhra Pradesh, India	15.215	79.904	57	Q2564821	కందుకూరు|કંદુકુર|ಕಂದಕೂರ್
+Malard	Tehran, Iran	35.666	50.977	57	Q2538472	ملارد
+Abu Road	Rajasthan, India	24.48	72.782	56	Q490659	ಅಬು ರಸ್ತೆ|అబూ రోడ్
+Kalna	West Bengal, India	23.219	88.363	54	Q2733606	ಕಲ್ನಾ|கல்நா|కల్న
+Baijiantan	Xinjiang, China	45.693	85.139	50	Q65307847	白碱滩|白碱滩镇
+Hanting	Shandong, China	36.771	119.211	50	Q28798583	潍县
+Kiyose	Tokyo, Japan	35.78	139.53	50	Q329754	清瀬
+Meshkin Dasht	Tehran, Iran	35.75	50.944	50		مشکین آباد|مشکین دشت
+Nago	Okinawa, Japan	26.615	127.985	50	Q49357226	名護|名護市
+Shiraoka	Saitama, Japan	36.018	139.66	50	Q49367658	白岡
+Zhongxin	Yunnan, China	26.617	101.272	50		中心
+Gudalur	Nilgiris, Tamil Nadu, India	11.521	76.481	50	Q2407283	கூடலூர்
+Gooty	Andhra Pradesh, India	15.118	77.638	49	Q950921	கூட்டி
+East Brunswick	New Jersey, United States	40.428	-74.416	48	Q1086351	E Brunswick
+Warud	Maharashtra, India	21.471	78.27	48	Q2546677	વારુદ
+Wankaner	Gujarat, India	22.612	70.944	48	Q2006496	વાંકાનેર|वांकानेर|வான்கணீர்
+Walajapet	Tamil Nadu, India	12.925	79.366	47	Q2716022	વાલાજાપેટ|ವಾಲಜಪೇಟ್|வாலாஜாபேட்டை|వాలాజపేట్|വാലാജാപേട്ട
+Gudalur	Theni, Tamil Nadu, India	9.678	77.25	47	Q1708408	கூடலூர்
+Et Taiyiba	Central, Israel	32.266	35.009	47	Q1022481	E-Tayibe
+Nakama	Fukuoka, Japan	33.817	130.71	47	Q847601	中間|中間市
+Warora	Maharashtra, India	20.229	79.003	47	Q584146	ವಾರ್ರೋರಾ|வாராரா
+Épinay-sur-Seine	Île-de-France, France	48.953	2.315	46		Epinay
+Mkushi	Central Province, Zambia	-13.62	29.394	46	Q572000
+Coonoor	Tamil Nadu, India	11.35	76.794	45	Q278964	ಕೂನೂರು|కూనూర్
+Kalpi	Uttar Pradesh, India	26.117	79.733	44	Q2281643	કલ્પી|ಕಲ್ಪಿ|కల్పి
+Guduvancheri	Tamil Nadu, India	12.845	80.061	44	Q5382099	கூடுவாஞ்சேரி
+Hasanabad	Tehran, Iran	35.367	51.235	44	Q1776213	حسن آباد فشافویه|حسن آباد
+Miliana	Aïn Defla, Algeria	36.306	2.225	43	Q48468	مليانة
+Mkhuhlu	Mpumalanga, South Africa	-24.988	31.238	43
+Baihua	Sichuan, China	29.094	104.609	42		白花
+Kallakkurichchi	Tamil Nadu, India	11.74	78.959	40	Q2308206	કલ્લાકુરુચી|ಕಲಾಕುರುಚ್ಚಿ|కల్లాకురిచి|कल्लक्कुरुच्ची
+Malur	Karnataka, India	13.003	77.938	40	Q775609	ملور
+Zhaojia	Chongqing, China	31.081	108.412	40		赵家|赵家镇
+Épinal	Grand Est, France	48.183	6.453	40	Q173695
+Kampli	Karnataka, India	15.406	76.6	39	Q2316852	ಕಂಪ್ಲಿ
+Malavalli	Karnataka, India	12.386	77.06	38	Q2451117	ملوالی
+Kennedy Town	Central and Western, Hong Kong	22.283	114.13	38	Q3497036	堅尼地城
+Wadi	Karnataka, India	17.052	76.99	38	Q2247593	वाडी|வாடி
+Falavarjan	Isfahan, Iran	32.555	51.51	38	Q2421737	ملاورجان
+Zhonghe	Yunnan, China	25.056	98.4	38		中河
+Wai	Maharashtra, India	17.953	73.891	36	Q1748687	વાઇ|वाई|ವಾಯ್|வாய்|వాయ్
+Mokokchung	Nagaland, India	26.325	94.518	36	Q2483909	Mkokchung
+Warisaliganj	Bihar, India	25.017	85.64	35	Q2560534	वारिसलिगंज
+Amnat Charoen	Thailand	15.859	104.629	35	Q473674	อำนาจเจริญ
+Malakwal	Punjab, Pakistan	32.554	73.213	35	Q446394	ملکوال
+Kalka	Himachal Pradesh, India	30.84	76.941	34	Q1026888	ಕಲ್ಕಾ|కల్క
+Zhuxi	Chongqing, China	29.536	105.667	34		赵家院子
+Colgong	Bihar, India	25.263	87.233	34	Q1190209	কলগং
+Epe	Gelderland, The Netherlands	52.347	5.983	33	Q2766701
+Kalyandurg	Andhra Pradesh, India	14.545	77.106	32	Q2738467	কল্যানদুর্গ|કલ્યાણદુર્ગ|कल्याणदुर्ग|ಕಲ್ಯಾಣ ದುರ್ಗ|ਕਲਿਆਣਦੁਰਗ|கல்யாண்டுர்க்
+Hizume	Iwate, Japan	39.55	141.167	32		日詰
+Helena	Montana, United States	46.593	-112.036	32	Q38733	Epł Yuts’mn
+Kalpatta	Kerala, India	11.609	76.083	32	Q911025	कल्पेट्टा|கல்பற்றா|कलपट्टा|கல்பெட்டா|కల్పెట్టా|ಕಲ್ಪೆಟ್ಟ
+Epsom	England, United Kingdom	51.331	-0.27	31	Q993164
+Badami	Karnataka, India	15.915	75.677	31	Q590751	వాతాపి
+Kalakkad	Tamil Nadu, India	8.514	77.549	31	Q2283418	कलक्काड़
+Sabirabad	Azerbaijan	40.009	48.477	31	Q2148635	Սաբիրաբադ
+Multai	Madhya Pradesh, India	21.775	78.258	30	Q2446460	ملتائی
+Armavir	Armenia	40.156	44.039	30	Q15771	Սարդարաբադ, Սարդարապատ
+Kimokawa	Hyogo, Japan	34.88	135.367	30		肝川
+Betong	Yala, Thailand	5.774	101.072	30	Q2900126	อำเภอเบตง
+Kalavoor	Kerala, India	9.57	76.328	30	Q3530107	കലവൂർ|કલવુર|कलवुर|கலவூர்
+Hussainabad	Jharkhand, India	24.528	84	29	Q976908	حسین آباد
+Selçuk	İzmir Province, Turkey	37.951	27.368	29	Q876176	Ephesus
+Uvarovo	Tambov Oblast, Russia	51.982	42.262	29	Q196757
+Kalavad	Gujarat, India	22.208	70.383	28	Q2251785	ಕಲಾವದ್|కలవాడ్
+Mkuranga	Pwani, Tanzania	-7.118	39.208	28	Q35731220	Mkwanga
+Hadagalli	Karnataka, India	15.02	75.932	28	Q1708195	கூவினா ஹாடாகலி
+Vadnagar	Gujarat, India	23.786	72.639	28	Q2570726	വാട്നഗർ|வாட்நகர்
+Wara Seoni	Madhya Pradesh, India	21.762	80.043	27	Q2449438	વારા સેઓની|वारासिवनी|ವಾರಾ ಸಿಯೋನಿ|வாரா ஸோநீ|వారా సియోని
+Malekan	East Azerbaijan, Iran	37.143	46.103	27	Q1295841	ملکان
+Épernay	Grand Est, France	49.04	3.959	27
+Vadipatti	Tamil Nadu, India	10.085	77.961	27	Q2715963	वाडिपट्टी|வாடிப்பட்டி|વાડીપત્તી|വാടിപ്പട്ടി
+Kudligi	Karnataka, India	14.905	76.385	27	Q794818	ಕೂಡ್ಲಿಗಿ|కూడ్లిగి
+Kallidaikurichi	Tamil Nadu, India	8.686	77.466	26	Q6353795	कल्लिडैकुरिची|கல்லிடைக்குறிச்சி
+Kunisaki	Oita, Japan	33.555	131.728	26		国東
+Kandla	Gujarat, India	23.033	70.217	26	Q581480	કંડલા બંદર|कंडला
+Avanigadda	Andhra Pradesh, India	16.021	80.918	26	Q3430115	অবনীগাড়
+Koothanallur	Tamil Nadu, India	10.72	79.516	25	Q2235726	कूतानल्लूर|கூத்தாநல்லூர்|കൂത്തനല്ലൂർ
+Kalamnuri	Maharashtra, India	19.674	77.311	25	Q2442616	કલામનુરી|कलमनुरी|ಕಲಂನೂರಿ|కలంనురి
+Uvinza	Kigoma, Tanzania	-5.104	30.391	25	Q133448
+Tak	Thailand	16.87	99.129	24	Q118901	ตาก
+Mkoani	Pemba South, Tanzania	-5.367	39.65	24	Q1681898
+Vypin	Kerala, India	9.967	76.25	24	Q3139226	वायपिन बेट
+Penugonda	Andhra Pradesh, India	16.654	81.746	24	Q7165343	వాసవి పెనుగొండ
+Kalanaur	Haryana, India	28.828	76.395	23	Q368353	कलानौर
+Vaikam	Kerala, India	9.749	76.396	23	Q2477208	વાઇકોમ|वाईकम
+Massawa	Northern Red Sea, Eritrea	15.608	39.475	23	Q275635	ምጽዋ|ምጽዋዕ
+Tongyangdao	Inner Mongolia, China	41.77	109.97	23	Q14203191	白云鄂博矿区|白云鄂博
+Cumbum	Andhra Pradesh, India	15.582	79.111	23	Q10997530	కంభం
+Bhawanigarh	Punjab, India	30.267	76.039	22	Q760176	ভওয়ানিগড়
+Dongta	Ningxia, China	38.081	106.344	22	Q609421	灵武市
+Vasudevanallur	Tamil Nadu, India	9.242	77.412	21	Q2541738	वासुदेवनल्लूर|வாசுதேவநல்லூர்|വാസുദേവീല്ലൂർ
+Eppingen	Baden-Wurttemberg, Germany	49.136	8.912	21	Q31997011
+Ajnala	Punjab, India	31.845	74.763	21	Q585651	ਅਜਨਾਲਾ|অজনালা|અજનાલા|अजनाला|അജ്നാല|அஜ்நாலா|అజ్నల
+Abrama	Gujarat, India	20.859	72.906	21	Q490916	અબ્રામા|अब्राम
+Vakarai	Eastern Province, Sri Lanka	8.133	81.433	21	Q7908969	வாகரை
+Vasind	Maharashtra, India	19.408	73.263	21	Q7916821	वाशिंद
+Bekalta	Monastir Governorate, Tunisia	35.617	10.995	21	Q1203138	Mkalta
+Aranyaprathet	Sa Kaeo, Thailand	13.693	102.501	20	Q4784166	อำเภออรัญประทศ|อำเภออรัญประเทศ|อรัญประเทศ
+Sevan	Gegharkunik, Armenia	40.548	44.953	20	Q39625	Սառցաշեն
+Kalmeshwar	Maharashtra, India	21.232	78.92	20	Q2317479	કલામેશ્વર|कलमेश्वर|ಕಲಾಮೇಶ್ವರ|కలమేస్వర్
+McKeesport	Pennsylvania, United States	40.348	-79.864	19	Q949739	M'Keesport
+Uva	Udmurtiya Republic, Russia	56.991	52.185	19	Q2503912
+Malvan	Maharashtra, India	16.06	73.463	19	Q2450888	ملوان
+Epitaciolândia	Acre, Brazil	-11.029	-68.741	19
+Kalayat	Haryana, India	29.677	76.256	19	Q2452265	कलायत|ਕਲਾਇਤ|கலயாத்
+Eppelborn	Saarland, Germany	49.4	6.967	18	Q31996901
+Shiraoi	Hokkaido, Japan	42.55	141.35	18	Q1348760	白老町
+Calangute	Goa, India	15.544	73.755	17	Q861976	കല്ലൻഗുട്ട്|கலங்குட்|कलंगुट
+Mulki	Karnataka, India	13.091	74.794	17	Q2558126	ملکی
+Ajara	Maharashtra, India	16.116	74.211	17	Q584021	அஜரா
+Tak Bai	Narathiwat, Thailand	6.259	102.055	17	Q4189383	ตากใบ
+Kalghatgi	Karnataka, India	15.183	74.971	17	Q2452207	কলঘাটগি|કલાઘાટગી|कलघटगी|ಕಲಘಟಗಿ|కలఘాటగి
+Kutiyana	Gujarat, India	21.624	69.985	17	Q2238993	ਕੂਤਿਆਣਾ
+Vada	Maharashtra, India	19.653	73.148	17	Q4007184	वाडा|వాడ|વાડા|ವಾಡಾ|வாடா
+Ajaigarh	Madhya Pradesh, India	24.899	80.259	17	Q583090	অজয়গড়|અજયગઢ|अजयगढ़|ಅಜೈಗಢ|அஜய்கர்|అజయ్ ఘర్
+Malihabad	Uttar Pradesh, India	26.922	80.711	17	Q2543287	ملیح آباد
+Cuncolim	Goa, India	15.177	73.994	17	Q1190666	कंकोलिम
+Vaghodia INA	Gujarat, India	22.305	73.4	17	Q1935461	वाघोडीया आईएनए
+Uvalde	Texas, United States	29.21	-99.786	16	Q868860
+Kankauli	Maharashtra, India	16.266	73.712	16	Q2549200	ಕಂಕಾವ್ಲಿ
+Kalugumalai	Tamil Nadu, India	9.149	77.706	15	Q2443878	कलुगुमलई|കലുഗുമാല
+Oymak	Xinjiang, China	47.878	86.99	15	Q14162148	窝依莫克|窝依莫克乡
+Korwai	Madhya Pradesh, India	24.118	78.04	15	Q949810	கூர்வாய்
+Ebaye	Kwajalein Atoll, Marshall Islands	8.775	167.739	15	Q27577775	Epjā
+Quepem	Goa, India	15.213	74.077	15	Q2561452	கூஎபெம்
+Kupwara	Jammu and Kashmir, India	34.031	74.264	15	Q1949085	ಕೂಪ್ವಾರ
+Amloh	Punjab, India	30.608	76.232	15	Q582278	అజైఘర్
+Walajabad	Tamil Nadu, India	12.79	79.824	15	Q2541273	வாலாஜாபாத்|वालाजाबाद
+Kankipadu	Andhra Pradesh, India	16.435	80.767	15	Q3428285	కంకిపాడు
+Vansda	Gujarat, India	20.758	73.364	14	Q2724780	વાંસદા|वांसदा
+Kalanaur	Punjab, India	32.012	75.151	14	Q2625405	કલનૌર|कलनौर|ਕਲਾਨੌਰ
+Malkapur	Kolhapur, Maharashtra, India	16.92	73.935	13	Q2647760	ملکاپور، کولہاپور
+Malsian	Punjab, India	31.13	75.35	13	Q6744627	ملسیاں
+Hosakote	Karnataka, India	14.276	77.168	12	Q8045728	वाए एन होसकोटे
+Ajjampur	Karnataka, India	13.728	76.007	11	Q4699851	ಅಜ್ಜಂಪುರ
+Kalinagar	Uttar Pradesh, India	28.62	80.082	11	Q2441455	कलीनगर
+Kalavai	Tamil Nadu, India	12.77	79.42	10	Q2443833	கலவை|കലവായ്
+Kangra	Himachal Pradesh, India	32.091	76.263	9.5	Q662868	ಕಂಗ್ರಾ
+Kampil	Uttar Pradesh, India	27.613	79.277	9.2	Q2544221	कंपिला
+Valpoi	Goa, India	15.532	74.137	8.5	Q2734533	वालपय
+Kandra	Jharkhand, India	22.852	86.052	8.2	Q2558144	कंद्रा
+Abiramam	Tamil Nadu, India	9.442	78.44	8.1	Q490715	अबिरामम|ಅಬಿರಾಮಮ್
+Azhikkal	Kerala, India	11.94	75.305	8.1	Q2720800	ਵਾਲਾਪਟਨਮ
+Wangjing	Manipur, India	24.589	94.064	8.1	Q1320773	वांगजिंग
+Kandanur	Tamil Nadu, India	10.104	78.825	7.7	Q2441073	कंडनूर
+Kangpokpi	Manipur, India	25.153	93.972	7.5	Q6362853	कंगपोकपी
+Thanna Mandi	Jammu and Kashmir, India	33.542	74.381	5.5	Q720851	थनामंडी
+Varca	Goa, India	15.232	73.943	5.4	Q2558931	वार्का|വാർക|ਵਾਰਕਾ

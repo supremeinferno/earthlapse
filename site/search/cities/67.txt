@@ -1,0 +1,306 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Xi'an	Shaanxi, China	34.258	108.929	12953	Q5826	西安|西安市
+Giza	Egypt	30.009	31.209	4367	Q81788	Ghizeh
+Changsha	Hunan, China	28.199	112.971	3094	Q174091	长沙市
+Osaka	Japan	34.694	135.501	2754	Q35765
+Patna	Bihar, India	25.594	85.136	1684	Q80484	ʿAẓīmābād
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	Ghazibad
+Oslo	Norway	59.913	10.746	1083	Q585
+Xinxiang	Henan, China	35.19	113.802	1047	Q404362	南干道
+Tangier	Tanger-Tetouan-Al Hoceima, Morocco	35.767	-5.8	1035	Q126148	طنجة
+Abu Ghurayb	Baghdad, Iraq	33.306	44.185	900	Q335021
+Qom	Qom Province, Iran	34.64	50.876	900	Q170573	Ghom
+Ota	Tokyo, Japan	35.561	139.716	748	Q217234	大田区
+Osasco	São Paulo, Brazil	-23.532	-46.792	729	Q4035
+Osogbo	Osun State, Nigeria	7.771	4.557	645	Q868203	Oshogbo
+Tanta	Gharbia, Egypt	30.788	31.002	577	Q271771	طنطا
+Dera Ghazi Khan	Punjab, Pakistan	30.046	70.64	494	Q999076
+Gaza	Gaza Strip, Palestinian Territory	31.502	34.467	410	Q47492	Ghazzah|Ghuzze|Ghazah|Ghazza|Ghazze|Ghazzi
+Nagasaki	Japan	32.75	129.883	409	Q38234	長崎市|長崎
+6th of October City	Giza, Egypt	29.817	31.05	369	Q335708	October 6
+Kita	Tokyo, Japan	35.753	139.733	332	Q235130	北区
+Osh	Osh Region, Kyrgyzstan	40.528	72.799	322	Q47282
+Oskemen	East Kazakhstan, Kazakhstan	49.971	82.606	319	Q162548
+Gandhinagar	Gujarat, India	23.217	72.683	293	Q11910	Ghandinagar|Ghandhinagar
+Ostrava	Moravian-Silesian Region, Czechia	49.835	18.282	281	Q8385
+Gent	Flanders, Belgium	51.05	3.717	265	Q1296	Ghent
+Osan	Gyeonggi-do, South Korea	37.152	127.071	239	Q42129
+Diez de Octubre	Havana, Cuba	23.088	-82.36	227	Q2397948
+Stary Oskol	Belgorod Oblast, Russia	51.303	37.846	227	Q196486
+Kropyvnytskyi	Kirovohrad, Ukraine	48.508	32.266	220	Q158292	Зінов'євськ
+Wuhai	Inner Mongolia, China	39.684	106.816	218	Q570768	烏海
+Pskov	Pskov Oblast, Russia	57.819	28.332	211	Q2214	Псков|Псков ош
+Vasyl'evsky Ostrov	St. Petersburg, Russia	59.941	30.254	203	Q4104856
+Osmaniye	Turkey	37.074	36.248	203	Q181379	Osmaniyə
+Haicheng	Liaoning, China	40.852	122.748	192	Q1011073	海城|海城市
+Oceanside	California, United States	33.196	-117.379	176	Q488924	Ocean Side
+Oshawa	Ontario, Canada	43.9	-78.85	175	Q211867
+East Helsinki	Uusimaa, Finland	60.21	25.083	171	Q3784748	Östra Helsingfors
+Ocumare del Tuy	Miranda, Venezuela	10.118	-66.775	166	Q1972757	Ocumare
+Shahrud	Semnan, Iran	36.418	54.976	165	Q605002	اِمامشَهر
+Mit Ghamr	Dakahlia, Egypt	30.715	31.259	154	Q337123
+Ghardaïa	Algeria	32.491	3.673	143	Q622841
+Ghazni	Afghanistan	33.554	68.421	141	Q173731
+Ilam	Ilam Province, Iran	33.637	46.423	141	Q499470	اِلام
+Osorno	Los Lagos Region, Chile	-40.574	-73.133	136	Q51059
+Gondia	Maharashtra, India	21.46	80.192	133	Q1707857	గొండియా
+Etah	Uttar Pradesh, India	27.559	78.657	131	Q1525330	એટા|एटा|एटा जिल्ला
+Acilia-Castel Fusano-Ostia Antica	Lazio, Italy	41.763	12.331	129	Q3604570
+Osaki	Miyagi, Japan	38.589	140.973	129	Q385892
+Dharmavaram	Andhra Pradesh, India	14.414	77.72	122	Q1948238	ధర్మవరం|ধর্মভারম|ધર્માવરામ|धर्मावरम|ಧರ್ಮಾವರಂ|ଧର୍ମାଭରମ
+Ghotki	Sindh, Pakistan	28.004	69.316	120	Q2592625
+Ochakovo-Matveyevskoye	Moscow, Russia	55.684	37.447	114	Q1963371	Ochakovo
+Oshu	Iwate, Japan	39.139	141.168	113	Q386052
+Dharashiv	Maharashtra, India	18.182	76.039	112	Q2462135	Osmānābād
+Berdyansk	Zaporizhzhia, Ukraine	46.756	36.788	106	Q33292	Osipenko
+Ghazipur	Uttar Pradesh, India	25.583	83.585	103	Q1006321
+Khanty-Mansiysk	Khanty-Mansia, Russia	61.002	69.027	101	Q6329	Ostyako-Vogul’sk
+Itarsi	Madhya Pradesh, India	22.615	77.762	101	Q928162	ইতারসি|ଇତାର୍ସି
+Qasr Bin Ghashir	Tripoli, Libya	32.683	13.183	100	Q84168
+Kitakami	Iwate, Japan	39.283	141.117	93	Q695917	北上市|北上
+Çankırı	Turkey	40.6	33.615	91	Q209925	Ghanjarah
+Lido di Ostia	Lazio, Italy	41.732	12.277	85	Q11171297	Ostia Lido|Ostia
+Xiannü	Jiangsu, China	32.428	119.56	84	Q31845513	江都市
+Ocotlán	Jalisco, Mexico	20.351	-102.768	84	Q629805
+Ochota	Mazovia, Poland	52.221	20.985	83	Q1017790
+Waliso	Oromiya, Ethiopia	8.534	37.965	79	Q3565377	Ghion
+Vanadzor	Lori, Armenia	40.807	44.497	78	Q62337	Gharak’ilisa
+Dhrangadhra	Gujarat, India	22.992	71.468	76	Q1265559	ধরনগাধ্রা
+Ostrów Wielkopolski	Greater Poland, Poland	51.655	17.807	73	Q52895	Ostrów|Ostrowo
+Dharapuram	Tamil Nadu, India	10.738	77.532	72	Q325951	ధరపురం
+Kiryat Gat	Southern, Israel	31.61	34.764	72	Q152406	קריית גת|קרית גת
+Otawara	Tochigi, Japan	36.867	140.033	72	Q386322	大田原市|大田原
+Dharmapuri	Tamil Nadu, India	12.128	78.158	69	Q9894	धर्मपुरी|ધર્મપુરી|ধর্মাপুরী|ಧರ್ಮಪುರಿ
+Oshkosh	Wisconsin, United States	44.025	-88.543	67	Q936741	Oskosh
+Wufeng	Taiwan	24.064	120.698	66	Q569763	霧峰|霧峰區
+Gimbi	Oromiya, Ethiopia	9.17	35.835	64	Q987235	Ghimbi
+Qiryat Ata	Haifa, Israel	32.811	35.113	63	Q152602	קרית אתא|קריית אתא
+Ostankinskiy	Moscow, Russia	55.83	37.616	60	Q2704188	Ostankino
+Haizhou	Jiangsu, China	34.582	119.129	59	Q1197727	海州
+Sayama	Osaka, Japan	34.517	135.563	58	Q385864	Osakasayama
+Ostiense	Lazio, Italy	41.871	12.481	58	Q1114050
+Korçë	Korçë County, Albania	40.619	20.781	58	Q116341	Ghiortsa Corcia
+Ocala	Florida, United States	29.187	-82.14	58	Q918195	Ocola
+Garoowe	Nugaal, Somalia	8.402	48.483	57	Q822679	Gherròue|Gherrowe
+Fussa	Tokyo, Japan	35.737	139.324	57	Q317813	福生市|福生
+Ghatal	West Bengal, India	22.662	87.734	55	Q1707341
+Chelghoum el Aïd	Mila, Algeria	36.163	6.167	54	Q2215445	Ghelgoum Elaïd|Ghelghoum Elaïd
+Nanzhou	Hunan, China	29.364	112.407	54	Q10908422	南洲|南洲镇
+Ostrołęka	Mazovia, Poland	53.086	21.576	54	Q461287	Ostrolenka
+Qiryat Motsqin	Haifa, Israel	32.837	35.078	51	Q152567	קרית מוצקון|קריית מוצקין
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	ஷொராபுர்
+Gelendzhik	Krasnodar Krai, Russia	44.58	38.066	51	Q15775	Ghelenjik
+Oshnaviyeh	West Azerbaijan, Iran	37.04	45.098	51	Q720699	Oshnovīyeh|Oshnovīeh
+Beibei	Chongqing, China	29.827	106.436	50	Q28804420	北碚
+Changsha	Guangdong, China	22.381	112.685	50	Q14372478	长沙街道
+Dacheng	Hainan, China	19.509	109.393	50	Q10935485	大成|大成镇
+Dêqên	Tibet, China	29.962	90.719	50	Q11071666	德庆
+Fangshan	Beijing, China	39.687	115.997	50	Q28798455	房山
+Gharroli	Delhi, India	28.617	77.332	50		Gharoli
+Ghazieh	South Governorate, Lebanon	33.517	35.369	50	Q5556099	Ghaziyé|Ghazie|Ghaziyeh
+Ghulja	Xinjiang, China	43.915	81.322	50	Q49295375
+Huesca	Aragon, Spain	42.136	-0.409	50	Q31916975	Osca|Oska
+Lushar	Qinghai, China	36.484	101.563	50	Q31853162	湟中县
+Minami-Alps	Yamanashi, Japan	35.616	138.463	50		南アルプス
+Minamiarupusu	Yamanashi, Japan	35.609	138.465	50		南アルプス市
+Nagano	Japan	36.65	138.183	50	Q49295298	長野|長野市
+Ocaña	Norte de Santander Department, Colombia	8.238	-73.356	50	Q23685385
+Ongjin	South Hwanghae, North Korea	37.935	125.362	50	Q27244824	Ōshin|Ōsin
+Oshodi	Lagos, Nigeria	6.555	3.344	50
+Osijek	County of Osijek-Baranja, Croatia	45.551	18.694	50	Q49280711	Osik|Osek
+Osnabrück	Lower Saxony, Germany	52.274	8.051	50	Q33158934	Osnabrueck
+Oss	North Brabant, The Netherlands	51.765	5.518	50	Q13971034	Os
+Ostend	Flanders, Belgium	51.216	2.927	50	Q21766156
+Ostrowiec Świętokrzyski	Świętokrzyskie, Poland	50.929	21.385	50	Q49295081	Ostrovets|Ostrowiec|Ostrowiec Kielecki|Ostrowiec nad Kamienną
+Ostuncalco	Quetzaltenango, Guatemala	14.869	-91.621	50	Q25177989
+Seinäjoki	South Ostrobothnia, Finland	62.794	22.828	50	Q26723819	Östermyra
+Shimotoda	Saitama, Japan	35.815	139.685	50	Q21653267	しもとだ
+Vinhomes Ocean Park	Hanoi, Vietnam	20.995	105.947	50		Ocean Park|Ocean City
+Xiema	Chongqing, China	29.774	106.369	50	Q11122935	歇马|歇马镇
+Xingqiao	Zhejiang, China	30.399	120.252	50	Q49293746	星桥|星桥镇|星桥街道
+Östersund	Jämtland, Sweden	63.179	14.636	50	Q26515
+Daund	Maharashtra, India	18.465	74.584	49	Q3703003	டவுண்ட்
+Osinniki	Kuzbass, Russia	53.604	87.332	49	Q176753
+Godda	Jharkhand, India	24.827	87.213	48	Q1710379	గొడ్డా
+Osório	Rio Grande do Sul, Brazil	-29.887	-50.27	47	Q22038711
+Changsha	Chongqing, China	31	108.305	47	Q13703317	长沙|长沙镇
+Qiryat Bialik	Haifa, Israel	32.828	35.086	47	Q152374	קרית ביאליק|קריית ביאליק
+Minamiawaji	Hyogo, Japan	34.274	134.775	45		南あわじ
+Kiryat Ono	Tel Aviv, Israel	32.061	34.856	45		קרית אונו|קריית אונו
+Bentonville	Arkansas, United States	36.373	-94.209	44	Q818364	Osage
+Ocoee	Florida, United States	28.569	-81.544	44	Q2155347
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	ഷൊർണൂർ|ஷொர்ணூர்
+G’ijduvon Shahri	Bukhara, Uzbekistan	40.102	64.682	43	Q1027045	Ghijduwon
+Oshakati	Oshana Region, Namibia	-17.788	15.704	43	Q985622
+Qiryat Yam	Haifa, Israel	32.85	35.07	42	Q152387	קריית ים|קרית ימ|קרית ים
+Ocosingo	Chiapas, Mexico	16.906	-92.093	42	Q53543
+Ghatshila	Jharkhand, India	22.585	86.477	41	Q12425262	Ghātsīla
+Dharmanagar	Tripura, India	24.367	92.167	41	Q1258127	ধর্মনগর|ધર્મનગર|धर्मनगर|ಧರ್ಮನಗರ|ଧର୍ମନଗର|ధర్మనగర్
+Ozu	Ehime, Japan	33.5	132.55	41	Q386655	Ōsu
+Ghatampur	Uttar Pradesh, India	26.153	80.168	40	Q1707190
+Óc Eo	An Giang, Vietnam	10.242	105.155	39
+Ocozocoautla de Espinosa	Chiapas, Mexico	16.761	-93.374	39	Q27768283	Ocozocoautla|Ocozocuautla
+Ghosi	Uttar Pradesh, India	26.106	83.539	39	Q1707016
+Bailin	Chongqing, China	28.736	106.46	39	Q11108267	柏林|柏林镇
+Gharonda Neemka Bangar	Delhi, India	28.616	77.288	38
+Gharaunda	Haryana, India	29.537	76.971	38	Q1708340
+Kalba	Sharjah, United Arab Emirates	25.051	56.354	38	Q2204078	Ghālla|Ghāllah
+Shirur	Maharashtra, India	18.828	74.375	37	Q1592000	Ghodnadi
+Netishyn	Khmelnytskyi, Ukraine	50.329	26.649	36	Q997371	Ostrovsk
+Osmancık	Çorum, Turkey	40.978	34.805	36	Q49278012
+Gharyan	Jabal al Gharbi, Libya	32.172	13.02	36	Q867102
+Ghinnir	Oromiya, Ethiopia	7.14	40.711	36	Q3106775	Ghiignir|Ghinner|Ghigner|Ghimir
+Gidole	South Ethiopia Regional State, Ethiopia	5.65	37.367	36	Q3105416	Ghidole|Ghidolie
+Dharangaon	Maharashtra, India	21.012	75.274	35	Q1264596	धरनगाँव|धरणगाव|ધરણગાંવ
+Qidar	Zanjan, Iran	36.115	48.591	35	Q861898	Ghaidar Paighambar
+Piskent	Tashkent Region, Uzbekistan	40.897	69.351	35	Q769846	Пскент
+Geel	Flanders, Belgium	51.166	4.989	35	Q31589706	Gheel
+Ostrogozhsk	Voronezh Oblast, Russia	50.866	39.078	34	Q177737	Ostrogoshsk
+Odacho-oda	Shimane, Japan	35.19	132.508	34	Q384796	大田市|大田町大田
+Gelemso	Oromiya, Ethiopia	8.817	40.517	34	Q3100278	Ghelemsò
+Gafargaon	Mymensingh Division, Bangladesh	24.432	90.558	34	Q4134288	Ghafargaon
+Oświęcim	Lesser Poland, Poland	50.034	19.21	34	Q7342
+Oswego	Illinois, United States	41.683	-88.351	34	Q1923761
+Ocotal	Nueva Segovia Department, Nicaragua	13.632	-86.474	34	Q31809994
+Dharmabad	Maharashtra, India	18.891	77.849	34	Q1266630	ধর্মাবাদ|धर्माबाद|ధర్మాబాద్
+Ostfildern	Baden-Wurttemberg, Germany	48.727	9.25	34	Q32210767
+Ospino	Portuguesa, Venezuela	9.296	-69.454	34	Q3087224
+Ostróda	Warmia-Masuria, Poland	53.697	19.965	34	Q899751
+Fairborn	Ohio, United States	39.821	-84.019	33	Q1018317	Osborn
+Kapan	Syunik, Armenia	39.208	46.407	33	Q31583	Ghapan
+Ghugus	Maharashtra, India	19.938	79.112	33	Q1706933
+Saoner	Maharashtra, India	21.385	78.922	32	Q2544743	ஷொனேர்
+Dhandhuka	Gujarat, India	22.382	71.987	32	Q1259584	ਧੰਦੁਕਾ
+Oceanside	New York, United States	40.639	-73.64	32	Q3452069	Ocean Side|Oceanville
+Osterholz-Scharmbeck	Lower Saxony, Germany	53.227	8.792	31	Q32210376
+Baqa el Gharbiya	Haifa, Israel	32.421	35.043	31	Q2916599	Gharbiya
+Osvaldo Cruz	São Paulo, Brazil	-21.797	-50.879	31	Q22038716
+Krabi	Thailand	8.073	98.911	31	Q1000353	Ghirbi
+Nahiyat Ghammas	Al-Qadisiyah, Iraq	31.743	44.62	31	Q4133105	Ghammās
+Dharmadam	Kerala, India	11.775	75.465	31	Q1265354	ধর্মডম|धर्मटम्|ಧರ್ಮದಂ|ਧਰਮਾਦੋਮ|ధర్మడం
+Dharamsala	Himachal Pradesh, India	32.22	76.32	31	Q186182	धर्मशाला|ധരംശാല|धरमशाला|ধর্মশালা|ଧର୍ମଶାଳା|ಧರ್ಮಶಾಲಾ|ધર્મશાલા|ధర్మశాల|ਧਰਮਸ਼ਾਲਾ
+Yanwo	Chongqing, China	30.332	106.074	30	Q13685597	万古场
+Ghormach	Badghis, Afghanistan	35.731	63.783	30	Q5556982	Ghowrmāch|Ghōrmāc
+Ghauspur	Sindh, Pakistan	28.139	69.082	30	Q49351215	Ghouspur
+Dhari	Gujarat, India	21.329	71.026	29	Q2761749	ಧರಿ|ధరి
+Hajin	Deir ez-Zor, Syria	34.695	40.831	29	Q5639989	هجين
+Wangu	Chongqing, China	29.682	105.936	29	Q10864899	万古|万古镇
+Osipovichi	Mogilev, Belarus	53.306	28.629	29	Q742161	Ossipowitschi|Ospipovichi
+Ghazaouet	Tlemcen, Algeria	35.096	-1.858	28	Q1521492	Ghazouet|Ghazout
+Ochira	Kerala, India	9.135	76.512	28
+Sheohar	Bihar, India	26.514	85.293	28	Q2483944	ஷெவ்ஹர்
+Rhennouch	Gabès Governorate, Tunisia	33.941	10.064	28		Ghannūsh|Ghannouch
+Qiryat Mal'akhi	Southern, Israel	31.729	34.746	28	Q501543	קריית מלאכי|קרית מלאכי
+Auburn	New York, United States	42.932	-76.566	27	Q225519	Os-co
+Weidian	Gansu, China	35.102	105.566	27	Q13897989	魏店乡
+Qarah Zia' od Din	West Azerbaijan, Iran	38.892	45.026	27	Q862549	Ghareh Ziya’ Oddin
+Fukuecho	Nagasaki, Japan	32.697	128.846	27	Q27920379	福江町
+Ocho Rios	Saint Ann Parish, Jamaica	18.408	-77.103	27	Q602783
+Ocoyoacac	México, Mexico	19.269	-99.455	26	Q20289645
+Ossining	New York, United States	41.163	-73.862	25	Q2001670
+Qeshm	Hormozgan, Iran	26.949	56.269	25	Q888344	Gheshm
+Ghoti Budrukh	Maharashtra, India	19.716	73.628	25	Q1706839	Ghoti|Ghoti Budruk
+G’allaorol Shahri	Jizzakh Region, Uzbekistan	40.027	67.588	25		Ghallaorol
+G‘uzor	Qashqadaryo, Uzbekistan	38.621	66.252	24	Q2631365	Ghuzor
+Ostrov	Pskov Oblast, Russia	57.344	28.354	24	Q176773
+Ocara	Ceará, Brazil	-4.491	-38.597	24	Q22016823
+Qiryat Shmona	Northern, Israel	33.212	35.57	24	Q327413	קרית שמונה|קריית שמונה
+Osiedle Powstańców Śląskich	Lower Silesia, Poland	51.093	17.021	24
+Dharampur	Gujarat, India	20.537	73.174	24	Q2465676	ধরমপুর|ધરમપુર|ಧರಂಪುರ್|ధరంపూర్
+Ostuni	Apulia, Italy	40.729	17.577	24	Q30028462
+Gherla	Cluj County, Romania	47.033	23.917	24	Q16898195
+Gjirokastër	Gjirokastër County, Albania	40.076	20.139	23	Q173690	Ghinokastre
+Yugawara	Kanagawa, Japan	35.15	139.067	23	Q532346	湯河原町
+Gedo	Oromiya, Ethiopia	9.017	37.45	23~	Q24030213	Ghedo
+Osa	Perm Krai, Russia	57.284	55.459	23	Q176738
+Artashat	Ararat, Armenia	39.955	44.549	23	Q39560	Ghamarlu
+Ghubaysh	West Kordofan, Sudan	12.15	27.35	23		Ghubēsh|Ghabeish|Ghubeish
+Ostrów Mazowiecka	Mazovia, Poland	52.802	21.895	23	Q841352	Ostrów|Ostrów Mazowiecki|Ostrov-Mazovetskiy
+Ossett	England, United Kingdom	53.68	-1.58	22	Q1788889
+Ghulewadi	Maharashtra, India	19.603	74.194	22
+G‘azalkent	Tashkent Region, Uzbekistan	41.558	69.771	22	Q891863	Ghazalkent
+Katesh	Manyara, Tanzania	-4.525	35.385	21	Q14220376	Ghatesh
+Ghatanji	Maharashtra, India	20.142	78.313	21	Q1707151
+Ghayl Ba Wazir	Muhafazat Hadramaout, Yemen	14.776	49.366	21	Q5555986	Ghail Bā Wazīr|Gheil Bā Wazir
+Ghorabandha	Jharkhand, India	22.772	86.271	21
+Dharur	Maharashtra, India	18.82	76.109	20	Q2546835	ధరూర్
+Chapar	Assam, India	26.273	90.446	20	Q2733320	Ghāpar
+Buinsk	Tatarstan Republic, Russia	54.974	48.291	20	Q132846	Пăва
+Gheorgheni	Harghita County, Romania	46.723	25.601	20	Q16898294	Gheorghieni|Gheorghem
+Ghatkesar	Telangana, India	17.451	78.684	20	Q1707290	Ghatkeser
+Albany	California, United States	37.887	-122.298	20	Q671480	Ocean View|O'Shean's View
+Ghardimaou	Jendouba Governorate, Tunisia	36.448	8.441	20	Q1521438	Ghār ad Dimā’
+Ostashkov	Tver Oblast, Russia	57.147	33.107	20	Q176761	Ostaschkow
+Gharo	Sindh, Pakistan	24.742	67.585	20	Q5555786
+Ochtrup	North Rhine-Westphalia, Germany	52.211	7.19	19	Q32204291
+Qiryat Tiv‘on	Haifa, Israel	32.712	35.125	19	Q1743479	קרית טבעון|קריית טבעון
+Villa Ocampo	Santa Fe, Argentina	-28.487	-59.354	19	Q2430700	Ocampo
+Ghanzi	Botswana	-21.698	21.646	19	Q859319
+Shimokizukuri	Aomori, Japan	40.816	140.375	19	Q49367632	しもきづくり
+Oschersleben	Saxony-Anhalt, Germany	52.03	11.229	19	Q32209489
+Zhendong	Chongqing, China	31.185	108.395	19	Q13702240	镇东|镇东街道
+Oswestry	England, United Kingdom	52.862	-3.055	19	Q1009221
+Fukura	Hyogo, Japan	34.258	134.715	19	Q17209185	福良
+Oshima	Ishikawa, Japan	36.987	136.772	19
+Qasr-e Shirin	Kermanshah Province, Iran	34.516	45.579	18	Q8139321	Ghasr-ī-shīrīn|Ghasr-shīrīn
+Osku	East Azerbaijan, Iran	37.915	46.123	18	Q719770
+Oskarshamn	Kalmar, Sweden	57.265	16.448	18	Q654268
+Shimoigusa	Tokyo, Japan	35.721	139.622	18		しもいぐさ
+Ghogardiha	Bihar, India	26.28	86.47	18
+Gairtganj	Madhya Pradesh, India	23.41	78.221	18	Q1525295	Ghairatganj
+Changtan	Chongqing, China	30.739	108.6	18	Q31855917	长滩|长滩镇
+Osuna	Andalusia, Spain	37.238	-5.103	18	Q24014346
+Oswego	New York, United States	43.455	-76.51	18	Q1017583
+Ocean Springs	Mississippi, United States	30.411	-88.828	18	Q1769542
+Huwei	Chongqing, China	29.906	107.639	17	Q13697170	大池
+Octeville	Normandy, France	49.626	-1.643	17	Q2420328
+Oshmyany	Grodnenskaya, Belarus	54.418	25.937	17	Q722836	Oshmyana|Oszmiana
+Osimo	The Marches, Italy	43.485	13.482	17	Q30028435
+Changlong	Chongqing, China	30.306	107.413	17	Q13699667	长龙|长龙乡
+Osny	Île-de-France, France	49.07	2.063	17
+Zhongling	Chongqing, China	28.297	108.958	17	Q13713315	钟灵|钟灵乡
+Lukut	Negeri Sembilan, Malaysia	2.57	101.833	16	Q6702605	盧骨
+Dharampuri	Madhya Pradesh, India	22.15	75.344	16	Q1266025	ধরমপুর|धरमपुरी|ਧਰਮਪੁਰੀ
+Oconomowoc	Wisconsin, United States	43.112	-88.499	16	Q51147
+Ghedi	Lombardy, Italy	45.402	10.277	16	Q30026063
+Orestiáda	East Macedonia and Thrace, Greece	41.503	26.53	16	Q992228	Ορεστιάς|Ορεστιάδα
+Ocean Acres	New Jersey, United States	39.743	-74.281	16	Q1086511
+Xiaochangshan	Liaoning, China	39.236	122.724	16		小长山岛镇|小长山
+Osowa	Pomerania, Poland	54.431	18.467	16	Q3269993
+Oschatz	Saxony, Germany	51.3	13.11	16	Q32209452
+Daigo	Ibaraki, Japan	36.767	140.35	16	Q1346817	大子
+Osmaneli	Bilecik, Turkey	40.357	30.014	16	Q736759
+Ostrov	Carlsbad Region, Czechia	50.306	12.939	16	Q987487
+Tachiarai	Fukuoka, Japan	33.4	130.617	16		大刀洗町
+Ocher	Perm Krai, Russia	57.882	54.718	15	Q177829
+Ocna Mureş	Alba County, Romania	46.383	23.85	15	Q16898078
+Astraviec	Grodnenskaya, Belarus	54.614	25.955	15	Q261024	Ostrowiec|Ostrovets
+Ghantapada	Odisha, India	20.935	85.188	15
+Giaginskaya	Adygeya Republic, Russia	44.862	40.072	15	Q1522211	Ghiaghinskayai
+Ocotlán de Morelos	Oaxaca, Mexico	16.792	-96.675	15
+Ghitorni	Delhi, India	28.495	77.144	15
+Ghiror	Uttar Pradesh, India	27.189	78.793	14	Q1708635	Ghiraur
+Ghaura	Madhya Pradesh, India	24.506	79.078	13		Ghuwara
+Ettaiyapuram	Tamil Nadu, India	9.144	77.991	13	Q1525166	एट्टयपुरम्
+Ghanpur	Telangana, India	17.85	79.367	13
+Ghogha	Gujarat, India	21.688	72.276	12	Q1707463
+Eti Koppaka	Andhra Pradesh, India	17.5	82.733	12	Q15691218	ఏటి కొప్పాక
+Yol	Himachal Pradesh, India	32.164	76.196	11	Q126673494	योल
+Udayagiri	Odisha, India	20.124	84.369	11	Q988483	Ghumusar Udayagiri
+Ghazipur	Bihar, India	25.098	86.66	11
+Tawang Town	Arunachal Pradesh, India	27.574	91.795	11	Q1006270	டவாங் நகரம்
+Ghogaon	Madhya Pradesh, India	21.916	75.747	11
+Ghagga	Punjab, India	30.02	76.104	10	Q682492
+Ghoradongri	Madhya Pradesh, India	22.124	78	9.7		Ghodadongri|Ghoda Dongri Ryt
+Gharghoda	Chhattisgarh, India	22.174	83.352	9.5	Q1706460
+Ghaghra	Jharkhand, India	23.267	84.553	8.6		Ghagra
+Ghumarwin	Himachal Pradesh, India	31.442	76.715	7.9	Q1707166	Ghamārwin
+Ghorawal	Uttar Pradesh, India	24.755	82.78	7.5	Q1707134	Ghorwal|Ghorawul
+Dharchula	Uttarakhand, India	29.847	80.52	7.3	Q684523	ধরচুলা|ధర్చుల
+Ghansor	Madhya Pradesh, India	22.66	79.95	7.1	Q2313263	Ghansaur
+Ghanaur	Punjab, India	30.331	76.612	7.0	Q1656935
+Ghoh	Punjab, India	32.33	75.675	6.9
+Gheora	Delhi, India	28.694	77.002	6.9
+Osmania University	Telangana, India	17.413	78.526	6.8
+Ghatal Mahaniawas	Haryana, India	28.221	76.841	6.0
+Ghanteshvar	Gujarat, India	22.336	70.753	5.9

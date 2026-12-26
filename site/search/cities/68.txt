@@ -1,0 +1,886 @@
+# Cities and their names: GeoNames, https://www.geonames.org, CC BY 4.0, shortened and sorted anew by site/cities.py; names and numbers from Wikidata, CC0
+Kinshasa	Democratic Republic of the Congo	-4.328	15.314	16000	Q3838	Leopoldstad|Léopoldville
+Ho Chi Minh City	Ho Chi Minh City (HCMC), Vietnam	10.823	106.63	14003	Q1854	TPHCM|T.P. Hồ Chí Minh|TP Ho Chi Minh
+Moscow	Russia	55.752	37.618	10381	Q649	Мускав|Муско
+Cairo	Egypt	30.063	31.25	9607	Q85	Le Caire
+Hefei	Anhui, China	31.864	117.281	9466	Q185684	Luchow|Lunchow|Luchowfu|Lu-chou
+London	England, United Kingdom	51.509	-0.126	8962	Q84	Lunnainn
+Jakarta	Indonesia	-6.215	106.845	8540	Q3630	Djakarta|Djogkarta
+Dalian	Liaoning, China	38.912	121.602	7451	Q74881	Lüda|Lü-ta|Lü-ta-shih|Luta
+Saint Petersburg	St. Petersburg, Russia	59.939	30.314	5352	Q656	Leningrad
+Jeddah	Mecca Region, Saudi Arabia	21.49	39.186	4697	Q374365	Djidda
+Quezon City	National Capital Region, Philippines	14.649	121.051	3084	Q1475	Lungsod Quezon
+Luanda	Angola	-8.837	13.234	2776	Q3897
+Lucknow	Uttar Pradesh, India	26.839	80.923	2472	Q47916
+Lubumbashi	Haut-Katanga, Democratic Republic of the Congo	-11.661	27.479	2222	Q187593	Lumumbashi
+Lusaka	Lusaka Province, Zambia	-15.407	28.287	2212	Q3881
+Davao City	Davao Region, Philippines	7.073	125.613	1849	Q1473	Lungsod ng Dabaw
+Lu'an	Anhui, China	31.736	116.517	1644	Q360702
+Ludhiana	Punjab, India	30.912	75.854	1619	Q200123
+Manila	National Capital Region, Philippines	14.604	120.982	1600	Q1461	Lungsod ng Maynila
+León de los Aldama	Guanajuato, Mexico	21.122	-101.683	1580	Q189128
+Makassar	South Sulawesi, Indonesia	-5.149	119.432	1474	Q14634	Djumpandang
+Kyoto	Japan	35.021	135.754	1464	Q34600	京都市|京都
+Kuala Lumpur	Malaysia	3.141	101.687	1454	Q1865
+Karaj	Alborz Province, Iran	35.833	50.992	1448	Q36529	Leredi
+Luoyang	Henan, China	34.673	112.437	1391	Q187136
+Lianjiang	Guangdong, China	21.647	110.282	1363	Q1374728	Lunkong|Lei-pei
+Tbilisi	Georgia	41.691	44.834	1331	Q994	Tpilisi
+Luohe	Henan, China	33.574	114.033	1295	Q404599
+Kananga	Kasai-Central, Democratic Republic of the Congo	-5.896	22.417	1272	Q205327	Lulua|Luluabourg|Luluaburg
+Jepara	Central Java, Indonesia	-6.592	110.671	1258	Q2662601	Djepara|Djapara
+Shubra al Khaymah	Qalyubia, Egypt	30.125	31.251	1240	Q269960	شبرا الخيمة
+Changzhi	Changzhi Shi, Shanxi, China	36.184	113.105	1215	Q72945	Lu’anfu
+Ghaziabad	Uttar Pradesh, India	28.665	77.439	1199	Q207098	ᱜᱟᱡᱤᱭᱟᱵᱟᱫᱽ
+Jodhpur	Rajasthan, India	26.268	73.006	1056	Q200019	ജോധ്പുർ
+Longyan	Fujian, China	25.075	117.018	1025	Q68862	Lung-yen|Lung-yen-hsien|Lungyenchow
+Zamboanga	Zamboanga Peninsula, Philippines	6.91	122.074	1019	Q1629	Lungsod ng Zamboanga
+Luzhou	Sichuan, China	28.89	105.426	999	Q425492	Lu-chou|Lu-chou-shih|Lu-hsien|Luchow|Lu
+Lviv	Ukraine	49.838	24.023	986	Q36036	Leopolis
+São Luís	Maranhão, Brazil	-2.53	-44.303	917	Q28441
+Laibin	Guangxi, China	23.747	109.222	910	Q572140	Leizbingz
+Qiqihar	Heilongjiang, China	47.339	123.962	882	Q205922	Lung-chiang|Lung-chiang-hsien|Lungkiang
+Cagayan de Oro	Northern Mindanao, Philippines	8.482	124.647	742	Q1645	Lungsod ng Cagayan de Oro
+San Luis Potosí	Mexico	22.152	-100.971	723	Q204271
+Dushanbe	Tajikistan	38.536	68.779	679	Q9365	Djuschambe
+Leshan	Sichuan, China	29.562	103.764	663	Q426868
+Jambi City	Jambi, Indonesia	-1.6	103.617	635	Q7578	Djambi
+Djibouti	Africa	11.589	43.145	627	Q3604	Djibuti
+Lubango	Huíla, Angola	-14.917	13.492	601	Q122044
+Luancheng	Hebei, China	37.885	114.646	597	Q3622137	Luan’chen|Luan-ch’eng-ch’eng-kuan|Luan-ch’eng-hsien
+Zhangzhou	Fujian, China	24.513	117.656	590	Q68814	Lunki|Lung-ch’i-hsien-ch’eng|Lung-ch’i|Lungki
+Chuxiong	Yunnan, China	25.036	101.546	555	Q1090087	Luchengzhen
+Tucson	Arizona, United States	32.222	-110.926	543	Q18575	Lucson
+Ji’an	Jiangxi, China	27.117	114.979	539	Q363262	Luling
+Leeds	England, United Kingdom	53.796	-1.548	536	Q39121
+Leipzig	Saxony, Germany	51.34	12.371	505	Q2079
+Liverpool	England, United Kingdom	53.411	-2.978	497	Q24826	Lerpwl
+Jijiga	Somali, Ethiopia	9.35	42.8	483	Q755763	Djigdjiga|Dzhidzhiga
+Imus	Calabarzon, Philippines	14.43	120.937	482	Q63145	Lungsod ng Imus
+Mandaluyong City	National Capital Region, Philippines	14.583	121.041	466	Q9085	Lungsod ng Mandaluyong
+Bacolod City	Western Visayas, Philippines	10.667	122.95	455	Q5217	Lungsod ng Bacolod
+Bei’an	Heilongjiang, China	48.267	126.6	436	Q814616	Lungchen
+Luxor	Egypt	25.699	32.642	422	Q130514	Luksor|Luqsor
+Jayapura	Papua, Indonesia	-2.534	140.718	411	Q27860	Djajapura
+Thoothukudi	Tamil Nadu, India	8.767	78.134	411	Q41562	തൂത്തുക്കുടി തുറമുഖം|तूतुकुडी|தூத்துக்குடி|तूतुकुडि|ತೂತುಕುಡಿ|తూతుకూడి|तूत्तुक्कुडी
+Lekki	Lagos, Nigeria	6.446	3.477	401	Q25247514
+Luhansk	Ukraine	48.568	39.306	398	Q134279	Lugansk|Luhanszk
+Samsun	Turkey	41.28	36.336	394	Q160450	Djanik
+Las Palmas de Gran Canaria	Canary Islands, Spain	28.102	-15.416	384	Q11974	Les Palmes de Gran Canària
+Yogyakarta	Indonesia	-7.801	110.365	376	Q7568	Djokjakarta|Djokja|Djogjakarta
+Leicester	England, United Kingdom	52.639	-1.132	369	Q83065	Leiscester
+Taraz	Zhambyl, Kazakhstan	42.898	71.373	358	Q486545	Dzhambul
+San Jose del Monte	Central Luzon, Philippines	14.814	121.045	358	Q2193	Lungsod ng San Jose del Monte
+Brahmapur	Odisha, India	19.312	84.793	357	Q860210	ब्रह्मपुर|ବ୍ରହ୍ମପୁର|బ్రహ్మపురం|ব্রহ্মপুর|ब्रह्मपूर
+Qyzylorda	Kyzylorda, Kazakhstan	44.853	65.509	355	Q491123	Форт Перовский
+Cabanatuan City	Central Luzon, Philippines	15.486	120.966	344	Q55595	Lungsod ng Cabanatuan
+Iligan	Northern Mindanao, Philippines	8.229	124.243	343	Q285488	Lungsod ng Iligan
+Lublin	Poland	51.251	22.57	336	Q37333
+Mandaue City	Central Visayas, Philippines	10.324	123.922	331	Q1889017	Lungsod ng Mandaue
+Tongshan	Jiangsu, China	34.18	117.157	330	Q1197650	شۈجو شەھىرى
+Lexington	Kentucky, United States	37.989	-84.478	320	Q49241
+Lexington-Fayette	Kentucky, United States	38.05	-84.459	314	Q49241
+Vladikavkaz	North Ossetia–Alania, Russia	43.041	44.67	306	Q5239	Dzhaudzhikau
+Changyi	Shandong, China	36.854	119.391	302	Q1062186	昌邑
+Biñan	Calabarzon, Philippines	14.343	121.081	300	Q75961	Lungsod ng Biñan
+Jember	East Java, Indonesia	-8.172	113.7	299	Q11080	Djember
+Grozny	Chechnya, Russia	43.312	45.689	297	Q5196	Džohar|Džohhar
+Murmansk	Russia	68.968	33.099	295	Q1763	Мурманск|Мурманск ош
+Thanjavur	Tamil Nadu, India	10.785	79.139	291	Q41496	तंजावुर|तंजावूर|ತಂಜಾವೂರು|తంజావూరు
+Haifa	Israel	32.813	34.999	285	Q41621	جحفية
+Bab Ezzouar	Algiers, Algeria	36.726	3.183	276	Q59579	Le Retour de la Chasse
+Luena	Moxico, Angola	-11.783	19.917	274	Q618643	Luzo|Luene|Luso
+Turpan	Xinjiang, China	42.948	89.179	273	Q192564	Lukchun
+Baguio	Cordillera, Philippines	16.416	120.593	273	Q1822	Lungsod ng Baguio
+Ljubljana	Slovenia	46.051	14.505	272	Q437	Lubliano|Lubiana
+Jalalabad	Nangarhar, Afghanistan	34.426	70.452	272	Q183303	Dzhelalabad|Djelalabad
+Petah Tikva	Central, Israel	32.089	34.887	270	Q190828	פתח תקוה|פתח תיקווה|פתח תקווה|פתח תיקוה
+Malolos	Central Luzon, Philippines	14.844	120.81	270	Q2180	Lungsod ng Malolos
+Shibin al Kawm	Monufia, Egypt	30.553	31.009	268	Q31350	شبين الكوم
+Eixample	Catalonia, Spain	41.389	2.162	266	Q64124	L'Eixample
+Djelfa	Algeria	34.673	3.263	266	Q2794758
+Hulan Ergi	Heilongjiang, China	47.204	123.633	265	Q34761	Lung-chiang
+Donghai	Guangdong, China	22.946	115.642	265	Q10870671	Lu-feng-hsien|Lukfung|Lu-feng-hsien-ch’eng|Lufung|东海
+Nianbo	Qinghai, China	36.48	102.416	260	Q984788	Ledu|Le-tu
+Jardim Sao Luis	São Paulo, Brazil	-23.681	-46.739	259	Q10306135
+Tacloban	Eastern Visayas, Philippines	11.243	125.005	259	Q40626	Lungsod ng Tacloban
+Rishon LeTsiyyon	Central, Israel	31.971	34.789	259	Q201051	Le Tsīyōn
+San Fernando	Central Luzon, Philippines	15.034	120.684	251~	Q55740	Lungsod ng San Fernando
+Jimma	Oromiya, Ethiopia	7.673	36.834	251	Q385341	Djimma
+Navotas	National Capital Region, Philippines	14.667	120.95	249	Q17179	Lungsod ng Navotas
+Lubbock	Texas, United States	33.578	-101.855	249	Q49273
+Ormoc	Eastern Visayas, Philippines	11.006	124.608	239	Q1014782	Lungsod ng Ormoc
+Lubuklinggau	South Sumatra, Indonesia	-3.295	102.861	234	Q8129	Lubuklinggao
+Dzerzhinsk	Nizhny Novgorod Oblast, Russia	56.244	43.455	233	Q76493	Dzerhinsh
+Turkmenabat	Lebap, Turkmenistan	39.073	63.579	231	Q487684	Leninsk-Turkmenski|Leninsk-Turmenski
+Lucena	Calabarzon, Philippines	13.931	121.617	229	Q104125	Lungsod ng Lucena
+Luton	England, United Kingdom	51.88	-0.417	225	Q203889
+NIA Valencia	Northern Mindanao, Philippines	7.906	125.094	224	Q2158	Lungsod ng Valencia
+Puerto Princesa	Mimaropa, Philippines	9.739	118.735	223	Q111739	Lungsod ng Puerto Princesa
+Luziânia	Goiás, Brazil	-16.253	-47.95	221	Q956017
+Olongapo	Central Luzon, Philippines	14.829	120.283	221	Q56759	Lungsod ng Olongapo
+Banja Luka	Srpska, Bosnia and Herzegovina	44.779	17.206	221	Q131127
+Lutsk	Volyn, Ukraine	50.758	25.35	216	Q7550	Luck
+Longgang	Guangdong, China	22.723	114.263	215	Q1001406	Lung-kang-hsü|Lun-kong|Lung-kang|Lungkonghu
+Lübeck	Schleswig-Holstein, Germany	53.869	10.687	212	Q2843	Luebeck
+Toledo	Central Visayas, Philippines	10.377	123.639	207~	Q316527	Lungsod ng Toledo
+Pagadian	Zamboanga Peninsula, Philippines	7.826	123.437	206	Q874270	Lungsod ng Pagad
+Cabo San Lucas	Baja California Sur, Mexico	22.891	-109.912	203	Q1020776
+Al Khums	Al Marqab, Libya	32.649	14.262	202	Q310381	Lebda
+Puri	Odisha, India	19.798	85.825	201	Q207799	જગન્નાથપુરી
+Nicosia	Cyprus	35.173	33.354	200	Q3856	Lefkoşa|Lefkosía
+Lengshuijiang	Hunan, China	27.688	111.429	198	Q1344661	Leng-shui-chiang-shih|Leng-chiang-shih|Leng-shui-chen|Leng-shui-chiang|Leng-chiang
+Liège	Wallonia, Belgium	50.634	5.567	195	Q3992	Luik|Lüttich
+Luanshya	Copperbelt, Zambia	-13.137	28.417	193	Q854109	Luanshyo
+Khujand	Sughd, Tajikistan	40.283	69.622	191	Q373808	Leninabad|Leninobod
+Jhelum	Punjab, Pakistan	32.934	73.731	190	Q121551	ਜੇਹਲਮ
+Leganés	Madrid, Spain	40.327	-3.764	188	Q77433
+Le Havre	Normandy, France	49.493	0.108	186	Q42810	Le port de Grâce
+Lembang	West Java, Indonesia	-6.812	107.618	183	Q12494402
+Legaspi	Bicol Region, Philippines	13.141	123.741	179	Q1696	Legazpi City|Legazpi
+Jizzax	Jizzakh Region, Uzbekistan	40.134	67.83	179	Q572380	Dzhizak
+San Luis Río Colorado	Sonora, Mexico	32.456	-114.77	177	Q995380
+Naga	Bicol Region, Philippines	13.619	123.181	175	Q2207	Lungsod ng Naga
+Lyublino	Moscow, Russia	55.677	37.76	172	Q2551405	Lublino
+Dagupan	Ilocos, Philippines	16.043	120.333	171	Q875070	Lungsod ng Dagupan
+San Luis	Argentina	-33.291	-66.325	170	Q44243
+Jaunpur	Uttar Pradesh, India	25.754	82.687	170	Q1025475	জৌনপুর|ଜୌନପୁର
+Tuguegarao	Cagayan Valley, Philippines	17.616	121.723	167	Q2200	Lungsod ng Tuguegarao
+Port Saint Lucie	Florida, United States	27.294	-80.35	165	Q667749
+Piraeus	Attica, Greece	37.942	23.646	164	Q58976	Le Pirée
+Ludwigshafen am Rhein	Rheinland-Pfalz, Germany	49.481	8.446	163	Q2910	Ludwigshafen
+Leverkusen	North Rhine-Westphalia, Germany	51.03	6.984	163	Q2938
+George Town	Penang, Malaysia	5.411	100.335	158~	Q61092	ജോർജ്ജ് ടൗൺ
+Livorno	Tuscany, Italy	43.544	10.326	157	Q6761	Leghorn
+Nek'emte	Oromiya, Ethiopia	9.083	36.55	156	Q376295	Lekemt|Lechemti|Lehempti|Lekemte|Lekempti|Lechenti|Lekemti|Lechempte|Lechempti
+Paço do Lumiar	Maranhão, Brazil	-2.532	-44.108	155	Q628172
+Lyubertsy	Moscow Oblast, Russia	55.677	37.893	155	Q141358	Lubertsi
+Limassol	Cyprus	34.684	33.038	154	Q185632	Leymosun|Lemessus|Lemesós
+Jackson	Mississippi, United States	32.299	-90.185	154	Q28198	Le Fleurs Bluff
+Layyah	Punjab, Pakistan	30.961	70.939	151	Q631087	Leiah
+Beawar	Rajasthan, India	26.101	74.32	151	Q757855	ब्यावर
+Barrackpore	West Bengal, India	22.766	88.363	148	Q709298	ব্যারাকপুর
+León	León Department, Nicaragua	12.435	-86.879	145	Q208151
+Le Mans	Pays de la Loire, France	48.002	0.203	145	Q1476
+Lévis	Quebec, Canada	46.803	-71.178	143	Q139208
+Yushu	Qinghai, China	33.001	97.009	141	Q1558594	Dzhekundo
+Limoges	New Aquitaine, France	45.834	1.248	141	Q45656	Lemòtges|Lemojez
+Shuizhai	Guangdong, China	23.93	115.765	140	Q11129815	水寨|水寨镇
+Naga	Central Visayas, Philippines	10.209	123.758	139	Q316197	Lungsod ng Naga
+Wudan	Inner Mongolia, China	42.934	119.024	139	Q594069	乌丹|乌丹镇
+Isahaya	Nagasaki, Japan	32.841	130.043	136	Q596469	諌早市|諌早
+Cap-Haïtien	Nord, Haiti	19.759	-72.198	135	Q216835	Le Cap
+Léogâne	Ouest, Haiti	18.511	-72.633	134	Q583445	Leyogàn
+Cizre	Şırnak, Turkey	37.33	42.185	134	Q821363	Dzhizre
+Dimitrovgrad	Ulyanovsk, Russia	54.214	49.618	132	Q135285	Димитровград
+Jijel	Algeria	36.821	5.764	132	Q402726	Djedjelli|Djidjelli
+Bayan Lepas	Penang, Malaysia	5.3	100.261	130	Q4874282
+Lugazi	Central Region, Uganda	0.368	32.938	130	Q6699738
+Leiyang	Hunan, China	26.402	112.859	129	Q1025448	Lei-yang-hsien
+Leiria	Portugal	39.744	-8.807	129	Q206933
+Murom	Vladimir Oblast, Russia	55.569	42.024	127	Q162677	Муром
+Jorhat	Assam, India	26.758	94.203	127	Q1937201	ஜோர்ஹாட்|ଜୋରହାଟ|ஜோர்ஹட்
+Jombang	East Java, Indonesia	-7.546	112.233	126	Q7780218	Djombang
+Les Cayes	Sud, Haiti	18.192	-73.749	126	Q984786
+Jagdalpur	Chhattisgarh, India	19.081	82.021	125	Q1006363	জগদলপুর|జగదల్‌పుర్|જગદાલપુર|जगदलपूर|जगदलपुर|ଜଗଦଲପୁର|ಜಗದಾಲ್ಪುರ್|జగదల్ పుర్
+Jagadhri	Haryana, India	30.167	77.304	125	Q2016879	જગધરી|जगाधरी|ಜಗಾಧ್ರಿ|ਜਗਾਧਰੀ|జగద్రి
+León	Castille and León, Spain	42.6	-5.57	125	Q15699
+Leeuwarden	Friesland, The Netherlands	53.203	5.81	124	Q25390	Leewarden
+Lecheng	Guangdong, China	25.128	113.35	124	Q1023909	Lechang
+Lumajang	East Java, Indonesia	-8.133	113.225	124	Q11087	Lumadjang
+Manas	Jalal-Abad Region, Kyrgyzstan	40.945	72.993	123	Q487689	Dzhalal-Abad
+Luoyang	Guangdong, China	23.162	114.273	123	Q14392355
+Tsaritsyno	Moscow, Russia	55.625	37.65	123	Q147994	Lenino
+Włocławek	Kujawsko-Pomorskie, Poland	52.648	19.068	120	Q106681	Leslau
+Zhaoyuan	Shandong, China	37.365	120.41	120	Q197524	Luofeng
+Leiden	South Holland, The Netherlands	52.158	4.493	120	Q43631	Leyden|Leien
+Luodian	Shanghai, China	31.416	121.334	118	Q6704564
+Jetpur	Rajkot, Gujarat, India	21.755	70.623	118	Q968713	जेतपूर|জেতপুর|જેતપુર|जेतपुर
+Longjing	Jilin, China	42.771	129.423	117	Q713327	Lung-ching-chieh|Lung-ching-shih|Lung-ching|Lung-ching-chen|Luntszintsun|Lung-ching-ts’un
+Tayabas	Calabarzon, Philippines	14.026	121.593	115	Q104113	Lungsod ng Tayabas
+Peoria	Illinois, United States	40.694	-89.589	115	Q233129	Le Pe
+Gyumri	Shirak, Armenia	40.793	43.846	115	Q199500	Leninakan
+Villa Lugano	Buenos Aires F.D., Argentina	-34.679	-58.473	114	Q731094
+Santa Lucía Cotzumalguapa	Escuintla, Guatemala	14.335	-91.023	113	Q404550
+Laoag	Ilocos, Philippines	18.198	120.596	112	Q39738	Lungsod ng Laoag
+Bayugan	Caraga, Philippines	8.756	125.767	110	Q1694	Lungsod ng Bayugan
+Lucapa	Luanda Norte, Angola	-8.419	20.745	110	Q620866	Lukapa
+Talisay	Western Visayas, Philippines	10.738	122.967	109	Q1027120	Lungsod ng Talisay
+Leninsk-Kuznetsky	Kuzbass, Russia	54.657	86.174	109	Q157482	Leninsk-Kuznetsk|Leninsk Kuznetski|Leninsk-Kuznetskiy
+Catbalogan	Eastern Visayas, Philippines	11.775	124.886	108	Q1020709	Lungsod ng Catbalogan
+Longjiang	Heilongjiang, China	47.336	123.196	106	Q1810698	Lung-chiang-chen|Lung-chiang
+Legnica	Lower Silesia, Poland	51.21	16.162	106	Q106274
+Jizan	Jazan Region, Saudi Arabia	16.889	42.551	105	Q27660	Djayzān|Djāzān
+Zhezqazghan	Ulytau Region, Kazakhstan	47.794	67.706	104	Q740832	Dzhezkazgan
+Lewisville	Texas, United States	33.046	-96.994	104	Q26495
+Jagtial	Telangana, India	18.795	78.917	104	Q2016650	జగిత్యాల|જગતિયાલ|जगित्याल|ಜಗ್ತಿಯಾಲ್|जगत्याल|ଜଗତିଆଳ|ਜਗਤਿਆਲ
+Jehanabad	Bihar, India	25.214	84.987	103	Q1948999	জেহানাবাদ|જેહાનાબાદ|ଜେହାନାବାଦ
+Lethbridge	Alberta, Canada	49.7	-112.819	103	Q270887
+Velikiye Luki	Pskov Oblast, Russia	56.341	30.544	103	Q101825
+Limerick	Munster, Ireland	52.665	-8.623	102	Q133315	Luimneach
+Shushtar	Khuzestan, Iran	32.05	48.848	102	Q643386	شوشتر
+Leme	São Paulo, Brazil	-22.186	-47.39	102	Q582880
+Leuven	Flanders, Belgium	50.88	4.701	101	Q118958
+Jaramana	Rif-dimashq, Syria	33.486	36.346	100	Q195531	Djaramānā
+Luckeesarai	Bihar, India	25.177	86.095	100	Q1929578	Luckesserai
+Bislig	Caraga, Philippines	8.215	126.316	100	Q866414	Lungsod ng Bislig
+Dschang	West, Cameroon	5.444	10.053	100	Q289267	Djang
+League City	Texas, United States	29.507	-95.095	98	Q982639
+Luján	Buenos Aires, Argentina	-34.566	-59.115	97	Q54107
+Tellicherry	Kerala, India	11.748	75.493	97	Q367354	തലശ്ശേരി|தலச்சேரி|ತಲಸ್ಸೆರಿ|తలస్సేరి
+Lee's Summit	Missouri, United States	38.911	-94.382	95	Q959502
+Djougou	Donga, Benin	9.709	1.666	95	Q868198
+Leskovac	Central Serbia, Serbia	42.998	21.946	95	Q192606
+Lod	Central, Israel	31.953	34.892	94	Q207540	Ludd|Lūd
+Dipolog	Zamboanga Peninsula, Philippines	8.567	123.335	94	Q432169	Lungsod ng Dipolog
+Lefortovo	Moscow, Russia	55.767	37.7	91	Q1382617
+Lüleburgaz	Kırklareli, Turkey	41.402	27.357	91	Q214670	Lule Burgas|Lueleburgaz
+El Khroub	Constantine, Algeria	36.263	6.694	90	Q391129	Le Kroub|Le Khroub
+Fort-de-France	Martinique	14.604	-61.074	90	Q81621	Le Fort-de-France
+Lankaran	Lənkəran, Azerbaijan	38.754	48.851	89	Q228811	Lencoran|Lenkoran'
+Houmt Souk	Medenine Governorate, Tunisia	33.876	10.857	89	Q995360	Djerba|Djerba Houmt Souk
+Tagaytay	Calabarzon, Philippines	14.095	120.934	88	Q63154	Lungsod ng Tagaytay
+Lund	Skåne, Sweden	55.706	13.193	87	Q2167
+Lehigh Acres	Florida, United States	26.625	-81.625	87	Q960225	Lehigh|Leeland Heights
+Mukachevo	Zakarpattia, Ukraine	48.442	22.718	86	Q146456	Мукачево|Мукачеве
+Jeypore	Odisha, India	18.856	82.572	85	Q2352168	જેપોર
+Tanjay	Central Visayas, Philippines	9.516	123.158	85	Q1020705	Lungsod ng Tanjay
+Hamma Bouziane	Constantine, Algeria	36.412	6.596	84	Q3126488	Le Hamma-Plaisance|Le Hamma
+Malapatan	Soccsksargen, Philippines	5.969	125.289	83	Q174457	Lungsod sa Malapatan
+Les Corts	Catalonia, Spain	41.387	2.13	82	Q959944
+Le Tampon	Reunion	-21.277	55.518	82	Q13648
+Luzern	Lucerne, Switzerland	47.05	8.306	82	Q4191	Lucerna
+Brajarajnagar	Odisha, India	21.817	83.917	80	Q860215	ब्रजराजनगर|ବ୍ରଜରାଜନଗର|ব্রজরঞ্জনগর
+Lerdo	Durango, Mexico	25.536	-103.525	80	Q1961329
+Luleå	Norrbotten, Sweden	65.584	22.155	78	Q26268	Luulaja|Luleju
+Lubin	Lower Silesia, Poland	51.401	16.201	78	Q237512	Lüben
+Shush	Khuzestan, Iran	32.194	48.244	77	Q4168823	شوش
+Dhulian	West Bengal, India	24.681	87.954	77	Q1265617	தூலியன்
+Luxembourg	Europe	49.61	6.133	77	Q1842	Letzeburg|Luxemburg|Lëtzebuerg|Lucilinburhuc
+Shibin al Qanatir	Qalyubia, Egypt	30.313	31.32	74	Q2663513	شبين القناطر
+Suva Reka	Prizren, Kosovo	42.359	20.825	72	Q59086	Lumthatë
+Le Bardo	Tunis Governorate, Tunisia	36.811	10.135	72	Q27263
+Redlands	California, United States	34.056	-117.183	71	Q753830	Lugonia
+Buenavista	Caraga, Philippines	8.977	125.409	71	Q627390	Lungsod sa Buenavista
+Lupon	Davao Region, Philippines	6.898	126.01	69	Q314653
+Mustamäe	Harjumaa, Estonia	59.405	24.681	68	Q1632467	Мустамяэ
+Blagoevgrad	Bulgaria	42.015	23.098	68	Q173277	Džumaja|Džuma|Djumaja|Dzhumaya
+Jaisalmer	Rajasthan, India	26.918	70.904	68	Q242898	जेसलमेर|જેસલમેર|ଜୈସଲମେର|ଜେସଲମେର
+Liepāja	Latvia	56.505	21.011	67	Q167668	Lepaya|Leepaja
+City of Isabela	Autonomous Region in Muslim Mindanao, Philippines	6.704	121.971	67	Q1710	Lungsod ng Isabela
+Liuhe	Jilin, China	42.285	125.745	67	Q1361265	Luiho
+Jidd Ḩafş	Manama, Bahrain	26.219	50.548	67	Q248302	Djidd Ḥafṣ
+Leninogorsk	Tatarstan Republic, Russia	54.597	52.451	66	Q157458
+Calapan	Mimaropa, Philippines	13.412	121.18	66	Q107624	Lungsod ng Calapan
+Lesosibirsk	Krasnoyarsk Krai, Russia	58.235	92.484	66	Q157566
+Jablah	Latakia, Syria	35.362	35.928	66	Q175923	Djéblé
+Saint Charles	Missouri, United States	38.784	-90.481	66	Q773432	Le Village de Cotes|Les Petites Cotes|Le Village du Cote
+Jagraon	Punjab, India	30.788	75.474	65	Q2016667	ਜਗਰਾਉਂ|జగ్రాన్|जगराँव|ಜಗ್ರಾನ್
+Tandur	Telangana, India	17.248	77.577	65	Q720922	તંદુર
+Leszno	Greater Poland, Poland	51.84	16.575	64	Q52892	Leshno
+Lugano	Ticino, Switzerland	46.01	8.96	63	Q7024
+Lushnje	Fier County, Albania	40.942	19.705	63	Q212680	Lushnja|Lušnje|Lushne
+Berat	Berat County, Albania	40.706	19.952	62	Q170244	Lezskigrad
+Levallois-Perret	Île-de-France, France	48.894	2.289	62	Q166640	Levallois
+Djibo	Sahel, Burkina Faso	14.099	-1.627	61	Q1232175
+Leander	Texas, United States	30.579	-97.853	59	Q982054
+Loum	Littoral, Cameroon	4.718	9.735	59	Q1828275	Lum
+Lehi	Utah, United States	40.392	-111.851	58	Q1010595
+Lunglei	Mizoram, India	22.892	92.742	57	Q2182763	Lungliah|Lungleh
+Talegaon Dabhade	Maharashtra, India	18.735	73.676	56	Q2719127	तलेगाँव दाभाड़े
+Dibaya-Lubwe	Kwilu, Democratic Republic of the Congo	-4.159	19.862	56	Q5272225	Lubue
+Lubao	Central Luzon, Philippines	14.941	120.601	56	Q55705
+Shibirghan	Jowzjan, Afghanistan	36.668	65.753	56	Q838954	شبرغن|شبرغان
+Luau	Moxico, Angola	-10.707	22.225	55	Q1872804	Luao
+Djemmal	Monastir Governorate, Tunisia	35.622	10.757	55	Q2545445	Djemmel|Djemal
+Kalasin	Thailand	16.433	103.507	55	Q1012635	Lup
+Luang Prabang	Luang Prabang Province, Laos	19.893	102.153	55	Q190165	Luang Phrabang|Luan Praban
+Cuango-Luzamba	Luanda Norte, Angola	-9.146	18.045	55	Q1620710	Luzamba
+Manzhouli	Inner Mongolia, China	49.6	117.433	55	Q890671	Lupin|Lu-pin-hsien
+Leytonstone	England, United Kingdom	51.569	0.008	55	Q1368969
+El Kef	Kef Governorate, Tunisia	36.174	8.705	54	Q27155	Le Kef
+Les Abymes	Guadeloupe	16.273	-61.505	54	Q13636
+Levittown	Pennsylvania, United States	40.155	-74.829	53	Q1183907
+Ridder	East Kazakhstan, Kazakhstan	50.345	83.516	53	Q986100	Lenīnogor
+Lenexa	Kansas, United States	38.954	-94.734	52	Q992536
+Levittown	New York, United States	40.726	-73.514	52	Q3452134
+Léo	Centre-Ouest, Burkina Faso	11.1	-2.107	52	Q650951
+Shorapur	Karnataka, India	16.521	76.757	51	Q2449498	شوراپور
+Shujalpur	Madhya Pradesh, India	23.407	76.71	51	Q2720813	شوجالپور
+Leesburg	Virginia, United States	39.116	-77.564	51	Q1012089
+Royal Leamington Spa	England, United Kingdom	52.285	-1.52	51	Q546635	Leamington Spa
+Legionowo	Mazovia, Poland	52.401	20.927	51	Q730944
+Aoxi	Jiangxi, China	27.426	115.836	50		Le’an Xian
+Awsim	Giza, Egypt	30.123	31.136	50	Q10423667	Letopolis|Letous Polis
+Bacoor	Calabarzon, Philippines	14.459	120.939	50		Lungsod ng Bacoor
+Baikonur	Kazakhstan	45.617	63.317	50		Leninskiy
+Ban Lam Luk Ka	Pathum Thani, Thailand	13.977	100.778	50		Lūk Ka
+Batac City	Ilocos, Philippines	18.055	120.565	50		Lungsod ng Batac
+Butuan	Caraga, Philippines	8.949	125.544	50		Lungsod ng Butuan
+Cabuyao	Calabarzon, Philippines	14.273	121.126	50	Q25096	Lungsod ng Cabuyao
+Cangzhou	Hebei, China	38.311	116.853	50	Q28804494	滄州
+Cavite City	Calabarzon, Philippines	14.484	120.899	50	Q1482	Lungsod ng Kabite
+Changam-ch’on	South Hamgyong, North Korea	40.606	128.782	50		장암촌
+Cogan	Central Visayas, Philippines	10.593	124.018	50	Q28842444	Lungsod sa Carmen
+En Nedjma	Oran, Algeria	35.648	-0.57	50		L’Étoile
+Fortechnyi	Kirovohrad, Ukraine	48.499	32.254	50		Фортечний район|Фортеця
+Gonaïves	Artibonite, Haiti	19.448	-72.689	50	Q26226700	Les Gonaïves
+Huankou	Jiangsu, China	34.87	116.67	50		Luan-k’ou-chen|Luan-k’ou
+Jatibarang	West Java, Indonesia	-6.475	108.315	50	Q24924073	Djatibarang
+Jatiroto	Central Java, Indonesia	-7.883	111.117	50	Q24924081	Djatiroto
+Jatiwangi	West Java, Indonesia	-6.734	108.263	50	Q24924084	Djatiwangi
+Jounieh	Mount Lebanon, Lebanon	33.981	35.618	50	Q21568020	Djounie
+Kaiserslautern	Rheinland-Pfalz, Germany	49.443	7.772	50	Q32063664	Lutra
+Kamagaya	Chiba, Japan	35.77	140.002	50	Q387365	鎌ケ谷
+La Carlota	Western Visayas, Philippines	10.424	122.921	50	Q1789908	Lungsod ng La Carlota
+Lahbab	Dubai, United Arab Emirates	25.038	55.591	50		Lehbab
+Le Kram	Tunis Governorate, Tunisia	36.836	10.316	50
+Le Plateau-Mont-Royal	Quebec, Canada	45.528	-73.581	50
+Le Sud-Ouest	Quebec, Canada	45.472	-73.59	50
+Le Vieux-Longueuil	Quebec, Canada	45.537	-73.508	50
+Lecce	Apulia, Italy	40.355	18.172	50	Q49280654
+Legnano	Lombardy, Italy	45.598	8.915	50	Q30026557
+Lelystad	Flevoland, The Netherlands	52.508	5.475	50	Q49280656
+Lengshuitan	Hunan, China	26.411	111.596	50	Q28794562	Leng-shui-t’ang|Leng-shui-t’an-shih
+Lençóis Paulista	São Paulo, Brazil	-22.599	-48.8	50	Q22064676	Lençóis|Lençoes
+Leopoldina	Minas Gerais, Brazil	-21.532	-42.643	50	Q22040376
+Lere	Kaduna State, Nigeria	10.386	8.573	50	Q33456676	Leri
+Lerik	Azerbaijan	38.774	48.415	50	Q32093850
+Les Rivières	Quebec, Canada	46.818	-71.272	50
+Lesnoy	Sverdlovsk Oblast, Russia	57.62	63.078	50	Q15267902
+Levoberezhnyy	Moscow, Russia	55.865	37.473	50	Q37858763	Levoberezhnaya|Levoberezh’ye
+Lianshan	Liaoning, China	40.764	120.853	50	Q13804088	Leinshan
+Lingao	Hainan, China	19.909	109.687	50	Q28794595	Lunkao|临高县|临高
+Longfeng	Hubei, China	30.388	109.507	50		Lung-feng-pa
+Longfeng	Heilongjiang, China	46.532	125.104	50	Q11180893	Lung-feng|Lung-feng-shan
+Longgu	Jiangsu, China	34.903	116.807	50		Lung-ku|Lung-ku-chi
+Longkou	Shandong, China	37.652	120.331	50	Q49274661	Lung-kou-shih|Lung-k’ou|Lungkow
+Longshan	Yunnan, China	24.601	98.704	50		Lung-ling-hsien|Lung-ling
+Longshi	Chongqing, China	30.215	106.457	50	Q11181234	Lung-shih-chen
+Longshui	Chongqing, China	29.566	105.762	50	Q11181327	Lung-shui-chen|Lung-shui
+Longtan	Chongqing, China	28.757	108.964	50		Lung-t’an
+Lubu	Guangdong, China	23.172	112.283	50	Q14390118	Lu-pu|Luk Pu|Luk Po
+Lucas do Rio Verde	Mato Grosso, Brazil	-13.071	-55.915	50
+Lucca	Tuscany, Italy	43.844	10.504	50		Lucques
+Lucheng	Anhui, China	31.234	117.281	50	Q11062781	Lu-chiang-hsien|Lukiang|Lu-chiang|Lukiang-hsien|Lujiang|Lujiang Xian
+Ludwigsburg	Baden-Wurttemberg, Germany	48.897	9.192	50
+Lugo	Galicia, Spain	43.01	-7.556	50	Q31917885
+Luis Eduardo Magalhães	Bahia, Brazil	-12.091	-45.785	50
+Lulou	Jiangsu, China	34.717	116.767	50
+Luocheng	Sichuan, China	29.385	104.029	50	Q28826124
+Luohu District	Guangdong, China	22.547	114.131	50
+Luohuang	Chongqing, China	29.347	106.435	50	Q13683507
+Luojiang	Sichuan, China	31.305	104.505	50
+Luojing	Shanghai, China	31.478	121.339	50	Q13683139
+Luomen	Gansu, China	34.754	105.025	50
+Luorong	Guangxi, China	24.406	109.609	50	Q28794688
+Luoyang	Fujian, China	24.959	118.683	50	Q8611056
+Luputa	Lomami, Democratic Republic of the Congo	-7.162	23.701	50
+Luquembo	Malanje, Angola	-10.739	17.718	50
+Lusail	Al Daayen, Qatar	25.418	51.508	50
+Lushar	Qinghai, China	36.484	101.563	50	Q31853162	Lu-sha-erh-chen|Lu-sha-erh|Lusha’er
+Lushui	Yunnan, China	25.823	98.859	50
+Lüdenscheid	North Rhine-Westphalia, Germany	51.22	7.627	50		Leudenscheid|Luedenscheid
+Lüeyang Chengguanzhen	Shaanxi, China	33.332	106.155	50		Lüeh-yang-hsien|Lüeh-yang|Lüeyang|Lueeyang Chengguanzhen
+Lüliang	Shanxi, China	37.519	111.144	50		Lueliang
+Lüneburg	Lower Saxony, Germany	53.251	10.415	50	Q32628107	Luneberg|Lueneburg
+Lünen	North Rhine-Westphalia, Germany	51.616	7.529	50		Luenen
+Lüshun	Liaoning, China	38.8	121.267	50	Q35721903	Lü-shun-k’ou|Lü-shun-shih|Lü-shun-k’ou-ch’ü|Lueshun
+Ma On Shan	Sha Tin, Hong Kong	22.406	114.241	50		馬鞍山村|馬鞍山
+Malaybalay	Northern Mindanao, Philippines	8.158	125.128	50		Lungsod ng Malaybalay
+Mito	Ibaraki, Japan	36.35	140.45	50	Q49295294	水戸市|水戸
+Narutocho-mitsuishi	Tokushima, Japan	34.199	134.609	50	Q11675461	鳴門町三ッ石|鳴門
+Oleksandrivskyi	Donetsk, Ukraine	47.968	37.803	50		Leninskyi rayon|Leninskyi|Leninskyi District|Lenin District
+Rutoma	Western Region, Uganda	-0.567	30.383	50		Lutoma
+San Fernando	Ilocos, Philippines	16.616	120.317	50~	Q40584	Lungsod ng San Fernando
+Shevchenkivskyi	Luhansk, Ukraine	48.563	39.332	50		Leninskyi|Leninskyi rayon
+Shima	Fujian, China	24.446	117.812	50	Q14427320	Lung-hai
+Shuanglonghu	Chongqing, China	29.716	106.607	50		双龙湖
+Surigao	Caraga, Philippines	9.789	125.495	50		Lungsod ng Surigao
+Tongren	Qinghai, China	35.515	102.016	50		Lung-wu-ssu|Lung-wu|Lung-wu-chen|同仁|同仁县
+Xiangcheng	Henan, China	33.854	113.487	50	Q10929529	襄城|襄城城关镇
+Xiongzhou	Guangdong, China	25.117	114.3	50	Q14333209	雄州
+Zhangfeng	Yunnan, China	24.191	97.802	50		Lung-ch’uan
+Zhefang	Yunnan, China	24.267	98.283	50		Lu-hsi-she-chih-chü|Lu-hsi
+Zhongshu	Yunnan, China	24.517	103.767	50	Q10875702	Lu-hsi|Lu-hsi-hsien|Lusi-hsien|Luxi
+Letlhabile	North West, South Africa	-25.482	27.839	50
+Leonberg	Baden-Wurttemberg, Germany	48.8	9.017	49	Q32612315	Leonsberg
+Lusambo	Sankuru, Democratic Republic of the Congo	-4.975	23.444	49	Q3267776	Luzambo
+Libertador General San Martin	Jujuy, Argentina	-23.813	-64.794	49	Q600706	Ledesma
+Luwero	Central Region, Uganda	0.849	32.473	49	Q49277844
+Biaora	Madhya Pradesh, India	23.921	76.911	49	Q796769	ब्यावरा
+Verrettes	Artibonite, Haiti	19.05	-72.466	49	Q26224553	Les Verrettes|Les Verettes
+Vigan	Ilocos, Philippines	17.575	120.387	49	Q235004	Lungsod ng Vigan
+Leticia	Amazonas Department, Colombia	-4.211	-69.939	48	Q214913
+Le Blanc-Mesnil	Île-de-France, France	48.939	2.461	48	Q208313
+Lecherías	Anzoátegui, Venezuela	10.192	-64.692	48		Lecheria
+Luwuk	Central Sulawesi, Indonesia	-0.952	122.787	48	Q25281924
+Jerada	Oriental, Morocco	34.31	-2.16	48	Q2287316	Djerada
+Dzerzhinsky	Moscow Oblast, Russia	55.627	37.858	47	Q135189
+Khemis el Khechna	Boumerdes, Algeria	36.65	3.331	47	Q3142813	Le Fondouk
+Poções	Bahia, Brazil	-14.53	-40.365	47	Q22036354	Djalma Dutra
+Mrirt	Beni Mellal-Khenifra, Morocco	33.164	-5.567	47		Djemaa de Mrirt
+Joda	Odisha, India	22.017	85.422	47	Q2480567	জোদা|ஜோடா
+Lecco	Lombardy, Italy	45.856	9.397	47
+Lukula	Sankuru, Democratic Republic of the Congo	-3.869	23.883	47		Lukule
+Lucaya	Freeport, Bahamas	26.533	-78.667	47	Q6696401
+Mangshi	Yunnan, China	24.453	98.57	46	Q1023762	Luxi|Lu-hsi|Lu-hsi-hsien
+Lumiar	Lisbon, Portugal	38.775	-9.156	46
+Myrnohrad	Donetsk, Ukraine	48.31	37.265	46	Q45872	Димитров
+Brighton	Massachusetts, United States	42.35	-71.156	46	Q915760	Le Petit Cambridge
+Luebo	Kasai, Democratic Republic of the Congo	-5.352	21.422	45	Q651248
+Lundazi	Eastern Province, Zambia	-12.293	33.178	45	Q260171
+Jedeïda	Manouba, Tunisia	36.831	9.924	45	Q3032873	Djedeïa|Djedeïda|Djedida
+Lubny	Poltava, Ukraine	50.014	33	45	Q269517	Łubnie
+Lukavac	Federation of B&H, Bosnia and Herzegovina	44.542	18.526	45	Q1017976
+Shuanglong	Sichuan, China	28.452	104.345	44		双龙
+Lehrte	Lower Saxony, Germany	52.372	9.979	44	Q32091799
+Leigh	England, United Kingdom	53.496	-2.52	44	Q2588021
+Leatherhead	England, United Kingdom	51.297	-0.334	44	Q1810766
+Shoranur	Kerala, India	10.762	76.271	44	Q2720784	شورانور
+Le Cannet	Provence-Alpes-Côte d'Azur, France	43.577	7.019	43	Q207967
+Luntai	Xinjiang, China	41.78	84.27	43	Q1023121	Lun-t’ai-hsien|Lun-t’ai-chen
+Lugoj	Timiș County, Romania	45.689	21.903	43	Q16898584	Lugas|Lugos|Lugoi
+Zhitikara	Kostanay, Kazakhstan	52.19	61.199	43	Q1018868	Dzhetygora|Dzhetygorinskiy Sovkhoz|Dzhetygara
+Lakhdaria	Bouira, Algeria	36.565	3.593	43	Q2522066	لخضرية
+Leighton Buzzard	England, United Kingdom	51.917	-0.658	43	Q2462645
+Luobuqiongzi	Tibet, China	29.167	89.25	43	Q12698952
+Lucena	Andalusia, Spain	37.409	-4.485	42	Q23984397
+Jora	Madhya Pradesh, India	26.342	77.809	42	Q2314343	জৌরা
+Jangseong	Jeollanam-do, South Korea	35.298	126.784	42		장성
+Luobei	Heilongjiang, China	47.576	130.813	42	Q1404716
+Lebowakgomo	Limpopo, South Africa	-24.315	29.501	42
+Lemgo	North Rhine-Westphalia, Germany	52.028	8.899	42	Q32092720
+Lesozavodsk	Primorye, Russia	45.472	133.398	42	Q157478	Lesozayodsk
+Dzhankoy	Crimea, Ukraine	45.713	34.393	42	Q161978	Dzhankoi|Dzhanhoi
+Lubero	North Kivu, Democratic Republic of the Congo	-0.158	29.239	42		Luofu
+Leominster	Massachusetts, United States	42.525	-71.76	42	Q54185
+Djugu	Ituri, Democratic Republic of the Congo	1.919	30.503	41	Q3033089
+Amami	Kagoshima, Japan	28.377	129.494	41	Q453502	奄美
+Shubrakhit	Beheira, Egypt	31.028	30.715	41	Q5600888	شبراخيت
+Leinfelden-Echterdingen	Baden-Wurttemberg, Germany	48.694	9.168	41
+Jaggayyapeta	Andhra Pradesh, India	16.894	80.098	41	Q24908046	జగ్గయ్యపేట|जग्गय्यपेटा
+Dzerzhinskiy	Moscow Oblast, Russia	55.629	37.844	41	Q135189
+La Unión	Valle del Cauca Department, Colombia	4.533	-76.103	41~	Q23687681	Lemos
+Jolarpettai	Tamil Nadu, India	12.57	78.573	41	Q2308195	ஜோலார்பேட்டை
+Lugulu	Busia County, Kenya	0.393	34.304	41	Q6699865
+Talcher	Odisha, India	20.949	85.234	41	Q2352219	ತಲಚೇರ್|தல்சேர்|తల్చేర్
+Luolong	Sichuan, China	28.806	104.899	41
+Le Lamentin	Martinique	14.613	-61	41	Q947069
+Lordegan	Chaharmahal and Bakhtiari, Iran	31.513	50.827	41	Q888694	Lurdagān
+Djenné	Mopti, Mali	13.906	-4.553	40	Q213507
+Juwana	Central Java, Indonesia	-6.715	111.151	40	Q24920716	Djuwono|Djuwana|Djuana|Djoeana|Djoewono|Djoewana
+Luga	Leningradskaya Oblast', Russia	58.739	29.848	40	Q15322
+Trenque Lauquen	Buenos Aires, Argentina	-35.973	-62.733	40	Q264679	T. Lauquen
+Djapadji	Bas-Sassandra, Ivory Coast	5.291	-6.82	40
+Lumut	Perak, Malaysia	4.232	100.63	40	Q1511484
+Leslie	Mpumalanga, South Africa	-26.367	28.919	40
+Lương Bằng	Hưng Yên Province, Vietnam	20.74	106.06	39
+Mörön	Khövsgöl Province, Mongolia	49.634	100.162	39	Q572951	Мурэн
+Changyŏn	South Hwanghae, North Korea	38.251	125.096	39	Q27245881	장연
+Jisr ash Shughur	Idlib, Syria	35.814	36.32	39	Q798765	Djisr el Choghour
+Muravlenko	Yamalo-Nenets, Russia	63.79	74.523	39	Q159501	Муравленко
+Letpandan	Bago Region, Myanmar	17.787	95.751	39	Q13075397	Letpatan|Letpadan
+Leningradskaya	Krasnodar Krai, Russia	46.321	39.386	39	Q519788
+Lens	Hauts-de-France, France	50.433	2.828	38	Q165271
+Dimitrovgrad	Haskovo, Bulgaria	42.05	25.6	38	Q331048	Димитровград
+Lepaera	Lempira Department, Honduras	14.779	-88.59	38	Q25277774
+Lubao	Lomami, Democratic Republic of the Congo	-5.388	25.749	38	Q3264616
+Leblon	Rio de Janeiro, Brazil	-22.984	-43.223	38	Q187817
+Leyland	England, United Kingdom	53.698	-2.688	38	Q2569138
+Jekulo	Central Java, Indonesia	-6.806	110.926	38	Q24920459	Djekulo|Djekoela|Djekoelo|Djekolo
+Leh	Ladakh, India	34.165	77.584	37	Q230818	Len
+Lukwatini	Mpumalanga, South Africa	-26.055	30.823	37	Q25685664
+Lunavada	Gujarat, India	23.128	73.61	37	Q2240915	Lunawada
+Dunhao	Chongqing, China	31.333	108.358	37	Q11079347	Luwu
+Luoqi	Chongqing, China	29.722	106.932	37	Q11146131
+Longtan	Chongqing, China	29.446	107.102	37		Lung-t’an
+Zhetysay	Turkistan, Kazakhstan	40.776	68.328	36	Q2378055	Dzhetysay
+Letlhakane	Central, Botswana	-21.415	25.593	36	Q167301	Letlhakawe|Lethakane
+Luhuan	Saint Francis Xavier, Macao	22.118	113.552	36	Q135907986
+Lufkin	Texas, United States	31.338	-94.729	36	Q975590
+Longxing	Chongqing, China	29.702	106.791	36	Q11180865	Lung-hsing
+Jalilabad	Azerbaijan	39.21	48.492	36	Q1020627	Dzhalilabad
+Lewiston	Maine, United States	44.1	-70.215	36	Q501170
+Bramhapuri	Maharashtra, India	20.611	79.861	36	Q2546796	బ్రహ్మపురి|ব্রহ্মপুরী|બ્રહ્મપુરી|ब्रह्मपुरी|ಬ್ರಹ್ಮಪುರಿ|ब्रम्हपूरी
+Leavenworth	Kansas, United States	39.311	-94.922	36	Q1762867
+Talakkad	Kerala, India	10.885	75.931	36	Q7678823	തലക്കാട്|தலக்காடு
+Leamington	Ontario, Canada	42.05	-82.6	36	Q2566566
+Sholinganallur	Tamil Nadu, India	12.89	80.231	36	Q2279817	شولینجانالور
+Loei	Thailand	17.491	101.727	35	Q598784	Leui
+Lębork	Pomerania, Poland	54.539	17.75	35	Q497148	Lembork
+Djamaa	El Mghair, Algeria	33.534	5.993	35	Q3032751	Djama|Djemâa
+Janin	West Bank, Palestinian Territory	32.459	35.301	35	Q374748	Djenin
+Czechowice-Dziedzice	Silesia, Poland	49.913	19.005	35	Q263684	Dzieozice|Dziedzice
+Guxi	Chongqing, China	30.33	105.872	35	Q10913468	古溪|古溪镇
+Leawood	Kansas, United States	38.967	-94.617	35	Q1947796
+Dinskaya	Krasnodar Krai, Russia	45.217	39.226	35	Q918477	Динская
+Jangheung	Jeollanam-do, South Korea	34.682	126.907	35	Q50322	장흥
+Zharkent	Zhetysu Region, Kazakhstan	44.166	80.007	34	Q2231416	Djarkent|Dzharkent
+Dzierżoniów	Lower Silesia, Poland	50.728	16.651	34	Q778251
+Lushoto	Tanga, Tanzania	-4.783	38.283	34	Q612627
+Letchworth Garden City	England, United Kingdom	51.979	-0.227	34	Q19801	Letchworth
+Lüfeng	Chongqing, China	29.858	105.973	34	Q10887184	Luefeng
+Leer	Lower Saxony, Germany	53.232	7.461	34	Q32091050
+Luuq	Gedo, Somalia	3.803	42.544	34	Q1878274	Lugh Ganane|Lugh|Lughferandi|Lugh Ferrandi|Lugh Ganana
+Vemulawada	Telangana, India	18.465	78.869	34	Q59066208	Lembulavataka|Lemulavada
+Jagatsinghapur	Odisha, India	20.256	86.171	34	Q2670444	ଜଗତସିଂହପୁର|জগৎসিংহপুর|जगतसिंहपुर|जगतसिंगपूर|జగత్సింగ్పూర్
+Lebaksiu	Central Java, Indonesia	-7.05	109.144	34	Q24897341	Lebaksioe
+Zhangatas	Zhambyl, Kazakhstan	43.563	69.732	33	Q1046268	Dzhanytas|Dzhanatas
+El Attaf	Aïn Defla, Algeria	36.224	1.672	33	Q1029528	Les Attefs|Les Attafs|Les Attats
+Le Port	Reunion	-20.938	55.294	33
+Lukaya	Central Region, Uganda	-0.113	31.854	33	Q6701734
+Léré	Mayo-Kebbi Ouest, Chad	9.645	14.215	33	Q679586
+Lenbe	Nord, Haiti	19.706	-72.403	33	Q26226202	Le Limbe
+Lewiston	Idaho, United States	46.417	-117.018	33	Q505539
+Jagdispur	Bihar, India	25.468	84.419	32	Q5475354	জগদীশপুর|जगदीशपुर|ଜଗଦୀଶପୁର
+Lukhovitsy	Moscow Oblast, Russia	54.977	39.044	32	Q157757
+Jaten	Central Java, Indonesia	-7.577	110.897	32	Q24924065	Djaten
+Georgetown	Kentucky, United States	38.21	-84.559	32	Q877247	Lebanon Station
+Jayrud	Rif-dimashq, Syria	33.807	36.739	32	Q6167965	Djerud|Djéroud
+Lucera	Apulia, Italy	41.505	15.339	32	Q30026755
+Namegata	Ibaraki, Japan	36.007	140.496	32	Q877184	行方|行方市
+Les Mureaux	Île-de-France, France	48.992	1.91	32	Q317433
+Le Perreux-sur-Marne	Île-de-France, France	48.85	2.5	32	Q990408	le Perreux
+Midoun	Medenine Governorate, Tunisia	33.808	10.992	32	Q687088	Djerba Midoun
+Djidiouia	Relizane, Algeria	35.93	0.829	32	Q3032949	Djidioua|Djidjiouia
+Longju	Chongqing, China	30.611	108.635	32	Q11181912	Lung-chü-pa
+Leku	Sidama Region, Ethiopia	6.873	38.444	32	Q24027689
+Talikota	Karnataka, India	16.473	76.311	32	Q1026891	தலைக்கோட்டை
+Juneau	Alaska, United States	58.302	-134.42	32	Q29445	Dzanti K'iheeni
+Lebohang	Mpumalanga, South Africa	-26.379	28.921	32
+Ceylanpınar	Şanlıurfa, Turkey	36.847	40.05	31	Q917838	Dzheylanpynar
+Lewiston Orchards	Idaho, United States	46.38	-116.975	31	Q49356701
+Lexington	Massachusetts, United States	42.447	-71.225	31	Q16302292
+Lumding Railway Colony	Assam, India	25.749	93.17	31	Q2244284	Lumding
+Leioa	Basque Country, Spain	43.327	-2.989	31	Q108007129	Lejona
+Jagdishpur	Uttar Pradesh, India	26.75	80.545	31	Q2452913	জগদীশপুর|जगदीशपुर
+Lucban	Calabarzon, Philippines	14.114	121.556	31	Q31811970
+Bayanhongor	Bayankhongor, Mongolia	46.194	100.718	31	Q804117	Dzaluuchuud
+Toretsk	Donetsk, Ukraine	48.395	37.848	31	Q2416525	Dzerzhyns'k
+Dzodze	Volta, Ghana	6.237	0.996	31	Q5320013	Djoje
+Levice	Nitra Region, Slovakia	48.216	18.607	31	Q506693	Leva
+Lupeni	Hunedoara County, Romania	45.36	23.238	30	Q16898309	Luoeni|Lupény
+Łuków	Lublin, Poland	51.929	22.38	30	Q384244	Lukov
+Sint-Pieters-Leeuw	Flanders, Belgium	50.779	4.244	30	Q31521115	Leeuw-Saint-Pierre
+Luís Correia	Piauí, Brazil	-2.879	-41.667	30	Q22017590
+Karlovo	Plovdiv, Bulgaria	42.633	24.8	30	Q316841	Levskigrad
+Lumbang	Calabarzon, Philippines	14.297	121.46	30	Q69824	Lumban
+Lebanon	Tennessee, United States	36.208	-86.291	30~	Q1520670
+Walnut	California, United States	34.02	-117.865	30	Q850979	Lemon
+Kessel-Lo	Flanders, Belgium	50.885	4.737	30	Q951571	Leuven (Kessel-Lo)
+Lewe	Nay Pyi Taw, Myanmar	19.636	96.11	30	Q6536109
+Lewoleba	East Nusa Tenggara, Indonesia	-8.372	123.418	30	Q6537466
+Muborak	Qashqadaryo, Uzbekistan	39.255	65.153	30	Q599533	Муборак
+Divnogorsk	Krasnoyarsk Krai, Russia	55.957	92.378	30	Q135213	Дивногорск
+Byadagi	Karnataka, India	14.673	75.487	30	Q858385	ব্যাড়গি|ब्याडगी|ಬ್ಯಾಡಗಿ|బ్యాడగి
+Wittenberg	Saxony-Anhalt, Germany	51.866	12.65	30	Q6837	Lutherstadt Wittenberg
+Giżycko	Warmia-Masuria, Poland	54.038	21.764	30	Q841356	Łuczany|Lutsany|Lëttsen|Lec
+Shurash	Sulaymaniyah, Iraq	35.516	44.843	30		شورش
+Luoyu	Gansu, China	33.841	105.231	30
+Talaja	Gujarat, India	21.353	72.035	30	Q766933	তলাজা|तलाजा|ತಲಾಜ|தலசா|తలాజ
+Khovd	Hovd, Mongolia	48.006	91.642	30	Q731256	Djirgalantu|Dzhaghalantu|Dzhargalantu|Dzhirgalantu
+Levittown	Toa Baja, Puerto Rico	18.45	-66.182	30	Q2704021
+Lukuledi	Mtwara, Tanzania	-10.567	38.8	30	Q1877120
+Dzyarzhynsk	Minsk, Belarus	53.685	27.132	30	Q200891	Dzerjinsk|Dziaržynsk
+Rahway	New Jersey, United States	40.608	-74.278	30	Q1003082	Leesville
+Jewar	Uttar Pradesh, India	28.122	77.557	29	Q2281629	जेवर|জেওয়ার|જેવાર|ஜேவார்|జేవార్
+Leusden	Utrecht, The Netherlands	52.133	5.432	29	Q33456707
+Shuanglong	Chongqing, China	29.96	107.204	29		双龙|双龙镇
+Leighton Hill	Wan Chai, Hong Kong	22.276	114.184	29	Q6519759
+Le Chesnay	Île-de-France, France	48.822	2.122	29	Q237281	Le Chesney
+Tandag	Caraga, Philippines	9.078	126.199	29	Q155674	Lungsod ng Tandag
+Boumerdas	Boumerdes, Algeria	36.766	3.477	29	Q770518	Le Rocher Noir
+Czerwionka-Leszczyny	Silesia, Poland	50.15	18.678	29	Q1005538	Leszczyny
+Jhalod	Gujarat, India	23.101	74.155	29	Q3808247	ஜேஹாலோட்
+Le Gosier	Guadeloupe	16.206	-61.493	29	Q918874
+Luwingu	Northern Province, Zambia	-10.262	29.927	28	Q1878272	Luingu|Luwingo
+Jowai	Meghalaya, India	25.436	92.191	28	Q2070576	জোয়াই|ജോവായി|ஜோவை
+Jashpur Nagar	Chhattisgarh, India	22.888	84.139	28	Q2413246	ஜஷ்பூர் நகர்
+Ayoun El Atrous	Hodh El Gharbi, Mauritania	16.661	-9.615	28	Q175596	Lu‘yūn
+Fredericksburg	Virginia, United States	38.303	-77.461	28	Q492342	Lease-Land|Leaselands
+Jogonalan	Central Java, Indonesia	-7.704	110.536	28	Q24920614	Djogonalan
+Lennestadt	North Rhine-Westphalia, Germany	51.117	8.067	28	Q32093182
+Sibulan	Central Visayas, Philippines	9.358	123.285	28	Q195106	Lungsod sa Sibulan
+Leichlingen	North Rhine-Westphalia, Germany	51.106	7.019	28	Q32091947
+Leifeng	Hunan, China	28.2	112.846	28	Q6519487
+Mirnyy	Arkhangelskaya, Russia	62.764	40.339	28	Q105465	Leningrad-300
+Le Kremlin-Bicêtre	Île-de-France, France	48.815	2.361	28
+Longhua	Chongqing, China	29.21	106.207	28	Q11180928	Lung-men
+Muchun	Sughd, Tajikistan	39.881	69.182	28	Q6933362	Мучун
+Tristán Suárez	Buenos Aires, Argentina	-34.89	-58.568	28	Q7844233	T. Suárez
+Luotian	Chongqing, China	30.516	108.559	28	Q13658792
+Lucas	Mato Grosso, Brazil	-16.333	-55.933	28	Q22040474
+Luruaco	Atlántico, Colombia	10.617	-75.151	28	Q23687988
+Gabriel Leyva Solano	Sinaloa, Mexico	25.662	-108.637	28	Q18800799	Leyva Solano
+Bouansa	Bouenza, Republic of the Congo	-4.219	13.762	28	Q4949228	Le Briz
+Leandro N. Alem	Misiones, Argentina	-27.604	-55.324	27	Q3113061
+Leimen	Baden-Wurttemberg, Germany	49.347	8.687	27	Q32611562
+Jarash	Jerash, Jordan	32.281	35.899	27	Q31565	Djerash
+Gingee	Tamil Nadu, India	12.253	79.417	27	Q1524976	जेंजि
+Easton	Pennsylvania, United States	40.688	-75.221	27	Q1056542	Lechau-hanne|Lechauwitank|Lechauwake
+Lerum	Västra Götaland, Sweden	57.771	12.269	27	Q988275
+Lübbecke	North Rhine-Westphalia, Germany	52.307	8.614	27	Q33458568	Luebbecke
+Lemon Grove	California, United States	32.743	-117.031	27	Q948206	Lemongrove
+Lunel	Occitanie, France	43.678	4.136	27
+Le Grand-Quevilly	Normandy, France	49.401	1.046	27	Q655572
+Paradise	California, United States	39.76	-121.622	26	Q387183	Leonards Mill
+Changsu	Jeollabuk-do, South Korea	35.648	127.515	26	Q50321	장수|장수군
+Santa Catalina	Central Visayas, Philippines	9.334	122.864	26	Q195074	Lungsod sa Santa Catalina
+Lebrija	Andalusia, Spain	36.921	-6.075	26	Q23984607
+Luboń	Greater Poland, Poland	52.347	16.893	26	Q50973
+El Amria	Aïn Témouchent, Algeria	35.524	-1.016	26	Q1657351	Lurmel
+Lundu	Sarawak, Malaysia	1.674	109.852	26	Q6704167
+Taloda	Maharashtra, India	21.561	74.212	26	Q2570716	तलोदा|ತಲೋಡೆ|తలోడ
+Lei Tung	Southern, Hong Kong	22.241	114.158	26
+Leisure City	Florida, United States	25.495	-80.429	26	Q2443522
+Quinze-Vingts	Île-de-France, France	48.847	2.374	26		Les Quinze-Vingts
+Lubalo	Luanda Norte, Angola	-9.154	19.281	26	Q2351441
+Leiderdorp	South Holland, The Netherlands	52.158	4.529	26	Q1000817
+Wuma	Chongqing, China	30.854	109.376	26	Q10882352	五马|五马乡
+Miguel Calmon	Bahia, Brazil	-11.429	-40.595	26	Q22038067	Djalma Dutra
+Lepe	Andalusia, Spain	37.255	-7.204	26	Q23984625
+Luotang	Gansu, China	33.068	105.265	26	Q13943779
+Fokino	Primorye, Russia	42.971	132.41	26	Q197383	Фокино
+Les Ulis	Île-de-France, France	48.682	2.169	26	Q216844
+Lujan de Cuyo	Mendoza, Argentina	-33.039	-68.88	26	Q583524
+Jevargi	Karnataka, India	17.014	76.773	26	Q581554	जेवर्गी|জেবারগি|જેવાર્ગી|జేవర్గి
+Lemoore	California, United States	36.301	-119.783	26	Q986940	Lee Moore's
+Le Creusot	Bourgogne-Franche-Comté, France	46.807	4.416	26	Q329664
+Lebanon	Pennsylvania, United States	40.341	-76.411	26~	Q1016139
+Luzilândia	Piauí, Brazil	-3.458	-42.37	26	Q22017597
+Luénoufla	Sassandra-Marahoue, Ivory Coast	7.072	-6.241	25	Q3268164
+Showţ	West Azerbaijan, Iran	39.219	44.77	25	Q2575075	شوط
+Ouled Mimoun	Tlemcen, Algeria	34.905	-1.034	25	Q2110236	Lemoriciere
+Lučenec	Banská Bystrica Region, Slovakia	48.332	19.667	25	Q728965
+Luchingu	Mtwara, Tanzania	-10.9	39.333	25	Q35720662
+Lushan	Guizhou, China	26.65	107.783	25		Lu-shan-hsien|Lu-shan-hsien-ch’eng|Lü-shan-miao-tsu-tzu-chih-hsien
+Lempäälä	Pirkanmaa, Finland	61.317	23.75	25	Q123493926	Lembois|Lempaeaelae
+Dyat'kovo	Bryansk Oblast, Russia	53.598	34.338	25	Q135559	Djatkowa
+Sho‘rchi	Surxondaryo Region, Uzbekistan	37.999	67.787	25	Q891639	Dzhalair
+Jarabulus	Aleppo, Syria	36.818	38.011	25	Q1149502	Djérâbloûs|Djarablous
+Elefsina	Attica, Greece	38.041	23.543	25	Q204905	Lepsina
+Dalandzadgad	Ömnögovĭ, Mongolia	43.571	104.425	25	Q822808	Dzadagad
+Luoping	Chongqing, China	31.207	110.087	25	Q13708848
+Talwara	Punjab, India	31.938	75.887	25	Q2465707	तलवारा
+Lustenau	Vorarlberg, Austria	47.426	9.659	25	Q21879822
+Al Quşayr	Red Sea, Egypt	26.106	34.277	25	Q310751	Leucus Limen
+Lahewa	North Sumatra, Indonesia	1.394	97.168	24		Lewalewa
+Ajim	Medenine Governorate, Tunisia	33.726	10.757	24	Q979167	Djerba Ajim
+Glan	Soccsksargen, Philippines	5.824	125.203	24	Q174403	Lungsod sa Glan
+Le Bouscat	New Aquitaine, France	44.865	-0.599	24	Q192461
+Ludwigsfelde	Brandenburg, Germany	52.303	13.254	24	Q574170
+Lentini	Sicily, Italy	37.286	14.997	24	Q30026579
+Lüdinghausen	North Rhine-Westphalia, Germany	51.768	7.444	24	Q33458821	Luedinghausen
+Jalolquduq	Andijan Region, Uzbekistan	40.689	72.609	24		Dzhalyal’-Kuduk|Dzhalya-Kuduk|Dzhalakunduk|Dzhalakuduk
+Xingfeng	Gansu, China	34.861	105.838	24		兴丰
+Lebedyn	Sumy, Ukraine	50.582	34.483	24	Q476688	Lebedin
+Luhe	Gansu, China	34.009	105.34	24
+Lesnoy	Sverdlovsk Oblast, Russia	58.639	59.79	24	Q157523
+Le Robert	Martinique	14.678	-60.942	24	Q1617674
+Lubliniec	Silesia, Poland	50.669	18.684	24	Q985238	Lublinek
+Djidja	Zou, Benin	7.344	1.934	24
+Lumezzane	Lombardy, Italy	45.648	10.265	24	Q30026772
+Lensk	Sakha, Russia	60.724	114.934	24	Q157493
+Chestnut Hill	Massachusetts, United States	42.331	-71.166	24	Q990957	Lees Hill
+Shoham	Central, Israel	31.999	34.946	24	Q304448	شوهام
+Sidi Abdelli	Tlemcen, Algeria	35.069	-1.137	24	Q3483155	Les Abdellys|Les Abdelys
+Luninyets	Brest, Belarus	52.249	26.801	23	Q956132	Luniniez|Luninets|Łuniniec
+Lermontov	Stavropol Kray, Russia	44.107	42.978	23	Q157510	Lumontov
+Salah Bey	Sétif, Algeria	35.855	5.291	23	Q3469526	Dzeira
+Heverlee	Flanders, Belgium	50.864	4.696	23	Q764369	Leuven (Heverlee)
+Divichibazar	Shabran, Azerbaijan	41.201	48.987	23	Q387971	Дивичи
+Tcholliré	North, Cameroon	8.402	14.17	23	Q549251	Djoléré
+Lütgendortmund	North Rhine-Westphalia, Germany	51.499	7.348	23	Q1250674	Luetgendortmund
+Lebedyan'	Lipetsk Oblast, Russia	53.015	39.145	23	Q157447	Lebedjan
+Lubartów	Lublin, Poland	51.46	22.61	23	Q283885	Lewartów
+Lennox	California, United States	33.938	-118.353	23	Q1551721
+Le Puy-en-Velay	Auvergne-Rhône-Alpes, France	45.044	3.885	23	Q184359	Le Puy
+Lerma de Villada	México, Mexico	19.286	-99.511	23	Q27769377	Lerma
+Lengerich	North Rhine-Westphalia, Germany	52.186	7.859	23	Q32093038
+Le Moule	Guadeloupe	16.332	-61.347	23	Q845039
+Le Petit-Quevilly	Normandy, France	49.413	1.062	23	Q268362
+Lehragaga	Punjab, India	29.943	75.801	23
+Letterkenny	Ulster, Ireland	54.95	-7.733	23	Q952497	Leitir Ceanainn
+Le Plessis-Robinson	Île-de-France, France	48.789	2.271	23	Q259107
+Eisleben Lutherstadt	Saxony-Anhalt, Germany	51.528	11.548	23	Q31987930	Lutherstadt Eisleben
+Lunsar	Northern Province, Sierra Leone	8.684	-12.535	22	Q995392
+Leutkirch	Baden-Wurttemberg, Germany	47.827	10.021	22	Q32613236
+Lebu	Biobio, Chile	-37.608	-73.654	22	Q14488
+Lolodorf	South, Cameroon	3.233	10.733	22	Q324195	Lelodorf
+Lubań	Lower Silesia, Poland	51.12	15.288	22	Q115723
+Menzel Jemil	Bizerte Governorate, Tunisia	37.236	9.914	22	Q3098585	Djemil
+Ludlow	Massachusetts, United States	42.16	-72.476	22	Q2302452
+Shabestar	East Azerbaijan, Iran	38.18	45.703	22	Q765501	شبستر
+Ino	Kochi, Japan	33.55	133.433	22	Q1206590	いの町
+Lai Chi Van	Saint Francis Xavier, Macao	22.12	113.551	22		Lui-Tchi-Van
+Charentsavan	Kotayk, Armenia	40.403	44.644	22	Q1451780	Lusavan
+Le Mée-sur-Seine	Île-de-France, France	48.532	2.628	22	Q1058178	Le Mée
+Leesburg	Florida, United States	28.811	-81.878	22	Q625833
+Zhouqu Chengguanzhen	Gansu, China	33.784	104.363	22	Q10929520	Lung-tieh
+Luchegorsk	Primorye, Russia	46.445	134.293	22	Q1020039
+Łęczna	Lublin, Poland	51.301	22.881	22	Q384433
+Letňany	Prague, Czechia	50.133	14.517	22	Q3497283	Letňan
+Lumberton	North Carolina, United States	34.618	-79.01	22	Q2029674
+Lusaka West	Lusaka Province, Zambia	-15.319	28.11	22
+Legnago	Veneto, Italy	45.194	11.302	22	Q30026555
+Luckenwalde	Brandenburg, Germany	52.09	13.168	22
+Lunéville	Grand Est, France	48.593	6.494	22	Q208794
+Juma Shahri	Samarqand Region, Uzbekistan	39.716	66.664	22	Q892020	Dzhuma
+Livadeia	Central Greece, Greece	38.436	22.877	21	Q210698	Levádhia|Levádeia
+Jebba	Kwara State, Nigeria	9.12	4.824	21	Q3509021	Djebba
+Lugo	Emilia-Romagna, Italy	44.421	11.911	21	Q30026767
+Lenger	Turkistan, Kazakhstan	42.182	69.886	21	Q2378015	Lengir
+Lephalale	Limpopo, South Africa	-23.666	27.745	21	Q1820072
+Działdowo	Warmia-Masuria, Poland	53.24	20.17	21	Q983720
+Les Lilas	Île-de-France, France	48.88	2.416	21	Q256004
+Lebedinovka	Chuy Region, Kyrgyzstan	42.885	74.678	21	Q82354	Lebedinka
+Fleury-les-Aubrais	Centre-Val de Loire, France	47.933	1.918	21	Q857771	Les Aubrais
+Lumame	Amhara, Ethiopia	10.25	37.933	21
+Byblos	Mount Lebanon, Lebanon	34.121	35.648	21	Q173532	Djébail
+Leerdam	Utrecht, The Netherlands	51.893	5.092	21	Q388575
+Saparmyrat Türkmenbaşy	Dasoguz, Turkmenistan	42.38	58.814	21		Leningrad
+Lieto	Southwest Finland, Finland	60.51	22.462	21	Q123494075	Lundo
+Lebanon	Ohio, United States	39.435	-84.203	21~	Q986776
+Manay	Davao Region, Philippines	7.215	126.54	20	Q314671	Lungsod sa Manay
+Byndoor	Karnataka, India	13.867	74.633	20	Q3595293	ब्यन्दूर
+Ma Tau Wai	Kowloon City, Hong Kong	22.321	114.187	20	Q837052	馬頭圍
+Zestaponi	Imereti, Georgia	42.108	43.033	20	Q734315	Dzhugeli
+Levanger	Trøndelag, Norway	63.746	11.3	20	Q6534878
+Lexington	South Carolina, United States	33.982	-81.236	20	Q731091
+Zhosaly	Kyzylorda, Kazakhstan	45.488	64.078	20	Q3884178	Dzhusaly
+Lucélia	São Paulo, Brazil	-21.72	-51.019	20	Q22066878
+Puerto Leguízamo	Putumayo Department, Colombia	-0.193	-74.782	20	Q23730825	Leguizamo
+San Giovanni Lupatoto	Veneto, Italy	45.382	11.045	20	Q30029958	Lupatoto
+Lealman	Florida, United States	27.821	-82.679	20	Q6509379	Lellman Station|Lellman
+Les Pennes-Mirabeau	Provence-Alpes-Côte d'Azur, France	43.41	5.308	20	Q243100	Les Pennes|Lei Penas|Lei Penas de Mirabèu
+Levin	Manawatu-Wanganui, New Zealand	-40.633	175.275	20	Q1821910
+Massy	Jalal-Abad Region, Kyrgyzstan	41.06	72.633	20	Q2223358	Leninjol|Lenin-Dzhol
+Les Pavillons-sous-Bois	Île-de-France, France	48.907	2.506	20	Q498043	les Pavillons
+Le François	Martinique	14.615	-60.903	20	Q282944
+Leek	Groningen, The Netherlands	53.163	6.376	20	Q26212170
+Djakotomé	Kouffo, Benin	6.899	1.716	19		Djakatomé
+Lebach	Saarland, Germany	49.411	6.91	19
+Lucala	Cuanza Norte, Angola	-9.273	15.252	19
+Leek	England, United Kingdom	53.104	-2.022	19	Q2070717
+Longmen	Chongqing, China	30.798	107.687	19	Q11181856	Lung-men-chen
+Lukulu	Western Province, Zambia	-14.371	23.242	19	Q1629398
+Lutz	Florida, United States	28.151	-82.461	19	Q1963340
+Lexington	North Carolina, United States	35.824	-80.253	19	Q181370
+Lumphat	Ratanakiri, Cambodia	13.491	106.98	19	Q27221179
+Leposaviq	Mitrovica, Kosovo	43.104	20.803	19	Q991313	Leposavići|Leposavić
+Dzüünharaa	Selenge Province, Mongolia	48.852	106.458	19	Q1028289	Dzüünkharaa
+Lerdo de Tejada	Veracruz, Mexico	18.629	-95.52	19	Q20227551
+Lobakuya	Bas-Sassandra, Ivory Coast	5.091	-6.344	19	Q3257600	Lebakuya
+Lezhë	Lezhë County, Albania	41.784	19.644	19	Q169160	Lezh|Lezha|Lesh|Leshi|Leshe
+Shuanglong	Chongqing, China	31.195	109.881	19		双龙|双龙镇
+Le Plessis-Trévise	Île-de-France, France	48.811	2.574	19	Q259352
+Lom	Montana, Bulgaria	43.832	23.238	19	Q237254	Dzhembek Makhala
+Lei Tung Estate	Southern, Hong Kong	22.241	114.155	19
+Isle of Lewis	Scotland, United Kingdom	58.219	-6.388	18		Lewis|Leòdhas
+Jorat	Sumqayit, Azerbaijan	40.572	49.705	18	Q4120953	Dzhorat
+Helena	Alabama, United States	33.296	-86.844	18	Q79499	Lees Cove
+Lunas	Kedah, Malaysia	5.431	100.53	18	Q6703857
+Lelydorp	Wanica, Suriname	5.7	-55.233	18	Q935545
+Baruun-Urt	Sühbaatar, Mongolia	46.681	113.279	18	Q809657	Dzhapkhalanta-sharga|Dzhibkhalantu-Sharga
+Lop	Xinjiang, China	37.079	80.182	18	Q929803	Luopu|Luopu Zhen
+L'Eliana	Valencia, Spain	39.567	-0.533	18	Q24017180
+Lubata	Morogoro, Tanzania	-6.1	37.45	18
+Leça da Palmeira	Porto, Portugal	41.191	-8.7	18	Q35716314	Leça|Leça de Palmeira
+Leland	North Carolina, United States	34.256	-78.045	18	Q2028761
+Lenoir	North Carolina, United States	35.914	-81.539	18	Q2028342
+Luz	Minas Gerais, Brazil	-19.801	-45.686	18	Q22040494
+Bondo	Bas-Uele, Democratic Republic of the Congo	3.815	23.687	18	Q2909998	Djabir
+Leer	Unity, South Sudan	8.303	30.141	18	Q3228987	Ler
+Le Pré-Saint-Gervais	Île-de-France, France	48.885	2.404	18	Q175999
+Lucé	Centre-Val de Loire, France	48.437	1.464	18
+Les Clayes-sous-Bois	Île-de-France, France	48.822	1.987	18	Q491948	Les Clayes
+Lugu	Taiwan	23.746	120.752	18	Q35720934	Lu-ku
+Luganville	Sanma, Vanuatu	-15.52	167.162	18	Q876557
+Lessines	Wallonia, Belgium	50.711	3.836	18	Q31824077	Lessen
+Le Roux	Western Cape, South Africa	-33.891	19.103	17
+Lyepyel'	Vitebsk, Belarus	54.881	28.699	17		Lepel’
+Les Coteaux	Quebec, Canada	45.283	-74.233	17	Q3231806
+Lebbeke	Flanders, Belgium	51.005	4.135	17	Q21765489
+Lewes	England, United Kingdom	50.874	0.009	17	Q246884
+Tiszaújváros	Borsod-Abaúj-Zemplén, Hungary	47.933	21.083	17	Q375097	Leninváros
+Talwandi Bhai	Punjab, India	30.856	74.93	17	Q2545086	तलवंडी भाई|ਤਲਵੰਡੀ ਭਾਈ
+Jagalur	Karnataka, India	14.52	76.339	17	Q2010464	জগলুর|જગાલુર|जगलूर|ಜಗಳೂರು|జగలూర్
+Laem Ngop	Trat, Thailand	12.171	102.395	17		Lem Ngop
+Lérida	Tolima Department, Colombia	4.862	-74.91	17	Q23687756
+Luduş	Mureș County, Romania	46.483	24.1	17	Q16898429	Ludos|Ludas
+Lutuhyne	Luhansk, Ukraine	48.404	39.213	17	Q2415989	Lutugino
+Londuimbali	Huambo, Angola	-12.237	15.317	17	Q1026734	Luimbale
+Dzuunmod	Central Aimak, Mongolia	47.707	106.953	17	Q917690	Dzun-mod|Dzun-modo|Dzuun Modo
+Lugoba	Pwani, Tanzania	-6.45	38.333	17	Q35720900
+Đakovo	County of Osijek-Baranja, Croatia	45.308	18.411	17	Q318961	Djakovo|Djakowar|Djakovár
+Monkey Bay	Southern Region, Malawi	-14.082	34.917	17	Q1944901	Lusumbwe
+Lede	Flanders, Belgium	50.966	3.986	17	Q21765497
+Santo Antônio do Leverger	Mato Grosso, Brazil	-15.866	-56.077	17	Q22034977	Leverger
+Lemont	Illinois, United States	41.674	-88.002	17	Q1589523
+Le Vésinet	Île-de-France, France	48.893	2.133	17	Q641607
+Tifton	Georgia, United States	31.45	-83.508	17	Q2729512	Lena
+Lemay	Missouri, United States	38.533	-90.279	17	Q963897	Luxemburg|Le May
+Le Pecq	Île-de-France, France	48.893	2.104	17	Q275366
+Lukut	Negeri Sembilan, Malaysia	2.57	101.833	16	Q6702605
+Shopian	Jammu and Kashmir, India	33.717	74.834	16	Q2575938	شوپیاں
+Lebanon	Oregon, United States	44.537	-122.907	16~	Q1998390
+Lutes Mountain	New Brunswick, Canada	46.146	-64.908	16	Q6705438
+Lędziny	Silesia, Poland	50.143	19.131	16	Q276858
+Uliastay	Dzabkhan, Mongolia	47.742	96.844	16	Q943374	Djibkhlantu|Djibkhulantu|Dzhibkhalantu|Dzhibkholantu|Dzhibkhulantu
+Leopoldshöhe	North Rhine-Westphalia, Germany	52.012	8.698	16	Q16832830
+Le Pontet	Provence-Alpes-Côte d'Azur, France	43.961	4.86	16
+Maying	Gansu, China	33.596	104.846	16		马营
+Les Sables-d'Olonne	Pays de la Loire, France	46.497	-1.785	16	Q211923
+Leça do Bailio	Porto, Portugal	41.212	-8.634	16	Q35716323	Leca do Belio|Leça do Balio
+Leeudoringstad	North West, South Africa	-27.237	26.235	16	Q3642626	Leeuwdoornsstad|Leeuwdoornstad
+Lembeni	Kilimanjaro, Tanzania	-3.783	37.617	16	Q35714897
+Lebanon	Indiana, United States	40.048	-86.469	16~	Q922352
+Les Escaldes	Escaldes-Engordany, Andorra	42.507	1.534	16	Q1050185
+Lutherville-Timonium	Maryland, United States	39.44	-76.611	16	Q754456
+Lourdes	Occitanie, France	43.095	-0.046	16	Q3327	Lurda
+Lubnjow	Brandenburg, Germany	51.862	13.952	16	Q147895	Lübbenau|Lübbenau/Spreewald
+Osmaneli	Bilecik, Turkey	40.357	30.014	16	Q736759	Lefke
+Divnoye	Stavropol Kray, Russia	45.91	43.349	16	Q1231668	Дивное
+Les Herbiers	Pays de la Loire, France	46.871	-1.016	16	Q577452
+Le Hochet	Pamplemousses, Mauritius	-20.139	57.53	16	Q11753375
+Lee On	Sha Tin, Hong Kong	22.426	114.241	16
+Leduc	Alberta, Canada	53.267	-113.552	16	Q1207513
+Łęczyca	Łódź Voivodeship, Poland	52.06	19.2	16
+Leteri	Madhya Pradesh, India	24.06	77.409	16	Q2237508
+Leixlip	Leinster, Ireland	53.366	-6.496	16	Q987797	Léim an Bhradáin
+Phước Hòa	Dong Nai, Vietnam	12.1	107.117	15		Djamap
+Efkarpia	Central Macedonia, Greece	40.688	22.953	15	Q2638864	Lembét
+Eden	North Carolina, United States	36.488	-79.767	15	Q1283521	Leaksville
+Djambala	Plateaux, Republic of the Congo	-2.545	14.753	15	Q2490824	Djamballa
+Dzaoudzi	Mayotte	-12.783	45.257	15	Q846048
+Dalkola	West Bengal, India	25.876	87.84	15	Q1193793	தல்கோலா
+Bandar Tenggara	Johor, Malaysia	1.87	103.616	15	Q4854430	东南镇
+Leuwiliang	West Java, Indonesia	-7.117	107.502	15
+Lucan	Leinster, Ireland	53.357	-6.449	15	Q1798906	Leamhcán
+Ludvika	Dalarna, Sweden	60.15	15.188	15	Q848393	Ludviki
+Ledyard	Connecticut, United States	41.44	-72.014	15	Q126051	Led Yard
+Eggenstein-Leopoldshafen	Baden-Wurttemberg, Germany	49.09	8.399	15	Q31984149	Leopoldshafen
+Leninsk	Volgograd Oblast, Russia	48.703	45.196	15	Q157469
+Lüderitz	Karas Region, Namibia	-26.648	15.154	15	Q159325
+Kyzyl-Suu	Issyk-Kul, Kyrgyzstan	42.342	78.006	15	Q2354883	Leninskoye
+Front Royal	Virginia, United States	38.918	-78.194	15	Q508358	Lehewtown
+Jebel	Balkan, Turkmenistan	39.631	54.238	15	Q106610461	Dzhebel
+Jabal Saraj	Parwan, Afghanistan	35.118	69.238	15	Q21754950	Djabal-ul-Seradj
+Le Plateau	Quebec, Canada	45.435	-75.78	15	Q22388631
+Lukolela	Équateur, Democratic Republic of the Congo	-1.06	17.182	15	Q3267167
+Jetalsar	Gujarat, India	21.709	70.577	15	Q26788212	જેતલસર (તા. જેતપુર)
+Lakhtar	Gujarat, India	22.857	71.788	15	Q11931118	Luctor
+Jejuri	Maharashtra, India	18.277	74.16	15	Q1755879	জেজুরি|जेजुरी|ஜேஜுரி
+Joshimath	Uttarakhand, India	30.555	79.564	14	Q1026878	জোশিমাঠ|ஜோஷி மடம்
+Jobat	Madhya Pradesh, India	22.416	74.568	12	Q2314355	জোবাত|ஜோபாட்
+Lakshettipet	Telangana, India	18.867	79.217	11	Q6706382	Luxettipet
+Kallupatti	Tamil Nadu, India	9.717	77.867	11	Q2229715	T.Kallupatti
+Talen	Madhya Pradesh, India	23.569	76.728	11	Q2720317	तलेन
+Jagnair	Uttar Pradesh, India	26.864	77.602	10	Q2007114	जगनेर
+Joka	West Bengal, India	22.453	88.302	9.3		জোকা
+Jorethang	Sikkim, India	27.107	88.323	9.0	Q2342106	ജോറെതാങ്ങ്|জোরেথাং
+Lelanga	Chhattisgarh, India	22.392	83.581	8.2
+Loisinga	Odisha, India	20.867	83.517	6.2	Q15242630	Luisinga
+Jogindarnagar	Himachal Pradesh, India	31.987	76.789	5.3	Q2087722	ஜோகிந்தரநகர்
+Lebachhara	Tripura, India	23.396	91.734	5.3
