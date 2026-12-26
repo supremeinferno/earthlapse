@@ -41,6 +41,7 @@ function option(value, label) {
 
 // The address bar changes without the page being loaded again, and then a link such as ./places/ would lead somewhere else.
 for (const link of document.links) link.href = String(link.href);
+for (const img of document.querySelectorAll("img[loading=lazy][src]")) img.src = String(img.src); // or they load from the wrong folder later
 
 // ---- looking at a timelapse ----
 
