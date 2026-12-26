@@ -378,6 +378,21 @@ def test_an_address_that_leads_nowhere_gets_a_page_too(website):
         assert (leads / "index.html" if leads.is_dir() else leads).is_file(), address
 
 
+def test_search_engines_get_a_list_of_every_page(website):
+    home = re.search(r'"og:url" content="([^"]+)"', (website / "index.html").read_text("utf-8"))[1]
+    listed = re.findall(r"<loc>([^<]+)</loc>", (website / "sitemap.xml").read_text("utf-8"))
+    assert sorted(listed) == sorted(re.search(r'"og:url" content="([^"]+)"', path.read_text("utf-8"))[1] for path in website.rglob("index.html"))
+    assert listed[0] == home and len(set(listed)) == len(listed)
+
+
+def test_the_keyboard_can_pass_the_menu(website):
+    for path in website.rglob("*.html"):
+        body = path.read_text("utf-8").partition("<body")[2]
+        assert body.index('id="skip"') < body.index('class="name"') < body.index("<main"), path
+    for code in (web.PAGE / "page.js", SITE / "pages" / "site.js"):
+        assert '$("skip").addEventListener("click"' in code.read_text("utf-8"), code
+
+
 def test_white_and_black_are_kept_in_one_file(website):
     """Two copies of it once disagreed after Back, and in a second tab."""
     code = (web.PAGE / "theme.js").read_text("utf-8")
@@ -388,6 +403,7 @@ def test_white_and_black_are_kept_in_one_file(website):
         script = re.search(r'<script src="[^"]*theme\.js[^"]*"([^>]*)>', page)
         assert script and not script[1], path  # with defer, a black page would first be drawn white
         assert page.index('name="color-scheme"') < script.start() < page.index('rel="stylesheet"'), path
+        assert '<meta name="darkreader-lock">' in page, path  # else that extension turns the white page black at every reload
 
 
 def test_every_place_of_the_website_gets_a_page_of_its_own(website):

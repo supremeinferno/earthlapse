@@ -972,4 +972,10 @@ addEventListener("popstate", () => { // Back, Forward, or an address that was ty
     explainLink();
   }
 });
+// The website's first button for the keyboard. A link to #main would change the address, which says what is on screen.
+if ($("skip")) $("skip").addEventListener("click", () => {
+  const main = document.querySelector("main");
+  main.tabIndex = -1;
+  main.focus();
+});
 start();

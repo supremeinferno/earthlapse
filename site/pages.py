@@ -8,6 +8,7 @@ page of `earthlapse web`, is the pattern for all of them, and site/pages/ has wh
   show with a link, are the place's: its name, its story and the picture of its first and last year.
 - places/, profile/, install/ and about/ are site/pages/*.html between the same head and bar. So is 404.html, which GitHub
   shows for any address that leads nowhere.
+- sitemap.xml lists all of them but the last, for search engines.
 """
 
 import hashlib
@@ -47,7 +48,8 @@ def dress(html: str, view: str, script: str, version: dict, up: str, here: str =
     html = swap(html, r'src="theme\.js"', f'src="{file["theme.js"]}"')
     html = swap(html, r'src="page\.js"', f'src="{file[script]}"')
     html = swap(html, r"<nav>.*?</nav>", bar)
-    html = swap(html, r"<body>", f'<body data-view="{view}">')
+    html = swap(html, r"<body>", f'<body data-view="{view}">\n<button type="button" class="skip" id="skip">Skip to the content</button>')
+    html = swap(html, r"<title>", f'<link rel="apple-touch-icon" href="{up}icon.png">\n<title>')  # on the home screen of a phone
     return html.replace('href="./', f'href="{up}')
 
 
@@ -109,7 +111,7 @@ def main(website: Path) -> None:
     index = (website / "index.html").read_text("utf-8")
     home = re.search(r'<meta property="og:url" content="([^"]*)">', index)[1]
     places = json.loads((website / "places.json").read_text("utf-8"))["places"]
-    for name in ("site.css", "site.js", "sample.webp"):
+    for name in ("site.css", "site.js", "sample.webp", "icon.png"):
         shutil.copy(HERE / name, website)
     for picture, name in (("web.webp", "app.webp"), ("web-dark.webp", "app-dark.webp")):
         shutil.copy(HERE.parents[1] / "docs" / picture, website / name)
@@ -141,6 +143,11 @@ def main(website: Path) -> None:
         folder = website / path.stem
         folder.mkdir(exist_ok=path.stem == "places")  # the places' pictures are in there
         (folder / "index.html").write_text(html, "utf-8")
+
+    pages = sorted(path.parent.relative_to(website).as_posix() for path in website.glob("*/index.html"))
+    lines = "\n".join(f"<url><loc>{home}{page}</loc></url>" for page in ["", *(f"{page}/" for page in pages)])
+    listed = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{lines}\n</urlset>\n'
+    (website / "sitemap.xml").write_text(listed, "utf-8")
 
 
 if __name__ == "__main__":

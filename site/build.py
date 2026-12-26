@@ -106,8 +106,10 @@ def preview(name: str, title: str, first: int) -> None:
     for year, left in ((first, 0), (LAST, half + gap)):
         with Image.open(folder / f"{year}.webp") as picture:
             sheet.paste(ImageOps.fit(picture.convert("RGB"), (half, height - foot), Image.Resampling.LANCZOS), (left, 0))
-        draw.rounded_rectangle((left + 20, 20, left + 206, 100), 14, fill="#141414")
-        draw.text((left + 113, 61), str(year), font=font(size=72), fill="white", anchor="mm", stroke_width=1)
+        label = Image.new("L", (152, 68))
+        ImageDraw.Draw(label).rounded_rectangle((0, 0, 151, 67), 14, fill=190)
+        sheet.paste("#000000", (left + 22, 22), label)  # the ground shines through, as it does behind the year on the page
+        draw.text((left + 98, 57), str(year), font=font(size=52), fill="white", anchor="mm", stroke_width=1)
     middle = height - foot // 2
     draw.text((pad, middle), title, font=font(size=34), fill="white", anchor="lm")
     draw.text((width - pad, middle - 14), "earthlapse", font=font(size=26), fill="white", anchor="rm")

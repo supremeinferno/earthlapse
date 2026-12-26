@@ -12,6 +12,13 @@ function make(tag, attributes, ...inside) {
   return made;
 }
 
+// A browser may keep a page from before an update for ten minutes, and that one may not have the button.
+if ($("skip")) $("skip").addEventListener("click", () => {
+  const main = document.querySelector("main");
+  main.tabIndex = -1;
+  main.focus();
+});
+
 for (const button of document.querySelectorAll(".copy")) {
   button.addEventListener("click", async () => {
     const code = button.parentElement.querySelector("code");

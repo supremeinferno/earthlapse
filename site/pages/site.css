@@ -11,6 +11,11 @@ a:hover, .link:hover { color: var(--accent); }
 .link svg { color: var(--accent); }
 .main, .plain, .code { border-radius: 10px; }
 
+/* for the keyboard: past the menu, seen only once Tab reaches it */
+.skip { position: fixed; left: 12px; top: 10px; z-index: 9; min-height: 44px; padding: 0 18px; font-weight: 600; color: var(--on-button); background: var(--button); border: 0; border-radius: 10px; }
+.skip:not(:focus) { width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+main:focus { outline: none; }
+
 /* the bar at the top */
 .top { position: relative; z-index: 5; gap: 4px; min-height: var(--bar); }
 .top .name { margin-right: auto; }
@@ -68,6 +73,7 @@ footer a, .article, .history p a { color: var(--soft); text-decoration-color: cu
 [data-view="place"] #to-profile { flex: 0 1 auto; min-height: 44px; padding: 0; background: none; border: 0; text-decoration: underline var(--accent) 2px; }
 [data-view="place"] #to-profile:hover { color: var(--accent); }
 [data-view="place"] .stage { border-radius: 12px; }
+[data-view="place"] .code code { white-space: pre-wrap; overflow-wrap: anywhere; }
 .next { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 10px; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 12px; }
 .next:hover { border-color: var(--soft); }
 .next img { flex: none; width: 88px; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 7px; background: var(--around); }
@@ -102,7 +108,7 @@ footer a, .article, .history p a { color: var(--soft); text-decoration-color: cu
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
 .place { display: block; height: 100%; color: var(--ink); text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: border-color 0.2s, box-shadow 0.2s; }
 .place:hover { border-color: var(--soft); box-shadow: 0 14px 34px rgb(20 40 70 / 0.14); }
-.place img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 546; object-fit: cover; object-position: top; background: var(--around); }
+.place img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 540; object-fit: cover; object-position: top; background: var(--around); }
 .place:hover { color: var(--ink); }
 .place h2 { display: flex; justify-content: space-between; gap: 12px; margin: 16px 18px 4px; font-size: 20px; }
 .place h2::after { content: "\2192"; font-weight: 400; color: var(--accent); transition: transform 0.2s; }
@@ -198,7 +204,8 @@ footer a, .article, .history p a { color: var(--soft); text-decoration-color: cu
   .way:has(> img) { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   .way > img { margin: 0; }
   .split { display: grid; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 64px; }
-  .split .sample { position: sticky; top: calc(var(--bar) + 28px); margin-top: 72px; }
+  .split > header, .split > div { grid-column: 1; }
+  .split .sample { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: calc(var(--bar) + 28px); margin-top: 72px; }
   .split footer { grid-column: 1 / -1; }
 }
 @media (max-width: 340px) { .stack img:last-child { display: none; } }
@@ -211,7 +218,11 @@ footer a, .article, .history p a { color: var(--soft); text-decoration-color: cu
 }
 @media (max-width: 899px) {
   .top nav { display: flex; flex-wrap: wrap; }
-  .sample { margin-top: 28px; }
+  .sample { margin-bottom: 36px; padding: 14px 16px 16px; }
+  .sample .hi { font-size: 22px; }
+  .sample .hi + p { display: none; }
+  .sample img { max-width: none; aspect-ratio: 480 / 300; object-fit: cover; object-position: top; }
+  .page .code code { white-space: pre-wrap; overflow-wrap: anywhere; }
   .page footer li a { padding: 11px 0; }
   @supports selector(:popover-open) {
     .menu { display: block; order: 1; width: 44px; height: 44px; margin-right: -10px; padding: 0; color: var(--ink); background: none; border: 0; border-radius: 50%; }
