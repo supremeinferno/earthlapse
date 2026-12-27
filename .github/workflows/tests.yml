@@ -37,3 +37,15 @@ jobs:
       # internet are skipped here: online.yml runs them once a week, and locally
       # EARTHLAPSE_NETWORK_TESTS=1 does.
       - run: uv run --locked pytest -q
+
+  browser:
+    name: Chromium browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+      - run: uv run --locked --group browser playwright install --with-deps --only-shell chromium
+      - run: uv run --locked --group browser pytest -m browser -q

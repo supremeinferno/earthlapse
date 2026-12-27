@@ -23,6 +23,13 @@ uv run earthlapse timelapse --center 18.99,73.07 --size 4km --from 2024
 
 The tests take about half a minute and need no internet. The last line makes a real timelapse from the code in front of you.
 
+For changes to the web page, run its separate Chromium tests. Install the browser once, then the tests use the local server with invented pictures:
+
+```sh
+uv run --locked --group browser playwright install --with-deps --only-shell chromium
+uv run --locked --group browser pytest -m browser
+```
+
 ## Where things are
 
 | Path | What it does |

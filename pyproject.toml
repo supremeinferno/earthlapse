@@ -52,10 +52,17 @@ requires = ["uv_build>=0.11.23,<0.12.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
+browser = [
+    "playwright>=1.66.1,<2",
+]
 dev = [
     "pytest>=8",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["network: needs the internet; run with EARTHLAPSE_NETWORK_TESTS=1"]
+addopts = "-m 'not browser'"
+markers = [
+    "network: needs the internet; run with EARTHLAPSE_NETWORK_TESTS=1",
+    "browser: runs in Chromium; select with -m browser",
+]
