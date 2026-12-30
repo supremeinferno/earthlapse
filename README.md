@@ -41,7 +41,7 @@ Everywhere else, and in everything you make with the program, a pixel is 10 m at
 
 - **What you get.** Name a place. earthlapse finds the passes of the European Sentinel-2 satellites over it, picks the clear views, removes the clouds and writes a timelapse: GIF, WebP or MP4, one frame per year, each frame labelled and credited.
 - **What shows.** Pixels are 10 m: airports, roads, factories, floods, coastlines, mines and forests show clearly; houses and cars don't. It is not a high-resolution camera.
-- **Water and vegetation.** Add [`--water`](#water) for open water or [`--green`](#green-vegetation) for green vegetation inside the box each year, in km². You can use both together. The MCP tool accepts water too. In 0.1.8 and later it also accepts green vegetation, alone or with water. The page in your browser, the website and the GitHub action have neither yet.
+- **Water and vegetation.** Add [`--water`](#water) for open water or [`--green`](#green-vegetation) for green vegetation inside the box each year, in km². You can use both together. The MCP tool accepts water too. In 0.1.8 and later it also accepts green vegetation, alone or with water. The website can measure water after a search. The local `earthlapse web` page and the GitHub action have neither option.
 
 <details>
 <summary>How it treats clouds, colours and deserts</summary>
@@ -203,6 +203,10 @@ The first run downloads about 15 MB per year shown, only the parts of each file 
 Run `earthlapse cache` to see the folder and how much space the downloads use. `earthlapse cache --clear` removes only files that earthlapse put there and reports the space freed.
 
 ## Water
+
+On the website, search for a place and choose **Measure the water** below the timelapse. Only then does the browser ask for extra pictures from the same passes. The bars and figures show open water each year. **Unseen** is the part of the box with no clear view. If pictures are missing, try the button to get them before comparing years.
+
+Recent keeps finished measurements with the timelapse. For a saved place without figures, or one of the ready places, make a fresh search to measure it. The command under the timelapse includes `--water` once you ask for water. The program and website use different catalogues and pixel grids, so the figures can differ.
 
 ```sh
 earthlapse timelapse "Lake Mead" --months 6-8 --water --out lake-mead.webp

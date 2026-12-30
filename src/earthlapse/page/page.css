@@ -192,7 +192,22 @@ progress::-moz-progress-bar { background: var(--accent); }
 .history p a:hover { color: var(--accent); }
 .rest .help { margin: 0 0 8px; overflow-wrap: anywhere; }
 #get-rest { margin: 0 0 12px; font-variant-numeric: tabular-nums; }
-#get-rest[aria-disabled="true"] { color: var(--soft); cursor: default; }
+.rest button[aria-disabled="true"] { color: var(--soft); cursor: default; }
+/* The bars share a scale. The table gives the same figures in words and numbers. */
+#water { margin: 12px 0 16px; }
+#water .help { margin: 6px 0 0; }
+#water-status:empty { margin: 0; }
+#water table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+#water caption { padding: 8px 0; text-align: left; font-size: 17px; font-weight: 700; }
+#water th, #water td { padding: 5px 0; border-bottom: 1px solid var(--line); text-align: right; }
+#water th:first-child { width: 1%; padding-right: 12px; text-align: left; }
+#water thead th { color: var(--soft); font-size: 14px; font-weight: 600; }
+#water th:last-child { width: 1%; padding-left: 12px; }
+#water td[colspan] { color: var(--soft); text-align: left; }
+.water-value { display: grid; grid-template-columns: minmax(0, 1fr) 5ch; align-items: center; gap: 8px; }
+.water-track { background: var(--around); border-radius: 2px; overflow: hidden; }
+.water-track span { display: block; height: 9px; background: var(--accent); }
+@media (forced-colors: active) { .water-track span { background: CanvasText; forced-color-adjust: none; } }
 /* the other places */
 .places { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
 .places ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }

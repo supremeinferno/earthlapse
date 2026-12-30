@@ -67,6 +67,7 @@ def test_make_a_timelapse_and_compare_its_years(tab):
     year = browser_tab.get_by_role("slider", name="Year", exact=True)
     expect(year).to_have_attribute("aria-valuetext", "2024")
     expect(browser_tab.locator("#save-picture")).to_be_hidden()  # the local app has its own Download link
+    expect(browser_tab.locator("#water")).to_be_hidden()  # no satellite worker here
     expect(browser_tab.locator("#thanks")).to_be_hidden()  # only the website asks for a star
     browser_tab.wait_for_function("() => document.querySelector('#pictures img')?.naturalWidth > 0")
     year.press("End")
@@ -163,6 +164,7 @@ def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
         browser_tab.goto(origin)
         submit(browser_tab, button="Search", months=months)
         expect(browser_tab).to_have_url(f"{origin}/#at=52.38,13.73&size=6&months={months}&from=2024&to=2026&place=Test+Place")
+        expect(browser_tab.locator("#water")).to_be_hidden()  # a cached worker without canMeasure
         browser_tab.wait_for_function(
             """async months => {
                 const kept = await caches.open('timelapses-1');

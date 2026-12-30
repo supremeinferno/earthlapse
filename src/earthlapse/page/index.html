@@ -136,6 +136,19 @@
     </section>
     <div class="rest">
     <p class="help" id="left-out" hidden></p>
+    <div id="water" hidden>
+      <button type="button" class="plain" id="measure-water" aria-controls="water-results" aria-describedby="water-cost">Measure the water</button>
+      <p class="help" id="water-cost">Downloads extra pictures from the same satellite passes.</p>
+      <p class="help" id="water-status" role="status"></p>
+      <div id="water-results" hidden>
+        <table aria-describedby="water-help">
+          <caption id="water-title" tabindex="-1">Open water in this box</caption>
+          <thead><tr><th scope="col">Year</th><th scope="col">Water (km²)</th><th scope="col">Unseen</th></tr></thead>
+          <tbody id="water-years"></tbody>
+        </table>
+        <p class="help" id="water-help">A full bar is the whole box. Estimates use the clear views of each spot. Snow and ice count as dry. Unseen parts could also hold water.</p>
+      </div>
+    </div>
     <details>
       <summary>About these pictures</summary>
       <p class="help" id="detail"></p>

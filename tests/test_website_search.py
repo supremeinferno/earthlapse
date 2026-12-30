@@ -24,6 +24,7 @@ class Service:
         self.asked = Counter()  # how often it was asked for (kind, year)
         self.broken = set()  # which of those it fails at
         self.days = (5, 15, 25)  # of August, when it has pictures
+        self.paint = None  # a test can put clouds or water in a particular tile
 
     def answer(self, route):
         request, url = route.request, urlsplit(route.request.url)
@@ -34,7 +35,14 @@ class Service:
             kind, year = "list", int(request.post_data_json["datetime"][:4])
         else:
             query = parse_qs(url.query)
-            kind, year = "clouds" if query["assets"] == ["SCL"] else "picture", int(query["item"][0][11:15])
+            year = int(query["item"][0][11:15])
+            if "expression" in query:
+                # The service settles equal readings before rounding to a black and white picture.
+                assert query["expression"] == ["where(B03>B08,1,0)"]
+                assert query["asset_as_band"] == ["true"] and query["rescale"] == ["0,1"]
+                kind = "water"
+            else:
+                kind = "clouds" if query["assets"] == ["SCL"] else "picture"
         self.asked[kind, year] += 1
         if (kind, year) in self.broken:
             return route.fulfill(status=503, headers=headers)
@@ -42,9 +50,13 @@ class Service:
             return route.fulfill(json={"features": [self.scene(year, day) for day in self.days]}, headers=headers)
         size = tuple(map(int, re.search(r"/(\d+)x(\d+)\.", url.path).groups()))
         picture, ground = io.BytesIO(), 4 * 255 // 12  # the cloud map's class for plants, on the scale that is asked for
-        shade = ground if kind == "clouds" else 60 + 20 * (year - 2020)
-        Image.new("RGB", size, (shade,) * 3).save(picture, "PNG" if kind == "clouds" else "WEBP", lossless=True)
-        route.fulfill(content_type="image/png" if kind == "clouds" else "image/webp", body=picture.getvalue(), headers=headers)
+        shade = {"clouds": ground, "water": 0}.get(kind, 60 + 20 * (year - 2020))
+        image = Image.new("RGBA", size, (shade, shade, shade, 255))
+        if self.paint:
+            self.paint(image, kind, query["item"][0])
+        fmt = "WEBP" if kind == "picture" else "PNG"
+        image.save(picture, fmt, lossless=True)
+        route.fulfill(content_type=f"image/{fmt.lower()}", body=picture.getvalue(), headers=headers)
 
     @staticmethod
     def scene(year, day):
@@ -79,6 +91,132 @@ def test_a_search_shows_every_year(website):
     expect(browser_tab.get_by_role("heading", name="Somewhere", exact=True)).to_be_visible(timeout=15000)
     assert browser_tab.locator("#ticks span").all_inner_texts() == [str(year) for year in YEARS]
     expect(browser_tab.locator("#left-out")).to_be_hidden()
+    expect(browser_tab.get_by_role("button", name="Measure the water")).to_be_visible()
+    assert not any(kind == "water" for kind, _ in service.asked)
+    with browser_tab.workers[0].expect_event("close"):
+        browser_tab.locator("#cards").get_by_text("Ready Place").click()
+    expect(browser_tab.locator("#water")).to_be_hidden()
+
+
+def test_water_uses_the_same_clear_views_and_keeps_zero_apart_from_unseen(website):
+    browser_tab, origin, service = website
+    pictures, measured = [], []
+
+    def paint(image, kind, item):
+        year, day = int(item[11:15]), int(item[17:19])
+        if kind == "picture" and image.width == 200:
+            pictures.append(item)
+        if kind == "clouds" and year == 2023:
+            image.paste("rgb(234,234,234)", (0, 0, 100, 100))  # class 11, snow
+        if kind == "clouds" and year == 2024:
+            image.paste("rgb(170,170,170)", (0, 0, 24, 100))  # class 8, plus a one-pixel rim
+        if kind == "water":
+            assert image.size == (100, 100)
+            measured.append(item)
+            if year == 2025:
+                image.putalpha(0)  # no data even though the cloud map says clear
+            elif year != 2022 or day != 5:
+                image.paste("white", (0, 0, 100, 100))
+
+    service.paint = paint
+    browser_tab.set_viewport_size({"width": 390, "height": 844})
+    # A slow phone might still be saving the pictures when the water figures arrive.
+    browser_tab.add_init_script("""{
+      const put = Cache.prototype.put, saved = new Promise(resolve => window.finishSaving = resolve);
+      Cache.prototype.put = async function (...args) { await saved; return put.apply(this, args); };
+    }""")
+    browser_tab.goto(f"{origin}/{LINK.replace('size=1', 'size=2')}")
+    measure = browser_tab.get_by_role("button", name="Measure the water")
+    expect(measure).to_be_visible()
+    assert not measured
+    browser_tab.get_by_role("button", name="Switch to black").click()
+    service.asked.clear()
+    with browser_tab.workers[0].expect_event("close"):
+        measure.press("Enter")
+    table = browser_tab.get_by_role("table", name="Open water in this box")
+    expect(table).to_be_visible()
+    expect(browser_tab.locator("#water-title")).to_be_focused()
+    assert Counter(measured) == Counter(pictures)
+    assert service.asked == {("water", year): 3 for year in YEARS}
+    assert table.get_by_role("rowheader").all_inner_texts() == [str(y) for y in YEARS]
+    assert table.get_by_role("cell").all_inner_texts() == ["2.7", "0%", "0.00", "0%", "3.0", "25%", "No clear view"]
+    widths = table.locator(".water-track span").evaluate_all("bars => bars.map(b => parseFloat(b.style.width))")
+    assert widths == pytest.approx([200 / 3, 0, 75])
+    assert table.evaluate("t => t.getBoundingClientRect().right <= innerWidth")
+    expect(browser_tab.locator("#command")).to_contain_text("--from 2022 --to 2025 --water")
+
+    # Recent keeps only the figures. Reopening it needs neither a worker nor the pictures again.
+    browser_tab.evaluate("finishSaving()")
+    browser_tab.wait_for_function("""async () => {
+      const cache = await caches.open('timelapses-1'), [key] = await cache.keys();
+      return key && (await (await cache.match(key)).json()).place.water;
+    }""")
+    service.asked.clear()
+    browser_tab.reload()
+    expect(table).to_be_visible()
+    expect(measure).to_be_hidden()
+    assert not service.asked
+
+
+def test_missing_water_maps_are_retried_without_repeating_the_others(website):
+    browser_tab, origin, service = website
+    failed, asked = [], []
+
+    def missing(route):
+        url = route.request.url
+        if "expression=" in url:
+            asked.append(url)
+            if ("20230815" in url or "20230825" in url) and url not in failed:
+                failed.append(url)
+                status = 404 if "20230815" in url else 200  # a missing picture and an unreadable one
+                return route.fulfill(status=status, headers={"Access-Control-Allow-Origin": "*"}, body="no picture")
+        service.answer(route)
+
+    browser_tab.context.route("https://planetarycomputer.microsoft.com/**", missing)
+    browser_tab.goto(f"{origin}/{LINK}")
+    browser_tab.get_by_role("button", name="Measure the water").evaluate("b => { b.click(); b.click(); }")
+    row = browser_tab.get_by_role("row").filter(has_text="2023")
+    expect(row).to_contain_text("Missing water pictures")
+    assert len(asked) == 12
+    service.asked.clear()
+    asked.clear()
+    browser_tab.get_by_role("button", name="Measure the remaining years").press("Enter")
+    expect(row).to_contain_text("0.00")
+    assert Counter(asked) == Counter(failed)
+    assert service.asked == {("water", 2023): 2}
+
+
+def test_overlapping_tiles_are_one_view_and_unpicked_days_cost_nothing(website):
+    browser_tab, origin, service = website
+    service.days = (4, 9, 15, 20, 25)  # three are enough
+
+    def across_two_tiles(route):
+        if route.request.method != "POST":
+            return service.answer(route)
+        tiles = []
+        for day in service.days:
+            for name, west, east in [("33UVU", 13, 13.735), ("33UVV", 13.727, 14)]:
+                scene = service.scene(2022, day)
+                scene["id"] = scene["id"].replace("33UVU", name)
+                scene["properties"]["s2:mgrs_tile"] = name
+                scene["geometry"]["coordinates"] = [[[west, 52], [east, 52], [east, 53], [west, 53], [west, 52]]]
+                tiles.append(scene)
+        route.fulfill(json={"features": tiles}, headers={"Access-Control-Allow-Origin": "*"})
+
+    def paint(image, kind, item):
+        if "33UVU" in item:  # the first tile is wet and covers the left 70%, the second is dry
+            if kind == "clouds":
+                image.paste("black", (70, 0, 100, 100))
+            if kind == "water":
+                image.paste("white", (0, 0, 100, 100))
+
+    service.paint = paint
+    browser_tab.context.route("https://planetarycomputer.microsoft.com/**", across_two_tiles)
+    link = LINK.replace("size=1", "size=2").replace("to=2025", "to=2022")
+    browser_tab.goto(f"{origin}/{link}")
+    browser_tab.get_by_role("button", name="Measure the water").click()
+    expect(browser_tab.get_by_role("cell", name="2.8")).to_be_visible()
+    assert service.asked["water", 2022] == 6
 
 
 @pytest.mark.parametrize("kind", ["list", "clouds", "picture"])
@@ -133,6 +271,7 @@ def test_only_the_missing_year_is_asked_for_again(website):
     browser_tab.wait_for_function("async () => (await (await caches.open('timelapses-1')).keys()).length === 1")
     browser_tab.reload()  # whole now, so this browser has kept it
     expect(browser_tab.locator("#ticks span")).to_have_count(4)
+    expect(browser_tab.locator("#water")).to_be_hidden()  # no measurements saved and no passes left
     assert not service.asked
 
 
@@ -152,8 +291,17 @@ def test_a_year_without_some_of_its_pictures_says_so_and_can_get_them(website):
     note = browser_tab.locator("#left-out")
     expect(note).to_have_text("Not all pictures of 2024 arrived, so that year may look worse than it should.", timeout=20000)
     assert browser_tab.locator("#ticks span").all_inner_texts() == [str(year) for year in YEARS]
+    browser_tab.get_by_role("button", name="Measure the water").click()
+    row = browser_tab.get_by_role("row").filter(has_text="2024")
+    expect(row).to_contain_text("Missing pictures")
+    assert service.asked["water", 2024] == 0
     browser_tab.get_by_role("button", name="Get the missing pictures").click()
     expect(note).to_be_hidden(timeout=20000)
+    expect(row).to_contain_text("Not measured yet")
+    service.asked.clear()
+    browser_tab.get_by_role("button", name="Measure the remaining years").click()
+    expect(row).to_contain_text("0.00")
+    assert service.asked == {("water", 2024): 3}
 
 
 def test_a_service_that_says_nothing_is_waited_for_once(website):

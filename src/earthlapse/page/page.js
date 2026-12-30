@@ -25,7 +25,7 @@ let globeFile = "";  // only the website has a globe to pick a place from: its s
 let globe = null;    // that globe, once it was needed
 let searchFile = ""; // and it makes new timelapses with its site/search/worker.js
 let search = null;   // the one it is making: { worker, found, linked }
-let rest = null;     // a finished one that some pictures never came for, and the worker that can still get them: { worker, place }
+let rest = null;     // a finished search whose worker can still get missing pictures or measure water
 let photosFile = ""; // and it gets photos from a plane for them with the site/search/photos.js beside it
 let photos = null;   // those of the place on screen: { place, worker, part, at, asked, going }
 let aim = null;      // the part of it that a link leads to: { link, at }
@@ -77,7 +77,6 @@ function show(place, focus, close) {
   offerNext(place);
   thanks.hidden = !website || place !== fresh;
   tellHistory(place);
-  text("command", place.command || "");
 
   if (globe) globe.hide();
   $("viewer").hidden = false;
@@ -102,6 +101,7 @@ function look(set, index, moving = true) {
   dropVideo();
   seen = set;
   const close = set !== shown, last = set.years.length - 1;
+  offerWater();
   text("about", (close && set.story) || shown.story || about(shown));
   text("credit", set.credit);
   drawScale(set);
@@ -361,23 +361,99 @@ getRest.className = "plain";
 getRest.id = "get-rest";
 $("left-out").after(getRest);
 getRest.addEventListener("click", () => {
-  if (rest.asked) return;
+  if (!rest?.again || rest.asked || rest.measuring) return;
   rest.asked = true;
   offerRest();
+  offerWater();
   rest.worker.postMessage({ again: true });
 });
 
 function offerRest() {
-  getRest.hidden = !rest;
-  if (!rest) return;
-  getRest.setAttribute("aria-disabled", String(Boolean(rest.asked)));
+  getRest.hidden = !rest?.again;
+  if (getRest.hidden) return;
+  getRest.setAttribute("aria-disabled", String(Boolean(rest.asked || rest.measuring)));
   getRest.textContent = rest.asked ? `Getting them${rest.percent ? `, ${rest.percent}%` : "…"}` : rest.failed ? "They didn't come. Try again" : "Get the missing pictures";
 }
 
 function dropRest() {
-  if (rest) rest.worker.terminate();
+  if (rest) {
+    rest.worker.terminate();
+    if (rest.again || rest.canMeasure) delete rest.place.water; // cannot retry these results from Recent
+  }
   rest = null;
   offerRest();
+  offerWater();
+}
+
+// Only a live website search has the passes. Recent can show a finished table without another download.
+const measure = $("measure-water");
+measure?.addEventListener("click", () => {
+  if (!rest?.canMeasure || rest.asked || rest.measuring) return;
+  rest.measuring = true;
+  offerRest();
+  offerWater();
+  rest.worker.postMessage({ water: true });
+});
+
+function offerWater() {
+  const rows = shown?.water;
+  text("command", (shown?.command || "") + (rows ? " --water" : ""));
+  if (!measure) return; // the page from before the update
+  const can = rest?.place === shown && rest.canMeasure;
+  $("water").hidden = !shown || seen !== shown || (!can && !rows);
+  measure.hidden = !can;
+  measure.setAttribute("aria-disabled", String(Boolean(rest?.asked || rest?.measuring)));
+  measure.textContent = rows ? "Measure the remaining years" : "Measure the water";
+  $("water-cost").hidden = !can || Boolean(rows || rest.measuring);
+  text("water-status", rest?.measuring ? "Measuring water…" : "");
+  $("water-results").hidden = !rows;
+  if (rows) drawWater(rows);
+  else $("water-years").replaceChildren();
+}
+
+function drawWater(rows) {
+  const [width, height] = shown.size_km;
+  $("water-years").replaceChildren(...rows.map(({ year, km2, unseen, why }) => {
+    const row = document.createElement("tr"), label = document.createElement("th");
+    label.scope = "row";
+    label.textContent = year;
+    row.append(label);
+    const area = row.insertCell();
+    if (why) {
+      area.colSpan = 2;
+      area.textContent = why;
+      return row;
+    }
+    // Same precision as the program's rough_km2. Keep a small positive reading distinct from zero.
+    const number = km2 > 0 && km2 < 0.01 ? "<0.01" : km2.toFixed(km2 >= 9.95 ? 0 : km2 >= 0.995 ? 1 : 2);
+    const value = document.createElement("span"), track = document.createElement("span");
+    value.className = "water-value";
+    track.className = "water-track";
+    track.setAttribute("aria-hidden", "true");
+    const bar = document.createElement("span");
+    bar.style.width = `${100 * km2 / (width * height)}%`;
+    track.append(bar);
+    value.append(track, number);
+    area.append(value);
+    row.insertCell().textContent = unseen > 0 && unseen < 0.01 ? "<1%" : unseen > 0.99 ? ">99%" : `${Math.round(100 * unseen)}%`;
+    return row;
+  }));
+}
+
+function measured(rows) {
+  const pressed = document.activeElement === measure, { place } = rest;
+  place.water = rows;
+  rest.measuring = false;
+  rest.canMeasure = rows.some((row) => row.retry);
+  if (!rest.again && !rest.canMeasure) {
+    rest.saved?.then(() => keepAgain(place)); // the timelapse may still be going into Recent
+    dropRest();
+  } else {
+    offerRest();
+    offerWater();
+  }
+  if (pressed && measure.hidden) $("water-title").focus();
+  else text("water-status", rest?.canMeasure ? "Some water pictures didn't arrive. Try again." : "Water results ready.");
 }
 
 function go(index) {
@@ -747,6 +823,7 @@ async function home() {
   endDive();
   dropVideo();
   shown = seen = fresh = null;
+  dropRest();
   dropPhotos();
   if (!search) nameTab();
   markCard(null);
@@ -953,6 +1030,7 @@ const keptAs = (link) => new URL(`made?${link}`, HOME).href;
 
 async function keep(place) {
   try {
+    if (place.water?.some((row) => row.retry)) place = { ...place, water: undefined };
     const kept = await caches.open(KEPT);
     const until = Date.now() + KEPT_MS;
     await kept.put(keptAs(place.link), new Response(JSON.stringify({ place, until }), { headers: { until } }));
@@ -960,7 +1038,7 @@ async function keep(place) {
   } catch { /* a private window may refuse, or there is no room: then it is made again */ }
 }
 
-// With the photos that have come for it since.
+// With the photos or measurements that have come for it since, unless Recent was cleared.
 async function keepAgain({ ground, ...place }) {
   if (place.link && await recall(place.link)) keep(place);
 }
@@ -1120,9 +1198,22 @@ function make(order) {
     failed(came ? tooOld : `Couldn't load the search. Check the internet connection, then ${order.linked ? "reload the page" : "try again"}.`);
   };
   worker.onmessage = ({ data }) => {
-    if (rest && rest.worker === worker && !data.made) { // it gets what was missing, while the rest is on screen
+    if (search !== mine && rest?.worker !== worker) return; // left this place
+    if (rest?.worker === worker && rest.measuring) {
+      if (data.measuring) text("water-status", `Measuring water in ${data.measuring}…`);
+      if (data.water) measured(data.water);
+      if (data.problem) {
+        rest.measuring = false;
+        offerRest();
+        offerWater();
+        text("water-status", "Couldn't measure the water. Try again.");
+      }
+    } else if (rest && rest.worker === worker && !data.made) { // it gets what was missing, while the rest is on screen
       if (data.stage) rest.percent = data.percent;
-      if (data.problem) Object.assign(rest, { asked: false, failed: true, percent: 0 });
+      if (data.problem) {
+        Object.assign(rest, { asked: false, failed: true, percent: 0 });
+        offerWater();
+      }
       offerRest();
     } else if (data.problem) {
       giveUp();
@@ -1139,17 +1230,19 @@ function make(order) {
       working(job);
     } else if (data.made) {
       const { used, lost, again, ...made } = data.made, before = rest && rest.place;
+      let saved;
       if (used && !order.private) { // for ten minutes after an update the worker may still be the one from before, without it
         made.link = linkTo(readLink(linkTo({ ...order, ...used, title: made.title })));
-        if (!lost) keep(before && before.close && !before.close.lost ? { ...made, close: before.close } : made);
+        if (!lost) saved = keep(before && before.close && !before.close.lost ? { ...made, close: before.close } : made);
         if (order.linked && aim) aim.link = made.link; // it may have named fewer things
       }
       const place = before || { ...made, ground: mine.found.ground };
-      rest = again ? { worker, place, failed: Boolean(before) } : null;
-      if (again && !before) working(search = null); // over, but its worker stays
+      const canMeasure = measure && data.canMeasure && (!made.water || made.water.some((row) => row.retry));
+      rest = again || canMeasure ? { worker, place, again, canMeasure, saved, failed: Boolean(before) } : null;
+      if (rest && !before) working(search = null); // over, but its worker stays
       if (before) complete(place, made);
       else add(place);
-      if (!again) worker.terminate();
+      if (!rest) worker.terminate();
     }
   };
   if (globeFile && shown) toGlobe();
@@ -1202,7 +1295,7 @@ function complete(place, made) {
   text("detail", detail(place));
   text("left-out", leftOut(place));
   $("left-out").hidden = !leftOut(place);
-  text("command", place.command || "");
+  offerWater();
   offerRest();
   if (pressed && getRest.hidden) $("title").focus({ preventScroll: true }); // the button is gone
   if (!above) return;
