@@ -28,7 +28,7 @@ If the user would rather look through the years themselves, `earthlapse web` (0.
   - crops or green cover: the growing season.
 
   Every year uses the same months either way, which is what makes the years comparable.
-- **Water.** When the question is about a lake, reservoir, river, flood, wetland or coastline, use `water=true` in the tool or `--water` on the command line. On the website, choose **Measure the water** after a search. A year with missing pictures has no estimate. The figures cover the box only, so make the box cover the water you mean. A named place's box stops at 25 km, and the result says when it cut a bigger place down. Give a larger size to take in a whole lake: the pixels get coarser, which is fine for water. If a year's figure says part of the box was never seen clearly, that figure may be low; pass that on.
+- **Water.** When the question is about a lake, reservoir, river, flood, wetland or coastline, ask for the water figures: `water=true` in the tool, `--water` on the command line. They cover the box only, so make the box cover the water you mean. A named place's box stops at 25 km, and the result says when it cut a bigger place down. Give a larger size to take in a whole lake: the pixels get coarser, which is fine for water. If a year's figure says part of the box was never seen clearly, that figure may be low; pass that on.
 
 - **Green vegetation.** For questions about green cover, use `green=true` in the tool (0.1.8 and later) or `--green` on the command line (0.1.7 and later). You can ask for both water and green cover at once. The figures count crops, lawns and trees, and may miss sparse plants. Pass on the unmeasured areas and the caveat that a drop by itself does not show that trees were cut down.
 

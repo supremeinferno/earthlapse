@@ -129,12 +129,8 @@ def test_theme_survives_reload(tab):
         expect(root).to_have_attribute("data-theme", theme)
 
 
-def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
-    browser_tab, origin = tab
-    example = page.make()["place"]
-    result = {**example, "file": None}
-    # Recent is a website feature. The same packaged page gets a local worker
-    # standing in for the satellite catalogue, using the server's fake images.
+def website_with_globe(browser_tab, places, search):
+    """Keep the website's navigation even where Chromium can't draw a globe."""
     browser_tab.add_init_script("""
         const getContext = HTMLCanvasElement.prototype.getContext;
         HTMLCanvasElement.prototype.getContext = function (type, ...args) {
@@ -142,12 +138,21 @@ def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
         };
     """)
     browser_tab.route("**/places.json", lambda route: route.fulfill(
-        json={"places": [result], "search": "fake-search.js", "globe": "fake-globe.js"}
+        json={"places": places, "search": search, "globe": "./fake-globe.js"}
     ))
     browser_tab.route("**/fake-globe.js", lambda route: route.fulfill(
         content_type="text/javascript",
-        body="export const makeGlobe = () => ({ show() {}, hide() {}, look() {}, fly: async () => true });",
+        body="export const makeGlobe = () => ({ show() {}, hide() {}, look() {}, sharpen() {}, fly: async () => true });",
     ))
+
+
+def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
+    browser_tab, origin = tab
+    example = page.make()["place"]
+    result = {**example, "file": None}
+    # Recent is a website feature. The same packaged page gets a local worker
+    # standing in for the satellite catalogue, using the server's fake images.
+    website_with_globe(browser_tab, [result], "fake-search.js")
     browser_tab.context.route("**/fake-search.js", lambda route: route.fulfill(
         content_type="text/javascript",
         body=f"""

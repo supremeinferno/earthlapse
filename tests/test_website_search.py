@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, urlsplit
 import pytest
 from PIL import Image
 
-from test_web_browser import SEARCH, chromium, expect, tab  # noqa: F401 (two are fixtures)
+from test_web_browser import SEARCH, chromium, expect, tab, website_with_globe  # noqa: F401 (two are fixtures)
 
 pytestmark = pytest.mark.browser
 YEARS = [2022, 2023, 2024, 2025]
@@ -96,6 +96,21 @@ def test_a_search_shows_every_year(website):
     with browser_tab.workers[0].expect_event("close"):
         browser_tab.locator("#cards").get_by_text("Ready Place").click()
     expect(browser_tab.locator("#water")).to_be_hidden()
+
+
+def test_back_from_the_globe_keeps_the_search(website):
+    browser_tab, origin, service = website
+    website_with_globe(browser_tab, [], "worker.js")
+    service.broken = {("list", 2023)}
+    browser_tab.goto(f"{origin}/{LINK}")
+    missing = browser_tab.get_by_role("button", name="Get the missing pictures")
+    expect(missing).to_be_visible(timeout=20000)
+    service.asked.clear()
+    browser_tab.get_by_role("button", name="Back to the globe").click()
+    browser_tab.go_back()
+    expect(missing).to_be_visible()
+    expect(browser_tab.get_by_role("button", name="Measure the water")).to_be_visible()
+    assert not service.asked
 
 
 def test_water_uses_the_same_clear_views_and_keeps_zero_apart_from_unseen(website):

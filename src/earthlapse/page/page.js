@@ -823,7 +823,6 @@ async function home() {
   endDive();
   dropVideo();
   shown = seen = fresh = null;
-  dropRest();
   dropPhotos();
   if (!search) nameTab();
   markCard(null);
