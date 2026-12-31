@@ -566,6 +566,7 @@ function drawPair() {
   text("year", a.year);
   text("season", "");
   text("year-later", b.year);
+  $("cut").setAttribute("aria-label", `How much of the ${a.year} picture shows`);
   cutAt(50);
 }
 
