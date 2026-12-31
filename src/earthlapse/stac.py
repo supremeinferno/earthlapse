@@ -1,4 +1,4 @@
-"""Find Sentinel-2 passes over an area in Earth Search, a free public catalogue (no account, no key)."""
+"""Find Sentinel-2 passes in Earth Search, or on the Planetary Computer if Earth Search is down."""
 
 from __future__ import annotations
 
@@ -9,8 +9,10 @@ import statistics
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
+from typing import TypeVar
 
 import numpy as np
 
@@ -18,6 +20,8 @@ from .cache import Cache, make_key
 from .place import USER_AGENT
 
 SEARCH_URL = "https://earth-search.aws.element84.com/v1/search"
+PLANETARY_URL = "https://planetarycomputer.microsoft.com/api/stac/v1/search"
+PLANETARY_ASSETS = {"visual": "visual", "scl": "SCL", "red": "B04", "green": "B03", "blue": "B02", "nir": "B08"}
 
 # ESA's consistent reprocessing of the whole archive ("collection 1") comes first. The older collection
 # fills the gaps collection 1 still has (around Mumbai: all of 2017 and parts of 2022).
@@ -55,6 +59,13 @@ SCENE_FIELDS = {
     ],
 }
 
+PLANETARY_FIELDS = {
+    "include": [
+        "id", "geometry", "properties.datetime", "properties.eo:cloud_cover", "properties.s2:mgrs_tile",
+        *(f"assets.{name}.href" for name in PLANETARY_ASSETS.values()),
+    ],
+}
+
 # Every pass over the box comes back, page by page: a year over a few tiles is a few hundred.
 PAGE_SIZE = 500
 MAX_PAGES = 20  # a backstop; the answers come clearest first, so it would keep the clearest
@@ -63,6 +74,36 @@ MAX_PAGES = 20  # a backstop; the answers come clearest first, so it would keep 
 FOOTPRINT_SAMPLES = 24
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+T = TypeVar("T")
+
+
+@dataclass
+class Catalogue:
+    """One choice per run, shared by the month search and the whole batch of years."""
+
+    planetary: bool = False
+
+    def search(self, ask: Callable[[bool], T], log: Callable[[str], None]) -> T:
+        if self.planetary:
+            return ask(True)
+        try:
+            return ask(False)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            if isinstance(error, urllib.error.HTTPError) and not temporary_status(error.code):
+                raise
+        self.planetary = True
+        log("Earth Search didn't answer. Using the Planetary Computer for all years.")
+        return ask(True)
+
+
+def temporary_status(status: int) -> bool:
+    return status == 429 or 500 <= status < 600
+
+
+def catalogue_key(planetary: bool, *parts: object) -> str:
+    """Leave existing Earth Search downloads where they are."""
+    return make_key("planetary", *parts) if planetary else make_key(*parts)
 
 
 @dataclass(frozen=True)
@@ -82,6 +123,7 @@ class Scene:
     red: str = ""  # red band (B04, 10 m), with green and blue for ground too bright for `visual`
     blue: str = ""  # blue band (B02, 10 m), likewise
     footprint: str = ""  # which points of the box the pass reaches, see `footprint`; "" if unknown
+    planetary: bool = False
 
     @property
     def promise(self) -> float:
@@ -93,20 +135,39 @@ class Scene:
         return self.coverage * (1.0 - self.cloud / 100.0)
 
 
-def _post(body: dict, retries: int = 3) -> dict:
+def _check_answer(answer: dict, scenes: bool) -> None:
+    """An unreadable page is worth a retry, an empty list of passes is an answer."""
+    if not isinstance(answer, dict) or not isinstance(answer.get("features"), list):
+        raise ValueError("not a search answer")
+    links = answer.get("links") or []
+    if not isinstance(links, list) or not all(isinstance(link, dict) for link in links):
+        raise ValueError("bad page links")
+    for feature in answer["features"]:
+        if not isinstance(feature, dict) or not isinstance(feature.get("properties"), dict):
+            raise ValueError("not a satellite pass")
+        props = feature["properties"]
+        date.fromisoformat(str(props.get("datetime", ""))[:10])
+        float(props.get("eo:cloud_cover", 100.0))
+        if scenes and (not isinstance(feature.get("id"), str) or not isinstance(feature.get("assets"), dict)):
+            raise ValueError("missing pass id or files")
+
+
+def _post(body: dict, retries: int = 3, *, planetary: bool = False) -> dict:
     data = json.dumps(body).encode()
     for attempt in range(retries):
         request = urllib.request.Request(
-            SEARCH_URL, data=data, headers={"Content-Type": "application/json", "User-Agent": USER_AGENT}
+            PLANETARY_URL if planetary else SEARCH_URL,
+            data=data, headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
         )
         try:
             # A short timeout: a stalled connection is cheaper to retry than to wait out.
             with urllib.request.urlopen(request, timeout=30) as response:
                 answer = json.load(response)
-            if not isinstance(answer, dict) or not isinstance(answer.get("features"), list):
-                raise ValueError("not a search answer")
+            _check_answer(answer, "bbox" in body)
             return answer
-        except (OSError, http.client.HTTPException, ValueError) as error:  # no connection, or half an answer
+        except (OSError, http.client.HTTPException, ValueError, TypeError) as error:
+            if isinstance(error, urllib.error.HTTPError) and not temporary_status(error.code):
+                raise  # asking a different catalogue won't correct a bad question
             if attempt == retries - 1:
                 if isinstance(error, (urllib.error.URLError, TimeoutError, ConnectionError)):
                     raise
@@ -119,13 +180,17 @@ def _post(body: dict, retries: int = 3) -> dict:
 
 def _tile_from_id(scene_id: str) -> str:
     # S2B_T43QBA_20240428T054131_L2A (collection 1) or S2A_43QCB_20240317_0_L2A (older)
-    part = scene_id.split("_")[1]
+    parts = scene_id.split("_")
+    part = parts[-2] if "_MSIL2A_" in scene_id else parts[1]
     return part[1:] if part.startswith("T") else part
 
 
 def _version(scene_id: str) -> int:
-    """The older collection keeps reprocessed copies side by side: ..._0_L2A, ..._1_L2A."""
+    """Rank reprocessed copies by production time or Earth Search's ..._0_L2A, ..._1_L2A."""
     parts = scene_id.split("_")
+    if "_MSIL2A_" in scene_id:  # Planetary Computer: the last part is when the file was made
+        made = parts[-1].replace("T", "")
+        return int(made) if made.isdigit() else 0
     return int(parts[3]) if len(parts) >= 5 and parts[3].isdigit() else 0
 
 
@@ -186,17 +251,24 @@ def coverage(geometry: dict | None, bbox: tuple[float, float, float, float], sam
 
 
 def scene_from_feature(
-    feature: dict, collection: str = "", bbox: tuple[float, float, float, float] | None = None
+    feature: dict, collection: str = "", bbox: tuple[float, float, float, float] | None = None, *, planetary: bool = False
 ) -> Scene | None:
     assets = feature.get("assets") or {}
-    visual = (assets.get("visual") or {}).get("href", "")
-    scl = (assets.get("scl") or {}).get("href", "")
+
+    def href(name: str) -> str:
+        asset = assets.get(PLANETARY_ASSETS[name] if planetary else name) or {}
+        url = asset.get("href") or ""
+        # Keep only the permanent URLs. A signed URL may expire before the next run.
+        return url.partition("?")[0] if planetary else url
+
+    visual, scl = href("visual"), href("scl")
     if not (visual.startswith("https://") and scl.startswith("https://")):
         return None  # e.g. requester-pays s3:// copies, which need a paid AWS account
-    bands = {name: (assets.get(name) or {}).get("href", "") for name in ("red", "green", "blue", "nir")}
+    bands = {name: href(name) for name in ("red", "green", "blue", "nir")}
     props = feature.get("properties") or {}
-    tile = (props.get("grid:code") or "").removeprefix("MGRS-") or _tile_from_id(feature["id"])
+    tile = (props.get("grid:code") or "").removeprefix("MGRS-") or props.get("s2:mgrs_tile") or _tile_from_id(feature["id"])
     return Scene(
+        planetary=planetary,
         id=feature["id"],
         collection=feature.get("collection") or collection,
         date=props["datetime"][:10],
@@ -205,7 +277,7 @@ def scene_from_feature(
         visual=visual,
         scl=scl,
         coverage=coverage(feature.get("geometry"), bbox) if bbox else 1.0,
-        **{name: href if href.startswith("https://") else "" for name, href in bands.items()},
+        **{name: url if url.startswith("https://") else "" for name, url in bands.items()},
         footprint=footprint(feature.get("geometry"), bbox) if bbox else "",
     )
 
@@ -255,11 +327,11 @@ def pick_candidates(scenes: list[Scene], count: int, per_part: int) -> list[Scen
     return picked
 
 
-def _search_all(body: dict) -> list[dict]:
+def _search_all(body: dict, *, planetary: bool = False) -> list[dict]:
     """Every pass a search matches, following the catalogue's "next" links page by page."""
     features: list[dict] = []
     for _ in range(MAX_PAGES):
-        page = _post(body)
+        page = _post(body, planetary=planetary)
         batch = page.get("features") or []
         features += batch
         matched = page.get("numberMatched")
@@ -278,13 +350,16 @@ def find_scenes(
     end: date,
     cache: Cache,
     max_cloud: float = 80.0,
+    *,
+    planetary: bool = False,
 ) -> list[Scene]:
     """The passes over the box between two dates that have under `max_cloud`% cloud over their whole
     tile, from both collections, most promising first.
 
     A pass cloudier than that is left out even if its cloud missed the box, so this is not every pass.
     """
-    key = make_key("scenes-v6", bbox, start, end, max_cloud, COLLECTIONS)
+    collections = ("sentinel-2-l2a",) if planetary else COLLECTIONS
+    key = catalogue_key(planetary, "scenes-v6", bbox, start, end, max_cloud, collections)
     # New passes may still arrive until 30 days after the end: until then, ask again after 6 hours. A list
     # from before that day can lack the last passes however old it is, so only a later one is kept for good.
     settled_days = (date.today() - end - timedelta(days=30)).days
@@ -292,7 +367,7 @@ def find_scenes(
     if cached is not None:
         return [Scene(**s) for s in cached]
     found: list[Scene] = []
-    for collection in COLLECTIONS:
+    for collection in collections:
         body = {
             "collections": [collection],
             "bbox": list(bbox),
@@ -300,14 +375,18 @@ def find_scenes(
             "query": {"eo:cloud_cover": {"lt": max_cloud}},
             "sortby": [{"field": "properties.eo:cloud_cover", "direction": "asc"}],
             "limit": PAGE_SIZE,
-            "fields": SCENE_FIELDS,
+            "fields": PLANETARY_FIELDS if planetary else SCENE_FIELDS,
         }
-        for feature in _search_all(body):
-            scene = scene_from_feature(feature, collection, bbox)
+        for feature in _search_all(body, planetary=planetary):
+            scene = scene_from_feature(feature, collection, bbox, planetary=planetary)
             if scene and scene.coverage > 0:
                 found.append(scene)
     scenes = dedupe(found)
-    cache.put_json("scenes", key, [asdict(s) for s in scenes])
+    records = [asdict(s) for s in scenes]
+    if not planetary:  # older versions read this same key and don't know the new field
+        for record in records:
+            del record["planetary"]
+    cache.put_json("scenes", key, records)
     return scenes
 
 
@@ -368,7 +447,9 @@ def best_window(monthly_cloud: dict[int, float], span: int = 3, allowed: set[int
     return best, best + span - 1
 
 
-def clearest_months(lat: float, lon: float, year: int, cache: Cache, span: int = 3) -> tuple[int, int]:
+def clearest_months(
+    lat: float, lon: float, year: int, cache: Cache, span: int = 3, *, planetary: bool = False
+) -> tuple[int, int]:
     """Pick the clearest `span` months in a row, from one year of passes over the centre of the area.
 
     Each month is judged by the median of the cloud cover (over the whole tile, as the catalogue
@@ -376,12 +457,12 @@ def clearest_months(lat: float, lon: float, year: int, cache: Cache, span: int =
     cloudy. The run with the least cloud wins, and never crosses New Year. Far from the equator only
     the snow-free season is considered, see `allowed_months`.
     """
-    key = make_key("months-v2", round(lat, 3), round(lon, 3), year, span)
+    key = catalogue_key(planetary, "months-v2", round(lat, 3), round(lon, 3), year, span)
     cached = cache.get_json("months", key)
     if cached:
         return int(cached[0]), int(cached[1])
     body = {
-        "collections": [COLLECTIONS[0]],
+        "collections": ["sentinel-2-l2a" if planetary else COLLECTIONS[0]],
         "intersects": {"type": "Point", "coordinates": [lon, lat]},
         "datetime": f"{year}-01-01T00:00:00Z/{year}-12-31T23:59:59Z",
         "limit": PAGE_SIZE,
@@ -389,7 +470,7 @@ def clearest_months(lat: float, lon: float, year: int, cache: Cache, span: int =
     }
     by_month: dict[int, list[float]] = {}
     # Every page: a place far north is passed over daily, and a year there can run past one page.
-    for feature in _search_all(body):
+    for feature in _search_all(body, planetary=planetary):
         props = feature.get("properties") or {}
         by_month.setdefault(int(props["datetime"][5:7]), []).append(float(props.get("eo:cloud_cover", 100.0)))
     monthly = {month: statistics.median(values) for month, values in by_month.items()}

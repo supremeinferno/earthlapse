@@ -36,6 +36,7 @@ from . import __version__
 from .cache import Cache
 from .pipeline import (
     FORMATS,
+    PLANETARY_SOURCE,
     WASHED_OUT,
     NothingToShow,
     Plan,
@@ -112,6 +113,8 @@ def place_data(result: Result, picture_url: Callable[[int], str]) -> dict:
         if frame.composite is not None
     ]
     notes = [for_page(note) for note in plan.notes if not note.startswith("Found ")]
+    if plan.catalogue.planetary:
+        notes.append(PLANETARY_SOURCE)
     if result.washed_out:
         notes.append(for_page(WASHED_OUT))
     return {

@@ -64,7 +64,7 @@ def test_green_corrects_each_tile_before_joining_and_counts_each_pass_once(monke
         Scene(f"S2A_{tile}", "test", date, tile, 0, tile + "pic", tile + "scl", red=tile + "red", nir=tile + "nir")
         for tile, date in [("A", "2024-07-01"), ("B", "2024-07-01"), ("C", "2024-07-06")]
     ]
-    monkeypatch.setattr(timelapse, "find_scenes", lambda *args: scenes)
+    monkeypatch.setattr(timelapse, "find_scenes", lambda *args, **options: scenes)
     calls = []
 
     def image(href, grid, *args):
@@ -96,7 +96,7 @@ def test_green_corrects_each_tile_before_joining_and_counts_each_pass_once(monke
 def test_green_excludes_clouds_and_snow_and_reports_a_missing_band(monkeypatch, tmp_path):
     grid = Grid(32636, 300000, 3300000, 10, 20, 20)
     scene, _ = tile("S2A_T36RUU_20240701", "2024-07-01", [])
-    monkeypatch.setattr(timelapse, "find_scenes", lambda *args: [scene])
+    monkeypatch.setattr(timelapse, "find_scenes", lambda *args, **options: [scene])
     scl = np.full((20, 20), 4, np.uint8)
     scl[:, :2] = 9  # cloud, grown by two pixels
     scl[:, -4:] = 11  # snow
@@ -119,7 +119,7 @@ def build(monkeypatch, tmp_path, ground, failures=None):
     grid = make_grid(BOX)
     read = []
 
-    def fake_scenes(bbox, start, end, cache):
+    def fake_scenes(bbox, start, end, cache, *, planetary=False):
         name = f"S2A_T36RUU_{start.year}0401T083000_L2A"
         return [Scene(name, "sentinel-2-c1-l2a", f"{start.year}-04-01", "36RUU", 0.0, "https://x/TCI.tif", "https://x/SCL.tif")]
 

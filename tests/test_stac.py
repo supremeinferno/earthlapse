@@ -139,7 +139,7 @@ def catalogue(monkeypatch, *answers):
     """Stand in for Earth Search: give these answers in turn, and keep what each request asked."""
     asked = []
 
-    def post(body, retries=3):
+    def post(body, retries=3, *, planetary=False):
         asked.append(body)
         return answers[len(asked) - 1]
 
@@ -228,7 +228,7 @@ def test_best_window_skips_snowy_winters_far_north():
 
 def test_a_list_from_before_the_last_passes_came_in_isnt_kept_for_good(monkeypatch, tmp_path):
     asked = []
-    monkeypatch.setattr(stac, "_search_all", lambda body: asked.append(body) or [])
+    monkeypatch.setattr(stac, "_search_all", lambda body, **options: asked.append(body) or [])
     cache, end = Cache(root=tmp_path), date.today() - timedelta(days=45)
 
     def questions(days_old):

@@ -70,7 +70,7 @@ def run(monkeypatch, tmp_path, argv, months=(7, 9), today=date(2027, 1, 15), out
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
     monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: months)
 
-    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None, water=False, green=False):
+    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None, water=False, green=False, catalogue=None):
         seen["years"], seen["water"], seen["green"] = years, water, green
         rng = np.random.default_rng(1)
         frames = []
@@ -314,7 +314,7 @@ def test_max_mb_works_without_out(monkeypatch, tmp_path):
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (Area("Test Place", 13.70, 52.36, 13.76, 52.40), []))
     monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: (7, 9))
 
-    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None, water=False, green=False):
+    def fake_build_years(area, grid, years, months_, cache, log, max_passes=6, progress=None, water=False, green=False, catalogue=None):
         rng = np.random.default_rng(1)
         return [YearFrame(year, Composite(rng.integers(20, 200, (3, 60, 60), dtype=np.uint8), 3, 1.0, 0.0, 0.0)) for year in years]
 

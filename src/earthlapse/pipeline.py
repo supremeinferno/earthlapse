@@ -13,7 +13,7 @@ import secrets
 import tempfile
 import time
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
@@ -38,7 +38,7 @@ from .render import (
     save_animation,
     white_point,
 )
-from .stac import clearest_months, month_label, parse_months, period
+from .stac import Catalogue, clearest_months, month_label, parse_months, period
 from .timelapse import Progress, YearFrame, build_years, too_bright
 
 FORMATS = (".gif", ".webp", ".mp4")
@@ -59,6 +59,8 @@ GREEN_METHOD = (
     "Rain, harvests and the dates of the passes can change the figure even within a month. "
     "A drop alone doesn't show that trees were cut down."
 )
+
+PLANETARY_SOURCE = "Earth Search didn't answer, so the passes for all years came from Microsoft's Planetary Computer."
 
 WASHED_OUT = (
     "The ground here is very bright, and its full range of colours couldn't be downloaded, so sand may look "
@@ -119,6 +121,7 @@ class Plan:
     years: list[int]
     notes: list[str]  # worth passing on, e.g. which place OpenStreetMap matched
     today: date
+    catalogue: Catalogue = field(default_factory=Catalogue)
 
     def unfinished(self, year: int) -> bool:
         """Are this year's months still going on, so its picture may be missing or partial?"""
@@ -160,14 +163,15 @@ def make_plan(
         f"{grid.resolution:g} m pixels ({grid.width} × {grid.height})"
     )
 
+    catalogue = Catalogue()
     if auto:
         reference = today.year - 1
-        chosen = clearest_months(*area.center, reference, cache)
+        chosen = catalogue.search(lambda pc: clearest_months(*area.center, reference, cache, planetary=pc), log)
         log(f"Months: {month_label(chosen)}, the clearest in {reference} (change with --months)")
     else:
         log(f"Months: {month_label(chosen)}")
 
-    plan = Plan(area, grid, chosen, auto, [], notes, today)
+    plan = Plan(area, grid, chosen, auto, [], notes, today, catalogue)
     # By default stop at the last year whose months are over, so a run in January 2027 with
     # Jul-Sep months ends at 2026 instead of showing an empty or half-made 2027.
     if last is None:
@@ -356,7 +360,8 @@ def make_timelapse(
     years, months = plan.years, plan.months
     log(f"Building {years[0]}–{years[-1]}:")
     frames = build_years(
-        plan.area, plan.grid, years, months, cache, log, max_passes=max_passes, progress=progress, water=water, green=green
+        plan.area, plan.grid, years, months, cache, log,
+        max_passes=max_passes, progress=progress, water=water, green=green, catalogue=plan.catalogue,
     )
     if cache.trouble:
         log(f"  the downloads couldn't be kept for next time: {cache.trouble}")

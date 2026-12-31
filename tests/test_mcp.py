@@ -33,7 +33,7 @@ def downloads(monkeypatch, tmp_path):
     flowing = threading.Event()
     flowing.set()
 
-    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False, green=False):
+    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False, green=False, catalogue=None):
         if progress is not None:
             progress.begin("downloading pictures", len(years))
         assert flowing.wait(10), "the test never let the downloads finish"
@@ -349,6 +349,18 @@ def test_a_shrunk_gif_claims_the_3_mb_limit_only_if_it_met_it(downloads, monkeyp
     shrunk_gif(monkeypatch, 3_500_000)
     text = call({"place": "Test Place", "from_year": 2025, "to_year": 2026, "format": "gif", "out": "big.gif"}).content[1].text
     assert "to 400 px;" in text and "3 MB" not in text
+
+
+def test_the_agent_gets_the_fallback_source_in_the_text_and_notes(downloads, monkeypatch):
+    def months(*args, planetary):
+        if not planetary:
+            raise TimeoutError
+        return 7, 9
+
+    monkeypatch.setattr(pipeline, "clearest_months", months)
+    result = call({"place": "Test Place"})
+    [note] = result.structured_content["notes"]
+    assert "Planetary Computer" in note and note in result.content[1].text
 
 
 def test_the_agent_hears_when_a_deserts_colours_couldnt_be_read(downloads, monkeypatch):

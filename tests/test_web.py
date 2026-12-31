@@ -44,6 +44,7 @@ def test_a_finished_timelapse_brings_every_year_and_the_file(page, tmp_path):
     job = page.make()
     assert job["status"] == "done" and job["matched"] == AREA.found
     place = job["place"]
+    assert not any("Planetary Computer" in note for note in place["notes"])
     assert [y["year"] for y in place["years"]] == [2024, 2026]
     assert place["skipped"] == [{"year": 2025, "why": "no clear view in any pass"}]
     assert place["credit"] == "Contains modified Copernicus Sentinel data 2024–2026" and place["months"] == "Jul–Sep"
@@ -56,6 +57,19 @@ def test_a_finished_timelapse_brings_every_year_and_the_file(page, tmp_path):
     assert saved.suffix == ".mp4" and content == saved.read_bytes()
     assert response.getheader("Content-Disposition") == f"attachment; filename={saved.name}"
     assert page.json("GET", "/places.json")[1]["places"] == [place]  # still there after a reload
+
+
+def test_the_page_keeps_the_fallback_source_after_reloading(page, monkeypatch):
+    def months(*args, planetary):
+        if not planetary:
+            raise TimeoutError
+        return 7, 9
+
+    monkeypatch.setattr(pipeline, "clearest_months", months)
+    place = page.make()["place"]
+    [note] = place["notes"]
+    assert "Planetary Computer" in note
+    assert page.json("GET", "/places.json")[1]["places"][0]["notes"] == [note]
 
 
 def test_progress_shows_while_it_downloads_and_the_next_one_waits(page, flowing):

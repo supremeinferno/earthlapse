@@ -32,6 +32,7 @@ from .cache import Cache
 from .pipeline import (
     FORMATS,
     GREEN_METHOD,
+    PLANETARY_SOURCE,
     WASHED_OUT,
     WATER_METHOD,
     NothingToShow,
@@ -218,6 +219,8 @@ def _finished(result: Result, water: bool = False, green: bool = False) -> CallT
     lat, lon = area.center
     width_km, height_km = grid.width * grid.resolution / 1000, grid.height * grid.resolution / 1000
     notes = [_for_agents(n) for n in plan.notes if not n.startswith("Found ")]
+    if plan.catalogue.planetary:
+        notes.append(PLANETARY_SOURCE)
     if result.washed_out:
         notes.append(WASHED_OUT.replace("The same command again", "Calling again with the same arguments"))
 

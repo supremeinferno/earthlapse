@@ -67,7 +67,7 @@ def page(monkeypatch, tmp_path, flowing):
     monkeypatch.setattr(pipeline, "resolve_area", lambda *a, **k: (AREA, [f"Found {AREA.found}"]))
     monkeypatch.setattr(pipeline, "clearest_months", lambda *a, **k: (7, 9))
 
-    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False, green=False):
+    def fake_build_years(area, grid, years, months, cache, log, max_passes=6, progress=None, water=False, green=False, catalogue=None):
         progress.begin("downloading pictures", 2)
         progress.step()
         assert flowing.wait(10), "the test never let the downloads finish"

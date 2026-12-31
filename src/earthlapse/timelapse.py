@@ -12,7 +12,8 @@ import numpy as np
 from rasterio.enums import Resampling
 from rasterio.errors import RasterioError
 
-from .cache import Cache, make_key
+from . import planetary
+from .cache import Cache
 from .composite import (
     SCL_RES_M,
     SNOW,
@@ -34,7 +35,7 @@ from .composite import (
 )
 from .grid import Grid
 from .place import Area
-from .stac import Scene, find_scenes, period, pick_candidates
+from .stac import Catalogue, Scene, catalogue_key, find_scenes, period, pick_candidates
 
 # How many passes per year we check the cloud map of: the most promising (coverage x clear sky)...
 CANDIDATES_PER_YEAR = 16
@@ -124,23 +125,35 @@ def combine_tiles(maps: list[tuple[Scene, np.ndarray]], grow: int) -> list[Pass]
 def _read(scene: Scene, asset: str, grid: Grid, cache: Cache) -> np.ndarray | None:
     """One pass's cloud map ("scl"), picture ("visual"), green or red with near-infrared
     ("water" or "vegetation") or full-range RGB ("colour"), from the cache if we have it."""
-    key = make_key(asset, "v1", scene.id, grid.signature())
+    key = catalogue_key(scene.planetary, asset, "v1", scene.id, grid.signature())
     array = cache.get_array(asset, key)
     if array is not None:
         return array
+
+    def read(href, resolution, sampling, bands):
+        if not scene.planetary:
+            return read_on_grid(href, grid, resolution, sampling, bands)
+        url = planetary.signed(href)
+        try:
+            return read_on_grid(url, grid, resolution, sampling, bands)
+        except RasterioError as error:
+            if "403" not in str(error):
+                raise
+            return read_on_grid(planetary.signed(href, rejected=url), grid, resolution, sampling, bands)
+
     try:
         if asset == "scl":
-            array = read_on_grid(scene.scl, grid, SCL_RES_M, Resampling.nearest, 1)
+            array = read(scene.scl, SCL_RES_M, Resampling.nearest, 1)
         elif asset == "visual":
-            array = read_on_grid(scene.visual, grid, VISUAL_RES_M, Resampling.bilinear, [1, 2, 3])
+            array = read(scene.visual, VISUAL_RES_M, Resampling.bilinear, [1, 2, 3])
         elif asset == "water" and scene.green and scene.nir:
-            bands = [read_on_grid(href, grid, VISUAL_RES_M, Resampling.average, 1) for href in (scene.green, scene.nir)]
+            bands = [read(href, VISUAL_RES_M, Resampling.average, 1) for href in (scene.green, scene.nir)]
             array = np.stack(bands)
         elif asset == "vegetation" and scene.red and scene.nir:
-            array = np.stack([read_on_grid(href, grid, VISUAL_RES_M, Resampling.bilinear, 1) for href in (scene.red, scene.nir)])
+            array = np.stack([read(href, VISUAL_RES_M, Resampling.bilinear, 1) for href in (scene.red, scene.nir)])
         elif asset == "colour" and scene.red and scene.green and scene.blue:
             hrefs = (scene.red, scene.green, scene.blue)
-            array = np.stack([read_on_grid(href, grid, VISUAL_RES_M, Resampling.bilinear, 1) for href in hrefs])
+            array = np.stack([read(href, VISUAL_RES_M, Resampling.bilinear, 1) for href in hrefs])
         else:
             return None
     except RasterioError:
@@ -191,6 +204,7 @@ def build_years(
     progress: Progress | None = None,
     water: bool = False,
     green: bool = False,
+    catalogue: Catalogue | None = None,
 ) -> list[YearFrame]:
     frames = {year: YearFrame(year) for year in years}
     grow = max(1, round(SCL_RES_M / grid.resolution))  # grow cloud masks by about 20 m
@@ -199,10 +213,15 @@ def build_years(
         factor = 1  # a box narrower than one water pixel: measure it on its own pixels
     water_grid = grid.coarser(factor)
 
-    def search(year: int) -> list[Scene]:
-        """The passes worth checking this year: see `pick_candidates`."""
-        scenes = find_scenes(area.bbox, *period(year, months), cache)
-        return pick_candidates(scenes, CANDIDATES_PER_YEAR, CANDIDATES_PER_PART)
+    def search_years(planetary: bool) -> dict[int, list[Scene]]:
+        def search(year: int) -> list[Scene]:
+            scenes = find_scenes(area.bbox, *period(year, months), cache, planetary=planetary)
+            return pick_candidates(scenes, CANDIDATES_PER_YEAR, CANDIDATES_PER_PART)
+
+        if progress is not None:
+            progress.begin("searching the catalogue", len(years))
+        with ThreadPoolExecutor(max_workers=workers) as searches:
+            return dict(zip(years, searches.map(_counted(search, progress), years)))
 
     def measure_water(job: tuple[int, Pass]) -> tuple[np.ndarray, np.ndarray] | None:
         """One chosen pass's water view, on the water grid. Done here, in the worker, so only two
@@ -232,6 +251,12 @@ def build_years(
         clear = seen & chosen_pass.mask
         return (clear, clear & leafy & (chosen_pass.scl != SNOW)) if clear.any() else None
 
+    # 1. If even one year fails, repeat the whole search with the same months
+    # before reading any pixels. A change of source can look like a change on the ground.
+    started = time.time()
+    found = (catalogue or Catalogue()).search(search_years, log)
+    log(f"  found {sum(map(len, found.values()))} candidate passes ({time.time() - started:.0f}s)")
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
 
         def read_all(asset: str, jobs: list[tuple]) -> list[np.ndarray | None]:
@@ -246,13 +271,6 @@ def build_years(
             for i, array in zip(missing, pool.map(read, [jobs[i] for i in missing])):
                 arrays[i] = array
             return arrays
-
-        # 1. Which passes exist? One catalogue question per year (it's quick, and cached).
-        started = time.time()
-        if progress is not None:
-            progress.begin("searching the catalogue", len(years))
-        found = dict(zip(years, pool.map(_counted(search, progress), years)))
-        log(f"  found {sum(map(len, found.values()))} candidate passes ({time.time() - started:.0f}s)")
 
         # 2. Read every candidate's cloud map (small) to see how much of our area it shows clearly.
         started = time.time()
