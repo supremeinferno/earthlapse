@@ -3,9 +3,38 @@
 [![tests](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml/badge.svg)](https://github.com/supremeinferno/earthlapse/actions/workflows/tests.yml)
 [![earthlapse on Glama: MCP server score](https://glama.ai/mcp/servers/supremeinferno/earthlapse/badges/score.svg)](https://glama.ai/mcp/servers/supremeinferno/earthlapse)
 
-**Type the name of a place and watch it change, one cloud-free satellite picture for every year since 2017.**
+**When was it built? When did it vanish? Name a place, and compare a clear satellite picture from every year since 2017.**
 
 **[Try it in your browser](https://supremeinferno.github.io/earthlapse/)** · [Install](#install) · [Examples](#more-examples) · [For AI agents](#use-it-from-an-ai-agent) · [On your GitHub profile](#on-your-github-profile) · [How it works](#how-it-works)
+
+<table>
+<tr>
+<th width="33%">When did most of this island vanish?</th>
+<th width="33%">When did work start on this AI data center?</th>
+<th width="33%">When did this river become a lake?</th>
+</tr>
+<tr>
+<td><a href="https://supremeinferno.github.io/earthlapse/hunga-tonga/"><img src="https://github.com/supremeinferno/earthlapse/raw/main/docs/when-hunga-tonga.webp" alt="Hunga Tonga-Hunga Ha'apai: a whole island in July to September 2021, two small pieces a year later" width="100%"></a></td>
+<td><a href="https://supremeinferno.github.io/earthlapse/stargate-abilene/"><img src="https://github.com/supremeinferno/earthlapse/raw/main/docs/when-stargate-abilene.webp" alt="Abilene, Texas: open land in August to October 2023, a building site with the first halls a year later" width="100%"></a></td>
+<td><a href="https://supremeinferno.github.io/earthlapse/gerd/"><img src="https://github.com/supremeinferno/earthlapse/raw/main/docs/when-gerd.webp" alt="The Blue Nile in Ethiopia: a river in January to March 2020, a lake a year later" width="100%"></a></td>
+</tr>
+<tr>
+<td><b>Between Jul–Sep 2021 and Jul–Sep 2022.</b> The volcano exploded on <a href="https://science.nasa.gov/earth/earth-observatory/dramatic-changes-at-hunga-tonga-hunga-haapai-149367/">15 January 2022</a>.</td>
+<td><b>Between Aug–Oct 2023 and Aug–Oct 2024.</b> Crusoe began building in <a href="https://www.crusoe.ai/resources/newsroom/crusoe-expands-ai-data-center-campus-in-abilene-to-1-2-gigawatts">June 2024</a>.</td>
+<td><b>Between Jan–Mar 2020 and Jan–Mar 2021.</b> The reservoir of a new dam began to fill in <a href="https://eros.usgs.gov/earthshots/grand-ethiopian-renaissance-dam-ethiopia">summer 2020</a>.</td>
+</tr>
+</table>
+
+Look through the years, and you can find the two pictures a change happened between, though not the exact day. Claude did that for [ten solar farms picked at random](https://github.com/supremeinferno/earthlapse/blob/main/docs/when-was-it-built.md), each 0.5 to 3 km across, and was right nine times.
+
+It is free and open source, with no account and no API key. The pictures come from Europe's Sentinel-2 satellites.
+
+| Where | What you do |
+|---|---|
+| **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. Move the slider, compare before and after, share the link or save a video. Nothing to install. |
+| **On the command line** | `uvx earthlapse timelapse "Lake Mead"` writes a GIF, WebP or MP4. |
+| **In an AI agent** | Ask Claude Code, Codex or Cursor "When was the solar farm at 27.6006, 72.2570 built? Use a 2 km box." Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
+| **On your GitHub profile** | [An action](#on-your-github-profile) puts the timelapse of your city on it. |
 
 [![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)](https://supremeinferno.github.io/earthlapse/navi-mumbai-airport/)
 
@@ -14,15 +43,6 @@ Hills and mangroves become Navi Mumbai's airport. With [uv](https://docs.astral.
 ```sh
 uvx earthlapse timelapse "Navi Mumbai International Airport" --months 1-4
 ```
-
-It is free and open source, with no account and no API key. The pictures come from Europe's Sentinel-2 satellites.
-
-| Where | What you do |
-|---|---|
-| **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. Move the slider, compare before and after, share the link or save a video. Nothing to install. |
-| **On the command line** | `uvx earthlapse timelapse "Lake Mead"` writes a GIF, WebP or MP4. |
-| **In an AI agent** | Ask Claude Code, Codex or Cursor what changed somewhere. Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
-| **On your GitHub profile** | [An action](#on-your-github-profile) puts the timelapse of your city on it. |
 
 [![The website: a search box, beside a globe with places marked on it](https://github.com/supremeinferno/earthlapse/raw/main/docs/globe.webp)](https://supremeinferno.github.io/earthlapse/)
 

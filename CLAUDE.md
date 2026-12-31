@@ -22,7 +22,7 @@ earthlapse turns free Sentinel-2 satellite images into a timelapse of any place 
 | `action.yml`, `action/run.py` | The GitHub action |
 | `skills/earthlapse/SKILL.md` | Tells an agent when and how to use earthlapse |
 
-`site/search/worker.js` does in JavaScript what `composite.py` and `render.py` do in Python. If you change how clear views are picked or how colours are matched, change both, or say why not. They also read from different catalogues: the Python code from Earth Search on AWS, the website from Microsoft's Planetary Computer.
+`site/search/worker.js` does in JavaScript what `composite.py` and `render.py` do in Python. If you change how clear views are picked or how colours are matched, change both, or say why not. They also read from different catalogues: the Python code from Earth Search on AWS, and from Microsoft's Planetary Computer only when that is down; the website always from the Planetary Computer.
 
 ## How to test
 
