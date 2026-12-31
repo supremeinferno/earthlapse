@@ -67,6 +67,7 @@ def test_make_a_timelapse_and_compare_its_years(tab):
     year = browser_tab.get_by_role("slider", name="Year", exact=True)
     expect(year).to_have_attribute("aria-valuetext", "2024")
     expect(browser_tab.locator("#save-picture")).to_be_hidden()  # the local app has its own Download link
+    expect(browser_tab.locator("#water")).to_be_hidden()  # no satellite worker here
     expect(browser_tab.locator("#thanks")).to_be_hidden()  # only the website asks for a star
     browser_tab.wait_for_function("() => document.querySelector('#pictures img')?.naturalWidth > 0")
     year.press("End")
@@ -128,12 +129,8 @@ def test_theme_survives_reload(tab):
         expect(root).to_have_attribute("data-theme", theme)
 
 
-def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
-    browser_tab, origin = tab
-    example = page.make()["place"]
-    result = {**example, "file": None}
-    # Recent is a website feature. The same packaged page gets a local worker
-    # standing in for the satellite catalogue, using the server's fake images.
+def website_with_globe(browser_tab, places, search):
+    """Keep the website's navigation even where Chromium can't draw a globe."""
     browser_tab.add_init_script("""
         const getContext = HTMLCanvasElement.prototype.getContext;
         HTMLCanvasElement.prototype.getContext = function (type, ...args) {
@@ -141,12 +138,21 @@ def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
         };
     """)
     browser_tab.route("**/places.json", lambda route: route.fulfill(
-        json={"places": [result], "search": "fake-search.js", "globe": "fake-globe.js"}
+        json={"places": places, "search": search, "globe": "./fake-globe.js"}
     ))
     browser_tab.route("**/fake-globe.js", lambda route: route.fulfill(
         content_type="text/javascript",
-        body="export const makeGlobe = () => ({ show() {}, hide() {}, look() {}, fly: async () => true });",
+        body="export const makeGlobe = () => ({ show() {}, hide() {}, look() {}, sharpen() {}, fly: async () => true });",
     ))
+
+
+def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
+    browser_tab, origin = tab
+    example = page.make()["place"]
+    result = {**example, "file": None}
+    # Recent is a website feature. The same packaged page gets a local worker
+    # standing in for the satellite catalogue, using the server's fake images.
+    website_with_globe(browser_tab, [result], "fake-search.js")
     browser_tab.context.route("**/fake-search.js", lambda route: route.fulfill(
         content_type="text/javascript",
         body=f"""
@@ -163,6 +169,7 @@ def test_recent_uses_the_latest_timelapse_for_the_same_place(tab, page):
         browser_tab.goto(origin)
         submit(browser_tab, button="Search", months=months)
         expect(browser_tab).to_have_url(f"{origin}/#at=52.38,13.73&size=6&months={months}&from=2024&to=2026&place=Test+Place")
+        expect(browser_tab.locator("#water")).to_be_hidden()  # a cached worker without canMeasure
         browser_tab.wait_for_function(
             """async months => {
                 const kept = await caches.open('timelapses-1');

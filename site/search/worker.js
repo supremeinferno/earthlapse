@@ -34,12 +34,14 @@ const AROUND = 8;       // degrees to each side of a place that the globe shows 
 class Problem extends Error {} // something the visitor should read, in whole sentences
 
 let lacking = null; // the timelapse just made, if some of its pictures never came: `again` gets them
+let survey = null;  // only the chosen passes and their maps, in case the visitor asks for water
 
 const unreachable = (order) => new Problem(`Couldn't reach the satellite pictures. Check the internet connection, then ${order.linked ? "reload the page" : "try again"}.`);
 
 onmessage = async ({ data: order }) => {
   try {
-    postMessage({ made: await (order.again ? again() : make(order)) });
+    if (order.water) return postMessage({ water: await measureWater() });
+    postMessage({ made: await (order.again ? again() : make(order)), canMeasure: true });
   } catch (error) {
     postMessage({ problem: error instanceof Problem ? error.message : `Something went wrong: ${error.message}` });
   }
@@ -294,8 +296,13 @@ function choose(passes) {
 
 // ---- pictures ----
 
-async function pixels(blob, size) {
-  const image = await createImageBitmap(blob, { colorSpaceConversion: "none" });
+async function pixels(area, blob, size) {
+  const image = await createImageBitmap(blob, { colorSpaceConversion: "none" }).catch(() => null);
+  if (!image || image.width !== size || image.height !== size) {
+    image?.close();
+    area.lost++; // an unreadable or incomplete picture is missing too
+    return null;
+  }
   const pen = new OffscreenCanvas(size, size).getContext("2d", { willReadFrequently: true });
   pen.drawImage(image, 0, 0);
   image.close();
@@ -311,8 +318,9 @@ const cut = (area, tile, size, kind, what) =>
 // reads a little, as Brave does, can't turn one into another.
 async function readCloudMap(pass, area) {
   const maps = await Promise.all(pass.tiles.map((tile) =>
-    cut(area, tile, area.half, "png", "assets=SCL&resampling=nearest&rescale=0,12").then((blob) => pixels(blob, area.half)).catch(() => null)));
+    cut(area, tile, area.half, "png", "assets=SCL&resampling=nearest&rescale=0,12").then((blob) => pixels(area, blob, area.half)).catch(() => null)));
   const side = area.half, from = new Uint8Array(side ** 2), bad = new Uint8Array(side ** 2).fill(1);
+  pass.snow = null;
   maps.forEach((map, t) => {
     if (!map) return;
     for (let i = 0; i < from.length; i++) {
@@ -320,11 +328,64 @@ async function readCloudMap(pass, area) {
       if (from[i] || !kind) continue;
       from[i] = t + 1;
       bad[i] = UNCLEAR.has(kind) ? 1 : 0;
+      if (kind === 11) (pass.snow ??= new Uint8Array(from.length))[i] = 1;
     }
   });
   // A cloud's rim is hazy, and the map is coarse: leave out one more pixel all round.
   pass.clearly = bad.map((is, i) => (is || (i % side && bad[i - 1]) || ((i + 1) % side && bad[i + 1]) || bad[i - side] || bad[i + side] ? 0 : 1));
   pass.from = from;
+}
+
+// ---- open water, only on request ----
+
+// Compare the two bands before the service turns them into a picture. Equal readings stay dry,
+// and the 1000 added to both bands in newer files makes no difference. Transparent means no data.
+const WATER = "expression=where(B03>B08,1,0)&asset_as_band=true&rescale=0,1";
+
+async function waterIn(row) {
+  const { box, half, side } = survey, area = { box, lost: 0 };
+  const seen = new Uint8Array(half ** 2), wet = new Uint8Array(seen.length);
+  await Promise.all(row.picks.flatMap((pass) => pass.tiles.map(async (tile, t) => {
+    if (!pass.from.some((source, i) => source === t + 1 && pass.clearly[i])) return;
+    // Keep the small, packed maps if one fails, so a retry only asks for the missing ones.
+    const blob = tile.water || await cut(area, tile, half, "png", WATER).catch(() => null);
+    if (!blob) return;
+    const map = await pixels(area, blob, half);
+    if (!map) return;
+    tile.water = blob;
+    for (let i = 0; i < seen.length; i++) {
+      // The same tile as in the picture wins an overlap. Snow is a clear view of dry ground.
+      if (pass.from[i] !== t + 1 || !pass.clearly[i] || map[4 * i + 3] < 128) continue;
+      seen[i]++;
+      if (!pass.snow?.[i] && map[4 * i] >= 128) wet[i]++;
+    }
+  })));
+  if (area.lost) return { year: row.year, why: "Missing water pictures", retry: true };
+
+  // As in composite.py's water_area, two wet views out of three count as two thirds of a pixel.
+  let total = 0, unseen = 0;
+  for (let i = 0; i < seen.length; i++) {
+    if (seen[i]) total += wet[i] / seen[i];
+    else unseen++;
+  }
+  if (unseen === seen.length) return { year: row.year, why: "No clear view" };
+  return { year: row.year, km2: total * (side / half / 1000) ** 2, unseen: unseen / seen.length };
+}
+
+function waterRows() {
+  return survey.years.map(({ year, reading }) => reading || { year, why: "Not measured yet", retry: true });
+}
+
+async function measureWater() {
+  survey.asked = true;
+  // Unpack one year's maps at a time, even on a phone looking at ten years.
+  for (const row of survey.years) {
+    if (!row.picks) continue;
+    postMessage({ measuring: row.year });
+    row.reading = await waterIn(row);
+    if (!row.reading.retry) delete row.picks;
+  }
+  return waterRows();
 }
 
 // Desert sand is brighter than the ready-made pictures can show, and turns yellow in them. Then the same is made from the
@@ -338,7 +399,8 @@ const colours = (tile, bright) => bright
 async function tooBright(area, tiles) {
   const lost = await Promise.all(tiles.map(async (tile) => {
     try {
-      const small = await pixels(await cut(area, tile, 100, "webp", colours(tile, false)), 100);
+      const small = await pixels(area, await cut(area, tile, 100, "webp", colours(tile, false)), 100);
+      if (!small) return null;
       let cut_off = 0, there = 0;
       for (let i = 0; i < small.length; i += 4) {
         const high = [0, 1, 2].filter((c) => small[i + c] >= 250).length;
@@ -365,7 +427,7 @@ async function blend(picks, area, bright) {
     const views = [];
     for (const [p, pass] of picks.entries()) {
       const layers = [];
-      for (const blob of packed[p]) layers.push(blob && await pixels(blob, area.size));
+      for (const blob of packed[p]) layers.push(blob && await pixels(area, blob, area.size));
       if (layers.some(Boolean)) views.push({ ...pass, layers });
     }
     return views.length ? median(views, area, bright) : null;
@@ -583,7 +645,7 @@ async function fill(job, years, tell) {
     const blended = pictures ? await blend(chosen.picks, area, await job.brightness) : null;
     if (!blended) return skip("no clear view in any pass");
     if (blended.empty > 0.5) return skip("mostly outside the satellite's coverage");
-    return { year, lost: area.lost, ...blended, maps: looked.length };
+    return { year, lost: area.lost, ...blended, maps: looked.length, water: { year, picks: chosen.picks } };
   }
 }
 
@@ -594,6 +656,14 @@ async function finish(job, tell) {
   const shown = results.filter((result) => result.levels), lost = bright === null || results.some((result) => result.lost);
   if (!shown.length) throw lost ? unreachable(order) : new Problem("No year had a usable picture of this place. Try other months, or a later first year.");
   lacking = lost ? job : null;
+  // A complete timelapse can let go of all the unchosen maps and the full-size pictures.
+  // On a retry, unchanged years keep their readings. A partial year must never look drier.
+  survey = {
+    box: job.box, half, side, asked: survey?.asked,
+    years: results.map(({ year, lost, why, water }) => lost || why
+      ? { year, reading: { year, why: lost ? "Missing pictures" : why } }
+      : water),
+  };
   const poorer = shown.filter((result) => result.lost).map((result) => result.year);
   const worse = poorer.length > 1 ? "those years may look worse than they should" : "that year may look worse than it should";
   const notes = [...place.notes];
@@ -618,6 +688,7 @@ async function finish(job, tell) {
     used: { place: center.join(", "), size: `${kilometres}km`, months: months.join("-"), wiki: place.wiki }, // all that a link to it needs, with the years
     lost,
     again: lost, // this worker can get the rest
+    ...(survey.asked && { water: waterRows() }),
     size_km: [kilometres, kilometres],
     pixel_m: side / (2 * half),
     shape: [2 * half, 2 * half],
@@ -626,6 +697,6 @@ async function finish(job, tell) {
     skipped: results.filter((result) => result.why).map(({ year, why }) => ({ year, why: unfinished(year, months) ? `${names.join("–")} ${year} isn't over yet` : why })),
     notes,
     credit: `Contains modified Copernicus Sentinel data ${first === latest ? first : `${first}–${latest}`}`,
-    command: `uvx earthlapse@latest timelapse "${plain || center.join(", ")}" --center=${center.join(",")} --size ${kilometres}km --months ${months.join("-")} --from ${first}`,
+    command: `uvx earthlapse@latest timelapse "${plain || center.join(", ")}" --center=${center.join(",")} --size ${kilometres}km --months ${months.join("-")} --from ${wanted[0]} --to ${wanted.at(-1)}`,
   };
 }
