@@ -76,12 +76,18 @@ def test_make_a_timelapse_and_compare_its_years(tab):
     compare = browser_tab.get_by_role("button", name="Before and after")
     compare.click()
     expect(compare).to_have_attribute("aria-pressed", "true")
-    expect(browser_tab.get_by_label("Before", exact=True)).to_have_value("0")
-    expect(browser_tab.get_by_label("After", exact=True)).to_have_value("1")
+    before = browser_tab.get_by_label("Before", exact=True)
+    after = browser_tab.get_by_label("After", exact=True)
+    expect(before).to_have_value("0")
+    expect(after).to_have_value("1")
     browser_tab.wait_for_function(
         "() => ['#before', '#after'].every(id => document.querySelector(id).naturalWidth > 0)"
     )
-    divider = browser_tab.get_by_role("slider", name="How much of the earlier picture shows")
+    divider = browser_tab.get_by_role("slider")
+    expect(divider).to_have_accessible_name("How much of the 2024 picture shows")
+    before.select_option(label="2026")
+    after.select_option(label="2024")
+    expect(divider).to_have_accessible_name("How much of the 2026 picture shows")
     divider.press("Home")
     expect(divider).to_have_attribute("aria-valuenow", "0")
 
