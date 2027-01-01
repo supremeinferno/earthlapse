@@ -35,7 +35,7 @@ earthlapse is free and open source, with no account and no API key. The pictures
 
 | Where | What you do |
 |---|---|
-| **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. Move the slider, compare before and after, share the link or save a video. Nothing to install. |
+| **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. See it [year by year, on any day, or under the clouds of the last 24 hours](#three-views-of-a-place). Zoom in, compare before and after, share the link or save a video. Nothing to install. |
 | **On the command line** | `uvx earthlapse timelapse "Lake Mead"` writes a GIF, WebP or MP4. |
 | **In an AI agent** | Ask Claude Code, Codex, Cursor or VS Code "When was the solar farm at 27.6006, 72.2570 built? Use a 2 km box." Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
 | **On your GitHub profile** | [An action](#on-your-github-profile) puts the timelapse of your city on it. |
@@ -100,6 +100,18 @@ earthlapse timelapse "Gigafactory Berlin-Brandenburg" --from 2018
 </details>
 
 Prefer a notebook? [Open the example in Google Colab](https://colab.research.google.com/github/supremeinferno/earthlapse/blob/main/examples/earthlapse.ipynb): it makes a timelapse and a chart of a lake's water, with nothing to install on your computer.
+
+## Three views of a place
+
+On the [website](https://supremeinferno.github.io/earthlapse/), a place has three buttons:
+
+- **Every year**: one picture without clouds for each year since 2017, as everywhere in earthlapse.
+- **Any day**: pick a date, and see the nearest clear days before and after it, such as before and after a flood, a fire or a storm. Without a date it shows the newest clear pictures, often only a few days old. Each is a single pass of Sentinel-2, with its day and time, and 10 m to a pixel for a place up to 10 km across.
+- **Last 24 hours**: the clouds over the region, some 1,600 km across, from the weather satellites Meteosat, GOES and Himawari. There is a picture for every hour or half hour. They are shown an hour after they were taken, or later, because EUMETSAT gives them away free from that age on. A pixel is one to three kilometres wide: you see a cyclone or a front, and a town is a dot.
+
+Each view has its own link and its own video. Zoom with the wheel, two fingers, or **+** and **-**. In a wide area, **See this part sharper** makes a new timelapse of the part on your screen, with all the detail the satellite has.
+
+The days and the clouds are on the website only so far. The command line, the MCP tool, `earthlapse web` and the GitHub action make pictures of years.
 
 ## Install
 
@@ -352,6 +364,8 @@ Place names are looked up with Nominatim, OpenStreetMap's free search server (©
 The photos from a plane that the website shows [up close](#up-close) are Spain's [PNOA](https://pnoa.ign.es/) (CC BY 4.0 scne.es), the Netherlands' [Beeldmateriaal.nl](https://www.beeldmateriaal.nl/) (CC BY 4.0, served by [PDOK](https://www.pdok.nl/)) and the United States' [NAIP](https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery) (USDA, public domain), cut out and made smaller.
 
 On the website, the pictures of a place you search for are cut out of the same Copernicus data by [Microsoft's Planetary Computer](https://planetarycomputer.microsoft.com/), and your browser makes the timelapse and the video from them. The link to the place's Wikipedia article comes from [Wikidata](https://www.wikidata.org/).
+
+The last 24 hours on the website are from EUMETSAT's Meteosat (contains modified EUMETSAT Meteosat data, served by [EUMETView](https://view.eumetsat.int/)), NOAA's GOES and the Japan Meteorological Agency's Himawari (contains modified NOAA GOES or JMA Himawari data, both served by NASA's GIBS), with coastlines from [Natural Earth](https://www.naturalearthdata.com/). Keep the credit line under the picture on those too.
 
 The globe on the website is NASA's Blue Marble (NASA Earth Observatory) under the clouds of 22 September 2026, drawn with [three.js](https://threejs.org) (MIT). We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).
 

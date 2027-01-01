@@ -29,6 +29,9 @@ let rest = null;     // a finished search whose worker can still get missing pic
 let photosFile = ""; // and it gets photos from a plane for them with the site/search/photos.js beside it
 let photos = null;   // those of the place on screen: { place, worker, part, at, asked, going }
 let aim = null;      // the part of it that a link leads to: { link, at }
+let viewFiles = null; // and it shows other views of a place with the site/search/days.js and sky.js beside it
+let views = null;    // those of the place on screen: { place, made, worker, wanted, failed }, see "other views of a place"
+let goal = null;     // the view that a link leads to: { link, view }
 let videoFile = "";  // and it saves videos with its site/video/video.js, where the browser can make them
 let video = null;    // the one of the place on screen, being made or finished: { stop, file }
 
@@ -57,9 +60,6 @@ function show(place, focus, close) {
   const [width, height] = place.shape;
   text("title", place.title);
   offerArticle(place);
-  text("detail", detail(place));
-  text("left-out", leftOut(place));
-  $("left-out").hidden = !leftOut(place);
   if (rest && rest.place !== place) dropRest();
   else offerRest();
   $("stage-box").style.aspectRatio = `${width} / ${height}`;
@@ -86,8 +86,11 @@ function show(place, focus, close) {
   markCard(place);
   setMode("years");
   offerClose(place);
+  offerViews(place);
   look(close && place.close ? place.close : place, 0);
   offerPhotos(place);
+  if (goal && goal.link == place.link) openView(goal.view); // somebody's own location has no link
+  goal = null;
   if (!search) nameTab();
   if (focus) {
     $("title").focus({ preventScroll: true });
@@ -95,12 +98,27 @@ function show(place, focus, close) {
   }
 }
 
-// Puts a set of pictures on the stage: the place's own, or those from up close.
+function tellAbout(set) { // in the column beside the picture
+  text("detail", set.detail || detail(shown));
+  const missing = set.view ? "" : leftOut(shown);
+  text("left-out", missing);
+  $("left-out").hidden = !missing;
+}
+
+// What a set of pictures is: the place's "years", a part of it from "close", single "days" of it, or the "sky" over its region.
+function kindOf(set) { return set.view || (set === shown ? "years" : "close"); }
+
+function nameOf(y) { return String(y.label ?? y.year); } // what a picture is called: its year, its day or its time
+
+// Puts a set of pictures on the stage: the place's own, those from up close, or those of another view.
 function look(set, index, moving = true) {
   pause();
   dropVideo();
+  zoomOut();
   seen = set;
-  const close = set !== shown, last = set.years.length - 1;
+  const kind = kindOf(set), close = kind === "close", last = set.years.length - 1;
+  $("viewer").dataset.kind = kind;
+  tellAbout(set);
   offerWater();
   text("about", (close && set.story) || shown.story || about(shown));
   text("credit", set.credit);
@@ -115,18 +133,21 @@ function look(set, index, moving = true) {
   });
   $("when").max = last;
   $("when").disabled = $("play").disabled = last === 0;
-  $("ticks").classList.toggle("many", last > 6);
+  $("ticks").classList.toggle("many", last > 6 && kind !== "sky");
   $("ticks").replaceChildren(...set.years.map((y, i) => {
     const tick = document.createElement("span");
-    tick.textContent = y.year;
+    tick.textContent = y.tick ?? y.year;
     tick.style.left = last ? `${(100 * i) / last}%` : "0";
     return tick;
   }));
-  for (const [id, chosen] of [["year-a", 0], ["year-b", last]]) {
-    $(id).replaceChildren(...set.years.map((y, i) => option(i, y.year)));
+  const [first, second] = set.pair || [0, last];
+  for (const [id, chosen] of [["year-a", first], ["year-b", second]]) {
+    $(id).replaceChildren(...set.years.map((y, i) => option(i, nameOf(y))));
     $(id).value = chosen;
   }
   $("mode-pair").disabled = last === 0;
+  text("mode-years", kind === "days" ? "Day by day" : "Every year");
+  offerCloser();
   if ($("closer")) {
     $("closer").classList.toggle("on", close);
     text("closer-text", close ? "Zoom out" : "Up close");
@@ -134,6 +155,7 @@ function look(set, index, moving = true) {
   offerVideo();
   go(index);
   setMode($("pair").hidden ? "years" : "pair");
+  tellView();
 
   $("loading").hidden = false;
   text("loading", "Loading the pictures…");
@@ -145,10 +167,15 @@ function look(set, index, moving = true) {
   });
 }
 
-function altOf(y) { return `${shown.title} from ${seen === shown ? "above" : "up close"}, ${[whenOf(seen, y), y.year].filter(Boolean).join(" ")}`; }
+function altOf(y) {
+  const kind = kindOf(seen);
+  if (kind === "sky") return `The clouds around ${shown.title} at ${y.label}`;
+  return `${shown.title} from ${kind === "close" ? "up close" : "above"}, ${kind === "days" ? y.label : [whenOf(seen, y), y.year].filter(Boolean).join(" ")}`;
+}
 
 // Beside the year: the months that a picture is made from, or the day of a photo, where that is known.
 function whenOf(set, y) {
+  if (y.when !== undefined) return y.when;
   if (!y.taken) return set.months;
   const [, month, day] = y.taken.split("-").map(Number);
   return day ? `${day} ${MONTHS[month - 1]}` : "";
@@ -160,10 +187,13 @@ function whenOf(set, y) {
 // satellite's finest. The frame on the picture is where they lie, and going there is a dive through it. site/close.py makes them.
 function offerClose({ close }) {
   if (!$("closer")) return; // for ten minutes after an update the page may still be the one from before
-  $("closer").hidden = !close;
   $("spot").classList.remove("moves");
   say($("spot"), "Up close");
   if (close) frameAt(close.box);
+}
+
+function offerCloser() { // the button: not from the days and the clouds
+  if ($("closer")) $("closer").hidden = Boolean(seen.view) || !(shown.close || (photos && photos.place === shown && photos.part));
 }
 
 function frameAt([left, top, width, height]) {
@@ -187,7 +217,7 @@ function offerPhotos(place) {
     if (photos !== mine) return;
     if (data.part) {
       mine.part = data.part;
-      $("closer").hidden = false;
+      offerCloser();
       $("spot").classList.add("moves");
       $("spot").hidden = $("pictures").hidden || seen !== place;
       aimAt(wanted || (place.close ? place.close.at : [0.5, 0.5]));
@@ -200,7 +230,7 @@ function offerPhotos(place) {
       mine.asked = false;
       place.close = data.close;
       say($("spot"), "Up close");
-      text("detail", detail(place));
+      tellAbout(seen);
       if (!data.close.lost) keepAgain(place);
       if (mine.going && seen === place) dive();
     } else if (data.none) {
@@ -280,6 +310,7 @@ async function dive() {
   const place = shown, inward = seen === place, to = inward ? place.close : place, index = matching(to, seen.years[at].year);
   const wide = inward ? place.years[at] : place.years[index], close = inward ? place.close.years[index] : seen.years[at];
   endDive();
+  zoomOut();
   setAddress(addressOf(place, inward ? to : null));
   $("closer").focus({ preventScroll: true }); // the frame, if that was pressed, is about to go
   if (still.matches || !document.body.animate) return look(to, index);
@@ -462,12 +493,12 @@ function go(index) {
   // Every picture up to this one stays opaque, so the next fades in over it and never over black.
   images.forEach((img, i) => { img.classList.toggle("on", i <= at); img.setAttribute("aria-hidden", String(i !== at)); });
   $("when").value = at;
-  $("when").setAttribute("aria-valuetext", y.year);
-  savePicture.title = `Save ${y.year} as PNG`;
+  $("when").setAttribute("aria-valuetext", nameOf(y));
+  savePicture.title = `Save ${nameOf(y)} as PNG`;
   savePicture.setAttribute("aria-label", savePicture.title);
   [...$("ticks").children].forEach((tick, i) => tick.classList.toggle("on", i === at));
   markHistory(y.year);
-  text("year", y.year);
+  text("year", nameOf(y));
   text("season", whenOf(seen, y));
 }
 
@@ -518,12 +549,12 @@ function markHistory(year) {
 
 function play() {
   clearTimeout(timer); // pressed while the pictures were still loading, it may already be playing
-  const last = seen.years.length - 1, pace = seen.years[0].taken ? PHOTO_MS : FRAME_MS;
+  const last = seen.years.length - 1, pace = seen.pace || (seen.years[0].taken ? PHOTO_MS : FRAME_MS), end = seen.hold || LAST_MS;
   $("play").classList.add("on");
   $("play").setAttribute("aria-label", "Pause");
   const next = () => {
     go(at === last ? 0 : at + 1);
-    timer = setTimeout(next, at === last ? LAST_MS : pace);
+    timer = setTimeout(next, at === last ? end : pace);
   };
   timer = setTimeout(next, pace);
 }
@@ -538,7 +569,7 @@ function pause() {
 function scaleOf(place) { // a round length, about a fifth of the picture's width
   const across = place.size_km[0];
   let best = 0.1;
-  for (const km of [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100]) if (km <= across / 5) best = km;
+  for (const km of [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200]) if (km <= across / 5) best = km;
   return { part: best / across, label: best < 1 ? `${best * 1000} m` : `${best} km` };
 }
 
@@ -571,16 +602,17 @@ function drawPair() {
     $(id).src = y.picture;
     $(id).alt = altOf(y);
   }
-  text("year", a.year);
+  text("year", nameOf(a));
   text("season", "");
-  text("year-later", b.year);
-  $("cut").setAttribute("aria-label", `How much of the ${a.year} picture shows`);
+  text("year-later", nameOf(b));
+  $("cut").setAttribute("aria-label", `How much of the ${nameOf(a)} picture shows`);
   cutAt(50);
 }
 
 function cutAt(percent) {
   const p = Math.min(100, Math.max(0, percent));
-  $("before").style.clipPath = `inset(0 ${100 - p}% 0 0)`;
+  const width = $("stage-box").clientWidth, over = ((p / 100) * width - zoom.x) / (zoom.k * width); // the same line on the picture, which may be zoomed
+  $("before").style.clipPath = `inset(0 ${100 - 100 * Math.min(1, Math.max(0, over))}% 0 0)`;
   $("cut").style.left = `${p}%`;
   $("cut").setAttribute("aria-valuenow", Math.round(p));
 }
@@ -596,7 +628,7 @@ $("pair").addEventListener("pointerdown", (event) => {
   $("cut").focus({ preventScroll: true });
   dragCut(event);
 });
-$("pair").addEventListener("pointermove", (event) => { if ($("pair").hasPointerCapture(event.pointerId)) dragCut(event); });
+$("pair").addEventListener("pointermove", (event) => { if ($("pair").hasPointerCapture(event.pointerId) && fingers.size < 2) dragCut(event); });
 $("cut").addEventListener("keydown", (event) => {
   const now = Number($("cut").getAttribute("aria-valuenow"));
   const to = { ArrowLeft: now - 5, ArrowDown: now - 5, ArrowRight: now + 5, ArrowUp: now + 5, Home: 0, End: 100 }[event.key];
@@ -615,14 +647,15 @@ document.addEventListener("keydown", (event) => { // anywhere but in a field or 
   if (event.target.closest("input, select, button, a, summary")) return;
   const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
   if (event.key === " ") $("play").click();
+  else if (["+", "=", "-", "0"].includes(event.key)) zoomBy(event.key === "-" ? 1 / 1.5 : event.key === "0" ? 0 : 1.5);
   else if (step && seen.years[at + step]) { pause(); go(at + step); }
   else return;
   event.preventDefault();
 });
 $("share").addEventListener("click", async () => {
-  const url = addressOf(shown, seen === shown ? null : seen);
+  const url = addressOf(shown, kindOf(seen) === "close" ? seen : null, viewOf(seen));
   if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone's own share menu
-    try { await navigator.share({ title: `${shown.title}, year by year from space`, url }); } catch { /* closed without sharing */ }
+    try { await navigator.share({ title: `${shown.title} from space`, url }); } catch { /* closed without sharing */ }
     return;
   }
   try {
@@ -635,6 +668,219 @@ $("share").addEventListener("click", async () => {
   setTimeout(() => say($("share"), "Share"), 2000);
 });
 $("when").addEventListener("input", () => { pause(); go(Number($("when").value)); });
+
+// ---- going closer to the picture on screen ----
+
+// The same picture, larger: with the buttons, the wheel, two fingers, or + and -. It ends where one of its pixels is four on
+// the screen, because there is nothing finer in it. Where the satellite saw more than the picture shows, a button gets that.
+const MOST = 4, SHARP = 10.5; // pixels on the screen, and metres to a pixel
+const zoom = { k: 1, x: 0, y: 0 }; // how many times, and where the picture's top left corner is then, in pixels of the stage
+const fingers = new Map(); // on the stage, by their number
+let moving = null, moved = false; // what a finger or the mouse is doing to it
+
+function mostZoom() { return Math.max(1.5, (MOST * ((images[0] && images[0].naturalWidth) || 0)) / $("stage-box").clientWidth); }
+
+// Makes it `k` times as large, and leaves the point of the stage at [x, y] where it is.
+function zoomTo(k, [x, y]) {
+  if (!$("zoom")) return; // for ten minutes after an update the page may still be the one from before
+  const { clientWidth: width, clientHeight: height } = $("stage-box"), most = mostZoom();
+  k = Math.min(most, Math.max(1, k));
+  const inside = (corner, room) => Math.min(0, Math.max(room - k * room, corner));
+  Object.assign(zoom, { x: inside(x - ((x - zoom.x) * k) / zoom.k, width), y: inside(y - ((y - zoom.y) * k) / zoom.k, height), k });
+  drawZoom(most);
+}
+
+function zoomBy(times) { zoomTo(times ? zoom.k * times : 1, [$("stage-box").clientWidth / 2, $("stage-box").clientHeight / 2]); }
+
+function zoomOut() {
+  Object.assign(zoom, { k: 1, x: 0, y: 0 });
+  moving = null;
+  if (seen && $("zoom")) drawZoom(2);
+}
+
+function drawZoom(most) {
+  for (const id of ["pictures", "before", "after"]) $(id).style.transform = zoom.k > 1 ? `translate(${zoom.x}px, ${zoom.y}px) scale(${zoom.k})` : "";
+  $("stage-box").classList.toggle("zoomed", zoom.k > 1);
+  $("zoom-out").disabled = zoom.k === 1;
+  $("zoom-in").disabled = zoom.k >= most;
+  $("sharper").hidden = !searchFile || zoom.k < 1.6 || seen.view === "sky" || kindOf(seen) === "close" || !(seen.pixel_m > SHARP);
+  drawScale({ size_km: [seen.size_km[0] / zoom.k] });
+  if (!$("pair").hidden) cutAt(Number($("cut").getAttribute("aria-valuenow")));
+}
+
+if ($("zoom")) {
+  const stage = $("stage-box"), at = (event) => { const box = stage.getBoundingClientRect(); return [event.clientX - box.left, event.clientY - box.top]; };
+  $("zoom-in").addEventListener("click", () => zoomBy(1.6));
+  $("zoom-out").addEventListener("click", () => zoomBy(1 / 1.6));
+  // On a wide screen the picture stands still and the wheel has nothing else to do there. On others it scrolls the page.
+  stage.addEventListener("wheel", (event) => {
+    if (!event.ctrlKey && !matchMedia("(min-width: 900px)").matches) return;
+    event.preventDefault();
+    zoomTo(zoom.k * Math.exp(-event.deltaY * (event.ctrlKey ? 0.01 : 0.002)), at(event));
+  }, { passive: false });
+  // One finger scrolls the page past the picture. With two, the browser would scroll as well, and tell nothing more about them.
+  for (const touch of ["touchstart", "touchmove"]) stage.addEventListener(touch, (event) => { if (event.touches.length > 1 && event.cancelable) event.preventDefault(); }, { passive: false });
+  const middle = () => { const [a, b] = [...fingers.values()]; return { at: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], apart: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1 }; };
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.button) return;
+    fingers.set(event.pointerId, at(event)); // also on the frame for up close, which lies in the way of two fingers
+    moved = false;
+    if (fingers.size === 2) moving = { ...middle(), k: zoom.k };
+    else {
+      const cut = $("pair").hidden ? Infinity : Math.abs(at(event)[0] - ($("cut").offsetLeft + 22));
+      moving = zoom.k > 1 && cut > 30 && !event.target.closest("button") ? { from: at(event), x: zoom.x, y: zoom.y } : null; // near the line, it is the line that moves
+      if (moving) stage.setPointerCapture(event.pointerId);
+      if (moving && cut < Infinity) event.stopPropagation();
+    }
+  }, true);
+  stage.addEventListener("pointermove", (event) => {
+    if (!fingers.has(event.pointerId)) return;
+    fingers.set(event.pointerId, at(event));
+    if (!moving) return;
+    if (fingers.size === 2 && moving.apart) {
+      const now = middle();
+      moved = true;
+      zoomTo((moving.k * now.apart) / moving.apart, now.at);
+      const [right, down] = [now.at[0] - moving.at[0], now.at[1] - moving.at[1]];
+      moving.at = now.at;
+      pan(zoom.x + right, zoom.y + down);
+    } else if (moving.from) {
+      const [x, y] = at(event), [right, down] = [x - moving.from[0], y - moving.from[1]];
+      if (!moved && Math.hypot(right, down) < 5) return;
+      moved = true;
+      pan(moving.x + right, moving.y + down);
+    }
+  });
+  const pan = (x, y) => { Object.assign(zoom, { x, y }); zoomTo(zoom.k, [0, 0]); };
+  for (const over of ["pointerup", "pointercancel"]) addEventListener(over, (event) => { fingers.delete(event.pointerId); moving = null; }); // wherever that is
+  stage.addEventListener("click", (event) => { // that was the end of moving it, and not a press
+    if (moved && !event.target.closest("button")) event.stopPropagation();
+    moved = false;
+  }, true);
+  addEventListener("resize", () => { if (seen && zoom.k > 1) zoomBy(1); });
+
+  // A wide area's picture has coarser pixels than the satellite. The part on screen, made on its own, has all there is.
+  $("sharper").addEventListener("click", () => {
+    const { clientWidth: width, clientHeight: height } = stage, [across, down] = seen.size_km, [lat, lon] = shown.center;
+    const east = ((width / 2 - zoom.x) / (zoom.k * width) - 0.5) * across, north = (0.5 - (height / 2 - zoom.y) / (zoom.k * height)) * down;
+    const place = [lat + north / 111.32, lon + east / (111.32 * Math.cos((lat * Math.PI) / 180))].map((degrees) => degrees.toFixed(5)).join(", ");
+    const used = (shown.link && readLink(shown.link)) || { months: monthsOf(shown.months), from: shown.years[0].year, to: shown.years.at(-1).year };
+    fresh = null;
+    problem("");
+    make({
+      place, title: shown.title, region: shown.region, size: `${Math.max(2, across / zoom.k).toFixed(1)}km`, months: used.months, from: used.from, to: used.to, wiki: used.wiki,
+      private: isOwn(shown), goal: viewOf(seen),
+    });
+  });
+}
+
+function monthsOf(words) { // "Jan–Apr" as the search wants it: 1-4
+  const ends = words.split("–").map((name) => MONTHS.indexOf(name) + 1);
+  return ends[0] && ends.at(-1) ? `${ends[0]}-${ends.at(-1)}` : "auto";
+}
+
+// ---- other views of a place ----
+
+// One place, three things to see: a picture for every year, single days of it, and the last 24 hours of clouds over its region.
+// The last two are made when they are asked for, by a worker each, and are kept until another place is opened.
+const SKY_MS = 30 * 60000; // then there is a newer picture
+
+function viewOf(set) { return set.view ? `${set.view}${set.day ? `:${set.day}` : ""}` : ""; }
+
+function offerViews(place) {
+  dropViews();
+  if (!$("views")) return; // for ten minutes after an update the page may still be the one from before
+  $("views").hidden = !viewFiles;
+  if (!viewFiles) return;
+  const [first, last] = [place.years[0].year, place.years.at(-1).year];
+  views = { place, made: new Map(), worker: null, wanted: null, failed: null };
+  text("years-span", first === last ? first : `${first} to ${last}`);
+  $("day").max = new Date().toISOString().slice(0, 10);
+  $("day").value = "";
+}
+
+function dropViews() {
+  endGetting();
+  views = null;
+}
+
+function endGetting(why) { // a worker is done, or what it makes isn't wanted any more
+  if (views && views.worker) views.worker.terminate();
+  if (views) Object.assign(views, { worker: null, wanted: null, failed: why ? views.wanted : null });
+  if (!$("getting")) return;
+  $("getting").hidden = !why;
+  $("getting-bar").hidden = Boolean(why);
+  text("getting-text", why || "");
+  tellView();
+}
+
+function tellView() { // which of them is on screen, on its way, or couldn't be made: then another day can still be picked
+  if (!views || !seen) return;
+  const other = views.wanted ?? views.failed, now = other ?? viewOf(seen), days = now.startsWith("days");
+  for (const [id, is] of [["view-years", !now], ["view-days", days], ["view-sky", now === "sky"]]) $(id).setAttribute("aria-pressed", String(is));
+  $("day-form").hidden = !days;
+  $("newest").hidden = !now.includes(":");
+  $("view-note").hidden = other !== null || !seen.note;
+  text("view-note", seen.note || "");
+}
+
+function openView(view) {
+  if (!views) return;
+  endGetting();
+  if (!view) {
+    if (seen.view) {
+      if (!isOwn(shown)) setAddress(addressOf(shown));
+      look(shown, 0);
+      setMode("years");
+    }
+    return tellView();
+  }
+  const ready = views.made.get(view);
+  if (ready && !(view === "sky" && Date.now() - ready.got > SKY_MS)) return showView(ready);
+  const mine = views, [kind, day = ""] = view.split(":"), { place } = mine;
+  let worker;
+  mine.wanted = view;
+  try { worker = new Worker(viewFiles[kind]); } catch { return endGetting("This browser can't show that. Try a newer one."); }
+  mine.worker = worker;
+  if (day) $("day").value = day;
+  $("getting").hidden = $("getting-bar").hidden = false;
+  text("getting-text", "Starting");
+  $("getting-bar").value = 0;
+  tellView();
+  worker.onerror = () => { if (mine.worker === worker) endGetting("Couldn't load that. Check the internet connection, then try again."); };
+  worker.onmessage = ({ data }) => {
+    if (mine.worker !== worker) return;
+    if (data.stage) {
+      text("getting-text", data.stage);
+      $("getting-bar").value = data.percent;
+    } else if (data.problem) {
+      endGetting(data.problem);
+    } else if (data.made) {
+      const made = { ...data.made, got: Date.now() };
+      mine.made.set(view, made);
+      endGetting();
+      showView(made);
+    }
+  };
+  worker.postMessage({ center: place.center, side: 1000 * place.size_km[0], shape: place.shape, title: isOwn(place) ? "your location" : place.title, day });
+}
+
+function showView(set) {
+  endDive();
+  if (!isOwn(shown)) setAddress(addressOf(shown, null, viewOf(set)));
+  const sky = set.view === "sky";
+  look(set, sky ? 0 : set.years.length - 1, sky);
+  setMode(set.day && set.years.length > 1 ? "pair" : "years"); // around a day that was asked for: what it was like before, and after
+  tellView();
+}
+
+if ($("views")) {
+  for (const [id, view] of [["view-years", ""], ["view-days", "days"], ["view-sky", "sky"], ["newest", "days"]]) $(id).addEventListener("click", () => openView(view));
+  $("day-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    openView(`days:${$("day").value}`);
+  });
+}
 
 // ---- a picture or video to keep ----
 
@@ -688,7 +934,7 @@ function noteVideo(message) {
 
 function filmOf(place) { // the pictures on screen, and what site/video/video.js writes around them
   return {
-    pictures: images, title: place.title, years: seen.years.map((y) => y.year), months: seen.months, when: seen.years.map((y) => whenOf(seen, y)), credit: seen.credit, scale: scaleOf(seen),
+    pictures: images, title: seen.view === "sky" ? `Clouds over ${place.title}` : place.title, years: seen.years.map(nameOf), months: seen.months, ...(seen.view === "sky" && { hold: seen.pace / 1000, fade: 0 }), when: seen.years.map((y) => whenOf(seen, y)), credit: seen.credit, scale: scaleOf(seen),
     address: WEBSITE, font: getComputedStyle(document.body).fontFamily,
   };
 }
@@ -757,8 +1003,9 @@ function megabytes(file) { return `${(file.size / 1e6).toFixed(1)} MB`; }
 // Named as the program does it: navi-mumbai-international-airport_2017-2026_jan-apr_8.1km.mp4
 function fileName(place, set, year) {
   const name = place.title.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
-  const years = year ?? `${set.years[0].year}-${set.years.at(-1).year}`;
-  const when = set === place ? place.months.toLowerCase().replace("–", "-") : "up-close";
+  const plain = (words) => words.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-"), ends = [set.years[0], set.years.at(-1)];
+  const years = year !== undefined ? plain(String(year)) : set.view === "days" ? ends.map((y) => y.taken).join("_") : set.view === "sky" ? new Date(ends[1].time).toISOString().slice(0, 10) : `${ends[0].year}-${ends[1].year}`;
+  const when = { days: "days", sky: "last-24-hours" }[set.view] || (set === place ? place.months.toLowerCase().replace("–", "-") : "up-close");
   return `${[...name].slice(0, 60).join("")}_${years}_${when}_${Number(set.size_km[0].toFixed(1))}km.${year ? "png" : "mp4"}`;
 }
 
@@ -810,7 +1057,7 @@ function markCard(place) {
 
 // Somebody chose this place, in the list or on the globe.
 async function choose(place) {
-  if (place !== fresh) fresh = null;
+  if (place !== fresh) fresh = goal = null;
   endSearch();
   problem("");
   nameTab();
@@ -833,6 +1080,7 @@ async function home() {
   dropVideo();
   shown = seen = fresh = null;
   dropPhotos();
+  dropViews();
   if (!search) nameTab();
   markCard(null);
   $("viewer").hidden = true;
@@ -926,9 +1174,10 @@ function setView() {
 // The globe is at HOME. Each of the website's own places has a page there, which site/pages.py makes: HOME/the-line/. A
 // place somebody searched for has a link, HOME/#at=…, and a timelapse of the program its id, HOME/#…. With `close`, its
 // pictures from up close, the address leads to those.
-function addressOf(place, close) {
-  if (place.page) return new URL(`${place.id}/${close ? "#close" : ""}`, HOME).href;
-  return new URL(`#${close && place.link ? linkTo(readLink(place.link), close.at) : place.link || place.id}`, HOME).href;
+// `view` is another view of the place, as viewOf() names it.
+function addressOf(place, close, view) {
+  if (place.page) return new URL(`${place.id}/${close ? "#close" : view ? `#${view}` : ""}`, HOME).href;
+  return new URL(`#${(close || view) && place.link ? linkTo(readLink(place.link), close && close.at, view) : place.link || place.id}`, HOME).href;
 }
 
 function isOwn(place) { return Boolean(place.searched && !place.link); } // somebody's own location: no address leads to it
@@ -943,7 +1192,13 @@ function setAddress(url, how = "replaceState") {
 // What the address bar asks for: a place's id, a link, or nothing.
 function asked() {
   const page = /^([^/]+)\//.exec(location.pathname.slice(new URL(HOME).pathname.length));
-  return (page && closeAsked() ? "" : location.hash.slice(1)) || (page ? page[1] : "");
+  return (page && (closeAsked() || VIEW.test(location.hash.slice(1))) ? "" : location.hash.slice(1)) || (page ? page[1] : "");
+}
+
+const VIEW = /^(sky|days(:20\d\d-[01]\d-[0-3]\d)?)$/; // what viewOf() gives; on a place's own page: HOME/la-palma/#days:2021-09-25
+function viewAsked() {
+  const wanted = location.hash.slice(1), view = VIEW.test(wanted) ? wanted : (readLink(wanted) || {}).view;
+  return (viewFiles && view) || "";
 }
 
 function closeAsked() { return location.hash === "#close"; } // on a place's own page: HOME/la-palma/#close
@@ -956,19 +1211,24 @@ function atAddress() {
 
 function openPlace(place) {
   if (!place.page && place.link) return openAgain(place, readLink(asked()));
-  const close = Boolean(place.close && $("closer") && closeAsked());
-  if (place.page) setAddress(addressOf(place) + (close ? "#close" : "")); // it may have been an old link, HOME/#the-line, or one that an app added to
+  const close = Boolean(place.close && $("closer") && closeAsked()), view = viewAsked();
+  if (place.page) setAddress(addressOf(place, close, view)); // it may have been an old link, HOME/#the-line, or one that an app added to
   if (place !== shown) show(place, false, close);
+  else if (seen.view && !view) openView("");
+  if (view) openView(view);
   else if (close !== (seen !== place)) dive();
 }
 
 // The same for a place that somebody searched for, whose link may lead to a part of it from up close.
-function openAgain(place, { close }) {
+function openAgain(place, { close, view }) {
   const there = Boolean(place.close) && String(close) === String(place.close.at);
   if (place !== shown) {
     aim = close && !there ? { link: place.link, at: close } : null;
+    goal = view ? { link: place.link, view } : null;
     return show(place, false, there);
   }
+  if (view || seen.view) openView(view);
+  if (view) return;
   if (close ? there && seen !== place : seen === place) return; // it is on screen
   if (!close || there) return dive();
   if (seen !== place) look(place, at);
@@ -991,14 +1251,15 @@ function nameTab(job) {
 const POINT = /^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/;
 const FIRST_YEAR = 2017;
 
-function linkTo({ place, size, months, from, to, title, wiki }, close) {
+function linkTo({ place, size, months, from, to, title, wiki }, close, view) {
   const link = new URLSearchParams({ at: place.replace(" ", ""), size: parseFloat(size), months });
   if (from !== FIRST_YEAR) link.set("from", from);
   if (to) link.set("to", to);
   if (wiki) link.set("wiki", wiki);
   if (close) link.set("close", close); // the middle of a part that is seen from up close, in parts of the picture
+  if (view) link.set("view", view);
   if (title !== place) link.set("place", title);
-  return link.toString().replaceAll("%2C", ",");
+  return link.toString().replaceAll("%2C", ",").replaceAll("%3A", ":");
 }
 
 // What a link asks for, in the form's own terms, or null. Anybody can write one, and apps rewrite them: a part that makes
@@ -1023,6 +1284,7 @@ function readLink(address) {
     to: year("to", from, null),
     wiki: (/^Q[1-9]\d{0,11}$/.exec(link.get("wiki")) || [null])[0],
     close: /^[01](\.\d+)?,[01](\.\d+)?$/.test(link.get("close")) ? link.get("close").split(",").map(Number) : null,
+    view: VIEW.test(link.get("view")) ? link.get("view") : "",
     linked: true,
   };
 }
@@ -1099,7 +1361,7 @@ clearRecent.addEventListener("click", async (event) => {
 
 async function openLink(order) {
   const link = linkTo(order);
-  setAddress(addressOf({ link }, order.close && { at: order.close })); // as Share writes it, whatever an app has made of it
+  setAddress(addressOf({ link }, order.close && { at: order.close }, order.view)); // as Share writes it, whatever an app has made of it
   const { href } = location, kept = await recall(link);
   if (location.href !== href) return; // it is another one's turn by now
   endSearch();
@@ -1109,6 +1371,7 @@ async function openLink(order) {
     return openAgain(kept, order);
   }
   aim = order.close && { link, at: order.close };
+  goal = order.view ? { link, view: order.view } : null;
   if (globeFile) home(); // it loads while the timelapse is being made
   working({ stage: "starting", percent: 0 });
   const mine = looking = { linked: true };
@@ -1192,6 +1455,7 @@ function make(order) {
   looking = null;
   dropRest();
   let worker;
+  if (!order.linked) goal = order.goal ? { link: null, view: order.goal } : null;
   const failed = (why) => { giveUp(); problem(why); };
   const tooOld = "This browser can't make timelapses. Try a newer one.";
   try { worker = new Worker(searchFile); } catch { return failed(tooOld); }
@@ -1243,6 +1507,7 @@ function make(order) {
         made.link = linkTo(readLink(linkTo({ ...order, ...used, title: made.title })));
         if (!lost) saved = keep(before && before.close && !before.close.lost ? { ...made, close: before.close } : made);
         if (order.linked && aim) aim.link = made.link; // it may have named fewer things
+        if (goal && (order.linked || order.goal)) goal.link = made.link;
       }
       const place = before || { ...made, ground: mine.found.ground };
       const canMeasure = measure && data.canMeasure && (!made.water || made.water.some((row) => row.retry));
@@ -1300,9 +1565,7 @@ function complete(place, made) {
   Object.assign(place, made);
   drawCards();
   if (shown !== place) return;
-  text("detail", detail(place));
-  text("left-out", leftOut(place));
-  $("left-out").hidden = !leftOut(place);
+  tellAbout(seen);
   offerWater();
   offerRest();
   if (pressed && getRest.hidden) $("title").focus({ preventScroll: true }); // the button is gone
@@ -1443,6 +1706,7 @@ async function start() {
   places = website ? data.places : [...data.places].reverse();
   if (data.search && window.Worker && window.OffscreenCanvas) searchFile = new URL(data.search, HOME).href;
   if (searchFile) photosFile = new URL("photos.js", searchFile).href;
+  if (searchFile && data.views) viewFiles = { days: new URL("days.js", searchFile).href, sky: new URL("sky.js", searchFile).href };
   $("ask").hidden = $("osm").hidden = !data.app && !searchFile;
   $("hello").hidden = data.app;
   if ($("all")) $("all").hidden = data.app;
@@ -1500,6 +1764,7 @@ addEventListener("popstate", () => { // Back, Forward, or an address that was ty
   if (place) {
     if (place !== shown) endSearch();
     openPlace(place);
+    setView(); // without a globe, home kept the place, and Forward leads to the same one
   } else if (order) {
     openLink(order);
   } else {

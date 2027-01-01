@@ -17,6 +17,14 @@ earthlapse makes one cloud-free picture per year of a square area, from the same
 
 If the user would rather look through the years themselves, `earthlapse web` (0.1.3 or newer) opens a page in their browser with a search box and a slider for the years. It runs until it's stopped, so give them the command instead of running it for them.
 
+earthlapse makes one picture per year. For what a place looked like around a single day (before and after a flood, a fire or a storm), or for the clouds of the last 24 hours, give the user a link to the website, which makes those in their browser. Put in the center, a size in km and a name:
+
+- around a day: `https://supremeinferno.github.io/earthlapse/#at=39.43,-0.38&size=9&view=days:2024-10-30&place=Valencia`
+- the newest clear days: the same with `view=days`
+- the last 24 hours: the same with `view=sky`
+
+You can't see those pictures yourself, so don't describe them.
+
 ## Choose the area, years and months
 
 - **Area.** A specific name works best: "Navi Mumbai International Airport", "Lake Mead", "Gigafactory Texas". Add the city or country when the name is common. For a feature without a good name, or one part of a big place, give a center as "lat,lon" with a size such as "6km" (6 km is the default for a center). Give a name with it too: with a center or a bbox the name isn't looked up, it only becomes the title. A named place gets a box between 4 and 25 km across. Boxes over 12 km use 20 m pixels, over 24 km 40 m, so stay small when detail matters.

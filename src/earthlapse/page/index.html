@@ -91,6 +91,18 @@
       <h2 id="title" tabindex="-1"></h2>
       <p class="about" id="about"></p>
       <a class="article" id="article" target="_blank" rel="noopener" hidden></a>
+      <div class="views" id="views" role="group" aria-label="What to see of this place" hidden>
+        <button type="button" id="view-years" aria-pressed="true"><strong>Every year</strong><span id="years-span"></span></button>
+        <button type="button" id="view-days" aria-pressed="false"><strong>Any day</strong><span>pick a date</span></button>
+        <button type="button" id="view-sky" aria-pressed="false"><strong>Last 24 hours</strong><span>clouds over the region</span></button>
+      </div>
+      <form class="day" id="day-form" hidden>
+        <label for="day">What did it look like around a day?</label>
+        <div><input type="date" id="day" name="day" min="2015-07-01" required><button class="plain" type="submit">Show</button></div>
+        <button type="button" class="link" id="newest" hidden>Show the newest days</button>
+      </form>
+      <div class="getting" id="getting" hidden><p id="getting-text" role="status"></p><progress id="getting-bar" max="100" value="0" aria-hidden="true"></progress></div>
+      <p class="help" id="view-note" hidden></p>
     </div>
     <div class="frame">
     <div class="bar">
@@ -111,6 +123,11 @@
       <button type="button" class="spot" id="spot" hidden><span>Up close</span></button>
       <p class="year"><strong id="year"></strong><span id="season"></span></p>
       <p class="year later" id="later" hidden><strong id="year-later"></strong></p>
+      <button type="button" class="sharper" id="sharper" hidden>See this part sharper</button>
+      <div class="zoom" id="zoom" role="group" aria-label="Zoom">
+        <button type="button" id="zoom-in" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button type="button" id="zoom-out" aria-label="Zoom out" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      </div>
       <p class="loading" id="loading">Loading the pictures…</p>
     </div>
     <div class="under"><span id="scale-line"></span><span id="scale-text"></span><span id="credit"></span></div>
@@ -177,7 +194,7 @@
     </div>
   </div>
   <footer>
-    <p>Satellite pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span><span id="cutter" hidden> A search also goes to <a href="./about/#searches">Microsoft, NASA and Wikidata</a>, and for a place in the Netherlands to PDOK.</span></p>
+    <p>Satellite pictures contain modified Copernicus Sentinel data. Keep the credit line on anything you share.<span id="osm" hidden> Place search © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span><span id="cutter" hidden> A search also goes to <a href="./about/#searches">Microsoft, NASA and Wikidata</a>, for a place in the Netherlands to PDOK, and the last 24 hours to EUMETSAT or NASA.</span></p>
   </footer>
   <noscript><p>This page needs JavaScript.</p></noscript>
 </main>

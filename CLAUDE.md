@@ -16,7 +16,7 @@ earthlapse turns free Sentinel-2 satellite images into a timelapse of any place 
 | `src/earthlapse/render.py`, `fonts/` | Colours, year, scale bar, credit line, and the GIF, WebP or MP4 |
 | `src/earthlapse/page/` | The page of `earthlapse web`, and also the website's main page |
 | `src/earthlapse/chat.py`, `chat.html` | The page with a slider that chat apps such as VS Code show for the MCP server's answer. Apps that can't show pages never hear of it |
-| `site/search/` | The website's own search, in the visitor's browser: `worker.js` makes the timelapse, `photos.js` gets photos taken from a plane, `cities.js` suggests names |
+| `site/search/` | The website's own search, in the visitor's browser: `worker.js` makes the timelapse, `days.js` shows single days and `sky.js` the last 24 hours of clouds, `photos.js` gets photos taken from a plane, `cities.js` suggests names |
 | `site/build.py`, `close.py`, `globe.py`, `cities.py` | Make `site/places.json`, the pictures in `site/places/` and `site/globe/`, and the lists in `site/search/cities/`. Change the script, not what it made |
 | `site/history.json` | What happened at each place, written by hand, with sources |
 | `site/pages.py`, `site/pages/` | The website's other pages, put together when it is published |
@@ -51,6 +51,7 @@ uv run --locked --group browser pytest -m browser  # after a change to page/, ch
 
 **The services behind this are free and shared**
 - Use `--center` for test runs. OpenStreetMap's place search allows one request a second for all users of earthlapse together.
+- Never ask EUMETSAT for a picture younger than an hour. From that age on they are free for any use, and before it a website needs a paid licence.
 - Never load-test the satellite catalogues. If a request fails, keep what arrived and ask only for the rest.
 
 **Every option has a place**

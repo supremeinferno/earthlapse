@@ -12,11 +12,12 @@ const BAR = "#141414", LABEL = "#ebebeb", FAINT = "#969696";
 const COLOURS = { primaries: "bt709", transfer: "bt709", matrix: "bt709", fullRange: false }; // the standard for video
 
 // `film` has the pictures (images that have loaded), and what to write around them: title, years, months, credit,
-// address, font, and the scale bar as { part, label }, part of the picture's width. `tell` hears how far it is, 0 to 1.
+// address, font, and the scale bar as { part, label }, part of the picture's width. `hold` and `fade` are seconds, where the
+// pictures follow each other faster than years do. `tell` hears how far it is, 0 to 1.
 export async function makeVideo(film, tell, signal) {
   let failure = new Error("no encoder for H.264");
   for (const [width, codec] of TRIES) {
-    const last = film.years.length - 1, seconds = last * (HOLD_S + FADE_S) + LAST_HOLD_S;
+    const last = film.years.length - 1, seconds = last * ((film.hold ?? HOLD_S) + (film.fade ?? FADE_S)) + LAST_HOLD_S;
     const size = measure(film.pictures[0], width);
     const config = {
       codec, width, height: size.height, framerate: FPS, bitrate: Math.min(BITS, (8 * BYTES) / seconds), latencyMode: "quality", avc: { format: "avc" },
@@ -33,7 +34,7 @@ export async function makeVideo(film, tell, signal) {
 
 async function encode(film, size, config, tell, signal) {
   const { width, height } = size, last = film.years.length - 1;
-  const [hold, fade, end] = [HOLD_S, FADE_S, LAST_HOLD_S].map((seconds) => Math.round(seconds * FPS));
+  const [hold, fade, end] = [film.hold ?? HOLD_S, film.fade ?? FADE_S, LAST_HOLD_S].map((seconds) => Math.round(seconds * FPS));
   const total = last * (hold + fade) + end, samples = [];
   let sent = 0, setup = null, failure = null, wake = () => {};
   const encoder = new VideoEncoder({
@@ -53,7 +54,7 @@ async function encode(film, size, config, tell, signal) {
     const frame = new VideoFrame(planes, {
       format: "I420", codedWidth: width, codedHeight: height, colorSpace: COLOURS, timestamp: Math.round((sent * 1e6) / FPS), duration: Math.round(1e6 / FPS),
     });
-    encoder.encode(frame, { keyFrame: key }); // one at the start of each year, for whoever jumps to it in a player
+    encoder.encode(frame, { keyFrame: key }); // one at the start of each year, for whoever jumps to it in a player. Fewer where pictures are short
     frame.close();
     tell(++sent / total);
   };
@@ -64,7 +65,7 @@ async function encode(film, size, config, tell, signal) {
     const year = (i) => { draw(pen, film, size, i); return toYuv(pen.getImageData(0, 0, width, height).data, width, height); };
     const between = new Uint8Array(1.5 * width * height);
     for (let i = 0, now = year(0); ; i++) {
-      for (let n = 0; n < (i < last ? hold : end); n++) await put(now, n === 0);
+      for (let n = 0; n < (i < last ? hold : end); n++) await put(now, n === 0 && (hold >= FPS / 2 || i % 10 === 0));
       if (i === last) break;
       const next = year(i + 1);
       for (let step = 1; step <= fade; step++) await put(mix(now, next, step / (fade + 1), between), false);
