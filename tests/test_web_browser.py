@@ -124,6 +124,35 @@ def test_save_the_year_on_screen_without_a_video_encoder(tab, page):
     expect(browser_tab.locator("#save-picture")).to_be_hidden()
 
 
+def test_year_by_year_says_which_year_is_on_screen(tab, page):
+    browser_tab, origin = tab
+    place = page.make()["place"]
+    place = {**place, "file": None, "history": [{"year": y["year"], "text": "Something changed."} for y in place["years"]]}
+    browser_tab.route("**/places.json", lambda route: route.fulfill(json={"places": [place]}))
+    browser_tab.goto(origin)
+    lines = browser_tab.locator("#history-years")
+    first, last = (lines.get_by_role("button", name=str(place["years"][i]["year"]), exact=True) for i in (0, -1))
+    last.press("Enter")
+    expect(last).to_have_attribute("aria-pressed", "true")
+    expect(first).to_have_attribute("aria-pressed", "false")
+    browser_tab.get_by_role("slider", name="Year", exact=True).press("Home")
+    expect(first).to_have_attribute("aria-pressed", "true")
+    expect(last).to_have_attribute("aria-pressed", "false")
+
+    # Two years are on screen, so neither is the one that is shown.
+    pressed = lines.locator("[aria-pressed=true]")
+    browser_tab.get_by_role("button", name="Before and after").click()
+    expect(pressed).to_have_count(0)
+    browser_tab.get_by_label("Before", exact=True).select_option(index=1)
+    browser_tab.get_by_label("After", exact=True).select_option(index=0)
+    expect(pressed).to_have_count(0)
+    browser_tab.get_by_role("button", name="Every year").click()
+    expect(pressed).to_have_text([str(place["years"][0]["year"])])
+    browser_tab.get_by_role("button", name="Before and after").click()
+    last.press("Enter")
+    expect(pressed).to_have_text([str(place["years"][-1]["year"])])
+
+
 def test_theme_survives_reload(tab):
     browser_tab, origin = tab
     browser_tab.goto(origin)
