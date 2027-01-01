@@ -64,7 +64,7 @@ class Service:
         return {
             "id": f"S2A_MSIL2A_{moment}T100000_R022_T33UVU_{moment}T150000",
             "geometry": {"type": "Polygon", "coordinates": [[[13, 52], [14, 52], [14, 53], [13, 53], [13, 52]]]},
-            "properties": {"datetime": f"{year}-08-{day:02}T10:00:00Z", "eo:cloud_cover": 1, "s2:mgrs_tile": "33UVU", "s2:processing_baseline": "05.00"},
+            "properties": {"datetime": f"{year}-08-{day:02}T10:00:00Z", "eo:cloud_cover": 1, "s2:processing_baseline": "05.00"},
         }
 
 
@@ -212,8 +212,7 @@ def test_overlapping_tiles_are_one_view_and_unpicked_days_cost_nothing(website):
         for day in service.days:
             for name, west, east in [("33UVU", 13, 13.735), ("33UVV", 13.727, 14)]:
                 scene = service.scene(2022, day)
-                scene["id"] = scene["id"].replace("33UVU", name)
-                scene["properties"]["s2:mgrs_tile"] = name
+                scene["id"] = scene["id"].replace("33UVU", name)  # the catalogue names the tile nowhere else since December 2026
                 scene["geometry"]["coordinates"] = [[[west, 52], [east, 52], [east, 53], [west, 53], [west, 52]]]
                 tiles.append(scene)
         route.fulfill(json={"features": tiles}, headers={"Access-Control-Allow-Origin": "*"})

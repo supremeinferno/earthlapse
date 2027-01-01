@@ -238,11 +238,12 @@ const count = (flags) => flags.reduce((sum, flag) => sum + flag, 0);
 async function passesOver(box, year, months) {
   const found = await search(
     { bbox: box, datetime: during(year, months), query: { "eo:cloud_cover": { lt: 80 } }, sortby: [{ field: "eo:cloud_cover", direction: "asc" }], limit: 500 },
-    ["id", "geometry", "properties.datetime", "properties.eo:cloud_cover", "properties.s2:mgrs_tile", "properties.s2:processing_baseline"],
+    ["id", "geometry", "properties.datetime", "properties.eo:cloud_cover", "properties.s2:processing_baseline"],
   );
   const tiles = new Map(); // a tile can be there twice, made again later: the last one counts
   for (const { id, geometry, properties } of found) {
-    const day = properties.datetime.slice(0, 10), key = day + properties["s2:mgrs_tile"], made = id.split("_").at(-1);
+    // Which tile it is stands in its name, as _T43QBB_. The catalogue had it among the properties too, until the end of November 2026.
+    const day = properties.datetime.slice(0, 10), key = day + id.split("_").at(-2), made = id.split("_").at(-1);
     if (tiles.has(key) && tiles.get(key).made >= made) continue;
     const reach = reached(geometry, box);
     if (!count(reach)) continue;
