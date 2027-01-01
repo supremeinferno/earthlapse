@@ -6,6 +6,8 @@ earthlapse gives you one picture a year, so it can't name the day something was 
 
 Farm 6, in Rajasthan, India. There are no panels in March to May 2022, and in March to May 2023 there are. The list says July to September 2022.
 
+The replay in the [README](https://github.com/supremeinferno/earthlapse#readme) asks about the same farm, but its pictures are from September to November: there are no panels in 2021, and most are in place in 2022. That fits the list too.
+
 ## How it was done
 
 1. [Global Renewables Watch](https://github.com/microsoft/global-renewables-watch) lists commercial solar farms around the world and the quarter each was built in, going by high-resolution satellite pictures from every quarter. From the farms it lists as built since 2019 that are 0.5 to 3 km across and less than 60° from the equator, ten were drawn at random.
@@ -42,7 +44,7 @@ Farm 4 went wrong because its rows were already laid out in 2021, and were taken
 ## Do it yourself
 
 ```sh
-uvx earthlapse timelapse "Solar farm, Rajasthan" --center 27.6006,72.2570 --size 2km --sheet farm.jpg
+uvx earthlapse timelapse "Solar farm, Rajasthan" --center 27.6006,72.2570 --size 2km --months 3-5 --to 2026 --sheet farm.jpg
 ```
 
 `farm.jpg` has every year side by side. An AI agent gets the same picture [over MCP](https://github.com/supremeinferno/earthlapse#use-it-from-an-ai-agent).

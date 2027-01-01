@@ -27,7 +27,11 @@
 
 Look through the years, and you can find the two pictures a change happened between, though not the exact day. Claude did that for [ten solar farms picked at random](https://github.com/supremeinferno/earthlapse/blob/main/docs/when-was-it-built.md), each 0.5 to 3 km across, and was right nine times.
 
-It is free and open source, with no account and no API key. The pictures come from Europe's Sentinel-2 satellites.
+[![A real Claude Code session, replayed. Asked when a solar farm in Rajasthan was built, Claude gets a picture of every year from earthlapse and answers: between late November 2021 and autumn 2022](https://github.com/supremeinferno/earthlapse/raw/main/docs/agent-replay.webp)](#use-it-from-an-ai-agent)
+
+One of those farms, asked about again in Claude Code. This is a real session, with the waits and the answer shortened. [Add earthlapse to your agent](#use-it-from-an-ai-agent) and ask about any place.
+
+earthlapse is free and open source, with no account and no API key. The pictures come from Europe's Sentinel-2 satellites.
 
 | Where | What you do |
 |---|---|
