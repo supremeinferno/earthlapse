@@ -508,7 +508,12 @@ function tellHistory(place) {
 }
 
 function markHistory(year) {
-  for (const line of document.querySelectorAll("#history-years li")) line.classList.toggle("on", line.dataset.year === String(year));
+  const single = $("pair").hidden; // Before and after shows two years, so none of these is the one on screen
+  for (const line of document.querySelectorAll("#history-years li")) {
+    const on = single && line.dataset.year === String(year);
+    line.classList.toggle("on", on);
+    line.querySelector("button").setAttribute("aria-pressed", String(on)); // the colour, for those who don't see it
+  }
 }
 
 function play() {
@@ -554,7 +559,10 @@ function setMode(mode) {
   $("pair").hidden = $("pair-controls").hidden = !pair;
   $("later").hidden = !pair;
   if ($("spot")) $("spot").hidden = pair || !shown || seen !== shown || !(shown.close || (photos && photos.place === shown && photos.part));
-  if (pair) drawPair(); else if (seen) go(at);
+  if (pair) {
+    markHistory();
+    drawPair();
+  } else if (seen) go(at);
 }
 
 function drawPair() {
