@@ -28,13 +28,15 @@
     <div>
       <h2>For an AI agent</h2>
       <p>Ask "how was Navi Mumbai's new airport built?", and the agent makes the timelapse and looks at every year before it answers. earthlapse speaks MCP, the protocol that lets agents use tools. Install it as above, then add it.</p>
+      <p>In VS Code you see the years too, right in the chat, with a slider and a before and after (0.1.8 and later).</p>
       <h3>Claude Code</h3>
       <div class="code"><code>claude mcp add earthlapse -- earthlapse mcp</code><button type="button" class="copy">Copy</button></div>
       <h3>Codex, in ~/.codex/config.toml</h3>
       <div class="code"><code>[mcp_servers.earthlapse]
 command = "earthlapse"
 args = ["mcp"]</code><button type="button" class="copy">Copy</button></div>
-      <h3>Cursor, Claude Desktop and others, in their MCP settings</h3>
+      <h3>VS Code, Cursor, Claude Desktop and others</h3>
+      <p>In VS Code this goes into a file called <code>.mcp.json</code> at the top of your project, in the others into their MCP settings.</p>
       <div class="code"><code>{
   "mcpServers": {
     "earthlapse": {

@@ -36,6 +36,7 @@ If the user would rather look through the years themselves, `earthlapse web` (0.
 
 - A place that hasn't been fetched before takes one to three minutes, and a desert several, because it needs about three times the download. If the result's status is "running" or "queued", call the tool again with exactly the same arguments, and keep going until it's done. Let the user know it's downloading. Changing any argument, even `out`, `format` or `width`, starts a new job behind the first one.
 - A finished result holds the picture of every year, the saved file's path, the place OpenStreetMap matched, and each year's passes and how clearly it was seen. With `water=true` it also lists the open water in the box each year, and the change from the first year to the last. With `green=true` it lists the green vegetation each year and the unmeasured areas.
+- Some apps, such as VS Code, also show the user every year in the chat, with a slider (0.1.8 and later). The result says when that can be so. Then name the two years to compare, so that the user can look for themselves. Describe the change all the same.
 
 ## Run it from the command line
 

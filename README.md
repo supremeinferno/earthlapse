@@ -37,7 +37,7 @@ earthlapse is free and open source, with no account and no API key. The pictures
 |---|---|
 | **On the website** | [Type a place](https://supremeinferno.github.io/earthlapse/) or pick one on the globe. Move the slider, compare before and after, share the link or save a video. Nothing to install. |
 | **On the command line** | `uvx earthlapse timelapse "Lake Mead"` writes a GIF, WebP or MP4. |
-| **In an AI agent** | Ask Claude Code, Codex or Cursor "When was the solar farm at 27.6006, 72.2570 built? Use a 2 km box." Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
+| **In an AI agent** | Ask Claude Code, Codex, Cursor or VS Code "When was the solar farm at 27.6006, 72.2570 built? Use a 2 km box." Over [MCP](#use-it-from-an-ai-agent) it looks at every year before it answers. |
 | **On your GitHub profile** | [An action](#on-your-github-profile) puts the timelapse of your city on it. |
 
 [![Navi Mumbai International Airport, 2017 to 2026: mangroves and hills become a runway and terminal](https://github.com/supremeinferno/earthlapse/raw/main/docs/navi-mumbai-airport.webp)](https://supremeinferno.github.io/earthlapse/navi-mumbai-airport/)
@@ -278,6 +278,8 @@ Some files add 1000 to both bands. Each tile's red band is checked against its o
 
 `earthlapse mcp` runs earthlapse as an [MCP](https://modelcontextprotocol.io) server, so an AI agent can make timelapses for you. Ask "how was Navi Mumbai's new airport built?" and the agent gets back every year side by side in one picture, which it can look at and describe, along with the saved animation, the place OpenStreetMap matched, and how clear each year was. For questions about lakes, rivers or coasts it can ask for the water figures too (`water: true`); for green cover, use `green: true` (0.1.8 and later). They can be combined.
 
+In VS Code you see the years too, right in the chat (0.1.8 and later). There is a progress bar while they download, then a slider, a before and after, and a full screen. This uses [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview), which other apps support as well, but so far it has only been tried in VS Code. Where an app can't show it, as in Claude Code, nothing changes.
+
 After installing (above), add it to your agent. Claude Code:
 
 ```sh
@@ -292,7 +294,7 @@ command = "earthlapse"
 args = ["mcp"]
 ```
 
-Cursor, Claude Desktop and other apps, in their MCP settings:
+VS Code, Cursor, Claude Desktop and other apps. In VS Code this goes into a file called `.mcp.json` at the top of your project, in the others into their MCP settings:
 
 ```json
 { "mcpServers": { "earthlapse": { "command": "earthlapse", "args": ["mcp"] } } }

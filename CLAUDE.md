@@ -15,6 +15,7 @@ earthlapse turns free Sentinel-2 satellite images into a timelapse of any place 
 | `src/earthlapse/composite.py` | Picks clear passes, blends them, measures water and vegetation |
 | `src/earthlapse/render.py`, `fonts/` | Colours, year, scale bar, credit line, and the GIF, WebP or MP4 |
 | `src/earthlapse/page/` | The page of `earthlapse web`, and also the website's main page |
+| `src/earthlapse/chat.py`, `chat.html` | The page with a slider that chat apps such as VS Code show for the MCP server's answer. Apps that can't show pages never hear of it |
 | `site/search/` | The website's own search, in the visitor's browser: `worker.js` makes the timelapse, `photos.js` gets photos taken from a plane, `cities.js` suggests names |
 | `site/build.py`, `close.py`, `globe.py`, `cities.py` | Make `site/places.json`, the pictures in `site/places/` and `site/globe/`, and the lists in `site/search/cities/`. Change the script, not what it made |
 | `site/history.json` | What happened at each place, written by hand, with sources |
@@ -30,7 +31,7 @@ earthlapse turns free Sentinel-2 satellite images into a timelapse of any place 
 uv run pytest                                  # everything but the browser tests, no internet needed
 uv run pytest tests/test_render.py -k accents  # one file, one subject
 uv run --locked --group browser playwright install --with-deps --only-shell chromium  # once
-uv run --locked --group browser pytest -m browser  # after a change to page/ or site/
+uv run --locked --group browser pytest -m browser  # after a change to page/, chat.html or site/
 ```
 
 - A bug fix needs a test that fails without it. Tests use invented pictures and pretend services, never the real ones. Only `tests/test_network.py` does, once a week on GitHub.

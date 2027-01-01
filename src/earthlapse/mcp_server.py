@@ -7,6 +7,8 @@ waiting for a tool after about a minute. So the work runs in the background: eac
 to EARTHLAPSE_MCP_WAIT seconds (40 by default), and if the timelapse isn't ready by then it
 answers "running" and asks the agent to call again with the same arguments. The next call picks
 up the same job, so nothing is lost or downloaded twice.
+
+Chat apps that can show a page with an answer also get every year with a slider: see chat.py.
 """
 
 import base64
@@ -17,17 +19,19 @@ import sys
 import time
 import urllib.error
 from concurrent.futures import Future, ThreadPoolExecutor
+from contextvars import ContextVar
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
 import anyio
+from mcp.server.apps import client_supports_apps
 from mcp.server.mcpserver import Context, MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from mcp.types import CallToolResult, ImageContent, TextContent, ToolAnnotations
 from pydantic import Field
 
-from . import __version__
+from . import __version__, chat
 from .cache import Cache
 from .pipeline import (
     FORMATS,
@@ -83,6 +87,9 @@ Sentinel data ...").
 """
 
 
+_request: ContextVar[str] = ContextVar("request", default="")  # this call's arguments, as the page in the chat knows them
+
+
 class _Server(MCPServer):
     async def call_tool(self, name: str, arguments: dict[str, Any], context: Context | None = None) -> CallToolResult:
         """Refuse arguments the tool doesn't have. The library drops them without a word, and an agent
@@ -95,10 +102,18 @@ class _Server(MCPServer):
                     f"Nothing was made: {name} has no argument called {' or '.join(unknown)}. It has {', '.join(known)}. "
                     "Some options, such as --seconds, are only on the command line: see earthlapse timelapse --help."
                 )
+        _request.set(chat.fingerprint(arguments))
         return await super().call_tool(name, arguments, context)
 
 
-server = _Server(name="earthlapse", title="earthlapse", version=__version__, instructions=INSTRUCTIONS)
+server = _Server(
+    name="earthlapse",
+    title="earthlapse",
+    version=__version__,
+    instructions=INSTRUCTIONS,
+    extensions=[chat.apps],
+    middleware=[chat.only_for_pages],
+)
 # The SDK turns logging on; rasterio then chatters ("boto3 not available...") into the agent's MCP log.
 logging.getLogger("rasterio").setLevel(logging.WARNING)
 
@@ -111,6 +126,7 @@ class Job:
     future: Future
     progress: Progress
     plan: Plan
+    album: chat.Album | None  # for the page in the chat, if this app shows one
 
 
 _jobs: dict[tuple, Job] = {}
@@ -189,6 +205,21 @@ def _tool_error(error: Exception, place: str | None) -> ToolError:
             "Check the internet connection, then call again."
         )
     return ToolError(f"earthlapse failed: {type(error).__name__}: {error}")
+
+
+def _make(album: chat.Album | None, place: str | None, plan: Plan, *args: Any, **options: Any) -> Result:
+    """The work of a job: the timelapse, and its pictures for the page in the chat if this app shows one."""
+    if album is None:
+        return make_timelapse(plan, *args, **options)
+    album.status = "running"
+    try:
+        result = make_timelapse(plan, *args, **options)
+        album.fill(result)
+    except Exception as error:
+        album.problem, album.status = str(_tool_error(error, place)), "failed"
+        raise
+    album.status = "done"
+    return result
 
 
 def _not_yet(job: Job) -> CallToolResult:
@@ -329,7 +360,7 @@ def _finished(result: Result, water: bool = False, green: bool = False) -> CallT
     ),
     # Claude Code shows a server's tools by name only until they're needed, and Claude then often
     # makes its first call without arguments. There is one tool here, so ask for it in full.
-    meta={"anthropic/alwaysLoad": True},
+    meta={"anthropic/alwaysLoad": True, "ui": {"resourceUri": chat.PAGE}},
 )
 async def timelapse(
     ctx: Context,
@@ -442,8 +473,11 @@ async def timelapse(
             _check_free(target)
             _ours.add(target)
         progress = Progress()
+        album = chat.new_album(plan.area.label, progress) if client_supports_apps(ctx) else None
         future = _builder.submit(
-            make_timelapse,
+            _make,
+            album,
+            place,
             plan,
             cache,
             _log,
@@ -456,7 +490,8 @@ async def timelapse(
             green=green,
             watermark=watermark,
         )
-        job = _jobs[key] = Job(future, progress, plan)
+        job = _jobs[key] = Job(future, progress, plan, album)
+    for_page = {chat.KEY: job.album.answer(_request.get())} if job.album else None
 
     reported = -1.0
     while not job.future.done():
@@ -471,13 +506,20 @@ async def timelapse(
         await anyio.sleep(min(0.25, left))
 
     if not job.future.done():
-        return _not_yet(job)
+        answer = _not_yet(job)
+        answer.meta = for_page
+        return answer
     _jobs.pop(key, None)  # another call may have tidied it away already; we still hold the job
     try:
         result = job.future.result()
     except Exception as error:
         raise _tool_error(error, place) from error
-    return _finished(result, water, green)
+    answer = _finished(result, water, green)
+    if for_page:
+        once_more = chat.again(plan, format=ext[1:], width=width, water=water, green=green, watermark=watermark)
+        answer.meta = for_page | {chat.AGAIN: once_more}
+        answer.content[-1].text += f"\n{chat.FOR_THE_AGENT}"
+    return answer
 
 
 def serve() -> int:

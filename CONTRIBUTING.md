@@ -40,6 +40,7 @@ uv run --locked --group browser pytest -m browser
 | `src/earthlapse/render.py` | Draws the year, the scale and the credit, and writes the GIF, WebP or MP4 |
 | `src/earthlapse/fonts/` | The font for names with accents, its licence and how it was made |
 | `src/earthlapse/mcp_server.py` | The tool that AI agents use |
+| `src/earthlapse/chat.py`, `chat.html` | The page with a slider that some chat apps show with its answer |
 | `src/earthlapse/page/`, `web.py` | The page of `earthlapse web`, which is also the website's |
 | `site/` | The website's places, globe and other pages |
 
